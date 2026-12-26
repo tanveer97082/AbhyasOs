@@ -1,0 +1,432 @@
+{
+  "id": 22,
+  "unitId": "urd-u3",
+  "unitLabel": "اردو قواعد و انشاء (Grammar)",
+  "titleHindi": "22. مضمون نگاری، خطوط نویسی اور تلخیص",
+  "titleEnglish": "Mazmoon, Khutoot Nawisi & Talkhees",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "بہار بورڈ انشائیہ (Subjective) حصے کے لیے مضمون (8 نمبر)، درخواست/خط (5 نمبر) اور تلخیص (4 نمبر) کا مکمل طریقہ کار۔",
+  "keyPointGroups": [
+    {
+      "heading": "مصنف / شاعر کا تعارف اور اہم نکات",
+      "points": [
+        "بہار بورڈ انشائیہ (Subjective) حصے کے لیے مضمون (8 نمبر)، درخواست/خط (5 نمبر) اور تلخیص (4 نمبر) کا مکمل طریقہ کار۔"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "مرکزی خیال",
+      "def": "بہار بورڈ انشائیہ (Subjective) حصے کے لیے مضمون (8 نمبر)، درخواست/خط (5 نمبر) اور تلخیص (4 نمبر) کا مکمل طریقہ کار۔"
+    }
+  ],
+  "table": {
+    "headers": [
+      "عنوان",
+      "تفصیل"
+    ],
+    "rows": [
+      [
+        "سبق / باب",
+        "22. مضمون نگاری، خطوط نویسی اور تلخیص"
+      ],
+      [
+        "حصہ",
+        "اردو قواعد و انشاء (Grammar)"
+      ],
+      [
+        "بورڈ نمبر",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "بہار بورڈ انشائیہ (Subjective) حصے کے لیے مضمون (8 نمبر)، درخواست/خط (5 نمبر) اور تلخیص (4 نمبر) کا مکمل طریقہ کار۔"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "urd-ch22-mcq-1",
+      "q": "تلخیص اصل عبارت کا تقریباً کتنا حصہ ہونی چاہیے؟",
+      "options": [
+        "نصف",
+        "ایک تہائی (1/3)",
+        "دگنا",
+        "چوتھائی"
+      ],
+      "ans": 1,
+      "exp": "تلخیص اصل عبارت کا ایک تہائی ہونی چاہیے۔",
+      "explanation": "تلخیص اصل عبارت کا ایک تہائی ہونی چاہیے۔",
+      "question": "تلخیص اصل عبارت کا تقریباً کتنا حصہ ہونی چاہیے؟",
+      "correctIndex": 1,
+      "questionEn": "Approximately what fraction of the original passage should a precis (Talkhees) be?",
+      "optionsEn": [
+        "Half (1/2)",
+        "One-third (1/3)",
+        "Double (2x)",
+        "One-fourth (1/4)"
+      ],
+      "explanationEn": "A proper precis (talkhees) should be roughly one-third (1/3) the length of the original passage.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch22-mcq-2",
+      "q": "ایک اچھے مضمون (Mazmoon) کے کتنے بنیادی حصے ہوتے ہیں؟",
+      "question": "ایک اچھے مضمون (Mazmoon) کے کتنے بنیادی حصے ہوتے ہیں؟",
+      "questionEn": "How many core structural parts does a well-written essay (Mazmoon) have?",
+      "options": [
+        "تین (تمہید، نفسِ مضمون، خاتمہ)",
+        "دو",
+        "پانچ",
+        "ایک"
+      ],
+      "optionsEn": [
+        "Three (Introduction, Body, Conclusion)",
+        "Two",
+        "Five",
+        "One"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "مضمون کے تین اہم حصے ہیں: تمہید (آغاز)، نفسِ مضمون (تفصیل)، اور خاتمہ (نتیجہ)۔",
+      "explanation": "مضمون کے تین اہم حصے ہیں: تمہید (آغاز)، نفسِ مضمون (تفصیل)، اور خاتمہ (نتیجہ)۔",
+      "explanationEn": "Every good essay comprises three parts: introduction (tamheed), main body (nafs-e-mazmoon), and conclusion (khatima).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch22-mcq-3",
+      "q": "پرنسپل کے نام لکھی گئی تحریر کو کیا کہتے ہیں؟",
+      "question": "پرنسپل کے نام لکھی گئی تحریر کو کیا کہتے ہیں؟",
+      "questionEn": "What is a formal written request addressed to a Principal called?",
+      "options": [
+        "مضمون",
+        "تلخیص",
+        "درخواست (Application)",
+        "افسانہ"
+      ],
+      "optionsEn": [
+        "Essay",
+        "Precis",
+        "Darkhwast (Application)",
+        "Short story"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "کسی عہدیدار یا پرنسپل کو کسی کام یا رخصت کے لیے لکھی گئی رسمی تحریر درخواست کہلاتی ہے۔",
+      "explanation": "کسی عہدیدار یا پرنسپل کو کسی کام یا رخصت کے لیے لکھی گئی رسمی تحریر درخواست کہلاتی ہے۔",
+      "explanationEn": "A formal request addressed to a Principal or official is called a Darkhwast (application).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch22-mcq-4",
+      "q": "تلخیص نگاری میں عبارت کا مرکزی نچوڑ بتانے والی مختصر سرخی کو کیا کہتے ہیں؟",
+      "question": "تلخیص نگاری میں عبارت کا مرکزی نچوڑ بتانے والی مختصر سرخی کو کیا کہتے ہیں؟",
+      "questionEn": "In precis writing (Talkhees), what is the short heading capturing the central idea called?",
+      "options": [
+        "مطلع",
+        "تمہید",
+        "خطبہ",
+        "عنوان (Title)"
+      ],
+      "optionsEn": [
+        "Matla",
+        "Tamheed",
+        "Khutba",
+        "Unwan (Title)"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "تلخیص کے ساتھ ایک موزوں اور مختصر \"عنوان\" لکھنا لازمی ہوتا ہے۔",
+      "explanation": "تلخیص کے ساتھ ایک موزوں اور مختصر \"عنوان\" لکھنا لازمی ہوتا ہے۔",
+      "explanationEn": "Writing a crisp, apt title (unwan) is an essential part of precis writing.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch22-mcq-5",
+      "q": "درخواست کے شروع میں عام طور پر کیا لکھا جاتا ہے؟",
+      "question": "درخواست کے شروع میں عام طور پر کیا لکھا جاتا ہے؟",
+      "questionEn": "What phrase normally opens a formal Urdu application?",
+      "options": [
+        "بخدمت جناب پرنسپل صاحب",
+        "پیارے دوست",
+        "خاتمہ بالخیر",
+        "میرا پسندیدہ موسم"
+      ],
+      "optionsEn": [
+        "Ba-khidmat Janab Principal Sahab",
+        "Pyare dost",
+        "Khatima bil-khair",
+        "Mera pasandeeda mausam"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "رسمی درخواست کی ابتدا \"بخدمت جناب ... صاحب\" سے کی جاتی ہے۔",
+      "explanation": "رسمی درخواست کی ابتدا \"بخدمت جناب ... صاحب\" سے کی جاتی ہے۔",
+      "explanationEn": "Formal applications open with 'Ba-khidmat Janab ... Sahab'.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch22-mcq-6",
+      "q": "مضمون میں کسی موضوع کا تعارف کس حصے میں کرایا جاتا ہے؟",
+      "question": "مضمون میں کسی موضوع کا تعارف کس حصے میں کرایا جاتا ہے؟",
+      "questionEn": "In which part of an essay is the topic introduced?",
+      "options": [
+        "خاتمہ",
+        "تمہید",
+        "عنوان کا خاتمہ",
+        "دستخط"
+      ],
+      "optionsEn": [
+        "Conclusion",
+        "Tamheed (Introduction)",
+        "End of title",
+        "Signature"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "مضمون کے آغاز میں موضوع کا مختصر اور دلچسپ تعارف \"تمہید\" کہلاتا ہے۔",
+      "explanation": "مضمون کے آغاز میں موضوع کا مختصر اور دلچسپ تعارف \"تمہید\" کہلاتا ہے۔",
+      "explanationEn": "The opening section that introduces the topic is called Tamheed (Introduction).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch22-mcq-7",
+      "q": "ذاتی خط (دوست یا والد کے نام) کو اردو قواعد میں کس قسم کا خط کہتے ہیں؟",
+      "question": "ذاتی خط (دوست یا والد کے نام) کو اردو قواعد میں کس قسم کا خط کہتے ہیں؟",
+      "questionEn": "How are letters written to friends or parents classified in Urdu?",
+      "options": [
+        "عدالتی نوٹس",
+        "سرکاری خط",
+        "غیر رسمی / نجی خط",
+        "مضمون"
+      ],
+      "optionsEn": [
+        "Legal notice",
+        "Official letter",
+        "Informal / Personal letter",
+        "Essay"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "دوست، والد یا رشتے داروں کو لکھے جانے والے خطوط غیر رسمی یا نجی خطوط کہلاتے ہیں۔",
+      "explanation": "دوست، والد یا رشتے داروں کو لکھے جانے والے خطوط غیر رسمی یا نجی خطوط کہلاتے ہیں۔",
+      "explanationEn": "Letters addressed to family or friends are informal/personal letters (ghair-rasmi khutoot).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch22-mcq-8",
+      "q": "تلخیص کرتے وقت مندرجہ ذیل میں سے کون سی بات درست ہے؟",
+      "question": "تلخیص کرتے وقت مندرجہ ذیل میں سے کون سی بات درست ہے؟",
+      "questionEn": "Which of the following is a correct rule while writing a precis (Talkhees)?",
+      "options": [
+        "عبارت کو دوگنا لمبا کیا جائے",
+        "اصل عبارت جوں کی توں نقل کر دی جائے",
+        "اپنی طرف سے نئے قصے شامل کیے جائیں",
+        "غیر ضروری مثالیں اور تکرار ہٹا دی جائے"
+      ],
+      "optionsEn": [
+        "Double the length of the passage",
+        "Copy the original passage verbatim",
+        "Add unrelated stories of your own",
+        "Remove unnecessary examples and repetition"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "تلخیص میں صرف اصل مرکزی نکات اپنے سادہ الفاظ میں رکھے جاتے ہیں۔",
+      "explanation": "تلخیص میں صرف اصل مرکزی نکات اپنے سادہ الفاظ میں رکھے جاتے ہیں۔",
+      "explanationEn": "A good precis trims repetition and examples while preserving core ideas in concise wording.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch22-mcq-9",
+      "q": "درخواست میں \"موضوع\" یا \"عنوان\" لکھنے کا کیا فائدہ ہے؟",
+      "question": "درخواست میں \"موضوع\" یا \"عنوان\" لکھنے کا کیا فائدہ ہے؟",
+      "questionEn": "What is the purpose of writing the 'Unwan' (Subject) line in an application?",
+      "options": [
+        "پڑھنے والے کو فوراً درخواست کا مقصد سمجھ آ جائے",
+        "صفحہ بھر جائے",
+        "شاعری خوبصورت لگے",
+        "کوئی فائدہ نہیں"
+      ],
+      "optionsEn": [
+        "The reader immediately grasps the purpose of the request",
+        "To fill the page",
+        "To decorate poetry",
+        "No purpose"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "مختصر عنوان سے پرنسپل یا افسر کو ایک نظر میں درخواست کی غرض معلوم ہو جاتی ہے۔",
+      "explanation": "مختصر عنوان سے پرنسپل یا افسر کو ایک نظر میں درخواست کی غرض معلوم ہو جاتی ہے۔",
+      "explanationEn": "A clear subject line lets the recipient understand the exact purpose at a glance.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch22-mcq-10",
+      "q": "والد صاحب کو خط لکھتے وقت موزوں القاب کیا ہوں گے؟",
+      "question": "والد صاحب کو خط لکھتے وقت موزوں القاب کیا ہوں گے؟",
+      "questionEn": "What is the most appropriate salutation when writing a letter to one's father?",
+      "options": [
+        "جناب عالی",
+        "محترم و مکرم والد صاحب",
+        "عزیز دوست",
+        "میرے پیارے شاگرد"
+      ],
+      "optionsEn": [
+        "Janab-e-Aali",
+        "Mohtaram-o-Mukarram Walid Sahab",
+        "Aziz dost",
+        "Mere pyare shagird"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "بڑوں اور والدین کے لیے ادب والے القاب جیسے \"محترم والد صاحب\" استعمال ہوتے ہیں۔",
+      "explanation": "بڑوں اور والدین کے لیے ادب والے القاب جیسے \"محترم والد صاحب\" استعمال ہوتے ہیں۔",
+      "explanationEn": "Respectful salutations like 'Mohtaram-o-Mukarram Walid Sahab' are appropriate for parents.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch22-mcq-11",
+      "q": "اگر اصل عبارت 90 الفاظ کی ہو، تو اچھی تلخیص تقریباً کتنے الفاظ کی ہونی چاہیے؟",
+      "question": "اگر اصل عبارت 90 الفاظ کی ہو، تو اچھی تلخیص تقریباً کتنے الفاظ کی ہونی چاہیے؟",
+      "questionEn": "If the original passage contains 90 words, approximately how many words should the precis have?",
+      "options": [
+        "90 الفاظ",
+        "60 الفاظ",
+        "30 الفاظ",
+        "120 الفاظ"
+      ],
+      "optionsEn": [
+        "90 words",
+        "60 words",
+        "30 words",
+        "120 words"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "تلخیص اصل عبارت کا ایک تہائی (1/3) ہوتی ہے، یعنی 90 ÷ 3 = تقریباً 30 الفاظ۔",
+      "explanation": "تلخیص اصل عبارت کا ایک تہائی (1/3) ہوتی ہے، یعنی 90 ÷ 3 = تقریباً 30 الفاظ۔",
+      "explanationEn": "Since a precis is one-third of the original, 90 / 3 = approximately 30 words.",
+      "questionType": "numerical",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch22-mcq-12",
+      "q": "مضمون کا آخری حصہ جو پوری گفتگو کا نچوڑ پیش کرے، کیا کہلاتا ہے؟",
+      "question": "مضمون کا آخری حصہ جو پوری گفتگو کا نچوڑ پیش کرے، کیا کہلاتا ہے؟",
+      "questionEn": "What is the final part of an essay that summarizes the main takeaway called?",
+      "options": [
+        "مطلع",
+        "تمہید",
+        "ردیف",
+        "خاتمہ (Conclusion)"
+      ],
+      "optionsEn": [
+        "Matla",
+        "Tamheed",
+        "Radif",
+        "Khatima (Conclusion)"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "آخری پیراگراف جس میں خلاصہ اور مثبت نتیجہ پیش ہو، خاتمہ کہلاتا ہے۔",
+      "explanation": "آخری پیراگراف جس میں خلاصہ اور مثبت نتیجہ پیش ہو، خاتمہ کہلاتا ہے۔",
+      "explanationEn": "The closing paragraph presenting the final takeaway is called the Khatima (Conclusion).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch22-mcq-13",
+      "q": "انشائیہ پرچے میں صاف خط اور مناسب پیراگراف بنانے کا کیا اثر ہوتا ہے؟",
+      "question": "انشائیہ پرچے میں صاف خط اور مناسب پیراگراف بنانے کا کیا اثر ہوتا ہے؟",
+      "questionEn": "What is the impact of neat handwriting and clear paragraphing in subjective writing?",
+      "options": [
+        "پڑھنے میں آسانی اور پورے نمبر ملنے میں مدد",
+        "نمبر کم ہو جاتے ہیں",
+        "مضمون غلط ہو جاتا ہے",
+        "کوئی اثر نہیں ہوتا"
+      ],
+      "optionsEn": [
+        "Improves readability and helps earn full marks",
+        "Reduces marks",
+        "Makes the essay incorrect",
+        "Has no effect"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "اچھی ترتیب، صاف لکھائی اور درست املا ممتحن پر مثبت اثر ڈالتے ہیں۔",
+      "explanation": "اچھی ترتیب، صاف لکھائی اور درست املا ممتحن پر مثبت اثر ڈالتے ہیں۔",
+      "explanationEn": "Good formatting, neat writing, and accurate spelling create a strong impression on the examiner.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "practice"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "urd-ch22-sq-1",
+      "q": "درخواست کے آخر میں کیا لکھا جاتا ہے؟",
+      "a": "آپ کا فرمانبردار شاگرد / نیاز مند اور تاریخ۔",
+      "marks": 2,
+      "answerPoints": [
+        "آپ کا فرمانبردار شاگرد / نیاز مند اور تاریخ۔"
+      ],
+      "questionEn": "What is written at the end of a formal application (Darkhwast)?",
+      "answerPointsEn": [
+        "The closing salutation such as 'Aap ka farmanbardar shagird' / 'Niyazmand', followed by the student's name/roll number and date."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "urd-ch22-lq-1",
+      "q": "پرنسپل کے نام پانچ دن کی رخصت کی درخواست لکھیں۔",
+      "a": "بخدمت جناب پرنسپل صاحب،\n[اسکول/کالج کا نام]\nعنوان: پانچ دن کی رخصت کے لیے درخواست۔\nجناب عالی،\nمودبانہ گزارش ہے کہ ضروری کام کی وجہ سے میں مورخہ ... سے ... تک کالج حاضر ہونے سے قاصر ہوں۔ براہ کرم مجھے 5 دن کی رخصت عنایت فرمائیں۔\nآپ کا فرمانبردار شاگرد،\n[نام]",
+      "marks": 5,
+      "answerPoints": [
+        "بخدمت جناب پرنسپل صاحب،\n[اسکول/کالج کا نام]\nعنوان: پانچ دن کی رخصت کے لیے درخواست۔\nجناب عالی،\nمودبانہ گزارش ہے کہ ضروری کام کی وجہ سے میں مورخہ ... سے ... تک کالج حاضر ہونے سے قاصر ہوں۔ براہ کرم مجھے 5 دن کی رخصت عنایت فرمائیں۔\nآپ کا فرمانبردار شاگرد،\n[نام]"
+      ],
+      "questionEn": "Write an application to the Principal requesting five days of leave.",
+      "answerPointsEn": [
+        "Address: Ba-khidmat Janab Principal Sahab, [Name of School/College].",
+        "Subject (Unwan): Application for five days of leave.",
+        "Salutation & Body: Janab-e-Aali, respectfully state the reason and exact dates of absence and request 5 days' leave.",
+        "Closing: Aap ka farmanbardar shagird, [Name / Class / Date]."
+      ]
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Mazmoon, Khutoot Nawisi & Talkhees کا خلاصہ اور اہم سوالات"
+  ],
+  "fullNotesHtml": "<h2>22. مضمون نگاری، خطوط نویسی اور تلخیص (Writing Skills)</h2>\n<p>بہار بورڈ (BSEB) کلاس 12 اردو کے انشائیہ (Subjective) حصے میں <strong>مضمون نگاری (8 نمبر)</strong>، <strong>درخواست یا خط (5 نمبر)</strong> اور <strong>تلخیص نگاری (4 نمبر)</strong> شامل ہوتے ہیں — یعنی صرف اس ایک باب سے <strong>17 نمبر</strong> باآسانی حاصل کیے جا سکتے ہیں اگر آپ درست خاکہ اور اصولوں کی پابندی کریں۔</p>\n\n<h3>1. مضمون نگاری (Mazmoon Nawisi — 8 Marks)</h3>\n<p>ایک معیاری مضمون کے تین بنیادی حصے ہوتے ہیں:</p>\n<ul>\n  <li><strong>تمہید (Introduction):</strong> موضوع کا مختصر، واضح اور دلچسپ تعارف (4&ndash;5 سطریں)۔</li>\n  <li><strong>نفسِ مضمون (Body):</strong> موضوع کی تفصیل، دلائل، فوائد/نقصانات اور مثالیں (2&ndash;3 چھوٹے پیراگراف)۔</li>\n  <li><strong>خاتمہ (Conclusion):</strong> پوری بحث کا نچوڑ اور مثبت پیغام یا تجویز۔</li>\n</ul>\n<p><strong>اہم متوقع موضوعات:</strong> علم کے فوائد، ماحولیاتی آلودگی، وقت کی پابندی، میرا پسندیدہ شاعر، موبائل فون کے فوائد اور نقصانات۔</p>\n\n<h3>2. درخواست اور خط کا درست خاکہ (5 Marks)</h3>\n<table>\n  <thead>\n    <tr><th>حصہ</th><th>درخواست (Formal Application)</th><th>نجی خط (Personal Letter)</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>آغاز</td><td>بخدمت جناب پرنسپل صاحب، [کالج کا نام]</td><td>مقام و تاریخ (دائیں جانب)</td></tr>\n    <tr><td>عنوان / القاب</td><td>عنوان: پانچ دن کی رخصت کی درخواست</td><td>محترم والد صاحب / پیارے دوست</td></tr>\n    <tr><td>تخاطب</td><td>جناب عالی،</td><td>السلام علیکم!</td></tr>\n    <tr><td>نفسِ مضمون</td><td>مختصر اور مؤدبانہ وجہ اور تاریخیں</td><td>خیریت، حال احوال اور اصل بات</td></tr>\n    <tr><td>اختتام</td><td>آپ کا فرمانبردار شاگرد، نام و تاریخ</td><td>آپ کا پیارا بیٹا / مخلص دوست</td></tr>\n  </tbody>\n</table>\n\n<h3>3. تلخیص نگاری (Talkhees — 4 Marks)</h3>\n<p>کسی طویل عبارت کے اصل مفہوم کو قائم رکھتے ہوئے اسے مختصر کر کے لکھنا <strong>تلخیص</strong> کہلاتا ہے۔</p>\n<ul>\n  <li><strong>ایک تہائی (1/3) کا اصول:</strong> اگر اصل عبارت 90 الفاظ کی ہے تو تلخیص تقریباً <strong>30 الفاظ</strong> کی ہونی چاہیے۔</li>\n  <li><strong>موزوں عنوان:</strong> تلخیص کے اوپر ایک مختصر اور واضح <strong>عنوان</strong> لکھنا نہ بھولیں۔</li>\n  <li><strong>اپنے الفاظ میں:</strong> غیر ضروری مثالیں، تشبیہیں اور تکرار ہٹا دیں۔</li>\n</ul>\n\n<h3>امتحانی کامیابی کے سنہری نکات</h3>\n<ul>\n  <li>مضمون میں صاف پیراگراف بنائیں اور متعلقہ شعر یا قول شامل کرنے سے اثر بڑھ جاتا ہے۔</li>\n  <li>درخواست میں <em>&laquo;عنوان&raquo;</em> اور <em>&laquo;تاریخ&raquo;</em> ضرور لکھیں کیونکہ ان پر الگ نمبر ملتے ہیں۔</li>\n  <li>تلخیص میں الفاظ کا اندازہ لگائیں تاکہ وہ نہ تو بہت لمبی ہو اور نہ اصل خیال ادھورا رہے۔</li>\n</ul>\n<h3>نمونہ درخواست: پانچ دن کی رخصت کے لیے (5 نمبر)</h3>\n<blockquote>\n  <p>بخدمت جناب پرنسپل صاحب،<br/>[اسکول / کالج کا نام]<br/><strong>عنوان:</strong> پانچ دن کی رخصت کے لیے درخواست۔<br/>جناب عالی،<br/>مودبانہ گزارش ہے کہ ضروری گھریلو کام کی وجہ سے میں مورخہ &hellip; سے &hellip; تک کالج حاضر ہونے سے قاصر ہوں۔ لہٰذا مہربانی فرما کر مجھے پانچ دن کی رخصت عنایت فرمائی جائے۔ میں آپ کا شکر گزار رہوں گا۔<br/>آپ کا فرمانبردار شاگرد،<br/>[نام، کلاس، رول نمبر اور تاریخ]</p>\n</blockquote>\n<h3>تلخیص نگاری کی عملی مثال (مختصر مشق)</h3>\n<ul>\n  <li><strong>اصل خیال:</strong> وقت دنیا کی سب سے قیمتی دولت ہے؛ گیا ہوا پیسہ واپس آ سکتا ہے مگر گزرا ہوا وقت دوبارہ نہیں ملتا، اس لیے کامیاب انسان ہر لمحے کی قدر کرتا ہے اور سستی سے بچتا ہے۔ (تقریباً 36 الفاظ)</li>\n  <li><strong>موزوں عنوان:</strong> <em>وقت کی قدر</em></li>\n  <li><strong>تلخیص:</strong> وقت قیمتی دولت ہے جو واپس نہیں آتا؛ کامیاب انسان اس کی قدر کرتا ہے۔ (تقریباً 14 الفاظ &mdash; قریباً ایک تہائی!)</li>\n</ul>\n<h3>امتحان کے لیے وقت کا انتظام</h3>\n<p>مضمون کے لیے تقریباً <strong>20&ndash;25 منٹ</strong>، درخواست یا خط کے لیے <strong>10&ndash;12 منٹ</strong> اور تلخیص کے لیے <strong>8&ndash;10 منٹ</strong> مختص کریں تاکہ پورا پرچہ اطمینان سے مکمل ہو سکے۔</p>\n<h3>مضمون لکھنے کا چیک لسٹ (8 میں سے 8 نمبر)</h3>\n<ul>\n  <li>کیا موضوع کا واضح تعارف (تمہید) لکھا گیا ہے؟</li>\n  <li>کیا درمیانی حصہ منطقی پیراگرافوں میں تقسیم ہے اور کم از کم ایک متعلقہ قول یا شعر شامل ہے؟</li>\n  <li>کیا خاتمے میں موضوع کا خلاصہ اور مثبت پیغام دیا گیا ہے؟</li>\n</ul>",
+  "fullNotesHtmlEn": "<h2>22. Mazmoon, Khutoot Nawisi &amp; Talkhees (Writing Skills)</h2>\n<p>In the subjective section of the BSEB Class 12 Urdu exam, <strong>Essay writing (8 marks)</strong>, <strong>Application/Letter writing (5 marks)</strong>, and <strong>Precis writing (4 marks)</strong> together account for a massive <strong>17 marks</strong>. Following the right format guarantees reliable high scores.</p>\n\n<h3>1. Essay Writing (Mazmoon — 8 Marks)</h3>\n<ul>\n  <li><strong>Tamheed (Introduction):</strong> Brief, engaging opening introducing the topic (4&ndash;5 lines).</li>\n  <li><strong>Nafs-e-Mazmoon (Body):</strong> Structured discussion with points, pros/cons, and examples (2&ndash;3 short paragraphs).</li>\n  <li><strong>Khatima (Conclusion):</strong> Crisp summary ending with a positive message or takeaway.</li>\n</ul>\n<p><strong>Common Topics:</strong> Benefits of education, environmental pollution, punctuality, my favorite poet, pros and cons of mobile phones.</p>\n\n<h3>2. Application vs. Personal Letter Format (5 Marks)</h3>\n<table>\n  <thead>\n    <tr><th>Element</th><th>Formal Application (Darkhwast)</th><th>Personal Letter (Niji Khat)</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Opening</td><td>Ba-khidmat Janab Principal Sahab, [College Name]</td><td>Place &amp; date (top right)</td></tr>\n    <tr><td>Subject / Salutation</td><td>Unwan: Application for 5 days&rsquo; leave</td><td>Mohtaram Walid Sahab / Pyare Dost</td></tr>\n    <tr><td>Greeting</td><td>Janab-e-Aali,</td><td>Assalam-u-Alaikum!</td></tr>\n    <tr><td>Body</td><td>Polite, concise reason and exact dates</td><td>Well-being, news, and main message</td></tr>\n    <tr><td>Closing</td><td>Aap ka farmanbardar shagird, Name &amp; Date</td><td>Aap ka pyara beta / Mukhlis dost</td></tr>\n  </tbody>\n</table>\n\n<h3>3. Precis Writing (Talkhees — 4 Marks)</h3>\n<ul>\n  <li><strong>One-third rule (1/3):</strong> Condense the passage to roughly one-third of its original word count (e.g., 90 words &rarr; ~30 words).</li>\n  <li><strong>Apt Title (Unwan):</strong> Always include a concise, accurate heading above the precis.</li>\n  <li><strong>Own Words:</strong> Remove repetition, extra examples, and ornamental phrasing while keeping core ideas intact.</li>\n</ul>\n\n<h3>Golden Exam Tips</h3>\n<ul>\n  <li>Neat handwriting and clean paragraph breaks significantly improve examiner readability.</li>\n  <li>Never omit the <strong>subject line</strong> and <strong>date</strong> in a formal application.</li>\n  <li>Estimate word counts carefully in precis writing so the summary stays close to 1/3 length.</li>\n</ul>\n<h3>Model Formal Application: Five Days&rsquo; Leave (5 Marks)</h3>\n<blockquote>\n  <p>Ba-khidmat Janab Principal Sahab,<br/>[Name of School / College]<br/><strong>Subject (Unwan):</strong> Application for five days of leave.<br/>Janab-e-Aali,<br/>With due respect, I state that due to an urgent family matter I shall be unable to attend college from &hellip; to &hellip;. Kindly grant me five days of leave. I shall remain deeply grateful to you.<br/>Aap ka farmanbardar shagird,<br/>[Name, Class, Roll Number &amp; Date]</p>\n</blockquote>\n<h3>Worked Example: Precis Writing (Talkhees)</h3>\n<ul>\n  <li><strong>Original Passage (approx. 36 words):</strong> Time is the most precious wealth in the world; lost money can be earned back, but lost time never returns. Therefore, successful people respect every moment and avoid laziness in their daily routines.</li>\n  <li><strong>Apt Title (Unwan):</strong> <em>The Value of Time (Waqt ki Qadr)</em></li>\n  <li><strong>Precis (approx. 12 words &mdash; one-third!):</strong> Time is irreplaceable wealth; successful people always value every moment.</li>\n</ul>\n<h3>Recommended Exam Time Allocation</h3>\n<p>Allocate roughly <strong>20&ndash;25 minutes</strong> for the Essay (8 marks), <strong>10&ndash;12 minutes</strong> for the Application/Letter (5 marks), and <strong>8&ndash;10 minutes</strong> for Precis writing (4 marks) to finish neatly and double-check spelling.</p>\n<h3>Quick Checklist Before Submitting</h3>\n<ul>\n  <li>Essay has an engaging introduction, structured body paragraphs, and a thoughtful conclusion.</li>\n  <li>Formal application includes recipient address, subject line, salutation, dates, closing, and date.</li>\n</ul>",
+  "ncertTopics": [
+    "مضمون نگاری کے تین بنیادی حصے / Structure of an essay (Mazmoon)",
+    "درخواست اور خطوط نویسی کا خاکہ / Format of applications and letters",
+    "تلخیص نگاری کا اصول (1/3 حصہ) / Precis writing rule (one-third length)",
+    "بہار بورڈ انشائیہ نمبر تقسیم / BSEB subjective writing tips"
+  ]
+}

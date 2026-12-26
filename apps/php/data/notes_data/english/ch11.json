@@ -1,0 +1,520 @@
+{
+  "id": 11,
+  "unitId": "eng-u1",
+  "unitLabel": "Prose (Rainbow Part II)",
+  "titleHindi": "11. A Marriage Proposal (विवाह का प्रस्ताव) — Anton Chekhov",
+  "titleEnglish": "A Marriage Proposal — Anton Chekhov",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "\"A Marriage Proposal\" is a famous one-act farce/comedy by Russian dramatist Anton Chekhov. Lomov, a nervous, hypochondriac landowner, comes to propose to Natalia, the daughter of his neighbour Chubukov. Instead of proposing romantically, they quarrel violently over Ox Meadows and their hunting dogs (Guess vs. Leap) before finally getting engaged.",
+  "keyPointGroups": [
+    {
+      "heading": "Characters & Comedy",
+      "points": [
+        "Author: Anton Chekhov (1860–1904), Russian playwright and short-story writer.",
+        "Lomov (Ivan Vassilevitch Lomov): 35-year-old nervous landowner who suffers from palpitations.",
+        "Chubukov (Stepan Stepanovitch Chubukov): Landowner and Natalia’s father.",
+        "Natalia (Natalia Stepanovna): 25-year-old daughter of Chubukov, quarrelsome yet eager to marry."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Farce",
+      "def": "A comic dramatic work using exaggerated situations and absurd quarrels."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Quarrel Topic",
+      "Lomov’s Claim",
+      "Natalia’s Claim"
+    ],
+    "rows": [
+      [
+        "Ox Meadows",
+        "Belongs to Lomov’s aunt’s grandmother",
+        "Belongs to Chubukovs for 300 years"
+      ],
+      [
+        "Hunting Dogs",
+        "His dog Guess is better (cost 125 roubles)",
+        "Her dog Leap is better (cost 85 roubles)"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Lomov is 35 years old; Natalia is 25 years old.",
+    "The play is a one-act comedy/farce."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch11-mcq-1",
+      "q": "\"A Marriage Proposal\" is written by:",
+      "options": [
+        "Anton Chekhov",
+        "H. E. Bates",
+        "Shiga Naoya",
+        "Bertrand Russell"
+      ],
+      "ans": 0,
+      "exp": "Russian writer Anton Chekhov wrote this one-act play.",
+      "explanation": "Russian writer Anton Chekhov wrote this one-act play.",
+      "question": "\"A Marriage Proposal\" is written by:",
+      "correctIndex": 0,
+      "questionEn": "\"A Marriage Proposal\" is written by:",
+      "optionsEn": [
+        "Anton Chekhov",
+        "H. E. Bates",
+        "Shiga Naoya",
+        "Bertrand Russell"
+      ],
+      "explanationEn": "Russian writer Anton Chekhov wrote this one-act play.",
+      "questionType": "mcq",
+      "topicId": "eng-11-t1",
+      "topicCode": "11.1"
+    },
+    {
+      "id": "eng-ch11-mcq-2",
+      "q": "How old is Lomov?",
+      "options": [
+        "25",
+        "30",
+        "35",
+        "40"
+      ],
+      "ans": 2,
+      "exp": "Lomov is 35 years old.",
+      "explanation": "Lomov is 35 years old.",
+      "question": "How old is Lomov?",
+      "correctIndex": 2,
+      "questionEn": "How old is Lomov?",
+      "optionsEn": [
+        "25",
+        "30",
+        "35",
+        "40"
+      ],
+      "explanationEn": "Lomov is 35 years old.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch11-mcq-3",
+      "q": "What is the name of Lomov’s dog?",
+      "options": [
+        "Leap",
+        "Guess",
+        "Bruno",
+        "Tiger"
+      ],
+      "ans": 1,
+      "exp": "Lomov’s dog is Guess; Natalia’s dog is Leap.",
+      "explanation": "Lomov’s dog is Guess; Natalia’s dog is Leap.",
+      "question": "What is the name of Lomov’s dog?",
+      "correctIndex": 1,
+      "questionEn": "What is the name of Lomov’s dog?",
+      "optionsEn": [
+        "Leap",
+        "Guess",
+        "Bruno",
+        "Tiger"
+      ],
+      "explanationEn": "Lomov’s dog is Guess; Natalia’s dog is Leap.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch11-mcq-4",
+      "q": "Lomov and Natalia first quarrel over:",
+      "options": [
+        "Ox Meadows",
+        "Birchwoods",
+        "Money",
+        "A house"
+      ],
+      "ans": 0,
+      "exp": "They quarrel over the ownership of Ox Meadows.",
+      "explanation": "They quarrel over the ownership of Ox Meadows.",
+      "question": "Lomov and Natalia first quarrel over:",
+      "correctIndex": 0,
+      "questionEn": "Lomov and Natalia first quarrel over:",
+      "optionsEn": [
+        "Ox Meadows",
+        "Birchwoods",
+        "Money",
+        "A house"
+      ],
+      "explanationEn": "They quarrel over the ownership of Ox Meadows.",
+      "questionType": "mcq",
+      "topicId": "eng-11-t2",
+      "topicCode": "11.2",
+      "subTopicId": "eng-11-t2-s1"
+    },
+    {
+      "id": "eng-ch11-mcq-5",
+      "q": "Anton Chekhov (1860-1904) was a:",
+      "question": "Anton Chekhov (1860-1904) was a:",
+      "options": [
+        "English novelist",
+        "Japanese writer",
+        "American essayist",
+        "Russian playwright and short-story writer"
+      ],
+      "optionsEn": [
+        "English novelist",
+        "Japanese writer",
+        "American essayist",
+        "Russian playwright and short-story writer"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Anton Chekhov (1860-1904) was a Russian playwright and short-story writer.",
+      "explanation": "Anton Chekhov (1860-1904) was a Russian playwright and short-story writer.",
+      "explanationEn": "Anton Chekhov (1860-1904) was a Russian playwright and short-story writer.",
+      "questionEn": "Anton Chekhov (1860-1904) was a:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-11-t1",
+      "topicCode": "11.1",
+      "subTopicId": "eng-11-t1-s1"
+    },
+    {
+      "id": "eng-ch11-mcq-6",
+      "q": "Lomov is a 35-year-old landowner who suffers from:",
+      "question": "Lomov is a 35-year-old landowner who suffers from:",
+      "options": [
+        "Palpitations (nervous, hypochondriac)",
+        "Headaches only",
+        "Asthma",
+        "Insomnia from travel"
+      ],
+      "optionsEn": [
+        "Palpitations (nervous, hypochondriac)",
+        "Headaches only",
+        "Asthma",
+        "Insomnia from travel"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Lomov, 35, is a nervous, hypochondriac landowner who suffers from palpitations.",
+      "explanation": "Lomov, 35, is a nervous, hypochondriac landowner who suffers from palpitations.",
+      "explanationEn": "Lomov, 35, is a nervous, hypochondriac landowner who suffers from palpitations.",
+      "questionEn": "Lomov is a 35-year-old landowner who suffers from:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch11-mcq-7",
+      "q": "Natalia Stepanovna is:",
+      "question": "Natalia Stepanovna is:",
+      "options": [
+        "Chubukov's neighbour",
+        "Chubukov's 25-year-old daughter, quarrelsome yet eager to marry",
+        "Lomov's aunt",
+        "A widow of 35"
+      ],
+      "optionsEn": [
+        "Chubukov's neighbour",
+        "Chubukov's 25-year-old daughter, quarrelsome yet eager to marry",
+        "Lomov's aunt",
+        "A widow of 35"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Natalia, 25, is Chubukov's daughter, quarrelsome yet eager to marry.",
+      "explanation": "Natalia, 25, is Chubukov's daughter, quarrelsome yet eager to marry.",
+      "explanationEn": "Natalia, 25, is Chubukov's daughter, quarrelsome yet eager to marry.",
+      "questionEn": "Natalia Stepanovna is:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-11-t2",
+      "topicCode": "11.2",
+      "subTopicId": "eng-11-t2-s1"
+    },
+    {
+      "id": "eng-ch11-mcq-8",
+      "q": "A 'farce' is a comic dramatic work using:",
+      "question": "A 'farce' is a comic dramatic work using:",
+      "options": [
+        "Tragic death scenes",
+        "Historical battles",
+        "Exaggerated situations and absurd quarrels",
+        "Long philosophical speeches"
+      ],
+      "optionsEn": [
+        "Tragic death scenes",
+        "Historical battles",
+        "Exaggerated situations and absurd quarrels",
+        "Long philosophical speeches"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "A farce is a comic dramatic work using exaggerated situations and absurd quarrels.",
+      "explanation": "A farce is a comic dramatic work using exaggerated situations and absurd quarrels.",
+      "explanationEn": "A farce is a comic dramatic work using exaggerated situations and absurd quarrels.",
+      "questionEn": "A 'farce' is a comic dramatic work using:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch11-mcq-9",
+      "q": "Over Ox Meadows, Lomov claims the land belongs to:",
+      "question": "Over Ox Meadows, Lomov claims the land belongs to:",
+      "options": [
+        "The Chubukovs for 300 years",
+        "Natalia's family",
+        "The village council",
+        "His aunt's grandmother"
+      ],
+      "optionsEn": [
+        "The Chubukovs for 300 years",
+        "Natalia's family",
+        "The village council",
+        "His aunt's grandmother"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Lomov claims Ox Meadows belongs to his aunt's grandmother; Natalia claims it for the Chubukovs for 300 years.",
+      "explanation": "Lomov claims Ox Meadows belongs to his aunt's grandmother; Natalia claims it for the Chubukovs for 300 years.",
+      "explanationEn": "Lomov claims Ox Meadows belongs to his aunt's grandmother; Natalia claims it for the Chubukovs for 300 years.",
+      "questionEn": "Over Ox Meadows, Lomov claims the land belongs to:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-11-t1",
+      "topicCode": "11.1",
+      "subTopicId": "eng-11-t1-s3"
+    },
+    {
+      "id": "eng-ch11-mcq-10",
+      "q": "Over Ox Meadows, Natalia claims the meadows have belonged to the Chubukovs for:",
+      "question": "Over Ox Meadows, Natalia claims the meadows have belonged to the Chubukovs for:",
+      "options": [
+        "300 years",
+        "30 years",
+        "100 years",
+        "35 years"
+      ],
+      "optionsEn": [
+        "300 years",
+        "30 years",
+        "100 years",
+        "35 years"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Natalia claims Ox Meadows belongs to the Chubukovs for 300 years.",
+      "explanation": "Natalia claims Ox Meadows belongs to the Chubukovs for 300 years.",
+      "explanationEn": "Natalia claims Ox Meadows belongs to the Chubukovs for 300 years.",
+      "questionEn": "Over Ox Meadows, Natalia claims the meadows have belonged to the Chubukovs for:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-11-t1",
+      "topicCode": "11.1",
+      "subTopicId": "eng-11-t1-s3"
+    },
+    {
+      "id": "eng-ch11-mcq-11",
+      "q": "Lomov's hunting dog Guess is claimed to have cost:",
+      "question": "Lomov's hunting dog Guess is claimed to have cost:",
+      "options": [
+        "85 roubles",
+        "125 roubles",
+        "25 roubles",
+        "300 roubles"
+      ],
+      "optionsEn": [
+        "85 roubles",
+        "125 roubles",
+        "25 roubles",
+        "300 roubles"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Lomov's dog Guess is said to cost 125 roubles; Natalia's Leap cost 85 roubles.",
+      "explanation": "Lomov's dog Guess is said to cost 125 roubles; Natalia's Leap cost 85 roubles.",
+      "explanationEn": "Lomov's dog Guess is said to cost 125 roubles; Natalia's Leap cost 85 roubles.",
+      "questionEn": "Lomov's hunting dog Guess is claimed to have cost:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch11-mcq-12",
+      "q": "Natalia's dog Leap is claimed to have cost:",
+      "question": "Natalia's dog Leap is claimed to have cost:",
+      "options": [
+        "125 roubles",
+        "35 roubles",
+        "85 roubles",
+        "50 roubles"
+      ],
+      "optionsEn": [
+        "125 roubles",
+        "35 roubles",
+        "85 roubles",
+        "50 roubles"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Natalia's dog Leap is said to cost 85 roubles; Lomov's Guess cost 125 roubles.",
+      "explanation": "Natalia's dog Leap is said to cost 85 roubles; Lomov's Guess cost 125 roubles.",
+      "explanationEn": "Natalia's dog Leap is said to cost 85 roubles; Lomov's Guess cost 125 roubles.",
+      "questionEn": "Natalia's dog Leap is claimed to have cost:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-11-t2",
+      "topicCode": "11.2",
+      "subTopicId": "eng-11-t2-s1"
+    },
+    {
+      "id": "eng-ch11-mcq-13",
+      "q": "The play 'A Marriage Proposal' is a:",
+      "question": "The play 'A Marriage Proposal' is a:",
+      "options": [
+        "Five-act tragedy",
+        "Historical epic",
+        "Poetic drama",
+        "One-act farce/comedy"
+      ],
+      "optionsEn": [
+        "Five-act tragedy",
+        "Historical epic",
+        "Poetic drama",
+        "One-act farce/comedy"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "It is a famous one-act farce/comedy by Anton Chekhov.",
+      "explanation": "It is a famous one-act farce/comedy by Anton Chekhov.",
+      "explanationEn": "It is a famous one-act farce/comedy by Anton Chekhov.",
+      "questionEn": "The play 'A Marriage Proposal' is a:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-11-t1",
+      "topicCode": "11.1"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch11-sq-1",
+      "q": "Why did Lomov come to Chubukov’s house?",
+      "a": "Lomov came to Chubukov’s house to propose marriage to his daughter Natalia.",
+      "marks": 2,
+      "answerPoints": [
+        "Lomov came to Chubukov’s house to propose marriage to his daughter Natalia."
+      ],
+      "questionEn": "Why did Lomov come to Chubukov’s house?",
+      "answerPointsEn": [
+        "Lomov came to Chubukov’s house to propose marriage to his daughter Natalia."
+      ],
+      "topicId": "eng-11-t2",
+      "topicCode": "11.2",
+      "subTopicId": "eng-11-t2-s1"
+    },
+    {
+      "id": "eng-ch11-sq-2",
+      "q": "What are the two things Lomov and Natalia quarrel over?",
+      "a": "First, the ownership of Ox Meadows, and second, whose hunting dog (Guess or Leap) is superior.",
+      "marks": 2,
+      "answerPoints": [
+        "First, the ownership of Ox Meadows, and second, whose hunting dog (Guess or Leap) is superior."
+      ],
+      "questionEn": "What are the two things Lomov and Natalia quarrel over?",
+      "answerPointsEn": [
+        "First, the ownership of Ox Meadows, and second, whose hunting dog (Guess or Leap) is superior."
+      ],
+      "topicId": "eng-11-t2",
+      "topicCode": "11.2",
+      "subTopicId": "eng-11-t2-s1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch11-lq-1",
+      "q": "Summarize \"A Marriage Proposal\" by Anton Chekhov.",
+      "a": "Lomov visits his neighbour Chubukov to propose to Natalia. However, Lomov’s nervousness and Natalia’s argumentative nature lead to absurd quarrels over Ox Meadows and their dogs, Guess and Leap. Eventually, Chubukov forces them to accept the proposal, and they continue arguing even after getting engaged.",
+      "marks": 5,
+      "answerPoints": [
+        "Lomov visits his neighbour Chubukov to propose to Natalia. However, Lomov’s nervousness and Natalia’s argumentative nature lead to absurd quarrels over Ox Meadows and their dogs, Guess and Leap. Eventually, Chubukov forces them to accept the proposal, and they continue arguing even after getting engaged."
+      ],
+      "questionEn": "Summarize \"A Marriage Proposal\" by Anton Chekhov.",
+      "answerPointsEn": [
+        "Lomov visits his neighbour Chubukov to propose to Natalia. However, Lomov’s nervousness and Natalia’s argumentative nature lead to absurd quarrels over Ox Meadows and their dogs, Guess and Leap. Eventually, Chubukov forces them to accept the proposal, and they continue arguing even after getting engaged."
+      ],
+      "topicId": "eng-11-t1",
+      "topicCode": "11.1",
+      "subTopicId": "eng-11-t1-s1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Character of Lomov",
+    "Reasons for quarrel between Lomov and Natalia"
+  ],
+  "fullNotesHtml": "<h2>11. A Marriage Proposal (विवाह का प्रस्ताव) — Anton Chekhov</h2><p>Anton Chekhov का एकांकी प्रहसन “A Marriage Proposal” विवाह-प्रस्ताव को ज़मीन और कुत्तों पर मूर्खतापूर्ण झगड़ों में बदल देता है — हास्य के साथ मानवीय मूर्खता का चित्रण।</p><h3>लेखक परिचय</h3><p>Anton Chekhov (1860–1904) रूसी नाटककार और लघुकथा-लेखक थे। उनका यह एकांकी farce (प्रहसन) अतिरंजित परिस्थितियों और बेतुके झगड़ों से हँसी पैदा करता है। पात्र अपनी ज़मीन और कुत्तों की शान के आगे विवाह का उद्देश्य भूल जाते हैं — यही अतिरंजना हास्य की कुंजी है।</p><h3>केंद्रीय विषय</h3><p>केंद्रीय हास्य-विषय है कि प्रस्तावक अपनी घबराहट और अहंकार से प्रस्ताव को झगड़े में बदल देता है। Lomov 35 वर्षीय घबराहटग्रस्त (palpitations से पीड़ित) ज़मींदार है जो Natalia (25) से विवाह प्रस्ताव लेकर आता है। Ox Meadows और कुत्तों Guess बनाम Leap पर झगड़े ऐसे बढ़ते हैं कि सगाई के बाद भी बहस जारी रहती है। farce की परिभाषा — अतिरंजित स्थिति और बेतुका झगड़ा — यहाँ पूरी तरह लागू होती है।</p><h3>पाठ का सारांश</h3><p>Lomov अपने पड़ोसी Chubukov के घर अपनी पुत्री Natalia से विवाह का प्रस्ताव लेकर आता है। परंतु प्रस्ताव की जगह पहला झगड़ा Ox Meadows पर होता है: Lomov दावा करता है कि ज़मीन उसकी बुआ-दादी (aunt’s grandmother) की है, Natalia कहती है कि Chubukov परिवार का 300 वर्षों से स्वामित्व है।</p><p>फिर झगड़ा कुत्तों पर जाता है: Lomov का Guess (मूल्य 125 roubles) बनाम Natalia का Leap (85 roubles) — प्रत्येक अपने कुत्ते को श्रेष्ठ बताता है। Lomov की घबराहट (palpitations) और Natalia का झगड़ालू स्वभाव, साथ में प्रस्ताव मानने को तैयार मन, हास्य को चरम पर ले जाते हैं।</p><p>अंततः Chubukov उन्हें प्रस्ताव स्वीकार करने को मजबूर करता है और सगाई हो जाती है — परंतु सगाई के बाद भी बहस चलती रहती है। सारांश में क्रम: प्रस्ताव-आगमन → Ox Meadows दावा-प्रतिदावा → कुत्ते Guess/Leap और कीमतें → विवश सगाई, फिर भी झगड़ा।</p><h3>मुख्य बिंदु</h3><h3>Characters &amp; Comedy</h3><ul><li>Author: Anton Chekhov (1860–1904), Russian playwright and short-story writer.</li><li>Lomov (Ivan Vassilevitch Lomov): 35-year-old nervous landowner who suffers from palpitations.</li><li>Chubukov (Stepan Stepanovitch Chubukov): Landowner and Natalia’s father.</li><li>Natalia (Natalia Stepanovna): 25-year-old daughter of Chubukov, quarrelsome yet eager to marry.</li></ul><h3>शब्दार्थ — मुख्य पद और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>Farce</strong></td><td>A comic dramatic work using exaggerated situations and absurd quarrels.</td></tr></table><h3>तुलना / तथ्य-तालिका</h3><table><tr><th>Quarrel Topic</th><th>Lomov’s Claim</th><th>Natalia’s Claim</th></tr><tr><td>Ox Meadows</td><td>Belongs to Lomov’s aunt’s grandmother</td><td>Belongs to Chubukovs for 300 years</td></tr><tr><td>Hunting Dogs</td><td>His dog Guess is better (cost 125 roubles)</td><td>Her dog Leap is better (cost 85 roubles)</td></tr></table><h3>शैली और साहित्यिक विशेषताएँ</h3><ul><li>farce-शैली: अतिरंजित स्थिति, बेतुके झगड़े, त्वरित संवाद-विस्फोट।</li><li>संवाद-प्रधान नाटक: घटना कम, बहस अधिक — हास्य वाणी से जन्मता है।</li><li>पात्र-विडंबना: प्रस्तावक Lomov स्वयं घबराहट से प्रस्ताव भूल जाता है।</li><li>झगड़ा-शृंखला: Ox Meadows → Guess बनाम Leap → सगाई के बाद भी बहस।</li><li>एकांकी गति: एक ही घर, एक ही शाम — केंद्रित हास्य-तनाव।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Lomov is 35 years old; Natalia is 25 years old.</li><li>The play is a one-act comedy/farce.</li><li>ट्रैप: Lomov 35 वर्ष का, Natalia 25 वर्ष की — आयु-क्रम न बदलें; Lomov को palpitations हैं।</li><li>ट्रैप: Ox Meadows — Lomov: aunt’s grandmother; Natalia: Chubukovs 300 वर्षों से — दावेदार न बदलें।</li><li>ट्रैप: कुत्ते — Lomov का Guess 125 roubles, Natalia का Leap 85 roubles — नाम और कीमत हर बार जाँचिए।</li><li>ट्रैप: पहला झगड़ा Ox Meadows पर है, कुत्तों पर नहीं — क्रम यही है।</li><li>ट्रैप: Chekhov रूसी (1860–1904) नाटककार हैं; नाटक one-act farce/comedy है, tragedy नहीं।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>उत्तर की शुरुआत प्रस्ताव-प्रसंग से कीजिए: Lomov (35 वर्ष, घबराहट और palpitations से पीड़ित) पड़ोसी Chubukov की पुत्री Natalia (25) से विवाह-प्रस्ताव लेकर आया है। फिर झगड़ों को तालिका में रखिए — Ox Meadows के दावे और कुत्तों Guess (125 roubles) बनाम Leap (85 roubles) की कीमतें।</p><p>प्रत्येक झगड़े के बाद टिप्पणी जोड़िए कि प्रस्ताव पीछे रह गया और अहंकार आगे आ गया; यही farce का नियम है। अंत में लिखिए कि Chubukov विवश करके सगाई कराता है, परंतु सगाई के बाद भी बहस जारी रहती है — हास्य का अंतिम प्रहार यही है।</p><p>आम भूलों से बचिए: आयु-क्रम (Lomov 35, Natalia 25), दावेदार-क्रम (Ox Meadows के दो दावे) और कुत्तों के नाम-कीमत युग्म (Guess 125 roubles, Leap 85 roubles)। प्रश्न “पहला झगड़ा किस पर?” का उत्तर Ox Meadows है, कुत्ते नहीं — यही क्रम-भूल सबसे अधिक परीक्षित trap है।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Character of Lomov</li><li>Reasons for quarrel between Lomov and Natalia</li></ul><p>Lomov-चरित्र / झगड़े के कारण (4–6 अंक): परिचय (35 वर्ष, घबराहट, palpitations) → उद्देश्य (Natalia से प्रस्ताव) → दो झगड़े तालिका में (Ox Meadows दावे; Guess/Leap कीमतें) → अंत (विवश सगाई, फिर भी बहस)। कीमतें और दावे शब्दशः लिखिए।</p>",
+  "fullNotesHtmlEn": "<h2>A Marriage Proposal — Anton Chekhov</h2><p>Anton Chekhov's one-act farce &quot;A Marriage Proposal&quot; turns a marriage proposal into absurd quarrels over land and dogs — a portrayal of human folly through comedy.</p><h3>Author Introduction</h3><p>Anton Chekhov (1860-1904) was a Russian playwright and short-story writer. This one-act farce creates laughter through exaggerated situations and absurd quarrels. The characters forget the purpose of marriage before pride in land and dogs — that exaggeration is the key to the comedy.</p><h3>Central Theme</h3><p>The central comic subject is that the proposer, through nervousness and pride, turns a proposal into quarrels. Lomov, a 35-year-old nervous landowner suffering from palpitations, comes to propose to Natalia (25). Quarrels over Ox Meadows and the dogs Guess versus Leap escalate so far that arguing continues even after the engagement. The farce definition — exaggerated situation and absurd quarrel — applies completely here.</p><h3>Summary of the Chapter</h3><p>Lomov comes to his neighbour Chubukov's house to propose marriage to his daughter Natalia. But instead of a proposal the first quarrel breaks out over Ox Meadows: Lomov claims the land belongs to his aunt's grandmother, Natalia says the Chubukovs have owned it for 300 years.</p><p>The quarrel then moves to the dogs: Lomov's Guess (cost 125 roubles) versus Natalia's Leap (85 roubles) — each rates his own dog superior. Lomov's nervous palpitations and Natalia's quarrelsome yet marriage-eager nature push the comedy to its peak.</p><p>Finally Chubukov forces them to accept the proposal and they get engaged — yet they continue arguing even after the engagement. In a summary use the order: arrival with proposal, Ox Meadows claim and counter-claim, dogs Guess/Leap and prices, forced engagement with continuing quarrel.</p><h3>Key Points</h3><h3>Characters &amp; Comedy</h3><ul><li>Author: Anton Chekhov (1860–1904), Russian playwright and short-story writer.</li><li>Lomov (Ivan Vassilevitch Lomov): 35-year-old nervous landowner who suffers from palpitations.</li><li>Chubukov (Stepan Stepanovitch Chubukov): Landowner and Natalia’s father.</li><li>Natalia (Natalia Stepanovna): 25-year-old daughter of Chubukov, quarrelsome yet eager to marry.</li></ul><h3>Vocabulary — Key Terms and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>Farce</strong></td><td>A comic dramatic work using exaggerated situations and absurd quarrels.</td></tr></table><h3>Comparison / Fact Table</h3><table><tr><th>Quarrel Topic</th><th>Lomov’s Claim</th><th>Natalia’s Claim</th></tr><tr><td>Ox Meadows</td><td>Belongs to Lomov’s aunt’s grandmother</td><td>Belongs to Chubukovs for 300 years</td></tr><tr><td>Hunting Dogs</td><td>His dog Guess is better (cost 125 roubles)</td><td>Her dog Leap is better (cost 85 roubles)</td></tr></table><h3>Style and Literary Features</h3><ul><li>Farce style: exaggerated situations, absurd quarrels, rapid exchanges.</li><li>Dialogue-led play: less incident, more argument — comedy is born of speech.</li><li>Character irony: the proposer Lomov himself forgets the proposal through nervousness.</li><li>Quarrel chain: Ox Meadows, then Guess versus Leap, then argument after engagement.</li><li>One-act pace: one house, one evening — concentrated comic tension.</li></ul><h3>Important Facts and Examination Traps</h3><ul><li>Lomov is 35 years old; Natalia is 25 years old.</li><li>The play is a one-act comedy/farce.</li><li>Trap: Lomov is 35, Natalia 25 — do not swap ages; Lomov suffers from palpitations.</li><li>Trap: Ox Meadows — Lomov: his aunt's grandmother; Natalia: Chubukovs for 300 years — do not swap claimants.</li><li>Trap: dogs — Lomov's Guess 125 roubles, Natalia's Leap 85 roubles — verify name and price every time.</li><li>Trap: the first quarrel is over Ox Meadows, not the dogs — this is the order.</li><li>Trap: Chekhov was a Russian (1860-1904) playwright; the play is a one-act farce/comedy, not a tragedy.</li></ul><h3>Answer-Writing Expansion</h3><p>Begin an answer with the proposal scene: Lomov (35, nervous, suffering palpitations) has come to Chubukov's daughter Natalia (25) with a marriage proposal. Then set the quarrels in a table — Ox Meadows claims and the dogs Guess (125 roubles) versus Leap (85 roubles) with prices.</p><p>After each quarrel note that the proposal fell behind and pride came forward; that is the farce rule. End by writing that Chubukov forces the engagement, yet arguing continues even after it — that is comedy's last sting.</p><p>Avoid the common errors: the age order (Lomov 35, Natalia 25), the claimant order (the two Ox Meadows claims), and the dog name-price pairs (Guess 125 roubles, Leap 85 roubles). The answer to &quot;the first quarrel was over what?&quot; is Ox Meadows, not the dogs — this order-error is the most tested trap.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Character of Lomov</li><li>Reasons for quarrel between Lomov and Natalia</li></ul><p>For Lomov's character / causes of quarrel (4-6 marks): introduction (35, nervous, palpitations), purpose (proposal to Natalia), two quarrels in a table (Ox Meadows claims; Guess/Leap prices), ending (forced engagement, still arguing). Write prices and claims exact.</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-11-t1",
+      "code": "11.1",
+      "titleHi": "विवाह का प्रस्ताव — मुख्य अवधारणाएँ",
+      "titleEn": "A Marriage Proposal — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-11-t1-s1",
+          "code": "11.1.1",
+          "titleHi": "Chekhov परिचय",
+          "titleEn": "Anton Chekhov"
+        },
+        {
+          "id": "eng-11-t1-s2",
+          "code": "11.1.2",
+          "titleHi": "Lomov चरित्र",
+          "titleEn": "Lomov Character"
+        },
+        {
+          "id": "eng-11-t1-s3",
+          "code": "11.1.3",
+          "titleHi": "Ox Meadows झगड़ा",
+          "titleEn": "Ox Meadows Quarrel"
+        },
+        {
+          "id": "eng-11-t1-s4",
+          "code": "11.1.4",
+          "titleHi": "कुत्तों का झगड़ा",
+          "titleEn": "Hunting Dogs Quarrel"
+        }
+      ]
+    },
+    {
+      "id": "eng-11-t2",
+      "code": "11.2",
+      "titleHi": "विवाह का प्रस्ताव — प्रमुख तथ्य",
+      "titleEn": "A Marriage Proposal — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-11-t2-s1",
+          "code": "11.2.1",
+          "titleHi": "Natalia और Chubukov",
+          "titleEn": "Natalia and Chubukov"
+        },
+        {
+          "id": "eng-11-t2-s2",
+          "code": "11.2.2",
+          "titleHi": "Farce परिभाषा",
+          "titleEn": "Farce Defined"
+        },
+        {
+          "id": "eng-11-t2-s3",
+          "code": "11.2.3",
+          "titleHi": "One-act Comedy",
+          "titleEn": "One-act Comedy"
+        },
+        {
+          "id": "eng-11-t2-s4",
+          "code": "11.2.4",
+          "titleHi": "सगाई के बाद बहस",
+          "titleEn": "Argument After Engagement"
+        }
+      ]
+    }
+  ]
+}

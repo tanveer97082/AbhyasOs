@@ -1,0 +1,818 @@
+{
+  "id": 6,
+  "unitId": "math-u3",
+  "unitLabel": "इकाई III · कलन (Calculus)",
+  "titleHindi": "अवकलज के अनुप्रयोग",
+  "titleEnglish": "Applications of Derivatives",
+  "bsebMarksRange": "7 अंक",
+  "overview": "परिवर्तन की दर (Rate of Change), वर्धमान एवं ह्रासमान फलन, स्पर्श रेखा तथा अभिलंब की प्रवणता व समीकरण, सन्निकटन (Approximation), तथा उच्चिष्ठ एवं निम्निष्ठ (Maxima & Minima)।",
+  "keyPointGroups": [
+    {
+      "heading": "उच्चिष्ठ, निम्निष्ठ एवं स्पर्श रेखा सूत्र",
+      "points": [
+        "वर्धमान (Increasing): f'(x) ≥ 0 ; ह्रासमान (Decreasing): f'(x) ≤ 0।",
+        "स्पर्श रेखा की प्रवणता m = dy/dx ; अभिलंब की प्रवणता = -1/(dy/dx)।",
+        "द्वितीय अवकलज परीक्षण: f'(c) = 0 पर यदि f''(c) < 0 तो स्थानीय उच्चिष्ठ (Local Maxima), और f''(c) > 0 तो स्थानीय निम्निष्ठ (Local Minima)।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "क्रांतिक बिंदु",
+      "englishTerm": "Critical Point",
+      "definition": "वे बिंदु जहाँ f'(x) = 0 हो या f'(x) परिभाषित न हो।"
+    }
+  ],
+  "table": {
+    "title": "अवकलज के अनुप्रयोग नियम सारांश",
+    "headers": [
+      "अनुप्रयोग",
+      "गणितीय शर्त",
+      "निष्कर्ष"
+    ],
+    "rows": [
+      [
+        "निरंतर वर्धमान / ह्रासमान",
+        "f'(x) > 0 / f'(x) < 0",
+        "अंतराल चिह्न योजना से ज्ञात करें"
+      ],
+      [
+        "स्थानीय उच्चतम / निम्नतम",
+        "f'(c)=0 & f''(c)<0 / >0",
+        "नति परिवर्तन बिंदु पर f''=0"
+      ],
+      [
+        "लांबिक वक्र (Orthogonal)",
+        "m₁ · m₂ = -1",
+        "स्पर्श रेखाएँ परस्पर लंबवत"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "वृत्त के क्षेत्रफल A = πr² की त्रिज्या के सापेक्ष परिवर्तन की दर dA/dr = 2πr होती है।"
+  ],
+  "mcqs": [
+    {
+      "id": "math6-m1",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics-6-t1",
+      "subTopicId": "mathematics-6-t1-s1",
+      "topicCode": "6.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "question": "वृत्त के क्षेत्रफल के परिवर्तन की दर इसकी त्रिज्या r के सापेक्ष जब r = 6 cm है, होगी:",
+      "questionEn": "Rate of change of area of a circle with respect to radius r at r = 6 cm is:",
+      "options": [
+        "12π",
+        "6π",
+        "36π",
+        "10π"
+      ],
+      "optionsEn": [
+        "12π",
+        "6π",
+        "36π",
+        "10π"
+      ],
+      "correctIndex": 0,
+      "explanation": "A = πr² ⇒ dA/dr = 2πr = 2π(6) = 12π।",
+      "explanationEn": "dA/dr = 2πr = 2π(6) = 12π.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math6-m2",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics-6-t3",
+      "subTopicId": "mathematics-6-t3-s1",
+      "topicCode": "6.4.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "question": "वक्र y = 2x² + 3 sin x के x = 0 पर अभिलंब (Normal) की प्रवणता है:",
+      "questionEn": "The slope of the normal to the curve y = 2x² + 3 sin x at x = 0 is:",
+      "options": [
+        "-1 / 3",
+        "3",
+        "1 / 3",
+        "-3"
+      ],
+      "optionsEn": [
+        "-1 / 3",
+        "3",
+        "1 / 3",
+        "-3"
+      ],
+      "correctIndex": 0,
+      "explanation": "dy/dx = 4x + 3 cos x; x=0 पर mT = 3 ⇒ अभिलंब प्रवणता = -1/3।",
+      "explanationEn": "mT = 4(0) + 3(1) = 3 ⇒ slope of normal = -1/3.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math6-m3",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics-6-t2",
+      "subTopicId": "mathematics-6-t2-s1",
+      "topicCode": "6.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2014, 2018, 2022, 2026",
+      "question": "फलन f(x) = x² - 4x + 6 किस अंतराल में निरंतर वर्धमान (Strictly Increasing) है?",
+      "questionEn": "The function f(x) = x² - 4x + 6 is strictly increasing on:",
+      "options": [
+        "(2, ∞)",
+        "(-∞, 2)",
+        "(-∞, ∞)",
+        "(0, 2)"
+      ],
+      "optionsEn": [
+        "(2, ∞)",
+        "(-∞, 2)",
+        "(-∞, ∞)",
+        "(0, 2)"
+      ],
+      "correctIndex": 0,
+      "explanation": "f'(x) = 2x - 4 > 0 ⇒ x > 2, अर्थात् (2, ∞)।",
+      "explanationEn": "f'(x) = 2x - 4 > 0 ⇒ x > 2, i.e., (2, ∞).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math6-m4",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics-6-t2",
+      "subTopicId": "mathematics-6-t2-s1",
+      "topicCode": "6.3.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2019, 2023",
+      "question": "फलन f(x) = sin x + cos x का अधिकतम (उच्चिष्ठ) मान होता है:",
+      "questionEn": "The maximum value of f(x) = sin x + cos x is:",
+      "options": [
+        "√2",
+        "1",
+        "2",
+        "1 / √2"
+      ],
+      "optionsEn": [
+        "√2",
+        "1",
+        "2",
+        "1 / √2"
+      ],
+      "correctIndex": 0,
+      "explanation": "a sin x + b cos x का अधिकतम मान = √(a² + b²) = √(1² + 1²) = √2।",
+      "explanationEn": "Max value of a sin x + b cos x = √(a²+b²) = √2.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math6-m5",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics-6-t3",
+      "subTopicId": "mathematics-6-t3-s1",
+      "topicCode": "6.4.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2016, 2020, 2024",
+      "question": "वक्र y = x³ - x के x = 2 पर स्पर्श रेखा (Tangent) की प्रवणता है:",
+      "questionEn": "The slope of tangent to the curve y = x³ - x at x = 2 is:",
+      "options": [
+        "11",
+        "12",
+        "7",
+        "5"
+      ],
+      "optionsEn": [
+        "11",
+        "12",
+        "7",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "dy/dx = 3x² - 1; x = 2 पर 3(4) - 1 = 11।",
+      "explanationEn": "dy/dx = 3(2)² - 1 = 11.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math6-u1",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics-6-t2",
+      "subTopicId": "mathematics-6-t2-s1",
+      "topicCode": "6.3.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2021",
+      "question": "दो संख्याएँ जिनका योग 24 है और गुणनफल अधिकतम हो, होंगी:",
+      "questionEn": "Two positive numbers whose sum is 24 and product is maximum are:",
+      "options": [
+        "12, 12",
+        "10, 14",
+        "8, 16",
+        "20, 4"
+      ],
+      "optionsEn": [
+        "12, 12",
+        "10, 14",
+        "8, 16",
+        "20, 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "P = x(24 - x) ⇒ P' = 24 - 2x = 0 ⇒ x = 12, y = 12।",
+      "explanationEn": "P = x(24-x) is maximum at x = 12, y = 12.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math6-u2",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics-6-t2",
+      "subTopicId": "mathematics-6-t2-s1",
+      "topicCode": "6.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2023",
+      "question": "फलन f(x) = 3x + 17 वास्तविक संख्याओं R पर है:",
+      "questionEn": "The function f(x) = 3x + 17 on R is:",
+      "options": [
+        "निरंतर वर्धमान",
+        "निरंतर ह्रासमान",
+        "अचर",
+        "न वर्धमान न ह्रासमान"
+      ],
+      "optionsEn": [
+        "Strictly increasing",
+        "Strictly decreasing",
+        "Constant",
+        "Neither"
+      ],
+      "correctIndex": 0,
+      "explanation": "f'(x) = 3 > 0 (सदैव धनात्मक), अतः निरंतर वर्धमान।",
+      "explanationEn": "f'(x) = 3 > 0 everywhere ⇒ strictly increasing.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math6-u3",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics-6-t3",
+      "subTopicId": "mathematics-6-t3-s1",
+      "topicCode": "6.4.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2025",
+      "question": "रेखा y = x + 1 वक्र y² = 4x की स्पर्श रेखा है, स्पर्श बिंदु होगा:",
+      "questionEn": "The line y = x + 1 is a tangent to the curve y² = 4x at the point:",
+      "options": [
+        "(1, 2)",
+        "(2, 1)",
+        "(1, -2)",
+        "(-1, 2)"
+      ],
+      "optionsEn": [
+        "(1, 2)",
+        "(2, 1)",
+        "(1, -2)",
+        "(-1, 2)"
+      ],
+      "correctIndex": 0,
+      "explanation": "2y(dy/dx) = 4 ⇒ dy/dx = 2/y = 1 ⇒ y = 2 ⇒ x = y²/4 = 1 ⇒ (1, 2)।",
+      "explanationEn": "dy/dx = 2/y = 1 ⇒ y = 2, x = 1 ⇒ (1, 2).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math6-m9",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics-6-t1",
+      "subTopicId": "mathematics-6-t1-s1",
+      "topicCode": "6.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2020, 2024",
+      "question": "वृत्त के क्षेत्रफल के परिवर्तन की दर इसकी त्रिज्या r के सापेक्ष जब r = 5 cm है, होगी:",
+      "questionEn": "Rate of change of area of a circle with respect to radius r at r = 5 cm is:",
+      "options": [
+        "5π",
+        "10π",
+        "25π",
+        "2π"
+      ],
+      "optionsEn": [
+        "5π",
+        "10π",
+        "25π",
+        "2π"
+      ],
+      "correctIndex": 1,
+      "explanation": "dA/dr = 2πr = 2π(5) = 10π cm²/cm।",
+      "explanationEn": "dA/dr = 2πr = 10π.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math6-m10",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics-6-t3",
+      "subTopicId": "mathematics-6-t3-s1",
+      "topicCode": "6.4.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2016, 2021, 2025",
+      "question": "वक्र y = 3x⁴ - 4x के x = 4 पर स्पर्श रेखा की प्रवणता (Slope) है:",
+      "questionEn": "Slope of tangent to curve y = 3x⁴ - 4x at x = 4 is:",
+      "options": [
+        "764",
+        "768",
+        "188",
+        "760"
+      ],
+      "optionsEn": [
+        "764",
+        "768",
+        "188",
+        "760"
+      ],
+      "correctIndex": 0,
+      "explanation": "dy/dx = 12x³ - 4 = 12(64) - 4 = 768 - 4 = 764।",
+      "explanationEn": "dy/dx = 12(4)³ - 4 = 764.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math6-m11",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics-6-t2",
+      "subTopicId": "mathematics-6-t2-s1",
+      "topicCode": "6.3.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2018, 2023",
+      "question": "फलन f(x) = sin x + cos x का अधिकतम मान है:",
+      "questionEn": "Maximum value of f(x) = sin x + cos x is:",
+      "options": [
+        "1",
+        "√2",
+        "2",
+        "1/√2"
+      ],
+      "optionsEn": [
+        "1",
+        "√2",
+        "2",
+        "1/√2"
+      ],
+      "correctIndex": 1,
+      "explanation": "f'(x)=cos x - sin x = 0 ⇒ x=π/4 ⇒ f(π/4) = √2।",
+      "explanationEn": "Max value at x = π/4 is √2.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math6-m12",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics-6-t3",
+      "subTopicId": "mathematics-6-t3-s1",
+      "topicCode": "6.4.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2019, 2024",
+      "question": "x के सभी वास्तविक मानों के लिए f(x) = (1 - x + x²)/(1 + x + x²) का न्यूनतम मान है:",
+      "questionEn": "Minimum value of (1 - x + x²)/(1 + x + x²) for all real x is:",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "1/3"
+      ],
+      "optionsEn": [
+        "0",
+        "1",
+        "3",
+        "1/3"
+      ],
+      "correctIndex": 3,
+      "explanation": "f'(x) = 0 ⇒ x = 1 पर न्यूनतम मान (1-1+1)/(1+1+1) = 1/3।",
+      "explanationEn": "At x = 1, minimum value is 1/3.",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "math6-s1",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "variants": [],
+      "question": "एक घन का आयतन 8 cm³/s की दर से बढ़ रहा है। पृष्ठ क्षेत्रफल किस दर से बढ़ रहा है जबकि कोर की लंबाई 12 cm है?",
+      "questionEn": "Volume of a cube increases at 8 cm³/s. How fast is surface area increasing when edge is 12 cm?",
+      "answerPoints": [
+        "V = x³ ⇒ dV/dt = 3x²(dx/dt) = 8 ⇒ dx/dt = 8/(3x²)। S = 6x² ⇒ dS/dt = 12x(dx/dt) = 32/x = 32/12 = 8/3 cm²/s।"
+      ],
+      "answerPointsEn": [
+        "dV/dt = 3x²(dx/dt) = 8 ⇒ dx/dt = 8/(3x²). dS/dt = 12x(dx/dt) = 32/12 = 8/3 cm²/s."
+      ],
+      "topicId": "mathematics-6-t2",
+      "topicCode": "6.2",
+      "subTopicId": "mathematics-6-t2-s1"
+    },
+    {
+      "id": "math6-s2",
+      "year": "BSEB 2014, 2018, 2022, 2025",
+      "variants": [],
+      "question": "अवकल का प्रयोग कर √25.3 का सन्निकट मान ज्ञात करें।",
+      "questionEn": "Using differentials, find the approximate value of √25.3.",
+      "answerPoints": [
+        "f(x) = √x, x = 25, Δx = 0.3। √25.3 ≈ √25 + [1/(2√25)] × 0.3 = 5 + 0.3/10 = 5.03।"
+      ],
+      "answerPointsEn": [
+        "With f(x)=√x, x=25, Δx=0.3: √25.3 ≈ 5 + 0.3/(2×5) = 5.03."
+      ],
+      "topicId": "mathematics-6-t4",
+      "topicCode": "6.4",
+      "subTopicId": "mathematics-6-t4-s1"
+    },
+    {
+      "id": "math6-s3",
+      "year": "BSEB 2015, 2019, 2023",
+      "variants": [],
+      "question": "अंतराल ज्ञात करें जिसमें f(x) = 2x³ - 3x² - 36x + 7 वर्धमान एवं ह्रासमान है।",
+      "questionEn": "Find intervals in which f(x) = 2x³ - 3x² - 36x + 7 is increasing or decreasing.",
+      "answerPoints": [
+        "f'(x) = 6(x² - x - 6) = 6(x - 3)(x + 2)। वर्धमान: (-∞, -2) ∪ (3, ∞); ह्रासमान: (-2, 3)।"
+      ],
+      "answerPointsEn": [
+        "f'(x) = 6(x-3)(x+2). Strictly increasing on (-∞, -2) ∪ (3, ∞); decreasing on (-2, 3)."
+      ],
+      "topicId": "mathematics-6-t2",
+      "topicCode": "6.2",
+      "subTopicId": "mathematics-6-t2-s1"
+    },
+    {
+      "id": "math6-su1",
+      "year": "BSEB 2022",
+      "variants": [],
+      "question": "वक्र y = x⁴ - 6x³ + 13x² - 10x + 5 के बिंदु (0, 5) पर स्पर्श रेखा का समीकरण ज्ञात करें।",
+      "questionEn": "Find equation of tangent to y = x⁴ - 6x³ + 13x² - 10x + 5 at (0, 5).",
+      "answerPoints": [
+        "dy/dx = 4x³ - 18x² + 26x - 10; (0,5) पर m = -10। समीकरण: y - 5 = -10(x - 0) ⇒ 10x + y = 5।"
+      ],
+      "answerPointsEn": [
+        "Slope at (0,5) is m = -10. Tangent: y - 5 = -10x ⇒ 10x + y = 5."
+      ]
+    },
+    {
+      "id": "math6-s5",
+      "year": "BSEB 2016, 2021",
+      "marks": 2,
+      "question": "अंतराल ज्ञात करें जिसमें फलन f(x) = x² - 4x + 6 निरंतर वर्धमान तथा निरंतर ह्रासमान है।",
+      "questionEn": "Find the intervals in which f(x) = x² - 4x + 6 is strictly increasing or strictly decreasing.",
+      "answerPoints": [
+        "f'(x) = 2x - 4 = 2(x - 2)। x > 2 पर f'(x) > 0 ⇒ (2, ∞) में वर्धमान; x < 2 पर f'(x) < 0 ⇒ (-∞, 2) में ह्रासमान।"
+      ],
+      "answerPointsEn": [
+        "f'(x)=2(x-2): Strictly increasing on (2, ∞), strictly decreasing on (-∞, 2)."
+      ],
+      "variants": [],
+      "topicId": "mathematics-6-t2",
+      "topicCode": "6.2",
+      "subTopicId": "mathematics-6-t2-s1"
+    },
+    {
+      "id": "math6-s6",
+      "year": "BSEB 2019, 2025",
+      "marks": 2,
+      "question": "अवकलज का प्रयोग कर √25.3 का सन्निकट मान ज्ञात करें।",
+      "questionEn": "Using differentials, find the approximate value of √25.3.",
+      "answerPoints": [
+        "y = √x, x = 25, Δx = 0.3। dy = (1/2√x)Δx = 0.3 / 10 = 0.03 ⇒ √25.3 ≈ 5 + 0.03 = 5.03।"
+      ],
+      "answerPointsEn": [
+        "Let y = √x, x = 25, Δx = 0.3 ⇒ dy = 0.3/(2×5) = 0.03 ⇒ √25.3 ≈ 5.03."
+      ],
+      "variants": [],
+      "topicId": "mathematics-6-t4",
+      "topicCode": "6.4",
+      "subTopicId": "mathematics-6-t4-s1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "math6-l1",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "variants": [],
+      "question": "सिद्ध करें कि दिए गए संपूर्ण पृष्ठ तथा अधिकतम आयतन वाले बेलन की ऊँचाई इसके आधार के व्यास के बराबर (h = 2r) होती है।",
+      "questionEn": "Prove that the height of a closed cylinder of given surface area and maximum volume equals the diameter of its base (h = 2r).",
+      "answerPoints": [
+        "S = 2πr² + 2πrh ⇒ h = (S - 2πr²)/(2πr)। आयतन V = πr²h = (Sr/2) - πr³। dV/dr = S/2 - 3πr² = 0 ⇒ S = 6πr² ⇒ 2πr² + 2πrh = 6πr² ⇒ h = 2r (तथा d²V/dr² = -6πr < 0 ⇒ उच्चिष्ठ)।"
+      ],
+      "answerPointsEn": [
+        "S = 2πr² + 2πrh ⇒ V = Sr/2 - πr³. dV/dr = 0 gives S = 6πr² ⇒ 2πrh = 4πr² ⇒ h = 2r with d²V/dr² < 0 (maximum)."
+      ]
+    },
+    {
+      "id": "math6-l2",
+      "year": "BSEB 2015, 2019, 2024",
+      "variants": [],
+      "question": "सिद्ध करें कि एक दिए गए वृत्त (त्रिज्या R) के अंतर्गत सभी आयतों में वर्ग का क्षेत्रफल अधिकतम होता है।",
+      "questionEn": "Show that of all rectangles inscribed in a given fixed circle of radius R, the square has maximum area.",
+      "answerPoints": [
+        "आयत की भुजाएँ x व y हों तो x² + y² = 4R² ⇒ y = √(4R² - x²)। क्षेत्रफल A = x√(4R² - x²) ⇒ Z = A² = 4R²x² - x⁴। dZ/dx = 0 ⇒ x = √2 R तथा y = √2 R (अतः x = y ⇒ वर्ग)।"
+      ],
+      "answerPointsEn": [
+        "x² + y² = 4R² ⇒ Z = A² = 4R²x² - x⁴. Setting dZ/dx = 0 yields x = y = √2 R (a square) with d²Z/dx² < 0."
+      ]
+    },
+    {
+      "id": "math6-l3",
+      "year": "BSEB 2015, 2020, 2025",
+      "marks": 5,
+      "question": "सिद्ध करें कि दी गई त्रिज्या R के गोले के अंतर्गत उच्चतम आयतन वाले शंकु की ऊँचाई h = 4R/3 होती है तथा शंकु का आयतन गोले के आयतन का 8/27 होता है।",
+      "questionEn": "Prove that the volume of the largest cone inscribed in a sphere of radius R is 8/27 of the volume of the sphere.",
+      "answerPoints": [
+        "1. माना शंकु की ऊँचाई h = R + x (केंद्र से आधार की दूरी x) ⇒ आधार त्रिज्या r² = R² - x²।",
+        "2. शंकु आयतन V = (1/3)πr²h = (1/3)π(R² - x²)(R + x)।",
+        "3. dV/dx = (1/3)π(R + x)(R - 3x) = 0 ⇒ x = R/3 (क्योंकि x ≠ -R)।",
+        "4. d²V/dx² < 0 at x = R/3 ⇒ अधिकतम ऊँचाई h = R + R/3 = 4R/3 तथा Vₘₐₓ = (8/27) × (4/3 πR³) सिद्ध।"
+      ],
+      "answerPointsEn": [
+        "1. Let cone height h = R + x, base radius r² = R² - x².",
+        "2. V = (1/3)π(R² - x²)(R + x).",
+        "3. dV/dx = 0 gives x = R/3 with d²V/dx² < 0 (max).",
+        "4. Hence h = 4R/3 and Vₘₐₓ = (8/27) Vₛₚₕₑᵣₑ."
+      ],
+      "variants": []
+    }
+  ],
+  "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"6.1\" data-section=\"theory\"><h2>6.1 भूमिका एवं राशियों के परिवर्तन की दर (Introduction &amp; Rate of Change of Quantities)</h2>\n<p class=\"ncert-overview-lead\"><strong>अध्याय परिचय:</strong> परिवर्तन की दर (Rate of Change), वर्धमान एवं ह्रासमान फलन, स्पर्श रेखा तथा अभिलंब की प्रवणता व समीकरण, सन्निकटन (Approximation), तथा उच्चिष्ठ एवं निम्निष्ठ (Maxima & Minima)।</p>\n<p class=\"ncert-concept-lead\">dy/dx gives instantaneous rate of change of y with respect to x.</p>\n<ul><li>वृत्त के क्षेत्रफल A = πr² की त्रिज्या के सापेक्ष परिवर्तन की दर dA/dr = 2πr होती है।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.2\" data-section=\"theory\"><h2>6.2 वर्धमान एवं ह्रासमान फलन (Increasing and Decreasing Functions)</h2>\n<div class=\"math-eq-callout\">Strictly increasing: f′(x) > 0; Strictly decreasing: f′(x) < 0.</div>\n<ul><li><b>परिवर्तन की दर:</b> वृत्त के क्षेत्रफल की त्रिज्या के सापेक्ष दर dA/dr = 2πr; गोले के आयतन की दर dV/dr = 4πr²।</li><li><b>वर्धमान / ह्रासमान:</b> f'(x) &gt; 0 ⇒ निरंतर वर्धमान (Strictly Increasing); f'(x) &lt; 0 ⇒ निरंतर ह्रासमान (Strictly Decreasing)।</li><li><b>स्पर्श रेखा (Tangent) की प्रवणता:</b> <b>m = (dy/dx)_(x₀,y₀)</b>; समीकरण: y - y₀ = m(x - x₀)।</li><li><b>अभिलंब (Normal) की प्रवणता:</b> <b>m<sub>N</sub> = -1 / (dy/dx) = -(dx/dy)</b>। x-अक्ष के समानांतर स्पर्श रेखा ⇒ dy/dx = 0।</li></ul>\n<div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB टॉपर गणित अपवाद एवं 1-सेकंड शॉर्टकट</span><p>ध्यान दें: यदि स्पर्श रेखा x-अक्ष के समानांतर है तो dy/dx = 0; यदि y-अक्ष के समानांतर है तो dx/dy = 0 (dy/dx = ∞)! और f(x) = sin x + cos x का अधिकतम मान सदैव √2 (x = π/4 पर) होता है।</p></div>\n<ul><li>वर्धमान (Increasing): f'(x) ≥ 0 ; ह्रासमान (Decreasing): f'(x) ≤ 0।</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"mArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"mArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"mArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"mArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">वर्धमान/ह्रासमान फलन एवं स्थानीय उच्चतम (f''<0) बनाम निम्नतम (f''>0) वक्र</text><line x1=\"55\" y1=\"168\" x2=\"585\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#mArrK)\"/><line x1=\"80\" y1=\"180\" x2=\"80\" y2=\"42\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#mArrK)\"/><path d=\"M95,155 C155,48 225,48 285,112 C345,172 415,172 495,62\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\"/><circle cx=\"190\" cy=\"70\" r=\"5\" fill=\"#dc2626\"/><line x1=\"150\" y1=\"70\" x2=\"230\" y2=\"70\" stroke=\"#dc2626\" stroke-dasharray=\"4,2\"/><text x=\"190\" y=\"56\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">Local Max (f'=0, f''&lt;0)</text><circle cx=\"380\" cy=\"150\" r=\"5\" fill=\"#059669\"/><line x1=\"340\" y1=\"150\" x2=\"420\" y2=\"150\" stroke=\"#059669\" stroke-dasharray=\"4,2\"/><text x=\"380\" y=\"138\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#065f46\">Local Min (f'=0, f''&gt;0)</text><text x=\"122\" y=\"128\" font-size=\"10\" font-weight=\"700\" fill=\"#059669\">f'&gt;0 ↑</text><text x=\"292\" y=\"102\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">f'&lt;0 ↓</text><text x=\"485\" y=\"120\" font-size=\"10\" font-weight=\"700\" fill=\"#059669\">f'&gt;0 ↑</text></svg><div class=\"diagram-caption\">चित्र 6.1: वर्धमान/ह्रासमान फलन एवं स्थानीय उच्चतम (f''0) वक्र</div>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">अवकलज के अनुप्रयोग — 1-नज़र निर्णय सारणी</div><table class=\"bio-table\"><thead><tr><th>स्थिति</th><th>गणितीय शर्त</th><th>निष्कर्ष</th></tr></thead><tbody><tr><td>वर्धमान / ह्रासमान</td><td>f'(x) > 0 / f'(x) < 0</td><td>वर्धमान / ह्रासमान</td></tr><tr><td>स्पर्श व अभिलंब प्रवणता</td><td>m<sub>T</sub> = dy/dx, m<sub>N</sub> = -1/m<sub>T</sub></td><td>m<sub>T</sub> · m<sub>N</sub> = -1</td></tr><tr><td>स्थानीय उच्चिष्ठ</td><td>f'(c) = 0 तथा f''(c) < 0</td><td>उच्चिष्ठ मान = f(c)</td></tr><tr><td>स्थानीय निम्निष्ठ</td><td>f'(c) = 0 तथा f''(c) > 0</td><td>निम्निष्ठ मान = f(c)</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>अनुप्रयोग</th><th>गणितीय शर्त</th><th>निष्कर्ष</th></tr></thead><tbody><tr><td>निरंतर वर्धमान / ह्रासमान</td><td>f'(x) > 0 / f'(x) < 0</td><td>अंतराल चिह्न योजना से ज्ञात करें</td></tr><tr><td>स्थानीय उच्चतम / निम्नतम</td><td>f'(c)=0 & f''(c)<0 / >0</td><td>नति परिवर्तन बिंदु पर f''=0</td></tr><tr><td>लांबिक वक्र (Orthogonal)</td><td>m₁ · m₂ = -1</td><td>स्पर्श रेखाएँ परस्पर लंबवत</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>स्थिति</th><th>प्रथम अवकलज f'(x)</th><th>द्वितीय अवकलज f''(x)</th></tr></thead><tbody><tr><td>निरंतर वर्धमान (Strictly Increasing)</td><td>f'(x) > 0</td><td>—</td></tr><tr><td>निरंतर ह्रासमान (Strictly Decreasing)</td><td>f'(x) &lt; 0</td><td>—</td></tr><tr><td>स्थानीय उच्चिष्ठ (Local Maxima)</td><td>f'(c) = 0</td><td>f''(c) &lt; 0</td></tr><tr><td>स्थानीय निम्निष्ठ (Local Minima)</td><td>f'(c) = 0</td><td>f''(c) > 0</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 6.2)</div>\n    <div class=\"ncert-intext-q\">अंतराल ज्ञात करें जिसमें फलन f(x) = x² - 4x + 6 निरंतर वर्धमान तथा निरंतर ह्रासमान है।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">f'(x) = 2x - 4 = 2(x - 2)। x > 2 पर f'(x) > 0 ⇒ (2, ∞) में वर्धमान; x < 2 पर f'(x) < 0 ⇒ (-∞, 2) में ह्रासमान।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.3\" data-section=\"theory\"><h2>6.3 स्पर्श रेखाएँ एवं अभिलंब (Tangents and Normals)</h2>\n<div class=\"math-eq-callout\">Tangent slope m = dy/dx; Normal slope = -1/(dy/dx); Equations at (x₀, y₀).</div>\n<ul><li>स्पर्श रेखा की प्रवणता m = dy/dx ; अभिलंब की प्रवणता = -1/(dy/dx)।</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"mArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"mArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"mArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"mArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">स्पर्श रेखा (Tangent: m = dy/dx) एवं अभिलंब (Normal: mN = -1/m)</text><path d=\"M85,165 Q185,55 305,152\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><circle cx=\"165\" cy=\"112\" r=\"4.5\" fill=\"#dc2626\"/><line x1=\"95\" y1=\"145\" x2=\"245\" y2=\"75\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"250\" y=\"75\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">Tangent</text><line x1=\"138\" y1=\"54\" x2=\"195\" y2=\"176\" stroke=\"#059669\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><text x=\"200\" y=\"176\" font-size=\"10.5\" font-weight=\"700\" fill=\"#065f46\">Normal (90°)</text><rect x=\"340\" y=\"55\" width=\"270\" height=\"122\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"475\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">Tangent &amp; Normal Formulas</text><text x=\"354\" y=\"106\" font-size=\"10.5\">• Tangent: y - y₁ = m(x - x₁)</text><text x=\"354\" y=\"130\" font-size=\"10.5\">• Normal: y - y₁ = (-1/m)(x - x₁)</text><text x=\"354\" y=\"156\" font-size=\"10.5\" fill=\"#dc2626\">• Parallel to X-axis: dy/dx = 0</text></svg><div class=\"diagram-caption\">चित्र 6.2: स्पर्श रेखा (Tangent: m = dy/dx) एवं अभिलंब (Normal: mN = -1/m)</div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.4\" data-section=\"theory\"><h2>6.4 सन्निकटन (Approximations) (Approximations using Differentials)</h2>\n<div class=\"math-eq-callout\">Δy ≈ (dy/dx)·Δx; f(x + Δx) ≈ f(x) + f′(x)Δx.</div>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> सन्निकटन (Approximations) अध्याय 6 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Δy ≈ (dy/dx)·Δx; f(x + Δx) ≈ f(x) + f′(x)Δx.</li>\n            <li><strong>बोर्ड परीक्षा फोकस:</strong> इस NCERT उप-टॉपिक की परिभाषा, SI मात्रक, शर्तें एवं व्यंजक 1-अंक, 2-अंक तथा 5-अंक के प्रश्नों के लिए अत्यंत उपयोगी हैं।</li>\n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 6.4)</div>\n    <div class=\"ncert-intext-q\">अवकल का प्रयोग कर √25.3 का सन्निकट मान ज्ञात करें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">f(x) = √x, x = 25, Δx = 0.3। √25.3 ≈ √25 + [1/(2√25)] × 0.3 = 5 + 0.3/10 = 5.03।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.5\" data-section=\"theory\"><h2>6.5 उच्चतम एवं निम्नतम (प्रथम व द्वितीय अवकलज परीक्षण) (Maxima and Minima (First &amp; Second Derivative Tests))</h2>\n<div class=\"math-eq-callout\">Critical point f′(c)=0; f″(c) < 0 ⇒ Local Max; f″(c) > 0 ⇒ Local Min.</div>\n<ul><li><b>चरण 1:</b> f'(x) = 0 रखकर क्रांतिक बिंदु (x = c) ज्ञात करें।</li><li><b>चरण 2:</b> f''(c) जाँचें: यदि <b>f''(c) &lt; 0 ⇒ स्थानीय उच्चिष्ठ (Maximum)</b>; यदि <b>f''(c) &gt; 0 ⇒ स्थानीय निम्निष्ठ (Minimum)</b>!</li><li><b>सन्निकटन:</b> f(x + Δx) ≈ f(x) + f'(x)·Δx (जैसे √25.3 = 5 + 0.3/10 = 5.03)।</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 टीचर ट्रिक (Math Ch-06):</b> <b>f''(c) ऋणात्मक (&lt;0) = उच्चिष्ठ</b> और <b>f''(c) धनात्मक (&gt;0) = निम्निष्ठ</b> (उल्टा चिह्न याद रखें)! और <b>अभिलंब ढाल = -1/(dy/dx)</b>!</div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT मानक सूत्र, प्रमेय एवं हल करने के चरण</span><p>राशियों के परिवर्तन की दर: वृत्त क्षेत्रफल dA/dt = 2πr(dr/dt); गोला आयतन dV/dt = 4πr²(dr/dt) | सन्निकटन: f(x+Δx) ≈ f(x) + f'(x)Δx | द्वितीय अवकलज परीक्षण: f'(c)=0 तथा f''(c)<0 ⇒ उच्चतम, f''(c)>0 ⇒ निम्नतम।</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n</div></div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB बोर्ड परीक्षा लेखन टिप एवं सामान्य गलतियाँ</span><p>5M इष्टतमीकरण टिप: दिए गए परिमाप/पृष्ठ क्षेत्रफल से एक चर को दूसरे के पदों में लिखें, फिर dA/dx = 0 या dV/dr = 0 हल कर द्वितीय अवकलज चिह्न अवश्य दिखाएँ।</p></div><div class=\"notes-section\" data-section=\"theory\"><h4>शिक्षक शैली NCERT रणनीति: परिवर्तन दर, स्पर्श रेखा-अभिलंब एवं उच्चिष्ठ-निम्निष्ठ</h4><p><b>उच्चिष्ठ व निम्निष्ठ (Maxima &amp; Minima — 5M गारंटी):</b> किसी शब्द-समस्या (जैसे दिए गए परिमाप में अधिकतम क्षेत्रफल वाला आयत = वर्ग; दिए गए पृष्ठीय क्षेत्रफल में अधिकतम आयतन वाला बेलन h = 2r) को हल करने के 4 चरण: (1) लक्ष्य राशि (A या V) को एक चर x में लिखें; (2) f'(x) = 0 से क्रांतिक बिंदु x = c निकालें; (3) f''(c) &lt; 0 (उच्चिष्ठ) या f''(c) > 0 (निम्निष्ठ) जाँचें; (4) अंतिम संबंध व मान लिखें!</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">📐 अवकलज के अनुप्रयोग सूत्र बॉक्स</span><ul><li><b>परिवर्तन की दर:</b> वृत्त क्षेत्रफल dA/dr = 2π r; गोले का आयतन dV/dt = 4π r² dr/dt।</li><li><b>स्पर्श रेखा व अभिलंब समीकरण:</b> y - y₁ = m(x - x₁) तथा y - y₁ = -1/m(x - x₁)।</li><li><b>लंबकोणीय प्रतिच्छेदन (Orthogonal curves):</b> यदि m₁ · m₂ = -1।</li><li><b>सन्निकटन (Approximation):</b> Δ y ≈ dy/dx· Δ x (जैसे √(25.3) ≈ 5 + 0.3/10 = 5.03)।</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<ul><li><strong>क्रांतिक बिंदु (Critical Point):</strong> वे बिंदु जहाँ f'(x) = 0 हो या f'(x) परिभाषित न हो।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.6\" data-section=\"theory\"><h2>6.6 उच्चतम व निम्नतम के व्यावहारिक प्रश्न (Applied Word Problems on Maxima &amp; Minima (5M VVI))</h2>\n<p class=\"ncert-concept-lead\">Cylinder/cone inscribed in sphere, open box max volume, wire cut optimisation.</p>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> उच्चतम व निम्नतम के व्यावहारिक प्रश्न अध्याय 6 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Cylinder/cone inscribed in sphere, open box max volume, wire cut optimisation.</li>\n            \n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 6.6)</div>\n    <div class=\"ncert-intext-q\">दो संख्याएँ जिनका योग 24 है और गुणनफल अधिकतम हो, होंगी:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">12, 12 — P = x(24 - x) ⇒ P' = 24 - 2x = 0 ⇒ x = 12, y = 12।</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>परीक्षा-उपयोगी मुख्य तथ्य (Board VVI One-Liners)</h3></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"6.EX\" data-section=\"theory\">\n    <h2>📘 NCERT हल किए गए उदाहरण (Solved Examples — अध्याय 6)</h2>\n    <p class=\"ncert-sec-intro\">बोर्ड परीक्षा में पूरे अंक पाने हेतु चरण-दर-चरण हल, सूत्र एवं व्यंजक:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 6.1</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">सिद्ध करें कि दिए गए संपूर्ण पृष्ठ तथा अधिकतम आयतन वाले बेलन की ऊँचाई इसके आधार के व्यास के बराबर (h = 2r) होती है।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>S = 2πr² + 2πrh ⇒ h = (S - 2πr²)/(2πr)। आयतन V = πr²h = (Sr/2) - πr³। dV/dr = S/2 - 3πr² = 0 ⇒ S = 6πr² ⇒ 2πr² + 2πrh = 6πr² ⇒ h = 2r (तथा d²V/dr² = -6πr < 0 ⇒ उच्चिष्ठ)।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 6.2</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">सिद्ध करें कि एक दिए गए वृत्त (त्रिज्या R) के अंतर्गत सभी आयतों में वर्ग का क्षेत्रफल अधिकतम होता है।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>आयत की भुजाएँ x व y हों तो x² + y² = 4R² ⇒ y = √(4R² - x²)। क्षेत्रफल A = x√(4R² - x²) ⇒ Z = A² = 4R²x² - x⁴। dZ/dx = 0 ⇒ x = √2 R तथा y = √2 R (अतः x = y ⇒ वर्ग)।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 6.3</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">एक घन का आयतन 8 cm³/s की दर से बढ़ रहा है। पृष्ठ क्षेत्रफल किस दर से बढ़ रहा है जबकि कोर की लंबाई 12 cm है?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>V = x³ ⇒ dV/dt = 3x²(dx/dt) = 8 ⇒ dx/dt = 8/(3x²)। S = 6x² ⇒ dS/dt = 12x(dx/dt) = 32/x = 32/12 = 8/3 cm²/s।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 6.4</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">अवकल का प्रयोग कर √25.3 का सन्निकट मान ज्ञात करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>f(x) = √x, x = 25, Δx = 0.3। √25.3 ≈ √25 + [1/(2√25)] × 0.3 = 5 + 0.3/10 = 5.03।</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"6.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT अंतिम अभ्यास प्रश्नोत्तर (Final Chapter-End Exercise — अध्याय 6)</h2>\n    <p class=\"ncert-sec-intro\">संपूर्ण बोर्ड-स्तरीय उत्तर देखने के लिए किसी भी NCERT अभ्यास प्रश्न पर टैप करें:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.1</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">एक घन का आयतन 8 cm³/s की दर से बढ़ रहा है। पृष्ठ क्षेत्रफल किस दर से बढ़ रहा है जबकि कोर की लंबाई 12 cm है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>V = x³ ⇒ dV/dt = 3x²(dx/dt) = 8 ⇒ dx/dt = 8/(3x²)। S = 6x² ⇒ dS/dt = 12x(dx/dt) = 32/x = 32/12 = 8/3 cm²/s।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.2</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">अवकल का प्रयोग कर √25.3 का सन्निकट मान ज्ञात करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>f(x) = √x, x = 25, Δx = 0.3। √25.3 ≈ √25 + [1/(2√25)] × 0.3 = 5 + 0.3/10 = 5.03।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.3</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">अंतराल ज्ञात करें जिसमें f(x) = 2x³ - 3x² - 36x + 7 वर्धमान एवं ह्रासमान है।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>f'(x) = 6(x² - x - 6) = 6(x - 3)(x + 2)। वर्धमान: (-∞, -2) ∪ (3, ∞); ह्रासमान: (-2, 3)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.4</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">वक्र y = x⁴ - 6x³ + 13x² - 10x + 5 के बिंदु (0, 5) पर स्पर्श रेखा का समीकरण ज्ञात करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>dy/dx = 4x³ - 18x² + 26x - 10; (0,5) पर m = -10। समीकरण: y - 5 = -10(x - 0) ⇒ 10x + y = 5।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.5</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">अंतराल ज्ञात करें जिसमें फलन f(x) = x² - 4x + 6 निरंतर वर्धमान तथा निरंतर ह्रासमान है।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>f'(x) = 2x - 4 = 2(x - 2)। x > 2 पर f'(x) > 0 ⇒ (2, ∞) में वर्धमान; x < 2 पर f'(x) < 0 ⇒ (-∞, 2) में ह्रासमान।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.6</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">अवकलज का प्रयोग कर √25.3 का सन्निकट मान ज्ञात करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>y = √x, x = 25, Δx = 0.3। dy = (1/2√x)Δx = 0.3 / 10 = 0.03 ⇒ √25.3 ≈ 5 + 0.03 = 5.03।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.7</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">सिद्ध करें कि दिए गए संपूर्ण पृष्ठ तथा अधिकतम आयतन वाले बेलन की ऊँचाई इसके आधार के व्यास के बराबर (h = 2r) होती है।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>S = 2πr² + 2πrh ⇒ h = (S - 2πr²)/(2πr)। आयतन V = πr²h = (Sr/2) - πr³। dV/dr = S/2 - 3πr² = 0 ⇒ S = 6πr² ⇒ 2πr² + 2πrh = 6πr² ⇒ h = 2r (तथा d²V/dr² = -6πr < 0 ⇒ उच्चिष्ठ)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.8</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">सिद्ध करें कि एक दिए गए वृत्त (त्रिज्या R) के अंतर्गत सभी आयतों में वर्ग का क्षेत्रफल अधिकतम होता है।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>आयत की भुजाएँ x व y हों तो x² + y² = 4R² ⇒ y = √(4R² - x²)। क्षेत्रफल A = x√(4R² - x²) ⇒ Z = A² = 4R²x² - x⁴। dZ/dx = 0 ⇒ x = √2 R तथा y = √2 R (अतः x = y ⇒ वर्ग)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.9</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">सिद्ध करें कि दी गई त्रिज्या R के गोले के अंतर्गत उच्चतम आयतन वाले शंकु की ऊँचाई h = 4R/3 होती है तथा शंकु का आयतन गोले के आयतन का 8/27 होता है।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. माना शंकु की ऊँचाई h = R + x (केंद्र से आधार की दूरी x) ⇒ आधार त्रिज्या r² = R² - x²।</li><li>2. शंकु आयतन V = (1/3)πr²h = (1/3)π(R² - x²)(R + x)।</li><li>3. dV/dx = (1/3)π(R + x)(R - 3x) = 0 ⇒ x = R/3 (क्योंकि x ≠ -R)।</li><li>4. d²V/dx² < 0 at x = R/3 ⇒ अधिकतम ऊँचाई h = R + R/3 = 4R/3 तथा Vₘₐₓ = (8/27) × (4/3 πR³) सिद्ध।</li></ul>\n        </details>\n      </div>\n  </section></div>",
+  "unitLabelEn": "Unit III: Calculus",
+  "overviewEn": "Rate of change of quantities, increasing & decreasing functions, tangents & normals (slopes & equations), approximations, and maxima & minima (first & second derivative tests).",
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Monotonicity, Tangents & Maxima-Minima",
+      "points": [
+        "Increasing: f'(x) ≥ 0; Strictly increasing: f'(x) > 0; Decreasing: f'(x) ≤ 0.",
+        "Slope of tangent m = dy/dx; Slope of normal = -1/(dy/dx) = -dx/dy.",
+        "Second Derivative Test: At critical point f'(c) = 0 → f''(c) < 0 gives Local Maximum; f''(c) > 0 gives Local Minimum."
+      ]
+    }
+  ],
+  "tableEn": {
+    "title": "Applications of Derivatives Summary Table",
+    "headers": [
+      "Application",
+      "Condition",
+      "Conclusion"
+    ],
+    "rows": [
+      [
+        "Strictly Increasing / Decreasing",
+        "f'(x) > 0 / f'(x) < 0",
+        "Check sign chart on intervals"
+      ],
+      [
+        "Local Maxima / Minima",
+        "f'(c)=0 & f''(c)<0 / >0",
+        "Inflection if f' does not flip sign"
+      ],
+      [
+        "Orthogonal Curves",
+        "m₁ · m₂ = -1",
+        "Tangents intersect at 90°"
+      ]
+    ]
+  },
+  "importantFactsEn": [
+    "Slope of tangent to curve y = f(x) at (x₀, y₀) is f'(x₀); normal slope is -1/f'(x₀).",
+    "Maximum value of sin x + cos x is √2; minimum value is -√2.",
+    "For a given perimeter, a square has the maximum area among all rectangles."
+  ],
+  "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"6.1\" data-section=\"theory\"><h2>6.1 Introduction &amp; Rate of Change of Quantities</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Rate of change of quantities, increasing & decreasing functions, tangents & normals (slopes & equations), approximations, and maxima & minima (first & second derivative tests).</p>\n<p class=\"ncert-concept-lead\">dy/dx gives instantaneous rate of change of y with respect to x.</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Introduction & Rate of Change of Quantities forms a foundational board topic under Chapter 6. Key relation: dy/dx gives instantaneous rate of change of y with respect to x.</li>\n            <li><strong>Board Exam Focus:</strong> Memorize the exact definitions, SI units, boundary conditions, and formula derivations from this NCERT section for 1M, 2M, and 5M BSEB questions.</li>\n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.2\" data-section=\"theory\"><h2>6.2 Increasing and Decreasing Functions</h2>\n<div class=\"math-eq-callout\">Strictly increasing: f′(x) > 0; Strictly decreasing: f′(x) < 0.</div>\n<ul><li><b>Rate of Change:</b> Circle area rate dA/dr = 2πr; sphere volume rate dV/dr = 4πr².</li><li><b>Monotonicity:</b> f'(x) &gt; 0 ⇒ Strictly Increasing; f'(x) &lt; 0 ⇒ Strictly Decreasing.</li><li><b>Slope of Tangent:</b> <b>m = (dy/dx)_(x₀,y₀)</b>; Equation: y - y₀ = m(x - x₀).</li><li><b>Slope of Normal:</b> <b>m<sub>N</sub> = -1 / (dy/dx)</b>. Tangent parallel to x-axis ⇒ dy/dx = 0.</li></ul>\n<div class=\"notes-section\" data-section=\"theory\">\n<ul><li>Increasing: f'(x) ≥ 0; Strictly increasing: f'(x) > 0; Decreasing: f'(x) ≤ 0.</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"mArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"mArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"mArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"mArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Increasing/Decreasing & Local Maxima (f''<0) vs Minima (f''>0) Curve</text><line x1=\"55\" y1=\"168\" x2=\"585\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#mArrK)\"/><line x1=\"80\" y1=\"180\" x2=\"80\" y2=\"42\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#mArrK)\"/><path d=\"M95,155 C155,48 225,48 285,112 C345,172 415,172 495,62\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\"/><circle cx=\"190\" cy=\"70\" r=\"5\" fill=\"#dc2626\"/><line x1=\"150\" y1=\"70\" x2=\"230\" y2=\"70\" stroke=\"#dc2626\" stroke-dasharray=\"4,2\"/><text x=\"190\" y=\"56\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">Local Max (f'=0, f''&lt;0)</text><circle cx=\"380\" cy=\"150\" r=\"5\" fill=\"#059669\"/><line x1=\"340\" y1=\"150\" x2=\"420\" y2=\"150\" stroke=\"#059669\" stroke-dasharray=\"4,2\"/><text x=\"380\" y=\"138\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#065f46\">Local Min (f'=0, f''&gt;0)</text><text x=\"122\" y=\"128\" font-size=\"10\" font-weight=\"700\" fill=\"#059669\">f'&gt;0 ↑</text><text x=\"292\" y=\"102\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">f'&lt;0 ↓</text><text x=\"485\" y=\"120\" font-size=\"10\" font-weight=\"700\" fill=\"#059669\">f'&gt;0 ↑</text></svg><div class=\"diagram-caption\">Figure 6.1: Increasing/Decreasing & Local Maxima (f''0) Curve</div>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">Applications of Derivatives — Quick Decision Table</div><table class=\"bio-table\"><thead><tr><th>Condition</th><th>Mathematical Test</th><th>Conclusion</th></tr></thead><tbody><tr><td>Increasing / Decreasing</td><td>f'(x) > 0 / f'(x) < 0</td><td>Strictly Inc / Dec</td></tr><tr><td>Tangent & Normal Slopes</td><td>m<sub>T</sub> = dy/dx, m<sub>N</sub> = -1/m<sub>T</sub></td><td>m<sub>T</sub> · m<sub>N</sub> = -1</td></tr><tr><td>Local Maximum</td><td>f'(c) = 0 & f''(c) < 0</td><td>Max value = f(c)</td></tr><tr><td>Local Minimum</td><td>f'(c) = 0 & f''(c) > 0</td><td>Min value = f(c)</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Application</th><th>Condition</th><th>Conclusion</th></tr></thead><tbody><tr><td>Strictly Increasing / Decreasing</td><td>f'(x) > 0 / f'(x) < 0</td><td>Check sign chart on intervals</td></tr><tr><td>Local Maxima / Minima</td><td>f'(c)=0 & f''(c)<0 / >0</td><td>Inflection if f' does not flip sign</td></tr><tr><td>Orthogonal Curves</td><td>m₁ · m₂ = -1</td><td>Tangents intersect at 90°</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Condition</th><th>First Derivative f'(x)</th><th>Second Derivative f''(x)</th></tr></thead><tbody><tr><td>Strictly Increasing</td><td>f'(x) > 0</td><td>—</td></tr><tr><td>Strictly Decreasing</td><td>f'(x) &lt; 0</td><td>—</td></tr><tr><td>Local Maxima</td><td>f'(c) = 0</td><td>f''(c) &lt; 0</td></tr><tr><td>Local Minima</td><td>f'(c) = 0</td><td>f''(c) > 0</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (6.2)</div>\n    <div class=\"ncert-intext-q\">Find the intervals in which f(x) = x² - 4x + 6 is strictly increasing or strictly decreasing.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">f'(x)=2(x-2): Strictly increasing on (2, ∞), strictly decreasing on (-∞, 2).</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.3\" data-section=\"theory\"><h2>6.3 Tangents and Normals</h2>\n<div class=\"math-eq-callout\">Tangent slope m = dy/dx; Normal slope = -1/(dy/dx); Equations at (x₀, y₀).</div>\n<ul><li>Slope of tangent m = dy/dx; Slope of normal = -1/(dy/dx) = -dx/dy.</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"mArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"mArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"mArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"mArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Tangent Line (Slope m = dy/dx) & Normal Line (Slope = -1/m)</text><path d=\"M85,165 Q185,55 305,152\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><circle cx=\"165\" cy=\"112\" r=\"4.5\" fill=\"#dc2626\"/><line x1=\"95\" y1=\"145\" x2=\"245\" y2=\"75\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"250\" y=\"75\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">Tangent</text><line x1=\"138\" y1=\"54\" x2=\"195\" y2=\"176\" stroke=\"#059669\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><text x=\"200\" y=\"176\" font-size=\"10.5\" font-weight=\"700\" fill=\"#065f46\">Normal (90°)</text><rect x=\"340\" y=\"55\" width=\"270\" height=\"122\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"475\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">Tangent &amp; Normal Formulas</text><text x=\"354\" y=\"106\" font-size=\"10.5\">• Tangent: y - y₁ = m(x - x₁)</text><text x=\"354\" y=\"130\" font-size=\"10.5\">• Normal: y - y₁ = (-1/m)(x - x₁)</text><text x=\"354\" y=\"156\" font-size=\"10.5\" fill=\"#dc2626\">• Parallel to X-axis: dy/dx = 0</text></svg><div class=\"diagram-caption\">Figure 6.2: Tangent Line (Slope m = dy/dx) & Normal Line (Slope = -1/m)</div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.4\" data-section=\"theory\"><h2>6.4 Approximations using Differentials</h2>\n<div class=\"math-eq-callout\">Δy ≈ (dy/dx)·Δx; f(x + Δx) ≈ f(x) + f′(x)Δx.</div>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Approximations using Differentials forms a foundational board topic under Chapter 6. Key relation: Δy ≈ (dy/dx)·Δx; f(x + Δx) ≈ f(x) + f′(x)Δx.</li>\n            \n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (6.4)</div>\n    <div class=\"ncert-intext-q\">Using differentials, find the approximate value of √25.3.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">With f(x)=√x, x=25, Δx=0.3: √25.3 ≈ 5 + 0.3/(2×5) = 5.03.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.5\" data-section=\"theory\"><h2>6.5 Maxima and Minima (First &amp; Second Derivative Tests)</h2>\n<div class=\"math-eq-callout\">Critical point f′(c)=0; f″(c) < 0 ⇒ Local Max; f″(c) > 0 ⇒ Local Min.</div>\n<ul><li><b>Step 1:</b> Solve f'(x) = 0 to get critical points x = c.</li><li><b>Step 2:</b> Check f''(c): <b>f''(c) &lt; 0 ⇒ Local Maximum</b>; <b>f''(c) &gt; 0 ⇒ Local Minimum</b>!</li><li><b>Approximation:</b> f(x + Δx) ≈ f(x) + f'(x)·Δx (e.g., √25.3 ≈ 5 + 0.3/10 = 5.03).</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 Teacher Trick (Math Ch-06):</b> <b>f''(c) &lt; 0 = Maximum</b>, <b>f''(c) &gt; 0 = Minimum</b> (opposite sign rule!); <b>Normal slope = -1/(dy/dx)</b>!</div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT Exact Formulas, Theorems & Solving Method</span><p>Rate of Change: Circle dA/dt = 2πr(dr/dt); Sphere dV/dt = 4πr²(dr/dt) | Approximation: f(x+Δx) ≈ f(x) + f'(x)Δx | Second Derivative Test: f'(c)=0 & f''(c)<0 ⇒ Local Max, f''(c)>0 ⇒ Local Min.</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB Topper Maths Exception &amp; 1-Second Shortcut</span><p>Remember: Tangent parallel to x-axis ⇒ dy/dx = 0; parallel to y-axis ⇒ dx/dy = 0! Maximum value of sin x + cos x is always √2 (at x = π/4).</p></div>\n<ul><li>Second Derivative Test: At critical point f'(c) = 0 → f''(c) < 0 gives Local Maximum; f''(c) > 0 gives Local Minimum.</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.6\" data-section=\"theory\"><h2>6.6 Applied Word Problems on Maxima &amp; Minima (5M VVI)</h2>\n<p class=\"ncert-concept-lead\">Cylinder/cone inscribed in sphere, open box max volume, wire cut optimisation.</p>\n</div></div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB Board Exam Tip & Common Mistakes to Avoid</span><p>5M Optimisation Tip: Eliminate one variable using the constraint (fixed perimeter/surface area), solve f'(x)=0, and explicitly show the sign of f''(x) for full marks.</p></div><div class=\"notes-section\" data-section=\"theory\"><h4>Teacher-Style NCERT Strategy: Rate of Change, Tangents/Normals &amp; Maxima-Minima</h4><p><b>5M Guaranteed Maxima-Minima Workflow:</b> (1) Express target quantity (A or V) in a single variable x; (2) Solve f'(x) = 0 for critical points; (3) Confirm with 2nd Derivative Test (f''(c)&lt;0 max, f''(c)>0min); (4) Conclude desired geometric relation (e.g., max-area rectangle of fixed perimeter is a square; max-volume cylinder hash = 2r).</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">📐 Applications of Derivatives Formula Box</span><ul><li><b>Rate of Change:</b> Circle dA/dr = 2π r; Sphere dV/dt = 4π r² (dr/dt).</li><li><b>Tangent &amp; Normal:</b> y - y₁ = m(x - x₁) and y - y₁ = -(1/m)(x - x₁).</li><li><b>Orthogonal Curves:</b> m₁ m₂ = -1.</li><li><b>Linear Approximation:</b> Δ y ≈ (dy/dx)Δ x (e.g., √(25.3) ≈ 5.03).</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (6.6)</div>\n    <div class=\"ncert-intext-q\">Two positive numbers whose sum is 24 and product is maximum are:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">12, 12 — P = x(24-x) is maximum at x = 12, y = 12.</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3><ul><li>Slope of tangent to curve y = f(x) at (x₀, y₀) is f'(x₀); normal slope is -1/f'(x₀).</li><li>Maximum value of sin x + cos x is √2; minimum value is -√2.</li><li>For a given perimeter, a square has the maximum area among all rectangles.</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"6.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 6)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 6.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Prove that the height of a closed cylinder of given surface area and maximum volume equals the diameter of its base (h = 2r).</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>S = 2πr² + 2πrh ⇒ V = Sr/2 - πr³. dV/dr = 0 gives S = 6πr² ⇒ 2πrh = 4πr² ⇒ h = 2r with d²V/dr² < 0 (maximum).</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 6.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Show that of all rectangles inscribed in a given fixed circle of radius R, the square has maximum area.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>x² + y² = 4R² ⇒ Z = A² = 4R²x² - x⁴. Setting dZ/dx = 0 yields x = y = √2 R (a square) with d²Z/dx² < 0.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 6.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Volume of a cube increases at 8 cm³/s. How fast is surface area increasing when edge is 12 cm?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>dV/dt = 3x²(dx/dt) = 8 ⇒ dx/dt = 8/(3x²). dS/dt = 12x(dx/dt) = 32/12 = 8/3 cm²/s.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 6.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Using differentials, find the approximate value of √25.3.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>With f(x)=√x, x=25, Δx=0.3: √25.3 ≈ 5 + 0.3/(2×5) = 5.03.</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"6.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 6)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Volume of a cube increases at 8 cm³/s. How fast is surface area increasing when edge is 12 cm?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>dV/dt = 3x²(dx/dt) = 8 ⇒ dx/dt = 8/(3x²). dS/dt = 12x(dx/dt) = 32/12 = 8/3 cm²/s.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Using differentials, find the approximate value of √25.3.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>With f(x)=√x, x=25, Δx=0.3: √25.3 ≈ 5 + 0.3/(2×5) = 5.03.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Find intervals in which f(x) = 2x³ - 3x² - 36x + 7 is increasing or decreasing.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>f'(x) = 6(x-3)(x+2). Strictly increasing on (-∞, -2) ∪ (3, ∞); decreasing on (-2, 3).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Find equation of tangent to y = x⁴ - 6x³ + 13x² - 10x + 5 at (0, 5).</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Slope at (0,5) is m = -10. Tangent: y - 5 = -10x ⇒ 10x + y = 5.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Find the intervals in which f(x) = x² - 4x + 6 is strictly increasing or strictly decreasing.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>f'(x)=2(x-2): Strictly increasing on (2, ∞), strictly decreasing on (-∞, 2).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Using differentials, find the approximate value of √25.3.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Let y = √x, x = 25, Δx = 0.3 ⇒ dy = 0.3/(2×5) = 0.03 ⇒ √25.3 ≈ 5.03.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Prove that the height of a closed cylinder of given surface area and maximum volume equals the diameter of its base (h = 2r).</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>S = 2πr² + 2πrh ⇒ V = Sr/2 - πr³. dV/dr = 0 gives S = 6πr² ⇒ 2πrh = 4πr² ⇒ h = 2r with d²V/dr² < 0 (maximum).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Show that of all rectangles inscribed in a given fixed circle of radius R, the square has maximum area.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>x² + y² = 4R² ⇒ Z = A² = 4R²x² - x⁴. Setting dZ/dx = 0 yields x = y = √2 R (a square) with d²Z/dx² < 0.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Prove that the volume of the largest cone inscribed in a sphere of radius R is 8/27 of the volume of the sphere.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Let cone height h = R + x, base radius r² = R² - x².</li><li>2. V = (1/3)π(R² - x²)(R + x).</li><li>3. dV/dx = 0 gives x = R/3 with d²V/dx² < 0 (max).</li><li>4. Hence h = 4R/3 and Vₘₐₓ = (8/27) Vₛₚₕₑᵣₑ.</li></ul>\n        </details>\n      </div>\n  </section></div>",
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "math6-27m1",
+        "chapterId": 6,
+        "chapterTitle": "अध्याय 6",
+        "chapterTitleEn": "Chapter 6",
+        "topicId": "mathematics-6-t2",
+        "subTopicId": "mathematics-6-t2-s1",
+        "topicCode": "6.3.1",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "x के किस मान पर फलन f(x) = x² - 6x + 10 का मान न्यूनतम होगा?",
+        "questionEn": "At what value of x does f(x) = x² - 6x + 10 attain its minimum?",
+        "options": [
+          "x = 3 (न्यूनतम मान = 1)",
+          "x = 6",
+          "x = 0",
+          "x = -3"
+        ],
+        "optionsEn": [
+          "x = 3 (min value = 1)",
+          "x = 6",
+          "x = 0",
+          "x = -3"
+        ],
+        "correctIndex": 0,
+        "explanation": "f'(x) = 2x - 6 = 0 ⇒ x = 3; f''(3) = 2 > 0 ⇒ निम्निष्ठ मान f(3) = 1।",
+        "explanationEn": "f'(x)=2x-6=0 ⇒ x=3, f''=2>0 ⇒ min value = 1.",
+        "questionType": "mcq"
+      },
+      {
+        "id": "math6-27m2",
+        "chapterId": 6,
+        "chapterTitle": "अध्याय 6",
+        "chapterTitleEn": "Chapter 6",
+        "topicId": "mathematics-6-t3",
+        "subTopicId": "mathematics-6-t3-s1",
+        "topicCode": "6.4.1",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "वक्र x = a cos³θ, y = a sin³θ के θ = π/4 पर अभिलंब की प्रवणता है:",
+        "questionEn": "Slope of normal to x = a cos³θ, y = a sin³θ at θ = π/4 is:",
+        "options": [
+          "1",
+          "-1",
+          "0",
+          "√2"
+        ],
+        "optionsEn": [
+          "1",
+          "-1",
+          "0",
+          "√2"
+        ],
+        "correctIndex": 0,
+        "explanation": "dy/dx = -tan θ = -1 ⇒ अभिलंब प्रवणता = -1/(-1) = +1।",
+        "explanationEn": "dy/dx = -tan(π/4) = -1 ⇒ normal slope = +1.",
+        "questionType": "mcq"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "math6-27s1",
+        "year": "Expected 2027",
+        "variants": [],
+        "question": "दो धनात्मक संख्याएँ ज्ञात करें जिनका योग 15 है और जिनके वर्गों का योग न्यूनतम हो।",
+        "questionEn": "Find two positive numbers whose sum is 15 and sum of squares is minimum.",
+        "answerPoints": [
+          "S = x² + (15-x)² ⇒ S' = 4x - 30 = 0 ⇒ x = 15/2, y = 15/2 (S'' = 4 > 0 न्यूनतम)।"
+        ],
+        "answerPointsEn": [
+          "S = x² + (15-x)² ⇒ S' = 4x - 30 = 0 ⇒ x = y = 15/2 (S'' = 4 > 0 minimum)."
+        ]
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "math6-27l1",
+        "year": "Expected 2027",
+        "variants": [],
+        "question": "सिद्ध करें कि वक्र x = y² तथा xy = k एक-दूसरे को समकोण पर काटते हैं यदि 8k² = 1।",
+        "questionEn": "Prove that the curves x = y² and xy = k cut at right angles if 8k² = 1.",
+        "answerPoints": [
+          "प्रतिच्छेद बिंदु: y³ = k ⇒ y = k^(1/3), x = k^(2/3)। प्रवणताएँ m₁ = 1/(2y) तथा m₂ = -y/x = -k^(-1/3)। समकोण शर्त m₁m₂ = -1 ⇒ -1/(2k^(2/3)) = -1 ⇒ 2k^(2/3) = 1 ⇒ घन करने पर 8k² = 1।"
+        ],
+        "answerPointsEn": [
+          "Intersection: y = k^(1/3), x = k^(2/3). Slopes m₁ = 1/(2y) and m₂ = -y/x. Orthogonality m₁m₂ = -1 gives 2k^(2/3) = 1 ⇒ cubing yields 8k² = 1."
+        ]
+      }
+    ]
+  },
+  "diagram": {
+    "title": "अवकलज के अनुप्रयोग — NCERT गणित ग्राफ",
+    "caption": "आरेख 6.1: अवकलज के अनुप्रयोग",
+    "svgMarkup": "<svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"mArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"mArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"mArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"mArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">वर्धमान/ह्रासमान फलन एवं स्थानीय उच्चतम (f''<0) बनाम निम्नतम (f''>0) वक्र</text><line x1=\"55\" y1=\"168\" x2=\"585\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#mArrK)\"/><line x1=\"80\" y1=\"180\" x2=\"80\" y2=\"42\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#mArrK)\"/><path d=\"M95,155 C155,48 225,48 285,112 C345,172 415,172 495,62\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\"/><circle cx=\"190\" cy=\"70\" r=\"5\" fill=\"#dc2626\"/><line x1=\"150\" y1=\"70\" x2=\"230\" y2=\"70\" stroke=\"#dc2626\" stroke-dasharray=\"4,2\"/><text x=\"190\" y=\"56\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">Local Max (f'=0, f''&lt;0)</text><circle cx=\"380\" cy=\"150\" r=\"5\" fill=\"#059669\"/><line x1=\"340\" y1=\"150\" x2=\"420\" y2=\"150\" stroke=\"#059669\" stroke-dasharray=\"4,2\"/><text x=\"380\" y=\"138\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#065f46\">Local Min (f'=0, f''&gt;0)</text><text x=\"122\" y=\"128\" font-size=\"10\" font-weight=\"700\" fill=\"#059669\">f'&gt;0 ↑</text><text x=\"292\" y=\"102\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">f'&lt;0 ↓</text><text x=\"485\" y=\"120\" font-size=\"10\" font-weight=\"700\" fill=\"#059669\">f'&gt;0 ↑</text></svg>"
+  },
+  "ncertTopics": [
+    {
+      "id": "mathematics-6-t1",
+      "code": "6.1",
+      "titleEn": "Introduction & Rate of Change of Quantities",
+      "titleHi": "भूमिका एवं राशियों के परिवर्तन की दर",
+      "subTopics": [
+        {
+          "id": "mathematics-6-t1-s1",
+          "code": "6.1.1",
+          "titleEn": "Introduction & Rate of Change of Quantities",
+          "titleHi": "भूमिका एवं राशियों के परिवर्तन की दर"
+        }
+      ]
+    },
+    {
+      "id": "mathematics-6-t2",
+      "code": "6.2",
+      "titleEn": "Increasing and Decreasing Functions",
+      "titleHi": "वर्धमान एवं ह्रासमान फलन",
+      "subTopics": [
+        {
+          "id": "mathematics-6-t2-s1",
+          "code": "6.2.1",
+          "titleEn": "Increasing and Decreasing Functions",
+          "titleHi": "वर्धमान एवं ह्रासमान फलन"
+        }
+      ]
+    },
+    {
+      "id": "mathematics-6-t3",
+      "code": "6.3",
+      "titleEn": "Tangents and Normals",
+      "titleHi": "स्पर्श रेखाएँ एवं अभिलंब",
+      "subTopics": [
+        {
+          "id": "mathematics-6-t3-s1",
+          "code": "6.3.1",
+          "titleEn": "Tangents and Normals",
+          "titleHi": "स्पर्श रेखाएँ एवं अभिलंब"
+        }
+      ]
+    },
+    {
+      "id": "mathematics-6-t4",
+      "code": "6.4",
+      "titleEn": "Approximations using Differentials",
+      "titleHi": "सन्निकटन (Approximations)",
+      "subTopics": [
+        {
+          "id": "mathematics-6-t4-s1",
+          "code": "6.4.1",
+          "titleEn": "Approximations using Differentials",
+          "titleHi": "सन्निकटन (Approximations)"
+        }
+      ]
+    },
+    {
+      "id": "mathematics-6-t5",
+      "code": "6.5",
+      "titleEn": "Maxima and Minima (First & Second Derivative Tests)",
+      "titleHi": "उच्चतम एवं निम्नतम (प्रथम व द्वितीय अवकलज परीक्षण)",
+      "subTopics": [
+        {
+          "id": "mathematics-6-t5-s1",
+          "code": "6.5.1",
+          "titleEn": "Maxima and Minima (First & Second Derivative Tests)",
+          "titleHi": "उच्चतम एवं निम्नतम (प्रथम व द्वितीय अवकलज परीक्षण)"
+        }
+      ]
+    },
+    {
+      "id": "mathematics-6-t6",
+      "code": "6.6",
+      "titleEn": "Applied Word Problems on Maxima & Minima (5M VVI)",
+      "titleHi": "उच्चतम व निम्नतम के व्यावहारिक प्रश्न",
+      "subTopics": [
+        {
+          "id": "mathematics-6-t6-s1",
+          "code": "6.6.1",
+          "titleEn": "Applied Word Problems on Maxima & Minima (5M VVI)",
+          "titleHi": "उच्चतम व निम्नतम के व्यावहारिक प्रश्न"
+        }
+      ]
+    }
+  ]
+}

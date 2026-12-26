@@ -1,0 +1,1132 @@
+{
+  "id": 3,
+  "unitId": "math10-u2",
+  "unitLabel": "इकाई II · बीजगणित",
+  "titleHindi": "दो चर वाले रैखिक समीकरण युग्म",
+  "titleEnglish": "Pair of Linear Equations in Two Variables",
+  "bsebMarksRange": "4 अंक",
+  "overview": "इस अध्याय में दो चर वाले रैखिक समीकरणों के युग्मों के हल और उनके आलेखीय अर्थ की चर्चा है। संगत व असंगत युग्म तथा विलोपन व प्रतिस्थापन विधियाँ भी शामिल हैं।",
+  "overviewEn": "This chapter discusses solutions of pairs of linear equations in two variables and their graphical meaning. Consistent and inconsistent pairs and elimination and substitution methods are also included.",
+  "keyPointGroups": [
+    {
+      "heading": "1. दो चर वाले रैखिक समीकरण युग्म — मुख्य अवधारणाएँ",
+      "points": [
+        "दो चर वाला रैखिक समीकरण: ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 3x + 2y = 7।",
+        "समीकरण का हल: चर x और y के मानों का युग्म जो समीकरण को संतुष्ट करता है, जिसके एक समीकरण में अनंत हल होते हैं।",
+        "संगत समीकरण युग्म: दो रैखिक समीकरणों का युग्म जिसका कम से कम एक उभयनिष्ठ हल हो।",
+        "असंगत समीकरण युग्म: दो रैखिक समीकरणों का युग्म जिसका कोई उभयनिष्ठ हल न हो।"
+      ]
+    },
+    {
+      "heading": "2. दो चर वाले रैखिक समीकरण युग्म — प्रमुख तथ्य",
+      "points": [
+        "प्रतिच्छेदी रेखाएँ: दो रेखाएँ जो एक बिंदु पर काटती हैं, जिनके लिए a1/a2 ≠ b1/b2 होता है और युग्म का अद्वितीय हल मिलता है।",
+        "समानांतर रेखाएँ: दो रेखाएँ जो किसी बिंदु पर नहीं मिलतीं, जिनके लिए a1/a2 = b1/b2 ≠ c1/c2 होता है और युग्म का कोई हल नहीं होता।",
+        "विलोपन विधि: समीकरणों को जोड़ने या घटाने से एक चर समाप्त करके दूसरे चर का मान ज्ञात करने तथा फिर पहला चर ज्ञात करने की विधि।"
+      ]
+    },
+    {
+      "heading": "3. संगतता की शर्तें एवं हल की विधियाँ",
+      "points": [
+        "a1/a2 ≠ b1/b2 ⇒ अद्वितीय हल (प्रतिच्छेदी रेखाएँ)।",
+        "a1/a2 = b1/b2 = c1/c2 ⇒ अनंत हल (संपाती रेखाएँ)।",
+        "a1/a2 = b1/b2 ≠ c1/c2 ⇒ कोई हल नहीं (समानांतर रेखाएँ)।",
+        "विलोपन विधि में एक चर के गुणांक बराबर बनाकर समीकरण जोड़ते या घटाते हैं।",
+        "प्रतिस्थापन विधि: एक चर को दूसरे के रूप में लिखकर दूसरे समीकरण में रखें।",
+        "वज्र-गुणन: x = (b1c2 − b2c1)/(a1b2 − a2b1) तथा y = (c1a2 − c2a1)/(a1b2 − a2b1)।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Pair of Linear Equations in Two Variables — Key Concepts",
+      "points": [
+        "Linear equation in two variables: An equation of the form ax + by + c = 0 where a and b are not both zero, such as 3x + 2y = 7.",
+        "Solution of an equation: A pair of values of x and y which satisfies the equation, a single equation having infinitely many solutions.",
+        "Consistent pair of equations: A pair of linear equations which has at least one common solution.",
+        "Inconsistent pair of equations: A pair of linear equations which has no common solution."
+      ]
+    },
+    {
+      "heading": "2. Pair of Linear Equations in Two Variables — Important Facts",
+      "points": [
+        "Intersecting lines: Two lines which meet at one point, for which a1/a2 ≠ b1/b2 and the pair has a unique solution.",
+        "Parallel lines: Two lines which never meet, for which a1/a2 = b1/b2 ≠ c1/c2 and the pair has no solution.",
+        "Elimination method: A method of removing one variable by adding or subtracting the equations, finding the other variable and then the first."
+      ]
+    },
+    {
+      "heading": "3. Conditions for Consistency and Methods of Solution",
+      "points": [
+        "a1/a2 ≠ b1/b2 ⇒ unique solution (intersecting lines).",
+        "a1/a2 = b1/b2 = c1/c2 ⇒ infinitely many solutions (coincident lines).",
+        "a1/a2 = b1/b2 ≠ c1/c2 ⇒ no solution (parallel lines).",
+        "In elimination, make the coefficients of one variable equal and add or subtract the equations.",
+        "Substitution: write one variable in terms of the other and put it into the second equation.",
+        "Cross-multiplication: x = (b1c2 − b2c1)/(a1b2 − a2b1) and y = (c1a2 − c2a1)/(a1b2 − a2b1)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "दो चर वाला रैखिक समीकरण",
+      "englishTerm": "Linear equation in two variables",
+      "definition": "ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 3x + 2y = 7।"
+    },
+    {
+      "term": "समीकरण का हल",
+      "englishTerm": "Solution of an equation",
+      "definition": "चर x और y के मानों का युग्म जो समीकरण को संतुष्ट करता है, जिसके एक समीकरण में अनंत हल होते हैं।"
+    },
+    {
+      "term": "संगत समीकरण युग्म",
+      "englishTerm": "Consistent pair of equations",
+      "definition": "दो रैखिक समीकरणों का युग्म जिसका कम से कम एक उभयनिष्ठ हल हो।"
+    },
+    {
+      "term": "असंगत समीकरण युग्म",
+      "englishTerm": "Inconsistent pair of equations",
+      "definition": "दो रैखिक समीकरणों का युग्म जिसका कोई उभयनिष्ठ हल न हो।"
+    }
+  ],
+  "table": {
+    "title": "दो चर वाले रैखिक समीकरण युग्म — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "दो चर वाला रैखिक समीकरण",
+        "ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 3x + 2y = 7।"
+      ],
+      [
+        "समीकरण का हल",
+        "चर x और y के मानों का युग्म जो समीकरण को संतुष्ट करता है, जिसके एक समीकरण में अनंत हल होते हैं।"
+      ],
+      [
+        "संगत समीकरण युग्म",
+        "दो रैखिक समीकरणों का युग्म जिसका कम से कम एक उभयनिष्ठ हल हो।"
+      ],
+      [
+        "असंगत समीकरण युग्म",
+        "दो रैखिक समीकरणों का युग्म जिसका कोई उभयनिष्ठ हल न हो।"
+      ],
+      [
+        "प्रतिच्छेदी रेखाएँ",
+        "दो रेखाएँ जो एक बिंदु पर काटती हैं, जिनके लिए a1/a2 ≠ b1/b2 होता है और युग्म का अद्वितीय हल मिलता है।"
+      ],
+      [
+        "समानांतर रेखाएँ",
+        "दो रेखाएँ जो किसी बिंदु पर नहीं मिलतीं, जिनके लिए a1/a2 = b1/b2 ≠ c1/c2 होता है और युग्म का कोई हल नहीं होता।"
+      ],
+      [
+        "विलोपन विधि",
+        "समीकरणों को जोड़ने या घटाने से एक चर समाप्त करके दूसरे चर का मान ज्ञात करने तथा फिर पहला चर ज्ञात करने की विधि।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Pair of Linear Equations in Two Variables — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Linear equation in two variables",
+        "An equation of the form ax + by + c = 0 where a and b are not both zero, such as 3x + 2y = 7."
+      ],
+      [
+        "Solution of an equation",
+        "A pair of values of x and y which satisfies the equation, a single equation having infinitely many solutions."
+      ],
+      [
+        "Consistent pair of equations",
+        "A pair of linear equations which has at least one common solution."
+      ],
+      [
+        "Inconsistent pair of equations",
+        "A pair of linear equations which has no common solution."
+      ],
+      [
+        "Intersecting lines",
+        "Two lines which meet at one point, for which a1/a2 ≠ b1/b2 and the pair has a unique solution."
+      ],
+      [
+        "Parallel lines",
+        "Two lines which never meet, for which a1/a2 = b1/b2 ≠ c1/c2 and the pair has no solution."
+      ],
+      [
+        "Elimination method",
+        "A method of removing one variable by adding or subtracting the equations, finding the other variable and then the first."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 3x + 2y = 7।",
+    "चर x और y के मानों का युग्म जो समीकरण को संतुष्ट करता है, जिसके एक समीकरण में अनंत हल होते हैं।",
+    "दो रैखिक समीकरणों का युग्म जिसका कम से कम एक उभयनिष्ठ हल हो।",
+    "दो रैखिक समीकरणों का युग्म जिसका कोई उभयनिष्ठ हल न हो।",
+    "दो रेखाएँ जो एक बिंदु पर काटती हैं, जिनके लिए a1/a2 ≠ b1/b2 होता है और युग्म का अद्वितीय हल मिलता है।",
+    "दो रेखाएँ जो किसी बिंदु पर नहीं मिलतीं, जिनके लिए a1/a2 = b1/b2 ≠ c1/c2 होता है और युग्म का कोई हल नहीं होता।",
+    "समीकरणों को जोड़ने या घटाने से एक चर समाप्त करके दूसरे चर का मान ज्ञात करने तथा फिर पहला चर ज्ञात करने की विधि।",
+    "2x + 3y = 11 तथा 2x − 4y = −24 का हल (−2, 5) है।",
+    "समानांतर रेखाओं वाला युग्म असंगत होता है, अर्थात् उसका कोई हल नहीं होता।",
+    "दो प्रतिच्छेदी रेखाओं का युग्म एक अद्वितीय हल देता है; संपाती रेखाएँ अनंत हल देती हैं।"
+  ],
+  "importantFactsEn": [
+    "An equation of the form ax + by + c = 0 where a and b are not both zero, such as 3x + 2y = 7.",
+    "A pair of values of x and y which satisfies the equation, a single equation having infinitely many solutions.",
+    "A pair of linear equations which has at least one common solution.",
+    "A pair of linear equations which has no common solution.",
+    "Two lines which meet at one point, for which a1/a2 ≠ b1/b2 and the pair has a unique solution.",
+    "Two lines which never meet, for which a1/a2 = b1/b2 ≠ c1/c2 and the pair has no solution.",
+    "A method of removing one variable by adding or subtracting the equations, finding the other variable and then the first.",
+    "The solution of 2x + 3y = 11 and 2x − 4y = −24 is (−2, 5).",
+    "A pair with parallel lines is inconsistent, that is, it has no solution.",
+    "A pair of intersecting lines has a unique solution; coincident lines have infinitely many."
+  ],
+  "mcqs": [
+    {
+      "id": "mathematics10-ch3-m1",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "mathematics10-3-t1",
+      "subTopicId": "mathematics10-3-t1-s2",
+      "topicCode": "3.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "रैखिक समीकरण युग्म 2x + 3y = 5 और 4x + 6y = 15 के कितने हल होंगे?",
+      "question": "रैखिक समीकरण युग्म 2x + 3y = 5 और 4x + 6y = 15 के कितने हल होंगे?",
+      "questionEn": "How many solutions does the pair 2x + 3y = 5 and 4x + 6y = 15 have?",
+      "options": [
+        "कोई हल नहीं",
+        "दो हल",
+        "अपरिमित अनेक हल",
+        "अद्वितीय हल"
+      ],
+      "optionsEn": [
+        "No solution",
+        "Two solutions",
+        "Infinitely many solutions",
+        "Unique solution"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "a₁/a₂ = 2/4 = 1/2, b₁/b₂ = 3/6 = 1/2, c₁/c₂ = 5/15 = 1/3। चूँकि a₁/a₂ = b₁/b₂ ≠ c₁/c₂, रेखाएँ समांतर हैं — कोई हल नहीं।",
+      "explanation": "a₁/a₂ = 2/4 = 1/2, b₁/b₂ = 3/6 = 1/2, c₁/c₂ = 5/15 = 1/3। चूँकि a₁/a₂ = b₁/b₂ ≠ c₁/c₂, रेखाएँ समांतर हैं — कोई हल नहीं।",
+      "explanationEn": "a₁/a₂ = 1/2 = b₁/b₂ ≠ c₁/c₂ = 1/3. The lines are parallel, so there is no solution."
+    },
+    {
+      "id": "mathematics10-ch3-m2",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "mathematics10-3-t1",
+      "subTopicId": "mathematics10-3-t1-s2",
+      "topicCode": "3.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "समीकरण x + y = 14 और x − y = 4 का हल है:",
+      "question": "समीकरण x + y = 14 और x − y = 4 का हल है:",
+      "questionEn": "The solution of x + y = 14 and x − y = 4 is:",
+      "options": [
+        "x = 5, y = 9",
+        "x = 9, y = 5",
+        "x = 10, y = 4",
+        "x = 8, y = 6"
+      ],
+      "optionsEn": [
+        "x = 5, y = 9",
+        "x = 9, y = 5",
+        "x = 10, y = 4",
+        "x = 8, y = 6"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "जोड़ने पर 2x = 18 ⇒ x = 9; अतः y = 14 − 9 = 5।",
+      "explanation": "जोड़ने पर 2x = 18 ⇒ x = 9; अतः y = 14 − 9 = 5।",
+      "explanationEn": "Adding gives 2x = 18 ⇒ x = 9, so y = 14 − 9 = 5."
+    },
+    {
+      "id": "mathematics10-ch3-m3",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "mathematics10-3-t1",
+      "subTopicId": "mathematics10-3-t1-s1",
+      "topicCode": "3.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "conceptual",
+      "q": "दो समांतर रेखाओं द्वारा निरूपित रैखिक समीकरण युग्म कहलाता है:",
+      "question": "दो समांतर रेखाओं द्वारा निरूपित रैखिक समीकरण युग्म कहलाता है:",
+      "questionEn": "A pair of linear equations represented by two parallel lines is called:",
+      "options": [
+        "संगत",
+        "आश्रित",
+        "असंगत",
+        "समान"
+      ],
+      "optionsEn": [
+        "Consistent",
+        "Dependent",
+        "Inconsistent",
+        "Identical"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "समांतर रेखाएँ कहीं नहीं कटतीं (कोई हल नहीं), अतः युग्म असंगत कहलाता है।",
+      "explanation": "समांतर रेखाएँ कहीं नहीं कटतीं (कोई हल नहीं), अतः युग्म असंगत कहलाता है।",
+      "explanationEn": "Parallel lines never intersect (no solution), so the pair is inconsistent."
+    },
+    {
+      "id": "mathematics10-ch3-m4",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "mathematics10-3-t1",
+      "subTopicId": "mathematics10-3-t1-s2",
+      "topicCode": "3.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "k के किस मान के लिए युग्म x + 2y = 3 और 5x + ky = 7 का अद्वितीय हल होगा?",
+      "question": "k के किस मान के लिए युग्म x + 2y = 3 और 5x + ky = 7 का अद्वितीय हल होगा?",
+      "questionEn": "For what value of k does the pair x + 2y = 3 and 5x + ky = 7 have a unique solution?",
+      "options": [
+        "k = 10",
+        "k ≠ 5",
+        "k = 5",
+        "k ≠ 10"
+      ],
+      "optionsEn": [
+        "k = 10",
+        "k ≠ 5",
+        "k = 5",
+        "k ≠ 10"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "अद्वितीय हल की शर्त: a₁/a₂ ≠ b₁/b₂ ⇒ 1/5 ≠ 2/k ⇒ k ≠ 10।",
+      "explanation": "अद्वितीय हल की शर्त: a₁/a₂ ≠ b₁/b₂ ⇒ 1/5 ≠ 2/k ⇒ k ≠ 10।",
+      "explanationEn": "Unique solution requires 1/5 ≠ 2/k ⇒ k ≠ 10."
+    },
+    {
+      "id": "mathematics10-ch3-m5",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "mathematics10-3-t1",
+      "subTopicId": "mathematics10-3-t1-s1",
+      "topicCode": "3.1.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "k के किस मान के लिए kx + 3y = k − 3 और 12x + ky = k के अपरिमित अनेक हल होंगे?",
+      "question": "k के किस मान के लिए kx + 3y = k − 3 और 12x + ky = k के अपरिमित अनेक हल होंगे?",
+      "questionEn": "For which value of k will kx + 3y = k − 3 and 12x + ky = k have infinitely many solutions?",
+      "options": [
+        "6",
+        "−6",
+        "±6",
+        "3"
+      ],
+      "optionsEn": [
+        "6",
+        "−6",
+        "±6",
+        "3"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "k/12 = 3/k ⇒ k² = 36 ⇒ k = ±6। तीसरे अनुपात (k−3)/k में केवल k = 6 संतुष्ट करता है।",
+      "explanation": "k/12 = 3/k ⇒ k² = 36 ⇒ k = ±6। तीसरे अनुपात (k−3)/k में केवल k = 6 संतुष्ट करता है।",
+      "explanationEn": "k/12 = 3/k ⇒ k = ±6, but only k = 6 satisfies (k−3)/k = 1/2."
+    },
+    {
+      "id": "mathematics10-ch3-m6",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "mathematics10-3-t1",
+      "subTopicId": "mathematics10-3-t1-s2",
+      "topicCode": "3.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "यदि समीकरण 2x + 3y = 11 और 2x − 4y = −24 के हल (x, y) रेखा y = mx + 3 पर स्थित हों, तो m का मान होगा:",
+      "question": "यदि समीकरण 2x + 3y = 11 और 2x − 4y = −24 के हल (x, y) रेखा y = mx + 3 पर स्थित हों, तो m का मान होगा:",
+      "questionEn": "If the solution of 2x + 3y = 11 and 2x − 4y = −24 satisfies y = mx + 3, then m equals:",
+      "options": [
+        "1",
+        "−1",
+        "2",
+        "−2"
+      ],
+      "optionsEn": [
+        "1",
+        "−1",
+        "2",
+        "−2"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "हल करने पर x = −2, y = 5 मिलता है। 5 = −2m + 3 ⇒ m = −1।",
+      "explanation": "हल करने पर x = −2, y = 5 मिलता है। 5 = −2m + 3 ⇒ m = −1।",
+      "explanationEn": "Solving yields x = −2, y = 5. Substituting: 5 = −2m + 3 ⇒ m = −1."
+    },
+    {
+      "id": "mathematics10-ch3-m7",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "mathematics10-3-t1",
+      "subTopicId": "mathematics10-3-t1-s1",
+      "topicCode": "3.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "conceptual",
+      "q": "रैखिक समीकरण 3x − 4y = 12 का आलेख X-अक्ष को किस बिंदु पर काटेगा?",
+      "question": "रैखिक समीकरण 3x − 4y = 12 का आलेख X-अक्ष को किस बिंदु पर काटेगा?",
+      "questionEn": "At which point does the graph of 3x − 4y = 12 intersect the X-axis?",
+      "options": [
+        "(0, −3)",
+        "(3, 0)",
+        "(4, 0)",
+        "(0, 4)"
+      ],
+      "optionsEn": [
+        "(0, −3)",
+        "(3, 0)",
+        "(4, 0)",
+        "(0, 4)"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "X-अक्ष पर y = 0 होता है। रखने पर 3x = 12 ⇒ x = 4। बिंदु = (4, 0)।",
+      "explanation": "X-अक्ष पर y = 0 होता है। रखने पर 3x = 12 ⇒ x = 4। बिंदु = (4, 0)।",
+      "explanationEn": "On the X-axis, y = 0 ⇒ 3x = 12 ⇒ x = 4. Point is (4, 0)."
+    },
+    {
+      "id": "mathematics10-ch3-m8",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "mathematics10-3-t1",
+      "subTopicId": "mathematics10-3-t1-s1",
+      "topicCode": "3.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "conceptual",
+      "q": "दो अंकों की एक संख्या और उसके अंक पलटने से बनी संख्या का अंतर सदैव किससे विभाज्य होता है?",
+      "question": "दो अंकों की एक संख्या और उसके अंक पलटने से बनी संख्या का अंतर सदैव किससे विभाज्य होता है?",
+      "questionEn": "The difference between a two-digit number and the number formed by reversing its digits is always divisible by:",
+      "options": [
+        "5",
+        "11",
+        "7",
+        "9"
+      ],
+      "optionsEn": [
+        "5",
+        "11",
+        "7",
+        "9"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "(10x + y) − (10y + x) = 9(x − y), जो सदैव 9 से विभाज्य होता है।",
+      "explanation": "(10x + y) − (10y + x) = 9(x − y), जो सदैव 9 से विभाज्य होता है।",
+      "explanationEn": "(10x + y) − (10y + x) = 9(x − y), which is always divisible by 9."
+    },
+    {
+      "id": "mathematics10-ch3-m9",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "mathematics10-3-t1",
+      "subTopicId": "mathematics10-3-t1-s3",
+      "topicCode": "3.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "conceptual",
+      "q": "समीकरण युग्म x = a और y = b का ग्राफीय निरूपण वे रेखाएँ हैं जो:",
+      "question": "समीकरण युग्म x = a और y = b का ग्राफीय निरूपण वे रेखाएँ हैं जो:",
+      "questionEn": "The pair of equations x = a and y = b graphically represents lines which are:",
+      "options": [
+        "(a, b) पर प्रतिच्छेदी",
+        "(b, a) पर प्रतिच्छेदी",
+        "संपाती",
+        "समांतर"
+      ],
+      "optionsEn": [
+        "Intersecting at (a, b)",
+        "Intersecting at (b, a)",
+        "Coincident",
+        "Parallel"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "x = a ऊर्ध्वाधर रेखा है और y = b क्षैतिज रेखा है; वे ठीक (a, b) पर प्रतिच्छेद करती हैं।",
+      "explanation": "x = a ऊर्ध्वाधर रेखा है और y = b क्षैतिज रेखा है; वे ठीक (a, b) पर प्रतिच्छेद करती हैं।",
+      "explanationEn": "x = a is vertical and y = b is horizontal; they intersect strictly at (a, b)."
+    },
+    {
+      "id": "mathematics10-ch3-m10",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "mathematics10-3-t1",
+      "subTopicId": "mathematics10-3-t1-s1",
+      "topicCode": "3.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "दो संख्याओं का योग 26 है और एक संख्या दूसरी की तीन गुनी है। संख्याएँ हैं:",
+      "question": "दो संख्याओं का योग 26 है और एक संख्या दूसरी की तीन गुनी है। संख्याएँ हैं:",
+      "questionEn": "The sum of two numbers is 26 and one number is three times the other. The numbers are:",
+      "options": [
+        "19, 7",
+        "19.5, 6.5",
+        "20, 6",
+        "18, 8"
+      ],
+      "optionsEn": [
+        "19, 7",
+        "19.5, 6.5",
+        "20, 6",
+        "18, 8"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "x + 3x = 26 ⇒ 4x = 26 ⇒ x = 6.5 और दूसरी संख्या 3 × 6.5 = 19.5।",
+      "explanation": "x + 3x = 26 ⇒ 4x = 26 ⇒ x = 6.5 और दूसरी संख्या 3 × 6.5 = 19.5।",
+      "explanationEn": "x + 3x = 26 ⇒ 4x = 26 ⇒ x = 6.5 and 3x = 19.5."
+    },
+    {
+      "id": "mathematics10-ch3-m11",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "mathematics10-3-t1",
+      "subTopicId": "mathematics10-3-t1-s3",
+      "topicCode": "3.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): संपाती रेखाओं द्वारा निरूपित समीकरण युग्म असंगत होता है। तर्क (R): जिस समीकरण युग्म का कम से कम एक हल हो, उसे संगत कहते हैं।",
+      "question": "अभिकथन (A): संपाती रेखाओं द्वारा निरूपित समीकरण युग्म असंगत होता है। तर्क (R): जिस समीकरण युग्म का कम से कम एक हल हो, उसे संगत कहते हैं।",
+      "questionEn": "Assertion (A): A pair representing coincident lines is inconsistent. Reason (R): A pair having at least one solution is called consistent.",
+      "options": [
+        "A और R दोनों सत्य हैं, R सही व्याख्या है",
+        "A और R दोनों सत्य हैं, R सही व्याख्या नहीं है",
+        "A सत्य है, R असत्य है",
+        "A असत्य है, R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R true, R explains A",
+        "Both A and R true, R does not explain A",
+        "A true, R false",
+        "A false, R true"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "संपाती रेखाओं के अनंत हल होते हैं, अतः वे संगत (आश्रित) हैं — इसलिए A असत्य और R सत्य है।",
+      "explanation": "संपाती रेखाओं के अनंत हल होते हैं, अतः वे संगत (आश्रित) हैं — इसलिए A असत्य और R सत्य है।",
+      "explanationEn": "Coincident lines have infinitely many solutions, so they are consistent. Hence A is false and R is true."
+    },
+    {
+      "id": "mathematics10-ch3-m12",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "mathematics10-3-t1",
+      "subTopicId": "mathematics10-3-t1-s3",
+      "topicCode": "3.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): 3x + 2y = 5 और 2x − 3y = 7 संगत युग्म हैं। तर्क (R): यहाँ a₁/a₂ ≠ b₁/b₂ है।",
+      "question": "अभिकथन (A): 3x + 2y = 5 और 2x − 3y = 7 संगत युग्म हैं। तर्क (R): यहाँ a₁/a₂ ≠ b₁/b₂ है।",
+      "questionEn": "Assertion (A): 3x + 2y = 5 and 2x − 3y = 7 form a consistent pair. Reason (R): Here a₁/a₂ ≠ b₁/b₂.",
+      "options": [
+        "A और R दोनों सत्य हैं, R सही व्याख्या है",
+        "A और R दोनों सत्य हैं, R सही व्याख्या नहीं है",
+        "A सत्य है, R असत्य है",
+        "A असत्य है, R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R true, R correctly explains A",
+        "Both A and R true, R does not explain A",
+        "A true, R false",
+        "A false, R true"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "3/2 ≠ 2/(−3) होने से रेखाएँ प्रतिच्छेदी हैं और एक अद्वितीय हल देती हैं।",
+      "explanation": "3/2 ≠ 2/(−3) होने से रेखाएँ प्रतिच्छेदी हैं और एक अद्वितीय हल देती हैं।",
+      "explanationEn": "Since 3/2 ≠ 2/(−3), the lines intersect uniquely, making the pair consistent."
+    },
+    {
+      "id": "mathematics10-ch3-m13",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "mathematics10-3-t1",
+      "subTopicId": "mathematics10-3-t1-s1",
+      "topicCode": "3.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "case-based",
+      "q": "5 पेंसिल और 7 कलमों का कुल मूल्य ₹50 है, जबकि 7 पेंसिल और 5 कलमों का कुल मूल्य ₹46 है। 1 पेंसिल और 1 कलम के मूल्यों का योग क्या होगा?",
+      "question": "5 पेंसिल और 7 कलमों का कुल मूल्य ₹50 है, जबकि 7 पेंसिल और 5 कलमों का कुल मूल्य ₹46 है। 1 पेंसिल और 1 कलम के मूल्यों का योग क्या होगा?",
+      "questionEn": "5 pencils and 7 pens cost ₹50, while 7 pencils and 5 pens cost ₹46. What is the combined cost of 1 pencil and 1 pen?",
+      "options": [
+        "₹8",
+        "₹6",
+        "₹10",
+        "₹12"
+      ],
+      "optionsEn": [
+        "₹8",
+        "₹6",
+        "₹10",
+        "₹12"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "दोनों समीकरण जोड़ें: 12x + 12y = 96 ⇒ 12(x + y) = 96 ⇒ x + y = ₹8।",
+      "explanation": "दोनों समीकरण जोड़ें: 12x + 12y = 96 ⇒ 12(x + y) = 96 ⇒ x + y = ₹8।",
+      "explanationEn": "Adding both equations gives 12(x + y) = 96 ⇒ x + y = ₹8."
+    },
+    {
+      "id": "mathematics10-ch3-m14",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "mathematics10-3-t1",
+      "subTopicId": "mathematics10-3-t1-s1",
+      "topicCode": "3.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "case-based",
+      "q": "आयताकार बाग का अर्धपरिमाप 36 मीटर है जिसकी लंबाई चौड़ाई से 4 मीटर अधिक है। बाग की लंबाई होगी:",
+      "question": "आयताकार बाग का अर्धपरिमाप 36 मीटर है जिसकी लंबाई चौड़ाई से 4 मीटर अधिक है। बाग की लंबाई होगी:",
+      "questionEn": "Half the perimeter of a rectangular garden, whose length is 4 m more than its width, is 36 m. Its length is:",
+      "options": [
+        "16 m",
+        "20 m",
+        "24 m",
+        "18 m"
+      ],
+      "optionsEn": [
+        "16 m",
+        "20 m",
+        "24 m",
+        "18 m"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "l + b = 36 और l − b = 4 ⇒ जोड़ने पर 2l = 40 ⇒ l = 20 m (b = 16 m)।",
+      "explanation": "l + b = 36 और l − b = 4 ⇒ जोड़ने पर 2l = 40 ⇒ l = 20 m (b = 16 m)।",
+      "explanationEn": "l + b = 36 and l − b = 4 ⇒ adding gives 2l = 40 ⇒ l = 20 m."
+    },
+    {
+      "id": "mathematics10-ch3-m15",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "mathematics10-3-t1",
+      "subTopicId": "mathematics10-3-t1-s1",
+      "topicCode": "3.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "यदि 2x − 3y = 12 में y = 0 हो, तो x का मान होगा:",
+      "question": "यदि 2x − 3y = 12 में y = 0 हो, तो x का मान होगा:",
+      "questionEn": "If y = 0 in 2x − 3y = 12, then x equals:",
+      "options": [
+        "−4",
+        "4",
+        "6",
+        "−6"
+      ],
+      "optionsEn": [
+        "−4",
+        "4",
+        "6",
+        "−6"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "y = 0 रखने पर 2x = 12 ⇒ x = 6।",
+      "explanation": "y = 0 रखने पर 2x = 12 ⇒ x = 6।",
+      "explanationEn": "Setting y = 0 gives 2x = 12 ⇒ x = 6."
+    },
+    {
+      "id": "mathematics10-ch3-m16",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "mathematics10-3-t1",
+      "subTopicId": "mathematics10-3-t1-s3",
+      "topicCode": "3.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "conceptual",
+      "q": "समीकरण y = 0 और y = −7 के युग्म का हल होगा:",
+      "question": "समीकरण y = 0 और y = −7 के युग्म का हल होगा:",
+      "questionEn": "The pair of equations y = 0 and y = −7 has:",
+      "options": [
+        "एक हल",
+        "दो हल",
+        "अनेक हल",
+        "कोई हल नहीं"
+      ],
+      "optionsEn": [
+        "One solution",
+        "Two solutions",
+        "Infinitely many solutions",
+        "No solution"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "दोनों रेखाएँ X-अक्ष के समांतर हैं और अलग-अलग हैं, इसलिए कोई हल नहीं।",
+      "explanation": "दोनों रेखाएँ X-अक्ष के समांतर हैं और अलग-अलग हैं, इसलिए कोई हल नहीं।",
+      "explanationEn": "Both are distinct lines parallel to the X-axis, so they never intersect."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "mathematics10-ch3-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "प्रतिस्थापन विधि से हल कीजिए: s − t = 3 और s/3 + t/2 = 6।",
+      "questionEn": "Solve by substitution method: s − t = 3 and s/3 + t/2 = 6.",
+      "answerPoints": [
+        "समीकरण (1) से s = t + 3। समीकरण (2) को 6 से गुणा करने पर 2s + 3t = 36।",
+        "s का मान रखने पर: 2(t + 3) + 3t = 36 ⇒ 5t + 6 = 36 ⇒ 5t = 30 ⇒ t = 6।",
+        "s = t + 3 = 6 + 3 = 9। अतः s = 9, t = 6।"
+      ],
+      "answerPointsEn": [
+        "From (1), s = t + 3. Multiply (2) by 6 to get 2s + 3t = 36.",
+        "Substitute: 2(t + 3) + 3t = 36 ⇒ 5t = 30 ⇒ t = 6.",
+        "Thus s = 6 + 3 = 9. Solution: s = 9, t = 6."
+      ]
+    },
+    {
+      "id": "mathematics10-ch3-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "दो संपूरक कोणों में बड़ा कोण छोटे कोण से 18 डिग्री अधिक है। दोनों कोण ज्ञात कीजिए।",
+      "questionEn": "The larger of two supplementary angles exceeds the smaller by 18 degrees. Find both angles.",
+      "answerPoints": [
+        "माना बड़ा कोण x और छोटा कोण y है। संपूरक शर्त: x + y = 180°।",
+        "दूसरी शर्त: x − y = 18°।",
+        "जोड़ने पर 2x = 198° ⇒ x = 99° तथा y = 180° − 99° = 81°।"
+      ],
+      "answerPointsEn": [
+        "Let angles be x > y. Supplementary condition: x + y = 180°.",
+        "Given difference: x − y = 18°.",
+        "Adding: 2x = 198° ⇒ x = 99°, and y = 180° − 99° = 81°."
+      ]
+    },
+    {
+      "id": "mathematics10-ch3-s3",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "अनुपातों a₁/a₂, b₁/b₂ और c₁/c₂ की तुलना कर बताइए कि युग्म 9x + 3y + 12 = 0 और 18x + 6y + 24 = 0 की रेखाएँ कैसी हैं।",
+      "questionEn": "Compare ratios to determine whether 9x + 3y + 12 = 0 and 18x + 6y + 24 = 0 represent intersecting, parallel, or coincident lines.",
+      "answerPoints": [
+        "a₁/a₂ = 9/18 = 1/2,  b₁/b₂ = 3/6 = 1/2,  c₁/c₂ = 12/24 = 1/2।",
+        "चूँकि a₁/a₂ = b₁/b₂ = c₁/c₂ है, अतः रेखाएँ संपाती (coincident) हैं।",
+        "इस युग्म के अपरिमित रूप से अनेक हल होंगे।"
+      ],
+      "answerPointsEn": [
+        "a₁/a₂ = 9/18 = 1/2,  b₁/b₂ = 3/6 = 1/2,  c₁/c₂ = 12/24 = 1/2.",
+        "Since all three ratios are equal, the lines are coincident.",
+        "The pair has infinitely many solutions."
+      ],
+      "topicId": "mathematics10-3-t2",
+      "topicCode": "3.2",
+      "subTopicId": "mathematics10-3-t2-s1"
+    },
+    {
+      "id": "mathematics10-ch3-s4",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "विलोपन विधि से हल कीजिए: 3x − 5y − 4 = 0 और 9x = 2y + 7।",
+      "questionEn": "Solve by elimination: 3x − 5y − 4 = 0 and 9x = 2y + 7.",
+      "answerPoints": [
+        "मानक रूप: 3x − 5y = 4 …(1) तथा 9x − 2y = 7 …(2)।",
+        "(1) को 3 से गुणा करें: 9x − 15y = 12। इसे (2) से घटाने पर: 13y = −5 ⇒ y = −5/13।",
+        "(1) में रखने पर: 3x + 25/13 = 4 ⇒ 3x = 27/13 ⇒ x = 9/13।"
+      ],
+      "answerPointsEn": [
+        "Standard form: 3x − 5y = 4 …(1) and 9x − 2y = 7 …(2).",
+        "Multiply (1) by 3: 9x − 15y = 12. Subtract from (2): 13y = −5 ⇒ y = −5/13.",
+        "Substitute in (1): 3x + 25/13 = 4 ⇒ 3x = 27/13 ⇒ x = 9/13."
+      ]
+    },
+    {
+      "id": "mathematics10-ch3-s5",
+      "year": "Practice",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "practice",
+      "question": "संगत (consistent) और असंगत (inconsistent) समीकरण युग्म में दो स्पष्ट अंतर लिखिए।",
+      "questionEn": "Write two clear differences between consistent and inconsistent pairs of linear equations.",
+      "answerPoints": [
+        "हल संख्या: संगत युग्म का कम से कम एक हल (1 या अनंत) होता है; असंगत युग्म का कोई हल नहीं होता।",
+        "ज्यामितीय निरूपण: संगत की रेखाएँ प्रतिच्छेदी या संपाती होती हैं; असंगत की रेखाएँ समांतर होती हैं।",
+        "अनुपात शर्त: संगत (a₁/a₂ ≠ b₁/b₂ या तीनों बराबर); असंगत (a₁/a₂ = b₁/b₂ ≠ c₁/c₂)।"
+      ],
+      "answerPointsEn": [
+        "Solutions: consistent has at least one solution (1 or infinite); inconsistent has no solution.",
+        "Geometry: consistent lines intersect or coincide; inconsistent lines are parallel.",
+        "Ratios: consistent (a₁/a₂ ≠ b₁/b₂ or all equal); inconsistent (a₁/a₂ = b₁/b₂ ≠ c₁/c₂)."
+      ],
+      "topicId": "mathematics10-3-t1",
+      "topicCode": "3.1",
+      "subTopicId": "mathematics10-3-t1-s3"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "mathematics10-ch3-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "पाँच वर्ष पूर्व नूरी की आयु सोनू की आयु की तीन गुनी थी। दस वर्ष पश्चात नूरी की आयु सोनू की आयु की दोगुनी हो जाएगी। नूरी और सोनू की वर्तमान आयु ज्ञात कीजिए।",
+      "questionEn": "Five years ago, Nuri was thrice as old as Sonu. Ten years later, Nuri will be twice as old as Sonu. How old are Nuri and Sonu now?",
+      "answerPoints": [
+        "[1 अंक] माना नूरी की वर्तमान आयु = x वर्ष, सोनू की वर्तमान आयु = y वर्ष।",
+        "[1 अंक] 5 वर्ष पूर्व: x − 5 = 3(y − 5) ⇒ x − 3y = −10 … (1)।",
+        "[1 अंक] 10 वर्ष पश्चात: x + 10 = 2(y + 10) ⇒ x − 2y = 10 … (2)।",
+        "[1 अंक] (2) − (1) करने पर: (−2y + 3y) = 10 − (−10) ⇒ y = 20 वर्ष (सोनू)।",
+        "[1 अंक] समीकरण (2) से: x − 40 = 10 ⇒ x = 50 वर्ष (नूरी)। सत्यापन: 45 = 3(15) ✓, 60 = 2(30) ✓।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Let present ages be Nuri = x years, Sonu = y years.",
+        "[1 mark] 5 years ago: x − 5 = 3(y − 5) ⇒ x − 3y = −10 … (1).",
+        "[1 mark] 10 years later: x + 10 = 2(y + 10) ⇒ x − 2y = 10 … (2).",
+        "[1 mark] Subtract (1) from (2): y = 20 years (Sonu).",
+        "[1 mark] From (2): x = 40 + 10 = 50 years (Nuri). Check: 45 = 3(15) ✓, 60 = 2(30) ✓."
+      ]
+    },
+    {
+      "id": "mathematics10-ch3-l2",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "hard",
+      "source": "ncert",
+      "question": "दो अंकों की एक संख्या के अंकों का योग 9 है। इस संख्या का नौ गुना, संख्या के अंकों को पलटने से बनी संख्या का दोगुना है। वह संख्या ज्ञात कीजिए।",
+      "questionEn": "The sum of the digits of a two-digit number is 9. Also, nine times this number is twice the number obtained by reversing the order of the digits. Find the number.",
+      "answerPoints": [
+        "[1 अंक] माना इकाई का अंक = x, दहाई का अंक = y। मूल संख्या = 10y + x; पलटी संख्या = 10x + y।",
+        "[1 अंक] प्रथम शर्त: x + y = 9 … (1)।",
+        "[1 अंक] द्वितीय शर्त: 9(10y + x) = 2(10x + y) ⇒ 90y + 9x = 20x + 2y ⇒ 88y − 11x = 0 ⇒ x = 8y … (2)।",
+        "[1 अंक] (2) को (1) में रखने पर: 8y + y = 9 ⇒ 9y = 9 ⇒ y = 1, अतः x = 8।",
+        "[1 अंक] अभीष्ट संख्या = 10(1) + 8 = 18। सत्यापन: 9×18 = 162 = 2×81 ✓।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Let units digit = x, tens digit = y. Number = 10y + x; reversed = 10x + y.",
+        "[1 mark] First condition: x + y = 9 … (1).",
+        "[1 mark] Second condition: 9(10y + x) = 2(10x + y) ⇒ 88y = 11x ⇒ x = 8y … (2).",
+        "[1 mark] Substitute in (1): 9y = 9 ⇒ y = 1, hence x = 8.",
+        "[1 mark] Required number = 10(1) + 8 = 18. Check: 9×18 = 162 = 2×81 ✓."
+      ]
+    },
+    {
+      "id": "mathematics10-ch3-l3",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "hard",
+      "source": "ncert",
+      "question": "एक नाव 10 घंटे में धारा के प्रतिकूल 30 km और धारा के अनुकूल 44 km जाती है। 13 घंटे में वह 40 km धारा के प्रतिकूल और 55 km धारा के अनुकूल जाती है। धारा की चाल तथा स्थिर जल में नाव की चाल ज्ञात कीजिए।",
+      "questionEn": "A boat goes 30 km upstream and 44 km downstream in 10 hours. In 13 hours, it goes 40 km upstream and 55 km downstream. Find the speed of the stream and that of the boat in still water.",
+      "answerPoints": [
+        "[1 अंक] माना स्थिर जल में नाव की चाल = x km/h, धारा की चाल = y km/h। प्रतिकूल चाल = (x−y), अनुकूल = (x+y)।",
+        "[1 अंक] माना u = 1/(x−y), v = 1/(x+y)। समीकरण: 30u + 44v = 10 …(1); 40u + 55v = 13 …(2)।",
+        "[1 अंक] (1)×4 − (2)×3: (176−165)v = 40−39 ⇒ 11v = 1 ⇒ v = 1/11 ⇒ x + y = 11।",
+        "[1 अंक] v = 1/11 को (1) में रखें: 30u + 4 = 10 ⇒ 30u = 6 ⇒ u = 1/5 ⇒ x − y = 5।",
+        "[1 अंक] x+y=11 व x−y=5 हल करने पर: x = 8 km/h (नाव), y = 3 km/h (धारा)।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Boat speed = x km/h, stream = y km/h. Upstream = x−y, downstream = x+y.",
+        "[1 mark] Put u = 1/(x−y), v = 1/(x+y): 30u + 44v = 10 …(1); 40u + 55v = 13 …(2).",
+        "[1 mark] (1)×4 − (2)×3: 11v = 1 ⇒ v = 1/11 ⇒ x + y = 11.",
+        "[1 mark] Substituting v = 1/11 into (1): 30u = 6 ⇒ u = 1/5 ⇒ x − y = 5.",
+        "[1 mark] Solving x+y=11 and x−y=5 gives boat = 8 km/h, stream = 3 km/h."
+      ]
+    }
+  ],
+  "fullNotesHtml": "<div class=\"notes-enriched\">\n<h2>अध्याय 3: दो चर वाले रैखिक समीकरण युग्म (Pair of Linear Equations in Two Variables)</h2>\n<p class=\"lead\"><strong>BSEB परीक्षा भार:</strong> 4 अंक (वस्तुनिष्ठ अनुपात शर्तें + एक 2 अंक हल/शब्द-समस्या)। यदि समीकरणों के मानक रूप और अनुपात तालिका पक्की हों तो इस अध्याय में शत-प्रतिशत अंक मिलते हैं।</p>\n\n<h3>1. मानक रूप एवं ज्यामितीय निरूपण</h3>\n<p>दो चरों <code>x</code> और <code>y</code> में रैखिक समीकरण युग्म का व्यापक रूप:</p>\n<div class=\"formula-box\">\n  <p><code>a₁x + b₁y + c₁ = 0</code> तथा <code>a₂x + b₂y + c₂ = 0</code></p>\n  <p>जहाँ a₁, b₁, c₁, a₂, b₂, c₂ वास्तविक संख्याएँ हैं तथा a₁² + b₁² ≠ 0, a₂² + b₂² ≠ 0।</p>\n</div>\n<p>प्रत्येक रैखिक समीकरण का ग्राफ एक सरल रेखा होती है। दो सरल रेखाएँ तल में तीन प्रकार से स्थित हो सकती हैं: प्रतिच्छेदी, संपाती अथवा समांतर।</p>\n\n<div class=\"diagram-box\">\n  <h4>आरेख 3.1: रैखिक समीकरण युग्म की तीन ज्यामितीय स्थितियाँ</h4>\n  <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 220\" role=\"img\" aria-label=\"Three geometric cases of a pair of linear equations\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g transform=\"translate(15,15)\">\n    <rect x=\"0\" y=\"0\" width=\"175\" height=\"190\" rx=\"10\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n    <line x1=\"25\" y1=\"145\" x2=\"150\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n    <line x1=\"25\" y1=\"60\" x2=\"150\" y2=\"145\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n    <circle cx=\"88\" cy=\"101\" r=\"5\" fill=\"#0d9488\"/>\n    <text x=\"87\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">प्रतिच्छेदी रेखाएँ</text>\n    <text x=\"87\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">a₁/a₂ ≠ b₁/b₂</text>\n    <text x=\"87\" y=\"180\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#0d9488\" font-weight=\"700\">अद्वितीय हल (संगत)</text>\n  </g>\n  <g transform=\"translate(212,15)\">\n    <rect x=\"0\" y=\"0\" width=\"175\" height=\"190\" rx=\"10\" fill=\"rgba(13,148,136,0.08)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <line x1=\"25\" y1=\"140\" x2=\"150\" y2=\"55\" stroke=\"#0d9488\" stroke-width=\"5\" opacity=\"0.45\"/>\n    <line x1=\"25\" y1=\"140\" x2=\"150\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/>\n    <text x=\"87\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">संपाती रेखाएँ</text>\n    <text x=\"87\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">a₁/a₂ = b₁/b₂ = c₁/c₂</text>\n    <text x=\"87\" y=\"180\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#0d9488\" font-weight=\"700\">अनंत हल (आश्रित)</text>\n  </g>\n  <g transform=\"translate(410,15)\">\n    <rect x=\"0\" y=\"0\" width=\"175\" height=\"190\" rx=\"10\" fill=\"rgba(220,38,38,0.08)\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n    <line x1=\"25\" y1=\"115\" x2=\"150\" y2=\"48\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n    <line x1=\"25\" y1=\"148\" x2=\"150\" y2=\"81\" stroke=\"#d97706\" stroke-width=\"2.5\"/>\n    <text x=\"87\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">समांतर रेखाएँ</text>\n    <text x=\"87\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">a₁/a₂ = b₁/b₂ ≠ c₁/c₂</text>\n    <text x=\"87\" y=\"180\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#dc2626\" font-weight=\"700\">कोई हल नहीं (असंगत)</text>\n  </g>\n</svg>\n  <p class=\"caption\">अनुपातों a₁/a₂, b₁/b₂, c₁/c₂ की तुलना से बिना ग्राफ बनाए ही हलों की संख्या बताई जा सकती है।</p>\n</div>\n\n<h3>2. अनुपात तुलना एवं संगतता सारणी (अत्यंत महत्वपूर्ण)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>अनुपात शर्त</th><th>ग्राफीय निरूपण</th><th>बीजगणितीय हल</th><th>युग्म की प्रकृति</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>a₁/a₂ ≠ b₁/b₂</td><td>प्रतिच्छेदी रेखाएँ</td><td>केवल एक (अद्वितीय) हल</td><td>संगत (Consistent)</td></tr>\n    <tr><td>a₁/a₂ = b₁/b₂ = c₁/c₂</td><td>संपाती रेखाएँ (एक पर एक)</td><td>अपरिमित रूप से अनेक हल</td><td>आश्रित संगत (Dependent)</td></tr>\n    <tr><td>a₁/a₂ = b₁/b₂ ≠ c₁/c₂</td><td>समांतर रेखाएँ</td><td>कोई हल नहीं</td><td>असंगत (Inconsistent)</td></tr>\n  </tbody>\n</table>\n\n<h3>3. बीजगणितीय हल की तीन विधियाँ</h3>\n<ul>\n  <li><strong>प्रतिस्थापन विधि (Substitution):</strong> एक समीकरण से एक चर का मान दूसरे चर के पद में निकालकर दूसरे समीकरण में प्रतिस्थापित करें।</li>\n  <li><strong>विलोपन विधि (Elimination):</strong> उचित संख्याओं से गुणा कर किसी एक चर के गुणांक बराबर करें, फिर जोड़ या घटाकर उस चर को विलुप्त कर दें।</li>\n  <li><strong>वज्र-गुणन विधि (Cross-Multiplication):</strong> <code>x / (b₁c₂ − b₂c₁) = y / (c₁a₂ − c₂a₁) = 1 / (a₁b₂ − a₂b₁)</code> (शर्त: a₁b₂ − a₂b₁ ≠ 0)।</li>\n</ul>\n\n<h3>4. चरण-दर-चरण हल किए गए उदाहरण (Worked Numericals)</h3>\n<div class=\"example-box\">\n  <h4>उदाहरण 1: विलोपन विधि से हल कीजिए: 3x + 4y = 10 और 2x − 2y = 2।</h4>\n  <ol>\n    <li>समीकरण (2) को 2 से गुणा करें: 4x − 4y = 4 … (3)</li>\n    <li>समीकरण (1) और (3) को जोड़ने पर: (3x + 4y) + (4x − 4y) = 10 + 4 ⇒ 7x = 14 ⇒ <strong>x = 2</strong>।</li>\n    <li>x = 2 समीकरण (2) में रखने पर: 2(2) − 2y = 2 ⇒ 4 − 2y = 2 ⇒ 2y = 2 ⇒ <strong>y = 1</strong>।</li>\n    <li>जाँच: 3(2)+4(1) = 10 ✓ और 2(2)−2(1) = 2 ✓।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 2: 2x + 3y = 11 और 2x − 4y = −24 को हल कीजिए तथा m ज्ञात कीजिए यदि y = mx + 3 हो।</h4>\n  <ol>\n    <li>पहले समीकरण से दूसरा घटाने पर: (3y − (−4y)) = 11 − (−24) ⇒ 7y = 35 ⇒ <strong>y = 5</strong>।</li>\n    <li>y = 5 को पहले समीकरण में रखने पर: 2x + 15 = 11 ⇒ 2x = −4 ⇒ <strong>x = −2</strong>।</li>\n    <li>अब y = mx + 3 में x = −2, y = 5 रखने पर: 5 = m(−2) + 3 ⇒ 2 = −2m ⇒ <strong>m = −1</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 3: k के किस मान के लिए kx + 3y − (k − 3) = 0 और 12x + ky − k = 0 के अपरिमित अनेक हल होंगे?</h4>\n  <ol>\n    <li>अनेक हल की शर्त: a₁/a₂ = b₁/b₂ = c₁/c₂ ⇒ <code>k/12 = 3/k = (k − 3)/k</code>।</li>\n    <li>प्रथम दो अनुपातों से: k² = 36 ⇒ k = ±6।</li>\n    <li><strong>जाँच (महत्वपूर्ण):</strong> k = 6 रखने पर 6/12 = 3/6 = 3/6 = 1/2 (सत्य ✓)।</li>\n    <li>k = −6 रखने पर −6/12 = −1/2, पर (−6−3)/(−6) = 3/2 ≠ −1/2 (असत्य ✗)। अतः केवल <strong>k = 6</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 4: एक भिन्न 1/3 हो जाती है जब अंश से 1 घटाया जाए, और 1/4 हो जाती है जब हर में 8 जोड़ा जाए। भिन्न ज्ञात कीजिए।</h4>\n  <ol>\n    <li>माना भिन्न x/y है। प्रश्नानुसार: (x − 1)/y = 1/3 ⇒ 3x − y = 3 … (1)</li>\n    <li>दूसरी शर्त: x/(y + 8) = 1/4 ⇒ 4x − y = 8 … (2)</li>\n    <li>(2) − (1) करने पर: x = 5।</li>\n    <li>समीकरण (1) में x = 5 रखने पर: 15 − y = 3 ⇒ y = 12। अतः अभीष्ट भिन्न <strong>5/12</strong> है।</li>\n  </ol>\n</div>\n\n<h3>5. सामान्य परीक्षा जाल व त्रुटियाँ (Common Board Traps)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>सामान्य भ्रम / गलती</th><th>सही गणितीय तथ्य</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>c₁ को बाएँ पक्ष और c₂ को दाएँ पक्ष में रखकर अनुपात लेना</td><td>अनुपात निकालने से पहले <strong>दोनों समीकरणों</strong> को या तो ax+by+c=0 या ax+by=d एक ही रूप में लाएँ!</td></tr>\n    <tr><td>k² = 36 देखकर उत्तर ±6 लिख देना</td><td>तीसरे अनुपात c₁/c₂ से जाँच अनिवार्य है! उदाहरण 3 में −6 अमान्य था, केवल k = 6 सही है।</td></tr>\n    <tr><td>संपाती रेखाओं को \"असंगत\" लिख देना</td><td>संपाती रेखाओं के अनेक हल होते हैं, अतः वे <strong>आश्रित (संगत)</strong> होती हैं। असंगत केवल समांतर रेखाएँ हैं।</td></tr>\n    <tr><td>आयु प्रश्नों में केवल एक व्यक्ति की आयु में 5 जोड़ना/घटाना</td><td>समय बदलने पर दोनों व्यक्तियों की आयु में समान संख्या जोड़ें या घटाएँ।</td></tr>\n  </tbody>\n</table>\n\n<h3>6. प्रमुख शब्दावली एवं रूपांतरणीय समीकरण तालिका</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>शब्दावली / स्थिति</th><th>मानक सूत्र / प्रतिस्थापन</th><th>उदाहरण</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>रैखिक समीकरण युग्म</td><td>a₁x + b₁y + c₁ = 0, a₂x + b₂y + c₂ = 0</td><td>2x + 3y − 7 = 0</td></tr>\n    <tr><td>वज्र-गुणन सूत्र</td><td>x = (b₁c₂ − b₂c₁)/(a₁b₂ − a₂b₁)</td><td>शर्त: a₁b₂ ≠ a₂b₁</td></tr>\n    <tr><td>दो अंकों की संख्या</td><td>दहाई y, इकाई x ⇒ संख्या = 10y + x</td><td>अंक पलटने पर: 10x + y</td></tr>\n    <tr><td>धारा के अनुकूल / प्रतिकूल चाल</td><td>अनुकूल = (u + v), प्रतिकूल = (u − v)</td><td>u = नाव की चाल, v = धारा चाल</td></tr>\n    <tr><td>व्युत्क्रम चर युग्म</td><td>a/x + b/y = c में 1/x = p, 1/y = q मानें</td><td>2p + 3q = 13</td></tr>\n  </tbody>\n</table>\n\n<h3>7. अतिरिक्त बोर्ड-स्तरीय हल किए गए उदाहरण</h3>\n<div class=\"example-box\">\n  <h4>उदाहरण 5: हल कीजिए: 2/x + 3/y = 13 और 5/x − 4/y = −2 (x ≠ 0, y ≠ 0)।</h4>\n  <ol>\n    <li>माना p = 1/x तथा q = 1/y। समीकरण बनते हैं: 2p + 3q = 13 …(1) तथा 5p − 4q = −2 …(2)।</li>\n    <li>(1)×4 + (2)×3: (8p + 15p) = 52 − 6 ⇒ 23p = 46 ⇒ p = 2 ⇒ <strong>x = 1/2</strong>।</li>\n    <li>p = 2 को (1) में रखने पर: 4 + 3q = 13 ⇒ 3q = 9 ⇒ q = 3 ⇒ <strong>y = 1/3</strong>।</li>\n    <li>जाँच: 2/(1/2) + 3/(1/3) = 4 + 9 = 13 ✓।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 6: मीना ₹2000 निकालने बैंक गई। उसे ₹50 और ₹100 के कुल 25 नोट मिले। प्रत्येक प्रकार के नोटों की संख्या ज्ञात कीजिए।</h4>\n  <ol>\n    <li>माना ₹50 के नोट = x और ₹100 के नोट = y।</li>\n    <li>कुल नोट: x + y = 25 …(1)। कुल राशि: 50x + 100y = 2000 ⇒ x + 2y = 40 …(2)।</li>\n    <li>(2) − (1) करने पर: y = 15 (₹100 के नोट)।</li>\n    <li>(1) से x = 25 − 15 = 10 (₹50 के नोट)। जाँच: 10×50 + 15×100 = 500 + 1500 = ₹2000 ✓।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 7: दो व्यक्तियों की आय का अनुपात 9 : 7 है और खर्च का अनुपात 4 : 3 है। यदि प्रत्येक ₹2000 प्रति माह बचाता है, तो उनकी मासिक आय ज्ञात कीजिए।</h4>\n  <ol>\n    <li>आय = 9x और 7x; खर्च = 4y और 3y।</li>\n    <li>बचत समीकरण: 9x − 4y = 2000 …(1) तथा 7x − 3y = 2000 …(2)।</li>\n    <li>(2)×4 − (1)×3: (28x − 27x) = 8000 − 6000 ⇒ x = 2000।</li>\n    <li>मासिक आय: 9(2000) = <strong>₹18,000</strong> तथा 7(2000) = <strong>₹14,000</strong>।</li>\n  </ol>\n</div>\n\n<h3>8. त्वरित परीक्षा रणनीति व चेकलिस्ट</h3>\n<ul>\n  <li><strong>विधि चुनाव:</strong> यदि किसी चर का गुणांक 1 हो तो प्रतिस्थापन तेज़ होता है; अन्यथा विलोपन विधि सबसे सुरक्षित और त्रुटिरहित है।</li>\n  <li><strong>ग्राफीय हल टिप:</strong> प्रत्येक समीकरण के कम से कम 3 पूर्णांक बिंदु (जैसे x = 0, y = 0, आदि) निकालें और पैमाना (Scale: 1 cm = 1 इकाई) लिखें।</li>\n  <li><strong>अंतिम सत्यापन:</strong> शब्द-समस्या में निकला उत्तर दोनों मौखिक शर्तों को संतुष्ट करना चाहिए।</li>\n</ul>\n\n<h3>9. NCERT Exemplar स्तर के त्वरित अभ्यास प्रश्न (Quick-Solve Bank)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>समीकरण युग्म / प्रश्न</th><th>कुंजी सूत्र व हल</th><th>अंतिम उत्तर</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>x + y = 7 तथा 3x − y = 1</td><td>जोड़ने पर 4x = 8 ⇒ x = 2; y = 7 − 2</td><td><strong>(2, 5)</strong></td></tr>\n    <tr><td>4x + py + 8 = 0 व 2x + 2y + 2 = 0 (अद्वितीय हल)</td><td>4/2 ≠ p/2 ⇒ p ≠ 4</td><td><strong>p ≠ 4</strong></td></tr>\n    <tr><td>2x − 3y = 8 व 4x − 6y = 9 की संगतता</td><td>1/2 = 1/2 ≠ 8/9 (समांतर रेखाएँ)</td><td><strong>असंगत (कोई हल नहीं)</strong></td></tr>\n    <tr><td>रेखाओं x = 2 और y = 3 का कटान बिंदु</td><td>ऊर्ध्वाधर x=2 तथा क्षैतिज y=3</td><td><strong>(2, 3)</strong></td></tr>\n    <tr><td>3x + 2y = 12 व x-अक्ष का प्रतिच्छेद</td><td>y = 0 ⇒ 3x = 12 ⇒ x = 4</td><td><strong>(4, 0)</strong></td></tr>\n  </tbody>\n</table>\n<h3>10. शब्द-समस्याओं का त्वरित अनुवाद सूत्र</h3>\n<ul>\n  <li><strong>संख्या का दुगुना, दूसरी के तीन गुने से 5 अधिक है:</strong> <code>2x = 3y + 5</code></li>\n  <li><strong>5 वर्ष पूर्व पिता की आयु पुत्र की 3 गुनी थी:</strong> <code>F − 5 = 3(S − 5)</code></li>\n  <li><strong>अंश में 1 जोड़ने व हर से 1 घटाने पर भिन्न 1 बन जाती है:</strong> <code>(x + 1)/(y − 1) = 1</code></li>\n  <li><strong>स्थिर भाड़ा (x) + प्रति km किराया (y):</strong> 10 km का किराया = <code>x + 10y</code></li>\n</ul>\n\n<div class=\"expected-box\">\n  <h4>Expected 2027 — BSEB बोर्ड परीक्षा भार एवं फोकस</h4>\n  <ul>\n    <li><strong>अनुमानित अंक:</strong> 4–6 अंक (2 वस्तुनिष्ठ MCQ + 1 लघु या दीर्घ शब्द-समस्या)।</li>\n    <li><strong>उच्च प्राथमिकता विषय:</strong> अद्वितीय/अनेक/कोई हल नहीं के लिए k का मान, विलोपन/प्रतिस्थापन हल, भिन्न/आयु/नाव संबंधी शब्द-समस्याएँ, ग्राफीय हल।</li>\n    <li><strong>लेखन टिप:</strong> अंत में प्राप्त (x, y) मानों को मूल दोनों समीकरणों में रखकर मन ही मन जाँच लें — चिह्न की गलती तुरंत पकड़ी जाती है।</li>\n  </ul>\n</div>\n</div>",
+  "fullNotesHtmlEn": "<div class=\"notes-enriched\">\n<h2>Chapter 3: Pair of Linear Equations in Two Variables</h2>\n<p class=\"lead\"><strong>BSEB Exam Weightage:</strong> 4 Marks (objective ratio conditions + a 2-mark algebraic solve or word problem). Mastering the standard form and the ratio comparison table secures effortless full marks here.</p>\n\n<h3>1. Standard Form &amp; Graphical Representation</h3>\n<p>The general form of a pair of linear equations in two variables <code>x</code> and <code>y</code> is:</p>\n<div class=\"formula-box\">\n  <p><code>a₁x + b₁y + c₁ = 0</code> and <code>a₂x + b₂y + c₂ = 0</code></p>\n  <p>where a₁, b₁, c₁, a₂, b₂, c₂ are real numbers with a₁² + b₁² ≠ 0 and a₂² + b₂² ≠ 0.</p>\n</div>\n<p>Each linear equation represents a straight line in the Cartesian plane. Two lines can behave in exactly one of three ways: intersecting, coincident, or parallel.</p>\n\n<div class=\"diagram-box\">\n  <h4>Diagram 3.1: Three Geometric Cases of Linear Equation Pairs</h4>\n  <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 220\" role=\"img\" aria-label=\"Three geometric cases of a pair of linear equations\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g transform=\"translate(15,15)\">\n    <rect x=\"0\" y=\"0\" width=\"175\" height=\"190\" rx=\"10\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n    <line x1=\"25\" y1=\"145\" x2=\"150\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n    <line x1=\"25\" y1=\"60\" x2=\"150\" y2=\"145\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n    <circle cx=\"88\" cy=\"101\" r=\"5\" fill=\"#0d9488\"/>\n    <text x=\"87\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">प्रतिच्छेदी रेखाएँ</text>\n    <text x=\"87\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">a₁/a₂ ≠ b₁/b₂</text>\n    <text x=\"87\" y=\"180\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#0d9488\" font-weight=\"700\">अद्वितीय हल (संगत)</text>\n  </g>\n  <g transform=\"translate(212,15)\">\n    <rect x=\"0\" y=\"0\" width=\"175\" height=\"190\" rx=\"10\" fill=\"rgba(13,148,136,0.08)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <line x1=\"25\" y1=\"140\" x2=\"150\" y2=\"55\" stroke=\"#0d9488\" stroke-width=\"5\" opacity=\"0.45\"/>\n    <line x1=\"25\" y1=\"140\" x2=\"150\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/>\n    <text x=\"87\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">संपाती रेखाएँ</text>\n    <text x=\"87\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">a₁/a₂ = b₁/b₂ = c₁/c₂</text>\n    <text x=\"87\" y=\"180\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#0d9488\" font-weight=\"700\">अनंत हल (आश्रित)</text>\n  </g>\n  <g transform=\"translate(410,15)\">\n    <rect x=\"0\" y=\"0\" width=\"175\" height=\"190\" rx=\"10\" fill=\"rgba(220,38,38,0.08)\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n    <line x1=\"25\" y1=\"115\" x2=\"150\" y2=\"48\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n    <line x1=\"25\" y1=\"148\" x2=\"150\" y2=\"81\" stroke=\"#d97706\" stroke-width=\"2.5\"/>\n    <text x=\"87\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">समांतर रेखाएँ</text>\n    <text x=\"87\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">a₁/a₂ = b₁/b₂ ≠ c₁/c₂</text>\n    <text x=\"87\" y=\"180\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#dc2626\" font-weight=\"700\">कोई हल नहीं (असंगत)</text>\n  </g>\n</svg>\n  <p class=\"caption\">Comparing ratios a₁/a₂, b₁/b₂, and c₁/c₂ tells us the number of solutions without even plotting the lines.</p>\n</div>\n\n<h3>2. Ratio Comparison &amp; Consistency Table (High-Yield)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Ratio Condition</th><th>Graphical Nature</th><th>Algebraic Solution</th><th>Consistency</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>a₁/a₂ ≠ b₁/b₂</td><td>Intersecting lines</td><td>Exactly one (unique) solution</td><td>Consistent</td></tr>\n    <tr><td>a₁/a₂ = b₁/b₂ = c₁/c₂</td><td>Coincident lines</td><td>Infinitely many solutions</td><td>Dependent (Consistent)</td></tr>\n    <tr><td>a₁/a₂ = b₁/b₂ ≠ c₁/c₂</td><td>Parallel lines</td><td>No solution</td><td>Inconsistent</td></tr>\n  </tbody>\n</table>\n\n<h3>3. Algebraic Methods of Solving</h3>\n<ul>\n  <li><strong>Substitution Method:</strong> Express one variable in terms of the other from one equation and substitute into the second equation.</li>\n  <li><strong>Elimination Method:</strong> Multiply equations by suitable constants to make coefficients of one variable equal, then add or subtract to eliminate it.</li>\n  <li><strong>Cross-Multiplication Method:</strong> <code>x / (b₁c₂ − b₂c₁) = y / (c₁a₂ − c₂a₁) = 1 / (a₁b₂ − a₂b₁)</code> (when a₁b₂ − a₂b₁ ≠ 0).</li>\n</ul>\n\n<h3>4. Step-by-Step Worked Numericals</h3>\n<div class=\"example-box\">\n  <h4>Example 1: Solve by elimination: 3x + 4y = 10 and 2x − 2y = 2.</h4>\n  <ol>\n    <li>Multiply equation (2) by 2: 4x − 4y = 4 … (3)</li>\n    <li>Add (1) and (3): 7x = 14 ⇒ <strong>x = 2</strong>.</li>\n    <li>Substitute x = 2 into (2): 2(2) − 2y = 2 ⇒ 2y = 2 ⇒ <strong>y = 1</strong>.</li>\n    <li>Check: 3(2)+4(1) = 10 ✓ and 2(2)−2(1) = 2 ✓.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 2: Solve 2x + 3y = 11 and 2x − 4y = −24, and find m if y = mx + 3.</h4>\n  <ol>\n    <li>Subtract second from first: 3y − (−4y) = 11 − (−24) ⇒ 7y = 35 ⇒ <strong>y = 5</strong>.</li>\n    <li>Substitute y = 5 into first: 2x + 15 = 11 ⇒ 2x = −4 ⇒ <strong>x = −2</strong>.</li>\n    <li>Plug into y = mx + 3: 5 = m(−2) + 3 ⇒ 2 = −2m ⇒ <strong>m = −1</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 3: For what value of k do kx + 3y − (k − 3) = 0 and 12x + ky − k = 0 have infinitely many solutions?</h4>\n  <ol>\n    <li>Condition: a₁/a₂ = b₁/b₂ = c₁/c₂ ⇒ <code>k/12 = 3/k = (k − 3)/k</code>.</li>\n    <li>From first two ratios: k² = 36 ⇒ k = ±6.</li>\n    <li><strong>Verify in third ratio:</strong> For k = 6: 6/12 = 3/6 = 3/6 = 1/2 (Valid ✓).</li>\n    <li>For k = −6: −6/12 = −1/2, but (−9)/(−6) = 3/2 ≠ −1/2 (Rejected ✗). Only <strong>k = 6</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 4: A fraction becomes 1/3 when 1 is subtracted from the numerator, and 1/4 when 8 is added to the denominator. Find it.</h4>\n  <ol>\n    <li>Let fraction be x/y. First condition: (x − 1)/y = 1/3 ⇒ 3x − y = 3 … (1).</li>\n    <li>Second condition: x/(y + 8) = 1/4 ⇒ 4x − y = 8 … (2).</li>\n    <li>Subtract (1) from (2): x = 5.</li>\n    <li>Put x = 5 in (1): 15 − y = 3 ⇒ y = 12. Fraction is <strong>5/12</strong>.</li>\n  </ol>\n</div>\n\n<h3>5. Common Board Exam Traps &amp; Mistakes</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Common Trap / Mistake</th><th>Correct Mathematical Fact</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Mixing LHS and RHS constants when comparing c₁/c₂</td><td>Bring <strong>both equations</strong> into the exact same form (ax+by+c=0) before taking ratios.</td></tr>\n    <tr><td>Writing k = ±6 without checking the third ratio</td><td>Always verify both roots against c₁/c₂! In Example 3, k = −6 fails.</td></tr>\n    <tr><td>Calling coincident lines \"inconsistent\"</td><td>Coincident lines have infinitely many solutions, so they are <strong>dependent consistent</strong>.</td></tr>\n    <tr><td>Shifting age for only one person in word problems</td><td>Add or subtract the same years from <em>both</em> individuals simultaneously.</td></tr>\n  </tbody>\n</table>\n\n<h3>6. Key Glossary &amp; Reducible Equation Reference</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Concept / Case</th><th>Standard Form / Substitution</th><th>Example</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Pair of Linear Equations</td><td>a₁x + b₁y + c₁ = 0, a₂x + b₂y + c₂ = 0</td><td>2x + 3y − 7 = 0</td></tr>\n    <tr><td>Cross-Multiplication</td><td>x = (b₁c₂ − b₂c₁)/(a₁b₂ − a₂b₁)</td><td>Valid when a₁b₂ ≠ a₂b₁</td></tr>\n    <tr><td>Two-Digit Number</td><td>Tens y, units x ⇒ number = 10y + x</td><td>Reversed: 10x + y</td></tr>\n    <tr><td>Boat &amp; Stream Speeds</td><td>Downstream = u + v, Upstream = u − v</td><td>u = boat, v = stream</td></tr>\n    <tr><td>Reciprocal Variables</td><td>Substitute p = 1/x, q = 1/y</td><td>2p + 3q = 13</td></tr>\n  </tbody>\n</table>\n\n<h3>7. Additional Board-Level Worked Numericals</h3>\n<div class=\"example-box\">\n  <h4>Example 5: Solve: 2/x + 3/y = 13 and 5/x − 4/y = −2 (x ≠ 0, y ≠ 0).</h4>\n  <ol>\n    <li>Let p = 1/x and q = 1/y. Then 2p + 3q = 13 …(1) and 5p − 4q = −2 …(2).</li>\n    <li>(1)×4 + (2)×3: 23p = 46 ⇒ p = 2 ⇒ <strong>x = 1/2</strong>.</li>\n    <li>Plug p = 2 into (1): 4 + 3q = 13 ⇒ q = 3 ⇒ <strong>y = 1/3</strong>.</li>\n    <li>Verify: 2/(1/2) + 3/(1/3) = 4 + 9 = 13 ✓.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 6: Meena withdrew ₹2000 in ₹50 and ₹100 notes, getting 25 notes in total. Find how many of each she received.</h4>\n  <ol>\n    <li>Let ₹50 notes = x and ₹100 notes = y.</li>\n    <li>Total count: x + y = 25 …(1). Total value: 50x + 100y = 2000 ⇒ x + 2y = 40 …(2).</li>\n    <li>Subtract (1) from (2): y = 15 (₹100 notes).</li>\n    <li>From (1): x = 10 (₹50 notes). Check: 10×50 + 15×100 = ₹2000 ✓.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 7: Monthly incomes of two persons are in ratio 9 : 7 and expenditures in ratio 4 : 3. Each saves ₹2000. Find their incomes.</h4>\n  <ol>\n    <li>Incomes: 9x and 7x; Expenditures: 4y and 3y.</li>\n    <li>Savings: 9x − 4y = 2000 …(1) and 7x − 3y = 2000 …(2).</li>\n    <li>(2)×4 − (1)×3: x = 2000.</li>\n    <li>Monthly incomes: 9(2000) = <strong>₹18,000</strong> and 7(2000) = <strong>₹14,000</strong>.</li>\n  </ol>\n</div>\n\n<h3>8. Quick Exam Strategy &amp; Checklist</h3>\n<ul>\n  <li><strong>Choosing a method:</strong> Substitution is fastest when a variable has coefficient 1; otherwise elimination is least error-prone.</li>\n  <li><strong>Graphical tip:</strong> Compute at least 3 integer coordinate pairs per line and label the scale (e.g., 1 cm = 1 unit).</li>\n  <li><strong>Final check:</strong> Always verify your solution against both verbal statements of any word problem.</li>\n</ul>\n\n<h3>9. NCERT Exemplar Quick-Solve Practice Table</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Equation Pair / Prompt</th><th>Key Step</th><th>Final Answer</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>x + y = 7 and 3x − y = 1</td><td>Add: 4x = 8 ⇒ x = 2; y = 7 − 2</td><td><strong>(2, 5)</strong></td></tr>\n    <tr><td>4x + py + 8 = 0 &amp; 2x + 2y + 2 = 0 (unique)</td><td>4/2 ≠ p/2 ⇒ p ≠ 4</td><td><strong>p ≠ 4</strong></td></tr>\n    <tr><td>2x − 3y = 8 &amp; 4x − 6y = 9 consistency</td><td>1/2 = 1/2 ≠ 8/9 (parallel lines)</td><td><strong>Inconsistent (no solution)</strong></td></tr>\n    <tr><td>Intersection of x = 2 and y = 3</td><td>Vertical x=2 meets horizontal y=3</td><td><strong>(2, 3)</strong></td></tr>\n    <tr><td>X-intercept of 3x + 2y = 12</td><td>Set y = 0 ⇒ 3x = 12 ⇒ x = 4</td><td><strong>(4, 0)</strong></td></tr>\n  </tbody>\n</table>\n<h3>10. Fast Word-Problem Translation Guide</h3>\n<ul>\n  <li><strong>Twice the first exceeds thrice the second by 5:</strong> <code>2x = 3y + 5</code></li>\n  <li><strong>5 years ago father was 3 times as old as son:</strong> <code>F − 5 = 3(S − 5)</code></li>\n  <li><strong>Adding 1 to numerator and subtracting 1 from denominator gives 1:</strong> <code>(x + 1)/(y − 1) = 1</code></li>\n  <li><strong>Fixed charge (x) + per-km fare (y):</strong> Fare for 10 km = <code>x + 10y</code></li>\n</ul>\n\n<div class=\"expected-box\">\n  <h4>Expected 2027 — BSEB Board Exam Weightage &amp; Focus</h4>\n  <ul>\n    <li><strong>Estimated Marks:</strong> 4–6 marks (2 objective MCQs + 1 short/long word problem).</li>\n    <li><strong>High-Priority Topics:</strong> Parameter k for unique/infinite/no solution, elimination &amp; substitution, fraction/age/digit word problems, graphical solution.</li>\n    <li><strong>Scoring Tip:</strong> Always substitute your final (x, y) back into both original equations to catch sign errors instantly.</li>\n  </ul>\n</div>\n</div>",
+  "unitLabelEn": "Unit II · Algebra",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-3-t1",
+      "code": "3.1",
+      "titleHi": "दो चर वाले रैखिक समीकरण युग्म — मुख्य अवधारणाएँ",
+      "titleEn": "Pair of Linear Equations in Two Variables — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-3-t1-s1",
+          "code": "3.1.1",
+          "titleHi": "दो चर वाला रैखिक समीकरण",
+          "titleEn": "Linear equation in two variables"
+        },
+        {
+          "id": "mathematics10-3-t1-s2",
+          "code": "3.1.2",
+          "titleHi": "समीकरण का हल",
+          "titleEn": "Solution of an equation"
+        },
+        {
+          "id": "mathematics10-3-t1-s3",
+          "code": "3.1.3",
+          "titleHi": "संगत समीकरण युग्म",
+          "titleEn": "Consistent pair of equations"
+        },
+        {
+          "id": "mathematics10-3-t1-s4",
+          "code": "3.1.4",
+          "titleHi": "असंगत समीकरण युग्म",
+          "titleEn": "Inconsistent pair of equations"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-3-t2",
+      "code": "3.2",
+      "titleHi": "दो चर वाले रैखिक समीकरण युग्म — प्रमुख तथ्य",
+      "titleEn": "Pair of Linear Equations in Two Variables — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-3-t2-s1",
+          "code": "3.2.1",
+          "titleHi": "प्रतिच्छेदी रेखाएँ",
+          "titleEn": "Intersecting lines"
+        },
+        {
+          "id": "mathematics10-3-t2-s2",
+          "code": "3.2.2",
+          "titleHi": "समानांतर रेखाएँ",
+          "titleEn": "Parallel lines"
+        },
+        {
+          "id": "mathematics10-3-t2-s3",
+          "code": "3.2.3",
+          "titleHi": "विलोपन विधि",
+          "titleEn": "Elimination method"
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "title": "रैखिक समीकरण युग्म की तीन ज्यामितीय स्थितियाँ",
+    "titleEn": "Three Geometric Cases of Linear Equation Pairs",
+    "caption": "प्रतिच्छेदी (अद्वितीय हल), संपाती (अनंत हल), समांतर (कोई हल नहीं)।",
+    "captionEn": "Intersecting (unique), coincident (infinite), parallel (no solution).",
+    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 220\" role=\"img\" aria-label=\"Three geometric cases of a pair of linear equations\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g transform=\"translate(15,15)\">\n    <rect x=\"0\" y=\"0\" width=\"175\" height=\"190\" rx=\"10\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n    <line x1=\"25\" y1=\"145\" x2=\"150\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n    <line x1=\"25\" y1=\"60\" x2=\"150\" y2=\"145\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n    <circle cx=\"88\" cy=\"101\" r=\"5\" fill=\"#0d9488\"/>\n    <text x=\"87\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">प्रतिच्छेदी रेखाएँ</text>\n    <text x=\"87\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">a₁/a₂ ≠ b₁/b₂</text>\n    <text x=\"87\" y=\"180\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#0d9488\" font-weight=\"700\">अद्वितीय हल (संगत)</text>\n  </g>\n  <g transform=\"translate(212,15)\">\n    <rect x=\"0\" y=\"0\" width=\"175\" height=\"190\" rx=\"10\" fill=\"rgba(13,148,136,0.08)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <line x1=\"25\" y1=\"140\" x2=\"150\" y2=\"55\" stroke=\"#0d9488\" stroke-width=\"5\" opacity=\"0.45\"/>\n    <line x1=\"25\" y1=\"140\" x2=\"150\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/>\n    <text x=\"87\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">संपाती रेखाएँ</text>\n    <text x=\"87\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">a₁/a₂ = b₁/b₂ = c₁/c₂</text>\n    <text x=\"87\" y=\"180\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#0d9488\" font-weight=\"700\">अनंत हल (आश्रित)</text>\n  </g>\n  <g transform=\"translate(410,15)\">\n    <rect x=\"0\" y=\"0\" width=\"175\" height=\"190\" rx=\"10\" fill=\"rgba(220,38,38,0.08)\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n    <line x1=\"25\" y1=\"115\" x2=\"150\" y2=\"48\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n    <line x1=\"25\" y1=\"148\" x2=\"150\" y2=\"81\" stroke=\"#d97706\" stroke-width=\"2.5\"/>\n    <text x=\"87\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">समांतर रेखाएँ</text>\n    <text x=\"87\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">a₁/a₂ = b₁/b₂ ≠ c₁/c₂</text>\n    <text x=\"87\" y=\"180\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#dc2626\" font-weight=\"700\">कोई हल नहीं (असंगत)</text>\n  </g>\n</svg>"
+  },
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "math10-ch3-27m1",
+        "chapterId": 3,
+        "chapterTitle": "अध्याय 3",
+        "chapterTitleEn": "Chapter 3",
+        "topicId": "mathematics10-3-t1",
+        "subTopicId": "mathematics10-3-t1-s2",
+        "topicCode": "3.1",
+        "layer": 2,
+        "difficulty": "easy",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "रैखिक समीकरण युग्म 2x + 3y = 5 और 4x + 6y = 15 के कितने हल होंगे?",
+        "question": "रैखिक समीकरण युग्म 2x + 3y = 5 और 4x + 6y = 15 के कितने हल होंगे?",
+        "questionEn": "How many solutions does the pair 2x + 3y = 5 and 4x + 6y = 15 have?",
+        "options": [
+          "कोई हल नहीं",
+          "दो हल",
+          "अपरिमित अनेक हल",
+          "अद्वितीय हल"
+        ],
+        "optionsEn": [
+          "No solution",
+          "Two solutions",
+          "Infinitely many solutions",
+          "Unique solution"
+        ],
+        "ans": 0,
+        "correctIndex": 0,
+        "exp": "a₁/a₂ = 2/4 = 1/2, b₁/b₂ = 3/6 = 1/2, c₁/c₂ = 5/15 = 1/3। चूँकि a₁/a₂ = b₁/b₂ ≠ c₁/c₂, रेखाएँ समांतर हैं — कोई हल नहीं।",
+        "explanation": "a₁/a₂ = 2/4 = 1/2, b₁/b₂ = 3/6 = 1/2, c₁/c₂ = 5/15 = 1/3। चूँकि a₁/a₂ = b₁/b₂ ≠ c₁/c₂, रेखाएँ समांतर हैं — कोई हल नहीं।",
+        "explanationEn": "a₁/a₂ = 1/2 = b₁/b₂ ≠ c₁/c₂ = 1/3. The lines are parallel, so there is no solution."
+      },
+      {
+        "id": "math10-ch3-27m2",
+        "chapterId": 3,
+        "chapterTitle": "अध्याय 3",
+        "chapterTitleEn": "Chapter 3",
+        "topicId": "mathematics10-3-t1",
+        "subTopicId": "mathematics10-3-t1-s1",
+        "topicCode": "3.1.1",
+        "layer": 2,
+        "difficulty": "hard",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "k के किस मान के लिए kx + 3y = k − 3 और 12x + ky = k के अपरिमित अनेक हल होंगे?",
+        "question": "k के किस मान के लिए kx + 3y = k − 3 और 12x + ky = k के अपरिमित अनेक हल होंगे?",
+        "questionEn": "For which value of k will kx + 3y = k − 3 and 12x + ky = k have infinitely many solutions?",
+        "options": [
+          "6",
+          "−6",
+          "±6",
+          "3"
+        ],
+        "optionsEn": [
+          "6",
+          "−6",
+          "±6",
+          "3"
+        ],
+        "ans": 0,
+        "correctIndex": 0,
+        "exp": "k/12 = 3/k ⇒ k² = 36 ⇒ k = ±6। तीसरे अनुपात (k−3)/k में केवल k = 6 संतुष्ट करता है।",
+        "explanation": "k/12 = 3/k ⇒ k² = 36 ⇒ k = ±6। तीसरे अनुपात (k−3)/k में केवल k = 6 संतुष्ट करता है।",
+        "explanationEn": "k/12 = 3/k ⇒ k = ±6, but only k = 6 satisfies (k−3)/k = 1/2."
+      },
+      {
+        "id": "math10-ch3-27m3",
+        "chapterId": 3,
+        "chapterTitle": "अध्याय 3",
+        "chapterTitleEn": "Chapter 3",
+        "topicId": "mathematics10-3-t1",
+        "subTopicId": "mathematics10-3-t1-s1",
+        "topicCode": "3.1.1",
+        "layer": 2,
+        "difficulty": "medium",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "questionType": "case-based",
+        "q": "5 पेंसिल और 7 कलमों का कुल मूल्य ₹50 है, जबकि 7 पेंसिल और 5 कलमों का कुल मूल्य ₹46 है। 1 पेंसिल और 1 कलम के मूल्यों का योग क्या होगा?",
+        "question": "5 पेंसिल और 7 कलमों का कुल मूल्य ₹50 है, जबकि 7 पेंसिल और 5 कलमों का कुल मूल्य ₹46 है। 1 पेंसिल और 1 कलम के मूल्यों का योग क्या होगा?",
+        "questionEn": "5 pencils and 7 pens cost ₹50, while 7 pencils and 5 pens cost ₹46. What is the combined cost of 1 pencil and 1 pen?",
+        "options": [
+          "₹8",
+          "₹6",
+          "₹10",
+          "₹12"
+        ],
+        "optionsEn": [
+          "₹8",
+          "₹6",
+          "₹10",
+          "₹12"
+        ],
+        "ans": 0,
+        "correctIndex": 0,
+        "exp": "दोनों समीकरण जोड़ें: 12x + 12y = 96 ⇒ 12(x + y) = 96 ⇒ x + y = ₹8।",
+        "explanation": "दोनों समीकरण जोड़ें: 12x + 12y = 96 ⇒ 12(x + y) = 96 ⇒ x + y = ₹8।",
+        "explanationEn": "Adding both equations gives 12(x + y) = 96 ⇒ x + y = ₹8."
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "math10-ch3-27s1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "difficulty": "easy",
+        "source": "ncert",
+        "question": "दो संपूरक कोणों में बड़ा कोण छोटे कोण से 18 डिग्री अधिक है। दोनों कोण ज्ञात कीजिए।",
+        "questionEn": "The larger of two supplementary angles exceeds the smaller by 18 degrees. Find both angles.",
+        "answerPoints": [
+          "माना बड़ा कोण x और छोटा कोण y है। संपूरक शर्त: x + y = 180°।",
+          "दूसरी शर्त: x − y = 18°।",
+          "जोड़ने पर 2x = 198° ⇒ x = 99° तथा y = 180° − 99° = 81°।"
+        ],
+        "answerPointsEn": [
+          "Let angles be x > y. Supplementary condition: x + y = 180°.",
+          "Given difference: x − y = 18°.",
+          "Adding: 2x = 198° ⇒ x = 99°, and y = 180° − 99° = 81°."
+        ]
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "math10-ch3-27l1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "difficulty": "medium",
+        "source": "ncert",
+        "question": "पाँच वर्ष पूर्व नूरी की आयु सोनू की आयु की तीन गुनी थी। दस वर्ष पश्चात नूरी की आयु सोनू की आयु की दोगुनी हो जाएगी। नूरी और सोनू की वर्तमान आयु ज्ञात कीजिए।",
+        "questionEn": "Five years ago, Nuri was thrice as old as Sonu. Ten years later, Nuri will be twice as old as Sonu. How old are Nuri and Sonu now?",
+        "answerPoints": [
+          "[1 अंक] माना नूरी की वर्तमान आयु = x वर्ष, सोनू की वर्तमान आयु = y वर्ष।",
+          "[1 अंक] 5 वर्ष पूर्व: x − 5 = 3(y − 5) ⇒ x − 3y = −10 … (1)।",
+          "[1 अंक] 10 वर्ष पश्चात: x + 10 = 2(y + 10) ⇒ x − 2y = 10 … (2)।",
+          "[1 अंक] (2) − (1) करने पर: (−2y + 3y) = 10 − (−10) ⇒ y = 20 वर्ष (सोनू)।",
+          "[1 अंक] समीकरण (2) से: x − 40 = 10 ⇒ x = 50 वर्ष (नूरी)। सत्यापन: 45 = 3(15) ✓, 60 = 2(30) ✓।"
+        ],
+        "answerPointsEn": [
+          "[1 mark] Let present ages be Nuri = x years, Sonu = y years.",
+          "[1 mark] 5 years ago: x − 5 = 3(y − 5) ⇒ x − 3y = −10 … (1).",
+          "[1 mark] 10 years later: x + 10 = 2(y + 10) ⇒ x − 2y = 10 … (2).",
+          "[1 mark] Subtract (1) from (2): y = 20 years (Sonu).",
+          "[1 mark] From (2): x = 40 + 10 = 50 years (Nuri). Check: 45 = 3(15) ✓, 60 = 2(30) ✓."
+        ]
+      }
+    ]
+  }
+}

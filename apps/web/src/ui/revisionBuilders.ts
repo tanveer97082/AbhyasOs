@@ -481,8 +481,8 @@ export function buildWebMultiChapterFlashcards(
             sep > 0
               ? text.slice(0, sep).trim()
               : useEn
-                ? `Key Concept #${i + 1} — ${chapter.titleEnglish || chapter.titleHindi}`
-                : `मुख्य तथ्य #${i + 1} — ${chapter.titleHindi}`,
+                ? `${topic || `Key Concept ${i + 1}`} — ${chapter.titleEnglish || chapter.titleHindi}`
+                : `${topic || 'मुख्य तथ्य'} — ${chapter.titleHindi}`,
           back: sep > 0 ? text.slice(sep + 1).trim() : text,
           chapterId: chapter.id,
           topic,

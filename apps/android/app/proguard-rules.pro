@@ -24,6 +24,26 @@
 # Unbundled Play Services ML Kit ships its own consumer ProGuard rules in its AARs.
 -dontwarn com.google.mlkit.**
 
+# Minimal keeps for core app components (replace blanket keeps with entry-point keeps)
+-keepclassmembers,includedescriptorclasses class com.bseb.revisionnotes.OfflineAiTutorEngine {
+    public *;
+}
+-keepclassmembers,includedescriptorclasses class com.bseb.revisionnotes.MlKitOcrHelper {
+    public *;
+}
+-keepclassmembers,includedescriptorclasses class com.bseb.revisionnotes.UrduOcrHelper {
+    public *;
+}
+-keepclassmembers,includedescriptorclasses class com.bseb.revisionnotes.PdfExportHelper {
+    public *;
+}
+-keepclassmembers,includedescriptorclasses class com.bseb.revisionnotes.FloatingAiTutorService {
+    public *;
+}
+-keepclassmembers,includedescriptorclasses class com.bseb.revisionnotes.FirebaseCommunityStore {
+    public *;
+}
+
 # AutoValue / JavaPoet shaded annotation-processor classes are compile-time only
 # (javax.lang.model.* is part of the JDK, not the Android runtime) and must not fail R8.
 -dontwarn javax.lang.model.**

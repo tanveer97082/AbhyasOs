@@ -1,0 +1,1135 @@
+{
+  "id": 4,
+  "unitId": "math10-u2",
+  "unitLabel": "इकाई II · बीजगणित",
+  "titleHindi": "द्विघात समीकरण",
+  "titleEnglish": "Quadratic Equations",
+  "bsebMarksRange": "4 अंक",
+  "overview": "इस अध्याय में द्विघात समीकरण के मूल, गुणनखंड विधि, पूर्ण वर्ग विधि और द्विघात सूत्र का वर्णन है। विविक्तकर द्वारा मूलों की प्रकृति ज्ञात करना भी शामिल है।",
+  "overviewEn": "This chapter describes roots of a quadratic equation, factorisation method, completing the square method and the quadratic formula. Determining the nature of roots by the discriminant is also included.",
+  "keyPointGroups": [
+    {
+      "heading": "1. द्विघात समीकरण — मुख्य अवधारणाएँ",
+      "points": [
+        "द्विघात समीकरण: ax^2 + bx + c = 0 रूप का समीकरण जहाँ a ≠ 0 है, जैसे 2x^2 − 3x + 1 = 0।",
+        "मूल: चर के वे मान जो द्विघात समीकरण को संतुष्ट करते हैं, अर्थात् समीकरण में रखने पर बायाँ पक्ष शून्य हो जाता है।",
+        "विविक्तकर: D = b^2 − 4ac द्वारा दिया गया मान जो द्विघात समीकरण के मूलों की प्रकृति निर्धारित करता है।",
+        "द्विघात सूत्र: x = (−b ± √D)/(2a) सूत्र जो किसी भी द्विघात समीकरण के मूल सीधे प्रदान करता है।"
+      ]
+    },
+    {
+      "heading": "2. द्विघात समीकरण — प्रमुख तथ्य",
+      "points": [
+        "गुणनखंड विधि: मध्य पद को दो भागों में तोड़कर समीकरण को दो रैखिक गुणनखंडों के गुणनफल के रूप में लिखकर मूल ज्ञात करने की विधि।",
+        "पूर्ण वर्ग विधि: समीकरण को (x + k)^2 रूप के पूर्ण वर्ग में बदलकर वर्गमूल लेकर मूल ज्ञात करने की विधि।",
+        "मूलों की प्रकृति: विविक्तकर D > 0 होने पर दो भिन्न वास्तविक मूल, D = 0 होने पर दो समान वास्तविक मूल और D < 0 होने पर कोई वास्तविक मूल न होना।"
+      ]
+    },
+    {
+      "heading": "3. द्विघात सूत्र, विविक्तकर एवं मूलों की प्रकृति",
+      "points": [
+        "द्विघात सूत्र: x = (−b ± √(b^2 − 4ac))/(2a)।",
+        "विविक्तकर D = b^2 − 4ac मूलों की प्रकृति निर्धारित करता है।",
+        "D > 0 पर दो भिन्न वास्तविक मूल, D = 0 पर दो समान मूल x = −b/(2a), D < 0 पर कोई वास्तविक मूल नहीं।",
+        "मूलों का योग α + β = −b/a तथा गुणनफल αβ = c/a।",
+        "गुणनखंडन के लिए मध्य पद को pq = ac तथा p + q = b वाले दो पदों में तोड़ें।",
+        "मूल दिए हों तो समीकरण x^2 − (α + β)x + αβ = 0 होता है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Quadratic Equations — Key Concepts",
+      "points": [
+        "Quadratic equation: An equation of the form ax^2 + bx + c = 0 where a ≠ 0, such as 2x^2 − 3x + 1 = 0.",
+        "Roots: The values of the variable which satisfy the quadratic equation, that is, make the left side zero when substituted.",
+        "Discriminant: The value D = b^2 − 4ac which determines the nature of the roots of a quadratic equation.",
+        "Quadratic formula: The formula x = (−b ± √D)/(2a) which directly gives the roots of any quadratic equation."
+      ]
+    },
+    {
+      "heading": "2. Quadratic Equations — Important Facts",
+      "points": [
+        "Factorisation method: A method of finding roots by splitting the middle term and writing the equation as a product of two linear factors.",
+        "Completing the square method: A method of finding roots by converting the equation into a perfect square of the form (x + k)^2 and taking square roots.",
+        "Nature of roots: Two distinct real roots when discriminant D > 0, two equal real roots when D = 0, and no real roots when D < 0."
+      ]
+    },
+    {
+      "heading": "3. Quadratic Formula, Discriminant and Nature of Roots",
+      "points": [
+        "Quadratic formula: x = (−b ± √(b^2 − 4ac))/(2a).",
+        "The discriminant D = b^2 − 4ac determines the nature of the roots.",
+        "D > 0 gives two distinct real roots, D = 0 gives two equal roots x = −b/(2a), D < 0 gives no real roots.",
+        "Sum of roots α + β = −b/a and product αβ = c/a.",
+        "For factorisation split the middle term into two terms with pq = ac and p + q = b.",
+        "Given the roots, the equation is x^2 − (α + β)x + αβ = 0."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "द्विघात समीकरण",
+      "englishTerm": "Quadratic equation",
+      "definition": "ax^2 + bx + c = 0 रूप का समीकरण जहाँ a ≠ 0 है, जैसे 2x^2 − 3x + 1 = 0।"
+    },
+    {
+      "term": "मूल",
+      "englishTerm": "Roots",
+      "definition": "चर के वे मान जो द्विघात समीकरण को संतुष्ट करते हैं, अर्थात् समीकरण में रखने पर बायाँ पक्ष शून्य हो जाता है।"
+    },
+    {
+      "term": "विविक्तकर",
+      "englishTerm": "Discriminant",
+      "definition": "D = b^2 − 4ac द्वारा दिया गया मान जो द्विघात समीकरण के मूलों की प्रकृति निर्धारित करता है।"
+    },
+    {
+      "term": "द्विघात सूत्र",
+      "englishTerm": "Quadratic formula",
+      "definition": "x = (−b ± √D)/(2a) सूत्र जो किसी भी द्विघात समीकरण के मूल सीधे प्रदान करता है।"
+    }
+  ],
+  "table": {
+    "title": "द्विघात समीकरण — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "द्विघात समीकरण",
+        "ax^2 + bx + c = 0 रूप का समीकरण जहाँ a ≠ 0 है, जैसे 2x^2 − 3x + 1 = 0।"
+      ],
+      [
+        "मूल",
+        "चर के वे मान जो द्विघात समीकरण को संतुष्ट करते हैं, अर्थात् समीकरण में रखने पर बायाँ पक्ष शून्य हो जाता है।"
+      ],
+      [
+        "विविक्तकर",
+        "D = b^2 − 4ac द्वारा दिया गया मान जो द्विघात समीकरण के मूलों की प्रकृति निर्धारित करता है।"
+      ],
+      [
+        "द्विघात सूत्र",
+        "x = (−b ± √D)/(2a) सूत्र जो किसी भी द्विघात समीकरण के मूल सीधे प्रदान करता है।"
+      ],
+      [
+        "गुणनखंड विधि",
+        "मध्य पद को दो भागों में तोड़कर समीकरण को दो रैखिक गुणनखंडों के गुणनफल के रूप में लिखकर मूल ज्ञात करने की विधि।"
+      ],
+      [
+        "पूर्ण वर्ग विधि",
+        "समीकरण को (x + k)^2 रूप के पूर्ण वर्ग में बदलकर वर्गमूल लेकर मूल ज्ञात करने की विधि।"
+      ],
+      [
+        "मूलों की प्रकृति",
+        "विविक्तकर D > 0 होने पर दो भिन्न वास्तविक मूल, D = 0 होने पर दो समान वास्तविक मूल और D < 0 होने पर कोई वास्तविक मूल न होना।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Quadratic Equations — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Quadratic equation",
+        "An equation of the form ax^2 + bx + c = 0 where a ≠ 0, such as 2x^2 − 3x + 1 = 0."
+      ],
+      [
+        "Roots",
+        "The values of the variable which satisfy the quadratic equation, that is, make the left side zero when substituted."
+      ],
+      [
+        "Discriminant",
+        "The value D = b^2 − 4ac which determines the nature of the roots of a quadratic equation."
+      ],
+      [
+        "Quadratic formula",
+        "The formula x = (−b ± √D)/(2a) which directly gives the roots of any quadratic equation."
+      ],
+      [
+        "Factorisation method",
+        "A method of finding roots by splitting the middle term and writing the equation as a product of two linear factors."
+      ],
+      [
+        "Completing the square method",
+        "A method of finding roots by converting the equation into a perfect square of the form (x + k)^2 and taking square roots."
+      ],
+      [
+        "Nature of roots",
+        "Two distinct real roots when discriminant D > 0, two equal real roots when D = 0, and no real roots when D < 0."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "ax^2 + bx + c = 0 रूप का समीकरण जहाँ a ≠ 0 है, जैसे 2x^2 − 3x + 1 = 0।",
+    "चर के वे मान जो द्विघात समीकरण को संतुष्ट करते हैं, अर्थात् समीकरण में रखने पर बायाँ पक्ष शून्य हो जाता है।",
+    "D = b^2 − 4ac द्वारा दिया गया मान जो द्विघात समीकरण के मूलों की प्रकृति निर्धारित करता है।",
+    "x = (−b ± √D)/(2a) सूत्र जो किसी भी द्विघात समीकरण के मूल सीधे प्रदान करता है।",
+    "मध्य पद को दो भागों में तोड़कर समीकरण को दो रैखिक गुणनखंडों के गुणनफल के रूप में लिखकर मूल ज्ञात करने की विधि।",
+    "समीकरण को (x + k)^2 रूप के पूर्ण वर्ग में बदलकर वर्गमूल लेकर मूल ज्ञात करने की विधि।",
+    "विविक्तकर D > 0 होने पर दो भिन्न वास्तविक मूल, D = 0 होने पर दो समान वास्तविक मूल और D < 0 होने पर कोई वास्तविक मूल न होना।",
+    "D = b^2 − 4ac; D > 0 पर दो भिन्न, D = 0 पर दो समान और D < 0 पर कोई वास्तविक मूल नहीं होते।",
+    "2x^2 − 7x + 3 = 0 के मूल 1/2 और 3 हैं; योग 7/2 = −(−7)/2 तथा गुणनफल 3/2 है।",
+    "x^2 − 5x + 6 = 0 के मूल 2 और 3 हैं, इसलिए इसके गुणनखंड (x − 2)(x − 3) हैं।"
+  ],
+  "importantFactsEn": [
+    "An equation of the form ax^2 + bx + c = 0 where a ≠ 0, such as 2x^2 − 3x + 1 = 0.",
+    "The values of the variable which satisfy the quadratic equation, that is, make the left side zero when substituted.",
+    "The value D = b^2 − 4ac which determines the nature of the roots of a quadratic equation.",
+    "The formula x = (−b ± √D)/(2a) which directly gives the roots of any quadratic equation.",
+    "A method of finding roots by splitting the middle term and writing the equation as a product of two linear factors.",
+    "A method of finding roots by converting the equation into a perfect square of the form (x + k)^2 and taking square roots.",
+    "Two distinct real roots when discriminant D > 0, two equal real roots when D = 0, and no real roots when D < 0.",
+    "D = b^2 − 4ac; D > 0 gives two distinct roots, D = 0 two equal roots and D < 0 no real roots.",
+    "The roots of 2x^2 − 7x + 3 = 0 are 1/2 and 3; their sum is 7/2 = −(−7)/2 and product is 3/2.",
+    "The roots of x^2 − 5x + 6 = 0 are 2 and 3, so its factors are (x − 2)(x − 3)."
+  ],
+  "mcqs": [
+    {
+      "id": "mathematics10-ch4-m1",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "mathematics10-4-t1",
+      "subTopicId": "mathematics10-4-t1-s3",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "द्विघात समीकरण 2x² − 4x + 3 = 0 का विविक्तकर (D) क्या होगा?",
+      "question": "द्विघात समीकरण 2x² − 4x + 3 = 0 का विविक्तकर (D) क्या होगा?",
+      "questionEn": "What is the discriminant (D) of 2x² − 4x + 3 = 0?",
+      "options": [
+        "−8",
+        "8",
+        "40",
+        "−4"
+      ],
+      "optionsEn": [
+        "−8",
+        "8",
+        "40",
+        "−4"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "D = b² − 4ac = (−4)² − 4(2)(3) = 16 − 24 = −8।",
+      "explanation": "D = b² − 4ac = (−4)² − 4(2)(3) = 16 − 24 = −8।",
+      "explanationEn": "D = (−4)² − 4(2)(3) = 16 − 24 = −8."
+    },
+    {
+      "id": "mathematics10-ch4-m2",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "mathematics10-4-t1",
+      "subTopicId": "mathematics10-4-t1-s1",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "conceptual",
+      "q": "यदि किसी द्विघात समीकरण का विविक्तकर D = 0 हो, तो उसके मूलों की प्रकृति होगी:",
+      "question": "यदि किसी द्विघात समीकरण का विविक्तकर D = 0 हो, तो उसके मूलों की प्रकृति होगी:",
+      "questionEn": "If the discriminant D = 0 for a quadratic equation, its roots are:",
+      "options": [
+        "वास्तविक और भिन्न",
+        "वास्तविक और समान",
+        "कोई वास्तविक मूल नहीं",
+        "अपरिमेय और असमान"
+      ],
+      "optionsEn": [
+        "Real and distinct",
+        "Real and equal",
+        "No real roots",
+        "Irrational and unequal"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "D = 0 होने पर दोनों मूल वास्तविक तथा समान (−b/2a) होते हैं।",
+      "explanation": "D = 0 होने पर दोनों मूल वास्तविक तथा समान (−b/2a) होते हैं।",
+      "explanationEn": "When D = 0, both roots are real and equal (−b/2a)."
+    },
+    {
+      "id": "mathematics10-ch4-m3",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "mathematics10-4-t1",
+      "subTopicId": "mathematics10-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "k के किस मान के लिए समीकरण 2x² + kx + 3 = 0 के दोनों मूल बराबर होंगे?",
+      "question": "k के किस मान के लिए समीकरण 2x² + kx + 3 = 0 के दोनों मूल बराबर होंगे?",
+      "questionEn": "For which value(s) of k does 2x² + kx + 3 = 0 have two equal roots?",
+      "options": [
+        "2√6 केवल",
+        "±√6",
+        "±2√6",
+        "±4√3"
+      ],
+      "optionsEn": [
+        "2√6 only",
+        "±√6",
+        "±2√6",
+        "±4√3"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "D = k² − 4(2)(3) = 0 ⇒ k² = 24 ⇒ k = ±√24 = ±2√6।",
+      "explanation": "D = k² − 4(2)(3) = 0 ⇒ k² = 24 ⇒ k = ±√24 = ±2√6।",
+      "explanationEn": "D = k² − 24 = 0 ⇒ k² = 24 ⇒ k = ±2√6."
+    },
+    {
+      "id": "mathematics10-ch4-m4",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "mathematics10-4-t1",
+      "subTopicId": "mathematics10-4-t1-s1",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "conceptual",
+      "q": "निम्नलिखित में से कौन-सा समीकरण द्विघात समीकरण है?",
+      "question": "निम्नलिखित में से कौन-सा समीकरण द्विघात समीकरण है?",
+      "questionEn": "Which of the following is a quadratic equation?",
+      "options": [
+        "x² + 2x = (x + 1)²",
+        "x³ − x² = x³ + 2",
+        "x(x + 1) = x² + 5",
+        "(x − 2)² + 1 = 2x − 3"
+      ],
+      "optionsEn": [
+        "x² + 2x = (x + 1)²",
+        "x³ − x² = x³ + 2",
+        "x(x + 1) = x² + 5",
+        "(x − 2)² + 1 = 2x − 3"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "(x−2)² + 1 = 2x−3 ⇒ x² − 6x + 8 = 0, जिसमें x² पद बचा रहता है। अन्य तीनों में x² कट जाता है।",
+      "explanation": "(x−2)² + 1 = 2x−3 ⇒ x² − 6x + 8 = 0, जिसमें x² पद बचा रहता है। अन्य तीनों में x² कट जाता है।",
+      "explanationEn": "Expanding (x−2)²+1=2x−3 gives x²−6x+8=0. In all other options, x² cancels out."
+    },
+    {
+      "id": "mathematics10-ch4-m5",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "mathematics10-4-t1",
+      "subTopicId": "mathematics10-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "समीकरण kx(x − 2) + 6 = 0 के बराबर मूलों के लिए k का मान्य मान है:",
+      "question": "समीकरण kx(x − 2) + 6 = 0 के बराबर मूलों के लिए k का मान्य मान है:",
+      "questionEn": "The valid value of k for which kx(x − 2) + 6 = 0 has equal roots is:",
+      "options": [
+        "6 केवल",
+        "0 केवल",
+        "0 और 6",
+        "−6 केवल"
+      ],
+      "optionsEn": [
+        "6 only",
+        "0 only",
+        "0 and 6",
+        "−6 only"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "kx² − 2kx + 6 = 0 में D = 4k² − 24k = 0 ⇒ k = 0, 6। पर k = 0 पर समीकरण द्विघात नहीं रहता, अतः केवल 6।",
+      "explanation": "kx² − 2kx + 6 = 0 में D = 4k² − 24k = 0 ⇒ k = 0, 6। पर k = 0 पर समीकरण द्विघात नहीं रहता, अतः केवल 6।",
+      "explanationEn": "4k(k−6)=0 gives k=0 or 6, but k=0 violates a ≠ 0. So only k = 6."
+    },
+    {
+      "id": "mathematics10-ch4-m6",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "mathematics10-4-t1",
+      "subTopicId": "mathematics10-4-t1-s1",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "द्विघात समीकरण x² − 5x + 6 = 0 के मूल हैं:",
+      "question": "द्विघात समीकरण x² − 5x + 6 = 0 के मूल हैं:",
+      "questionEn": "The roots of the quadratic equation x² − 5x + 6 = 0 are:",
+      "options": [
+        "−2, −3",
+        "2, 3",
+        "1, 6",
+        "−1, 6"
+      ],
+      "optionsEn": [
+        "−2, −3",
+        "2, 3",
+        "1, 6",
+        "−1, 6"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "(x − 2)(x − 3) = 0 ⇒ x = 2, 3।",
+      "explanation": "(x − 2)(x − 3) = 0 ⇒ x = 2, 3।",
+      "explanationEn": "Factoring gives (x − 2)(x − 3) = 0 ⇒ x = 2, 3."
+    },
+    {
+      "id": "mathematics10-ch4-m7",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "mathematics10-4-t1",
+      "subTopicId": "mathematics10-4-t1-s1",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "यदि x² + px + q = 0 का एक मूल 2 है और समीकरण x² − 5x + 6 = 0 का भी मूल है, पर दूसरे मूल 3 हों — यहाँ 3x² − 2x + 1/3 = 0 के मूल हैं:",
+      "question": "यदि x² + px + q = 0 का एक मूल 2 है और समीकरण x² − 5x + 6 = 0 का भी मूल है, पर दूसरे मूल 3 हों — यहाँ 3x² − 2x + 1/3 = 0 के मूल हैं:",
+      "questionEn": "The roots of the quadratic equation 3x² − 2x + 1/3 = 0 are:",
+      "options": [
+        "3, 3",
+        "1/3, −1/3",
+        "1/3, 1/3",
+        "2/3, 2/3"
+      ],
+      "optionsEn": [
+        "3, 3",
+        "1/3, −1/3",
+        "1/3, 1/3",
+        "2/3, 2/3"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "D = (−2)² − 4(3)(1/3) = 4 − 4 = 0 ⇒ समान मूल = −b/(2a) = 2/6 = 1/3, 1/3।",
+      "explanation": "D = (−2)² − 4(3)(1/3) = 4 − 4 = 0 ⇒ समान मूल = −b/(2a) = 2/6 = 1/3, 1/3।",
+      "explanationEn": "D = 4 − 4 = 0 ⇒ equal roots = −b/(2a) = 2/6 = 1/3, 1/3."
+    },
+    {
+      "id": "mathematics10-ch4-m8",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "mathematics10-4-t1",
+      "subTopicId": "mathematics10-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "समीकरण 2x² − 7x + 3 = 0 के मूलों का योग है:",
+      "question": "समीकरण 2x² − 7x + 3 = 0 के मूलों का योग है:",
+      "questionEn": "The sum of the roots of 2x² − 7x + 3 = 0 is:",
+      "options": [
+        "−7/2",
+        "−3/2",
+        "3/2",
+        "7/2"
+      ],
+      "optionsEn": [
+        "−7/2",
+        "−3/2",
+        "3/2",
+        "7/2"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "मूलों का योग = −b/a = −(−7)/2 = 7/2।",
+      "explanation": "मूलों का योग = −b/a = −(−7)/2 = 7/2।",
+      "explanationEn": "Sum of roots = −b/a = −(−7)/2 = 7/2."
+    },
+    {
+      "id": "mathematics10-ch4-m9",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "mathematics10-4-t1",
+      "subTopicId": "mathematics10-4-t1-s1",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "conceptual",
+      "q": "श्रीधराचार्य द्विघाती सूत्र का सही रूप है:",
+      "question": "श्रीधराचार्य द्विघाती सूत्र का सही रूप है:",
+      "questionEn": "The correct form of the quadratic formula is:",
+      "options": [
+        "(−b ± √(b²−4ac))/(2a)",
+        "(−b ± √(b²+4ac))/(2a)",
+        "(b ± √(b²−4ac))/(2a)",
+        "(−b ± √(b²−4ac))/a"
+      ],
+      "optionsEn": [
+        "(−b ± √(b²−4ac))/(2a)",
+        "(−b ± √(b²+4ac))/(2a)",
+        "(b ± √(b²−4ac))/(2a)",
+        "(−b ± √(b²−4ac))/a"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "ax² + bx + c = 0 का हल सूत्र x = (−b ± √(b² − 4ac)) / (2a) है।",
+      "explanation": "ax² + bx + c = 0 का हल सूत्र x = (−b ± √(b² − 4ac)) / (2a) है।",
+      "explanationEn": "Standard quadratic formula: x = (−b ± √(b² − 4ac)) / (2a)."
+    },
+    {
+      "id": "mathematics10-ch4-m10",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "mathematics10-4-t1",
+      "subTopicId": "mathematics10-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "numerical",
+      "q": "यदि समीकरण ax² + bx + c = 0 के मूल समान हों, तो c का मान होगा:",
+      "question": "यदि समीकरण ax² + bx + c = 0 के मूल समान हों, तो c का मान होगा:",
+      "questionEn": "If the roots of ax² + bx + c = 0 are equal, then c equals:",
+      "options": [
+        "−b²/(4a)",
+        "b²/(4a)",
+        "b²/(2a)",
+        "−b/(2a)"
+      ],
+      "optionsEn": [
+        "−b²/(4a)",
+        "b²/(4a)",
+        "b²/(2a)",
+        "−b/(2a)"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "D = 0 ⇒ b² − 4ac = 0 ⇒ 4ac = b² ⇒ c = b²/(4a)।",
+      "explanation": "D = 0 ⇒ b² − 4ac = 0 ⇒ 4ac = b² ⇒ c = b²/(4a)।",
+      "explanationEn": "b² − 4ac = 0 ⇒ c = b²/(4a)."
+    },
+    {
+      "id": "mathematics10-ch4-m11",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "mathematics10-4-t1",
+      "subTopicId": "mathematics10-4-t1-s1",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): समीकरण x² + x + 1 = 0 का कोई वास्तविक मूल नहीं है। तर्क (R): इसका विविक्तकर D = −3 &lt; 0 है।",
+      "question": "अभिकथन (A): समीकरण x² + x + 1 = 0 का कोई वास्तविक मूल नहीं है। तर्क (R): इसका विविक्तकर D = −3 &lt; 0 है।",
+      "questionEn": "Assertion (A): The equation x² + x + 1 = 0 has no real roots. Reason (R): Its discriminant is D = −3 &lt; 0.",
+      "options": [
+        "A और R दोनों सत्य हैं, R सही व्याख्या है",
+        "A और R दोनों सत्य हैं, R सही व्याख्या नहीं है",
+        "A सत्य है, R असत्य है",
+        "A असत्य है, R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R true, R correctly explains A",
+        "Both A and R true, R does not explain A",
+        "A true, R false",
+        "A false, R true"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "D = 1² − 4(1)(1) = −3 < 0, इसलिए वास्तविक मूल संभव नहीं हैं।",
+      "explanation": "D = 1² − 4(1)(1) = −3 < 0, इसलिए वास्तविक मूल संभव नहीं हैं।",
+      "explanationEn": "D = 1 − 4 = −3 < 0, so no real roots exist. R directly explains A."
+    },
+    {
+      "id": "mathematics10-ch4-m12",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "mathematics10-4-t1",
+      "subTopicId": "mathematics10-4-t1-s1",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): द्विघात समीकरण (x−1)² = 0 का एक ही मूल 1 माना जाता है और दूसरा मूल अस्तित्व में नहीं होता। तर्क (R): D = 0 होने पर दो समान वास्तविक मूल होते हैं।",
+      "question": "अभिकथन (A): द्विघात समीकरण (x−1)² = 0 का एक ही मूल 1 माना जाता है और दूसरा मूल अस्तित्व में नहीं होता। तर्क (R): D = 0 होने पर दो समान वास्तविक मूल होते हैं।",
+      "questionEn": "Assertion (A): (x−1)² = 0 has only one root and no second root exists. Reason (R): When D = 0, a quadratic equation has two equal real roots.",
+      "options": [
+        "A और R दोनों सत्य हैं, R सही व्याख्या है",
+        "A और R दोनों सत्य हैं, R सही व्याख्या नहीं है",
+        "A सत्य है, R असत्य है",
+        "A असत्य है, R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R true, R explains A",
+        "Both A and R true, R does not explain A",
+        "A true, R false",
+        "A false, R true"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "(x−1)² = 0 के दो समान मूल (1, 1) होते हैं; अतः A असत्य और R सत्य है।",
+      "explanation": "(x−1)² = 0 के दो समान मूल (1, 1) होते हैं; अतः A असत्य और R सत्य है।",
+      "explanationEn": "(x−1)² = 0 has two equal roots: 1 and 1. Thus A is false and R is true."
+    },
+    {
+      "id": "mathematics10-ch4-m13",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "mathematics10-4-t1",
+      "subTopicId": "mathematics10-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "case-based",
+      "q": "दो क्रमागत धनात्मक पूर्णांक ज्ञात कीजिए जिनके वर्गों का योग 365 हो।",
+      "question": "दो क्रमागत धनात्मक पूर्णांक ज्ञात कीजिए जिनके वर्गों का योग 365 हो।",
+      "questionEn": "Two consecutive positive integers have the sum of their squares equal to 365. The integers are:",
+      "options": [
+        "13, 14",
+        "12, 13",
+        "14, 15",
+        "11, 12"
+      ],
+      "optionsEn": [
+        "13, 14",
+        "12, 13",
+        "14, 15",
+        "11, 12"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "x² + (x+1)² = 365 ⇒ x² + x − 182 = 0 ⇒ (x+14)(x−13) = 0 ⇒ 13 और 14। (169 + 196 = 365 ✓)",
+      "explanation": "x² + (x+1)² = 365 ⇒ x² + x − 182 = 0 ⇒ (x+14)(x−13) = 0 ⇒ 13 और 14। (169 + 196 = 365 ✓)",
+      "explanationEn": "x² + (x+1)² = 365 ⇒ (x+14)(x−13) = 0 ⇒ 13 and 14 (169 + 196 = 365 ✓)."
+    },
+    {
+      "id": "mathematics10-ch4-m14",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "mathematics10-4-t1",
+      "subTopicId": "mathematics10-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "case-based",
+      "q": "एक आयताकार खेत का परिमाप 80 m और क्षेत्रफल 400 m² है। इसकी लंबाई और चौड़ाई होगी:",
+      "question": "एक आयताकार खेत का परिमाप 80 m और क्षेत्रफल 400 m² है। इसकी लंबाई और चौड़ाई होगी:",
+      "questionEn": "A rectangular park has perimeter 80 m and area 400 m². Its length and breadth are:",
+      "options": [
+        "25 m, 15 m",
+        "20 m, 20 m",
+        "30 m, 10 m",
+        "संभव नहीं है"
+      ],
+      "optionsEn": [
+        "25 m, 15 m",
+        "20 m, 20 m",
+        "30 m, 10 m",
+        "Not possible"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "l + b = 40 और l·b = 400 ⇒ x² − 40x + 400 = 0 ⇒ (x−20)² = 0 ⇒ 20 m, 20 m (वर्ग)।",
+      "explanation": "l + b = 40 और l·b = 400 ⇒ x² − 40x + 400 = 0 ⇒ (x−20)² = 0 ⇒ 20 m, 20 m (वर्ग)।",
+      "explanationEn": "l + b = 40, lb = 400 ⇒ (x−20)² = 0 ⇒ 20 m and 20 m."
+    },
+    {
+      "id": "mathematics10-ch4-m15",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "mathematics10-4-t1",
+      "subTopicId": "mathematics10-4-t1-s3",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "numerical",
+      "q": "यदि x² − 2√2x + 1 = 0 हो, तो समीकरण का विविक्तकर D होगा:",
+      "question": "यदि x² − 2√2x + 1 = 0 हो, तो समीकरण का विविक्तकर D होगा:",
+      "questionEn": "The discriminant D of x² − 2√2x + 1 = 0 is:",
+      "options": [
+        "0",
+        "8",
+        "4",
+        "−4"
+      ],
+      "optionsEn": [
+        "0",
+        "8",
+        "4",
+        "−4"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "D = (−2√2)² − 4(1)(1) = 8 − 4 = 4।",
+      "explanation": "D = (−2√2)² − 4(1)(1) = 8 − 4 = 4।",
+      "explanationEn": "D = (−2√2)² − 4(1)(1) = 8 − 4 = 4."
+    },
+    {
+      "id": "mathematics10-ch4-m16",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "mathematics10-4-t1",
+      "subTopicId": "mathematics10-4-t1-s1",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "समीकरण x + 1/x = 3 (x ≠ 0) को मानक द्विघात रूप में लिखने पर प्राप्त होगा:",
+      "question": "समीकरण x + 1/x = 3 (x ≠ 0) को मानक द्विघात रूप में लिखने पर प्राप्त होगा:",
+      "questionEn": "Converting x + 1/x = 3 (x ≠ 0) into standard quadratic form gives:",
+      "options": [
+        "x² + 3x + 1 = 0",
+        "x² + x − 3 = 0",
+        "x² − 3x − 1 = 0",
+        "x² − 3x + 1 = 0"
+      ],
+      "optionsEn": [
+        "x² + 3x + 1 = 0",
+        "x² + x − 3 = 0",
+        "x² − 3x − 1 = 0",
+        "x² − 3x + 1 = 0"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "x से गुणा करने पर x² + 1 = 3x ⇒ x² − 3x + 1 = 0।",
+      "explanation": "x से गुणा करने पर x² + 1 = 3x ⇒ x² − 3x + 1 = 0।",
+      "explanationEn": "Multiplying by x gives x² + 1 = 3x ⇒ x² − 3x + 1 = 0."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "mathematics10-ch4-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "द्विघात समीकरण 2x² − 3x + 5 = 0 के मूलों की प्रकृति ज्ञात कीजिए।",
+      "questionEn": "Find the nature of the roots of 2x² − 3x + 5 = 0.",
+      "answerPoints": [
+        "यहाँ a = 2, b = −3, c = 5।",
+        "विविक्तकर D = b² − 4ac = (−3)² − 4(2)(5) = 9 − 40 = −31।",
+        "चूँकि D < 0 है, अतः कोई वास्तविक मूल नहीं होगा।"
+      ],
+      "answerPointsEn": [
+        "Here a = 2, b = −3, c = 5.",
+        "D = b² − 4ac = (−3)² − 4(2)(5) = 9 − 40 = −31.",
+        "Since D < 0, the equation has no real roots."
+      ],
+      "topicId": "mathematics10-4-t2",
+      "topicCode": "4.2",
+      "subTopicId": "mathematics10-4-t2-s3"
+    },
+    {
+      "id": "mathematics10-ch4-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "द्विघाती सूत्र से समीकरण x² − 3x − 10 = 0 के मूल ज्ञात कीजिए।",
+      "questionEn": "Solve x² − 3x − 10 = 0 using the quadratic formula.",
+      "answerPoints": [
+        "a = 1, b = −3, c = −10 ⇒ D = (−3)² − 4(1)(−10) = 9 + 40 = 49।",
+        "x = (3 ± √49)/2 = (3 ± 7)/2।",
+        "अतः मूल x = 10/2 = 5 तथा x = −4/2 = −2 हैं।"
+      ],
+      "answerPointsEn": [
+        "a = 1, b = −3, c = −10 ⇒ D = 9 + 40 = 49.",
+        "x = (3 ± √49)/2 = (3 ± 7)/2.",
+        "Roots are x = 5 and x = −2."
+      ],
+      "topicId": "mathematics10-4-t1",
+      "topicCode": "4.1",
+      "subTopicId": "mathematics10-4-t1-s1"
+    },
+    {
+      "id": "mathematics10-ch4-s3",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "k का मान ज्ञात कीजिए जिसके लिए 2x² + kx + 3 = 0 के दोनों मूल बराबर हों।",
+      "questionEn": "Find k so that 2x² + kx + 3 = 0 has two equal real roots.",
+      "answerPoints": [
+        "बराबर मूलों के लिए D = b² − 4ac = 0।",
+        "k² − 4(2)(3) = 0 ⇒ k² = 24।",
+        "अतः k = ±√24 = ±2√6।"
+      ],
+      "answerPointsEn": [
+        "For equal roots, D = b² − 4ac = 0.",
+        "k² − 4(2)(3) = 0 ⇒ k² = 24.",
+        "Hence k = ±√24 = ±2√6."
+      ]
+    },
+    {
+      "id": "mathematics10-ch4-s4",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "दो ऐसी संख्याएँ ज्ञात कीजिए जिनका योग 27 और गुणनफल 182 हो।",
+      "questionEn": "Find two numbers whose sum is 27 and product is 182.",
+      "answerPoints": [
+        "माना संख्याएँ x और (27 − x) हैं। गुणनफल: x(27 − x) = 182।",
+        "x² − 27x + 182 = 0 ⇒ (x − 13)(x − 14) = 0।",
+        "अतः अभीष्ट संख्याएँ 13 और 14 हैं।"
+      ],
+      "answerPointsEn": [
+        "Let numbers be x and 27 − x. Product: x(27 − x) = 182.",
+        "x² − 27x + 182 = 0 ⇒ (x − 13)(x − 14) = 0.",
+        "Therefore the numbers are 13 and 14."
+      ]
+    },
+    {
+      "id": "mathematics10-ch4-s5",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "hard",
+      "source": "ncert",
+      "question": "गुणनखंडन विधि से हल कीजिए: √2x² + 7x + 5√2 = 0।",
+      "questionEn": "Solve by factorisation: √2x² + 7x + 5√2 = 0.",
+      "answerPoints": [
+        "गुणनफल = √2 × 5√2 = 10, योग = 7 ⇒ मध्य पद विभाजन 5x + 2x।",
+        "√2x² + 2x + 5x + 5√2 = 0 ⇒ √2x(x + √2) + 5(x + √2) = 0।",
+        "(x + √2)(√2x + 5) = 0 ⇒ x = −√2 या x = −5/√2।"
+      ],
+      "answerPointsEn": [
+        "Product = √2 × 5√2 = 10, sum = 7 ⇒ split as 2x + 5x.",
+        "√2x(x + √2) + 5(x + √2) = 0 ⇒ (x + √2)(√2x + 5) = 0.",
+        "Roots: x = −√2 and x = −5/√2."
+      ],
+      "topicId": "mathematics10-4-t2",
+      "topicCode": "4.2",
+      "subTopicId": "mathematics10-4-t2-s1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "mathematics10-ch4-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "एक रेलगाड़ी एक समान चाल से 360 km की दूरी तय करती है। यदि यह चाल 5 km/h अधिक होती, तो वह उसी यात्रा में 1 घंटा कम समय लेती। रेलगाड़ी की चाल ज्ञात कीजिए।",
+      "questionEn": "A train travels 360 km at a uniform speed. If the speed had been 5 km/h more, it would have taken 1 hour less for the same journey. Find the speed of the train.",
+      "answerPoints": [
+        "[1 अंक] माना रेलगाड़ी की चाल = x km/h। प्रारंभिक समय = 360/x घंटे।",
+        "[1 अंक] बढ़ी चाल = (x + 5) km/h; नया समय = 360/(x + 5) घंटे।",
+        "[1 अंक] प्रश्नानुसार: 360/x − 360/(x + 5) = 1 ⇒ 360(x + 5 − x) = x(x + 5)।",
+        "[1 अंक] x² + 5x − 1800 = 0 ⇒ (x + 45)(x − 40) = 0 ⇒ x = −45 या x = 40।",
+        "[1 अंक] चाल ऋणात्मक नहीं हो सकती, अतः रेलगाड़ी की चाल = 40 km/h।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Let train speed = x km/h. Initial time = 360/x h.",
+        "[1 mark] Increased speed = (x + 5) km/h; new time = 360/(x + 5) h.",
+        "[1 mark] 360/x − 360/(x + 5) = 1 ⇒ 1800 = x² + 5x.",
+        "[1 mark] x² + 5x − 1800 = 0 ⇒ (x + 45)(x − 40) = 0 ⇒ x = −45 or 40.",
+        "[1 mark] Reject negative speed; train speed = 40 km/h."
+      ]
+    },
+    {
+      "id": "mathematics10-ch4-l2",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "hard",
+      "source": "ncert",
+      "question": "समीकरण 1/(x + 4) − 1/(x − 7) = 11/30 (x ≠ −4, 7) के मूल ज्ञात कीजिए।",
+      "questionEn": "Find the roots of 1/(x + 4) − 1/(x − 7) = 11/30 (x ≠ −4, 7).",
+      "answerPoints": [
+        "[1 अंक] LCM लेने पर: [(x − 7) − (x + 4)] / [(x + 4)(x − 7)] = 11/30।",
+        "[1 अंक] −11 / (x² − 3x − 28) = 11/30 ⇒ −1 / (x² − 3x − 28) = 1/30।",
+        "[1 अंक] वज्र गुणन: x² − 3x − 28 = −30 ⇒ x² − 3x + 2 = 0।",
+        "[1 अंक] गुणनखंडन: (x − 2)(x − 1) = 0।",
+        "[1 अंक] अतः मूल x = 1 और x = 2 हैं (दोनों प्रतिबंधित मानों −4, 7 से भिन्न ✓)।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Combine LHS: [(x − 7) − (x + 4)] / [(x + 4)(x − 7)] = 11/30.",
+        "[1 mark] −11 / (x² − 3x − 28) = 11/30 ⇒ −1 / (x² − 3x − 28) = 1/30.",
+        "[1 mark] Cross-multiply: x² − 3x − 28 = −30 ⇒ x² − 3x + 2 = 0.",
+        "[1 mark] Factorise: (x − 2)(x − 1) = 0.",
+        "[1 mark] Roots are x = 1 and x = 2 (neither is −4 or 7 ✓)."
+      ]
+    },
+    {
+      "id": "mathematics10-ch4-l3",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "एक समकोण त्रिभुज की ऊँचाई इसके आधार से 7 cm कम है। यदि कर्ण 13 cm का हो, तो अन्य दो भुजाएँ ज्ञात कीजिए।",
+      "questionEn": "The altitude of a right triangle is 7 cm less than its base. If the hypotenuse is 13 cm, find the other two sides.",
+      "answerPoints": [
+        "[1 अंक] माना आधार = x cm, तो ऊँचाई = (x − 7) cm तथा कर्ण = 13 cm।",
+        "[1 अंक] पाइथागोरस प्रमेय से: x² + (x − 7)² = 13²।",
+        "[1 अंक] x² + x² − 14x + 49 = 169 ⇒ 2x² − 14x − 120 = 0 ⇒ x² − 7x − 60 = 0।",
+        "[1 अंक] (x − 12)(x + 5) = 0 ⇒ x = 12 या x = −5 (लंबाई ऋणात्मक नहीं, अतः अमान्य)।",
+        "[1 अंक] आधार = 12 cm और ऊँचाई = 12 − 7 = 5 cm। (जाँच: 5² + 12² = 25 + 144 = 169 = 13² ✓)"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Base = x cm, altitude = (x − 7) cm, hypotenuse = 13 cm.",
+        "[1 mark] Pythagoras theorem: x² + (x − 7)² = 13².",
+        "[1 mark] 2x² − 14x − 120 = 0 ⇒ x² − 7x − 60 = 0.",
+        "[1 mark] (x − 12)(x + 5) = 0 ⇒ x = 12 cm (reject −5).",
+        "[1 mark] Base = 12 cm and altitude = 5 cm (check: 5² + 12² = 169 = 13² ✓)."
+      ]
+    }
+  ],
+  "fullNotesHtml": "<div class=\"notes-enriched\">\n<h2>अध्याय 4: द्विघात समीकरण (Quadratic Equations)</h2>\n<p class=\"lead\"><strong>BSEB परीक्षा भार:</strong> 4 अंक (वस्तुनिष्ठ विविक्तकर व मूल प्रकृति + 2 अंक हल/शब्द-समस्या)। श्रीधराचार्य द्विघाती सूत्र और विविक्तकर (D = b² − 4ac) इस अध्याय की रीढ़ हैं।</p>\n\n<h3>1. मानक रूप एवं पहचान</h3>\n<div class=\"formula-box\">\n  <p><strong>मानक रूप:</strong> <code>ax² + bx + c = 0</code>, जहाँ a, b, c वास्तविक संख्याएँ हैं तथा <strong>a ≠ 0</strong>।</p>\n  <p>यदि a = 0 हो जाए, तो समीकरण रैखिक बन जाता है — द्विघात नहीं रहता।</p>\n</div>\n<p>समीकरण की जाँच करते समय (जैसे x(x+1)+8 = (x+2)(x−2)) पहले दोनों पक्षों को सरल करें; x² कट जाए तो वह द्विघात नहीं होता।</p>\n\n<h3>2. विविक्तकर (Discriminant) एवं मूलों की प्रकृति</h3>\n<div class=\"formula-box\">\n  <p><strong>विविक्तकर (D):</strong> <code>D = b² − 4ac</code></p>\n  <p><strong>द्विघाती सूत्र (श्रीधराचार्य सूत्र):</strong> <code>x = (−b ± √(b² − 4ac)) / (2a)</code></p>\n</div>\n<div class=\"diagram-box\">\n  <h4>आरेख 4.1: विविक्तकर D के तीन मान एवं मूलों की ज्यामितीय प्रकृति</h4>\n  <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 220\" role=\"img\" aria-label=\"Three discriminant cases of quadratic equations\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g transform=\"translate(15,15)\">\n    <rect x=\"0\" y=\"0\" width=\"175\" height=\"190\" rx=\"10\" fill=\"rgba(13,148,136,0.08)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <line x1=\"18\" y1=\"115\" x2=\"157\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"1.5\" opacity=\"0.7\"/>\n    <path d=\"M 35 42 Q 88 210 140 42\" fill=\"none\" stroke=\"#0d9488\" stroke-width=\"2.8\"/>\n    <circle cx=\"59\" cy=\"115\" r=\"4.5\" fill=\"#dc2626\"/>\n    <circle cx=\"116\" cy=\"115\" r=\"4.5\" fill=\"#dc2626\"/>\n    <text x=\"87\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">D &gt; 0</text>\n    <text x=\"87\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">2 भिन्न वास्तविक मूल</text>\n    <text x=\"87\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0d9488\">x = (−b ± √D) / 2a</text>\n  </g>\n  <g transform=\"translate(212,15)\">\n    <rect x=\"0\" y=\"0\" width=\"175\" height=\"190\" rx=\"10\" fill=\"rgba(217,119,6,0.08)\" stroke=\"#d97706\" stroke-width=\"1.5\"/>\n    <line x1=\"18\" y1=\"115\" x2=\"157\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"1.5\" opacity=\"0.7\"/>\n    <path d=\"M 35 42 Q 88 188 140 42\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.8\"/>\n    <circle cx=\"88\" cy=\"115\" r=\"5\" fill=\"#dc2626\"/>\n    <text x=\"87\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">D = 0</text>\n    <text x=\"87\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">2 समान वास्तविक मूल</text>\n    <text x=\"87\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#d97706\">x = −b/2a, −b/2a</text>\n  </g>\n  <g transform=\"translate(410,15)\">\n    <rect x=\"0\" y=\"0\" width=\"175\" height=\"190\" rx=\"10\" fill=\"rgba(220,38,38,0.08)\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n    <line x1=\"18\" y1=\"125\" x2=\"157\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"1.5\" opacity=\"0.7\"/>\n    <path d=\"M 38 40 Q 88 158 138 40\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.8\"/>\n    <text x=\"87\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">D &lt; 0</text>\n    <text x=\"87\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">कोई वास्तविक मूल नहीं</text>\n    <text x=\"87\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#dc2626\">X-अक्ष से कोई संपर्क नहीं</text>\n  </g>\n</svg>\n  <p class=\"caption\">D &gt; 0 ⇒ X-अक्ष पर 2 भिन्न कटान बिंदु; D = 0 ⇒ 1 स्पर्श बिंदु; D &lt; 0 ⇒ कोई वास्तविक कटान नहीं।</p>\n</div>\n\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>विविक्तकर D की स्थिति</th><th>मूलों की प्रकृति</th><th>मूलों का सूत्र</th><th>उदाहरण</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>D &gt; 0 (पूर्ण वर्ग)</td><td>दो भिन्न वास्तविक एवं परिमेय मूल</td><td>(−b ± √D)/(2a)</td><td>x² − 5x + 6 = 0 (D = 1)</td></tr>\n    <tr><td>D &gt; 0 (अपूर्ण वर्ग)</td><td>दो भिन्न वास्तविक एवं अपरिमेय मूल</td><td>(−b ± √D)/(2a)</td><td>x² − 4x + 1 = 0 (D = 12)</td></tr>\n    <tr><td>D = 0</td><td>दो बराबर (समान) वास्तविक मूल</td><td>−b/(2a), −b/(2a)</td><td>3x² − 2x + 1/3 = 0 (D = 0)</td></tr>\n    <tr><td>D &lt; 0</td><td>कोई वास्तविक मूल नहीं (काल्पनिक)</td><td>वास्तविक संख्या रेखा पर नहीं</td><td>2x² − 4x + 3 = 0 (D = −8)</td></tr>\n  </tbody>\n</table>\n\n<h3>3. मूलों से संबंधित अतिरिक्त संबंध</h3>\n<ul>\n  <li>यदि मूल α और β हों: <strong>मूलों का योग = α + β = −b/a</strong> तथा <strong>मूलों का गुणनफल = αβ = c/a</strong>।</li>\n  <li>हल करने की प्रमुख विधियाँ: (i) गुणनखंडन विधि (मध्य पद विभाजन), (ii) द्विघाती सूत्र विधि, (iii) पूर्ण वर्ग बनाने की विधि।</li>\n</ul>\n\n<h3>4. चरण-दर-चरण हल किए गए उदाहरण (Worked Numericals)</h3>\n<div class=\"example-box\">\n  <h4>उदाहरण 1: 2x² − 5x + 3 = 0 को गुणनखंडन विधि से हल कीजिए।</h4>\n  <ol>\n    <li>गुणनफल = 2 × 3 = 6 और योग = −5 ⇒ संख्याएँ −2 और −3।</li>\n    <li>2x² − 2x − 3x + 3 = 0 ⇒ 2x(x − 1) − 3(x − 1) = 0 ⇒ (2x − 3)(x − 1) = 0।</li>\n    <li>अतः मूल <strong>x = 3/2</strong> और <strong>x = 1</strong> हैं।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 2: 2x² − 4x + 3 = 0 का विविक्तकर ज्ञात कीजिए और मूलों की प्रकृति बताइए।</h4>\n  <ol>\n    <li>यहाँ a = 2, b = −4, c = 3।</li>\n    <li>D = b² − 4ac = (−4)² − 4(2)(3) = 16 − 24 = <strong>−8</strong>।</li>\n    <li>चूँकि D &lt; 0 है, अतः इस समीकरण का <strong>कोई वास्तविक मूल नहीं</strong> है।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 3: k का मान ज्ञात कीजिए जिसके लिए kx(x − 2) + 6 = 0 के दो बराबर मूल हों।</h4>\n  <ol>\n    <li>मानक रूप: kx² − 2kx + 6 = 0 (यहाँ a = k, b = −2k, c = 6)।</li>\n    <li>बराबर मूलों के लिए D = 0 ⇒ (−2k)² − 4(k)(6) = 0 ⇒ 4k² − 24k = 0।</li>\n    <li>4k(k − 6) = 0 ⇒ k = 0 या k = 6।</li>\n    <li>चूँकि k = 0 रखने पर समीकरण द्विघात नहीं रहता, अतः केवल <strong>k = 6</strong> मान्य है।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 4: एक रेलगाड़ी एक समान चाल से 360 km की दूरी तय करती है। यदि चाल 5 km/h अधिक होती तो 1 घंटा कम समय लगता। चाल ज्ञात कीजिए।</h4>\n  <ol>\n    <li>माना चाल = x km/h। प्रश्नानुसार: 360/x − 360/(x + 5) = 1।</li>\n    <li>सरल करने पर: 360(x + 5 − x) = x(x + 5) ⇒ 1800 = x² + 5x ⇒ x² + 5x − 1800 = 0।</li>\n    <li>गुणनखंडन: (x + 45)(x − 40) = 0 ⇒ x = −45 (अमान्य) या <strong>x = 40 km/h</strong>।</li>\n  </ol>\n</div>\n\n<h3>5. सामान्य परीक्षा जाल व त्रुटियाँ (Common Board Traps)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>सामान्य भ्रम / गलती</th><th>सही गणितीय तथ्य</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>b = −4 होने पर b² को −16 लिख देना</td><td>ऋणात्मक संख्या का वर्ग सदैव धनात्मक होता है: (−4)² = <strong>+16</strong>!</td></tr>\n    <tr><td>kx(x − 2) + 6 = 0 में उत्तर k = 0 और 6 दोनों लिख देना</td><td>k = 0 पर a = 0 हो जाता है (समीकरण द्विघात नहीं रहता)। अतः केवल <strong>k = 6</strong>।</td></tr>\n    <tr><td>चाल/भुजा/आयु के प्रश्न में ऋणात्मक मूल भी स्वीकार कर लेना</td><td>भौतिक राशियाँ (चाल, लंबाई, समय, आयु) ऋणात्मक नहीं होतीं — स्पष्ट रूप से \"अमान्य\" लिखकर छोड़ दें।</td></tr>\n    <tr><td>D = 0 में केवल एक मूल लिख देना</td><td>द्विघात समीकरण के सदैव 2 मूल होते हैं: समान होने पर दोनों लिखें (जैसे 1/3, 1/3)।</td></tr>\n  </tbody>\n</table>\n\n<h3>6. प्रमुख शब्दावली एवं विधि तुलना तालिका</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>हल विधि</th><th>कब सर्वोत्तम है?</th><th>मुख्य सूत्र / चरण</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>गुणनखंडन (Factorisation)</td><td>जब पूर्णांक/सरल मूल आसानी से दिखें</td><td>b को p + q में तोड़ें जहाँ pq = ac</td></tr>\n    <tr><td>द्विघाती सूत्र (Quadratic Formula)</td><td>जब मूल अपरिमेय या बड़े हों</td><td>D = b²−4ac, x = (−b ± √D)/(2a)</td></tr>\n    <tr><td>पूर्ण वर्ग बनाना (Completing Square)</td><td>जब प्रश्न विशेष रूप से इस विधि को कहे</td><td>(b/2a)² जोड़ें और घटाएँ</td></tr>\n    <tr><td>अद्वितीय जाँच (Quadratic Test)</td><td>समीकरण को सरल करने के बाद घात 2 हो</td><td>x² का गुणांक a ≠ 0 अनिवार्य</td></tr>\n  </tbody>\n</table>\n\n<h3>7. अतिरिक्त बोर्ड-स्तरीय हल किए गए उदाहरण</h3>\n<div class=\"example-box\">\n  <h4>उदाहरण 5: एक मोटर बोट जिसकी स्थिर जल में चाल 18 km/h है, 24 km धारा के प्रतिकूल जाने में अनुकूल की अपेक्षा 1 घंटा अधिक लेती है। धारा की चाल ज्ञात कीजिए।</h4>\n  <ol>\n    <li>माना धारा की चाल = x km/h। प्रतिकूल चाल = (18 − x), अनुकूल चाल = (18 + x)।</li>\n    <li>प्रश्नानुसार: 24/(18 − x) − 24/(18 + x) = 1।</li>\n    <li>24[(18 + x) − (18 − x)] = 18² − x² ⇒ 48x = 324 − x² ⇒ x² + 48x − 324 = 0।</li>\n    <li>गुणनखंडन: (x + 54)(x − 6) = 0 ⇒ x = −54 (अमान्य) या <strong>x = 6 km/h</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 6: दो वर्गों के क्षेत्रफलों का योग 468 m² है। यदि उनके परिमापों का अंतर 24 m हो, तो दोनों वर्गों की भुजाएँ ज्ञात कीजिए।</h4>\n  <ol>\n    <li>माना बड़ी भुजा = x m, छोटी भुजा = y m। परिमाप अंतर: 4x − 4y = 24 ⇒ x − y = 6 ⇒ x = y + 6।</li>\n    <li>क्षेत्रफल योग: x² + y² = 468 ⇒ (y + 6)² + y² = 468 ⇒ 2y² + 12y − 432 = 0।</li>\n    <li>2 से भाग: y² + 6y − 216 = 0 ⇒ (y + 18)(y − 12) = 0 ⇒ y = 12 m (ऋणात्मक अमान्य)।</li>\n    <li>अतः भुजाएँ <strong>12 m</strong> और <strong>18 m</strong> हैं। (जाँच: 144 + 324 = 468 m² ✓)</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 7: 3 वर्ष पूर्व रहमान की आयु का व्युत्क्रम और अब से 5 वर्ष पश्चात आयु के व्युत्क्रम का योग 1/3 है। वर्तमान आयु ज्ञात कीजिए।</h4>\n  <ol>\n    <li>माना वर्तमान आयु = x वर्ष। समीकरण: 1/(x − 3) + 1/(x + 5) = 1/3।</li>\n    <li>सरल करें: (2x + 2) / (x² + 2x − 15) = 1/3 ⇒ x² + 2x − 15 = 6x + 6 ⇒ x² − 4x − 21 = 0।</li>\n    <li>(x − 7)(x + 3) = 0 ⇒ x = −3 (अमान्य) या <strong>x = 7 वर्ष</strong>।</li>\n  </ol>\n</div>\n\n<h3>8. त्वरित सूत्र संकलन व परीक्षा चेकलिस्ट</h3>\n<ul>\n  <li>दो क्रमिक धनात्मक पूर्णांक: <code>x, x + 1</code> | दो क्रमिक सम/विषम पूर्णांक: <code>x, x + 2</code>।</li>\n  <li>यदि <code>D = b² − 4ac</code>: <strong>D &gt; 0</strong> (2 भिन्न वास्तविक मूल), <strong>D = 0</strong> (2 समान वास्तविक मूल), <strong>D &lt; 0</strong> (कोई वास्तविक मूल नहीं)।</li>\n  <li>यदि किसी द्विघात समीकरण के मूल समान हों और a = 1 हो, तो समीकरण पूर्ण वर्ग <code>(x + b/2)² = 0</code> होता है।</li>\n  <li>लेखन टिप: शब्द-समस्या में \"माना\" कथन, समीकरण निर्माण, D/गुणनखंडन, और अमान्य मूल को निरस्त करने का कारण अवश्य लिखें।</li>\n</ul>\n\n<h3>9. NCERT Exemplar स्तर के त्वरित अभ्यास प्रश्न (Quick-Solve Bank)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>समीकरण / प्रश्न</th><th>कुंजी सूत्र व चरण</th><th>अंतिम उत्तर</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>x² − 7x + 12 = 0 के मूल</td><td>(x − 3)(x − 4) = 0</td><td><strong>3, 4</strong></td></tr>\n    <tr><td>x² + 4x + 5 = 0 का विविक्तकर D</td><td>4² − 4(1)(5) = 16 − 20</td><td><strong>−4 (कोई वास्तविक मूल नहीं)</strong></td></tr>\n    <tr><td>9x² − 6x + 1 = 0 के मूल</td><td>(3x − 1)² = 0 (D = 0)</td><td><strong>1/3, 1/3</strong></td></tr>\n    <tr><td>यदि 1/2 मूल हो: x² + kx − 5/4 = 0</td><td>1/4 + k/2 − 5/4 = 0 ⇒ k/2 = 1</td><td><strong>k = 2</strong></td></tr>\n    <tr><td>x² − 16 = 0 के मूल</td><td>x² = 16 ⇒ x = ±√16</td><td><strong>+4, −4</strong></td></tr>\n  </tbody>\n</table>\n<h3>10. परीक्षा से पहले प्रमुख ध्यान बिंदु</h3>\n<ul>\n  <li><strong>मानक रूप जांच:</strong> हमेशा दाएँ पक्ष में <code>0</code> रखकर ही a, b, c का चुनाव करें।</li>\n  <li><strong>द्विघाती सूत्र में √D:</strong> यदि D एक पूर्ण वर्ग (1, 4, 9, 16, 25, 49…) हो, तो मूल परिमेय होंगे।</li>\n  <li><strong>समान मूलों की शर्त:</strong> <code>b² = 4ac</code> — यह MCQ में सीधे मान निकालने का सबसे तेज़ तरीका है।</li>\n  <li><strong>चिह्न सावधानी:</strong> <code>ax² − bx + c = 0</code> में x का गुणांक <code>−b</code> है, <code>b</code> नहीं।</li>\n</ul>\n\n<div class=\"expected-box\">\n  <h4>Expected 2027 — BSEB बोर्ड परीक्षा भार एवं फोकस</h4>\n  <ul>\n    <li><strong>अनुमानित अंक:</strong> 4–6 अंक (2 वस्तुनिष्ठ MCQ + 1 लघु या दीर्घ शब्द-समस्या)।</li>\n    <li><strong>उच्च प्राथमिकता विषय:</strong> विविक्तकर D निकालना, मूलों की प्रकृति पहचानना, बराबर मूलों के लिए k का मान, दो क्रमिक पूर्णांक / रेलगाड़ी चाल / आयताकार खेत की शब्द-समस्याएँ।</li>\n    <li><strong>लेखन टिप:</strong> द्विघाती सूत्र में हमेशा <code>±</code> चिह्न के साथ दोनों मूल स्पष्ट लिखें और शब्द-समस्या के अंत में इकाई (km/h, m, वर्ष) लगाना न भूलें।</li>\n  </ul>\n</div>\n</div>",
+  "fullNotesHtmlEn": "<div class=\"notes-enriched\">\n<h2>Chapter 4: Quadratic Equations</h2>\n<p class=\"lead\"><strong>BSEB Exam Weightage:</strong> 4 Marks (discriminant &amp; nature of roots MCQs + a 2-mark solve or word problem). The discriminant (D = b² − 4ac) and the quadratic formula are the core tools of this chapter.</p>\n\n<h3>1. Standard Form &amp; Identification</h3>\n<div class=\"formula-box\">\n  <p><strong>Standard Form:</strong> <code>ax² + bx + c = 0</code>, where a, b, c are real numbers and <strong>a ≠ 0</strong>.</p>\n  <p>If a = 0, the equation collapses to linear and is no longer quadratic.</p>\n</div>\n<p>Always simplify both sides before deciding whether an equation is quadratic; if the x² terms cancel out, it is not quadratic.</p>\n\n<h3>2. Discriminant &amp; Nature of Roots</h3>\n<div class=\"formula-box\">\n  <p><strong>Discriminant (D):</strong> <code>D = b² − 4ac</code></p>\n  <p><strong>Quadratic Formula (Sridharacharya Formula):</strong> <code>x = (−b ± √(b² − 4ac)) / (2a)</code></p>\n</div>\n<div class=\"diagram-box\">\n  <h4>Diagram 4.1: Three Cases of Discriminant D &amp; Root Geometry</h4>\n  <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 220\" role=\"img\" aria-label=\"Three discriminant cases of quadratic equations\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g transform=\"translate(15,15)\">\n    <rect x=\"0\" y=\"0\" width=\"175\" height=\"190\" rx=\"10\" fill=\"rgba(13,148,136,0.08)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <line x1=\"18\" y1=\"115\" x2=\"157\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"1.5\" opacity=\"0.7\"/>\n    <path d=\"M 35 42 Q 88 210 140 42\" fill=\"none\" stroke=\"#0d9488\" stroke-width=\"2.8\"/>\n    <circle cx=\"59\" cy=\"115\" r=\"4.5\" fill=\"#dc2626\"/>\n    <circle cx=\"116\" cy=\"115\" r=\"4.5\" fill=\"#dc2626\"/>\n    <text x=\"87\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">D &gt; 0</text>\n    <text x=\"87\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">2 भिन्न वास्तविक मूल</text>\n    <text x=\"87\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0d9488\">x = (−b ± √D) / 2a</text>\n  </g>\n  <g transform=\"translate(212,15)\">\n    <rect x=\"0\" y=\"0\" width=\"175\" height=\"190\" rx=\"10\" fill=\"rgba(217,119,6,0.08)\" stroke=\"#d97706\" stroke-width=\"1.5\"/>\n    <line x1=\"18\" y1=\"115\" x2=\"157\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"1.5\" opacity=\"0.7\"/>\n    <path d=\"M 35 42 Q 88 188 140 42\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.8\"/>\n    <circle cx=\"88\" cy=\"115\" r=\"5\" fill=\"#dc2626\"/>\n    <text x=\"87\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">D = 0</text>\n    <text x=\"87\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">2 समान वास्तविक मूल</text>\n    <text x=\"87\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#d97706\">x = −b/2a, −b/2a</text>\n  </g>\n  <g transform=\"translate(410,15)\">\n    <rect x=\"0\" y=\"0\" width=\"175\" height=\"190\" rx=\"10\" fill=\"rgba(220,38,38,0.08)\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n    <line x1=\"18\" y1=\"125\" x2=\"157\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"1.5\" opacity=\"0.7\"/>\n    <path d=\"M 38 40 Q 88 158 138 40\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.8\"/>\n    <text x=\"87\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">D &lt; 0</text>\n    <text x=\"87\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">कोई वास्तविक मूल नहीं</text>\n    <text x=\"87\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#dc2626\">X-अक्ष से कोई संपर्क नहीं</text>\n  </g>\n</svg>\n  <p class=\"caption\">D &gt; 0 ⇒ 2 distinct x-intercepts; D = 0 ⇒ touches X-axis at 1 point; D &lt; 0 ⇒ no real x-intercepts.</p>\n</div>\n\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Discriminant D</th><th>Nature of Roots</th><th>Root Formula</th><th>Example</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>D &gt; 0 (perfect square)</td><td>Two distinct real &amp; rational roots</td><td>(−b ± √D)/(2a)</td><td>x² − 5x + 6 = 0 (D = 1)</td></tr>\n    <tr><td>D &gt; 0 (not perfect square)</td><td>Two distinct real &amp; irrational roots</td><td>(−b ± √D)/(2a)</td><td>x² − 4x + 1 = 0 (D = 12)</td></tr>\n    <tr><td>D = 0</td><td>Two equal (repeated) real roots</td><td>−b/(2a), −b/(2a)</td><td>3x² − 2x + 1/3 = 0 (D = 0)</td></tr>\n    <tr><td>D &lt; 0</td><td>No real roots (imaginary)</td><td>None in ℝ</td><td>2x² − 4x + 3 = 0 (D = −8)</td></tr>\n  </tbody>\n</table>\n\n<h3>3. Additional Relations &amp; Solving Methods</h3>\n<ul>\n  <li>If roots are α and β: <strong>Sum = α + β = −b/a</strong> and <strong>Product = αβ = c/a</strong>.</li>\n  <li>Three main methods: (i) Factorisation (splitting the middle term), (ii) Quadratic formula, (iii) Completing the square.</li>\n</ul>\n\n<h3>4. Step-by-Step Worked Numericals</h3>\n<div class=\"example-box\">\n  <h4>Example 1: Solve 2x² − 5x + 3 = 0 by factorisation.</h4>\n  <ol>\n    <li>Product = 2 × 3 = 6 and sum = −5 ⇒ split into −2 and −3.</li>\n    <li>2x² − 2x − 3x + 3 = 0 ⇒ 2x(x − 1) − 3(x − 1) = 0 ⇒ (2x − 3)(x − 1) = 0.</li>\n    <li>Thus roots are <strong>x = 3/2</strong> and <strong>x = 1</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 2: Find the discriminant and nature of roots of 2x² − 4x + 3 = 0.</h4>\n  <ol>\n    <li>Here a = 2, b = −4, c = 3.</li>\n    <li>D = b² − 4ac = (−4)² − 4(2)(3) = 16 − 24 = <strong>−8</strong>.</li>\n    <li>Since D &lt; 0, the equation has <strong>no real roots</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 3: Find k so that kx(x − 2) + 6 = 0 has two equal real roots.</h4>\n  <ol>\n    <li>Expand to standard form: kx² − 2kx + 6 = 0 (a = k, b = −2k, c = 6).</li>\n    <li>Equal roots ⇒ D = 0 ⇒ (−2k)² − 4(k)(6) = 0 ⇒ 4k² − 24k = 0.</li>\n    <li>Factor: 4k(k − 6) = 0 ⇒ k = 0 or k = 6.</li>\n    <li>Since k = 0 destroys the quadratic term (a = 0), only <strong>k = 6</strong> is valid.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 4: A train travels 360 km at uniform speed. If the speed had been 5 km/h more, it would take 1 hour less. Find the speed.</h4>\n  <ol>\n    <li>Let speed = x km/h. Condition: 360/x − 360/(x + 5) = 1.</li>\n    <li>Simplify: 360(x + 5 − x) = x(x + 5) ⇒ x² + 5x − 1800 = 0.</li>\n    <li>Factorise: (x + 45)(x − 40) = 0 ⇒ x = −45 (rejected) or <strong>x = 40 km/h</strong>.</li>\n  </ol>\n</div>\n\n<h3>5. Common Board Exam Traps &amp; Mistakes</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Common Trap / Mistake</th><th>Correct Mathematical Fact</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Computing (−4)² as −16 in b² − 4ac</td><td>Square of any real number is non-negative: (−4)² = <strong>+16</strong>.</td></tr>\n    <tr><td>Accepting k = 0 in kx(x − 2) + 6 = 0</td><td>k = 0 makes a = 0 (no longer quadratic). Only <strong>k = 6</strong> is valid.</td></tr>\n    <tr><td>Keeping negative roots in speed/length problems</td><td>Physical quantities cannot be negative; explicitly reject them.</td></tr>\n    <tr><td>Writing only one root when D = 0</td><td>A quadratic always has 2 roots; write both equal values (e.g., 1/3, 1/3).</td></tr>\n  </tbody>\n</table>\n\n<h3>6. Method Comparison &amp; Quick Glossary</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Solving Method</th><th>Best Used When</th><th>Core Step / Formula</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Factorisation</td><td>Simple integer/rational roots appear quickly</td><td>Split b = p + q with pq = ac</td></tr>\n    <tr><td>Quadratic Formula</td><td>Roots are irrational or numbers are large</td><td>D = b²−4ac, x = (−b ± √D)/(2a)</td></tr>\n    <tr><td>Completing the Square</td><td>Explicitly requested by the problem</td><td>Add and subtract (b/2a)²</td></tr>\n    <tr><td>Standard Check</td><td>After simplifying both sides, degree stays 2</td><td>Leading coefficient a ≠ 0</td></tr>\n  </tbody>\n</table>\n\n<h3>7. Additional Board-Level Worked Numericals</h3>\n<div class=\"example-box\">\n  <h4>Example 5: A motorboat whose speed is 18 km/h in still water takes 1 hour more to go 24 km upstream than downstream. Find the stream speed.</h4>\n  <ol>\n    <li>Let stream speed = x km/h. Upstream = 18 − x, downstream = 18 + x.</li>\n    <li>Condition: 24/(18 − x) − 24/(18 + x) = 1.</li>\n    <li>Simplify: 48x = 324 − x² ⇒ x² + 48x − 324 = 0.</li>\n    <li>Factorise: (x + 54)(x − 6) = 0 ⇒ reject −54, so <strong>x = 6 km/h</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 6: Sum of the areas of two squares is 468 m². If the difference of their perimeters is 24 m, find their sides.</h4>\n  <ol>\n    <li>Let sides be x &gt; y. Perimeter gap: 4x − 4y = 24 ⇒ x = y + 6.</li>\n    <li>Area sum: (y + 6)² + y² = 468 ⇒ 2y² + 12y − 432 = 0 ⇒ y² + 6y − 216 = 0.</li>\n    <li>Factorise: (y + 18)(y − 12) = 0 ⇒ y = 12 m (reject negative).</li>\n    <li>Sides are <strong>12 m</strong> and <strong>18 m</strong>. (Check: 144 + 324 = 468 m² ✓)</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 7: Sum of reciprocals of Rehman's ages 3 years ago and 5 years from now is 1/3. Find his present age.</h4>\n  <ol>\n    <li>Let present age = x years. Equation: 1/(x − 3) + 1/(x + 5) = 1/3.</li>\n    <li>Simplify: (2x + 2)/(x² + 2x − 15) = 1/3 ⇒ x² − 4x − 21 = 0.</li>\n    <li>Factorise: (x − 7)(x + 3) = 0 ⇒ reject −3, so <strong>x = 7 years</strong>.</li>\n  </ol>\n</div>\n\n<h3>8. Quick Formula Cheat-Sheet &amp; Exam Checklist</h3>\n<ul>\n  <li>Consecutive integers: <code>x, x + 1</code> | Consecutive even/odd integers: <code>x, x + 2</code>.</li>\n  <li>Discriminant summary: <strong>D &gt; 0</strong> (2 distinct real), <strong>D = 0</strong> (2 equal real), <strong>D &lt; 0</strong> (no real roots).</li>\n  <li>A monic quadratic (a = 1) with equal roots is always a perfect square <code>(x + b/2)² = 0</code>.</li>\n  <li>Scoring tip: Clearly define your variable, show the simplified standard equation, solve step by step, and explicitly state why any negative root is rejected.</li>\n</ul>\n\n<h3>9. NCERT Exemplar Quick-Solve Practice Table</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Equation / Prompt</th><th>Key Step</th><th>Final Answer</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Roots of x² − 7x + 12 = 0</td><td>(x − 3)(x − 4) = 0</td><td><strong>3, 4</strong></td></tr>\n    <tr><td>Discriminant D of x² + 4x + 5 = 0</td><td>4² − 4(1)(5) = 16 − 20</td><td><strong>−4 (no real roots)</strong></td></tr>\n    <tr><td>Roots of 9x² − 6x + 1 = 0</td><td>(3x − 1)² = 0 (D = 0)</td><td><strong>1/3, 1/3</strong></td></tr>\n    <tr><td>If 1/2 is a root of x² + kx − 5/4 = 0</td><td>1/4 + k/2 − 5/4 = 0 ⇒ k/2 = 1</td><td><strong>k = 2</strong></td></tr>\n    <tr><td>Roots of x² − 16 = 0</td><td>x² = 16 ⇒ x = ±√16</td><td><strong>+4, −4</strong></td></tr>\n  </tbody>\n</table>\n<h3>10. Final Pre-Exam Reminders</h3>\n<ul>\n  <li><strong>Standard form first:</strong> Make RHS equal to <code>0</code> before identifying a, b, and c.</li>\n  <li><strong>Perfect-square discriminant:</strong> If D ∈ {1, 4, 9, 16, 25, 49…}, roots are rational.</li>\n  <li><strong>Equal roots shortcut:</strong> <code>b² = 4ac</code> solves parameter MCQs in seconds.</li>\n  <li><strong>Sign alert:</strong> Always keep the negative sign with b when applying <code>−b ± √D</code>.</li>\n  <li><strong>Zero-constant case:</strong> For <code>ax² + bx = 0</code>, factor directly as <code>x(ax + b) = 0</code> instead of using the formula — roots are instantly <code>0</code> and <code>−b/a</code>.</li>\n</ul>\n<div class=\"example-box\">\n  <h4>Bonus Quick Check: Solve 4x² − 12x + 9 = 0</h4>\n  <p>Here a = 4, b = −12, c = 9 ⇒ D = (−12)² − 4(4)(9) = 144 − 144 = 0. Since D = 0, both roots are equal: <strong>x = 12/8 = 3/2, 3/2</strong>.</p>\n</div>\n\n<div class=\"expected-box\">\n  <h4>Expected 2027 — BSEB Board Exam Weightage &amp; Focus</h4>\n  <ul>\n    <li><strong>Estimated Marks:</strong> 4–6 marks (2 objective MCQs + 1 short/long word problem).</li>\n    <li><strong>High-Priority Topics:</strong> Discriminant D calculation, nature of roots, finding k for equal roots, consecutive integer / train speed / rectangular field word problems.</li>\n    <li><strong>Scoring Tip:</strong> Always include both roots with <code>±</code> and write proper units (km/h, m, years) at the end of word problems.</li>\n  </ul>\n</div>\n</div>",
+  "unitLabelEn": "Unit II · Algebra",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-4-t1",
+      "code": "4.1",
+      "titleHi": "द्विघात समीकरण — मुख्य अवधारणाएँ",
+      "titleEn": "Quadratic Equations — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-4-t1-s1",
+          "code": "4.1.1",
+          "titleHi": "द्विघात समीकरण",
+          "titleEn": "Quadratic equation"
+        },
+        {
+          "id": "mathematics10-4-t1-s2",
+          "code": "4.1.2",
+          "titleHi": "मूल",
+          "titleEn": "Roots"
+        },
+        {
+          "id": "mathematics10-4-t1-s3",
+          "code": "4.1.3",
+          "titleHi": "विविक्तकर",
+          "titleEn": "Discriminant"
+        },
+        {
+          "id": "mathematics10-4-t1-s4",
+          "code": "4.1.4",
+          "titleHi": "द्विघात सूत्र",
+          "titleEn": "Quadratic formula"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-4-t2",
+      "code": "4.2",
+      "titleHi": "द्विघात समीकरण — प्रमुख तथ्य",
+      "titleEn": "Quadratic Equations — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-4-t2-s1",
+          "code": "4.2.1",
+          "titleHi": "गुणनखंड विधि",
+          "titleEn": "Factorisation method"
+        },
+        {
+          "id": "mathematics10-4-t2-s2",
+          "code": "4.2.2",
+          "titleHi": "पूर्ण वर्ग विधि",
+          "titleEn": "Completing the square method"
+        },
+        {
+          "id": "mathematics10-4-t2-s3",
+          "code": "4.2.3",
+          "titleHi": "मूलों की प्रकृति",
+          "titleEn": "Nature of roots"
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "title": "विविक्तकर D के तीन मान एवं मूलों की प्रकृति",
+    "titleEn": "Three Discriminant Cases & Nature of Roots",
+    "caption": "D > 0 (2 भिन्न वास्तविक मूल), D = 0 (2 समान मूल), D < 0 (कोई वास्तविक मूल नहीं)।",
+    "captionEn": "D > 0 (2 distinct real roots), D = 0 (2 equal roots), D < 0 (no real roots).",
+    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 220\" role=\"img\" aria-label=\"Three discriminant cases of quadratic equations\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g transform=\"translate(15,15)\">\n    <rect x=\"0\" y=\"0\" width=\"175\" height=\"190\" rx=\"10\" fill=\"rgba(13,148,136,0.08)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <line x1=\"18\" y1=\"115\" x2=\"157\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"1.5\" opacity=\"0.7\"/>\n    <path d=\"M 35 42 Q 88 210 140 42\" fill=\"none\" stroke=\"#0d9488\" stroke-width=\"2.8\"/>\n    <circle cx=\"59\" cy=\"115\" r=\"4.5\" fill=\"#dc2626\"/>\n    <circle cx=\"116\" cy=\"115\" r=\"4.5\" fill=\"#dc2626\"/>\n    <text x=\"87\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">D &gt; 0</text>\n    <text x=\"87\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">2 भिन्न वास्तविक मूल</text>\n    <text x=\"87\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0d9488\">x = (−b ± √D) / 2a</text>\n  </g>\n  <g transform=\"translate(212,15)\">\n    <rect x=\"0\" y=\"0\" width=\"175\" height=\"190\" rx=\"10\" fill=\"rgba(217,119,6,0.08)\" stroke=\"#d97706\" stroke-width=\"1.5\"/>\n    <line x1=\"18\" y1=\"115\" x2=\"157\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"1.5\" opacity=\"0.7\"/>\n    <path d=\"M 35 42 Q 88 188 140 42\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.8\"/>\n    <circle cx=\"88\" cy=\"115\" r=\"5\" fill=\"#dc2626\"/>\n    <text x=\"87\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">D = 0</text>\n    <text x=\"87\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">2 समान वास्तविक मूल</text>\n    <text x=\"87\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#d97706\">x = −b/2a, −b/2a</text>\n  </g>\n  <g transform=\"translate(410,15)\">\n    <rect x=\"0\" y=\"0\" width=\"175\" height=\"190\" rx=\"10\" fill=\"rgba(220,38,38,0.08)\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n    <line x1=\"18\" y1=\"125\" x2=\"157\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"1.5\" opacity=\"0.7\"/>\n    <path d=\"M 38 40 Q 88 158 138 40\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.8\"/>\n    <text x=\"87\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">D &lt; 0</text>\n    <text x=\"87\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">कोई वास्तविक मूल नहीं</text>\n    <text x=\"87\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#dc2626\">X-अक्ष से कोई संपर्क नहीं</text>\n  </g>\n</svg>"
+  },
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "math10-ch4-27m1",
+        "chapterId": 4,
+        "chapterTitle": "अध्याय 4",
+        "chapterTitleEn": "Chapter 4",
+        "topicId": "mathematics10-4-t1",
+        "subTopicId": "mathematics10-4-t1-s1",
+        "topicCode": "4.1.1",
+        "layer": 2,
+        "difficulty": "medium",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "k के किस मान के लिए समीकरण 2x² + kx + 3 = 0 के दोनों मूल बराबर होंगे?",
+        "question": "k के किस मान के लिए समीकरण 2x² + kx + 3 = 0 के दोनों मूल बराबर होंगे?",
+        "questionEn": "For which value(s) of k does 2x² + kx + 3 = 0 have two equal roots?",
+        "options": [
+          "2√6 केवल",
+          "±√6",
+          "±2√6",
+          "±4√3"
+        ],
+        "optionsEn": [
+          "2√6 only",
+          "±√6",
+          "±2√6",
+          "±4√3"
+        ],
+        "ans": 2,
+        "correctIndex": 2,
+        "exp": "D = k² − 4(2)(3) = 0 ⇒ k² = 24 ⇒ k = ±√24 = ±2√6।",
+        "explanation": "D = k² − 4(2)(3) = 0 ⇒ k² = 24 ⇒ k = ±√24 = ±2√6।",
+        "explanationEn": "D = k² − 24 = 0 ⇒ k² = 24 ⇒ k = ±2√6."
+      },
+      {
+        "id": "math10-ch4-27m2",
+        "chapterId": 4,
+        "chapterTitle": "अध्याय 4",
+        "chapterTitleEn": "Chapter 4",
+        "topicId": "mathematics10-4-t1",
+        "subTopicId": "mathematics10-4-t1-s1",
+        "topicCode": "4.1.1",
+        "layer": 2,
+        "difficulty": "hard",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "समीकरण kx(x − 2) + 6 = 0 के बराबर मूलों के लिए k का मान्य मान है:",
+        "question": "समीकरण kx(x − 2) + 6 = 0 के बराबर मूलों के लिए k का मान्य मान है:",
+        "questionEn": "The valid value of k for which kx(x − 2) + 6 = 0 has equal roots is:",
+        "options": [
+          "6 केवल",
+          "0 केवल",
+          "0 और 6",
+          "−6 केवल"
+        ],
+        "optionsEn": [
+          "6 only",
+          "0 only",
+          "0 and 6",
+          "−6 only"
+        ],
+        "ans": 0,
+        "correctIndex": 0,
+        "exp": "kx² − 2kx + 6 = 0 में D = 4k² − 24k = 0 ⇒ k = 0, 6। पर k = 0 पर समीकरण द्विघात नहीं रहता, अतः केवल 6।",
+        "explanation": "kx² − 2kx + 6 = 0 में D = 4k² − 24k = 0 ⇒ k = 0, 6। पर k = 0 पर समीकरण द्विघात नहीं रहता, अतः केवल 6।",
+        "explanationEn": "4k(k−6)=0 gives k=0 or 6, but k=0 violates a ≠ 0. So only k = 6."
+      },
+      {
+        "id": "math10-ch4-27m3",
+        "chapterId": 4,
+        "chapterTitle": "अध्याय 4",
+        "chapterTitleEn": "Chapter 4",
+        "topicId": "mathematics10-4-t1",
+        "subTopicId": "mathematics10-4-t1-s1",
+        "topicCode": "4.1.1",
+        "layer": 2,
+        "difficulty": "medium",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "questionType": "case-based",
+        "q": "दो क्रमागत धनात्मक पूर्णांक ज्ञात कीजिए जिनके वर्गों का योग 365 हो।",
+        "question": "दो क्रमागत धनात्मक पूर्णांक ज्ञात कीजिए जिनके वर्गों का योग 365 हो।",
+        "questionEn": "Two consecutive positive integers have the sum of their squares equal to 365. The integers are:",
+        "options": [
+          "13, 14",
+          "12, 13",
+          "14, 15",
+          "11, 12"
+        ],
+        "optionsEn": [
+          "13, 14",
+          "12, 13",
+          "14, 15",
+          "11, 12"
+        ],
+        "ans": 0,
+        "correctIndex": 0,
+        "exp": "x² + (x+1)² = 365 ⇒ x² + x − 182 = 0 ⇒ (x+14)(x−13) = 0 ⇒ 13 और 14। (169 + 196 = 365 ✓)",
+        "explanation": "x² + (x+1)² = 365 ⇒ x² + x − 182 = 0 ⇒ (x+14)(x−13) = 0 ⇒ 13 और 14। (169 + 196 = 365 ✓)",
+        "explanationEn": "x² + (x+1)² = 365 ⇒ (x+14)(x−13) = 0 ⇒ 13 and 14 (169 + 196 = 365 ✓)."
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "math10-ch4-27s1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "difficulty": "medium",
+        "source": "ncert",
+        "question": "k का मान ज्ञात कीजिए जिसके लिए 2x² + kx + 3 = 0 के दोनों मूल बराबर हों।",
+        "questionEn": "Find k so that 2x² + kx + 3 = 0 has two equal real roots.",
+        "answerPoints": [
+          "बराबर मूलों के लिए D = b² − 4ac = 0।",
+          "k² − 4(2)(3) = 0 ⇒ k² = 24।",
+          "अतः k = ±√24 = ±2√6।"
+        ],
+        "answerPointsEn": [
+          "For equal roots, D = b² − 4ac = 0.",
+          "k² − 4(2)(3) = 0 ⇒ k² = 24.",
+          "Hence k = ±√24 = ±2√6."
+        ]
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "math10-ch4-27l1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "difficulty": "medium",
+        "source": "ncert",
+        "question": "एक रेलगाड़ी एक समान चाल से 360 km की दूरी तय करती है। यदि यह चाल 5 km/h अधिक होती, तो वह उसी यात्रा में 1 घंटा कम समय लेती। रेलगाड़ी की चाल ज्ञात कीजिए।",
+        "questionEn": "A train travels 360 km at a uniform speed. If the speed had been 5 km/h more, it would have taken 1 hour less for the same journey. Find the speed of the train.",
+        "answerPoints": [
+          "[1 अंक] माना रेलगाड़ी की चाल = x km/h। प्रारंभिक समय = 360/x घंटे।",
+          "[1 अंक] बढ़ी चाल = (x + 5) km/h; नया समय = 360/(x + 5) घंटे।",
+          "[1 अंक] प्रश्नानुसार: 360/x − 360/(x + 5) = 1 ⇒ 360(x + 5 − x) = x(x + 5)।",
+          "[1 अंक] x² + 5x − 1800 = 0 ⇒ (x + 45)(x − 40) = 0 ⇒ x = −45 या x = 40।",
+          "[1 अंक] चाल ऋणात्मक नहीं हो सकती, अतः रेलगाड़ी की चाल = 40 km/h।"
+        ],
+        "answerPointsEn": [
+          "[1 mark] Let train speed = x km/h. Initial time = 360/x h.",
+          "[1 mark] Increased speed = (x + 5) km/h; new time = 360/(x + 5) h.",
+          "[1 mark] 360/x − 360/(x + 5) = 1 ⇒ 1800 = x² + 5x.",
+          "[1 mark] x² + 5x − 1800 = 0 ⇒ (x + 45)(x − 40) = 0 ⇒ x = −45 or 40.",
+          "[1 mark] Reject negative speed; train speed = 40 km/h."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,2199 @@
+{
+  "subjectId": "chemistry7",
+  "totalMcqs": 65,
+  "mcqs": [
+    {
+      "id": "chemistry7-pb1",
+      "chapterId": 1,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry7-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "धागा बनाने योग्य लंबी पतली संरचना को क्या कहते हैं?",
+      "questionEn": "What is a long thin strand suitable for making yarn called?",
+      "options": [
+        "रेशा",
+        "सूत",
+        "कपड़ा",
+        "करघा"
+      ],
+      "optionsEn": [
+        "रेशा",
+        "सूत",
+        "कपड़ा",
+        "करघा"
+      ],
+      "correctIndex": 0,
+      "explanation": "रेशा वह लंबी पतली संरचना है जिससे धागा (सूत) बनाया जाता है।",
+      "explanationEn": "A fibre is the long thin strand from which yarn is made.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb2",
+      "chapterId": 1,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry7-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "प्राकृतिक और संश्लेषित रेशों के बारे में सही कथन है —",
+      "questionEn": "Which statement about natural and synthetic fibres is correct?",
+      "options": [
+        "प्राकृतिक रेशे प्रकृति से मिलते हैं; संश्लेषित रेशे मनुष्य बनाता है",
+        "दोनों प्रकृति से मिलते हैं",
+        "दोनों कारखाने में बनते हैं",
+        "प्राकृतिक रेशे हमेशा कृत्रिम होते हैं"
+      ],
+      "optionsEn": [
+        "प्राकृतिक रेशे प्रकृति से मिलते हैं; संश्लेषित रेशे मनुष्य बनाता है",
+        "दोनों प्रकृति से मिलते हैं",
+        "दोनों कारखाने में बनते हैं",
+        "प्राकृतिक रेशे हमेशा कृत्रिम होते हैं"
+      ],
+      "correctIndex": 0,
+      "explanation": "कपास-ऊन प्राकृतिक हैं, जबकि नाइलॉन-पॉलिएस्टर कृत्रिम बनाए जाते हैं।",
+      "explanationEn": "Cotton and wool are natural, while nylon and polyester are man-made.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry7-pb3",
+      "chapterId": 1,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry7-1-t3",
+      "topicCode": "1.3.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "संश्लेषित रेशे का उदाहरण है —",
+      "questionEn": "An example of a synthetic fibre is —",
+      "options": [
+        "नाइलॉन",
+        "कपास",
+        "ऊन",
+        "रेशम"
+      ],
+      "optionsEn": [
+        "नाइलॉन",
+        "कपास",
+        "ऊन",
+        "रेशम"
+      ],
+      "correctIndex": 0,
+      "explanation": "नाइलॉन रासायनिक विधि से बनाया गया संश्लेषित रेशा है।",
+      "explanationEn": "Nylon is a synthetic fibre made by chemical processes.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb4",
+      "chapterId": 1,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry7-1-t4",
+      "topicCode": "1.4.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कपास और जूट किस वर्ग के रेशे हैं?",
+      "questionEn": "Cotton and jute belong to which class of fibres?",
+      "options": [
+        "पौधा रेशे",
+        "जन्तु रेशे",
+        "खनिज रेशे",
+        "संश्लेषित रेशे"
+      ],
+      "optionsEn": [
+        "पौधा रेशे",
+        "जन्तु रेशे",
+        "खनिज रेशे",
+        "संश्लेषित रेशे"
+      ],
+      "correctIndex": 0,
+      "explanation": "कपास फल से और जूट तने से मिलता है — दोनों पौधा रेशे हैं।",
+      "explanationEn": "Cotton comes from the fruit and jute from the stem — both are plant fibres.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb5",
+      "chapterId": 1,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry7-1-t5",
+      "topicCode": "1.5.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसान चरखे पर रेशों को ऐंठकर लंबा धागा बनाता है। यह क्रिया है —",
+      "questionEn": "A farmer twists fibres on a charkha into long yarn. This is —",
+      "options": [
+        "कताई",
+        "बुनाई",
+        "बुनना",
+        "धुलाई"
+      ],
+      "optionsEn": [
+        "कताई",
+        "बुनाई",
+        "बुनना",
+        "धुलाई"
+      ],
+      "correctIndex": 0,
+      "explanation": "रेशों से सूत बनाने की क्रिया कताई है।",
+      "explanationEn": "Making yarn from fibres is spinning.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry7-pb6",
+      "chapterId": 1,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry7-1-t6",
+      "topicCode": "1.6.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "करघे पर ताना-बाना गूँथकर कपड़ा बनाने को कहते हैं —",
+      "questionEn": "Weaving cloth on a loom by interlacing warp and weft is called —",
+      "options": [
+        "बुनाई",
+        "कताई",
+        "गिनिंग",
+        "रेटिंग"
+      ],
+      "optionsEn": [
+        "बुनाई",
+        "कताई",
+        "गिनिंग",
+        "रेटिंग"
+      ],
+      "correctIndex": 0,
+      "explanation": "करघे पर बुनकर कपड़ा बनाने की विधि बुनाई है।",
+      "explanationEn": "Making cloth on a loom is weaving.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb7",
+      "chapterId": 1,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry7-1-t7",
+      "topicCode": "1.7.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "ऊन और रेशम के बारे में सही कथन है —",
+      "questionEn": "Which statement about wool and silk is correct?",
+      "options": [
+        "दोनों जन्तु रेशे हैं",
+        "दोनों पौधा रेशे हैं",
+        "दोनों संश्लेषित हैं",
+        "दोनों खनिज हैं"
+      ],
+      "optionsEn": [
+        "दोनों जन्तु रेशे हैं",
+        "दोनों पौधा रेशे हैं",
+        "दोनों संश्लेषित हैं",
+        "दोनों खनिज हैं"
+      ],
+      "correctIndex": 0,
+      "explanation": "ऊन भेड़ के बालों से और रेशम रेशम के कीड़े से मिलता है।",
+      "explanationEn": "Wool comes from sheep hair and silk from silkworms — both are animal fibres.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry7-pb8",
+      "chapterId": 1,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry7-1-t8",
+      "topicCode": "1.8.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "स्वेटर में फंदे फँसाकर कपड़ा बनाने की विधि कहलाती है —",
+      "questionEn": "Making fabric by interlocking loops, as in sweaters, is called —",
+      "options": [
+        "बुनना (निटिंग)",
+        "बुनाई",
+        "कताई",
+        "ओसाई"
+      ],
+      "optionsEn": [
+        "बुनना (निटिंग)",
+        "बुनाई",
+        "कताई",
+        "ओसाई"
+      ],
+      "correctIndex": 0,
+      "explanation": "धागे के फंदे फँसाने से बना कपड़ा बुनना कहलाता है।",
+      "explanationEn": "Fabric made by interlocking loops is knitted fabric.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb9",
+      "chapterId": 1,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry7-1-t9",
+      "topicCode": "1.9.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कपास के रेशों को बीजों से अलग करना कहलाता है —",
+      "questionEn": "Separating cotton fibres from seeds is called —",
+      "options": [
+        "गिनिंग",
+        "कताई",
+        "बुनाई",
+        "रेटिंग"
+      ],
+      "optionsEn": [
+        "गिनिंग",
+        "कताई",
+        "बुनाई",
+        "रेटिंग"
+      ],
+      "correctIndex": 0,
+      "explanation": "बीजों से रेशे अलग करने की क्रिया गिनिंग है।",
+      "explanationEn": "Separating fibres from seeds is ginning.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb10",
+      "chapterId": 1,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry7-1-t10",
+      "topicCode": "1.10.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): कपास मुलायम वस्त्रों के लिए उपयुक्त है। कारण (R): कपास के रेशे मुलायम और पानी सोखने वाले होते हैं।",
+      "questionEn": "Assertion (A): Cotton is suitable for soft clothes. Reason (R): Cotton fibres are soft and absorb water.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "मुलायम और सोखने का गुण ही कपास को उपयुक्त बनाता है।",
+      "explanationEn": "Softness and absorbency make cotton suitable.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry7-pb11",
+      "chapterId": 1,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry7-1-t11",
+      "topicCode": "1.11.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "जूट जन्तु रेशा है",
+        "कपास पौधा रेशा है",
+        "रेशम जन्तु रेशा है",
+        "नाइलॉन संश्लेषित रेशा है"
+      ],
+      "optionsEn": [
+        "जूट जन्तु रेशा है",
+        "कपास पौधा रेशा है",
+        "रेशम जन्तु रेशा है",
+        "नाइलॉन संश्लेषित रेशा है"
+      ],
+      "correctIndex": 0,
+      "explanation": "जूट पौधे के तने से मिलता है, इसलिए जन्तु रेशा कथन गलत है।",
+      "explanationEn": "Jute comes from a plant stem, so calling it an animal fibre is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb12",
+      "chapterId": 1,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry7-1-t12",
+      "topicCode": "1.12.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "दर्जी सूती कपड़ा खरीदता है क्योंकि गर्मी में वह पसीना सोखता है। कपास का यह गुण दर्शाता है —",
+      "questionEn": "A tailor buys cotton cloth because it absorbs sweat in summer. This shows cotton is —",
+      "options": [
+        "जल सोखने वाला",
+        "जलरोधी",
+        "चुंबकीय",
+        "भारी"
+      ],
+      "optionsEn": [
+        "जल सोखने वाला",
+        "जलरोधी",
+        "चुंबकीय",
+        "भारी"
+      ],
+      "correctIndex": 0,
+      "explanation": "कपास पानी सोखता है, इसलिए गर्मी में आरामदायक है।",
+      "explanationEn": "Cotton absorbs water, so it is comfortable in summer.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry7-pb13",
+      "chapterId": 1,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry7-1-t13",
+      "topicCode": "1.13.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "रेटिंग (रेटिंग प्रक्रिया) किस रेशे के लिए आवश्यक है?",
+      "questionEn": "Retting is necessary for which fibre?",
+      "options": [
+        "जूट के तने से रेशे अलग करने के लिए",
+        "कपास के बीज अलग करने के लिए",
+        "ऊन धोने के लिए",
+        "रेशम उबालने के लिए"
+      ],
+      "optionsEn": [
+        "जूट के तने से रेशे अलग करने के लिए",
+        "कपास के बीज अलग करने के लिए",
+        "ऊन धोने के लिए",
+        "रेशम उबालने के लिए"
+      ],
+      "correctIndex": 0,
+      "explanation": "जूट के तने को पानी में सड़ाकर रेशे अलग करने को रेटिंग कहते हैं।",
+      "explanationEn": "Soaking jute stems in water to separate fibres is retting.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry7-pb14",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry7-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "नींबू और सिरके का खट्टा स्वाद किस गुण के कारण होता है?",
+      "questionEn": "The sour taste of lemon and vinegar is due to —",
+      "options": [
+        "अम्लीय गुण",
+        "क्षारीय गुण",
+        "लवणीय गुण",
+        "मीठा गुण"
+      ],
+      "optionsEn": [
+        "अम्लीय गुण",
+        "क्षारीय गुण",
+        "लवणीय गुण",
+        "मीठा गुण"
+      ],
+      "correctIndex": 0,
+      "explanation": "खट्टा स्वाद अम्लों की पहचान है।",
+      "explanationEn": "Sour taste is a characteristic of acids.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb15",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry7-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "साबुन का चिकना स्पर्श और कड़वा स्वाद किसे दर्शाता है?",
+      "questionEn": "The soapy touch and bitter taste of soap indicate —",
+      "options": [
+        "क्षारक",
+        "अम्ल",
+        "लवण",
+        "उदासीन पदार्थ"
+      ],
+      "optionsEn": [
+        "क्षारक",
+        "अम्ल",
+        "लवण",
+        "उदासीन पदार्थ"
+      ],
+      "correctIndex": 0,
+      "explanation": "कड़वा स्वाद और साबुन जैसा स्पर्श क्षारकों की पहचान है।",
+      "explanationEn": "Bitter taste and soapy touch identify bases.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb16",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry7-2-t3",
+      "topicCode": "2.3.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अम्ल और क्षारक के बारे में सही कथन है —",
+      "questionEn": "Which statement about acids and bases is correct?",
+      "options": [
+        "अम्ल लाल लिटमस को नीला नहीं, क्षारक लाल लिटमस को नीला करता है",
+        "अम्ल नीले लिटमस को लाल करता है",
+        "क्षारक नीले लिटमस को लाल करता है",
+        "दोनों का कोई प्रभाव नहीं"
+      ],
+      "optionsEn": [
+        "अम्ल लाल लिटमस को नीला नहीं, क्षारक लाल लिटमस को नीला करता है",
+        "अम्ल नीले लिटमस को लाल करता है",
+        "क्षारक नीले लिटमस को लाल करता है",
+        "दोनों का कोई प्रभाव नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "अम्ल नीले लिटमस को लाल और क्षारक लाल लिटमस को नीला करता है।",
+      "explanationEn": "Acids turn blue litmus red and bases turn red litmus blue.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry7-pb17",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry7-2-t4",
+      "topicCode": "2.4.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अम्ल और क्षारक की अभिक्रिया से क्या बनता है?",
+      "questionEn": "What is formed when an acid reacts with a base?",
+      "options": [
+        "लवण और जल",
+        "केवल जल",
+        "केवल गैस",
+        "केवल अवक्षेप"
+      ],
+      "optionsEn": [
+        "लवण और जल",
+        "केवल जल",
+        "केवल गैस",
+        "केवल अवक्षेप"
+      ],
+      "correctIndex": 0,
+      "explanation": "उदासीनीकरण में लवण और जल बनते हैं, जैसे HCl + NaOH से NaCl + H2O।",
+      "explanationEn": "Neutralisation forms salt and water, e.g. HCl + NaOH gives NaCl + H2O.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb18",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry7-2-t5",
+      "topicCode": "2.5.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "मधुमक्खी के डंक का दर्द कम करने के लिए बेकिंग सोडा जैसी क्षारक चीज़ लगाते हैं क्योंकि —",
+      "questionEn": "Baking soda, a base, is applied to a bee sting because —",
+      "options": [
+        "डंक का अम्ल उदासीन हो जाता है",
+        "डंक जम जाता है",
+        "त्वचा ठंडी हो जाती है",
+        "रंग बदलता है"
+      ],
+      "optionsEn": [
+        "डंक का अम्ल उदासीन हो जाता है",
+        "डंक जम जाता है",
+        "त्वचा ठंडी हो जाती है",
+        "रंग बदलता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "मधुमक्खी का डंक अम्लीय होता है; क्षारक उसे उदासीन करता है।",
+      "explanationEn": "A bee sting is acidic; a base neutralises it.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry7-pb19",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry7-2-t6",
+      "topicCode": "2.6.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "हल्दी सूचक क्षारक के संपर्क में किस रंग की हो जाती है?",
+      "questionEn": "As an indicator, turmeric with a base becomes —",
+      "options": [
+        "लाल",
+        "हरी",
+        "नीली",
+        "कोई रंग नहीं"
+      ],
+      "optionsEn": [
+        "लाल",
+        "हरी",
+        "नीली",
+        "कोई रंग नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "हल्दी क्षारक में लाल हो जाती है, अम्ल में रंग नहीं बदलता।",
+      "explanationEn": "Turmeric turns red with a base and shows no change with an acid.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb20",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry7-2-t7",
+      "topicCode": "2.7.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "लिटमस सूचक के बारे में सही कथन है —",
+      "questionEn": "Which statement about litmus is correct?",
+      "options": [
+        "यह पौधों से प्राप्त प्राकृतिक सूचक है",
+        "यह केवल अम्ल में हरा होता है",
+        "यह धातु है",
+        "यह हमेशा रंगहीन रहता है"
+      ],
+      "optionsEn": [
+        "यह पौधों से प्राप्त प्राकृतिक सूचक है",
+        "यह केवल अम्ल में हरा होता है",
+        "यह धातु है",
+        "यह हमेशा रंगहीन रहता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "लिटमस काई (लाइकेन) से प्राप्त प्राकृतिक सूचक है।",
+      "explanationEn": "Litmus is a natural indicator obtained from lichen.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry7-pb21",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry7-2-t8",
+      "topicCode": "2.8.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "खाना पचाने में पेट का अम्ल अधिक होने पर कौन-सी दवा ली जाती है?",
+      "questionEn": "When stomach acid is excessive, which medicine is taken?",
+      "options": [
+        "अम्लनाशक (एंटासिड)",
+        "केवल चीनी",
+        "केवल नमक",
+        "शुद्ध अम्ल"
+      ],
+      "optionsEn": [
+        "अम्लनाशक (एंटासिड)",
+        "केवल चीनी",
+        "केवल नमक",
+        "शुद्ध अम्ल"
+      ],
+      "correctIndex": 0,
+      "explanation": "एंटासिड क्षारक होता है जो अतिरिक्त अम्ल को उदासीन करता है।",
+      "explanationEn": "An antacid is a base that neutralises excess acid.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb22",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry7-2-t9",
+      "topicCode": "2.9.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अभिकथन (A): अम्ल और क्षारक मिलाने पर मिश्रण उदासीन हो सकता है। कारण (R): अम्ल-क्षारक अभिक्रिया से लवण और जल बनते हैं।",
+      "questionEn": "Assertion (A): Mixing an acid and a base can make the mixture neutral. Reason (R): Acid-base reaction forms salt and water.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "उदासीनीकरण से लवण-जल बनते हैं और मिश्रण उदासीन होता है।",
+      "explanationEn": "Neutralisation forms salt and water and the mixture becomes neutral.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry7-pb23",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry7-2-t10",
+      "topicCode": "2.10.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "क्षारक कड़वे होते हैं",
+        "सभी क्षारक जल में घुलनशील होते हैं",
+        "क्षारक साबुन जैसे चिकने लगते हैं",
+        "नींबू अम्लीय है"
+      ],
+      "optionsEn": [
+        "क्षारक कड़वे होते हैं",
+        "सभी क्षारक जल में घुलनशील होते हैं",
+        "क्षारक साबुन जैसे चिकने लगते हैं",
+        "नींबू अम्लीय है"
+      ],
+      "correctIndex": 1,
+      "explanation": "सभी क्षारक घुलनशील नहीं होते; कुछ अघुलनशील होते हैं, इसलिए कथन गलत है।",
+      "explanationEn": "Not all bases are soluble; some are insoluble, so the statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb24",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry7-2-t11",
+      "topicCode": "2.11.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसान खेत में अधिक अम्लीय मिट्टी को सुधारने के लिए चूना मिलाता है। चूना है —",
+      "questionEn": "A farmer mixes lime in overly acidic soil. Lime is —",
+      "options": [
+        "क्षारक",
+        "अम्ल",
+        "लवण",
+        "उदासीन"
+      ],
+      "optionsEn": [
+        "क्षारक",
+        "अम्ल",
+        "लवण",
+        "उदासीन"
+      ],
+      "correctIndex": 0,
+      "explanation": "चूना क्षारीय है और मिट्टी के अम्ल को उदासीन करता है।",
+      "explanationEn": "Lime is alkaline and neutralises soil acidity.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry7-pb25",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry7-2-t12",
+      "topicCode": "2.12.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "साधारण नमक (NaCl) किस वर्ग का पदार्थ है?",
+      "questionEn": "Common salt (NaCl) belongs to which class of substances?",
+      "options": [
+        "लवण",
+        "अम्ल",
+        "क्षारक",
+        "धातु"
+      ],
+      "optionsEn": [
+        "लवण",
+        "अम्ल",
+        "क्षारक",
+        "धातु"
+      ],
+      "correctIndex": 0,
+      "explanation": "NaCl लवण है जो उदासीनीकरण से बनता है।",
+      "explanationEn": "NaCl is a salt formed by neutralisation.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry7-pb26",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry7-2-t13",
+      "topicCode": "2.13.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "दही खट्टा होने का कारण है —",
+      "questionEn": "Curd turns sour because of —",
+      "options": [
+        "लैक्टिक अम्ल का बनना",
+        "क्षारक का बनना",
+        "लवण का बनना",
+        "केवल रंग बदलना"
+      ],
+      "optionsEn": [
+        "लैक्टिक अम्ल का बनना",
+        "क्षारक का बनना",
+        "लवण का बनना",
+        "केवल रंग बदलना"
+      ],
+      "correctIndex": 0,
+      "explanation": "दही में जीवाणुओं से लैक्टिक अम्ल बनता है।",
+      "explanationEn": "Lactic acid is formed in curd by bacteria.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb27",
+      "chapterId": 3,
+      "chapterTitle": "भौतिक एवं रासायनिक परिवर्तन",
+      "chapterTitleEn": "Physical and Chemical Changes",
+      "topicId": "chemistry7-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "बर्फ का पिघलना किस प्रकार का परिवर्तन है?",
+      "questionEn": "Melting of ice is which type of change?",
+      "options": [
+        "भौतिक परिवर्तन",
+        "रासायनिक परिवर्तन",
+        "दहन",
+        "संक्षारण"
+      ],
+      "optionsEn": [
+        "भौतिक परिवर्तन",
+        "रासायनिक परिवर्तन",
+        "दहन",
+        "संक्षारण"
+      ],
+      "correctIndex": 0,
+      "explanation": "पिघलने पर केवल अवस्था बदलती है, नया पदार्थ नहीं बनता — भौतिक परिवर्तन।",
+      "explanationEn": "Only the state changes and no new substance forms — a physical change.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb28",
+      "chapterId": 3,
+      "chapterTitle": "भौतिक एवं रासायनिक परिवर्तन",
+      "chapterTitleEn": "Physical and Chemical Changes",
+      "topicId": "chemistry7-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "लोहे पर जंग लगना किस प्रकार का परिवर्तन है?",
+      "questionEn": "Rusting of iron is which type of change?",
+      "options": [
+        "रासायनिक परिवर्तन",
+        "भौतिक परिवर्तन",
+        "केवल आकार बदलना",
+        "कोई परिवर्तन नहीं"
+      ],
+      "optionsEn": [
+        "रासायनिक परिवर्तन",
+        "भौतिक परिवर्तन",
+        "केवल आकार बदलना",
+        "कोई परिवर्तन नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "जंग नया पदार्थ है, इसलिए रासायनिक परिवर्तन है।",
+      "explanationEn": "Rust is a new substance, so it is a chemical change.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb29",
+      "chapterId": 3,
+      "chapterTitle": "भौतिक एवं रासायनिक परिवर्तन",
+      "chapterTitleEn": "Physical and Chemical Changes",
+      "topicId": "chemistry7-3-t3",
+      "topicCode": "3.3.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "भौतिक और रासायनिक परिवर्तन के बारे में सही कथन है —",
+      "questionEn": "Which statement about physical and chemical changes is correct?",
+      "options": [
+        "रासायनिक परिवर्तन में नया पदार्थ बनता है",
+        "भौतिक परिवर्तन में नया पदार्थ बनता है",
+        "दोनों में नया पदार्थ बनता है",
+        "दोनों में कोई परिवर्तन नहीं"
+      ],
+      "optionsEn": [
+        "रासायनिक परिवर्तन में नया पदार्थ बनता है",
+        "भौतिक परिवर्तन में नया पदार्थ बनता है",
+        "दोनों में नया पदार्थ बनता है",
+        "दोनों में कोई परिवर्तन नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "रासायनिक परिवर्तन में नए गुणों वाला पदार्थ बनता है।",
+      "explanationEn": "A new substance with new properties forms in a chemical change.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry7-pb30",
+      "chapterId": 3,
+      "chapterTitle": "भौतिक एवं रासायनिक परिवर्तन",
+      "chapterTitleEn": "Physical and Chemical Changes",
+      "topicId": "chemistry7-3-t4",
+      "topicCode": "3.4.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "मैग्नीशियम रिबन जलने पर सफ़ेद राख और तेज़ प्रकाश देता है। यह दर्शाता है —",
+      "questionEn": "Burning magnesium ribbon gives white ash and bright light. This shows —",
+      "options": [
+        "रासायनिक परिवर्तन हो रहा है",
+        "केवल गर्म हो रहा है",
+        "कोई परिवर्तन नहीं",
+        "केवल पिघल रहा है"
+      ],
+      "optionsEn": [
+        "रासायनिक परिवर्तन हो रहा है",
+        "केवल गर्म हो रहा है",
+        "कोई परिवर्तन नहीं",
+        "केवल पिघल रहा है"
+      ],
+      "correctIndex": 0,
+      "explanation": "नई सफ़ेद राख (मैग्नीशियम ऑक्साइड) बनना नए पदार्थ का प्रमाण है।",
+      "explanationEn": "Formation of white ash (magnesium oxide) proves a new substance.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry7-pb31",
+      "chapterId": 3,
+      "chapterTitle": "भौतिक एवं रासायनिक परिवर्तन",
+      "chapterTitleEn": "Physical and Chemical Changes",
+      "topicId": "chemistry7-3-t5",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "नमक का पानी में घुलना है —",
+      "questionEn": "Dissolving salt in water is —",
+      "options": [
+        "भौतिक परिवर्तन",
+        "रासायनिक परिवर्तन",
+        "दहन",
+        "जंग लगना"
+      ],
+      "optionsEn": [
+        "भौतिक परिवर्तन",
+        "रासायनिक परिवर्तन",
+        "दहन",
+        "जंग लगना"
+      ],
+      "correctIndex": 0,
+      "explanation": "वाष्पीकरण से नमक वापस मिल सकता है — भौतिक परिवर्तन।",
+      "explanationEn": "Salt can be recovered by evaporation — a physical change.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb32",
+      "chapterId": 3,
+      "chapterTitle": "भौतिक एवं रासायनिक परिवर्तन",
+      "chapterTitleEn": "Physical and Chemical Changes",
+      "topicId": "chemistry7-3-t6",
+      "topicCode": "3.6.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कागज़ का फाड़ना और जलना —",
+      "questionEn": "Tearing paper and burning paper —",
+      "options": [
+        "फाड़ना भौतिक, जलना रासायनिक है",
+        "दोनों भौतिक हैं",
+        "दोनों रासायनिक हैं",
+        "दोनों उत्क्रमणीय हैं"
+      ],
+      "optionsEn": [
+        "फाड़ना भौतिक, जलना रासायनिक है",
+        "दोनों भौतिक हैं",
+        "दोनों रासायनिक हैं",
+        "दोनों उत्क्रमणीय हैं"
+      ],
+      "correctIndex": 0,
+      "explanation": "फाड़ने से आकार बदलता है; जलने से राख नया पदार्थ है।",
+      "explanationEn": "Tearing changes size; burning forms ash, a new substance.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry7-pb33",
+      "chapterId": 3,
+      "chapterTitle": "भौतिक एवं रासायनिक परिवर्तन",
+      "chapterTitleEn": "Physical and Chemical Changes",
+      "topicId": "chemistry7-3-t7",
+      "topicCode": "3.7.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "भोजन का पचना किस प्रकार का परिवर्तन है?",
+      "questionEn": "Digestion of food is which type of change?",
+      "options": [
+        "रासायनिक परिवर्तन",
+        "भौतिक परिवर्तन",
+        "केवल चबाना",
+        "कोई परिवर्तन नहीं"
+      ],
+      "optionsEn": [
+        "रासायनिक परिवर्तन",
+        "भौतिक परिवर्तन",
+        "केवल चबाना",
+        "कोई परिवर्तन नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "पाचन में एंज़ाइमों से नए पदार्थ बनते हैं — रासायनिक परिवर्तन।",
+      "explanationEn": "Enzymes form new substances during digestion — a chemical change.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb34",
+      "chapterId": 3,
+      "chapterTitle": "भौतिक एवं रासायनिक परिवर्तन",
+      "chapterTitleEn": "Physical and Chemical Changes",
+      "topicId": "chemistry7-3-t8",
+      "topicCode": "3.8.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अभिकथन (A): बर्फ पिघलना भौतिक परिवर्तन है। कारण (R): कोई नया पदार्थ नहीं बनता, केवल अवस्था बदलती है।",
+      "questionEn": "Assertion (A): Melting of ice is a physical change. Reason (R): No new substance forms, only the state changes.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "नया पदार्थ न बनना ही भौतिक परिवर्तन की पहचान है।",
+      "explanationEn": "Absence of a new substance identifies a physical change.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry7-pb35",
+      "chapterId": 3,
+      "chapterTitle": "भौतिक एवं रासायनिक परिवर्तन",
+      "chapterTitleEn": "Physical and Chemical Changes",
+      "topicId": "chemistry7-3-t9",
+      "topicCode": "3.9.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "सभी भौतिक परिवर्तन हमेशा उत्क्रमणीय होते हैं",
+        "रसायन परिवर्तन में गैस बुलबुले बन सकते हैं",
+        "जंग लगना रासायनिक है",
+        "मोम पिघलना भौतिक है"
+      ],
+      "optionsEn": [
+        "सभी भौतिक परिवर्तन हमेशा उत्क्रमणीय होते हैं",
+        "रसायन परिवर्तन में गैस बुलबुले बन सकते हैं",
+        "जंग लगना रासायनिक है",
+        "मोम पिघलना भौतिक है"
+      ],
+      "correctIndex": 0,
+      "explanation": "कुछ भौतिक परिवर्तन (जैसे काँच टूटना) आसानी से उत्क्रमित नहीं होते; कथन गलत है।",
+      "explanationEn": "Some physical changes (like breaking glass) are not easily reversible; the statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb36",
+      "chapterId": 3,
+      "chapterTitle": "भौतिक एवं रासायनिक परिवर्तन",
+      "chapterTitleEn": "Physical and Chemical Changes",
+      "topicId": "chemistry7-3-t10",
+      "topicCode": "3.10.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "आटा गूँथकर रोटी सेंकी जाती है। इसमें कौन-सा परिवर्तन रासायनिक है?",
+      "questionEn": "Dough is kneaded and bread is baked. Which change is chemical?",
+      "options": [
+        "रोटी का पकना (नया स्वाद-गंध)",
+        "आटा गूँथना",
+        "लोई बनाना",
+        "बेलना"
+      ],
+      "optionsEn": [
+        "रोटी का पकना (नया स्वाद-गंध)",
+        "आटा गूँथना",
+        "लोई बनाना",
+        "बेलना"
+      ],
+      "correctIndex": 0,
+      "explanation": "पकने पर नया पदार्थ बनता है; गूँथना-बेलना केवल आकार बदलता है।",
+      "explanationEn": "Baking forms a new substance; kneading and rolling only change shape.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry7-pb37",
+      "chapterId": 3,
+      "chapterTitle": "भौतिक एवं रासायनिक परिवर्तन",
+      "chapterTitleEn": "Physical and Chemical Changes",
+      "topicId": "chemistry7-3-t11",
+      "topicCode": "3.11.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "उत्क्रमणीय परिवर्तन का उदाहरण है —",
+      "questionEn": "An example of a reversible change is —",
+      "options": [
+        "पानी का जमकर बर्फ बनना",
+        "लकड़ी का जलना",
+        "दूध का दही बनना",
+        "लोहे पर जंग लगना"
+      ],
+      "optionsEn": [
+        "पानी का जमकर बर्फ बनना",
+        "लकड़ी का जलना",
+        "दूध का दही बनना",
+        "लोहे पर जंग लगना"
+      ],
+      "correctIndex": 0,
+      "explanation": "बर्फ-पानी में परिवर्तन दोनों दिशाओं में संभव है।",
+      "explanationEn": "The ice-water change can occur in both directions.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb38",
+      "chapterId": 3,
+      "chapterTitle": "भौतिक एवं रासायनिक परिवर्तन",
+      "chapterTitleEn": "Physical and Chemical Changes",
+      "topicId": "chemistry7-3-t12",
+      "topicCode": "3.12.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "रासायनिक परिवर्तन के संकेतों के बारे में सही कथन है —",
+      "questionEn": "Which statement about signs of a chemical change is correct?",
+      "options": [
+        "रंग, गंध, गैस या ताप बदलना संकेत हो सकता है",
+        "केवल आकार बदलना ही संकेत है",
+        "कोई संकेत नहीं होता",
+        "केवल पिघलना संकेत है"
+      ],
+      "optionsEn": [
+        "रंग, गंध, गैस या ताप बदलना संकेत हो सकता है",
+        "केवल आकार बदलना ही संकेत है",
+        "कोई संकेत नहीं होता",
+        "केवल पिघलना संकेत है"
+      ],
+      "correctIndex": 0,
+      "explanation": "रंग-गंध बदलना, गैस बनना, अवक्षेप या ताप बदलाव रासायनिक परिवर्तन के संकेत हैं।",
+      "explanationEn": "Colour/s smell change, gas, precipitate or temperature change are signs of a chemical change.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry7-pb39",
+      "chapterId": 3,
+      "chapterTitle": "भौतिक एवं रासायनिक परिवर्तन",
+      "chapterTitleEn": "Physical and Chemical Changes",
+      "topicId": "chemistry7-3-t13",
+      "topicCode": "3.13.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अनुत्क्रमणीय परिवर्तन का उदाहरण है —",
+      "questionEn": "An example of an irreversible change is —",
+      "options": [
+        "कागज़ का जलकर राख होना",
+        "बर्फ का पिघलना",
+        "पानी का उबलना",
+        "नमक का घुलना"
+      ],
+      "optionsEn": [
+        "कागज़ का जलकर राख होना",
+        "बर्फ का पिघलना",
+        "पानी का उबलना",
+        "नमक का घुलना"
+      ],
+      "correctIndex": 0,
+      "explanation": "राख से कागज़ वापस नहीं बनता — अनुत्क्रमणीय परिवर्तन।",
+      "explanationEn": "Paper cannot be recovered from ash — an irreversible change.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb40",
+      "chapterId": 4,
+      "chapterTitle": "जल — एक बहुमूल्य संसाधन",
+      "chapterTitleEn": "Water: A Precious Resource",
+      "topicId": "chemistry7-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "पृथ्वी पर उपलब्ध जल का सबसे बड़ा स्रोत है —",
+      "questionEn": "The largest source of water on Earth is —",
+      "options": [
+        "समुद्र",
+        "नदियाँ",
+        "झीलें",
+        "कुएँ"
+      ],
+      "optionsEn": [
+        "समुद्र",
+        "नदियाँ",
+        "झीलें",
+        "कुएँ"
+      ],
+      "correctIndex": 0,
+      "explanation": "समुद्री जल पृथ्वी के जल का सबसे बड़ा भाग है।",
+      "explanationEn": "Seawater forms the largest part of Earth's water.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb41",
+      "chapterId": 4,
+      "chapterTitle": "जल — एक बहुमूल्य संसाधन",
+      "chapterTitleEn": "Water: A Precious Resource",
+      "topicId": "chemistry7-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "जल चक्र के चरणों का सही क्रम है —",
+      "questionEn": "The correct order of water cycle steps is —",
+      "options": [
+        "वाष्पन → संघनन → वर्षण",
+        "वर्षण → वाष्पन → संघनन",
+        "संघनन → वाष्पन → वर्षण",
+        "छनाई → वाष्पन → वर्षण"
+      ],
+      "optionsEn": [
+        "वाष्पन → संघनन → वर्षण",
+        "वर्षण → वाष्पन → संघनन",
+        "संघनन → वाष्पन → वर्षण",
+        "छनाई → वाष्पन → वर्षण"
+      ],
+      "correctIndex": 0,
+      "explanation": "पानी वाष्पित होकर बादल बनता है और वर्षा से लौटता है।",
+      "explanationEn": "Water evaporates, condenses into clouds and returns as rain.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry7-pb42",
+      "chapterId": 4,
+      "chapterTitle": "जल — एक बहुमूल्य संसाधन",
+      "chapterTitleEn": "Water: A Precious Resource",
+      "topicId": "chemistry7-4-t3",
+      "topicCode": "4.3.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "भूमि के नीचे जल संचित करने वाली परत कहलाती है —",
+      "questionEn": "The layer below ground storing water is called —",
+      "options": [
+        "जलभृत (एक्वीफर)",
+        "वाष्प",
+        "बादल",
+        "नदी"
+      ],
+      "optionsEn": [
+        "जलभृत (एक्वीफर)",
+        "वाष्प",
+        "बादल",
+        "नदी"
+      ],
+      "correctIndex": 0,
+      "explanation": "सरंध्र चट्टान/रेत की परत जलभृत कहलाती है।",
+      "explanationEn": "A porous rock or sand layer storing water is an aquifer.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb43",
+      "chapterId": 4,
+      "chapterTitle": "जल — एक बहुमूल्य संसाधन",
+      "chapterTitleEn": "Water: A Precious Resource",
+      "topicId": "chemistry7-4-t4",
+      "topicCode": "4.4.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "गर्मियों में तालाब सूखने और कुएँ का जल स्तर घटने का मुख्य प्राकृतिक कारण है —",
+      "questionEn": "In summer ponds dry up and well levels fall mainly because of —",
+      "options": [
+        "अधिक वाष्पन और कम वर्षा",
+        "केवल प्रदूषण",
+        "बर्फ जमना",
+        "बादल बनना"
+      ],
+      "optionsEn": [
+        "अधिक वाष्पन और कम वर्षा",
+        "केवल प्रदूषण",
+        "बर्फ जमना",
+        "बादल बनना"
+      ],
+      "correctIndex": 0,
+      "explanation": "अधिक वाष्पन और कम वर्षा से जल स्तर घटता है।",
+      "explanationEn": "High evaporation and low rainfall lower water levels.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry7-pb44",
+      "chapterId": 4,
+      "chapterTitle": "जल — एक बहुमूल्य संसाधन",
+      "chapterTitleEn": "Water: A Precious Resource",
+      "topicId": "chemistry7-4-t5",
+      "topicCode": "4.5.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "भौम जल का स्तर किनसे प्राप्त होता है?",
+      "questionEn": "Groundwater level is obtained from —",
+      "options": [
+        "कुओं और नलकूपों में जल स्तर से",
+        "समुद्र से",
+        "बादलों से",
+        "बर्फ से"
+      ],
+      "optionsEn": [
+        "कुओं और नलकूपों में जल स्तर से",
+        "समुद्र से",
+        "बादलों से",
+        "बर्फ से"
+      ],
+      "correctIndex": 0,
+      "explanation": "कुओं में पानी की गहराई से भौम जल की जानकारी मिलती है।",
+      "explanationEn": "Water depth in wells indicates groundwater level.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb45",
+      "chapterId": 4,
+      "chapterTitle": "जल — एक बहुमूल्य संसाधन",
+      "chapterTitleEn": "Water: A Precious Resource",
+      "topicId": "chemistry7-4-t6",
+      "topicCode": "4.6.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "वाष्पोत्सर्जन (ट्रांसपिरेशन) के बारे में सही कथन है —",
+      "questionEn": "Which statement about transpiration is correct?",
+      "options": [
+        "पौधों के पत्तों से जलवाष्प निकलना",
+        "पानी का जमना",
+        "बादल बनना",
+        "वर्षा होना"
+      ],
+      "optionsEn": [
+        "पौधों के पत्तों से जलवाष्प निकलना",
+        "पानी का जमना",
+        "बादल बनना",
+        "वर्षा होना"
+      ],
+      "correctIndex": 0,
+      "explanation": "पत्तियों के रंध्रों से जलवाष्प निकलना वाष्पोत्सर्जन है।",
+      "explanationEn": "Loss of water vapour through leaf pores is transpiration.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry7-pb46",
+      "chapterId": 4,
+      "chapterTitle": "जल — एक बहुमूल्य संसाधन",
+      "chapterTitleEn": "Water: A Precious Resource",
+      "topicId": "chemistry7-4-t7",
+      "topicCode": "4.7.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "वर्षा जल संचयन का मुख्य लाभ है —",
+      "questionEn": "The main benefit of rainwater harvesting is —",
+      "options": [
+        "भौम जल स्तर बढ़ाना",
+        "प्रदूषण बढ़ाना",
+        "जल बर्बाद करना",
+        "बाढ़ लाना"
+      ],
+      "optionsEn": [
+        "भौम जल स्तर बढ़ाना",
+        "प्रदूषण बढ़ाना",
+        "जल बर्बाद करना",
+        "बाढ़ लाना"
+      ],
+      "correctIndex": 0,
+      "explanation": "वर्षा जल को भूमि में पहुँचाने से भौम जल बढ़ता है।",
+      "explanationEn": "Directing rainwater into the ground raises groundwater.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb47",
+      "chapterId": 4,
+      "chapterTitle": "जल — एक बहुमूल्य संसाधन",
+      "chapterTitleEn": "Water: A Precious Resource",
+      "topicId": "chemistry7-4-t8",
+      "topicCode": "4.8.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): बूँद-बूँद सिंचाई से जल बचता है। कारण (R): पानी सीधे पौधे की जड़ तक जाता है, बहता नहीं।",
+      "questionEn": "Assertion (A): Drip irrigation saves water. Reason (R): Water reaches roots directly without flowing away.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "जड़ तक सीधी आपूर्ति से व्यर्थ और वाष्पन कम होता है।",
+      "explanationEn": "Direct supply to roots reduces wastage and evaporation.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry7-pb48",
+      "chapterId": 4,
+      "chapterTitle": "जल — एक बहुमूल्य संसाधन",
+      "chapterTitleEn": "Water: A Precious Resource",
+      "topicId": "chemistry7-4-t9",
+      "topicCode": "4.9.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "पृथ्वी का सारा जल पीने योग्य है",
+        "वर्षा जल चक्र का भाग है",
+        "भौगोलिक क्षेत्रों में जल की कमी बढ़ रही है",
+        "जल का संरक्षण आवश्यक है"
+      ],
+      "optionsEn": [
+        "पृथ्वी का सारा जल पीने योग्य है",
+        "वर्षा जल चक्र का भाग है",
+        "भौगोलिक क्षेत्रों में जल की कमी बढ़ रही है",
+        "जल का संरक्षण आवश्यक है"
+      ],
+      "correctIndex": 0,
+      "explanation": "समुद्री जल खारा है और सीधे पीने योग्य नहीं; कथन गलत है।",
+      "explanationEn": "Seawater is saline and not directly drinkable; the statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb49",
+      "chapterId": 4,
+      "chapterTitle": "जल — एक बहुमूल्य संसाधन",
+      "chapterTitleEn": "Water: A Precious Resource",
+      "topicId": "chemistry7-4-t10",
+      "topicCode": "4.10.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "किसान खेत की मेड़बंदी और गड्ढों से वर्षा जल रोकता है। इसका उद्देश्य है —",
+      "questionEn": "A farmer bunds fields and digs pits to hold rainwater. The purpose is —",
+      "options": [
+        "वर्षा जल संचयन और कटाव रोकना",
+        "जल बहाना",
+        "मिट्टी सुखाना",
+        "फसल जलाना"
+      ],
+      "optionsEn": [
+        "वर्षा जल संचयन और कटाव रोकना",
+        "जल बहाना",
+        "मिट्टी सुखाना",
+        "फसल जलाना"
+      ],
+      "correctIndex": 0,
+      "explanation": "वर्षा जल रोकने से संचयन होता है और मिट्टी का कटाव घटता है।",
+      "explanationEn": "Holding rainwater helps harvesting and reduces soil erosion.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry7-pb50",
+      "chapterId": 4,
+      "chapterTitle": "जल — एक बहुमूल्य संसाधन",
+      "chapterTitleEn": "Water: A Precious Resource",
+      "topicId": "chemistry7-4-t11",
+      "topicCode": "4.11.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "सूखा पड़ने का मुख्य कारण है —",
+      "questionEn": "The main cause of drought is —",
+      "options": [
+        "लंबे समय तक वर्षा न होना",
+        "अधिक वर्षा",
+        "बर्फबारी",
+        "बादल बनना"
+      ],
+      "optionsEn": [
+        "लंबे समय तक वर्षा न होना",
+        "अधिक वर्षा",
+        "बर्फबारी",
+        "बादल बनना"
+      ],
+      "correctIndex": 0,
+      "explanation": "लंबी अवधि बिना वर्षा से सूखा पड़ता है।",
+      "explanationEn": "A long period without rain causes drought.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb51",
+      "chapterId": 4,
+      "chapterTitle": "जल — एक बहुमूल्य संसाधन",
+      "chapterTitleEn": "Water: A Precious Resource",
+      "topicId": "chemistry7-4-t12",
+      "topicCode": "4.12.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "जल की कमी के मानव-जनित कारणों के बारे में सही कथन है —",
+      "questionEn": "Which statement about human causes of water scarcity is correct?",
+      "options": [
+        "अधिक दोहन और प्रदूषण से कमी बढ़ती है",
+        "केवल वर्षा कम होना",
+        "बादल न बनना",
+        "पेड़ कटना ही एकमात्र कारण"
+      ],
+      "optionsEn": [
+        "अधिक दोहन और प्रदूषण से कमी बढ़ती है",
+        "केवल वर्षा कम होना",
+        "बादल न बनना",
+        "पेड़ कटना ही एकमात्र कारण"
+      ],
+      "correctIndex": 0,
+      "explanation": "अधिक उपयोग, रिसाव और प्रदूषण से उपलब्ध स्वच्छ जल घटता है।",
+      "explanationEn": "Overuse, leakage and pollution reduce available clean water.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry7-pb52",
+      "chapterId": 4,
+      "chapterTitle": "जल — एक बहुमूल्य संसाधन",
+      "chapterTitleEn": "Water: A Precious Resource",
+      "topicId": "chemistry7-4-t13",
+      "topicCode": "4.13.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "नल का रिसाव ठीक करना क्यों आवश्यक है?",
+      "questionEn": "Why must a leaking tap be repaired?",
+      "options": [
+        "जल व्यर्थ बहने से बचाने के लिए",
+        "रंग बदलने के लिए",
+        "गंध के लिए",
+        "कोई कारण नहीं"
+      ],
+      "optionsEn": [
+        "जल व्यर्थ बहने से बचाने के लिए",
+        "रंग बदलने के लिए",
+        "गंध के लिए",
+        "कोई कारण नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "रिसाव से प्रतिदिन बहुत जल व्यर्थ होता है।",
+      "explanationEn": "A leak wastes a lot of water every day.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb53",
+      "chapterId": 5,
+      "chapterTitle": "अपशिष्ट जल की कहानी",
+      "chapterTitleEn": "Wastewater Story",
+      "topicId": "chemistry7-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "घर और कारखानों से निकलने वाला गंदा जल कहलाता है —",
+      "questionEn": "Dirty water from homes and factories is called —",
+      "options": [
+        "अपशिष्ट जल",
+        "वर्षा जल",
+        "भौम जल",
+        "पीने का जल"
+      ],
+      "optionsEn": [
+        "अपशिष्ट जल",
+        "वर्षा जल",
+        "भौम जल",
+        "पीने का जल"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रयुक्त और प्रदूषित जल अपशिष्ट जल है।",
+      "explanationEn": "Used and polluted water is wastewater.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb54",
+      "chapterId": 5,
+      "chapterTitle": "अपशिष्ट जल की कहानी",
+      "chapterTitleEn": "Wastewater Story",
+      "topicId": "chemistry7-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अपशिष्ट जल उपचार के पहले चरण के बारे में सही कथन है —",
+      "questionEn": "Which statement about the first step of wastewater treatment is correct?",
+      "options": [
+        "बड़ी वस्तुएँ और कचरा अलग किया जाता है",
+        "केवल क्लोरीन मिलाया जाता है",
+        "केवल उबाला जाता है",
+        "केवल ठंडा किया जाता है"
+      ],
+      "optionsEn": [
+        "बड़ी वस्तुएँ और कचरा अलग किया जाता है",
+        "केवल क्लोरीन मिलाया जाता है",
+        "केवल उबाला जाता है",
+        "केवल ठंडा किया जाता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "छलनी (स्क्रीनिंग) से प्लास्टिक, कागज़ आदि बड़े कचरे अलग होते हैं।",
+      "explanationEn": "Screening removes large debris like plastic and paper.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry7-pb55",
+      "chapterId": 5,
+      "chapterTitle": "अपशिष्ट जल की कहानी",
+      "chapterTitleEn": "Wastewater Story",
+      "topicId": "chemistry7-5-t3",
+      "topicCode": "5.3.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "तलछटन टंकी में अपशिष्ट जल रखने पर नीचे क्या बैठता है?",
+      "questionEn": "In a settling tank, what settles down from wastewater?",
+      "options": [
+        "मिट्टी और कीचड़ (स्लज)",
+        "साफ़ पानी",
+        "केवल गैस",
+        "केवल नमक"
+      ],
+      "optionsEn": [
+        "मिट्टी और कीचड़ (स्लज)",
+        "साफ़ पानी",
+        "केवल गैस",
+        "केवल नमक"
+      ],
+      "correctIndex": 0,
+      "explanation": "भारी कण नीचे बैठकर स्लज बनाते हैं।",
+      "explanationEn": "Heavy particles settle down forming sludge.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb56",
+      "chapterId": 5,
+      "chapterTitle": "अपशिष्ट जल की कहानी",
+      "chapterTitleEn": "Wastewater Story",
+      "topicId": "chemistry7-5-t4",
+      "topicCode": "5.4.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "उपचार के बाद जल को कीटाणुरहित करने के लिए प्रायः मिलाया जाता है —",
+      "questionEn": "After treatment, water is disinfected usually by adding —",
+      "options": [
+        "क्लोरीन",
+        "नमक",
+        "चीनी",
+        "रंग"
+      ],
+      "optionsEn": [
+        "क्लोरीन",
+        "नमक",
+        "चीनी",
+        "रंग"
+      ],
+      "correctIndex": 0,
+      "explanation": "क्लोरीन जीवाणुओं को मारकर जल को अधिक सुरक्षित बनाता है।",
+      "explanationEn": "Chlorine kills bacteria and makes water safer.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry7-pb57",
+      "chapterId": 5,
+      "chapterTitle": "अपशिष्ट जल की कहानी",
+      "chapterTitleEn": "Wastewater Story",
+      "topicId": "chemistry7-5-t5",
+      "topicCode": "5.5.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "विभिन्न वाहिनियों से अपशिष्ट जल ले जाने वाली बड़ी नालियाँ कहलाती हैं —",
+      "questionEn": "Large drains carrying wastewater from many channels are —",
+      "options": [
+        "सीवर",
+        "तालाब",
+        "कुएँ",
+        "बाँध"
+      ],
+      "optionsEn": [
+        "सीवर",
+        "तालाब",
+        "कुएँ",
+        "बाँध"
+      ],
+      "correctIndex": 0,
+      "explanation": "सीवर अपशिष्ट जल को उपचार संयंत्र तक ले जाती है।",
+      "explanationEn": "Sewers carry wastewater to treatment plants.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb58",
+      "chapterId": 5,
+      "chapterTitle": "अपशिष्ट जल की कहानी",
+      "chapterTitleEn": "Wastewater Story",
+      "topicId": "chemistry7-5-t6",
+      "topicCode": "5.6.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "वीजित्र/कीचड़ (स्लज) के बारे में सही कथन है —",
+      "questionEn": "Which statement about sludge is correct?",
+      "options": [
+        "यह तलछटन में नीचे जमा मिट्टी-कार्बनिक कचरा है",
+        "यह साफ़ पीने का जल है",
+        "यह केवल गैस है",
+        "यह वर्षा जल है"
+      ],
+      "optionsEn": [
+        "यह तलछटन में नीचे जमा मिट्टी-कार्बनिक कचरा है",
+        "यह साफ़ पीने का जल है",
+        "यह केवल गैस है",
+        "यह वर्षा जल है"
+      ],
+      "correctIndex": 0,
+      "explanation": "स्लज नीचे बैठा गाढ़ा कचरा है जिसका पृथक् उपयोग/निपटान होता है।",
+      "explanationEn": "Sludge is thick waste settled at the bottom, handled separately.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry7-pb59",
+      "chapterId": 5,
+      "chapterTitle": "अपशिष्ट जल की कहानी",
+      "chapterTitleEn": "Wastewater Story",
+      "topicId": "chemistry7-5-t7",
+      "topicCode": "5.7.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "सेप्टिक टंकी में मुख्य क्रिया है —",
+      "questionEn": "The main process in a septic tank is —",
+      "options": [
+        "जीवाणुओं द्वारा कार्बनिक पदार्थ का विघटन",
+        "केवल छानना",
+        "केवल उबालना",
+        "केवल ठंडा करना"
+      ],
+      "optionsEn": [
+        "जीवाणुओं द्वारा कार्बनिक पदार्थ का विघटन",
+        "केवल छानना",
+        "केवल उबालना",
+        "केवल ठंडा करना"
+      ],
+      "correctIndex": 0,
+      "explanation": "अवायुजीवी जीवाणु मल को सड़ाकर सरल पदार्थों में बदलते हैं।",
+      "explanationEn": "Anaerobic bacteria decompose sewage into simpler substances.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb60",
+      "chapterId": 5,
+      "chapterTitle": "अपशिष्ट जल की कहानी",
+      "chapterTitleEn": "Wastewater Story",
+      "topicId": "chemistry7-5-t8",
+      "topicCode": "5.8.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): अपशिष्ट जल को नदियों में सीधे नहीं छोड़ना चाहिए। कारण (R): इसमें हानिकारक कीटाणु और रसायन जलीय जीवन को नुकसान पहुँचाते हैं।",
+      "questionEn": "Assertion (A): Wastewater should not be discharged directly into rivers. Reason (R): It contains harmful germs and chemicals harming aquatic life.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "अनुपचारित अपशिष्ट जल जल को प्रदूषित करता है।",
+      "explanationEn": "Untreated wastewater pollutes water.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry7-pb61",
+      "chapterId": 5,
+      "chapterTitle": "अपशिष्ट जल की कहानी",
+      "chapterTitleEn": "Wastewater Story",
+      "topicId": "chemistry7-5-t9",
+      "topicCode": "5.9.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "अपशिष्ट जल को बिना उपचार पीने के लिए उपयोग करना चाहिए",
+        "नालियों में कचरा नहीं फेंकना चाहिए",
+        "क्लोरीन से कीटाणु मरते हैं",
+        "सोख्ता गड्ढा जल छानने में सहायक है"
+      ],
+      "optionsEn": [
+        "अपशिष्ट जल को बिना उपचार पीने के लिए उपयोग करना चाहिए",
+        "नालियों में कचरा नहीं फेंकना चाहिए",
+        "क्लोरीन से कीटाणु मरते हैं",
+        "सोख्ता गड्ढा जल छानने में सहायक है"
+      ],
+      "correctIndex": 0,
+      "explanation": "अनुपचारित अपशिष्ट जल पीने योग्य नहीं होता; कथन गलत है।",
+      "explanationEn": "Untreated wastewater is not drinkable; the statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb62",
+      "chapterId": 5,
+      "chapterTitle": "अपशिष्ट जल की कहानी",
+      "chapterTitleEn": "Wastewater Story",
+      "topicId": "chemistry7-5-t10",
+      "topicCode": "5.10.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "स्कूल के नाले में प्लास्टिक डालने पर वह उपचार संयंत्र में अटक जाता है। सही आदत है —",
+      "questionEn": "Plastic thrown into a school drain blocks the treatment plant. The correct habit is —",
+      "options": [
+        "कचरा कूड़ेदान में डालना",
+        "नाले में फेंकना",
+        "नदी में बहाना",
+        "जलाना"
+      ],
+      "optionsEn": [
+        "कचरा कूड़ेदान में डालना",
+        "नाले में फेंकना",
+        "नदी में बहाना",
+        "जलाना"
+      ],
+      "correctIndex": 0,
+      "explanation": "ठोस कचरा नालियों में नहीं डालना चाहिए, वरना अवरोध होता है।",
+      "explanationEn": "Solid waste should not be put into drains as it causes blockage.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry7-pb63",
+      "chapterId": 5,
+      "chapterTitle": "अपशिष्ट जल की कहानी",
+      "chapterTitleEn": "Wastewater Story",
+      "topicId": "chemistry7-5-t11",
+      "topicCode": "5.11.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "वाहितमल उपचार में वायु प्रवाहित करने का उद्देश्य है —",
+      "questionEn": "In sewage treatment, bubbling air is done to —",
+      "options": [
+        "जीवाणुओं को ऑक्सीजन देकर कार्बनिक पदार्थ सड़ाने में सहायता",
+        "पानी रंगना",
+        "पानी ठंडा करना",
+        "नमक घोलना"
+      ],
+      "optionsEn": [
+        "जीवाणुओं को ऑक्सीजन देकर कार्बनिक पदार्थ सड़ाने में सहायता",
+        "पानी रंगना",
+        "पानी ठंडा करना",
+        "नमक घोलना"
+      ],
+      "correctIndex": 0,
+      "explanation": "वायुजीवी जीवाणु ऑक्सीजन पाकर कार्बनिक प्रदूषक विघटित करते हैं।",
+      "explanationEn": "Aerobic bacteria use oxygen to decompose organic pollutants.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry7-pb64",
+      "chapterId": 5,
+      "chapterTitle": "अपशिष्ट जल की कहानी",
+      "chapterTitleEn": "Wastewater Story",
+      "topicId": "chemistry7-5-t12",
+      "topicCode": "5.12.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "स्पष्ट जल (क्लेरीफाइड वॉटर) किस चरण के बाद मिलता है?",
+      "questionEn": "Clarified water is obtained after which step?",
+      "options": [
+        "छनाई और तलछटन के बाद",
+        "केवल स्क्रीनिंग के बाद",
+        "केवल क्लोरीन के बाद",
+        "केवल उबालने के बाद"
+      ],
+      "optionsEn": [
+        "छनाई और तलछटन के बाद",
+        "केवल स्क्रीनिंग के बाद",
+        "केवल क्लोरीन के बाद",
+        "केवल उबालने के बाद"
+      ],
+      "correctIndex": 0,
+      "explanation": "कण और स्लज हटने के बाद जल अधिक स्पष्ट हो जाता है।",
+      "explanationEn": "After particles and sludge are removed, water becomes clearer.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry7-pb65",
+      "chapterId": 5,
+      "chapterTitle": "अपशिष्ट जल की कहानी",
+      "chapterTitleEn": "Wastewater Story",
+      "topicId": "chemistry7-5-t13",
+      "topicCode": "5.13.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अपशिष्ट जल से फैलने वाले रोगों से बचाव का सही उपाय है —",
+      "questionEn": "A correct way to prevent diseases from wastewater is —",
+      "options": [
+        "जल का उचित उपचार और स्वच्छता",
+        "नाले का पानी पीना",
+        "कचरा नाले में डालना",
+        "हाथ न धोना"
+      ],
+      "optionsEn": [
+        "जल का उचित उपचार और स्वच्छता",
+        "नाले का पानी पीना",
+        "कचरा नाले में डालना",
+        "हाथ न धोना"
+      ],
+      "correctIndex": 0,
+      "explanation": "उपचारित जल और स्वच्छता से रोग प्रसार रुकता है।",
+      "explanationEn": "Treated water and sanitation prevent disease spread.",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "chemistry7-pb-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "कपास से कपड़ा बनने के प्रमुख चरणों को क्रम में उदाहरण सहित लिखिए।",
+      "questionEn": "Write in order the main steps from cotton to cloth with examples.",
+      "answerPoints": [
+        "कपास चुनकर गिनिंग से बीज अलग होते हैं।",
+        "कताई से रेशों का सूत बनता है।",
+        "बुनाई (करघा) या बुनने से कपड़ा बनता है।"
+      ],
+      "answerPointsEn": [
+        "Cotton fibres are separated from seeds by ginning.",
+        "Yarn is spun from fibres.",
+        "Cloth is made by weaving on a loom or by knitting."
+      ]
+    },
+    {
+      "id": "chemistry7-pb-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "मधुमक्खी के डंक, पेट की अधिक अम्लता और अम्लीय मिट्टी — इन तीनों में क्षारक से उपचार क्यों उपयोगी है?",
+      "questionEn": "Why is base treatment useful in bee sting, excess stomach acid and acidic soil?",
+      "answerPoints": [
+        "मधुमक्खी का डंक अम्लीय (फॉर्मिक अम्ल) है; बेकिंग सोडा उसे उदासीन करता है।",
+        "पेट का अतिरिक्त अम्ल एंटासिड क्षारक से उदासीन होता है।",
+        "अम्लीय मिट्टी में चूना (क्षारक) मिलाकर उदासीन किया जाता है।"
+      ],
+      "answerPointsEn": [
+        "Bee sting is acidic (formic acid); baking soda neutralises it.",
+        "Excess stomach acid is neutralised by antacid bases.",
+        "Acidic soil is neutralised by adding lime (a base)."
+      ]
+    },
+    {
+      "id": "chemistry7-pb-s3",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "भौतिक और रासायनिक परिवर्तन में अंतर उदाहरण सहित स्पष्ट कीजिए।",
+      "questionEn": "Distinguish physical and chemical changes with examples.",
+      "answerPoints": [
+        "भौतिक: नया पदार्थ नहीं बनता — बर्फ पिघलना, नमक घुलना।",
+        "रासायनिक: नया पदार्थ बनता है — लोहे पर जंग, भोजन पकना।",
+        "भौतिक प्रायः उत्क्रमणीय; रासायनिक प्रायः अनुत्क्रमणीय।"
+      ],
+      "answerPointsEn": [
+        "Physical: no new substance — ice melting, salt dissolving.",
+        "Chemical: a new substance forms — rusting, cooking food.",
+        "Physical changes are usually reversible; chemical usually irreversible."
+      ]
+    },
+    {
+      "id": "chemistry7-pb-s4",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "जल चक्र के चरणों को चित्र-वर्णन सहित क्रम से लिखिए।",
+      "questionEn": "Write the steps of the water cycle in order with description.",
+      "answerPoints": [
+        "वाष्पन से जल वाष्प बनता है।",
+        "संघनन से बादल बनते हैं।",
+        "वर्षण से जल पृथ्वी पर लौटता है; वाष्पोत्सर्जन भी योग देता है।"
+      ],
+      "answerPointsEn": [
+        "Vapour is formed by evaporation.",
+        "Clouds form by condensation.",
+        "Water returns by precipitation; transpiration also contributes."
+      ]
+    },
+    {
+      "id": "chemistry7-pb-s5",
+      "year": "Practice",
+      "marks": 2,
+      "question": "अपशिष्ट जल उपचार के मुख्य चरणों को क्रम में लिखिए।",
+      "questionEn": "Write the main steps of wastewater treatment in order.",
+      "answerPoints": [
+        "स्क्रीनिंग से बड़े कचरे अलग होते हैं।",
+        "तलछटन से स्लज नीचे बैठती है; फिर छनाई से स्पष्ट जल मिलता है।",
+        "वायुजीवी जीवाणुओं से कार्बनिक पदार्थ विघटित होते हैं और क्लोरीन से कीटाणु मरते हैं।"
+      ],
+      "answerPointsEn": [
+        "Screening removes large debris.",
+        "Sedimentation settles sludge; filtration then gives clarified water.",
+        "Aerobic bacteria decompose organic matter and chlorine kills germs."
+      ]
+    },
+    {
+      "id": "chemistry7-pb-s6",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "लिटमस और हल्दी सूचकों से अम्ल-क्षारक परीक्षण कैसे करते हैं?",
+      "questionEn": "How are acids and bases tested with litmus and turmeric indicators?",
+      "answerPoints": [
+        "नीला लिटमस अम्ल में लाल और लाल लिटमस क्षारक में नीला होता है।",
+        "हल्दी अम्ल में नहीं बदलती, क्षारक में लाल हो जाती है।",
+        "रंग परिवर्तन से पदार्थ की प्रकृति पहचानी जाती है।"
+      ],
+      "answerPointsEn": [
+        "Blue litmus turns red in acid and red litmus turns blue in base.",
+        "Turmeric does not change in acid but turns red in base.",
+        "Colour change identifies the nature of the substance."
+      ]
+    },
+    {
+      "id": "chemistry7-pb-s7",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "भौम जल स्तर गिरने के कारण और उसे रोकने के उपाय लिखिए।",
+      "questionEn": "Write causes of falling groundwater level and measures to stop it.",
+      "answerPoints": [
+        "अधिक दोहन, कम वर्षा संचयन और पक्की सतह बढ़ने से स्तर गिरता है।",
+        "वर्षा जल संचयन, गड्ढे-मेड़बंदी और बूँद-बूँद सिंचाई से स्तर बढ़ता है।",
+        "नल रिसाव रोकना भी प्रभावी उपाय है।"
+      ],
+      "answerPointsEn": [
+        "Over-extraction, low rainwater harvesting and more pucca surface lower the level.",
+        "Rainwater harvesting, pits/bunds and drip irrigation raise it.",
+        "Repairing tap leaks is also effective."
+      ]
+    },
+    {
+      "id": "chemistry7-pb-s8",
+      "year": "Practice",
+      "marks": 2,
+      "question": "मैग्नीशियम जलने और बर्फ पिघलने — दोनों क्यों पृथक् प्रकार के परिवर्तन हैं?",
+      "questionEn": "Why are burning magnesium and melting ice different types of changes?",
+      "answerPoints": [
+        "मैग्नीशियम जलकर सफ़ेद राख (नया पदार्थ) देता है — रासायनिक।",
+        "बर्फ पिघलने पर केवल अवस्था बदलती है, नया पदार्थ नहीं — भौतिक।",
+        "रासायनिक परिवर्तन प्रायः अनुत्क्रमणीय और भौतिक प्रायः उत्क्रमणीय होता है।"
+      ],
+      "answerPointsEn": [
+        "Magnesium burns to white ash (new substance) — chemical.",
+        "Ice melting changes only state, no new substance — physical.",
+        "Chemical changes are usually irreversible and physical usually reversible."
+      ]
+    },
+    {
+      "id": "chemistry7-pb-s9",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "सीवर और सेप्टिक टंकी की उपयोगिता में अंतर स्पष्ट कीजिए।",
+      "questionEn": "Distinguish the usefulness of a sewer and a septic tank.",
+      "answerPoints": [
+        "सीवर अपशिष्ट जल को उपचार संयंत्र तक ले जाती है।",
+        "सेप्टिक टंकी में जीवाणुओं से मल का विघटन होता है।",
+        "दोनों स्वच्छता और रोग-रोकथाम के साधन हैं।"
+      ],
+      "answerPointsEn": [
+        "A sewer carries wastewater to a treatment plant.",
+        "In a septic tank bacteria decompose sewage.",
+        "Both aid sanitation and disease prevention."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "chemistry7-pb-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "रेशे से वस्त्र बनने की पूरी प्रक्रिया को कपास और जूट के उदाहरणों सहित समझाइए।",
+      "questionEn": "Explain the full fibre-to-fabric process with cotton and jute examples.",
+      "answerPoints": [
+        "कपास पौधा रेशा है; गिनिंग से बीज अलग होते हैं।",
+        "जूट तने से रेटिंग द्वारा रेशे अलग होते हैं।",
+        "कताई से सूत बनता है; चरखा/मिल द्वारा।",
+        "बुनाई करघे पर या बुनने से कपड़ा बनता है।",
+        "ऊन और रेशम जन्तु रेशे हैं — भेड़ बाल और रेशम कीड़ा।",
+        "संश्लेषित रेशे (नाइलॉन) मनुष्य बनाता है।"
+      ],
+      "answerPointsEn": [
+        "Cotton is a plant fibre; ginning separates seeds.",
+        "Jute fibres are separated from stems by retting.",
+        "Yarn is made by spinning on charkha or mill.",
+        "Cloth is made by weaving on a loom or knitting.",
+        "Wool and silk are animal fibres — sheep hair and silkworm.",
+        "Synthetic fibres (nylon) are man-made."
+      ]
+    },
+    {
+      "id": "chemistry7-pb-l2",
+      "year": "Exemplar",
+      "marks": 5,
+      "question": "अम्ल, क्षारक और लवण की पहचान और उदासीनीकरण को दैनिक जीवन के उदाहरणों सहित समझाइए।",
+      "questionEn": "Explain identification of acids, bases and salts and neutralisation with daily-life examples.",
+      "answerPoints": [
+        "अम्ल खट्टा, नीले लिटमस को लाल करता है — नींबू, सिरका, दही।",
+        "क्षारक कड़वा-साबुन जैसा, लाल लिटमस को नीला — साबुन, चूना।",
+        "उदासीनीकरण: अम्ल+क्षारक → लवण+जल (HCl+NaOH→NaCl+H2O)।",
+        "उपयोग: एंटासिड, मधुमक्खी डंक पर बेकिंग सोडा, अम्लीय मिट्टी में चूना।",
+        "हल्दी सूचक क्षारक में लाल होती है।"
+      ],
+      "answerPointsEn": [
+        "Acids are sour, turn blue litmus red — lemon, vinegar, curd.",
+        "Bases are bitter-soapy, turn red litmus blue — soap, lime.",
+        "Neutralisation: acid+base → salt+water (HCl+NaOH→NaCl+H2O).",
+        "Uses: antacid, baking soda on bee sting, lime in acidic soil.",
+        "Turmeric indicator turns red in bases."
+      ]
+    },
+    {
+      "id": "chemistry7-pb-l3",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "भौतिक और रासायनिक परिवर्तनों को संकेतों और उदाहरणों सहित विस्तार से समझाइए।",
+      "questionEn": "Explain physical and chemical changes in detail with signs and examples.",
+      "answerPoints": [
+        "भौतिक: अवस्था/आकार बदलता है, नया पदार्थ नहीं — बर्फ पिघलना, नमक घुलना, कागज़ फाड़ना।",
+        "रासायनिक: नया पदार्थ बनता है — जंग लगना, भोजन पकना, मैग्नीशियम जलना।",
+        "संकेत: रंग-गंध बदलना, गैस बनना, अवक्षेप, ऊष्मा-प्रकाश।",
+        "उत्क्रमणीयता भी एक आधार है पर प्रत्येक भौतिक परिवर्तन उत्क्रमणीय नहीं होता।",
+        "दैनिक निर्णय उदाहरणों से किया जाता है।"
+      ],
+      "answerPointsEn": [
+        "Physical: state/size changes, no new substance — ice melting, salt dissolving, tearing paper.",
+        "Chemical: new substance forms — rusting, cooking, magnesium burning.",
+        "Signs: colour/smell change, gas, precipitate, heat-light.",
+        "Reversibility is a basis but not every physical change is reversible.",
+        "Decisions use daily-life examples."
+      ]
+    },
+    {
+      "id": "chemistry7-pb-l4",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "जल संरक्षण और अपशिष्ट जल प्रबंधन का महत्व दैनिक जीवन के उदाहरणों सहित समझाइए।",
+      "questionEn": "Explain the importance of water conservation and wastewater management with daily-life examples.",
+      "answerPoints": [
+        "जल चक्र से जल पुनः प्राप्त होता है पर स्वच्छ जल सीमित है।",
+        "भौम जल स्तर बढ़ाने हेतु वर्षा संचयन, बूँद-बूँद सिंचाई।",
+        "अपशिष्ट जल उपचार: स्क्रीनिंग, तलछटन, छनाई, जीवाणु विघटन, क्लोरीन।",
+        "नालियों में कचरा डालना प्रतिबंधित; सेप्टिक/सीवर उपयोग।",
+        "इनसे रोग, प्रदूषण और बाढ़-सूखा का जोखिम घटता है।"
+      ],
+      "answerPointsEn": [
+        "Water is recycled by the water cycle but clean water is limited.",
+        "Rainwater harvesting and drip irrigation raise groundwater.",
+        "Wastewater treatment: screening, settling, filtration, bacterial action, chlorine.",
+        "Do not throw waste into drains; use sewers/septic tanks.",
+        "These reduce disease, pollution and flood-drought risk."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1138 @@
+{
+  "id": 5,
+  "unitId": "math10-u2",
+  "unitLabel": "इकाई II · बीजगणित",
+  "titleHindi": "समांतर श्रेणियाँ",
+  "titleEnglish": "Arithmetic Progressions",
+  "bsebMarksRange": "3 अंक",
+  "overview": "इस अध्याय में समांतर श्रेणी के nवें पद और प्रथम n पदों के योग के सूत्रों का वर्णन है। किसी पद के मान से सार्व अंतर या पदों की संख्या ज्ञात करना भी शामिल है।",
+  "overviewEn": "This chapter describes formulas for the nth term and the sum of the first n terms of an arithmetic progression. Finding the common difference or the number of terms from a term value is also included.",
+  "keyPointGroups": [
+    {
+      "heading": "1. समांतर श्रेणियाँ — मुख्य अवधारणाएँ",
+      "points": [
+        "अनुक्रम: किसी निश्चित क्रम में व्यवस्थित संख्याओं की सूची, जैसे 2, 5, 8, 11, ... एक अनुक्रम है।",
+        "समांतर श्रेणी (AP): वह अनुक्रम जिसमें प्रत्येक पद अपने पिछले पद में नियत संख्या जोड़कर प्राप्त होता है, जैसे 3, 7, 11, 15, ...।",
+        "प्रथम पद: किसी AP का पहला पद, जिसे a से दर्शाते हैं और जिससे सभी पदों का निर्माण प्रारंभ होता है।",
+        "सार्व अंतर: AP में क्रमागत पदों के बीच का नियत अंतर d, अर्थात् d = a2 − a1 = a3 − a2।"
+      ]
+    },
+    {
+      "heading": "2. समांतर श्रेणियाँ — प्रमुख तथ्य",
+      "points": [
+        "nवाँ पद: AP का nवाँ पद a_n = a + (n − 1)d द्वारा दिया जाता है, जहाँ n पद की स्थिति है।",
+        "प्रथम n पदों का योगफल: AP के प्रथम n पदों का योग S_n = (n/2)[2a + (n − 1)d] द्वारा दिया जाता है।",
+        "समांतर माध्य: दो संख्याओं a और b के बीच वह संख्या M जो a, M, b को AP में रखती है, अर्थात् M = (a + b)/2।"
+      ]
+    },
+    {
+      "heading": "3. AP के सूत्र एवं अनुप्रयोग",
+      "points": [
+        "nवाँ पद a_n = a + (n − 1)d।",
+        "प्रथम n पदों का योग S_n = n/2 [2a + (n − 1)d] = n/2 (a + l)।",
+        "सार्व अंतर d = a_2 − a_1; दो पदों से d = (a_m − a_n)/(m − n)।",
+        "पदों की संख्या n = (a_n − a)/d + 1।",
+        "तीन पदों वाली AP में पद a − d, a, a + d लेने से योग आसान हो जाता है।",
+        "a_n = S_n − S_(n−1) से योग दिए होने पर कोई पद निकाला जा सकता है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Arithmetic Progressions — Key Concepts",
+      "points": [
+        "Sequence: A list of numbers arranged in a definite order, such as 2, 5, 8, 11, ... is a sequence.",
+        "Arithmetic Progression (AP): A sequence in which each term is obtained by adding a fixed number to the preceding term, such as 3, 7, 11, 15, ....",
+        "First term: The first term of an AP, denoted by a, from which all terms are generated.",
+        "Common difference: The fixed difference d between consecutive terms of an AP, that is, d = a2 − a1 = a3 − a2."
+      ]
+    },
+    {
+      "heading": "2. Arithmetic Progressions — Important Facts",
+      "points": [
+        "nth term: The nth term of an AP is given by a_n = a + (n − 1)d, where n is the position of the term.",
+        "Sum of first n terms: The sum of the first n terms of an AP is given by S_n = (n/2)[2a + (n − 1)d].",
+        "Arithmetic mean: The number M between two numbers a and b which makes a, M, b in AP, that is, M = (a + b)/2."
+      ]
+    },
+    {
+      "heading": "3. AP Formulae and Applications",
+      "points": [
+        "nth term a_n = a + (n − 1)d.",
+        "Sum of first n terms S_n = n/2 [2a + (n − 1)d] = n/2 (a + l).",
+        "Common difference d = a_2 − a_1; from two terms d = (a_m − a_n)/(m − n).",
+        "Number of terms n = (a_n − a)/d + 1.",
+        "For an AP with three terms, taking a − d, a, a + d makes the sum easy.",
+        "a_n = S_n − S_(n−1) gives a term when the sum is known."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "अनुक्रम",
+      "englishTerm": "Sequence",
+      "definition": "किसी निश्चित क्रम में व्यवस्थित संख्याओं की सूची, जैसे 2, 5, 8, 11, ... एक अनुक्रम है।"
+    },
+    {
+      "term": "समांतर श्रेणी (AP)",
+      "englishTerm": "Arithmetic Progression (AP)",
+      "definition": "वह अनुक्रम जिसमें प्रत्येक पद अपने पिछले पद में नियत संख्या जोड़कर प्राप्त होता है, जैसे 3, 7, 11, 15, ...।"
+    },
+    {
+      "term": "प्रथम पद",
+      "englishTerm": "First term",
+      "definition": "किसी AP का पहला पद, जिसे a से दर्शाते हैं और जिससे सभी पदों का निर्माण प्रारंभ होता है।"
+    },
+    {
+      "term": "सार्व अंतर",
+      "englishTerm": "Common difference",
+      "definition": "AP में क्रमागत पदों के बीच का नियत अंतर d, अर्थात् d = a2 − a1 = a3 − a2।"
+    }
+  ],
+  "table": {
+    "title": "समांतर श्रेणियाँ — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "अनुक्रम",
+        "किसी निश्चित क्रम में व्यवस्थित संख्याओं की सूची, जैसे 2, 5, 8, 11, ... एक अनुक्रम है।"
+      ],
+      [
+        "समांतर श्रेणी (AP)",
+        "वह अनुक्रम जिसमें प्रत्येक पद अपने पिछले पद में नियत संख्या जोड़कर प्राप्त होता है, जैसे 3, 7, 11, 15, ...।"
+      ],
+      [
+        "प्रथम पद",
+        "किसी AP का पहला पद, जिसे a से दर्शाते हैं और जिससे सभी पदों का निर्माण प्रारंभ होता है।"
+      ],
+      [
+        "सार्व अंतर",
+        "AP में क्रमागत पदों के बीच का नियत अंतर d, अर्थात् d = a2 − a1 = a3 − a2।"
+      ],
+      [
+        "nवाँ पद",
+        "AP का nवाँ पद a_n = a + (n − 1)d द्वारा दिया जाता है, जहाँ n पद की स्थिति है।"
+      ],
+      [
+        "प्रथम n पदों का योगफल",
+        "AP के प्रथम n पदों का योग S_n = (n/2)[2a + (n − 1)d] द्वारा दिया जाता है।"
+      ],
+      [
+        "समांतर माध्य",
+        "दो संख्याओं a और b के बीच वह संख्या M जो a, M, b को AP में रखती है, अर्थात् M = (a + b)/2।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Arithmetic Progressions — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Sequence",
+        "A list of numbers arranged in a definite order, such as 2, 5, 8, 11, ... is a sequence."
+      ],
+      [
+        "Arithmetic Progression (AP)",
+        "A sequence in which each term is obtained by adding a fixed number to the preceding term, such as 3, 7, 11, 15, ...."
+      ],
+      [
+        "First term",
+        "The first term of an AP, denoted by a, from which all terms are generated."
+      ],
+      [
+        "Common difference",
+        "The fixed difference d between consecutive terms of an AP, that is, d = a2 − a1 = a3 − a2."
+      ],
+      [
+        "nth term",
+        "The nth term of an AP is given by a_n = a + (n − 1)d, where n is the position of the term."
+      ],
+      [
+        "Sum of first n terms",
+        "The sum of the first n terms of an AP is given by S_n = (n/2)[2a + (n − 1)d]."
+      ],
+      [
+        "Arithmetic mean",
+        "The number M between two numbers a and b which makes a, M, b in AP, that is, M = (a + b)/2."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "किसी निश्चित क्रम में व्यवस्थित संख्याओं की सूची, जैसे 2, 5, 8, 11, ... एक अनुक्रम है।",
+    "वह अनुक्रम जिसमें प्रत्येक पद अपने पिछले पद में नियत संख्या जोड़कर प्राप्त होता है, जैसे 3, 7, 11, 15, ...।",
+    "किसी AP का पहला पद, जिसे a से दर्शाते हैं और जिससे सभी पदों का निर्माण प्रारंभ होता है।",
+    "AP में क्रमागत पदों के बीच का नियत अंतर d, अर्थात् d = a2 − a1 = a3 − a2।",
+    "AP का nवाँ पद a_n = a + (n − 1)d द्वारा दिया जाता है, जहाँ n पद की स्थिति है।",
+    "AP के प्रथम n पदों का योग S_n = (n/2)[2a + (n − 1)d] द्वारा दिया जाता है।",
+    "दो संख्याओं a और b के बीच वह संख्या M जो a, M, b को AP में रखती है, अर्थात् M = (a + b)/2।",
+    "AP 3, 7, 11, 15, ... में a = 3, d = 4 तथा a_10 = 3 + 9 × 4 = 39।",
+    "प्रथम n विषम संख्याओं का योग n^2 होता है: 1 + 3 + 5 + ... + (2n − 1) = n^2।",
+    "AP 5, 11, 17, ... के प्रथम 20 पदों का योग 1240 है।"
+  ],
+  "importantFactsEn": [
+    "A list of numbers arranged in a definite order, such as 2, 5, 8, 11, ... is a sequence.",
+    "A sequence in which each term is obtained by adding a fixed number to the preceding term, such as 3, 7, 11, 15, ....",
+    "The first term of an AP, denoted by a, from which all terms are generated.",
+    "The fixed difference d between consecutive terms of an AP, that is, d = a2 − a1 = a3 − a2.",
+    "The nth term of an AP is given by a_n = a + (n − 1)d, where n is the position of the term.",
+    "The sum of the first n terms of an AP is given by S_n = (n/2)[2a + (n − 1)d].",
+    "The number M between two numbers a and b which makes a, M, b in AP, that is, M = (a + b)/2.",
+    "In the AP 3, 7, 11, 15, ... we have a = 3, d = 4 and a_10 = 3 + 9 × 4 = 39.",
+    "The sum of the first n odd numbers is n^2: 1 + 3 + 5 + ... + (2n − 1) = n^2.",
+    "The sum of the first 20 terms of the AP 5, 11, 17, ... is 1240."
+  ],
+  "mcqs": [
+    {
+      "id": "mathematics10-ch5-m1",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "mathematics10-5-t1",
+      "subTopicId": "mathematics10-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "समांतर श्रेणी 10, 7, 4, … का 30वाँ पद है:",
+      "question": "समांतर श्रेणी 10, 7, 4, … का 30वाँ पद है:",
+      "questionEn": "The 30th term of the AP: 10, 7, 4, … is:",
+      "options": [
+        "−77",
+        "77",
+        "97",
+        "−87"
+      ],
+      "optionsEn": [
+        "−77",
+        "77",
+        "97",
+        "−87"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "a = 10, d = −3 ⇒ a₃₀ = 10 + 29(−3) = 10 − 87 = −77।",
+      "explanation": "a = 10, d = −3 ⇒ a₃₀ = 10 + 29(−3) = 10 − 87 = −77।",
+      "explanationEn": "a = 10, d = −3 ⇒ a₃₀ = 10 + 29(−3) = −77."
+    },
+    {
+      "id": "mathematics10-ch5-m2",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "mathematics10-5-t1",
+      "subTopicId": "mathematics10-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "AP: 3, 8, 13, 18, … का कौन-सा पद 78 है?",
+      "question": "AP: 3, 8, 13, 18, … का कौन-सा पद 78 है?",
+      "questionEn": "Which term of the AP: 3, 8, 13, 18, … is 78?",
+      "options": [
+        "15वाँ",
+        "16वाँ",
+        "17वाँ",
+        "18वाँ"
+      ],
+      "optionsEn": [
+        "15th",
+        "16th",
+        "17th",
+        "18th"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "3 + (n−1)5 = 78 ⇒ 5(n−1) = 75 ⇒ n = 16।",
+      "explanation": "3 + (n−1)5 = 78 ⇒ 5(n−1) = 75 ⇒ n = 16।",
+      "explanationEn": "3 + 5(n−1) = 78 ⇒ n − 1 = 15 ⇒ n = 16."
+    },
+    {
+      "id": "mathematics10-ch5-m3",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "mathematics10-5-t1",
+      "subTopicId": "mathematics10-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "दो अंकों वाली कितनी संख्याएँ 3 से विभाज्य हैं?",
+      "question": "दो अंकों वाली कितनी संख्याएँ 3 से विभाज्य हैं?",
+      "questionEn": "How many two-digit numbers are divisible by 3?",
+      "options": [
+        "29",
+        "31",
+        "30",
+        "33"
+      ],
+      "optionsEn": [
+        "29",
+        "31",
+        "30",
+        "33"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "12, 15, …, 99 ⇒ 99 = 12 + (n−1)3 ⇒ n = 30।",
+      "explanation": "12, 15, …, 99 ⇒ 99 = 12 + (n−1)3 ⇒ n = 30।",
+      "explanationEn": "AP: 12, 15, …, 99 ⇒ (99−12)/3 + 1 = 30."
+    },
+    {
+      "id": "mathematics10-ch5-m4",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "mathematics10-5-t2",
+      "subTopicId": "mathematics10-5-t2-s2",
+      "topicCode": "5.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "प्रथम 100 प्राकृत संख्याओं का योगफल क्या है?",
+      "question": "प्रथम 100 प्राकृत संख्याओं का योगफल क्या है?",
+      "questionEn": "What is the sum of the first 100 natural numbers?",
+      "options": [
+        "5000",
+        "4950",
+        "5100",
+        "5050"
+      ],
+      "optionsEn": [
+        "5000",
+        "4950",
+        "5100",
+        "5050"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Sₙ = n(n+1)/2 = (100 × 101)/2 = 5050।",
+      "explanation": "Sₙ = n(n+1)/2 = (100 × 101)/2 = 5050।",
+      "explanationEn": "S₁₀₀ = 100 × 101 / 2 = 5050."
+    },
+    {
+      "id": "mathematics10-ch5-m5",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "mathematics10-5-t2",
+      "subTopicId": "mathematics10-5-t2-s2",
+      "topicCode": "5.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "AP: 2, 7, 12, … के प्रथम 10 पदों का योग क्या होगा?",
+      "question": "AP: 2, 7, 12, … के प्रथम 10 पदों का योग क्या होगा?",
+      "questionEn": "The sum of the first 10 terms of AP: 2, 7, 12, … is:",
+      "options": [
+        "245",
+        "250",
+        "235",
+        "240"
+      ],
+      "optionsEn": [
+        "245",
+        "250",
+        "235",
+        "240"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "S₁₀ = (10/2)[2(2) + 9(5)] = 5[4 + 45] = 5 × 49 = 245।",
+      "explanation": "S₁₀ = (10/2)[2(2) + 9(5)] = 5[4 + 45] = 5 × 49 = 245।",
+      "explanationEn": "S₁₀ = 5[4 + 45] = 245."
+    },
+    {
+      "id": "mathematics10-ch5-m6",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "mathematics10-5-t1",
+      "subTopicId": "mathematics10-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "यदि x + 2, 3x और 4x + 1 समांतर श्रेणी में हैं, तो x का मान होगा:",
+      "question": "यदि x + 2, 3x और 4x + 1 समांतर श्रेणी में हैं, तो x का मान होगा:",
+      "questionEn": "If x + 2, 3x, and 4x + 1 are in AP, then x equals:",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "optionsEn": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "2(3x) = (x+2) + (4x+1) ⇒ 6x = 5x + 3 ⇒ x = 3।",
+      "explanation": "2(3x) = (x+2) + (4x+1) ⇒ 6x = 5x + 3 ⇒ x = 3।",
+      "explanationEn": "2(3x) = (x+2)+(4x+1) ⇒ 6x = 5x + 3 ⇒ x = 3."
+    },
+    {
+      "id": "mathematics10-ch5-m7",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "mathematics10-5-t2",
+      "subTopicId": "mathematics10-5-t2-s2",
+      "topicCode": "5.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "प्रथम 20 विषम प्राकृत संख्याओं का योगफल होगा:",
+      "question": "प्रथम 20 विषम प्राकृत संख्याओं का योगफल होगा:",
+      "questionEn": "The sum of the first 20 odd natural numbers is:",
+      "options": [
+        "200",
+        "420",
+        "400",
+        "380"
+      ],
+      "optionsEn": [
+        "200",
+        "420",
+        "400",
+        "380"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "प्रथम n विषम संख्याओं का योग = n² = 20² = 400।",
+      "explanation": "प्रथम n विषम संख्याओं का योग = n² = 20² = 400।",
+      "explanationEn": "Sum of first n odd numbers = n² = 20² = 400."
+    },
+    {
+      "id": "mathematics10-ch5-m8",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "mathematics10-5-t1",
+      "subTopicId": "mathematics10-5-t1-s4",
+      "topicCode": "5.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "यदि किसी AP का nवाँ पद aₙ = 3n + 2 है, तो उसका सार्व अंतर d होगा:",
+      "question": "यदि किसी AP का nवाँ पद aₙ = 3n + 2 है, तो उसका सार्व अंतर d होगा:",
+      "questionEn": "If the nth term of an AP is aₙ = 3n + 2, then its common difference d is:",
+      "options": [
+        "2",
+        "−3",
+        "5",
+        "3"
+      ],
+      "optionsEn": [
+        "2",
+        "−3",
+        "5",
+        "3"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "a₁ = 5, a₂ = 8 ⇒ d = a₂ − a₁ = 8 − 5 = 3।",
+      "explanation": "a₁ = 5, a₂ = 8 ⇒ d = a₂ − a₁ = 8 − 5 = 3।",
+      "explanationEn": "a₁ = 5, a₂ = 8 ⇒ d = 3."
+    },
+    {
+      "id": "mathematics10-ch5-m9",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "mathematics10-5-t1",
+      "subTopicId": "mathematics10-5-t1-s2",
+      "topicCode": "5.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "conceptual",
+      "q": "निम्नलिखित में से कौन-सी सूची एक समांतर श्रेणी (AP) नहीं है?",
+      "question": "निम्नलिखित में से कौन-सी सूची एक समांतर श्रेणी (AP) नहीं है?",
+      "questionEn": "Which of the following lists is NOT an arithmetic progression?",
+      "options": [
+        "2, 4, 8, 16, …",
+        "1, 1, 1, 1, …",
+        "2, 4, 6, 8, …",
+        "−10, −6, −2, 2, …"
+      ],
+      "optionsEn": [
+        "2, 4, 8, 16, …",
+        "1, 1, 1, 1, …",
+        "2, 4, 6, 8, …",
+        "−10, −6, −2, 2, …"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "2, 4, 8, 16 में अंतर 2, 4, 8 हैं जो समान नहीं हैं।",
+      "explanation": "2, 4, 8, 16 में अंतर 2, 4, 8 हैं जो समान नहीं हैं।",
+      "explanationEn": "Differences in 2, 4, 8, 16 are 2, 4, 8 (not constant)."
+    },
+    {
+      "id": "mathematics10-ch5-m10",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "mathematics10-5-t1",
+      "subTopicId": "mathematics10-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "AP: 10, 7, 4, …, −62 का अंतिम पद से 11वाँ पद है:",
+      "question": "AP: 10, 7, 4, …, −62 का अंतिम पद से 11वाँ पद है:",
+      "questionEn": "The 11th term from the end of the AP: 10, 7, 4, …, −62 is:",
+      "options": [
+        "−22",
+        "−32",
+        "32",
+        "−42"
+      ],
+      "optionsEn": [
+        "−22",
+        "−32",
+        "32",
+        "−42"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "l − (n−1)d = −62 − 10(−3) = −62 + 30 = −32।",
+      "explanation": "l − (n−1)d = −62 − 10(−3) = −62 + 30 = −32।",
+      "explanationEn": "l − (n−1)d = −62 − 10(−3) = −32."
+    },
+    {
+      "id": "mathematics10-ch5-m11",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "mathematics10-5-t1",
+      "subTopicId": "mathematics10-5-t1-s4",
+      "topicCode": "5.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): अनुक्रम 5, 5, 5, 5, … एक AP है। तर्क (R): किसी AP का सार्व अंतर शून्य (0) हो सकता है।",
+      "question": "अभिकथन (A): अनुक्रम 5, 5, 5, 5, … एक AP है। तर्क (R): किसी AP का सार्व अंतर शून्य (0) हो सकता है।",
+      "questionEn": "Assertion (A): The sequence 5, 5, 5, 5, … is an AP. Reason (R): The common difference of an AP can be zero.",
+      "options": [
+        "A और R दोनों सत्य हैं, R सही व्याख्या है",
+        "A और R दोनों सत्य हैं, R सही व्याख्या नहीं है",
+        "A सत्य है, R असत्य है",
+        "A असत्य है, R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R true, R explains A",
+        "Both A and R true, R does not explain A",
+        "A true, R false",
+        "A false, R true"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "प्रत्येक पद का अंतर 5 − 5 = 0 समान है, अतः यह एक AP है।",
+      "explanation": "प्रत्येक पद का अंतर 5 − 5 = 0 समान है, अतः यह एक AP है।",
+      "explanationEn": "Every consecutive difference is 0, so it is a valid constant AP."
+    },
+    {
+      "id": "mathematics10-ch5-m12",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "mathematics10-5-t1",
+      "subTopicId": "mathematics10-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): AP: 5, 11, 17, 23, … का एक पद 301 है। तर्क (R): 301 = 5 + (n−1)6 हल करने पर n एक पूर्ण संख्या प्राप्त नहीं होती।",
+      "question": "अभिकथन (A): AP: 5, 11, 17, 23, … का एक पद 301 है। तर्क (R): 301 = 5 + (n−1)6 हल करने पर n एक पूर्ण संख्या प्राप्त नहीं होती।",
+      "questionEn": "Assertion (A): 301 is a term of the AP: 5, 11, 17, 23, … Reason (R): Solving 301 = 5 + (n−1)6 does not give a whole number n.",
+      "options": [
+        "A और R दोनों सत्य हैं, R सही व्याख्या है",
+        "A और R दोनों सत्य हैं, R सही व्याख्या नहीं है",
+        "A सत्य है, R असत्य है",
+        "A असत्य है, R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R true, R explains A",
+        "Both A and R true, R does not explain A",
+        "A true, R false",
+        "A false, R true"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "6(n−1) = 296 ⇒ n = 151/3 (पूर्णांक नहीं), अतः 301 पद नहीं है। A असत्य, R सत्य।",
+      "explanation": "6(n−1) = 296 ⇒ n = 151/3 (पूर्णांक नहीं), अतः 301 पद नहीं है। A असत्य, R सत्य।",
+      "explanationEn": "6(n−1) = 296 ⇒ n = 151/3 (not an integer), so 301 is not a term. A false, R true."
+    },
+    {
+      "id": "mathematics10-ch5-m13",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "mathematics10-5-t1",
+      "subTopicId": "mathematics10-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "case-based",
+      "q": "तीन अंकों वाली कितनी संख्याएँ 7 से विभाज्य हैं?",
+      "question": "तीन अंकों वाली कितनी संख्याएँ 7 से विभाज्य हैं?",
+      "questionEn": "How many three-digit numbers are divisible by 7?",
+      "options": [
+        "128",
+        "127",
+        "126",
+        "129"
+      ],
+      "optionsEn": [
+        "128",
+        "127",
+        "126",
+        "129"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "AP: 105, 112, …, 994 ⇒ (994 − 105)/7 + 1 = 889/7 + 1 = 127 + 1 = 128।",
+      "explanation": "AP: 105, 112, …, 994 ⇒ (994 − 105)/7 + 1 = 889/7 + 1 = 127 + 1 = 128।",
+      "explanationEn": "(994 − 105)/7 + 1 = 127 + 1 = 128."
+    },
+    {
+      "id": "mathematics10-ch5-m14",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "mathematics10-5-t1",
+      "subTopicId": "mathematics10-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "case-based",
+      "q": "एक स्कूल के ऑडिटोरियम में पहली पंक्ति में 20 सीटें, दूसरी में 22, तीसरी में 24… हैं। 10वीं पंक्ति में कितनी सीटें होंगी?",
+      "question": "एक स्कूल के ऑडिटोरियम में पहली पंक्ति में 20 सीटें, दूसरी में 22, तीसरी में 24… हैं। 10वीं पंक्ति में कितनी सीटें होंगी?",
+      "questionEn": "In a school auditorium, Row 1 has 20 seats, Row 2 has 22, Row 3 has 24, and so on. How many seats are in Row 10?",
+      "options": [
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "optionsEn": [
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "a = 20, d = 2, n = 10 ⇒ a₁₀ = 20 + 9(2) = 38 सीटें।",
+      "explanation": "a = 20, d = 2, n = 10 ⇒ a₁₀ = 20 + 9(2) = 38 सीटें।",
+      "explanationEn": "a = 20, d = 2, n = 10 ⇒ a₁₀ = 20 + 18 = 38 seats."
+    },
+    {
+      "id": "mathematics10-ch5-m15",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "mathematics10-5-t1",
+      "subTopicId": "mathematics10-5-t1-s4",
+      "topicCode": "5.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "किसी AP के प्रथम पद a और सार्व अंतर d में 17वाँ पद इसके 10वें पद से 7 अधिक है। सार्व अंतर d होगा:",
+      "question": "किसी AP के प्रथम पद a और सार्व अंतर d में 17वाँ पद इसके 10वें पद से 7 अधिक है। सार्व अंतर d होगा:",
+      "questionEn": "The 17th term of an AP exceeds its 10th term by 7. The common difference d is:",
+      "options": [
+        "2",
+        "7",
+        "1",
+        "−1"
+      ],
+      "optionsEn": [
+        "2",
+        "7",
+        "1",
+        "−1"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "a₁₇ − a₁₀ = 7d = 7 ⇒ d = 1।",
+      "explanation": "a₁₇ − a₁₀ = 7d = 7 ⇒ d = 1।",
+      "explanationEn": "a₁₇ − a₁₀ = 7d = 7 ⇒ d = 1."
+    },
+    {
+      "id": "mathematics10-ch5-m16",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "mathematics10-5-t1",
+      "subTopicId": "mathematics10-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "conceptual",
+      "q": "यदि किसी AP के n पदों का योग Sₙ हो, तो aₙ बराबर होता है:",
+      "question": "यदि किसी AP के n पदों का योग Sₙ हो, तो aₙ बराबर होता है:",
+      "questionEn": "If Sₙ denotes the sum of the first n terms of an AP, then aₙ equals:",
+      "options": [
+        "Sₙ + Sₙ₋₁",
+        "2Sₙ − Sₙ₋₁",
+        "Sₙ − Sₙ₊₁",
+        "Sₙ − Sₙ₋₁"
+      ],
+      "optionsEn": [
+        "Sₙ + Sₙ₋₁",
+        "2Sₙ − Sₙ₋₁",
+        "Sₙ − Sₙ₊₁",
+        "Sₙ − Sₙ₋₁"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Sₙ से पहले (n−1) पदों का योग Sₙ₋₁ घटाने पर केवल nवाँ पद aₙ बचता है।",
+      "explanation": "Sₙ से पहले (n−1) पदों का योग Sₙ₋₁ घटाने पर केवल nवाँ पद aₙ बचता है।",
+      "explanationEn": "Subtracting the sum of first (n−1) terms from Sₙ leaves only aₙ."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "mathematics10-ch5-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "जाँच कीजिए कि क्या −150 समांतर श्रेणी 11, 8, 5, 2, … का एक पद है?",
+      "questionEn": "Check whether −150 is a term of the AP: 11, 8, 5, 2, …",
+      "answerPoints": [
+        "यहाँ a = 11, d = 8 − 11 = −3। माना aₙ = −150।",
+        "−150 = 11 + (n − 1)(−3) ⇒ −161 = −3(n − 1) ⇒ n − 1 = 161/3।",
+        "n = 164/3 जो एक प्राकृत संख्या नहीं है। अतः −150 इस AP का पद नहीं है।"
+      ],
+      "answerPointsEn": [
+        "Here a = 11, d = −3. Assume aₙ = −150.",
+        "−150 = 11 − 3(n − 1) ⇒ n − 1 = 161/3 ⇒ n = 164/3.",
+        "Since n is not a positive integer, −150 is not a term of this AP."
+      ]
+    },
+    {
+      "id": "mathematics10-ch5-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "उस AP का 31वाँ पद ज्ञात कीजिए जिसका 11वाँ पद 38 और 16वाँ पद 73 है।",
+      "questionEn": "Find the 31st term of an AP whose 11th term is 38 and 16th term is 73.",
+      "answerPoints": [
+        "a + 10d = 38 …(1) तथा a + 15d = 73 …(2)।",
+        "(2) − (1) करने पर 5d = 35 ⇒ d = 7। (1) से a = 38 − 70 = −32।",
+        "a₃₁ = a + 30d = −32 + 30(7) = −32 + 210 = 178।"
+      ],
+      "answerPointsEn": [
+        "a + 10d = 38 …(1) and a + 15d = 73 …(2).",
+        "Subtracting gives 5d = 35 ⇒ d = 7. From (1), a = −32.",
+        "a₃₁ = −32 + 30(7) = 178."
+      ]
+    },
+    {
+      "id": "mathematics10-ch5-s3",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "8 के प्रथम 15 गुणजों का योगफल ज्ञात कीजिए।",
+      "questionEn": "Find the sum of the first 15 multiples of 8.",
+      "answerPoints": [
+        "AP: 8, 16, 24, …, 120 (a = 8, d = 8, n = 15, l = 120)।",
+        "S₁₅ = (15/2)(a + l) = (15/2)(8 + 120) = (15/2) × 128।",
+        "S₁₅ = 15 × 64 = 960।"
+      ],
+      "answerPointsEn": [
+        "AP: 8, 16, 24, …, 120 (a = 8, n = 15, l = 120).",
+        "S₁₅ = (15/2)(8 + 120) = (15/2)(128).",
+        "S₁₅ = 15 × 64 = 960."
+      ],
+      "topicId": "mathematics10-5-t2",
+      "topicCode": "5.2",
+      "subTopicId": "mathematics10-5-t2-s2"
+    },
+    {
+      "id": "mathematics10-ch5-s4",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "0 और 50 के बीच की विषम संख्याओं का योगफल ज्ञात कीजिए।",
+      "questionEn": "Find the sum of the odd numbers between 0 and 50.",
+      "answerPoints": [
+        "श्रेणी: 1, 3, 5, …, 49 (a = 1, d = 2, l = 49)।",
+        "पदों की संख्या: 49 = 1 + (n − 1)2 ⇒ n = 25।",
+        "योग S₂₅ = n² = 25² = 625 (या (25/2)(1 + 49) = 625)।"
+      ],
+      "answerPointsEn": [
+        "AP: 1, 3, 5, …, 49 (a = 1, d = 2, l = 49).",
+        "Number of terms: n = 25.",
+        "Sum S₂₅ = 25² = 625."
+      ]
+    },
+    {
+      "id": "mathematics10-ch5-s5",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "hard",
+      "source": "ncert",
+      "question": "AP: 9, 17, 25, … के कितने पद लिए जाएँ कि उनका योग 636 हो?",
+      "questionEn": "How many terms of AP: 9, 17, 25, … must be taken to give a sum of 636?",
+      "answerPoints": [
+        "a = 9, d = 8, Sₙ = 636 ⇒ (n/2)[18 + 8(n−1)] = 636।",
+        "n(5 + 4n) = 636 ⇒ 4n² + 5n − 636 = 0।",
+        "गुणनखंडन: (n − 12)(4n + 53) = 0 ⇒ n = 12 पद (ऋणात्मक मान अमान्य)।"
+      ],
+      "answerPointsEn": [
+        "a = 9, d = 8, Sₙ = 636 ⇒ n(4n + 5) = 636.",
+        "4n² + 5n − 636 = 0 ⇒ (n − 12)(4n + 53) = 0.",
+        "Taking positive integer, n = 12 terms."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "mathematics10-ch5-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "यदि किसी AP के प्रथम 7 पदों का योग 49 है और प्रथम 17 पदों का योग 289 है, तो इसके प्रथम n पदों का योग ज्ञात कीजिए।",
+      "questionEn": "If the sum of the first 7 terms of an AP is 49 and that of 17 terms is 289, find the sum of the first n terms.",
+      "answerPoints": [
+        "[1 अंक] सूत्र Sₙ = (n/2)[2a + (n−1)d] से S₇ = 49 ⇒ (7/2)(2a + 6d) = 49 ⇒ a + 3d = 7 …(1)।",
+        "[1 अंक] S₁₇ = 289 ⇒ (17/2)(2a + 16d) = 289 ⇒ a + 8d = 17 …(2)।",
+        "[1 अंक] (2) − (1) करने पर: 5d = 10 ⇒ d = 2।",
+        "[1 अंक] (1) में d = 2 रखने पर: a + 6 = 7 ⇒ a = 1।",
+        "[1 अंक] अतः Sₙ = (n/2)[2(1) + (n−1)2] = (n/2)(2n) = n²।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] From S₇ = 49: a + 3d = 7 …(1).",
+        "[1 mark] From S₁₇ = 289: a + 8d = 17 …(2).",
+        "[1 mark] Subtracting: 5d = 10 ⇒ d = 2.",
+        "[1 mark] Substituting: a = 7 − 6 = 1.",
+        "[1 mark] Sₙ = (n/2)[2 + 2(n−1)] = (n/2)(2n) = n²."
+      ],
+      "topicId": "mathematics10-5-t2",
+      "topicCode": "5.2",
+      "subTopicId": "mathematics10-5-t2-s2"
+    },
+    {
+      "id": "mathematics10-ch5-l2",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "निर्माण कार्य से संबंधित किसी ठेके में विलंब के लिए पहले दिन ₹200, दूसरे दिन ₹250, तीसरे दिन ₹300 जुर्माना लगता है। यदि ठेकेदार 30 दिन विलंब करे, तो कुल कितना जुर्माना देना होगा?",
+      "questionEn": "A contract penalty charges ₹200 for the 1st day, ₹250 for the 2nd day, ₹300 for the 3rd day, etc. How much total penalty is paid for a 30-day delay?",
+      "answerPoints": [
+        "[1 अंक] जुर्माना राशि एक AP बनाती है: 200, 250, 300, …",
+        "[1 अंक] प्रथम पद a = 200, सार्व अंतर d = 50, दिनों की संख्या n = 30।",
+        "[1 अंक] सूत्र: Sₙ = (n/2)[2a + (n−1)d]।",
+        "[1 अंक] S₃₀ = (30/2)[2(200) + 29(50)] = 15[400 + 1450] = 15 × 1850।",
+        "[1 अंक] कुल जुर्माना = ₹27,750।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Penalties form an AP: 200, 250, 300, …",
+        "[1 mark] a = 200, d = 50, n = 30.",
+        "[1 mark] Sₙ = (n/2)[2a + (n−1)d].",
+        "[1 mark] S₃₀ = 15[400 + 1450] = 15 × 1850.",
+        "[1 mark] Total penalty = ₹27,750."
+      ]
+    },
+    {
+      "id": "mathematics10-ch5-l3",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "hard",
+      "source": "ncert",
+      "question": "किसी AP के प्रथम 4 और 8वें पदों का योग 24 है तथा 6वें और 10वें पदों का योग 44 है। इस AP के प्रथम तीन पद तथा प्रथम 15 पदों का योग ज्ञात कीजिए।",
+      "questionEn": "The sum of the 4th and 8th terms of an AP is 24, and the sum of the 6th and 10th terms is 44. Find the first three terms and S₁₅.",
+      "answerPoints": [
+        "[1 अंक] a₄ + a₈ = 24 ⇒ (a+3d) + (a+7d) = 24 ⇒ a + 5d = 12 …(1)।",
+        "[1 अंक] a₆ + a₁₀ = 44 ⇒ (a+5d) + (a+9d) = 44 ⇒ a + 7d = 22 …(2)।",
+        "[1 अंक] (2) − (1): 2d = 10 ⇒ d = 5; (1) से a = 12 − 25 = −13।",
+        "[1 अंक] प्रथम तीन पद: −13, −8, −3।",
+        "[1 अंक] S₁₅ = (15/2)[2(−13) + 14(5)] = (15/2)(−26 + 70) = (15/2)(44) = 330।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] a₄ + a₈ = 24 ⇒ a + 5d = 12 …(1).",
+        "[1 mark] a₆ + a₁₀ = 44 ⇒ a + 7d = 22 …(2).",
+        "[1 mark] Subtract: 2d = 10 ⇒ d = 5, hence a = −13.",
+        "[1 mark] First three terms: −13, −8, −3.",
+        "[1 mark] S₁₅ = (15/2)[−26 + 70] = 15 × 22 = 330."
+      ],
+      "topicId": "mathematics10-5-t2",
+      "topicCode": "5.2",
+      "subTopicId": "mathematics10-5-t2-s2"
+    }
+  ],
+  "fullNotesHtml": "<div class=\"notes-enriched\">\n<h2>अध्याय 5: समांतर श्रेणियाँ (Arithmetic Progressions — AP)</h2>\n<p class=\"lead\"><strong>BSEB परीक्षा भार:</strong> 3 अंक (1–2 वस्तुनिष्ठ MCQ + 1 लघु उत्तरीय प्रश्न)। यह अध्याय पूरे कक्षा 10 के सबसे सरल और अधिक स्कोरिंग अध्यायों में से एक है — केवल 3 मुख्य सूत्र पूरे अध्याय को हल कर देते हैं।</p>\n\n<h3>1. समांतर श्रेणी (AP) की परिभाषा एवं सार्व अंतर</h3>\n<p>एक समांतर श्रेणी संख्याओं की ऐसी सूची है जिसमें प्रत्येक पद (प्रथम पद को छोड़कर) अपने पूर्ववर्ती पद में एक <strong>निश्चित संख्या <code>d</code></strong> जोड़ने पर प्राप्त होता है। यही निश्चित संख्या <strong>सार्व अंतर (Common Difference)</strong> कहलाती है।</p>\n<ul>\n  <li><code>d</code> धनात्मक (+), ऋणात्मक (−) या शून्य (0) हो सकता है।</li>\n  <li>AP का व्यापक रूप: <code>a, a + d, a + 2d, a + 3d, …</code></li>\n  <li>सार्व अंतर: <code>d = a₂ − a₁ = a₃ − a₂ = aₙ − aₙ₋₁</code></li>\n  <li>यदि तीन संख्याएँ <code>a, b, c</code> AP में हैं, तो <strong>2b = a + c</strong> (या b = (a + c)/2)।</li>\n</ul>\n\n<div class=\"diagram-box\">\n  <h4>आरेख 5.1: समांतर श्रेणी का स्तंभ आरेख (a = 2, d = 3)</h4>\n  <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 260\" role=\"img\" aria-label=\"Arithmetic Progression bar diagram showing constant common difference d\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <line x1=\"45\" y1=\"210\" x2=\"565\" y2=\"210\" stroke=\"currentColor\" stroke-width=\"2\" opacity=\"0.75\"/>\n  <g>\n    <rect x=\"70\" y=\"170\" width=\"60\" height=\"40\" rx=\"5\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <text x=\"100\" y=\"195\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">a = 2</text>\n    <text x=\"100\" y=\"229\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">a₁</text>\n  </g>\n  <g>\n    <rect x=\"165\" y=\"140\" width=\"60\" height=\"70\" rx=\"5\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <rect x=\"165\" y=\"140\" width=\"60\" height=\"30\" rx=\"4\" fill=\"rgba(13,148,136,0.32)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <text x=\"195\" y=\"159\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0d9488\">+d (+3)</text>\n    <text x=\"195\" y=\"195\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">5</text>\n    <text x=\"195\" y=\"229\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">a₂</text>\n  </g>\n  <g>\n    <rect x=\"260\" y=\"110\" width=\"60\" height=\"100\" rx=\"5\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <rect x=\"260\" y=\"110\" width=\"60\" height=\"30\" rx=\"4\" fill=\"rgba(13,148,136,0.32)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <text x=\"290\" y=\"129\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0d9488\">+d (+3)</text>\n    <text x=\"290\" y=\"195\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">8</text>\n    <text x=\"290\" y=\"229\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">a₃</text>\n  </g>\n  <g>\n    <rect x=\"355\" y=\"80\" width=\"60\" height=\"130\" rx=\"5\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <rect x=\"355\" y=\"80\" width=\"60\" height=\"30\" rx=\"4\" fill=\"rgba(13,148,136,0.32)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <text x=\"385\" y=\"99\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0d9488\">+d (+3)</text>\n    <text x=\"385\" y=\"195\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">11</text>\n    <text x=\"385\" y=\"229\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">a₄</text>\n  </g>\n  <g>\n    <rect x=\"450\" y=\"50\" width=\"60\" height=\"160\" rx=\"5\" fill=\"rgba(124,58,237,0.22)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n    <rect x=\"450\" y=\"50\" width=\"60\" height=\"30\" rx=\"4\" fill=\"rgba(13,148,136,0.32)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <text x=\"480\" y=\"69\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0d9488\">+d (+3)</text>\n    <text x=\"480\" y=\"195\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">14</text>\n    <text x=\"480\" y=\"229\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">a₅</text>\n  </g>\n  <line x1=\"100\" y1=\"168\" x2=\"480\" y2=\"48\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n  <text x=\"290\" y=\"26\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">AP: aₙ = a + (n − 1)d  (यहाँ a = 2, d = 3)</text>\n  <text x=\"290\" y=\"250\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.8\">समान अंतर d = aₙ − aₙ₋₁ = 3 ⇒ रैखिक वृद्धि (S₅ = 2+5+8+11+14 = 40)</text>\n</svg>\n  <p class=\"caption\">प्रत्येक अगले पद में ठीक समान ऊँचाई +d = +3 जुड़ती है, इसलिए शीर्ष बिंदु एक सीधी रेखा पर होते हैं।</p>\n</div>\n\n<h3>2. AP के मुख्य सूत्र (अत्यंत महत्वपूर्ण)</h3>\n<div class=\"formula-box\">\n  <ul>\n    <li><strong>n-वाँ पद (व्यापक पद):</strong> <code>aₙ = a + (n − 1)d</code></li>\n    <li><strong>अंत से n-वाँ पद (अंतिम पद l हो तो):</strong> <code>l − (n − 1)d</code></li>\n    <li><strong>प्रथम n पदों का योग (Sₙ):</strong> <code>Sₙ = (n/2) [2a + (n − 1)d]</code></li>\n    <li><strong>अंतिम पद l = aₙ ज्ञात होने पर:</strong> <code>Sₙ = (n/2) [a + l]</code></li>\n    <li><strong>प्रथम n प्राकृत संख्याओं का योग:</strong> <code>1 + 2 + … + n = n(n + 1) / 2</code></li>\n    <li><strong>प्रथम n विषम प्राकृत संख्याओं का योग:</strong> <code>1 + 3 + 5 + … (n पद) = n²</code></li>\n    <li><strong>Sₙ से aₙ निकालने का सूत्र:</strong> <code>aₙ = Sₙ − Sₙ₋₁</code></li>\n  </ul>\n</div>\n\n<h3>3. चरण-दर-चरण हल किए गए उदाहरण (Worked Numericals)</h3>\n<div class=\"example-box\">\n  <h4>उदाहरण 1: AP: 2, 7, 12, … का 10वाँ पद ज्ञात कीजिए।</h4>\n  <ol>\n    <li>दिया है: a = 2, d = 7 − 2 = 5, n = 10।</li>\n    <li>सूत्र: aₙ = a + (n − 1)d</li>\n    <li>a₁₀ = 2 + (10 − 1) × 5 = 2 + 45 = <strong>47</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 2: AP: 3, 8, 13, 18, … का कौन-सा पद 78 है?</h4>\n  <ol>\n    <li>a = 3, d = 8 − 3 = 5, aₙ = 78।</li>\n    <li>78 = 3 + (n − 1) × 5 ⇒ 75 = 5(n − 1) ⇒ n − 1 = 15 ⇒ <strong>n = 16</strong>।</li>\n    <li>अतः <strong>16वाँ पद</strong> 78 है।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 3: दो अंकों वाली कितनी संख्याएँ 3 से विभाज्य हैं?</h4>\n  <ol>\n    <li>श्रेणी: 12, 15, 18, …, 99 (यह AP है जिसमें a = 12, d = 3, aₙ = 99)।</li>\n    <li>99 = 12 + (n − 1) × 3 ⇒ 87 = 3(n − 1) ⇒ n − 1 = 29 ⇒ <strong>n = 30</strong>।</li>\n    <li>अतः कुल <strong>30</strong> संख्याएँ 3 से विभाज्य हैं।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 4: AP: 10, 7, 4, …, −62 में अंतिम पद से 11वाँ पद ज्ञात कीजिए।</h4>\n  <ol>\n    <li>यहाँ अंतिम पद l = −62, तथा सार्व अंतर d = 7 − 10 = −3।</li>\n    <li>सूत्र (अंत से nवाँ पद): l − (n − 1)d</li>\n    <li>अंत से 11वाँ पद = −62 − (11 − 1)(−3) = −62 − (−30) = −62 + 30 = <strong>−32</strong>।</li>\n  </ol>\n</div>\n\n<h3>4. सामान्य परीक्षा जाल व त्रुटियाँ (Common Board Traps)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>सामान्य भ्रम / गलती</th><th>सही गणितीय तथ्य</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>घटती AP (10, 7, 4…) में d = +3 लिख देना</td><td>सदैव <strong>d = a₂ − a₁</strong> करें! यहाँ d = 7 − 10 = <strong>−3</strong> है।</td></tr>\n    <tr><td>aₙ = a + nd लगा देना (1 घटाना भूलना)</td><td>सही सूत्र में <strong>(n − 1)</strong> होता है: aₙ = a + (n − 1)d।</td></tr>\n    <tr><td>पद संख्या n को भिन्न या ऋणात्मक मान लेना</td><td>n सदैव एक <strong>धनात्मक प्राकृत संख्या (1, 2, 3…)</strong> होनी चाहिए। भिन्न आने पर वह संख्या उस AP का पद नहीं है।</td></tr>\n    <tr><td>2, 4, 8, 16… को AP समझ लेना</td><td>यहाँ अंतर 2, 4, 8 अलग-अलग है; यह AP नहीं है (यह GP है)।</td></tr>\n  </tbody>\n</table>\n\n<h3>5. प्रमुख शब्दावली एवं मानक प्रतिस्थापन तालिका</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>स्थिति</th><th>मानने के लिए सर्वोत्तम पद</th><th>लाभ</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>AP के 3 क्रमागत पद</td><td>a − d,  a,  a + d</td><td>जोड़ने पर d कट जाता है (योग = 3a)</td></tr>\n    <tr><td>AP के 4 क्रमागत पद</td><td>a − 3d,  a − d,  a + d,  a + 3d</td><td>जोड़ने पर d कट जाता है (योग = 4a)</td></tr>\n    <tr><td>AP के 5 क्रमागत पद</td><td>a − 2d, a − d, a, a + d, a + 2d</td><td>जोड़ने पर d कट जाता है (योग = 5a)</td></tr>\n    <tr><td>a, b, c AP में हैं</td><td>2b = a + c (समांतर माध्य b)</td><td>सीधा रैखिक समीकरण बनता है</td></tr>\n    <tr><td>प्रथम n सम संख्याएँ</td><td>2, 4, 6, …, 2n</td><td>योग = n(n + 1)</td></tr>\n  </tbody>\n</table>\n\n<h3>6. अतिरिक्त बोर्ड-स्तरीय हल किए गए उदाहरण</h3>\n<div class=\"example-box\">\n  <h4>उदाहरण 5: यदि किसी AP का nवाँ पद 9 − 5n है, तो इसके प्रथम 15 पदों का योग ज्ञात कीजिए।</h4>\n  <ol>\n    <li>प्रथम पद a = a₁ = 9 − 5(1) = 4।</li>\n    <li>द्वितीय पद a₂ = 9 − 5(2) = −1 ⇒ सार्व अंतर d = −1 − 4 = −5।</li>\n    <li>15वाँ पद a₁₅ = 9 − 5(15) = 9 − 75 = −66।</li>\n    <li>योग S₁₅ = (15/2)(a₁ + a₁₅) = (15/2)(4 − 66) = (15/2)(−62) = 15 × (−31) = <strong>−465</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 6: किसी AP के प्रथम तीन पदों का योग 21 है और उनका गुणनफल 231 है। वे तीन संख्याएँ ज्ञात कीजिए।</h4>\n  <ol>\n    <li>माना संख्याएँ (a − d), a, (a + d) हैं।</li>\n    <li>योग: (a − d) + a + (a + d) = 21 ⇒ 3a = 21 ⇒ a = 7।</li>\n    <li>गुणनफल: (7 − d)(7)(7 + d) = 231 ⇒ 49 − d² = 33 ⇒ d² = 16 ⇒ d = ±4।</li>\n    <li>अतः संख्याएँ <strong>3, 7, 11</strong> (या उलटे क्रम में 11, 7, 3) हैं।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 7: एक टेलीविजन सेट निर्माता ने तीसरे वर्ष में 600 और सातवें वर्ष में 700 टीवी बनाए। मान लीजिए उत्पादन समान संख्या से बढ़ता है। प्रथम वर्ष में उत्पादन और पहले 7 वर्षों में कुल उत्पादन ज्ञात कीजिए।</h4>\n  <ol>\n    <li>a₃ = a + 2d = 600 …(1) और a₇ = a + 6d = 700 …(2)।</li>\n    <li>(2) − (1): 4d = 100 ⇒ d = 25। (1) से a = 600 − 50 = <strong>550 टीवी</strong> (प्रथम वर्ष)।</li>\n    <li>कुल उत्पादन S₇ = (7/2)(a₁ + a₇) = (7/2)(550 + 700) = (7/2)(1250) = 7 × 625 = <strong>4375 टीवी</strong>।</li>\n  </ol>\n</div>\n\n<h3>7. त्वरित सूत्र संकलन व परीक्षा चेकलिस्ट</h3>\n<ul>\n  <li>प्रथम n प्राकृत संख्याओं का योग = <code>n(n+1)/2</code>; सम का योग = <code>n(n+1)</code>; विषम का योग = <code>n²</code>।</li>\n  <li>यदि <code>Sₙ = An² + Bn</code> रूप का है, तो यह सदैव एक AP का योग होता है जिसका सार्व अंतर <code>d = 2A</code> तथा प्रथम पद <code>a = A + B</code> है।</li>\n  <li>यदि किसी AP का p-वाँ पद 1/q और q-वाँ पद 1/p है, तो pq-वाँ पद सदैव <code>1</code> होता है।</li>\n  <li>लेखन टिप: \"कौन-सा पद शून्य है\" जैसे प्रश्नों में aₙ = 0 रखकर n निकालें; \"कितने पद\" वाले प्रश्नों में भी अंत में स्पष्ट पूर्ण वाक्य लिखें।</li>\n</ul>\n\n<h3>8. NCERT Exemplar स्तर के त्वरित अभ्यास प्रश्न (Quick-Solve Bank)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>AP प्रश्न</th><th>कुंजी सूत्र व चरण</th><th>अंतिम उत्तर</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>AP: −3, −1/2, 2, … का 11वाँ पद</td><td>a = −3, d = 5/2 ⇒ −3 + 10(5/2)</td><td><strong>22</strong></td></tr>\n    <tr><td>AP: 21, 18, 15, … का कौन-सा पद शून्य है?</td><td>21 + (n−1)(−3) = 0 ⇒ 3(n−1) = 21</td><td><strong>8वाँ पद</strong></td></tr>\n    <tr><td>AP: √2, √8, √18, √32, … का सार्व अंतर</td><td>√8 − √2 = 2√2 − √2</td><td><strong>√2</strong></td></tr>\n    <tr><td>प्रथम 15 सम संख्याओं का योग</td><td>n(n + 1) = 15 × 16</td><td><strong>240</strong></td></tr>\n    <tr><td>यदि Sₙ = 3n² + 5n हो, तो d का मान</td><td>d = 2A = 2 × 3</td><td><strong>6</strong></td></tr>\n  </tbody>\n</table>\n<h3>9. AP की पहचान के तीन तीव्र नियम</h3>\n<ul>\n  <li><strong>रैखिक व्यंजक नियम:</strong> यदि किसी अनुक्रम का nवाँ पद <code>aₙ = An + B</code> (n में रैखिक) हो, तो वह सदैव AP होती है और उसका सार्व अंतर <code>d = A</code> होता है।</li>\n  <li><strong>द्विघात योग नियम:</strong> यदि <code>Sₙ = An² + Bn</code> (अचर पद रहित) हो, तो वह AP का योग होता है।</li>\n  <li><strong>करणी वाली श्रेणियाँ:</strong> √2, √8, √18 को पहले सरल रूप <code>√2, 2√2, 3√2</code> में लिखकर अंतर जाँचें।</li>\n</ul>\n\n<div class=\"expected-box\">\n  <h4>Expected 2027 — BSEB बोर्ड परीक्षा भार एवं फोकस</h4>\n  <ul>\n    <li><strong>अनुमानित अंक:</strong> 3–5 अंक (2 वस्तुनिष्ठ MCQ + 1 लघु उत्तरीय प्रश्न)।</li>\n    <li><strong>उच्च प्राथमिकता विषय:</strong> सार्व अंतर d, nवाँ पद aₙ, 3 या 7 से विभाज्य संख्याओं की गिनती, अंत से nवाँ पद, प्रथम n पदों का योग Sₙ।</li>\n    <li><strong>लेखन टिप:</strong> हमेशा प्रश्न की पहली पंक्ति में a, d और n का मान स्पष्ट लिखें — चरणबद्ध अंक (step marking) सुरक्षित रहते हैं।</li>\n  </ul>\n</div>\n</div>",
+  "fullNotesHtmlEn": "<div class=\"notes-enriched\">\n<h2>Chapter 5: Arithmetic Progressions (AP)</h2>\n<p class=\"lead\"><strong>BSEB Exam Weightage:</strong> 3 Marks (1–2 objective MCQs + 1 short-answer question). One of the highest-scoring chapters in Class 10 Mathematics — just three core formulae unlock nearly every question.</p>\n\n<h3>1. Definition &amp; Common Difference</h3>\n<p>An Arithmetic Progression (AP) is a list of numbers in which each term (except the first) is obtained by adding a <strong>fixed number <code>d</code></strong> to the preceding term. This fixed number is the <strong>common difference</strong>.</p>\n<ul>\n  <li><code>d</code> can be positive (+), negative (−), or zero (0).</li>\n  <li>General form of an AP: <code>a, a + d, a + 2d, a + 3d, …</code></li>\n  <li>Common difference: <code>d = a₂ − a₁ = a₃ − a₂ = aₙ − aₙ₋₁</code></li>\n  <li>If three terms <code>a, b, c</code> are in AP, then <strong>2b = a + c</strong> (or b = (a + c)/2).</li>\n</ul>\n\n<div class=\"diagram-box\">\n  <h4>Diagram 5.1: Bar Representation of an AP (a = 2, d = 3)</h4>\n  <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 260\" role=\"img\" aria-label=\"Arithmetic Progression bar diagram showing constant common difference d\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <line x1=\"45\" y1=\"210\" x2=\"565\" y2=\"210\" stroke=\"currentColor\" stroke-width=\"2\" opacity=\"0.75\"/>\n  <g>\n    <rect x=\"70\" y=\"170\" width=\"60\" height=\"40\" rx=\"5\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <text x=\"100\" y=\"195\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">a = 2</text>\n    <text x=\"100\" y=\"229\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">a₁</text>\n  </g>\n  <g>\n    <rect x=\"165\" y=\"140\" width=\"60\" height=\"70\" rx=\"5\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <rect x=\"165\" y=\"140\" width=\"60\" height=\"30\" rx=\"4\" fill=\"rgba(13,148,136,0.32)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <text x=\"195\" y=\"159\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0d9488\">+d (+3)</text>\n    <text x=\"195\" y=\"195\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">5</text>\n    <text x=\"195\" y=\"229\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">a₂</text>\n  </g>\n  <g>\n    <rect x=\"260\" y=\"110\" width=\"60\" height=\"100\" rx=\"5\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <rect x=\"260\" y=\"110\" width=\"60\" height=\"30\" rx=\"4\" fill=\"rgba(13,148,136,0.32)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <text x=\"290\" y=\"129\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0d9488\">+d (+3)</text>\n    <text x=\"290\" y=\"195\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">8</text>\n    <text x=\"290\" y=\"229\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">a₃</text>\n  </g>\n  <g>\n    <rect x=\"355\" y=\"80\" width=\"60\" height=\"130\" rx=\"5\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <rect x=\"355\" y=\"80\" width=\"60\" height=\"30\" rx=\"4\" fill=\"rgba(13,148,136,0.32)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <text x=\"385\" y=\"99\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0d9488\">+d (+3)</text>\n    <text x=\"385\" y=\"195\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">11</text>\n    <text x=\"385\" y=\"229\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">a₄</text>\n  </g>\n  <g>\n    <rect x=\"450\" y=\"50\" width=\"60\" height=\"160\" rx=\"5\" fill=\"rgba(124,58,237,0.22)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n    <rect x=\"450\" y=\"50\" width=\"60\" height=\"30\" rx=\"4\" fill=\"rgba(13,148,136,0.32)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <text x=\"480\" y=\"69\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0d9488\">+d (+3)</text>\n    <text x=\"480\" y=\"195\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">14</text>\n    <text x=\"480\" y=\"229\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">a₅</text>\n  </g>\n  <line x1=\"100\" y1=\"168\" x2=\"480\" y2=\"48\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n  <text x=\"290\" y=\"26\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">AP: aₙ = a + (n − 1)d  (यहाँ a = 2, d = 3)</text>\n  <text x=\"290\" y=\"250\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.8\">समान अंतर d = aₙ − aₙ₋₁ = 3 ⇒ रैखिक वृद्धि (S₅ = 2+5+8+11+14 = 40)</text>\n</svg>\n  <p class=\"caption\">Each step adds the exact same height +d = +3, forming a linear staircase along the tops of the bars.</p>\n</div>\n\n<h3>2. Core AP Formulae (High-Yield Sheet)</h3>\n<div class=\"formula-box\">\n  <ul>\n    <li><strong>nth term (general term):</strong> <code>aₙ = a + (n − 1)d</code></li>\n    <li><strong>nth term from the end (last term l):</strong> <code>l − (n − 1)d</code></li>\n    <li><strong>Sum of first n terms:</strong> <code>Sₙ = (n/2) [2a + (n − 1)d]</code></li>\n    <li><strong>When last term l = aₙ is known:</strong> <code>Sₙ = (n/2) [a + l]</code></li>\n    <li><strong>Sum of first n natural numbers:</strong> <code>1 + 2 + … + n = n(n + 1) / 2</code></li>\n    <li><strong>Sum of first n odd natural numbers:</strong> <code>1 + 3 + 5 + … (n terms) = n²</code></li>\n    <li><strong>Finding nth term from sum:</strong> <code>aₙ = Sₙ − Sₙ₋₁</code></li>\n  </ul>\n</div>\n\n<h3>3. Step-by-Step Worked Numericals</h3>\n<div class=\"example-box\">\n  <h4>Example 1: Find the 10th term of the AP: 2, 7, 12, …</h4>\n  <ol>\n    <li>Here a = 2, d = 7 − 2 = 5, n = 10.</li>\n    <li>Formula: aₙ = a + (n − 1)d</li>\n    <li>a₁₀ = 2 + (10 − 1) × 5 = 2 + 45 = <strong>47</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 2: Which term of the AP: 3, 8, 13, 18, … is 78?</h4>\n  <ol>\n    <li>Given a = 3, d = 5, aₙ = 78.</li>\n    <li>78 = 3 + (n − 1) × 5 ⇒ 75 = 5(n − 1) ⇒ n − 1 = 15 ⇒ <strong>n = 16</strong>.</li>\n    <li>Therefore, the <strong>16th term</strong> is 78.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 3: How many two-digit numbers are divisible by 3?</h4>\n  <ol>\n    <li>The AP is 12, 15, 18, …, 99 (a = 12, d = 3, aₙ = 99).</li>\n    <li>99 = 12 + (n − 1) × 3 ⇒ 87 = 3(n − 1) ⇒ n − 1 = 29 ⇒ <strong>n = 30</strong>.</li>\n    <li>Thus there are <strong>30</strong> two-digit numbers divisible by 3.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 4: Find the 11th term from the end of the AP: 10, 7, 4, …, −62.</h4>\n  <ol>\n    <li>Here last term l = −62 and d = 7 − 10 = −3.</li>\n    <li>Formula (from end): l − (n − 1)d</li>\n    <li>11th term from end = −62 − 10(−3) = −62 + 30 = <strong>−32</strong>.</li>\n  </ol>\n</div>\n\n<h3>4. Common Board Exam Traps &amp; Mistakes</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Common Trap / Mistake</th><th>Correct Mathematical Fact</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Taking d = +3 for decreasing AP (10, 7, 4…)</td><td>Always compute <strong>d = a₂ − a₁</strong>! Here d = 7 − 10 = <strong>−3</strong>.</td></tr>\n    <tr><td>Using aₙ = a + nd instead of (n − 1)d</td><td>Always multiply d by <strong>(n − 1)</strong>, never n.</td></tr>\n    <tr><td>Accepting fractional or negative n</td><td>n represents term position and must be a <strong>positive integer (1, 2, 3…)</strong>.</td></tr>\n    <tr><td>Assuming 2, 4, 8, 16… is an AP</td><td>The differences (2, 4, 8) are unequal; it is a GP, not an AP.</td></tr>\n  </tbody>\n</table>\n\n<h3>5. Smart Choice of Terms &amp; Quick Glossary</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Case</th><th>Best Choice of Terms</th><th>Why It Helps</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>3 consecutive AP terms</td><td>a − d,  a,  a + d</td><td>d cancels on addition (Sum = 3a)</td></tr>\n    <tr><td>4 consecutive AP terms</td><td>a − 3d,  a − d,  a + d,  a + 3d</td><td>d cancels on addition (Sum = 4a)</td></tr>\n    <tr><td>5 consecutive AP terms</td><td>a − 2d, a − d, a, a + d, a + 2d</td><td>d cancels on addition (Sum = 5a)</td></tr>\n    <tr><td>a, b, c in AP</td><td>2b = a + c (arithmetic mean)</td><td>Direct linear relation</td></tr>\n    <tr><td>First n even numbers</td><td>2, 4, 6, …, 2n</td><td>Sum = n(n + 1)</td></tr>\n  </tbody>\n</table>\n\n<h3>6. Additional Board-Level Worked Numericals</h3>\n<div class=\"example-box\">\n  <h4>Example 5: If the nth term of an AP is 9 − 5n, find the sum of its first 15 terms.</h4>\n  <ol>\n    <li>First term a₁ = 9 − 5(1) = 4.</li>\n    <li>Second term a₂ = 9 − 5(2) = −1 ⇒ d = −1 − 4 = −5.</li>\n    <li>15th term a₁₅ = 9 − 5(15) = −66.</li>\n    <li>S₁₅ = (15/2)(a₁ + a₁₅) = (15/2)(4 − 66) = 15 × (−31) = <strong>−465</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 6: Sum of three terms in AP is 21 and their product is 231. Find the numbers.</h4>\n  <ol>\n    <li>Let the terms be (a − d), a, (a + d).</li>\n    <li>Sum: 3a = 21 ⇒ a = 7.</li>\n    <li>Product: 7(49 − d²) = 231 ⇒ 49 − d² = 33 ⇒ d² = 16 ⇒ d = ±4.</li>\n    <li>The numbers are <strong>3, 7, 11</strong> (or 11, 7, 3).</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 7: A TV maker produced 600 sets in year 3 and 700 sets in year 7 (uniform growth). Find year 1 production and total in 7 years.</h4>\n  <ol>\n    <li>a + 2d = 600 …(1) and a + 6d = 700 …(2).</li>\n    <li>Subtract: 4d = 100 ⇒ d = 25; from (1), a = <strong>550 sets</strong> (year 1).</li>\n    <li>Total S₇ = (7/2)(550 + 700) = (7/2)(1250) = <strong>4375 sets</strong>.</li>\n  </ol>\n</div>\n\n<h3>7. Quick Formula Cheat-Sheet &amp; Exam Checklist</h3>\n<ul>\n  <li>Sum of first n naturals = <code>n(n+1)/2</code>; evens = <code>n(n+1)</code>; odds = <code>n²</code>.</li>\n  <li>If <code>Sₙ = An² + Bn</code>, it always represents an AP with <code>d = 2A</code> and <code>a = A + B</code>.</li>\n  <li>If the pth term is 1/q and qth term is 1/p, then the (pq)th term is always <code>1</code>.</li>\n  <li>Scoring tip: State a, d, and the exact formula first; double-check signs whenever d is negative.</li>\n</ul>\n\n<h3>8. NCERT Exemplar Quick-Solve Practice Table</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>AP Prompt</th><th>Key Step</th><th>Final Answer</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>11th term of −3, −1/2, 2, …</td><td>a = −3, d = 5/2 ⇒ −3 + 10(5/2)</td><td><strong>22</strong></td></tr>\n    <tr><td>Which term of 21, 18, 15, … is 0?</td><td>21 − 3(n−1) = 0 ⇒ n − 1 = 7</td><td><strong>8th term</strong></td></tr>\n    <tr><td>Common diff of √2, √8, √18, √32, …</td><td>2√2 − √2</td><td><strong>√2</strong></td></tr>\n    <tr><td>Sum of first 15 even numbers</td><td>n(n + 1) = 15 × 16</td><td><strong>240</strong></td></tr>\n    <tr><td>If Sₙ = 3n² + 5n, find d</td><td>d = 2A = 2 × 3</td><td><strong>6</strong></td></tr>\n  </tbody>\n</table>\n<h3>9. Three Rapid AP-Recognition Rules</h3>\n<ul>\n  <li><strong>Linear nth term:</strong> Any sequence with <code>aₙ = An + B</code> is always an AP with common difference <code>d = A</code>.</li>\n  <li><strong>Quadratic sum:</strong> Any sum of the form <code>Sₙ = An² + Bn</code> (no constant term) defines an AP.</li>\n  <li><strong>Surd sequences:</strong> Simplify √2, √8, √18 into <code>√2, 2√2, 3√2</code> before computing d.</li>\n  <li><strong>Missing middle term:</strong> If three terms <code>a, b, c</code> are in AP, their middle term is always the arithmetic mean <code>b = (a + c)/2</code>.</li>\n</ul>\n<div class=\"example-box\">\n  <h4>Bonus Quick Check: Find the 20th term from the end of AP 3, 8, 13, …, 253</h4>\n  <p>Last term l = 253, common difference d = 5. Formula: l − (n − 1)d = 253 − 19(5) = 253 − 95 = <strong>158</strong>.</p>\n</div>\n\n<div class=\"expected-box\">\n  <h4>Expected 2027 — BSEB Board Exam Weightage &amp; Focus</h4>\n  <ul>\n    <li><strong>Estimated Marks:</strong> 3–5 marks (2 objective MCQs + 1 short-answer question).</li>\n    <li><strong>High-Priority Topics:</strong> Common difference d, nth term aₙ, counting multiples of 3/7, nth term from the end, sum of first n terms Sₙ.</li>\n    <li><strong>Scoring Tip:</strong> Always list a, d, and n explicitly at the start of every solution to lock in step-marking credits.</li>\n  </ul>\n</div>\n</div>",
+  "unitLabelEn": "Unit II · Algebra",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-5-t1",
+      "code": "5.1",
+      "titleHi": "समांतर श्रेणियाँ — मुख्य अवधारणाएँ",
+      "titleEn": "Arithmetic Progressions — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-5-t1-s1",
+          "code": "5.1.1",
+          "titleHi": "अनुक्रम",
+          "titleEn": "Sequence"
+        },
+        {
+          "id": "mathematics10-5-t1-s2",
+          "code": "5.1.2",
+          "titleHi": "समांतर श्रेणी (AP)",
+          "titleEn": "Arithmetic Progression (AP)"
+        },
+        {
+          "id": "mathematics10-5-t1-s3",
+          "code": "5.1.3",
+          "titleHi": "प्रथम पद",
+          "titleEn": "First term"
+        },
+        {
+          "id": "mathematics10-5-t1-s4",
+          "code": "5.1.4",
+          "titleHi": "सार्व अंतर",
+          "titleEn": "Common difference"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-5-t2",
+      "code": "5.2",
+      "titleHi": "समांतर श्रेणियाँ — प्रमुख तथ्य",
+      "titleEn": "Arithmetic Progressions — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-5-t2-s1",
+          "code": "5.2.1",
+          "titleHi": "nवाँ पद",
+          "titleEn": "nth term"
+        },
+        {
+          "id": "mathematics10-5-t2-s2",
+          "code": "5.2.2",
+          "titleHi": "प्रथम n पदों का योगफल",
+          "titleEn": "Sum of first n terms"
+        },
+        {
+          "id": "mathematics10-5-t2-s3",
+          "code": "5.2.3",
+          "titleHi": "समांतर माध्य",
+          "titleEn": "Arithmetic mean"
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "title": "समांतर श्रेणी का स्तंभ आरेख (a = 2, d = 3)",
+    "titleEn": "AP Bar Diagram (a = 2, d = 3)",
+    "caption": "हर अगले पद में समान अंतर +d = +3 जुड़ता है।",
+    "captionEn": "Each consecutive term increases by constant common difference +d = +3.",
+    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 260\" role=\"img\" aria-label=\"Arithmetic Progression bar diagram showing constant common difference d\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <line x1=\"45\" y1=\"210\" x2=\"565\" y2=\"210\" stroke=\"currentColor\" stroke-width=\"2\" opacity=\"0.75\"/>\n  <g>\n    <rect x=\"70\" y=\"170\" width=\"60\" height=\"40\" rx=\"5\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <text x=\"100\" y=\"195\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">a = 2</text>\n    <text x=\"100\" y=\"229\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">a₁</text>\n  </g>\n  <g>\n    <rect x=\"165\" y=\"140\" width=\"60\" height=\"70\" rx=\"5\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <rect x=\"165\" y=\"140\" width=\"60\" height=\"30\" rx=\"4\" fill=\"rgba(13,148,136,0.32)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <text x=\"195\" y=\"159\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0d9488\">+d (+3)</text>\n    <text x=\"195\" y=\"195\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">5</text>\n    <text x=\"195\" y=\"229\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">a₂</text>\n  </g>\n  <g>\n    <rect x=\"260\" y=\"110\" width=\"60\" height=\"100\" rx=\"5\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <rect x=\"260\" y=\"110\" width=\"60\" height=\"30\" rx=\"4\" fill=\"rgba(13,148,136,0.32)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <text x=\"290\" y=\"129\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0d9488\">+d (+3)</text>\n    <text x=\"290\" y=\"195\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">8</text>\n    <text x=\"290\" y=\"229\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">a₃</text>\n  </g>\n  <g>\n    <rect x=\"355\" y=\"80\" width=\"60\" height=\"130\" rx=\"5\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <rect x=\"355\" y=\"80\" width=\"60\" height=\"30\" rx=\"4\" fill=\"rgba(13,148,136,0.32)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <text x=\"385\" y=\"99\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0d9488\">+d (+3)</text>\n    <text x=\"385\" y=\"195\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">11</text>\n    <text x=\"385\" y=\"229\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">a₄</text>\n  </g>\n  <g>\n    <rect x=\"450\" y=\"50\" width=\"60\" height=\"160\" rx=\"5\" fill=\"rgba(124,58,237,0.22)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n    <rect x=\"450\" y=\"50\" width=\"60\" height=\"30\" rx=\"4\" fill=\"rgba(13,148,136,0.32)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <text x=\"480\" y=\"69\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0d9488\">+d (+3)</text>\n    <text x=\"480\" y=\"195\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">14</text>\n    <text x=\"480\" y=\"229\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">a₅</text>\n  </g>\n  <line x1=\"100\" y1=\"168\" x2=\"480\" y2=\"48\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/>\n  <text x=\"290\" y=\"26\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">AP: aₙ = a + (n − 1)d  (यहाँ a = 2, d = 3)</text>\n  <text x=\"290\" y=\"250\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.8\">समान अंतर d = aₙ − aₙ₋₁ = 3 ⇒ रैखिक वृद्धि (S₅ = 2+5+8+11+14 = 40)</text>\n</svg>"
+  },
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "math10-ch5-27m1",
+        "chapterId": 5,
+        "chapterTitle": "अध्याय 5",
+        "chapterTitleEn": "Chapter 5",
+        "topicId": "mathematics10-5-t1",
+        "subTopicId": "mathematics10-5-t1-s1",
+        "topicCode": "5.1.1",
+        "layer": 2,
+        "difficulty": "medium",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "दो अंकों वाली कितनी संख्याएँ 3 से विभाज्य हैं?",
+        "question": "दो अंकों वाली कितनी संख्याएँ 3 से विभाज्य हैं?",
+        "questionEn": "How many two-digit numbers are divisible by 3?",
+        "options": [
+          "29",
+          "31",
+          "30",
+          "33"
+        ],
+        "optionsEn": [
+          "29",
+          "31",
+          "30",
+          "33"
+        ],
+        "ans": 2,
+        "correctIndex": 2,
+        "exp": "12, 15, …, 99 ⇒ 99 = 12 + (n−1)3 ⇒ n = 30।",
+        "explanation": "12, 15, …, 99 ⇒ 99 = 12 + (n−1)3 ⇒ n = 30।",
+        "explanationEn": "AP: 12, 15, …, 99 ⇒ (99−12)/3 + 1 = 30."
+      },
+      {
+        "id": "math10-ch5-27m2",
+        "chapterId": 5,
+        "chapterTitle": "अध्याय 5",
+        "chapterTitleEn": "Chapter 5",
+        "topicId": "mathematics10-5-t1",
+        "subTopicId": "mathematics10-5-t1-s1",
+        "topicCode": "5.1.1",
+        "layer": 2,
+        "difficulty": "medium",
+        "source": "practice",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "यदि x + 2, 3x और 4x + 1 समांतर श्रेणी में हैं, तो x का मान होगा:",
+        "question": "यदि x + 2, 3x और 4x + 1 समांतर श्रेणी में हैं, तो x का मान होगा:",
+        "questionEn": "If x + 2, 3x, and 4x + 1 are in AP, then x equals:",
+        "options": [
+          "1",
+          "3",
+          "2",
+          "4"
+        ],
+        "optionsEn": [
+          "1",
+          "3",
+          "2",
+          "4"
+        ],
+        "ans": 1,
+        "correctIndex": 1,
+        "exp": "2(3x) = (x+2) + (4x+1) ⇒ 6x = 5x + 3 ⇒ x = 3।",
+        "explanation": "2(3x) = (x+2) + (4x+1) ⇒ 6x = 5x + 3 ⇒ x = 3।",
+        "explanationEn": "2(3x) = (x+2)+(4x+1) ⇒ 6x = 5x + 3 ⇒ x = 3."
+      },
+      {
+        "id": "math10-ch5-27m3",
+        "chapterId": 5,
+        "chapterTitle": "अध्याय 5",
+        "chapterTitleEn": "Chapter 5",
+        "topicId": "mathematics10-5-t1",
+        "subTopicId": "mathematics10-5-t1-s1",
+        "topicCode": "5.1.1",
+        "layer": 2,
+        "difficulty": "medium",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "AP: 10, 7, 4, …, −62 का अंतिम पद से 11वाँ पद है:",
+        "question": "AP: 10, 7, 4, …, −62 का अंतिम पद से 11वाँ पद है:",
+        "questionEn": "The 11th term from the end of the AP: 10, 7, 4, …, −62 is:",
+        "options": [
+          "−22",
+          "−32",
+          "32",
+          "−42"
+        ],
+        "optionsEn": [
+          "−22",
+          "−32",
+          "32",
+          "−42"
+        ],
+        "ans": 1,
+        "correctIndex": 1,
+        "exp": "l − (n−1)d = −62 − 10(−3) = −62 + 30 = −32।",
+        "explanation": "l − (n−1)d = −62 − 10(−3) = −62 + 30 = −32।",
+        "explanationEn": "l − (n−1)d = −62 − 10(−3) = −32."
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "math10-ch5-27s1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "difficulty": "medium",
+        "source": "ncert",
+        "question": "उस AP का 31वाँ पद ज्ञात कीजिए जिसका 11वाँ पद 38 और 16वाँ पद 73 है।",
+        "questionEn": "Find the 31st term of an AP whose 11th term is 38 and 16th term is 73.",
+        "answerPoints": [
+          "a + 10d = 38 …(1) तथा a + 15d = 73 …(2)।",
+          "(2) − (1) करने पर 5d = 35 ⇒ d = 7। (1) से a = 38 − 70 = −32।",
+          "a₃₁ = a + 30d = −32 + 30(7) = −32 + 210 = 178।"
+        ],
+        "answerPointsEn": [
+          "a + 10d = 38 …(1) and a + 15d = 73 …(2).",
+          "Subtracting gives 5d = 35 ⇒ d = 7. From (1), a = −32.",
+          "a₃₁ = −32 + 30(7) = 178."
+        ]
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "math10-ch5-27l1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "difficulty": "medium",
+        "source": "ncert",
+        "question": "यदि किसी AP के प्रथम 7 पदों का योग 49 है और प्रथम 17 पदों का योग 289 है, तो इसके प्रथम n पदों का योग ज्ञात कीजिए।",
+        "questionEn": "If the sum of the first 7 terms of an AP is 49 and that of 17 terms is 289, find the sum of the first n terms.",
+        "answerPoints": [
+          "[1 अंक] सूत्र Sₙ = (n/2)[2a + (n−1)d] से S₇ = 49 ⇒ (7/2)(2a + 6d) = 49 ⇒ a + 3d = 7 …(1)।",
+          "[1 अंक] S₁₇ = 289 ⇒ (17/2)(2a + 16d) = 289 ⇒ a + 8d = 17 …(2)।",
+          "[1 अंक] (2) − (1) करने पर: 5d = 10 ⇒ d = 2।",
+          "[1 अंक] (1) में d = 2 रखने पर: a + 6 = 7 ⇒ a = 1।",
+          "[1 अंक] अतः Sₙ = (n/2)[2(1) + (n−1)2] = (n/2)(2n) = n²।"
+        ],
+        "answerPointsEn": [
+          "[1 mark] From S₇ = 49: a + 3d = 7 …(1).",
+          "[1 mark] From S₁₇ = 289: a + 8d = 17 …(2).",
+          "[1 mark] Subtracting: 5d = 10 ⇒ d = 2.",
+          "[1 mark] Substituting: a = 7 − 6 = 1.",
+          "[1 mark] Sₙ = (n/2)[2 + 2(n−1)] = (n/2)(2n) = n²."
+        ],
+        "topicId": "mathematics10-5-t2",
+        "topicCode": "5.2",
+        "subTopicId": "mathematics10-5-t2-s2"
+      }
+    ]
+  }
+}

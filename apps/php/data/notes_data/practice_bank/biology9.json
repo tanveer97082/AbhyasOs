@@ -1,0 +1,2194 @@
+{
+  "subjectId": "biology9",
+  "totalMcqs": 65,
+  "mcqs": [
+    {
+      "id": "biology9-pb1",
+      "chapterId": 1,
+      "chapterTitle": "जीव विविधता",
+      "chapterTitleEn": "Diversity in Living World",
+      "topicId": "biology9-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "द्विनाम पद्धति (binomial nomenclature) में जीव के नाम के दो शब्द दर्शाते हैं—",
+      "questionEn": "In binomial nomenclature the two words of an organism's name indicate—",
+      "options": [
+        "आवास व भोजन",
+        "वंश (genus) व जाति (species)",
+        "रंग व आकार",
+        "केवल जाति"
+      ],
+      "optionsEn": [
+        "Habitat and food",
+        "Genus and species",
+        "Colour and size",
+        "Only species"
+      ],
+      "correctIndex": 1,
+      "explanation": "उदाहरण Homo sapiens में Homo वंश और sapiens जाति है; यह पद्धति लिनियस से जुड़ी है।",
+      "explanationEn": "In Homo sapiens, Homo is genus and sapiens species; this system is linked to Linnaeus.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb2",
+      "chapterId": 1,
+      "chapterTitle": "जीव विविधता",
+      "chapterTitleEn": "Diversity in Living World",
+      "topicId": "biology9-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "केस: समुद्री स्पंज में शरीर में अनेक छिद्र व नाल-तंत्र होता है, यह स्थिर (sessile) रहता है। यह संघ है—",
+      "questionEn": "Case: A marine sponge has many pores and a canal system and remains sessile. This phylum is—",
+      "options": [
+        "एनेलिडा",
+        "पोरीफेरा",
+        "मोलस्का",
+        "एकाइनोडर्मेटा"
+      ],
+      "optionsEn": [
+        "Annelida",
+        "Porifera",
+        "Mollusca",
+        "Echinodermata"
+      ],
+      "correctIndex": 1,
+      "explanation": "छिद्रयुक्त शरीर के कारण स्पंज पोरीफेरा (छिद्र-वाही) संघ में रखे जाते हैं।",
+      "explanationEn": "Due to porous body sponges are placed in phylum Porifera (pore-bearing).",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology9-pb3",
+      "chapterId": 1,
+      "chapterTitle": "जीव विविधता",
+      "chapterTitleEn": "Diversity in Living World",
+      "topicId": "biology9-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): कवक परपोषी होते हैं, स्वपोषी नहीं।\nकारण (R): कवकों में क्लोरोफिल नहीं होता, इसलिए वे प्रकाश-संश्लेषण नहीं कर सकते।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Fungi are heterotrophic, not autotrophic.\nReason (R): Fungi lack chlorophyll, so they cannot photosynthesise.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "क्लोरोफिल के अभाव में कवक मृत या जीवित पदार्थों से भोजन लेते हैं, इसलिए परपोषी हैं।",
+      "explanationEn": "Due to lack of chlorophyll fungi take food from dead or living matter, hence heterotrophic.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology9-pb4",
+      "chapterId": 1,
+      "chapterTitle": "जीव विविधता",
+      "chapterTitleEn": "Diversity in Living World",
+      "topicId": "biology9-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कथन I: मोनेरा प्रोकैरियोटिक जीवों का जगत है। कथन II: प्रोटिस्टा यूकैरियोटिक एककोशिकीय जीवों का जगत है। कथन III: कवक जगत स्वपोषी है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Monera is kingdom of prokaryotic organisms. Statement II: Protista is kingdom of eukaryotic unicellular organisms. Statement III: Fungi kingdom is autotrophic. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "कवक परपोषी होते हैं, स्वपोषी नहीं — इसलिए कथन III गलत है।",
+      "explanationEn": "Fungi are heterotrophic, not autotrophic — hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology9-pb5",
+      "chapterId": 1,
+      "chapterTitle": "जीव विविधता",
+      "chapterTitleEn": "Diversity in Living World",
+      "topicId": "biology9-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "शैवाल — सरल पादप",
+        "ब्रायोफाइटा — बीज उत्पन्न करना",
+        "टेरिडोफाइटा — वाहिनीय पादप, बीजाणु द्वारा जनन",
+        "अनावृतबीजी — नग्न बीज"
+      ],
+      "optionsEn": [
+        "Algae — simple plants",
+        "Bryophyta — producing seeds",
+        "Pteridophyta — vascular plants, reproduction by spores",
+        "Gymnosperm — naked seeds"
+      ],
+      "correctIndex": 1,
+      "explanation": "ब्रायोफाइटा बीज नहीं बनाते; वे बीजाणुओं द्वारा जनन करते हैं और जल पर निर्भर उभयचर पादप हैं — इसलिए यह युग्म गलत है।",
+      "explanationEn": "Bryophyta do not produce seeds; they reproduce by spores and are water-dependent amphibians of plant kingdom — hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb6",
+      "chapterId": 1,
+      "chapterTitle": "जीव विविधता",
+      "chapterTitleEn": "Diversity in Living World",
+      "topicId": "biology9-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "चित्र में वर्णित जीव पहचानिए: तारों के आकार का समुद्री जीव जिसकी त्वचा काँटेदार व त्वचा में चूनेदार कंकाल तत्व होते हैं।",
+      "questionEn": "Identify the organism described: a star-shaped marine animal with spiny skin and calcareous elements in the skin.",
+      "options": [
+        "स्पंज",
+        "तारा मछली (एकाइनोडर्म)",
+        "घोंघा",
+        "केंचुआ"
+      ],
+      "optionsEn": [
+        "Sponge",
+        "Starfish (echinoderm)",
+        "Snail",
+        "Earthworm"
+      ],
+      "correctIndex": 1,
+      "explanation": "काँटेदार त्वचा के कारण तारा मछली एकाइनोडर्मेटा संघ का जीव है।",
+      "explanationEn": "Due to spiny skin starfish belongs to phylum Echinodermata.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb7",
+      "chapterId": 1,
+      "chapterTitle": "जीव विविधता",
+      "chapterTitleEn": "Diversity in Living World",
+      "topicId": "biology9-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "आवृतबीजी और अनावृतबीजी में मुख्य अंतर है—",
+      "questionEn": "The main difference between angiosperms and gymnosperms is—",
+      "options": [
+        "दोनों में फूल समान",
+        "आवृतबीजी में बीज फल के भीतर बंद, अनावृतबीजी में बीज नग्न (शंकु में)",
+        "आवृतबीजी बीजहीन",
+        "अनावृतबीजी पर्णरहित"
+      ],
+      "optionsEn": [
+        "Flowers same in both",
+        "In angiosperms seeds enclosed in fruit, in gymnosperms seeds naked (in cone)",
+        "Angiosperms seedless",
+        "Gymnosperms leafless"
+      ],
+      "correctIndex": 1,
+      "explanation": "आवृतबीजियों के बीज फल में बंद रहते हैं, जबकि पाइन जैसे अनावृतबीजियों के बीज नग्न शंकुओं में होते हैं।",
+      "explanationEn": "Angiosperm seeds remain enclosed in fruits, while gymnosperm seeds like pine are naked in cones.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb8",
+      "chapterId": 1,
+      "chapterTitle": "जीव विविधता",
+      "chapterTitleEn": "Diversity in Living World",
+      "topicId": "biology9-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: केंचुआ में शरीर खंडों (segments) में बँटा है और त्वचा नम रहती है। यह संघ है—",
+      "questionEn": "Case: In earthworm the body is divided into segments and skin stays moist. This phylum is—",
+      "options": [
+        "निमेटोडा",
+        "एनेलिडा",
+        "आर्थ्रोपोडा",
+        "प्लेटीहेल्मिन्थीज़"
+      ],
+      "optionsEn": [
+        "Nematoda",
+        "Annelida",
+        "Arthropoda",
+        "Platyhelminthes"
+      ],
+      "correctIndex": 1,
+      "explanation": "खंडित शरीर एनेलिडा की पहचान है — केंचुआ व जोंक इसी संघ के हैं।",
+      "explanationEn": "Segmented body is the mark of Annelida — earthworm and leech belong to this phylum.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology9-pb9",
+      "chapterId": 1,
+      "chapterTitle": "जीव विविधता",
+      "chapterTitleEn": "Diversity in Living World",
+      "topicId": "biology9-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): आर्थ्रोपोडा सबसे बड़ा जन्तु-संघ है।\nकारण (R): इनमें संधित (जोड़दार) उपांग और बाह्य कंकाल होता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Arthropoda is the largest animal phylum.\nReason (R): They have jointed appendages and an exoskeleton.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "संयुक्त उपांग व बाह्य कंकाल के कारण कीट, मकड़ी, केकड़ा आदि इसी विशाल संघ में आते हैं।",
+      "explanationEn": "Due to jointed appendages and exoskeleton insects, spiders, crabs etc. fall in this vast phylum.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology9-pb10",
+      "chapterId": 1,
+      "chapterTitle": "जीव विविधता",
+      "chapterTitleEn": "Diversity in Living World",
+      "topicId": "biology9-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कथन I: पादप जगत प्रकाश-संश्लेषण करता है। कथन II: जन्तु जगत में कोशिका भित्ति पाई जाती है। कथन III: जन्तु जगत परपोषी है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Plant kingdom photosynthesises. Statement II: Cell wall is found in animal kingdom. Statement III: Animal kingdom is heterotrophic. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और III",
+        "केवल II",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and III",
+        "Only II",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "जन्तु कोशिकाओं में कोशिका भित्ति नहीं होती — इसलिए कथन II गलत है; पादप स्वपोषी और जन्तु परपोषी हैं।",
+      "explanationEn": "Animal cells have no cell wall — hence statement II is wrong; plants are autotrophic and animals heterotrophic.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology9-pb11",
+      "chapterId": 1,
+      "chapterTitle": "जीव विविधता",
+      "chapterTitleEn": "Diversity in Living World",
+      "topicId": "biology9-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कॉर्डेटा संघ के जीवों में जीवन की किसी अवस्था में पाए जाने वाले लक्षण हैं—",
+      "questionEn": "Features found at some stage of life in phylum Chordata are—",
+      "options": [
+        "केवल पंख",
+        "रीढ़-रज्जु (नोटोकॉर्ड), पृष्ठीय खोखली तंत्रिका रज्जु, गलफड़ों की दरारें व पूँछ",
+        "केवल केंचुए-जैसे खंड",
+        "केवल बाह्य कंकाल"
+      ],
+      "optionsEn": [
+        "Only wings",
+        "Notochord, dorsal hollow nerve cord, gill slits and tail",
+        "Only earthworm-like segments",
+        "Only exoskeleton"
+      ],
+      "correctIndex": 1,
+      "explanation": "नोटोकॉर्ड आदि लक्षण कॉर्डेटा की पहचान हैं; मछली से मानव तक सभी कॉर्डेटा हैं।",
+      "explanationEn": "Notochord etc. are marks of Chordata; from fish to man all are chordates.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb12",
+      "chapterId": 1,
+      "chapterTitle": "जीव विविधता",
+      "chapterTitleEn": "Diversity in Living World",
+      "topicId": "biology9-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: हाइड्रा की भुजाओं में डंक मारने वाली कोशिकाएँ होती हैं और यह मीठे जल में रहता है। यह संघ है—",
+      "questionEn": "Case: Hydra's tentacles have stinging cells and it lives in fresh water. This phylum is—",
+      "options": [
+        "पोरीफेरा",
+        "सीलेन्ट्रेटा (निडेरिया)",
+        "मोलस्का",
+        "एकाइनोडर्मेटा"
+      ],
+      "optionsEn": [
+        "Porifera",
+        "Coelenterata (Cnidaria)",
+        "Mollusca",
+        "Echinodermata"
+      ],
+      "correctIndex": 1,
+      "explanation": "स्पर्शक व डंक कोशिकाएँ सीलेन्ट्रेटा (निडेरियन) की पहचान हैं — हाइड्रा और जेलिफ़िश इसी संघ के हैं।",
+      "explanationEn": "Tentacles and stinging cells mark Coelenterata (Cnidaria) — Hydra and jellyfish belong to it.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology9-pb13",
+      "chapterId": 1,
+      "chapterTitle": "जीव विविधता",
+      "chapterTitleEn": "Diversity in Living World",
+      "topicId": "biology9-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "questionEn": "Which of the following statements is untrue?",
+      "options": [
+        "सभी पादप बीज उत्पन्न करते हैं",
+        "शैवाल सरल पादप हैं",
+        "ब्रायोफाइटा जल पर निर्भर हैं",
+        "आवृतबीजी में बीज फल में बंद होते हैं"
+      ],
+      "optionsEn": [
+        "All plants produce seeds",
+        "Algae are simple plants",
+        "Bryophyta depend on water",
+        "In angiosperms seeds are enclosed in fruits"
+      ],
+      "correctIndex": 0,
+      "explanation": "शैवाल, ब्रायोफाइटा व टेरिडोफाइटा बीज नहीं बनाते — वे बीजाणुओं द्वारा जनन करते हैं; इसलिए कथन असत्य है।",
+      "explanationEn": "Algae, Bryophyta and Pteridophyta do not produce seeds — they reproduce by spores; hence the statement is untrue.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb14",
+      "chapterId": 2,
+      "chapterTitle": "जीवों की मूलभूत इकाई — कोशिका",
+      "chapterTitleEn": "The Fundamental Unit of Life",
+      "topicId": "biology9-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कोशिका के 'आत्महत्या थैली' कहलाने वाले पाचक एंजाइम युक्त अंगक हैं—",
+      "questionEn": "The digestive enzyme-containing organelles called suicide bags of the cell are—",
+      "options": [
+        "राइबोसोम",
+        "लाइसोसोम",
+        "हरितलवक",
+        "गॉल्जी उपकरण"
+      ],
+      "optionsEn": [
+        "Ribosomes",
+        "Lysosomes",
+        "Chloroplasts",
+        "Golgi apparatus"
+      ],
+      "correctIndex": 1,
+      "explanation": "लाइसोसोम में पाचक एंजाइम होते हैं जो टूटी कोशिकाओं व अंगकों का पाचन करते हैं, इसलिए ये आत्महत्या थैलियाँ कहलाती हैं।",
+      "explanationEn": "Lysosomes contain digestive enzymes that digest worn-out cells and organelles, hence suicide bags.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb15",
+      "chapterId": 2,
+      "chapterTitle": "जीवों की मूलभूत इकाई — कोशिका",
+      "chapterTitleEn": "The Fundamental Unit of Life",
+      "topicId": "biology9-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "question": "केस: एक कोशिका में प्रोटीन संश्लेषण तेज़ी से हो रहा है और एंडोप्लाज्मिक रेटिकुलम (ER) की सतह पर कण लगे दिखते हैं। वे कण हैं—",
+      "questionEn": "Case: Protein synthesis is rapid in a cell and particles are seen studded on endoplasmic reticulum (ER) surface. Those particles are—",
+      "options": [
+        "लाइसोसोम",
+        "राइबोसोम",
+        "रसधानी",
+        "हरितलवक"
+      ],
+      "optionsEn": [
+        "Lysosomes",
+        "Ribosomes",
+        "Vacuoles",
+        "Chloroplasts"
+      ],
+      "correctIndex": 1,
+      "explanation": "ER की सतह पर लगे राइबोसोम प्रोटीन बनाते हैं; इन्हीं के कारण ER खुरदुरी (rough) कहलाता है।",
+      "explanationEn": "Ribosomes studded on ER make proteins; due to them ER is called rough.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology9-pb16",
+      "chapterId": 2,
+      "chapterTitle": "जीवों की मूलभूत इकाई — कोशिका",
+      "chapterTitleEn": "The Fundamental Unit of Life",
+      "topicId": "biology9-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): माइटोकॉन्ड्रिया को कोशिका का ऊर्जा-गृह कहते हैं।\nकारण (R): यहाँ श्वसन द्वारा ATP के रूप में ऊर्जा संचित होती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Mitochondria is called powerhouse of the cell.\nReason (R): Here energy is stored as ATP by respiration.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "ATP ऊर्जा की मुद्रा है; माइटोकॉन्ड्रिया की भीतरी झिल्ली के वलन (क्रिस्टी) में यह क्रिया होती है।",
+      "explanationEn": "ATP is energy currency; this occurs in folds (cristae) of inner mitochondrial membrane.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology9-pb17",
+      "chapterId": 2,
+      "chapterTitle": "जीवों की मूलभूत इकाई — कोशिका",
+      "chapterTitleEn": "The Fundamental Unit of Life",
+      "topicId": "biology9-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कथन I: जीवद्रव्य में कोशिकाद्रव्य व केन्द्रक दोनों सम्मिलित हैं। कथन II: गॉल्जी उपकरण पदार्थों का पैकेजिंग करता है। कथन III: राइबोसोम केवल यूकैरियोटिक कोशिकाओं में होते हैं। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Protoplasm includes both cytoplasm and nucleus. Statement II: Golgi apparatus packages materials. Statement III: Ribosomes occur only in eukaryotic cells. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "राइबोसोम प्रोकैरियोटिक कोशिकाओं (जीवाणुओं) में भी पाए जाते हैं — इसलिए कथन III गलत है।",
+      "explanationEn": "Ribosomes are also found in prokaryotic cells (bacteria) — hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology9-pb18",
+      "chapterId": 2,
+      "chapterTitle": "जीवों की मूलभूत इकाई — कोशिका",
+      "chapterTitleEn": "The Fundamental Unit of Life",
+      "topicId": "biology9-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "गॉल्जी उपकरण — प्रकाश-संश्लेषण",
+        "राइबोसोम — प्रोटीन संश्लेषण",
+        "लाइसोसोम — पाचन",
+        "माइटोकॉन्ड्रिया — ऊर्जा उत्पादन"
+      ],
+      "optionsEn": [
+        "Golgi apparatus — photosynthesis",
+        "Ribosome — protein synthesis",
+        "Lysosome — digestion",
+        "Mitochondria — energy production"
+      ],
+      "correctIndex": 0,
+      "explanation": "गॉल्जी उपकरण प्रोटीन व लिपिड की पैकेजिंग करता है, प्रकाश-संश्लेषण नहीं — इसलिए यह युग्म गलत है।",
+      "explanationEn": "Golgi apparatus packages proteins and lipids, not photosynthesis — hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb19",
+      "chapterId": 2,
+      "chapterTitle": "जीवों की मूलभूत इकाई — कोशिका",
+      "chapterTitleEn": "The Fundamental Unit of Life",
+      "topicId": "biology9-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "चित्र में वर्णित अंगक पहचानिए: दोहरी झिल्ली वाला अंगक जिसकी भीतरी झिल्ली वलन-युक्त होकर क्रिस्टी बनाती है।",
+      "questionEn": "Identify the organelle described: a double-membrane organelle whose inner membrane is folded into cristae.",
+      "options": [
+        "हरितलवक",
+        "माइटोकॉन्ड्रिया",
+        "केन्द्रक",
+        "रसधानी"
+      ],
+      "optionsEn": [
+        "Chloroplast",
+        "Mitochondria",
+        "Nucleus",
+        "Vacuole"
+      ],
+      "correctIndex": 1,
+      "explanation": "क्रिस्टी युक्त दोहरी झिल्ली माइटोकॉन्ड्रिया की पहचान है; हरितलवक में थाइलाकोइड होते हैं।",
+      "explanationEn": "Double membrane with cristae marks mitochondria; chloroplast has thylakoids.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb20",
+      "chapterId": 2,
+      "chapterTitle": "जीवों की मूलभूत इकाई — कोशिका",
+      "chapterTitleEn": "The Fundamental Unit of Life",
+      "topicId": "biology9-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "प्रोकैरियोटिक कोशिका (जीवाणु) की पहचान है—",
+      "questionEn": "The mark of a prokaryotic cell (bacterium) is—",
+      "options": [
+        "स्पष्ट केन्द्रक व झिल्लीबद्ध अंगक",
+        "केवल DNA युक्त केंद्रकीय पदार्थ (न्यूक्लिओइड), झिल्लीबद्ध अंगक अनुपस्थित",
+        "बड़ी रसधानी",
+        "हरितलवक"
+      ],
+      "optionsEn": [
+        "Distinct nucleus and membrane-bound organelles",
+        "Only DNA-containing nuclear material (nucleoid), membrane-bound organelles absent",
+        "Large vacuole",
+        "Chloroplast"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रोकैरियोट कोशिकाओं में स्पष्ट केन्द्रक व झिल्लीबद्ध अंगक नहीं होते; DNA न्यूक्लिओइड के रूप में बिखरा रहता है।",
+      "explanationEn": "Prokaryotic cells lack distinct nucleus and membrane-bound organelles; DNA remains scattered as nucleoid.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb21",
+      "chapterId": 2,
+      "chapterTitle": "जीवों की मूलभूत इकाई — कोशिका",
+      "chapterTitleEn": "The Fundamental Unit of Life",
+      "topicId": "biology9-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: पादप कोशिका में बड़ी केंद्रीय रसधानी रस से भरी है और टोनोप्लास्ट झिल्ली उसे घेरती है। रसधानी का कार्य है—",
+      "questionEn": "Case: In a plant cell the large central vacuole filled with sap is surrounded by tonoplast membrane. Vacuole's function is—",
+      "options": [
+        "केवल DNA रखना",
+        "रस संचित करना और कोशिका को दृढ़ता देना",
+        "प्रोटीन बनाना",
+        "ATP बनाना"
+      ],
+      "optionsEn": [
+        "Only to hold DNA",
+        "To store sap and give firmness to the cell",
+        "To make protein",
+        "To make ATP"
+      ],
+      "correctIndex": 1,
+      "explanation": "बड़ी रसधानी (टोनोप्लास्ट से घिरी) रस संचित करती है और दबाव से कोशिका को सहारा देती है।",
+      "explanationEn": "Large vacuole (surrounded by tonoplast) stores sap and supports cell by pressure.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology9-pb22",
+      "chapterId": 2,
+      "chapterTitle": "जीवों की मूलभूत इकाई — कोशिका",
+      "chapterTitleEn": "The Fundamental Unit of Life",
+      "topicId": "biology9-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अभिकथन (A): गॉल्जी उपकरण कोशिका में बने पदार्थों की पैकेजिंग करता है।\nकारण (R): यह प्रोटीन व लिपिड को पुटिकाओं (vesicles) में बंद करके लक्षित स्थान तक भेजता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Golgi apparatus packages materials made in the cell.\nReason (R): It packs proteins and lipids into vesicles and sends them to target sites.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "ER से आए पदार्थ गॉल्जी में संसाधित व पैक होकर कोशिका के भीतर/बाहर भेजे जाते हैं।",
+      "explanationEn": "Materials from ER are processed and packed in Golgi and sent inside/outside the cell.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology9-pb23",
+      "chapterId": 2,
+      "chapterTitle": "जीवों की मूलभूत इकाई — कोशिका",
+      "chapterTitleEn": "The Fundamental Unit of Life",
+      "topicId": "biology9-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कथन I: कोशिका सिद्धान्त के अनुसार सभी जीव कोशिकाओं से बने हैं। कथन II: नई कोशिकाएँ पूर्व-विद्यमान कोशिकाओं के विभाजन से बनती हैं। कथन III: विषाणु कोशिका सिद्धान्त का सामान्य उदाहरण हैं। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: According to cell theory all organisms are made of cells. Statement II: New cells arise from division of pre-existing cells. Statement III: Viruses are normal examples of cell theory. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "विषाणु अकोशिकीय हैं, इसलिए वे कोशिका सिद्धान्त के सामान्य उदाहरण नहीं हैं — कथन III गलत है।",
+      "explanationEn": "Viruses are non-cellular, so they are not normal examples of cell theory — statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology9-pb24",
+      "chapterId": 2,
+      "chapterTitle": "जीवों की मूलभूत इकाई — कोशिका",
+      "chapterTitleEn": "The Fundamental Unit of Life",
+      "topicId": "biology9-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केंद्रक में उपस्थित गुणसूत्र किससे बने होते हैं?",
+      "questionEn": "Chromosomes present in the nucleus are made of—",
+      "options": [
+        "केवल वसा",
+        "DNA व प्रोटीन",
+        "केवल स्टार्च",
+        "खनिज"
+      ],
+      "optionsEn": [
+        "Only fat",
+        "DNA and protein",
+        "Only starch",
+        "Minerals"
+      ],
+      "correctIndex": 1,
+      "explanation": "गुणसूत्र DNA व प्रोटीन के बने होते हैं; DNA में जीन के रूप में आनुवंशिक जानकारी रहती है।",
+      "explanationEn": "Chromosomes are made of DNA and protein; DNA contains hereditary information as genes.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb25",
+      "chapterId": 2,
+      "chapterTitle": "जीवों की मूलभूत इकाई — कोशिका",
+      "chapterTitleEn": "The Fundamental Unit of Life",
+      "topicId": "biology9-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: चिकनी ER (smooth ER) वाली कोशिका लिपिड बनाती है और विषैले पदार्थों को निष्क्रिय करती है। चिकनी ER की पहचान है—",
+      "questionEn": "Case: A cell with smooth ER makes lipids and detoxifies harmful substances. The mark of smooth ER is—",
+      "options": [
+        "राइबोसोम लगे होना",
+        "राइबोसोम का न होना",
+        "बड़ी रसधानी",
+        "हरितलवक"
+      ],
+      "optionsEn": [
+        "Ribosomes studded",
+        "Absence of ribosomes",
+        "Large vacuole",
+        "Chloroplast"
+      ],
+      "correctIndex": 1,
+      "explanation": "चिकनी ER पर राइबोसोम नहीं लगे होते; यह लिपिड-संश्लेषण व विषहरण करती है, खुरदुरी ER राइबोसोम युक्त होती है।",
+      "explanationEn": "Smooth ER has no ribosomes; it does lipid synthesis and detoxification, rough ER is ribosome-bearing.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology9-pb26",
+      "chapterId": 2,
+      "chapterTitle": "जीवों की मूलभूत इकाई — कोशिका",
+      "chapterTitleEn": "The Fundamental Unit of Life",
+      "topicId": "biology9-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "questionEn": "Which of the following statements is untrue?",
+      "options": [
+        "राइबोसोम केवल यूकैरियोटिक कोशिकाओं में होते हैं",
+        "माइटोकॉन्ड्रिया में अपना DNA होता है",
+        "हरितलवक केवल पादप कोशिकाओं में होता है",
+        "कोशिका झिल्ली सभी कोशिकाओं में होती है"
+      ],
+      "optionsEn": [
+        "Ribosomes occur only in eukaryotic cells",
+        "Mitochondria has its own DNA",
+        "Chloroplast occurs only in plant cells",
+        "Cell membrane is present in all cells"
+      ],
+      "correctIndex": 0,
+      "explanation": "राइबोसोम प्रोकैरियोटिक कोशिकाओं में भी होते हैं — 'केवल यूकैरियोटिक' कथन असत्य है।",
+      "explanationEn": "Ribosomes also occur in prokaryotic cells — 'only eukaryotic' statement is untrue.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb27",
+      "chapterId": 3,
+      "chapterTitle": "ऊतक",
+      "chapterTitleEn": "Tissues",
+      "topicId": "biology9-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "जड़ व तने के सिरों पर पाई जाने वाली विभाजनशील कोशिकाएँ लंबाई में वृद्धि करती हैं। यह ऊतक है—",
+      "questionEn": "Dividing cells at root and stem tips increase length growth. This tissue is—",
+      "options": [
+        "स्थायी ऊतक",
+        "शीर्षस्थ विभज्योतक (एपिकल मेरीस्टेम)",
+        "मृदूतक",
+        "दृढ़ोतक"
+      ],
+      "optionsEn": [
+        "Permanent tissue",
+        "Apical meristem",
+        "Parenchyma",
+        "Sclerenchyma"
+      ],
+      "correctIndex": 1,
+      "explanation": "सिरों पर स्थित शीर्षस्थ विभज्योतक की कोशिकाएँ निरंतर विभाजित होकर लंबाई बढ़ाती हैं।",
+      "explanationEn": "Cells of apical meristem at tips continuously divide and increase length.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb28",
+      "chapterId": 3,
+      "chapterTitle": "ऊतक",
+      "chapterTitleEn": "Tissues",
+      "topicId": "biology9-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: प्याज़ की जड़ के सिरे पर छोटी-छोटी घनी कोशिकाएँ बार-बार विभाजित होती हैं। ये कोशिकाएँ हैं—",
+      "questionEn": "Case: At the onion root tip small dense cells divide repeatedly. These cells are—",
+      "options": [
+        "मृत स्थायी कोशिकाएँ",
+        "विभज्योतकी कोशिकाएँ",
+        "केवल संचरण कोशिकाएँ",
+        "त्वचीय कोशिकाएँ"
+      ],
+      "optionsEn": [
+        "Dead permanent cells",
+        "Meristematic cells",
+        "Only conducting cells",
+        "Epidermal cells"
+      ],
+      "correctIndex": 1,
+      "explanation": "सिरे की विभाजनशील कोशिकाएँ विभज्योतकी हैं; इनसे नई कोशिकाएँ बनकर जड़ लंबी होती है।",
+      "explanationEn": "Dividing cells at tip are meristematic; new cells from them lengthen the root.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology9-pb29",
+      "chapterId": 3,
+      "chapterTitle": "ऊतक",
+      "chapterTitleEn": "Tissues",
+      "topicId": "biology9-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): दृढ़ोतक (स्क्लेरेनकाइमा) यांत्रिक दृढ़ता देता है।\nकारण (R): इसकी कोशिकाएँ मोटी भित्ति वाली मृत कोशिकाएँ होती हैं जिनमें लिग्निन जमा होता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Sclerenchyma gives mechanical strength.\nReason (R): Its cells are thick-walled dead cells with lignin deposited.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "लिग्निन-युक्त मोटी मृत भित्तियाँ दृढ़ता देती हैं — नारियल की छिलके के रेशे इसके उदाहरण हैं।",
+      "explanationEn": "Thick dead lignified walls give strength — fibres in coconut husk are its example.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology9-pb30",
+      "chapterId": 3,
+      "chapterTitle": "ऊतक",
+      "chapterTitleEn": "Tissues",
+      "topicId": "biology9-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कथन I: मृदूतक की कोशिकाएँ जीवित होती हैं। कथन II: दृढ़ोतक की कोशिकाएँ मृत होती हैं। कथन III: स्थूलकोण ऊतक की कोशिकाएँ मृत होती हैं। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Parenchyma cells are living. Statement II: Sclerenchyma cells are dead. Statement III: Collenchyma cells are dead. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "स्थूलकोण ऊतक (collenchyma) जीवित होता है और युवा तनों को लचीलापन के साथ सहारा देता है — इसलिए कथन III गलत है।",
+      "explanationEn": "Collenchyma is living and supports young stems with flexibility — hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology9-pb31",
+      "chapterId": 3,
+      "chapterTitle": "ऊतक",
+      "chapterTitleEn": "Tissues",
+      "topicId": "biology9-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "जाइलम — जल व खनिज का ऊपर परिवहन",
+        "फ्लोएम — भोजन का परिवहन",
+        "स्थूलकोण ऊतक — मृत कोशिकाएँ",
+        "मृदूतक — भोजन संग्रह"
+      ],
+      "optionsEn": [
+        "Xylem — upward transport of water and minerals",
+        "Phloem — transport of food",
+        "Collenchyma — dead cells",
+        "Parenchyma — food storage"
+      ],
+      "correctIndex": 2,
+      "explanation": "स्थूलकोण ऊतक जीवित कोशिकाओं का बना होता है, मृत नहीं — इसलिए यह युग्म गलत है।",
+      "explanationEn": "Collenchyma is made of living cells, not dead — hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb32",
+      "chapterId": 3,
+      "chapterTitle": "ऊतक",
+      "chapterTitleEn": "Tissues",
+      "topicId": "biology9-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "चित्र में वर्णित ऊतक पहचानिए: चालनी नलिकाओं व सहचर कोशिकाओं से बना ऊतक जो पत्तियों से भोजन अन्य भागों तक पहुँचाता है।",
+      "questionEn": "Identify the tissue described: made of sieve tubes and companion cells which carries food from leaves to other parts.",
+      "options": [
+        "जाइलम",
+        "फ्लोएम",
+        "मृदूतक",
+        "बाह्यत्वचा"
+      ],
+      "optionsEn": [
+        "Xylem",
+        "Phloem",
+        "Parenchyma",
+        "Epidermis"
+      ],
+      "correctIndex": 1,
+      "explanation": "चालनी नलिकाएँ व सहचर कोशिकाएँ फ्लोएम के घटक हैं; फ्लोएम ही भोजन का परिवहन करता है।",
+      "explanationEn": "Sieve tubes and companion cells are components of phloem; phloem transports food.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb33",
+      "chapterId": 3,
+      "chapterTitle": "ऊतक",
+      "chapterTitleEn": "Tissues",
+      "topicId": "biology9-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "हृदय में पाया जाने वाला विशेष पेशीय ऊतक जो जीवनभर लयबद्ध संकुचन करता है—",
+      "questionEn": "The special muscular tissue in the heart that contracts rhythmically throughout life is—",
+      "options": [
+        "कंकालीय पेशी",
+        "चिकनी पेशी",
+        "हृद पेशी (कार्डियक)",
+        "उपकला ऊतक"
+      ],
+      "optionsEn": [
+        "Skeletal muscle",
+        "Smooth muscle",
+        "Cardiac muscle",
+        "Epithelial tissue"
+      ],
+      "correctIndex": 2,
+      "explanation": "हृद पेशी धारीदार परंतु अनैच्छिक होती है और केवल हृदय में पाई जाती है; यह निरंतर लयबद्ध संकुचित होती है।",
+      "explanationEn": "Cardiac muscle is striated but involuntary and found only in heart; it contracts rhythmically continuously.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb34",
+      "chapterId": 3,
+      "chapterTitle": "ऊतक",
+      "chapterTitleEn": "Tissues",
+      "topicId": "biology9-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "केस: रक्त को संयोजी ऊतक माना जाता है क्योंकि इसमें कोशिकाएँ तरल मैट्रिक्स (प्लाज़्मा) में तैरती हैं और यह पदार्थों का परिवहन करता है। रक्त है—",
+      "questionEn": "Case: Blood is considered connective tissue because its cells float in fluid matrix (plasma) and it transports substances. Blood is—",
+      "options": [
+        "उपकला ऊतक",
+        "विशेष संयोजी ऊतक",
+        "पेशी ऊतक",
+        "तंत्रिका ऊतक"
+      ],
+      "optionsEn": [
+        "Epithelial tissue",
+        "Specialised connective tissue",
+        "Muscular tissue",
+        "Nervous tissue"
+      ],
+      "correctIndex": 1,
+      "explanation": "मैट्रिक्स की उपस्थिति के कारण रक्त विशेष संयोजी ऊतक है; हड्डी व उपास्थि भी संयोजी ऊतक हैं।",
+      "explanationEn": "Due to matrix blood is specialised connective tissue; bone and cartilage are also connective tissues.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology9-pb35",
+      "chapterId": 3,
+      "chapterTitle": "ऊतक",
+      "chapterTitleEn": "Tissues",
+      "topicId": "biology9-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): अस्थि दृढ़ संयोजी ऊतक है।\nकारण (R): इसमें कैल्शियम फॉस्फेट का कठोर मैट्रिक्स होता है जो दृढ़ता देता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Bone is a hard connective tissue.\nReason (R): It has a hard matrix of calcium phosphate giving strength.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "कैल्शियम-युक्त मैट्रिक्स अस्थि बनाया है; यही कारण है कि यह सहारा व सुरक्षा देती है।",
+      "explanationEn": "Calcium-containing matrix makes bone; hence it gives support and protection.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology9-pb36",
+      "chapterId": 3,
+      "chapterTitle": "ऊतक",
+      "chapterTitleEn": "Tissues",
+      "topicId": "biology9-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कथन I: उपकला ऊतक सुरक्षा व स्राव करता है। कथन II: पेशी ऊतक गति करता है। कथन III: तंत्रिका ऊतक केवल मस्तिष्क में होता है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Epithelial tissue protects and secretes. Statement II: Muscular tissue causes movement. Statement III: Nervous tissue occurs only in brain. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "तंत्रिका ऊतक मस्तिष्क, मेरुरज्जु व तंत्रिकाओं में फैला होता है, केवल मस्तिष्क में नहीं — इसलिए कथन III गलत है।",
+      "explanationEn": "Nervous tissue spreads in brain, spinal cord and nerves, not only brain — hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology9-pb37",
+      "chapterId": 3,
+      "chapterTitle": "ऊतक",
+      "chapterTitleEn": "Tissues",
+      "topicId": "biology9-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "स्नायु (टेंडन) और स्नायुबंधन (लिगामेंट) में सही अंतर है—",
+      "questionEn": "The correct difference between tendon and ligament is—",
+      "options": [
+        "दोनों एक ही हैं",
+        "टेंडन पेशी को अस्थि से जोड़ता है; लिगामेंट अस्थि को अस्थि से जोड़ता है",
+        "टेंडन अस्थि-अस्थि जोड़ता है",
+        "लिगामेंट पेशी-अस्थि जोड़ता है"
+      ],
+      "optionsEn": [
+        "Both same",
+        "Tendon joins muscle to bone; ligament joins bone to bone",
+        "Tendon joins bone to bone",
+        "Ligament joins muscle to bone"
+      ],
+      "correctIndex": 1,
+      "explanation": "टेंडन (कंडरा) पेशी-अस्थि और लिगामेंट (स्नायुबंधन) अस्थि-अस्थि को जोड़ता है — यह प्रायः उल्टा याद रहता है।",
+      "explanationEn": "Tendon joins muscle-bone and ligament joins bone-bone — this is often remembered reversed.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb38",
+      "chapterId": 3,
+      "chapterTitle": "ऊतक",
+      "chapterTitleEn": "Tissues",
+      "topicId": "biology9-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "केस: वृक्ष की छाल (कॉर्क) की मृत कोशिकाएँ जल-हानि रोकती हैं और सुरक्षा देती हैं। यह ऊतक है—",
+      "questionEn": "Case: Dead cells of tree bark (cork) prevent water loss and give protection. This tissue is—",
+      "options": [
+        "विभज्योतक",
+        "सुरक्षात्मक स्थायी ऊतक (कॉर्क)",
+        "फ्लोएम",
+        "मृदूतक"
+      ],
+      "optionsEn": [
+        "Meristem",
+        "Protective permanent tissue (cork)",
+        "Phloem",
+        "Parenchyma"
+      ],
+      "correctIndex": 1,
+      "explanation": "कॉर्क मृत सुरक्षात्मक ऊतक है; इसकी भित्तियों में सुबेरिन होता है जो जल-हानि रोकता है।",
+      "explanationEn": "Cork is dead protective tissue; its walls have suberin preventing water loss.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology9-pb39",
+      "chapterId": 3,
+      "chapterTitle": "ऊतक",
+      "chapterTitleEn": "Tissues",
+      "topicId": "biology9-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "लिगामेंट — पेशी को अस्थि से जोड़ना",
+        "टेंडन — पेशी को अस्थि से जोड़ना",
+        "अस्थि — कठोर मैट्रिक्स",
+        "रक्त — तरल मैट्रिक्स"
+      ],
+      "optionsEn": [
+        "Ligament — joining muscle to bone",
+        "Tendon — joining muscle to bone",
+        "Bone — hard matrix",
+        "Blood — fluid matrix"
+      ],
+      "correctIndex": 0,
+      "explanation": "पेशी को अस्थि से टेंडन जोड़ता है, लिगामेंट अस्थि को अस्थि से — इसलिए पहला युग्म गलत है।",
+      "explanationEn": "Tendon joins muscle to bone, ligament joins bone to bone — hence the first pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb40",
+      "chapterId": 4,
+      "chapterTitle": "खाद्य संसाधनों में सुधार",
+      "chapterTitleEn": "Improvement in Food Resources",
+      "topicId": "biology9-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "संकरण (हाइब्रिडाइज़ेशन) द्वारा फसल सुधार का मुख्य उद्देश्य है—",
+      "questionEn": "The main aim of crop improvement by hybridisation is—",
+      "options": [
+        "केवल रंग बदलना",
+        "उच्च उत्पादन, गुणवत्ता व रोग-प्रतिरोध जैसे वांछित लक्षण लाना",
+        "पौधा छोटा करना",
+        "ताप बढ़ाना"
+      ],
+      "optionsEn": [
+        "Only change colour",
+        "Bring desired traits like high yield, quality and disease resistance",
+        "Make plant short",
+        "Increase temperature"
+      ],
+      "correctIndex": 1,
+      "explanation": "संकरण से भिन्न किस्मों/प्रजातियों के वांछित लक्षण एक साथ लाए जाते हैं, जैसे रोग-प्रतिरोध व उच्च उत्पादन।",
+      "explanationEn": "Hybridisation combines desired traits of different varieties/species, like disease resistance and high yield.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb41",
+      "chapterId": 4,
+      "chapterTitle": "खाद्य संसाधनों में सुधार",
+      "chapterTitleEn": "Improvement in Food Resources",
+      "topicId": "biology9-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: एक ही तालाब में कतला (ऊपरी), रोहू (मध्य) और मृगल (तल) कार्प एक साथ पाली जाती हैं और भोजन के लिए प्रतिस्पर्धा नहीं करतीं। यह विधि है—",
+      "questionEn": "Case: Catla (surface), rohu (middle) and mrigal (bottom) carps are reared together in one pond without food competition. This method is—",
+      "options": [
+        "एकल संवर्धन",
+        "संयुक्त (कम्पोज़िट) मछली संवर्धन",
+        "मधुमक्खी पालन",
+        "वर्धी प्रवर्धन"
+      ],
+      "optionsEn": [
+        "Monoculture",
+        "Composite fish culture",
+        "Bee keeping",
+        "Vegetative propagation"
+      ],
+      "correctIndex": 1,
+      "explanation": "भिन्न स्तरों की भोजन-खोज वाली कार्प प्रजातियाँ एक साथ पालना संयुक्त मछली संवर्धन है।",
+      "explanationEn": "Rearing carp species feeding at different levels together is composite fish culture.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology9-pb42",
+      "chapterId": 4,
+      "chapterTitle": "खाद्य संसाधनों में सुधार",
+      "chapterTitleEn": "Improvement in Food Resources",
+      "topicId": "biology9-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अभिकथन (A): खाद दीर्घकाल में मिट्टी की सेहत सुधारती है।\nकारण (R): खाद जैव पदार्थ व ह्यूमस बढ़ाती है जिससे मिट्टी की संरचना व सूक्ष्मजीव गतिविधि बढ़ती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Manure improves soil health in the long term.\nReason (R): Manure increases organic matter and humus improving soil structure and microbial activity.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "ह्यूमस जलधारण व पोषण-सप्लाई बढ़ाता है, इसलिए खाद मिट्टी को टिकाऊ उर्वर बनाती है।",
+      "explanationEn": "Humus increases water holding and nutrient supply, so manure makes soil sustainably fertile.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology9-pb43",
+      "chapterId": 4,
+      "chapterTitle": "खाद्य संसाधनों में सुधार",
+      "chapterTitleEn": "Improvement in Food Resources",
+      "topicId": "biology9-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कथन I: चना रबी फसल है। कथन II: धान खरीफ फसल है। कथन III: ब्रोइलर अंडे देने के लिए पाली जाती है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Gram is a rabi crop. Statement II: Paddy is a kharif crop. Statement III: Broiler is reared for giving eggs. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "ब्रोइलर मांस के लिए और लेयर (परत) अंडों के लिए पाली जाती है — इसलिए कथन III गलत है।",
+      "explanationEn": "Broiler is reared for meat and layer for eggs — hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology9-pb44",
+      "chapterId": 4,
+      "chapterTitle": "खाद्य संसाधनों में सुधार",
+      "chapterTitleEn": "Improvement in Food Resources",
+      "topicId": "biology9-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "इटैलियन मधुमक्खी — अधिक शहद उत्पादन",
+        "साहिवाल — विदेशी गाय नस्ल",
+        "जर्सी — विदेशी गाय नस्ल",
+        "हाइब्रिड गाय — अधिक दूध उत्पादन"
+      ],
+      "optionsEn": [
+        "Italian bee — more honey production",
+        "Sahiwal — exotic cow breed",
+        "Jersey — exotic cow breed",
+        "Hybrid cow — more milk production"
+      ],
+      "correctIndex": 1,
+      "explanation": "साहिवाल भारतीय गाय नस्ल है, विदेशी नहीं; जर्सी विदेशी है — इसलिए यह युग्म गलत है।",
+      "explanationEn": "Sahiwal is an Indian cow breed, not exotic; Jersey is exotic — hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb45",
+      "chapterId": 4,
+      "chapterTitle": "खाद्य संसाधनों में सुधार",
+      "chapterTitleEn": "Improvement in Food Resources",
+      "topicId": "biology9-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "चित्र में वर्णित विधि पहचानिए: एक ही खेत में दो फसलों की पंक्तियाँ साथ-साथ बोना ताकि संसाधनों का बेहतर उपयोग हो और एक फसल विफल होने पर दूसरी बचे। यह है—",
+      "questionEn": "Identify the method described: sowing rows of two crops together in one field for better resource use so if one crop fails the other survives. This is—",
+      "options": [
+        "मिश्रित फसल",
+        "अंतर-फसली (इंटरक्रोपिंग)",
+        "फसल चक्र",
+        "एकल संवर्धन"
+      ],
+      "optionsEn": [
+        "Mixed crop",
+        "Intercropping",
+        "Crop rotation",
+        "Monoculture"
+      ],
+      "correctIndex": 1,
+      "explanation": "साथ-साथ पंक्तियों में दो फसलें उगाना अंतर-फसलीकरण/intercropping कहलाता है; जोखिम बँटता है।",
+      "explanationEn": "Growing two crops in rows together is intercropping; risk is shared.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb46",
+      "chapterId": 4,
+      "chapterTitle": "खाद्य संसाधनों में सुधार",
+      "chapterTitleEn": "Improvement in Food Resources",
+      "topicId": "biology9-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "ब्रोइलर और लेयर मुर्गियों में अंतर है—",
+      "questionEn": "Difference between broiler and layer hens is—",
+      "options": [
+        "दोनों एक ही",
+        "ब्रोइलर मांस के लिए तेज़ी से बढ़ती है; लेयर अंडे देने के लिए पाली जाती है",
+        "लेयर मांस के लिए है",
+        "ब्रोइलर अंडे देती है"
+      ],
+      "optionsEn": [
+        "Both same",
+        "Broiler grows fast for meat; layer is reared for eggs",
+        "Layer is for meat",
+        "Broiler lays eggs"
+      ],
+      "correctIndex": 1,
+      "explanation": "ब्रोइलर मांस-उत्पादन हेतु और लेयर अंडा-उत्पादन हेतु विशेष रूप से पाली जाती हैं।",
+      "explanationEn": "Broilers are specially reared for meat and layers for egg production.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb47",
+      "chapterId": 4,
+      "chapterTitle": "खाद्य संसाधनों में सुधार",
+      "chapterTitleEn": "Improvement in Food Resources",
+      "topicId": "biology9-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "केस: गेहूँ की नई किस्म में कवक-रोग का प्रतिरोध और अधिक दाना-उत्पादन एक साथ चाहिए। पादप-प्रजनक अपनाएगा—",
+      "questionEn": "Case: A wheat variety needs both fungal disease resistance and higher grain yield together. The plant breeder will use—",
+      "options": [
+        "केवल सिंचाई",
+        "संकरण द्वारा लक्षणों का संयोजन",
+        "केवल खाद",
+        "केवल फसल चक्र"
+      ],
+      "optionsEn": [
+        "Only irrigation",
+        "Combining traits by hybridisation",
+        "Only manure",
+        "Only crop rotation"
+      ],
+      "correctIndex": 1,
+      "explanation": "संकरण से भिन्न जनकों के वांछित लक्षण (रोग-प्रतिरोध + उत्पादन) एक किस्म में संयोजित किए जाते हैं।",
+      "explanationEn": "Hybridisation combines desired traits (disease resistance + yield) of different parents in one variety.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology9-pb48",
+      "chapterId": 4,
+      "chapterTitle": "खाद्य संसाधनों में सुधार",
+      "chapterTitleEn": "Improvement in Food Resources",
+      "topicId": "biology9-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): मिश्रित फसल (मिक्स्ड क्रॉपिंग) जोखिम घटाती है।\nकारण (R): यदि एक फसल रोग या मौसम से विफल हो जाए तो दूसरी फसल से कुछ उत्पादन बच सकता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Mixed cropping reduces risk.\nReason (R): If one crop fails due to disease or weather, some produce from the other crop can be saved.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "दो फसलों के साथ बोने से हानि बँट जाती है — यही मिश्रित फसल का बीमा-जैसा लाभ है।",
+      "explanationEn": "Sowing two crops together shares losses — this is the insurance-like benefit of mixed cropping.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology9-pb49",
+      "chapterId": 4,
+      "chapterTitle": "खाद्य संसाधनों में सुधार",
+      "chapterTitleEn": "Improvement in Food Resources",
+      "topicId": "biology9-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कथन I: उर्वरक NPK से शीघ्र पोषण देता है। कथन II: खाद मिट्टी की संरचना सुधारती है। कथन III: केवल रासायनिक उर्वरक ही टिकाऊ विकल्प है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Fertiliser gives quick nutrition through NPK. Statement II: Manure improves soil structure. Statement III: Only chemical fertiliser is sustainable option. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "केवल रसायन टिकाऊ नहीं — अत्यधिक उर्वरक जल-प्रदूषण व उर्वरता-हानि कर सकता है; संतुलित पोषण प्रबंधन आवश्यक है।",
+      "explanationEn": "Only chemicals are not sustainable — excess fertiliser can pollute water and harm fertility; balanced nutrient management is needed.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology9-pb50",
+      "chapterId": 4,
+      "chapterTitle": "खाद्य संसाधनों में सुधार",
+      "chapterTitleEn": "Improvement in Food Resources",
+      "topicId": "biology9-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "मधुमक्खी पालन में इटैलियन मधुमक्खी (एपिस मेलिफेरा) का उपयोग क्यों पसंद किया जाता है?",
+      "questionEn": "Why is Italian honey bee (Apis mellifera) preferred in bee keeping?",
+      "options": [
+        "क्योंकि वह काटती है",
+        "क्योंकि वह अधिक शहद देती है व शांत स्वभाव की होती है",
+        "क्योंकि वह अंडे देती है",
+        "क्योंकि वह पौधे खाती है"
+      ],
+      "optionsEn": [
+        "Because it stings",
+        "Because it gives more honey and has calm nature",
+        "Because it lays eggs",
+        "Because it eats plants"
+      ],
+      "correctIndex": 1,
+      "explanation": "इटैलियन मधुमक्खी अधिक शहद उत्पादन व कम आक्रामक स्वभाव के कारण वाणिज्यिक पालन में पसंद की जाती है।",
+      "explanationEn": "Italian bee is preferred in commercial keeping for high honey yield and calmer nature.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb51",
+      "chapterId": 4,
+      "chapterTitle": "खाद्य संसाधनों में सुधार",
+      "chapterTitleEn": "Improvement in Food Resources",
+      "topicId": "biology9-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "केस: किसान मिट्टी की जाँच (soil testing) में नाइट्रोजन कम पाता है। सही कदम है—",
+      "questionEn": "Case: A farmer finds low nitrogen in soil testing. The correct step is—",
+      "options": [
+        "उर्वरक बिल्कुल न देना",
+        "जाँच आधारित संतुलित पोषण (उर्वरक/खाद की उचित मात्रा) देना",
+        "अत्यधिक सिंचाई करना",
+        "फसल न बोना"
+      ],
+      "optionsEn": [
+        "Give no fertiliser",
+        "Give balanced nutrition based on testing (proper dose of fertiliser/manure)",
+        "Irrigate excessively",
+        "Do not sow crop"
+      ],
+      "correctIndex": 1,
+      "explanation": "मृदा-परीक्षण से वास्तविक कमी जानकर संतुलित मात्रा में पोषक तत्व देने से उत्पादन व सेहत दोनों सुरक्षित रहते हैं।",
+      "explanationEn": "Knowing actual deficiency from soil testing and giving balanced nutrients keeps both yield and health safe.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology9-pb52",
+      "chapterId": 4,
+      "chapterTitle": "खाद्य संसाधनों में सुधार",
+      "chapterTitleEn": "Improvement in Food Resources",
+      "topicId": "biology9-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "questionEn": "Which of the following statements is untrue?",
+      "options": [
+        "संयुक्त मछली संवर्धन में सभी मछलियाँ एक ही स्तर पर भोजन खोजती हैं",
+        "कतला ऊपरी स्तर से भोजन लेती है",
+        "मृगल तल से भोजन लेती है",
+        "संकरण से रोग-प्रतिरोधी किस्म बन सकती है"
+      ],
+      "optionsEn": [
+        "In composite fish culture all fish feed at same level",
+        "Catla feeds from surface",
+        "Mrigal feeds from bottom",
+        "Disease-resistant variety can be made by hybridisation"
+      ],
+      "correctIndex": 0,
+      "explanation": "संयुक्त संवर्धन में भिन्न प्रजातियाँ भिन्न स्तरों से भोजन लेती हैं, एक ही स्तर से नहीं — कथन असत्य है।",
+      "explanationEn": "In composite culture different species feed at different levels, not same level — statement is untrue.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb53",
+      "chapterId": 5,
+      "chapterTitle": "प्राकृतिक सम्पदा",
+      "chapterTitleEn": "Natural Resources",
+      "topicId": "biology9-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "वायुमंडल में सबसे अधिक मात्रा में पाई जाने वाली गैस है—",
+      "questionEn": "The gas found in maximum amount in the atmosphere is—",
+      "options": [
+        "ऑक्सीजन",
+        "नाइट्रोजन (लगभग 78%)",
+        "कार्बन डाइऑक्साइड",
+        "आर्गन"
+      ],
+      "optionsEn": [
+        "Oxygen",
+        "Nitrogen (about 78%)",
+        "Carbon dioxide",
+        "Argon"
+      ],
+      "correctIndex": 1,
+      "explanation": "वायुमंडल में नाइट्रोजन लगभग 78% और ऑक्सीजन लगभग 21% होती है।",
+      "explanationEn": "Nitrogen is about 78% and oxygen about 21% in the atmosphere.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb54",
+      "chapterId": 5,
+      "chapterTitle": "प्राकृतिक सम्पदा",
+      "chapterTitleEn": "Natural Resources",
+      "topicId": "biology9-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "केस: ढलान वाले खेत में वन काटे जाने के बाद वर्षा में ऊपरी उपजाऊ मिट्टी बह जाती है और उत्पादन गिरता है। यह है—",
+      "questionEn": "Case: In a sloping field after deforestation fertile topsoil washes away in rain and yield falls. This is—",
+      "options": [
+        "सुव्यवस्थित सिंचाई",
+        "मृदा अपरदन",
+        "भूजल संचयन",
+        "वनरोपण"
+      ],
+      "optionsEn": [
+        "Proper irrigation",
+        "Soil erosion",
+        "Groundwater recharge",
+        "Afforestation"
+      ],
+      "correctIndex": 1,
+      "explanation": "वृक्षों की जड़ों के बिना ऊपरी मिट्टी बह जाती है — यही मृदा अपरदन है।",
+      "explanationEn": "Without tree roots topsoil washes away — this is soil erosion.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology9-pb55",
+      "chapterId": 5,
+      "chapterTitle": "प्राकृतिक सम्पदा",
+      "chapterTitleEn": "Natural Resources",
+      "topicId": "biology9-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): वर्षा जल संचयन से भूजल स्तर बढ़ता है।\nकारण (R): वर्षा जल को गड्ढों/कुओं में रिसाने देने से भूमिगत जल पुनः भरता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Rainwater harvesting raises groundwater level.\nReason (R): Letting rainwater percolate into pits/wells recharges underground water.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "रिसाव से कुएँ व हैंडपंप भरते हैं और जल-कमी घटती है — यही संचयन का लाभ है।",
+      "explanationEn": "Percolation fills wells and handpumps and reduces scarcity — this is the benefit of harvesting.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology9-pb56",
+      "chapterId": 5,
+      "chapterTitle": "प्राकृतिक सम्पदा",
+      "chapterTitleEn": "Natural Resources",
+      "topicId": "biology9-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कथन I: सौर ऊर्जा अनवीकरणीय है। कथन II: कोयला अनवीकरणीय संसाधन है। कथन III: वायु ऊर्जा नवीकरणीय है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Solar energy is non-renewable. Statement II: Coal is a non-renewable resource. Statement III: Wind energy is renewable. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल II और III",
+        "केवल I",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only II and III",
+        "Only I",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "सौर व वायु ऊर्जा नवीकरणीय हैं; कोयला सीमित अनवीकरणीय है — इसलिए कथन I गलत है।",
+      "explanationEn": "Solar and wind energies are renewable; coal is limited non-renewable — hence statement I is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology9-pb57",
+      "chapterId": 5,
+      "chapterTitle": "प्राकृतिक सम्पदा",
+      "chapterTitleEn": "Natural Resources",
+      "topicId": "biology9-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "जैव घटक — पौधे",
+        "अजैव घटक — तापमान",
+        "नवीकरणीय संसाधन — कोयला",
+        "अनवीकरणीय संसाधन — खनिज"
+      ],
+      "optionsEn": [
+        "Biotic component — plants",
+        "Abiotic component — temperature",
+        "Renewable resource — coal",
+        "Non-renewable resource — minerals"
+      ],
+      "correctIndex": 2,
+      "explanation": "कोयला अनवीकरणीय है, नवीकरणीय नहीं — इसलिए यह युग्म गलत है।",
+      "explanationEn": "Coal is non-renewable, not renewable — hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb58",
+      "chapterId": 5,
+      "chapterTitle": "प्राकृतिक सम्पदा",
+      "chapterTitleEn": "Natural Resources",
+      "topicId": "biology9-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "चित्र में वर्णित व्यवस्था पहचानिए: छत का वर्षा जल पाइप से गड्ढे में जाकर रिसकर भूमिगत जल स्तर बढ़ाता है। यह व्यवस्था है—",
+      "questionEn": "Identify the arrangement described: rooftop rainwater goes through a pipe into a pit, percolates and raises groundwater. This arrangement is—",
+      "options": [
+        "वर्षा जल संचयन",
+        "बाँध निर्माण",
+        "सीवेज उपचार",
+        "नहर सिंचाई"
+      ],
+      "optionsEn": [
+        "Rainwater harvesting",
+        "Dam construction",
+        "Sewage treatment",
+        "Canal irrigation"
+      ],
+      "correctIndex": 0,
+      "explanation": "छत व सड़कों का वर्षा जल एकत्र करके रिसाने देना ही वर्षा जल संचयन है।",
+      "explanationEn": "Collecting rooftop and road rainwater and letting it percolate is rainwater harvesting.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb59",
+      "chapterId": 5,
+      "chapterTitle": "प्राकृतिक सम्पदा",
+      "chapterTitleEn": "Natural Resources",
+      "topicId": "biology9-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "जैव विविधता का अर्थ है— किसी क्षेत्र में पाए जाने वाले—",
+      "questionEn": "Biodiversity means — found in an area are—",
+      "options": [
+        "केवल मनुष्य",
+        "पादपों, जन्तुओं व सूक्ष्मजीवों की विविधता",
+        "केवल खनिज",
+        "केवल वायु"
+      ],
+      "optionsEn": [
+        "Only humans",
+        "Diversity of plants, animals and microorganisms",
+        "Only minerals",
+        "Only air"
+      ],
+      "correctIndex": 1,
+      "explanation": "किसी क्षेत्र की पादप-जन्तु व सूक्ष्मजीव विविधता जैव विविधता कहलाती है, जो पारितंत्र-संतुलन के लिए आवश्यक है।",
+      "explanationEn": "Plants-animals and microorganism diversity of an area is biodiversity, essential for ecosystem balance.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb60",
+      "chapterId": 5,
+      "chapterTitle": "प्राकृतिक सम्पदा",
+      "chapterTitleEn": "Natural Resources",
+      "topicId": "biology9-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: चारागाह में अत्यधिक चराई से घास समाप्त, मिट्टी दब गई और वर्षा में बहने लगी। यह दर्शाता है—",
+      "questionEn": "Case: Overgrazing in a pasture finished grass, soil compacted and washed in rain. This shows—",
+      "options": [
+        "सतत उपयोग",
+        "अत्यधिक उपयोग से मृदा अपरदन व भूमि-क्षरण",
+        "अधिक उत्पादकता",
+        "जल संचयन"
+      ],
+      "optionsEn": [
+        "Sustainable use",
+        "Soil erosion and land degradation due to overuse",
+        "Higher productivity",
+        "Water harvesting"
+      ],
+      "correctIndex": 1,
+      "explanation": "सीमा से अधिक चराई वनस्पति व मृदा दोनों नष्ट करती है — यह संसाधन के अत्यधिक उपयोग का परिणाम है।",
+      "explanationEn": "Grazing beyond limit destroys both vegetation and soil — this is result of resource overuse.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology9-pb61",
+      "chapterId": 5,
+      "chapterTitle": "प्राकृतिक सम्पदा",
+      "chapterTitleEn": "Natural Resources",
+      "topicId": "biology9-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): वनोन्मूलन से वर्षा घट सकती है और मिट्टी कटती है।\nकारण (R): वृक्ष वाष्पोत्सर्जन से जल-चक्र में सहायता करते हैं और जड़ों से मिट्टी बाँधते हैं।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Deforestation can reduce rainfall and erode soil.\nReason (R): Trees help water cycle by transpiration and bind soil by roots.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "वृक्ष-कटाई से दोनों लाभ घट जाते हैं — जलवायु प्रभावित होती है और अपरदन बढ़ता है।",
+      "explanationEn": "Tree felling reduces both benefits — climate is affected and erosion increases.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology9-pb62",
+      "chapterId": 5,
+      "chapterTitle": "प्राकृतिक सम्पदा",
+      "chapterTitleEn": "Natural Resources",
+      "topicId": "biology9-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कथन I: वायु विभिन्न गैसों का मिश्रण है। कथन II: वायुमंडल में ऑक्सीजन 78% है। कथन III: नाइट्रोजन सबसे अधिक मात्रा में है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Air is a mixture of various gases. Statement II: Oxygen is 78% in atmosphere. Statement III: Nitrogen is in maximum amount. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और III",
+        "केवल II",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and III",
+        "Only II",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "ऑक्सीजन लगभग 21% है, 78% नाइट्रोजन है — इसलिए कथन II गलत है।",
+      "explanationEn": "Oxygen is about 21%, 78% is nitrogen — hence statement II is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology9-pb63",
+      "chapterId": 5,
+      "chapterTitle": "प्राकृतिक सम्पदा",
+      "chapterTitleEn": "Natural Resources",
+      "topicId": "biology9-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "मृदा (soil) का निर्माण मुख्यतः किससे होता है?",
+      "questionEn": "Soil mainly forms from—",
+      "options": [
+        "केवल वर्षा",
+        "चट्टानों के अपक्षय (weathering) और जैव पदार्थ के अपघटन/ह्यूमस से",
+        "केवल आग से",
+        "केवल विद्युत से"
+      ],
+      "optionsEn": [
+        "Only rain",
+        "Weathering of rocks and decomposition of organic matter/humus",
+        "Only by fire",
+        "Only by electricity"
+      ],
+      "correctIndex": 1,
+      "explanation": "चट्टानों के टूटने व जैव पदार्थ के सड़ने से ह्यूमस युक्त मृदा बनती है।",
+      "explanationEn": "Soil with humus forms by breaking of rocks and decay of organic matter.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology9-pb64",
+      "chapterId": 5,
+      "chapterTitle": "प्राकृतिक सम्पदा",
+      "chapterTitleEn": "Natural Resources",
+      "topicId": "biology9-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: गाँव में छोटे चेक-डैम बनाए गए; वर्षा जल रुककर रिसने लगा और गाँव के कुओं में जल स्तर बढ़ गया। यह है—",
+      "questionEn": "Case: Small check dams were built in a village; rainwater was held and percolated and well water level rose. This is—",
+      "options": [
+        "भूजल पुनर्भरण",
+        "बाढ़ नियंत्रण मात्र",
+        "वायु प्रदूषण",
+        "मृदा अपरदन"
+      ],
+      "optionsEn": [
+        "Groundwater recharge",
+        "Only flood control",
+        "Air pollution",
+        "Soil erosion"
+      ],
+      "correctIndex": 0,
+      "explanation": "चेक-डैम से रुका जल रिसकर भूजल भरता है — यह वर्षा-जल संचयन का ही रूप है।",
+      "explanationEn": "Water held by check dams percolates recharging groundwater — this is a form of rainwater harvesting.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology9-pb65",
+      "chapterId": 5,
+      "chapterTitle": "प्राकृतिक सम्पदा",
+      "chapterTitleEn": "Natural Resources",
+      "topicId": "biology9-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "questionEn": "Which of the following statements is untrue?",
+      "options": [
+        "नवीकरणीय संसाधनों का अत्यधिक उपयोग कोई प्रभाव नहीं डालता",
+        "कोयला व पेट्रोलियम अनवीकरणीय हैं",
+        "सौर ऊर्जा नवीकरणीय है",
+        "अत्यधिक उपयोग से कुछ प्रजातियाँ दुर्लभ हो सकती हैं"
+      ],
+      "optionsEn": [
+        "Overuse of renewable resources has no effect",
+        "Coal and petroleum are non-renewable",
+        "Solar energy is renewable",
+        "Overuse can make some species rare"
+      ],
+      "correctIndex": 0,
+      "explanation": "अत्यधिक उपयोग से नवीकरणीय संसाधन व प्रजातियाँ भी दुर्लभ हो सकती हैं — 'कोई प्रभाव नहीं' कथन असत्य है।",
+      "explanationEn": "Overuse can make even renewable resources and species rare — 'no effect' statement is untrue.",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "biology9-pb-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "व्हिटेकर के पाँच जगतों के नाम और प्रत्येक का एक विशेष लक्षण लिखिए।",
+      "questionEn": "Write names of Whittaker's five kingdoms and one special feature of each.",
+      "answerPoints": [
+        "मोनेरा — प्रोकैरियोटिक (जीवाणु); प्रोटिस्टा — यूकैरियोटिक एककोशिकीय (अमीबा)।",
+        "कवक — परपोषी, क्लोरोफिल रहित; पादप — स्वपोषी, प्रकाश-संश्लेषण।",
+        "जन्तु — परपोषी, कोशिका भित्ति रहित, गतिशील।"
+      ],
+      "answerPointsEn": [
+        "Monera — prokaryotic (bacteria); Protista — eukaryotic unicellular (Amoeba).",
+        "Fungi — heterotrophic, no chlorophyll; Plantae — autotrophic, photosynthesis.",
+        "Animalia — heterotrophic, no cell wall, motile."
+      ]
+    },
+    {
+      "id": "biology9-pb-s2",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "बीज उत्पन्न करने वाले और बीजाणु द्वारा जनन करने वाले पादप-समूहों में अंतर दीजिए।",
+      "questionEn": "Distinguish between seed-producing and spore-reproducing plant groups.",
+      "answerPoints": [
+        "आवृतबीजी व अनावृतबीजी बीज बनाते हैं; आवृतबीजी में बीज फल में बंद, अनावृतबीजी में नग्न।",
+        "शैवाल, ब्रायोफाइटा व टेरिडोफाइटा बीजाणुओं से जनन करते हैं, बीज नहीं बनाते।",
+        "ब्रायोफाइटा जल-निर्भर उभयचर पादप हैं; टेरिडोफाइटा वाहिनीय होते हैं।"
+      ],
+      "answerPointsEn": [
+        "Angiosperms and gymnosperms produce seeds; enclosed in fruit in angiosperms, naked in gymnosperms.",
+        "Algae, Bryophyta and Pteridophyta reproduce by spores, do not make seeds.",
+        "Bryophyta are water-dependent amphibians; Pteridophyta are vascular."
+      ]
+    },
+    {
+      "id": "biology9-pb-s3",
+      "year": "Practice",
+      "marks": 2,
+      "question": "पोरीफेरा, सीलेन्ट्रेटा, एनेलिडा और आर्थ्रोपोडा के एक-एक पहचान-लक्षण उदाहरण-सहित लिखिए।",
+      "questionEn": "Write one identifying feature with example each of Porifera, Coelenterata, Annelida and Arthropoda.",
+      "answerPoints": [
+        "पोरीफेरा — छिद्रयुक्त शरीर, नाल-तंत्र; स्पंज।",
+        "सीलेन्ट्रेटा — डंक कोशिकाओं वाले स्पर्शक; हाइड्रा, जेलिफ़िश।",
+        "एनेलिडा — खंडित शरीर; केंचुआ। आर्थ्रोपोडा — संधित उपांग व बाह्य कंकाल; कीट, केकड़ा।"
+      ],
+      "answerPointsEn": [
+        "Porifera — porous body, canal system; sponge.",
+        "Coelenterata — tentacles with stinging cells; Hydra, jellyfish.",
+        "Annelida — segmented body; earthworm. Arthropoda — jointed appendages and exoskeleton; insects, crab."
+      ]
+    },
+    {
+      "id": "biology9-pb-s4",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "प्रोकैरियोटिक और यूकैरियोटिक कोशिकाओं में अंतर स्पष्ट कीजिए।",
+      "questionEn": "Distinguish between prokaryotic and eukaryotic cells.",
+      "answerPoints": [
+        "प्रोकैरियोट में स्पष्ट केन्द्रक व झिल्लीबद्ध अंगक नहीं होते; DNA न्यूक्लिओइड में बिखरा है — जीवाणु।",
+        "यूकैरियोट में झिल्लीबद्ध केन्द्रक व अंगक होते हैं — पादप व जन्तु कोशिकाएँ।",
+        "दोनों में राइबोसोम, कोशिकाद्रव्य व झिल्ली पाए जाते हैं।"
+      ],
+      "answerPointsEn": [
+        "Prokaryote has no distinct nucleus or membrane-bound organelles; DNA scattered in nucleoid — bacteria.",
+        "Eukaryote has membrane-bound nucleus and organelles — plant and animal cells.",
+        "Both have ribosomes, cytoplasm and membrane."
+      ]
+    },
+    {
+      "id": "biology9-pb-s5",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "शब्दों में वर्णित अंगकों के कार्य लिखिए: माइटोकॉन्ड्रिया, हरितलवक, लाइसोसोम और राइबोसोम।",
+      "questionEn": "Write functions of organelles described in words: mitochondria, chloroplast, lysosome and ribosome.",
+      "answerPoints": [
+        "माइटोकॉन्ड्रिया — श्वसन से ATP ऊर्जा (ऊर्जा-गृह)।",
+        "हरितलवक — क्लोरोफिल से प्रकाश-संश्लेषण (केवल पादप)।",
+        "लाइसोसोम — पाचक एंजाइमों से पाचन (आत्महत्या थैली); राइबोसोम — प्रोटीन संश्लेषण।"
+      ],
+      "answerPointsEn": [
+        "Mitochondria — ATP energy by respiration (powerhouse).",
+        "Chloroplast — photosynthesis by chlorophyll (only plants).",
+        "Lysosome — digestion by enzymes (suicide bag); ribosome — protein synthesis."
+      ]
+    },
+    {
+      "id": "biology9-pb-s6",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "विभज्योतक और स्थायी ऊतक में अंतर दीजिए। जाइलम व फ्लोएम के कार्य लिखिए।",
+      "questionEn": "Distinguish between meristematic and permanent tissue. Write functions of xylem and phloem.",
+      "answerPoints": [
+        "विभज्योतक की कोशिकाएँ विभाजित होती हैं (सिरों पर वृद्धि); स्थायी कोशिकाएँ परिपक्व होकर निश्चित कार्य करती हैं।",
+        "जाइलम जल व खनिज जड़ों से पत्तियों तक ऊपर ले जाता है।",
+        "फ्लोएम पत्तियों से भोजन अन्य भागों तक पहुँचाता है।"
+      ],
+      "answerPointsEn": [
+        "Meristem cells divide (growth at tips); permanent cells mature to fixed functions.",
+        "Xylem carries water and minerals upward from roots to leaves.",
+        "Phloem carries food from leaves to other parts."
+      ]
+    },
+    {
+      "id": "biology9-pb-s7",
+      "year": "Practice",
+      "marks": 2,
+      "question": "टेंडन और लिगामेंट में अंतर दीजिए। हृद पेशी की विशेषता लिखिए।",
+      "questionEn": "Distinguish between tendon and ligament. Write special feature of cardiac muscle.",
+      "answerPoints": [
+        "टेंडन पेशी को अस्थि से, लिगामेंट अस्थि को अस्थि से जोड़ता है।",
+        "हृद पेशी केवल हृदय में होती है, धारीदार परंतु अनैच्छिक है।",
+        "यह जीवनभर लयबद्ध संकुचन करती रहती है, थकती नहीं।"
+      ],
+      "answerPointsEn": [
+        "Tendon joins muscle to bone, ligament joins bone to bone.",
+        "Cardiac muscle occurs only in heart, is striated but involuntary.",
+        "It contracts rhythmically throughout life without tiring."
+      ]
+    },
+    {
+      "id": "biology9-pb-s8",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "संकरण और संयुक्त मछली संवर्धन का उद्देश्य स्पष्ट कीजिए। ब्रोइलर व लेयर में अंतर दीजिए।",
+      "questionEn": "Explain purpose of hybridisation and composite fish culture. Distinguish broiler and layer.",
+      "answerPoints": [
+        "संकरण से रोग-प्रतिरोध व उच्च उत्पादन जैसे वांछित लक्षण संयोजित किए जाते हैं।",
+        "संयुक्त संवर्धन में कतला-रोहू-मृगल भिन्न स्तरों से भोजन लेकर प्रतिस्पर्धा घटाते हैं।",
+        "ब्रोइलर मांस हेतु, लेयर अंडों हेतु पाली जाती है।"
+      ],
+      "answerPointsEn": [
+        "Hybridisation combines desired traits like disease resistance and high yield.",
+        "In composite culture Catla-Rohu-Mrigal feed at different levels reducing competition.",
+        "Broiler is for meat, layer for eggs."
+      ]
+    },
+    {
+      "id": "biology9-pb-s9",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "नवीकरणीय और अनवीकरणीय संसाधनों में अंतर दीजिए। वर्षा जल संचयन के दो लाभ लिखिए।",
+      "questionEn": "Distinguish between renewable and non-renewable resources. Write two benefits of rainwater harvesting.",
+      "answerPoints": [
+        "नवीकरणीय शीघ्र पुनः भरते हैं — सौर, वायु, जल; अनवीकरणीय सीमित हैं — कोयला, खनिज।",
+        "वर्षा जल संचयन से भूजल स्तर बढ़ता है।",
+        "यह जल-कमी घटाता है और कुओं को पुनः भरता है।"
+      ],
+      "answerPointsEn": [
+        "Renewables refill quickly — solar, wind, water; non-renewables are limited — coal, minerals.",
+        "Rainwater harvesting raises groundwater level.",
+        "It reduces water scarcity and recharges wells."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "biology9-pb-l1",
+      "year": "Exemplar",
+      "marks": 5,
+      "question": "जीवों के वर्गीकरण के आधार और व्हिटेकर के पाँच जगत समझाइए। पादप-समूहों के विकास की तुलना (बीजाणु से बीज तक) बिंदुओं में कीजिए।",
+      "questionEn": "Explain bases of classification and Whittaker's five kingdoms. Compare plant groups evolution (spore to seed) in points.",
+      "answerPoints": [
+        "वर्गीकरण आधार — कोशिका-संरचना, शरीर-संगठन, पोषण-विधि, जनन और जातिवृत्तीय संबंध; समानता-भिन्नता से समूह बनते हैं।",
+        "मोनेरा — प्रोकैरियोटिक एककोशिकीय (जीवाणु, नील-हरित शैवाल); प्रोटिस्टा — यूकैरियोटिक एककोशिकीय (अमीबा, पैरामीशियम)।",
+        "कवक — परपोषी, क्लोरोफिल रहित, मृतजीवी/परजीवी; पादप — स्वपोषी प्रकाश-संश्लेषण; जन्तु — परपोषी, भित्ति रहित।",
+        "द्विनाम पद्धति — Homo sapiens में वंश व जाति; लिनियस से जुड़ी वैज्ञानिक नामकरण पद्धति।",
+        "शैवाल — सरल जलीय, बीजाणु; ब्रायोफाइटा — जल-निर्भर उभयचर, वाहिनी रहित, बीजाणु।",
+        "टेरिडोफाइटा — वाहिनीय, बीजाणु, स्थल पर पहला, परंतु बीज नहीं; अनावृतबीजी — नग्न बीज शंकुओं में (पाइन)।",
+        "आवृतबीजी — बीज फल में बंद, फूल वाले सबसे विकसित पादप; बीज-निर्माण से स्थल-जीवन सफल हुआ।",
+        "जन्तु संघों में पोरीफेरा (छिद्र) से कॉर्डेटा (नोटोकॉर्ड) तक क्रमिक जटिलता बढ़ती है।"
+      ],
+      "answerPointsEn": [
+        "Classification bases — cell structure, body organisation, nutrition, reproduction and phylogenetic relations; groups by similarity-difference.",
+        "Monera — prokaryotic unicellular (bacteria, blue-green algae); Protista — eukaryotic unicellular (Amoeba, Paramecium).",
+        "Fungi — heterotrophic, no chlorophyll, saprotrophic/parasitic; Plantae — autotrophic photosynthesis; Animalia — heterotrophic, no wall.",
+        "Binomial nomenclature — in Homo sapiens genus and species; scientific naming by Linnaeus.",
+        "Algae — simple aquatic, spores; Bryophyta — water-dependent amphibians, non-vascular, spores.",
+        "Pteridophyta — vascular, spores, first on land but no seeds; Gymnosperm — naked seeds in cones (pine).",
+        "Angiosperm — seeds enclosed in fruit, flowering most advanced plants; seed formation made land life successful.",
+        "Animal phyla increase in complexity from Porifera (pores) to Chordata (notochord)."
+      ]
+    },
+    {
+      "id": "biology9-pb-l2",
+      "year": "Practice",
+      "marks": 5,
+      "question": "कोशिका-अंगकों की संरचना व कार्यों को एकीकृत रूप से समझाइए। प्रोटीन-संश्लेषण से पैकेजिंग तक की प्रक्रिया भी लिखिए।",
+      "questionEn": "Explain cell organelles structure and functions integrally. Also write process from protein synthesis to packaging.",
+      "answerPoints": [
+        "कोशिका सिद्धान्त — सभी जीव कोशिकाओं से बने, नई कोशिकाएँ विभाजन से; जीवद्रव्य = कोशिकाद्रव्य + केन्द्रक।",
+        "झिल्ली — अर्धपारगम्य द्विस्तरीय, आवागमन नियंत्रित; प्रोकैरियोट में न्यूक्लिओइड, यूकैरियोट में झिल्लीबद्ध केन्द्रक।",
+        "राइबोसोम (ER पर) — प्रोटीन संश्लेषण; खुरदुरी ER प्रोटीन, चिकनी ER लिपिड व विषहरण करती है।",
+        "गॉल्जी उपकरण — प्रोटीन-लिपिड की पैकेजिंग व भेजना; पुटिकाएँ (vesicles) लक्ष्य तक ले जाती हैं।",
+        "माइटोकॉन्ड्रिया — दोहरी झिल्ली, क्रिस्टी में ATP ऊर्जा-उत्पादन; हरितलवक में थाइलाकोइड से प्रकाश-संश्लेषण।",
+        "लाइसोसोम — पाचक एंजाइम युक्त आत्महत्या थैलियाँ, टूटे अंगक पचाती हैं।",
+        "रसधानी — टोनोप्लास्ट से घिरी, पादप में बड़ी (रस-संचय, दृढ़ता), जन्तु में छोटी।",
+        "गुणसूत्र — केन्द्रक में DNA-प्रोटीन धागे, जीन द्वारा आनुवंशिक लक्षण नियंत्रित करते हैं।"
+      ],
+      "answerPointsEn": [
+        "Cell theory — all organisms made of cells, new cells by division; protoplasm = cytoplasm + nucleus.",
+        "Membrane — semi-permeable bilayer controlling movement; nucleoid in prokaryote, membrane-bound nucleus in eukaryote.",
+        "Ribosomes (on ER) — protein synthesis; rough ER proteins, smooth ER lipids and detoxification.",
+        "Golgi apparatus — packaging and dispatch of proteins-lipids; vesicles carry to targets.",
+        "Mitochondria — double membrane, ATP energy in cristae; photosynthesis in thylakoids of chloroplast.",
+        "Lysosomes — suicide bags with digestive enzymes digesting worn organelles.",
+        "Vacuole — surrounded by tonoplast, large in plants (sap storage, firmness), small in animals.",
+        "Chromosomes — DNA-protein threads in nucleus, genes control hereditary traits."
+      ]
+    },
+    {
+      "id": "biology9-pb-l3",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "खाद्य संसाधनों में सुधार के उपाय — उन्नत किस्में, संकरण, पोषण-सिंचाई, पादप-संरक्षण और पशु-पालन — बिंदुओं में समझाइए।",
+      "questionEn": "Explain measures of improvement in food resources — improved varieties, hybridisation, nutrition-irrigation, plant protection and animal husbandry — in points.",
+      "answerPoints": [
+        "उन्नत किस्में — उच्च उत्पादन, गुणवत्ता, अल्प अवधि, रोग-प्रतिरोध व जलवायु-अनुकूलन; संकरण (अंतः/अंतर प्रजातीय) से लक्षण संयोजन।",
+        "फसल ऋतुएँ — खरीफ (धान) व रबी (गेहूँ) अनुसार किस्म चयन; मिश्रित व अंतर-फसली से जोखिम बँटता है।",
+        "पोषण प्रबंधन — मृदा-परीक्षण आधारित खाद व NPK उर्वरक; हरी खाद व फसल चक्र से नाइट्रोजन बढ़ती है।",
+        "सिंचाई — नहर, कुआँ, ड्रिप व स्प्रिंकलर से जल-बचत; खरपतवार व कीट नियंत्रण (यांत्रिक, जैविक, रासायनिक संतुलित)।",
+        "पशुधन — देशी व विदेशी नस्लों का संकरण (साहिवाल, जर्सी) अधिक दूध; पशु-स्वास्थ्य व आवास सुधार।",
+        "कुक्कुट — ब्रोइलर (मांस) व लेयर (अंडे) विशेष नस्लें; मछली — संयुक्त कार्प संवर्धन (कतला, रोहू, मृगल)।",
+        "मधुमक्खी पालन — इटैलियन जाति अधिक शहद; परागण से फसल-उत्पादन भी बढ़ता है।",
+        "टिकाऊ सुधार — उत्पादकता बढ़ाते हुए मृदा-जल संरक्षण करना, अत्यधिक रसायन से बचना।"
+      ],
+      "answerPointsEn": [
+        "Improved varieties — high yield, quality, short duration, disease resistance and climate suitability; combining traits by hybridisation (intra/inter-specific).",
+        "Crop seasons — variety choice by kharif (paddy) and rabi (wheat); mixed and intercropping shares risk.",
+        "Nutrient management — soil-test based manure and NPK fertiliser; green manure and rotation increase nitrogen.",
+        "Irrigation — canal, well, drip and sprinkler saving water; weed and pest control (mechanical, biological, balanced chemical).",
+        "Livestock — crossing indigenous and exotic breeds (Sahiwal, Jersey) for more milk; animal health and housing improvement.",
+        "Poultry — broiler (meat) and layer (eggs) special breeds; fish — composite carp culture (Catla, Rohu, Mrigal).",
+        "Bee keeping — Italian variety more honey; pollination also increases crop yield.",
+        "Sustainable improvement — increasing productivity while conserving soil-water, avoiding excess chemicals."
+      ]
+    }
+  ]
+}

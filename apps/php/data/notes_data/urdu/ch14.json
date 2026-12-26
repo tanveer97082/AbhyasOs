@@ -1,0 +1,432 @@
+{
+  "id": 14,
+  "unitId": "urd-u2",
+  "unitLabel": "حصہ نظم و غزل (کہکشاں حصہ دوم)",
+  "titleHindi": "14. متشاعر (ظفر کمالی)",
+  "titleEnglish": "Mutashair (Zafar Kamali)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "ظفر کمالی کی طنزیہ نظم جس میں ان جعلی شاعروں (متشاعروں) پر طنز ہے جو بغیر علم و فن کے شاعر بنے پھرتے ہیں۔",
+  "keyPointGroups": [
+    {
+      "heading": "مصنف / شاعر کا تعارف اور اہم نکات",
+      "points": [
+        "ظفر کمالی کی طنزیہ نظم جس میں ان جعلی شاعروں (متشاعروں) پر طنز ہے جو بغیر علم و فن کے شاعر بنے پھرتے ہیں۔"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "مرکزی خیال",
+      "def": "ظفر کمالی کی طنزیہ نظم جس میں ان جعلی شاعروں (متشاعروں) پر طنز ہے جو بغیر علم و فن کے شاعر بنے پھرتے ہیں۔"
+    }
+  ],
+  "table": {
+    "headers": [
+      "عنوان",
+      "تفصیل"
+    ],
+    "rows": [
+      [
+        "سبق / باب",
+        "14. متشاعر (ظفر کمالی)"
+      ],
+      [
+        "حصہ",
+        "حصہ نظم و غزل (کہکشاں حصہ دوم)"
+      ],
+      [
+        "بورڈ نمبر",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "ظفر کمالی کی طنزیہ نظم جس میں ان جعلی شاعروں (متشاعروں) پر طنز ہے جو بغیر علم و فن کے شاعر بنے پھرتے ہیں۔"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "urd-ch14-mcq-1",
+      "q": "\"متشاعر\" کس کی نظم ہے؟",
+      "options": [
+        "ظفر کمالی",
+        "اکبر الہ آبادی",
+        "عمیق حنفی",
+        "غالب"
+      ],
+      "ans": 0,
+      "exp": "ظفر کمالی۔",
+      "explanation": "ظفر کمالی۔",
+      "question": "\"متشاعر\" کس کی نظم ہے؟",
+      "correctIndex": 0,
+      "questionEn": "Who wrote the poem \"Mutashair\"?",
+      "optionsEn": [
+        "Zafar Kamali",
+        "Akbar Allahabadi",
+        "Ameeq Hanafi",
+        "Mirza Ghalib"
+      ],
+      "explanationEn": "\"Mutashair\" (The Pseudo-Poet) is a sharp satirical poem written by Zafar Kamali.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch14-mcq-2",
+      "q": "\"متشاعر\" کے لفظی معنی کیا ہیں؟",
+      "question": "\"متشاعر\" کے لفظی معنی کیا ہیں؟",
+      "questionEn": "What is the literal meaning of the word \"Mutashair\"?",
+      "options": [
+        "بہت بڑا شاعر",
+        "جعلی یا بناوٹی شاعر",
+        "مرثیہ لکھنے والا",
+        "استاد شاعر"
+      ],
+      "optionsEn": [
+        "A great poet",
+        "A fake or pseudo-poet",
+        "A writer of elegies",
+        "A master poet"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "جو شخص شاعری کے فن سے ناواقف ہونے کے باوجود شاعر بننے کی کوشش کرے، اسے متشاعر کہتے ہیں۔",
+      "explanation": "جو شخص شاعری کے فن سے ناواقف ہونے کے باوجود شاعر بننے کی کوشش کرے، اسے متشاعر کہتے ہیں۔",
+      "explanationEn": "A person who pretends to be a poet without possessing true poetic skill is called a Mutashair.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch14-mcq-3",
+      "q": "نظم \"متشاعر\" کس نوعیت کی نظم ہے؟",
+      "question": "نظم \"متشاعر\" کس نوعیت کی نظم ہے؟",
+      "questionEn": "What kind of poem is \"Mutashair\"?",
+      "options": [
+        "حمدیہ",
+        "المیہ",
+        "طنزیہ و ظریفانہ",
+        "منقبت"
+      ],
+      "optionsEn": [
+        "Hamd (devotional praise)",
+        "Tragic",
+        "Satirical and humorous",
+        "Manqabat"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "ظفر کمالی نے جعلی شاعروں اور ادبی خوشامد پر ہنستے مسکراتے ہوئے گہرا طنز کیا ہے۔",
+      "explanation": "ظفر کمالی نے جعلی شاعروں اور ادبی خوشامد پر ہنستے مسکراتے ہوئے گہرا طنز کیا ہے۔",
+      "explanationEn": "Zafar Kamali uses sharp satire and humor to expose pseudo-poets and literary flattery.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch14-mcq-4",
+      "q": "ظفر کمالی کا تعلق ہندوستان کی کس ریاست سے ہے؟",
+      "question": "ظفر کمالی کا تعلق ہندوستان کی کس ریاست سے ہے؟",
+      "questionEn": "Which Indian state does Zafar Kamali belong to?",
+      "options": [
+        "راجستھان",
+        "کیرالہ",
+        "مہاراشٹر",
+        "بہار"
+      ],
+      "optionsEn": [
+        "Rajasthan",
+        "Kerala",
+        "Maharashtra",
+        "Bihar"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "ظفر کمالی کا تعلق بہار کے ضلع سیوان سے ہے۔",
+      "explanation": "ظفر کمالی کا تعلق بہار کے ضلع سیوان سے ہے۔",
+      "explanationEn": "Zafar Kamali belongs to Siwan district in Bihar.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch14-mcq-5",
+      "q": "شاعر کے مطابق متشاعر اپنی شہرت کس طریقے سے حاصل کرتا ہے؟",
+      "question": "شاعر کے مطابق متشاعر اپنی شہرت کس طریقے سے حاصل کرتا ہے؟",
+      "questionEn": "According to the poet, how does a pseudo-poet gain fame?",
+      "options": [
+        "خوشامد، تعلقات اور بناوٹ سے",
+        "گہرے مطالعے سے",
+        "صرف عروض کی مہارت سے",
+        "گمنام رہ کر"
+      ],
+      "optionsEn": [
+        "Through flattery, connections, and pretension",
+        "Through deep study",
+        "Purely through mastery of prosody",
+        "By remaining anonymous"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "متشاعر حقیقی فن کے بجائے خوشامد، چاپلوسی اور سطحی تعریف کے سہارے مشہور ہوتا ہے۔",
+      "explanation": "متشاعر حقیقی فن کے بجائے خوشامد، چاپلوسی اور سطحی تعریف کے سہارے مشہور ہوتا ہے۔",
+      "explanationEn": "Instead of genuine craft, the pseudo-poet relies on flattery, connections, and hollow self-promotion.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch14-mcq-6",
+      "q": "نظم \"متشاعر\" میں اردو شاعری کی کس روایت سے مشابہت نظر آتی ہے؟",
+      "question": "نظم \"متشاعر\" میں اردو شاعری کی کس روایت سے مشابہت نظر آتی ہے؟",
+      "questionEn": "Which poet's tradition in Urdu poetry does \"Mutashair\" resemble?",
+      "options": [
+        "میر کی مرثیہ نگاری",
+        "اکبر الہ آبادی کی طنزیہ روایت",
+        "غالب کی فارسی مثنوی",
+        "نظیر کی قصیدہ گوئی"
+      ],
+      "optionsEn": [
+        "Mir's marsiya tradition",
+        "Akbar Allahabadi's satirical tradition",
+        "Ghalib's Persian masnavi",
+        "Nazir's qasida tradition"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "ظفر کمالی کی طنزیہ و ظریفانہ نظمیں اکبر الہ آبادی کی روایت کو آگے بڑھاتی ہیں۔",
+      "explanation": "ظفر کمالی کی طنزیہ و ظریفانہ نظمیں اکبر الہ آبادی کی روایت کو آگے بڑھاتی ہیں۔",
+      "explanationEn": "Zafar Kamali's witty social satire carries forward the tradition popularized by Akbar Allahabadi.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch14-mcq-7",
+      "q": "ایک حقیقی شاعر اور متشاعر میں بنیادی فرق کیا ہے؟",
+      "question": "ایک حقیقی شاعر اور متشاعر میں بنیادی فرق کیا ہے؟",
+      "questionEn": "What is the fundamental difference between a genuine poet and a Mutashair?",
+      "options": [
+        "لباس کا فرق",
+        "شہر کا فرق",
+        "علم، فن اور سچے جذبے کا فرق",
+        "عمر کا فرق"
+      ],
+      "optionsEn": [
+        "Difference in clothing",
+        "Difference in city",
+        "Difference in knowledge, craft, and sincere emotion",
+        "Difference in age"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "حقیقی شاعر کے پاس فن، وزن اور صداقت ہوتی ہے، جبکہ متشاعر کے پاس صرف دعویٰ اور دکھاوا۔",
+      "explanation": "حقیقی شاعر کے پاس فن، وزن اور صداقت ہوتی ہے، جبکہ متشاعر کے پاس صرف دعویٰ اور دکھاوا۔",
+      "explanationEn": "A true poet has craft, meter, and authenticity, whereas a Mutashair possesses only pretension.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch14-mcq-8",
+      "q": "نظم \"متشاعر\" میں کس معاشرتی کمزوری پر روشنی ڈالی گئی ہے؟",
+      "question": "نظم \"متشاعر\" میں کس معاشرتی کمزوری پر روشنی ڈالی گئی ہے؟",
+      "questionEn": "Which social weakness is highlighted in the poem \"Mutashair\"?",
+      "options": [
+        "تجارت میں نقصان",
+        "کھیتی باڑی کی کمی",
+        "سفر کی مشکلات",
+        "بے جا خوشامد اور نااہل افراد کی حوصلہ افزائی"
+      ],
+      "optionsEn": [
+        "Losses in trade",
+        "Lack of farming",
+        "Difficulties of travel",
+        "Excessive flattery and promotion of the undeserving"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "نظم اس بات پر طنز کرتی ہے کہ معاشرہ بعض اوقات حقیقی ہنرمندوں کے بجائے چاپلوسوں کو آگے بڑھا دیتا ہے۔",
+      "explanation": "نظم اس بات پر طنز کرتی ہے کہ معاشرہ بعض اوقات حقیقی ہنرمندوں کے بجائے چاپلوسوں کو آگے بڑھا دیتا ہے۔",
+      "explanationEn": "The poem critiques how society sometimes rewards loud flatterers over genuinely talented artists.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch14-mcq-9",
+      "q": "ظفر کمالی کی زبان و بیان کی خوبی کیا ہے؟",
+      "question": "ظفر کمالی کی زبان و بیان کی خوبی کیا ہے؟",
+      "questionEn": "What is the strength of Zafar Kamali's language and expression?",
+      "options": [
+        "سادہ، چست اور طنزیہ انداز",
+        "پیچیدہ اور مشکل عربی ترکیبیں",
+        "صرف انگریزی الفاظ",
+        "بے ربط جملے"
+      ],
+      "optionsEn": [
+        "Simple, crisp, and satirical expression",
+        "Complex and obscure Arabic phrases",
+        "Only English words",
+        "Disconnected sentences"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "ظفر کمالی روزمرہ کی سادہ زبان میں ایسا طنز پیدا کرتے ہیں جو ہر قاری کو فوراً متاثر کرتا ہے۔",
+      "explanation": "ظفر کمالی روزمرہ کی سادہ زبان میں ایسا طنز پیدا کرتے ہیں جو ہر قاری کو فوراً متاثر کرتا ہے۔",
+      "explanationEn": "Zafar Kamali uses everyday, crisp Urdu to deliver satire that immediately resonates with readers.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch14-mcq-10",
+      "q": "درج ذیل میں سے کون سا لفظ \"شاعر\" سے بنا کر جعلی شاعر کے لیے استعمال ہوتا ہے؟",
+      "question": "درج ذیل میں سے کون سا لفظ \"شاعر\" سے بنا کر جعلی شاعر کے لیے استعمال ہوتا ہے؟",
+      "questionEn": "Which word derived from \"shair\" (poet) is used to describe a fake poet?",
+      "options": [
+        "مشاعرہ",
+        "متشاعر",
+        "اشعار",
+        "شعراء"
+      ],
+      "optionsEn": [
+        "Mushaira",
+        "Mutashair",
+        "Ash'aar",
+        "Shu'ara"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "\"متشاعر\" وہ شخص ہے جو شاعر بننے کی نقل یا جھوٹا دعویٰ کرے۔",
+      "explanation": "\"متشاعر\" وہ شخص ہے جو شاعر بننے کی نقل یا جھوٹا دعویٰ کرے۔",
+      "explanationEn": "\"Mutashair\" refers to someone who imitates or falsely claims to be a poet.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch14-mcq-11",
+      "q": "درج ذیل بیانات پر غور کریں: (A) متشاعر علمِ عروض کا ماہر ہوتا ہے۔ (B) ظفر کمالی نے متشاعروں پر طنز کیا ہے۔",
+      "question": "درج ذیل بیانات پر غور کریں: (A) متشاعر علمِ عروض کا ماہر ہوتا ہے۔ (B) ظفر کمالی نے متشاعروں پر طنز کیا ہے۔",
+      "questionEn": "Consider: (A) A Mutashair is a master of prosody (ilm-e-arooz). (B) Zafar Kamali satirizes pseudo-poets.",
+      "options": [
+        "A اور B دونوں درست ہیں",
+        "A درست ہے لیکن B غلط ہے",
+        "A غلط ہے لیکن B درست ہے",
+        "دونوں غلط ہیں"
+      ],
+      "optionsEn": [
+        "Both A and B are correct",
+        "A is correct but B is incorrect",
+        "A is incorrect but B is correct",
+        "Both are incorrect"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "متشاعر علمِ عروض اور فن سے ناواقف ہوتا ہے، اسی لیے ظفر کمالی نے اس پر طنز کیا ہے۔",
+      "explanation": "متشاعر علمِ عروض اور فن سے ناواقف ہوتا ہے، اسی لیے ظفر کمالی نے اس پر طنز کیا ہے۔",
+      "explanationEn": "A Mutashair lacks mastery of prosody and craft, which is why Zafar Kamali satirizes him.",
+      "questionType": "statement",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch14-mcq-12",
+      "q": "ظفر کمالی کس شعبۂ ادب سے بطور خاص وابستہ رہے ہیں؟",
+      "question": "ظفر کمالی کس شعبۂ ادب سے بطور خاص وابستہ رہے ہیں؟",
+      "questionEn": "With which branch of Urdu literature is Zafar Kamali especially associated?",
+      "options": [
+        "تاریخی سفرنامہ",
+        "صرف ناول نگاری",
+        "داستان گوئی",
+        "طنزیہ و ظریفانہ نظم"
+      ],
+      "optionsEn": [
+        "Historical travelogues",
+        "Only novel writing",
+        "Dastan writing",
+        "Satirical and humorous poetry"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "ظفر کمالی معاصر اردو کے معروف طنز و مزاح نگار شاعر ہیں۔",
+      "explanation": "ظفر کمالی معاصر اردو کے معروف طنز و مزاح نگار شاعر ہیں۔",
+      "explanationEn": "Zafar Kamali is a well-known contemporary satirical and humorous Urdu poet.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch14-mcq-13",
+      "q": "نظم \"متشاعر\" سے ہمیں ادب کے بارے میں کیا سبق ملتا ہے؟",
+      "question": "نظم \"متشاعر\" سے ہمیں ادب کے بارے میں کیا سبق ملتا ہے؟",
+      "questionEn": "What lesson about literature does the poem \"Mutashair\" teach us?",
+      "options": [
+        "سچا ادب محنت، علم اور خلوص کا تقاضا کرتا ہے",
+        "دکھاوے سے ادب ترقی کرتا ہے",
+        "خوشامد شاعری کا بنیادی حصہ ہے",
+        "وزن کی کوئی اہمیت نہیں"
+      ],
+      "optionsEn": [
+        "True literature demands discipline, knowledge, and sincerity",
+        "Showmanship develops literature",
+        "Flattery is essential to poetry",
+        "Meter has no value"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "شاعر کا پیغام ہے کہ ادب میں جھوٹے دعووں کے بجائے حقیقی محنت اور فن کی قدر ہونی چاہیے۔",
+      "explanation": "شاعر کا پیغام ہے کہ ادب میں جھوٹے دعووں کے بجائے حقیقی محنت اور فن کی قدر ہونی چاہیے۔",
+      "explanationEn": "The poem emphasizes honoring genuine learning, effort, and sincerity over hollow claims in literature.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "practice"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "urd-ch14-sq-1",
+      "q": "متشاعر کسے کہتے ہیں؟",
+      "a": "وہ شخص جو شاعر نہ ہو مگر زبردستی شاعر بننے کا دعویٰ کرے۔",
+      "marks": 2,
+      "answerPoints": [
+        "وہ شخص جو شاعر نہ ہو مگر زبردستی شاعر بننے کا دعویٰ کرے۔"
+      ],
+      "questionEn": "Who is called a \"Mutashair\"?",
+      "answerPointsEn": [
+        "A 'Mutashair' is a person who lacks genuine poetic skill or knowledge of prosody yet falsely claims to be a poet.",
+        "In the poem, Zafar Kamali satirizes such pretenders who thrive on flattery and superficiality."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "urd-ch14-lq-1",
+      "q": "نظم \"متشاعر\" کا مرکزی خیال لکھیں۔",
+      "a": "شاعر نے ادب میں بڑھتی ہوئی سطحیت اور جعلی شاعروں کی خوشامد پر گہرا طنز کیا ہے۔",
+      "marks": 5,
+      "answerPoints": [
+        "شاعر نے ادب میں بڑھتی ہوئی سطحیت اور جعلی شاعروں کی خوشامد پر گہرا طنز کیا ہے۔"
+      ],
+      "questionEn": "Write the central theme of the poem \"Mutashair\".",
+      "answerPointsEn": [
+        "Zafar Kamali sharply satirizes rising superficiality in literature and the culture of fake, self-proclaimed poets.",
+        "He shows how pseudo-poets gain attention through flattery, connections, and loud self-promotion rather than poetic merit.",
+        "The poem reminds readers to respect genuine literary craft, discipline, and sincerity over hollow fame."
+      ]
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Mutashair (Zafar Kamali) کا خلاصہ اور اہم سوالات"
+  ],
+  "fullNotesHtml": "<h2>14. متشاعر — ظفر کمالی (کہکشاں حصہ دوم)</h2>\n<p><strong>&laquo;متشاعر&raquo;</strong> بہار کے معروف معاصر شاعر <strong>ظفر کمالی</strong> کی ایک برجستہ اور کاٹ دار <strong>طنزیہ و ظریفانہ نظم</strong> ہے۔ اس نظم میں شاعر نے ادبی دنیا میں بڑھتی ہوئی <strong>سطحیت، جھوٹے دعووں اور جعلی شاعروں (متشاعروں)</strong> کی روش پر دلچسپ انداز میں طنز کیا ہے۔</p>\n\n<h3>شاعر کا تعارف: ظفر کمالی</h3>\n<p>ظفر کمالی کا تعلق بہار کے ضلع <strong>سیوان</strong> سے ہے۔ وہ معاصر اردو ادب میں ایک ممتاز <strong>طنز و مزاح نگار شاعر</strong> اور ماہر تعلیم کی حیثیت سے جانے جاتے ہیں۔ ان کی شاعری کی جڑیں اکبر الہ آبادی کی طنزیہ روایت سے ملتی ہیں۔ وہ اپنے گرد و پیش کے معاشرتی و ادبی تضادات کو عام فہم زبان اور شگفتہ انداز میں سامنے لاتے ہیں۔</p>\n\n<h3>لفظ &laquo;متشاعر&raquo; کی تعریف</h3>\n<p>عربی قاعدے سے ماخوذ لفظ <strong>&laquo;متشاعر&raquo;</strong> کے معنی اس شخص کے ہیں جو <strong>حقیقت میں شاعر نہ ہو مگر زبردستی شاعر بننے کی کوشش یا دعویٰ کرے</strong>۔ ایسے فرد کے پاس نہ تو زبان کی صحیح سمجھ ہوتی ہے، نہ علمِ عروض (وزن و بحر) کی واقفیت، اور نہ ہی سچا شعری جذبہ۔</p>\n\n<h3>مرکزی خیال</h3>\n<p>نظم &laquo;متشاعر&raquo; کا مرکزی خیال یہ ہے کہ <strong>ادب میں دکھاوا، خوشامد اور نااہلی کے بجائے علم، فن اور خلوص کی قدر ہونی چاہیے</strong>۔ شاعر دکھاتے ہیں کہ بعض اوقات جعلی شاعر محض تعلقات، چاپلوسی اور مصنوعی شہرت کے بل پر مشاعروں اور ادبی محفلوں میں آگے بڑھ جاتے ہیں، جو حقیقی ادب کے لیے نقصان دہ ہے۔</p>\n\n<h3>نظم کا خلاصہ اور اہم نکات</h3>\n<ul>\n  <li><strong>جعلی شاعر کی نفسیات:</strong> متشاعر ہر محفل میں اپنا کلام سنانے کے لیے بے تاب رہتا ہے، چاہے اس کے اشعار بے وزن اور بے معنی ہوں۔</li>\n  <li><strong>خوشامد کا سہارا:</strong> وہ حقیقی تنقید سے گھبراتا ہے اور صرف واہ واہ کرنے والوں کے حلقے میں خوش رہتا ہے۔</li>\n  <li><strong>معاشرتی طنز:</strong> شاعر اس بات پر بھی افسوس ظاہر کرتے ہیں کہ نااہل افراد کو ملنے والی بے جا حوصلہ افزائی حقیقی شاعروں کے ساتھ ناانصافی ہے۔</li>\n  <li><strong>سچے فن کا احترام:</strong> ظفر کمالی قاری کو دعوت دیتے ہیں کہ وہ اصلی اور نقلی شاعری کے درمیان فرق کرنا سیکھے۔</li>\n</ul>\n\n<h3>حقیقی شاعر بمقابلہ متشاعر</h3>\n<table>\n  <thead>\n    <tr><th>پہلو</th><th>حقیقی شاعر</th><th>متشاعر (جعلی شاعر)</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>علم و فن</td><td>زبان، بیان اور عروض پر گرفت</td><td>بنیادی قواعد اور وزن سے ناواقف</td></tr>\n    <tr><td>جذبہ اور صداقت</td><td>سچے تجربات اور گہرا مشاہدہ</td><td>دکھاوا، نقل اور سطحی خیالات</td></tr>\n    <tr><td>رویّہ</td><td>اصلاح اور تنقید کا احترام</td><td>خود پسندی اور خوشامد کی طلب</td></tr>\n    <tr><td>مقصد</td><td>ادب اور سماج کی فکری خدمت</td><td>محض سستی شہرت اور تعریف</td></tr>\n  </tbody>\n</table>\n\n<h3>اہم امتحانی نکات (BSEB Exam Pointers)</h3>\n<ul>\n  <li><strong>شاعر کا نام:</strong> ظفر کمالی (تعلق: بہار، ضلع سیوان)۔</li>\n  <li><strong>صنف:</strong> طنزیہ و ظریفانہ نظم۔</li>\n  <li><strong>2 نمبر کا متوقع سوال:</strong> &laquo;متشاعر کسے کہتے ہیں؟&raquo; &mdash; واضح الفاظ میں لکھیں کہ وہ شخص جو شاعر نہ ہو مگر جھوٹا دعویٰ کرے۔</li>\n  <li><strong>5 نمبر کا خلاصہ:</strong> نظم کے مزاحیہ انداز کے ساتھ ادبی سطحیت اور خوشامد پر تنقید کو ضرور نمایاں کریں۔</li>\n</ul>\n<h3>مشکل الفاظ اور اصطلاحات کے معنی</h3>\n<table>\n  <thead>\n    <tr><th>لفظ</th><th>معنی اور توضیح</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>متشاعر</td><td>جعلی یا بناوٹی شاعر جو فن کے بغیر شاعری کا دعویٰ کرے</td></tr>\n    <tr><td>علمِ عروض</td><td>شعر کے وزن، بحر اور آہنگ کو پرکھنے کا علم</td></tr>\n    <tr><td>سطحیت</td><td>گہرائی اور سنجیدگی کی کمی؛ کھوکھلا پن</td></tr>\n    <tr><td>خوشامد / چاپلوسی</td><td>کسی مفاد یا شہرت کے لیے جھوٹی تعریف کرنا</td></tr>\n    <tr><td>مشاعرہ</td><td>شعری محفل جہاں شاعر اپنا کلام پیش کرتے ہیں</td></tr>\n  </tbody>\n</table>\n<h3>انشائیہ جواب اور تنقیدی پہلو</h3>\n<p>نظم &laquo;متشاعر&raquo; صرف کسی ایک فرد پر ہنسی نہیں اڑاتی بلکہ پورے <strong>ادبی ماحول اور معاشرتی معیار</strong> کی خبر لیتی ہے۔ ظفر کمالی نے یہ دکھانے کی کوشش کی ہے کہ جب سماج حقیقی علم و فن کے بجائے شور شرابے اور سطحی شہرت کو تالیاں دینے لگے، تو ادب کا وقار مجروح ہوتا ہے۔ طلبہ امتحان میں واضح کریں کہ:</p>\n<ul>\n  <li>نظم کا اسلوب <strong>مزاحیہ</strong> ضرور ہے، مگر اس کا مقصد <strong>اصلاحی</strong> ہے۔</li>\n  <li>متشاعر کی ناکامی اس کی کم علمی اور خود پسندی سے ظاہر ہوتی ہے۔</li>\n  <li>بہار کے ادبی پس منظر میں ظفر کمالی کی یہ نظم معاصر طنز و مزاح کا نمائندہ نمونہ ہے۔</li>\n</ul>",
+  "fullNotesHtmlEn": "<h2>14. Mutashair (The Pseudo-Poet) — Zafar Kamali</h2>\n<p><strong>&ldquo;Mutashair&rdquo;</strong> is a sharp, witty <strong>satirical poem</strong> by the contemporary poet <strong>Zafar Kamali</strong> from Bihar. In this piece, the poet targets rising <strong>superficiality in literature, fake self-promotion, and pseudo-poets</strong> who claim literary prestige without possessing genuine talent or discipline.</p>\n\n<h3>Poet Introduction: Zafar Kamali</h3>\n<p>Zafar Kamali hails from <strong>Siwan district in Bihar</strong>. He is widely respected in contemporary Urdu literature as a satirical and humorous poet as well as an educator. Following in the tradition of Akbar Allahabadi, he uses crisp, accessible Urdu to expose social and literary absurdities with wit rather than bitterness.</p>\n\n<h3>Definition of &ldquo;Mutashair&rdquo;</h3>\n<p>Derived from Arabic morphology, a <strong><em>mutashair</em></strong> is a person who <strong>is not genuinely a poet yet pretends or forcibly claims to be one</strong>. Such a figure lacks mastery of language, prosody (<em>ilm-e-arooz</em>), and sincere poetic feeling.</p>\n\n<h3>Central Theme</h3>\n<p>The central theme of the poem is that <strong>true literature rests on knowledge, craft, and sincerity&mdash;not on flattery, connections, or hollow showmanship</strong>. Zafar Kamali cautions readers against confusing loud self-promotion with real poetic merit.</p>\n\n<h3>Summary &amp; Key Observations</h3>\n<ul>\n  <li><strong>Psychology of the pretender:</strong> The pseudo-poet is eager to recite everywhere, even when his verses lack meter and meaning.</li>\n  <li><strong>Dependence on flattery:</strong> He avoids honest criticism and thrives only in circles of sycophantic applause.</li>\n  <li><strong>Critique of society:</strong> The poet highlights how societies sometimes elevate mediocre flatterers at the expense of genuine artists.</li>\n  <li><strong>Value of real craft:</strong> Readers are urged to distinguish authentic poetic artistry from noisy imitation.</li>\n</ul>\n\n<h3>Genuine Poet vs. Mutashair</h3>\n<table>\n  <thead>\n    <tr><th>Dimension</th><th>Genuine Poet</th><th>Mutashair (Pseudo-Poet)</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Craft &amp; Knowledge</td><td>Commands language, imagery, and meter</td><td>Lacks grasp of basic prosody</td></tr>\n    <tr><td>Emotion &amp; Truth</td><td>Grounded in sincere experience</td><td>Built on imitation and surface display</td></tr>\n    <tr><td>Attitude</td><td>Welcomes honest critique and learning</td><td>Obsessed with praise and flattery</td></tr>\n    <tr><td>Goal</td><td>Enriches literature and thought</td><td>Chases quick, cheap fame</td></tr>\n  </tbody>\n</table>\n\n<h3>High-Yield BSEB Exam Pointers</h3>\n<ul>\n  <li><strong>Poet:</strong> Zafar Kamali (from Siwan, Bihar).</li>\n  <li><strong>Genre:</strong> Satirical and humorous poem (<em>tanziya-o-zarifana nazm</em>).</li>\n  <li><strong>Likely 2-mark question:</strong> Define &ldquo;Mutashair&rdquo; clearly in one or two concise sentences.</li>\n  <li><strong>Likely 5-mark question:</strong> Connect the humor of the poem to its serious critique of literary superficiality and flattery.</li>\n</ul>\n<h3>Key Vocabulary &amp; Terms</h3>\n<table>\n  <thead>\n    <tr><th>Term</th><th>Meaning &amp; Context</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Mutashair</td><td>A fake or pseudo-poet lacking genuine poetic skill</td></tr>\n    <tr><td>Ilm-e-Arooz</td><td>The science of poetic meter, rhythm, and prosody</td></tr>\n    <tr><td>Sathiyat</td><td>Superficiality, hollow display, lack of depth</td></tr>\n    <tr><td>Khushamad</td><td>Flattery or sycophancy used to win undeserved praise</td></tr>\n    <tr><td>Mushaira</td><td>Traditional poetry gathering for live recitation</td></tr>\n  </tbody>\n</table>\n<h3>Critical Perspective for Long Answers</h3>\n<p>&ldquo;Mutashair&rdquo; does not merely mock a single comical character; it evaluates the <strong>broader literary culture and social taste</strong>. Zafar Kamali warns that when audiences applaud loud self-promotion over disciplined craft, genuine literature suffers. In your exam response, make sure to underline three points:</p>\n<ul>\n  <li>The poem&rsquo;s tone is <strong>humorous</strong>, yet its underlying purpose is <strong>reformist</strong>.</li>\n  <li>The pseudo-poet&rsquo;s absurdity stems from ignorance of craft combined with vanity.</li>\n  <li>Coming from Siwan (Bihar), Zafar Kamali represents a lively contemporary voice in Urdu satire.</li>\n</ul>",
+  "ncertTopics": [
+    "ظفر کمالی کا تعارف / Introduction to Zafar Kamali",
+    "متشاعر کا مفہوم / Meaning of Mutashair (Pseudo-poet)",
+    "ادبی سطحیت اور خوشامد پر طنز / Satire on literary superficiality and flattery",
+    "نظم کا مرکزی خیال / Central theme of the poem"
+  ]
+}

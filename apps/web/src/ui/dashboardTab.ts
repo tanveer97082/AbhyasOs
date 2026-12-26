@@ -469,7 +469,7 @@ export function renderDashboardTabHtml(deps: DashboardTabDeps): string {
         <h2>${ui('Welcome back', 'वापस स्वागत है')}, ${esc(deps.getDisplayStudentName())}</h2>
         <p>${esc(new Date().toLocaleDateString(isEn ? 'en-IN' : 'hi-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }))} · ${ui('Target', 'लक्ष्य')} ${state.settings.targetBoardScore || 90}%+</p>
       </div>
-      <button type="button" class="dash-hero-streak" id="btnDashHeroStreak" aria-label="${ui('Study Streak & Daily Goal Breakdown', 'अध्ययन स्ट्रीक और दैनिक लक्ष्य विवरण')}">🔥 ${kpi.streak}d · ${ui('day streak', 'दिन की स्ट्रीक')}</button>
+      <button type="button" class="dash-hero-streak" id="btnDashHeroStreak" aria-label="${ui('Study Streak & Daily Goal Breakdown', 'अध्ययन स्ट्रीक और दैनिक लक्ष्य विवरण')}">🔥 ${isEn ? `${kpi.streak}d` : `${kpi.streak} दिन`} · ${ui('day streak', 'दिन की स्ट्रीक')}</button>
     </section>
     <nav class="dash-quick-actions" aria-label="${ui('Quick actions', 'त्वरित कार्रवाइयाँ')}">
       ${deps.isFeatureActive('print_export') ? `<button type="button" id="btnDashPrintStudio">🖨️ ${ui('Print Studio', 'प्रिंट स्टूडियो')}</button>` : ''}

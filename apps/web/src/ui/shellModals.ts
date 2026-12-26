@@ -312,7 +312,6 @@ export function renderNavDrawerHtml(deps: ShellModalsDeps): string {
             <button type="button" class="btn btn-sm" data-open-info-page="privacy">🔒 ${ui('Privacy', 'गोपनीयता')}</button>
             <button type="button" class="btn btn-sm" data-open-info-page="about">ℹ️ ${ui('About Us', 'हमारे बारे में')}</button>
             <button type="button" class="btn btn-sm" data-open-info-page="terms">📜 ${ui('Terms', 'नियम')}</button>
-            <button type="button" class="btn btn-sm" data-open-info-page="robots">🤖 robots.txt</button>
           </div>
         </div>
       </aside>

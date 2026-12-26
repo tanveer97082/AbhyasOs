@@ -1,0 +1,2213 @@
+{
+  "subjectId": "biology6",
+  "totalMcqs": 65,
+  "mcqs": [
+    {
+      "id": "biology6-pb1",
+      "chapterId": 1,
+      "chapterTitle": "भोजन — यह कहाँ से आता है?",
+      "chapterTitleEn": "Food: Where Does It Come From?",
+      "topicId": "biology6-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा भोजन जन्तुजन्य स्रोत से प्राप्त होता है?",
+      "questionEn": "Which of the following foods is obtained from an animal source?",
+      "options": [
+        "गेहूँ का आटा",
+        "चावल",
+        "शहद",
+        "मटर की दाल"
+      ],
+      "optionsEn": [
+        "Wheat flour",
+        "Rice",
+        "Honey",
+        "Pea dal"
+      ],
+      "correctIndex": 2,
+      "explanation": "मधुमक्खियाँ फूलों के रस (नेक्टार) से शहद बनाती हैं, इसलिए शहद जन्तुजन्य भोजन है। शेष तीनों पादपजन्य हैं।",
+      "explanationEn": "Bees make honey from flower nectar, so honey is an animal product. The other three are plant products.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb2",
+      "chapterId": 1,
+      "chapterTitle": "भोजन — यह कहाँ से आता है?",
+      "chapterTitleEn": "Food: Where Does It Come From?",
+      "topicId": "biology6-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "केस: गाय दिनभर घास और पत्तियाँ खाती है, जबकि शेर हिरन का मांस खाता है। गाय को किस समूह में रखेंगे?",
+      "questionEn": "Case: A cow eats grass and leaves all day, while a lion eats deer meat. In which group will you place the cow?",
+      "options": [
+        "मांसाहारी",
+        "शाकाहारी",
+        "सर्वाहारी",
+        "अपघटक"
+      ],
+      "optionsEn": [
+        "Carnivore",
+        "Herbivore",
+        "Omnivore",
+        "Decomposer"
+      ],
+      "correctIndex": 1,
+      "explanation": "केवल पादप उत्पाद खाने वाले जन्तु शाकाहारी कहलाते हैं — जैसे गाय, बकरी और हिरन।",
+      "explanationEn": "Animals eating only plant products are herbivores — such as cow, goat and deer.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology6-pb3",
+      "chapterId": 1,
+      "chapterTitle": "भोजन — यह कहाँ से आता है?",
+      "chapterTitleEn": "Food: Where Does It Come From?",
+      "topicId": "biology6-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): आलू भूमिगत तना है, जड़ नहीं।\nकारण (R): आलू की सतह पर छोटी-छोटी गर्त (आँखें) होती हैं जिनसे नए पौधे उगते हैं।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Potato is an underground stem, not a root.\nReason (R): Potato has small pits (eyes) on its surface from which new plants grow.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "आँखों में कलिकाएँ होना तने का लक्षण है, इसलिए आलू भूमिगत तना है; गाजर असली जड़ है।",
+      "explanationEn": "The presence of buds in the eyes is a feature of a stem, so potato is an underground stem; carrot is a true root.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology6-pb4",
+      "chapterId": 1,
+      "chapterTitle": "भोजन — यह कहाँ से आता है?",
+      "chapterTitleEn": "Food: Where Does It Come From?",
+      "topicId": "biology6-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कथन I: अनाज और दालें पादपजन्य भोजन हैं। कथन II: दूध पादपजन्य भोजन है। कथन III: अंडा जन्तुजन्य भोजन है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Cereals and pulses are plant products. Statement II: Milk is a plant product. Statement III: Egg is an animal product. Which statements are correct?",
+      "options": [
+        "केवल I और III",
+        "I, II और III सभी",
+        "केवल II",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "Only I and III",
+        "I, II and III all",
+        "Only II",
+        "None"
+      ],
+      "correctIndex": 0,
+      "explanation": "दूध गाय-भैंस से मिलने के कारण जन्तुजन्य है, पादपजन्य नहीं। अनाज-दालें पादपों से और अंडा जन्तुओं से मिलता है।",
+      "explanationEn": "Milk comes from cow/buffalo, so it is an animal product, not a plant product. Cereals and pulses come from plants and egg from animals.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology6-pb5",
+      "chapterId": 1,
+      "chapterTitle": "भोजन — यह कहाँ से आता है?",
+      "chapterTitleEn": "Food: Where Does It Come From?",
+      "topicId": "biology6-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "आलू — भूमिगत तना",
+        "गाजर — जड़",
+        "पालक — बीज",
+        "गोभी — फूल"
+      ],
+      "optionsEn": [
+        "Potato — underground stem",
+        "Carrot — root",
+        "Spinach — seed",
+        "Cauliflower — flower"
+      ],
+      "correctIndex": 2,
+      "explanation": "पालक में पत्ती खाई जाती है, बीज नहीं; इसलिए यह युग्म गलत है। आलू तना, गाजर जड़ और गोभी फूल का उदाहरण है।",
+      "explanationEn": "In spinach the leaf is eaten, not the seed; hence this pair is incorrect. Potato is stem, carrot root and cauliflower flower.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb6",
+      "chapterId": 1,
+      "chapterTitle": "भोजन — यह कहाँ से आता है?",
+      "chapterTitleEn": "Food: Where Does It Come From?",
+      "topicId": "biology6-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "चित्र में वर्णित भाग पहचानिए: भूमि के नीचे स्थित मोटा, मांसल भाग जिसमें पौधा भोजन संचित करता है और जिस पर गाँठें (आँखें) होती हैं।",
+      "questionEn": "Identify the part described in the diagram: the thick fleshy part below the ground in which the plant stores food and which bears knots (eyes).",
+      "options": [
+        "जड़",
+        "तना",
+        "पत्ती",
+        "फल"
+      ],
+      "optionsEn": [
+        "Root",
+        "Stem",
+        "Leaf",
+        "Fruit"
+      ],
+      "correctIndex": 1,
+      "explanation": "आँखों वाली गाँठें तने का लक्षण हैं; आलू ऐसा ही भूमिगत तना है जो भोजन संचित करता है।",
+      "explanationEn": "Knots with eyes are a feature of stem; potato is such an underground stem that stores food.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb7",
+      "chapterId": 1,
+      "chapterTitle": "भोजन — यह कहाँ से आता है?",
+      "chapterTitleEn": "Food: Where Does It Come From?",
+      "topicId": "biology6-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अंकुरित मूँग और चना सूखे बीजों से अधिक पौष्टिक क्यों माने जाते हैं?",
+      "questionEn": "Why are sprouted moong and gram considered more nutritious than dry seeds?",
+      "options": [
+        "क्योंकि उनमें तेल अधिक होता है",
+        "क्योंकि अंकुरण से विटामिन की मात्रा बढ़ जाती है",
+        "क्योंकि वे मांस में बदल जाते हैं",
+        "क्योंकि वे लंबे समय तक सुरक्षित रहते हैं"
+      ],
+      "optionsEn": [
+        "Because they contain more oil",
+        "Because germination increases vitamin content",
+        "Because they turn into meat",
+        "Because they stay safe for a long time"
+      ],
+      "correctIndex": 1,
+      "explanation": "बीज के अंकुरित होने पर उसमें विटामिन अधिक मात्रा में बन जाते हैं, इसलिए अंकुरित चना-मूँग सूखे बीजों से पौष्टिक होते हैं।",
+      "explanationEn": "On germination more vitamins are formed in the seed, so sprouted gram and moong are more nutritious than dry seeds.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb8",
+      "chapterId": 1,
+      "chapterTitle": "भोजन — यह कहाँ से आता है?",
+      "chapterTitleEn": "Food: Where Does It Come From?",
+      "topicId": "biology6-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: घास → हिरन → शेर खाद्य श्रृंखला में ऊर्जा का मूल स्रोत कौन है?",
+      "questionEn": "Case: In the food chain grass → deer → lion, what is the original source of energy?",
+      "options": [
+        "शेर",
+        "हिरन",
+        "घास (उत्पादक)",
+        "मिट्टी"
+      ],
+      "optionsEn": [
+        "Lion",
+        "Deer",
+        "Grass (producer)",
+        "Soil"
+      ],
+      "correctIndex": 2,
+      "explanation": "घास प्रकाश-संश्लेषण से भोजन बनाती है (उत्पादक), उसी ऊर्जा से हिरन और फिर शेर को भोजन मिलता है।",
+      "explanationEn": "Grass makes food by photosynthesis (producer); its energy reaches the deer and then the lion.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology6-pb9",
+      "chapterId": 1,
+      "chapterTitle": "भोजन — यह कहाँ से आता है?",
+      "chapterTitleEn": "Food: Where Does It Come From?",
+      "topicId": "biology6-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "मृत पादपों और जन्तुओं का अपघटन करके उनके पोषक तत्व मिट्टी में वापस मिलाने वाले जीव कहलाते हैं—",
+      "questionEn": "Organisms that decompose dead plants and animals and return their nutrients to the soil are called—",
+      "options": [
+        "उत्पादक",
+        "उपभोक्ता",
+        "अपघटक",
+        "परजीवी"
+      ],
+      "optionsEn": [
+        "Producers",
+        "Consumers",
+        "Decomposers",
+        "Parasites"
+      ],
+      "correctIndex": 2,
+      "explanation": "कवक और बैक्टीरिया जैसे सूक्ष्मजीव मृत जीवों को सड़ाकर पोषक तत्व मिट्टी में लौटा देते हैं; इन्हीं को अपघटक कहते हैं।",
+      "explanationEn": "Microorganisms like fungi and bacteria decay dead organisms and return nutrients to the soil; they are decomposers.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb10",
+      "chapterId": 1,
+      "chapterTitle": "भोजन — यह कहाँ से आता है?",
+      "chapterTitleEn": "Food: Where Does It Come From?",
+      "topicId": "biology6-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कथन I: मनुष्य सर्वाहारी है। कथन II: कौआ केवल मांसाहारी है। कथन III: शेर मांसाहारी है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Man is an omnivore. Statement II: Crow is only a carnivore. Statement III: Lion is a carnivore. Which statements are correct?",
+      "options": [
+        "केवल I",
+        "केवल I और III",
+        "I, II और III",
+        "केवल II और III"
+      ],
+      "optionsEn": [
+        "Only I",
+        "Only I and III",
+        "I, II and III",
+        "Only II and III"
+      ],
+      "correctIndex": 1,
+      "explanation": "मनुष्य पादप और जन्तु दोनों खाता है (सर्वाहारी) तथा शेर केवल जन्तु (मांसाहारी)। कौआ भी सर्वाहारी है, केवल मांसाहारी नहीं।",
+      "explanationEn": "Man eats both plants and animals (omnivore) and lion eats only animals (carnivore). Crow is also an omnivore, not only a carnivore.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology6-pb11",
+      "chapterId": 1,
+      "chapterTitle": "भोजन — यह कहाँ से आता है?",
+      "chapterTitleEn": "Food: Where Does It Come From?",
+      "topicId": "biology6-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "टमाटर पादप का कौन-सा भाग है जो मनुष्य द्वारा खाया जाता है?",
+      "questionEn": "Tomato is which part of a plant that is eaten by humans?",
+      "options": [
+        "जड़",
+        "तना",
+        "फल",
+        "बीज"
+      ],
+      "optionsEn": [
+        "Root",
+        "Stem",
+        "Fruit",
+        "Seed"
+      ],
+      "correctIndex": 2,
+      "explanation": "टमाटर पादप का फल है, इसलिए कोई भी खाने योग्य भाग — जड़, तना, पत्ती, फूल, फल या बीज — हो सकता है।",
+      "explanationEn": "Tomato is the fruit of the plant; any part — root, stem, leaf, flower, fruit or seed — may be edible.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb12",
+      "chapterId": 1,
+      "chapterTitle": "भोजन — यह कहाँ से आता है?",
+      "chapterTitleEn": "Food: Where Does It Come From?",
+      "topicId": "biology6-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: मधुमक्खी फूलों से रस इकट्ठा करके छत्ते में शहद बनाती है। शहद किस स्रोत का भोजन है?",
+      "questionEn": "Case: A bee collects nectar from flowers and makes honey in the hive. Honey is food from which source?",
+      "options": [
+        "पादप स्रोत",
+        "जन्तु स्रोत",
+        "खनिज स्रोत",
+        "वायु स्रोत"
+      ],
+      "optionsEn": [
+        "Plant source",
+        "Animal source",
+        "Mineral source",
+        "Air source"
+      ],
+      "correctIndex": 1,
+      "explanation": "शहद बनाने वाली मधुमक्खी एक जन्तु है, अतः शहद जन्तुजन्य भोजन है, भले ही उसके लिए रस फूलों से आता है।",
+      "explanationEn": "The bee making honey is an animal, so honey is an animal product, even though the nectar comes from flowers.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology6-pb13",
+      "chapterId": 1,
+      "chapterTitle": "भोजन — यह कहाँ से आता है?",
+      "chapterTitleEn": "Food: Where Does It Come From?",
+      "topicId": "biology6-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा कथन गलत है?",
+      "questionEn": "Which of the following statements is wrong?",
+      "options": [
+        "आलू भूमिगत तना है",
+        "गाजर जड़ है",
+        "गोभी का फूल खाया जाता है",
+        "पालक की जड़ खाई जाती है"
+      ],
+      "optionsEn": [
+        "Potato is an underground stem",
+        "Carrot is a root",
+        "Flower of cauliflower is eaten",
+        "Root of spinach is eaten"
+      ],
+      "correctIndex": 3,
+      "explanation": "पालक की पत्ती खाई जाती है, जड़ नहीं — यह कथन गलत है। शेष तीनों कथन सही हैं।",
+      "explanationEn": "Spinach leaf is eaten, not its root — this statement is wrong. The other three statements are correct.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb14",
+      "chapterId": 2,
+      "chapterTitle": "भोजन के घटक",
+      "chapterTitleEn": "Components of Food",
+      "topicId": "biology6-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "चावल, गेहूँ और आलू में पाया जाने वाला वह पोषक तत्व जो शरीर को ऊर्जा का मुख्य स्रोत देता है—",
+      "questionEn": "The nutrient found in rice, wheat and potato that gives the main source of energy to the body is—",
+      "options": [
+        "प्रोटीन",
+        "वसा",
+        "कार्बोहाइड्रेट",
+        "विटामिन"
+      ],
+      "optionsEn": [
+        "Protein",
+        "Fat",
+        "Carbohydrate",
+        "Vitamins"
+      ],
+      "correctIndex": 2,
+      "explanation": "कार्बोहाइड्रेट शरीर को ऊर्जा का मुख्य स्रोत प्रदान करता है; यह चावल, गेहूँ और आलू में पाया जाता है।",
+      "explanationEn": "Carbohydrate provides the main source of energy to the body; it is found in rice, wheat and potato.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb15",
+      "chapterId": 2,
+      "chapterTitle": "भोजन के घटक",
+      "chapterTitleEn": "Components of Food",
+      "topicId": "biology6-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "question": "केस: एक बच्चे के मसूड़ों से खून आता है और घाव धीरे भरते हैं। चिकित्सक ने संतरे व आँवले खाने की सलाह दी। किस पोषक तत्व की कमी संभव है?",
+      "questionEn": "Case: A child's gums bleed and wounds heal slowly. The doctor advised oranges and amla. Which nutrient may be lacking?",
+      "options": [
+        "विटामिन C",
+        "वसा",
+        "कार्बोहाइड्रेट",
+        "प्रोटीन"
+      ],
+      "optionsEn": [
+        "Vitamin C",
+        "Fat",
+        "Carbohydrate",
+        "Protein"
+      ],
+      "correctIndex": 0,
+      "explanation": "संतरा-आँवला विटामिन C के स्रोत हैं। विटामिन C की कमी से मसूड़ों से खून बहने वाले रोग (स्कर्वी) की स्थिति बनती है।",
+      "explanationEn": "Orange and amla are sources of vitamin C. Lack of vitamin C causes scurvy-like bleeding gums condition.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology6-pb16",
+      "chapterId": 2,
+      "chapterTitle": "भोजन के घटक",
+      "chapterTitleEn": "Components of Food",
+      "topicId": "biology6-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कथन I: वसा शरीर में संचित होकर अधिक ऊर्जा देती है। कथन II: विटामिन शरीर को ऊर्जा देते हैं। कथन III: जल शरीर का आवश्यक घटक है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Fat stores in the body and gives more energy. Statement II: Vitamins give energy to the body. Statement III: Water is an essential component of the body. Which statements are correct?",
+      "options": [
+        "I, II और III सभी",
+        "केवल I और III",
+        "केवल II",
+        "केवल I"
+      ],
+      "optionsEn": [
+        "I, II and III all",
+        "Only I and III",
+        "Only II",
+        "Only I"
+      ],
+      "correctIndex": 1,
+      "explanation": "विटामिन ऊर्जा नहीं देते — वे रोगों से सुरक्षा और स्वास्थ्य बनाए रखने में सहायता करते हैं। वसा संचित ऊर्जा देती है और जल आवश्यक है।",
+      "explanationEn": "Vitamins do not give energy — they protect from diseases and keep the body healthy. Fat gives stored energy and water is essential.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology6-pb17",
+      "chapterId": 2,
+      "chapterTitle": "भोजन के घटक",
+      "chapterTitleEn": "Components of Food",
+      "topicId": "biology6-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "विटामिन A — रतौंधी से सुरक्षा",
+        "विटामिन C — मसूड़ों के स्वास्थ्य के लिए",
+        "विटामिन C — रतौंधी से सुरक्षा",
+        "विटामिन D — हड्डियों के लिए कैल्शियम"
+      ],
+      "optionsEn": [
+        "Vitamin A — protection from night blindness",
+        "Vitamin C — for healthy gums",
+        "Vitamin C — protection from night blindness",
+        "Vitamin D — calcium for bones"
+      ],
+      "correctIndex": 2,
+      "explanation": "रतौंधी से सुरक्षा विटामिन A का कार्य है, विटामिन C का नहीं; इसलिए यह युग्म गलत है।",
+      "explanationEn": "Protection from night blindness is the role of vitamin A, not vitamin C; hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb18",
+      "chapterId": 2,
+      "chapterTitle": "भोजन के घटक",
+      "chapterTitleEn": "Components of Food",
+      "topicId": "biology6-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "चित्र में वर्णित संतुलित आहार का अर्थ है— ऐसी थाली जिसमें रोटी, दाल, सब्ज़ी, सलाद और फल उचित मात्रा में हों।",
+      "questionEn": "The balanced diet described in the diagram means — a plate with roti, dal, vegetables, salad and fruits in proper amounts.",
+      "options": [
+        "केवल अधिक चावल खाना",
+        "सभी आवश्यक पोषक तत्व उचित मात्रा में लेना",
+        "केवल मीठा खाना",
+        "केवल दूध पीना"
+      ],
+      "optionsEn": [
+        "Eating only plenty of rice",
+        "Taking all essential nutrients in proper amounts",
+        "Eating only sweets",
+        "Drinking only milk"
+      ],
+      "correctIndex": 1,
+      "explanation": "संतुलित आहार में सभी पोषक तत्व (कार्बोहाइड्रेट, प्रोटीन, वसा, विटामिन, खनिज, जल व रेशा) उचित मात्रा में मिलते हैं।",
+      "explanationEn": "A balanced diet contains all nutrients (carbohydrate, protein, fat, vitamins, minerals, water and fibre) in proper amounts.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb19",
+      "chapterId": 2,
+      "chapterTitle": "भोजन के घटक",
+      "chapterTitleEn": "Components of Food",
+      "topicId": "biology6-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "आहारीय रेशा (रूखा भोजन) मुख्य रूप से किसमें सहायता करता है?",
+      "questionEn": "Dietary fibre (roughage) mainly helps in—",
+      "options": [
+        "शरीर की वृद्धि",
+        "कब्ज़ से बचाव और मल त्याग",
+        "रक्त बनाना",
+        "हड्डियाँ मज़बूत करना"
+      ],
+      "optionsEn": [
+        "Body growth",
+        "Preventing constipation and bowel movement",
+        "Forming blood",
+        "Strengthening bones"
+      ],
+      "correctIndex": 1,
+      "explanation": "रेशा पाचन में सहायता करता है और कब्ज़ से बचाता है; यह अनाजों के छिलकों, सब्ज़ियों और फलों में पाया जाता है।",
+      "explanationEn": "Fibre aids digestion and prevents constipation; it is found in cereal husks, vegetables and fruits.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb20",
+      "chapterId": 2,
+      "chapterTitle": "भोजन के घटक",
+      "chapterTitleEn": "Components of Food",
+      "topicId": "biology6-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: एक लड़का रोज़ घी-तेल से तली चीज़ें खाता है और उसका वज़न बढ़ रहा है। इसका सबसे संभावित कारण है—",
+      "questionEn": "Case: A boy eats ghee-oil fried foods daily and his weight is increasing. The most likely reason is—",
+      "options": [
+        "अधिक प्रोटीन",
+        "वसा का संचित होना",
+        "अधिक जल",
+        "विटामिन की कमी"
+      ],
+      "optionsEn": [
+        "Excess protein",
+        "Accumulation of fat",
+        "Excess water",
+        "Vitamin deficiency"
+      ],
+      "correctIndex": 1,
+      "explanation": "घी-तेल में वसा अधिक होती है; वसा शरीर में संचित होकर अधिक ऊर्जा देती है और अधिक खाने से वज़न बढ़ता है।",
+      "explanationEn": "Ghee and oil contain much fat; fat stores in the body giving excess energy and excess eating increases weight.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology6-pb21",
+      "chapterId": 2,
+      "chapterTitle": "भोजन के घटक",
+      "chapterTitleEn": "Components of Food",
+      "topicId": "biology6-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): विटामिन की कमी से रोग हो सकते हैं।\nकारण (R): विटामिन शरीर को रोगों से सुरक्षा प्रदान करते हैं और स्वस्थ रखते हैं।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Deficiency of vitamins can cause diseases.\nReason (R): Vitamins protect the body from diseases and keep it healthy.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "विटामिन सुरक्षा का कार्य करते हैं, इसलिए उनकी कमी पर संबंधित रोग दिखने लगते हैं।",
+      "explanationEn": "Vitamins perform a protective function, so on their deficiency related diseases appear.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology6-pb22",
+      "chapterId": 2,
+      "chapterTitle": "भोजन के घटक",
+      "chapterTitleEn": "Components of Food",
+      "topicId": "biology6-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "लोहे (आयरन) जैसे खनिज तत्व की कमी से विशेषकर किस स्थिति की संभावना बढ़ जाती है?",
+      "questionEn": "Deficiency of minerals like iron especially increases the chance of which condition?",
+      "options": [
+        "रक्त की कमी (एनीमिया)",
+        "मोटापा",
+        "रतौंधी",
+        "घेंघा (गॉइटर)"
+      ],
+      "optionsEn": [
+        "Anaemia (low blood)",
+        "Obesity",
+        "Night blindness",
+        "Goitre"
+      ],
+      "correctIndex": 0,
+      "explanation": "आयरन रक्त (हीमोग्लोबिन) बनाने में सहायता करता है; इसकी कमी से रक्ताल्पता (एनीमिया) हो सकती है — हरी पत्तेदार सब्ज़ियाँ इसका स्रोत हैं।",
+      "explanationEn": "Iron helps form blood (haemoglobin); its deficiency causes anaemia — green leafy vegetables are its source.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb23",
+      "chapterId": 2,
+      "chapterTitle": "भोजन के घटक",
+      "chapterTitleEn": "Components of Food",
+      "topicId": "biology6-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कथन I: कार्बोहाइड्रेट ऊर्जा का मुख्य स्रोत है। कथन II: प्रोटीन का एकमात्र कार्य ऊर्जा देना है। कथन III: खनिज तत्व शरीर के रखरखाव में सहायक होते हैं। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Carbohydrate is the main source of energy. Statement II: The sole function of protein is to give energy. Statement III: Minerals help in body maintenance. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और III",
+        "केवल II",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and III",
+        "Only II",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रोटीन शरीर की वृद्धि और टूट-फूट की मरम्मत करता है, केवल ऊर्जा नहीं देता; इसलिए कथन II गलत है।",
+      "explanationEn": "Protein promotes growth and repairs wear and tear, it does not only give energy; hence statement II is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology6-pb24",
+      "chapterId": 2,
+      "chapterTitle": "भोजन के घटक",
+      "chapterTitleEn": "Components of Food",
+      "topicId": "biology6-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "दाल, दूध, अंडा और मांस में पाया जाने वाला वह पोषक तत्व जो शरीर की वृद्धि करता है और टूट-फूट की मरम्मत करता है—",
+      "questionEn": "The nutrient found in pulses, milk, egg and meat that promotes body growth and repairs wear and tear is—",
+      "options": [
+        "कार्बोहाइड्रेट",
+        "प्रोटीन",
+        "वसा",
+        "जल"
+      ],
+      "optionsEn": [
+        "Carbohydrate",
+        "Protein",
+        "Fat",
+        "Water"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रोटीन शरीर-निर्माण का तत्व है — यह वृद्धि करता है और टूट-फूट की मरम्मत करता है।",
+      "explanationEn": "Protein is the body-building nutrient — it promotes growth and repairs wear and tear.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb25",
+      "chapterId": 2,
+      "chapterTitle": "भोजन के घटक",
+      "chapterTitleEn": "Components of Food",
+      "topicId": "biology6-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: रमेश रोटी के साथ सलाद और संतरा खाता है। सलाद (रेशा) और संतरा (विटामिन C) उसके आहार में क्यों महत्वपूर्ण हैं?",
+      "questionEn": "Case: Ramesh eats salad and orange with roti. Why are salad (fibre) and orange (vitamin C) important in his diet?",
+      "options": [
+        "रेशा ऊर्जा देता है और संतरा प्रोटीन",
+        "रेशा कब्ज़ से बचाता है और विटामिन C रोगों से सुरक्षा करता है",
+        "दोनों केवल स्वाद के लिए हैं",
+        "दोनों शरीर में संचित वसा हैं"
+      ],
+      "optionsEn": [
+        "Fibre gives energy and orange gives protein",
+        "Fibre prevents constipation and vitamin C protects from diseases",
+        "Both are only for taste",
+        "Both are stored body fat"
+      ],
+      "correctIndex": 1,
+      "explanation": "रेशा पाचन व मल-त्याग में सहायक है, जबकि विटामिन C रोगों से सुरक्षा करता है — दोनों संतुलित आहार के आवश्यक भाग हैं।",
+      "explanationEn": "Fibre aids digestion and bowel movement, while vitamin C protects from diseases — both are essential parts of a balanced diet.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology6-pb26",
+      "chapterId": 2,
+      "chapterTitle": "भोजन के घटक",
+      "chapterTitleEn": "Components of Food",
+      "topicId": "biology6-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "questionEn": "Which of the following statements is untrue?",
+      "options": [
+        "वसा सबसे अधिक ऊर्जा संचित करती है",
+        "विटामिन शरीर को ऊर्जा देते हैं",
+        "जल शरीर के तापमान के संतुलन में सहायक है",
+        "खनिज तत्व शरीर के लिए आवश्यक हैं"
+      ],
+      "optionsEn": [
+        "Fat stores the maximum energy",
+        "Vitamins give energy to the body",
+        "Water helps regulate body temperature",
+        "Mineral elements are essential for the body"
+      ],
+      "correctIndex": 1,
+      "explanation": "'विटामिन ऊर्जा देते हैं' कथन असत्य है — विटामिन सुरक्षा देते हैं, ऊर्जा नहीं। शेष कथन सही हैं।",
+      "explanationEn": "'Vitamins give energy' is untrue — vitamins give protection, not energy. The other statements are correct.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb27",
+      "chapterId": 3,
+      "chapterTitle": "पौधों को जानिए",
+      "chapterTitleEn": "Getting to Know Plants",
+      "topicId": "biology6-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "घास और मिंट जैसे पौधे जिनका तना नरम, हरा और छोटा होता है, कहलाते हैं—",
+      "questionEn": "Plants like grass and mint whose stem is soft, green and short are called—",
+      "options": [
+        "वृक्ष",
+        "झाड़ी",
+        "शाक",
+        "लता"
+      ],
+      "optionsEn": [
+        "Tree",
+        "Shrub",
+        "Herb",
+        "Climber"
+      ],
+      "correctIndex": 2,
+      "explanation": "नरम हरे तने वाले छोटे पौधे शाक कहलाते हैं, जैसे घास और मिंट।",
+      "explanationEn": "Small plants with soft green stems are herbs, like grass and mint.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb28",
+      "chapterId": 3,
+      "chapterTitle": "पौधों को जानिए",
+      "chapterTitleEn": "Getting to Know Plants",
+      "topicId": "biology6-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: आम के पेड़ का तना मोटा, कठोर और काष्ठीय है तथा शाखाएँ ऊँचाई पर फैली हैं। यह पौधा है—",
+      "questionEn": "Case: The mango tree has a thick, hard woody stem with branches spreading high up. This plant is a—",
+      "options": [
+        "शाक",
+        "झाड़ी",
+        "वृक्ष",
+        "घास"
+      ],
+      "optionsEn": [
+        "Herb",
+        "Shrub",
+        "Tree",
+        "Grass"
+      ],
+      "correctIndex": 2,
+      "explanation": "मोटा कठोर काष्ठीय तना और ऊँचाई पर शाखाएँ रखने वाला बड़ा पौधा वृक्ष है, जैसे आम और बरगद।",
+      "explanationEn": "A large plant with thick hard woody stem and branches high up is a tree, such as mango and banyan.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology6-pb29",
+      "chapterId": 3,
+      "chapterTitle": "पौधों को जानिए",
+      "chapterTitleEn": "Getting to Know Plants",
+      "topicId": "biology6-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): गुलाब झाड़ी है।\nकारण (R): झाड़ियों का तना कठोर होता है परंतु वह आधार के पास से शाखाएँ निकालता है और वृक्षों जैसा मोटा नहीं होता।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Rose is a shrub.\nReason (R): Shrubs have a hard stem but branch near the base and are not as thick as trees.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "गुलाब का तना कठोर और शाखाएँ आधार से निकलती हैं, इसलिए यह झाड़ी है, न कि शाक या वृक्ष।",
+      "explanationEn": "Rose has a hard stem branching from the base, so it is a shrub, neither herb nor tree.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology6-pb30",
+      "chapterId": 3,
+      "chapterTitle": "पौधों को जानिए",
+      "chapterTitleEn": "Getting to Know Plants",
+      "topicId": "biology6-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कथन I: सरसों में मूसला जड़ तंत्र होता है। कथन II: गेहूँ में रेशेदार जड़ तंत्र होता है। कथन III: सभी पौधों में मूसला जड़ होती है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Mustard has a tap root system. Statement II: Wheat has a fibrous root system. Statement III: All plants have tap roots. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "सभी पौधों में मूसला जड़ नहीं होती — गेहूँ जैसे पौधों में रेशेदार जड़ें होती हैं।",
+      "explanationEn": "Not all plants have tap roots — plants like wheat have fibrous roots.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology6-pb31",
+      "chapterId": 3,
+      "chapterTitle": "पौधों को जानिए",
+      "chapterTitleEn": "Getting to Know Plants",
+      "topicId": "biology6-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "सरसों — मूसला जड़",
+        "गेहूँ — रेशेदार जड़",
+        "आम — शाक",
+        "गुलाब — झाड़ी"
+      ],
+      "optionsEn": [
+        "Mustard — tap root",
+        "Wheat — fibrous root",
+        "Mango — herb",
+        "Rose — shrub"
+      ],
+      "correctIndex": 2,
+      "explanation": "आम वृक्ष है, शाक नहीं; इसलिए यह युग्म गलत है।",
+      "explanationEn": "Mango is a tree, not a herb; hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb32",
+      "chapterId": 3,
+      "chapterTitle": "पौधों को जानिए",
+      "chapterTitleEn": "Getting to Know Plants",
+      "topicId": "biology6-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "चित्र में वर्णित जड़ तंत्र पहचानिए: एक প্রধান मोटी जड़ सीधी नीचे जाती है और उससे छोटी-छोटी शाखाएँ निकलती हैं (जैसे सरसों में)।",
+      "questionEn": "Identify the root system described: one main thick root goes straight down with small branches coming out of it (as in mustard).",
+      "options": [
+        "रेशेदार जड़ तंत्र",
+        "मूसला जड़ तंत्र",
+        "कंदिल जड़",
+        "वायवीय जड़"
+      ],
+      "optionsEn": [
+        "Fibrous root system",
+        "Tap root system",
+        "Tuberous root",
+        "Aerial root"
+      ],
+      "correctIndex": 1,
+      "explanation": "एक प्रधान जड़ से शाखाएँ निकलना मूसला जड़ तंत्र है; रेशेदार तंत्र में अनेक पतली जड़ें तने के आधार से निकलती हैं।",
+      "explanationEn": "Branches arising from one main root is the tap root system; in fibrous system many thin roots arise from the stem base.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb33",
+      "chapterId": 3,
+      "chapterTitle": "पौधों को जानिए",
+      "chapterTitleEn": "Getting to Know Plants",
+      "topicId": "biology6-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "पत्ती का वह चौड़ा हरा भाग जिससे सूर्य प्रकाश ग्रहण करके भोजन बनाया जाता है—",
+      "questionEn": "The broad green part of a leaf that receives sunlight and makes food is the—",
+      "options": [
+        "वृंत (पेटियोल)",
+        "फलक (लैमिना)",
+        "पर्णाधार",
+        "कली"
+      ],
+      "optionsEn": [
+        "Petiole",
+        "Lamina",
+        "Leaf base",
+        "Bud"
+      ],
+      "correctIndex": 1,
+      "explanation": "पत्ती का चौड़ा हरा भाग फलक (लैमिना) कहलाता है; वही प्रकाश-संश्लेषण के लिए क्षेत्र प्रदान करता है।",
+      "explanationEn": "The broad green part of the leaf is the lamina; it provides the area for photosynthesis.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb34",
+      "chapterId": 3,
+      "chapterTitle": "पौधों को जानिए",
+      "chapterTitleEn": "Getting to Know Plants",
+      "topicId": "biology6-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "केस: मनी-प्लांट अपने तने से आसपास के सहारे को लपेटकर ऊपर चढ़ता है। यह पौधा है—",
+      "questionEn": "Case: A money plant climbs up by twining its stem around a nearby support. This plant is a—",
+      "options": [
+        "वृक्ष",
+        "आरोही (लता)",
+        "शाक",
+        "परजीवी"
+      ],
+      "optionsEn": [
+        "Tree",
+        "Climber (vine)",
+        "Herb",
+        "Parasite"
+      ],
+      "correctIndex": 1,
+      "explanation": "सहारे के सहारे ऊपर चढ़ने वाला पौधा आरोही कहलाता है।",
+      "explanationEn": "A plant that climbs with the help of a support is called a climber.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology6-pb35",
+      "chapterId": 3,
+      "chapterTitle": "पौधों को जानिए",
+      "chapterTitleEn": "Getting to Know Plants",
+      "topicId": "biology6-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): रेशेदार जड़ तंत्र में अनेक पतली जड़ें होती हैं।\nकारण (R): ये जड़ें तने के आधार से निकलती हैं और मुख्य जड़ नहीं होती।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): A fibrous root system has many thin roots.\nReason (R): These roots arise from the base of the stem and there is no main root.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "आधार से अनेक पतली जड़ें निकलना ही रेशेदार जड़ तंत्र की पहचान है, जैसे गेहूँ और घास में।",
+      "explanationEn": "Many thin roots arising from the base is the hallmark of fibrous root system, as in wheat and grass.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology6-pb36",
+      "chapterId": 3,
+      "chapterTitle": "पौधों को जानिए",
+      "chapterTitleEn": "Getting to Know Plants",
+      "topicId": "biology6-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कथन I: शाक का तना नरम और हरा होता है। कथन II: झाड़ी का तना कठोर पर छोटा होता है। कथन III: वृक्ष के तने पर शाखाएँ भूमि के पास से निकलती हैं। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Herb stem is soft and green. Statement II: Shrub stem is hard but short. Statement III: Tree branches arise near the ground. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "वृक्षों में शाखाएँ तने के ऊपरी भाग से निकलती हैं, भूमि के पास से नहीं — इसलिए कथन III गलत है।",
+      "explanationEn": "Tree branches arise from the upper part of the trunk, not near the ground — hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology6-pb37",
+      "chapterId": 3,
+      "chapterTitle": "पौधों को जानिए",
+      "chapterTitleEn": "Getting to Know Plants",
+      "topicId": "biology6-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "तने का मुख्य कार्य है—",
+      "questionEn": "The main function of the stem is to—",
+      "options": [
+        "केवल फूल बनाना",
+        "पत्तियों को सहारा देना और जल-खनिजों का परिवहन",
+        "बीज बनाना",
+        "मिट्टी से जल सोखना"
+      ],
+      "optionsEn": [
+        "Only to make flowers",
+        "Support leaves and transport water and minerals",
+        "Make seeds",
+        "Absorb water from soil"
+      ],
+      "correctIndex": 1,
+      "explanation": "तना पत्तियों, फूलों व फलों को धारण करता है और जड़ों से जल पत्तियों तक पहुँचाता है; जल मुख्यतः जड़ें सोखती हैं।",
+      "explanationEn": "Stem bears leaves, flowers and fruits and carries water from roots to leaves; water is mainly absorbed by roots.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb38",
+      "chapterId": 3,
+      "chapterTitle": "पौधों को जानिए",
+      "chapterTitleEn": "Getting to Know Plants",
+      "topicId": "biology6-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "केस: एक किसान गेहूँ के खेत में अनेक पतली जड़ें देखता है जो मिट्टी के ऊपरी भाग में फैली हैं। ये जड़ें—",
+      "questionEn": "Case: A farmer sees many thin roots in a wheat field spreading in the upper soil. These roots are—",
+      "options": [
+        "मूसला जड़ तंत्र",
+        "रेशेदार जड़ तंत्र",
+        "कंद",
+        "तना"
+      ],
+      "optionsEn": [
+        "Tap root system",
+        "Fibrous root system",
+        "Tuber",
+        "Stem"
+      ],
+      "correctIndex": 1,
+      "explanation": "गेहूँ में रेशेदार जड़ तंत्र होता है — अनेक पतली जड़ें तने के आधार से निकलकर फैलती हैं।",
+      "explanationEn": "Wheat has a fibrous root system — many thin roots arise from the stem base and spread out.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology6-pb39",
+      "chapterId": 3,
+      "chapterTitle": "पौधों को जानिए",
+      "chapterTitleEn": "Getting to Know Plants",
+      "topicId": "biology6-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "निम्नलिखित में से कौन-सा कथन गलत है?",
+      "questionEn": "Which of the following statements is wrong?",
+      "options": [
+        "बरगद एक वृक्ष है",
+        "गुलाब एक झाड़ी है",
+        "घास एक शाक है",
+        "आम एक शाक है"
+      ],
+      "optionsEn": [
+        "Banyan is a tree",
+        "Rose is a shrub",
+        "Grass is a herb",
+        "Mango is a herb"
+      ],
+      "correctIndex": 3,
+      "explanation": "आम वृक्ष है, शाक नहीं — यह कथन गलत है। शेष तीन युग्म सही हैं।",
+      "explanationEn": "Mango is a tree, not a herb — this statement is wrong. The remaining three are correct.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb40",
+      "chapterId": 4,
+      "chapterTitle": "शरीर की गतिविधियाँ",
+      "chapterTitleEn": "Body Movements",
+      "topicId": "biology6-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "शरीर का वह कठोर ढाँचा जो आकार देता है, सहारा देता है और कोमल अंगों की रक्षा करता है—",
+      "questionEn": "The hard framework of the body that gives shape, support and protects soft organs is the—",
+      "options": [
+        "पेशी",
+        "कंकाल",
+        "त्वचा",
+        "तंत्रिका"
+      ],
+      "optionsEn": [
+        "Muscle",
+        "Skeleton",
+        "Skin",
+        "Nerve"
+      ],
+      "correctIndex": 1,
+      "explanation": "अस्थियों का बना ढाँचा कंकाल कहलाता है; यह शरीर को आकार, सहारा और सुरक्षा देता है।",
+      "explanationEn": "The framework made of bones is called skeleton; it gives the body shape, support and protection.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb41",
+      "chapterId": 4,
+      "chapterTitle": "शरीर की गतिविधियाँ",
+      "chapterTitleEn": "Body Movements",
+      "topicId": "biology6-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: क्रिकेट खिलाड़ी गेंद फेंकते समय कंधे को सभी दिशाओं में घुमा सकता है। कंधे का जोड़ है—",
+      "questionEn": "Case: A cricket player can move his shoulder in all directions while bowling. The shoulder joint is a—",
+      "options": [
+        "कब्ज़ा जोड़",
+        "कंदुक-खल्लिका जोड़",
+        "अचल जोड़",
+        "धुराग्र जोड़"
+      ],
+      "optionsEn": [
+        "Hinge joint",
+        "Ball-and-socket joint",
+        "Fixed joint",
+        "Pivot joint"
+      ],
+      "correctIndex": 1,
+      "explanation": "एक अस्थि का गोल सिरा दूसरी के गड्ढे में घूमता है और गति सभी दिशाओं में होती है — यह कंदुक-खल्लिका जोड़ है (कंधा व कूल्हा)।",
+      "explanationEn": "The round end of one bone moves in the socket of another in all directions — this is a ball-and-socket joint (shoulder and hip).",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology6-pb42",
+      "chapterId": 4,
+      "chapterTitle": "शरीर की गतिविधियाँ",
+      "chapterTitleEn": "Body Movements",
+      "topicId": "biology6-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अभिकथन (A): कोहनी केवल आगे-पीछे (एक दिशा में) मुड़ती है।\nकारण (R): कोहनी कब्ज़े जैसा जोड़ है, जैसे दरवाज़े का कब्ज़ा।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Elbow bends only back and forth (in one direction).\nReason (R): The elbow is a hinge-like joint, like the hinge of a door.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "कब्ज़ा जोड़ एक ही दिशा में गति देता है, इसलिए कोहनी और घुटना इसी प्रकार मुड़ते हैं।",
+      "explanationEn": "A hinge joint moves in one direction only, so elbow and knee bend in this manner.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology6-pb43",
+      "chapterId": 4,
+      "chapterTitle": "शरीर की गतिविधियाँ",
+      "chapterTitleEn": "Body Movements",
+      "topicId": "biology6-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कथन I: खोपड़ी की अस्थियाँ अचल जोड़ों से जुड़ी हैं। कथन II: पसलियों का पिंजरा हृदय और फेफड़ों की रक्षा करता है। कथन III: कूल्हे का जोड़ अचल है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Skull bones are joined by fixed joints. Statement II: The rib cage protects the heart and lungs. Statement III: Hip joint is fixed. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "कूल्हे का जोड़ कंदुक-खल्लिका है जो सभी दिशाओं में घूमता है, अचल नहीं। खोपड़ी अचल जोड़ों का उदाहरण है।",
+      "explanationEn": "Hip joint is a ball-and-socket joint moving in all directions, not fixed. Skull is an example of fixed joints.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology6-pb44",
+      "chapterId": 4,
+      "chapterTitle": "शरीर की गतिविधियाँ",
+      "chapterTitleEn": "Body Movements",
+      "topicId": "biology6-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "कंधा — कंदुक-खल्लिका जोड़",
+        "कोहनी — कब्ज़ा जोड़",
+        "गर्दन — अचल जोड़",
+        "खोपड़ी — अचल जोड़"
+      ],
+      "optionsEn": [
+        "Shoulder — ball-and-socket joint",
+        "Elbow — hinge joint",
+        "Neck — fixed joint",
+        "Skull — fixed joint"
+      ],
+      "correctIndex": 2,
+      "explanation": "गर्दन में सिर घुमाने वाला धुराग्र (pivot) जोड़ होता है, अचल नहीं; इसलिए यह युग्म गलत है।",
+      "explanationEn": "The neck has a pivot joint for turning the head, not a fixed joint; hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb45",
+      "chapterId": 4,
+      "chapterTitle": "शरीर की गतिविधियाँ",
+      "chapterTitleEn": "Body Movements",
+      "topicId": "biology6-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "चित्र में वर्णित जोड़ पहचानिए: एक अस्थि का गोल सिरा दूसरी अस्थि के गड्ढे में ऐसी स्थिति में रहता है कि गति सभी दिशाओं में हो सके।",
+      "questionEn": "Identify the joint described: the round end of one bone sits in the socket of another so movement is possible in all directions.",
+      "options": [
+        "कब्ज़ा जोड़",
+        "कंदुक-खल्लिका जोड़",
+        "अचल जोड़",
+        "धुराग्र जोड़"
+      ],
+      "optionsEn": [
+        "Hinge joint",
+        "Ball-and-socket joint",
+        "Fixed joint",
+        "Pivot joint"
+      ],
+      "correctIndex": 1,
+      "explanation": "गोल सिरा गड्ढे में — यह कंदुक-खल्लिका जोड़ की पहचान है, जो कंधे और कूल्हे में मिलता है।",
+      "explanationEn": "Ball in socket is the hallmark of ball-and-socket joint, found in shoulder and hip.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb46",
+      "chapterId": 4,
+      "chapterTitle": "शरीर की गतिविधियाँ",
+      "chapterTitleEn": "Body Movements",
+      "topicId": "biology6-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "पसलियों का पिंजरा किन अंगों की सुरक्षा करता है?",
+      "questionEn": "Which organs does the rib cage protect?",
+      "options": [
+        "मस्तिष्क",
+        "हृदय और फेफड़े",
+        "यकृत और पेट",
+        "गुर्दे"
+      ],
+      "optionsEn": [
+        "Brain",
+        "Heart and lungs",
+        "Liver and stomach",
+        "Kidneys"
+      ],
+      "correctIndex": 1,
+      "explanation": "पसलियों का पिंजरा छाती के भीतर हृदय और फेफड़ों को सुरक्षा देता है।",
+      "explanationEn": "The rib cage inside the chest protects the heart and lungs.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb47",
+      "chapterId": 4,
+      "chapterTitle": "शरीर की गतिविधियाँ",
+      "chapterTitleEn": "Body Movements",
+      "topicId": "biology6-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "केस: घुटने के जोड़ पर पैर केवल आगे-पीछे मुड़ता है, बगल में नहीं। यह जोड़ है—",
+      "questionEn": "Case: At the knee joint the leg bends only back and forth, not sideways. This joint is a—",
+      "options": [
+        "कंदुक-खल्लिका जोड़",
+        "कब्ज़ा जोड़",
+        "अचल जोड़",
+        "धुराग्र जोड़"
+      ],
+      "optionsEn": [
+        "Ball-and-socket joint",
+        "Hinge joint",
+        "Fixed joint",
+        "Pivot joint"
+      ],
+      "correctIndex": 1,
+      "explanation": "एक ही दिशा में गति देने वाला जोड़ कब्ज़ा जोड़ है — कोहनी और घुटने इसके उदाहरण हैं।",
+      "explanationEn": "A joint moving in one direction is a hinge joint — elbow and knee are its examples.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology6-pb48",
+      "chapterId": 4,
+      "chapterTitle": "शरीर की गतिविधियाँ",
+      "chapterTitleEn": "Body Movements",
+      "topicId": "biology6-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): खोपड़ी मस्तिष्क की रक्षा करती है।\nकारण (R): खोपड़ी की अस्थियाँ अचल जोड़ों से दृढ़तापूर्वक जुड़ी होती हैं।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): The skull protects the brain.\nReason (R): Skull bones are firmly joined by fixed joints.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "अचल जोड़ों से बनी दृढ़ खोपड़ी मस्तिष्क को बाहरी आघातों से बचाती है।",
+      "explanationEn": "The firm skull made of fixed joints protects the brain from external injuries.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology6-pb49",
+      "chapterId": 4,
+      "chapterTitle": "शरीर की गतिविधियाँ",
+      "chapterTitleEn": "Body Movements",
+      "topicId": "biology6-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कथन I: अस्थियाँ कठोर होती हैं। कथन II: कान और नाक की उपास्थि लचीली होती है। कथन III: शरीर के सभी जोड़ गति देते हैं। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Bones are hard. Statement II: Cartilage of ear and nose is flexible. Statement III: All joints of the body allow movement. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "खोपड़ी जैसे अचल जोड़ गति नहीं देते, इसलिए कथन III गलत है। अस्थि कठोर और उपास्थि लचीली होती है।",
+      "explanationEn": "Fixed joints like skull do not allow movement, so statement III is wrong. Bone is hard and cartilage is flexible.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology6-pb50",
+      "chapterId": 4,
+      "chapterTitle": "शरीर की गतिविधियाँ",
+      "chapterTitleEn": "Body Movements",
+      "topicId": "biology6-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अचल जोड़ का उदाहरण है—",
+      "questionEn": "An example of a fixed joint is—",
+      "options": [
+        "कंधा",
+        "कोहनी",
+        "खोपड़ी",
+        "कूल्हा"
+      ],
+      "optionsEn": [
+        "Shoulder",
+        "Elbow",
+        "Skull",
+        "Hip"
+      ],
+      "correctIndex": 2,
+      "explanation": "खोपड़ी की अस्थियाँ अचल जोड़ों से जुड़ी हैं, इसीलिए खोपड़ी गति नहीं करती।",
+      "explanationEn": "Skull bones are joined by fixed joints, hence the skull does not move.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb51",
+      "chapterId": 4,
+      "chapterTitle": "शरीर की गतिविधियाँ",
+      "chapterTitleEn": "Body Movements",
+      "topicId": "biology6-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "केस: पक्षी उड़ते समय अपने पंखों को ऊपर-नीचे चलाता है क्योंकि उसकी अस्थियाँ होती हैं—",
+      "questionEn": "Case: A bird moves its wings up and down while flying because its bones are—",
+      "options": [
+        "बहुत भारी",
+        "हल्की और खोखली",
+        "बिना जोड़ों वाली",
+        "केवल उपास्थि की"
+      ],
+      "optionsEn": [
+        "Very heavy",
+        "Light and hollow",
+        "Without joints",
+        "Made only of cartilage"
+      ],
+      "correctIndex": 1,
+      "explanation": "पक्षियों की अस्थियाँ हल्की व खोखली होती हैं, जिससे उड़ना आसान होता है।",
+      "explanationEn": "Bird bones are light and hollow, which makes flying easier.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology6-pb52",
+      "chapterId": 4,
+      "chapterTitle": "शरीर की गतिविधियाँ",
+      "chapterTitleEn": "Body Movements",
+      "topicId": "biology6-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "निम्नलिखित में से कौन-सा कथन गलत है?",
+      "questionEn": "Which of the following statements is wrong?",
+      "options": [
+        "कंकाल शरीर को आकार देता है",
+        "पसली का पिंजरा फेफड़ों की रक्षा करता है",
+        "सभी जोड़ चलनशील होते हैं",
+        "कंधे में कंदुक-खल्लिका जोड़ होता है"
+      ],
+      "optionsEn": [
+        "Skeleton gives shape to the body",
+        "Rib cage protects the lungs",
+        "All joints are movable",
+        "Shoulder has ball-and-socket joint"
+      ],
+      "correctIndex": 2,
+      "explanation": "'सभी जोड़ चलनशील होते हैं' गलत है — खोपड़ी के अचल जोड़ गति नहीं देते।",
+      "explanationEn": "'All joints are movable' is wrong — fixed joints of the skull do not move.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb53",
+      "chapterId": 5,
+      "chapterTitle": "जीव एवं उनके आवास",
+      "chapterTitleEn": "The Living Organisms — Characteristics and Habitats",
+      "topicId": "biology6-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा लक्षण जीवित होनी की पहचान नहीं है?",
+      "questionEn": "Which of the following is NOT a characteristic showing a thing is living?",
+      "options": [
+        "वृद्धि करना",
+        "श्वसन करना",
+        "उद्दीपन पर प्रतिक्रिया देना",
+        "पत्थर का वजन बढ़ना"
+      ],
+      "optionsEn": [
+        "Growing",
+        "Breathing",
+        "Responding to stimulus",
+        "A stone gaining weight"
+      ],
+      "correctIndex": 3,
+      "explanation": "पत्थर का वज़न जीवित होने का लक्षण नहीं है; जीव वृद्धि, श्वसन, भोजन ग्रहण और प्रतिक्रिया जैसे लक्षण दिखाते हैं।",
+      "explanationEn": "A stone gaining weight is not a sign of life; living things show growth, breathing, taking food and responding.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb54",
+      "chapterId": 5,
+      "chapterTitle": "जीव एवं उनके आवास",
+      "chapterTitleEn": "The Living Organisms — Characteristics and Habitats",
+      "topicId": "biology6-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "केस: एक बीज गमले में पानी पाकर अंकुरित होता है, पत्तियाँ प्रकाश की ओर बढ़ती हैं। यह दर्शाता है कि बीज—",
+      "questionEn": "Case: A seed in a pot germinates on getting water and its leaves grow towards light. This shows the seed—",
+      "options": [
+        "निर्जीव है",
+        "जीवित है — वृद्धि और प्रतिक्रिया दिखाता है",
+        "केवल पत्थर है",
+        "कोई लक्षण नहीं दिखाता"
+      ],
+      "optionsEn": [
+        "Is non-living",
+        "Is living — shows growth and response",
+        "Is only a stone",
+        "Shows no characteristic"
+      ],
+      "correctIndex": 1,
+      "explanation": "अंकुरण, वृद्धि और प्रकाश की ओर प्रतिक्रिया जीवित होने के लक्षण हैं।",
+      "explanationEn": "Germination, growth and response towards light are characteristics of living things.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology6-pb55",
+      "chapterId": 5,
+      "chapterTitle": "जीव एवं उनके आवास",
+      "chapterTitleEn": "The Living Organisms — Characteristics and Habitats",
+      "topicId": "biology6-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): मछली जलीय आवास में रहती है।\nकारण (R): मछली के युग्म पंख तैरने में और गलफड़े जल से ऑक्सीजन लेने में सहायता करते हैं।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Fish live in aquatic habitats.\nReason (R): Paired fins of fish help in swimming and gills help take oxygen from water.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "पंख और गलफड़े जल में जीवन के अनुकूलन हैं, इसलिए मछली जलीय आवास की जीव है।",
+      "explanationEn": "Fins and gills are adaptations for life in water, so fish is an aquatic organism.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology6-pb56",
+      "chapterId": 5,
+      "chapterTitle": "जीव एवं उनके आवास",
+      "chapterTitleEn": "The Living Organisms — Characteristics and Habitats",
+      "topicId": "biology6-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कथन I: अमीबा एककोशिकीय जीव है। कथन II: मनुष्य बहुकोशिकीय जीव है। कथन III: पौधों में कोशिकाएँ नहीं होतीं। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Amoeba is a unicellular organism. Statement II: Man is a multicellular organism. Statement III: Plants have no cells. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "सभी जीव कोशिकाओं से बने होते हैं — पौधे भी कोशिकाओं से बने हैं; इसलिए कथन III गलत है।",
+      "explanationEn": "All organisms are made of cells — plants too are made of cells; hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology6-pb57",
+      "chapterId": 5,
+      "chapterTitle": "जीव एवं उनके आवास",
+      "chapterTitleEn": "The Living Organisms — Characteristics and Habitats",
+      "topicId": "biology6-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "मछली — जलीय आवास",
+        "ऊँट — मरुस्थल आवास",
+        "पेंगुइन — मरुस्थल आवास",
+        "मेंढक — जल व स्थल"
+      ],
+      "optionsEn": [
+        "Fish — aquatic habitat",
+        "Camel — desert habitat",
+        "Penguin — desert habitat",
+        "Frog — water and land"
+      ],
+      "correctIndex": 2,
+      "explanation": "पेंगुइन ध्रुवीय (ठंडे) प्रदेश का जीव है, मरुस्थल का नहीं; इसलिए यह युग्म गलत है।",
+      "explanationEn": "Penguin belongs to polar (cold) regions, not the desert; hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb58",
+      "chapterId": 5,
+      "chapterTitle": "जीव एवं उनके आवास",
+      "chapterTitleEn": "The Living Organisms — Characteristics and Habitats",
+      "topicId": "biology6-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "चित्र में वर्णित आवास पहचानिए: तालाब जिसमें मछलियाँ तैरती हैं, मेंढक किनारे बैठा है और कमल उपर तैर रहे हैं।",
+      "questionEn": "Identify the habitat described: a pond in which fish swim, a frog sits on the bank and lotus float on the surface.",
+      "options": [
+        "स्थलीय आवास",
+        "जलीय आवास",
+        "मरुस्थल आवास",
+        "ध्रुवीय आवास"
+      ],
+      "optionsEn": [
+        "Terrestrial habitat",
+        "Aquatic habitat",
+        "Desert habitat",
+        "Polar habitat"
+      ],
+      "correctIndex": 1,
+      "explanation": "जल में रहने वाले जीवों का आवास जलीय आवास कहलाता है।",
+      "explanationEn": "The habitat of organisms living in water is called aquatic habitat.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb59",
+      "chapterId": 5,
+      "chapterTitle": "जीव एवं उनके आवास",
+      "chapterTitleEn": "The Living Organisms — Characteristics and Habitats",
+      "topicId": "biology6-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "निम्नलिखित में से कौन-सा आवास का अजैव घटक है?",
+      "questionEn": "Which of the following is an abiotic component of a habitat?",
+      "options": [
+        "पौधे",
+        "जन्तु",
+        "सूर्य प्रकाश",
+        "सूक्ष्मजीव"
+      ],
+      "optionsEn": [
+        "Plants",
+        "Animals",
+        "Sunlight",
+        "Microorganisms"
+      ],
+      "correctIndex": 2,
+      "explanation": "सूर्य प्रकाश, वायु, जल, मिट्टी और ताप अजैव घटक हैं; पौधे, जन्तु और सूक्ष्मजीव जैव घटक हैं।",
+      "explanationEn": "Sunlight, air, water, soil and temperature are abiotic components; plants, animals and microorganisms are biotic.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb60",
+      "chapterId": 5,
+      "chapterTitle": "जीव एवं उनके आवास",
+      "chapterTitleEn": "The Living Organisms — Characteristics and Habitats",
+      "topicId": "biology6-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: नागफनी (कैक्टस) के पत्ते काँटे होते हैं और तना जल संचित करता है। यह अनुकूलन किस आवास के लिए है?",
+      "questionEn": "Case: Cactus has spiny leaves and its stem stores water. This adaptation is for which habitat?",
+      "options": [
+        "जलीय",
+        "मरुस्थल",
+        "ध्रुवीय",
+        "वर्षावन"
+      ],
+      "optionsEn": [
+        "Aquatic",
+        "Desert",
+        "Polar",
+        "Rainforest"
+      ],
+      "correctIndex": 1,
+      "explanation": "काँटेदार पत्तियाँ वाष्पोत्सर्जन घटाती हैं और जल-संचयी तना सूखे से बचाता है — ये मरुस्थलीय अनुकूलन हैं।",
+      "explanationEn": "Spiny leaves reduce transpiration and the water-storing stem saves from drought — these are desert adaptations.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology6-pb61",
+      "chapterId": 5,
+      "chapterTitle": "जीव एवं उनके आवास",
+      "chapterTitleEn": "The Living Organisms — Characteristics and Habitats",
+      "topicId": "biology6-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): जल आवास का महत्वपूर्ण घटक है।\nकारण (R): सभी जीवों को जीवित रहने के लिए जल की आवश्यकता होती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Water is an important component of habitats.\nReason (R): All organisms need water to survive.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "जल के बिना वृद्धि व जीवन संभव नहीं, इसलिए जल प्रत्येक आवास का अनिवार्य घटक है।",
+      "explanationEn": "Without water growth and life are not possible, so water is an essential component of every habitat.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology6-pb62",
+      "chapterId": 5,
+      "chapterTitle": "जीव एवं उनके आवास",
+      "chapterTitleEn": "The Living Organisms — Characteristics and Habitats",
+      "topicId": "biology6-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कथन I: जीवित जीव श्वसन करते हैं। कथन II: पत्थर स्वयं बढ़ता है। कथन III: बीज अंकुरित होकर बढ़ता है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Living organisms breathe. Statement II: A stone grows by itself. Statement III: A seed germinates and grows. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और III",
+        "केवल II",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and III",
+        "Only II",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "पत्थर निर्जीव है और स्वयं नहीं बढ़ता; श्वसन और वृद्धि जीवितों के लक्षण हैं।",
+      "explanationEn": "A stone is non-living and does not grow by itself; breathing and growth are features of living things.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology6-pb63",
+      "chapterId": 5,
+      "chapterTitle": "जीव एवं उनके आवास",
+      "chapterTitleEn": "The Living Organisms — Characteristics and Habitats",
+      "topicId": "biology6-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "आवास के जैव घटक हैं—",
+      "questionEn": "Biotic components of a habitat are—",
+      "options": [
+        "वायु और जल",
+        "मिट्टी और सूर्य प्रकाश",
+        "पौधे, जन्तु और सूक्ष्मजीव",
+        "केवल तापमान"
+      ],
+      "optionsEn": [
+        "Air and water",
+        "Soil and sunlight",
+        "Plants, animals and microorganisms",
+        "Only temperature"
+      ],
+      "correctIndex": 2,
+      "explanation": "पौधे, जन्तु और सूक्ष्मजीव जीवित घटक होने के कारण जैव घटक कहलाते हैं।",
+      "explanationEn": "Plants, animals and microorganisms, being living, are called biotic components.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology6-pb64",
+      "chapterId": 5,
+      "chapterTitle": "जीव एवं उनके आवास",
+      "chapterTitleEn": "The Living Organisms — Characteristics and Habitats",
+      "topicId": "biology6-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: ध्रुवीय भालू के सफेद फर और मोटी चर्बी की परत उसे ठंडे प्रदेश में गर्म रखती है। यह उदाहरण है—",
+      "questionEn": "Case: The polar bear's white fur and thick fat layer keep it warm in cold regions. This is an example of—",
+      "options": [
+        "जलीय अनुकूलन",
+        "ठंडे प्रदेश के लिए अनुकूलन",
+        "मरुस्थलीय अनुकूलन",
+        "रात्रि जीवन"
+      ],
+      "optionsEn": [
+        "Aquatic adaptation",
+        "Adaptation to cold regions",
+        "Desert adaptation",
+        "Nocturnal life"
+      ],
+      "correctIndex": 1,
+      "explanation": "सफेद फर छिपाव (कैमोफ्लाज) और मोटी चर्बी गर्माहट देती है — ये ध्रुवीय अनुकूलन हैं।",
+      "explanationEn": "White fur provides camouflage and thick fat gives warmth — these are polar adaptations.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology6-pb65",
+      "chapterId": 5,
+      "chapterTitle": "जीव एवं उनके आवास",
+      "chapterTitleEn": "The Living Organisms — Characteristics and Habitats",
+      "topicId": "biology6-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "questionEn": "Which of the following statements is untrue?",
+      "options": [
+        "सभी जीव कोशिकाओं से बने होते हैं",
+        "अमीबा एककोशिकीय जीव है",
+        "सभी जीव बहुकोशिकीय होते हैं",
+        "मनुष्य बहुकोशिकीय जीव है"
+      ],
+      "optionsEn": [
+        "All organisms are made of cells",
+        "Amoeba is unicellular",
+        "All organisms are multicellular",
+        "Man is multicellular"
+      ],
+      "correctIndex": 2,
+      "explanation": "'सभी जीव बहुकोशिकीय होते हैं' असत्य है — अमीबा जैसे अनेक जीव एककोशिकीय होते हैं।",
+      "explanationEn": "'All organisms are multicellular' is untrue — many organisms like Amoeba are unicellular.",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "biology6-pb-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "शाक, झाड़ी और वृक्ष में तने के आधार पर अंतर स्पष्ट कीजिए।",
+      "questionEn": "Distinguish between herb, shrub and tree on the basis of stem.",
+      "answerPoints": [
+        "शाक का तना नरम, हरा और छोटा होता है; उदाहरण — घास, मिंट।",
+        "झाड़ी का तना कठोर होता है परंतु शाखाएँ आधार के पास से निकलती हैं; उदाहरण — गुलाब।",
+        "वृक्ष का तना मोटा, कठोर, काष्ठीय होता है और शाखाएँ ऊँचाई पर होती हैं; उदाहरण — आम, बरगद।"
+      ],
+      "answerPointsEn": [
+        "Herb has a soft, green and short stem; example — grass, mint.",
+        "Shrub stem is hard but branches arise near the base; example — rose.",
+        "Tree has a thick, hard woody stem with branches high up; example — mango, banyan."
+      ]
+    },
+    {
+      "id": "biology6-pb-s2",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "आलू तना है परंतु गाजर जड़ है — कारण दीजिए।",
+      "questionEn": "Potato is a stem but carrot is a root — give reasons.",
+      "answerPoints": [
+        "आलू की सतह पर गाँठें (आँखें) होती हैं जिनमें कलिकाएँ होती हैं, जो तने का लक्षण है।",
+        "आलू भूमि के नीचे तने के रूप में भोजन संचित करता है।",
+        "गाजर में आँखें नहीं होतीं; वह मिट्टी से जल-खनिज सोखने वाली असली जड़ है।"
+      ],
+      "answerPointsEn": [
+        "Potato surface has knots (eyes) containing buds, which is a feature of stem.",
+        "Potato stores food underground as a stem.",
+        "Carrot has no eyes; it is a true root absorbing water and minerals from soil."
+      ]
+    },
+    {
+      "id": "biology6-pb-s3",
+      "year": "Practice",
+      "marks": 2,
+      "question": "शाकाहारी, मांसाहारी और सर्वाहारी के दो-दो उदाहरण भोजन-सहित दीजिए।",
+      "questionEn": "Give two examples each of herbivore, carnivore and omnivore with their food.",
+      "answerPoints": [
+        "शाकाहारी केवल पादप खाते हैं — गाय (घास), हिरन (पत्तियाँ)।",
+        "मांसाहारी केवल जन्तु खाते हैं — शेर (हिरन), उल्लू (चूहे)।",
+        "सर्वाहारी दोनों खाते हैं — मनुष्य (अनाज व मांस), कौआ (अनाज व कीट)।"
+      ],
+      "answerPointsEn": [
+        "Herbivores eat only plants — cow (grass), deer (leaves).",
+        "Carnivores eat only animals — lion (deer), owl (rats).",
+        "Omnivores eat both — man (cereals and meat), crow (grains and insects)."
+      ]
+    },
+    {
+      "id": "biology6-pb-s4",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "शब्दों में नामांकित कीजिए: पादप का वह भाग भूमि के नीचे जल सोखता है, वह भाग ऊपर पत्तियों को सहारा देता है, और वह चौड़ा हरा भाग भोजन बनाता है। प्रत्येक का एक कार्य लिखिए।",
+      "questionEn": "Label in words: the underground part absorbing water, the part above supporting leaves, and the broad green part making food. Write one function of each.",
+      "answerPoints": [
+        "जड़ — मिट्टी से जल व खनिज लवण सोखती है और पौधे को स्थिर रखती है।",
+        "तना — पत्तियों, फूलों व फलों को धारण करता है और जल पहुँचाता है।",
+        "पत्ती (फलक) — क्लोरोफिल से सूर्य प्रकाश में भोजन बनाती है।"
+      ],
+      "answerPointsEn": [
+        "Root — absorbs water and mineral salts from soil and fixes the plant.",
+        "Stem — bears leaves, flowers and fruits and carries water.",
+        "Leaf (lamina) — makes food in sunlight with chlorophyll."
+      ]
+    },
+    {
+      "id": "biology6-pb-s5",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "संतुलित आहार में रेशा और विटामिन क्यों आवश्यक हैं? अंकुरित बीजों का उदाहरण दीजिए।",
+      "questionEn": "Why are fibre and vitamins essential in a balanced diet? Give the example of sprouted seeds.",
+      "answerPoints": [
+        "रेशा कब्ज़ से बचाता है और पाचन में सहायता करता है; यह सब्ज़ियों व छिलकों में मिलता है।",
+        "विटामिन रोगों से सुरक्षा करते हैं और शरीर स्वस्थ रखते हैं।",
+        "अंकुरित चना-मूँग में विटामिन बढ़ जाते हैं, इसलिए वे सूखे बीजों से पौष्टिक होते हैं।"
+      ],
+      "answerPointsEn": [
+        "Fibre prevents constipation and aids digestion; it is in vegetables and husks.",
+        "Vitamins protect from diseases and keep the body healthy.",
+        "Sprouted gram and moong have more vitamins, so they are more nutritious than dry seeds."
+      ]
+    },
+    {
+      "id": "biology6-pb-s6",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "जीवित और निर्जीव में अंतर स्पष्ट कीजिए; बीज और पत्थर के उदाहरण दीजिए।",
+      "questionEn": "Distinguish between living and non-living; give examples of seed and stone.",
+      "answerPoints": [
+        "जीवित वृद्धि, श्वसन, भोजन-ग्रहण, प्रतिक्रिया व जनन दिखाते हैं।",
+        "बीज पानी पाकर अंकुरित होता है और बढ़ता है, इसलिए जीवित है।",
+        "पत्थर निर्जीव है — वह स्वयं नहीं बढ़ता और श्वसन नहीं करता।"
+      ],
+      "answerPointsEn": [
+        "Living things show growth, breathing, taking food, response and reproduction.",
+        "Seed germinates and grows on getting water, so it is living.",
+        "Stone is non-living — it does not grow by itself nor breathe."
+      ]
+    },
+    {
+      "id": "biology6-pb-s7",
+      "year": "Practice",
+      "marks": 2,
+      "question": "कंदुक-खल्लिका जोड़ और कब्ज़ा जोड़ में अंतर स्पष्ट कीजिए।",
+      "questionEn": "Distinguish between ball-and-socket joint and hinge joint.",
+      "answerPoints": [
+        "कंदुक-खल्लिका में गोल सिरा गड्ढे में घूमता है और गति सभी दिशाओं में होती है — कंधा, कूल्हा।",
+        "कब्ज़ा जोड़ एक ही दिशा में मुड़ता है — कोहनी, घुटना।",
+        "कब्ज़ा बंद दरवाज़े की तरह केवल आगे-पीछे खुलता-बंद होता है, बगल में नहीं।"
+      ],
+      "answerPointsEn": [
+        "In ball-and-socket the ball moves in socket in all directions — shoulder, hip.",
+        "Hinge joint bends in one direction only — elbow, knee.",
+        "Hinge opens and closes only back and forth like a door, not sideways."
+      ]
+    },
+    {
+      "id": "biology6-pb-s8",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "शब्दों में पहचानिए और कार्य लिखिए: (क) मस्तिष्क को घेरने वाली अचल जोड़ों वाली संरचना, (ख) हृदय-फेफड़ों को घेरने वाला अस्थि-पिंजरा।",
+      "questionEn": "Identify in words and write functions: (a) the structure of fixed joints enclosing the brain, (b) the bone cage enclosing heart and lungs.",
+      "answerPoints": [
+        "(क) खोपड़ी — अचल जोड़ों से जुड़ी अस्थियाँ मस्तिष्क की रक्षा करती हैं।",
+        "(ख) पसली-पिंजरा — पसलियाँ हृदय और फेफड़ों को बाहरी आघात से बचाती हैं।",
+        "दोनों संरचनात्मक सुरक्षा देते हैं, गति नहीं देते।"
+      ],
+      "answerPointsEn": [
+        "(a) Skull — bones joined by fixed joints protect the brain.",
+        "(b) Rib cage — ribs protect heart and lungs from external injury.",
+        "Both give structural protection, not movement."
+      ]
+    },
+    {
+      "id": "biology6-pb-s9",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "एककोशिकीय और बहुकोशिकीय जीवों में तीन अंतर उदाहरण-सहित लिखिए।",
+      "questionEn": "Write three differences between unicellular and multicellular organisms with examples.",
+      "answerPoints": [
+        "एककोशिकीय जीव एक कोशिका से बने होते हैं — अमीबा; बहुकोशिकीय अनेक कोशिकाओं से — मनुष्य।",
+        "अमीबा में एक कोशिका ही गति, पोषण व श्वसन करती है; मनुष्य में अंग-तंत्र बँटे होते हैं।",
+        "सभी जीव कोशिकाओं से बने हैं, कितु आकार व जटिलता भिन्न होती है।"
+      ],
+      "answerPointsEn": [
+        "Unicellular organisms have one cell — Amoeba; multicellular have many cells — man.",
+        "In Amoeba one cell itself does movement, nutrition and respiration; in man systems are divided.",
+        "All organisms are made of cells, but size and complexity differ."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "biology6-pb-l1",
+      "year": "Exemplar",
+      "marks": 5,
+      "question": "भोजन के पादप व जन्तु स्रोतों और खाने योग्य पादप-भागों को तालिका-बिंदुओं में स्पष्ट कीजिए। खाद्य श्रृंखला व अपघटकों का महत्व भी लिखिए।",
+      "questionEn": "Explain plant and animal sources of food and edible plant parts in table-points. Also write importance of food chain and decomposers.",
+      "answerPoints": [
+        "पादप स्रोत — अनाज (गेहूँ, चावल), दालें, सब्ज़ियाँ, फल; जन्तु स्रोत — दूध, अंडा, मांस, शहद।",
+        "खाने योग्य भाग — जड़ (गाजर), तना (आलू), पत्ती (पालक), फूल (गोभी), फल (टमाटर), बीज (मटर)।",
+        "स्वपोषी — हरे पौधे स्वयं भोजन बनाते हैं; परपोषी — अन्य जीवों पर निर्भर जन्तु व मनुष्य।",
+        "शाकाहारी (गाय), मांसाहारी (शेर), सर्वाहारी (मनुष्य, कौआ) — भोजन-आदत अनुसार वर्गीकरण।",
+        "खाद्य श्रृंखला — घास → हिरन → शेर; ऊर्जा उत्पादक से उपभोक्ताओं की ओर जाती है।",
+        "अपघटक — कवक व बैक्टीरिया मृत पदार्थ सड़ाकर पोषक तत्व मिट्टी में लौटाते हैं, चक्र चलता रहता है।",
+        "मधुमक्खी द्वारा बना शहद जन्तुजन्य है; आलू भूमिगत तना है, जड़ नहीं — यह भ्रम न रखना।"
+      ],
+      "answerPointsEn": [
+        "Plant sources — cereals (wheat, rice), pulses, vegetables, fruits; animal sources — milk, egg, meat, honey.",
+        "Edible parts — root (carrot), stem (potato), leaf (spinach), flower (cauliflower), fruit (tomato), seed (pea).",
+        "Autotrophs — green plants make own food; heterotrophs — animals and man depend on others.",
+        "Herbivores (cow), carnivores (lion), omnivores (man, crow) — classification by feeding habit.",
+        "Food chain — grass → deer → lion; energy flows from producers to consumers.",
+        "Decomposers — fungi and bacteria decay dead matter returning nutrients to soil, cycle continues.",
+        "Honey made by bees is animal product; potato is underground stem, not root — do not confuse."
+      ]
+    },
+    {
+      "id": "biology6-pb-l2",
+      "year": "Practice",
+      "marks": 5,
+      "question": "भोजन के मुख्य घटकों के कार्य, स्रोत और कमी के प्रभाव बिंदुवार समझाइए। संतुलित आहार की परिभाषा दीजिए।",
+      "questionEn": "Explain functions, sources and deficiency effects of main components of food point-wise. Define balanced diet.",
+      "answerPoints": [
+        "कार्बोहाइड्रेट — ऊर्जा का मुख्य स्रोत; स्रोत चावल, गेहूँ, आलू; कमी से ऊर्जा-कमी व कमज़ोरी।",
+        "प्रोटीन — वृद्धि व टूट-फूट की मरम्मत; स्रोत दाल, दूध, अंडा, मांस; कमी से वृद्धि रुकती है।",
+        "वसा — संचित ऊर्जा (घी, तेल, मक्खन); अधिक सेवन से वज़न बढ़ता है।",
+        "विटामिन — रोगों से सुरक्षा, ऊर्जा नहीं देते; विटामिन C कमी से मसूड़ों से खून, A कमी से रतौंधी।",
+        "खनिज — आयरन कमी से एनीमिया, कैल्शियम हड्डियों के लिए; जल व रेशा शरीर के लिए अनिवार्य हैं।",
+        "रेशा — कब्ज़ से बचाव व पाचन सहायता; जल — तापमान संतुलन व सभी क्रियाओं के लिए आवश्यक।",
+        "संतुलित आहार — सभी पोषक तत्व उचित मात्रा में; अंकुरित चना-मूँग अधिक पौष्टिक क्योंकि विटामिन बढ़ते हैं।"
+      ],
+      "answerPointsEn": [
+        "Carbohydrate — main energy source; sources rice, wheat, potato; deficiency causes energy lack and weakness.",
+        "Protein — growth and repair of wear and tear; sources pulses, milk, egg, meat; deficiency stalls growth.",
+        "Fat — stored energy (ghee, oil, butter); excess increases weight.",
+        "Vitamins — protect from diseases, do not give energy; vitamin C lack bleeding gums, A lack night blindness.",
+        "Minerals — iron deficiency anaemia, calcium for bones; water and fibre essential for body.",
+        "Fibre — prevents constipation and aids digestion; water — needed for temperature balance and all activities.",
+        "Balanced diet — all nutrients in proper amounts; sprouted gram-moong more nutritious as vitamins increase."
+      ]
+    },
+    {
+      "id": "biology6-pb-l3",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "शाक, झाड़ी व वृक्ष तथा मूसला व रेशेदार जड़ तंत्र की तुलना बिंदुओं में कीजिए। तने व पत्ती के कार्य भी लिखिए।",
+      "questionEn": "Compare herb, shrub and tree and tap and fibrous root systems in points. Also write functions of stem and leaf.",
+      "answerPoints": [
+        "शाक — नरम हरा छोटा तना (घास, मिंट); झाड़ी — कठोर तना, शाखाएँ आधार से (गुलाब); वृक्ष — मोटा काष्ठीय तना, ऊँची शाखाएँ (आम, बरगद)।",
+        "मूसला जड़ तंत्र — एक प्रधान जड़ से शाखाएँ (सरसों); यह गहराई तक जाती है।",
+        "रेशेदार जड़ तंत्र — तने के आधार से अनेक पतली जड़ें (गेहूँ, घास); यह ऊपरी मिट्टी में फैलता है।",
+        "जड़ — जल व खनिज सोखना और पौधे को स्थिर रखना।",
+        "तना — पत्तियों-फूलों-फलों को धारण करना और जल पहुँचाना; आलू भूमिगत तना है।",
+        "पत्ती — फलक से प्रकाश ग्रहण कर भोजन बनाना; आरोही पौधे (मनी-प्लांट) सहारे से चढ़ते हैं।",
+        "वर्गीकरण तने की कठोरता, ऊँचाई व शाखाओं के स्थान पर आधारित है।"
+      ],
+      "answerPointsEn": [
+        "Herb — soft green short stem (grass, mint); shrub — hard stem, branches from base (rose); tree — thick woody stem, high branches (mango, banyan).",
+        "Tap root system — branches from one main root (mustard); goes deep.",
+        "Fibrous root system — many thin roots from stem base (wheat, grass); spreads in upper soil.",
+        "Root — absorbs water and minerals and fixes plant.",
+        "Stem — bears leaves-flowers-fruits and carries water; potato is underground stem.",
+        "Leaf — lamina receives light making food; climbers (money plant) climb with support.",
+        "Classification is based on stem hardness, height and branch position."
+      ]
+    },
+    {
+      "id": "biology6-pb-l4",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "कंकाल व जोड़ों के प्रकार उदाहरण-सहित समझाइए। अचल जोड़ों का महत्व दीजिए। आवास के जैव व अजैव घटक भी लिखिए।",
+      "questionEn": "Explain skeleton and types of joints with examples. Give importance of fixed joints. Also write biotic and abiotic components of habitat.",
+      "answerPoints": [
+        "कंकाल — अस्थियों का ढाँचा जो आकार, सहारा व सुरक्षा देता है; पसली-पिंजरा हृदय-फेफड़ों, खोपड़ी मस्तिष्क की रक्षा करती है।",
+        "कंदुक-खल्लिका जोड़ — गोल सिरा गड्ढे में, गति सभी दिशाओं में (कंधा, कूल्हा)।",
+        "कब्ज़ा जोड़ — एक दिशा में गति (कोहनी, घुटना); धुराग्र जोड़ — गर्दन में सिर घुमाना।",
+        "अचल जोड़ — खोपड़ी की अस्थियों में गति नहीं, केवल दृढ़ सुरक्षा; इसलिए सभी जोड़ चलनशील नहीं होते।",
+        "जैव घटक — पौधे, जन्तु, सूक्ष्मजीव; अजैव घटक — सूर्य प्रकाश, वायु, जल, मिट्टी, ताप।",
+        "जलीय आवास — मछली (गलफड़े, पंख); मरुस्थल — ऊँट व नागफनी (जल-संचय); ध्रुवीय — ध्रुवीय भालू व पेंगुइन।",
+        "पक्षियों की हल्की खोखली अस्थियाँ उड़ने में सहायता करती हैं — संरचना कार्य से जुड़ी है।"
+      ],
+      "answerPointsEn": [
+        "Skeleton — framework of bones giving shape, support and protection; rib cage protects heart-lungs, skull protects brain.",
+        "Ball-and-socket joint — ball in socket, movement in all directions (shoulder, hip).",
+        "Hinge joint — movement in one direction (elbow, knee); pivot joint — turning head at neck.",
+        "Fixed joints — skull bones have no movement, only firm protection; so not all joints are movable.",
+        "Biotic components — plants, animals, microorganisms; abiotic — sunlight, air, water, soil, temperature.",
+        "Aquatic habitat — fish (gills, fins); desert — camel and cactus (water storage); polar — polar bear and penguin.",
+        "Light hollow bird bones help flying — structure is linked to function."
+      ]
+    }
+  ]
+}

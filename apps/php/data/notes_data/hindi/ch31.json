@@ -1,0 +1,499 @@
+{
+  "id": 31,
+  "unitId": "hin-u3",
+  "unitLabel": "हिंदी व्याकरण एवं रचना",
+  "titleHindi": "31. निबंध लेखन, पत्र/आवेदन लेखन और संक्षेपण",
+  "titleEnglish": "Nibandh, Patra Lekhan & Sankshepan",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "बिहार बोर्ड 12वीं हिंदी के विषयनिष्ठ (Subjective) खंड के लिए निबंध (8 अंक), आवेदन/पत्र लेखन (5 अंक) और संक्षेपण (4 अंक) के प्रारूप।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "बिहार बोर्ड 12वीं हिंदी के विषयनिष्ठ (Subjective) खंड के लिए निबंध (8 अंक), आवेदन/पत्र लेखन (5 अंक) और संक्षेपण (4 अंक) के प्रारूप।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "बिहार बोर्ड 12वीं हिंदी के विषयनिष्ठ (Subjective) खंड के लिए निबंध (8 अंक), आवेदन/पत्र लेखन (5 अंक) और संक्षेपण (4 अंक) के प्रारूप।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "31. निबंध लेखन, पत्र/आवेदन लेखन और संक्षेपण"
+      ],
+      [
+        "खंड",
+        "हिंदी व्याकरण एवं रचना"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "बिहार बोर्ड 12वीं हिंदी के विषयनिष्ठ (Subjective) खंड के लिए निबंध (8 अंक), आवेदन/पत्र लेखन (5 अंक) और संक्षेपण (4 अंक) के प्रारूप।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch31-mcq-1",
+      "q": "संक्षेपण मूल गद्यांश का लगभग कितना भाग होना चाहिए?",
+      "options": [
+        "आधा",
+        "एक-तिहाई (1/3)",
+        "दोगुना",
+        "चौथाई"
+      ],
+      "ans": 1,
+      "exp": "संक्षेपण मूल का एक-तिहाई होता है।",
+      "explanation": "संक्षेपण मूल का एक-तिहाई होता है।",
+      "question": "संक्षेपण मूल गद्यांश का लगभग कितना भाग होना चाहिए?",
+      "correctIndex": 1,
+      "questionEn": "A precis (sankshepan) is approximately what part of the original passage?",
+      "optionsEn": [
+        "Half (1/2)",
+        "One-third (1/3)",
+        "Double (2x)",
+        "One-fourth (1/4)"
+      ],
+      "explanationEn": "A precis is one-third of the original.",
+      "questionType": "case-based",
+      "topicId": "hin-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "hin-31-t1-s3"
+    },
+    {
+      "id": "hin-ch31-mcq-2",
+      "q": "BSEB 12वीं हिंदी 100 अंक के प्रश्नपत्र में निबंध लेखन कितने अंक का होता है?",
+      "question": "BSEB 12वीं हिंदी 100 अंक के प्रश्नपत्र में निबंध लेखन कितने अंक का होता है?",
+      "questionEn": "How many marks does essay writing carry in the BSEB class 12 Hindi 100-mark paper?",
+      "options": [
+        "2 अंक",
+        "4 अंक",
+        "8 अंक",
+        "15 अंक"
+      ],
+      "optionsEn": [
+        "2 marks",
+        "4 marks",
+        "8 marks",
+        "15 marks"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "बिहार बोर्ड कक्षा 12 हिंदी में 1 निबंध (8 अंक) पूछा जाता है।",
+      "explanation": "बिहार बोर्ड कक्षा 12 हिंदी में 1 निबंध (8 अंक) पूछा जाता है।",
+      "explanationEn": "In BSEB class 12 Hindi, 1 essay of 8 marks is asked.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "hin-31-t1-s1"
+    },
+    {
+      "id": "hin-ch31-mcq-3",
+      "q": "BSEB 12वीं हिंदी बोर्ड परीक्षा में पत्र/आवेदन लेखन कितने अंक का होता है?",
+      "question": "BSEB 12वीं हिंदी बोर्ड परीक्षा में पत्र/आवेदन लेखन कितने अंक का होता है?",
+      "questionEn": "How many marks does letter/application writing carry in the BSEB class 12 Hindi exam?",
+      "options": [
+        "2 अंक",
+        "8 अंक",
+        "10 अंक",
+        "5 अंक"
+      ],
+      "optionsEn": [
+        "2 marks",
+        "8 marks",
+        "10 marks",
+        "5 marks"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "पत्र अथवा आवेदन लेखन (विकल्प सहित) 5 अंक का होता है।",
+      "explanation": "पत्र अथवा आवेदन लेखन (विकल्प सहित) 5 अंक का होता है।",
+      "explanationEn": "Letter or application writing (with option) carries 5 marks.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "hin-31-t1-s2"
+    },
+    {
+      "id": "hin-ch31-mcq-4",
+      "q": "BSEB 12वीं हिंदी परीक्षा में संक्षेपण (Precis) कितने अंक का पूछा जाता है?",
+      "question": "BSEB 12वीं हिंदी परीक्षा में संक्षेपण (Precis) कितने अंक का पूछा जाता है?",
+      "questionEn": "How many marks does precis writing carry in the BSEB class 12 Hindi exam?",
+      "options": [
+        "4 अंक",
+        "1 अंक",
+        "10 अंक",
+        "12 अंक"
+      ],
+      "optionsEn": [
+        "4 marks",
+        "1 mark",
+        "10 marks",
+        "12 marks"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "संक्षेपण लेखन के लिए 4 अंक निर्धारित हैं।",
+      "explanation": "संक्षेपण लेखन के लिए 4 अंक निर्धारित हैं।",
+      "explanationEn": "4 marks are allotted for precis writing (sankshepan).",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "hin-31-t1-s3"
+    },
+    {
+      "id": "hin-ch31-mcq-5",
+      "q": "निबंध लेखन के तीन प्रमुख अंग कौन-से होते हैं?",
+      "question": "निबंध लेखन के तीन प्रमुख अंग कौन-से होते हैं?",
+      "questionEn": "What are the three main parts of an essay?",
+      "options": [
+        "केवल शीर्षक और दिनांक",
+        "प्रस्तावना, मुख्य विषय-वस्तु और उपसंहार",
+        "केवल प्रश्न और उत्तर",
+        "संबोधन और हस्ताक्षर"
+      ],
+      "optionsEn": [
+        "Only title and date",
+        "Introduction, main body and conclusion",
+        "Only questions and answers",
+        "Salutation and signature"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "प्रभावशाली निबंध प्रस्तावना (भूमिका), मध्य विस्तार (विवेचन) और उपसंहार (निष्कर्ष) में बँटा होता है।",
+      "explanation": "प्रभावशाली निबंध प्रस्तावना (भूमिका), मध्य विस्तार (विवेचन) और उपसंहार (निष्कर्ष) में बँटा होता है।",
+      "explanationEn": "An effective essay is divided into prastavana (introduction), main body and upasamhar (conclusion).",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch31-mcq-6",
+      "q": "प्रधानाचार्य को लिखा जाने वाला आवेदन पत्र किस श्रेणी के अंतर्गत आता है?",
+      "question": "प्रधानाचार्य को लिखा जाने वाला आवेदन पत्र किस श्रेणी के अंतर्गत आता है?",
+      "questionEn": "An application written to the Principal falls under which category?",
+      "options": [
+        "अनौपचारिक पत्र",
+        "व्यक्तिगत पत्र",
+        "औपचारिक पत्र",
+        "बधाई पत्र"
+      ],
+      "optionsEn": [
+        "Informal letter (anaupcharik patra)",
+        "Personal letter",
+        "Formal letter (aupcharik patra)",
+        "Congratulatory letter"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "विद्यालय, कार्यालय या अधिकारी को लिखे गए पत्र औपचारिक पत्र कहलाते हैं।",
+      "explanation": "विद्यालय, कार्यालय या अधिकारी को लिखे गए पत्र औपचारिक पत्र कहलाते हैं।",
+      "explanationEn": "Letters written to schools, offices or officials are called formal letters.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "hin-31-t1-s2"
+    },
+    {
+      "id": "hin-ch31-mcq-7",
+      "q": "मित्र या पिता को लिखा जाने वाला पत्र किस प्रकार का होता है?",
+      "question": "मित्र या पिता को लिखा जाने वाला पत्र किस प्रकार का होता है?",
+      "questionEn": "What type of letter is one written to a friend or father?",
+      "options": [
+        "औपचारिक पत्र",
+        "व्यावसायिक पत्र",
+        "सरकारी परिपत्र",
+        "अनौपचारिक पत्र"
+      ],
+      "optionsEn": [
+        "Formal letter (aupcharik patra)",
+        "Business letter",
+        "Government circular",
+        "Informal letter (anaupcharik patra)"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "सगे-संबंधियों व मित्रों को लिखे गए पत्र अनौपचारिक पत्र होते हैं।",
+      "explanation": "सगे-संबंधियों व मित्रों को लिखे गए पत्र अनौपचारिक पत्र होते हैं।",
+      "explanationEn": "Letters written to relatives and friends are informal letters.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch31-mcq-8",
+      "q": "प्रधानाचार्य को आवेदन पत्र में संबोधन के बाद क्या लिखना अनिवार्य होता है?",
+      "question": "प्रधानाचार्य को आवेदन पत्र में संबोधन के बाद क्या लिखना अनिवार्य होता है?",
+      "questionEn": "In an application to the Principal, what is compulsory to write after the addressee?",
+      "options": [
+        "विषय (संक्षिप्त उद्देश्य)",
+        "मित्र का पता",
+        "काव्य पंक्ति",
+        "लंबी भूमिका"
+      ],
+      "optionsEn": [
+        "Subject (brief purpose)",
+        "Friend's address",
+        "A line of poetry",
+        "Long introduction"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "औपचारिक पत्र में प्रेषिती के बाद स्पष्ट और संक्षिप्त ‘विषय’ लिखा जाता है।",
+      "explanation": "औपचारिक पत्र में प्रेषिती के बाद स्पष्ट और संक्षिप्त ‘विषय’ लिखा जाता है।",
+      "explanationEn": "In a formal letter, a clear and brief 'subject' line is compulsory after the addressee.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch31-mcq-9",
+      "q": "संक्षेपण लेखन में निम्नलिखित में से क्या अनिवार्य माना जाता है?",
+      "question": "संक्षेपण लेखन में निम्नलिखित में से क्या अनिवार्य माना जाता है?",
+      "questionEn": "Which of the following is considered compulsory in precis writing?",
+      "options": [
+        "उदाहरणों का विस्तार",
+        "उपयुक्त एवं संक्षिप्त शीर्षक",
+        "मुहावरों की भरमार",
+        "निजी आलोचना"
+      ],
+      "optionsEn": [
+        "Expansion of examples",
+        "A suitable and brief title",
+        "Abundance of idioms",
+        "Personal criticism"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "संक्षेपण में मुख्य विचार को समाहित करने वाला संक्षिप्त शीर्षक देना अनिवार्य होता है।",
+      "explanation": "संक्षेपण में मुख्य विचार को समाहित करने वाला संक्षिप्त शीर्षक देना अनिवार्य होता है।",
+      "explanationEn": "Giving a brief title that captures the central idea is compulsory in precis writing.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "hin-31-t1-s3"
+    },
+    {
+      "id": "hin-ch31-mcq-10",
+      "q": "यदि मूल गद्यांश में 120 शब्द हैं, तो उसका आदर्श संक्षेपण लगभग कितने शब्दों का होगा?",
+      "question": "यदि मूल गद्यांश में 120 शब्द हैं, तो उसका आदर्श संक्षेपण लगभग कितने शब्दों का होगा?",
+      "questionEn": "If the original passage has 120 words, roughly how many words should its ideal precis have?",
+      "options": [
+        "लगभग 100 शब्द",
+        "लगभग 150 शब्द",
+        "लगभग 40 शब्द",
+        "लगभग 10 शब्द"
+      ],
+      "optionsEn": [
+        "About 100 words",
+        "About 150 words",
+        "About 40 words",
+        "About 10 words"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "120 का एक-तिहाई (120 ÷ 3) = 40 शब्द आदर्श संक्षेपण लंबाई है।",
+      "explanation": "120 का एक-तिहाई (120 ÷ 3) = 40 शब्द आदर्श संक्षेपण लंबाई है।",
+      "explanationEn": "One-third of 120 (120 / 3) = 40 words is the ideal precis length.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch31-mcq-11",
+      "q": "संक्षेपण की भाषा कैसी होनी चाहिए?",
+      "question": "संक्षेपण की भाषा कैसी होनी चाहिए?",
+      "questionEn": "What should the language of a precis be like?",
+      "options": [
+        "जटिल और अधूरी",
+        "अत्यधिक काव्यात्मक",
+        "प्रथम पुरुष संवाद रूप में",
+        "सरल, स्पष्ट, स्वतःपूर्ण और अन्य पुरुष शैली में"
+      ],
+      "optionsEn": [
+        "Complex and incomplete",
+        "Overly poetic",
+        "In first-person dialogue form",
+        "Simple, clear, self-contained and in third person"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "संक्षेपण हमेशा स्पष्ट, संक्षिप्त और अन्य पुरुष (Third person) में लिखा जाता है।",
+      "explanation": "संक्षेपण हमेशा स्पष्ट, संक्षिप्त और अन्य पुरुष (Third person) में लिखा जाता है।",
+      "explanationEn": "A precis is always written clearly, concisely and in the third person.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch31-mcq-12",
+      "q": "आवेदन पत्र के अंत में छात्र स्वयं के लिए क्या लिखता है?",
+      "question": "आवेदन पत्र के अंत में छात्र स्वयं के लिए क्या लिखता है?",
+      "questionEn": "What does a student write for themself at the end of an application letter?",
+      "options": [
+        "आपका आज्ञाकारी छात्र / प्रार्थी",
+        "तुम्हारा प्रिय मित्र",
+        "सप्रेम नमस्ते",
+        "शुभाकांक्षी"
+      ],
+      "optionsEn": [
+        "Aapka agyakari chhatra / prarthi (Your obedient student)",
+        "Tumhara priya mitra (Your dear friend)",
+        "Saprem namaste (Warm greetings)",
+        "Shubhakankshi (Well-wisher)"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "प्रधानाचार्य को लिखे आवेदन पत्र के समापन में ‘आपका आज्ञाकारी छात्र/छात्रा’ लिखा जाता है।",
+      "explanation": "प्रधानाचार्य को लिखे आवेदन पत्र के समापन में ‘आपका आज्ञाकारी छात्र/छात्रा’ लिखा जाता है।",
+      "explanationEn": "At the end of an application to the Principal, 'aapka agyakari chhatra/chhatra' is written.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "hin-31-t1-s2"
+    },
+    {
+      "id": "hin-ch31-mcq-13",
+      "q": "संक्षेपण में मूल अनुच्छेद के किस भाग को हटा देना चाहिए?",
+      "question": "संक्षेपण में मूल अनुच्छेद के किस भाग को हटा देना चाहिए?",
+      "questionEn": "Which part of the original paragraph should be removed in a precis?",
+      "options": [
+        "मुख्य विचार",
+        "अनावश्यक उदाहरण, दोहराव और अलंकारिक विस्तार",
+        "शीर्षक",
+        "तार्किक क्रम"
+      ],
+      "optionsEn": [
+        "Main idea",
+        "Unnecessary examples, repetition and ornamental expansion",
+        "Title",
+        "Logical order"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "संक्षेपण में केवल केंद्रीय भाव रखा जाता है तथा पुनरावृत्ति व उदाहरण हटा दिए जाते हैं।",
+      "explanation": "संक्षेपण में केवल केंद्रीय भाव रखा जाता है तथा पुनरावृत्ति व उदाहरण हटा दिए जाते हैं।",
+      "explanationEn": "In a precis only the central idea is kept, while repetition and examples are removed.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch31-sq-1",
+      "q": "संक्षेपण करते समय किन बातों का ध्यान रखना चाहिए?",
+      "a": "1. उपयुक्त शीर्षक देना, 2. मूल का एक-तिहाई लिखना, 3. अपनी सरल भाषा का प्रयोग करना।",
+      "marks": 2,
+      "answerPoints": [
+        "1. उपयुक्त शीर्षक देना, 2. मूल का एक-तिहाई लिखना, 3. अपनी सरल भाषा का प्रयोग करना।"
+      ],
+      "questionEn": "What should be kept in mind while writing a precis (sankshepan)?",
+      "answerPointsEn": [
+        "1. Give a suitable title; 2. write one-third of the original; 3. use your own simple language."
+      ],
+      "topicId": "hin-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "hin-31-t1-s3"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch31-lq-1",
+      "q": "प्रधानाचार्य को पाँच दिनों के अवकाश हेतु आवेदन पत्र लिखें।",
+      "a": "सेवा में,\nश्रीमान प्रधानाचार्य महोदय,\n[विद्यालय का नाम],\nविषय: पाँच दिनों के अवकाश हेतु आवेदन।\nमहाशय,\nसविनय निवेदन है कि मैं कक्षा 12 का छात्र हूँ। आवश्यक कार्यवश मैं दिनांक ... से ... तक विद्यालय आने में असमर्थ हूँ। अतः मुझे 5 दिनों का अवकाश प्रदान करने की कृपा करें।\nआपका आज्ञाकारी छात्र,\n[नाम]।",
+      "marks": 5,
+      "answerPoints": [
+        "सेवा में,\nश्रीमान प्रधानाचार्य महोदय,\n[विद्यालय का नाम],\nविषय: पाँच दिनों के अवकाश हेतु आवेदन।\nमहाशय,\nसविनय निवेदन है कि मैं कक्षा 12 का छात्र हूँ। आवश्यक कार्यवश मैं दिनांक ... से ... तक विद्यालय आने में असमर्थ हूँ। अतः मुझे 5 दिनों का अवकाश प्रदान करने की कृपा करें।\nआपका आज्ञाकारी छात्र,\n[नाम]।"
+      ],
+      "questionEn": "Write an application to the Principal asking for five days' leave.",
+      "answerPointsEn": [
+        "To, the Principal, [school name]; Subject: application for five days' leave. Respectfully stated that I am a student of class 12 and am unable to attend school from date ... to ...; kindly grant me leave for five days. Yours obediently, [name]."
+      ]
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Nibandh, Patra Lekhan & Sankshepan का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>31. निबंध लेखन, पत्र/आवेदन लेखन और संक्षेपण</h2><p>निबंध (8 अंक), पत्र/आवेदन (5 अंक) और संक्षेपण (4 अंक) — बिहार बोर्ड 12वीं हिंदी के विषयनिष्ठ खंड के ये तीन लेखन-प्रश्न नियमित हैं और तीनों के प्रारूप तय हैं। यह अध्याय तीनों का प्रारूप, अंक-विभाजन और सावधानियाँ एक ही स्थान पर देता है।</p><h3>परिचय (Overview)</h3><p>बिहार बोर्ड 12वीं हिंदी के विषयनिष्ठ (Subjective) खंड के लिए निबंध (8 अंक), आवेदन/पत्र लेखन (5 अंक) और संक्षेपण (4 अंक) के प्रारूप।</p><h3>निबंध लेखन (8 अंक)</h3><p>बिहार बोर्ड 12वीं हिंदी में एक निबंध 8 अंक का पूछा जाता है। प्रभावशाली निबंध तीन अंगों में बँटा होता है — प्रस्तावना (भूमिका), मुख्य विषय-वस्तु (विवेचन) और उपसंहार (निष्कर्ष)।</p><ul><li>प्रस्तावना में विषय का संक्षिप्त परिचय दें; मुख्य भाग को 3–4 अनुच्छेदों में क्रमिक रूप से विकसित करें।</li><li>उपसंहार में मुख्य विचारों का सार और एक सकारात्मक संदेश लिखें — नया असंबंधित विषय न खोलें।</li><li>निबंध बहु-अनुच्छेदीय और विस्तृत होता है, जबकि अनुच्छेद एक ही केंद्रीय विचार का संक्षिप्त लेखन है — इस अंतर पर एक प्रश्न बनता है।</li></ul><h3>पत्र/आवेदन लेखन (5 अंक)</h3><p>पत्र या आवेदन लेखन 5 अंक का होता है और दो श्रेणियों में बाँटा जाता है — औपचारिक (प्रधानाचार्य, संपादक, अधिकारी) तथा अनौपचारिक (मित्र, पिता, बड़े)।</p><ul><li>औपचारिक आवेदन का प्रारूप: सेवा में → प्राप्तकर्ता → विद्यालय का नाम → विषय → संबोधन (महाशय) → सविनय निवेदन → समापन में ‘आपका आज्ञाकारी छात्र’, नाम, कक्षा, दिनांक।</li><li>‘विषय’ औपचारिक पत्र में अनिवार्य है; अधोलेख (भवदीय/आपका आज्ञाकारी छात्र) पत्र के समापन में आता है।</li><li>अनौपचारिक पत्र में बड़ों के लिए ‘सादर चरण स्पर्श/सादर प्रणाम’ और मित्र के लिए ‘तुम्हारा प्रिय मित्र’ जैसे अभिवादन होते हैं।</li></ul><h3>संक्षेपण (4 अंक)</h3><p>संक्षेपण 4 अंक का होता है; मूल गद्यांश का लगभग एक-तिहाई (1/3) भाग, अपने शब्दों में, सरल-स्पष्ट भाषा में लिखा जाता है।</p><ul><li>उपयुक्त और संक्षिप्त शीर्षक देना अनिवार्य है।</li><li>अनावश्यक उदाहरण, दोहराव और अलंकारिक विस्तार हटा दें; मुख्य विचार और तार्किक क्रम बनाए रखें।</li><li>भाषा अन्य पुरुष (Third person) में रखें और संक्षेपण को स्वतःपूर्ण बनाएँ।</li><li>गणना की तरकीब: 120 शब्द → लगभग 40 शब्द; 150 शब्द → लगभग 50 शब्द।</li></ul><h3>अंक-विभाजन और तैयारी</h3><ul><li>तीनों लेखन-खंडों के अंक क्रम में याद रखें — निबंध 8, पत्र/आवेदन 5, संक्षेपण 4।</li><li>निबंध के लिए सामाजिक/शैक्षिक विषयों (बेटी बचाओ-बेटी पढ़ाओ, शिक्षा का महत्व, विज्ञान: वरदान या अभिशाप जैसे) पर रूपरेखा तैयार करें।</li><li>आवेदन के लिए अवकाश, शुल्क-माफी, छात्रवृत्ति और पुस्तकालय-पुस्तकों जैसे प्रारूपों का अभ्यास करें — प्रत्येक में केवल ‘विषय’ और मुख्य-विवरण बदलता है।</li><li>संक्षेपण का अभ्यास समाचार-पत्र के अनुच्छेदों से करें — शब्द-गणना और शीर्षक दोनों की आदत डालें।</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>बिहार बोर्ड 12वीं हिंदी के विषयनिष्ठ (Subjective) खंड के लिए निबंध (8 अंक), आवेदन/पत्र लेखन (5 अंक) और संक्षेपण (4 अंक) के प्रारूप।</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>बिहार बोर्ड 12वीं हिंदी के विषयनिष्ठ (Subjective) खंड के लिए निबंध (8 अंक), आवेदन/पत्र लेखन (5 अंक) और संक्षेपण (4 अंक) के प्रारूप।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>31. निबंध लेखन, पत्र/आवेदन लेखन और संक्षेपण</td></tr><tr><td>खंड</td><td>हिंदी व्याकरण एवं रचना</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>1. उपयुक्त शीर्षक देना, 2. मूल का एक-तिहाई लिखना, 3. अपनी सरल भाषा का प्रयोग करना।</li><li>सेवा में,\nश्रीमान प्रधानाचार्य महोदय,\n[विद्यालय का नाम],\nविषय: पाँच दिनों के अवकाश हेतु आवेदन।\nमहाशय,\nसविनय निवेदन है कि मैं कक्षा 12 का छात्र हूँ। आवश्यक कार्यवश मैं दिनांक ... से ... तक विद्यालय आने में असमर्थ हूँ। अतः मुझे 5 दिनों का अवकाश प्रदान करने की कृपा करें।\nआपका आज्ञाकारी छात्र,\n[नाम]।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>संक्षेपण — मूल गद्यांश का संक्षिप्त रूप</li><li>प्रस्तावना — निबंध का भूमिका-अंग</li><li>उपसंहार — निबंध का निष्कर्ष-अंग</li><li>अधोलेख — पत्र के अंत में लिखा जाने वाला समापन-शब्द</li><li>प्रेषक — पत्र भेजने वाला</li><li>प्राप्तकर्ता — पत्र पाने वाला</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>प्रधानाचार्य को अवकाश या शुल्क-माफी हेतु आवेदन-पत्र लिखें — LQ रूप में लगभग निश्चित।</li><li>संक्षेपण की विधि और सावधानियाँ लिखें।</li><li>निबंध के तीन अंग उदाहरण सहित समझाएँ।</li><li>औपचारिक और अनौपचारिक पत्र में अंतर लिखें।</li><li>120 शब्दों के मूल गद्यांश का संक्षेपण करने का अभ्यास करें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>अंक-क्रम याद रखें: निबंध 8, पत्र/आवेदन 5, संक्षेपण 4 — किसी भी क्रम में पूछा जा सकता है।</li><li>संक्षेपण मूल का एक-तिहाई (1/3) होता है — आधा या चौथाई नहीं; 120 शब्दों का उत्तर लगभग 40 शब्द।</li><li>औपचारिक आवेदन में ‘विषय’ अनिवार्य है; ‘आपका आज्ञाकारी छात्र’ समापन में लिखा जाता है, प्रारंभ में नहीं।</li><li>अनौपचारिक पत्र में मित्र के लिए ‘तुम्हारा प्रिय मित्र’ और बड़ों के लिए ‘सादर चरण स्पर्श’ — दोनों को न बदलें।</li><li>बिहार बोर्ड 12वीं हिंदी के विषयनिष्ठ (Subjective) खंड के लिए निबंध (8 अंक), आवेदन/पत्र लेखन (5 अंक) और संक्षेपण (4 अंक) के प्रारूप।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>तीनों प्रारूप (निबंध, आवेदन, संक्षेपण) मिलाकर 17 अंक के लेखन-खंड का आधार यही अध्याय है। आवेदन का एक मास्टर-प्रारूप रटें और उसी में विषय-पंक्ति बदलकर सभी संस्करण लिखने का अभ्यास करें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में परिभाषा या नियम लिखें; (2) भेदों की सूची उसी क्रम में दें जिस क्रम में तालिका में है — हर भेद के साथ एक उदाहरण अनिवार्य है; (3) अंत में एक व्यावहारिक निष्कर्ष लिखें। परिभाषा और उदाहरण के अभाव में अंक काटे जाते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Nibandh, Patra Lekhan &amp; Sankshepan का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Nibandh, Patra Lekhan &amp; Sankshepan</h2><p>Essay (8 marks), letter/application (5 marks) and precis (4 marks) - these three writing questions of the subjective section of BSEB class 12 Hindi are regular, and the format of all three is fixed. This chapter gives the format, marks distribution and cautions of all three in one place.</p><h3>Introduction (Overview)</h3><p>Formats of essay (8 marks), application/letter writing (5 marks) and precis (4 marks) for the subjective section of BSEB class 12 Hindi.</p><h3>Essay writing (8 marks)</h3><p>In BSEB class 12 Hindi one essay of 8 marks is asked. An effective essay is divided into three parts - prastavana (introduction), vishay-vastu (main body) and upasamhar (conclusion).</p><ul><li>Give a brief introduction of the topic in the introduction; develop the main body in 3-4 paragraphs in order.</li><li>In the conclusion write the summary of the main ideas and a positive message - do not open a new unrelated topic.</li><li>An essay is multi-paragraph and detailed, while a paragraph is a concise writing on one central idea - a question is formed on this difference.</li></ul><h3>Letter and application writing (5 marks)</h3><p>Letter or application writing carries 5 marks and is divided into two categories - formal (Principal, editor, officer) and informal (friend, father, elders).</p><ul><li>Format of a formal application: Seva mein (to) - addressee - school's name - subject - salutation (mahashay) - respectful submission - closing with 'aapka agyakari chhatra' (your obedient student), name, class, date.</li><li>The subject line is compulsory in a formal letter; the adholekh (closing word: bhavadiya/aapka agyakari chhatra) comes at the end of the letter.</li><li>In an informal letter elders get 'sadar charan sparsh/sadar pranam' (respectful salutation) and a friend gets 'tumhara priya mitra' (your dear friend).</li></ul><h3>Precis writing (4 marks)</h3><p>Precis carries 4 marks; about one-third (1/3) of the original passage is written in one's own words in simple, clear language.</p><ul><li>Giving a suitable and brief title is compulsory.</li><li>Remove unnecessary examples, repetition and ornamental expansion; keep the main idea and logical order.</li><li>Keep the language in the third person and make the precis self-contained.</li><li>Trick of counting: 120 words - about 40 words; 150 words - about 50 words.</li></ul><h3>Marks distribution and preparation</h3><ul><li>Remember the marks of the three writing sections in order - essay 8, letter/application 5, precis 4.</li><li>For the essay prepare outlines on social/educational topics (beti bachao-beti padhao, the importance of education, science: blessing or curse and the like).</li><li>For the application practise formats like leave, fee-waiver, scholarship and library books - in each only the subject line and the main detail change.</li><li>Practise precis on newspaper paragraphs - form the habit of both word-count and title.</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Sankshepan - the concise form of the original passage</li><li>Prastavana - the introductory part of an essay</li><li>Upasamhar - the concluding part of an essay</li><li>Adholekh - the closing word written at the end of a letter</li><li>Preshak - the sender of the letter</li><li>Praptakarta - the receiver of the letter</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>Write an application to the Principal for leave or fee-waiver - almost certain as an LQ.</li><li>Write the method and cautions of precis.</li><li>Explain the three parts of an essay with examples.</li><li>Write the difference between formal and informal letters.</li><li>Practise making a precis of a 120-word passage.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>Remember the marks order: essay 8, letter/application 5, precis 4 - it can be asked in any order.</li><li>A precis is one-third (1/3) of the original - not half or one-fourth; the answer to 120 words is about 40 words.</li><li>In a formal application the subject is compulsory; 'your obedient student' is written at the close, not at the start.</li><li>In an informal letter a friend gets 'tumhara priya mitra' and elders 'sadar charan sparsh' - do not swap the two.</li></ul><h3>Exam Writing Expansion</h3><p>This chapter is the base of the combined 17-mark writing section (essay 8 + letter 5 + precis 4). Memorise one master format of the application and practise all its versions by changing only the subject line.</p><p>Answer-writing method: (1) write the definition or rule in the first line; (2) give the list of types in the same order as the table - one example with each type is compulsory; (3) end with a practical conclusion. Marks are cut in the absence of definition and examples.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Nibandh, Patra Lekhan &amp; Sankshepan का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — This chapter is the base of the combined 17-mark writing section (essay 8 + letter 5 + precis 4). Memorise one master format of the application and practise all its versions by changing only the subject line.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-31-t1",
+      "code": "31.1",
+      "titleHi": "31. निबंध लेखन, पत्र/आवेदन लेखन और संक्षेपण — मुख्य अवधारणाएँ",
+      "titleEn": "Nibandh, Patra Lekhan & Sankshepan — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-31-t1-s1",
+          "code": "31.1.1",
+          "titleHi": "निबंध लेखन",
+          "titleEn": "Essay writing"
+        },
+        {
+          "id": "hin-31-t1-s2",
+          "code": "31.1.2",
+          "titleHi": "पत्र/आवेदन लेखन",
+          "titleEn": "Letter and application writing"
+        },
+        {
+          "id": "hin-31-t1-s3",
+          "code": "31.1.3",
+          "titleHi": "संक्षेपण",
+          "titleEn": "Precis writing"
+        },
+        {
+          "id": "hin-31-t1-s4",
+          "code": "31.1.4",
+          "titleHi": "अंक-विभाजन",
+          "titleEn": "Marks distribution"
+        }
+      ]
+    },
+    {
+      "id": "hin-31-t2",
+      "code": "31.2",
+      "titleHi": "31. निबंध लेखन, पत्र/आवेदन लेखन और संक्षेपण — प्रमुख तथ्य",
+      "titleEn": "Nibandh, Patra Lekhan & Sankshepan — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-31-t2-s1",
+          "code": "31.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-31-t2-s2",
+          "code": "31.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-31-t2-s3",
+          "code": "31.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-31-t2-s4",
+          "code": "31.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

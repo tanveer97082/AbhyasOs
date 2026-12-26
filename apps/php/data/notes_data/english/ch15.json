@@ -1,0 +1,551 @@
+{
+  "id": 15,
+  "unitId": "eng-u2",
+  "unitLabel": "Poetry (Rainbow Part II)",
+  "titleHindi": "15. Ode to Autumn (शरद ऋतु को समर्पित गीत) — John Keats",
+  "titleEnglish": "Ode to Autumn — John Keats",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "John Keats’s \"Ode to Autumn\" is a rich sensory celebration of the autumn season—its ripeness, harvest, warmth, and music—personifying Autumn as a peaceful harvester.",
+  "keyPointGroups": [
+    {
+      "heading": "Poet & Three Stanzas",
+      "points": [
+        "Poet: John Keats (1795–1821), great Romantic poet.",
+        "Stanza 1: Ripeness & abundance (fruits, apples, gourds, hazel shells).",
+        "Stanza 2: Autumn personified as a reaper, gleaner, and cider-presser.",
+        "Stanza 3: Music of Autumn (gnats, lambs, hedge-crickets, red-breast, swallows)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Ode",
+      "def": "A lyrical poem of formal address celebrating a person, season, or idea."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Stanza",
+      "Focus"
+    ],
+    "rows": [
+      [
+        "Stanza 1",
+        "Fruits and ripeness"
+      ],
+      [
+        "Stanza 2",
+        "Harvesting activities"
+      ],
+      [
+        "Stanza 3",
+        "Sounds and music of autumn"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "John Keats is a Romantic poet.",
+    "Autumn is called the \"close bosom-friend of the maturing sun\"."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch15-mcq-1",
+      "q": "\"Ode to Autumn\" is written by:",
+      "options": [
+        "John Keats",
+        "John Donne",
+        "W. H. Auden",
+        "D. H. Lawrence"
+      ],
+      "ans": 0,
+      "exp": "John Keats wrote Ode to Autumn.",
+      "explanation": "John Keats wrote Ode to Autumn.",
+      "question": "\"Ode to Autumn\" is written by:",
+      "correctIndex": 0,
+      "questionEn": "\"Ode to Autumn\" is written by:",
+      "optionsEn": [
+        "John Keats",
+        "John Donne",
+        "W. H. Auden",
+        "D. H. Lawrence"
+      ],
+      "explanationEn": "John Keats wrote Ode to Autumn.",
+      "questionType": "mcq",
+      "topicId": "eng-15-t1",
+      "topicCode": "15.1",
+      "subTopicId": "eng-15-t1-s1"
+    },
+    {
+      "id": "eng-ch15-mcq-2",
+      "q": "Autumn is a close bosom-friend of the maturing:",
+      "options": [
+        "moon",
+        "sun",
+        "wind",
+        "rain"
+      ],
+      "ans": 1,
+      "exp": "Close bosom-friend of the maturing sun.",
+      "explanation": "Close bosom-friend of the maturing sun.",
+      "question": "Autumn is a close bosom-friend of the maturing:",
+      "correctIndex": 1,
+      "questionEn": "Autumn is a close bosom-friend of the maturing:",
+      "optionsEn": [
+        "moon",
+        "sun",
+        "wind",
+        "rain"
+      ],
+      "explanationEn": "Close bosom-friend of the maturing sun.",
+      "questionType": "mcq",
+      "topicId": "eng-15-t2",
+      "topicCode": "15.2",
+      "subTopicId": "eng-15-t2-s2"
+    },
+    {
+      "id": "eng-ch15-mcq-3",
+      "q": "John Keats (1795-1821) was a great ___ poet.",
+      "question": "John Keats (1795-1821) was a great ___ poet.",
+      "options": [
+        "Metaphysical",
+        "War",
+        "Modernist",
+        "Romantic"
+      ],
+      "optionsEn": [
+        "Metaphysical",
+        "War",
+        "Modernist",
+        "Romantic"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "John Keats (1795-1821) was a great Romantic poet.",
+      "explanation": "John Keats (1795-1821) was a great Romantic poet.",
+      "explanationEn": "John Keats (1795-1821) was a great Romantic poet.",
+      "questionEn": "John Keats (1795-1821) was a great ___ poet.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-15-t1",
+      "topicCode": "15.1",
+      "subTopicId": "eng-15-t1-s1"
+    },
+    {
+      "id": "eng-ch15-mcq-4",
+      "q": "An 'ode' is a lyrical poem of formal address celebrating a person, season or:",
+      "question": "An 'ode' is a lyrical poem of formal address celebrating a person, season or:",
+      "options": [
+        "idea",
+        "machine",
+        "battlefield",
+        "market"
+      ],
+      "optionsEn": [
+        "idea",
+        "machine",
+        "battlefield",
+        "market"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "An ode is a lyrical poem of formal address celebrating a person, season or idea.",
+      "explanation": "An ode is a lyrical poem of formal address celebrating a person, season or idea.",
+      "explanationEn": "An ode is a lyrical poem of formal address celebrating a person, season or idea.",
+      "questionEn": "An 'ode' is a lyrical poem of formal address celebrating a person, season or:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-15-t2",
+      "topicCode": "15.2",
+      "subTopicId": "eng-15-t2-s1"
+    },
+    {
+      "id": "eng-ch15-mcq-5",
+      "q": "Stanza 1 of \"Ode to Autumn\" focuses on:",
+      "question": "Stanza 1 of \"Ode to Autumn\" focuses on:",
+      "options": [
+        "sounds and music",
+        "fruits and ripeness",
+        "harvesting tools only",
+        "gnats and lambs"
+      ],
+      "optionsEn": [
+        "sounds and music",
+        "fruits and ripeness",
+        "harvesting tools only",
+        "gnats and lambs"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Stanza 1 focuses on fruits and ripeness — apples, gourds, hazel shells.",
+      "explanation": "Stanza 1 focuses on fruits and ripeness — apples, gourds, hazel shells.",
+      "explanationEn": "Stanza 1 focuses on fruits and ripeness — apples, gourds, hazel shells.",
+      "questionEn": "Stanza 1 of \"Ode to Autumn\" focuses on:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-15-t1",
+      "topicCode": "15.1",
+      "subTopicId": "eng-15-t1-s4"
+    },
+    {
+      "id": "eng-ch15-mcq-6",
+      "q": "In stanza 2, Autumn is personified as a reaper, gleaner and:",
+      "question": "In stanza 2, Autumn is personified as a reaper, gleaner and:",
+      "options": [
+        "sailor",
+        "shepherd only",
+        "cider-presser",
+        "teacher"
+      ],
+      "optionsEn": [
+        "sailor",
+        "shepherd only",
+        "cider-presser",
+        "teacher"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Autumn is personified as a reaper, gleaner and cider-presser in stanza 2.",
+      "explanation": "Autumn is personified as a reaper, gleaner and cider-presser in stanza 2.",
+      "explanationEn": "Autumn is personified as a reaper, gleaner and cider-presser in stanza 2.",
+      "questionEn": "In stanza 2, Autumn is personified as a reaper, gleaner and:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-15-t1",
+      "topicCode": "15.1",
+      "subTopicId": "eng-15-t1-s3"
+    },
+    {
+      "id": "eng-ch15-mcq-7",
+      "q": "Stanza 3 focuses on the:",
+      "question": "Stanza 3 focuses on the:",
+      "options": [
+        "ripening of apples",
+        "harvest floor",
+        "maturing sun only",
+        "sounds and music of autumn"
+      ],
+      "optionsEn": [
+        "ripening of apples",
+        "harvest floor",
+        "maturing sun only",
+        "sounds and music of autumn"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Stanza 3 praises the sounds and music of autumn.",
+      "explanation": "Stanza 3 praises the sounds and music of autumn.",
+      "explanationEn": "Stanza 3 praises the sounds and music of autumn.",
+      "questionEn": "Stanza 3 focuses on the:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-15-t1",
+      "topicCode": "15.1",
+      "subTopicId": "eng-15-t1-s4"
+    },
+    {
+      "id": "eng-ch15-mcq-8",
+      "q": "Which group belongs to the music of autumn in stanza 3?",
+      "question": "Which group belongs to the music of autumn in stanza 3?",
+      "options": [
+        "gnats, lambs, hedge-crickets, red-breast and swallows",
+        "apples, gourds and hazel shells",
+        "reaper, gleaner and presser",
+        "sun, moon and wind"
+      ],
+      "optionsEn": [
+        "gnats, lambs, hedge-crickets, red-breast and swallows",
+        "apples, gourds and hazel shells",
+        "reaper, gleaner and presser",
+        "sun, moon and wind"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Gnats, lambs, hedge-crickets, the red-breast and swallows make autumn's music.",
+      "explanation": "Gnats, lambs, hedge-crickets, the red-breast and swallows make autumn's music.",
+      "explanationEn": "Gnats, lambs, hedge-crickets, the red-breast and swallows make autumn's music.",
+      "questionEn": "Which group belongs to the music of autumn in stanza 3?",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-15-t1",
+      "topicCode": "15.1",
+      "subTopicId": "eng-15-t1-s4"
+    },
+    {
+      "id": "eng-ch15-mcq-9",
+      "q": "Keats personifies Autumn as a peaceful:",
+      "question": "Keats personifies Autumn as a peaceful:",
+      "options": [
+        "warrior",
+        "harvester",
+        "king",
+        "sailor"
+      ],
+      "optionsEn": [
+        "warrior",
+        "harvester",
+        "king",
+        "sailor"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Keats personifies Autumn as a peaceful harvester.",
+      "explanation": "Keats personifies Autumn as a peaceful harvester.",
+      "explanationEn": "Keats personifies Autumn as a peaceful harvester.",
+      "questionEn": "Keats personifies Autumn as a peaceful:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-15-t1",
+      "topicCode": "15.1",
+      "subTopicId": "eng-15-t1-s1"
+    },
+    {
+      "id": "eng-ch15-mcq-10",
+      "q": "In stanza 2, Autumn is shown as a carefree farmer sitting on a ___ floor.",
+      "question": "In stanza 2, Autumn is shown as a carefree farmer sitting on a ___ floor.",
+      "options": [
+        "market",
+        "ship",
+        "granary",
+        "school"
+      ],
+      "optionsEn": [
+        "market",
+        "ship",
+        "granary",
+        "school"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Autumn sits carefree on a granary floor in stanza 2.",
+      "explanation": "Autumn sits carefree on a granary floor in stanza 2.",
+      "explanationEn": "Autumn sits carefree on a granary floor in stanza 2.",
+      "questionEn": "In stanza 2, Autumn is shown as a carefree farmer sitting on a ___ floor.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-15-t1",
+      "topicCode": "15.1",
+      "subTopicId": "eng-15-t1-s4"
+    },
+    {
+      "id": "eng-ch15-mcq-11",
+      "q": "Autumn is also shown sleeping on a ___ furrow.",
+      "question": "Autumn is also shown sleeping on a ___ furrow.",
+      "options": [
+        "burning",
+        "golden",
+        "empty",
+        "half-reaped"
+      ],
+      "optionsEn": [
+        "burning",
+        "golden",
+        "empty",
+        "half-reaped"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Autumn sleeps on a half-reaped furrow in stanza 2.",
+      "explanation": "Autumn sleeps on a half-reaped furrow in stanza 2.",
+      "explanationEn": "Autumn sleeps on a half-reaped furrow in stanza 2.",
+      "questionEn": "Autumn is also shown sleeping on a ___ furrow.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-15-t2",
+      "topicCode": "15.2",
+      "subTopicId": "eng-15-t2-s3"
+    },
+    {
+      "id": "eng-ch15-mcq-12",
+      "q": "Autumn is shown watching a ___ at work in stanza 2.",
+      "question": "Autumn is shown watching a ___ at work in stanza 2.",
+      "options": [
+        "cider-press",
+        "plough",
+        "ship",
+        "loom only"
+      ],
+      "optionsEn": [
+        "cider-press",
+        "plough",
+        "ship",
+        "loom only"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Autumn watches a cider-press in stanza 2.",
+      "explanation": "Autumn watches a cider-press in stanza 2.",
+      "explanationEn": "Autumn watches a cider-press in stanza 2.",
+      "questionEn": "Autumn is shown watching a ___ at work in stanza 2.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-15-t1",
+      "topicCode": "15.1",
+      "subTopicId": "eng-15-t1-s4"
+    },
+    {
+      "id": "eng-ch15-mcq-13",
+      "q": "The poem is a rich sensory celebration of autumn's ripeness, harvest, warmth and:",
+      "question": "The poem is a rich sensory celebration of autumn's ripeness, harvest, warmth and:",
+      "options": [
+        "war",
+        "music",
+        "travel",
+        "trade"
+      ],
+      "optionsEn": [
+        "war",
+        "music",
+        "travel",
+        "trade"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "It celebrates ripeness, harvest, warmth and music through rich sensory detail.",
+      "explanation": "It celebrates ripeness, harvest, warmth and music through rich sensory detail.",
+      "explanationEn": "It celebrates ripeness, harvest, warmth and music through rich sensory detail.",
+      "questionEn": "The poem is a rich sensory celebration of autumn's ripeness, harvest, warmth and:",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-15-t1",
+      "topicCode": "15.1",
+      "subTopicId": "eng-15-t1-s4"
+    },
+    {
+      "id": "eng-ch15-mcq-14",
+      "q": "The table pairs stanza 2 with:",
+      "question": "The table pairs stanza 2 with:",
+      "options": [
+        "fruits and ripeness",
+        "sounds and music",
+        "harvesting activities",
+        "the maturing sun only"
+      ],
+      "optionsEn": [
+        "fruits and ripeness",
+        "sounds and music",
+        "harvesting activities",
+        "the maturing sun only"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Stanza 2 — harvesting activities, per the table.",
+      "explanation": "Stanza 2 — harvesting activities, per the table.",
+      "explanationEn": "Stanza 2 — harvesting activities, per the table.",
+      "questionEn": "The table pairs stanza 2 with:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-15-t1",
+      "topicCode": "15.1",
+      "subTopicId": "eng-15-t1-s2"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch15-sq-1",
+      "q": "How does Keats personify Autumn in the second stanza?",
+      "a": "He personifies Autumn as a carefree farmer/harvester sitting on a granary floor, sleeping on a half-reaped furrow, or watching a cider-press.",
+      "marks": 2,
+      "answerPoints": [
+        "He personifies Autumn as a carefree farmer/harvester sitting on a granary floor, sleeping on a half-reaped furrow, or watching a cider-press."
+      ],
+      "questionEn": "How does Keats personify Autumn in the second stanza?",
+      "answerPointsEn": [
+        "He personifies Autumn as a carefree farmer/harvester sitting on a granary floor, sleeping on a half-reaped furrow, or watching a cider-press."
+      ],
+      "topicId": "eng-15-t1",
+      "topicCode": "15.1",
+      "subTopicId": "eng-15-t1-s4"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch15-lq-1",
+      "q": "Summarize \"Ode to Autumn\" by John Keats.",
+      "a": "Keats celebrates autumn in three vivid stanzas: first describing the ripening of fruits with the sun, second personifying autumn as a harvester resting amidst abundance, and third praising autumn’s own gentle evening music.",
+      "marks": 5,
+      "answerPoints": [
+        "Keats celebrates autumn in three vivid stanzas: first describing the ripening of fruits with the sun, second personifying autumn as a harvester resting amidst abundance, and third praising autumn’s own gentle evening music."
+      ],
+      "questionEn": "Summarize \"Ode to Autumn\" by John Keats.",
+      "answerPointsEn": [
+        "Keats celebrates autumn in three vivid stanzas: first describing the ripening of fruits with the sun, second personifying autumn as a harvester resting amidst abundance, and third praising autumn’s own gentle evening music."
+      ],
+      "topicId": "eng-15-t1",
+      "topicCode": "15.1",
+      "subTopicId": "eng-15-t1-s1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Summary of Ode to Autumn"
+  ],
+  "fullNotesHtml": "<h2>15. Ode to Autumn (शरद ऋतु को समर्पित गीत) — John Keats</h2><p>“Ode to Autumn” John Keats की संवेदनात्मक समृद्धि से भरी कविता है — ऋतु की परिपक्वता, कटाई, गर्माहट और संगीत का उत्सव। Autumn को यहाँ शांत कटाई-कर्ता (peaceful harvester) के रूप में व्यक्त किया गया है; तीन छंदों में कविता क्रमशः ripeness, harvesting और music को चित्रित करती है।</p><h3>कवि परिचय</h3><p>John Keats (1795–1821) महान Romantic कवि थे। Ode एक गीतिक कविता है — किसी व्यक्ति, ऋतु या विचार के औपचारिक संबोधन की गीतिक रचना। Keats Autumn को “the maturing sun का close bosom-friend” कहते हैं: सूर्य के साथ परिपक्वता का साथी। इस कविता की शक्ति sensory detail में है — फल, कटाई और ध्वनियों का क्रमबद्ध चित्रण।</p><h3>केंद्रीय भाव</h3><p>केंद्रीय भाव ऋतु का उत्सव है, शोक नहीं। Autumn सूर्य के साथ फलों को पकाता हैखेतों में कटाई-कर्ता के रूप में विश्राम करता है, और शाम को अपने स्वयं के मधुर संगीत से भर देता है। तीनों छंद एक ही लय में बँधे हैं: जो पकता है (stanza 1), जो काटा-इकट्ठा होता है (stanza 2), और जो सुनाई देता है (stanza 3)। इस प्रकार परिपक्वता, श्रम और संगीत — तीनों मिलकर ऋतु का पूर्ण चित्र बनाते हैं। स्वर शांत और समृद्ध है; ऋतु का व्यक्तित्व farmer-harvester का है।</p><h3>कविता का सारांश — चरणबद्ध ढंग से</h3><p>प्रथम छंद ripeness और abundance का है: फल, सेब, लौकियाँ (gourds) और hazel shells — सब परिपक्वता में भरे हैं। Autumn सूर्य का close bosom-friend है, अर्थात् पकाने वाला साथी। इस छंद का केंद्र स्वाद और दृष्टि है — भरे हुए बगीचे और खेत। उत्तर में ripeness शब्द के साथ तालिका के उदाहरण (fruits, apples, gourds, hazel shells) अवश्य लिखिए।</p><p>द्वितीय छंद harvesting activities का है, जहाँ Autumn reaper, gleaner और cider-presser के रूप में व्यक्त होता है। वह granary floor पर बैठा carefree farmer है, या half-reaped furrow पर सोता है, या cider-press को देखता है। यह personification कविता का केंद्र है: ऋतु मनुष्य बनकर श्रम, विश्राम और पर्यवेक्षण — तीनों भूमिकाओं में आती है। SQ के लिए यही तीन भूमिकाएँ क्रम से लिखिए।</p><p>तृतीय छंद sounds and music of autumn का है: gnats, lambs, hedge-crickets, red-breast (robin) और swallows। यहाँ दृष्टि श्रवण में बदल जाती है — शाम का मधुर संगीत ऋतु का अपना गीत है। LQ-सारांश का क्रम तालिका से ही याद रखिए: Stanza 1 fruits-ripeness, Stanza 2 harvesting activities, Stanza 3 sounds-music। निष्कर्ष: Keats Autumn को व्यक्ति बनाकर उसकी समृद्धि को जीवंत कर देता है।</p><h3>मुख्य बिंदु</h3><h3>Poet &amp; Three Stanzas</h3><ul><li>Poet: John Keats (1795–1821), great Romantic poet.</li><li>Stanza 1: Ripeness &amp; abundance (fruits, apples, gourds, hazel shells).</li><li>Stanza 2: Autumn personified as a reaper, gleaner, and cider-presser.</li><li>Stanza 3: Music of Autumn (gnats, lambs, hedge-crickets, red-breast, swallows).</li></ul><h3>कठिन शब्द और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>Ode</strong></td><td>A lyrical poem of formal address celebrating a person, season, or idea.</td></tr></table><h3>साहित्यिक उपकरण</h3><table><tr><th>उपकरण / Device</th><th>प्रमाण / Evidence</th></tr><tr><td><strong>मानवीकरण (Personification)</strong></td><td>दूसरे छंद में Autumn reaper, gleaner, cider-presser — ऋतु मानव-भूमिकाओं में।</td></tr><tr><td><strong>रूपक-विशेषण (Metaphor) — bosom-friend</strong></td><td>Autumn सूर्य का ‘close bosom-friend of the maturing sun’ — परिपक्वता का साथी-रूपक।</td></tr><tr><td><strong>संवेदनात्मक चित्रण (Sensory Imagery)</strong></td><td>फल-सेब-लौकी (दृष्टि/स्वाद), कटाई-श्रम, और शाम की ध्वनियाँ — तीनों इंद्रियाँ सक्रिय।</td></tr><tr><td><strong>गीत-रूप (Ode)</strong></td><td>व्यक्ति/ऋतु/विचार के औपचारिक संबोधन की गीतिक कविता — परिभाषा में स्पष्ट।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Stanza</th><th>Focus</th></tr><tr><td>Stanza 1</td><td>Fruits and ripeness</td></tr><tr><td>Stanza 2</td><td>Harvesting activities</td></tr><tr><td>Stanza 3</td><td>Sounds and music of autumn</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>John Keats is a Romantic poet.</li><li>Autumn is called the &quot;close bosom-friend of the maturing sun&quot;.</li><li>ट्रैप: छंद-क्रम स्थिर रखिए — 1 ripeness/fruits, 2 harvesting/personification, 3 sounds/music; क्रम बदलना सबसे बड़ी भूल है।</li><li>ट्रैप: stanza 2 की भूमिकाएँ reaper-gleaner-cider-presser हैं; beans या sailors नहीं।</li><li>ट्रैप: granary floor पर बैठना, half-reaped furrow पर सोना और cider-press देखना — तीनों अलग चित्र हैं।</li><li>ट्रैप: stanza 3 के संगीत-पक्षी/जीव gnats, lambs, hedge-crickets, red-breast, swallows हैं — apples सूची का भाग नहीं।</li><li>ट्रैप: Keats Romantic कवि (1795–1821) हैं; ‘close bosom-friend of the maturing sun’ में sun शब्द अवश्य लिखिए।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>प्रश्न-लेखन विस्तार: stanza-wise सारांश (LQ, 5 अंक) के लिए तालिका ही रूपरेखा है — प्रत्येक छंद को एक अनुच्छेद, प्रत्येक अनुच्छेद में केंद्र-शब्द (ripeness / harvesting / music) और दो प्रमाण-उदाहरण। SQ “second stanza में personification कैसे है?” के लिए तीन भूमिकाएँ (reaper, gleaner, cider-presser) और तीन चित्र (granary, furrow, press) — छह बिंदु, तीन पंक्तियों में लिखे जा सकते हैं।</p><p>संदर्भ-प्रश्नों में sensory शब्दों को पहचानिए: पहला छंद दृष्टि-स्वाद, तीसरा छंद श्रवण। MCQ में stanza-number देखते ही table row मन में दोहराइए — अधिकांश भ्रमित विकल्प सही उदाहरण को गलत छंद में रखकर बनाए जाते हैं। साथ ही ‘close bosom-friend’ के साथ maturing sun जोड़ना न भूलिए।</p><p>त्वरित स्मरण: Keats Romantic, Ode-परिभाषा, छंद 1 फल-परिपक्वता (apples-gourds-hazel), छंद 2 reaper-gleaner-cider-presser (granary-furrow-press), छंद 3 gnats-lambs-crickets-red-breast-swallows का संगीत, bosom-friend of maturing sun।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Summary of Ode to Autumn</li></ul><p>संभाव्य प्रश्न-2027: सारांश (LQ), stanza 2 का मानवीकरण (SQ), छंद-क्रम तालिका, Ode परिभाषा। तैयारी क्रम: तालिका-क्रम → छंद 2 की भूमिकाएँ → छंद 3 के जीव।</p>",
+  "fullNotesHtmlEn": "<h2>Ode to Autumn — John Keats</h2><p>&quot;Ode to Autumn&quot; is John Keats's poem rich in sensory celebration — the season's ripeness, harvest, warmth and music. Autumn is personified here as a peaceful harvester; in three stanzas the poem pictures ripeness, harvesting and music in turn.</p><h3>Poet Introduction</h3><p>John Keats (1795-1821) was a great Romantic poet. An ode is a lyrical poem of formal address celebrating a person, season or idea. Keats calls Autumn the &quot;close bosom-friend of the maturing sun&quot;: a companion in ripening with the sun. The poem's strength lies in sensory detail — the ordered picturing of fruit, harvest and sounds.</p><h3>Central Idea</h3><p>The central feeling is celebration of the season, not mourning. Autumn ripens fruit with the sun, rests in the fields as a harvester, and fills the evening with its own gentle music. The three stanzas bind in one rhythm: what ripens (stanza 1), what is reaped and gathered (stanza 2), and what is heard (stanza 3). Thus ripeness, labour and music together make the season's complete picture. The tone is calm and abundant; the season's personality is that of a farmer-harvester.</p><h3>Summary of the Poem — Movement by Movement</h3><p>The first stanza is of ripeness and abundance: fruits, apples, gourds and hazel shells — all filled with ripeness. Autumn is the close bosom-friend of the maturing sun, the companion that ripens. This stanza's centre is taste and sight — laden gardens and fields. In an answer write the word ripeness with the table's examples (fruits, apples, gourds, hazel shells).</p><p>The second stanza treats harvesting activities, where Autumn is personified as reaper, gleaner and cider-presser. He is a carefree farmer sitting on a granary floor, or sleeping on a half-reaped furrow, or watching a cider-press. This personification is the poem's centre: the season becomes human in labour, rest and watching — three roles. For the short question write these three roles in order.</p><p>The third stanza is the sounds and music of autumn: gnats, lambs, hedge-crickets, the red-breast and swallows. Here sight turns to hearing — the gentle evening music is the season's own song. Remember the long summary's order from the table itself: Stanza 1 fruits-ripeness, Stanza 2 harvesting activities, Stanza 3 sounds-music. Conclude: Keats personifying Autumn makes its abundance living.</p><h3>Key Points</h3><h3>Poet &amp; Three Stanzas</h3><ul><li>Poet: John Keats (1795–1821), great Romantic poet.</li><li>Stanza 1: Ripeness &amp; abundance (fruits, apples, gourds, hazel shells).</li><li>Stanza 2: Autumn personified as a reaper, gleaner, and cider-presser.</li><li>Stanza 3: Music of Autumn (gnats, lambs, hedge-crickets, red-breast, swallows).</li></ul><h3>Difficult Words and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>Ode</strong></td><td>A lyrical poem of formal address celebrating a person, season, or idea.</td></tr></table><h3>Literary Devices</h3><table><tr><th>उपकरण / Device</th><th>प्रमाण / Evidence</th></tr><tr><td><strong>Personification</strong></td><td>In stanza 2 Autumn is reaper, gleaner and cider-presser — the season in human roles.</td></tr><tr><td><strong>Metaphor — bosom-friend</strong></td><td>Autumn as close bosom-friend of the maturing sun — companion in ripening.</td></tr><tr><td><strong>Sensory imagery</strong></td><td>Fruit and gourds (sight/taste), harvest labour, and evening sounds — three senses active.</td></tr><tr><td><strong>Ode form</strong></td><td>A lyrical poem of formal address to a person, season or idea, as defined.</td></tr></table><h3>Fact Table</h3><table><tr><th>Stanza</th><th>Focus</th></tr><tr><td>Stanza 1</td><td>Fruits and ripeness</td></tr><tr><td>Stanza 2</td><td>Harvesting activities</td></tr><tr><td>Stanza 3</td><td>Sounds and music of autumn</td></tr></table><h3>Important Facts and Examination Traps</h3><ul><li>John Keats is a Romantic poet.</li><li>Autumn is called the &quot;close bosom-friend of the maturing sun&quot;.</li><li>Trap: keep the stanza order fixed — 1 ripeness/fruits, 2 harvesting/personification, 3 sounds/music; reversing it is the gravest error.</li><li>Trap: stanza 2 roles are reaper-gleaner-cider-presser; not beans or sailors.</li><li>Trap: sitting on the granary floor, sleeping on the half-reaped furrow, watching the cider-press — three distinct pictures.</li><li>Trap: stanza 3 music-makers are gnats, lambs, hedge-crickets, red-breast, swallows — not part of the apple list.</li><li>Trap: Keats is a Romantic poet (1795-1821); in &quot;close bosom-friend of the maturing sun&quot; always write sun.</li></ul><h3>Answer-Writing Expansion</h3><p>Answer-writing expansion: for a stanza-wise summary (LQ, 5 marks) the table itself is the outline — one paragraph per stanza, with its centre-word (ripeness / harvesting / music) and two evidence examples. For the short question &quot;how is Autumn personified in stanza 2?&quot; give three roles (reaper, gleaner, cider-presser) and three pictures (granary, furrow, press) — six points in three lines.</p><p>In reference questions identify the sensory words: stanza 1 is sight-taste, stanza 3 is hearing. In MCQs, on seeing a stanza number silently repeat its table row — most tempting distractors place a correct example in the wrong stanza. Also never omit maturing sun after close bosom-friend.</p><p>Quick recall: Keats the Romantic, ode definition, stanza 1 fruit-ripeness (apples-gourds-hazel), stanza 2 reaper-gleaner-cider-presser (granary-furrow-press), stanza 3 music of gnats-lambs-crickets-red-breast-swallows, bosom-friend of the maturing sun.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Summary of Ode to Autumn</li></ul><p>Probable 2027 questions: the summary (LQ), personification in stanza 2 (SQ), stanza-order table, ode definition. Prepare in order: table order, stanza 2 roles, stanza 3 creatures.</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-15-t1",
+      "code": "15.1",
+      "titleHi": "शरद के लिए गीत — मुख्य अवधारणाएँ",
+      "titleEn": "Ode to Autumn — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-15-t1-s1",
+          "code": "15.1.1",
+          "titleHi": "कवि John Keats परिचय",
+          "titleEn": "John Keats"
+        },
+        {
+          "id": "eng-15-t1-s2",
+          "code": "15.1.2",
+          "titleHi": "Stanza 1: फल और परिपक्वता",
+          "titleEn": "Stanza 1 Fruits and Ripeness"
+        },
+        {
+          "id": "eng-15-t1-s3",
+          "code": "15.1.3",
+          "titleHi": "Stanza 2: कटाई-मानवीकरण",
+          "titleEn": "Stanza 2 Personified Harvest"
+        },
+        {
+          "id": "eng-15-t1-s4",
+          "code": "15.1.4",
+          "titleHi": "Stanza 3: ऋतु का संगीत",
+          "titleEn": "Stanza 3 Music of Autumn"
+        }
+      ]
+    },
+    {
+      "id": "eng-15-t2",
+      "code": "15.2",
+      "titleHi": "शरद के लिए गीत — प्रमुख तथ्य",
+      "titleEn": "Ode to Autumn — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-15-t2-s1",
+          "code": "15.2.1",
+          "titleHi": "Ode परिभाषा",
+          "titleEn": "Ode"
+        },
+        {
+          "id": "eng-15-t2-s2",
+          "code": "15.2.2",
+          "titleHi": "Close Bosom-Friend of Maturing Sun",
+          "titleEn": "Close Bosom-Friend"
+        },
+        {
+          "id": "eng-15-t2-s3",
+          "code": "15.2.3",
+          "titleHi": "Granary-Furrow-Press चित्र",
+          "titleEn": "Granary Furrow Press"
+        },
+        {
+          "id": "eng-15-t2-s4",
+          "code": "15.2.4",
+          "titleHi": "Table: Stanza-Focus",
+          "titleEn": "Stanza Focus Table"
+        }
+      ]
+    }
+  ]
+}

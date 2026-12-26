@@ -1,0 +1,527 @@
+{
+  "id": 27,
+  "unitId": "eng-u4",
+  "unitLabel": "English Grammar & Composition",
+  "titleHindi": "27. Direct & Indirect Narration (प्रत्यक्ष और अप्रत्यक्ष कथन)",
+  "titleEnglish": "Direct & Indirect Narration",
+  "bsebMarksRange": "5–8 Marks",
+  "overview": "Complete rules for changing Direct Speech into Indirect Speech: reporting verb changes, pronoun changes (SON rule: 123/SON), tense backshift, and time/place word changes.",
+  "keyPointGroups": [
+    {
+      "heading": "Narration Rules",
+      "points": [
+        "SON Rule: 1st person changes according to Subject, 2nd person according to Object, 3rd person No change.",
+        "Tense Backshift (when reporting verb is in Past): Present -> Past; Simple Past -> Past Perfect; will -> would; can -> could.",
+        "Universal Truth: Tense does NOT change even if reporting verb is in Past.",
+        "Interrogative: said to -> asked; connector -> if/whether (Yes/No) or Wh-word."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Indirect Speech",
+      "def": "Reporting what someone said without quoting their exact words."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Direct Word",
+      "Indirect Word"
+    ],
+    "rows": [
+      [
+        "now / today",
+        "then / that day"
+      ],
+      [
+        "yesterday",
+        "the previous day / the day before"
+      ],
+      [
+        "tomorrow",
+        "the next day / the following day"
+      ],
+      [
+        "this / here",
+        "that / there"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "No inverted commas are used in Indirect Speech.",
+    "In Optative/Exclamatory sentences, use wished/prayed/exclaimed."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch27-mcq-1",
+      "q": "He said to me, \"I am busy.\" -> Indirect:",
+      "options": [
+        "He told me that he was busy.",
+        "He told me that I am busy.",
+        "He said me he is busy.",
+        "He asked me that he was busy."
+      ],
+      "ans": 0,
+      "exp": "\"said to\" -> \"told\", \"I\" -> \"he\", \"am\" -> \"was\".",
+      "explanation": "\"said to\" -> \"told\", \"I\" -> \"he\", \"am\" -> \"was\".",
+      "question": "He said to me, \"I am busy.\" -> Indirect:",
+      "correctIndex": 0,
+      "questionEn": "He said to me, \"I am busy.\" -> Indirect:",
+      "optionsEn": [
+        "He told me that he was busy.",
+        "He told me that I am busy.",
+        "He said me he is busy.",
+        "He asked me that he was busy."
+      ],
+      "explanationEn": "\"said to\" -> \"told\", \"I\" -> \"he\", \"am\" -> \"was\".",
+      "questionType": "mcq",
+      "topicId": "eng-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "eng-27-t1-s1"
+    },
+    {
+      "id": "eng-ch27-mcq-2",
+      "q": "The teacher said, \"The earth moves round the sun.\" -> Indirect:",
+      "options": [
+        "The teacher said that the earth moved round the sun.",
+        "The teacher said that the earth moves round the sun.",
+        "The teacher told that earth move.",
+        "None"
+      ],
+      "ans": 1,
+      "exp": "Universal truth keeps Simple Present tense.",
+      "explanation": "Universal truth keeps Simple Present tense.",
+      "question": "The teacher said, \"The earth moves round the sun.\" -> Indirect:",
+      "correctIndex": 1,
+      "questionEn": "The teacher said, \"The earth moves round the sun.\" -> Indirect:",
+      "optionsEn": [
+        "The teacher said that the earth moved round the sun.",
+        "The teacher said that the earth moves round the sun.",
+        "The teacher told that earth move.",
+        "None"
+      ],
+      "explanationEn": "Universal truth keeps Simple Present tense.",
+      "questionType": "mcq",
+      "topicId": "eng-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "eng-27-t1-s1"
+    },
+    {
+      "id": "eng-ch27-mcq-3",
+      "q": "She said, \"I will go tomorrow.\" -> Indirect:",
+      "question": "She said, \"I will go tomorrow.\" -> Indirect:",
+      "questionEn": "She said, \"I will go tomorrow.\" -> Indirect:",
+      "options": [
+        "She said that she will go tomorrow.",
+        "She told that I go next day.",
+        "She asked she would go.",
+        "She said that she would go the next day."
+      ],
+      "optionsEn": [
+        "She said that she will go tomorrow.",
+        "She told that I go next day.",
+        "She asked she would go.",
+        "She said that she would go the next day."
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Said -> said that; will -> would; tomorrow -> next day.",
+      "explanation": "Said -> said that; will -> would; tomorrow -> next day.",
+      "explanationEn": "Said -> said that; will -> would; tomorrow -> next day.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "eng-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "eng-27-t1-s1"
+    },
+    {
+      "id": "eng-ch27-mcq-4",
+      "q": "Rama said, \"I am reading a book.\" -> Indirect:",
+      "question": "Rama said, \"I am reading a book.\" -> Indirect:",
+      "questionEn": "Rama said, \"I am reading a book.\" -> Indirect:",
+      "options": [
+        "Rama said that he was reading a book.",
+        "Rama said that he is reading a book.",
+        "Rama told that I am reading.",
+        "Rama asked he was reading."
+      ],
+      "optionsEn": [
+        "Rama said that he was reading a book.",
+        "Rama said that he is reading a book.",
+        "Rama told that I am reading.",
+        "Rama asked he was reading."
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Present Continuous backshifts to Past Continuous: was reading.",
+      "explanation": "Present Continuous backshifts to Past Continuous: was reading.",
+      "explanationEn": "Present Continuous backshifts to Past Continuous: was reading.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "eng-27-t1-s1"
+    },
+    {
+      "id": "eng-ch27-mcq-5",
+      "q": "He said to me, \"Are you well?\" -> Indirect:",
+      "question": "He said to me, \"Are you well?\" -> Indirect:",
+      "questionEn": "He said to me, \"Are you well?\" -> Indirect:",
+      "options": [
+        "He asked me that I am well.",
+        "He asked me if I was well.",
+        "He told me if he was well.",
+        "He said to me are you well."
+      ],
+      "optionsEn": [
+        "He asked me that I am well.",
+        "He asked me if I was well.",
+        "He told me if he was well.",
+        "He said to me are you well."
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Yes/No question: said to -> asked + if + backshift.",
+      "explanation": "Yes/No question: said to -> asked + if + backshift.",
+      "explanationEn": "Yes/No question: said to -> asked + if + backshift.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "eng-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "eng-27-t1-s1"
+    },
+    {
+      "id": "eng-ch27-mcq-6",
+      "q": "He said to me, \"Where has he gone?\" -> Indirect:",
+      "question": "He said to me, \"Where has he gone?\" -> Indirect:",
+      "questionEn": "He said to me, \"Where has he gone?\" -> Indirect:",
+      "options": [
+        "He asked me where has he gone.",
+        "He told me where he goes.",
+        "He asked me where he had gone.",
+        "He said where he had gone."
+      ],
+      "optionsEn": [
+        "He asked me where has he gone.",
+        "He told me where he goes.",
+        "He asked me where he had gone.",
+        "He said where he had gone."
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Wh-word is the connector; has gone -> had gone.",
+      "explanation": "Wh-word is the connector; has gone -> had gone.",
+      "explanationEn": "Wh-word is the connector; has gone -> had gone.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "eng-27-t1-s1"
+    },
+    {
+      "id": "eng-ch27-mcq-7",
+      "q": "'Now' and 'today' in indirect speech become:",
+      "question": "'Now' and 'today' in indirect speech become:",
+      "questionEn": "'Now' and 'today' in indirect speech become:",
+      "options": [
+        "always/yesterday",
+        "tomorrow/next day",
+        "here/there",
+        "then / that day"
+      ],
+      "optionsEn": [
+        "always/yesterday",
+        "tomorrow/next day",
+        "here/there",
+        "then / that day"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Now -> then; today -> that day.",
+      "explanation": "Now -> then; today -> that day.",
+      "explanationEn": "Now -> then; today -> that day.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "eng-27-t1-s1"
+    },
+    {
+      "id": "eng-ch27-mcq-8",
+      "q": "'Yesterday' in indirect speech becomes:",
+      "question": "'Yesterday' in indirect speech becomes:",
+      "questionEn": "'Yesterday' in indirect speech becomes:",
+      "options": [
+        "the previous day / the day before",
+        "the next day",
+        "that day",
+        "tomorrow"
+      ],
+      "optionsEn": [
+        "the previous day / the day before",
+        "the next day",
+        "that day",
+        "tomorrow"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Yesterday -> the previous day / the day before.",
+      "explanation": "Yesterday -> the previous day / the day before.",
+      "explanationEn": "Yesterday -> the previous day / the day before.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "eng-27-t1-s1"
+    },
+    {
+      "id": "eng-ch27-mcq-9",
+      "q": "The teacher said to Ram, \"Open the book.\" -> Indirect:",
+      "question": "The teacher said to Ram, \"Open the book.\" -> Indirect:",
+      "questionEn": "The teacher said to Ram, \"Open the book.\" -> Indirect:",
+      "options": [
+        "The teacher asked Ram that open the book.",
+        "The teacher ordered Ram to open the book.",
+        "The teacher told Ram open book.",
+        "The teacher said open the book."
+      ],
+      "optionsEn": [
+        "The teacher asked Ram that open the book.",
+        "The teacher ordered Ram to open the book.",
+        "The teacher told Ram open book.",
+        "The teacher said open the book."
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Imperative command: ordered + to + V1.",
+      "explanation": "Imperative command: ordered + to + V1.",
+      "explanationEn": "Imperative command: ordered + to + V1.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "eng-27-t1-s1"
+    },
+    {
+      "id": "eng-ch27-mcq-10",
+      "q": "He said to me, \"You are wrong.\" -> Indirect:",
+      "question": "He said to me, \"You are wrong.\" -> Indirect:",
+      "questionEn": "He said to me, \"You are wrong.\" -> Indirect:",
+      "options": [
+        "He told me that he was wrong.",
+        "He asked me that you are wrong.",
+        "He told me that I was wrong.",
+        "He said me you were wrong."
+      ],
+      "optionsEn": [
+        "He told me that he was wrong.",
+        "He asked me that you are wrong.",
+        "He told me that I was wrong.",
+        "He said me you were wrong."
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "SON rule: 2nd person changes with the object (me -> I).",
+      "explanation": "SON rule: 2nd person changes with the object (me -> I).",
+      "explanationEn": "SON rule: 2nd person changes with the object (me -> I).",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "eng-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "eng-27-t1-s1"
+    },
+    {
+      "id": "eng-ch27-mcq-11",
+      "q": "She said, \"I can swim.\" -> Indirect:",
+      "question": "She said, \"I can swim.\" -> Indirect:",
+      "questionEn": "She said, \"I can swim.\" -> Indirect:",
+      "options": [
+        "She said that she can swim.",
+        "She told that I can swims.",
+        "She asked she could swim.",
+        "She said that she could swim."
+      ],
+      "optionsEn": [
+        "She said that she can swim.",
+        "She told that I can swims.",
+        "She asked she could swim.",
+        "She said that she could swim."
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Can backshifts to could: could swim.",
+      "explanation": "Can backshifts to could: could swim.",
+      "explanationEn": "Can backshifts to could: could swim.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "eng-27-t1-s1"
+    },
+    {
+      "id": "eng-ch27-mcq-12",
+      "q": "In indirect speech, inverted commas are:",
+      "question": "In indirect speech, inverted commas are:",
+      "questionEn": "In indirect speech, inverted commas are:",
+      "options": [
+        "never used",
+        "always used",
+        "used only for questions",
+        "used for names"
+      ],
+      "optionsEn": [
+        "never used",
+        "always used",
+        "used only for questions",
+        "used for names"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "No inverted commas are used in indirect speech.",
+      "explanation": "No inverted commas are used in indirect speech.",
+      "explanationEn": "No inverted commas are used in indirect speech.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "eng-27-t1-s1"
+    },
+    {
+      "id": "eng-ch27-mcq-13",
+      "q": "For optative/exclamatory sentences, indirect speech uses:",
+      "question": "For optative/exclamatory sentences, indirect speech uses:",
+      "questionEn": "For optative/exclamatory sentences, indirect speech uses:",
+      "options": [
+        "asked/told only",
+        "wished / prayed / exclaimed",
+        "ordered only",
+        "said to me that"
+      ],
+      "optionsEn": [
+        "asked/told only",
+        "wished / prayed / exclaimed",
+        "ordered only",
+        "said to me that"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Optative/Exclamatory use wished/prayed/exclaimed.",
+      "explanation": "Optative/Exclamatory use wished/prayed/exclaimed.",
+      "explanationEn": "Optative/Exclamatory use wished/prayed/exclaimed.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "eng-27-t1-s1"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch27-sq-1",
+      "q": "Change into Indirect: He said to me, \"Where do you live?\"",
+      "a": "He asked me where I lived.",
+      "marks": 2,
+      "answerPoints": [
+        "He asked me where I lived."
+      ],
+      "questionEn": "Change into Indirect: He said to me, \"Where do you live?\"",
+      "answerPointsEn": [
+        "He asked me where I lived."
+      ],
+      "topicId": "eng-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "eng-27-t1-s1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch27-lq-1",
+      "q": "Explain the SON rule and Tense Backshift in Narration.",
+      "a": "Under the SON rule, 1st person pronouns change with the Subject of the reporting verb, 2nd person with the Object, and 3rd person remains unchanged. If the reporting verb is in Past tense, all Present tenses shift to corresponding Past tenses.",
+      "marks": 5,
+      "answerPoints": [
+        "Under the SON rule, 1st person pronouns change with the Subject of the reporting verb, 2nd person with the Object, and 3rd person remains unchanged. If the reporting verb is in Past tense, all Present tenses shift to corresponding Past tenses."
+      ],
+      "questionEn": "Explain the SON rule and Tense Backshift in Narration.",
+      "answerPointsEn": [
+        "Under the SON rule, 1st person pronouns change with the Subject of the reporting verb, 2nd person with the Object, and 3rd person remains unchanged. If the reporting verb is in Past tense, all Present tenses shift to corresponding Past tenses."
+      ],
+      "topicId": "eng-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "eng-27-t1-s3"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Direct to Indirect Narration (3–5 MCQs)"
+  ],
+  "fullNotesHtml": "<h2>27. Direct &amp; Indirect Narration (प्रत्यक्ष और अप्रत्यक्ष कथन)</h2><p>Direct Speech में वक्ता के ठीक शब्द उद्धृत होते हैं, जबकि Indirect Speech में उन्हीं शब्दों को अपने ढंग से रिपोर्ट किया जाता है — उद्धरण-चिह्न हट जाते हैं। Narration बदलने के तीन नियम — SON rule, tense backshift और समय-स्थान शब्दों का परिवर्तन — मिलकर पूरा उत्तर बनाते हैं। Bihar Board में इससे 3–5 MCQ नियमित रूप से आते हैं।</p><h3>परिचय (Overview)</h3><p>Complete rules for changing Direct Speech into Indirect Speech: reporting verb changes, pronoun changes (SON rule: 123/SON), tense backshift, and time/place word changes.</p><h3>SON Rule — सर्वनाम परिवर्तन</h3><ul><li>SON का अर्थ: पहला व्यक्ति (1st person — I/we) reporting verb के Subject के अनुसार बदलता है; दूसरा व्यक्ति (2nd person — you) reporting Object के अनुसार बदलता है; तीसरा व्यक्ति (3rd person — he/she/they) अपरिवर्तित रहता है।</li><li>उदाहरण: ‘He said to me, I am busy’ → ‘He told me that he was busy’ — I, he (Subject) के अनुसार he हुआ। ‘He said to me, You are wrong’ → ‘He told me that I was wrong’ — you, Object (me) के अनुसार I हुआ।</li></ul><h3>Tense Backshift कब और कब नहीं</h3><p>यदि reporting verb past tense में है तो reported speech के present tense past में, simple past past perfect में, will → would और can → could में बदलते हैं। परंतु सार्वभौमिक सत्य (universal truth) का tense नहीं बदलता — ‘The teacher said, The earth moves round the sun’ → ‘The teacher said that the earth moves round the sun.’</p><ul><li>Reporting verb present/future में हो तो backshift नहीं होता। साथ ही said to → told, asked के प्रयोग भी वाक्य के प्रकार पर निर्भर करते हैं।</li></ul><h3>वाक्य-प्रकार अनुसार connector</h3><ul><li>Assertive: connector ‘that’ लगता है और said to → told हो जाता है।</li><li>Interrogative (Yes/No): said to → asked, connector if/whether — ‘He asked me if I was well.’</li><li>Interrogative (Wh-): Wh-word ही connector बनता है — ‘He asked me where I lived.’</li><li>Imperative: आदेश में ordered/commanded + to + V1 (‘The teacher ordered Ram to open the book’) और Optative/Exclamatory में wished/prayed/exclaimed का प्रयोग होता है। Indirect में inverted commas कभी नहीं लगते।</li></ul><h3>समय और स्थान के शब्द</h3><p>now → then, today → that day, yesterday → the previous day/the day before, tomorrow → the next day, this → that, here → there। इन छह परिवर्तनों की तालिका MCQ में सीधे पूछी जाती है, इसलिए इन्हें क्रम से याद कर लें।</p><h3>और worked उदाहरण</h3><ul><li>‘She said, I shall meet you tomorrow’ → ‘She said that she would meet me the next day.’ (shall → would, tomorrow → next day, you → me/Object के अनुसार)</li><li>‘Mother said to me, Do not go out’ → ‘Mother forbade me to go out.’ (नकारात्मक आदेश में forbade + to)</li><li>‘He said, Alas! I am ruined’ → ‘He exclaimed sadly that he was ruined.’ (Exclamatory में exclaimed)</li><li>Reporting verb present हो तो backshift नहीं: ‘The teacher says, Honesty is the best policy’ → ‘The teacher says that honesty is the best policy.’</li></ul><h3>मुख्य बिंदु</h3><h3>Narration Rules</h3><ul><li>SON Rule: 1st person changes according to Subject, 2nd person according to Object, 3rd person No change.</li><li>Tense Backshift (when reporting verb is in Past): Present -&gt; Past; Simple Past -&gt; Past Perfect; will -&gt; would; can -&gt; could.</li><li>Universal Truth: Tense does NOT change even if reporting verb is in Past.</li><li>Interrogative: said to -&gt; asked; connector -&gt; if/whether (Yes/No) or Wh-word.</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>Indirect Speech</td><td>Reporting what someone said without quoting their exact words.</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Direct Word</th><th>Indirect Word</th></tr><tr><td>now / today</td><td>then / that day</td></tr><tr><td>yesterday</td><td>the previous day / the day before</td></tr><tr><td>tomorrow</td><td>the next day / the following day</td></tr><tr><td>this / here</td><td>that / there</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Universal truth का tense backshift नहीं होता — ‘moves’ ही रहेगा, ‘moved’ नहीं।</li><li>Indirect Speech में inverted commas नहीं लगते।</li><li>said to → asked केवल प्रश्नों में; assertive में told आता है, asked नहीं।</li><li>No inverted commas are used in Indirect Speech.</li><li>In Optative/Exclamatory sentences, use wished/prayed/exclaimed.</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>Narration के 3–5 MCQ अपेक्षित हैं। SON rule, backshift (will→would, can→could) और छह time/place परिवर्तन — यही तीनों बटुए (sets) रट लें।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Direct to Indirect Narration (3–5 MCQs)</li><li>Marks range (BSEB): 5–8 Marks — Narration के 3–5 MCQ अपेक्षित हैं। SON rule, backshift (will→would, can→could) और छह time/place परिवर्तन — यही तीनों बटुए (sets) रट लें।</li></ul>",
+  "fullNotesHtmlEn": "<h2>Direct &amp; Indirect Narration</h2><p>In Direct Speech the speaker's exact words are quoted, while in Indirect Speech the same words are reported in one's own manner - the quotation marks disappear. The three rules of changing narration - the SON rule, tense backshift and the change of time-place words - together make the complete answer. Three to five narration MCQs regularly come in the Bihar Board.</p><h3>Introduction (Overview)</h3><p>Complete rules for changing Direct Speech into Indirect Speech: reporting verb changes, pronoun changes (SON rule: 123/SON), tense backshift, and time/place word changes.</p><h3>The SON rule - change of pronouns</h3><ul><li>SON means: the first person (I/we) changes according to the subject of the reporting verb; the second person (you) changes according to the reporting object; the third person (he/she/they) remains unchanged.</li><li>Example: 'He said to me, I am busy' to 'He told me that he was busy' - I became he according to the subject. 'He said to me, You are wrong' to 'He told me that I was wrong' - you became I according to the object (me).</li></ul><h3>When tense backshifts and when it does not</h3><p>If the reporting verb is in past tense, the present tense of the reported speech changes to past, simple past to past perfect, will to would and can to could. But the tense of a universal truth does not change - 'The teacher said, The earth moves round the sun' to 'The teacher said that the earth moves round the sun.'</p><ul><li>If the reporting verb is present/future there is no backshift. Also the use of told and asked depends on the type of sentence.</li></ul><h3>Connector according to sentence type</h3><ul><li>Assertive: the connector 'that' is used and said to becomes told.</li><li>Interrogative (Yes/No): said to becomes asked, the connector is if/whether - 'He asked me if I was well.'</li><li>Interrogative (Wh-): the Wh-word itself becomes the connector - 'He asked me where I lived.'</li><li>Imperative: in a command ordered/commanded + to + V1 ('The teacher ordered Ram to open the book'), and in optative/exclamatory sentences wished/prayed/exclaimed is used. In indirect speech inverted commas never come.</li></ul><h3>Words of time and place</h3><p>now to then, today to that day, yesterday to the previous day/the day before, tomorrow to the next day, this to that, here to there. This table of six changes is directly asked in MCQs, so memorise them in order.</p><h3>More worked examples</h3><ul><li>'She said, I shall meet you tomorrow' to 'She said that she would meet me the next day.' (shall to would, tomorrow to next day, you to me according to the object)</li><li>'Mother said to me, Do not go out' to 'Mother forbade me to go out.' (in a negative command forbade + to)</li><li>'He said, Alas! I am ruined' to 'He exclaimed sadly that he was ruined.' (exclaimed in exclamatory sentences)</li><li>If the reporting verb is present there is no backshift: 'The teacher says, Honesty is the best policy' to 'The teacher says that honesty is the best policy.'</li></ul><h3>Key Points</h3><h3>Narration Rules</h3><ul><li>SON Rule: 1st person changes according to Subject, 2nd person according to Object, 3rd person No change.</li><li>Tense Backshift (when reporting verb is in Past): Present -&gt; Past; Simple Past -&gt; Past Perfect; will -&gt; would; can -&gt; could.</li><li>Universal Truth: Tense does NOT change even if reporting verb is in Past.</li><li>Interrogative: said to -&gt; asked; connector -&gt; if/whether (Yes/No) or Wh-word.</li></ul><h3>Vocabulary and Definitions</h3><table><tr><th>Term</th><th>Definition</th></tr><tr><td>Indirect Speech</td><td>Reporting what someone said without quoting their exact words.</td></tr></table><h3>Fact Table</h3><table><tr><th>Direct Word</th><th>Indirect Word</th></tr><tr><td>now / today</td><td>then / that day</td></tr><tr><td>yesterday</td><td>the previous day / the day before</td></tr><tr><td>tomorrow</td><td>the next day / the following day</td></tr><tr><td>this / here</td><td>that / there</td></tr></table><h3>Important Facts and Exam Traps</h3><ul><li>The tense of a universal truth does not backshift - moves will remain moves, not moved.</li><li>In Indirect Speech inverted commas are not used.</li><li>Said to becomes asked only in questions; in assertive comes told, not asked.</li><li>No inverted commas are used in Indirect Speech.</li><li>In Optative/Exclamatory sentences, use wished/prayed/exclaimed.</li></ul><h3>Exam Writing Expansion</h3><p>Three to five narration MCQs are expected. Memorise these three sets: the SON rule, backshift (will to would, can to could) and the six time/place changes.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Direct to Indirect Narration (3–5 MCQs)</li><li>Marks range (BSEB): 5–8 Marks — Three to five narration MCQs are expected. Memorise these three sets: the SON rule, backshift (will to would, can to could) and the six time/place changes.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "eng-27-t1",
+      "code": "27.1",
+      "titleHi": "Direct और Indirect Narration — मुख्य अवधारणाएँ",
+      "titleEn": "Direct and Indirect Narration — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-27-t1-s1",
+          "code": "27.1.1",
+          "titleHi": "Indirect Speech की परिभाषा",
+          "titleEn": "Definition of indirect speech"
+        },
+        {
+          "id": "eng-27-t1-s2",
+          "code": "27.1.2",
+          "titleHi": "SON Rule",
+          "titleEn": "The SON rule"
+        },
+        {
+          "id": "eng-27-t1-s3",
+          "code": "27.1.3",
+          "titleHi": "Tense Backshift",
+          "titleEn": "Tense backshift"
+        },
+        {
+          "id": "eng-27-t1-s4",
+          "code": "27.1.4",
+          "titleHi": "Universal Truth नियम",
+          "titleEn": "Universal truth rule"
+        }
+      ]
+    },
+    {
+      "id": "eng-27-t2",
+      "code": "27.2",
+      "titleHi": "Direct और Indirect Narration — प्रमुख तथ्य",
+      "titleEn": "Direct and Indirect Narration — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-27-t2-s1",
+          "code": "27.2.1",
+          "titleHi": "Connector: that/if/Wh",
+          "titleEn": "Connectors: that/if/Wh"
+        },
+        {
+          "id": "eng-27-t2-s2",
+          "code": "27.2.2",
+          "titleHi": "Imperative और Exclamatory",
+          "titleEn": "Imperative and exclamatory"
+        },
+        {
+          "id": "eng-27-t2-s3",
+          "code": "27.2.3",
+          "titleHi": "Time words परिवर्तन",
+          "titleEn": "Time-word changes"
+        },
+        {
+          "id": "eng-27-t2-s4",
+          "code": "27.2.4",
+          "titleHi": "Place words परिवर्तन",
+          "titleEn": "Place-word changes"
+        }
+      ]
+    }
+  ]
+}

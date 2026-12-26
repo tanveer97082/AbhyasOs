@@ -1,0 +1,2207 @@
+{
+  "subjectId": "chemistry10",
+  "totalMcqs": 65,
+  "mcqs": [
+    {
+      "id": "chemistry10-pb1",
+      "chapterId": 1,
+      "chapterTitle": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+      "chapterTitleEn": "Chemical Reactions and Equations",
+      "topicId": "chemistry10-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "रासायनिक अभिक्रिया का संकेत है —",
+      "questionEn": "A sign of a chemical reaction is —",
+      "options": [
+        "नया पदार्थ बनना",
+        "केवल आकार बदलना",
+        "केवल ताप घटाना",
+        "कोई संकेत नहीं"
+      ],
+      "optionsEn": [
+        "नया पदार्थ बनना",
+        "केवल आकार बदलना",
+        "केवल ताप घटाना",
+        "कोई संकेत नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "पुराने बंध टूटकर नए पदार्थ बनते हैं — रासायनिक अभिक्रिया।",
+      "explanationEn": "Old bonds break and new substances form — a chemical reaction.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb2",
+      "chapterId": 1,
+      "chapterTitle": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+      "chapterTitleEn": "Chemical Reactions and Equations",
+      "topicId": "chemistry10-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "संतुलित समीकरण के बारे में सही कथन है —",
+      "questionEn": "Which statement about a balanced equation is correct?",
+      "options": [
+        "दोनों पक्षों में प्रत्येक तत्व के परमाणु समान — द्रव्यमान संरक्षण",
+        "केवल गुणांक बराबर",
+        "कोई नियम नहीं",
+        "परमाणु गायब हो जाते हैं"
+      ],
+      "optionsEn": [
+        "दोनों पक्षों में प्रत्येक तत्व के परमाणु समान — द्रव्यमान संरक्षण",
+        "केवल गुणांक बराबर",
+        "कोई नियम नहीं",
+        "परमाणु गायब हो जाते हैं"
+      ],
+      "correctIndex": 0,
+      "explanation": "अभिकारक और उत्पाद पक्षों में परमाणु संख्या समान रहती है।",
+      "explanationEn": "Atom numbers are equal on both sides.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry10-pb3",
+      "chapterId": 1,
+      "chapterTitle": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+      "chapterTitleEn": "Chemical Reactions and Equations",
+      "topicId": "chemistry10-1-t3",
+      "topicCode": "1.3.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "संयोजन अभिक्रिया का उदाहरण है —",
+      "questionEn": "An example of a combination reaction is —",
+      "options": [
+        "CaO + H2O → Ca(OH)2",
+        "CaCO3 → CaO + CO2",
+        "Zn + CuSO4 → ZnSO4 + Cu",
+        "HCl + NaOH → NaCl + H2O"
+      ],
+      "optionsEn": [
+        "CaO + H2O → Ca(OH)2",
+        "CaCO3 → CaO + CO2",
+        "Zn + CuSO4 → ZnSO4 + Cu",
+        "HCl + NaOH → NaCl + H2O"
+      ],
+      "correctIndex": 0,
+      "explanation": "दो अभिकारक जुड़कर एक उत्पाद — संयोजन।",
+      "explanationEn": "Two reactants join to form one product — combination.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb4",
+      "chapterId": 1,
+      "chapterTitle": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+      "chapterTitleEn": "Chemical Reactions and Equations",
+      "topicId": "chemistry10-1-t4",
+      "topicCode": "1.4.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "वियोजन अभिक्रिया का उदाहरण है —",
+      "questionEn": "An example of a decomposition reaction is —",
+      "options": [
+        "CaCO3 गरम करने पर CaO + CO2",
+        "C + O2 → CO2",
+        "Zn + HCl → ZnCl2 + H2",
+        "CuO + H2 → Cu + H2O"
+      ],
+      "optionsEn": [
+        "CaCO3 गरम करने पर CaO + CO2",
+        "C + O2 → CO2",
+        "Zn + HCl → ZnCl2 + H2",
+        "CuO + H2 → Cu + H2O"
+      ],
+      "correctIndex": 0,
+      "explanation": "एक अभिकारक टूटकर कई उत्पाद देता है — वियोजन।",
+      "explanationEn": "One reactant breaks into several products — decomposition.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb5",
+      "chapterId": 1,
+      "chapterTitle": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+      "chapterTitleEn": "Chemical Reactions and Equations",
+      "topicId": "chemistry10-1-t5",
+      "topicCode": "1.5.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "लोहे की कील नीले कॉपर सल्फेट घोल में डालने पर नीला रंग फीका पड़ता है। यह है —",
+      "questionEn": "An iron nail in blue copper sulphate makes the colour fade. This is —",
+      "options": [
+        "विस्थापन अभिक्रिया",
+        "संयोजन",
+        "वियोजन",
+        "उदासीनीकरण"
+      ],
+      "optionsEn": [
+        "विस्थापन अभिक्रिया",
+        "संयोजन",
+        "वियोजन",
+        "उदासीनीकरण"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fe, Cu को विस्थापित करता है — विस्थापन अभिक्रिया।",
+      "explanationEn": "Fe displaces Cu — a displacement reaction.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry10-pb6",
+      "chapterId": 1,
+      "chapterTitle": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+      "chapterTitleEn": "Chemical Reactions and Equations",
+      "topicId": "chemistry10-1-t6",
+      "topicCode": "1.6.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "द्वि-विस्थापन के बारे में सही कथन है —",
+      "questionEn": "Which statement about double displacement is correct?",
+      "options": [
+        "आयन विनिमय से अवक्षेप बन सकता है, जैसे BaSO4",
+        "केवल गैस बनती है",
+        "कोई आयन नहीं बदलता",
+        "केवल ऊष्मा निकलती है"
+      ],
+      "optionsEn": [
+        "आयन विनिमय से अवक्षेप बन सकता है, जैसे BaSO4",
+        "केवल गैस बनती है",
+        "कोई आयन नहीं बदलता",
+        "केवल ऊष्मा निकलती है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Na2SO4 + BaCl2 → BaSO4↓ + 2NaCl में सफ़ेद अवक्षेप बनता है।",
+      "explanationEn": "Na2SO4 + BaCl2 → BaSO4↓ + 2NaCl gives a white precipitate.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry10-pb7",
+      "chapterId": 1,
+      "chapterTitle": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+      "chapterTitleEn": "Chemical Reactions and Equations",
+      "topicId": "chemistry10-1-t7",
+      "topicCode": "1.7.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "श्वसन किस प्रकार की अभिक्रिया है?",
+      "questionEn": "Respiration is which type of reaction?",
+      "options": [
+        "ऊष्माक्षेपी (एक्सोथर्मिक)",
+        "ऊष्माशोषी",
+        "संयोजन मात्र",
+        "वियोजन मात्र"
+      ],
+      "optionsEn": [
+        "ऊष्माक्षेपी (एक्सोथर्मिक)",
+        "ऊष्माशोषी",
+        "संयोजन मात्र",
+        "वियोजन मात्र"
+      ],
+      "correctIndex": 0,
+      "explanation": "श्वसन में ग्लूकोज़ जलकर ऊष्मा निकलती है — ऊष्माक्षेपी।",
+      "explanationEn": "Glucose burns releasing heat in respiration — exothermic.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb8",
+      "chapterId": 1,
+      "chapterTitle": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+      "chapterTitleEn": "Chemical Reactions and Equations",
+      "topicId": "chemistry10-1-t8",
+      "topicCode": "1.8.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): प्रकाश-संश्लेषण ऊष्माशोषी है। कारण (R): इसमें सूर्य की ऊर्जा से ग्लूकोज़ बनता है।",
+      "questionEn": "Assertion (A): Photosynthesis is endothermic. Reason (R): Glucose is formed using solar energy.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "ऊर्जा अवशोषित होकर रासायनिक ऊर्जा में बदलती है।",
+      "explanationEn": "Energy is absorbed and stored as chemical energy.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry10-pb9",
+      "chapterId": 1,
+      "chapterTitle": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+      "chapterTitleEn": "Chemical Reactions and Equations",
+      "topicId": "chemistry10-1-t9",
+      "topicCode": "1.9.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कौन-सा समीकरण संतुलित है?",
+      "questionEn": "Which equation is balanced?",
+      "options": [
+        "2H2 + O2 → 2H2O",
+        "H2 + O2 → H2O",
+        "H2 + O2 → 2H2O",
+        "2H2 + O2 → H2O"
+      ],
+      "optionsEn": [
+        "2H2 + O2 → 2H2O",
+        "H2 + O2 → H2O",
+        "H2 + O2 → 2H2O",
+        "2H2 + O2 → H2O"
+      ],
+      "correctIndex": 0,
+      "explanation": "बाएँ H=4, O=2; दाएँ H=4, O=2 — संतुलित।",
+      "explanationEn": "Left H=4, O=2; right H=4, O=2 — balanced.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb10",
+      "chapterId": 1,
+      "chapterTitle": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+      "chapterTitleEn": "Chemical Reactions and Equations",
+      "topicId": "chemistry10-1-t10",
+      "topicCode": "1.10.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "2H2 + O2 → 2H2O में उत्पाद के पानी के अणुओं की संख्या है (दाब-ताप समान) —",
+      "questionEn": "In 2H2 + O2 → 2H2O, number of water molecules formed by 4 H2 molecules is —",
+      "options": [
+        "4 अणु H2O (2H2 से)",
+        "2 अणु केवल",
+        "1 अणु",
+        "8 अणु"
+      ],
+      "optionsEn": [
+        "4 molecules H2O (from 2H2)",
+        "2 molecules only",
+        "1 molecule",
+        "8 molecules"
+      ],
+      "correctIndex": 0,
+      "explanation": "4 H2 → 4 H2O (समीकरण गुणांक 2 से दोगुना)।",
+      "explanationEn": "4 H2 → 4 H2O (doubling coefficients).",
+      "questionType": "numerical"
+    },
+    {
+      "id": "chemistry10-pb11",
+      "chapterId": 1,
+      "chapterTitle": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+      "chapterTitleEn": "Chemical Reactions and Equations",
+      "topicId": "chemistry10-1-t11",
+      "topicCode": "1.11.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "लोहे पर जंग लगने के लिए आवश्यक परिस्थितियाँ हैं —",
+      "questionEn": "Conditions necessary for rusting of iron are —",
+      "options": [
+        "वायु (ऑक्सीजन) और आर्द्रता",
+        "केवल धूप",
+        "केवल ठंडक",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "वायु (ऑक्सीजन) और आर्द्रता",
+        "केवल धूप",
+        "केवल ठंडक",
+        "कोई नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fe2O3·xH2O जंग बनती है जब O2 और H2O दोनों हों।",
+      "explanationEn": "Rust Fe2O3·xH2O forms when both O2 and H2O are present.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry10-pb12",
+      "chapterId": 1,
+      "chapterTitle": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+      "chapterTitleEn": "Chemical Reactions and Equations",
+      "topicId": "chemistry10-1-t12",
+      "topicCode": "1.12.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "द्रव्यमान संरक्षण के नियम के बारे में सही कथन है —",
+      "questionEn": "Which statement about law of conservation of mass is correct?",
+      "options": [
+        "अभिक्रिया में कुल द्रव्यमान अपरिवर्तित रहता है",
+        "द्रव्यमान बनता-नष्ट होता है",
+        "केवल गैस का द्रव्यमान बदलता है",
+        "नियम लागू नहीं होता"
+      ],
+      "optionsEn": [
+        "अभिक्रिया में कुल द्रव्यमान अपरिवर्तित रहता है",
+        "द्रव्यमान बनता-नष्ट होता है",
+        "केवल गैस का द्रव्यमान बदलता है",
+        "नियम लागू नहीं होता"
+      ],
+      "correctIndex": 0,
+      "explanation": "परमाणु पुनर्व्यवस्थित होते हैं, नष्ट या निर्मित नहीं।",
+      "explanationEn": "Atoms rearrange; they are neither created nor destroyed.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry10-pb13",
+      "chapterId": 1,
+      "chapterTitle": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+      "chapterTitleEn": "Chemical Reactions and Equations",
+      "topicId": "chemistry10-1-t13",
+      "topicCode": "1.13.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "तले हुए चिप्स के पैकेट में नाइट्रोजन क्यों भरी जाती है?",
+      "questionEn": "Why is nitrogen filled in chips packets?",
+      "options": [
+        "वसा के ऑक्सीकरण (बासीपन) को रोकने के लिए",
+        "रंग के लिए",
+        "भार बढ़ाने के लिए",
+        "गैस भरने मात्र के लिए"
+      ],
+      "optionsEn": [
+        "वसा के ऑक्सीकरण (बासीपन) को रोकने के लिए",
+        "रंग के लिए",
+        "भार बढ़ाने के लिए",
+        "गैस भरने मात्र के लिए"
+      ],
+      "correctIndex": 0,
+      "explanation": "N2 ऑक्सीजन हटाकर तेल को बासी होने से रोकती है।",
+      "explanationEn": "N2 removes oxygen preventing oil from turning rancid.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb14",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry10-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कौन-सा अम्ल प्रबल है?",
+      "questionEn": "Which acid is strong?",
+      "options": [
+        "HCl (नमक का अम्ल)",
+        "सिरका (एसिटिक अम्ल)",
+        "दही का लैक्टिक अम्ल",
+        "केवल पानी"
+      ],
+      "optionsEn": [
+        "HCl (नमक का अम्ल)",
+        "सिरका (एसिटिक अम्ल)",
+        "दही का लैक्टिक अम्ल",
+        "केवल पानी"
+      ],
+      "correctIndex": 0,
+      "explanation": "HCl पूर्ण आयनित प्रबल अम्ल है; सिरका-दही दुर्बल हैं।",
+      "explanationEn": "HCl is a strong acid fully ionised; vinegar and curd acids are weak.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb15",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry10-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "pH मापक्रम के बारे में सही कथन है —",
+      "questionEn": "Which statement about pH scale is correct?",
+      "options": [
+        "0 सबसे अम्लीय, 7 उदासीन, 14 सबसे क्षारीय",
+        "7 सबसे अम्लीय",
+        "14 उदासीन",
+        "0 उदासीन"
+      ],
+      "optionsEn": [
+        "0 सबसे अम्लीय, 7 उदासीन, 14 सबसे क्षारीय",
+        "7 सबसे अम्लीय",
+        "14 उदासीन",
+        "0 उदासीन"
+      ],
+      "correctIndex": 0,
+      "explanation": "pH 0-14 पर 7 उदासीन है।",
+      "explanationEn": "On pH 0-14 scale, 7 is neutral.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry10-pb16",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry10-2-t3",
+      "topicCode": "2.3.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किस विलयन का pH सबसे कम है (सबसे अम्लीय)?",
+      "questionEn": "Which solution has the lowest pH (most acidic)?",
+      "options": [
+        "pH 2",
+        "pH 5",
+        "pH 7",
+        "pH 10"
+      ],
+      "optionsEn": [
+        "pH 2",
+        "pH 5",
+        "pH 7",
+        "pH 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "pH जितना कम, H+ सांद्रता उतनी अधिक — अम्लीयता अधिक।",
+      "explanationEn": "Lower pH means more H+ — more acidic.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "chemistry10-pb17",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry10-2-t4",
+      "topicCode": "2.4.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "HCl + NaOH → NaCl + H2O किस प्रकार की अभिक्रिया है?",
+      "questionEn": "HCl + NaOH → NaCl + H2O is which type?",
+      "options": [
+        "उदासीनीकरण",
+        "संयोजन",
+        "वियोजन",
+        "विस्थापन"
+      ],
+      "optionsEn": [
+        "उदासीनीकरण",
+        "संयोजन",
+        "वियोजन",
+        "विस्थापन"
+      ],
+      "correctIndex": 0,
+      "explanation": "अम्ल-क्षारक से लवण और जल — उदासीनीकरण।",
+      "explanationEn": "Acid-base forming salt and water — neutralisation.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb18",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry10-2-t5",
+      "topicCode": "2.5.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "पेट में अधिक अम्ल होने पर दूधिया मैग्नीशिया (Mg(OH)2) लिया जाता है क्योंकि —",
+      "questionEn": "Milk of magnesia Mg(OH)2 is taken for excess stomach acid because —",
+      "options": [
+        "यह क्षारक है और अम्ल को उदासीन करता है",
+        "यह अम्ल है",
+        "यह लवण है",
+        "यह केवल पानी है"
+      ],
+      "optionsEn": [
+        "यह क्षारक है और अम्ल को उदासीन करता है",
+        "यह अम्ल है",
+        "यह लवण है",
+        "यह केवल पानी है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mg(OH)2 अम्ल से अभिक्रियाकर लवण-जल बनाता है।",
+      "explanationEn": "Mg(OH)2 reacts with acid forming salt and water.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry10-pb19",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry10-2-t6",
+      "topicCode": "2.6.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "फिनॉल्फ्थैलिन सूचक के बारे में सही कथन है —",
+      "questionEn": "Which statement about phenolphthalein is correct?",
+      "options": [
+        "क्षारक में गुलाबी, अम्ल में रंगहीन",
+        "अम्ल में गुलाबी",
+        "दोनों में हरा",
+        "हमेशा रंगीन"
+      ],
+      "optionsEn": [
+        "क्षारक में गुलाबी, अम्ल में रंगहीन",
+        "अम्ल में गुलाबी",
+        "दोनों में हरा",
+        "हमेशा रंगीन"
+      ],
+      "correctIndex": 0,
+      "explanation": "फिनॉल्फ्थैलिन क्षारक में गुलाबी होता है।",
+      "explanationEn": "Phenolphthalein turns pink in bases.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry10-pb20",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry10-2-t7",
+      "topicCode": "2.7.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "मधुमक्खी के डंक (फॉर्मिक अम्ल) पर लगाने वाली चीज़ है —",
+      "questionEn": "Applied on a bee sting (formic acid) is —",
+      "options": [
+        "बेकिंग सोडा (NaHCO3)",
+        "सिरका",
+        "नींबू",
+        "नमक का अम्ल"
+      ],
+      "optionsEn": [
+        "बेकिंग सोडा (NaHCO3)",
+        "सिरका",
+        "नींबू",
+        "नमक का अम्ल"
+      ],
+      "correctIndex": 0,
+      "explanation": "NaHCO3 क्षारीय है और अम्ल को उदासीन करता है।",
+      "explanationEn": "NaHCO3 is alkaline and neutralises the acid.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb21",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry10-2-t8",
+      "topicCode": "2.8.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): मिट्टी अधिक अम्लीय हो तो चूना मिलाते हैं। कारण (R): चूना क्षारीय है और अम्ल को उदासीन करता है।",
+      "questionEn": "Assertion (A): Lime is added to overly acidic soil. Reason (R): Lime is alkaline and neutralises acid.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "उदासीनीकरण से मिट्टी सुधारती है।",
+      "explanationEn": "Neutralisation improves the soil.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry10-pb22",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry10-2-t9",
+      "topicCode": "2.9.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "धोने का सोडा (वॉशिंग सोडा) का सूत्र है —",
+      "questionEn": "Formula of washing soda is —",
+      "options": [
+        "Na2CO3·10H2O",
+        "NaHCO3",
+        "NaCl",
+        "CaCO3"
+      ],
+      "optionsEn": [
+        "Na2CO3·10H2O",
+        "NaHCO3",
+        "NaCl",
+        "CaCO3"
+      ],
+      "correctIndex": 0,
+      "explanation": "वॉशिंग सोडा Na2CO3·10H2O है।",
+      "explanationEn": "Washing soda is Na2CO3·10H2O.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb23",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry10-2-t10",
+      "topicCode": "2.10.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "प्लास्टर ऑफ पेरिस का सूत्र CaSO4·1/2H2O है",
+        "बेकिंग सोडा Na2CO3·10H2O है",
+        "बेकिंग सोडा NaHCO3 है",
+        "विरंजक चूर्ण Ca(OCl)2 है"
+      ],
+      "optionsEn": [
+        "प्लास्टर ऑफ पेरिस का सूत्र CaSO4·1/2H2O है",
+        "बेकिंग सोडा Na2CO3·10H2O है",
+        "बेकिंग सोडा NaHCO3 है",
+        "विरंजक चूर्ण Ca(OCl)2 है"
+      ],
+      "correctIndex": 1,
+      "explanation": "Na2CO3·10H2O धोने का सोडा है; NaHCO3 बेकिंग सोडा है — कथन गलत है।",
+      "explanationEn": "Na2CO3·10H2O is washing soda; NaHCO3 is baking soda — statement incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb24",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry10-2-t11",
+      "topicCode": "2.11.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "टूटी हड्डी पर प्लास्टर लगाने के लिए CaSO4·1/2H2O पानी से मिलाया जाता है क्योंकि —",
+      "questionEn": "Plaster of Paris CaSO4·1/2H2O mixed with water for fractures sets hard because —",
+      "options": [
+        "जलयोजन से कठोर जिप्सम (CaSO4·2H2O) बनता है",
+        "केवल ठंडा होता है",
+        "रंग बदलता है",
+        "गैस बनती है"
+      ],
+      "optionsEn": [
+        "जलयोजन से कठोर जिप्सम (CaSO4·2H2O) बनता है",
+        "केवल ठंडा होता है",
+        "रंग बदलता है",
+        "गैस बनती है"
+      ],
+      "correctIndex": 0,
+      "explanation": "अर्ध-जलयोजित जिप्सम पानी लेकर कठोर हो जाता है।",
+      "explanationEn": "Half-hydrated gypsum absorbs water and hardens.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry10-pb25",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry10-2-t12",
+      "topicCode": "2.12.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "विरंजक चूर्ण (ब्लीचिंग पाउडर) के उपयोग के बारे में सही कथन है —",
+      "questionEn": "Which statement about bleaching powder is correct?",
+      "options": [
+        "जल कीटाणुरहित करने और विरंजन में",
+        "केवल भोजन में",
+        "केवल ईंधन में",
+        "कोई उपयोग नहीं"
+      ],
+      "optionsEn": [
+        "जल कीटाणुरहित करने और विरंजन में",
+        "केवल भोजन में",
+        "केवल ईंधन में",
+        "कोई उपयोग नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ca(OCl)2 जलशोधन और सफ़ेदी में प्रयुक्त होता है।",
+      "explanationEn": "Ca(OCl)2 is used for water disinfection and bleaching.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry10-pb26",
+      "chapterId": 2,
+      "chapterTitle": "अम्ल, क्षारक एवं लवण",
+      "chapterTitleEn": "Acids, Bases and Salts",
+      "topicId": "chemistry10-2-t13",
+      "topicCode": "2.13.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "मेथिल ऑरेंज सूचक अम्लीय विलयन में किस रंग का होता है?",
+      "questionEn": "Methyl orange indicator in an acidic solution turns —",
+      "options": [
+        "लाल",
+        "पीला",
+        "नीला",
+        "गुलाबी"
+      ],
+      "optionsEn": [
+        "लाल",
+        "पीला",
+        "नीला",
+        "गुलाबी"
+      ],
+      "correctIndex": 0,
+      "explanation": "मेथिल ऑरेंज अम्ल में लाल और क्षारक में पीला होता है।",
+      "explanationEn": "Methyl orange is red in acid and yellow in base.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb27",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "धातुओं की क्रियाशीलता श्रेणी में सबसे क्रियाशील धातु है —",
+      "questionEn": "The most reactive metal in the reactivity series is —",
+      "options": [
+        "पोटैशियम (K)",
+        "सोना (Au)",
+        "ताँबा (Cu)",
+        "लोहा (Fe)"
+      ],
+      "optionsEn": [
+        "पोटैशियम (K)",
+        "सोना (Au)",
+        "ताँबा (Cu)",
+        "लोहा (Fe)"
+      ],
+      "correctIndex": 0,
+      "explanation": "K > Na > Ca > Mg > ... > Au क्रम में K सर्वाधिक क्रियाशील है।",
+      "explanationEn": "Order K > Na > Ca > Mg ... > Au; K is most reactive.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb28",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "धातुओं का जल से व्यवहार —",
+      "questionEn": "Metals with water —",
+      "options": [
+        "K और Na ठंडे जल से विस्फोटक अभिक्रिया करते हैं",
+        "सभी धातुएँ समान व्यवहार",
+        "Au जल से अभिक्रिया करता है",
+        "धातुएँ जल से नहीं मिलतीं"
+      ],
+      "optionsEn": [
+        "K और Na ठंडे जल से विस्फोटक अभिक्रिया करते हैं",
+        "सभी धातुएँ समान व्यवहार",
+        "Au जल से अभिक्रिया करता है",
+        "धातुएँ जल से नहीं मिलतीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "K/Na प्रबल, Ca मध्यम, Mg केवल गर्म जल से अभिक्रिया करता है।",
+      "explanationEn": "K/Na react violently, Ca moderately, Mg only with hot water.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry10-pb29",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t3",
+      "topicCode": "3.3.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "Zn + HCl अभिक्रिया में निकलने वाली गैस है —",
+      "questionEn": "Gas evolved in Zn + HCl reaction is —",
+      "options": [
+        "H2",
+        "O2",
+        "CO2",
+        "Cl2"
+      ],
+      "optionsEn": [
+        "H2",
+        "O2",
+        "CO2",
+        "Cl2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zn + 2HCl → ZnCl2 + H2↑ (बुलबुले)।",
+      "explanationEn": "Zn + 2HCl → ZnCl2 + H2↑ (bubbles).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb30",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t4",
+      "topicCode": "3.4.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "लोहे की कील कॉपर सल्फेट में डालने पर नीला रंग फीका होकर कील पर लाल-भूरी परत आती है। यह दर्शाता है —",
+      "questionEn": "Iron nail in copper sulphate fades blue colour with copper deposit. This shows —",
+      "options": [
+        "लोहा ताँबे से अधिक क्रियाशील है",
+        "ताँबा अधिक क्रियाशील है",
+        "कोई अभिक्रिया नहीं",
+        "केवल रंग मिश्रण"
+      ],
+      "optionsEn": [
+        "लोहा ताँबे से अधिक क्रियाशील है",
+        "ताँबा अधिक क्रियाशील है",
+        "कोई अभिक्रिया नहीं",
+        "केवल रंग मिश्रण"
+      ],
+      "correctIndex": 0,
+      "explanation": "विस्थापन से Fe अधिक क्रियाशील सिद्ध होता है।",
+      "explanationEn": "Displacement proves Fe is more reactive than Cu.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry10-pb31",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t5",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "आयनिक यौगिक बनने के बारे में सही कथन है —",
+      "questionEn": "Which statement about ionic compound formation is correct?",
+      "options": [
+        "धातु इलेक्ट्रॉन देकर और अधातु लेकर आयन बनाते हैं, जैसे NaCl",
+        "केवल बंध साझा होता है",
+        "कोई आवेश नहीं",
+        "केवल गैस बनती है"
+      ],
+      "optionsEn": [
+        "धातु इलेक्ट्रॉन देकर और अधातु लेकर आयन बनाते हैं, जैसे NaCl",
+        "केवल बंध साझा होता है",
+        "कोई आवेश नहीं",
+        "केवल गैस बनती है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Na → Na+ और Cl → Cl- से NaCl बनता है।",
+      "explanationEn": "Na → Na+ and Cl → Cl- form NaCl.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry10-pb32",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t6",
+      "topicCode": "3.6.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "संक्षारण रोकने के लिए लोहे पर जस्ता चढ़ाना कहलाता है —",
+      "questionEn": "Coating iron with zinc to prevent corrosion is called —",
+      "options": [
+        "गैल्वनीकरण",
+        "टिनिंग",
+        "मिश्रण",
+        "विस्थापन"
+      ],
+      "optionsEn": [
+        "गैल्वनीकरण",
+        "टिनिंग",
+        "मिश्रण",
+        "विस्थापन"
+      ],
+      "correctIndex": 0,
+      "explanation": "जिंक परत लोहे को वायु-जल से बचाती है।",
+      "explanationEn": "Zinc coating protects iron from air and water.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb33",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t7",
+      "topicCode": "3.7.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): स्टेनलेस स्टील में जंग नहीं लगता। कारण (R): इसमें क्रोमियम की ऑक्साइड परत सुरक्षा देती है।",
+      "questionEn": "Assertion (A): Stainless steel does not rust. Reason (R): Chromium oxide layer protects it.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cr2O3 परत अंदर के लोहे को बचाती है।",
+      "explanationEn": "Cr2O3 layer protects iron inside.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry10-pb34",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t8",
+      "topicCode": "3.8.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "सोना सर्वाधिक क्रियाशील धातु है",
+        "Zn, Fe से अधिक क्रियाशील है",
+        "Mg, Al से अधिक क्रियाशील है",
+        "Cu, Ag से अधिक क्रियाशील है"
+      ],
+      "optionsEn": [
+        "सोना सर्वाधिक क्रियाशील धातु है",
+        "Zn, Fe से अधिक क्रियाशील है",
+        "Mg, Al से अधिक क्रियाशील है",
+        "Cu, Ag से अधिक क्रियाशील है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au सबसे कम क्रियाशील है; कथन गलत है।",
+      "explanationEn": "Au is least reactive; the statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb35",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t9",
+      "topicCode": "3.9.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "बिजली के तारों में Al का उपयोग होता है क्योंकि —",
+      "questionEn": "Aluminium is used in electric cables because —",
+      "options": [
+        "हल्का और सुचालक है",
+        "भारी है",
+        "अधिक क्रियाशील है",
+        "रंगीन है"
+      ],
+      "optionsEn": [
+        "हल्का और सुचालक है",
+        "भारी है",
+        "अधिक क्रियाशील है",
+        "रंगीन है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Al हल्का, सुचालक और सस्ता है।",
+      "explanationEn": "Al is light, conducting and cheap.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry10-pb36",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t10",
+      "topicCode": "3.10.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "धातु ऑक्साइडों की प्रकृति —",
+      "questionEn": "Nature of metal oxides —",
+      "options": [
+        "अधिकांश क्षारीय (जैसे Na2O)",
+        "सभी अम्लीय",
+        "सभी उदासीन",
+        "केवल गैस"
+      ],
+      "optionsEn": [
+        "अधिकांश क्षारीय (जैसे Na2O)",
+        "सभी अम्लीय",
+        "सभी उदासीन",
+        "केवल गैस"
+      ],
+      "correctIndex": 0,
+      "explanation": "धातु ऑक्साइड सामान्यतः क्षारीय होते हैं।",
+      "explanationEn": "Metal oxides are generally basic.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry10-pb37",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t11",
+      "topicCode": "3.11.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "Zn + 2HCl → ZnCl2 + H2 संतुलित समीकरण में HCl के अणुओं की संख्या है —",
+      "questionEn": "In Zn + 2HCl → ZnCl2 + H2, number of HCl molecules is —",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "optionsEn": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cl संतुलन हेतु 2HCl चाहिए।",
+      "explanationEn": "2 HCl are needed to balance Cl.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "chemistry10-pb38",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t12",
+      "topicCode": "3.12.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "काँसा (ब्रॉन्ज़) का घटक है —",
+      "questionEn": "Bronze is an alloy of —",
+      "options": [
+        "ताँबा और टिन",
+        "ताँबा और जस्ता",
+        "लोहा और कार्बन",
+        "सीसा और टिन"
+      ],
+      "optionsEn": [
+        "ताँबा और टिन",
+        "ताँबा और जस्ता",
+        "लोहा और कार्बन",
+        "सीसा और टिन"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bronze = Cu + Sn; पीतल = Cu + Zn।",
+      "explanationEn": "Bronze = Cu + Sn; brass = Cu + Zn.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb39",
+      "chapterId": 3,
+      "chapterTitle": "धातुएँ एवं अधातुएँ",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry10-3-t13",
+      "topicCode": "3.13.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अधातुओं के ऑक्साइडों के बारे में सही कथन है —",
+      "questionEn": "Which statement about non-metal oxides is correct?",
+      "options": [
+        "अधिकांश अम्लीय (जैसे CO2, SO2)",
+        "सभी क्षारीय",
+        "सभी उदासीन",
+        "कोई ऑक्साइड नहीं"
+      ],
+      "optionsEn": [
+        "अधिकांश अम्लीय (जैसे CO2, SO2)",
+        "सभी क्षारीय",
+        "सभी उदासीन",
+        "कोई ऑक्साइड नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "अधातु ऑक्साइड अम्लीय प्रवृत्ति दिखाते हैं।",
+      "explanationEn": "Non-metal oxides show acidic nature.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry10-pb40",
+      "chapterId": 4,
+      "chapterTitle": "कार्बन एवं उसके यौगिक",
+      "chapterTitleEn": "Carbon and its Compounds",
+      "topicId": "chemistry10-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "मेथेन (CH4) में बंध है —",
+      "questionEn": "Bond in methane (CH4) is —",
+      "options": [
+        "सहसंयोजी (इलेक्ट्रॉन साझा)",
+        "आयनिक",
+        "धात्विक",
+        "हाइड्रोजन बंध मात्र"
+      ],
+      "optionsEn": [
+        "सहसंयोजी (इलेक्ट्रॉन साझा)",
+        "आयनिक",
+        "धात्विक",
+        "हाइड्रोजन बंध मात्र"
+      ],
+      "correctIndex": 0,
+      "explanation": "C और H इलेक्ट्रॉन साझा करते हैं — सहसंयोजी बंध।",
+      "explanationEn": "C and H share electrons — covalent bond.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb41",
+      "chapterId": 4,
+      "chapterTitle": "कार्बन एवं उसके यौगिक",
+      "chapterTitleEn": "Carbon and its Compounds",
+      "topicId": "chemistry10-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "समजातीय श्रेणी के बारे में सही कथन है —",
+      "questionEn": "Which statement about homologous series is correct?",
+      "options": [
+        "एक ही क्रियात्मक समूह, CH2 अंतर से श्रेणी",
+        "भिन्न क्रियात्मक समूह",
+        "कोई अंतर नहीं",
+        "केवल ठोस"
+      ],
+      "optionsEn": [
+        "एक ही क्रियात्मक समूह, CH2 अंतर से श्रेणी",
+        "भिन्न क्रियात्मक समूह",
+        "कोई अंतर नहीं",
+        "केवल ठोस"
+      ],
+      "correctIndex": 0,
+      "explanation": "CH4, C2H6, C3H8 एक श्रेणी (ऐल्केन) की हैं।",
+      "explanationEn": "CH4, C2H6, C3H8 belong to alkane series.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry10-pb42",
+      "chapterId": 4,
+      "chapterTitle": "कार्बन एवं उसके यौगिक",
+      "chapterTitleEn": "Carbon and its Compounds",
+      "topicId": "chemistry10-4-t3",
+      "topicCode": "4.3.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "संतृप्त हाइड्रोकार्बन का उदाहरण है —",
+      "questionEn": "An example of a saturated hydrocarbon is —",
+      "options": [
+        "C3H8 (प्रोपेन)",
+        "C2H4 (एथीन)",
+        "C2H2 (एथाइन)",
+        "C6H6 (बेंजीन)"
+      ],
+      "optionsEn": [
+        "C3H8 (प्रोपेन)",
+        "C2H4 (एथीन)",
+        "C2H2 (एथाइन)",
+        "C6H6 (बेंजीन)"
+      ],
+      "correctIndex": 0,
+      "explanation": "एकल बंध वाले ऐल्केन संतृप्त हैं।",
+      "explanationEn": "Alkanes with single bonds are saturated.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb43",
+      "chapterId": 4,
+      "chapterTitle": "कार्बन एवं उसके यौगिक",
+      "chapterTitleEn": "Carbon and its Compounds",
+      "topicId": "chemistry10-4-t4",
+      "topicCode": "4.4.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "असंतृप्त हाइड्रोकार्बन का उदाहरण है —",
+      "questionEn": "An example of an unsaturated hydrocarbon is —",
+      "options": [
+        "C2H4 (एथीन)",
+        "CH4",
+        "C2H6",
+        "C3H8"
+      ],
+      "optionsEn": [
+        "C2H4 (एथीन)",
+        "CH4",
+        "C2H6",
+        "C3H8"
+      ],
+      "correctIndex": 0,
+      "explanation": "द्विबंध वाला एथीन असंतृप्त है।",
+      "explanationEn": "Ethene with a double bond is unsaturated.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb44",
+      "chapterId": 4,
+      "chapterTitle": "कार्बन एवं उसके यौगिक",
+      "chapterTitleEn": "Carbon and its Compounds",
+      "topicId": "chemistry10-4-t5",
+      "topicCode": "4.5.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एथेनॉल (C2H5OH) जल में घुलनशील है क्योंकि —",
+      "questionEn": "Ethanol (C2H5OH) is soluble in water because —",
+      "options": [
+        "OH समूह जल से हाइड्रोजन बंध बनाता है",
+        "केवल कार्बन है",
+        "यह गैस है",
+        "यह आयनिक है"
+      ],
+      "optionsEn": [
+        "OH समूह जल से हाइड्रोजन बंध बनाता है",
+        "केवल कार्बन है",
+        "यह गैस है",
+        "यह आयनिक है"
+      ],
+      "correctIndex": 0,
+      "explanation": "ध्रुवीय OH समूह जल में घुलनशीलता देता है।",
+      "explanationEn": "Polar OH group gives water solubility.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry10-pb45",
+      "chapterId": 4,
+      "chapterTitle": "कार्बन एवं उसके यौगिक",
+      "chapterTitleEn": "Carbon and its Compounds",
+      "topicId": "chemistry10-4-t6",
+      "topicCode": "4.6.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सिरके (विनेगर) में उपस्थित अम्ल है —",
+      "questionEn": "Acid present in vinegar is —",
+      "options": [
+        "एसिटिक अम्ल CH3COOH (5-8%)",
+        "केवल HCl",
+        "केवल H2SO4",
+        "केवल HNO3"
+      ],
+      "optionsEn": [
+        "एसिटिक अम्ल CH3COOH (5-8%)",
+        "केवल HCl",
+        "केवल H2SO4",
+        "केवल HNO3"
+      ],
+      "correctIndex": 0,
+      "explanation": "सिरका 5-8% एसिटिक अम्ल का जलीय विलयन है।",
+      "explanationEn": "Vinegar is 5-8% aqueous acetic acid.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry10-pb46",
+      "chapterId": 4,
+      "chapterTitle": "कार्बन एवं उसके यौगिक",
+      "chapterTitleEn": "Carbon and its Compounds",
+      "topicId": "chemistry10-4-t7",
+      "topicCode": "4.7.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "एस्टर बनने की अभिक्रिया है —",
+      "questionEn": "Ester formation reaction is —",
+      "options": [
+        "CH3COOH + C2H5OH → CH3COOC2H5 + H2O",
+        "CH4 + O2 → CO2 + H2O",
+        "C2H5OH → CH3COOH",
+        "NaOH + HCl → NaCl + H2O"
+      ],
+      "optionsEn": [
+        "CH3COOH + C2H5OH → CH3COOC2H5 + H2O",
+        "CH4 + O2 → CO2 + H2O",
+        "C2H5OH → CH3COOH",
+        "NaOH + HCl → NaCl + H2O"
+      ],
+      "correctIndex": 0,
+      "explanation": "कार्बोक्सिलिक अम्ल + ऐल्कोहॉल से एस्टर और जल बनता है।",
+      "explanationEn": "Carboxylic acid + alcohol gives ester and water.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb47",
+      "chapterId": 4,
+      "chapterTitle": "कार्बन एवं उसके यौगिक",
+      "chapterTitleEn": "Carbon and its Compounds",
+      "topicId": "chemistry10-4-t8",
+      "topicCode": "4.8.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): साबुन कठोर जल में कम झाग देता है। कारण (R): साबुन Ca2+/Mg2+ से अघुलनशील अवक्षेप बनाता है।",
+      "questionEn": "Assertion (A): Soap lathers less in hard water. Reason (R): Soap forms insoluble precipitate with Ca2+/Mg2+.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "इसलिए कठोर जल में डिटर्जेंट बेहतर हैं।",
+      "explanationEn": "Hence detergents work better in hard water.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry10-pb48",
+      "chapterId": 4,
+      "chapterTitle": "कार्बन एवं उसके यौगिक",
+      "chapterTitleEn": "Carbon and its Compounds",
+      "topicId": "chemistry10-4-t9",
+      "topicCode": "4.9.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "हीरा कार्बन का अपरूप है",
+        "ग्रेफाइट विद्युत सुचालक है",
+        "CH4 संतृप्त है",
+        "C2H2 संतृप्त हाइड्रोकार्बन है"
+      ],
+      "optionsEn": [
+        "हीरा कार्बन का अपरूप है",
+        "ग्रेफाइट विद्युत सुचालक है",
+        "CH4 संतृप्त है",
+        "C2H2 संतृप्त हाइड्रोकार्बन है"
+      ],
+      "correctIndex": 3,
+      "explanation": "C2H2 में त्रिबंध है, असंतृप्त ऐल्काइन है; कथन गलत है।",
+      "explanationEn": "C2H2 has a triple bond, an unsaturated alkyne; the statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb49",
+      "chapterId": 4,
+      "chapterTitle": "कार्बन एवं उसके यौगिक",
+      "chapterTitleEn": "Carbon and its Compounds",
+      "topicId": "chemistry10-4-t10",
+      "topicCode": "4.10.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "खाना पकाने के तेल में हाइड्रोजन मिलाकर घी बनाना उदाहरण है —",
+      "questionEn": "Hydrogenating cooking oil to make ghee is an example of —",
+      "options": [
+        "असंतृप्त से संतृप्त में योग अभिक्रिया",
+        "वियोजन",
+        "उदासीनीकरण",
+        "दहन"
+      ],
+      "optionsEn": [
+        "असंतृप्त से संतृप्त में योग अभिक्रिया",
+        "वियोजन",
+        "उदासीनीकरण",
+        "दहन"
+      ],
+      "correctIndex": 0,
+      "explanation": "द्विबंध पर H2 जोड़कर संतृप्त वसा बनती है।",
+      "explanationEn": "Adding H2 across double bonds forms saturated fat.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry10-pb50",
+      "chapterId": 4,
+      "chapterTitle": "कार्बन एवं उसके यौगिक",
+      "chapterTitleEn": "Carbon and its Compounds",
+      "topicId": "chemistry10-4-t11",
+      "topicCode": "4.11.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कार्बन की चतुःसंयोजकता के बारे में सही कथन है —",
+      "questionEn": "Which statement about carbon tetravalency is correct?",
+      "options": [
+        "कार्बन चार सहसंयोजी बंध बना सकता है",
+        "कार्बन केवल आयनिक बंध बनाता है",
+        "कार्बन की संयोजकता 2 है",
+        "कार्बन बंध नहीं बनाता"
+      ],
+      "optionsEn": [
+        "कार्बन चार सहसंयोजी बंध बना सकता है",
+        "कार्बन केवल आयनिक बंध बनाता है",
+        "कार्बन की संयोजकता 2 है",
+        "कार्बन बंध नहीं बनाता"
+      ],
+      "correctIndex": 0,
+      "explanation": "C चार बंध बनाकर CH4, CO2 आदि देता है।",
+      "explanationEn": "Carbon forms four bonds giving CH4, CO2 etc.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry10-pb51",
+      "chapterId": 4,
+      "chapterTitle": "कार्बन एवं उसके यौगिक",
+      "chapterTitleEn": "Carbon and its Compounds",
+      "topicId": "chemistry10-4-t12",
+      "topicCode": "4.12.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "C2H5OH का मोलर द्रव्यमान है (C=12,H=1,O=16) —",
+      "questionEn": "Molar mass of C2H5OH (C=12,H=1,O=16) is —",
+      "options": [
+        "46 g/mol",
+        "44 g/mol",
+        "48 g/mol",
+        "40 g/mol"
+      ],
+      "optionsEn": [
+        "46 g/mol",
+        "44 g/mol",
+        "48 g/mol",
+        "40 g/mol"
+      ],
+      "correctIndex": 0,
+      "explanation": "2×12 + 6×1 + 16 = 46 g/mol।",
+      "explanationEn": "2×12 + 6×1 + 16 = 46 g/mol.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "chemistry10-pb52",
+      "chapterId": 4,
+      "chapterTitle": "कार्बन एवं उसके यौगिक",
+      "chapterTitleEn": "Carbon and its Compounds",
+      "topicId": "chemistry10-4-t13",
+      "topicCode": "4.13.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "बेंजीन (C6H6) किस वर्ग का हाइड्रोकार्बन है?",
+      "questionEn": "Benzene (C6H6) belongs to which class?",
+      "options": [
+        "ऐरोमैटिक (चक्रीय असंतृप्त)",
+        "ऐल्केन",
+        "ऐल्कोहॉल",
+        "एसिड"
+      ],
+      "optionsEn": [
+        "ऐरोमैटिक (चक्रीय असंतृप्त)",
+        "ऐल्केन",
+        "ऐल्कोहॉल",
+        "एसिड"
+      ],
+      "correctIndex": 0,
+      "explanation": "बेंजीन एक चक्रीय असंतृप्त हाइड्रोकार्बन है।",
+      "explanationEn": "Benzene is a cyclic unsaturated hydrocarbon.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb53",
+      "chapterId": 5,
+      "chapterTitle": "तत्वों का आवर्त वर्गीकरण",
+      "chapterTitleEn": "Periodic Classification of Elements",
+      "topicId": "chemistry10-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "आधुनिक आवर्त नियम के अनुसार तत्वों के गुण आवर्ती होते हैं —",
+      "questionEn": "According to modern periodic law, properties repeat with —",
+      "options": [
+        "परमाणु संख्या के अनुसार",
+        "परमाणु भार के अनुसार",
+        "केवल नाम के अनुसार",
+        "केवल रंग के अनुसार"
+      ],
+      "optionsEn": [
+        "परमाणु संख्या के अनुसार",
+        "परमाणु भार के अनुसार",
+        "केवल नाम के अनुसार",
+        "केवल रंग के अनुसार"
+      ],
+      "correctIndex": 0,
+      "explanation": "गुण परमाणु संख्या का आवर्ती फलन है।",
+      "explanationEn": "Properties are periodic functions of atomic number.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb54",
+      "chapterId": 5,
+      "chapterTitle": "तत्वों का आवर्त वर्गीकरण",
+      "chapterTitleEn": "Periodic Classification of Elements",
+      "topicId": "chemistry10-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "मेंडेलीव की सारणी की कमी थी —",
+      "questionEn": "A drawback of Mendeleev's table was —",
+      "options": [
+        "कुछ तत्वों का क्रम परमाणु भार से मेल नहीं खाता था",
+        "कोई कमी नहीं",
+        "सभी तत्व क्रम में थे",
+        "हाइड्रोजन का स्थान निश्चित था"
+      ],
+      "optionsEn": [
+        "कुछ तत्वों का क्रम परमाणु भार से मेल नहीं खाता था",
+        "कोई कमी नहीं",
+        "सभी तत्व क्रम में थे",
+        "हाइड्रोजन का स्थान निश्चित था"
+      ],
+      "correctIndex": 0,
+      "explanation": "Co-Ni जैसे युग्मों में भार क्रम गुणों से मेल नहीं खाता था।",
+      "explanationEn": "Pairs like Co-Ni did not fit mass order with properties.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry10-pb55",
+      "chapterId": 5,
+      "chapterTitle": "तत्वों का आवर्त वर्गीकरण",
+      "chapterTitleEn": "Periodic Classification of Elements",
+      "topicId": "chemistry10-5-t3",
+      "topicCode": "5.3.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "आवर्त सारणी में आवर्तों की संख्या है —",
+      "questionEn": "Number of periods in the periodic table is —",
+      "options": [
+        "7",
+        "18",
+        "12",
+        "5"
+      ],
+      "optionsEn": [
+        "7",
+        "18",
+        "12",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "7 आवर्त और 18 वर्ग होते हैं।",
+      "explanationEn": "There are 7 periods and 18 groups.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb56",
+      "chapterId": 5,
+      "chapterTitle": "तत्वों का आवर्त वर्गीकरण",
+      "chapterTitleEn": "Periodic Classification of Elements",
+      "topicId": "chemistry10-5-t4",
+      "topicCode": "5.4.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "वर्ग 1 और 17 के बारे में सही कथन है —",
+      "questionEn": "Which statement about groups 1 and 17 is correct?",
+      "options": [
+        "वर्ग 1 क्षार धातुएँ, वर्ग 17 हैलोजन हैं",
+        "दोनों उत्कृष्ट गैस",
+        "दोनों अधातु",
+        "दोनों धातु"
+      ],
+      "optionsEn": [
+        "वर्ग 1 क्षार धातुएँ, वर्ग 17 हैलोजन हैं",
+        "दोनों उत्कृष्ट गैस",
+        "दोनों अधातु",
+        "दोनों धातु"
+      ],
+      "correctIndex": 0,
+      "explanation": "समूह 1 Li,Na,K... और 17 F,Cl,Br... हैं।",
+      "explanationEn": "Group 1: Li,Na,K... and group 17: F,Cl,Br...",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry10-pb57",
+      "chapterId": 5,
+      "chapterTitle": "तत्वों का आवर्त वर्गीकरण",
+      "chapterTitleEn": "Periodic Classification of Elements",
+      "topicId": "chemistry10-5-t5",
+      "topicCode": "5.5.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सोडियम (Z=11) आवर्त 3 में क्षार धातु है क्योंकि —",
+      "questionEn": "Sodium (Z=11) in period 3 is an alkali metal because —",
+      "options": [
+        "बाहरी कोश में 1 इलेक्ट्रॉन (2,8,1) है",
+        "Z=11 है",
+        "तीसरा आवर्त है",
+        "केवल नाम"
+      ],
+      "optionsEn": [
+        "बाहरी कोश में 1 इलेक्ट्रॉन (2,8,1) है",
+        "Z=11 है",
+        "तीसरा आवर्त है",
+        "केवल नाम"
+      ],
+      "correctIndex": 0,
+      "explanation": "बाहरी एक इलेक्ट्रॉन से क्षार धातु गुण मिलते हैं।",
+      "explanationEn": "One outer electron gives alkali-metal character.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry10-pb58",
+      "chapterId": 5,
+      "chapterTitle": "तत्वों का आवर्त वर्गीकरण",
+      "chapterTitleEn": "Periodic Classification of Elements",
+      "topicId": "chemistry10-5-t6",
+      "topicCode": "5.6.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "क्लोरीन (Z=17) का इलेक्ट्रॉनिक विन्यास है —",
+      "questionEn": "Electronic configuration of chlorine (Z=17) is —",
+      "options": [
+        "2,8,7",
+        "2,8,8",
+        "2,7,8",
+        "8,8,1"
+      ],
+      "optionsEn": [
+        "2,8,7",
+        "2,8,8",
+        "2,7,8",
+        "8,8,1"
+      ],
+      "correctIndex": 0,
+      "explanation": "17 इलेक्ट्रॉन: 2+8+7 = 17, बाहरी 7।",
+      "explanationEn": "17 electrons: 2+8+7 = 17, outer 7.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "chemistry10-pb59",
+      "chapterId": 5,
+      "chapterTitle": "तत्वों का आवर्त वर्गीकरण",
+      "chapterTitleEn": "Periodic Classification of Elements",
+      "topicId": "chemistry10-5-t7",
+      "topicCode": "5.7.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): आवर्त में बाएँ से दाएँ परमाणु आकार घटता है। कारण (R): नाभिकीय आवेश बढ़ने से इलेक्ट्रॉन अंदर खिंचते हैं।",
+      "questionEn": "Assertion (A): Atomic size decreases across a period. Reason (R): Increasing nuclear charge pulls electrons inward.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रभावी नाभिकीय आवेश बढ़ने से आकार घटता है।",
+      "explanationEn": "Increasing effective nuclear charge reduces size.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry10-pb60",
+      "chapterId": 5,
+      "chapterTitle": "तत्वों का आवर्त वर्गीकरण",
+      "chapterTitleEn": "Periodic Classification of Elements",
+      "topicId": "chemistry10-5-t8",
+      "topicCode": "5.8.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "वर्ग 18 के तत्व उत्कृष्ट गैस हैं",
+        "आवर्त में धात्विक गुण बाएँ से दाएँ बढ़ता है",
+        "वर्ग में नीचे जाने पर परमाणु आकार बढ़ता है",
+        "आधुनिक नियम परमाणु संख्या पर आधारित है"
+      ],
+      "optionsEn": [
+        "वर्ग 18 के तत्व उत्कृष्ट गैस हैं",
+        "आवर्त में धात्विक गुण बाएँ से दाएँ बढ़ता है",
+        "वर्ग में नीचे जाने पर परमाणु आकार बढ़ता है",
+        "आधुनिक नियम परमाणु संख्या पर आधारित है"
+      ],
+      "correctIndex": 1,
+      "explanation": "आवर्त में धात्विक गुण घटता है, बढ़ता नहीं; कथन गलत है।",
+      "explanationEn": "Metallic character decreases across a period, not increases; incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb61",
+      "chapterId": 5,
+      "chapterTitle": "तत्वों का आवर्त वर्गीकरण",
+      "chapterTitleEn": "Periodic Classification of Elements",
+      "topicId": "chemistry10-5-t9",
+      "topicCode": "5.9.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "मैग्नीशियम (Z=12) और क्लोरीन (Z=17) एक ही आवर्त में हैं। सही कथन है —",
+      "questionEn": "Magnesium (Z=12) and chlorine (Z=17) are in the same period. Correct statement is —",
+      "options": [
+        "दोनों आवर्त 3 में हैं",
+        "दोनों का आकार समान है",
+        "दोनों धातु हैं",
+        "दोनों वर्ग समान है"
+      ],
+      "optionsEn": [
+        "दोनों आवर्त 3 में हैं",
+        "दोनों का आकार समान है",
+        "दोनों धातु हैं",
+        "दोनों वर्ग समान है"
+      ],
+      "correctIndex": 0,
+      "explanation": "दोनों संपर्क में तीसरे कोश का उपयोग — आवर्त 3।",
+      "explanationEn": "Both use the third shell — period 3.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry10-pb62",
+      "chapterId": 5,
+      "chapterTitle": "तत्वों का आवर्त वर्गीकरण",
+      "chapterTitleEn": "Periodic Classification of Elements",
+      "topicId": "chemistry10-5-t10",
+      "topicCode": "5.10.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "संयोजकता और वर्ग के बारे में सही कथन है —",
+      "questionEn": "Which statement about valency and group is correct?",
+      "options": [
+        "वर्ग 1 की संयोजकता 1, वर्ग 2 की 2 होती है",
+        "वर्ग 1 की संयोजकता 7",
+        "सभी की संयोजकता समान",
+        "संयोजकता वर्ग से नहीं मिलती"
+      ],
+      "optionsEn": [
+        "वर्ग 1 की संयोजकता 1, वर्ग 2 की 2 होती है",
+        "वर्ग 1 की संयोजकता 7",
+        "सभी की संयोजकता समान",
+        "संयोजकता वर्ग से नहीं मिलती"
+      ],
+      "correctIndex": 0,
+      "explanation": "Na (1), Mg (2) उदाहरण हैं।",
+      "explanationEn": "Na (1), Mg (2) are examples.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry10-pb63",
+      "chapterId": 5,
+      "chapterTitle": "तत्वों का आवर्त वर्गीकरण",
+      "chapterTitleEn": "Periodic Classification of Elements",
+      "topicId": "chemistry10-5-t11",
+      "topicCode": "5.11.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "उत्कृष्ट गैसें किस वर्ग में हैं?",
+      "questionEn": "Noble gases are in which group?",
+      "options": [
+        "वर्ग 18",
+        "वर्ग 1",
+        "वर्ग 17",
+        "वर्ग 2"
+      ],
+      "optionsEn": [
+        "वर्ग 18",
+        "वर्ग 1",
+        "वर्ग 17",
+        "वर्ग 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "He, Ne, Ar आदि वर्ग 18 में हैं।",
+      "explanationEn": "He, Ne, Ar etc. are in group 18.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry10-pb64",
+      "chapterId": 5,
+      "chapterTitle": "तत्वों का आवर्त वर्गीकरण",
+      "chapterTitleEn": "Periodic Classification of Elements",
+      "topicId": "chemistry10-5-t12",
+      "topicCode": "5.12.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "मैग्नीशियम (Z=12) की संयोजकता है —",
+      "questionEn": "Valency of magnesium (Z=12) is —",
+      "options": [
+        "2 (2,8,2)",
+        "1",
+        "3",
+        "12"
+      ],
+      "optionsEn": [
+        "2 (2,8,2)",
+        "1",
+        "3",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "बाहरी 2 इलेक्ट्रॉन देकर Mg2+ बनता है।",
+      "explanationEn": "Losing 2 outer electrons forms Mg2+.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "chemistry10-pb65",
+      "chapterId": 5,
+      "chapterTitle": "तत्वों का आवर्त वर्गीकरण",
+      "chapterTitleEn": "Periodic Classification of Elements",
+      "topicId": "chemistry10-5-t13",
+      "topicCode": "5.13.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "वर्ग में नीचे जाने पर धात्विक गुण —",
+      "questionEn": "Metallic character down a group —",
+      "options": [
+        "बढ़ता है",
+        "घटता है",
+        "समान रहता है",
+        "शून्य हो जाता है"
+      ],
+      "optionsEn": [
+        "बढ़ता है",
+        "घटता है",
+        "समान रहता है",
+        "शून्य हो जाता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Li→Na→K में धात्विकता बढ़ती है।",
+      "explanationEn": "Metallic character increases Li→Na→K down the group.",
+      "questionType": "statement"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "chemistry10-pb-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "संयोजन, वियोजन, विस्थापन और द्वि-विस्थापन अभिक्रियाओं को समीकरण सहित समझाइए।",
+      "questionEn": "Explain combination, decomposition, displacement and double-displacement reactions with equations.",
+      "answerPoints": [
+        "संयोजन: CaO+H2O→Ca(OH)2।",
+        "वियोजन: CaCO3→CaO+CO2 (गरम)।",
+        "विस्थापन: Zn+CuSO4→ZnSO4+Cu।",
+        "द्वि-विस्थापन: Na2SO4+BaCl2→BaSO4↓+2NaCl।"
+      ],
+      "answerPointsEn": [
+        "Combination: CaO+H2O→Ca(OH)2.",
+        "Decomposition: CaCO3→CaO+CO2 (heating).",
+        "Displacement: Zn+CuSO4→ZnSO4+Cu.",
+        "Double displacement: Na2SO4+BaCl2→BaSO4↓+2NaCl."
+      ]
+    },
+    {
+      "id": "chemistry10-pb-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "लोहे पर जंग लगने की परिस्थितियाँ और रोकथाम के उपाय लिखिए।",
+      "questionEn": "Write conditions for rusting of iron and preventive measures.",
+      "answerPoints": [
+        "ऑक्सीजन और आर्द्रता दोनों आवश्यक हैं।",
+        "जंग Fe2O3·xH2O है।",
+        "रोकथाम: पेंट, ग्रीस, गैल्वनीकरण, स्टेनलेस स्टील।"
+      ],
+      "answerPointsEn": [
+        "Both oxygen and moisture are necessary.",
+        "Rust is Fe2O3·xH2O.",
+        "Prevention: paint, grease, galvanisation, stainless steel."
+      ]
+    },
+    {
+      "id": "chemistry10-pb-s3",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "pH मापक्रम को अम्लीय, उदासीन और क्षारीय विलयनों के उदाहरणों सहित समझाइए।",
+      "questionEn": "Explain pH scale with acidic, neutral and basic solution examples.",
+      "answerPoints": [
+        "pH<7 अम्लीय — नींबू रस, HCl।",
+        "pH=7 उदासीन — शुद्ध जल।",
+        "pH>7 क्षारीय — साबुन घोल, NaOH।"
+      ],
+      "answerPointsEn": [
+        "pH<7 acidic — lemon juice, HCl.",
+        "pH=7 neutral — pure water.",
+        "pH>7 basic — soap solution, NaOH."
+      ]
+    },
+    {
+      "id": "chemistry10-pb-s4",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "धोने का सोडा, बेकिंग सोडा और प्लास्टर ऑफ पेरिस के सूत्र व उपयोग लिखिए।",
+      "questionEn": "Write formulae and uses of washing soda, baking soda and plaster of Paris.",
+      "answerPoints": [
+        "धोने का सोडा Na2CO3·10H2O — कपड़े धोना, जल मृदुकरण।",
+        "बेकिंग सोडा NaHCO3 — बेकिंग, एंटासिड।",
+        "प्लास्टर ऑफ पेरिस CaSO4·1/2H2O — टूटी हड्डी, सजावट।"
+      ],
+      "answerPointsEn": [
+        "Washing soda Na2CO3·10H2O — washing, softening water.",
+        "Baking soda NaHCO3 — baking, antacid.",
+        "Plaster of Paris CaSO4·1/2H2O — fractures, decoration."
+      ]
+    },
+    {
+      "id": "chemistry10-pb-s5",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "धातु क्रियाशीलता श्रेणी को उदाहरणों सहित समझाइए।",
+      "questionEn": "Explain the metal reactivity series with examples.",
+      "answerPoints": [
+        "क्रम: K>Na>Ca>Mg>Al>Zn>Fe>Cu>Ag>Au।",
+        "ऊपर की धातुएँ जल/अम्ल से तीव्र अभिक्रिया करती हैं।",
+        "नीचे की धातुएँ कम क्रियाशील; सोना सर्वाधिक स्थिर।"
+      ],
+      "answerPointsEn": [
+        "Order: K>Na>Ca>Mg>Al>Zn>Fe>Cu>Ag>Au.",
+        "Upper metals react vigorously with water/acids.",
+        "Lower metals are less reactive; gold is most stable."
+      ]
+    },
+    {
+      "id": "chemistry10-pb-s6",
+      "year": "Practice",
+      "marks": 2,
+      "question": "साबुन और डिटर्जेंट में कठोर जल के प्रति अंतर स्पष्ट कीजिए।",
+      "questionEn": "Distinguish soap and detergent regarding hard water.",
+      "answerPoints": [
+        "साबुन कठोर जल में Ca/Mg से अवक्षेप (स्कम) बनाता है।",
+        "डिटर्जेंट कठोर जल में भी झाग देता है।",
+        "इसलिए डिटर्जेंट कठोर जल क्षेत्रों में बेहतर हैं।"
+      ],
+      "answerPointsEn": [
+        "Soap forms precipitate (scum) with Ca/Mg in hard water.",
+        "Detergents lather even in hard water.",
+        "Hence detergents are better in hard-water regions."
+      ]
+    },
+    {
+      "id": "chemistry10-pb-s7",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "कार्बन की चतुःसंयोजकता और सहसंयोजी बंध को CH4 के उदाहरण से समझाइए।",
+      "questionEn": "Explain carbon tetravalency and covalent bonding with CH4 example.",
+      "answerPoints": [
+        "कार्बन चार बंध बनाता है (संयोजकता 4)।",
+        "CH4 में C चार H से इलेक्ट्रॉन साझा करता है।",
+        "साझेदारी से स्थायी अष्टक बनता है।"
+      ],
+      "answerPointsEn": [
+        "Carbon forms four bonds (tetravalency).",
+        "In CH4, C shares electrons with four H atoms.",
+        "Sharing gives a stable octet."
+      ]
+    },
+    {
+      "id": "chemistry10-pb-s8",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "मेंडेलीव की सारणी से आधुनिक आवर्त सारणी में क्या प्रमुख परिवर्तन हुए?",
+      "questionEn": "What major changes occurred from Mendeleev table to modern periodic table?",
+      "answerPoints": [
+        "आधार परमाणु भार से परमाणु संख्या हुआ।",
+        "7 आवर्त, 18 वर्ग; भविष्यवाणी रिक्त स्थान।",
+        "H का स्थान और समस्थानिक समस्या स्पष्ट हुई।"
+      ],
+      "answerPointsEn": [
+        "Basis changed from atomic mass to atomic number.",
+        "7 periods, 18 groups; gaps predicted elements.",
+        "H position and isotope problem became clear."
+      ]
+    },
+    {
+      "id": "chemistry10-pb-s9",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "तले हुए नमकीन के पैकेट में नाइट्रोजन भरने और बासीपन (रेंसिडिटी) को समझाइए।",
+      "questionEn": "Explain nitrogen flushing in snack packets and rancidity.",
+      "answerPoints": [
+        "वसा का ऑक्सीकरण बासीपन है — गंध-स्वाद बिगड़ता है।",
+        "N2 ऑक्सीजन हटाकर ऑक्सीकरण रोकती है।",
+        "एंटीऑक्सीडेंट भी बासीपन घटाते हैं।"
+      ],
+      "answerPointsEn": [
+        "Oxidation of fats is rancidity — smell and taste spoil.",
+        "N2 removes oxygen and prevents oxidation.",
+        "Antioxidants also reduce rancidity."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "chemistry10-pb-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "रासायनिक अभिक्रियाओं के प्रकारों को समीकरण और दैनिक उदाहरणों सहित विस्तार से समझाइए।",
+      "questionEn": "Explain types of chemical reactions in detail with equations and daily-life examples.",
+      "answerPoints": [
+        "संयोजन: CaO+H2O→Ca(OH)2, बुझा चूना बनना।",
+        "वियोजन: CaCO3 गरम → CaO+CO2, चूना भट्टी।",
+        "विस्थापन: Fe+CuSO4→FeSO4+Cu, कील पर ताँबा।",
+        "द्वि-विस्थापन: BaCl2+Na2SO4→BaSO4↓, अवक्षेप।",
+        "ऑक्सीकरण-अपचयन: CuO+H2→Cu+H2O; ऊष्माक्षेपी श्वसन।",
+        "संतुलन द्रव्यमान संरक्षण से आवश्यक है।"
+      ],
+      "answerPointsEn": [
+        "Combination: CaO+H2O→Ca(OH)2, slaking lime.",
+        "Decomposition: heating CaCO3 → CaO+CO2, lime kiln.",
+        "Displacement: Fe+CuSO4→FeSO4+Cu, copper on nail.",
+        "Double displacement: BaCl2+Na2SO4→BaSO4↓, precipitate.",
+        "Redox: CuO+H2→Cu+H2O; exothermic respiration.",
+        "Balancing follows conservation of mass."
+      ]
+    },
+    {
+      "id": "chemistry10-pb-l2",
+      "year": "Exemplar",
+      "marks": 5,
+      "question": "अम्लों-क्षारकों-लवणों के प्रमुख यौगिकों (HCl, NaOH, NaHCO3, CaSO4·1/2H2O, Ca(OCl)2) के गुण और उपयोग समझाइए।",
+      "questionEn": "Explain properties and uses of major acid-base-salt compounds (HCl, NaOH, NaHCO3, CaSO4·1/2H2O, Ca(OCl)2).",
+      "answerPoints": [
+        "HCl प्रबल अम्ल — सफ़ाई, प्रयोगशाला।",
+        "NaOH प्रबल क्षारक — साबुन, कागज़ उद्योग।",
+        "NaHCO3 बेकिंग सोडा — बेकिंग, एंटासिड, अग्निशामक।",
+        "प्लास्टर CaSO4·1/2H2O — हड्डी जोड़, सजावट; पानी से CaSO4·2H2O।",
+        "विरंजक Ca(OCl)2 — जल कीटाणुरहित, विरंजन।",
+        "pH और सूचकों से पहचान होती है।"
+      ],
+      "answerPointsEn": [
+        "HCl strong acid — cleaning, laboratory.",
+        "NaOH strong base — soap, paper industry.",
+        "NaHCO3 baking soda — baking, antacid, fire extinguisher.",
+        "Plaster CaSO4·1/2H2O — setting bones, decoration; with water CaSO4·2H2O.",
+        "Bleaching powder Ca(OCl)2 — water disinfection, bleaching.",
+        "Identification by pH and indicators."
+      ]
+    },
+    {
+      "id": "chemistry10-pb-l3",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "धातुओं-अधातुओं के गुण, क्रियाशीलता श्रेणी और निष्कर्षण के सिद्धांत उदाहरण सहित समझाइए।",
+      "questionEn": "Explain properties, reactivity series and extraction principles of metals and non-metals with examples.",
+      "answerPoints": [
+        "धातु गुण: चमक, सुचालक, आघातवर्धनीय, तन्य।",
+        "अधातु गुण: भंगुर, कुचालक (ग्रेफाइट अपवाद)।",
+        "श्रेणी K से Au तक क्रियाशीलता घटती है।",
+        "जल/अम्ल अभिक्रिया: Zn+HCl→H2; Na ठंडे जल से विस्फोटक।",
+        "निष्कर्षण: कार्बन अपचयन (ZnO+C), विद्युत अपघटन (Al)।",
+        "मिश्रधातुएँ गुण सुधारती हैं — पीतल, स्टेनलेस स्टील।"
+      ],
+      "answerPointsEn": [
+        "Metal properties: lustrous, conducting, malleable, ductile.",
+        "Non-metal properties: brittle, insulating (graphite exception).",
+        "Reactivity falls K to Au in the series.",
+        "Water/acid reactions: Zn+HCl→H2; Na explodes with cold water.",
+        "Extraction: carbon reduction (ZnO+C), electrolysis (Al).",
+        "Alloys improve properties — brass, stainless steel."
+      ]
+    },
+    {
+      "id": "chemistry10-pb-l4",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "कार्बन और उसके यौगिकों की संरचना, समजातीय श्रेणी और दैनिक उपयोगों को उदाहरण सहित समझाइए।",
+      "questionEn": "Explain structure, homologous series and daily uses of carbon and its compounds with examples.",
+      "answerPoints": [
+        "सहसंयोजी बंध: CH4, C2H5OH, CH3COOH साझेदारी से।",
+        "ऐल्केन श्रेणी: CH4, C2H6, C3H8 — CH2 अंतर।",
+        "असंतृप्त: C2H4, C2H2 — योग अभिक्रियाएँ।",
+        "एथेनॉल और एसिटिक अम्ल के उपयोग; एस्टर सुगंध।",
+        "साबुन बनाम डिटर्जेंट कठोर जल व्यवहार।",
+        "दहन: CH4+2O2→CO2+2H2O स्वच्छ ईंधन।"
+      ],
+      "answerPointsEn": [
+        "Covalent bonds: CH4, C2H5OH, CH3COOH by sharing.",
+        "Alkane series: CH4, C2H6, C3H8 — CH2 difference.",
+        "Unsaturated: C2H4, C2H2 — addition reactions.",
+        "Uses of ethanol and acetic acid; ester fragrance.",
+        "Soap vs detergent in hard water.",
+        "Combustion: CH4+2O2→CO2+2H2O clean fuel."
+      ]
+    }
+  ]
+}

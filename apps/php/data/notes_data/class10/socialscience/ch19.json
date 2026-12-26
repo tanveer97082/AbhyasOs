@@ -1,0 +1,1025 @@
+{
+  "id": 19,
+  "unitId": "sst10-u4",
+  "unitLabel": "इकाई IV · अर्थशास्त्र: आर्थिक विकास की समझ",
+  "titleHindi": "भारतीय अर्थव्यवस्था के क्षेत्रक",
+  "titleEnglish": "Sectors of the Indian Economy",
+  "bsebMarksRange": "4 अंक",
+  "overview": "इस अध्याय में अर्थव्यवस्था के प्राथमिक, द्वितीयक और तृतीयक क्षेत्रकों का वर्णन है। संगठित और असंगठित क्षेत्र, सार्वजनिक और निजी क्षेत्र का विश्लेषण भी किया गया है।",
+  "overviewEn": "This chapter describes primary, secondary and tertiary sectors of the economy. Organised and unorganised sectors, public and private sectors are also analysed.",
+  "keyPointGroups": [
+    {
+      "heading": "1. भारतीय अर्थव्यवस्था के क्षेत्रक — मुख्य अवधारणाएँ",
+      "points": [
+        "प्राथमिक क्षेत्रक: प्राकृतिक संसाधनों पर आधारित गतिविधियों का क्षेत्र जैसे कृषि, मत्स्य पालन और खनन; इसे कृषि क्षेत्र भी कहते हैं।",
+        "द्वितीयक क्षेत्रक: कच्चे माल को प्रसंस्करण द्वारा तैयार वस्तुओं में बदलने का क्षेत्र जैसे विनिर्माण उद्योग।",
+        "तृतीयक क्षेत्रक: सेवाएँ प्रदान करने का क्षेत्र जैसे परिवहन, बैंकिंग, शिक्षा और संचार।",
+        "संगठित क्षेत्रक: नियमों और पंजीकरण के अंतर्गत चलने वाला क्षेत्र जहाँ श्रमिकों को काम की सुरक्षा मिलती है।"
+      ]
+    },
+    {
+      "heading": "2. भारतीय अर्थव्यवस्था के क्षेत्रक — प्रमुख तथ्य",
+      "points": [
+        "असंगठित क्षेत्रक: बिना नियमित रोज़गार और सुरक्षा के छोटे और अनौपचारिक उद्यमों का क्षेत्र।",
+        "सार्वजनिक क्षेत्रक: सरकार के स्वामित्व वाले उद्यम जो सामाजिक कल्याण के लिए कार्य करते हैं जैसे रेलवे।",
+        "निजी क्षेत्रक: निजी व्यक्तियों या कंपनियों के स्वामित्व वाले उद्यम जो लाभ उद्देश्य से चलते हैं।",
+        "क्षेत्रकों का महत्व: भारत में तृतीयक क्षेत्रक का योगदान सर्वाधिक है जबकि रोज़गार में प्राथमिक क्षेत्रक अग्रणी है।"
+      ]
+    },
+    {
+      "heading": "3. क्षेत्रकों का योगदान एवं मापन",
+      "points": [
+        "GDP केवल अंतिम वस्तुओं-सेवाओं का मूल्य जोड़ता है; मध्यवर्ती वस्तुओं से दोहरी गणना होती है।",
+        "सकल मूल्य वर्धित = उत्पादन − मध्यवर्ती उपभोग।",
+        "क्षेत्रक का GDP हिस्सा (%) = क्षेत्रक मूल्य ÷ कुल GDP × 100।",
+        "रोज़गार हिस्सा (%) = क्षेत्रक में कार्यरत ÷ कुल श्रमबल × 100।",
+        "मनरेगा (2005) ग्रामीण परिवारों को 100 दिन का गारंटीशुदा रोज़गार देता है।",
+        "भारत में GDP में तृतीयक और रोज़गार में प्राथमिक क्षेत्रक आगे है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Sectors of the Indian Economy — Key Concepts",
+      "points": [
+        "Primary Sector: The sector based on natural resources like farming, fishing and mining; also called the agricultural sector.",
+        "Secondary Sector: The sector converting raw materials into finished goods through processing like manufacturing.",
+        "Tertiary Sector: The sector providing services like transport, banking, education and communication.",
+        "Organised Sector: The sector working under rules and registration where workers get job security."
+      ]
+    },
+    {
+      "heading": "2. Sectors of the Indian Economy — Important Facts",
+      "points": [
+        "Unorganised Sector: The sector of small informal enterprises without regular employment and security.",
+        "Public Sector: Enterprises owned by the government working for social welfare like railways.",
+        "Private Sector: Enterprises owned by private persons or companies working for profit.",
+        "Importance of Sectors: In India the tertiary sector contributes the most while primary sector leads in employment."
+      ]
+    },
+    {
+      "heading": "3. Sector Contributions and Measurement",
+      "points": [
+        "GDP adds only final goods and services; intermediate goods cause double counting.",
+        "Gross value added = output − intermediate consumption.",
+        "Sector share of GDP (%) = sector value ÷ total GDP × 100.",
+        "Employment share (%) = workers in the sector ÷ total workforce × 100.",
+        "MGNREGA (2005) guarantees 100 days of rural employment.",
+        "In India the tertiary sector leads in GDP and the primary sector in employment."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "प्राथमिक क्षेत्रक",
+      "englishTerm": "Primary Sector",
+      "definition": "प्राकृतिक संसाधनों पर आधारित गतिविधियों का क्षेत्र जैसे कृषि, मत्स्य पालन और खनन; इसे कृषि क्षेत्र भी कहते हैं।"
+    },
+    {
+      "term": "द्वितीयक क्षेत्रक",
+      "englishTerm": "Secondary Sector",
+      "definition": "कच्चे माल को प्रसंस्करण द्वारा तैयार वस्तुओं में बदलने का क्षेत्र जैसे विनिर्माण उद्योग।"
+    },
+    {
+      "term": "तृतीयक क्षेत्रक",
+      "englishTerm": "Tertiary Sector",
+      "definition": "सेवाएँ प्रदान करने का क्षेत्र जैसे परिवहन, बैंकिंग, शिक्षा और संचार।"
+    },
+    {
+      "term": "संगठित क्षेत्रक",
+      "englishTerm": "Organised Sector",
+      "definition": "नियमों और पंजीकरण के अंतर्गत चलने वाला क्षेत्र जहाँ श्रमिकों को काम की सुरक्षा मिलती है।"
+    }
+  ],
+  "table": {
+    "title": "भारतीय अर्थव्यवस्था के क्षेत्रक — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "प्राथमिक क्षेत्रक",
+        "प्राकृतिक संसाधनों पर आधारित गतिविधियों का क्षेत्र जैसे कृषि, मत्स्य पालन और खनन; इसे कृषि क्षेत्र भी कहते हैं।"
+      ],
+      [
+        "द्वितीयक क्षेत्रक",
+        "कच्चे माल को प्रसंस्करण द्वारा तैयार वस्तुओं में बदलने का क्षेत्र जैसे विनिर्माण उद्योग।"
+      ],
+      [
+        "तृतीयक क्षेत्रक",
+        "सेवाएँ प्रदान करने का क्षेत्र जैसे परिवहन, बैंकिंग, शिक्षा और संचार।"
+      ],
+      [
+        "संगठित क्षेत्रक",
+        "नियमों और पंजीकरण के अंतर्गत चलने वाला क्षेत्र जहाँ श्रमिकों को काम की सुरक्षा मिलती है।"
+      ],
+      [
+        "असंगठित क्षेत्रक",
+        "बिना नियमित रोज़गार और सुरक्षा के छोटे और अनौपचारिक उद्यमों का क्षेत्र।"
+      ],
+      [
+        "सार्वजनिक क्षेत्रक",
+        "सरकार के स्वामित्व वाले उद्यम जो सामाजिक कल्याण के लिए कार्य करते हैं जैसे रेलवे।"
+      ],
+      [
+        "निजी क्षेत्रक",
+        "निजी व्यक्तियों या कंपनियों के स्वामित्व वाले उद्यम जो लाभ उद्देश्य से चलते हैं।"
+      ],
+      [
+        "क्षेत्रकों का महत्व",
+        "भारत में तृतीयक क्षेत्रक का योगदान सर्वाधिक है जबकि रोज़गार में प्राथमिक क्षेत्रक अग्रणी है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Sectors of the Indian Economy — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Primary Sector",
+        "The sector based on natural resources like farming, fishing and mining; also called the agricultural sector."
+      ],
+      [
+        "Secondary Sector",
+        "The sector converting raw materials into finished goods through processing like manufacturing."
+      ],
+      [
+        "Tertiary Sector",
+        "The sector providing services like transport, banking, education and communication."
+      ],
+      [
+        "Organised Sector",
+        "The sector working under rules and registration where workers get job security."
+      ],
+      [
+        "Unorganised Sector",
+        "The sector of small informal enterprises without regular employment and security."
+      ],
+      [
+        "Public Sector",
+        "Enterprises owned by the government working for social welfare like railways."
+      ],
+      [
+        "Private Sector",
+        "Enterprises owned by private persons or companies working for profit."
+      ],
+      [
+        "Importance of Sectors",
+        "In India the tertiary sector contributes the most while primary sector leads in employment."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "प्राकृतिक संसाधनों पर आधारित गतिविधियों का क्षेत्र जैसे कृषि, मत्स्य पालन और खनन; इसे कृषि क्षेत्र भी कहते हैं।",
+    "कच्चे माल को प्रसंस्करण द्वारा तैयार वस्तुओं में बदलने का क्षेत्र जैसे विनिर्माण उद्योग।",
+    "सेवाएँ प्रदान करने का क्षेत्र जैसे परिवहन, बैंकिंग, शिक्षा और संचार।",
+    "नियमों और पंजीकरण के अंतर्गत चलने वाला क्षेत्र जहाँ श्रमिकों को काम की सुरक्षा मिलती है।",
+    "बिना नियमित रोज़गार और सुरक्षा के छोटे और अनौपचारिक उद्यमों का क्षेत्र।",
+    "सरकार के स्वामित्व वाले उद्यम जो सामाजिक कल्याण के लिए कार्य करते हैं जैसे रेलवे।",
+    "निजी व्यक्तियों या कंपनियों के स्वामित्व वाले उद्यम जो लाभ उद्देश्य से चलते हैं।",
+    "भारत में तृतीयक क्षेत्रक का योगदान सर्वाधिक है जबकि रोज़गार में प्राथमिक क्षेत्रक अग्रणी है।",
+    "भारत में कार्यरत लोगों की सबसे बड़ी संख्या प्राथमिक क्षेत्रक में है, विशेषकर कृषि में।",
+    "ग्रामीण रोज़गार गारंटी अधिनियम (मनरेगा) 2005 में लागू हुआ; इसमें परिवार को वर्ष में 100 दिन का रोज़गार गारंटीशुदा है।",
+    "असंगठित क्षेत्रक में श्रमिकों को नियमित वेतन और सामाजिक सुरक्षा उपलब्ध नहीं होती।"
+  ],
+  "importantFactsEn": [
+    "The sector based on natural resources like farming, fishing and mining; also called the agricultural sector.",
+    "The sector converting raw materials into finished goods through processing like manufacturing.",
+    "The sector providing services like transport, banking, education and communication.",
+    "The sector working under rules and registration where workers get job security.",
+    "The sector of small informal enterprises without regular employment and security.",
+    "Enterprises owned by the government working for social welfare like railways.",
+    "Enterprises owned by private persons or companies working for profit.",
+    "In India the tertiary sector contributes the most while primary sector leads in employment.",
+    "In India the largest number of workers is in the primary sector, especially agriculture.",
+    "The rural employment guarantee law (MGNREGA) came in 2005; it guarantees 100 days of employment a year to a household.",
+    "Workers in the unorganised sector lack regular wages and social security."
+  ],
+  "mcqs": [
+    {
+      "id": "socialscience10-ch19-m1",
+      "chapterId": 19,
+      "chapterTitle": "अध्याय 19",
+      "chapterTitleEn": "Chapter 19",
+      "topicId": "socialscience10-19-t1",
+      "subTopicId": "socialscience10-19-t1-s4",
+      "topicCode": "19.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "संगठित और असंगठित क्षेत्रक के बीच विभाजन का मुख्य आधार क्या है?",
+      "questionEn": "The sectors are classified into Organised and Unorganised on the basis of:",
+      "options": [
+        "रोजगार की शर्तें (Employment conditions)",
+        "आर्थिक गतिविधि की प्रकृति",
+        "उद्यमों का स्वामित्व",
+        "नियोजित श्रमिकों की संख्या"
+      ],
+      "optionsEn": [
+        "Employment conditions",
+        "Nature of economic activity",
+        "Ownership of enterprises",
+        "Number of workers employed"
+      ],
+      "correctIndex": 0,
+      "explanation": "संगठित व असंगठित क्षेत्रक का वर्गीकरण रोजगार की शर्तों (नियमित काम, सरकारी नियम, सवैतनिक छुट्टी व सुरक्षा) के आधार पर होता है।",
+      "explanationEn": "Enterprises are classified into Organised and Unorganised sectors on the basis of employment conditions."
+    },
+    {
+      "id": "socialscience10-ch19-m2",
+      "chapterId": 19,
+      "chapterTitle": "अध्याय 19",
+      "chapterTitleEn": "Chapter 19",
+      "topicId": "socialscience10-19-t2",
+      "subTopicId": "socialscience10-19-t2-s4",
+      "topicCode": "19.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "किसी विशेष वर्ष में उत्पादित ____ के कुल मूल्य को सकल घरेलू उत्पाद (GDP) कहा जाता है।",
+      "questionEn": "GDP is the total value of ____ produced during a particular year.",
+      "options": [
+        "सभी वस्तुओं और सेवाओं",
+        "सभी अंतिम वस्तुओं और सेवाओं (All final goods and services)",
+        "सभी मध्यवर्ती वस्तुओं और सेवाओं",
+        "सभी मध्यवर्ती तथा अंतिम वस्तुओं"
+      ],
+      "optionsEn": [
+        "all goods and services",
+        "all final goods and services",
+        "all intermediate goods and services",
+        "all intermediate and final goods"
+      ],
+      "correctIndex": 1,
+      "explanation": "दोहरी गणना से बचने के लिए GDP की गणना में किसी वर्ष में देश के भीतर उत्पादित केवल \"सभी अंतिम वस्तुओं और सेवाओं\" का मूल्य जोड़ा जाता है।",
+      "explanationEn": "To avoid double counting, GDP measures the total value of all final goods and services produced within a country during a particular year."
+    },
+    {
+      "id": "socialscience10-ch19-m3",
+      "chapterId": 19,
+      "chapterTitle": "अध्याय 19",
+      "chapterTitleEn": "Chapter 19",
+      "topicId": "socialscience10-19-t2",
+      "subTopicId": "socialscience10-19-t2-s4",
+      "topicCode": "19.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार गारंटी अधिनियम (MGNREGA 2005) के अंतर्गत ग्रामीण क्षेत्रों में कितने दिनों के रोजगार की गारंटी दी जाती है?",
+      "questionEn": "Under MGNREGA 2005, how many days of guaranteed wage employment in a financial year are assured in rural areas?",
+      "options": [
+        "50 दिन",
+        "150 दिन",
+        "100 दिन",
+        "200 दिन"
+      ],
+      "optionsEn": [
+        "50 days",
+        "150 days",
+        "100 days",
+        "200 days"
+      ],
+      "correctIndex": 2,
+      "explanation": "मनरेगा (MGNREGA 2005) के तहत सरकार द्वारा ग्रामीण क्षेत्रों में काम करने में सक्षम जरूरतमंद लोगों को वर्ष में 100 दिन के रोजगार की गारंटी दी गई है।",
+      "explanationEn": "Under MGNREGA 2005, all able and needy people in rural areas are guaranteed 100 days of employment in a year by the government."
+    },
+    {
+      "id": "socialscience10-ch19-m4",
+      "chapterId": 19,
+      "chapterTitle": "अध्याय 19",
+      "chapterTitleEn": "Chapter 19",
+      "topicId": "socialscience10-19-t1",
+      "subTopicId": "socialscience10-19-t1-s3",
+      "topicCode": "19.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "निम्नलिखित में से कौन-सी गतिविधि अर्थव्यवस्था के \"तृतीयक (सेवा) क्षेत्रक\" के अंतर्गत आती है?",
+      "questionEn": "Which one of the following activities belongs to the \"Tertiary (Service) sector\"?",
+      "options": [
+        "कपास की खेती",
+        "गन्ने से चीनी बनाना",
+        "लौह अयस्क खनन",
+        "बैंकिंग, परिवहन और संचार"
+      ],
+      "optionsEn": [
+        "Cotton cultivation",
+        "Making sugar from sugarcane",
+        "Iron ore mining",
+        "Banking, transport and communication"
+      ],
+      "correctIndex": 3,
+      "explanation": "कपास व खनन प्राथमिक हैं, चीनी बनाना द्वितीयक है, जबकि बैंकिंग, परिवहन और संचार सेवाएँ देने के कारण तृतीयक क्षेत्रक हैं।",
+      "explanationEn": "Cotton and mining are primary, sugar manufacturing is secondary, while banking, transport and communication belong to the tertiary sector."
+    },
+    {
+      "id": "socialscience10-ch19-m5",
+      "chapterId": 19,
+      "chapterTitle": "अध्याय 19",
+      "chapterTitleEn": "Chapter 19",
+      "topicId": "socialscience10-19-t1",
+      "subTopicId": "socialscience10-19-t1-s1",
+      "topicCode": "19.1",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": "Board Practice",
+      "questionType": "mcq",
+      "question": "स्वामित्व के आधार पर सार्वजनिक और निजी क्षेत्रक के वर्गीकरण में \"सार्वजनिक क्षेत्रक\" (जैसे भारतीय रेल व डाकघर) का मुख्य उद्देश्य क्या होता है?",
+      "questionEn": "What is the primary objective of the \"Public Sector\" (e.g., Indian Railways, Post Office)?",
+      "options": [
+        "जन-कल्याण (Public welfare)",
+        "केवल अधिकतम निजी लाभ",
+        "श्रमिकों की छँटनी",
+        "विदेशी एकाधिकार बनाना"
+      ],
+      "optionsEn": [
+        "Public welfare",
+        "Maximum private profit alone",
+        "Retrenching workers",
+        "Creating foreign monopolies"
+      ],
+      "correctIndex": 0,
+      "explanation": "सार्वजनिक क्षेत्रक का उद्देश्य केवल लाभ कमाना नहीं होता, बल्कि करों से प्राप्त धन से सड़क, रेल, बिजली, शिक्षा व स्वास्थ्य जैसी जन-कल्याण सेवाएँ देना होता है।",
+      "explanationEn": "The purpose of the public sector is not just to earn profits; governments raise money through taxes to serve public welfare."
+    },
+    {
+      "id": "socialscience10-ch19-m6",
+      "chapterId": 19,
+      "chapterTitle": "अध्याय 19",
+      "chapterTitleEn": "Chapter 19",
+      "topicId": "socialscience10-19-t1",
+      "subTopicId": "socialscience10-19-t1-s1",
+      "topicCode": "19.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT Exemplar",
+      "questionType": "mcq",
+      "question": "भारत में वर्तमान में किस क्षेत्रक का देश के सकल घरेलू उत्पाद (GDP) में सर्वाधिक योगदान है, तथा किस क्षेत्रक में सर्वाधिक लोग कार्यरत हैं?",
+      "questionEn": "In India, which sector currently contributes the largest share to GDP, and which sector employs the largest share of workers?",
+      "options": [
+        "GDP: प्राथमिक; रोजगार: तृतीयक",
+        "GDP: तृतीयक (सेवा); रोजगार: प्राथमिक (कृषि)",
+        "GDP: द्वितीयक; रोजगार: द्वितीयक",
+        "GDP: प्राथमिक; रोजगार: द्वितीयक"
+      ],
+      "optionsEn": [
+        "GDP: Primary; Employment: Tertiary",
+        "GDP: Tertiary (Service); Employment: Primary (Agriculture)",
+        "GDP: Secondary; Employment: Secondary",
+        "GDP: Primary; Employment: Secondary"
+      ],
+      "correctIndex": 1,
+      "explanation": "भारत में सेवा (तृतीयक) क्षेत्रक GDP में सबसे बड़ा योगदानकर्ता है, परंतु रोजगार का सबसे बड़ा हिस्सा अभी भी कृषि (प्राथमिक) क्षेत्रक में है।",
+      "explanationEn": "The Tertiary sector is the largest producer contributing to India's GDP, while the Primary sector remains the largest employer."
+    },
+    {
+      "id": "socialscience10-ch19-m7",
+      "chapterId": 19,
+      "chapterTitle": "अध्याय 19",
+      "chapterTitleEn": "Chapter 19",
+      "topicId": "socialscience10-19-t1",
+      "subTopicId": "socialscience10-19-t1-s1",
+      "topicCode": "19.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "mcq",
+      "question": "प्रच्छन्न बेरोजगारी (अल्प-रोजगार) भारत के किस क्षेत्रक में सर्वाधिक व्यापक रूप से पाई जाती है?",
+      "questionEn": "In which sector of the Indian economy is disguised unemployment (underemployment) most widespread?",
+      "options": [
+        "सूचना प्रौद्योगिकी क्षेत्रक",
+        "बैंकिंग क्षेत्रक",
+        "कृषि (प्राथमिक) क्षेत्रक",
+        "वायु परिवहन क्षेत्रक"
+      ],
+      "optionsEn": [
+        "Information Technology sector",
+        "Banking sector",
+        "Agriculture (Primary) sector",
+        "Air transport sector"
+      ],
+      "correctIndex": 2,
+      "explanation": "भारत में कृषि क्षेत्रक में आवश्यकता से अधिक लोग लगे हुए हैं, जिससे वहाँ व्यापक प्रच्छन्न बेरोजगारी (अल्प-रोजगार) विद्यमान है।",
+      "explanationEn": "Disguised unemployment (underemployment) is most widespread in India's agriculture (primary) sector where surplus labour divides farm work."
+    },
+    {
+      "id": "socialscience10-ch19-m8",
+      "chapterId": 19,
+      "chapterTitle": "अध्याय 19",
+      "chapterTitleEn": "Chapter 19",
+      "topicId": "socialscience10-19-t1",
+      "subTopicId": "socialscience10-19-t1-s2",
+      "topicCode": "19.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "mcq",
+      "question": "मिट्टी से ईंट बनाना तथा ईंटों से घर व भवन निर्माण करना किस क्षेत्रक की गतिविधि है?",
+      "questionEn": "Making bricks from earth and constructing houses and buildings belongs to which sector?",
+      "options": [
+        "प्राथमिक क्षेत्रक",
+        "तृतीयक क्षेत्रक",
+        "सामुदायिक क्षेत्रक",
+        "द्वितीयक (औद्योगिक) क्षेत्रक"
+      ],
+      "optionsEn": [
+        "Primary sector",
+        "Tertiary sector",
+        "Community sector",
+        "Secondary (Industrial) sector"
+      ],
+      "correctIndex": 3,
+      "explanation": "जब प्राकृतिक उत्पादों को विनिर्माण या निर्माण प्रणाली द्वारा उपयोगी वस्तुओं में बदला जाता है तो वह द्वितीयक क्षेत्रक (औद्योगिक क्षेत्रक) कहलाता है।",
+      "explanationEn": "Transforming natural materials into manufactured goods or structures through industrial processes falls under the Secondary sector."
+    },
+    {
+      "id": "socialscience10-ch19-m9",
+      "chapterId": 19,
+      "chapterTitle": "अध्याय 19",
+      "chapterTitleEn": "Chapter 19",
+      "topicId": "socialscience10-19-t1",
+      "subTopicId": "socialscience10-19-t1-s4",
+      "topicCode": "19.1",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": "Board Practice",
+      "questionType": "mcq",
+      "question": "भारत में असंगठित क्षेत्रक के श्रमिकों में कौन शामिल नहीं है?",
+      "questionEn": "Which of the following workers does NOT belong to the unorganised sector?",
+      "options": [
+        "सरकारी बैंक का नियमित क्लर्क जिसे PF व सवैतनिक अवकाश मिलता है",
+        "भूमिहीन कृषि मजदूर",
+        "सड़क किनारे रेहड़ी-पटरी लगाने वाला विक्रेता",
+        "दिहाड़ी पर काम करने वाला निर्माण मजदूर"
+      ],
+      "optionsEn": [
+        "A regular government bank clerk receiving PF and paid leave",
+        "A landless agricultural labourer",
+        "A street vendor selling goods on a cart",
+        "A casual daily-wage construction worker"
+      ],
+      "correctIndex": 0,
+      "explanation": "नियमित वेतन, भविष्य निधि (PF), सवैतनिक छुट्टी व नौकरी सुरक्षा पाने वाला बैंक क्लर्क \"संगठित क्षेत्रक\" का हिस्सा है।",
+      "explanationEn": "A regular bank clerk enjoying PF, paid leave and job security works in the Organised Sector, whereas the others are in the Unorganised Sector."
+    },
+    {
+      "id": "socialscience10-ch19-m10",
+      "chapterId": 19,
+      "chapterTitle": "अध्याय 19",
+      "chapterTitleEn": "Chapter 19",
+      "topicId": "socialscience10-19-t2",
+      "subTopicId": "socialscience10-19-t2-s4",
+      "topicCode": "19.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "statement",
+      "question": "मनरेगा (MGNREGA 2005) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसके अंतर्गत ग्रामीण क्षेत्रों में काम करने में सक्षम व जरूरतमंद लोगों को वर्ष में 100 दिन के रोजगार की गारंटी दी गई है।\n2. यदि सरकार रोजगार उपलब्ध कराने में असफल रहती है, तो वह लोगों को बेरोजगारी भत्ता देगी।\nसही कथन चुनिए:",
+      "questionEn": "Consider the following statements regarding MGNREGA 2005:\n1. It guarantees 100 days of employment in a year in rural areas to all those able to, and in need of, work.\n2. If the government fails in its duty to provide employment, it will give unemployment allowances to the people.\nSelect the correct option:",
+      "options": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "optionsEn": [
+        "Only 1",
+        "Only 2",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "मनरेगा 2005 के दोनों मुख्य प्रावधान एनसीईआरटी के अनुसार बिल्कुल सत्य हैं: 100 दिन का रोजगार या असफल रहने पर बेरोजगारी भत्ता।",
+      "explanationEn": "Both provisions match NCERT verbatim: 100 days of guaranteed work per year, failing which unemployment allowance is paid."
+    },
+    {
+      "id": "socialscience10-ch19-m11",
+      "chapterId": 19,
+      "chapterTitle": "अध्याय 19",
+      "chapterTitleEn": "Chapter 19",
+      "topicId": "socialscience10-19-t1",
+      "subTopicId": "socialscience10-19-t1-s4",
+      "topicCode": "19.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "statement",
+      "question": "असंगठित क्षेत्रक के बारे में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+      "questionEn": "Which of the following statements about the Unorganised Sector is INCORRECT?",
+      "options": [
+        "यह छोटी व बिखरी इकाइयों से निर्मित होता है जो अधिकांशतः सरकारी नियंत्रण से बाहर होती हैं",
+        "यहाँ श्रमिकों को सवैतनिक छुट्टी, ओवरटाइम व चिकित्सा सुविधा अनिवार्य रूप से मिलती है",
+        "यहाँ रोजगार सुरक्षित नहीं होता और श्रमिकों को बिना किसी कारण काम से हटाया जा सकता है",
+        "अनुसूचित जाति, जनजाति व पिछड़ी जातियों के अधिकांश श्रमिक इसी क्षेत्र में काम करते हैं"
+      ],
+      "optionsEn": [
+        "It consists of small and scattered units largely outside government control",
+        "Workers here are mandatorily given paid leave, overtime and medical benefits",
+        "Employment is not secure and workers can be asked to leave without any reason",
+        "Majority of workers from scheduled castes, tribes and backward communities work here"
+      ],
+      "correctIndex": 1,
+      "explanation": "सवैतनिक छुट्टी, ओवरटाइम व चिकित्सा लाभ संगठित क्षेत्रक की विशेषताएँ हैं, असंगठित क्षेत्रक की नहीं। अतः कथन (B) गलत है।",
+      "explanationEn": "Paid leave, overtime and medical benefits are features of the Organised Sector, not the Unorganised Sector."
+    },
+    {
+      "id": "socialscience10-ch19-m12",
+      "chapterId": 19,
+      "chapterTitle": "अध्याय 19",
+      "chapterTitleEn": "Chapter 19",
+      "topicId": "socialscience10-19-t2",
+      "subTopicId": "socialscience10-19-t2-s2",
+      "topicCode": "19.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "statement",
+      "question": "सार्वजनिक क्षेत्रक के संदर्भ में कथनों की जाँच कीजिए:\n1. सड़कों, पुलों, रेलवे व पत्तनों के निर्माण जैसी भारी खर्च वाली सुविधाएँ निजी क्षेत्रक कम कीमत पर आसानी से उपलब्ध नहीं करा सकता।\n2. सरकार किसानों से उचित मूल्य पर गेहूँ व चावल खरीदकर राशन दुकानों (PDS) द्वारा गरीबों को कम कीमत पर बेचती है।\nसही विकल्प चुनिए:",
+      "questionEn": "Examine the following statements regarding the Public Sector:\n1. Heavy-investment services like roads, bridges, railways and harbours cannot be provided by the private sector at a reasonable cost.\n2. Government buys wheat and rice from farmers at a fair price and sells to consumers at lower prices through ration shops.\nChoose the correct option:",
+      "options": [
+        "केवल 1 सही है",
+        "1 और 2 दोनों सही हैं",
+        "केवल 2 सही है",
+        "दोनों गलत हैं"
+      ],
+      "optionsEn": [
+        "Only 1 is correct",
+        "Both 1 and 2 are correct",
+        "Only 2 is correct",
+        "Both are wrong"
+      ],
+      "correctIndex": 1,
+      "explanation": "बुनियादी ढाँचा निर्माण और किसानों व उपभोक्ताओं दोनों की सहायता (PDS) सार्वजनिक क्षेत्रक की दो प्रमुख भूमिकाएँ हैं। दोनों कथन सत्य हैं।",
+      "explanationEn": "Providing heavy infrastructure at reasonable cost and supporting farmers/consumers through PDS procurement are key public sector functions. Both are true."
+    },
+    {
+      "id": "socialscience10-ch19-m13",
+      "chapterId": 19,
+      "chapterTitle": "अध्याय 19",
+      "chapterTitleEn": "Chapter 19",
+      "topicId": "socialscience10-19-t2",
+      "subTopicId": "socialscience10-19-t2-s4",
+      "topicCode": "19.2",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "vvi",
+      "year": "Board Practice",
+      "questionType": "assertion-reason",
+      "question": "अभिकथन (A): GDP की गणना में गेहूँ और आटे जैसी मध्यवर्ती वस्तुओं का मूल्य अलग से नहीं जोड़ा जाता।\nकारण (R): अंतिम वस्तु (जैसे बिस्कुट) के मूल्य में पहले से ही सभी मध्यवर्ती वस्तुओं का मूल्य शामिल होता है, अतः अलग से जोड़ने पर दोहरी गणना हो जाएगी।\nसही विकल्प चुनिए:",
+      "questionEn": "Assertion (A): The value of intermediate goods like wheat and flour is not counted separately while calculating GDP.\nReason (R): The value of final goods (such as biscuits) already includes the value of all intermediate goods used in producing them, so counting them separately causes double counting.\nChoose the correct option:",
+      "options": [
+        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+        "A सत्य है किंतु R असत्य है",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A असत्य है किंतु R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true but R is not the explanation of A",
+        "A is true but R is false",
+        "Both A and R are true and R is the correct explanation of A",
+        "A is false but R is true"
+      ],
+      "correctIndex": 2,
+      "explanation": "अंतिम वस्तु के मूल्य में सभी मध्यवर्ती वस्तुओं की कीमत पहले से निहित होती है, इसलिए दोहरी गणना रोकने हेतु केवल अंतिम वस्तुएँ ही GDP में गिनी जाती हैं।",
+      "explanationEn": "Final good prices already embed intermediate good values; excluding intermediate goods avoids double counting—R directly explains A."
+    },
+    {
+      "id": "socialscience10-ch19-m14",
+      "chapterId": 19,
+      "chapterTitle": "अध्याय 19",
+      "chapterTitleEn": "Chapter 19",
+      "topicId": "socialscience10-19-t1",
+      "subTopicId": "socialscience10-19-t1-s1",
+      "topicCode": "19.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "assertion-reason",
+      "question": "अभिकथन (A): भारत में प्राथमिक क्षेत्रक में काम करने वाले सभी लोग पूरी तरह उत्पादक रोजगार में नहीं हैं।\nकारण (R): कृषि क्षेत्रक में आवश्यकता से अधिक श्रमिक लगे हुए हैं—अर्थात यदि कुछ लोगों को वहाँ से हटा भी दिया जाए तो कुल उत्पादन प्रभावित नहीं होगा।\nसही विकल्प चुनिए:",
+      "questionEn": "Assertion (A): Not everyone employed in India's primary sector is fully and productively employed.\nReason (R): More people work in agriculture than is necessary, so moving a few people out will not affect farm production.\nChoose the correct option:",
+      "options": [
+        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+        "A सत्य है किंतु R असत्य है",
+        "A असत्य है किंतु R सत्य है",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है"
+      ],
+      "optionsEn": [
+        "Both A and R are true but R is not the explanation of A",
+        "A is true but R is false",
+        "A is false but R is true",
+        "Both A and R are true and R is the correct explanation of A"
+      ],
+      "correctIndex": 3,
+      "explanation": "कृषि में अतिरिक्त श्रम होने (प्रच्छन्न बेरोजगारी) के कारण ही प्राथमिक क्षेत्रक में कार्यरत लोगों का उत्पादन में योगदान बहुत कम दिखता है।",
+      "explanationEn": "Surplus labour in agriculture (disguised unemployment) directly explains why many primary-sector workers are underemployed."
+    },
+    {
+      "id": "socialscience10-ch19-m15",
+      "chapterId": 19,
+      "chapterTitle": "अध्याय 19",
+      "chapterTitleEn": "Chapter 19",
+      "topicId": "socialscience10-19-t2",
+      "subTopicId": "socialscience10-19-t2-s2",
+      "topicCode": "19.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "case-based",
+      "question": "केस-आधारित प्रश्न: \"रामू एक छोटी सिलाई कार्यशाला में काम करता है। उसके पास कोई नियुक्ति पत्र नहीं है, बीमार होने पर उसकी मजदूरी कट जाती है और काम कम होने पर मालिक उसे कभी भी निकाल सकता है।\" रामू किस क्षेत्रक में कार्यरत है?",
+      "questionEn": "Case-based Question: \"Ramu works at a small tailoring workshop without an appointment letter, loses wages on sick days and can be dismissed anytime when work slows down.\" In which sector does Ramu work?",
+      "options": [
+        "असंगठित क्षेत्रक",
+        "संगठित क्षेत्रक",
+        "सार्वजनिक क्षेत्रक",
+        "विदेशी सरकारी क्षेत्रक"
+      ],
+      "optionsEn": [
+        "Unorganised sector",
+        "Organised sector",
+        "Public sector",
+        "Foreign government sector"
+      ],
+      "correctIndex": 0,
+      "explanation": "नियुक्ति पत्र, सवैतनिक बीमारी अवकाश और रोजगार सुरक्षा का अभाव असंगठित क्षेत्रक की स्पष्ट पहचान है।",
+      "explanationEn": "Lack of an appointment letter, paid sick leave and job security are unmistakable traits of the Unorganised Sector."
+    },
+    {
+      "id": "socialscience10-ch19-m16",
+      "chapterId": 19,
+      "chapterTitle": "अध्याय 19",
+      "chapterTitleEn": "Chapter 19",
+      "topicId": "socialscience10-19-t1",
+      "subTopicId": "socialscience10-19-t1-s1",
+      "topicCode": "19.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "case-based",
+      "question": "केस-आधारित प्रश्न: \"यदि किसान अपनी उपज बाजार में बेचने से पहले परिवहन कंपनियों द्वारा टकराव व हड़ताल के कारण उसे शहरों तक न पहुँचा पाएँ, और साथ ही ट्रैक्टर व उर्वरक कारखाने बंद हो जाएँ, तो तीनों क्षेत्रकों के बीच क्या सिद्ध होता है?\"",
+      "questionEn": "Case-based Question: \"If transporters go on strike blocking farm produce from reaching cities while tractor and fertiliser factories halt production, what does this prove about the three sectors?\"",
+      "options": [
+        "केवल प्राथमिक क्षेत्रक स्वतंत्र है",
+        "प्राथमिक, द्वितीयक और तृतीयक क्षेत्रक एक-दूसरे पर अत्यधिक निर्भर हैं",
+        "तृतीयक क्षेत्रक का उत्पादन से कोई संबंध नहीं है",
+        "द्वितीयक क्षेत्रक बिना कृषि व परिवहन के चल सकता है"
+      ],
+      "optionsEn": [
+        "Only the primary sector is independent",
+        "Primary, secondary and tertiary sectors are highly interdependent",
+        "Tertiary sector has no link with production",
+        "Secondary sector can function without farms or transport"
+      ],
+      "correctIndex": 1,
+      "explanation": "कच्चा माल (प्राथमिक), विनिर्माण (द्वितीयक) और परिवहन-बैंकिंग (तृतीयक) एक ही आर्थिक चक्र की कड़ियाँ हैं और परस्पर निर्भर हैं।",
+      "explanationEn": "Raw materials (primary), manufacturing (secondary) and transport/services (tertiary) are deeply interdependent."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "socialscience10-ch19-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-19-t1",
+      "topicCode": "19.1",
+      "subTopicId": "socialscience10-19-t1-s3",
+      "question": "‘तृतीयक क्षेत्रक’ अन्य दो क्षेत्रकों (प्राथमिक व द्वितीयक) से कैसे भिन्न है? उदाहरण सहित लिखिए।",
+      "questionEn": "How is the \"Tertiary sector\" different from the other two sectors? Illustrate with examples.",
+      "answer": "प्राथमिक व द्वितीयक क्षेत्रक प्रत्यक्ष रूप से भौतिक वस्तुओं का उत्पादन करते हैं, जबकि तृतीयक क्षेत्रक किसी वस्तु का उत्पादन न कर सेवाएँ प्रदान करता है जो अन्य दोनों क्षेत्रकों के विकास में सहायक होती हैं (जैसे परिवहन, बैंकिंग, संचार, व्यापार)।",
+      "answerEn": "Primary and secondary sectors produce physical goods, whereas the tertiary sector does not produce a good by itself but provides essential services that aid the development of the first two sectors (e.g., transport, banking, communication, trade).",
+      "answerPoints": [
+        "प्राथमिक व द्वितीयक क्षेत्रक भौतिक वस्तुओं का उत्पादन करते हैं; तृतीयक क्षेत्रक सेवाओं का सृजन करता है (\"सेवा क्षेत्रक\")।",
+        "उदाहरण: परिवहन, भंडारण, संचार, बैंकिंग, शिक्षक, डॉक्टर और सॉफ्टवेयर सेवाएँ।"
+      ],
+      "answerPointsEn": [
+        "Primary and secondary sectors produce tangible goods; the tertiary sector generates services (\"service sector\").",
+        "Examples: Transport, storage, communication, banking, teachers, doctors and IT services."
+      ]
+    },
+    {
+      "id": "socialscience10-ch19-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-19-t2",
+      "topicCode": "19.2",
+      "subTopicId": "socialscience10-19-t2-s4",
+      "question": "‘प्रच्छन्न बेरोजगारी’ (अल्प-रोजगार) क्या है? ग्रामीण क्षेत्र से एक उदाहरण दीजिए।",
+      "questionEn": "What is meant by \"disguised unemployment\" (underemployment)? Give one rural example.",
+      "answer": "जब किसी कार्य में आवश्यकता से अधिक व्यक्ति लगे हों और प्रत्येक अपनी क्षमता से कम काम कर रहा हो, तो उसे प्रच्छन्न बेरोजगारी कहते हैं—यदि कुछ लोगों को हटा भी दिया जाए तो कुल उत्पादन नहीं घटता (जैसे 2 हेक्टेयर खेत पर 2 के बजाय परिवार के 5 लोगों का काम करना)।",
+      "answerEn": "Disguised unemployment is a situation where more people are employed than required, working below potential so that removing surplus workers does not reduce output (e.g., five family members working on a 2-hectare plot needing only two).",
+      "answerPoints": [
+        "लोग काम करते हुए दिखते हैं, पर उनकी अतिरिक्त संख्या उत्पादन में कोई वृद्धि नहीं करती।",
+        "उदाहरण: छोटे किसान परिवार के 5 सदस्यों का उसी खेत पर काम करना जहाँ 2 व्यक्ति पर्याप्त हैं।"
+      ],
+      "answerPointsEn": [
+        "People appear to be working, yet their labour effort is divided without adding output.",
+        "Example: Five family members working on a small plot that requires only two workers."
+      ]
+    },
+    {
+      "id": "socialscience10-ch19-s3",
+      "year": "NCERT Exemplar",
+      "marks": 2,
+      "topicId": "socialscience10-19-t2",
+      "topicCode": "19.2",
+      "subTopicId": "socialscience10-19-t2-s4",
+      "question": "राष्ट्रीय ग्रामीण रोजगार गारंटी अधिनियम 2005 (MGNREGA 2005) के दो मुख्य उद्देश्य लिखिए।",
+      "questionEn": "Write two main objectives of implementing the National Rural Employment Guarantee Act 2005 (MGNREGA 2005).",
+      "answer": "MGNREGA 2005 का उद्देश्य ग्रामीण क्षेत्रों में काम के अधिकार को लागू कर जरूरतमंदों को वर्ष में 100 दिनों के रोजगार की गारंटी देना (या असफल रहने पर बेरोजगारी भत्ता देना) तथा भविष्य में भूमि से उत्पादन बढ़ाने वाले कार्यों को प्राथमिकता देना है।",
+      "answerEn": "MGNREGA 2005 aims to implement the Right to Work in rural areas by guaranteeing 100 days of wage employment per year (or unemployment allowance if work is not given), while prioritising works that enhance future land productivity.",
+      "answerPoints": [
+        "ग्रामीण परिवारों को वर्ष में कम से कम 100 दिनों के रोजगार की कानूनी गारंटी व असफल होने पर बेरोजगारी भत्ता।",
+        "तालाब, कुएँ, सड़क व जल-संरक्षण जैसे कार्यों को प्राथमिकता देना जिससे भविष्य में कृषि उत्पादन बढ़े।"
+      ],
+      "answerPointsEn": [
+        "Guarantees 100 days of rural wage employment per year (or unemployment allowance on failure to provide work).",
+        "Prioritises durable asset creation (ponds, canals, rural roads) that raises future agricultural productivity."
+      ]
+    },
+    {
+      "id": "socialscience10-ch19-s4",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-19-t1",
+      "topicCode": "19.1",
+      "subTopicId": "socialscience10-19-t1-s4",
+      "question": "संगठित और असंगठित क्षेत्रक के श्रमिकों की कार्य परिस्थितियों में दो अंतर बताइए।",
+      "questionEn": "State two differences in working conditions between the Organised and Unorganised sectors.",
+      "answer": "संगठित क्षेत्रक में रोजगार नियमित व सुरक्षित होता है तथा सवैतनिक छुट्टी, ओवरटाइम और भविष्य निधि (PF) मिलती है; जबकि असंगठित क्षेत्रक में वेतन कम व अनियमित होता है, सवैतनिक अवकाश नहीं मिलता और रोजगार असुरक्षित रहता है।",
+      "answerEn": "In the Organised sector, workers enjoy job security, fixed hours, overtime pay, paid leave and PF; in the Unorganised sector, wages are low and irregular, paid leave/overtime are absent and jobs are insecure.",
+      "answerPoints": [
+        "संगठित क्षेत्रक: सरकारी नियमों का पालन, नियुक्ति पत्र, निश्चित कार्य घंटे, सवैतनिक छुट्टी, PF व पेंशन।",
+        "असंगठित क्षेत्रक: नियम लागू नहीं होते, कम व अनियमित मजदूरी तथा बिना सूचना काम से निकाले जाने का जोखिम।"
+      ],
+      "answerPointsEn": [
+        "Organised sector: Follows labour laws, fixed hours, appointment letter, paid leave, PF and job security.",
+        "Unorganised sector: Outside regulation, low/irregular wages, no paid leave and high job insecurity."
+      ]
+    },
+    {
+      "id": "socialscience10-ch19-s5",
+      "year": "Board Practice",
+      "marks": 2,
+      "topicId": "socialscience10-19-t2",
+      "topicCode": "19.2",
+      "subTopicId": "socialscience10-19-t2-s2",
+      "question": "सार्वजनिक क्षेत्रक किसी देश के आर्थिक विकास में किस प्रकार योगदान करता है? दो बिंदु लिखिए।",
+      "questionEn": "Explain how the public sector contributes to the economic development of a nation in two points.",
+      "answer": "सार्वजनिक क्षेत्रक भारी निवेश वाली आधारभूत सुविधाएँ (रेलवे, सड़कें, पुल, बंदरगाह, बिजली) सस्ती दरों पर उपलब्ध कराता है तथा किसानों से अनाज खरीदकर PDS से सस्ते दाम पर गरीबों तक पहुँचाता व शिक्षा-स्वास्थ्य सेवाएँ देता है।",
+      "answerEn": "The public sector builds heavy infrastructure (railways, roads, bridges, ports, power) at affordable rates and supports human development via PDS food security, education and healthcare.",
+      "answerPoints": [
+        "आधारभूत ढाँचा निर्माण: रेलवे, सड़कें, बंदरगाह, सिंचाई बाँध व सस्ती बिजली उपलब्ध कराना जो निजी क्षेत्र सस्ते में नहीं दे सकता।",
+        "मानव विकास व खाद्य सुरक्षा: सरकारी स्कूल, अस्पताल, पेयजल व किसानों से अनाज खरीदकर राशन दुकानों से वितरण।"
+      ],
+      "answerPointsEn": [
+        "Infrastructure backbone: Railways, roads, ports, dams and subsidised electricity beyond affordable private capacity.",
+        "Welfare & food security: Fair-price crop procurement, PDS ration distribution, schools, hospitals and clean drinking water."
+      ]
+    },
+    {
+      "id": "socialscience10-ch19-s6",
+      "year": "Board Practice",
+      "marks": 2,
+      "topicId": "socialscience10-19-t2",
+      "topicCode": "19.2",
+      "subTopicId": "socialscience10-19-t2-s4",
+      "question": "सकल घरेलू उत्पाद (GDP) की गणना करते समय केवल ‘अंतिम वस्तुओं’ को ही क्यों शामिल किया जाता है?",
+      "questionEn": "Why are only \"final goods\" included while calculating Gross Domestic Product (GDP)?",
+      "answer": "अंतिम वस्तुओं के मूल्य में उत्पादन प्रक्रिया में उपयोग हुई सभी मध्यवर्ती वस्तुओं (कच्चा माल) का मूल्य पहले से ही शामिल होता है; मध्यवर्ती वस्तुओं को अलग से जोड़ने पर एक ही मूल्य की दोहरी गणना हो जाएगी।",
+      "answerEn": "The value of final goods already includes the value of all intermediate goods used in producing them; counting intermediate goods separately would cause double counting.",
+      "answerPoints": [
+        "मध्यवर्ती वस्तुओं का मूल्य अंतिम उपभोक्ता वस्तु के मूल्य में पहले से समाहित रहता है।",
+        "उदाहरण: ₹80 के बिस्कुट के पैकेट में ₹20 के गेहूँ व ₹25 के आटे का मूल्य पहले से जुड़ा होने से दोहरी गणना रोकी जाती है।"
+      ],
+      "answerPointsEn": [
+        "Intermediate input costs are already embedded in the final consumer price.",
+        "Example: An ₹80 biscuit packet already reflects the value of wheat (₹20) and flour (₹25), preventing double counting."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "socialscience10-ch19-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "socialscience10-19-t2",
+      "topicCode": "19.2",
+      "subTopicId": "socialscience10-19-t2-s4",
+      "question": "भारत में ग्रामीण और अर्ध-ग्रामीण क्षेत्रों में अतिरिक्त रोजगार सृजन के लिए किन पाँच प्रभावी उपायों को अपनाया जा सकता है?",
+      "questionEn": "Suggest any five effective ways to increase employment opportunities in rural and semi-rural areas of India.",
+      "answer": "कृषि में सिंचाई विस्तार, सस्ते कृषि ऋण की उपलब्धता, अर्ध-ग्रामीण कृषि-प्रसंस्करण उद्योग (दाल मिल, कोल्ड स्टोरेज), शिक्षा-स्वास्थ्य व पर्यटन सेवाओं में निवेश तथा मनरेगा जैसी योजनाओं के प्रभावी क्रियान्वयन से लाखों नए रोजगार सृजित हो सकते हैं।",
+      "answerEn": "Expanding farm irrigation, providing cheap bank credit, setting up semi-rural agro-industries (dal mills, cold storages), investing in education, health and tourism, and effectively implementing MGNREGA can generate millions of jobs.",
+      "answerPoints": [
+        "सिंचाई सुविधा विस्तार: कुएँ, नहरें व छोटे बाँध बनाकर किसानों को एक से अधिक फसल (रबी व खरीफ) उगाने में सक्षम बनाना।",
+        "परिवहन व भंडारण निवेश: ग्रामीण सड़कें और शीत भंडारण (Cold Storage) बनने से किसान उपज सुरक्षित रखकर बेच सकते हैं व परिवहन में रोजगार मिलता है।",
+        "सस्ता कृषि ऋण: स्थानीय बैंक कम ब्याज पर बीज, उर्वरक व पंप खरीदने हेतु ऋण देकर किसानों को महाजनों से बचाएँ।",
+        "अर्ध-ग्रामीण उद्योग: दाल मिल, शहद संग्रह केंद्र, आलू-टमाटर प्रसंस्करण इकाइयाँ खोलकर अतिरिक्त श्रमिकों को काम देना।",
+        "शिक्षा, स्वास्थ्य व पर्यटन: नीति आयोग के अनुसार शिक्षा क्षेत्र में ~20 लाख व पर्यटन में ~35 लाख नए रोजगार सृजन की अपार संभावना है, साथ ही मनरेगा (100 दिन) तत्काल सुरक्षा देता है।"
+      ],
+      "answerPointsEn": [
+        "Irrigation expansion: Building wells, canals and check-dams enables multiple cropping (Rabi + Kharif) on small farms.",
+        "Storage & rural transport: Better rural roads and cold storages prevent spoilage and generate jobs in trade and transport.",
+        "Cheap bank credit: Low-interest loans for seeds, fertilisers and pumps free farmers from moneylenders.",
+        "Semi-rural agro-industries: Setting up dal mills, honey collection centres and food-processing units absorbs surplus farm labour.",
+        "Education, health & tourism: NITI Aayog estimates ~20 lakh jobs in education and ~35 lakh in tourism alongside MGNREGA's 100-day guarantee."
+      ]
+    },
+    {
+      "id": "socialscience10-ch19-l2",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "socialscience10-19-t1",
+      "topicCode": "19.1",
+      "subTopicId": "socialscience10-19-t1-s4",
+      "question": "संगठित और असंगठित क्षेत्रक में रोजगार की परिस्थितियों की तुलना कीजिए तथा असंगठित क्षेत्रक के श्रमिकों के संरक्षण के तीन उपाय सुझाइए।",
+      "questionEn": "Compare the employment conditions prevailing in the Organised and Unorganised sectors, and suggest three ways to protect workers in the unorganised sector.",
+      "answer": "संगठित क्षेत्रक में नियमित रोजगार, निश्चित घंटे, सवैतनिक अवकाश, PF व पेंशन मिलती है जबकि असंगठित क्षेत्रक में कम व अनियमित मजदूरी व शोषण होता है। इन्हें सस्ते ऋण, न्यूनतम मजदूरी कानून, कच्चे माल की आपूर्ति व सामाजिक सुरक्षा से संरक्षण देना आवश्यक है।",
+      "answerEn": "The Organised sector offers regular work, fixed hours, paid leave, PF and pensions, while the Unorganised sector suffers from low, irregular pay and insecurity. Unorganised workers need cheap credit, enforced minimum wages, timely inputs and social security.",
+      "answerPoints": [
+        "संगठित क्षेत्रक विशेषताएँ: सरकार से पंजीकृत उद्यम; कारखाना व न्यूनतम मजदूरी अधिनियम लागू; निश्चित काम के घंटे व ओवरटाइम।",
+        "संगठित लाभ: नियुक्ति पत्र, रोजगार सुरक्षा, सवैतनिक अवकाश, भविष्य निधि (PF), चिकित्सा लाभ व सेवानिवृत्ति पेंशन।",
+        "असंगठित क्षेत्रक परिस्थितियाँ: छोटी व बिखरी इकाइयाँ जो सरकारी नियमों से बाहर; कम व अनियमित वेतन, छुट्टी पर मजदूरी कटना व कभी भी निकाले जाने का डर।",
+        "संरक्षण उपाय 1 (ग्रामीण): छोटे व सीमांत किसानों को समय पर बीज, कृषि उपकरण, सस्ते ऋण और भंडारण सुविधाएँ उपलब्ध कराना।",
+        "संरक्षण उपाय 2 (शहरी): लघु उद्योगों को कच्चा माल दिलाने व माल बेचने में सरकारी मदद तथा दिहाड़ी व निर्माण श्रमिकों हेतु न्यूनतम मजदूरी व सामाजिक सुरक्षा (बीमा/पेंशन) लागू करना।"
+      ],
+      "answerPointsEn": [
+        "Organised sector traits: Government-registered units obeying labour laws, fixed working hours and overtime pay.",
+        "Organised benefits: Appointment letters, job security, paid holidays, provident fund, medical allowance and pensions.",
+        "Unorganised sector conditions: Small scattered units outside strict regulation; low/irregular wages, no paid leave and arbitrary dismissal.",
+        "Protection 1 (Rural): Timely seeds, agricultural inputs, cheap bank credit and storage for small/marginal farmers.",
+        "Protection 2 (Urban & Social): Government support to small industries for raw materials/marketing, strict minimum wage enforcement and protection for SC/ST/OBC workers."
+      ]
+    },
+    {
+      "id": "socialscience10-ch19-l3",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "socialscience10-19-t1",
+      "topicCode": "19.1",
+      "subTopicId": "socialscience10-19-t1-s3",
+      "question": "क्या आप मानते हैं कि आर्थिक गतिविधियों का प्राथमिक, द्वितीयक और तृतीयक क्षेत्रक में विभाजन उपयोगी है? भारत में तृतीयक क्षेत्रक की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Do you think the classification of economic activities into primary, secondary and tertiary is useful? Review the growing role of the tertiary sector in India.",
+      "answer": "हाँ, यह विभाजन यह समझने में अत्यंत उपयोगी है कि GDP व रोजगार में किस क्षेत्रक का कितना हिस्सा है और असंतुलन कहाँ है। भारत में बुनियादी सेवाओं, कृषि-उद्योग सहारे, बढ़ती आय व ICT क्रांति से तृतीयक क्षेत्रक सबसे बड़ा GDP उत्पादक बन गया है।",
+      "answerEn": "Yes, this classification helps track how GDP and employment are distributed across sectors and reveals structural imbalances. Driven by basic services, agro-industrial linkages, rising incomes and ICT growth, India's tertiary sector now leads GDP output.",
+      "answerPoints": [
+        "विभाजन की उपयोगिता: यह स्पष्ट करता है कि देश की आय में प्रत्येक क्षेत्रक का योगदान कितना है और रोजगार व उत्पादन के बीच कितना असंतुलन है।",
+        "भारत में असंतुलन: GDP में तृतीयक क्षेत्रक सबसे आगे (~50%+) है, पर रोजगार में अभी भी प्राथमिक (कृषि) क्षेत्रक लगभग आधे श्रमिकों को समेटे हुए है।",
+        "तृतीयक वृद्धि कारण 1 (बुनियादी सेवाएँ): अस्पताल, स्कूल, डाक, पुलिस, कचहरी, बैंक व रक्षा सेवाओं का सरकार द्वारा विस्तार।",
+        "तृतीयक वृद्धि कारण 2 (कृषि-उद्योग विकास): प्राथमिक व द्वितीयक क्षेत्रक बढ़ने से परिवहन, व्यापार व भंडारण की माँग में भारी वृद्धि।",
+        "तृतीयक वृद्धि कारण 3-4 (आय वृद्धि व ICT): पर्यटन, रेस्तरां, निजी प्रशिक्षण के साथ-साथ सूचना व संचार प्रौद्योगिकी सेवाओं (सॉफ्टवेयर, कॉल सेंटर) का तेज विकास।"
+      ],
+      "answerPointsEn": [
+        "Usefulness: Measures each sector's contribution to GDP and employment, spotlighting structural gaps.",
+        "Employment-GDP gap: Tertiary sector dominates India's GDP, whereas Primary (agriculture) still holds nearly half the workforce.",
+        "Driver 1 (Basic services): Government expansion of hospitals, schools, courts, police, banks and defence.",
+        "Driver 2 (Agro-industrial links): Higher farm and factory production boosts demand for transport, trade and storage.",
+        "Drivers 3–4 (Rising incomes & ICT): Growing demand for tourism, dining and private training alongside rapid expansion of IT and software services."
+      ]
+    },
+    {
+      "id": "socialscience10-ch19-l4",
+      "year": "NCERT Exemplar",
+      "marks": 5,
+      "topicId": "socialscience10-19-t2",
+      "topicCode": "19.2",
+      "subTopicId": "socialscience10-19-t2-s2",
+      "question": "सार्वजनिक क्षेत्रक की गतिविधियाँ निजी क्षेत्रक से किस प्रकार भिन्न हैं? ऐसे पाँच उदाहरण दीजिए जहाँ सरकार का सार्वजनिक क्षेत्रक में व्यय करना अनिवार्य होता है।",
+      "questionEn": "How do Public Sector activities differ from the Private Sector? Give five examples of services where government spending is essential.",
+      "answer": "निजी क्षेत्रक का उद्देश्य अधिकतम लाभ कमाना होता है, जबकि सार्वजनिक क्षेत्रक जन-कल्याण हेतु कार्य करता है। सड़कों-पुलों-रेलवे का निर्माण, सस्ती बिजली आपूर्ति, किसानों से न्यूनतम मूल्य खरीद व PDS राशन, तथा शिक्षा-स्वास्थ्य में सरकारी व्यय अनिवार्य है।",
+      "answerEn": "While the Private sector aims at profit, the Public sector operates for social welfare. Government spending is indispensable in heavy infrastructure (roads, bridges, railways), affordable power, PDS food procurement, healthcare and elementary education.",
+      "answerPoints": [
+        "मूल अंतर: निजी क्षेत्रक (TISCO, रिलायंस) लाभ हेतु कार्य करते हैं; सार्वजनिक क्षेत्रक (रेलवे, डाकघर) करों से धन जुटाकर जन-कल्याण करते हैं।",
+        "उदाहरण 1 (भारी आधारभूत ढाँचा): सड़कें, पुल, रेलवे, पत्तन और बड़े सिंचाई बाँध जिनमें विशाल पूँजी व लंबी अवधि लगती है।",
+        "उदाहरण 2 (बिजली व लघु उद्योग सहायता): उत्पादन लागत पर या उससे कम दर पर बिजली उपलब्ध कराना ताकि छोटे उद्योग बंद न हों।",
+        "उदाहरण 3 (किसान व गरीब सहायता): किसानों से उचित मूल्य पर गेहूँ-चावल खरीदकर राशन दुकानों (PDS) से कम कीमत पर बेचना।",
+        "उदाहरण 4-5 (शिक्षा, स्वास्थ्य व आवास): सभी बच्चों को गुणवत्तापूर्ण प्रारंभिक शिक्षा, प्राथमिक स्वास्थ्य केंद्र, सुरक्षित पेयजल व पिछड़े क्षेत्रों में विकास सुविधाएँ देना सरकार की संवैधानिक जिम्मेदारी है।"
+      ],
+      "answerPointsEn": [
+        "Core contrast: Private sector (TISCO, Reliance) seeks profit; Public sector (Railways, Post Office) raises taxes to serve public welfare.",
+        "Example 1 (Heavy infrastructure): Roads, bridges, railways, harbours and dams requiring huge investment beyond private affordability.",
+        "Example 2 (Power supply): Subsidised electricity to keep small-scale industries viable.",
+        "Example 3 (Food security): Buying wheat/rice at fair prices from farmers and distributing via PDS ration shops.",
+        "Examples 4–5 (Education, health & backward regions): Providing universal schools, healthcare, clean drinking water and housing for the poorest regions."
+      ]
+    }
+  ],
+  "fullNotesHtml": "<h2>भारतीय अर्थव्यवस्था के क्षेत्रक (Sectors of the Indian Economy)</h2><p>आर्थिक गतिविधियों को समझने के लिए उन्हें विभिन्न मानदंडों पर तीन प्रमुख तरीकों से वर्गीकृत किया जाता है: (1) कार्य की प्रकृति के आधार पर—प्राथमिक, द्वितीयक और तृतीयक क्षेत्रक; (2) रोजगार की शर्तों के आधार पर—संगठित और असंगठित क्षेत्रक; तथा (3) परिसंपत्तियों के स्वामित्व के आधार पर—सार्वजनिक और निजी क्षेत्रक। यह तीनों वर्गीकरण हमें यह समझने में मदद करते हैं कि भारत में राष्ट्रीय आय (GDP) कहाँ से आ रही है और अधिकांश लोग किन परिस्थितियों में रोजगार पा रहे हैं।</p><p>भारत में पिछले चार दशकों में तृतीयक (सेवा) क्षेत्रक उत्पादन की दृष्टि से सबसे बड़ा क्षेत्रक बनकर उभरा है, परंतु रोजगार की दृष्टि से अभी भी लगभग आधी कार्यशील जनसंख्या प्राथमिक (कृषि) क्षेत्रक पर निर्भर है—जिसके कारण कृषि में व्यापक &quot;प्रच्छन्न बेरोजगारी&quot; (अल्प-रोजगार) पाई जाती है। बोर्ड परीक्षा में GDP में अंतिम वस्तुओं की गणना, प्रच्छन्न बनाम मौसमी बेरोजगारी, मनरेगा 2005 (100 दिन रोजगार गारंटी), असंगठित क्षेत्रक के श्रमिकों की सुरक्षा तथा सार्वजनिक क्षेत्रक की भूमिका से अनिवार्यतः प्रश्न आते हैं।</p><h3>1. आर्थिक गतिविधियों के तीन क्षेत्रक और उनकी परस्पर निर्भरता</h3><p>(1) &quot;प्राथमिक क्षेत्रक&quot; (Primary Sector): जब हम प्राकृतिक संसाधनों का उपयोग करके किसी वस्तु का उत्पादन करते हैं तो वह प्राथमिक गतिविधि है—जैसे कपास की खेती, डेयरी, मत्स्य पालन, वानिकी और खनन। चूँकि अधिकांश प्राकृतिक उत्पाद कृषि व संबद्ध क्षेत्रों से मिलते हैं, इसे &quot;कृषि एवं सहायक क्षेत्रक&quot; भी कहते हैं। (2) &quot;द्वितीयक क्षेत्रक&quot; (Secondary Sector): इसमें प्राकृतिक उत्पादों को विनिर्माण प्रणाली के जरिए अन्य रूपों में बदला जाता है—जैसे कपास के रेशे से सूत कातकर कपड़ा बनाना, गन्ने से चीनी या गुड़ बनाना और मिट्टी से ईंट बनाना; इसे &quot;औद्योगिक क्षेत्रक&quot; भी कहते हैं।</p><p>(3) &quot;तृतीयक क्षेत्रक&quot; (Tertiary Sector): ये गतिविधियाँ स्वयं किसी वस्तु का उत्पादन नहीं करतीं, बल्कि प्राथमिक और द्वितीयक क्षेत्रकों के विकास में मदद करती हैं—जैसे परिवहन, भंडारण, संचार, बैंक सेवाएँ और व्यापार। चूँकि ये सेवाएँ सृजित करती हैं, इसे &quot;सेवा क्षेत्रक&quot; कहते हैं (इसमें शिक्षक, डॉक्टर, धोबी, नाई, वकील तथा इंटरनेट कैफे, ATM बूथ व कॉल सेंटर जैसी नवीन सेवाएँ भी शामिल हैं)। ये तीनों क्षेत्रक एक-दूसरे पर अत्यधिक निर्भर हैं—जैसे यदि किसान गन्ना न उगाएँ तो चीनी मिलें बंद हो जाएँगी, और यदि ट्रक वाले हड़ताल कर दें तो खेती व कारखानों का माल बाजार नहीं पहुँच पाएगा।</p><ul><li>प्राथमिक (कृषि व सहायक): कृषि, डेयरी, मत्स्य पालन, वानिकी, खनन।</li><li>द्वितीयक (औद्योगिक): कारखानों व कार्यशालाओं में विनिर्माण व निर्माण।</li><li>तृतीयक (सेवा क्षेत्रक): परिवहन, बैंकिंग, संचार, व्यापार, शिक्षा, स्वास्थ्य, सॉफ्टवेयर व IT।</li></ul><h3>2. सकल घरेलू उत्पाद (GDP) की गणना और तृतीयक क्षेत्रक का बढ़ता महत्व</h3><p>तीनों क्षेत्रकों की कुल उत्पादन गणना करते समय प्रत्येक वस्तु और सेवा की गिनती नहीं की जाती, बल्कि केवल &quot;अंतिम वस्तुओं और सेवाओं&quot; (Final Goods and Services) का मूल्य जोड़ा जाता है—न कि &quot;मध्यवर्ती वस्तुओं&quot; (Intermediate Goods) का। उदाहरण के लिए, यदि किसान ₹20 प्रति किग्रा में गेहूँ बेचता है, आटा मिल इसे पीसकर ₹25 में बिस्कुट कंपनी को बेचती है, और कंपनी ₹80 में चार पैकेट बिस्कुट उपभोक्ता को बेचती है, तो ₹80 के बिस्कुट के मूल्य में गेहूँ व आटे का मूल्य पहले से ही शामिल है। यदि इन्हें अलग से भी जोड़ा जाए तो &quot;दोहरी गणना&quot; (Double counting) की त्रुटि हो जाएगी। किसी विशेष वर्ष में प्रत्येक क्षेत्रक द्वारा उत्पादित अंतिम वस्तुओं व सेवाओं का मूल्य उस वर्ष में देश के कुल उत्पादन को बताता है, और तीनों क्षेत्रकों के उत्पादनों के योगफल को &quot;सकल घरेलू उत्पाद&quot; (GDP) कहते हैं।</p><p>भारत में 1973–74 से 2013–14 के बीच सभी क्षेत्रकों में उत्पादन बढ़ा, पर सबसे अधिक वृद्धि तृतीयक क्षेत्रक में हुई और यह GDP में सबसे बड़ा उत्पादक क्षेत्रक बन गया। इसके चार मुख्य कारण हैं: (1) किसी देश में अस्पताल, शैक्षिक संस्थाएँ, डाक-तार, पुलिस, कचहरी, बैंक व रक्षा जैसी &quot;बुनियादी सेवाएँ&quot; सरकार को उपलब्ध करानी पड़ती हैं; (2) कृषि व उद्योग के विकास से परिवहन, व्यापार व भंडारण जैसी सेवाओं की माँग बढ़ती है; (3) आय बढ़ने से लोग रेस्तरां, पर्यटन, शॉपिंग, निजी अस्पताल व व्यावसायिक प्रशिक्षण जैसी सेवाएँ माँगने लगते हैं; और (4) पिछले दशकों में सूचना व संचार प्रौद्योगिकी (ICT) पर आधारित नवीन सेवाओं का तेजी से विस्तार हुआ है।</p><ul><li>GDP परिभाषा: किसी विशेष वर्ष में देश के भीतर उत्पादित सभी अंतिम वस्तुओं और सेवाओं का कुल मौद्रिक मूल्य।</li><li>दोहरी गणना से बचाव: मध्यवर्ती वस्तुओं का मूल्य अंतिम वस्तु के मूल्य में पहले से समाहित होने के कारण उन्हें अलग से नहीं जोड़ा जाता।</li><li>ऐतिहासिक बदलाव: विकसित देशों में सामान्यतः प्राथमिक → द्वितीयक → तृतीयक बदलाव हुआ, पर भारत में उत्पादन में तृतीयक आगे बढ़ा जबकि रोजगार में प्राथमिक क्षेत्रक अभी भी सबसे बड़ा नियोक्ता है।</li></ul><h3>3. अल्प-रोजगार (प्रच्छन्न बेरोजगारी) और अतिरिक्त रोजगार सृजन (MGNREGA 2005)</h3><p>भारत में GDP का आधे से अधिक हिस्सा तृतीयक क्षेत्रक से आता है, पर लगभग आधे से अधिक श्रमिक प्राथमिक (कृषि) क्षेत्रक में काम करते हैं और वे भी GDP का बहुत छोटा हिस्सा पैदा करते हैं। इसका अर्थ है कि कृषि में आवश्यकता से अधिक लोग लगे हुए हैं—यही &quot;अल्प-रोजगार&quot; या &quot;प्रच्छन्न बेरोजगारी&quot; (Disguised Unemployment) है। उदाहरण के लिए, लक्ष्मी के पास 2 हेक्टेयर असिंचित जमीन है जिस पर परिवार के सभी पाँच सदस्य काम करते हैं, पर यदि उनमें से दो लोगों को हटाकर किसी कारखाने में काम दे दिया जाए तो भी खेत के कुल उत्पादन पर कोई कमी नहीं आएगी—अर्थात उन दो लोगों की सीमांत उत्पादकता शून्य थी।</p><p>अतिरिक्त रोजगार सृजन के लिए अल्पकालिक व दीर्घकालिक उपाय किए जा सकते हैं: छोटे किसानों को सिंचाई हेतु कुएँ व नहर निर्माण और सस्ता कृषि ऋण देना, ग्रामीण क्षेत्रों में दाल मिल, शीत भंडारण (Cold Storage), शहद संग्रह केंद्र व कृषि प्रसंस्करण उद्योग लगाना, तथा शिक्षा व स्वास्थ्य क्षेत्र में लाखों नए स्कूल, शिक्षक, डॉक्टर व नर्सों के पद सृजित करना (नीति आयोग के अनुसार अकेले शिक्षा में ~20 लाख व पर्यटन में ~35 लाख रोजगार की संभावना)। तत्काल सहायता के लिए केंद्र सरकार ने भारत के 625 जिलों में &quot;काम का अधिकार&quot; लागू करने हेतु &quot;महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार गारंटी अधिनियम 2005&quot; (MGNREGA 2005) बनाया—जिसके तहत ग्रामीण क्षेत्रों में काम करने में सक्षम व जरूरतमंद सभी लोगों को वर्ष में 100 दिन के रोजगार की गारंटी दी गई है (यदि सरकार रोजगार देने में असफल रहे तो वह बेरोजगारी भत्ता देगी)।</p><ul><li>प्रच्छन्न बेरोजगारी (अल्प-रोजगार): जब लोग काम करते हुए दिखते हैं पर अपनी क्षमता से कम काम करते हैं और कुछ को हटाने पर उत्पादन नहीं घटता।</li><li>मनरेगा (MGNREGA 2005): ग्रामीण क्षेत्रों में &quot;काम का अधिकार&quot;; 100 दिनों की रोजगार गारंटी; रोजगार न मिलने पर बेरोजगारी भत्ता; भूमि उत्पादकता बढ़ाने वाले कार्यों को प्राथमिकता।</li><li>दीर्घकालिक रोजगार उपाय: सिंचाई, ग्रामीण सड़क-परिवहन, सस्ता बैंक ऋण, कृषि प्रसंस्करण उद्योग (दाल मिल/कोल्ड स्टोरेज), शिक्षा-स्वास्थ्य व पर्यटन को बढ़ावा।</li></ul><h3>4. संगठित बनाम असंगठित क्षेत्रक तथा सार्वजनिक बनाम निजी क्षेत्रक</h3><p>रोजगार की शर्तों के आधार पर दो क्षेत्रक हैं: &quot;संगठित क्षेत्रक&quot; (Organised Sector)—जहाँ रोजगार की अवधि नियमित होती है, यह सरकार द्वारा पंजीकृत होते हैं व कारखाना अधिनियम, न्यूनतम मजदूरी अधिनियम जैसे नियमों का पालन करते हैं; कर्मचारियों को निश्चित काम के घंटे, ओवरटाइम भुगतान, सवैतनिक छुट्टी, भविष्य निधि (PF), चिकित्सा लाभ व सेवानिवृत्ति पर पेंशन मिलती है। इसके विपरीत &quot;असंगठित क्षेत्रक&quot; (Unorganised Sector) में छोटी और बिखरी इकाइयाँ होती हैं जो सरकारी नियंत्रण से बाहर होती हैं; यहाँ वेतन कम व अनियमित होता है, ओवरटाइम या सवैतनिक अवकाश नहीं मिलता और रोजगार सुरक्षित नहीं होता (जैसे भूमिहीन कृषि श्रमिक, छोटे किसान, निर्माण मजदूर, सिर पर बोझा ढोने वाले व सड़क विक्रेता)। इनके संरक्षण हेतु सरकार को न्यूनतम मजदूरी, सस्ते ऋण, समय पर कच्चा माल व सामाजिक भेदभाव (SC/ST/पिछड़े वर्ग अधिकतर असंगठित क्षेत्र में हैं) से सुरक्षा सुनिश्चित करनी चाहिए।</p><p>स्वामित्व के आधार पर दो क्षेत्रक हैं: &quot;सार्वजनिक क्षेत्रक&quot; (Public Sector)—जिसमें अधिकांश परिसंपत्तियों पर सरकार का स्वामित्व होता है और वही सभी सेवाएँ उपलब्ध कराती है (जैसे रेलवे, डाकघर), इसका उद्देश्य केवल लाभ कमाना नहीं बल्कि जन-कल्याण व आधारभूत ढाँचा (सड़कें, पुल, रेलवे, बंदरगाह, बिजली, सिंचाई बाँध) बनाना होता है जो निजी क्षेत्र उचित कीमत पर नहीं दे सकता। इसके अतिरिक्त सरकार किसानों से उचित मूल्य पर गेहूँ-चावल खरीदकर राशन दुकानों से कम कीमत पर बेचती है तथा शिक्षा-स्वास्थ्य उपलब्ध कराती है। &quot;निजी क्षेत्रक&quot; (Private Sector)—परिसंपत्तियों का स्वामित्व निजी व्यक्तियों या कंपनियों के पास होता है (जैसे TISCO, रिलायंस) और इनका मुख्य उद्देश्य लाभ अर्जित करना होता है।</p><ul><li>संगठित क्षेत्रक: सरकारी पंजीकरण, रोजगार सुरक्षा, निश्चित घंटे, सवैतनिक छुट्टी, PF व पेंशन सुविधा।</li><li>असंगठित क्षेत्रक: नियम-कानून की अनदेखी, कम व अनियमित मजदूरी, बिना किसी सूचना के काम से हटाया जाना व सामाजिक सुरक्षा का अभाव।</li><li>सार्वजनिक क्षेत्रक का महत्व: करों से धन जुटाकर रेलवे, बिजली, बांध, सस्ती शिक्षा, स्वास्थ्य व PDS जैसी आवश्यक सेवाएँ जन-कल्याण हेतु प्रदान करना।</li></ul><h3>संगठित बनाम असंगठित क्षेत्रक एवं सार्वजनिक बनाम निजी क्षेत्रक</h3><table><thead><tr><th>वर्गीकरण आधार</th><th>संगठित / सार्वजनिक क्षेत्रक</th><th>असंगठित / निजी क्षेत्रक</th></tr></thead><tbody><tr><td>रोजगार की सुरक्षा व नियम</td><td>संगठित: सरकारी पंजीकृत, नियमित नौकरी व श्रम कानूनों का पालन</td><td>असंगठित: सरकारी नियंत्रण से बाहर, रोजगार की कोई सुरक्षा नहीं</td></tr><tr><td>वेतन व अतिरिक्त लाभ</td><td>संगठित: निश्चित वेतन, ओवरटाइम, सवैतनिक छुट्टी, PF व पेंशन</td><td>असंगठित: कम व अनियमित वेतन, छुट्टी पर वेतन कटौती, कोई PF नहीं</td></tr><tr><td>स्वामित्व व उद्देश्य</td><td>सार्वजनिक: सरकार का स्वामित्व; मुख्य उद्देश्य जन-कल्याण व आधारभूत सेवा</td><td>निजी: व्यक्ति/कंपनी का स्वामित्व; मुख्य उद्देश्य लाभ अर्जन</td></tr><tr><td>प्रमुख उदाहरण</td><td>रेलवे, डाकघर, सरकारी स्कूल, बैंक, BHEL, SAIL</td><td>TISCO, रिलायंस, छोटे दुकानदार, निर्माण मजदूर, भूमिहीन कृषक</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: लक्ष्मी और गायत्री — प्रच्छन्न बेरोजगारी और संभावित समाधान</h4><p>एक छोटे किसान के परिवार की पाँच सदस्य अपनी 2 हेक्टेयर असिंचित जमीन पर काम करते हैं—हर कोई काम करता दिखता है पर वास्तव में किसी को पूरा काम नहीं मिलता (अल्प-रोजगार)। यदि सरकार बाँध व नहर बनाकर सिंचाई दे, तो परिवार साल में दो फसलें (रबी व खरीफ) उगाकर 2 लोगों को पूरे साल का रोजगार दे सकता है। साथ ही यदि दो सदस्य पास की दाल मिल या शहर के शीत भंडार में काम करें, तो परिवार की कुल आय दोगुनी हो जाएगी और कृषि उत्पादन भी कम नहीं होगा।</p><h4>केस-2: कांता (संगठित) बनाम कमल (असंगठित) की कार्य परिस्थितियाँ</h4><p>कांता एक पंजीकृत कार्यालय में 9:30 से 5:30 बजे तक काम करती है; उसे नियमित मासिक वेतन, भविष्य निधि (PF), चिकित्सा भत्ता व रविवार की सवैतनिक छुट्टी और नियुक्ति पत्र मिला है (संगठित क्षेत्रक)। वहीं कमल एक किराना दुकान पर सुबह 7:30 से रात 8:00 बजे तक बिना छुट्टी व नियुक्ति पत्र के काम करता है और छुट्टी लेने पर मजदूरी कटती है तथा मालिक कभी भी हटा सकता है (असंगठित क्षेत्रक)। यही अंतर असंगठित श्रमिकों के सरकारी संरक्षण की आवश्यकता को स्पष्ट करता है।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): प्रच्छन्न बेरोजगारी (अल्प-रोजगार) से आप क्या समझते हैं? शहरी व ग्रामीण क्षेत्र से एक-एक उदाहरण दें।</h4><p>जब लोग प्रत्यक्ष रूप से काम करते दिखते हैं पर अपनी क्षमता से कम काम करते हैं, उसे प्रच्छन्न बेरोजगारी कहते हैं:</p><ul><li>ग्रामीण उदाहरण: किसी छोटे खेत पर 2 लोगों का काम परिवार के 5 सदस्य करते हैं; 3 को हटाने पर भी उत्पादन नहीं घटता।</li><li>शहरी उदाहरण: सेवा क्षेत्रक के अनियमित दैनिक श्रमिक (पेंटर, प्लंबर, ठेले वाले) जो दिन भर घूमकर बहुत कम कमाई कर पाते हैं।</li></ul><h4>प्रश्न 2 (2 अंक): GDP की गणना में केवल &quot;अंतिम वस्तुओं और सेवाओं&quot; के मूल्य को ही क्यों जोड़ा जाता है?</h4><p>GDP गणना में मध्यवर्ती वस्तुओं को छोड़कर केवल अंतिम वस्तुओं का मूल्य जोड़ा जाता है ताकि दोहरी गणना न हो:</p><ul><li>अंतिम वस्तु (जैसे उपभोक्ता द्वारा खरीदा गया ₹80 का बिस्कुट) के मूल्य में मध्यवर्ती वस्तुओं (गेहूँ ₹20, आटा ₹25) का मूल्य पहले से शामिल होता है।</li><li>यदि मध्यवर्ती वस्तुओं को भी अलग से जोड़ा जाए तो एक ही वस्तु का मूल्य कई बार जुड़ जाएगा (&quot;दोहरी गणना की त्रुटि&quot;)।</li></ul><h4>प्रश्न 3 (5 अंक): भारत में तृतीयक (सेवा) क्षेत्रक के उत्पादन में तेजी से बढ़ते महत्व के चार प्रमुख कारणों का वर्णन कीजिए।</h4><p>पिछले चार दशकों में तृतीयक क्षेत्रक भारत में GDP का सबसे बड़ा योगदानकर्ता बनकर उभरा है:</p><ul><li>बुनियादी सेवाओं की आवश्यकता: विकासशील देश में अस्पताल, स्कूल, डाक, पुलिस, कचहरी, बैंक व रक्षा जैसी सेवाएँ सरकार को उपलब्ध करानी पड़ती हैं।</li><li>कृषि व उद्योग का विकास: प्राथमिक व द्वितीयक क्षेत्रक जितना अधिक बढ़ते हैं, परिवहन, व्यापार व भंडारण सेवाओं की माँग उतनी ही बढ़ती है।</li><li>आय स्तर में वृद्धि: आय बढ़ने से लोग रेस्तरां, पर्यटन, शॉपिंग, निजी अस्पताल, निजी स्कूल व व्यावसायिक प्रशिक्षण की माँग अधिक करते हैं।</li><li>नवीन ICT सेवाओं का उदय: सूचना व संचार प्रौद्योगिकी आधारित सेवाओं (सॉफ्टवेयर, इंटरनेट, कॉल सेंटर, ATM) का तीव्र विस्तार।</li><li>नोट: यद्यपि GDP में तृतीयक क्षेत्रक सबसे आगे है, परंतु रोजगार सृजन में अभी भी प्राथमिक क्षेत्रक के भार को संतुलित करने की आवश्यकता है।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>सकल घरेलू उत्पाद (GDP):</strong> किसी विशेष वर्ष में देश के भीतर उत्पादित सभी अंतिम वस्तुओं और सेवाओं के मूल्य का योगफल।</li><li><strong>प्रच्छन्न बेरोजगारी (अल्प-रोजगार):</strong> जब किसी काम में आवश्यकता से अधिक लोग लगे हों और उन्हें हटाने पर भी कुल उत्पादन में कमी न आए।</li><li><strong>मनरेगा (MGNREGA 2005):</strong> ग्रामीण क्षेत्रों में काम करने में सक्षम जरूरतमंद लोगों को वर्ष में 100 दिन रोजगार की कानूनी गारंटी।</li><li><strong>संगठित क्षेत्रक (Organised):</strong> सरकार से पंजीकृत उद्यम जहाँ नियमित रोजगार, निश्चित घंटे, सवैतनिक छुट्टी व PF की सुरक्षा मिलती है।</li><li><strong>सार्वजनिक क्षेत्रक (Public):</strong> सरकार के स्वामित्व वाले उपक्रम जिनका मुख्य उद्देश्य लाभ नहीं बल्कि जन-कल्याण व बुनियादी सेवाएँ देना है।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>GDP की गणना में &quot;मध्यवर्ती वस्तुओं&quot; (Intermediate goods जैसे आटा, कच्ची कपास) का मूल्य नहीं जोड़ा जाता—केवल &quot;अंतिम वस्तुओं व सेवाओं&quot; का मूल्य जोड़ा जाता है।</li><li>भारत में GDP में सबसे बड़ा हिस्सा &quot;तृतीयक क्षेत्रक&quot; का है, पर रोजगार में सबसे बड़ा हिस्सा अभी भी &quot;प्राथमिक (कृषि) क्षेत्रक&quot; का है—दोनों को आपस में न मिलाएँ।</li><li>मनरेगा (MGNREGA 2005) के तहत &quot;100 दिन&quot; के रोजगार की गारंटी है और इसे पहले &quot;राष्ट्रीय ग्रामीण रोजगार गारंटी अधिनियम 2005&quot; के रूप में ~625 जिलों में लागू किया गया।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>तीनों वर्गीकरण याद रखें: (1) प्रकृति से—प्राथमिक/द्वितीयक/तृतीयक; (2) शर्तों से—संगठित/असंगठित; (3) स्वामित्व से—सार्वजनिक/निजी।</li><li>अंतिम बनाम मध्यवर्ती वस्तु का बिस्कुट-गेहूँ उदाहरण, और कांता बनाम कमल का केस बहुत प्रभावी उत्तर बनाता है।</li><li>सार्वजनिक क्षेत्रक की भूमिका (रेलवे, बिजली, PDS, स्कूल-अस्पताल) 5-अंक का प्रमुख प्रश्न है।</li></ul></div>",
+  "fullNotesHtmlEn": "<h2>Sectors of the Indian Economy</h2><p>To understand economic activities, they are classified in three complementary ways: (1) by nature of activity—Primary, Secondary and Tertiary sectors; (2) by employment conditions—Organised and Unorganised sectors; and (3) by ownership of assets—Public and Private sectors. Together, these explain where India's GDP originates and under what conditions most citizens work.</p><p>Over the past four decades, the Tertiary (Service) sector has emerged as the largest contributor to India's GDP, yet nearly half of the workforce still depends on the Primary (Agriculture) sector—creating widespread &quot;disguised unemployment&quot; (underemployment). Key board-exam topics include counting only final goods in GDP, reasons for tertiary growth, MGNREGA 2005, protecting unorganised workers and the welfare role of the public sector.</p><h3>1. Three Economic Sectors and Their Interdependence</h3><p>(1) Primary Sector: Producing a good by exploiting natural resources (agriculture, dairy, fishing, forestry, mining). Since most natural products come from agriculture and allied activities, it is also called the &quot;agriculture and related sector&quot;. (2) Secondary Sector: Natural products are changed into other forms through manufacturing associated with industrial activity (spinning yarn from cotton, making sugar from sugarcane, bricks from earth)—also called the &quot;industrial sector&quot;.</p><p>(3) Tertiary Sector: Activities that help in the development of the primary and secondary sectors without producing a physical good themselves—such as transport, storage, communication, banking and trade—also called the &quot;service sector&quot; (including teachers, doctors, washermen, lawyers and modern IT services like internet cafes, ATM booths, call centres). All three sectors are deeply interdependent: without sugarcane farmers, mills shut down; without transport workers, neither crops nor factory goods reach markets.</p><ul><li>Primary (Agriculture &amp; related): Farming, dairy, fishing, forestry, mining.</li><li>Secondary (Industrial): Manufacturing and construction using raw materials.</li><li>Tertiary (Service): Transport, banking, communication, trade, education, healthcare, IT/software.</li></ul><h3>2. Computing GDP &amp; Rising Importance of the Tertiary Sector</h3><p>To measure total production across all three sectors, economists count only the value of &quot;final goods and services&quot;—not &quot;intermediate goods&quot; used up in producing final goods. For instance, if a farmer sells wheat at ₹20/kg to a mill that sells flour at ₹25/kg to a biscuit company which sells biscuits at ₹80 to consumers, the ₹80 final value already includes the values of wheat and flour; counting intermediate goods separately would cause &quot;double counting&quot;. The value of final goods and services produced in each sector during a particular year provides total production for that sector, and their sum across all three sectors gives Gross Domestic Product (GDP).</p><p>Between 1973–74 and 2013–14, production rose across all three sectors in India, with the steepest rise in the Tertiary sector, making it the largest contributor to GDP. Four key reasons explain this shift: (1) Basic services—hospitals, schools, post/telegraph, police, courts, banks, defence—must be provided by government in a developing country; (2) Growth of agriculture and industry generates higher demand for transport, trade and storage; (3) Rising incomes boost demand for tourism, eating out, shopping, private hospitals/schools and professional training; and (4) Rapid emergence of new Information and Communication Technology (ICT) services.</p><ul><li>GDP definition: Sum of value of all final goods and services produced within a country during a particular year.</li><li>Avoiding double counting: Only final goods and services are counted because intermediate input values are already embedded in final prices.</li><li>India's structural anomaly: Service sector leads in GDP output, yet Primary (agriculture) still employs the largest share of workers.</li></ul><h3>3. Underemployment (Disguised Unemployment) &amp; MGNREGA 2005</h3><p>While the tertiary sector produces over half of India's GDP, almost half or more of workers remain engaged in the primary (agriculture) sector while producing a small fraction of GDP. This reflects widespread &quot;underemployment&quot; or &quot;disguised unemployment&quot;, where more people work on a farm than actually needed. For example, if two of five family members working on Laxmi's two-hectare unirrigated plot are shifted to factory jobs, farm production will not decline at all—their labour effort is divided without adding output.</p><p>Long-term employment creation includes providing irrigation wells/canals and cheap institutional bank credit to farmers, setting up dal mills, cold storages, honey collection centres and agro-processing units in semi-rural areas, and expanding schools, health clinics and tourism (NITI Aayog estimates ~20 lakh jobs in education and ~35 lakh in tourism alone). As a short-term measure, the central government enacted the &quot;Mahatma Gandhi National Rural Employment Guarantee Act 2005&quot; (MGNREGA 2005) implementing the Right to Work in ~625 districts: all able and needy rural adults are guaranteed 100 days of employment in a year, failing which the government pays unemployment allowances.</p><ul><li>Disguised unemployment (Underemployment): Situation where people appear employed yet work below potential, so removing surplus workers does not lower total output.</li><li>MGNREGA 2005: Guarantees 100 days of wage employment per year in rural areas (or unemployment allowance if government fails to provide work); prioritises land productivity works.</li><li>Job creation levers: Rural irrigation, cheap credit, semi-rural agro-processing (dal mills, cold storage), education, healthcare and tourism.</li></ul><h3>4. Organised vs Unorganised Sectors &amp; Public vs Private Sectors</h3><p>By employment conditions, the &quot;Organised Sector&quot; covers enterprises registered by the government with regular terms of employment, following laws like the Factories Act and Minimum Wages Act; workers enjoy job security, fixed hours, overtime pay, paid leave, provident fund, medical benefits and pensions. The &quot;Unorganised Sector&quot; consists of small, scattered units largely outside government control; jobs are low-paid, irregular, without overtime or paid leave, and workers can be asked to leave anytime (landless labourers, small farmers, street vendors, casual construction workers). Because majority of SC, ST and backward community workers are in the unorganised sector, protecting them requires enforcing minimum wages, cheap credit, timely inputs and social security.</p><p>By asset ownership, the &quot;Public Sector&quot; is owned and run by the government (e.g., Railways, Post Office), guided not merely by profit but by public welfare—building roads, bridges, railways, harbours, electricity and dams at affordable rates, buying wheat/rice at fair prices for PDS ration shops, and providing healthcare and elementary education. The &quot;Private Sector&quot; is owned by private individuals or companies (e.g., TISCO, Reliance Industries) driven primarily by profit.</p><ul><li>Organised Sector: Registered, follows labour laws, offers job security, paid leave, PF, medical benefits and fixed working hours.</li><li>Unorganised Sector: Outside strict regulation, low and irregular pay, no paid leave/overtime and high job insecurity.</li><li>Public Sector role: Uses tax revenues to provide vital infrastructure, PDS food security, affordable electricity, education and healthcare.</li></ul><h3>Comparison: Organised vs Unorganised &amp; Public vs Private Sectors</h3><table><thead><tr><th>Dimension</th><th>Organised / Public Sector</th><th>Unorganised / Private Sector</th></tr></thead><tbody><tr><td>Job Security &amp; Rules</td><td>Organised: Registered with government; follows labour laws; assured work</td><td>Unorganised: Outside government rules; workers can be fired without reason</td></tr><tr><td>Wages &amp; Benefits</td><td>Organised: Regular pay, overtime, paid leave, PF, medical &amp; pension</td><td>Unorganised: Low, irregular pay; no paid holidays, overtime or PF</td></tr><tr><td>Ownership &amp; Motive</td><td>Public: Owned by government; primary motive is public welfare</td><td>Private: Owned by individuals/companies; primary motive is profit</td></tr><tr><td>Examples</td><td>Indian Railways, Post Office, BHEL, SAIL, Govt schools</td><td>TISCO, Reliance, street vendors, casual labourers, small farms</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Disguised Unemployment on Laxmi's Farm &amp; Rural Solutions</h4><p>All five members of a small farmer's family work on a 2-hectare unirrigated plot—everyone appears employed, yet labour effort gets divided without raising output (disguised unemployment). If the government provides irrigation canals, the family can grow a second Rabi crop giving full work to two members, while setting up a nearby dal mill or cold storage can absorb the surplus workers without reducing farm output.</p><h4>Case 2: Kanta (Organised) vs Kamal (Unorganised) — Working Conditions</h4><p>Kanta works fixed office hours (9:30 am–5:30 pm), receives a regular monthly salary, appointment letter, provident fund, medical allowance and paid Sunday leave—representing the Organised Sector. Her neighbour Kamal works at a grocery shop from 7:30 am to 8:00 pm without an appointment letter, paid leave or job security—illustrating why unorganised workers urgently need legal and social protection.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): What is disguised unemployment (underemployment)? Give one example each from rural and urban areas.</h4><p>Disguised unemployment occurs when more people are engaged in an activity than actually needed:</p><ul><li>Rural example: Five family members working on a small farm needing only two; removing three does not lower farm output.</li><li>Urban example: Casual workers (painters, plumbers, push-cart vendors) who spend the whole day searching for work and earn very little.</li></ul><h4>Q2 (2 Marks): Why are only &quot;final goods and services&quot; counted while calculating GDP?</h4><p>Only final goods and services are included in GDP to avoid the error of double counting:</p><ul><li>The price of a final good (e.g., an ₹80 biscuit packet) already includes the value of all intermediate goods (wheat, flour, sugar) used to make it.</li><li>Counting intermediate goods separately would count the same value multiple times.</li></ul><h4>Q3 (5 Marks): Explain four major reasons why the Tertiary (Service) sector is becoming so important in India.</h4><p>Over the past four decades, the Tertiary sector has become India's largest GDP-producing sector due to four factors:</p><ul><li>Basic services: Developing countries require government-run hospitals, schools, post/telegraph, police, courts, banks and defence.</li><li>Support to primary &amp; secondary growth: Greater agricultural and industrial output drives demand for transport, trade and storage.</li><li>Rising income levels: Higher incomes increase demand for eating out, tourism, shopping, private healthcare, private schools and training.</li><li>New ICT services: Rapid growth of information and communication technology services like software, internet cafes, ATMs and call centres.</li><li>Note: Despite leading in GDP, service-sector employment must expand further to absorb surplus agricultural labour.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Gross Domestic Product (GDP):</strong> Total monetary value of all final goods and services produced within a country during a particular year.</li><li><strong>Disguised Unemployment:</strong> Situation of underemployment where more workers are engaged than required and removing surplus ones does not reduce output.</li><li><strong>MGNREGA 2005:</strong> Rural employment guarantee law assuring 100 days of wage employment per year (or unemployment allowance).</li><li><strong>Organised Sector:</strong> Registered enterprises following government laws and offering job security, paid leave, overtime and PF.</li><li><strong>Public Sector:</strong> Government-owned assets and services aimed primarily at public welfare rather than profit.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>Intermediate goods are NOT added separately to GDP—only final goods and services are counted to avoid double counting.</li><li>Tertiary sector leads in GDP share, whereas Primary (agriculture) still leads in employment share—do not confuse the two.</li><li>MGNREGA 2005 guarantees 100 days of wage employment per year in rural areas, paying unemployment allowance if work is not provided.</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Remember the three classifications: Nature (Primary/Secondary/Tertiary), Conditions (Organised/Unorganised), Ownership (Public/Private).</li><li>Cite the wheat–flour–biscuit example for GDP and Kanta vs Kamal for Organised vs Unorganised sectors.</li><li>Public sector's welfare role (railways, power, PDS, education, health) is a frequent 5-mark question.</li></ul></div>",
+  "unitLabelEn": "Unit IV · Economics: Understanding Economic Development",
+  "ncertTopics": [
+    {
+      "id": "socialscience10-19-t1",
+      "code": "19.1",
+      "titleHi": "भारतीय अर्थव्यवस्था के क्षेत्रक — मुख्य अवधारणाएँ",
+      "titleEn": "Sectors of the Indian Economy — Key Concepts",
+      "subTopics": [
+        {
+          "id": "socialscience10-19-t1-s1",
+          "code": "19.1.1",
+          "titleHi": "प्राथमिक क्षेत्रक",
+          "titleEn": "Primary Sector"
+        },
+        {
+          "id": "socialscience10-19-t1-s2",
+          "code": "19.1.2",
+          "titleHi": "द्वितीयक क्षेत्रक",
+          "titleEn": "Secondary Sector"
+        },
+        {
+          "id": "socialscience10-19-t1-s3",
+          "code": "19.1.3",
+          "titleHi": "तृतीयक क्षेत्रक",
+          "titleEn": "Tertiary Sector"
+        },
+        {
+          "id": "socialscience10-19-t1-s4",
+          "code": "19.1.4",
+          "titleHi": "संगठित क्षेत्रक",
+          "titleEn": "Organised Sector"
+        }
+      ]
+    },
+    {
+      "id": "socialscience10-19-t2",
+      "code": "19.2",
+      "titleHi": "भारतीय अर्थव्यवस्था के क्षेत्रक — प्रमुख तथ्य",
+      "titleEn": "Sectors of the Indian Economy — Important Facts",
+      "subTopics": [
+        {
+          "id": "socialscience10-19-t2-s1",
+          "code": "19.2.1",
+          "titleHi": "असंगठित क्षेत्रक",
+          "titleEn": "Unorganised Sector"
+        },
+        {
+          "id": "socialscience10-19-t2-s2",
+          "code": "19.2.2",
+          "titleHi": "सार्वजनिक क्षेत्रक",
+          "titleEn": "Public Sector"
+        },
+        {
+          "id": "socialscience10-19-t2-s3",
+          "code": "19.2.3",
+          "titleHi": "निजी क्षेत्रक",
+          "titleEn": "Private Sector"
+        },
+        {
+          "id": "socialscience10-19-t2-s4",
+          "code": "19.2.4",
+          "titleHi": "क्षेत्रकों का महत्व",
+          "titleEn": "Importance of Sectors"
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "title": "भारतीय अर्थव्यवस्था के तीन क्षेत्रक, रोजगार विभाजन एवं संगठित-असंगठित क्षेत्र",
+    "titleEn": "Three Sectors of Indian Economy, Employment Share & Organised vs Unorganised",
+    "caption": "प्राथमिक-द्वितीयक-तृतीयक क्षेत्रक, GDP में योगदान, प्रच्छन्न बेरोजगारी, मनरेगा 2005 और स्वामित्व आधार।",
+    "captionEn": "Primary, Secondary & Tertiary sectors, GDP shares, disguised unemployment, MGNREGA 2005 and ownership.",
+    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">भारतीय अर्थव्यवस्था के क्षेत्रक (Sectors of the Indian Economy)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">आर्थिक गतिविधियों का त्रि-स्तरीय वर्गीकरण · अंतिम वस्तुएँ व सेवाएँ → सकल घरेलू उत्पाद (GDP)</text><line x1=\"230\" y1=\"112\" x2=\"258\" y2=\"112\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"462\" y1=\"112\" x2=\"490\" y2=\"112\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"26\" y=\"68\" width=\"204\" height=\"92\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"128\" y=\"89\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">1. प्राथमिक (कृषि व सहायक)</text><text x=\"128\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">प्राकृतिक संसाधनों का दोहन:</text><text x=\"128\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">कृषि, डेयरी, मत्स्य, खनन, वन</text><text x=\"128\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सर्वाधिक रोजगार (~44%+)</text><rect x=\"258\" y=\"68\" width=\"204\" height=\"92\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"360\" y=\"89\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">2. द्वितीयक (औद्योगिक)</text><text x=\"360\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">विनिर्माण द्वारा रूपांतरण:</text><text x=\"360\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">गन्ने से चीनी, कपास से कपड़ा</text><text x=\"360\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">ईंट, इस्पात व निर्माण उद्योग</text><rect x=\"490\" y=\"68\" width=\"204\" height=\"92\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"592\" y=\"89\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">3. तृतीयक (सेवा क्षेत्रक)</text><text x=\"592\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">परिवहन, भंडारण, बैंकिंग,</text><text x=\"592\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">संचार, व्यापार, शिक्षा, स्वास्थ्य, IT</text><text x=\"592\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">GDP में सबसे बड़ा योगदान</text><rect x=\"26\" y=\"184\" width=\"210\" height=\"116\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"131\" y=\"205\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">अल्प-रोजगार (प्रच्छन्न बेरोजगारी)</text><text x=\"131\" y=\"224\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">कृषि में आवश्यकता से अधिक लोग</text><text x=\"131\" y=\"240\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">मनरेगा (MGNREGA 2005):</text><text x=\"131\" y=\"256\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">100 दिन रोजगार गारंटी (1/3 महिला)</text><rect x=\"255\" y=\"184\" width=\"210\" height=\"116\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"360\" y=\"205\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">संगठित बनाम असंगठित क्षेत्रक</text><text x=\"360\" y=\"224\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">संगठित: नियमित काम, सवैतनिक</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">अवकाश, भविष्य निधि, सुरक्षा</text><text x=\"360\" y=\"256\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">असंगठित: कम व अनियमित वेतन</text><rect x=\"484\" y=\"184\" width=\"210\" height=\"116\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#0891b2\" stroke-width=\"1.8\"/><text x=\"589\" y=\"205\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#155e75\">सार्वजनिक बनाम निजी क्षेत्रक</text><text x=\"589\" y=\"224\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सार्वजनिक (सरकारी): जन-कल्याण</text><text x=\"589\" y=\"240\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">(रेलवे, डाकघर) व सस्ती सेवाएँ</text><text x=\"589\" y=\"256\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">निजी: लाभ उद्देश्य (TISCO, RIL)</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">GDP = एक विशेष वर्ष में देश के भीतर उत्पादित सभी अंतिम वस्तुओं और सेवाओं का कुल मूल्य</text></svg>"
+  },
+  "expected2027": {
+    "weightage": "4 अंक",
+    "weightageEn": "4 Marks",
+    "mcqs": 2,
+    "shortQuestions": 2,
+    "longQuestions": 1,
+    "priorityTopics": [
+      "आर्थिक गतिविधियों के तीन क्षेत्रक (प्राथमिक, द्वितीयक, तृतीयक) व परस्पर निर्भरता",
+      "सकल घरेलू उत्पाद (GDP) की गणना में केवल \"अंतिम वस्तुओं व सेवाओं\" का मूल्य क्यों जोड़ा जाता है",
+      "तृतीयक (सेवा) क्षेत्रक के तेजी से बढ़ने के चार कारण और रोजगार बनाम GDP असंतुलन",
+      "प्रच्छन्न बेरोजगारी (अल्प-रोजगार) और मनरेगा (MGNREGA 2005) के मुख्य प्रावधान",
+      "संगठित बनाम असंगठित क्षेत्रक (संरक्षण उपाय) एवं सार्वजनिक बनाम निजी क्षेत्रक"
+    ],
+    "priorityTopicsEn": [
+      "Three sectors (Primary, Secondary, Tertiary) and their interdependence",
+      "Why only \"final goods and services\" are counted in GDP (avoiding double counting)",
+      "Four reasons for rising importance of the Tertiary sector and employment-GDP mismatch",
+      "Disguised unemployment (underemployment) and MGNREGA 2005 provisions",
+      "Organised vs Unorganised sectors (worker protection) and Public vs Private sectors"
+    ]
+  }
+}

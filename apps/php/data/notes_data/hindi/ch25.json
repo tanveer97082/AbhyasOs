@@ -1,0 +1,484 @@
+{
+  "id": 25,
+  "unitId": "hin-u2",
+  "unitLabel": "काव्य खंड (दिगंत भाग 2)",
+  "titleHindi": "25. हार-जीत (अशोक वाजपेयी)",
+  "titleEnglish": "Haar-Jeet (Ashok Vajpeyi)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "गद्य-कविता जिसमें युद्ध के बाद विजयोत्सव की तैयारी कर रहे नागरिकों और सड़क सींचते बूढ़े मशकवाले के माध्यम से सच और सत्ता पर प्रश्न उठाया गया है।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "गद्य-कविता जिसमें युद्ध के बाद विजयोत्सव की तैयारी कर रहे नागरिकों और सड़क सींचते बूढ़े मशकवाले के माध्यम से सच और सत्ता पर प्रश्न उठाया गया है।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "गद्य-कविता जिसमें युद्ध के बाद विजयोत्सव की तैयारी कर रहे नागरिकों और सड़क सींचते बूढ़े मशकवाले के माध्यम से सच और सत्ता पर प्रश्न उठाया गया है।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "25. हार-जीत (अशोक वाजपेयी)"
+      ],
+      [
+        "खंड",
+        "काव्य खंड (दिगंत भाग 2)"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "गद्य-कविता जिसमें युद्ध के बाद विजयोत्सव की तैयारी कर रहे नागरिकों और सड़क सींचते बूढ़े मशकवाले के माध्यम से सच और सत्ता पर प्रश्न उठाया गया है।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch25-mcq-1",
+      "q": "\"हार-जीत\" किस प्रकार की कविता है?",
+      "options": [
+        "छंदबद्ध",
+        "गद्य-कविता",
+        "दोहा",
+        "सोरठा"
+      ],
+      "ans": 1,
+      "exp": "यह एक गद्य-कविता है।",
+      "explanation": "यह एक गद्य-कविता है।",
+      "question": "\"हार-जीत\" किस प्रकार की कविता है?",
+      "correctIndex": 1,
+      "questionEn": "“Haar-Jeet” is of what kind of poem?",
+      "optionsEn": [
+        "Metrical",
+        "Prose-poem",
+        "Doha",
+        "Soratha"
+      ],
+      "explanationEn": "It is a prose-poem.",
+      "questionType": "mcq",
+      "topicId": "hin-25-t1",
+      "topicCode": "25.1"
+    },
+    {
+      "id": "hin-ch25-mcq-2",
+      "q": "“हार-जीत” युद्ध के बाद किसकी तैयारी का उल्लेख है?",
+      "question": "“हार-जीत” युद्ध के बाद किसकी तैयारी का उल्लेख है?",
+      "questionEn": "After the war, preparation of what is mentioned in “Haar-Jeet”?",
+      "options": [
+        "विजयोत्सव की",
+        "शोक-सभा की",
+        "चुनाव की",
+        "मेले की"
+      ],
+      "optionsEn": [
+        "Of a victory celebration",
+        "Of a mourning assembly",
+        "Of an election",
+        "Of a fair"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "युद्ध के बाद विजयोत्सव की तैयारी है।",
+      "explanation": "युद्ध के बाद विजयोत्सव की तैयारी है।",
+      "explanationEn": "After the war there is preparation for a victory celebration.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-25-t1",
+      "topicCode": "25.1"
+    },
+    {
+      "id": "hin-ch25-mcq-3",
+      "q": "विजयोत्सव की तैयारी कौन कर रहे हैं?",
+      "question": "विजयोत्सव की तैयारी कौन कर रहे हैं?",
+      "questionEn": "Who is making the victory-celebration preparations?",
+      "options": [
+        "केवल सैनिक",
+        "नागरिक",
+        "केवल शासक",
+        "केवल बच्चे"
+      ],
+      "optionsEn": [
+        "Only soldiers",
+        "Citizens",
+        "Only rulers",
+        "Only children"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "विजयोत्सव की तैयारी नागरिक कर रहे हैं।",
+      "explanation": "विजयोत्सव की तैयारी नागरिक कर रहे हैं।",
+      "explanationEn": "Citizens are making the victory preparations.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch25-mcq-4",
+      "q": "सड़क सींचने वाला कौन है?",
+      "question": "सड़क सींचने वाला कौन है?",
+      "questionEn": "Who is sprinkling water on the road?",
+      "options": [
+        "युवक सैनिक",
+        "बच्चा",
+        "बूढ़ा मशकवाला",
+        "दुकानदार"
+      ],
+      "optionsEn": [
+        "A young soldier",
+        "A child",
+        "The old mashakwala (water-sprinkler)",
+        "A shopkeeper"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "सड़क सींचने वाला बूढ़ा मशकवाला है।",
+      "explanation": "सड़क सींचने वाला बूढ़ा मशकवाला है।",
+      "explanationEn": "The old mashakwala is sprinkling the road.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch25-mcq-5",
+      "q": "मशकवाला क्या सोच रहा है?",
+      "question": "मशकवाला क्या सोच रहा है?",
+      "questionEn": "What is the mashakwala thinking?",
+      "options": [
+        "धन किसका बढ़ा",
+        "मेला कब लगेगा",
+        "वर्षा कब होगी",
+        "जीत किसकी हुई — सेना की या शासकों की"
+      ],
+      "optionsEn": [
+        "Whose wealth grew",
+        "When will the fair be held",
+        "When will it rain",
+        "Whose victory was it - the army's or the rulers'? "
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "वह सोचता है जीत सेना की हुई या शासकों की।",
+      "explanation": "वह सोचता है जीत सेना की हुई या शासकों की।",
+      "explanationEn": "He thinks whether the victory was the army's or the rulers'.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch25-mcq-6",
+      "q": "कविता किन पर प्रश्न उठाती है?",
+      "question": "कविता किन पर प्रश्न उठाती है?",
+      "questionEn": "On what does the poem raise questions?",
+      "options": [
+        "सच और सत्ता पर",
+        "केवल ऋतुओं पर",
+        "केवल भाषा पर",
+        "केवल प्रकृति पर"
+      ],
+      "optionsEn": [
+        "On truth and power",
+        "Only on seasons",
+        "Only on language",
+        "Only on nature"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "सच और सत्ता पर प्रश्न उठाया गया है।",
+      "explanation": "सच और सत्ता पर प्रश्न उठाया गया है।",
+      "explanationEn": "Questions are raised on truth and power.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch25-mcq-7",
+      "q": "आम जनता किस प्रकार विजयोत्सव में शामिल होती है?",
+      "question": "आम जनता किस प्रकार विजयोत्सव में शामिल होती है?",
+      "questionEn": "In what way do common people join the victory celebration?",
+      "options": [
+        "सच्चाई जानकर",
+        "बिना सच्चाई जाने",
+        "केवल आदेश पर",
+        "केवल उत्साह में मात्र"
+      ],
+      "optionsEn": [
+        "Knowing the truth",
+        "Without knowing the truth",
+        "Only on orders",
+        "Only in mere enthusiasm"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "जनता बिना सच्चाई जाने शामिल हो जाती है।",
+      "explanation": "जनता बिना सच्चाई जाने शामिल हो जाती है।",
+      "explanationEn": "The people join without knowing the truth.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch25-mcq-8",
+      "q": "‘विजयोत्सव’ का अर्थ क्या है?",
+      "question": "‘विजयोत्सव’ का अर्थ क्या है?",
+      "questionEn": "What is the meaning of ‘vijayotsav’?",
+      "options": [
+        "केवल हार का शोक",
+        "केवल चुनाव",
+        "जीत का उत्सव",
+        "केवल मेला मात्र"
+      ],
+      "optionsEn": [
+        "Only grief of defeat",
+        "Only an election",
+        "Celebration of victory",
+        "Only a mere fair"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "विजयोत्सव अर्थात् जीत का उत्सव।",
+      "explanation": "विजयोत्सव अर्थात् जीत का उत्सव।",
+      "explanationEn": "Vijayotsav means celebration of victory.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch25-mcq-9",
+      "q": "‘मशक’ का अर्थ क्या है?",
+      "question": "‘मशक’ का अर्थ क्या है?",
+      "questionEn": "What is the meaning of ‘mashak’?",
+      "options": [
+        "केवल बाल्टी",
+        "केवल घड़ा मात्र",
+        "केवल बोतल",
+        "पानी रखने की थैली"
+      ],
+      "optionsEn": [
+        "Only a bucket",
+        "Only a mere pitcher",
+        "Only a bottle",
+        "A bag for keeping water"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "मशक पानी रखने की थैली है, जिससे सड़क सींची जाती है।",
+      "explanation": "मशक पानी रखने की थैली है, जिससे सड़क सींची जाती है।",
+      "explanationEn": "A mashak is a water-bag, with which the road is sprinkled.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch25-mcq-10",
+      "q": "कविता का केंद्रीय भाव क्या है?",
+      "question": "कविता का केंद्रीय भाव क्या है?",
+      "questionEn": "What is the central feeling of the poem?",
+      "options": [
+        "बिना सच्चाई जाने विजयोत्सव और सत्ता पर प्रश्न",
+        "प्रेम की अमरता",
+        "माँ की ममता",
+        "प्रकृति-सौंदर्य"
+      ],
+      "optionsEn": [
+        "Victory celebration without truth and question on power",
+        "Immortality of love",
+        "A mother's love",
+        "Beauty of nature"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "केंद्रीय भाव बिना-सच्चाई विजयोत्सव पर प्रश्न है।",
+      "explanation": "केंद्रीय भाव बिना-सच्चाई विजयोत्सव पर प्रश्न है।",
+      "explanationEn": "The central feeling is questioning the victory celebration without truth.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch25-mcq-11",
+      "q": "निम्न में कौन-सा कथन सही नहीं है?",
+      "question": "निम्न में कौन-सा कथन सही नहीं है?",
+      "questionEn": "Which of the following statements is NOT correct?",
+      "options": [
+        "जनता बिना सच्चाई जाने शामिल होती है",
+        "जनता सच्चाई जानकर विजय मनाती है",
+        "मशकवाला सड़क सींच रहा है",
+        "प्रश्न सच-सत्ता पर है"
+      ],
+      "optionsEn": [
+        "The people join without knowing truth",
+        "The people celebrate victory knowing the truth",
+        "The mashakwala is sprinkling the road",
+        "The question is on truth and power"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "सच्चाई-जानकर कथन पाठ के विरुद्ध है।",
+      "explanation": "सच्चाई-जानकर कथन पाठ के विरुद्ध है।",
+      "explanationEn": "The knowing-truth statement is against the lesson.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch25-mcq-12",
+      "q": "मशकवाले के माध्यम से किसकी सोच सामने आती है?",
+      "question": "मशकवाले के माध्यम से किसकी सोच सामने आती है?",
+      "questionEn": "Through the mashakwala, whose thinking comes forth?",
+      "options": [
+        "केवल राजा की",
+        "केवल सेनापति की",
+        "आम नागरिक के प्रश्न की",
+        "केवल व्यापारी की"
+      ],
+      "optionsEn": [
+        "Only of a king",
+        "Only of a commander",
+        "Of the common citizen's question",
+        "Only of a trader"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "मशकवाला आम नागरिक के प्रश्न का माध्यम है।",
+      "explanation": "मशकवाला आम नागरिक के प्रश्न का माध्यम है।",
+      "explanationEn": "The mashakwala is the medium of the common citizen's question.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch25-mcq-13",
+      "q": "‘हार-जीत’ शीर्षक किस द्वंद्व की ओर है?",
+      "question": "‘हार-जीत’ शीर्षक किस द्वंद्व की ओर है?",
+      "questionEn": "To which duality does the title ‘Haar-Jeet’ point?",
+      "options": [
+        "केवल खेल की ओर",
+        "केवल चुनाव की ओर",
+        "केवल व्यापार की ओर",
+        "युद्ध के परिणाम और उसके अर्थ की ओर"
+      ],
+      "optionsEn": [
+        "Only to a game",
+        "Only to an election",
+        "Only to trade",
+        "To the outcome of war and its meaning"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "शीर्षक युद्धोत्तर जीत-हार के अर्थ पर प्रश्न का संकेत है।",
+      "explanation": "शीर्षक युद्धोत्तर जीत-हार के अर्थ पर प्रश्न का संकेत है।",
+      "explanationEn": "The title indicates questioning the meaning of war's outcome.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-25-t1",
+      "topicCode": "25.1"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch25-sq-1",
+      "q": "मशकवाला क्या कर रहा है?",
+      "a": "वह सड़क सींच रहा है और सोच रहा है कि जीत किसकी हुई—सेना की या शासकों की।",
+      "marks": 2,
+      "answerPoints": [
+        "वह सड़क सींच रहा है और सोच रहा है कि जीत किसकी हुई—सेना की या शासकों की।"
+      ],
+      "questionEn": "What is the mashakwala doing?",
+      "answerPointsEn": [
+        "He is sprinkling the road and thinking whose victory it was - the army's or the rulers'."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch25-lq-1",
+      "q": "\"हार-जीत\" कविता का केंद्रीय भाव लिखें।",
+      "a": "कविता बताती है कि आम जनता बिना सच्चाई जाने शासकों के विजयोत्सव में शामिल हो जाती है।",
+      "marks": 5,
+      "answerPoints": [
+        "कविता बताती है कि आम जनता बिना सच्चाई जाने शासकों के विजयोत्सव में शामिल हो जाती है।"
+      ],
+      "questionEn": "Write the central feeling of the poem “Haar-Jeet”.",
+      "answerPointsEn": [
+        "The poem tells that the common people, without knowing the truth, join the rulers' victory celebration."
+      ],
+      "topicId": "hin-25-t1",
+      "topicCode": "25.1",
+      "subTopicId": "hin-25-t1-s2"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Haar-Jeet (Ashok Vajpeyi) का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>25. हार-जीत (अशोक वाजपेयी)</h2><p>“हार-जीत” अशोक वाजपेयी की गद्य-कविता है, जिसमें युद्ध के बाद विजयोत्सव की तैयारी कर रहे नागरिकों और सड़क सींचते बूढ़े मशकवाले के माध्यम से सच और सत्ता पर प्रश्न उठाया गया है। मशकवाला सोच रहा है कि जीत किसकी हुई — सेना की या शासकों की। आम जनता बिना सच्चाई जाने शासकों के विजयोत्सव में शामिल हो जाती है।</p><h3>परिचय (Overview)</h3><p>गद्य-कविता जिसमें युद्ध के बाद विजयोत्सव की तैयारी कर रहे नागरिकों और सड़क सींचते बूढ़े मशकवाले के माध्यम से सच और सत्ता पर प्रश्न उठाया गया है।</p><h3>कवि और विधा — अशोक वाजपेयी की गद्य-कविता</h3><p>कवि अशोक वाजपेयी हैं और यह गद्य-कविता है — MCQ में ठीक यही पूछा गया है। गद्य-कविता का अर्थ है गद्य की धारा में लिखी कविता, जिसमें छंदबद्धता के बजाय गद्य-लय रहती है। परीक्षा में विधा-नाम अवश्य लिखें, क्योंकि यही इस पाठ की सबसे पहली पहचान है।</p><ul><li>विधा-पहचान: हार-जीत — गद्य-कविता (छंदबद्ध, दोहा या सोरठा नहीं)।</li></ul><h3>पात्र-चित्रण — बूढ़ा मशकवाला और नागरिक</h3><p>दो चित्र कविता के केंद्र में हैं: एक ओर युद्ध के बाद विजयोत्सव की तैयारी कर रहे नागरिक, दूसरी ओर सड़क सींचता बूढ़ा मशकवाला। मशकवाला सोच रहा है कि जीत किसकी हुई — सेना की या शासकों की — Short प्रश्न ठीक इसी पर है। मशकवाले के माध्यम से कवि सच और सत्ता पर प्रश्न उठाते हैं; वह आम नागरिक के प्रश्न का माध्यम है।</p><ul><li>दो चित्र याद रखें: तैयारी करते नागरिक — सोचता मशकवाला।</li></ul><h3>केंद्रीय भाव — बिना सच्चाई विजयोत्सव</h3><p>कविता बताती है कि आम जनता बिना सच्चाई जाने शासकों के विजयोत्सव में शामिल हो जाती है। प्रश्न यही है कि जिस जीत का उत्सव मनाया जा रहा है, उसका लाभ किसे मिला — सेना को या शासकों को? मशकवाले की सोच यही प्रश्न है, और कविता का केंद्रीय भाव इसी प्रश्न में बँधा है। Long उत्तर में विजयोत्सव की तैयारी, मशकवाले का प्रश्न और बिना-सच्चाई शामिल होना — तीनों क्रम से लिखें।</p><ul><li>भाव-सूत्र: विजयोत्सव की तैयारी → ‘जीत किसकी?’ प्रश्न → बिना सच्चाई शामिल जनता।</li></ul><h3>परीक्षा-योग्य बिंदु</h3><ul><li>विधा-पहचान: गद्य-कविता — अशोक वाजपेयी।</li><li>केंद्रीय प्रश्न: सच और सत्ता पर — जीत सेना की या शासकों की?</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>गद्य-कविता जिसमें युद्ध के बाद विजयोत्सव की तैयारी कर रहे नागरिकों और सड़क सींचते बूढ़े मशकवाले के माध्यम से सच और सत्ता पर प्रश्न उठाया गया है।</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>गद्य-कविता जिसमें युद्ध के बाद विजयोत्सव की तैयारी कर रहे नागरिकों और सड़क सींचते बूढ़े मशकवाले के माध्यम से सच और सत्ता पर प्रश्न उठाया गया है।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>25. हार-जीत (अशोक वाजपेयी)</td></tr><tr><td>खंड</td><td>काव्य खंड (दिगंत भाग 2)</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>वह सड़क सींच रहा है और सोच रहा है कि जीत किसकी हुई—सेना की या शासकों की।</li><li>कविता बताती है कि आम जनता बिना सच्चाई जाने शासकों के विजयोत्सव में शामिल हो जाती है।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>गद्य-कविता — गद्य-धारा में लिखी कविता</li><li>विजयोत्सव — जीत का उत्सव</li><li>मशक — पानी रखने की थैली</li><li>मशकवाला — सड़क सींचने वाला व्यक्ति</li><li>सत्ता — शासन/अधिकार</li><li>हार-जीत — पराजय और विजय का द्वंद्व</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>“हार-जीत” किस प्रकार की कविता है? — गद्य-कविता लिखें।</li><li>सड़क सींचने वाला कौन है और क्या सोचता है? — मशकवाला, जीत किसकी लिखें।</li><li>कविता किन पर प्रश्न उठाती है? — सच और सत्ता लिखें।</li><li>जनता विजयोत्सव में कैसे शामिल होती है? — बिना सच्चाई जाने लिखें।</li><li>केंद्रीय भाव लिखें — विधा, दो चित्र, प्रश्न, बिना-सच्चाई कथन क्रम से लिखें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>‘हार-जीत’ गद्य-कविता है — छंदबद्ध, दोहा या सोरठा नहीं।</li><li>मशकवाला केवल सड़क नहीं सींचता — वह जीत के अर्थ पर सोचता भी है।</li><li>जनता सच्चाई जानकर नहीं, बिना सच्चाई जाने उत्सव में शामिल होती है।</li><li>गद्य-कविता जिसमें युद्ध के बाद विजयोत्सव की तैयारी कर रहे नागरिकों और सड़क सींचते बूढ़े मशकवाले के माध्यम से सच और सत्ता पर प्रश्न उठाया गया है।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>इस कविता से केंद्रीय भाव (3–5 अंक) अपेक्षित है। उत्तर में कवि-विधा परिचय, दो चित्र (नागरिक-मशकवाला), ‘जीत किसकी?’ प्रश्न और बिना-सच्चाई शामिल होना क्रम से लिखें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में कवि और काव्य-रूप/रस/विधा लिखें; (2) केंद्रीय भाव को क्रम से तीन-चार बिंदुओं में विकसित करें — तथ्य-तालिका और मुख्य बिंदुओं का क्रम ही उत्तर की रूपरेखा है; (3) अंत में एक निष्कर्षात्मक पंक्ति लिखें। लंबी भूमिका से बचें — इस खंड में अंक तथ्यों के क्रम से मिलते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Haar-Jeet (Ashok Vajpeyi) का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Haar-Jeet (Ashok Vajpeyi)</h2><p>“Haar-Jeet” is a prose-poem of Ashok Vajpeyi, in which, through citizens preparing a victory celebration after war and the old mashakwala (water-sprinkler) sprinkling the road, questions are raised on truth and power. The mashakwala is thinking - whose victory was it, the army's or the rulers'? The common people, without knowing the truth, join the rulers' victory celebration.</p><h3>Introduction (Overview)</h3><p>A prose-poem in which, through citizens preparing a victory celebration after war and the old mashakwala sprinkling the road, questions are raised on truth and power.</p><h3>Poet and genre — Ashok Vajpeyi's prose-poem</h3><p>The poet is Ashok Vajpeyi and this is a prose-poem - precisely this has been asked in the MCQ. A prose-poem means poetry written in prose flow, in which instead of metrical binding there is prose rhythm. In the examination definitely write the genre-name, because this itself is the first identity of this lesson.</p><ul><li>Genre-identification: Haar-Jeet - prose-poem (not metrical, doha or soratha).</li></ul><h3>Characterisation — the old mashakwala and the citizens</h3><p>Two pictures are at the centre of the poem: on one side citizens preparing a victory celebration after war, on the other side the old mashakwala sprinkling the road. The mashakwala is thinking - whose victory was it, the army's or the rulers' - the short question is precisely on this. Through the mashakwala the poet raises questions on truth and power; he is the medium of the common citizen's question.</p><ul><li>Remember two pictures: citizens making preparations - the thinking mashakwala.</li></ul><h3>Central idea — victory celebration without truth</h3><p>The poem tells that the common people, without knowing the truth, join the rulers' victory celebration. The question is this very thing - to whom did the victory whose celebration is being held profit, the army or the rulers? The mashakwala's thinking is this very question, and the poem's central feeling is bound in this question. In the long answer write in order the victory-celebration preparations, the mashakwala's question and joining without truth.</p><ul><li>Feeling-formula: preparations for victory celebration → ‘whose victory?’ question → people joining without truth.</li></ul><h3>Examination-worthy points</h3><ul><li>Genre-identification: prose-poem - Ashok Vajpeyi.</li><li>Central question: on truth and power - victory of the army or of the rulers?</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Gadya-kavita (prose-poem) — poetry written in prose flow</li><li>Vijayotsav — celebration of victory</li><li>Mashak — a bag for keeping water</li><li>Mashakwala — one who sprinkles the road</li><li>Satta — power/rule</li><li>Haar-Jeet — the duality of defeat and victory</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>Of what kind is “Haar-Jeet”? - write prose-poem.</li><li>Who sprinkles the road and what does he think? - write mashakwala, whose victory.</li><li>On what does the poem raise questions? - write truth and power.</li><li>How do people join the victory celebration? - write without knowing truth.</li><li>Write the central feeling - write genre, two pictures, question, without-truth statement in order.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>‘Haar-Jeet’ is a prose-poem - not metrical, doha or soratha.</li><li>The mashakwala does not merely sprinkle the road - he also thinks about the meaning of victory.</li><li>The people join the celebration not knowing the truth, but without knowledge of truth.</li></ul><h3>Exam Writing Expansion</h3><p>The central feeling (3-5 marks) is expected from this poem. In the answer write in order the poet-genre introduction, the two pictures (citizens-mashakwala), the ‘whose victory?’ question and joining without truth.</p><p>Answer-writing method: (1) write the poet and the poetic form/ras/genre in the first line; (2) develop the central idea in three-four points in order - the order of the fact table and key points is itself the outline of the answer; (3) end with one concluding line. Avoid a long introduction - in this section marks come from the order of facts.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Haar-Jeet (Ashok Vajpeyi) का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — The central feeling (3-5 marks) is expected from this poem. In the answer write in order the poet-genre introduction, the two pictures (citizens-mashakwala), the ‘whose victory?’ question and joining without truth.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-25-t1",
+      "code": "25.1",
+      "titleHi": "25. हार-जीत (अशोक वाजपेयी) — मुख्य अवधारणाएँ",
+      "titleEn": "Haar-Jeet (Ashok Vajpeyi) — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-25-t1-s1",
+          "code": "25.1.1",
+          "titleHi": "लेखक/कवि परिचय",
+          "titleEn": "Author introduction"
+        },
+        {
+          "id": "hin-25-t1-s2",
+          "code": "25.1.2",
+          "titleHi": "केंद्रीय भाव/विषय",
+          "titleEn": "Central idea"
+        },
+        {
+          "id": "hin-25-t1-s3",
+          "code": "25.1.3",
+          "titleHi": "पाठ का सारांश",
+          "titleEn": "Summary of the lesson"
+        },
+        {
+          "id": "hin-25-t1-s4",
+          "code": "25.1.4",
+          "titleHi": "शब्दावली और परिभाषाएँ",
+          "titleEn": "Vocabulary and definitions"
+        }
+      ]
+    },
+    {
+      "id": "hin-25-t2",
+      "code": "25.2",
+      "titleHi": "25. हार-जीत (अशोक वाजपेयी) — प्रमुख तथ्य",
+      "titleEn": "Haar-Jeet (Ashok Vajpeyi) — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-25-t2-s1",
+          "code": "25.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-25-t2-s2",
+          "code": "25.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-25-t2-s3",
+          "code": "25.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-25-t2-s4",
+          "code": "25.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

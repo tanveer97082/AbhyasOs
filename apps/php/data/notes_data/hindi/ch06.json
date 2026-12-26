@@ -1,0 +1,467 @@
+{
+  "id": 6,
+  "unitId": "hin-u1",
+  "unitLabel": "गद्य खंड (दिगंत भाग 2)",
+  "titleHindi": "6. एक लेख और एक पत्र (भगत सिंह)",
+  "titleEnglish": "Ek Lekh aur Ek Patra (Bhagat Singh)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "शहीद-ए-आजम भगत सिंह द्वारा विद्यार्थियों को राजनीति में भाग लेने की आवश्यकता पर लिखा लेख और सुखदेव के नाम ऐतिहासिक पत्र।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "शहीद-ए-आजम भगत सिंह द्वारा विद्यार्थियों को राजनीति में भाग लेने की आवश्यकता पर लिखा लेख और सुखदेव के नाम ऐतिहासिक पत्र।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "शहीद-ए-आजम भगत सिंह द्वारा विद्यार्थियों को राजनीति में भाग लेने की आवश्यकता पर लिखा लेख और सुखदेव के नाम ऐतिहासिक पत्र।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "6. एक लेख और एक पत्र (भगत सिंह)"
+      ],
+      [
+        "खंड",
+        "गद्य खंड (दिगंत भाग 2)"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "शहीद-ए-आजम भगत सिंह द्वारा विद्यार्थियों को राजनीति में भाग लेने की आवश्यकता पर लिखा लेख और सुखदेव के नाम ऐतिहासिक पत्र।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch6-mcq-1",
+      "q": "भगत सिंह ने यह पत्र किसके नाम लिखा था?",
+      "options": [
+        "राजगुरु",
+        "सुखदेव",
+        "चंद्रशेखर आज़ाद",
+        "बिस्मिल"
+      ],
+      "ans": 1,
+      "exp": "उन्होंने सुखदेव के नाम पत्र लिखा।",
+      "explanation": "उन्होंने सुखदेव के नाम पत्र लिखा।",
+      "question": "भगत सिंह ने यह पत्र किसके नाम लिखा था?",
+      "correctIndex": 1,
+      "questionEn": "Bhagat Singh wrote this letter to whom?",
+      "optionsEn": [
+        "Rajguru",
+        "Sukhdev",
+        "Chandrashekhar Azad",
+        "Bismil"
+      ],
+      "explanationEn": "He wrote the letter to Sukhdev.",
+      "questionType": "mcq",
+      "topicId": "hin-6-t1",
+      "topicCode": "6.1"
+    },
+    {
+      "id": "hin-ch6-mcq-2",
+      "q": "भगत सिंह को किस उपाधि से जाना जाता है?",
+      "question": "भगत सिंह को किस उपाधि से जाना जाता है?",
+      "questionEn": "Bhagat Singh is known by which title?",
+      "options": [
+        "लोकनायक",
+        "राष्ट्रकवि",
+        "शहीद-ए-आजम",
+        "नेताजी"
+      ],
+      "optionsEn": [
+        "Loknayak",
+        "Rashtrakavi",
+        "Shaheed-e-Azam",
+        "Netaji"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "भगत सिंह शहीद-ए-आजम कहलाते हैं।",
+      "explanation": "भगत सिंह शहीद-ए-आजम कहलाते हैं।",
+      "explanationEn": "Bhagat Singh is called Shaheed-e-Azam.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-6-t1",
+      "topicCode": "6.1"
+    },
+    {
+      "id": "hin-ch6-mcq-3",
+      "q": "इस पाठ में कुल कितनी रचनाएँ संकलित हैं?",
+      "question": "इस पाठ में कुल कितनी रचनाएँ संकलित हैं?",
+      "questionEn": "How many works are collected in this lesson?",
+      "options": [
+        "केवल एक पत्र",
+        "केवल एक लेख",
+        "तीन कविताएँ",
+        "दो — एक लेख और एक पत्र"
+      ],
+      "optionsEn": [
+        "Only one letter",
+        "Only one article",
+        "Three poems",
+        "Two - an article and a letter"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "शीर्षक के अनुसार एक लेख और एक पत्र संकलित हैं।",
+      "explanation": "शीर्षक के अनुसार एक लेख और एक पत्र संकलित हैं।",
+      "explanationEn": "As per the title, an article and a letter are collected.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch6-mcq-4",
+      "q": "विद्यार्थियों को राजनीति में क्यों भाग लेना चाहिए?",
+      "question": "विद्यार्थियों को राजनीति में क्यों भाग लेना चाहिए?",
+      "questionEn": "Why should students take part in politics?",
+      "options": [
+        "क्योंकि कल देश की बागडोर उन्हीं के हाथों में होगी",
+        "केवल मनोरंजन के लिए",
+        "केवल नौकरी पाने के लिए",
+        "राजनीति से उन्हें कोई लाभ नहीं"
+      ],
+      "optionsEn": [
+        "Because tomorrow the reins of the country will be in their hands",
+        "Only for entertainment",
+        "Only to get a job",
+        "Politics gives them no benefit"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "बागडोर भविष्य में युवाओं के हाथ में होगी, इसलिए राजनीतिक समझ आवश्यक है।",
+      "explanation": "बागडोर भविष्य में युवाओं के हाथ में होगी, इसलिए राजनीतिक समझ आवश्यक है।",
+      "explanationEn": "The reins will be in the youth's hands tomorrow, so political understanding is necessary.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch6-mcq-5",
+      "q": "भगत सिंह ने आत्महत्या को क्या कहा है?",
+      "question": "भगत सिंह ने आत्महत्या को क्या कहा है?",
+      "questionEn": "What has Bhagat Singh called suicide?",
+      "options": [
+        "वीरता",
+        "कायरता",
+        "त्याग",
+        "आवश्यकता"
+      ],
+      "optionsEn": [
+        "Bravery",
+        "Cowardice",
+        "Sacrifice",
+        "Necessity"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "आत्महत्या को कायरता बताया गया है।",
+      "explanation": "आत्महत्या को कायरता बताया गया है।",
+      "explanationEn": "Suicide has been called cowardice.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-6-t1",
+      "topicCode": "6.1"
+    },
+    {
+      "id": "hin-ch6-mcq-6",
+      "q": "पत्र में युवाओं को किसका संदेश दिया गया है?",
+      "question": "पत्र में युवाओं को किसका संदेश दिया गया है?",
+      "questionEn": "What message is given to the youth in the letter?",
+      "options": [
+        "केवल धन कमाने का",
+        "केवल विदेश जाने का",
+        "देश की सेवा और स्वतंत्रता के लिए समर्पण",
+        "केवल मौन रहने का"
+      ],
+      "optionsEn": [
+        "Only earning money",
+        "Only going abroad",
+        "Dedication to the service and freedom of the country",
+        "Only remaining silent"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "युवाओं को देश-सेवा और स्वतंत्रता के लिए समर्पित होने का संदेश है।",
+      "explanation": "युवाओं को देश-सेवा और स्वतंत्रता के लिए समर्पित होने का संदेश है।",
+      "explanationEn": "The youth are given the message of dedication to service and freedom of the country.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch6-mcq-7",
+      "q": "लेख किस वर्ग के लिए लिखा गया है?",
+      "question": "लेख किस वर्ग के लिए लिखा गया है?",
+      "questionEn": "For which class is the article written?",
+      "options": [
+        "केवल सैनिकों के लिए",
+        "केवल किसानों के लिए",
+        "केवल लेखकों के लिए",
+        "विद्यार्थियों के लिए"
+      ],
+      "optionsEn": [
+        "Only for soldiers",
+        "Only for farmers",
+        "Only for writers",
+        "For students"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "लेख विद्यार्थियों को राजनीति में भाग लेने की आवश्यकता पर है।",
+      "explanation": "लेख विद्यार्थियों को राजनीति में भाग लेने की आवश्यकता पर है।",
+      "explanationEn": "The article is on the need for students to take part in politics.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch6-mcq-8",
+      "q": "निम्न में से कौन-सा कथन पाठ के अनुसार सही नहीं है?",
+      "question": "निम्न में से कौन-सा कथन पाठ के अनुसार सही नहीं है?",
+      "questionEn": "Which of the following statements is NOT correct according to the lesson?",
+      "options": [
+        "विद्यार्थियों को राजनीति से दूर रहना चाहिए",
+        "बागडोर कल युवाओं के हाथ में होगी",
+        "राजनीतिक समझ आवश्यक है",
+        "आत्महत्या कायरता है"
+      ],
+      "optionsEn": [
+        "Students should stay away from politics",
+        "The reins tomorrow will be in the youth's hands",
+        "Political understanding is necessary",
+        "Suicide is cowardice"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "राजनीति से दूर रहने का कथन पाठ के विरुद्ध है।",
+      "explanation": "राजनीति से दूर रहने का कथन पाठ के विरुद्ध है।",
+      "explanationEn": "The statement about staying away from politics is against the lesson.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch6-mcq-9",
+      "q": "पत्र किसके नाम लिखा गया ऐतिहासिक पत्र है?",
+      "question": "पत्र किसके नाम लिखा गया ऐतिहासिक पत्र है?",
+      "questionEn": "To whom is the historic letter written?",
+      "options": [
+        "राजगुरु के नाम",
+        "सुखदेव के नाम",
+        "चंद्रशेखर आज़ाद के नाम",
+        "रामप्रसाद बिस्मिल के नाम"
+      ],
+      "optionsEn": [
+        "To Rajguru",
+        "To Sukhdev",
+        "To Chandrashekhar Azad",
+        "To Ramprasad Bismil"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "पत्र सुखदेव के नाम ऐतिहासिक पत्र है।",
+      "explanation": "पत्र सुखदेव के नाम ऐतिहासिक पत्र है।",
+      "explanationEn": "The letter is a historic letter to Sukhdev.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch6-mcq-10",
+      "q": "भगत सिंह के अनुसार युवाओं में क्या होना आवश्यक है?",
+      "question": "भगत सिंह के अनुसार युवाओं में क्या होना आवश्यक है?",
+      "questionEn": "According to Bhagat Singh, what is necessary in the youth?",
+      "options": [
+        "केवल खेल-कौशल",
+        "केवल गायन-कला",
+        "राजनीतिक समझ",
+        "केवल व्यापार-बुद्धि"
+      ],
+      "optionsEn": [
+        "Only skill in sports",
+        "Only the art of singing",
+        "Political understanding",
+        "Only business sense"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "भविष्य के दायित्व के लिए राजनीतिक समझ आवश्यक बताई गई है।",
+      "explanation": "भविष्य के दायित्व के लिए राजनीतिक समझ आवश्यक बताई गई है।",
+      "explanationEn": "Political understanding is stated necessary for future responsibility.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-6-t1",
+      "topicCode": "6.1"
+    },
+    {
+      "id": "hin-ch6-mcq-11",
+      "q": "इस पाठ के लेखक कौन हैं?",
+      "question": "इस पाठ के लेखक कौन हैं?",
+      "questionEn": "Who is the author of this lesson?",
+      "options": [
+        "जयप्रकाश नारायण",
+        "रामधारी सिंह दिनकर",
+        "बालकृष्ण भट्ट",
+        "भगत सिंह"
+      ],
+      "optionsEn": [
+        "Jayaprakash Narayan",
+        "Ramdhari Singh Dinkar",
+        "Balkrishna Bhatt",
+        "Bhagat Singh"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "दोनों रचनाएँ भगत सिंह की हैं।",
+      "explanation": "दोनों रचनाएँ भगत सिंह की हैं।",
+      "explanationEn": "Both works are by Bhagat Singh.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "hin-6-t1-s1"
+    },
+    {
+      "id": "hin-ch6-mcq-12",
+      "q": "‘एक लेख और एक पत्र’ — पत्र का मुख्य भाव क्या है?",
+      "question": "‘एक लेख और एक पत्र’ — पत्र का मुख्य भाव क्या है?",
+      "questionEn": "In ‘Ek Lekh aur Ek Patra’, what is the main feeling of the letter?",
+      "options": [
+        "समर्पण और देश-सेवा का संदेश",
+        "व्यक्तिगत शिकायत",
+        "पारिवारिक समाचार",
+        "साहित्यिक चर्चा"
+      ],
+      "optionsEn": [
+        "The message of dedication and service of the country",
+        "A personal complaint",
+        "Family news",
+        "Literary discussion"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "पत्र में समर्पण और देश-सेवा का संदेश प्रधान है।",
+      "explanation": "पत्र में समर्पण और देश-सेवा का संदेश प्रधान है।",
+      "explanationEn": "The message of dedication and service of the country is chief in the letter.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-6-t1",
+      "topicCode": "6.1"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch6-sq-1",
+      "q": "भगत सिंह के अनुसार विद्यार्थियों को राजनीति में क्यों भाग लेना चाहिए?",
+      "a": "क्योंकि कल देश की बागडोर उन्हीं के हाथों में होगी, इसलिए उन्हें राजनीतिक समझ होनी आवश्यक है।",
+      "marks": 2,
+      "answerPoints": [
+        "क्योंकि कल देश की बागडोर उन्हीं के हाथों में होगी, इसलिए उन्हें राजनीतिक समझ होनी आवश्यक है।"
+      ],
+      "questionEn": "According to Bhagat Singh, why should students take part in politics?",
+      "answerPointsEn": [
+        "Because tomorrow the reins of the country will be in their hands, so political understanding is necessary for them."
+      ],
+      "topicId": "hin-6-t1",
+      "topicCode": "6.1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch6-lq-1",
+      "q": "भगत सिंह के विचारों का सारांश लिखें।",
+      "a": "भगत सिंह युवाओं को देश की सेवा और स्वतंत्रता के लिए समर्पित होने का संदेश देते हैं तथा आत्महत्या को कायरता बताते हैं।",
+      "marks": 5,
+      "answerPoints": [
+        "भगत सिंह युवाओं को देश की सेवा और स्वतंत्रता के लिए समर्पित होने का संदेश देते हैं तथा आत्महत्या को कायरता बताते हैं।"
+      ],
+      "questionEn": "Write the summary of Bhagat Singh's ideas.",
+      "answerPointsEn": [
+        "Bhagat Singh gives the youth the message of dedicating themselves to the service and freedom of the country and calls suicide cowardice."
+      ],
+      "topicId": "hin-6-t1",
+      "topicCode": "6.1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Ek Lekh aur Ek Patra (Bhagat Singh) का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>6. एक लेख और एक पत्र (भगत सिंह)</h2><p>“एक लेख और एक पत्र” शहीद-ए-आजम भगत सिंह की दो रचनाओं — विद्यार्थियों को राजनीति में भाग लेने की आवश्यकता पर लिखा लेख और सुखदेव के नाम ऐतिहासिक पत्र — का संकलन है। दोनों में एक ही स्वर है: युवाओं को देश-सेवा के लिए राजनीतिक समझ और समर्पण चाहिए।</p><h3>परिचय (Overview)</h3><p>शहीद-ए-आजम भगत सिंह द्वारा विद्यार्थियों को राजनीति में भाग लेने की आवश्यकता पर लिखा लेख और सुखदेव के नाम ऐतिहासिक पत्र।</p><h3>लेखक-परिचय</h3><p>भगत सिंह को शहीद-ए-आजम की उपाधि से जाना जाता है। इस पाठ में दो रचनाएँ — एक लेख और एक पत्र — साथ रखी गई हैं, इसलिए शीर्षक ही संरचना बताता है: विद्यार्थियों के लिए लेख, सुखदेव के नाम पत्र।</p><h3>विद्यार्थियों के लिए संदेश</h3><p>भगत सिंह के अनुसार विद्यार्थियों को राजनीति में भाग लेना चाहिए, क्योंकि कल देश की बागडोर उन्हीं के हाथों में होगी, इसलिए उन्हें राजनीतिक समझ होना आवश्यक है। अध्ययन के साथ देश की स्थिति की समझ ही उन्हें भविष्य का उत्तरदायी नागरिक बनाती है।</p><h3>पत्र और समर्पण का भाव</h3><p>सुखदेव के नाम पत्र में युवाओं को देश की सेवा और स्वतंत्रता के लिए समर्पित होने का संदेश दिया गया है, तथा आत्महत्या को कायरता बताया गया है। अर्थात् संघर्ष का मार्ग आत्म-विनाश नहीं, देश के लिए जीना और लड़ना है।</p><h3>परीक्षा-योग्य बिंदु</h3><ul><li>पत्र किसके नाम है — सुखदेव (यही MCQ का केंद्र है)।</li><li>तीन मुख्य कथन: बागडोर कल युवाओं के हाथ में, राजनीतिक समझ आवश्यक, आत्महत्या कायरता।</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>शहीद-ए-आजम भगत सिंह द्वारा विद्यार्थियों को राजनीति में भाग लेने की आवश्यकता पर लिखा लेख और सुखदेव के नाम ऐतिहासिक पत्र।</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>शहीद-ए-आजम भगत सिंह द्वारा विद्यार्थियों को राजनीति में भाग लेने की आवश्यकता पर लिखा लेख और सुखदेव के नाम ऐतिहासिक पत्र।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>6. एक लेख और एक पत्र (भगत सिंह)</td></tr><tr><td>खंड</td><td>गद्य खंड (दिगंत भाग 2)</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>क्योंकि कल देश की बागडोर उन्हीं के हाथों में होगी, इसलिए उन्हें राजनीतिक समझ होनी आवश्यक है।</li><li>भगत सिंह युवाओं को देश की सेवा और स्वतंत्रता के लिए समर्पित होने का संदेश देते हैं तथा आत्महत्या को कायरता बताते हैं।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>शहीद-ए-आजम — शहीदों में महान (उपाधि)</li><li>बागडोर — नियंत्रण और नेतृत्व की डोर</li><li>समर्पण — पूर्ण रूप से समर्पित होना</li><li>कायरता — डरपोकपन</li><li>राजनीतिक समझ — देश की राजनीति की समझ</li><li>स्वतंत्रता — आज़ादी</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>पत्र किसके नाम लिखा गया है? — सुखदेव लिखें।</li><li>विद्यार्थियों को राजनीति में क्यों भाग लेना चाहिए? — बागडोर कल उनके हाथ में होगी, यही लिखें।</li><li>आत्महत्या को क्या कहा गया है? — कायरता लिखें।</li><li>युवाओं को किसका संदेश दिया गया है? — देश-सेवा और स्वतंत्रता के लिए समर्पण लिखें।</li><li>विचारों का सारांश लिखें — लेख, पत्र, तीन कथन, समर्पण लिखें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>पत्र सुखदेव के नाम है, राजगुरु या आज़ाद के नाम नहीं।</li><li>आत्महत्या को कायरता कहा गया है — ‘वीरता’ नहीं।</li><li>लेख का विषय विद्यार्थी और राजनीति है — केवल क्रांति-वर्णन नहीं।</li><li>शहीद-ए-आजम भगत सिंह द्वारा विद्यार्थियों को राजनीति में भाग लेने की आवश्यकता पर लिखा लेख और सुखदेव के नाम ऐतिहासिक पत्र।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>इस पाठ से विचारों का सारांश (3–5 अंक) अपेक्षित है। उत्तर में लेख-विषय, पत्र-प्राप्तकर्ता और तीनों मुख्य कथन अवश्य लिखें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में लेखक और विधा लिखें; (2) केंद्रीय भाव/घटना को क्रम से तीन-चार बिंदुओं में विकसित करें — तथ्य-तालिका और मुख्य बिंदुओं का क्रम ही उत्तर की रूपरेखा है; (3) अंत में एक निष्कर्षात्मक पंक्ति लिखें। लंबी भूमिका से बचें — इस खंड में अंक तथ्यों के क्रम से मिलते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Ek Lekh aur Ek Patra (Bhagat Singh) का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Ek Lekh aur Ek Patra (Bhagat Singh)</h2><p>“Ek Lekh aur Ek Patra” is a collection of two works of Shaheed-e-Azam Bhagat Singh - an article on the need for students to take part in politics and a historic letter to Sukhdev. Both have the same tone: the youth need political understanding and dedication for the service of the country.</p><h3>Introduction (Overview)</h3><p>Written by Shaheed-e-Azam Bhagat Singh, an article on the need for students to take part in politics and a historic letter in the name of Sukhdev.</p><h3>Author introduction</h3><p>Bhagat Singh is known by the title Shaheed-e-Azam. In this lesson two works - an article and a letter - are placed together, so the title itself tells the structure: an article for students, a letter to Sukhdev.</p><h3>Message for students</h3><p>According to Bhagat Singh students should take part in politics, because tomorrow the reins of the country will be in their hands, so political understanding is necessary for them. Understanding of the condition of the country along with study makes them responsible citizens of the future.</p><h3>The letter and the spirit of dedication</h3><p>In the letter to Sukhdev the youth are given the message of dedicating themselves to the service and freedom of the country, and suicide is called cowardice. That is, the path of struggle is not self-destruction but living and fighting for the country.</p><h3>Examination-worthy points</h3><ul><li>To whom the letter is addressed - Sukhdev (this itself is the centre of the MCQ).</li><li>Three main statements: the reins tomorrow in the hands of the youth, political understanding necessary, suicide is cowardice.</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Shaheed-e-Azam — the greatest among martyrs (title)</li><li>Bagdor — the reins of control and leadership</li><li>Samarpan — dedicating oneself completely</li><li>Kayarta — cowardice</li><li>Rajnaitik samajh — understanding of the country's politics</li><li>Swatantrata — freedom</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>To whom is the letter written? - write Sukhdev.</li><li>Why should students take part in politics? - write the reins tomorrow will be in their hands.</li><li>What is suicide called? - write cowardice.</li><li>What message is given to the youth? - write dedication to service and freedom of the country.</li><li>Write the summary of the ideas - write article, letter, three statements, dedication.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>The letter is to Sukhdev, not to Rajguru or Azad.</li><li>Suicide is called cowardice - not ‘bravery’.</li><li>The subject of the article is students and politics - not merely a description of revolution.</li></ul><h3>Exam Writing Expansion</h3><p>A summary of the ideas (3-5 marks) is expected from this lesson. In the answer definitely write the subject of the article, the recipient of the letter and all three main statements.</p><p>Answer-writing method: (1) write the author and genre in the first line; (2) develop the central idea/event in three-four points in order - the order of the fact table and key points is itself the outline of the answer; (3) end with one concluding line. Avoid a long introduction - in this section marks come from the order of facts.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Ek Lekh aur Ek Patra (Bhagat Singh) का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — A summary of the ideas (3-5 marks) is expected from this lesson. In the answer definitely write the subject of the article, the recipient of the letter and all three main statements.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-6-t1",
+      "code": "6.1",
+      "titleHi": "6. एक लेख और एक पत्र (भगत सिंह) — मुख्य अवधारणाएँ",
+      "titleEn": "Ek Lekh aur Ek Patra (Bhagat Singh) — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-6-t1-s1",
+          "code": "6.1.1",
+          "titleHi": "लेखक/कवि परिचय",
+          "titleEn": "Author introduction"
+        },
+        {
+          "id": "hin-6-t1-s2",
+          "code": "6.1.2",
+          "titleHi": "केंद्रीय भाव/विषय",
+          "titleEn": "Central idea"
+        },
+        {
+          "id": "hin-6-t1-s3",
+          "code": "6.1.3",
+          "titleHi": "पाठ का सारांश",
+          "titleEn": "Summary of the lesson"
+        },
+        {
+          "id": "hin-6-t1-s4",
+          "code": "6.1.4",
+          "titleHi": "शब्दावली और परिभाषाएँ",
+          "titleEn": "Vocabulary and definitions"
+        }
+      ]
+    },
+    {
+      "id": "hin-6-t2",
+      "code": "6.2",
+      "titleHi": "6. एक लेख और एक पत्र (भगत सिंह) — प्रमुख तथ्य",
+      "titleEn": "Ek Lekh aur Ek Patra (Bhagat Singh) — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-6-t2-s1",
+          "code": "6.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-6-t2-s2",
+          "code": "6.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-6-t2-s3",
+          "code": "6.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-6-t2-s4",
+          "code": "6.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

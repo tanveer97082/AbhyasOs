@@ -1,0 +1,482 @@
+{
+  "id": 2,
+  "unitId": "hin-u1",
+  "unitLabel": "गद्य खंड (दिगंत भाग 2)",
+  "titleHindi": "2. उसने कहा था (चंद्रधर शर्मा गुलेरी)",
+  "titleEnglish": "Usne Kaha Tha (Chandradhar Sharma Guleri)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "1915 में प्रकाशित यह अमर कहानी प्रथम विश्व युद्ध की पृष्ठभूमि पर लहना सिंह के निश्छल प्रेम और बलिदान को दर्शाती है।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "लेखक: चंद्रधर शर्मा गुलेरी (1883–1922)",
+        "प्रमुख पात्र: लहना सिंह, सूबेदारनी, बोधा सिंह, सूबेदार हजारा सिंह, वजीरा सिंह",
+        "प्रसिद्ध संवाद: \"तेरी कुड़माई हो गई?\""
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "1915 में प्रकाशित यह अमर कहानी प्रथम विश्व युद्ध की पृष्ठभूमि पर लहना सिंह के निश्छल प्रेम और बलिदान को दर्शाती है।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "2. उसने कहा था (चंद्रधर शर्मा गुलेरी)"
+      ],
+      [
+        "खंड",
+        "गद्य खंड (दिगंत भाग 2)"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "1915 में प्रकाशित यह अमर कहानी प्रथम विश्व युद्ध की पृष्ठभूमि पर लहना सिंह के निश्छल प्रेम और बलिदान को दर्शाती है।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch2-mcq-1",
+      "q": "\"उसने कहा था\" कहानी के नायक कौन हैं?",
+      "options": [
+        "लहना सिंह",
+        "बोधा सिंह",
+        "वजीरा सिंह",
+        "हजारा सिंह"
+      ],
+      "ans": 0,
+      "exp": "लहना सिंह इस कहानी के नायक हैं।",
+      "explanation": "लहना सिंह इस कहानी के नायक हैं।",
+      "question": "\"उसने कहा था\" कहानी के नायक कौन हैं?",
+      "correctIndex": 0,
+      "questionEn": "Who is the hero of the story “Usne Kaha Tha”?",
+      "optionsEn": [
+        "Lehna Singh",
+        "Bodha Singh",
+        "Wazira Singh",
+        "Hazara Singh"
+      ],
+      "explanationEn": "Lehna Singh is the hero of this story.",
+      "questionType": "mcq",
+      "topicId": "hin-2-t1",
+      "topicCode": "2.1"
+    },
+    {
+      "id": "hin-ch2-mcq-2",
+      "q": "\"तेरी कुड़माई हो गई?\" किस कहानी से संबंधित है?",
+      "options": [
+        "रोज़",
+        "उसने कहा था",
+        "तिरिछ",
+        "जूठन"
+      ],
+      "ans": 1,
+      "exp": "यह लहना सिंह का प्रसिद्ध संवाद है।",
+      "explanation": "यह लहना सिंह का प्रसिद्ध संवाद है।",
+      "question": "\"तेरी कुड़माई हो गई?\" किस कहानी से संबंधित है?",
+      "correctIndex": 1,
+      "questionEn": "“Teri kudmai ho gai?” belongs to which story?",
+      "optionsEn": [
+        "Roz",
+        "Usne Kaha Tha",
+        "Tirichh",
+        "Joothan"
+      ],
+      "explanationEn": "This is the famous dialogue of Lehna Singh in Usne Kaha Tha.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "hin-ch2-mcq-3",
+      "q": "“उसने कहा था” किस वर्ष प्रकाशित हुई?",
+      "question": "“उसने कहा था” किस वर्ष प्रकाशित हुई?",
+      "questionEn": "In which year was “Usne Kaha Tha” published?",
+      "options": [
+        "1905",
+        "1925",
+        "1915",
+        "1935"
+      ],
+      "optionsEn": [
+        "1905",
+        "1925",
+        "1915",
+        "1935"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "कहानी 1915 में प्रकाशित हुई मानी जाती है।",
+      "explanation": "कहानी 1915 में प्रकाशित हुई मानी जाती है।",
+      "explanationEn": "The story was published in 1915.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-2-t1",
+      "topicCode": "2.1"
+    },
+    {
+      "id": "hin-ch2-mcq-4",
+      "q": "चंद्रधर शर्मा गुलेरी का जीवन-काल क्या है?",
+      "question": "चंद्रधर शर्मा गुलेरी का जीवन-काल क्या है?",
+      "questionEn": "What is the life-span of Chandradhar Sharma Guleri?",
+      "options": [
+        "1883–1942",
+        "1863–1922",
+        "1893–1962",
+        "1883–1922"
+      ],
+      "optionsEn": [
+        "1883-1942",
+        "1863-1922",
+        "1893-1962",
+        "1883-1922"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "गुलेरी (1883–1922) इस कहानी के लेखक हैं।",
+      "explanation": "गुलेरी (1883–1922) इस कहानी के लेखक हैं।",
+      "explanationEn": "Guleri (1883-1922) is the author of this story.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-2-t1",
+      "topicCode": "2.1"
+    },
+    {
+      "id": "hin-ch2-mcq-5",
+      "q": "कहानी की पृष्ठभूमि कौन-सा युद्ध है?",
+      "question": "कहानी की पृष्ठभूमि कौन-सा युद्ध है?",
+      "questionEn": "Which war is the background of the story?",
+      "options": [
+        "प्रथम विश्व युद्ध",
+        "द्वितीय विश्व युद्ध",
+        "कारगिल युद्ध",
+        "1857 का विद्रोह"
+      ],
+      "optionsEn": [
+        "The First World War",
+        "The Second World War",
+        "The Kargil war",
+        "The revolt of 1857"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "कहानी प्रथम विश्व युद्ध की पृष्ठभूमि पर आधारित है।",
+      "explanation": "कहानी प्रथम विश्व युद्ध की पृष्ठभूमि पर आधारित है।",
+      "explanationEn": "The story is based on the background of the First World War.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch2-mcq-6",
+      "q": "लहना सिंह ने किसे वचन दिया था कि वह युद्ध में उनकी जान बचाएगा?",
+      "question": "लहना सिंह ने किसे वचन दिया था कि वह युद्ध में उनकी जान बचाएगा?",
+      "questionEn": "To whom had Lehna Singh promised that he would save their lives in the war?",
+      "options": [
+        "अपने पिता को",
+        "सूबेदारनी को",
+        "वजीरा सिंह को",
+        "किसी को नहीं"
+      ],
+      "optionsEn": [
+        "To his father",
+        "To the Subedarni",
+        "To Wazira Singh",
+        "To no one"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "उन्होंने सूबेदारनी को हजारा सिंह और बोधा सिंह की रक्षा का वचन दिया था।",
+      "explanation": "उन्होंने सूबेदारनी को हजारा सिंह और बोधा सिंह की रक्षा का वचन दिया था।",
+      "explanationEn": "He had promised the Subedarni to save Hazara Singh and Bodha Singh.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch2-mcq-7",
+      "q": "बोधा सिंह कौन है?",
+      "question": "बोधा सिंह कौन है?",
+      "questionEn": "Who is Bodha Singh?",
+      "options": [
+        "लहना सिंह का भाई",
+        "वजीरा सिंह का पुत्र",
+        "सूबेदार हजारा सिंह का पुत्र",
+        "गाँव का सरपंच"
+      ],
+      "optionsEn": [
+        "Lehna Singh's brother",
+        "Wazira Singh's son",
+        "The son of Subedar Hazara Singh",
+        "The village sarpanch"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "बोधा सिंह सूबेदार के पुत्र हैं, जिनकी रक्षा का वचन लहना ने दिया था।",
+      "explanation": "बोधा सिंह सूबेदार के पुत्र हैं, जिनकी रक्षा का वचन लहना ने दिया था।",
+      "explanationEn": "Bodha Singh is the Subedar's son, for whose protection Lehna had promised.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch2-mcq-8",
+      "q": "“तेरी कुड़माई हो गई?” यह संवाद कौन कहता है?",
+      "question": "“तेरी कुड़माई हो गई?” यह संवाद कौन कहता है?",
+      "questionEn": "Who speaks the dialogue “Teri kudmai ho gai?”",
+      "options": [
+        "सूबेदारनी",
+        "बोधा सिंह",
+        "हजारा सिंह",
+        "लहना सिंह"
+      ],
+      "optionsEn": [
+        "The Subedarni",
+        "Bodha Singh",
+        "Hazara Singh",
+        "Lehna Singh"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "यह लहना सिंह का प्रसिद्ध संवाद है।",
+      "explanation": "यह लहना सिंह का प्रसिद्ध संवाद है।",
+      "explanationEn": "This is Lehna Singh's famous dialogue.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch2-mcq-9",
+      "q": "लहना सिंह का चरित्र किस रूप में चित्रित है?",
+      "question": "लहना सिंह का चरित्र किस रूप में चित्रित है?",
+      "questionEn": "How is Lehna Singh's character portrayed?",
+      "options": [
+        "वीर, कर्तव्यनिष्ठ और निश्छल प्रेमी",
+        "कायर और स्वार्थी",
+        "चालाक और धूर्त",
+        "क्रोधी और असहिष्णु"
+      ],
+      "optionsEn": [
+        "Brave, duty-bound and a selfless lover",
+        "Cowardly and selfish",
+        "Cunning and deceitful",
+        "Angry and intolerant"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "लहना सिंह वीर, कर्तव्यनिष्ठ और निश्छल प्रेमी सैनिक है।",
+      "explanation": "लहना सिंह वीर, कर्तव्यनिष्ठ और निश्छल प्रेमी सैनिक है।",
+      "explanationEn": "Lehna Singh is a brave, duty-bound, selfless lover-soldier.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch2-mcq-10",
+      "q": "कहानी में लहना सिंह अंत में क्या करता है?",
+      "question": "कहानी में लहना सिंह अंत में क्या करता है?",
+      "questionEn": "What does Lehna Singh finally do in the story?",
+      "options": [
+        "युद्ध से भाग जाता है",
+        "वचन निभाने में अपने प्राण दे देता है",
+        "सूबेदारनी से विवाह करता है",
+        "गाँव लौटकर खेती करता है"
+      ],
+      "optionsEn": [
+        "Runs away from the war",
+        "Gives his life fulfilling the promise",
+        "Marries the Subedarni",
+        "Returns to the village and farms"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "बचपन के प्रेम की खातिर उसने प्राणों की आहुति देकर पति-पुत्र की रक्षा की।",
+      "explanation": "बचपन के प्रेम की खातिर उसने प्राणों की आहुति देकर पति-पुत्र की रक्षा की।",
+      "explanationEn": "For his childhood love he sacrificed his life and protected the husband and son.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch2-mcq-11",
+      "q": "कहानी का केंद्रीय भाव क्या है?",
+      "question": "कहानी का केंद्रीय भाव क्या है?",
+      "questionEn": "What is the central feeling of the story?",
+      "options": [
+        "प्रतिशोध और क्रोध",
+        "धन की लालसा",
+        "निश्छल प्रेम और बलिदान",
+        "राजनीतिक षड्यंत्र"
+      ],
+      "optionsEn": [
+        "Revenge and anger",
+        "Greed for wealth",
+        "Selfless love and sacrifice",
+        "Political conspiracy"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "कहानी लहना सिंह के निश्छल प्रेम और बलिदान को दर्शाती है।",
+      "explanation": "कहानी लहना सिंह के निश्छल प्रेम और बलिदान को दर्शाती है।",
+      "explanationEn": "The story shows Lehna Singh's selfless love and sacrifice.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch2-mcq-12",
+      "q": "निम्न में से कौन इस कहानी का प्रमुख पात्र नहीं है?",
+      "question": "निम्न में से कौन इस कहानी का प्रमुख पात्र नहीं है?",
+      "questionEn": "Which of the following is NOT a principal character of this story?",
+      "options": [
+        "लहना सिंह",
+        "सूबेदार हजारा सिंह",
+        "बोधा सिंह",
+        "मुन्नी"
+      ],
+      "optionsEn": [
+        "Lehna Singh",
+        "Subedar Hazara Singh",
+        "Bodha Singh",
+        "Munni"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "मुन्नी इस कहानी का पात्र नहीं (वह ‘सिपाही की माँ’ से जुड़ी है)।",
+      "explanation": "मुन्नी इस कहानी का पात्र नहीं (वह ‘सिपाही की माँ’ से जुड़ी है)।",
+      "explanationEn": "Munni is not a character of this story (she belongs to ‘Sipahi Ki Maa’).",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch2-mcq-13",
+      "q": "वजीरा सिंह इस कहानी का क्या है?",
+      "question": "वजीरा सिंह इस कहानी का क्या है?",
+      "questionEn": "What is Wazira Singh in this story?",
+      "options": [
+        "एक प्रमुख पात्र",
+        "मुख्य खलनायक",
+        "युद्ध-कैदी",
+        "गाँव का मुखिया मात्र"
+      ],
+      "optionsEn": [
+        "A principal character",
+        "The chief villain",
+        "A prisoner of war",
+        "Merely the village head"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "वजीरा सिंह कहानी के प्रमुख पात्रों में गिने गए हैं।",
+      "explanation": "वजीरा सिंह कहानी के प्रमुख पात्रों में गिने गए हैं।",
+      "explanationEn": "Wazira Singh is counted among the principal characters of the story.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch2-sq-1",
+      "q": "लहना सिंह ने सूबेदारनी को क्या वचन दिया था?",
+      "a": "उसने वचन दिया था कि वह युद्ध में सूबेदार हजारा सिंह और उनके बेटे बोधा सिंह की जान बचाएगा।",
+      "marks": 2,
+      "answerPoints": [
+        "उसने वचन दिया था कि वह युद्ध में सूबेदार हजारा सिंह और उनके बेटे बोधा सिंह की जान बचाएगा।"
+      ],
+      "questionEn": "What promise had Lehna Singh given to the Subedarni?",
+      "answerPointsEn": [
+        "He had promised that in the war he would save the lives of Subedar Hazara Singh and his son Bodha Singh."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch2-lq-1",
+      "q": "लहना सिंह का चरित्र-चित्रण करें।",
+      "a": "लहना सिंह एक वीर, कर्तव्यनिष्ठ और निश्छल प्रेमी सैनिक था। उसने बचपन के प्रेम की खातिर अपने प्राणों की आहुति देकर सूबेदारनी के पति और पुत्र की रक्षा की।",
+      "marks": 5,
+      "answerPoints": [
+        "लहना सिंह एक वीर, कर्तव्यनिष्ठ और निश्छल प्रेमी सैनिक था। उसने बचपन के प्रेम की खातिर अपने प्राणों की आहुति देकर सूबेदारनी के पति और पुत्र की रक्षा की।"
+      ],
+      "questionEn": "Portray the character of Lehna Singh.",
+      "answerPointsEn": [
+        "Lehna Singh was a brave, duty-bound and selfless lover-soldier. For the sake of his childhood love he sacrificed his life and protected the Subedarni's husband and son."
+      ]
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Usne Kaha Tha (Chandradhar Sharma Guleri) का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>2. उसने कहा था (चंद्रधर शर्मा गुलेरी)</h2><p>“उसने कहा था” चंद्रधर शर्मा गुलेरी की अमर कहानी है, जो प्रथम विश्व युद्ध की पृष्ठभूमि पर लहना सिंह के निश्छल प्रेम और बलिदान को दर्शाती है। शीर्षक का ‘उसने’ बचपन के उस प्रेम की ओर संकेत करता है, जिसके लिए लहना सिंह ने अपना वचन निभाकर प्राण ही दे दिए। यह कहानी प्रेम, कर्तव्य और बलिदान — तीनों भावनाओं का संगम है।</p><h3>परिचय (Overview)</h3><p>1915 में प्रकाशित यह अमर कहानी प्रथम विश्व युद्ध की पृष्ठभूमि पर लहना सिंह के निश्छल प्रेम और बलिदान को दर्शाती है।</p><h3>लेखक और पृष्ठभूमि</h3><p>चंद्रधर शर्मा गुलेरी (1883–1922) की यह कहानी 1915 में प्रकाशित हुई और हिंदी कहानी-साहित्य की अमर कृतियों में गिनी जाती है। कहानी की पृष्ठभूमि प्रथम विश्व युद्ध है, जिसमें लहना सिंह एक सैनिक के रूप में युद्ध-क्षेत्र में है। युद्ध यहाँ केवल पृष्ठभूमि नहीं, बल्कि पात्र के वचन और बलिदान की परीक्षा-भूमि भी है।</p><h3>प्रमुख पात्र</h3><ul><li>लहना सिंह — कहानी का नायक, वीर और कर्तव्यनिष्ठ सैनिक। सूबेदारनी — बचपन का प्रेम, जिसके पति सूबेदार हजारा सिंह हैं। बोधा सिंह — सूबेदार का पुत्र। वजीरा सिंह — अन्य प्रमुख पात्र।</li><li>प्रसिद्ध संवाद “तेरी कुड़माई हो गई?” लहना सिंह का ही है — यह पंक्ति कहानी की पहचान बन गई है और MCQ में बार-बार पूछी जाती है।</li></ul><h3>वचन और बलिदान</h3><p>लहना सिंह ने सूबेदारनी को वचन दिया था कि वह युद्ध में सूबेदार हजारा सिंह और उनके बेटे बोधा सिंह की जान बचाएगा। बचपन के प्रेम की खातिर उसने अपने प्राणों की आहुति देकर सूबेदारनी के पति और पुत्र की रक्षा की। इस प्रकार प्रेम यहाँ भावना तक सीमित न रहकर कर्तव्य और बलिदान में बदल जाता है।</p><h3>चरित्र-चित्रण के बिंदु</h3><ul><li>लहना सिंह वीर, कर्तव्यनिष्ठ और निश्छल प्रेमी है — तीनों विशेषण Long उत्तर की रूपरेखा हैं।</li><li>चरित्र की महानता उसके वचन-निर्वाह में है: प्रेम का वचन युद्ध-क्षेत्र में प्राण देकर निभाया गया।</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>लेखक: चंद्रधर शर्मा गुलेरी (1883–1922)</li><li>प्रमुख पात्र: लहना सिंह, सूबेदारनी, बोधा सिंह, सूबेदार हजारा सिंह, वजीरा सिंह</li><li>प्रसिद्ध संवाद: &quot;तेरी कुड़माई हो गई?&quot;</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>1915 में प्रकाशित यह अमर कहानी प्रथम विश्व युद्ध की पृष्ठभूमि पर लहना सिंह के निश्छल प्रेम और बलिदान को दर्शाती है।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>2. उसने कहा था (चंद्रधर शर्मा गुलेरी)</td></tr><tr><td>खंड</td><td>गद्य खंड (दिगंत भाग 2)</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>उसने वचन दिया था कि वह युद्ध में सूबेदार हजारा सिंह और उनके बेटे बोधा सिंह की जान बचाएगा।</li><li>लहना सिंह एक वीर, कर्तव्यनिष्ठ और निश्छल प्रेमी सैनिक था। उसने बचपन के प्रेम की खातिर अपने प्राणों की आहुति देकर सूबेदारनी के पति और पुत्र की रक्षा की।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>कुड़माई — विवाह तय होना / मंगनी</li><li>सूबेदार — सेना का अधिकारी</li><li>वचन — दी गई प्रतिज्ञा</li><li>बलिदान — त्याग, प्राण तक का त्याग</li><li>पृष्ठभूमि — कथा की समयगत परिस्थिति</li><li>नायक — कथा का मुख्य पात्र</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>कहानी किस पृष्ठभूमि पर आधारित है? — प्रथम विश्व युद्ध लिखें।</li><li>लहना सिंह ने सूबेदारनी को क्या वचन दिया था? — पति-पुत्र की रक्षा का वचन लिखें।</li><li>लहना सिंह का चरित्र-चित्रण करें — वीर, कर्तव्यनिष्ठ, निश्छल प्रेमी तीनों विशेषण दें।</li><li>‘तेरी कुड़माई हो गई?’ किसका संवाद है? — लहना सिंह का नाम लिखें।</li><li>कहानी का सारांश लिखें — 1915, युद्ध, वचन, बलिदान क्रम से लिखें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>प्रकाशन-वर्ष 1915 है — 1914 (युद्ध-आरंभ) से न मिलाएँ।</li><li>वचन सूबेदार और उनके पुत्र दोनों की रक्षा का था — केवल एक का नहीं।</li><li>‘तेरी कुड़माई हो गई?’ लहना का संवाद है, सूबेदारनी का नहीं।</li><li>1915 में प्रकाशित यह अमर कहानी प्रथम विश्व युद्ध की पृष्ठभूमि पर लहना सिंह के निश्छल प्रेम और बलिदान को दर्शाती है।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>इस कहानी से चरित्र-चित्रण या सारांश (3–5 अंक) अपेक्षित है। उत्तर में लेखक, 1915, प्रथम विश्व युद्ध, वचन और बलिदान — ये पाँच बिंदु अवश्य लिखें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में लेखक और विधा लिखें; (2) केंद्रीय भाव/घटना को क्रम से तीन-चार बिंदुओं में विकसित करें — तथ्य-तालिका और मुख्य बिंदुओं का क्रम ही उत्तर की रूपरेखा है; (3) अंत में एक निष्कर्षात्मक पंक्ति लिखें। लंबी भूमिका से बचें — इस खंड में अंक तथ्यों के क्रम से मिलते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Usne Kaha Tha (Chandradhar Sharma Guleri) का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Usne Kaha Tha (Chandradhar Sharma Guleri)</h2><p>“Usne Kaha Tha” is the immortal story of Chandradhar Sharma Guleri, which on the background of the First World War shows the selfless love and sacrifice of Lehna Singh. The ‘usne’ (she) of the title points to that childhood love, for which Lehna Singh kept his promise and gave his very life. This story is a confluence of love, duty and sacrifice.</p><h3>Introduction (Overview)</h3><p>Published in 1915, this immortal story on the background of the First World War shows the selfless love and sacrifice of Lehna Singh.</p><h3>Author and background</h3><p>This story of Chandradhar Sharma Guleri (1883-1922) was published in 1915 and is counted among the immortal works of Hindi story literature. The background of the story is the First World War, in which Lehna Singh is in the battlefield as a soldier. Here war is not merely a background but also the testing ground of the character's promise and sacrifice.</p><h3>Principal characters</h3><ul><li>Lehna Singh - the hero of the story, a brave and duty-bound soldier. The Subedarni - the childhood love, whose husband is Subedar Hazara Singh. Bodha Singh - the Subedar's son. Wazira Singh - another principal character.</li><li>The famous dialogue “Teri kudmai ho gai?” (Has your engagement taken place?) is Lehna Singh's own - this line has become the identity of the story and is repeatedly asked in MCQs.</li></ul><h3>The promise and the sacrifice</h3><p>Lehna Singh had promised the Subedarni that in the war he would save the lives of Subedar Hazara Singh and his son Bodha Singh. For the sake of his childhood love he sacrificed his own life and protected the Subedarni's husband and son. In this way love here does not remain confined to feeling; it turns into duty and sacrifice.</p><h3>Points of characterisation</h3><ul><li>Lehna Singh is brave, duty-bound and a selfless lover - these three epithets are the outline of the long answer.</li><li>The greatness of the character lies in keeping his promise: a promise of love was fulfilled in the battlefield by giving his life.</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Kudmai — engagement / fixing of a marriage</li><li>Subedar — an officer of the army</li><li>Vachan — a promise given</li><li>Balidan — sacrifice, even of life</li><li>Prishthbhoomi — the temporal setting of the story</li><li>Nayak — the principal character of the story</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>On what background is the story based? - write the First World War.</li><li>What promise had Lehna Singh given to the Subedarni? - write the promise to protect husband and son.</li><li>Portray Lehna Singh's character - give brave, duty-bound, selfless lover.</li><li>Whose dialogue is ‘Teri kudmai ho gai?’ - write Lehna Singh's name.</li><li>Write the summary of the story - write 1915, war, promise, sacrifice in order.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>The publication year is 1915 - do not mix it with 1914 (the start of the war).</li><li>The promise was to protect both the Subedar and his son - not of only one.</li><li>‘Teri kudmai ho gai?’ is Lehna's dialogue, not the Subedarni's.</li></ul><h3>Exam Writing Expansion</h3><p>Characterisation or summary (3-5 marks) is expected from this story. In the answer definitely write the author, 1915, the First World War, the promise and the sacrifice.</p><p>Answer-writing method: (1) write the author and genre in the first line; (2) develop the central idea/event in three-four points in order - the order of the fact table and key points is itself the outline of the answer; (3) end with one concluding line. Avoid a long introduction - in this section marks come from the order of facts.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Usne Kaha Tha (Chandradhar Sharma Guleri) का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — Characterisation or summary (3-5 marks) is expected from this story. In the answer definitely write the author, 1915, the First World War, the promise and the sacrifice.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-2-t1",
+      "code": "2.1",
+      "titleHi": "2. उसने कहा था (चंद्रधर शर्मा गुलेरी) — मुख्य अवधारणाएँ",
+      "titleEn": "Usne Kaha Tha (Chandradhar Sharma Guleri) — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-2-t1-s1",
+          "code": "2.1.1",
+          "titleHi": "लेखक/कवि परिचय",
+          "titleEn": "Author introduction"
+        },
+        {
+          "id": "hin-2-t1-s2",
+          "code": "2.1.2",
+          "titleHi": "केंद्रीय भाव/विषय",
+          "titleEn": "Central idea"
+        },
+        {
+          "id": "hin-2-t1-s3",
+          "code": "2.1.3",
+          "titleHi": "पाठ का सारांश",
+          "titleEn": "Summary of the lesson"
+        },
+        {
+          "id": "hin-2-t1-s4",
+          "code": "2.1.4",
+          "titleHi": "शब्दावली और परिभाषाएँ",
+          "titleEn": "Vocabulary and definitions"
+        }
+      ]
+    },
+    {
+      "id": "hin-2-t2",
+      "code": "2.2",
+      "titleHi": "2. उसने कहा था (चंद्रधर शर्मा गुलेरी) — प्रमुख तथ्य",
+      "titleEn": "Usne Kaha Tha (Chandradhar Sharma Guleri) — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-2-t2-s1",
+          "code": "2.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-2-t2-s2",
+          "code": "2.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-2-t2-s3",
+          "code": "2.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-2-t2-s4",
+          "code": "2.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

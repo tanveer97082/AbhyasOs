@@ -1,0 +1,1269 @@
+{
+  "id": 4,
+  "unitId": "bio10-u2",
+  "unitLabel": "इकाई II · जनन, आनुवंशिकता एवं विकास",
+  "titleHindi": "आनुवंशिकता एवं विकास",
+  "titleEnglish": "Heredity and Evolution",
+  "bsebMarksRange": "5–6 अंक",
+  "overview": "इस अध्याय में मेण्डल के मटर पर किए गए प्रयोगों, लिंग निर्धारण और विकास के प्रमाणों का वर्णन किया गया है। आनुवंशिक लक्षणों के वंशागत होने तथा नई प्रजातियों के बनने की प्रक्रिया भी समझाई गई है।",
+  "overviewEn": "This chapter describes Mendels experiments on pea plants, sex determination and evidence for evolution. Inheritance of genetic traits and the process of formation of new species are also explained.",
+  "keyPointGroups": [
+    {
+      "heading": "1. आनुवंशिकता एवं विकास — मुख्य अवधारणाएँ",
+      "points": [
+        "आनुवंशिकता: जनकों के लक्षणों का संततियों में स्थानान्तरण जो पीढ़ी दर पीढ़ी गुणसूत्रों और जीनों द्वारा होता है।",
+        "भिन्नता: एक ही प्रजाति के जीवों में पाए जाने वाले लक्षणों के अंतर जो संततियों को जनकों से भिन्न बनाते हैं।",
+        "जीन: DNA का वह खंड जो किसी विशिष्ट लक्षण के लिए प्रोटीन बनाने का निर्देश देता है।",
+        "प्रभावी लक्षण: वह लक्षण जो विषमयुग्मजी अवस्था में भी प्रकट होता है और अप्रभावी लक्षण को दबा देता है जैसे मेण्डल के प्रयोग में लंबा तना।",
+        "अप्रभावी लक्षण: वह लक्षण जो केवल शुद्ध अवस्था में प्रकट होता है और प्रभावी लक्षण के समक्ष दब जाता है जैसे बौना तना।",
+        "एकसंकर संकरण: एक लक्षण के विपरीत युग्मों के बीच किया गया संकरण जिसमें प्रथम पीढ़ी में प्रभावी लक्षण आता है और द्वितीय पीढ़ी में 3 अनुपात 1 का अनुपात मिलता है।",
+        "द्विसंकर संकरण: दो लक्षणों के विपरीत युग्मों के बीच किया गया संकरण जिसमें द्वितीय पीढ़ी में 9 अनुपात 3 अनुपात 3 अनुपात 1 का अनुपात मिलता है।",
+        "गुणसूत्र: केन्द्रक में पाई जाने वाली वह संरचना जो DNA और प्रोटीन से बनी होती है तथा आनुवंशिक पदार्थ वहन करती है।"
+      ]
+    },
+    {
+      "heading": "2. आनुवंशिकता एवं विकास — प्रमुख तथ्य",
+      "points": [
+        "लिंग निर्धारण: संतति का लिंग गुणसूत्रों के संयोजन द्वारा निर्धारित होने की प्रक्रिया जिसमें मानव मादा में XX और नर में XY गुणसूत्र पाए जाते हैं।",
+        "जीवाश्म: प्राचीन जीवों के अवशेष या चिन्ह जो चट्टानों में पाए जाते हैं और पृथ्वी पर जीवन के इतिहास का प्रमाण देते हैं।",
+        "विकासवाद: समय के साथ जीवों के आनुवंशिक लक्षणों में उत्परिवर्तन और प्राकृतिक चयन द्वारा क्रमिक परिवर्तन जिससे नई प्रजातियाँ बनती हैं।",
+        "प्रजाति निर्माण: किसी प्रजाति के समूह के अलग-अलग भागों में विभाजित होकर नई प्रजातियाँ बनने की प्रक्रिया।",
+        "उपार्जित लक्षण: जीवनकाल में अर्जित किए गए लक्षण जो संततियों में स्थानान्तरित नहीं होते जैसे व्यायाम से विकसित पेशियाँ।",
+        "वंशागत लक्षण: जनकों से संततियों को गुणसूत्रों और जीनों द्वारा मिलने वाले लक्षण जैसे आँखों का रंग।",
+        "प्राकृतिक चयन: पर्यावरण के प्रति अधिक अनुकूलित जीवों के जीवित रहने और प्रजनन करने की प्रक्रिया जिससे लाभदायक लक्षण फैलते हैं।"
+      ]
+    },
+    {
+      "heading": "3. मेण्डल के नियम एवं विकास",
+      "points": [
+        "एकसंकर संकरण F₂ में फेनोटाइप 3 : 1 और जीनोटाइप 1 : 2 : 1 देता है।",
+        "द्विसंकर संकरण F₂ में 9 : 3 : 3 : 1 का अनुपात देता है।",
+        "प्रभावी लक्षण विषमयुग्मजी अवस्था में भी प्रकट होता है; अप्रभावी केवल शुद्ध अवस्था (tt) में।",
+        "मनुष्य में मादा XX, नर XY; संतति का लिंग पिता के X या Y युग्मक से तय होता है।",
+        "विकास के प्रमाण: जीवाश्म, समजात अंग, समरूप अंग और भ्रूणीय समानताएँ।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Heredity and Evolution — Key Concepts",
+      "points": [
+        "Heredity: The transfer of traits from parents to offspring from generation to generation through chromosomes and genes.",
+        "Variation: The differences in traits found among organisms of the same species that make offspring different from parents.",
+        "Gene: The segment of DNA that carries instructions for making a protein for a specific trait.",
+        "Dominant Trait: The trait that appears even in heterozygous condition and suppresses the recessive trait such as tall stem in Mendels experiments.",
+        "Recessive Trait: The trait that appears only in pure condition and is suppressed in presence of the dominant trait such as dwarf stem.",
+        "Monohybrid Cross: A cross between contrasting pair of one trait in which the first generation shows the dominant trait and the second generation shows a ratio of 3 to 1.",
+        "Dihybrid Cross: A cross between contrasting pairs of two traits in which the second generation shows a ratio of 9 to 3 to 3 to 1.",
+        "Chromosome: The structure in the nucleus made of DNA and protein that carries genetic material."
+      ]
+    },
+    {
+      "heading": "2. Heredity and Evolution — Important Facts",
+      "points": [
+        "Sex Determination: The process by which sex of offspring is determined by chromosome combination in humans XX in females and XY in males.",
+        "Fossil: The remains or impressions of ancient organisms found in rocks providing evidence of history of life on Earth.",
+        "Evolution: The gradual change in genetic traits of organisms over time through variation and natural selection leading to new species.",
+        "Speciation: The process by which a species splits into separate groups leading to formation of new species.",
+        "Acquired Traits: Traits acquired during lifetime of an organism that are not transferred to offspring such as muscles developed by exercise.",
+        "Inherited Traits: Traits received by offspring from parents through chromosomes and genes such as eye colour.",
+        "Natural Selection: The process by which better adapted organisms survive and reproduce spreading advantageous traits."
+      ]
+    },
+    {
+      "heading": "3. Mendel's Laws and Evolution",
+      "points": [
+        "Monohybrid F₂ shows 3 : 1 phenotype and 1 : 2 : 1 genotype.",
+        "Dihybrid F₂ shows 9 : 3 : 3 : 1.",
+        "A dominant trait shows even in heterozygotes; a recessive one only when homozygous (tt).",
+        "Human female XX, male XY; the father's X or Y gamete decides the child's sex.",
+        "Evidence of evolution: fossils, homologous organs, analogous organs and embryonic similarities."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "आनुवंशिकता",
+      "englishTerm": "Heredity",
+      "definition": "जनकों के लक्षणों का संततियों में स्थानान्तरण जो पीढ़ी दर पीढ़ी गुणसूत्रों और जीनों द्वारा होता है।"
+    },
+    {
+      "term": "भिन्नता",
+      "englishTerm": "Variation",
+      "definition": "एक ही प्रजाति के जीवों में पाए जाने वाले लक्षणों के अंतर जो संततियों को जनकों से भिन्न बनाते हैं।"
+    },
+    {
+      "term": "जीन",
+      "englishTerm": "Gene",
+      "definition": "DNA का वह खंड जो किसी विशिष्ट लक्षण के लिए प्रोटीन बनाने का निर्देश देता है।"
+    },
+    {
+      "term": "प्रभावी लक्षण",
+      "englishTerm": "Dominant Trait",
+      "definition": "वह लक्षण जो विषमयुग्मजी अवस्था में भी प्रकट होता है और अप्रभावी लक्षण को दबा देता है जैसे मेण्डल के प्रयोग में लंबा तना।"
+    }
+  ],
+  "table": {
+    "title": "आनुवंशिकता एवं विकास — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "आनुवंशिकता",
+        "जनकों के लक्षणों का संततियों में स्थानान्तरण जो पीढ़ी दर पीढ़ी गुणसूत्रों और जीनों द्वारा होता है।"
+      ],
+      [
+        "भिन्नता",
+        "एक ही प्रजाति के जीवों में पाए जाने वाले लक्षणों के अंतर जो संततियों को जनकों से भिन्न बनाते हैं।"
+      ],
+      [
+        "जीन",
+        "DNA का वह खंड जो किसी विशिष्ट लक्षण के लिए प्रोटीन बनाने का निर्देश देता है।"
+      ],
+      [
+        "प्रभावी लक्षण",
+        "वह लक्षण जो विषमयुग्मजी अवस्था में भी प्रकट होता है और अप्रभावी लक्षण को दबा देता है जैसे मेण्डल के प्रयोग में लंबा तना।"
+      ],
+      [
+        "अप्रभावी लक्षण",
+        "वह लक्षण जो केवल शुद्ध अवस्था में प्रकट होता है और प्रभावी लक्षण के समक्ष दब जाता है जैसे बौना तना।"
+      ],
+      [
+        "एकसंकर संकरण",
+        "एक लक्षण के विपरीत युग्मों के बीच किया गया संकरण जिसमें प्रथम पीढ़ी में प्रभावी लक्षण आता है और द्वितीय पीढ़ी में 3 अनुपात 1 का अनुपात मिलता है।"
+      ],
+      [
+        "द्विसंकर संकरण",
+        "दो लक्षणों के विपरीत युग्मों के बीच किया गया संकरण जिसमें द्वितीय पीढ़ी में 9 अनुपात 3 अनुपात 3 अनुपात 1 का अनुपात मिलता है।"
+      ],
+      [
+        "गुणसूत्र",
+        "केन्द्रक में पाई जाने वाली वह संरचना जो DNA और प्रोटीन से बनी होती है तथा आनुवंशिक पदार्थ वहन करती है।"
+      ],
+      [
+        "लिंग निर्धारण",
+        "संतति का लिंग गुणसूत्रों के संयोजन द्वारा निर्धारित होने की प्रक्रिया जिसमें मानव मादा में XX और नर में XY गुणसूत्र पाए जाते हैं।"
+      ],
+      [
+        "जीवाश्म",
+        "प्राचीन जीवों के अवशेष या चिन्ह जो चट्टानों में पाए जाते हैं और पृथ्वी पर जीवन के इतिहास का प्रमाण देते हैं।"
+      ],
+      [
+        "विकासवाद",
+        "समय के साथ जीवों के आनुवंशिक लक्षणों में उत्परिवर्तन और प्राकृतिक चयन द्वारा क्रमिक परिवर्तन जिससे नई प्रजातियाँ बनती हैं।"
+      ],
+      [
+        "प्रजाति निर्माण",
+        "किसी प्रजाति के समूह के अलग-अलग भागों में विभाजित होकर नई प्रजातियाँ बनने की प्रक्रिया।"
+      ],
+      [
+        "उपार्जित लक्षण",
+        "जीवनकाल में अर्जित किए गए लक्षण जो संततियों में स्थानान्तरित नहीं होते जैसे व्यायाम से विकसित पेशियाँ।"
+      ],
+      [
+        "वंशागत लक्षण",
+        "जनकों से संततियों को गुणसूत्रों और जीनों द्वारा मिलने वाले लक्षण जैसे आँखों का रंग।"
+      ],
+      [
+        "प्राकृतिक चयन",
+        "पर्यावरण के प्रति अधिक अनुकूलित जीवों के जीवित रहने और प्रजनन करने की प्रक्रिया जिससे लाभदायक लक्षण फैलते हैं।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Heredity and Evolution — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Heredity",
+        "The transfer of traits from parents to offspring from generation to generation through chromosomes and genes."
+      ],
+      [
+        "Variation",
+        "The differences in traits found among organisms of the same species that make offspring different from parents."
+      ],
+      [
+        "Gene",
+        "The segment of DNA that carries instructions for making a protein for a specific trait."
+      ],
+      [
+        "Dominant Trait",
+        "The trait that appears even in heterozygous condition and suppresses the recessive trait such as tall stem in Mendels experiments."
+      ],
+      [
+        "Recessive Trait",
+        "The trait that appears only in pure condition and is suppressed in presence of the dominant trait such as dwarf stem."
+      ],
+      [
+        "Monohybrid Cross",
+        "A cross between contrasting pair of one trait in which the first generation shows the dominant trait and the second generation shows a ratio of 3 to 1."
+      ],
+      [
+        "Dihybrid Cross",
+        "A cross between contrasting pairs of two traits in which the second generation shows a ratio of 9 to 3 to 3 to 1."
+      ],
+      [
+        "Chromosome",
+        "The structure in the nucleus made of DNA and protein that carries genetic material."
+      ],
+      [
+        "Sex Determination",
+        "The process by which sex of offspring is determined by chromosome combination in humans XX in females and XY in males."
+      ],
+      [
+        "Fossil",
+        "The remains or impressions of ancient organisms found in rocks providing evidence of history of life on Earth."
+      ],
+      [
+        "Evolution",
+        "The gradual change in genetic traits of organisms over time through variation and natural selection leading to new species."
+      ],
+      [
+        "Speciation",
+        "The process by which a species splits into separate groups leading to formation of new species."
+      ],
+      [
+        "Acquired Traits",
+        "Traits acquired during lifetime of an organism that are not transferred to offspring such as muscles developed by exercise."
+      ],
+      [
+        "Inherited Traits",
+        "Traits received by offspring from parents through chromosomes and genes such as eye colour."
+      ],
+      [
+        "Natural Selection",
+        "The process by which better adapted organisms survive and reproduce spreading advantageous traits."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "जनकों के लक्षणों का संततियों में स्थानान्तरण जो पीढ़ी दर पीढ़ी गुणसूत्रों और जीनों द्वारा होता है।",
+    "एक ही प्रजाति के जीवों में पाए जाने वाले लक्षणों के अंतर जो संततियों को जनकों से भिन्न बनाते हैं।",
+    "DNA का वह खंड जो किसी विशिष्ट लक्षण के लिए प्रोटीन बनाने का निर्देश देता है।",
+    "वह लक्षण जो विषमयुग्मजी अवस्था में भी प्रकट होता है और अप्रभावी लक्षण को दबा देता है जैसे मेण्डल के प्रयोग में लंबा तना।",
+    "वह लक्षण जो केवल शुद्ध अवस्था में प्रकट होता है और प्रभावी लक्षण के समक्ष दब जाता है जैसे बौना तना।",
+    "एक लक्षण के विपरीत युग्मों के बीच किया गया संकरण जिसमें प्रथम पीढ़ी में प्रभावी लक्षण आता है और द्वितीय पीढ़ी में 3 अनुपात 1 का अनुपात मिलता है।",
+    "दो लक्षणों के विपरीत युग्मों के बीच किया गया संकरण जिसमें द्वितीय पीढ़ी में 9 अनुपात 3 अनुपात 3 अनुपात 1 का अनुपात मिलता है।",
+    "केन्द्रक में पाई जाने वाली वह संरचना जो DNA और प्रोटीन से बनी होती है तथा आनुवंशिक पदार्थ वहन करती है।",
+    "संतति का लिंग गुणसूत्रों के संयोजन द्वारा निर्धारित होने की प्रक्रिया जिसमें मानव मादा में XX और नर में XY गुणसूत्र पाए जाते हैं।",
+    "प्राचीन जीवों के अवशेष या चिन्ह जो चट्टानों में पाए जाते हैं और पृथ्वी पर जीवन के इतिहास का प्रमाण देते हैं।",
+    "समय के साथ जीवों के आनुवंशिक लक्षणों में उत्परिवर्तन और प्राकृतिक चयन द्वारा क्रमिक परिवर्तन जिससे नई प्रजातियाँ बनती हैं।",
+    "किसी प्रजाति के समूह के अलग-अलग भागों में विभाजित होकर नई प्रजातियाँ बनने की प्रक्रिया।",
+    "जीवनकाल में अर्जित किए गए लक्षण जो संततियों में स्थानान्तरित नहीं होते जैसे व्यायाम से विकसित पेशियाँ।",
+    "जनकों से संततियों को गुणसूत्रों और जीनों द्वारा मिलने वाले लक्षण जैसे आँखों का रंग।",
+    "पर्यावरण के प्रति अधिक अनुकूलित जीवों के जीवित रहने और प्रजनन करने की प्रक्रिया जिससे लाभदायक लक्षण फैलते हैं।",
+    "मेण्डल ने मटर के विपरीत लक्षणों पर प्रयोग कर प्रभाविता और पृथक्करण के नियम दिए।",
+    "उपार्जित लक्षण वंशानुगत नहीं होते; केवल जीन में परिवर्तन संतति को मिलते हैं।",
+    "प्राकृतिक चयन में पर्यावरण के अनुकूल जीव अधिक संतति छोड़ते हैं, जिससे लाभदायक लक्षण फैलते हैं।"
+  ],
+  "importantFactsEn": [
+    "The transfer of traits from parents to offspring from generation to generation through chromosomes and genes.",
+    "The differences in traits found among organisms of the same species that make offspring different from parents.",
+    "The segment of DNA that carries instructions for making a protein for a specific trait.",
+    "The trait that appears even in heterozygous condition and suppresses the recessive trait such as tall stem in Mendels experiments.",
+    "The trait that appears only in pure condition and is suppressed in presence of the dominant trait such as dwarf stem.",
+    "A cross between contrasting pair of one trait in which the first generation shows the dominant trait and the second generation shows a ratio of 3 to 1.",
+    "A cross between contrasting pairs of two traits in which the second generation shows a ratio of 9 to 3 to 3 to 1.",
+    "The structure in the nucleus made of DNA and protein that carries genetic material.",
+    "The process by which sex of offspring is determined by chromosome combination in humans XX in females and XY in males.",
+    "The remains or impressions of ancient organisms found in rocks providing evidence of history of life on Earth.",
+    "The gradual change in genetic traits of organisms over time through variation and natural selection leading to new species.",
+    "The process by which a species splits into separate groups leading to formation of new species.",
+    "Traits acquired during lifetime of an organism that are not transferred to offspring such as muscles developed by exercise.",
+    "Traits received by offspring from parents through chromosomes and genes such as eye colour.",
+    "The process by which better adapted organisms survive and reproduce spreading advantageous traits.",
+    "Mendel worked on contrasting pea traits and gave the laws of dominance and segregation.",
+    "Acquired traits are not inherited; only changes in genes pass to offspring.",
+    "In natural selection, better-adapted organisms leave more offspring, spreading useful traits."
+  ],
+  "mcqs": [
+    {
+      "id": "biology10-ch4-m1",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "biology10-4-t1",
+      "subTopicId": "biology10-4-t1-s6",
+      "topicCode": "4.1",
+      "layer": 2,
+      "q": "मेंडल के एकसंकर संकरण (Tt × Tt) की F₂ पीढ़ी में जीनरूप (Genotypic) अनुपात क्या होता है?",
+      "question": "मेंडल के एकसंकर संकरण (Tt × Tt) की F₂ पीढ़ी में जीनरूप (Genotypic) अनुपात क्या होता है?",
+      "questionEn": "What is the genotypic ratio in the F₂ generation of Mendel's monohybrid cross (Tt × Tt)?",
+      "options": [
+        "3 : 1",
+        "2 : 1",
+        "9 : 3 : 3 : 1",
+        "1 : 2 : 1"
+      ],
+      "optionsEn": [
+        "3 : 1",
+        "2 : 1",
+        "9 : 3 : 3 : 1",
+        "1 : 2 : 1"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "F₂ में TT : Tt : tt का जीनरूप अनुपात 1 : 2 : 1 होता है, जबकि दृश्यरूप अनुपात 3 : 1 होता है।",
+      "explanation": "F₂ में TT : Tt : tt का जीनरूप अनुपात 1 : 2 : 1 होता है, जबकि दृश्यरूप अनुपात 3 : 1 होता है।",
+      "explanationEn": "The F₂ genotypic ratio TT : Tt : tt is 1 : 2 : 1, whereas the phenotypic ratio is 3 : 1.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch4-m2",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "biology10-4-t1",
+      "subTopicId": "biology10-4-t1-s2",
+      "topicCode": "4.1.2",
+      "layer": 2,
+      "q": "मनुष्य के सामान्य शरीर कोशिकाओं में गुणसूत्रों की कुल संख्या कितनी होती है?",
+      "question": "मनुष्य के सामान्य शरीर कोशिकाओं में गुणसूत्रों की कुल संख्या कितनी होती है?",
+      "questionEn": "How many chromosomes are present in a normal human somatic (body) cell?",
+      "options": [
+        "23",
+        "44",
+        "46 (23 जोड़ी)",
+        "48"
+      ],
+      "optionsEn": [
+        "23",
+        "44",
+        "46 (23 pairs)",
+        "48"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "मनुष्य में 22 जोड़ी अलिंग गुणसूत्र (44) + 1 जोड़ी लिंग गुणसूत्र (2) = कुल 46 गुणसूत्र होते हैं।",
+      "explanation": "मनुष्य में 22 जोड़ी अलिंग गुणसूत्र (44) + 1 जोड़ी लिंग गुणसूत्र (2) = कुल 46 गुणसूत्र होते हैं।",
+      "explanationEn": "Humans have 22 pairs of autosomes plus 1 pair of sex chromosomes, totalling 46 chromosomes.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch4-m3",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "biology10-4-t2",
+      "subTopicId": "biology10-4-t2-s1",
+      "topicCode": "4.2.1",
+      "layer": 2,
+      "q": "पक्षी के पंख और कीट (तितली) के पंख किस प्रकार के अंगों के उदाहरण हैं?",
+      "question": "पक्षी के पंख और कीट (तितली) के पंख किस प्रकार के अंगों के उदाहरण हैं?",
+      "questionEn": "Wings of a bird and wings of an insect (butterfly) are examples of:",
+      "options": [
+        "समजात अंग (Homologous)",
+        "संयोजी कड़ी",
+        "अवशेषी अंग (Vestigial)",
+        "समरूप अंग (Analogous)"
+      ],
+      "optionsEn": [
+        "Homologous organs",
+        "Connecting link",
+        "Vestigial organs",
+        "Analogous organs"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "दोनों का कार्य उड़ना समान है परंतु आधारभूत संरचना व उत्पत्ति भिन्न है, अतः वे समरूप अंग हैं।",
+      "explanation": "दोनों का कार्य उड़ना समान है परंतु आधारभूत संरचना व उत्पत्ति भिन्न है, अतः वे समरूप अंग हैं।",
+      "explanationEn": "Both perform flight but have completely different structural origins, making them analogous organs.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch4-m4",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "biology10-4-t1",
+      "subTopicId": "biology10-4-t1-s7",
+      "topicCode": "4.1",
+      "layer": 2,
+      "q": "मेंडल के द्विसंकर संकरण (RRYY × rryy) की F₂ पीढ़ी में दृश्यरूप (Phenotypic) अनुपात क्या है?",
+      "question": "मेंडल के द्विसंकर संकरण (RRYY × rryy) की F₂ पीढ़ी में दृश्यरूप (Phenotypic) अनुपात क्या है?",
+      "questionEn": "What is the phenotypic ratio in the F₂ generation of Mendel's dihybrid cross (RRYY × rryy)?",
+      "options": [
+        "3 : 1",
+        "1 : 2 : 1",
+        "1 : 1 : 1 : 1",
+        "9 : 3 : 3 : 1"
+      ],
+      "optionsEn": [
+        "3 : 1",
+        "1 : 2 : 1",
+        "1 : 1 : 1 : 1",
+        "9 : 3 : 3 : 1"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "स्वतंत्र अपव्यूहन के कारण द्विसंकर F₂ में 9 : 3 : 3 : 1 का दृश्यरूप अनुपात प्राप्त होता है।",
+      "explanation": "स्वतंत्र अपव्यूहन के कारण द्विसंकर F₂ में 9 : 3 : 3 : 1 का दृश्यरूप अनुपात प्राप्त होता है।",
+      "explanationEn": "Due to independent assortment, a dihybrid F₂ generation yields a 9 : 3 : 3 : 1 phenotypic ratio.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch4-m5",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "biology10-4-t1",
+      "subTopicId": "biology10-4-t1-s2",
+      "topicCode": "4.1.2",
+      "layer": 2,
+      "q": "अभिकथन (A): मानव शिशु का लिंग निर्धारण पिता के गुणसूत्र द्वारा होता है।\nकारण (R): स्त्री के सभी अंडाणुओं में X गुणसूत्र होता है, जबकि पुरुष के शुक्राणुओं में 50% X और 50% Y होते हैं।",
+      "question": "अभिकथन (A): मानव शिशु का लिंग निर्धारण पिता के गुणसूत्र द्वारा होता है।\nकारण (R): स्त्री के सभी अंडाणुओं में X गुणसूत्र होता है, जबकि पुरुष के शुक्राणुओं में 50% X और 50% Y होते हैं।",
+      "questionEn": "Assertion (A): The sex of a human child is determined by the father's chromosome.\nReason (R): All eggs carry an X chromosome, while sperm carry either X (50%) or Y (50%).",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है",
+        "A सत्य है परंतु R असत्य है",
+        "A असत्य है परंतु R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "यदि Y वाला शुक्राणु अंड से मिले तो XY (पुत्र) और X वाला शुक्राणु मिले तो XX (पुत्री) होती है।",
+      "explanation": "यदि Y वाला शुक्राणु अंड से मिले तो XY (पुत्र) और X वाला शुक्राणु मिले तो XX (पुत्री) होती है।",
+      "explanationEn": "Fertilisation by a Y-bearing sperm yields XY (boy), while an X-bearing sperm yields XX (girl).",
+      "questionType": "assertion-reason",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch4-m6",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "biology10-4-t2",
+      "subTopicId": "biology10-4-t2-s1",
+      "topicCode": "4.2.1",
+      "layer": 2,
+      "q": "मनुष्य का हाथ और छिपकली/मेंढक का अग्रपाद किस प्रकार के अंग हैं?",
+      "question": "मनुष्य का हाथ और छिपकली/मेंढक का अग्रपाद किस प्रकार के अंग हैं?",
+      "questionEn": "Human forelimbs and forelimbs of a frog or lizard are:",
+      "options": [
+        "समजात अंग (Homologous)",
+        "समरूप अंग (Analogous)",
+        "अवशेषी अंग",
+        "अर्जित लक्षण"
+      ],
+      "optionsEn": [
+        "Homologous organs",
+        "Analogous organs",
+        "Vestigial organs",
+        "Acquired traits"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "इन सभी की आधारभूत अस्थि संरचना समान है परंतु कार्य भिन्न-भिन्न हैं, अतः वे समजात अंग हैं।",
+      "explanation": "इन सभी की आधारभूत अस्थि संरचना समान है परंतु कार्य भिन्न-भिन्न हैं, अतः वे समजात अंग हैं।",
+      "explanationEn": "They share the same basic skeletal blueprint inherited from a common ancestor but serve different functions.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch4-m7",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "biology10-4-t1",
+      "subTopicId": "biology10-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 2,
+      "q": "आरेख आधारित: पनेट वर्ग (Tt × Tt) में कितने प्रतिशत संतति शुद्ध बौनी (tt) प्राप्त होती है?",
+      "question": "आरेख आधारित: पनेट वर्ग (Tt × Tt) में कितने प्रतिशत संतति शुद्ध बौनी (tt) प्राप्त होती है?",
+      "questionEn": "Diagram-based: In the Punnett square (Tt × Tt), what percentage of offspring are pure dwarf (tt)?",
+      "options": [
+        "25%",
+        "50%",
+        "75%",
+        "0%"
+      ],
+      "optionsEn": [
+        "25%",
+        "50%",
+        "75%",
+        "0%"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "4 संभावित संयोजनों (TT, Tt, Tt, tt) में से केवल 1 (25%) शुद्ध बौना होता है।",
+      "explanation": "4 संभावित संयोजनों (TT, Tt, Tt, tt) में से केवल 1 (25%) शुद्ध बौना होता है।",
+      "explanationEn": "Out of 4 possible combinations (TT, Tt, Tt, tt), only 1 (25%) is pure dwarf (tt).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch4-m8",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "biology10-4-t2",
+      "subTopicId": "biology10-4-t2-s6",
+      "topicCode": "4.2",
+      "layer": 2,
+      "q": "निम्नलिखित में से कौन-सा लक्षण अगली पीढ़ी में वंशागत नहीं होता?",
+      "question": "निम्नलिखित में से कौन-सा लक्षण अगली पीढ़ी में वंशागत नहीं होता?",
+      "questionEn": "Which of the following traits is NOT inherited by the next generation?",
+      "options": [
+        "आँखों का रंग",
+        "रक्त समूह",
+        "कम भोजन से शरीर का वजन घटना",
+        "त्वचा का रंग"
+      ],
+      "optionsEn": [
+        "Eye colour",
+        "Blood group",
+        "Loss of body weight due to starvation",
+        "Skin colour"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "वजन घटना एक उपार्जित लक्षण है जो जनन कोशिका के DNA को नहीं बदलता।",
+      "explanation": "वजन घटना एक उपार्जित लक्षण है जो जनन कोशिका के DNA को नहीं बदलता।",
+      "explanationEn": "Weight loss from starvation is an acquired trait and does not alter germ-cell DNA.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch4-m9",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "biology10-4-t2",
+      "subTopicId": "biology10-4-t2-s7",
+      "topicCode": "4.2",
+      "layer": 2,
+      "q": "किस वैज्ञानिक ने प्राकृतिक वरण द्वारा जैव विकास का सिद्धांत प्रस्तुत किया था?",
+      "question": "किस वैज्ञानिक ने प्राकृतिक वरण द्वारा जैव विकास का सिद्धांत प्रस्तुत किया था?",
+      "questionEn": "Which scientist proposed the theory of evolution by natural selection?",
+      "options": [
+        "ग्रेगर जॉन मेंडल",
+        "चार्ल्स डार्विन",
+        "रॉबर्ट हुक",
+        "लुई पाश्चर"
+      ],
+      "optionsEn": [
+        "Gregor Johann Mendel",
+        "Charles Darwin",
+        "Robert Hooke",
+        "Louis Pasteur"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "चार्ल्स डार्विन ने अपनी पुस्तक 'Origin of Species' में प्राकृतिक वरण का सिद्धांत दिया।",
+      "explanation": "चार्ल्स डार्विन ने अपनी पुस्तक 'Origin of Species' में प्राकृतिक वरण का सिद्धांत दिया।",
+      "explanationEn": "Charles Darwin put forward the theory of evolution through natural selection.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch4-m10",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "biology10-4-t2",
+      "subTopicId": "biology10-4-t2-s2",
+      "topicCode": "4.2.2",
+      "layer": 2,
+      "q": "पृथ्वी की चट्टानों में पाए जाने वाले जीवाश्मों की आयु ज्ञात करने की आधुनिक विधि कौन-सी है?",
+      "question": "पृथ्वी की चट्टानों में पाए जाने वाले जीवाश्मों की आयु ज्ञात करने की आधुनिक विधि कौन-सी है?",
+      "questionEn": "Which modern method is used to determine the age of fossils found in rocks?",
+      "options": [
+        "प्रकाश-संश्लेषण",
+        "कार्बन डेटिंग (C-14 समस्थानिक विधि)",
+        "विद्युत-अपघटन",
+        "क्रोमैटोग्राफी"
+      ],
+      "optionsEn": [
+        "Photosynthesis",
+        "Radiocarbon dating (C-14 isotope method)",
+        "Electrolysis",
+        "Chromatography"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "रेडियोधर्मी कार्बन (C-14) के क्षय के अनुपात से जीवाश्म की सटीक आयु मापी जाती है।",
+      "explanation": "रेडियोधर्मी कार्बन (C-14) के क्षय के अनुपात से जीवाश्म की सटीक आयु मापी जाती है।",
+      "explanationEn": "Measuring the ratio of radioactive carbon isotopes (C-14) accurately estimates fossil age.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch4-m11",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "biology10-4-t1",
+      "subTopicId": "biology10-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 2,
+      "q": "अभिकथन (A): मेंडल ने अपने प्रयोगों के लिए मटर (Pisum sativum) के पौधे का चयन किया।\nकारण (R): मटर का जीवनचक्र छोटा है और इसमें अनेक स्पष्ट विपर्यासी लक्षण पाए जाते हैं।",
+      "question": "अभिकथन (A): मेंडल ने अपने प्रयोगों के लिए मटर (Pisum sativum) के पौधे का चयन किया।\nकारण (R): मटर का जीवनचक्र छोटा है और इसमें अनेक स्पष्ट विपर्यासी लक्षण पाए जाते हैं।",
+      "questionEn": "Assertion (A): Mendel selected garden pea (Pisum sativum) for his experiments.\nReason (R): Pea has a short life cycle and many clearly contrasting traits.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है",
+        "A सत्य है परंतु R असत्य है",
+        "A असत्य है परंतु R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "छोटे जीवनचक्र के कारण कई पीढ़ियों का अध्ययन कम समय में संभव हो सका।",
+      "explanation": "छोटे जीवनचक्र के कारण कई पीढ़ियों का अध्ययन कम समय में संभव हो सका।",
+      "explanationEn": "Short life cycle and distinct contrasting traits enabled Mendel to study multiple generations quickly.",
+      "questionType": "assertion-reason",
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice"
+    },
+    {
+      "id": "biology10-ch4-m12",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "biology10-4-t2",
+      "subTopicId": "biology10-4-t2-s2",
+      "topicCode": "4.2.2",
+      "layer": 2,
+      "q": "आर्किओप्टेरिक्स (Archaeopteryx) किन दो वर्गों के बीच की योजक कड़ी (Connecting link) है?",
+      "question": "आर्किओप्टेरिक्स (Archaeopteryx) किन दो वर्गों के बीच की योजक कड़ी (Connecting link) है?",
+      "questionEn": "Archaeopteryx is a connecting link between which two classes of vertebrates?",
+      "options": [
+        "मत्स्य एवं उभयचर",
+        "सरीसृप एवं पक्षी",
+        "पक्षी एवं स्तनधारी",
+        "उभयचर एवं सरीसृप"
+      ],
+      "optionsEn": [
+        "Fishes and amphibians",
+        "Reptiles and birds",
+        "Birds and mammals",
+        "Amphibians and reptiles"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "आर्किओप्टेरिक्स में सरीसृप (दाँत, पूँछ) तथा पक्षी (पंख) दोनों के लक्षण उपस्थित थे।",
+      "explanation": "आर्किओप्टेरिक्स में सरीसृप (दाँत, पूँछ) तथा पक्षी (पंख) दोनों के लक्षण उपस्थित थे।",
+      "explanationEn": "Archaeopteryx possessed features of both reptiles (teeth, long tail) and birds (feathers).",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice"
+    },
+    {
+      "id": "biology10-ch4-m13",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "biology10-4-t1",
+      "subTopicId": "biology10-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 2,
+      "q": "यदि एक शुद्ध लंबे (TT) और एक शुद्ध बौने (tt) मटर के पौधे का संकरण कराया जाए, तो F₁ पीढ़ी के पौधे कैसे होंगे?",
+      "question": "यदि एक शुद्ध लंबे (TT) और एक शुद्ध बौने (tt) मटर के पौधे का संकरण कराया जाए, तो F₁ पीढ़ी के पौधे कैसे होंगे?",
+      "questionEn": "If a pure tall (TT) pea plant is crossed with a pure dwarf (tt) plant, the F₁ generation will be:",
+      "options": [
+        "50% लंबे, 50% बौने",
+        "सभी बौने (tt)",
+        "सभी लंबे (Tt)",
+        "75% लंबे, 25% बौने"
+      ],
+      "optionsEn": [
+        "50% tall, 50% dwarf",
+        "All dwarf (tt)",
+        "All tall (Tt)",
+        "75% tall, 25% dwarf"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "लंबाई प्रभावी लक्षण (T) है, इसलिए F₁ के सभी पौधे विषमयुग्मजी लंबे (Tt) होंगे।",
+      "explanation": "लंबाई प्रभावी लक्षण (T) है, इसलिए F₁ के सभी पौधे विषमयुग्मजी लंबे (Tt) होंगे।",
+      "explanationEn": "Because tallness (T) is dominant over dwarfness (t), all F₁ plants are hybrid tall (Tt).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch4-m14",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "biology10-4-t2",
+      "subTopicId": "biology10-4-t2-s1",
+      "topicCode": "4.2.1",
+      "layer": 2,
+      "q": "केस आधारित: एक चूहे की पूँछ कई पीढ़ियों तक शल्य-क्रिया द्वारा काटी गई, फिर भी हर बार जन्म लेने वाले बच्चों में सामान्य पूँछ पाई गई। यह किस तथ्य की पुष्टि करता है?",
+      "question": "केस आधारित: एक चूहे की पूँछ कई पीढ़ियों तक शल्य-क्रिया द्वारा काटी गई, फिर भी हर बार जन्म लेने वाले बच्चों में सामान्य पूँछ पाई गई। यह किस तथ्य की पुष्टि करता है?",
+      "questionEn": "Case-based: Tails of mice were surgically removed for several generations, yet newborn mice always had tails. This proves that:",
+      "options": [
+        "पूँछ का कटना आनुवंशिक लक्षण है",
+        "उपार्जित लक्षण वंशागत नहीं होते",
+        "DNA हमेशा नष्ट हो जाता है",
+        "मटर का नियम गलत है"
+      ],
+      "optionsEn": [
+        "Tail cutting is an inherited trait",
+        "Acquired traits are not inherited",
+        "DNA is always destroyed",
+        "Mendel's laws are false"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "कायिक परिवर्तन से जनन कोशिकाओं का DNA नहीं बदलता, इसलिए वे अगली पीढ़ी में नहीं जाते।",
+      "explanation": "कायिक परिवर्तन से जनन कोशिकाओं का DNA नहीं बदलता, इसलिए वे अगली पीढ़ी में नहीं जाते।",
+      "explanationEn": "Somatic changes do not modify germ-cell DNA and are therefore never transmitted to offspring.",
+      "questionType": "case-based",
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar"
+    },
+    {
+      "id": "biology10-ch4-m15",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "biology10-4-t2",
+      "subTopicId": "biology10-4-t2-s1",
+      "topicCode": "4.2",
+      "layer": 2,
+      "q": "निम्नलिखित में से किस जीव में लिंग निर्धारण आनुवंशिक न होकर अंडों के ऊष्मायन तापमान पर निर्भर करता है?",
+      "question": "निम्नलिखित में से किस जीव में लिंग निर्धारण आनुवंशिक न होकर अंडों के ऊष्मायन तापमान पर निर्भर करता है?",
+      "questionEn": "In which organism is sex determination dependent on incubation temperature rather than genetics?",
+      "options": [
+        "मनुष्य",
+        "मटर",
+        "कुछ सरीसृप (जैसे कछुआ)",
+        "पक्षी"
+      ],
+      "optionsEn": [
+        "Humans",
+        "Pea plant",
+        "Some reptiles (e.g., turtles)",
+        "Birds"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "कछुए व मगरमच्छ जैसे सरीसृपों में भ्रूण विकास के दौरान तापमान यह तय करता है कि नर होगा या मादा।",
+      "explanation": "कछुए व मगरमच्छ जैसे सरीसृपों में भ्रूण विकास के दौरान तापमान यह तय करता है कि नर होगा या मादा।",
+      "explanationEn": "In reptiles such as turtles and crocodiles, environmental temperature during incubation determines sex.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch4-m16",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "biology10-4-t2",
+      "subTopicId": "biology10-4-t2-s7",
+      "topicCode": "4.2",
+      "layer": 2,
+      "q": "छोटी समष्टि में संयोगवश किसी जीन की आवृत्ति में अचानक परिवर्तन क्या कहलाता है?",
+      "question": "छोटी समष्टि में संयोगवश किसी जीन की आवृत्ति में अचानक परिवर्तन क्या कहलाता है?",
+      "questionEn": "Accidental change in gene frequency within a small population without natural selection is called:",
+      "options": [
+        "परागण",
+        "आनुवंशिक विचलन (Genetic drift)",
+        "पुनरुद्भवन",
+        "निषेचन"
+      ],
+      "optionsEn": [
+        "Pollination",
+        "Genetic drift",
+        "Regeneration",
+        "Fertilisation"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "आनुवंशिक विचलन छोटी आबादी में बिना अनुकूलन के ही विविधता व जाति उद्भवन उत्पन्न कर सकता है।",
+      "explanation": "आनुवंशिक विचलन छोटी आबादी में बिना अनुकूलन के ही विविधता व जाति उद्भवन उत्पन्न कर सकता है।",
+      "explanationEn": "Genetic drift creates variation and can drive speciation purely by chance in small populations.",
+      "questionType": "mcq",
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Expected 2027"
+    },
+    {
+      "id": "biology10-ch4-m17",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "biology10-4-t1",
+      "subTopicId": "biology10-4-t1-s1",
+      "topicCode": "4.1",
+      "layer": 2,
+      "q": "आनुवंशिकी की आधारभूत इकाई जो एक लक्षण को नियंत्रित करती है, कहलाती है:",
+      "question": "आनुवंशिकी की आधारभूत इकाई जो एक लक्षण को नियंत्रित करती है, कहलाती है:",
+      "questionEn": "The basic unit of heredity controlling a specific trait is called a:",
+      "options": [
+        "जीन (Gene)",
+        "एंजाइम",
+        "माइटोकॉन्ड्रिया",
+        "रंध्र"
+      ],
+      "optionsEn": [
+        "Gene",
+        "Enzyme",
+        "Mitochondrion",
+        "Stoma"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "DNA का वह खंड जो एक विशिष्ट प्रोटीन संश्लेषण की सूचना रखता है, जीन कहलाता है।",
+      "explanation": "DNA का वह खंड जो एक विशिष्ट प्रोटीन संश्लेषण की सूचना रखता है, जीन कहलाता है।",
+      "explanationEn": "A gene is a specific segment of DNA carrying instructions for synthesising a protein/trait.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch4-m18",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "biology10-4-t1",
+      "subTopicId": "biology10-4-t1-s2",
+      "topicCode": "4.1.2",
+      "layer": 2,
+      "q": "एक सामान्य मानव स्त्री (मादा) के युग्मक (अंडाणु) में लिंग गुणसूत्र कौन-सा होता है?",
+      "question": "एक सामान्य मानव स्त्री (मादा) के युग्मक (अंडाणु) में लिंग गुणसूत्र कौन-सा होता है?",
+      "questionEn": "Which sex chromosome is present in a normal human egg cell (ovum)?",
+      "options": [
+        "केवल Y",
+        "X या Y दोनों में से कोई",
+        "केवल X",
+        "XX दोनों"
+      ],
+      "optionsEn": [
+        "Only Y",
+        "Either X or Y",
+        "Only X",
+        "Both XX"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "अर्धसूत्री विभाजन के बाद प्रत्येक अंडाणु में केवल एक X गुणसूत्र उपस्थित होता है।",
+      "explanation": "अर्धसूत्री विभाजन के बाद प्रत्येक अंडाणु में केवल एक X गुणसूत्र उपस्थित होता है।",
+      "explanationEn": "Following meiosis, every human ovum contains exactly one X chromosome.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "biology10-ch4-sq1",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "मेंडल के प्रयोगों में प्रभावी तथा अप्रभावी लक्षण क्या होते हैं?",
+      "questionEn": "What are dominant and recessive traits in Mendel's experiments?",
+      "answerPoints": [
+        "जो लक्षण F₁ पीढ़ी में स्वयं को प्रकट करता है (जैसे लंबापन, T), वह प्रभावी लक्षण कहलाता है।",
+        "जो लक्षण प्रभावी की उपस्थिति में F₁ में छिपा रहता है और केवल शुद्ध अवस्था (tt) में F₂ में प्रकट होता है, अप्रभावी लक्षण कहलाता है।"
+      ],
+      "answerPointsEn": [
+        "A trait that expresses itself in the F₁ generation (e.g., tallness, T) is dominant.",
+        "A trait masked in F₁ and expressed only when homozygous (e.g., dwarfness, tt) in F₂ is recessive."
+      ],
+      "topicId": "biology10-4-t1",
+      "topicCode": "4.1",
+      "subTopicId": "biology10-4-t1-s4"
+    },
+    {
+      "id": "biology10-ch4-sq2",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "उपार्जित लक्षण और आनुवंशिक लक्षण में दो प्रमुख अंतर उदाहरण सहित लिखिए।",
+      "questionEn": "Write two differences between acquired and inherited traits with examples.",
+      "answerPoints": [
+        "उपार्जित लक्षण जीवनकाल में अर्जित होते हैं और जनन कोशिका के DNA को नहीं बदलते, अतः वंशागत नहीं होते (उदा. वजन घटना)।",
+        "आनुवंशिक लक्षण DNA में निहित होते हैं और पीढ़ी-दर-पीढ़ी संतति में जाते हैं (उदा. रक्त समूह, आँखों का रंग)।"
+      ],
+      "answerPointsEn": [
+        "Acquired traits develop during life without altering germ-cell DNA and are not inherited (e.g., weight loss).",
+        "Inherited traits reside in DNA and pass from parents to offspring (e.g., blood group, eye colour)."
+      ],
+      "topicId": "biology10-4-t2",
+      "topicCode": "4.2",
+      "subTopicId": "biology10-4-t2-s5"
+    },
+    {
+      "id": "biology10-ch4-sq3",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "समजात और समरूप अंगों में उदाहरण सहित अंतर स्पष्ट कीजिए।",
+      "questionEn": "Differentiate between homologous and analogous organs with examples.",
+      "answerPoints": [
+        "समजात अंगों की संरचना व उत्पत्ति समान परंतु कार्य भिन्न होते हैं (उदा. मनुष्य का हाथ और पक्षी/मेंढक के अग्रपाद)।",
+        "समरूप अंगों की संरचना भिन्न परंतु कार्य समान होते हैं (उदा. पक्षी व कीट के पंख — दोनों उड़ने का कार्य करते हैं)।"
+      ],
+      "answerPointsEn": [
+        "Homologous organs share basic structure/origin but perform different functions (e.g., human arm vs frog forelimb).",
+        "Analogous organs differ in structure/origin but perform the same function (e.g., bird wing vs insect wing)."
+      ]
+    },
+    {
+      "id": "biology10-ch4-sq4",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "जीवाश्म क्या हैं? इनकी आयु ज्ञात करने की दो विधियों के नाम लिखिए।",
+      "questionEn": "What are fossils? Name two methods used to determine their age.",
+      "answerPoints": [
+        "प्राचीन काल में पृथ्वी की चट्टानों में संरक्षित जीवों के अवशेष या छाप जीवाश्म कहलाते हैं।",
+        "आयु निर्धारण की विधियाँ: (1) सापेक्ष विधि (ऊपरी परतें अधिक नई) तथा (2) कार्बन डेटिंग (C-14 रेडियोधर्मी विधि)।"
+      ],
+      "answerPointsEn": [
+        "Fossils are preserved remains or impressions of ancient organisms trapped in sedimentary rocks.",
+        "Two dating methods: (1) Relative depth method (upper strata are younger) and (2) Radiocarbon (C-14) dating."
+      ]
+    },
+    {
+      "id": "biology10-ch4-sq5",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "मानव में लिंग निर्धारण में पिता की भूमिका क्यों निर्णायक होती है?",
+      "questionEn": "Why is the father's role decisive in determining the sex of a human child?",
+      "answerPoints": [
+        "स्त्री (XX) के सभी अंडाणुओं में केवल X गुणसूत्र होता है।",
+        "पुरुष (XY) में 50% शुक्राणु X तथा 50% Y होते हैं; X मिलने पर XX (पुत्री) और Y मिलने पर XY (पुत्र) उत्पन्न होता है।"
+      ],
+      "answerPointsEn": [
+        "All ova produced by the mother (XX) carry only an X chromosome.",
+        "The father (XY) produces equal X and Y sperms; X gives XX (girl) and Y gives XY (boy)."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "biology10-ch4-lq1",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "मेंडल के एकसंकर संकरण प्रयोग का वर्णन करते हुए पनेट वर्ग बनाइए तथा F₂ पीढ़ी के दृश्यरूप व जीनरूप अनुपात ज्ञात कीजिए।",
+      "questionEn": "Describe Mendel's monohybrid cross with a Punnett square and derive the F₂ phenotypic and genotypic ratios.",
+      "answerPoints": [
+        "जनक चुनाव (1 अंक): शुद्ध लंबे (TT) × शुद्ध बौने (tt) मटर के पौधे।",
+        "F₁ पीढ़ी (1 अंक): सभी संतति विषमयुग्मजी लंबे (Tt) प्राप्त हुए (प्रभाविता का नियम)।",
+        "F₂ स्वपरागण व पनेट वर्ग (2 अंक): Tt × Tt से चार संयोजन TT, Tt, Tt, tt बने।",
+        "अनुपात (1 अंक): दृश्यरूप अनुपात 3:1 (3 लंबे : 1 बौना) तथा जीनरूप अनुपात 1:2:1 (1 TT : 2 Tt : 1 tt)।"
+      ],
+      "answerPointsEn": [
+        "Parental cross (1 mark): Pure tall (TT) × pure dwarf (tt) pea plants.",
+        "F₁ generation (1 mark): All offspring are hybrid tall (Tt), showing dominance.",
+        "F₂ selfing & Punnett square (2 marks): Tt × Tt produces TT, Tt, Tt, tt.",
+        "Ratios (1 mark): Phenotypic ratio 3:1 (tall:dwarf); genotypic ratio 1:2:1 (TT:Tt:tt)."
+      ],
+      "topicId": "biology10-4-t1",
+      "topicCode": "4.1",
+      "subTopicId": "biology10-4-t1-s6"
+    },
+    {
+      "id": "biology10-ch4-lq2",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "मेंडल ने अपने प्रयोगों के लिए मटर का पौधा ही क्यों चुना? द्विसंकर संकरण से प्राप्त स्वतंत्र अपव्यूहन के नियम की व्याख्या कीजिए।",
+      "questionEn": "Why did Mendel choose the garden pea plant? Explain the Law of Independent Assortment using a dihybrid cross.",
+      "answerPoints": [
+        "मटर चुनने के 4 कारण (2 अंक): छोटा जीवनचक्र, स्पष्ट विपर्यासी लक्षण, स्व- व पर-परागण की सुविधा, अधिक बीज उत्पादन।",
+        "द्विसंकर संकरण (1.5 अंक): गोल-पीले (RRYY) × झुर्रीदार-हरे (rryy) → F₁ सभी गोल-पीले (RrYy)।",
+        "F₂ अनुपात व निष्कर्ष (1.5 अंक): स्वपरागण पर 9:3:3:1 अनुपात (नए संयोजन गोल-हरे व झुर्रीदार-पीले भी मिले), जो सिद्ध करता है कि लक्षण एक-दूसरे से स्वतंत्र रूप से वंशागत होते हैं।"
+      ],
+      "answerPointsEn": [
+        "4 reasons for pea (2 marks): Short life cycle, contrasting traits, easy self/cross-pollination, abundant seeds.",
+        "Dihybrid cross (1.5 marks): Round-yellow (RRYY) × wrinkled-green (rryy) → F₁ all round-yellow (RrYy).",
+        "F₂ outcome & law (1.5 marks): 9:3:3:1 ratio including new recombinant traits, proving independent assortment."
+      ],
+      "topicId": "biology10-4-t1",
+      "topicCode": "4.1",
+      "subTopicId": "biology10-4-t1-s7"
+    },
+    {
+      "id": "biology10-ch4-lq3",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "जैव विकास में जाति उद्भवन (Speciation) के प्रमुख कारकों का वर्णन कीजिए तथा जीवाश्म व समजात अंग किस प्रकार विकास को प्रमाणित करते हैं?",
+      "questionEn": "Describe the major factors driving speciation and explain how fossils and homologous organs provide evidence for evolution.",
+      "answerPoints": [
+        "जाति उद्भवन कारक (2 अंक): भौगोलिक पृथक्करण, प्राकृतिक वरण (डार्विन), आनुवंशिक विचलन (Genetic drift) तथा DNA परिवर्तन/उत्परिवर्तन।",
+        "समजात अंग प्रमाण (1.5 अंक): मनुष्य, मेंढक, छिपकली व पक्षी के अग्रपाद की समान अस्थि संरचना साझा पूर्वज की पुष्टि करती है।",
+        "जीवाश्म प्रमाण (1.5 अंक): विभिन्न चट्टानी परतों से सरल से जटिल जीवों का क्रमबद्ध इतिहास तथा आर्किओप्टेरिक्स जैसी योजक कड़ियाँ विकास सिद्ध करती हैं।"
+      ],
+      "answerPointsEn": [
+        "Speciation factors (2 marks): Geographical isolation, natural selection, genetic drift, and DNA mutations.",
+        "Homologous organs (1.5 marks): Common bone architecture in human, frog, lizard, and bird forelimbs points to common ancestry.",
+        "Fossils (1.5 marks): Stratified rock records show progression from simpler to complex forms, plus connecting links like Archaeopteryx."
+      ],
+      "topicId": "biology10-4-t2",
+      "topicCode": "4.2",
+      "subTopicId": "biology10-4-t2-s2"
+    }
+  ],
+  "fullNotesHtml": "<article class=\"enriched-notes\" data-chapter=\"bio10-ch04\" data-lang=\"hi\">\n<section class=\"expected-2027-box\" style=\"padding:1rem 1.2rem;border-left:4px solid #10b981;background:rgba(16,185,129,0.08);border-radius:8px;margin-bottom:1.25rem;\">\n  <h2 style=\"margin-top:0;\">अध्याय 4: आनुवंशिकता एवं विकास — Expected 2027 बोर्ड वेटेज</h2>\n  <p><strong>कुल संभावित अंक:</strong> 5–6 अंक</p>\n  <ul>\n    <li><strong>वस्तुनिष्ठ (1 अंक):</strong> 2–3 प्रश्न (मेंडल अनुपात 3:1 / 1:2:1 / 9:3:3:1, लिंग निर्धारण XX/XY, समजात बनाम समरूप अंग, जीवाश्म आयु)</li>\n    <li><strong>लघु उत्तरीय (2 अंक):</strong> 1 प्रश्न (उपार्जित बनाम आनुवंशिक लक्षण, समजात व समरूप अंगों में अंतर, मटर चुनने के कारण)</li>\n    <li><strong>दीर्घ उत्तरीय (5 अंक):</strong> संभावित प्रश्न (मेंडल का एकसंकर/द्विसंकर संकरण अथवा मानव में लिंग निर्धारण एवं जैव विकास के प्रमाण)</li>\n  </ul>\n</section>\n\n<section>\n  <h2>4.1 आनुवंशिकता एवं मेंडल के प्रयोग</h2>\n  <p>माता-पिता के लक्षणों का संतति में स्थानांतरण <strong>आनुवंशिकता (Heredity)</strong> कहलाता है। आनुवंशिकी के जनक <strong>ग्रेगर जॉन मेंडल</strong> ने बगीचे के मटर (<em>Pisum sativum</em>) पर प्रयोग किए क्योंकि मटर में (1) जीवनचक्र छोटा था, (2) स्पष्ट विपर्यासी लक्षण (लंबा/बौना, गोल/झुर्रीदार, पीला/हरा) उपलब्ध थे, (3) प्राकृतिक स्व-परागण व कृत्रिम पर-परागण दोनों आसान थे, और (4) एक ही पीढ़ी में अनेक बीज प्राप्त होते थे।</p>\n  <figure class=\"bio-diagram\" style=\"margin:1.25rem 0;padding:1rem;border:1px solid rgba(148,163,184,0.35);border-radius:12px;background:rgba(148,163,184,0.06);\">\n<svg viewBox=\"0 0 680 300\" width=\"100%\" role=\"img\" aria-labelledby=\"svg-c10b4-title-hi svg-c10b4-desc-hi\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:680px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <title id=\"svg-c10b4-title-hi\">मेंडल का एकसंकर संकरण पनेट वर्ग (Tt × Tt)</title>\n  <desc id=\"svg-c10b4-desc-hi\">F1 संकर लंबे पौधों (Tt × Tt) के स्वपरागण से प्राप्त F2 संतति का 3:1 दृश्यरूप और 1:2:1 जीनरूप अनुपात।</desc>\n  <!-- Title -->\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">F₁ संकर (Tt) × (Tt) → F₂ संतति का पनेट वर्ग (Punnett Square)</text>\n  <!-- Column headers -->\n  <rect x=\"200\" y=\"48\" width=\"120\" height=\"44\" rx=\"8\" fill=\"rgba(56,189,248,0.18)\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/>\n  <text x=\"260\" y=\"76\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">T</text>\n  <rect x=\"330\" y=\"48\" width=\"120\" height=\"44\" rx=\"8\" fill=\"rgba(245,158,11,0.18)\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"390\" y=\"76\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">t</text>\n  <!-- Row headers -->\n  <rect x=\"130\" y=\"102\" width=\"60\" height=\"72\" rx=\"8\" fill=\"rgba(56,189,248,0.18)\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/>\n  <text x=\"160\" y=\"145\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">T</text>\n  <rect x=\"130\" y=\"184\" width=\"60\" height=\"72\" rx=\"8\" fill=\"rgba(245,158,11,0.18)\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"160\" y=\"227\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">t</text>\n  <!-- Cells -->\n  <rect x=\"200\" y=\"102\" width=\"120\" height=\"72\" rx=\"10\" fill=\"rgba(16,185,129,0.20)\" stroke=\"#10b981\" stroke-width=\"2\"/>\n  <text x=\"260\" y=\"135\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">TT</text>\n  <text x=\"260\" y=\"158\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.85\">शुद्ध लंबा (Tall)</text>\n  <rect x=\"330\" y=\"102\" width=\"120\" height=\"72\" rx=\"10\" fill=\"rgba(16,185,129,0.12)\" stroke=\"#10b981\" stroke-width=\"2\"/>\n  <text x=\"390\" y=\"135\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">Tt</text>\n  <text x=\"390\" y=\"158\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.85\">संकर लंबा (Tall)</text>\n  <rect x=\"200\" y=\"184\" width=\"120\" height=\"72\" rx=\"10\" fill=\"rgba(16,185,129,0.12)\" stroke=\"#10b981\" stroke-width=\"2\"/>\n  <text x=\"260\" y=\"217\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">Tt</text>\n  <text x=\"260\" y=\"240\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.85\">संकर लंबा (Tall)</text>\n  <rect x=\"330\" y=\"184\" width=\"120\" height=\"72\" rx=\"10\" fill=\"rgba(248,113,113,0.18)\" stroke=\"#f87171\" stroke-width=\"2\"/>\n  <text x=\"390\" y=\"217\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">tt</text>\n  <text x=\"390\" y=\"240\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.85\">शुद्ध बौना (Dwarf)</text>\n  <!-- Ratios side panel -->\n  <rect x=\"478\" y=\"102\" width=\"184\" height=\"154\" rx=\"12\" fill=\"rgba(167,139,250,0.12)\" stroke=\"#8b5cf6\" stroke-width=\"1.5\"/>\n  <text x=\"570\" y=\"130\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">F₂ पीढ़ी के अनुपात</text>\n  <text x=\"570\" y=\"158\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">दृश्यरूप (Phenotypic)</text>\n  <text x=\"570\" y=\"177\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">3 : 1 (लंबा : बौना)</text>\n  <line x1=\"496\" y1=\"192\" x2=\"644\" y2=\"192\" stroke=\"#8b5cf6\" stroke-width=\"1\" opacity=\"0.4\"/>\n  <text x=\"570\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#7c3aed\">जीनरूप (Genotypic)</text>\n  <text x=\"570\" y=\"233\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">1 : 2 : 1</text>\n  <text x=\"570\" y=\"248\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.8\">(TT : Tt : tt)</text>\n  <!-- Legend -->\n  <text x=\"290\" y=\"282\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.8\">युग्मक (Gametes): ऊपर नर, बाईं ओर मादा</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:0.88rem;margin-top:0.5rem;opacity:0.85;\"><strong>आरेख 4.1:</strong> मेंडल का एकसंकर संकरण (Monohybrid Cross) — F₂ पीढ़ी में दृश्यरूप 3:1 एवं जीनरूप 1:2:1 अनुपात।</figcaption>\n</figure>\n  <table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\">\n    <thead>\n      <tr style=\"background:rgba(148,163,184,0.18);\">\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">संकरण प्रकार</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">जनक (P)</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">F₁ पीढ़ी</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">F₂ दृश्यरूप अनुपात</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">F₂ जीनरूप अनुपात</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>एकसंकर (Monohybrid)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">TT × tt</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">सभी लंबे (Tt)</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>3 : 1</strong> (लंबा : बौना)</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>1 : 2 : 1</strong> (TT : Tt : tt)</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>द्विसंकर (Dihybrid)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">RRYY × rryy</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">गोल पीले (RrYy)</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>9 : 3 : 3 : 1</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">1:2:2:4:1:2:1:2:1</td></tr>\n    </tbody>\n  </table>\n  <p><strong>मेंडल के प्रमुख नियम:</strong> (1) <strong>प्रभाविता का नियम</strong> (F₁ में प्रभावी लक्षण प्रकट होता है, अप्रभावी छिपा रहता है), (2) <strong>पृथक्करण का नियम</strong> (युग्मक निर्माण के समय जीन युग्म अलग हो जाते हैं), (3) <strong>स्वतंत्र अपव्यूहन का नियम</strong> (द्विसंकर संकरण में दो जोड़े लक्षण एक-दूसरे से स्वतंत्र रूप से वंशागत होते हैं)।</p>\n</section>\n\n<section>\n  <h2>4.2 मानव में लिंग निर्धारण (Sex Determination)</h2>\n  <p>मनुष्य में कुल <strong>23 जोड़ी (46)</strong> गुणसूत्र होते हैं—इनमें <strong>22 जोड़ी अलिंग गुणसूत्र (Autosomes)</strong> और <strong>1 जोड़ी लिंग गुणसूत्र</strong> होते हैं।</p>\n  <div class=\"equation-box\" style=\"padding:0.85rem 1rem;border:1px solid rgba(16,185,129,0.4);background:rgba(16,185,129,0.08);border-radius:8px;margin:0.8rem 0;font-family:ui-monospace,monospace;\">\n    स्त्री (XX) × पुरुष (XY) → युग्मक: (X, X) × (X, Y)<br/>\n    संतति संभावना: <strong>XX (पुत्री, 50%)</strong> &nbsp;|&nbsp; <strong>XY (पुत्र, 50%)</strong><br/>\n    <em>अतः शिशु का लिंग पूरी तरह पिता से प्राप्त गुणसूत्र (X या Y) पर निर्भर करता है!</em>\n  </div>\n  <p>कुछ सरीसृपों (जैसे कछुआ, मगरमच्छ) में लिंग निर्धारण अंडों के <strong>ऊष्मायन तापमान</strong> पर निर्भर करता है, तथा घोंघे (Snail) अपना लिंग बदल सकते हैं।</p>\n</section>\n\n<section>\n  <h2>4.3 उपार्जित बनाम आनुवंशिक लक्षण एवं जैव विकास</h2>\n  <table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\">\n    <thead>\n      <tr style=\"background:rgba(148,163,184,0.18);\">\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">लक्षण</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">उपार्जित लक्षण (Acquired Traits)</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">आनुवंशिक लक्षण (Inherited Traits)</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>DNA परिवर्तन</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">जनन कोशिका के DNA में कोई बदलाव नहीं</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">जनन कोशिका के DNA में स्थित</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>वंशागति</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">अगली पीढ़ी में नहीं जाते</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">पीढ़ी-दर-पीढ़ी वंशागत होते हैं</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>उदाहरण</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">कम भोजन से वजन घटना, चूहों की पूँछ काटना</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">आँखों का रंग, रक्त समूह, लंबाई</td></tr>\n    </tbody>\n  </table>\n  <p><strong>जाति उद्भवन (Speciation):</strong> भौगोलिक पृथक्करण, <strong>प्राकृतिक वरण (Natural Selection — डार्विन)</strong> और <strong>आनुवंशिक विचलन (Genetic Drift)</strong> के कारण एक पूर्वज समष्टि से नई प्रजाति का निर्माण।</p>\n  <table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\">\n    <thead>\n      <tr style=\"background:rgba(148,163,184,0.18);\">\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">अंग का प्रकार</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">संरचना एवं उत्पत्ति</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">कार्य</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">प्रमुख उदाहरण</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>समजात अंग (Homologous)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">समान आधारभूत संरचना व उत्पत्ति</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">भिन्न-भिन्न कार्य</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">मनुष्य का हाथ, मेंढक, पक्षी व छिपकली के अग्रपाद</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>समरूप अंग (Analogous)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">भिन्न आधारभूत संरचना व उत्पत्ति</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">समान कार्य (उड़ना)</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">पक्षी का पंख, चमगादड़ का पंख व कीट का पंख</td></tr>\n    </tbody>\n  </table>\n  <p><strong>जीवाश्म (Fossils):</strong> प्राचीन जीवों के संरक्षित अवशेष। इनकी आयु दो विधियों से ज्ञात की जाती है: (1) <strong>सापेक्ष विधि</strong> (पृथ्वी की ऊपरी परतों के जीवाश्म अधिक नए होते हैं) और (2) <strong>कार्बन डेटिंग (C-14 विधि)</strong>। <em>आर्किओप्टेरिक्स</em> सरीसृपों व पक्षियों के बीच की योजक कड़ी है।</p>\n</section>\n\n<section class=\"exam-traps\" style=\"padding:1rem 1.2rem;border-left:4px solid #f59e0b;background:rgba(245,158,11,0.08);border-radius:8px;margin-top:1.25rem;\">\n  <h2 style=\"margin-top:0;\">आम बोर्ड परीक्षा जाल (Common Exam Traps)</h2>\n  <ul>\n    <li><strong>जाल 1 (3:1 बनाम 1:2:1):</strong> ❌ \"एकसंकर F₂ का जीनरूप अनुपात 3:1 है।\" → ✅ दृश्यरूप (Phenotypic) अनुपात <strong>3:1</strong> और जीनरूप (Genotypic) अनुपात <strong>1:2:1</strong> होता है।</li>\n    <li><strong>जाल 2 (चमगादड़ बनाम कीट का पंख):</strong> ❌ \"पक्षी और कीट के पंख समजात अंग हैं।\" → ✅ दोनों का कार्य (उड़ना) समान है परंतु संरचना भिन्न है, अतः वे <strong>समरूप (Analogous)</strong> अंग हैं।</li>\n    <li><strong>जाल 3 (लिंग निर्धारण):</strong> ❌ \"शिशु का लिंग माता निर्धारित करती है।\" → ✅ माता केवल X देती है; पिता X या Y देकर लिंग निर्धारण करता है।</li>\n    <li><strong>जाल 4 (जैव विकास = प्रगति):</strong> ❌ \"विकास का अर्थ हमेशा बेहतर/श्रेष्ठ जीव बनना है।\" → ✅ विकास केवल विविधता से जटिल शारीरिक संरचनाओं का निर्माण है; जीवाणु आज भी विषम वातावरण में अत्यंत सफल हैं।</li>\n  </ul>\n</section>\n\n<section class=\"expected-checklist\" style=\"margin-top:1.1rem;padding:0.95rem 1.15rem;border-left:4px solid #6366f1;background:rgba(99,102,241,0.07);border-radius:8px;\"><h2 style=\"margin-top:0;\">Expected 2027 अंतिम चेकलिस्ट — अध्याय 4: आनुवंशिकता एवं विकास</h2><ul><li><strong>2 अंक अभ्यास:</strong> मेंडल के प्रयोगों में प्रभावी तथा अप्रभावी लक्षण क्या होते हैं?</li>\n<li><strong>2 अंक अभ्यास:</strong> उपार्जित लक्षण और आनुवंशिक लक्षण में दो प्रमुख अंतर उदाहरण सहित लिखिए।</li>\n<li><strong>2 अंक अभ्यास:</strong> समजात और समरूप अंगों में उदाहरण सहित अंतर स्पष्ट कीजिए।</li>\n<li><strong>2 अंक अभ्यास:</strong> जीवाश्म क्या हैं? इनकी आयु ज्ञात करने की दो विधियों के नाम लिखिए।</li>\n<li><strong>5 अंक अभ्यास:</strong> मेंडल के एकसंकर संकरण प्रयोग का वर्णन करते हुए पनेट वर्ग बनाइए तथा F₂ पीढ़ी के दृश्यरूप व जीनरूप अनुपात ज्ञात कीजिए।</li>\n<li><strong>5 अंक अभ्यास:</strong> मेंडल ने अपने प्रयोगों के लिए मटर का पौधा ही क्यों चुना? द्विसंकर संकरण से प्राप्त स्वतंत्र अपव्यूहन के नियम की व्याख्या कीजिए।</li></ul></section>\n</article>",
+  "fullNotesHtmlEn": "<article class=\"enriched-notes\" data-chapter=\"bio10-ch04\" data-lang=\"en\">\n<section class=\"expected-2027-box\" style=\"padding:1rem 1.2rem;border-left:4px solid #10b981;background:rgba(16,185,129,0.08);border-radius:8px;margin-bottom:1.25rem;\">\n  <h2 style=\"margin-top:0;\">Chapter 4: Heredity and Evolution — Expected 2027 Board Weightage</h2>\n  <p><strong>Total Expected Marks:</strong> 5–6 marks</p>\n  <ul>\n    <li><strong>Objective (1 mark):</strong> 2–3 MCQs (Mendelian ratios 3:1 / 1:2:1 / 9:3:3:1, XX/XY sex determination, homologous vs analogous organs, fossil dating)</li>\n    <li><strong>Short Answer (2 marks):</strong> 1 question (acquired vs inherited traits, homologous vs analogous organs, why Mendel chose peas)</li>\n    <li><strong>Long Answer (5 marks):</strong> High-yield prompt (Mendel's monohybrid/dihybrid cross OR human sex determination &amp; evidences of evolution)</li>\n  </ul>\n</section>\n\n<section>\n  <h2>4.1 Heredity &amp; Mendel's Experiments</h2>\n  <p>Transmission of traits from parents to offspring is <strong>heredity</strong>. <strong>Gregor Johann Mendel</strong> (Father of Genetics) worked on garden peas (<em>Pisum sativum</em>) because they have (1) a short life cycle, (2) sharply contrasting traits (tall/dwarf, round/wrinkled, yellow/green), (3) easy self- and cross-pollination, and (4) large numbers of seeds per generation.</p>\n  <figure class=\"bio-diagram\" style=\"margin:1.25rem 0;padding:1rem;border:1px solid rgba(148,163,184,0.35);border-radius:12px;background:rgba(148,163,184,0.06);\">\n<svg viewBox=\"0 0 680 300\" width=\"100%\" role=\"img\" aria-labelledby=\"svg-c10b4-title-en svg-c10b4-desc-en\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:680px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <title id=\"svg-c10b4-title-en\">Mendel's Monohybrid Punnett Square (Tt × Tt)</title>\n  <desc id=\"svg-c10b4-desc-en\">F2 offspring from self-pollination of F1 hybrid tall pea plants showing 3:1 phenotypic and 1:2:1 genotypic ratios.</desc>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">Punnett Square: F₁ Hybrid (Tt) × (Tt) → F₂ Generation</text>\n  <rect x=\"200\" y=\"48\" width=\"120\" height=\"44\" rx=\"8\" fill=\"rgba(56,189,248,0.18)\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/>\n  <text x=\"260\" y=\"76\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">T</text>\n  <rect x=\"330\" y=\"48\" width=\"120\" height=\"44\" rx=\"8\" fill=\"rgba(245,158,11,0.18)\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"390\" y=\"76\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">t</text>\n  <rect x=\"130\" y=\"102\" width=\"60\" height=\"72\" rx=\"8\" fill=\"rgba(56,189,248,0.18)\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/>\n  <text x=\"160\" y=\"145\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">T</text>\n  <rect x=\"130\" y=\"184\" width=\"60\" height=\"72\" rx=\"8\" fill=\"rgba(245,158,11,0.18)\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"160\" y=\"227\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">t</text>\n  <rect x=\"200\" y=\"102\" width=\"120\" height=\"72\" rx=\"10\" fill=\"rgba(16,185,129,0.20)\" stroke=\"#10b981\" stroke-width=\"2\"/>\n  <text x=\"260\" y=\"135\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">TT</text>\n  <text x=\"260\" y=\"158\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.85\">Pure Tall</text>\n  <rect x=\"330\" y=\"102\" width=\"120\" height=\"72\" rx=\"10\" fill=\"rgba(16,185,129,0.12)\" stroke=\"#10b981\" stroke-width=\"2\"/>\n  <text x=\"390\" y=\"135\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">Tt</text>\n  <text x=\"390\" y=\"158\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.85\">Hybrid Tall</text>\n  <rect x=\"200\" y=\"184\" width=\"120\" height=\"72\" rx=\"10\" fill=\"rgba(16,185,129,0.12)\" stroke=\"#10b981\" stroke-width=\"2\"/>\n  <text x=\"260\" y=\"217\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">Tt</text>\n  <text x=\"260\" y=\"240\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.85\">Hybrid Tall</text>\n  <rect x=\"330\" y=\"184\" width=\"120\" height=\"72\" rx=\"10\" fill=\"rgba(248,113,113,0.18)\" stroke=\"#f87171\" stroke-width=\"2\"/>\n  <text x=\"390\" y=\"217\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">tt</text>\n  <text x=\"390\" y=\"240\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.85\">Pure Dwarf</text>\n  <rect x=\"478\" y=\"102\" width=\"184\" height=\"154\" rx=\"12\" fill=\"rgba(167,139,250,0.12)\" stroke=\"#8b5cf6\" stroke-width=\"1.5\"/>\n  <text x=\"570\" y=\"130\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">F₂ Ratios</text>\n  <text x=\"570\" y=\"158\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">Phenotypic Ratio</text>\n  <text x=\"570\" y=\"177\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">3 : 1 (Tall : Dwarf)</text>\n  <line x1=\"496\" y1=\"192\" x2=\"644\" y2=\"192\" stroke=\"#8b5cf6\" stroke-width=\"1\" opacity=\"0.4\"/>\n  <text x=\"570\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#7c3aed\">Genotypic Ratio</text>\n  <text x=\"570\" y=\"233\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">1 : 2 : 1</text>\n  <text x=\"570\" y=\"248\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.8\">(TT : Tt : tt)</text>\n  <text x=\"290\" y=\"282\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.8\">Gametes: Male on top, Female on left</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:0.88rem;margin-top:0.5rem;opacity:0.85;\"><strong>Fig. 4.1:</strong> Mendel's Monohybrid Cross — F₂ shows 3:1 phenotypic and 1:2:1 genotypic ratios.</figcaption>\n</figure>\n  <table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\">\n    <thead>\n      <tr style=\"background:rgba(148,163,184,0.18);\">\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Cross Type</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Parents (P)</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">F₁ Generation</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">F₂ Phenotypic Ratio</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">F₂ Genotypic Ratio</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Monohybrid</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">TT × tt</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">All Tall (Tt)</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>3 : 1</strong> (Tall : Dwarf)</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>1 : 2 : 1</strong> (TT : Tt : tt)</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Dihybrid</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">RRYY × rryy</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Round Yellow (RrYy)</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>9 : 3 : 3 : 1</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">1:2:2:4:1:2:1:2:1</td></tr>\n    </tbody>\n  </table>\n  <p><strong>Mendel's Laws:</strong> (1) <strong>Law of Dominance</strong> (dominant trait masks recessive in F₁), (2) <strong>Law of Segregation</strong> (alleles separate during gamete formation), (3) <strong>Law of Independent Assortment</strong> (two traits assort independently in a dihybrid cross).</p>\n</section>\n\n<section>\n  <h2>4.2 Sex Determination in Humans</h2>\n  <p>Humans have <strong>23 pairs (46)</strong> of chromosomes: <strong>22 pairs of autosomes</strong> and <strong>1 pair of sex chromosomes</strong>.</p>\n  <div class=\"equation-box\" style=\"padding:0.85rem 1rem;border:1px solid rgba(16,185,129,0.4);background:rgba(16,185,129,0.08);border-radius:8px;margin:0.8rem 0;font-family:ui-monospace,monospace;\">\n    Female (XX) × Male (XY) → Gametes: (X, X) × (X, Y)<br/>\n    Offspring probability: <strong>XX (Girl, 50%)</strong> &nbsp;|&nbsp; <strong>XY (Boy, 50%)</strong><br/>\n    <em>Thus the father's sperm (X or Y) determines the sex of the child!</em>\n  </div>\n  <p>In some reptiles (like turtles and crocodiles), <strong>incubation temperature</strong> determines sex; snails can even change sex during their lifetime.</p>\n</section>\n\n<section>\n  <h2>4.3 Acquired vs Inherited Traits &amp; Evolution</h2>\n  <table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\">\n    <thead>\n      <tr style=\"background:rgba(148,163,184,0.18);\">\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Feature</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Acquired Traits</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Inherited Traits</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>DNA Change</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">No change in germ-cell DNA</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Encoded in germ-cell DNA</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Transmission</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Not passed to offspring</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Passed to next generation</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Examples</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Weight loss from starvation, cut mouse tail</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Eye colour, blood group, height</td></tr>\n    </tbody>\n  </table>\n  <p><strong>Speciation:</strong> Formation of new species from an ancestral population via geographical isolation, <strong>Natural Selection (Darwin)</strong>, and <strong>Genetic Drift</strong>.</p>\n  <table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\">\n    <thead>\n      <tr style=\"background:rgba(148,163,184,0.18);\">\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Organ Type</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Basic Structure &amp; Origin</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Function</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Classic Examples</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Homologous Organs</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Same basic structure &amp; origin</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Different functions</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Forelimbs of human, frog, lizard &amp; bird</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Analogous Organs</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Different structure &amp; origin</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Same function (flight)</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Wings of bird, bat &amp; insect</td></tr>\n    </tbody>\n  </table>\n  <p><strong>Fossils:</strong> Preserved remains of ancient organisms. Age is estimated by (1) <strong>Relative method</strong> (upper rock layers contain more recent fossils) and (2) <strong>Radiocarbon (C-14) dating</strong>. <em>Archaeopteryx</em> is a connecting link between reptiles and birds.</p>\n</section>\n\n<section class=\"exam-traps\" style=\"padding:1rem 1.2rem;border-left:4px solid #f59e0b;background:rgba(245,158,11,0.08);border-radius:8px;margin-top:1.25rem;\">\n  <h2 style=\"margin-top:0;\">Common Board Exam Traps</h2>\n  <ul>\n    <li><strong>Trap 1 (3:1 vs 1:2:1):</strong> ❌ \"Monohybrid F₂ genotypic ratio is 3:1.\" → ✅ Phenotypic ratio is <strong>3:1</strong>; genotypic ratio is <strong>1:2:1</strong>.</li>\n    <li><strong>Trap 2 (Bird vs insect wing):</strong> ❌ \"Wings of birds and insects are homologous.\" → ✅ They share function (flight) but differ in structure → <strong>analogous organs</strong>.</li>\n    <li><strong>Trap 3 (Sex determination):</strong> ❌ \"Mother determines the baby's sex.\" → ✅ Mother always gives X; father contributes either X or Y.</li>\n    <li><strong>Trap 4 (Evolution = progress):</strong> ❌ \"Evolution means generating strictly 'better' organisms.\" → ✅ Evolution generates diversity and complexity; simple bacteria still thrive in extreme habitats.</li>\n  </ul>\n</section>\n\n<section class=\"expected-checklist\" style=\"margin-top:1.1rem;padding:0.95rem 1.15rem;border-left:4px solid #6366f1;background:rgba(99,102,241,0.07);border-radius:8px;\"><h2 style=\"margin-top:0;\">Expected 2027 Final Checklist — Chapter 4: Heredity and Evolution</h2><ul><li><strong>2-Mark Practice:</strong> What are dominant and recessive traits in Mendel's experiments?</li>\n<li><strong>2-Mark Practice:</strong> Write two differences between acquired and inherited traits with examples.</li>\n<li><strong>2-Mark Practice:</strong> Differentiate between homologous and analogous organs with examples.</li>\n<li><strong>2-Mark Practice:</strong> What are fossils? Name two methods used to determine their age.</li>\n<li><strong>5-Mark Practice:</strong> Describe Mendel's monohybrid cross with a Punnett square and derive the F₂ phenotypic and genotypic ratios.</li>\n<li><strong>5-Mark Practice:</strong> Why did Mendel choose the garden pea plant? Explain the Law of Independent Assortment using a dihybrid cross.</li></ul></section>\n</article>",
+  "unitLabelEn": "Unit II · Reproduction, Heredity and Evolution",
+  "ncertTopics": [
+    {
+      "id": "biology10-4-t1",
+      "code": "4.1",
+      "titleHi": "आनुवंशिकता एवं विकास — मुख्य अवधारणाएँ",
+      "titleEn": "Heredity and Evolution — Key Concepts",
+      "subTopics": [
+        {
+          "id": "biology10-4-t1-s1",
+          "code": "4.1.1",
+          "titleHi": "आनुवंशिकता",
+          "titleEn": "Heredity"
+        },
+        {
+          "id": "biology10-4-t1-s2",
+          "code": "4.1.2",
+          "titleHi": "भिन्नता",
+          "titleEn": "Variation"
+        },
+        {
+          "id": "biology10-4-t1-s3",
+          "code": "4.1.3",
+          "titleHi": "जीन",
+          "titleEn": "Gene"
+        },
+        {
+          "id": "biology10-4-t1-s4",
+          "code": "4.1.4",
+          "titleHi": "प्रभावी लक्षण",
+          "titleEn": "Dominant Trait"
+        },
+        {
+          "id": "biology10-4-t1-s5",
+          "code": "4.1.5",
+          "titleHi": "अप्रभावी लक्षण",
+          "titleEn": "Recessive Trait"
+        },
+        {
+          "id": "biology10-4-t1-s6",
+          "code": "4.1.6",
+          "titleHi": "एकसंकर संकरण",
+          "titleEn": "Monohybrid Cross"
+        },
+        {
+          "id": "biology10-4-t1-s7",
+          "code": "4.1.7",
+          "titleHi": "द्विसंकर संकरण",
+          "titleEn": "Dihybrid Cross"
+        },
+        {
+          "id": "biology10-4-t1-s8",
+          "code": "4.1.8",
+          "titleHi": "गुणसूत्र",
+          "titleEn": "Chromosome"
+        }
+      ]
+    },
+    {
+      "id": "biology10-4-t2",
+      "code": "4.2",
+      "titleHi": "आनुवंशिकता एवं विकास — प्रमुख तथ्य",
+      "titleEn": "Heredity and Evolution — Important Facts",
+      "subTopics": [
+        {
+          "id": "biology10-4-t2-s1",
+          "code": "4.2.1",
+          "titleHi": "लिंग निर्धारण",
+          "titleEn": "Sex Determination"
+        },
+        {
+          "id": "biology10-4-t2-s2",
+          "code": "4.2.2",
+          "titleHi": "जीवाश्म",
+          "titleEn": "Fossil"
+        },
+        {
+          "id": "biology10-4-t2-s3",
+          "code": "4.2.3",
+          "titleHi": "विकासवाद",
+          "titleEn": "Evolution"
+        },
+        {
+          "id": "biology10-4-t2-s4",
+          "code": "4.2.4",
+          "titleHi": "प्रजाति निर्माण",
+          "titleEn": "Speciation"
+        },
+        {
+          "id": "biology10-4-t2-s5",
+          "code": "4.2.5",
+          "titleHi": "उपार्जित लक्षण",
+          "titleEn": "Acquired Traits"
+        },
+        {
+          "id": "biology10-4-t2-s6",
+          "code": "4.2.6",
+          "titleHi": "वंशागत लक्षण",
+          "titleEn": "Inherited Traits"
+        },
+        {
+          "id": "biology10-4-t2-s7",
+          "code": "4.2.7",
+          "titleHi": "प्राकृतिक चयन",
+          "titleEn": "Natural Selection"
+        }
+      ]
+    }
+  ],
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "biology10-ch4-e27-m1",
+        "chapterId": 4,
+        "chapterTitle": "अध्याय 4",
+        "chapterTitleEn": "Chapter 4",
+        "topicId": "biology10-4-t1",
+        "subTopicId": "biology10-4-t1-s1",
+        "topicCode": "4.1",
+        "layer": 2,
+        "q": "आनुवंशिकी की आधारभूत इकाई जो एक लक्षण को नियंत्रित करती है, कहलाती है:",
+        "question": "आनुवंशिकी की आधारभूत इकाई जो एक लक्षण को नियंत्रित करती है, कहलाती है:",
+        "questionEn": "The basic unit of heredity controlling a specific trait is called a:",
+        "options": [
+          "जीन (Gene)",
+          "एंजाइम",
+          "माइटोकॉन्ड्रिया",
+          "रंध्र"
+        ],
+        "optionsEn": [
+          "Gene",
+          "Enzyme",
+          "Mitochondrion",
+          "Stoma"
+        ],
+        "ans": 0,
+        "correctIndex": 0,
+        "exp": "DNA का वह खंड जो एक विशिष्ट प्रोटीन संश्लेषण की सूचना रखता है, जीन कहलाता है।",
+        "explanation": "DNA का वह खंड जो एक विशिष्ट प्रोटीन संश्लेषण की सूचना रखता है, जीन कहलाता है।",
+        "explanationEn": "A gene is a specific segment of DNA carrying instructions for synthesising a protein/trait.",
+        "questionType": "mcq",
+        "difficulty": "easy",
+        "source": "ncert",
+        "year": "Expected 2027"
+      },
+      {
+        "id": "biology10-ch4-e27-m2",
+        "chapterId": 4,
+        "chapterTitle": "अध्याय 4",
+        "chapterTitleEn": "Chapter 4",
+        "topicId": "biology10-4-t1",
+        "subTopicId": "biology10-4-t1-s2",
+        "topicCode": "4.1.2",
+        "layer": 2,
+        "q": "एक सामान्य मानव स्त्री (मादा) के युग्मक (अंडाणु) में लिंग गुणसूत्र कौन-सा होता है?",
+        "question": "एक सामान्य मानव स्त्री (मादा) के युग्मक (अंडाणु) में लिंग गुणसूत्र कौन-सा होता है?",
+        "questionEn": "Which sex chromosome is present in a normal human egg cell (ovum)?",
+        "options": [
+          "केवल Y",
+          "X या Y दोनों में से कोई",
+          "केवल X",
+          "XX दोनों"
+        ],
+        "optionsEn": [
+          "Only Y",
+          "Either X or Y",
+          "Only X",
+          "Both XX"
+        ],
+        "ans": 2,
+        "correctIndex": 2,
+        "exp": "अर्धसूत्री विभाजन के बाद प्रत्येक अंडाणु में केवल एक X गुणसूत्र उपस्थित होता है।",
+        "explanation": "अर्धसूत्री विभाजन के बाद प्रत्येक अंडाणु में केवल एक X गुणसूत्र उपस्थित होता है।",
+        "explanationEn": "Following meiosis, every human ovum contains exactly one X chromosome.",
+        "questionType": "mcq",
+        "difficulty": "medium",
+        "source": "practice",
+        "year": "Expected 2027"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "biology10-ch4-e27-s1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "question": "मानव में लिंग निर्धारण में पिता की भूमिका क्यों निर्णायक होती है?",
+        "questionEn": "Why is the father's role decisive in determining the sex of a human child?",
+        "answerPoints": [
+          "स्त्री (XX) के सभी अंडाणुओं में केवल X गुणसूत्र होता है।",
+          "पुरुष (XY) में 50% शुक्राणु X तथा 50% Y होते हैं; X मिलने पर XX (पुत्री) और Y मिलने पर XY (पुत्र) उत्पन्न होता है।"
+        ],
+        "answerPointsEn": [
+          "All ova produced by the mother (XX) carry only an X chromosome.",
+          "The father (XY) produces equal X and Y sperms; X gives XX (girl) and Y gives XY (boy)."
+        ]
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "biology10-ch4-e27-l1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "question": "मेंडल के एकसंकर संकरण प्रयोग का वर्णन करते हुए पनेट वर्ग बनाइए तथा F₂ पीढ़ी के दृश्यरूप व जीनरूप अनुपात ज्ञात कीजिए।",
+        "questionEn": "Describe Mendel's monohybrid cross with a Punnett square and derive the F₂ phenotypic and genotypic ratios.",
+        "answerPoints": [
+          "जनक चुनाव (1 अंक): शुद्ध लंबे (TT) × शुद्ध बौने (tt) मटर के पौधे।",
+          "F₁ पीढ़ी (1 अंक): सभी संतति विषमयुग्मजी लंबे (Tt) प्राप्त हुए (प्रभाविता का नियम)।",
+          "F₂ स्वपरागण व पनेट वर्ग (2 अंक): Tt × Tt से चार संयोजन TT, Tt, Tt, tt बने।",
+          "अनुपात (1 अंक): दृश्यरूप अनुपात 3:1 (3 लंबे : 1 बौना) तथा जीनरूप अनुपात 1:2:1 (1 TT : 2 Tt : 1 tt)।"
+        ],
+        "answerPointsEn": [
+          "Parental cross (1 mark): Pure tall (TT) × pure dwarf (tt) pea plants.",
+          "F₁ generation (1 mark): All offspring are hybrid tall (Tt), showing dominance.",
+          "F₂ selfing & Punnett square (2 marks): Tt × Tt produces TT, Tt, Tt, tt.",
+          "Ratios (1 mark): Phenotypic ratio 3:1 (tall:dwarf); genotypic ratio 1:2:1 (TT:Tt:tt)."
+        ],
+        "topicId": "biology10-4-t1",
+        "topicCode": "4.1",
+        "subTopicId": "biology10-4-t1-s6"
+      }
+    ]
+  }
+}

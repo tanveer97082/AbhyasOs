@@ -1,0 +1,1172 @@
+{
+  "id": 2,
+  "unitId": "chem10-u1",
+  "unitLabel": "इकाई I · रासायनिक अभिक्रिया एवं अम्ल-क्षार",
+  "titleHindi": "अम्ल, क्षारक एवं लवण",
+  "titleEnglish": "Acids, Bases and Salts",
+  "bsebMarksRange": "6 अंक",
+  "overview": "इस अध्याय में अम्लों और क्षारकों के गुण, pH स्केल तथा सूचक, उदासीनीकरण अभिक्रिया का वर्णन है। वाशिंग सोडा, बेकिंग सोडा और प्लास्टर ऑफ पेरिस जैसे लवणों के उपयोग भी दिए गए हैं।",
+  "overviewEn": "This chapter describes the properties of acids and bases, the pH scale and indicators, and the neutralisation reaction. Uses of salts such as washing soda, baking soda and plaster of Paris are also given.",
+  "keyPointGroups": [
+    {
+      "heading": "1. अम्ल, क्षारक एवं लवण — मुख्य अवधारणाएँ",
+      "points": [
+        "अम्ल: वह पदार्थ जो जलीय विलयन में हाइड्रोजन आयन H+ उत्पन्न करता है, खट्टा स्वाद देता है और लिटमस को लाल करता है।",
+        "क्षारक: वह पदार्थ जो जलीय विलयन में हाइड्रॉक्साइड आयन OH- उत्पन्न करता है, कड़वा स्वाद देता है और लिटमस को नीला करता है।",
+        "pH स्केल: 0 से 14 तक का मापक्रम जो विलयन में हाइड्रोजन आयन सांद्रता से उसकी अम्लता या क्षारीयता बताता है, जिसमें 7 उदासीन होता है।",
+        "उदासीनीकरण: अम्ल और क्षारक की अभिक्रिया जिसमें लवण और जल बनता है, जैसे HCl + NaOH → NaCl + H2O।"
+      ]
+    },
+    {
+      "heading": "2. अम्ल, क्षारक एवं लवण — प्रमुख तथ्य",
+      "points": [
+        "सूचक: वह पदार्थ जो अम्लीय और क्षारकीय विलयन में भिन्न रंग दिखाकर उनकी प्रकृति बताता है, जैसे लिटमस, फीनॉल्फथैलीन और मेथिल ऑरेंज।",
+        "वाशिंग सोडा: सोडियम कार्बोनेट डेकाहाइड्रेट Na2CO3·10H2O, जो जल की कठोरता दूर करने और कपड़े धोने में प्रयुक्त होता है।",
+        "प्लास्टर ऑफ पेरिस: कैल्शियम सल्फेट हेमीहाइड्रेट CaSO4·0.5H2O, जो जल मिलाने पर जमकर ठोस बनता है और टूटी हड्डियों के सहारे में प्रयुक्त होता है।"
+      ]
+    },
+    {
+      "heading": "3. pH गणना एवं लवणों के सूत्र",
+      "points": [
+        "pH = −log[H⁺] तथा [H⁺] = 10^(−pH); pH + pOH = 14।",
+        "वाशिंग सोडा: Na₂CO₃·10H₂O; बेकिंग सोडा: NaHCO₃; ब्लीचिंग पाउडर: CaOCl₂; POP: CaSO₄·½H₂O।",
+        "उदासीनीकरण सदैव लवण और जल देता है: HCl + NaOH → NaCl + H₂O।",
+        "क्लोर-क्षार प्रक्रिया से NaOH, Cl₂ और H₂ तीनों प्राप्त होते हैं।",
+        "लवण के प्रकार: उदासीन (NaCl), अम्लीय (NH₄Cl), क्षारीय (CH₃COONa)।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Acids, Bases and Salts — Key Concepts",
+      "points": [
+        "Acid: A substance which produces hydrogen ions H+ in aqueous solution, tastes sour and turns litmus red.",
+        "Base: A substance which produces hydroxide ions OH- in aqueous solution, tastes bitter and turns litmus blue.",
+        "pH scale: A scale from 0 to 14 which indicates the acidity or basicity of a solution from the hydrogen ion concentration, with 7 being neutral.",
+        "Neutralisation: The reaction of an acid with a base in which a salt and water are formed, such as HCl + NaOH → NaCl + H2O."
+      ]
+    },
+    {
+      "heading": "2. Acids, Bases and Salts — Important Facts",
+      "points": [
+        "Indicator: A substance which indicates the nature of a solution by showing different colours in acidic and basic solutions, such as litmus, phenolphthalein and methyl orange.",
+        "Washing soda: Sodium carbonate decahydrate Na2CO3·10H2O, used for removing hardness of water and washing clothes.",
+        "Plaster of Paris: Calcium sulphate hemihydrate CaSO4·0.5H2O, which sets into a hard solid on adding water and is used to support fractured bones."
+      ]
+    },
+    {
+      "heading": "3. pH Calculations and Salt Formulae",
+      "points": [
+        "pH = −log[H⁺] and [H⁺] = 10^(−pH); pH + pOH = 14.",
+        "Washing soda: Na₂CO₃·10H₂O; baking soda: NaHCO₃; bleaching powder: CaOCl₂; POP: CaSO₄·½H₂O.",
+        "Neutralisation always gives a salt and water: HCl + NaOH → NaCl + H₂O.",
+        "The chlor-alkali process yields NaOH, Cl₂ and H₂ together.",
+        "Salt types: neutral (NaCl), acidic (NH₄Cl), basic (CH₃COONa)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "अम्ल",
+      "englishTerm": "Acid",
+      "definition": "वह पदार्थ जो जलीय विलयन में हाइड्रोजन आयन H+ उत्पन्न करता है, खट्टा स्वाद देता है और लिटमस को लाल करता है।"
+    },
+    {
+      "term": "क्षारक",
+      "englishTerm": "Base",
+      "definition": "वह पदार्थ जो जलीय विलयन में हाइड्रॉक्साइड आयन OH- उत्पन्न करता है, कड़वा स्वाद देता है और लिटमस को नीला करता है।"
+    },
+    {
+      "term": "pH स्केल",
+      "englishTerm": "pH scale",
+      "definition": "0 से 14 तक का मापक्रम जो विलयन में हाइड्रोजन आयन सांद्रता से उसकी अम्लता या क्षारीयता बताता है, जिसमें 7 उदासीन होता है।"
+    },
+    {
+      "term": "उदासीनीकरण",
+      "englishTerm": "Neutralisation",
+      "definition": "अम्ल और क्षारक की अभिक्रिया जिसमें लवण और जल बनता है, जैसे HCl + NaOH → NaCl + H2O।"
+    }
+  ],
+  "table": {
+    "title": "अम्ल, क्षारक एवं लवण — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "अम्ल",
+        "वह पदार्थ जो जलीय विलयन में हाइड्रोजन आयन H+ उत्पन्न करता है, खट्टा स्वाद देता है और लिटमस को लाल करता है।"
+      ],
+      [
+        "क्षारक",
+        "वह पदार्थ जो जलीय विलयन में हाइड्रॉक्साइड आयन OH- उत्पन्न करता है, कड़वा स्वाद देता है और लिटमस को नीला करता है।"
+      ],
+      [
+        "pH स्केल",
+        "0 से 14 तक का मापक्रम जो विलयन में हाइड्रोजन आयन सांद्रता से उसकी अम्लता या क्षारीयता बताता है, जिसमें 7 उदासीन होता है।"
+      ],
+      [
+        "उदासीनीकरण",
+        "अम्ल और क्षारक की अभिक्रिया जिसमें लवण और जल बनता है, जैसे HCl + NaOH → NaCl + H2O।"
+      ],
+      [
+        "सूचक",
+        "वह पदार्थ जो अम्लीय और क्षारकीय विलयन में भिन्न रंग दिखाकर उनकी प्रकृति बताता है, जैसे लिटमस, फीनॉल्फथैलीन और मेथिल ऑरेंज।"
+      ],
+      [
+        "वाशिंग सोडा",
+        "सोडियम कार्बोनेट डेकाहाइड्रेट Na2CO3·10H2O, जो जल की कठोरता दूर करने और कपड़े धोने में प्रयुक्त होता है।"
+      ],
+      [
+        "प्लास्टर ऑफ पेरिस",
+        "कैल्शियम सल्फेट हेमीहाइड्रेट CaSO4·0.5H2O, जो जल मिलाने पर जमकर ठोस बनता है और टूटी हड्डियों के सहारे में प्रयुक्त होता है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Acids, Bases and Salts — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Acid",
+        "A substance which produces hydrogen ions H+ in aqueous solution, tastes sour and turns litmus red."
+      ],
+      [
+        "Base",
+        "A substance which produces hydroxide ions OH- in aqueous solution, tastes bitter and turns litmus blue."
+      ],
+      [
+        "pH scale",
+        "A scale from 0 to 14 which indicates the acidity or basicity of a solution from the hydrogen ion concentration, with 7 being neutral."
+      ],
+      [
+        "Neutralisation",
+        "The reaction of an acid with a base in which a salt and water are formed, such as HCl + NaOH → NaCl + H2O."
+      ],
+      [
+        "Indicator",
+        "A substance which indicates the nature of a solution by showing different colours in acidic and basic solutions, such as litmus, phenolphthalein and methyl orange."
+      ],
+      [
+        "Washing soda",
+        "Sodium carbonate decahydrate Na2CO3·10H2O, used for removing hardness of water and washing clothes."
+      ],
+      [
+        "Plaster of Paris",
+        "Calcium sulphate hemihydrate CaSO4·0.5H2O, which sets into a hard solid on adding water and is used to support fractured bones."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "वह पदार्थ जो जलीय विलयन में हाइड्रोजन आयन H+ उत्पन्न करता है, खट्टा स्वाद देता है और लिटमस को लाल करता है।",
+    "वह पदार्थ जो जलीय विलयन में हाइड्रॉक्साइड आयन OH- उत्पन्न करता है, कड़वा स्वाद देता है और लिटमस को नीला करता है।",
+    "0 से 14 तक का मापक्रम जो विलयन में हाइड्रोजन आयन सांद्रता से उसकी अम्लता या क्षारीयता बताता है, जिसमें 7 उदासीन होता है।",
+    "अम्ल और क्षारक की अभिक्रिया जिसमें लवण और जल बनता है, जैसे HCl + NaOH → NaCl + H2O।",
+    "वह पदार्थ जो अम्लीय और क्षारकीय विलयन में भिन्न रंग दिखाकर उनकी प्रकृति बताता है, जैसे लिटमस, फीनॉल्फथैलीन और मेथिल ऑरेंज।",
+    "सोडियम कार्बोनेट डेकाहाइड्रेट Na2CO3·10H2O, जो जल की कठोरता दूर करने और कपड़े धोने में प्रयुक्त होता है।",
+    "कैल्शियम सल्फेट हेमीहाइड्रेट CaSO4·0.5H2O, जो जल मिलाने पर जमकर ठोस बनता है और टूटी हड्डियों के सहारे में प्रयुक्त होता है।",
+    "किसी विलयन का pH उसके हाइड्रोजन आयन सांद्रता का ऋणात्मक लघुगणक होता है: pH = −log[H⁺]।",
+    "बुझे चूने के विलयन में CO₂ प्रवाहित करने पर CaCO₃ का दूधिया अवक्षेप बनता है; अधिक CO₂ पर यह विलेय हो जाता है।",
+    "प्लास्टर ऑफ पेरिस जल मिलाने पर जमकर ठोस हो जाता है, इसलिए इसे सीलबंद डिब्बे में रखते हैं।"
+  ],
+  "importantFactsEn": [
+    "A substance which produces hydrogen ions H+ in aqueous solution, tastes sour and turns litmus red.",
+    "A substance which produces hydroxide ions OH- in aqueous solution, tastes bitter and turns litmus blue.",
+    "A scale from 0 to 14 which indicates the acidity or basicity of a solution from the hydrogen ion concentration, with 7 being neutral.",
+    "The reaction of an acid with a base in which a salt and water are formed, such as HCl + NaOH → NaCl + H2O.",
+    "A substance which indicates the nature of a solution by showing different colours in acidic and basic solutions, such as litmus, phenolphthalein and methyl orange.",
+    "Sodium carbonate decahydrate Na2CO3·10H2O, used for removing hardness of water and washing clothes.",
+    "Calcium sulphate hemihydrate CaSO4·0.5H2O, which sets into a hard solid on adding water and is used to support fractured bones.",
+    "The pH of a solution is the negative logarithm of its hydrogen-ion concentration: pH = −log[H⁺].",
+    "Passing CO₂ through lime water gives a milky CaCO₃ precipitate; with excess CO₂ it redissolves.",
+    "Plaster of Paris sets hard when mixed with water, so it is stored in sealed containers."
+  ],
+  "mcqs": [
+    {
+      "id": "chemistry10-ch2-m1",
+      "topicId": "chemistry10-2-t1",
+      "subTopicId": "chemistry10-2-t1-s3",
+      "topicCode": "2.1.3",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "चींटी और नेटल (बिच्छू बूटी) के डंक में कौन-सा अम्ल पाया जाता है?",
+      "questionEn": "Which acid is present in ant sting and nettle sting?",
+      "options": [
+        "मेथेनोइक (फॉर्मिक) अम्ल",
+        "एसीटिक अम्ल",
+        "लैक्टिक अम्ल",
+        "ऑक्सैलिक अम्ल"
+      ],
+      "optionsEn": [
+        "Methanoic (formic) acid",
+        "Acetic acid",
+        "Lactic acid",
+        "Oxalic acid"
+      ],
+      "correctIndex": 0,
+      "explanation": "चींटी व नेटल के डंक में मेथेनोइक अम्ल (HCOOH) होता है जिसके उपचार के लिए बेकिंग सोडा (दुर्बल क्षारक) लगाते हैं।",
+      "explanationEn": "Methanoic acid (HCOOH) causes the burning pain; a mild base like baking soda neutralises it.",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "layer": 2,
+      "q": "चींटी और नेटल (बिच्छू बूटी) के डंक में कौन-सा अम्ल पाया जाता है?",
+      "ans": 0,
+      "exp": "चींटी व नेटल के डंक में मेथेनोइक अम्ल (HCOOH) होता है जिसके उपचार के लिए बेकिंग सोडा (दुर्बल क्षारक) लगाते हैं।"
+    },
+    {
+      "id": "chemistry10-ch2-m2",
+      "topicId": "chemistry10-2-t1",
+      "subTopicId": "chemistry10-2-t1-s1",
+      "topicCode": "2.1.1",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "फीनॉलफ्थेलिन सूचक क्षारीय विलयन में कौन-सा रंग देता है?",
+      "questionEn": "What colour does phenolphthalein indicator show in a basic solution?",
+      "options": [
+        "रंगहीन",
+        "गुलाबी",
+        "पीला",
+        "लाल"
+      ],
+      "optionsEn": [
+        "Colourless",
+        "Pink",
+        "Yellow",
+        "Red"
+      ],
+      "correctIndex": 1,
+      "explanation": "फीनॉलफ्थेलिन अम्लीय व उदासीन माध्यम में रंगहीन और क्षारीय माध्यम में गुलाबी हो जाता है।",
+      "explanationEn": "Phenolphthalein remains colourless in acidic/neutral media and turns pink in basic media.",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "layer": 2,
+      "q": "फीनॉलफ्थेलिन सूचक क्षारीय विलयन में कौन-सा रंग देता है?",
+      "ans": 1,
+      "exp": "फीनॉलफ्थेलिन अम्लीय व उदासीन माध्यम में रंगहीन और क्षारीय माध्यम में गुलाबी हो जाता है।"
+    },
+    {
+      "id": "chemistry10-ch2-m3",
+      "topicId": "chemistry10-2-t2",
+      "subTopicId": "chemistry10-2-t2-s1",
+      "topicCode": "2.2.1",
+      "questionType": "numerical",
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "question": "यदि किसी विलयन में [H⁺] = 10⁻⁴ mol/L हो, तो उसका pH मान और प्रकृति क्या होगी?",
+      "questionEn": "If a solution has [H⁺] = 10⁻⁴ mol/L, what are its pH value and nature?",
+      "options": [
+        "4, क्षारीय",
+        "10, अम्लीय",
+        "4, अम्लीय",
+        "10, क्षारीय"
+      ],
+      "optionsEn": [
+        "4, basic",
+        "10, acidic",
+        "4, acidic",
+        "10, basic"
+      ],
+      "correctIndex": 2,
+      "explanation": "pH = −log₁₀(10⁻⁴) = 4; चूँकि pH < 7 है, इसलिए विलयन अम्लीय होगा।",
+      "explanationEn": "pH = −log₁₀(10⁻⁴) = 4; since pH < 7, the solution is acidic.",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "layer": 2,
+      "q": "यदि किसी विलयन में [H⁺] = 10⁻⁴ mol/L हो, तो उसका pH मान और प्रकृति क्या होगी?",
+      "ans": 2,
+      "exp": "pH = −log₁₀(10⁻⁴) = 4; चूँकि pH < 7 है, इसलिए विलयन अम्लीय होगा।"
+    },
+    {
+      "id": "chemistry10-ch2-m4",
+      "topicId": "chemistry10-2-t2",
+      "subTopicId": "chemistry10-2-t2-s1",
+      "topicCode": "2.2.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "मुँह का pH मान कितने से कम होने पर दाँतों का क्षय प्रारंभ हो जाता है?",
+      "questionEn": "Tooth decay starts when the pH of the mouth falls below which value?",
+      "options": [
+        "7.0",
+        "6.5",
+        "4.5",
+        "5.5"
+      ],
+      "optionsEn": [
+        "7.0",
+        "6.5",
+        "4.5",
+        "5.5"
+      ],
+      "correctIndex": 3,
+      "explanation": "pH 5.5 से कम होने पर कैल्शियम फॉस्फेट से बना दंत एनामेल संक्षारित होने लगता है।",
+      "explanationEn": "Tooth enamel (calcium hydroxyapatite) starts corroding when mouth pH drops below 5.5.",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "layer": 2,
+      "q": "मुँह का pH मान कितने से कम होने पर दाँतों का क्षय प्रारंभ हो जाता है?",
+      "ans": 3,
+      "exp": "pH 5.5 से कम होने पर कैल्शियम फॉस्फेट से बना दंत एनामेल संक्षारित होने लगता है।"
+    },
+    {
+      "id": "chemistry10-ch2-m5",
+      "topicId": "chemistry10-2-t2",
+      "subTopicId": "chemistry10-2-t2-s3",
+      "topicCode": "2.2",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "प्लास्टर ऑफ पेरिस (POP) का सही रासायनिक सूत्र क्या है?",
+      "questionEn": "What is the correct chemical formula of Plaster of Paris (POP)?",
+      "options": [
+        "CaSO₄·½H₂O",
+        "CaSO₄·2H₂O",
+        "CaSO₄·H₂O",
+        "CaCO₃·½H₂O"
+      ],
+      "optionsEn": [
+        "CaSO₄·½H₂O",
+        "CaSO₄·2H₂O",
+        "CaSO₄·H₂O",
+        "CaCO₃·½H₂O"
+      ],
+      "correctIndex": 0,
+      "explanation": "जिप्सम (CaSO₄·2H₂O) को 373 K पर गर्म करने पर कैल्शियम सल्फेट हेमीहाइड्रेट (CaSO₄·½H₂O) बनता है।",
+      "explanationEn": "Heating gypsum (CaSO₄·2H₂O) at 373 K gives calcium sulphate hemihydrate (CaSO₄·½H₂O).",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "layer": 2,
+      "q": "प्लास्टर ऑफ पेरिस (POP) का सही रासायनिक सूत्र क्या है?",
+      "ans": 0,
+      "exp": "जिप्सम (CaSO₄·2H₂O) को 373 K पर गर्म करने पर कैल्शियम सल्फेट हेमीहाइड्रेट (CaSO₄·½H₂O) बनता है।"
+    },
+    {
+      "id": "chemistry10-ch2-m6",
+      "topicId": "chemistry10-2-t2",
+      "subTopicId": "chemistry10-2-t2-s2",
+      "topicCode": "2.2.2",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "विरंजक चूर्ण (Bleaching Powder) का रासायनिक सूत्र है:",
+      "questionEn": "The chemical formula of bleaching powder is:",
+      "options": [
+        "CaCl₂",
+        "CaOCl₂",
+        "Ca(OH)₂",
+        "NaOCl"
+      ],
+      "optionsEn": [
+        "CaCl₂",
+        "CaOCl₂",
+        "Ca(OH)₂",
+        "NaOCl"
+      ],
+      "correctIndex": 1,
+      "explanation": "शुष्क बुझे चूने पर क्लोरीन गैस की क्रिया से CaOCl₂ बनता है: Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O।",
+      "explanationEn": "Dry slaked lime reacts with chlorine gas to form CaOCl₂.",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "layer": 2,
+      "q": "विरंजक चूर्ण (Bleaching Powder) का रासायनिक सूत्र है:",
+      "ans": 1,
+      "exp": "शुष्क बुझे चूने पर क्लोरीन गैस की क्रिया से CaOCl₂ बनता है: Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O।"
+    },
+    {
+      "id": "chemistry10-ch2-m7",
+      "topicId": "chemistry10-2-t2",
+      "subTopicId": "chemistry10-2-t2-s2",
+      "topicCode": "2.2.2",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "जल की स्थायी कठोरता हटाने के लिए किस सोडियम यौगिक का उपयोग होता है?",
+      "questionEn": "Which sodium compound is used for softening hard water?",
+      "options": [
+        "बेकिंग सोडा (NaHCO₃)",
+        "साधारण नमक (NaCl)",
+        "धोवन सोडा (Na₂CO₃·10H₂O)",
+        "कास्टिक सोडा (NaOH)"
+      ],
+      "optionsEn": [
+        "Baking soda (NaHCO₃)",
+        "Common salt (NaCl)",
+        "Washing soda (Na₂CO₃·10H₂O)",
+        "Caustic soda (NaOH)"
+      ],
+      "correctIndex": 2,
+      "explanation": "धोवन सोडा (सोडियम कार्बोनेट डेकाहाइड्रेट) जल की स्थायी कठोरता दूर करने में प्रयुक्त होता है।",
+      "explanationEn": "Washing soda (Na₂CO₃·10H₂O) removes permanent hardness of water by precipitating Ca²⁺/Mg²⁺ ions.",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "layer": 2,
+      "q": "जल की स्थायी कठोरता हटाने के लिए किस सोडियम यौगिक का उपयोग होता है?",
+      "ans": 2,
+      "exp": "धोवन सोडा (सोडियम कार्बोनेट डेकाहाइड्रेट) जल की स्थायी कठोरता दूर करने में प्रयुक्त होता है।"
+    },
+    {
+      "id": "chemistry10-ch2-m8",
+      "topicId": "chemistry10-2-t2",
+      "subTopicId": "chemistry10-2-t2-s1",
+      "topicCode": "2.2.1",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अपच (एसिडिटी) के उपचार के लिए निम्न में से किस औषधि का उपयोग होता है?",
+      "questionEn": "Which type of medicine is used for treating indigestion (acidity)?",
+      "options": [
+        "प्रतिजैविक (Antibiotic)",
+        "पीड़ाहारी (Analgesic)",
+        "पूतिरोधी (Antiseptic)",
+        "एन्टासिड (Antacid)"
+      ],
+      "optionsEn": [
+        "Antibiotic",
+        "Analgesic",
+        "Antiseptic",
+        "Antacid"
+      ],
+      "correctIndex": 3,
+      "explanation": "एन्टासिड (जैसे मिल्क ऑफ मैग्नीशिया Mg(OH)₂) आमाशय के अतिरिक्त HCl को उदासीन करता है।",
+      "explanationEn": "Antacids such as milk of magnesia Mg(OH)₂ neutralise excess stomach HCl.",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "layer": 2,
+      "q": "अपच (एसिडिटी) के उपचार के लिए निम्न में से किस औषधि का उपयोग होता है?",
+      "ans": 3,
+      "exp": "एन्टासिड (जैसे मिल्क ऑफ मैग्नीशिया Mg(OH)₂) आमाशय के अतिरिक्त HCl को उदासीन करता है।"
+    },
+    {
+      "id": "chemistry10-ch2-m9",
+      "topicId": "chemistry10-2-t1",
+      "subTopicId": "chemistry10-2-t1-s2",
+      "topicCode": "2.1.2",
+      "questionType": "assertion-reason",
+      "difficulty": "hard",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): शुष्क HCl गैस शुष्क नीले लिटमस पत्र का रंग नहीं बदलती। कारण (R): HCl जल की अनुपस्थिति में H⁺ आयन उत्पन्न नहीं करता।",
+      "questionEn": "Assertion (A): Dry HCl gas does not change the colour of dry blue litmus paper. Reason (R): HCl does not ionise into H⁺ ions in the absence of water.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं पर R, A की व्याख्या नहीं है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "अम्लीय गुण H₃O⁺/H⁺ आयनों के कारण होते हैं जो केवल जलीय माध्यम में बनते हैं।",
+      "explanationEn": "Acidic behaviour arises from H⁺(aq)/H₃O⁺ ions which form only in the presence of water.",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "layer": 2,
+      "q": "अभिकथन (A): शुष्क HCl गैस शुष्क नीले लिटमस पत्र का रंग नहीं बदलती। कारण (R): HCl जल की अनुपस्थिति में H⁺ आयन उत्पन्न नहीं करता।",
+      "ans": 0,
+      "exp": "अम्लीय गुण H₃O⁺/H⁺ आयनों के कारण होते हैं जो केवल जलीय माध्यम में बनते हैं।"
+    },
+    {
+      "id": "chemistry10-ch2-m10",
+      "topicId": "chemistry10-2-t1",
+      "subTopicId": "chemistry10-2-t1-s2",
+      "topicCode": "2.1.2",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "धातु के कार्बोनेट पर अम्ल की क्रिया से कौन-सी गैस निकलती है जो चूने के पानी को दूधिया करती है?",
+      "questionEn": "Which gas is evolved when an acid reacts with a metal carbonate and turns limewater milky?",
+      "options": [
+        "H₂",
+        "CO₂",
+        "O₂",
+        "SO₂"
+      ],
+      "optionsEn": [
+        "H₂",
+        "CO₂",
+        "O₂",
+        "SO₂"
+      ],
+      "correctIndex": 1,
+      "explanation": "CO₂ गैस Ca(OH)₂ के साथ क्रिया कर अघुलनशील श्वेत CaCO₃ बनाती है।",
+      "explanationEn": "Carbon dioxide reacts with limewater to form white insoluble calcium carbonate.",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "layer": 2,
+      "q": "धातु के कार्बोनेट पर अम्ल की क्रिया से कौन-सी गैस निकलती है जो चूने के पानी को दूधिया करती है?",
+      "ans": 1,
+      "exp": "CO₂ गैस Ca(OH)₂ के साथ क्रिया कर अघुलनशील श्वेत CaCO₃ बनाती है।"
+    },
+    {
+      "id": "chemistry10-ch2-m11",
+      "topicId": "chemistry10-2-t1",
+      "subTopicId": "chemistry10-2-t1-s3",
+      "topicCode": "2.1.3",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "क्लोर-क्षार प्रक्रिया (NaCl जलीय विलयन के विद्युत अपघटन) में एनोड पर कौन-सी गैस निकलती है?",
+      "questionEn": "Which gas is released at the anode during the chlor-alkali process (electrolysis of brine)?",
+      "options": [
+        "H₂",
+        "O₂",
+        "Cl₂",
+        "CO₂"
+      ],
+      "optionsEn": [
+        "H₂",
+        "O₂",
+        "Cl₂",
+        "CO₂"
+      ],
+      "correctIndex": 2,
+      "explanation": "2NaCl + 2H₂O → 2NaOH + Cl₂↑ (एनोड) + H₂↑ (कैथोड)।",
+      "explanationEn": "In the chlor-alkali process, Cl₂ gas is collected at the anode and H₂ gas at the cathode.",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "layer": 2,
+      "q": "क्लोर-क्षार प्रक्रिया (NaCl जलीय विलयन के विद्युत अपघटन) में एनोड पर कौन-सी गैस निकलती है?",
+      "ans": 2,
+      "exp": "2NaCl + 2H₂O → 2NaOH + Cl₂↑ (एनोड) + H₂↑ (कैथोड)।"
+    },
+    {
+      "id": "chemistry10-ch2-m12",
+      "topicId": "chemistry10-2-t1",
+      "subTopicId": "chemistry10-2-t1-s3",
+      "topicCode": "2.1.3",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अम्ल और जल को मिलाने की सही व सुरक्षित विधि कौन-सी है?",
+      "questionEn": "Which is the correct and safe method of diluting a concentrated acid?",
+      "options": [
+        "अम्ल में धीरे-धीरे जल मिलाएँ",
+        "एक साथ दोनों मिलाएँ",
+        "जल और अम्ल को उबालकर मिलाएँ",
+        "जल में धीरे-धीरे अम्ल मिलाते हुए लगातार हिलाएँ"
+      ],
+      "optionsEn": [
+        "Add water slowly to acid",
+        "Mix both rapidly at once",
+        "Heat acid and water before mixing",
+        "Add acid slowly to water with constant stirring"
+      ],
+      "correctIndex": 3,
+      "explanation": "अम्ल का तनुकरण अत्यंत ऊष्माक्षेपी होता है; जल में धीरे-धीरे अम्ल मिलाने से ऊष्मा सुरक्षित रूप से अवशोषित हो जाती है।",
+      "explanationEn": "Diluting an acid is highly exothermic; adding acid to water allows water's large heat capacity to absorb heat safely.",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "layer": 2,
+      "q": "अम्ल और जल को मिलाने की सही व सुरक्षित विधि कौन-सी है?",
+      "ans": 3,
+      "exp": "अम्ल का तनुकरण अत्यंत ऊष्माक्षेपी होता है; जल में धीरे-धीरे अम्ल मिलाने से ऊष्मा सुरक्षित रूप से अवशोषित हो जाती है।"
+    },
+    {
+      "id": "chemistry10-ch2-m13",
+      "topicId": "chemistry10-2-t2",
+      "subTopicId": "chemistry10-2-t2-s1",
+      "topicCode": "2.2.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "वर्षा के जल को 'अम्लीय वर्षा' कब कहा जाता है?",
+      "questionEn": "Rainwater is classified as 'acid rain' when its pH drops below:",
+      "options": [
+        "5.6",
+        "7.0",
+        "6.8",
+        "8.0"
+      ],
+      "optionsEn": [
+        "5.6",
+        "7.0",
+        "6.8",
+        "8.0"
+      ],
+      "correctIndex": 0,
+      "explanation": "SO₂ और NO₂ जैसी गैसों के कारण वर्षा जल का pH 5.6 से कम होने पर वह अम्लीय वर्षा कहलाती है।",
+      "explanationEn": "When dissolved SO₂/NO₂ oxides push rainwater pH below 5.6, it is called acid rain.",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "layer": 2,
+      "q": "वर्षा के जल को 'अम्लीय वर्षा' कब कहा जाता है?",
+      "ans": 0,
+      "exp": "SO₂ और NO₂ जैसी गैसों के कारण वर्षा जल का pH 5.6 से कम होने पर वह अम्लीय वर्षा कहलाती है।"
+    },
+    {
+      "id": "chemistry10-ch2-m14",
+      "topicId": "chemistry10-2-t2",
+      "subTopicId": "chemistry10-2-t2-s2",
+      "topicCode": "2.2.2",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "टमाटर और इमली में क्रमशः कौन-से अम्ल पाए जाते हैं?",
+      "questionEn": "Which acids are naturally present in tomato and tamarind respectively?",
+      "options": [
+        "सिट्रिक और लैक्टिक",
+        "ऑक्सैलिक और टार्टरिक",
+        "एसीटिक और मेथेनोइक",
+        "टार्टरिक और सिट्रिक"
+      ],
+      "optionsEn": [
+        "Citric and lactic",
+        "Oxalic and tartaric",
+        "Acetic and methanoic",
+        "Tartaric and citric"
+      ],
+      "correctIndex": 1,
+      "explanation": "टमाटर में ऑक्सैलिक अम्ल और इमली में टार्टरिक अम्ल पाया जाता है।",
+      "explanationEn": "Tomato contains oxalic acid while tamarind contains tartaric acid.",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "layer": 2,
+      "q": "टमाटर और इमली में क्रमशः कौन-से अम्ल पाए जाते हैं?",
+      "ans": 1,
+      "exp": "टमाटर में ऑक्सैलिक अम्ल और इमली में टार्टरिक अम्ल पाया जाता है।"
+    },
+    {
+      "id": "chemistry10-ch2-m15",
+      "topicId": "chemistry10-2-t2",
+      "subTopicId": "chemistry10-2-t2-s2",
+      "topicCode": "2.2.2",
+      "questionType": "mcq",
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "एक अंडे के छिलके (CaCO₃) में एक विलयन मिलाने पर एक गैस निकलती है जो चूने के पानी को दूधिया करती है। वह विलयन है:",
+      "questionEn": "A solution reacts with crushed egg-shells (CaCO₃) to give a gas that turns limewater milky. The solution contains:",
+      "options": [
+        "NaCl",
+        "LiCl",
+        "HCl",
+        "KCl"
+      ],
+      "optionsEn": [
+        "NaCl",
+        "LiCl",
+        "HCl",
+        "KCl"
+      ],
+      "correctIndex": 2,
+      "explanation": "अंडे का छिलका CaCO₃ का बना है जो HCl जैसे अम्ल के साथ CO₂ गैस निकालता है।",
+      "explanationEn": "Egg-shells consist of CaCO₃, which reacts with HCl to evolve CO₂ gas.",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "layer": 2,
+      "q": "एक अंडे के छिलके (CaCO₃) में एक विलयन मिलाने पर एक गैस निकलती है जो चूने के पानी को दूधिया करती है। वह विलयन है:",
+      "ans": 2,
+      "exp": "अंडे का छिलका CaCO₃ का बना है जो HCl जैसे अम्ल के साथ CO₂ गैस निकालता है।"
+    },
+    {
+      "id": "chemistry10-ch2-m16",
+      "topicId": "chemistry10-2-t2",
+      "subTopicId": "chemistry10-2-t2-s2",
+      "topicCode": "2.2.2",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "नीले कॉपर सल्फेट (CuSO₄·5H₂O) के क्रिस्टलों को गर्म करने पर उनका रंग क्या हो जाता है?",
+      "questionEn": "What colour do blue copper sulphate crystals (CuSO₄·5H₂O) turn on strong heating?",
+      "options": [
+        "हरा",
+        "लाल",
+        "काला",
+        "श्वेत (सफेद)"
+      ],
+      "optionsEn": [
+        "Green",
+        "Red",
+        "Black",
+        "White"
+      ],
+      "correctIndex": 3,
+      "explanation": "गर्म करने पर 5 क्रिस्टलन जल अणु निकल जाते हैं और निर्जल श्वेत CuSO₄ बचता है।",
+      "explanationEn": "Heating drives off the 5 molecules of water of crystallisation, leaving white anhydrous CuSO₄.",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "layer": 2,
+      "q": "नीले कॉपर सल्फेट (CuSO₄·5H₂O) के क्रिस्टलों को गर्म करने पर उनका रंग क्या हो जाता है?",
+      "ans": 3,
+      "exp": "गर्म करने पर 5 क्रिस्टलन जल अणु निकल जाते हैं और निर्जल श्वेत CuSO₄ बचता है।"
+    },
+    {
+      "id": "chemistry10-ch2-m17",
+      "topicId": "chemistry10-2-t2",
+      "subTopicId": "chemistry10-2-t2-s2",
+      "topicCode": "2.2.2",
+      "questionType": "case-based",
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "question": "केस: एक बेकर ने केक बनाने में एक सफेद चूर्ण मिलाया जिसे गर्म करने पर CO₂ निकली और केक स्पंजी बन गया। यह चूर्ण है:",
+      "questionEn": "Case: A baker added a white powder that released CO₂ on heating, making the cake soft and spongy. This powder is:",
+      "options": [
+        "बेकिंग सोडा / बेकिंग पाउडर (NaHCO₃)",
+        "धोवन सोडा",
+        "विरंजक चूर्ण",
+        "जिप्सम"
+      ],
+      "optionsEn": [
+        "Baking soda / baking powder (NaHCO₃)",
+        "Washing soda",
+        "Bleaching powder",
+        "Gypsum"
+      ],
+      "correctIndex": 0,
+      "explanation": "2NaHCO₃ —[Δ]→ Na₂CO₃ + H₂O + CO₂↑; निकलती CO₂ केक में छोटे-छोटे छिद्र बनाकर उसे फुला देती है।",
+      "explanationEn": "Heating NaHCO₃ liberates CO₂ gas bubbles that make cakes and bread rise and become spongy.",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "layer": 2,
+      "q": "केस: एक बेकर ने केक बनाने में एक सफेद चूर्ण मिलाया जिसे गर्म करने पर CO₂ निकली और केक स्पंजी बन गया। यह चूर्ण है:",
+      "ans": 0,
+      "exp": "2NaHCO₃ —[Δ]→ Na₂CO₃ + H₂O + CO₂↑; निकलती CO₂ केक में छोटे-छोटे छिद्र बनाकर उसे फुला देती है।"
+    },
+    {
+      "id": "chemistry10-ch2-m18",
+      "topicId": "chemistry10-2-t2",
+      "subTopicId": "chemistry10-2-t2-s1",
+      "topicCode": "2.2.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सामान्य स्वस्थ मानव रक्त का pH मान लगभग कितना होता है?",
+      "questionEn": "What is the approximate pH of healthy human blood?",
+      "options": [
+        "5.5",
+        "7.4",
+        "9.2",
+        "3.0"
+      ],
+      "optionsEn": [
+        "5.5",
+        "7.4",
+        "9.2",
+        "3.0"
+      ],
+      "correctIndex": 1,
+      "explanation": "मानव शरीर 7.0 से 7.8 pH के बीच कार्य करता है; रक्त का pH लगभग 7.4 (हल्का क्षारीय) होता है।",
+      "explanationEn": "The human body operates within pH 7.0–7.8; normal blood pH is about 7.4 (slightly alkaline).",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "layer": 2,
+      "q": "सामान्य स्वस्थ मानव रक्त का pH मान लगभग कितना होता है?",
+      "ans": 1,
+      "exp": "मानव शरीर 7.0 से 7.8 pH के बीच कार्य करता है; रक्त का pH लगभग 7.4 (हल्का क्षारीय) होता है।"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "chemistry10-ch2-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-2-t1",
+      "difficulty": "vvi",
+      "source": "vvi",
+      "question": "अम्ल को तनुकृत करते समय यह क्यों अनुशंसित किया जाता है कि अम्ल को जल में मिलाना चाहिए, न कि जल को अम्ल में?",
+      "questionEn": "While diluting an acid, why is it recommended that the acid should be added to water and not water to the acid?",
+      "answerPoints": [
+        "सांद्र अम्ल का जल के साथ घुलना अत्यंत ऊष्माक्षेपी अभिक्रिया है।",
+        "अम्ल में जल डालने पर अचानक उत्पन्न ऊष्मा से मिश्रण उबलकर बाहर छलक सकता है और काँच का पात्र टूट सकता है।",
+        "जल में धीरे-धीरे अम्ल मिलाने से अधिक आयतन वाला जल ऊष्मा को सुरक्षित रूप से अवशोषित कर लेता है।"
+      ],
+      "answerPointsEn": [
+        "Dilution of a concentrated acid is a highly exothermic process.",
+        "If water is added to acid, the sudden heat generated may cause the mixture to splash out and break the glass container.",
+        "Adding acid slowly to water with stirring allows the large volume of water to absorb the heat safely."
+      ],
+      "chapterId": 2
+    },
+    {
+      "id": "chemistry10-ch2-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-2-t2",
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "प्लास्टर ऑफ पेरिस को आर्द्र-रोधी (नमी रहित) बर्तन में क्यों रखा जाना चाहिए? समीकरण सहित उत्तर दें।",
+      "questionEn": "Why should Plaster of Paris be stored in a moisture-proof container? Explain with an equation.",
+      "answerPoints": [
+        "प्लास्टर ऑफ पेरिस (CaSO₄·½H₂O) वायु की नमी (जल) से क्रिया कर कठोर ठोस जिप्सम (CaSO₄·2H₂O) में बदल जाता है।",
+        "समीकरण: CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O (जिप्सम)।",
+        "जम जाने के बाद यह पुनः उपयोग योग्य नहीं रहता, इसलिए इसे नमी-रोधी बर्तन में रखते हैं।"
+      ],
+      "answerPointsEn": [
+        "Plaster of Paris reacts rapidly with atmospheric moisture to set into hard solid gypsum.",
+        "Equation: CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O (Gypsum).",
+        "Once hardened, it loses its setting property, so it must be stored in moisture-proof containers."
+      ],
+      "chapterId": 2,
+      "topicCode": "2.2",
+      "subTopicId": "chemistry10-2-t2-s3"
+    },
+    {
+      "id": "chemistry10-ch2-s3",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-2-t1",
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "उदासीनीकरण अभिक्रिया क्या है? दो संतुलित उदाहरण लिखिए।",
+      "questionEn": "What is a neutralisation reaction? Give two balanced examples.",
+      "answerPoints": [
+        "जब एक अम्ल किसी क्षारक से अभिक्रिया कर लवण और जल बनाता है, तो उसे उदासीनीकरण अभिक्रिया कहते हैं।",
+        "उदाहरण 1: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)।",
+        "उदाहरण 2: H₂SO₄(aq) + 2KOH(aq) → K₂SO₄(aq) + 2H₂O(l)।"
+      ],
+      "answerPointsEn": [
+        "The reaction between an acid and a base to produce salt and water is called neutralisation.",
+        "Example 1: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l).",
+        "Example 2: H₂SO₄(aq) + 2KOH(aq) → K₂SO₄(aq) + 2H₂O(l)."
+      ],
+      "chapterId": 2,
+      "topicCode": "2.1",
+      "subTopicId": "chemistry10-2-t1-s4"
+    },
+    {
+      "id": "chemistry10-ch2-s4",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-2-t2",
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "ताजे दूध का pH मान 6 होता है। दही बन जाने पर इसके pH मान में क्या परिवर्तन होगा और क्यों?",
+      "questionEn": "Fresh milk has a pH of 6. How do you think the pH will change as it turns into curd? Explain.",
+      "answerPoints": [
+        "दही बनते समय दूध का लैक्टोज जीवाणुओं द्वारा लैक्टिक अम्ल में परिवर्तित हो जाता है।",
+        "अम्ल की मात्रा बढ़ने से H⁺ आयन सांद्रता बढ़ती है और विलयन अधिक अम्लीय हो जाता है।",
+        "इसलिए दही बनने पर pH मान 6 से घटकर लगभग 4.5–5.5 हो जाएगा।"
+      ],
+      "answerPointsEn": [
+        "During curdling, lactose in milk is fermented by bacteria into lactic acid.",
+        "Increased acidity raises the H⁺ ion concentration.",
+        "Therefore, the pH decreases from 6 to a lower value (around 4.5–5.5)."
+      ],
+      "chapterId": 2
+    },
+    {
+      "id": "chemistry10-ch2-s5",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-2-t1",
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "पीतल एवं ताँबे के बर्तनों में दही एवं खट्टे पदार्थ क्यों नहीं रखने चाहिए?",
+      "questionEn": "Why should curd and sour substances not be kept in brass and copper vessels?",
+      "answerPoints": [
+        "दही व खट्टे पदार्थों में अम्ल होते हैं।",
+        "ये अम्ल पीतल (Cu+Zn) व ताँबे (Cu) से क्रिया कर विषैले धात्विक लवण बनाते हैं।",
+        "ऐसा भोजन स्वास्थ्य के लिए हानिकारक होता है और बर्तन भी संक्षारित होते हैं।"
+      ],
+      "answerPointsEn": [
+        "Curd and sour substances contain organic acids.",
+        "These acids react with brass and copper to form toxic metal salts.",
+        "This spoils the food, makes it harmful for consumption, and corrodes the vessel."
+      ],
+      "chapterId": 2
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "chemistry10-ch2-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry10-2-t2",
+      "difficulty": "vvi",
+      "source": "vvi",
+      "question": "निम्नलिखित लवणों का रासायनिक नाम, सूत्र, निर्माण समीकरण एवं दो-दो प्रमुख उपयोग लिखिए: (क) विरंजक चूर्ण (ख) बेकिंग सोडा (ग) धोवन सोडा।",
+      "questionEn": "Write the chemical name, formula, preparation equation, and two major uses each for: (a) Bleaching powder (b) Baking soda (c) Washing soda.",
+      "answerPoints": [
+        "[1.75 अंक] विरंजक चूर्ण: कैल्शियम ऑक्सीक्लोराइड (CaOCl₂); Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O; उपयोग — वस्त्र विरंजन व पेयजल जीवाणुनाशन।",
+        "[1.75 अंक] बेकिंग सोडा: सोडियम हाइड्रोजनकार्बोनेट (NaHCO₃); NaCl + H₂O + CO₂ + NH₃ → NH₄Cl + NaHCO₃; उपयोग — बेकरी उत्पाद फुलाने व एन्टासिड में।",
+        "[1.5 अंक] धोवन सोडा: सोडियम कार्बोनेट डेकाहाइड्रेट (Na₂CO₃·10H₂O); Na₂CO₃ + 10H₂O → Na₂CO₃·10H₂O; उपयोग — जल की कठोरता हटाने व काँच/साबुन उद्योग में।"
+      ],
+      "answerPointsEn": [
+        "[1.75 marks] Bleaching powder: Calcium oxychloride (CaOCl₂); Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O; uses — bleaching cotton/pulp, disinfecting drinking water.",
+        "[1.75 marks] Baking soda: Sodium hydrogencarbonate (NaHCO₃); NaCl + H₂O + CO₂ + NH₃ → NH₄Cl + NaHCO₃; uses — baking powder, antacid.",
+        "[1.5 marks] Washing soda: Sodium carbonate decahydrate (Na₂CO₃·10H₂O); Na₂CO₃ + 10H₂O → Na₂CO₃·10H₂O; uses — softening hard water, glass and soap industry."
+      ],
+      "chapterId": 2,
+      "topicCode": "2.2",
+      "subTopicId": "chemistry10-2-t2-s2"
+    },
+    {
+      "id": "chemistry10-ch2-l2",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry10-2-t2",
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "दैनिक जीवन में pH के पाँच महत्वपूर्ण अनुप्रयोगों को उपयुक्त उदाहरण सहित स्पष्ट कीजिए।",
+      "questionEn": "Explain five important applications of pH in everyday life with suitable examples.",
+      "answerPoints": [
+        "[1 अंक] पाचन तंत्र: आमाशय HCl स्रावित करता है; अत्यधिक अम्लता (एसिडिटी) दूर करने हेतु एन्टासिड Mg(OH)₂ लेते हैं।",
+        "[1 अंक] दंत क्षय: मुँह का pH < 5.5 होने पर दंत एनामेल क्षरित होता है; क्षारीय टूथपेस्ट इसे उदासीन करता है।",
+        "[1 अंक] जलीय जीवन व अम्लीय वर्षा: वर्षा का pH < 5.6 होने पर नदियों का जीवन संकट में पड़ जाता है।",
+        "[1 अंक] मिट्टी की pH: फसल की अच्छी उपज हेतु अम्लीय मिट्टी में चूना/चॉक मिलाया जाता है।",
+        "[1 अंक] आत्मरक्षा (जीव-जंतु): मधुमक्खी/चींटी/नेटल डंक के मेथेनोइक अम्ल पर बेकिंग सोडा लगाने से राहत मिलती है।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Digestive system: Stomach produces HCl; antacids like Mg(OH)₂ neutralise excess acidity.",
+        "[1 mark] Tooth decay: Enamel erodes below pH 5.5; basic toothpaste neutralises mouth acids.",
+        "[1 mark] Acid rain & aquatic life: Rainwater pH < 5.6 harms aquatic organisms.",
+        "[1 mark] Soil pH: Farmers treat overly acidic soil with quicklime/chalk for healthy crop yield.",
+        "[1 mark] Self-defence by animals/plants: Ant/bee/nettle stings inject methanoic acid, relieved by rubbing baking soda."
+      ],
+      "chapterId": 2,
+      "topicCode": "2.2"
+    },
+    {
+      "id": "chemistry10-ch2-l3",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry10-2-t1",
+      "difficulty": "medium",
+      "source": "vvi",
+      "question": "क्लोर-क्षार प्रक्रिया क्या है? समीकरण सहित बताइए कि कैथोड, एनोड तथा पात्र के पास कौन-से तीन मुख्य उत्पाद बनते हैं और प्रत्येक का एक औद्योगिक उपयोग लिखिए।",
+      "questionEn": "What is the chlor-alkali process? State with an equation the three products formed at the cathode, anode, and near the cathode, along with one industrial use of each.",
+      "answerPoints": [
+        "[1.5 अंक] परिभाषा व समीकरण: NaCl के जलीय विलयन (ब्राइन) में विद्युत प्रवाहित करने पर NaOH, Cl₂ व H₂ बनते हैं। 2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + Cl₂(g) + H₂(g)।",
+        "[1 अंक] नामकरण: क्लोर (क्लोरीन) तथा क्षार (NaOH) बनने के कारण इसे क्लोर-क्षार प्रक्रिया कहते हैं।",
+        "[0.85 अंक] एनोड उत्पाद (Cl₂): उपयोग — जल शोधन, PVC व विरंजक चूर्ण निर्माण।",
+        "[0.85 अंक] कैथोड उत्पाद (H₂): उपयोग — ईंधन, अमोनिया उर्वरक निर्माण।",
+        "[0.8 अंक] कैथोड के पास विलयन (NaOH): उपयोग — साबुन, अपमार्जक व कागज़ उद्योग।"
+      ],
+      "answerPointsEn": [
+        "[1.5 marks] Definition & Equation: Electrolysis of aqueous NaCl (brine) yields NaOH, Cl₂, and H₂. 2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + Cl₂(g) + H₂(g).",
+        "[1 mark] Naming: Called chlor-alkali because products are chlorine ('chlor') and sodium hydroxide ('alkali').",
+        "[0.85 marks] Anode product (Cl₂): Used in water treatment, PVC, and bleaching powder.",
+        "[0.85 marks] Cathode product (H₂): Used as fuel and for ammonia fertilisers.",
+        "[0.8 marks] Near cathode (NaOH): Used in soap, detergent, and paper manufacturing."
+      ],
+      "chapterId": 2
+    }
+  ],
+  "fullNotesHtml": "<section class=\"chapter-notes\">\n  <h2>अध्याय 2: अम्ल, क्षारक एवं लवण (Acids, Bases and Salts)</h2>\n  <p>वे पदार्थ जो स्वाद में खट्टे होते हैं, नीले लिटमस पत्र को लाल कर देते हैं और जलीय विलयन में <strong>H⁺ (या H₃O⁺)</strong> आयन देते हैं, <strong>अम्ल (Acid)</strong> कहलाते हैं (जैसे HCl, H₂SO₄, HNO₃, CH₃COOH)। वे पदार्थ जो स्वाद में कड़वे, स्पर्श में साबुन जैसे चिकने होते हैं और लाल लिटमस को नीला करते हैं, <strong>क्षारक (Base)</strong> कहलाते हैं। जल में घुलनशील क्षारकों को <strong>क्षार (Alkali)</strong> कहते हैं जो <strong>OH⁻</strong> आयन देते हैं (जैसे NaOH, KOH)।</p>\n\n  <div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\">\n    <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"pH Scale Diagram\">\n  <rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">The pH Scale (0–14) &amp; H⁺ / OH⁻ Concentration</text>\n  <!-- Acid/Base Banner Arrows -->\n  <line x1=\"50\" y1=\"54\" x2=\"345\" y2=\"54\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <polygon points=\"50,54 62,48 62,60\" fill=\"#dc2626\"/>\n  <text x=\"200\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\">Increasing Acidic Nature (↑ H⁺)</text>\n  <line x1=\"375\" y1=\"54\" x2=\"670\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <polygon points=\"670,54 658,48 658,60\" fill=\"#2563eb\"/>\n  <text x=\"520\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\">Increasing Basic Nature (↑ OH⁻)</text>\n  <!-- 15 pH Boxes (0 to 14) -->\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\">\n    <rect x=\"35\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#b91c1c\"/><text x=\"56.5\" y=\"99\" fill=\"#ffffff\">0</text>\n    <rect x=\"78\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#dc2626\"/><text x=\"99.5\" y=\"99\" fill=\"#ffffff\">1</text>\n    <rect x=\"121\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#ea580c\"/><text x=\"142.5\" y=\"99\" fill=\"#ffffff\">2</text>\n    <rect x=\"164\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#f97316\"/><text x=\"185.5\" y=\"99\" fill=\"#ffffff\">3</text>\n    <rect x=\"207\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#f59e0b\"/><text x=\"228.5\" y=\"99\" fill=\"#111827\">4</text>\n    <rect x=\"250\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#eab308\"/><text x=\"271.5\" y=\"99\" fill=\"#111827\">5</text>\n    <rect x=\"293\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#84cc16\"/><text x=\"314.5\" y=\"99\" fill=\"#111827\">6</text>\n    <rect x=\"336\" y=\"72\" width=\"48\" height=\"44\" rx=\"4\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"360\" y=\"99\" fill=\"#ffffff\">7</text>\n    <rect x=\"384\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#14b8a6\"/><text x=\"405.5\" y=\"99\" fill=\"#ffffff\">8</text>\n    <rect x=\"427\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#06b6d4\"/><text x=\"448.5\" y=\"99\" fill=\"#ffffff\">9</text>\n    <rect x=\"470\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#0284c7\"/><text x=\"491.5\" y=\"99\" fill=\"#ffffff\">10</text>\n    <rect x=\"513\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#2563eb\"/><text x=\"534.5\" y=\"99\" fill=\"#ffffff\">11</text>\n    <rect x=\"556\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#4f46e5\"/><text x=\"577.5\" y=\"99\" fill=\"#ffffff\">12</text>\n    <rect x=\"599\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#6d28d9\"/><text x=\"620.5\" y=\"99\" fill=\"#ffffff\">13</text>\n    <rect x=\"642\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#581c87\"/><text x=\"663.5\" y=\"99\" fill=\"#ffffff\">14</text>\n  </g>\n  <!-- Labels & Examples -->\n  <g font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\" text-anchor=\"middle\">\n    <text x=\"56\" y=\"136\">1M HCl</text><line x1=\"56\" y1=\"116\" x2=\"56\" y2=\"124\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n    <text x=\"99\" y=\"156\">Gastric Juice</text><text x=\"99\" y=\"168\">(~1.2)</text><line x1=\"99\" y1=\"116\" x2=\"99\" y2=\"144\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n    <text x=\"143\" y=\"136\">Lemon (~2.2)</text><line x1=\"143\" y1=\"116\" x2=\"143\" y2=\"124\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n    <text x=\"205\" y=\"156\">Vinegar / Tomato</text><text x=\"205\" y=\"168\">(~3–4)</text><line x1=\"205\" y1=\"116\" x2=\"205\" y2=\"144\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n    <text x=\"272\" y=\"136\">Acid Rain (&lt;5.6)</text><line x1=\"272\" y1=\"116\" x2=\"272\" y2=\"124\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n    <text x=\"360\" y=\"140\" font-weight=\"700\" fill=\"#16a34a\">NEUTRAL</text><text x=\"360\" y=\"153\">Pure Water (7.0)</text><text x=\"360\" y=\"166\">Blood (7.4)</text>\n    <text x=\"448\" y=\"136\">Baking Soda</text><text x=\"448\" y=\"148\">(~8.3)</text><line x1=\"448\" y1=\"116\" x2=\"448\" y2=\"124\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n    <text x=\"492\" y=\"164\">Milk of Magnesia</text><text x=\"492\" y=\"176\">(~10)</text><line x1=\"492\" y1=\"116\" x2=\"492\" y2=\"152\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n    <text x=\"578\" y=\"136\">Bleach (~12)</text><line x1=\"578\" y1=\"116\" x2=\"578\" y2=\"124\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n    <text x=\"663\" y=\"156\">1M NaOH</text><text x=\"663\" y=\"168\">(14)</text><line x1=\"663\" y1=\"116\" x2=\"663\" y2=\"144\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n  </g>\n  <!-- Bottom H+ vs OH- triangle bands -->\n  <polygon points=\"35,196 685,196 35,232\" fill=\"#dc2626\" fill-opacity=\"0.22\" stroke=\"#dc2626\" stroke-opacity=\"0.5\"/>\n  <polygon points=\"685,232 35,232 685,196\" fill=\"#2563eb\" fill-opacity=\"0.22\" stroke=\"#2563eb\" stroke-opacity=\"0.5\"/>\n  <text x=\"95\" y=\"212\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">H⁺(aq) high</text>\n  <text x=\"595\" y=\"226\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">OH⁻(aq) high</text>\n  <text x=\"360\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"currentColor\">Tooth decay starts when mouth pH &lt; 5.5  |  Human body works between pH 7.0 – 7.8</text>\n</svg>\n    <p style=\"font-size:12px;opacity:0.8;\">चित्र 2.1: pH स्केल (0–14), H⁺ बनाम OH⁻ आयन सांद्रता तथा दैनिक जीवन के प्रमुख उदाहरण।</p>\n  </div>\n\n  <h3>1. सूचक (Indicators) एवं उनके रंग परिवर्तन</h3>\n  <table>\n    <thead>\n      <tr><th>सूचक (Indicator)</th><th>प्रकार</th><th>अम्लीय माध्यम में रंग</th><th>क्षारीय माध्यम में रंग</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>लिटमस (Litmus)</td><td>प्राकृतिक (लाइकेन से)</td><td>लाल</td><td>नीला</td></tr>\n      <tr><td>हल्दी (Turmeric)</td><td>प्राकृतिक</td><td>पीला (अपरिवर्तित)</td><td>लाल-भूरा</td></tr>\n      <tr><td>मेथिल ऑरेंज</td><td>संश्लेषित</td><td>लाल / गुलाबी</td><td>पीला</td></tr>\n      <tr><td>फीनॉलफ्थेलिन</td><td>संश्लेषित</td><td>रंगहीन</td><td>गुलाबी (Pink)</td></tr>\n      <tr><td>प्याज़ / वेनिला / लौंग तेल</td><td>गंधीय (Olfactory)</td><td>गंध बनी रहती है</td><td>गंध समाप्त हो जाती है</td></tr>\n    </tbody>\n  </table>\n\n  <h3>2. अम्ल एवं क्षारकों के प्रमुख रासायनिक गुणधर्म</h3>\n  <ul>\n    <li><strong>धातु के साथ अभिक्रिया:</strong> <code>अम्ल + धातु → लवण + H₂↑</code>; उदाहरण: <code>Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g)↑</code>। क्षारक के साथ: <code>2NaOH + Zn → Na₂ZnO₂ (सोडियम ज़िंकेट) + H₂(g)↑</code>। (पॉप ध्वनि से H₂ की पहचान)।</li>\n    <li><strong>धातु कार्बोनेट/बाइकार्बोनेट के साथ:</strong> <code>Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂↑</code>; <code>NaHCO₃ + HCl → NaCl + H₂O + CO₂↑</code>। चूने के पानी से CO₂ गुजारने पर दूधियापन: <code>Ca(OH)₂ + CO₂ → CaCO₃↓ (श्वेत) + H₂O</code>। अधिक CO₂ पर घुलनशील <code>Ca(HCO₃)₂</code> बनने से दूधियापन गायब।</li>\n    <li><strong>उदासीनीकरण (Neutralisation):</strong> <code>अम्ल + क्षारक → लवण + जल</code>; उदाहरण: <code>HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)</code>।</li>\n    <li><strong>धात्विक ऑक्साइड (क्षारीय) + अम्ल:</strong> <code>CuO(s) [काला] + 2HCl → CuCl₂(aq) [नीला-हरा] + H₂O(l)</code>।</li>\n    <li><strong>अधात्विक ऑक्साइड (अम्लीय) + क्षारक:</strong> <code>CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O</code>।</li>\n  </ul>\n\n  <h3>3. pH स्केल एवं हल किए गए उदाहरण</h3>\n  <p>किसी विलयन में उपस्थित हाइड्रोजन आयन सांद्रता के ऋणात्मक लघुगणक को <strong>pH</strong> कहते हैं: <code>pH = −log₁₀[H⁺]</code>। <strong>pH = 7</strong> उदासीन, <strong>pH &lt; 7</strong> अम्लीय, तथा <strong>pH &gt; 7</strong> क्षारीय होता है।</p>\n\n  <div class=\"worked-example\">\n    <h4>उदाहरण 1: H⁺ आयन सांद्रता से pH की गणना</h4>\n    <p>यदि किसी HCl विलयन में <code>[H⁺] = 10⁻³ mol/L</code> हो, तो pH ज्ञात करें:</p>\n    <p><code>pH = −log₁₀(10⁻³) = −(−3) = 3</code> (यह एक <strong>प्रबल अम्लीय</strong> विलयन है)।</p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>उदाहरण 2: तनुकरण (Dilution) का pH पर प्रभाव</h4>\n    <p>10 mL HCl विलयन में 90 mL शुद्ध जल मिलाने पर कुल आयतन 10 गुना हो जाता है। अतः <code>[H⁺]</code> 10 गुना घटती है। यदि प्रारंभिक pH = 2 था, तो नया <code>[H⁺] = 10⁻³</code> होगा और नया <strong>pH = 3</strong> हो जाएगा (अम्ल की शक्ति घटती है, pH 7 की ओर बढ़ता है)।</p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>उदाहरण 3: पाँच विलयनों A–E की pH तुलना</h4>\n    <p>यदि A, B, C, D, E विलयनों के pH क्रमशः <strong>4, 1, 11, 7, 9</strong> हैं:</p>\n    <ul>\n      <li>उदासीन = <strong>D (7)</strong>; प्रबल क्षारीय = <strong>C (11)</strong>; प्रबल अम्लीय = <strong>B (1)</strong>; दुर्बल अम्लीय = <strong>A (4)</strong>; दुर्बल क्षारीय = <strong>E (9)</strong>।</li>\n      <li>H⁺ आयन की बढ़ती सांद्रता का क्रम: <code>C (11) &lt; E (9) &lt; D (7) &lt; A (4) &lt; B (1)</code>।</li>\n    </ul>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>उदाहरण 4: जिप्सम से प्लास्टर ऑफ पेरिस (POP) निर्माण</h4>\n    <p>जिप्सम (<code>CaSO₄·2H₂O</code>) को सावधानीपूर्वक <strong>373 K (100°C)</strong> पर गर्म करने से 1½ जल अणु निकल जाते हैं:</p>\n    <p><code>CaSO₄·2H₂O —[373 K]→ CaSO₄·½H₂O (POP) + 1½H₂O</code>। (अधिक गर्म करने पर निर्जल <code>CaSO₄</code> अर्थात् <em>मृत तापित प्लास्टर</em> बन जाता है)।</p>\n  </div>\n\n  <h3>4. प्रमुख औद्योगिक लवण — निर्माण, सूत्र एवं उपयोग</h3>\n  <table>\n    <thead>\n      <tr><th>लवण का नाम</th><th>रासायनिक सूत्र</th><th>निर्माण समीकरण</th><th>प्रमुख उपयोग</th></tr>\n    </thead>\n    <tbody>\n      <tr><td><strong>कास्टिक सोडा</strong> (क्लोर-क्षार प्रक्रिया)</td><td><code>NaOH</code></td><td><code>2NaCl + 2H₂O —[विद्युत]→ 2NaOH + Cl₂↑ (एनोड) + H₂↑ (कैथोड)</code></td><td>साबुन, अपमार्जक, कागज़, कृत्रिम रेशे</td></tr>\n      <tr><td><strong>विरंजक चूर्ण</strong> (Bleaching Powder)</td><td><code>CaOCl₂</code></td><td><code>Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O</code></td><td>वस्त्र/कागज़ विरंजन, पेयजल रोगाणुनाशन</td></tr>\n      <tr><td><strong>बेकिंग सोडा</strong> (खाने का सोडा)</td><td><code>NaHCO₃</code></td><td><code>NaCl + H₂O + CO₂ + NH₃ → NH₄Cl + NaHCO₃</code></td><td>केक/पाव फुलाने, एन्टासिड, अग्निशामक (सोडा-एसिड)</td></tr>\n      <tr><td><strong>धोवन सोडा</strong> (Washing Soda)</td><td><code>Na₂CO₃·10H₂O</code></td><td><code>2NaHCO₃ —[Δ]→ Na₂CO₃ + H₂O + CO₂</code>; फिर पुन: क्रिस्टलन</td><td>जल की स्थायी कठोरता हटाना, काँच व साबुन उद्योग</td></tr>\n      <tr><td><strong>प्लास्टर ऑफ पेरिस</strong> (POP)</td><td><code>CaSO₄·½H₂O</code></td><td><code>CaSO₄·2H₂O —[373 K]→ CaSO₄·½H₂O + 1½H₂O</code></td><td>टूटी हड्डी जोड़ने, मूर्तियाँ, खिलौने, दीवार चिकना करने</td></tr>\n    </tbody>\n  </table>\n\n  <h3>5. सामान्य गलतियाँ एवं बोर्ड परीक्षा जाल</h3>\n  <div class=\"mistakes-box\">\n    <ul>\n      <li><strong>गलती 1:</strong> सांद्र अम्ल को तनु करते समय <em>अम्ल में पानी</em> मिला देना। यह अत्यंत ऊष्माक्षेपी होने से छींटे उछल सकते हैं — हमेशा <strong>पानी में धीरे-धीरे अम्ल</strong> मिलाएँ और हिलाते रहें।</li>\n      <li><strong>गलती 2:</strong> शुष्क HCl गैस से शुष्क नीले लिटमस के लाल होने की उम्मीद करना। आयनन केवल <strong>जल (नमी)</strong> की उपस्थिति में होता है; गीले लिटमस पर ही रंग बदलेगा।</li>\n      <li><strong>गलती 3:</strong> विरंजक चूर्ण को <code>CaCl₂</code> या बेकिंग सोडा को <code>Na₂CO₃</code> लिख देना। सही सूत्र: विरंजक चूर्ण = <code>CaOCl₂</code>, बेकिंग सोडा = <code>NaHCO₃</code>, धोवन सोडा = <code>Na₂CO₃·10H₂O</code>।</li>\n      <li><strong>गलती 4:</strong> क्रिस्टलन जल को \"गीलापन\" समझ लेना। <code>CuSO₄·5H₂O</code> सूखा नीला ठोस होता है; गर्म करने पर जल उड़ने से वह श्वेत हो जाता है।</li>\n    </ul>\n  </div>\n\n  <h3>6. Expected 2027 बोर्ड भार (Weightage &amp; Focus)</h3>\n  <div class=\"expected-box\">\n    <p><strong>BSEB अनुमानित भार:</strong> 6 अंक (3–4 MCQ + 1 लघु उत्तरीय + 1 दीर्घ उत्तरीय लवण/pH पर आधारित)।</p>\n    <ul>\n      <li><strong>उच्च प्राथमिकता विषय:</strong> (1) प्राकृतिक अम्लों के स्रोत (सिरका=एसीटिक, चींटी डंक=मेथेनोइक, टमाटर=ऑक्सैलिक, दही=लैक्टिक, इमली=टार्टरिक), (2) pH दैनिक महत्व (दंत क्षय &lt; 5.5, अम्लीय वर्षा &lt; 5.6, एन्टासिड = Mg(OH)₂), (3) POP व विरंजक चूर्ण निर्माण व उपयोग, (4) क्लोर-क्षार प्रक्रिया।</li>\n    </ul>\n  </div>\n</section>",
+  "fullNotesHtmlEn": "<section class=\"chapter-notes\">\n  <h2>Chapter 2: Acids, Bases and Salts</h2>\n  <p>Substances that are sour in taste, turn blue litmus paper red, and produce <strong>H⁺ (or H₃O⁺)</strong> ions in aqueous solution are called <strong>acids</strong> (e.g., HCl, H₂SO₄, HNO₃, CH₃COOH). Substances that are bitter, soapy to touch, and turn red litmus blue are <strong>bases</strong>. Water-soluble bases are called <strong>alkalis</strong>; they produce <strong>OH⁻</strong> ions in water (e.g., NaOH, KOH).</p>\n\n  <div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\">\n    <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"pH Scale Diagram\">\n  <rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">The pH Scale (0–14) &amp; H⁺ / OH⁻ Concentration</text>\n  <!-- Acid/Base Banner Arrows -->\n  <line x1=\"50\" y1=\"54\" x2=\"345\" y2=\"54\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <polygon points=\"50,54 62,48 62,60\" fill=\"#dc2626\"/>\n  <text x=\"200\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\">Increasing Acidic Nature (↑ H⁺)</text>\n  <line x1=\"375\" y1=\"54\" x2=\"670\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <polygon points=\"670,54 658,48 658,60\" fill=\"#2563eb\"/>\n  <text x=\"520\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\">Increasing Basic Nature (↑ OH⁻)</text>\n  <!-- 15 pH Boxes (0 to 14) -->\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\">\n    <rect x=\"35\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#b91c1c\"/><text x=\"56.5\" y=\"99\" fill=\"#ffffff\">0</text>\n    <rect x=\"78\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#dc2626\"/><text x=\"99.5\" y=\"99\" fill=\"#ffffff\">1</text>\n    <rect x=\"121\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#ea580c\"/><text x=\"142.5\" y=\"99\" fill=\"#ffffff\">2</text>\n    <rect x=\"164\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#f97316\"/><text x=\"185.5\" y=\"99\" fill=\"#ffffff\">3</text>\n    <rect x=\"207\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#f59e0b\"/><text x=\"228.5\" y=\"99\" fill=\"#111827\">4</text>\n    <rect x=\"250\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#eab308\"/><text x=\"271.5\" y=\"99\" fill=\"#111827\">5</text>\n    <rect x=\"293\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#84cc16\"/><text x=\"314.5\" y=\"99\" fill=\"#111827\">6</text>\n    <rect x=\"336\" y=\"72\" width=\"48\" height=\"44\" rx=\"4\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"360\" y=\"99\" fill=\"#ffffff\">7</text>\n    <rect x=\"384\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#14b8a6\"/><text x=\"405.5\" y=\"99\" fill=\"#ffffff\">8</text>\n    <rect x=\"427\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#06b6d4\"/><text x=\"448.5\" y=\"99\" fill=\"#ffffff\">9</text>\n    <rect x=\"470\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#0284c7\"/><text x=\"491.5\" y=\"99\" fill=\"#ffffff\">10</text>\n    <rect x=\"513\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#2563eb\"/><text x=\"534.5\" y=\"99\" fill=\"#ffffff\">11</text>\n    <rect x=\"556\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#4f46e5\"/><text x=\"577.5\" y=\"99\" fill=\"#ffffff\">12</text>\n    <rect x=\"599\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#6d28d9\"/><text x=\"620.5\" y=\"99\" fill=\"#ffffff\">13</text>\n    <rect x=\"642\" y=\"72\" width=\"43\" height=\"44\" rx=\"4\" fill=\"#581c87\"/><text x=\"663.5\" y=\"99\" fill=\"#ffffff\">14</text>\n  </g>\n  <!-- Labels & Examples -->\n  <g font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\" text-anchor=\"middle\">\n    <text x=\"56\" y=\"136\">1M HCl</text><line x1=\"56\" y1=\"116\" x2=\"56\" y2=\"124\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n    <text x=\"99\" y=\"156\">Gastric Juice</text><text x=\"99\" y=\"168\">(~1.2)</text><line x1=\"99\" y1=\"116\" x2=\"99\" y2=\"144\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n    <text x=\"143\" y=\"136\">Lemon (~2.2)</text><line x1=\"143\" y1=\"116\" x2=\"143\" y2=\"124\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n    <text x=\"205\" y=\"156\">Vinegar / Tomato</text><text x=\"205\" y=\"168\">(~3–4)</text><line x1=\"205\" y1=\"116\" x2=\"205\" y2=\"144\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n    <text x=\"272\" y=\"136\">Acid Rain (&lt;5.6)</text><line x1=\"272\" y1=\"116\" x2=\"272\" y2=\"124\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n    <text x=\"360\" y=\"140\" font-weight=\"700\" fill=\"#16a34a\">NEUTRAL</text><text x=\"360\" y=\"153\">Pure Water (7.0)</text><text x=\"360\" y=\"166\">Blood (7.4)</text>\n    <text x=\"448\" y=\"136\">Baking Soda</text><text x=\"448\" y=\"148\">(~8.3)</text><line x1=\"448\" y1=\"116\" x2=\"448\" y2=\"124\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n    <text x=\"492\" y=\"164\">Milk of Magnesia</text><text x=\"492\" y=\"176\">(~10)</text><line x1=\"492\" y1=\"116\" x2=\"492\" y2=\"152\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n    <text x=\"578\" y=\"136\">Bleach (~12)</text><line x1=\"578\" y1=\"116\" x2=\"578\" y2=\"124\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n    <text x=\"663\" y=\"156\">1M NaOH</text><text x=\"663\" y=\"168\">(14)</text><line x1=\"663\" y1=\"116\" x2=\"663\" y2=\"144\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n  </g>\n  <!-- Bottom H+ vs OH- triangle bands -->\n  <polygon points=\"35,196 685,196 35,232\" fill=\"#dc2626\" fill-opacity=\"0.22\" stroke=\"#dc2626\" stroke-opacity=\"0.5\"/>\n  <polygon points=\"685,232 35,232 685,196\" fill=\"#2563eb\" fill-opacity=\"0.22\" stroke=\"#2563eb\" stroke-opacity=\"0.5\"/>\n  <text x=\"95\" y=\"212\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">H⁺(aq) high</text>\n  <text x=\"595\" y=\"226\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">OH⁻(aq) high</text>\n  <text x=\"360\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"currentColor\">Tooth decay starts when mouth pH &lt; 5.5  |  Human body works between pH 7.0 – 7.8</text>\n</svg>\n    <p style=\"font-size:12px;opacity:0.8;\">Figure 2.1: The pH scale (0–14) showing H⁺ vs OH⁻ concentration and everyday benchmarks.</p>\n  </div>\n\n  <h3>1. Indicators and Their Colour Changes</h3>\n  <table>\n    <thead>\n      <tr><th>Indicator</th><th>Type</th><th>Colour in Acid</th><th>Colour in Base</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>Litmus</td><td>Natural (from Lichen)</td><td>Red</td><td>Blue</td></tr>\n      <tr><td>Turmeric</td><td>Natural</td><td>Yellow (no change)</td><td>Reddish-brown</td></tr>\n      <tr><td>Methyl Orange</td><td>Synthetic</td><td>Red / Pink</td><td>Yellow</td></tr>\n      <tr><td>Phenolphthalein</td><td>Synthetic</td><td>Colourless</td><td>Pink</td></tr>\n      <tr><td>Onion / Vanilla / Clove oil</td><td>Olfactory</td><td>Odour persists</td><td>Odour vanishes</td></tr>\n    </tbody>\n  </table>\n\n  <h3>2. Chemical Properties of Acids and Bases</h3>\n  <ul>\n    <li><strong>Reaction with Metals:</strong> <code>Acid + Metal → Salt + H₂↑</code>; e.g., <code>Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g)↑</code>. With strong base: <code>2NaOH + Zn → Na₂ZnO₂ (sodium zincate) + H₂(g)↑</code>. (H₂ burns with a pop sound).</li>\n    <li><strong>Reaction with Metal Carbonates / Hydrogencarbonates:</strong> <code>Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂↑</code>; <code>NaHCO₃ + HCl → NaCl + H₂O + CO₂↑</code>. CO₂ turns limewater milky: <code>Ca(OH)₂ + CO₂ → CaCO₃↓ (white) + H₂O</code>. Excess CO₂ dissolves the ppt. forming soluble <code>Ca(HCO₃)₂</code>.</li>\n    <li><strong>Neutralisation Reaction:</strong> <code>Acid + Base → Salt + Water</code>; e.g., <code>HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)</code>.</li>\n    <li><strong>Metallic Oxide (basic) + Acid:</strong> <code>CuO(s) [black] + 2HCl → CuCl₂(aq) [blue-green] + H₂O(l)</code>.</li>\n    <li><strong>Non-metallic Oxide (acidic) + Base:</strong> <code>CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O</code>.</li>\n  </ul>\n\n  <h3>3. The pH Scale &amp; Worked Examples</h3>\n  <p>The pH of a solution is defined as the negative logarithm of its hydrogen ion concentration: <code>pH = −log₁₀[H⁺]</code>. <strong>pH = 7</strong> is neutral, <strong>pH &lt; 7</strong> is acidic, and <strong>pH &gt; 7</strong> is basic.</p>\n\n  <div class=\"worked-example\">\n    <h4>Example 1: Calculating pH from H⁺ Concentration</h4>\n    <p>If a hydrochloric acid solution has <code>[H⁺] = 10⁻³ mol/L</code>, find its pH:</p>\n    <p><code>pH = −log₁₀(10⁻³) = −(−3) = 3</code> (the solution is <strong>strongly acidic</strong>).</p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>Example 2: Effect of Dilution on pH</h4>\n    <p>Adding 90 mL of pure water to 10 mL of HCl increases the total volume 10-fold, so <code>[H⁺]</code> drops 10-fold. If initial pH was 2 (<code>[H⁺]=10⁻²</code>), new <code>[H⁺]=10⁻³</code>, giving a new <strong>pH = 3</strong> (acidity decreases; pH moves towards 7).</p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>Example 3: Ranking Five Solutions A–E by pH</h4>\n    <p>Solutions A, B, C, D, E have pH values <strong>4, 1, 11, 7, 9</strong> respectively:</p>\n    <ul>\n      <li>Neutral = <strong>D (7)</strong>; Strongly alkaline = <strong>C (11)</strong>; Strongly acidic = <strong>B (1)</strong>; Weakly acidic = <strong>A (4)</strong>; Weakly alkaline = <strong>E (9)</strong>.</li>\n      <li>Increasing order of H⁺ concentration: <code>C (11) &lt; E (9) &lt; D (7) &lt; A (4) &lt; B (1)</code>.</li>\n    </ul>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>Example 4: Preparation of Plaster of Paris from Gypsum</h4>\n    <p>Carefully heating gypsum (<code>CaSO₄·2H₂O</code>) at <strong>373 K (100°C)</strong> removes 1½ molecules of water of crystallisation:</p>\n    <p><code>CaSO₄·2H₂O —[373 K]→ CaSO₄·½H₂O (POP) + 1½H₂O</code>. (Overheating above 373 K forms anhydrous <code>CaSO₄</code>, called <em>dead burnt plaster</em>).</p>\n  </div>\n\n  <h3>4. Important Industrial Salts — Formulae, Preparation &amp; Uses</h3>\n  <table>\n    <thead>\n      <tr><th>Salt Name</th><th>Formula</th><th>Preparation Equation</th><th>Key Applications</th></tr>\n    </thead>\n    <tbody>\n      <tr><td><strong>Caustic Soda</strong> (Chlor-alkali)</td><td><code>NaOH</code></td><td><code>2NaCl + 2H₂O —[elec.]→ 2NaOH + Cl₂↑ (anode) + H₂↑ (cathode)</code></td><td>Soaps, detergents, paper, artificial fibres</td></tr>\n      <tr><td><strong>Bleaching Powder</strong></td><td><code>CaOCl₂</code></td><td><code>Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O</code></td><td>Bleaching cotton/wood pulp, disinfecting drinking water</td></tr>\n      <tr><td><strong>Baking Soda</strong></td><td><code>NaHCO₃</code></td><td><code>NaCl + H₂O + CO₂ + NH₃ → NH₄Cl + NaHCO₃</code></td><td>Bakery leavening, antacid, soda-acid fire extinguisher</td></tr>\n      <tr><td><strong>Washing Soda</strong></td><td><code>Na₂CO₃·10H₂O</code></td><td><code>2NaHCO₃ —[Δ]→ Na₂CO₃ + H₂O + CO₂</code>; then recrystallisation</td><td>Removing permanent hardness of water, glass &amp; soap industry</td></tr>\n      <tr><td><strong>Plaster of Paris</strong> (POP)</td><td><code>CaSO₄·½H₂O</code></td><td><code>CaSO₄·2H₂O —[373 K]→ CaSO₄·½H₂O + 1½H₂O</code></td><td>Setting fractured bones, statues, toys, smooth wall ceilings</td></tr>\n    </tbody>\n  </table>\n\n  <h3>5. Common Mistakes &amp; Board Exam Traps</h3>\n  <div class=\"mistakes-box\">\n    <ul>\n      <li><strong>Mistake 1:</strong> Pouring <em>water into concentrated acid</em>. Dilution is highly exothermic and can cause splashing — always add <strong>acid slowly to water</strong> with constant stirring.</li>\n      <li><strong>Mistake 2:</strong> Expecting dry HCl gas to turn dry blue litmus red. H⁺ ions form only in the presence of <strong>water (moisture)</strong>; only wet blue litmus turns red.</li>\n      <li><strong>Mistake 3:</strong> Mixing up formulae: Bleaching powder is <code>CaOCl₂</code> (not <code>CaCl₂</code>), baking soda is <code>NaHCO₃</code>, and washing soda is <code>Na₂CO₃·10H₂O</code>.</li>\n      <li><strong>Mistake 4:</strong> Thinking water of crystallisation makes a salt feel wet. <code>CuSO₄·5H₂O</code> is a dry blue solid; heating drives off water, turning it white.</li>\n    </ul>\n  </div>\n\n  <h3>6. Expected 2027 Board Weightage &amp; Focus</h3>\n  <div class=\"expected-box\">\n    <p><strong>BSEB Expected Weightage:</strong> 6 Marks (3–4 MCQs + 1 Short Question + 1 Long Question on industrial salts / pH).</p>\n    <ul>\n      <li><strong>Top Focus Topics:</strong> (1) Natural acids (vinegar=acetic, ant sting=methanoic, tomato=oxalic, curd=lactic, tamarind=tartaric), (2) pH in daily life (tooth decay &lt; 5.5, acid rain &lt; 5.6, antacid = Mg(OH)₂), (3) POP &amp; bleaching powder equations/uses, (4) Chlor-alkali process.</li>\n    </ul>\n  </div>\n</section>",
+  "unitLabelEn": "Unit I · Chemical Reactions & Acids-Bases",
+  "ncertTopics": [
+    {
+      "id": "chemistry10-2-t1",
+      "code": "2.1",
+      "titleHi": "अम्ल, क्षारक एवं लवण — मुख्य अवधारणाएँ",
+      "titleEn": "Acids, Bases and Salts — Key Concepts",
+      "subTopics": [
+        {
+          "id": "chemistry10-2-t1-s1",
+          "code": "2.1.1",
+          "titleHi": "अम्ल",
+          "titleEn": "Acid"
+        },
+        {
+          "id": "chemistry10-2-t1-s2",
+          "code": "2.1.2",
+          "titleHi": "क्षारक",
+          "titleEn": "Base"
+        },
+        {
+          "id": "chemistry10-2-t1-s3",
+          "code": "2.1.3",
+          "titleHi": "pH स्केल",
+          "titleEn": "pH scale"
+        },
+        {
+          "id": "chemistry10-2-t1-s4",
+          "code": "2.1.4",
+          "titleHi": "उदासीनीकरण",
+          "titleEn": "Neutralisation"
+        }
+      ]
+    },
+    {
+      "id": "chemistry10-2-t2",
+      "code": "2.2",
+      "titleHi": "अम्ल, क्षारक एवं लवण — प्रमुख तथ्य",
+      "titleEn": "Acids, Bases and Salts — Important Facts",
+      "subTopics": [
+        {
+          "id": "chemistry10-2-t2-s1",
+          "code": "2.2.1",
+          "titleHi": "सूचक",
+          "titleEn": "Indicator"
+        },
+        {
+          "id": "chemistry10-2-t2-s2",
+          "code": "2.2.2",
+          "titleHi": "वाशिंग सोडा",
+          "titleEn": "Washing soda"
+        },
+        {
+          "id": "chemistry10-2-t2-s3",
+          "code": "2.2.3",
+          "titleHi": "प्लास्टर ऑफ पेरिस",
+          "titleEn": "Plaster of Paris"
+        }
+      ]
+    }
+  ],
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "chemistry10-ch2-m3",
+        "topicId": "chemistry10-2-t2",
+        "subTopicId": "chemistry10-2-t2-s1",
+        "topicCode": "2.2.1",
+        "questionType": "numerical",
+        "difficulty": "medium",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "question": "यदि किसी विलयन में [H⁺] = 10⁻⁴ mol/L हो, तो उसका pH मान और प्रकृति क्या होगी?",
+        "questionEn": "If a solution has [H⁺] = 10⁻⁴ mol/L, what are its pH value and nature?",
+        "options": [
+          "4, क्षारीय",
+          "10, अम्लीय",
+          "4, अम्लीय",
+          "10, क्षारीय"
+        ],
+        "optionsEn": [
+          "4, basic",
+          "10, acidic",
+          "4, acidic",
+          "10, basic"
+        ],
+        "correctIndex": 2,
+        "explanation": "pH = −log₁₀(10⁻⁴) = 4; चूँकि pH < 7 है, इसलिए विलयन अम्लीय होगा।",
+        "explanationEn": "pH = −log₁₀(10⁻⁴) = 4; since pH < 7, the solution is acidic.",
+        "chapterId": 2,
+        "chapterTitle": "अध्याय 2",
+        "chapterTitleEn": "Chapter 2",
+        "layer": 2,
+        "q": "यदि किसी विलयन में [H⁺] = 10⁻⁴ mol/L हो, तो उसका pH मान और प्रकृति क्या होगी?",
+        "ans": 2,
+        "exp": "pH = −log₁₀(10⁻⁴) = 4; चूँकि pH < 7 है, इसलिए विलयन अम्लीय होगा।"
+      },
+      {
+        "id": "chemistry10-ch2-m9",
+        "topicId": "chemistry10-2-t1",
+        "subTopicId": "chemistry10-2-t1-s2",
+        "topicCode": "2.1.2",
+        "questionType": "assertion-reason",
+        "difficulty": "hard",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "question": "अभिकथन (A): शुष्क HCl गैस शुष्क नीले लिटमस पत्र का रंग नहीं बदलती। कारण (R): HCl जल की अनुपस्थिति में H⁺ आयन उत्पन्न नहीं करता।",
+        "questionEn": "Assertion (A): Dry HCl gas does not change the colour of dry blue litmus paper. Reason (R): HCl does not ionise into H⁺ ions in the absence of water.",
+        "options": [
+          "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+          "A और R दोनों सत्य हैं पर R, A की व्याख्या नहीं है",
+          "A सत्य है पर R असत्य है",
+          "A असत्य है पर R सत्य है"
+        ],
+        "optionsEn": [
+          "Both A and R are true and R is the correct explanation of A",
+          "Both A and R are true but R is not the correct explanation of A",
+          "A is true but R is false",
+          "A is false but R is true"
+        ],
+        "correctIndex": 0,
+        "explanation": "अम्लीय गुण H₃O⁺/H⁺ आयनों के कारण होते हैं जो केवल जलीय माध्यम में बनते हैं।",
+        "explanationEn": "Acidic behaviour arises from H⁺(aq)/H₃O⁺ ions which form only in the presence of water.",
+        "chapterId": 2,
+        "chapterTitle": "अध्याय 2",
+        "chapterTitleEn": "Chapter 2",
+        "layer": 2,
+        "q": "अभिकथन (A): शुष्क HCl गैस शुष्क नीले लिटमस पत्र का रंग नहीं बदलती। कारण (R): HCl जल की अनुपस्थिति में H⁺ आयन उत्पन्न नहीं करता।",
+        "ans": 0,
+        "exp": "अम्लीय गुण H₃O⁺/H⁺ आयनों के कारण होते हैं जो केवल जलीय माध्यम में बनते हैं।"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "chemistry10-ch2-s1",
+        "year": "NCERT",
+        "marks": 2,
+        "topicId": "chemistry10-2-t1",
+        "difficulty": "vvi",
+        "source": "vvi",
+        "question": "अम्ल को तनुकृत करते समय यह क्यों अनुशंसित किया जाता है कि अम्ल को जल में मिलाना चाहिए, न कि जल को अम्ल में?",
+        "questionEn": "While diluting an acid, why is it recommended that the acid should be added to water and not water to the acid?",
+        "answerPoints": [
+          "सांद्र अम्ल का जल के साथ घुलना अत्यंत ऊष्माक्षेपी अभिक्रिया है।",
+          "अम्ल में जल डालने पर अचानक उत्पन्न ऊष्मा से मिश्रण उबलकर बाहर छलक सकता है और काँच का पात्र टूट सकता है।",
+          "जल में धीरे-धीरे अम्ल मिलाने से अधिक आयतन वाला जल ऊष्मा को सुरक्षित रूप से अवशोषित कर लेता है।"
+        ],
+        "answerPointsEn": [
+          "Dilution of a concentrated acid is a highly exothermic process.",
+          "If water is added to acid, the sudden heat generated may cause the mixture to splash out and break the glass container.",
+          "Adding acid slowly to water with stirring allows the large volume of water to absorb the heat safely."
+        ],
+        "chapterId": 2
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "chemistry10-ch2-l1",
+        "year": "NCERT",
+        "marks": 5,
+        "topicId": "chemistry10-2-t2",
+        "difficulty": "vvi",
+        "source": "vvi",
+        "question": "निम्नलिखित लवणों का रासायनिक नाम, सूत्र, निर्माण समीकरण एवं दो-दो प्रमुख उपयोग लिखिए: (क) विरंजक चूर्ण (ख) बेकिंग सोडा (ग) धोवन सोडा।",
+        "questionEn": "Write the chemical name, formula, preparation equation, and two major uses each for: (a) Bleaching powder (b) Baking soda (c) Washing soda.",
+        "answerPoints": [
+          "[1.75 अंक] विरंजक चूर्ण: कैल्शियम ऑक्सीक्लोराइड (CaOCl₂); Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O; उपयोग — वस्त्र विरंजन व पेयजल जीवाणुनाशन।",
+          "[1.75 अंक] बेकिंग सोडा: सोडियम हाइड्रोजनकार्बोनेट (NaHCO₃); NaCl + H₂O + CO₂ + NH₃ → NH₄Cl + NaHCO₃; उपयोग — बेकरी उत्पाद फुलाने व एन्टासिड में।",
+          "[1.5 अंक] धोवन सोडा: सोडियम कार्बोनेट डेकाहाइड्रेट (Na₂CO₃·10H₂O); Na₂CO₃ + 10H₂O → Na₂CO₃·10H₂O; उपयोग — जल की कठोरता हटाने व काँच/साबुन उद्योग में।"
+        ],
+        "answerPointsEn": [
+          "[1.75 marks] Bleaching powder: Calcium oxychloride (CaOCl₂); Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O; uses — bleaching cotton/pulp, disinfecting drinking water.",
+          "[1.75 marks] Baking soda: Sodium hydrogencarbonate (NaHCO₃); NaCl + H₂O + CO₂ + NH₃ → NH₄Cl + NaHCO₃; uses — baking powder, antacid.",
+          "[1.5 marks] Washing soda: Sodium carbonate decahydrate (Na₂CO₃·10H₂O); Na₂CO₃ + 10H₂O → Na₂CO₃·10H₂O; uses — softening hard water, glass and soap industry."
+        ],
+        "chapterId": 2,
+        "topicCode": "2.2",
+        "subTopicId": "chemistry10-2-t2-s2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1075 @@
+{
+  "id": 11,
+  "unitId": "math10-u3",
+  "unitLabel": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+  "titleHindi": "रचनाएँ",
+  "titleEnglish": "Constructions",
+  "bsebMarksRange": "3 अंक",
+  "overview": "इस अध्याय में परकार और रूलर से ज्यामितीय रचनाओं के चरणों का वर्णन है। रेखाखंड व कोण का समद्विभाजन, त्रिभुज और बाह्य बिंदु से स्पर्श रेखा की रचना भी शामिल है।",
+  "overviewEn": "This chapter describes steps of geometrical constructions using compass and ruler. Bisection of a segment and angle, construction of a triangle and of a tangent from an external point are also included.",
+  "keyPointGroups": [
+    {
+      "heading": "1. रचनाएँ — मुख्य अवधारणाएँ",
+      "points": [
+        "ज्यामितीय रचना: निर्धारित उपकरणों से चरणबद्ध विधि द्वारा सटीक ज्यामितीय आकृति बनाने की प्रक्रिया, जिसमें प्रत्येक चरण का औचित्य स्पष्ट होता है।",
+        "परकार: वह उपकरण जिसमें एक टाँग नियत केंद्र पर और दूसरी टाँग चाप या वृत्त खींचने के लिए प्रयोग होती है।",
+        "सरल रूलर: वह सीधी किनारी जिसका प्रयोग दिए गए दो बिंदुओं से होकर सरल रेखाखंड खींचने के लिए होता है।",
+        "कोण समद्विभाजन: किसी दिए गए कोण को दो बराबर भागों में विभाजित करने वाली किरण की रचना, जिसमें कोण के समान भाग बनते हैं।"
+      ]
+    },
+    {
+      "heading": "2. रचनाएँ — प्रमुख तथ्य",
+      "points": [
+        "लंब समद्विभाजन: किसी रेखाखंड के मध्यबिंदु पर लंबवत ऐसी रेखा की रचना जो रेखाखंड को बराबर दो भागों में काटती है।",
+        "स्पर्श रेखा की रचना: बाह्य बिंदु से वृत्त पर ऐसी रेखा खींचने की रचना जो स्पर्श बिंदु पर त्रिज्या के लंबवत हो और वृत्त को केवल वहाँ छुए।",
+        "समबाहु त्रिभुज की रचना: दी गई भुजा के बराबर त्रिज्या के चापों से ऐसी आकृति बनाने की रचना जिसमें तीनों भुजाएँ बराबर और तीनों कोण 60° के होते हैं।"
+      ]
+    },
+    {
+      "heading": "3. रचना का औचित्य एवं मुख्य तथ्य",
+      "points": [
+        "m:n विभाजन में किरण पर m + n बराबर भाग काटे जाते हैं।",
+        "समांतर रेखा से बने त्रिभुज AA समरूपता के कारण समरूप होते हैं, इसलिए भुजाएँ समानुपाती होती हैं।",
+        "बाह्य बिंदु से स्पर्श रेखा की रचना में व्यास OP वाले सहायक वृत्त पर ∠OQP = 90° होता है।",
+        "स्पर्श रेखा की लंबाई = √(d² − r²), जहाँ d = OP।",
+        "प्रत्येक रचना के साथ औचित्य लिखना अनिवार्य है।",
+        "समरूप त्रिभुज में भुजाएँ k = m/n गुनी होती हैं।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Constructions — Key Concepts",
+      "points": [
+        "Geometrical construction: The process of drawing an accurate geometrical figure by a definite series of steps with prescribed instruments, each step having justification.",
+        "Compass: An instrument in which one leg is fixed at the centre and the other leg is used to draw arcs or circles.",
+        "Straight edge ruler: A straight-edged instrument used to draw a straight line segment through two given points.",
+        "Angle bisector construction: The construction of a ray which divides a given angle into two equal parts, producing two equal angles."
+      ]
+    },
+    {
+      "heading": "2. Constructions — Important Facts",
+      "points": [
+        "Perpendicular bisector construction: The construction of a line perpendicular at the midpoint of a segment which cuts the segment into two equal parts.",
+        "Construction of tangent: The construction of a line from an external point to a circle which is perpendicular to the radius at the point of contact and touches the circle only there.",
+        "Construction of equilateral triangle: The construction of a figure with arcs of radius equal to the given side, in which all three sides are equal and all three angles are 60°."
+      ]
+    },
+    {
+      "heading": "3. Justification and Key Facts of Constructions",
+      "points": [
+        "In m:n division, m + n equal parts are marked on the ray.",
+        "Triangles formed by the parallel line are similar by AA similarity, so their sides are proportional.",
+        "In the tangent construction the auxiliary circle with diameter OP gives ∠OQP = 90°.",
+        "Tangent length = √(d² − r²), where d = OP.",
+        "Writing the justification after each construction is compulsory.",
+        "In similar triangles the sides are k = m/n times as long."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "ज्यामितीय रचना",
+      "englishTerm": "Geometrical construction",
+      "definition": "निर्धारित उपकरणों से चरणबद्ध विधि द्वारा सटीक ज्यामितीय आकृति बनाने की प्रक्रिया, जिसमें प्रत्येक चरण का औचित्य स्पष्ट होता है।"
+    },
+    {
+      "term": "परकार",
+      "englishTerm": "Compass",
+      "definition": "वह उपकरण जिसमें एक टाँग नियत केंद्र पर और दूसरी टाँग चाप या वृत्त खींचने के लिए प्रयोग होती है।"
+    },
+    {
+      "term": "सरल रूलर",
+      "englishTerm": "Straight edge ruler",
+      "definition": "वह सीधी किनारी जिसका प्रयोग दिए गए दो बिंदुओं से होकर सरल रेखाखंड खींचने के लिए होता है।"
+    },
+    {
+      "term": "कोण समद्विभाजन",
+      "englishTerm": "Angle bisector construction",
+      "definition": "किसी दिए गए कोण को दो बराबर भागों में विभाजित करने वाली किरण की रचना, जिसमें कोण के समान भाग बनते हैं।"
+    }
+  ],
+  "table": {
+    "title": "रचनाएँ — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "ज्यामितीय रचना",
+        "निर्धारित उपकरणों से चरणबद्ध विधि द्वारा सटीक ज्यामितीय आकृति बनाने की प्रक्रिया, जिसमें प्रत्येक चरण का औचित्य स्पष्ट होता है।"
+      ],
+      [
+        "परकार",
+        "वह उपकरण जिसमें एक टाँग नियत केंद्र पर और दूसरी टाँग चाप या वृत्त खींचने के लिए प्रयोग होती है।"
+      ],
+      [
+        "सरल रूलर",
+        "वह सीधी किनारी जिसका प्रयोग दिए गए दो बिंदुओं से होकर सरल रेखाखंड खींचने के लिए होता है।"
+      ],
+      [
+        "कोण समद्विभाजन",
+        "किसी दिए गए कोण को दो बराबर भागों में विभाजित करने वाली किरण की रचना, जिसमें कोण के समान भाग बनते हैं।"
+      ],
+      [
+        "लंब समद्विभाजन",
+        "किसी रेखाखंड के मध्यबिंदु पर लंबवत ऐसी रेखा की रचना जो रेखाखंड को बराबर दो भागों में काटती है।"
+      ],
+      [
+        "स्पर्श रेखा की रचना",
+        "बाह्य बिंदु से वृत्त पर ऐसी रेखा खींचने की रचना जो स्पर्श बिंदु पर त्रिज्या के लंबवत हो और वृत्त को केवल वहाँ छुए।"
+      ],
+      [
+        "समबाहु त्रिभुज की रचना",
+        "दी गई भुजा के बराबर त्रिज्या के चापों से ऐसी आकृति बनाने की रचना जिसमें तीनों भुजाएँ बराबर और तीनों कोण 60° के होते हैं।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Constructions — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Geometrical construction",
+        "The process of drawing an accurate geometrical figure by a definite series of steps with prescribed instruments, each step having justification."
+      ],
+      [
+        "Compass",
+        "An instrument in which one leg is fixed at the centre and the other leg is used to draw arcs or circles."
+      ],
+      [
+        "Straight edge ruler",
+        "A straight-edged instrument used to draw a straight line segment through two given points."
+      ],
+      [
+        "Angle bisector construction",
+        "The construction of a ray which divides a given angle into two equal parts, producing two equal angles."
+      ],
+      [
+        "Perpendicular bisector construction",
+        "The construction of a line perpendicular at the midpoint of a segment which cuts the segment into two equal parts."
+      ],
+      [
+        "Construction of tangent",
+        "The construction of a line from an external point to a circle which is perpendicular to the radius at the point of contact and touches the circle only there."
+      ],
+      [
+        "Construction of equilateral triangle",
+        "The construction of a figure with arcs of radius equal to the given side, in which all three sides are equal and all three angles are 60°."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "निर्धारित उपकरणों से चरणबद्ध विधि द्वारा सटीक ज्यामितीय आकृति बनाने की प्रक्रिया, जिसमें प्रत्येक चरण का औचित्य स्पष्ट होता है।",
+    "वह उपकरण जिसमें एक टाँग नियत केंद्र पर और दूसरी टाँग चाप या वृत्त खींचने के लिए प्रयोग होती है।",
+    "वह सीधी किनारी जिसका प्रयोग दिए गए दो बिंदुओं से होकर सरल रेखाखंड खींचने के लिए होता है।",
+    "किसी दिए गए कोण को दो बराबर भागों में विभाजित करने वाली किरण की रचना, जिसमें कोण के समान भाग बनते हैं।",
+    "किसी रेखाखंड के मध्यबिंदु पर लंबवत ऐसी रेखा की रचना जो रेखाखंड को बराबर दो भागों में काटती है।",
+    "बाह्य बिंदु से वृत्त पर ऐसी रेखा खींचने की रचना जो स्पर्श बिंदु पर त्रिज्या के लंबवत हो और वृत्त को केवल वहाँ छुए।",
+    "दी गई भुजा के बराबर त्रिज्या के चापों से ऐसी आकृति बनाने की रचना जिसमें तीनों भुजाएँ बराबर और तीनों कोण 60° के होते हैं।",
+    "रेखाखंड AB को 3:2 में बाँटने पर AC = (3/5)AB और CB = (2/5)AB होता है।",
+    "बाह्य बिंदु से खींची गई स्पर्श रेखा स्पर्श बिंदु पर त्रिज्या के साथ 90° का कोण बनाती है, क्योंकि अर्धवृत्त का कोण समकोण होता है।",
+    "समरूप त्रिभुजों की संगत भुजाएँ समानुपाती होती हैं; यही तथ्य रेखाखंड-विभाजन की रचना का आधार है।"
+  ],
+  "importantFactsEn": [
+    "The process of drawing an accurate geometrical figure by a definite series of steps with prescribed instruments, each step having justification.",
+    "An instrument in which one leg is fixed at the centre and the other leg is used to draw arcs or circles.",
+    "A straight-edged instrument used to draw a straight line segment through two given points.",
+    "The construction of a ray which divides a given angle into two equal parts, producing two equal angles.",
+    "The construction of a line perpendicular at the midpoint of a segment which cuts the segment into two equal parts.",
+    "The construction of a line from an external point to a circle which is perpendicular to the radius at the point of contact and touches the circle only there.",
+    "The construction of a figure with arcs of radius equal to the given side, in which all three sides are equal and all three angles are 60°.",
+    "Dividing segment AB in 3:2 gives AC = (3/5)AB and CB = (2/5)AB.",
+    "A tangent from an external point makes a 90° angle with the radius at the point of contact, because the angle in a semicircle is a right angle.",
+    "Corresponding sides of similar triangles are proportional; this fact is the basis of the segment-division construction."
+  ],
+  "mcqs": [
+    {
+      "id": "mathematics10-ch11-m1",
+      "chapterId": 11,
+      "chapterTitle": "रचनाएँ",
+      "chapterTitleEn": "Constructions",
+      "topicId": "mathematics10-11-t1",
+      "subTopicId": "mathematics10-11-t1-s1",
+      "topicCode": "11.1.1",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "किसी रेखाखंड AB को 5 : 7 के अनुपात में आंतरिक विभाजित करने के लिए न्यूनकोण किरण AX पर न्यूनतम कितने बराबर चाप काटने होंगे?",
+      "question": "किसी रेखाखंड AB को 5 : 7 के अनुपात में आंतरिक विभाजित करने के लिए न्यूनकोण किरण AX पर न्यूनतम कितने बराबर चाप काटने होंगे?",
+      "questionEn": "To divide a line segment AB internally in the ratio 5 : 7, what is the minimum number of equal arcs needed on an acute ray AX?",
+      "options": [
+        "12",
+        "7",
+        "5",
+        "35"
+      ],
+      "optionsEn": [
+        "12",
+        "7",
+        "5",
+        "35"
+      ],
+      "ans": "12",
+      "correctIndex": 0,
+      "exp": "आंतरिक विभाजन में कुल चाप = m + n = 5 + 7 = 12।",
+      "explanation": "आंतरिक विभाजन में कुल चाप = m + n = 5 + 7 = 12।",
+      "explanationEn": "For internal division in ratio m : n, total equal arcs = m + n = 5 + 7 = 12."
+    },
+    {
+      "id": "mathematics10-ch11-m2",
+      "chapterId": 11,
+      "chapterTitle": "रचनाएँ",
+      "chapterTitleEn": "Constructions",
+      "topicId": "mathematics10-11-t1",
+      "subTopicId": "mathematics10-11-t1-s1",
+      "topicCode": "11.1.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "एक दिए गए त्रिभुज ABC के समरूप ऐसा त्रिभुज बनाने के लिए जिसकी भुजाएँ 3/4 गुनी हों, किरण BX पर न्यूनतम कितने बराबर चाप लगाए जाएँगे?",
+      "question": "एक दिए गए त्रिभुज ABC के समरूप ऐसा त्रिभुज बनाने के लिए जिसकी भुजाएँ 3/4 गुनी हों, किरण BX पर न्यूनतम कितने बराबर चाप लगाए जाएँगे?",
+      "questionEn": "To construct a triangle similar to ΔABC with sides equal to 3/4 of the corresponding sides, how many equal arcs are marked on ray BX?",
+      "options": [
+        "3",
+        "4",
+        "7",
+        "12"
+      ],
+      "optionsEn": [
+        "3",
+        "4",
+        "7",
+        "12"
+      ],
+      "ans": "4",
+      "correctIndex": 1,
+      "exp": "समरूप त्रिभुज (p/q) में चापों की संख्या = max(p, q) = max(3, 4) = 4।",
+      "explanation": "समरूप त्रिभुज (p/q) में चापों की संख्या = max(p, q) = max(3, 4) = 4।",
+      "explanationEn": "Number of arcs for scale factor p/q is max(p, q) = max(3, 4) = 4."
+    },
+    {
+      "id": "mathematics10-ch11-m3",
+      "chapterId": 11,
+      "chapterTitle": "रचनाएँ",
+      "chapterTitleEn": "Constructions",
+      "topicId": "mathematics10-11-t1",
+      "subTopicId": "mathematics10-11-t1-s1",
+      "topicCode": "11.1.3",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "numerical",
+      "q": "5 cm त्रिज्या वाले वृत्त पर ऐसी दो स्पर्श रेखाएँ खींचनी हैं जो परस्पर 60° के कोण पर झुकती हों। दोनों स्पर्श बिंदुओं को केंद्र से मिलाने वाली त्रिज्याओं के बीच का कोण कितना होगा?",
+      "question": "5 cm त्रिज्या वाले वृत्त पर ऐसी दो स्पर्श रेखाएँ खींचनी हैं जो परस्पर 60° के कोण पर झुकती हों। दोनों स्पर्श बिंदुओं को केंद्र से मिलाने वाली त्रिज्याओं के बीच का कोण कितना होगा?",
+      "questionEn": "To draw two tangents inclined at 60° to each other to a circle of radius 5 cm, what should be the angle between the two radii at the center?",
+      "options": [
+        "60°",
+        "90°",
+        "120°",
+        "150°"
+      ],
+      "optionsEn": [
+        "60°",
+        "90°",
+        "120°",
+        "150°"
+      ],
+      "ans": "120°",
+      "correctIndex": 2,
+      "exp": "∠AOB + ∠APB = 180° ⇒ ∠AOB = 180° − 60° = 120°।",
+      "explanation": "∠AOB + ∠APB = 180° ⇒ ∠AOB = 180° − 60° = 120°।",
+      "explanationEn": "∠AOB + ∠APB = 180° ⇒ ∠AOB = 180° − 60° = 120°."
+    },
+    {
+      "id": "mathematics10-ch11-m4",
+      "chapterId": 11,
+      "chapterTitle": "रचनाएँ",
+      "chapterTitleEn": "Constructions",
+      "topicId": "mathematics10-11-t1",
+      "subTopicId": "mathematics10-11-t1-s1",
+      "topicCode": "11.1",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "रेखाखंड AB को m : n अनुपात में विभाजित करने की रचना किस प्रमेय पर आधारित है?",
+      "question": "रेखाखंड AB को m : n अनुपात में विभाजित करने की रचना किस प्रमेय पर आधारित है?",
+      "questionEn": "The geometric construction for dividing a line segment AB in the ratio m : n is based on which theorem?",
+      "options": [
+        "पाइथागोरस प्रमेय",
+        "शेषफल प्रमेय",
+        "बाह्य कोण प्रमेय",
+        "थेल्स प्रमेय (BPT)"
+      ],
+      "optionsEn": [
+        "Pythagoras theorem",
+        "Remainder theorem",
+        "Exterior angle theorem",
+        "Thales theorem (BPT)"
+      ],
+      "ans": "थेल्स प्रमेय (BPT)",
+      "correctIndex": 3,
+      "exp": "समानांतर रेखा खींचकर भुजाओं का समानुपात थेल्स प्रमेय (आधारभूत समानुपातिकता प्रमेय / BPT) से सिद्ध होता है।",
+      "explanation": "समानांतर रेखा खींचकर भुजाओं का समानुपात थेल्स प्रमेय (आधारभूत समानुपातिकता प्रमेय / BPT) से सिद्ध होता है।",
+      "explanationEn": "Drawing a parallel line divides triangle sides proportionally by the Basic Proportionality Theorem (Thales/BPT)."
+    },
+    {
+      "id": "mathematics10-ch11-m5",
+      "chapterId": 11,
+      "chapterTitle": "रचनाएँ",
+      "chapterTitleEn": "Constructions",
+      "topicId": "mathematics10-11-t2",
+      "subTopicId": "mathematics10-11-t2-s3",
+      "topicCode": "11.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "यदि समरूप त्रिभुज की रचना में स्केल गुणक 5/3 है, तो नया त्रिभुज मूल त्रिभुज के सापेक्ष कहाँ बनेगा?",
+      "question": "यदि समरूप त्रिभुज की रचना में स्केल गुणक 5/3 है, तो नया त्रिभुज मूल त्रिभुज के सापेक्ष कहाँ बनेगा?",
+      "questionEn": "If the scale factor for constructing a similar triangle is 5/3, where will the new triangle lie relative to the given triangle?",
+      "options": [
+        "मूल त्रिभुज के बाहर (बड़ा)",
+        "मूल त्रिभुज के अंदर (छोटा)",
+        "मूल त्रिभुज के संपाती",
+        "कहा नहीं जा सकता"
+      ],
+      "optionsEn": [
+        "Outside (larger)",
+        "Inside (smaller)",
+        "Coincident with original",
+        "Cannot be determined"
+      ],
+      "ans": "मूल त्रिभुज के बाहर (बड़ा)",
+      "correctIndex": 0,
+      "exp": "5/3 > 1 होने के कारण नया त्रिभुज मूल त्रिभुज से बड़ा और उसके बाहर बनता है।",
+      "explanation": "5/3 > 1 होने के कारण नया त्रिभुज मूल त्रिभुज से बड़ा और उसके बाहर बनता है।",
+      "explanationEn": "Since 5/3 > 1, the constructed similar triangle is larger and extends outside the original."
+    },
+    {
+      "id": "mathematics10-ch11-m6",
+      "chapterId": 11,
+      "chapterTitle": "रचनाएँ",
+      "chapterTitleEn": "Constructions",
+      "topicId": "mathematics10-11-t1",
+      "subTopicId": "mathematics10-11-t1-s1",
+      "topicCode": "11.1.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "10 cm लंबे रेखाखंड AB को 2 : 3 के अनुपात में बिंदु P पर विभाजित किया गया। AP की लंबाई कितनी होगी?",
+      "question": "10 cm लंबे रेखाखंड AB को 2 : 3 के अनुपात में बिंदु P पर विभाजित किया गया। AP की लंबाई कितनी होगी?",
+      "questionEn": "A 10 cm line segment AB is divided internally at P in the ratio 2 : 3. What is the length of AP?",
+      "options": [
+        "2 cm",
+        "4 cm",
+        "6 cm",
+        "5 cm"
+      ],
+      "optionsEn": [
+        "2 cm",
+        "4 cm",
+        "6 cm",
+        "5 cm"
+      ],
+      "ans": "4 cm",
+      "correctIndex": 1,
+      "exp": "AP = [2 / (2 + 3)] × 10 = (2/5) × 10 = 4 cm।",
+      "explanation": "AP = [2 / (2 + 3)] × 10 = (2/5) × 10 = 4 cm।",
+      "explanationEn": "AP = [2 / (2 + 3)] × 10 = (2/5) × 10 = 4 cm."
+    },
+    {
+      "id": "mathematics10-ch11-m7",
+      "chapterId": 11,
+      "chapterTitle": "रचनाएँ",
+      "chapterTitleEn": "Constructions",
+      "topicId": "mathematics10-11-t2",
+      "subTopicId": "mathematics10-11-t2-s2",
+      "topicCode": "11.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "किसी वृत्त पर बाह्य बिंदु P से स्पर्श रेखा खींचने की रचना में ∠OAP = 90° का औचित्य क्या है?",
+      "question": "किसी वृत्त पर बाह्य बिंदु P से स्पर्श रेखा खींचने की रचना में ∠OAP = 90° का औचित्य क्या है?",
+      "questionEn": "In constructing tangents from external point P to a circle, what justifies ∠OAP = 90°?",
+      "options": [
+        "शीर्षाभिमुख कोण",
+        "रैखिक युग्म कोण",
+        "अर्धवृत्त में बना कोण",
+        "एकांतर कोण"
+      ],
+      "optionsEn": [
+        "Vertically opposite angles",
+        "Linear pair",
+        "Angle in a semicircle",
+        "Alternate angles"
+      ],
+      "ans": "अर्धवृत्त में बना कोण",
+      "correctIndex": 2,
+      "exp": "OP को व्यास मानकर खींचे गए वृत्त में बिंदु A परिधि पर है, अतः अर्धवृत्त में बना कोण ∠OAP = 90° होता है।",
+      "explanation": "OP को व्यास मानकर खींचे गए वृत्त में बिंदु A परिधि पर है, अतः अर्धवृत्त में बना कोण ∠OAP = 90° होता है।",
+      "explanationEn": "Since OP is the diameter of the auxiliary circle and A lies on it, ∠OAP is an angle in a semicircle, hence 90°."
+    },
+    {
+      "id": "mathematics10-ch11-m8",
+      "chapterId": 11,
+      "chapterTitle": "रचनाएँ",
+      "chapterTitleEn": "Constructions",
+      "topicId": "mathematics10-11-t1",
+      "subTopicId": "mathematics10-11-t1-s1",
+      "topicCode": "11.1.4",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "6 cm त्रिज्या के वृत्त के केंद्र से 10 cm दूर स्थित बिंदु P से खींची गई स्पर्श रेखा की लंबाई होगी:",
+      "question": "6 cm त्रिज्या के वृत्त के केंद्र से 10 cm दूर स्थित बिंदु P से खींची गई स्पर्श रेखा की लंबाई होगी:",
+      "questionEn": "The length of a tangent drawn from a point P 10 cm away from the center of a circle of radius 6 cm is:",
+      "options": [
+        "4 cm",
+        "6 cm",
+        "12 cm",
+        "8 cm"
+      ],
+      "optionsEn": [
+        "4 cm",
+        "6 cm",
+        "12 cm",
+        "8 cm"
+      ],
+      "ans": "8 cm",
+      "correctIndex": 3,
+      "exp": "PA = √(10² − 6²) = √(100 − 36) = √64 = 8 cm।",
+      "explanation": "PA = √(10² − 6²) = √(100 − 36) = √64 = 8 cm।",
+      "explanationEn": "PA = √(10² − 6²) = √(100 − 36) = √64 = 8 cm."
+    },
+    {
+      "id": "mathematics10-ch11-m9",
+      "chapterId": 11,
+      "chapterTitle": "रचनाएँ",
+      "chapterTitleEn": "Constructions",
+      "topicId": "mathematics10-11-t2",
+      "subTopicId": "mathematics10-11-t2-s1",
+      "topicCode": "11.2.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "एक ΔABC के समरूप 7/5 स्केल गुणक का त्रिभुज बनाने के लिए किरण BX पर कौन-सा बिंदु शीर्ष C से मिलाया जाता है?",
+      "question": "एक ΔABC के समरूप 7/5 स्केल गुणक का त्रिभुज बनाने के लिए किरण BX पर कौन-सा बिंदु शीर्ष C से मिलाया जाता है?",
+      "questionEn": "To construct a triangle similar to ΔABC with scale factor 7/5, which mark on ray BX is joined to vertex C?",
+      "options": [
+        "B₅",
+        "B₇",
+        "B₂",
+        "B₁₂"
+      ],
+      "optionsEn": [
+        "B₅",
+        "B₇",
+        "B₂",
+        "B₁₂"
+      ],
+      "ans": "B₅",
+      "correctIndex": 0,
+      "exp": "हमेशा हर (q) वाले बिंदु को C से मिलाया जाता है। यहाँ हर 5 है, इसलिए B₅ को C से मिलाएँगे।",
+      "explanation": "हमेशा हर (q) वाले बिंदु को C से मिलाया जाता है। यहाँ हर 5 है, इसलिए B₅ को C से मिलाएँगे।",
+      "explanationEn": "Always join the denominator point B_q to vertex C. Here denominator is 5, so join B₅ to C."
+    },
+    {
+      "id": "mathematics10-ch11-m10",
+      "chapterId": 11,
+      "chapterTitle": "रचनाएँ",
+      "chapterTitleEn": "Constructions",
+      "topicId": "mathematics10-11-t2",
+      "subTopicId": "mathematics10-11-t2-s1",
+      "topicCode": "11.2.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): स्केल गुणक 2/3 का समरूप त्रिभुज मूल त्रिभुज से छोटा होता है।\nकारण (R): जब स्केल गुणक p/q < 1 होता है, तब संगत भुजाएँ मूल भुजाओं से छोटी हो जाती हैं।",
+      "question": "अभिकथन (A): स्केल गुणक 2/3 का समरूप त्रिभुज मूल त्रिभुज से छोटा होता है।\nकारण (R): जब स्केल गुणक p/q < 1 होता है, तब संगत भुजाएँ मूल भुजाओं से छोटी हो जाती हैं।",
+      "questionEn": "Assertion (A): A similar triangle constructed with scale factor 2/3 is smaller than the original triangle.\nReason (R): When scale factor p/q < 1, each corresponding side is shorter than the original side.",
+      "options": [
+        "A और R दोनों सत्य हैं, पर R सही व्याख्या नहीं है",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, but R is not the correct explanation",
+        "Both A and R are true and R is the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "ans": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+      "correctIndex": 1,
+      "exp": "2/3 < 1 होने के कारण नई भुजा मूल भुजा का दो-तिहाई (छोटा) हिस्सा होती है।",
+      "explanation": "2/3 < 1 होने के कारण नई भुजा मूल भुजा का दो-तिहाई (छोटा) हिस्सा होती है।",
+      "explanationEn": "Since 2/3 < 1, every side of the new triangle is two-thirds of the corresponding original side."
+    },
+    {
+      "id": "mathematics10-ch11-m11",
+      "chapterId": 11,
+      "chapterTitle": "रचनाएँ",
+      "chapterTitleEn": "Constructions",
+      "topicId": "mathematics10-11-t2",
+      "subTopicId": "mathematics10-11-t2-s1",
+      "topicCode": "11.2.3",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "यदि किसी वृत्त पर दो स्पर्श रेखाएँ परस्पर 90° पर झुकती हैं, तो केंद्र पर संबंधित त्रिज्याओं के बीच का कोण कितना होगा?",
+      "question": "यदि किसी वृत्त पर दो स्पर्श रेखाएँ परस्पर 90° पर झुकती हैं, तो केंद्र पर संबंधित त्रिज्याओं के बीच का कोण कितना होगा?",
+      "questionEn": "If two tangents to a circle are inclined at 90° to each other, what is the angle between the corresponding radii at the center?",
+      "options": [
+        "45°",
+        "60°",
+        "90°",
+        "180°"
+      ],
+      "optionsEn": [
+        "45°",
+        "60°",
+        "90°",
+        "180°"
+      ],
+      "ans": "90°",
+      "correctIndex": 2,
+      "exp": "केंद्र कोण = 180° − 90° = 90°।",
+      "explanation": "केंद्र कोण = 180° − 90° = 90°।",
+      "explanationEn": "Central angle = 180° − 90° = 90°."
+    },
+    {
+      "id": "mathematics10-ch11-m12",
+      "chapterId": 11,
+      "chapterTitle": "रचनाएँ",
+      "chapterTitleEn": "Constructions",
+      "topicId": "mathematics10-11-t2",
+      "subTopicId": "mathematics10-11-t2-s1",
+      "topicCode": "11.2",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "ज्यामितीय रचना में किसी रेखाखंड का लंब समद्विभाजक खींचने के लिए परकार में त्रिज्या कितनी लेनी चाहिए?",
+      "question": "ज्यामितीय रचना में किसी रेखाखंड का लंब समद्विभाजक खींचने के लिए परकार में त्रिज्या कितनी लेनी चाहिए?",
+      "questionEn": "To draw the perpendicular bisector of a line segment using a compass, the radius should be:",
+      "options": [
+        "रेखाखंड के एक-चौथाई से कम",
+        "केवल रेखाखंड के बराबर",
+        "रेखाखंड के दोगुने के बराबर",
+        "रेखाखंड के आधे से अधिक"
+      ],
+      "optionsEn": [
+        "Less than one-fourth of segment",
+        "Exactly equal to segment",
+        "Twice the segment",
+        "More than half of the segment"
+      ],
+      "ans": "रेखाखंड के आधे से अधिक",
+      "correctIndex": 3,
+      "exp": "दोनों सिरों से खींचे गए चाप तभी दो बिंदुओं पर प्रतिच्छेद करेंगे जब त्रिज्या रेखाखंड की आधी लंबाई से अधिक हो।",
+      "explanation": "दोनों सिरों से खींचे गए चाप तभी दो बिंदुओं पर प्रतिच्छेद करेंगे जब त्रिज्या रेखाखंड की आधी लंबाई से अधिक हो।",
+      "explanationEn": "Arcs from the two endpoints intersect cleanly only when the compass radius exceeds half the segment length."
+    },
+    {
+      "id": "mathematics10-ch11-m13",
+      "chapterId": 11,
+      "chapterTitle": "रचनाएँ",
+      "chapterTitleEn": "Constructions",
+      "topicId": "mathematics10-11-t2",
+      "subTopicId": "mathematics10-11-t2-s1",
+      "topicCode": "11.2.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "case-based",
+      "q": "केस आधारित: एक छात्र 12 cm लंबी पट्टी को 1 : 2 के अनुपात में बाँटना चाहता है। छोटे टुकड़े की लंबाई कितनी होगी?",
+      "question": "केस आधारित: एक छात्र 12 cm लंबी पट्टी को 1 : 2 के अनुपात में बाँटना चाहता है। छोटे टुकड़े की लंबाई कितनी होगी?",
+      "questionEn": "Case-based: A student divides a 12 cm strip in the ratio 1 : 2. What is the length of the shorter piece?",
+      "options": [
+        "4 cm",
+        "6 cm",
+        "8 cm",
+        "3 cm"
+      ],
+      "optionsEn": [
+        "4 cm",
+        "6 cm",
+        "8 cm",
+        "3 cm"
+      ],
+      "ans": "4 cm",
+      "correctIndex": 0,
+      "exp": "छोटा टुकड़ा = [1 / (1 + 2)] × 12 = 12 / 3 = 4 cm।",
+      "explanation": "छोटा टुकड़ा = [1 / (1 + 2)] × 12 = 12 / 3 = 4 cm।",
+      "explanationEn": "Shorter piece = [1 / (1 + 2)] × 12 = 4 cm."
+    },
+    {
+      "id": "mathematics10-ch11-m14",
+      "chapterId": 11,
+      "chapterTitle": "रचनाएँ",
+      "chapterTitleEn": "Constructions",
+      "topicId": "mathematics10-11-t2",
+      "subTopicId": "mathematics10-11-t2-s1",
+      "topicCode": "11.2.2",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "numerical",
+      "q": "4 cm त्रिज्या के वृत्त पर 60° के कोण पर झुकी दो स्पर्श रेखाओं की लंबाई लगभग कितनी होगी?",
+      "question": "4 cm त्रिज्या के वृत्त पर 60° के कोण पर झुकी दो स्पर्श रेखाओं की लंबाई लगभग कितनी होगी?",
+      "questionEn": "What is the length of each of two tangents inclined at 60° to a circle of radius 4 cm?",
+      "options": [
+        "4 cm",
+        "4√3 cm",
+        "8 cm",
+        "4/√3 cm"
+      ],
+      "optionsEn": [
+        "4 cm",
+        "4√3 cm",
+        "8 cm",
+        "4/√3 cm"
+      ],
+      "ans": "4√3 cm",
+      "correctIndex": 1,
+      "exp": "अर्धकोण = 30° ⇒ tan 30° = 4 / PA ⇒ PA = 4√3 cm।",
+      "explanation": "अर्धकोण = 30° ⇒ tan 30° = 4 / PA ⇒ PA = 4√3 cm।",
+      "explanationEn": "Half-angle = 30° ⇒ tan 30° = 4 / PA ⇒ PA = 4√3 cm."
+    },
+    {
+      "id": "mathematics10-ch11-m15",
+      "chapterId": 11,
+      "chapterTitle": "रचनाएँ",
+      "chapterTitleEn": "Constructions",
+      "topicId": "mathematics10-11-t2",
+      "subTopicId": "mathematics10-11-t2-s1",
+      "topicCode": "11.2.3",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "रेखाखंड AB को 3 : 4 के अनुपात में बाँटने के लिए किरण AX पर बने चापों में से अंतिम बिंदु A₇ को किस बिंदु से मिलाते हैं?",
+      "question": "रेखाखंड AB को 3 : 4 के अनुपात में बाँटने के लिए किरण AX पर बने चापों में से अंतिम बिंदु A₇ को किस बिंदु से मिलाते हैं?",
+      "questionEn": "While dividing line segment AB in ratio 3 : 4, the last mark A₇ on acute ray AX is joined to:",
+      "options": [
+        "A",
+        "AB के मध्यबिंदु",
+        "B",
+        "A₃"
+      ],
+      "optionsEn": [
+        "A",
+        "Midpoint of AB",
+        "B",
+        "A₃"
+      ],
+      "ans": "B",
+      "correctIndex": 2,
+      "exp": "अंतिम बिंदु A₇ को हमेशा रेखाखंड के दूसरे सिरे B से मिलाया जाता है।",
+      "explanation": "अंतिम बिंदु A₇ को हमेशा रेखाखंड के दूसरे सिरे B से मिलाया जाता है।",
+      "explanationEn": "The final mark A₇ is always joined to the opposite endpoint B of segment AB."
+    },
+    {
+      "id": "mathematics10-ch11-m16",
+      "chapterId": 11,
+      "chapterTitle": "रचनाएँ",
+      "chapterTitleEn": "Constructions",
+      "topicId": "mathematics10-11-t2",
+      "subTopicId": "mathematics10-11-t2-s2",
+      "topicCode": "11.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "बाह्य बिंदु से वृत्त पर खींची गई स्पर्श रेखाओं की रचना करने के लिए OP के किस बिंदु को सहायक वृत्त का केंद्र मानते हैं?",
+      "question": "बाह्य बिंदु से वृत्त पर खींची गई स्पर्श रेखाओं की रचना करने के लिए OP के किस बिंदु को सहायक वृत्त का केंद्र मानते हैं?",
+      "questionEn": "To construct tangents from external point P to a circle centered at O, which point on OP is taken as the center of the auxiliary circle?",
+      "options": [
+        "बिंदु O",
+        "बिंदु P",
+        "OP का कोई भी बिंदु",
+        "OP का मध्यबिंदु M"
+      ],
+      "optionsEn": [
+        "Point O",
+        "Point P",
+        "Any point on OP",
+        "Midpoint M of OP"
+      ],
+      "ans": "OP का मध्यबिंदु M",
+      "correctIndex": 3,
+      "exp": "OP को व्यास मानकर वृत्त खींचने के लिए OP का मध्यबिंदु M केंद्र लिया जाता है।",
+      "explanation": "OP को व्यास मानकर वृत्त खींचने के लिए OP का मध्यबिंदु M केंद्र लिया जाता है।",
+      "explanationEn": "The midpoint M of OP is used as the center of the auxiliary circle having OP as diameter."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "mathematics10-ch11-sq1",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "रेखाखंड AB को 2 : 3 के अनुपात में विभाजित करने में कुल कितने चाप काटे जाते हैं और A₂P ∥ A₅B का क्या औचित्य है?",
+      "questionEn": "How many equal arcs are marked to divide AB in ratio 2 : 3, and how is A₂P ∥ A₅B justified?",
+      "answerPoints": [
+        "कुल समान चापों की संख्या = m + n = 2 + 3 = 5 (A₁, A₂, A₃, A₄, A₅)।",
+        "थेल्स प्रमेय (BPT) के अनुसार, ΔAA₅B में A₂P ∥ A₅B होने पर AP / PB = AA₂ / A₂A₅ = 2 / 3।",
+        "अतः बिंदु P रेखाखंड AB को ठीक 2 : 3 में आंतरिक विभाजित करता है।"
+      ],
+      "answerPointsEn": [
+        "Total equal arcs = m + n = 2 + 3 = 5 (A₁ through A₅).",
+        "By Thales theorem (BPT) in ΔAA₅B, since A₂P ∥ A₅B, AP / PB = AA₂ / A₂A₅ = 2 / 3.",
+        "Thus point P divides segment AB internally in the exact ratio 2 : 3."
+      ]
+    },
+    {
+      "id": "mathematics10-ch11-sq2",
+      "year": "Practice",
+      "marks": 2,
+      "question": "समरूप त्रिभुज बनाने की रचना में स्केल गुणक 3/4 और 5/3 होने पर क्या मुख्य अंतर होता है?",
+      "questionEn": "What is the main difference between constructing a similar triangle with scale factor 3/4 versus 5/3?",
+      "answerPoints": [
+        "3/4 < 1 होने से नया त्रिभुज मूल त्रिभुज के अंदर और छोटा बनता है; किरण पर 4 चाप कटते हैं।",
+        "5/3 > 1 होने से नया त्रिभुज मूल त्रिभुज के बाहर और बड़ा बनता है; किरण पर 5 चाप कटते हैं।"
+      ],
+      "answerPointsEn": [
+        "For 3/4 < 1, the new triangle is smaller and lies inside the original; 4 arcs are marked.",
+        "For 5/3 > 1, the new triangle is larger and lies outside the original; 5 arcs are marked."
+      ],
+      "topicId": "mathematics10-11-t2",
+      "topicCode": "11.2",
+      "subTopicId": "mathematics10-11-t2-s3"
+    },
+    {
+      "id": "mathematics10-ch11-sq3",
+      "year": "Practice",
+      "marks": 2,
+      "question": "5 cm त्रिज्या वाले वृत्त पर 60° के कोण पर झुकी दो स्पर्श रेखाएँ खींचने से पहले केंद्र पर 120° का कोण क्यों बनाया जाता है?",
+      "questionEn": "Why is a central angle of 120° constructed before drawing two tangents inclined at 60° to a circle?",
+      "answerPoints": [
+        "चतुर्भुज OAPB में ∠OAP = ∠OBP = 90° (प्रमेय 10.1)।",
+        "अतः ∠AOB + ∠APB = 180° ⇒ ∠AOB = 180° − 60° = 120°।"
+      ],
+      "answerPointsEn": [
+        "In quadrilateral OAPB, ∠OAP = ∠OBP = 90° (Theorem 10.1).",
+        "Hence ∠AOB + ∠APB = 180°, so ∠AOB = 180° − 60° = 120°."
+      ]
+    },
+    {
+      "id": "mathematics10-ch11-sq4",
+      "year": "Practice",
+      "marks": 2,
+      "question": "एक 9 cm लंबे रेखाखंड को 4 : 5 के अनुपात में बाँटने पर दोनों भागों की लंबाइयाँ ज्ञात कीजिए।",
+      "questionEn": "Find the lengths of both parts when a 9 cm segment is divided in the ratio 4 : 5.",
+      "answerPoints": [
+        "कुल भाग = 4 + 5 = 9।",
+        "पहला भाग = (4/9) × 9 = 4 cm; दूसरा भाग = (5/9) × 9 = 5 cm।"
+      ],
+      "answerPointsEn": [
+        "Total parts = 4 + 5 = 9.",
+        "First part = (4/9) × 9 = 4 cm; second part = (5/9) × 9 = 5 cm."
+      ]
+    },
+    {
+      "id": "mathematics10-ch11-sq5",
+      "year": "Practice",
+      "marks": 2,
+      "question": "बाह्य बिंदु से वृत्त पर स्पर्श रेखा खींचने की रचना में OP का लंब समद्विभाजक क्यों आवश्यक है?",
+      "questionEn": "Why is the perpendicular bisector of OP required when constructing tangents from an external point P?",
+      "answerPoints": [
+        "लंब समद्विभाजक OP का मध्यबिंदु M देता है, जिससे OM = MP।",
+        "M को केंद्र व OM त्रिज्या का वृत्त खींचने पर प्रतिच्छेद बिंदुओं A, B पर अर्धवृत्त कोण ∠OAP = ∠OBP = 90° बनता है, इसलिए PA और PB स्पर्श रेखाएँ बनती हैं।"
+      ],
+      "answerPointsEn": [
+        "It locates the midpoint M of OP such that OM = MP.",
+        "The circle centered at M with radius OM cuts the original circle at A and B, guaranteeing ∠OAP = ∠OBP = 90° (angle in a semicircle)."
+      ],
+      "topicId": "mathematics10-11-t2",
+      "topicCode": "11.2",
+      "subTopicId": "mathematics10-11-t2-s1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "mathematics10-ch11-lq1",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "7.6 cm लंबा एक रेखाखंड AB खींचिए और इसे 5 : 8 के अनुपात में विभाजित कीजिए। दोनों भागों की गणना एवं रचना के चरण लिखिए। (5 अंक)",
+      "questionEn": "Draw a line segment AB of length 7.6 cm and divide it in the ratio 5 : 8. Write construction steps and calculate both parts. (5 marks)",
+      "answerPoints": [
+        "[1 अंक] AB = 7.6 cm खींचिए और A से न्यूनकोण किरण AX बनाइए।",
+        "[1 अंक] परकार से AX पर 5 + 8 = 13 बराबर चाप A₁, A₂, ..., A₁₃ काटिए।",
+        "[1 अंक] A₁₃ को B से मिलाइए और A₅ से A₁₃B के समानांतर A₅P खींचिए जो AB को P पर काटे।",
+        "[1 अंक] औचित्य: थेल्स प्रमेय (BPT) से AP / PB = AA₅ / A₅A₁₃ = 5 / 8।",
+        "[1 अंक] गणनात्मक जाँच: AP = (5/13)×7.6 ≈ 2.92 cm और PB = (8/13)×7.6 ≈ 4.68 cm।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Draw AB = 7.6 cm and draw an acute ray AX from A.",
+        "[1 mark] Mark 5 + 8 = 13 equal arcs A₁, A₂, ..., A₁₃ along AX.",
+        "[1 mark] Join A₁₃ to B and draw A₅P parallel to A₁₃B meeting AB at P.",
+        "[1 mark] Justification: By BPT, AP / PB = AA₅ / A₅A₁₃ = 5 / 8.",
+        "[1 mark] Calculated lengths: AP = (5/13)×7.6 ≈ 2.92 cm and PB = (8/13)×7.6 ≈ 4.68 cm."
+      ],
+      "topicId": "mathematics10-11-t1",
+      "topicCode": "11.1",
+      "subTopicId": "mathematics10-11-t1-s1"
+    },
+    {
+      "id": "mathematics10-ch11-lq2",
+      "year": "Practice",
+      "marks": 5,
+      "question": "6 cm त्रिज्या का एक वृत्त खींचिए। केंद्र से 10 cm दूर स्थित एक बिंदु P से वृत्त पर स्पर्श रेखा युग्म की रचना कीजिए तथा उसकी लंबाई की गणना से जाँच कीजिए। (5 अंक)",
+      "questionEn": "Draw a circle of radius 6 cm. From a point P 10 cm away from its center, construct a pair of tangents to the circle and verify their lengths mathematically. (5 marks)",
+      "answerPoints": [
+        "[1 अंक] O को केंद्र मानकर 6 cm त्रिज्या का वृत्त खींचिए और 10 cm दूर बिंदु P लेकर OP मिलाइए।",
+        "[1 अंक] OP का लंब समद्विभाजक खींचकर मध्यबिंदु M प्राप्त कीजिए।",
+        "[1 अंक] M को केंद्र और OM त्रिज्या लेकर दूसरा वृत्त खींचिए जो मूल वृत्त को A और B पर काटे।",
+        "[1 अंक] PA और PB को मिलाइए; यही अभीष्ट स्पर्श रेखा युग्म है (औचित्य: ∠OAP = ∠OBP = 90°)।",
+        "[1 अंक] गणनात्मक जाँच: PA = PB = √(10² − 6²) = √(100 − 36) = √64 = 8 cm।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Draw a circle of center O and radius 6 cm; mark point P with OP = 10 cm.",
+        "[1 mark] Construct the perpendicular bisector of OP to locate midpoint M.",
+        "[1 mark] Draw an auxiliary circle centered at M with radius OM cutting the first circle at A and B.",
+        "[1 mark] Join PA and PB; justified by ∠OAP = ∠OBP = 90° (angle in semicircle).",
+        "[1 mark] Verification: PA = PB = √(10² − 6²) = √64 = 8 cm."
+      ],
+      "topicId": "mathematics10-11-t2",
+      "topicCode": "11.2",
+      "subTopicId": "mathematics10-11-t2-s2"
+    },
+    {
+      "id": "mathematics10-ch11-lq3",
+      "year": "Practice",
+      "marks": 5,
+      "question": "4 cm, 5 cm और 6 cm भुजाओं वाले ΔABC की रचना कर उसके समरूप एक त्रिभुज की रचना कीजिए जिसकी भुजाएँ मूल त्रिभुज की संगत भुजाओं की 2/3 हों। रचना के चरण एवं औचित्य लिखिए। (5 अंक)",
+      "questionEn": "Construct a triangle ABC with sides 4 cm, 5 cm and 6 cm, and then a triangle similar to it whose sides are 2/3 of the corresponding sides. Write steps and justification. (5 marks)",
+      "answerPoints": [
+        "[1 अंक] आधार BC = 6 cm, AB = 4 cm, AC = 5 cm लेकर ΔABC की रचना कीजिए।",
+        "[1 अंक] BC के नीचे न्यूनकोण किरण BX खींचकर max(2, 3) = 3 बराबर चाप B₁, B₂, B₃ लगाइए।",
+        "[1 अंक] हर B₃ को C से मिलाएँ और B₂ से B₂C' ∥ B₃C खींचें (C' रेखा BC पर)।",
+        "[1 अंक] C' से CA के समानांतर C'A' खींचिए जो AB को A' पर काटे। ΔA'BC' अभीष्ट त्रिभुज है।",
+        "[1 अंक] औचित्य: AA समरूपता से ΔA'BC' ~ ΔABC तथा A'B/AB = BC'/BC = A'C'/AC = 2/3।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Construct ΔABC with base BC = 6 cm, AB = 4 cm, AC = 5 cm.",
+        "[1 mark] Draw acute ray BX below BC and mark max(2, 3) = 3 equal arcs B₁, B₂, B₃.",
+        "[1 mark] Join denominator mark B₃ to C and draw B₂C' ∥ B₃C.",
+        "[1 mark] Through C', draw C'A' ∥ CA meeting AB at A' to obtain ΔA'BC'.",
+        "[1 mark] Justification: By AA similarity, ΔA'BC' ~ ΔABC with side ratio 2/3."
+      ],
+      "topicId": "mathematics10-11-t2",
+      "topicCode": "11.2",
+      "subTopicId": "mathematics10-11-t2-s3"
+    }
+  ],
+  "fullNotesHtml": "<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>अध्याय 11: रचनाएँ (Constructions)</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB बोर्ड भार (Expected 2027):</strong> कुल <strong>3 अंक</strong> (मुख्यतः 1–2 MCQ + कभी-कभी 1 दीर्घ/लघु रचना प्रश्न)। इस अध्याय में केवल पेंसिल, स्केल (रूलर) और परकार (Compass) से तीन मुख्य रचनाएँ पूछी जाती हैं: (1) रेखाखंड का विभाजन, (2) समरूप त्रिभुज की रचना (स्केल गुणक), और (3) बाह्य बिंदु से वृत्त पर स्पर्श रेखा युग्म।\n</div>\n\n<h3>11.1 मूल ज्यामितीय रचनाएँ और सिद्धांत</h3>\n<p>ज्यामितीय रचनाओं में हर चरण किसी न किसी प्रमेय (विशेषकर <strong>थेल्स प्रमेय / BPT</strong>, <strong>AA समरूपता</strong> और <strong>अर्धवृत्त में बना कोण 90°</strong>) पर आधारित होता है। परीक्षा में केवल चित्र बना देना पर्याप्त नहीं होता; स्पष्ट <strong>रचना के चरण (Steps of Construction)</strong> और आवश्यक <strong>औचित्य (Justification)</strong> लिखने पर पूरे अंक मिलते हैं।</p>\n<ul>\n  <li><strong>रेखाखंड का आंतरिक विभाजन (m : n):</strong> रेखाखंड <code>AB</code> के एक सिरे <code>A</code> से एक न्यूनकोण किरण <code>AX</code> खींचिए। परकार से <code>AX</code> पर कुल <strong><code>m + n</code></strong> बराबर चाप (<code>A₁, A₂, ..., A_{m+n}</code>) काटिए। अंतिम बिंदु <code>A_{m+n}</code> को <code>B</code> से मिलाइए और <code>A_m</code> से <code>A_{m+n}B</code> के समानांतर रेखा खींचिए जो <code>AB</code> को बिंदु <code>P</code> पर काटे। तब <code>AP : PB = m : n</code>।</li>\n  <li><strong>समरूप त्रिभुज की रचना (स्केल गुणक p/q):</strong> दिए गए <code>ΔABC</code> के शीर्ष <code>B</code> से नीचे की ओर न्यूनकोण किरण <code>BX</code> खींचकर <code>max(p, q)</code> बराबर चाप काटिए। हमेशा <strong>हर (q)</strong> वाले बिंदु <code>B_q</code> को <code>C</code> से मिलाते हैं और <strong>अंश (p)</strong> वाले बिंदु <code>B_p</code> से समानांतर रेखा खींचते हैं।</li>\n  <li><strong>बाह्य बिंदु से स्पर्श रेखाएँ:</strong> केंद्र <code>O</code> और बाह्य बिंदु <code>P</code> को मिलाकर रेखाखंड <code>OP</code> का लंब समद्विभाजक खींचें (मध्यबिंदु <code>M</code>)। <code>M</code> को केंद्र और <code>OM</code> को त्रिज्या मानकर वृत्त खींचें जो मूल वृत्त को <code>A</code> और <code>B</code> पर काटे। <code>PA</code> और <code>PB</code> अभीष्ट स्पर्श रेखाएँ हैं।</li>\n</ul>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(124,58,237,0.04);\">\n<svg viewBox=\"0 0 560 265\" role=\"img\" aria-label=\"रेखाखंड AB को 2:3 के अनुपात में विभाजित करने की रचना\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <line x1=\"65\" y1=\"90\" x2=\"465\" y2=\"90\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n  <line x1=\"65\" y1=\"90\" x2=\"345\" y2=\"230\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <line x1=\"315\" y1=\"215\" x2=\"465\" y2=\"90\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <line x1=\"165\" y1=\"140\" x2=\"225\" y2=\"90\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-dasharray=\"6,4\"/>\n  <circle cx=\"65\" cy=\"90\" r=\"4.5\" fill=\"#2563eb\"/>\n  <circle cx=\"225\" cy=\"90\" r=\"5\" fill=\"#d97706\"/>\n  <circle cx=\"465\" cy=\"90\" r=\"4.5\" fill=\"#2563eb\"/>\n  <circle cx=\"115\" cy=\"115\" r=\"3.5\" fill=\"#059669\"/>\n  <circle cx=\"165\" cy=\"140\" r=\"4.5\" fill=\"#d97706\"/>\n  <circle cx=\"215\" cy=\"165\" r=\"3.5\" fill=\"#059669\"/>\n  <circle cx=\"265\" cy=\"190\" r=\"3.5\" fill=\"#059669\"/>\n  <circle cx=\"315\" cy=\"215\" r=\"4.5\" fill=\"#dc2626\"/>\n  <text x=\"54\" y=\"76\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">A</text>\n  <text x=\"219\" y=\"74\" font-size=\"13\" font-weight=\"700\" fill=\"#d97706\">P (विभाजन बिंदु)</text>\n  <text x=\"462\" y=\"76\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">B</text>\n  <text x=\"135\" y=\"106\" font-size=\"12\" font-weight=\"600\" fill=\"#d97706\">2 भाग</text>\n  <text x=\"330\" y=\"106\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">3 भाग</text>\n  <text x=\"96\" y=\"132\" font-size=\"12\" fill=\"currentColor\">A₁</text>\n  <text x=\"142\" y=\"158\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">A₂</text>\n  <text x=\"196\" y=\"182\" font-size=\"12\" fill=\"currentColor\">A₃</text>\n  <text x=\"246\" y=\"207\" font-size=\"12\" fill=\"currentColor\">A₄</text>\n  <text x=\"296\" y=\"232\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">A₅</text>\n  <text x=\"348\" y=\"236\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">X (न्यूनकोण किरण)</text>\n  <text x=\"392\" y=\"168\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\">A₅B</text>\n  <text x=\"182\" y=\"128\" font-size=\"11\" font-weight=\"600\" fill=\"#d97706\">A₂P ∥ A₅B</text>\n  <text x=\"28\" y=\"26\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">रचना: रेखाखंड AB का 2 : 3 में आंतरिक विभाजन (थेल्स प्रमेय / BPT पर आधारित)</text>\n  <text x=\"28\" y=\"45\" font-size=\"12\" opacity=\"0.85\" fill=\"currentColor\">कुल समान चाप = m + n = 2 + 3 = 5 | AP : PB = AA₂ : A₂A₅ = 2 : 3</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">चित्र 11.1: न्यूनकोण किरण AX पर m + n = 5 समान चाप काटकर रेखाखंड AB का 2 : 3 अनुपात में विभाजन।</figcaption>\n</figure>\n\n<h3>11.2 तीनों रचनाओं का तुलनात्मक सारांश</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">रचना का प्रकार</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">किरण पर न्यूनतम चाप</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">आधार प्रमेय</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">मुख्य परिणाम</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">रेखाखंड AB का <code>m : n</code> विभाजन</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>m + n</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">थेल्स प्रमेय (BPT)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">AP / PB = m / n</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">समरूप त्रिभुज (<code>p/q &lt; 1</code>)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>q</strong> (हर बड़ा)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">AA समरूपता</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">नया Δ मूल Δ के <em>अंदर</em> बनता है</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">समरूप त्रिभुज (<code>p/q &gt; 1</code>)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>p</strong> (अंश बड़ा)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">AA समरूपता</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">नया Δ मूल Δ के <em>बाहर</em> बड़ा बनता है</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">बाह्य बिंदु से स्पर्श रेखाएँ</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">OP का लंब समद्विभाजक</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">अर्धवृत्त का कोण = 90°</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">∠OAP = ∠OBP = 90°, PA = PB</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>11.3 चरणबद्ध हल एवं रचना उदाहरण (Worked Examples)</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 1 (रेखाखंड विभाजन — गणनात्मक):</strong> 7.6 cm लंबा एक रेखाखंड AB खींचकर उसे 5 : 8 के अनुपात में आंतरिक विभाजित कीजिए। दोनों भागों की लंबाई ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> कुल अनुपात भाग = <code>5 + 8 = 13</code>।</p>\n<p>किरण <code>AX</code> पर 13 समान चाप <code>A₁ ... A₁₃</code> काटें। <code>A₁₃</code> को <code>B</code> से मिलाएँ तथा <code>A₅</code> से <code>A₅P ∥ A₁₃B</code> खींचें।</p>\n<p>दोनों भाग: <code>AP = (5/13) × 7.6 ≈ 2.92 cm</code> और <code>PB = (8/13) × 7.6 ≈ 4.68 cm</code>। जाँच: <code>2.92 + 4.68 = 7.60 cm</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 2 (समरूप त्रिभुज — स्केल गुणक 3/4):</strong> एक त्रिभुज ABC के समरूप ऐसा त्रिभुज A'BC' बनाइए जिसकी प्रत्येक भुजा ΔABC की संगत भुजाओं की <code>3/4</code> हो।</p>\n<p><strong>हल:</strong> चूँकि <code>max(3, 4) = 4</code>, आधार <code>BC</code> के नीचे न्यूनकोण किरण <code>BX</code> पर 4 समान चाप <code>B₁, B₂, B₃, B₄</code> लगाएँ।</p>\n<p>हर <code>4</code> होने से <code>B₄C</code> को मिलाएँ। अंश <code>3</code> होने से <code>B₃</code> से <code>B₃C' ∥ B₄C</code> खींचें जो <code>BC</code> को <code>C'</code> पर काटे। अब <code>C'</code> से <code>C'A' ∥ CA</code> खींचें।</p>\n<p>चूँकि <code>3/4 &lt; 1</code>, नया <code>ΔA'BC'</code> मूल <code>ΔABC</code> के अंदर स्थित होगा और <code>BC'/BC = 3/4</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 3 (60° कोण पर झुकी स्पर्श रेखाएँ):</strong> 5 cm त्रिज्या वाले वृत्त पर ऐसी दो स्पर्श रेखाएँ खींचिए जो परस्पर 60° के कोण पर झुकी हों।</p>\n<p><strong>हल:</strong> स्पर्श रेखाओं के बीच का कोण <code>∠APB = 60°</code> चाहिए। चूँकि <code>∠AOB + ∠APB = 180°</code>, इसलिए केंद्र पर कोण <code>∠AOB = 180° − 60° = 120°</code> होना चाहिए।</p>\n<p>अतः दो त्रिज्याएँ <code>OA</code> और <code>OB</code> के बीच <code>120°</code> का कोण बनाएँ। फिर <code>A</code> और <code>B</code> पर क्रमशः <code>90°</code> के कोण वाली रेखाएँ खींचें; वे बाहर <code>P</code> पर <code>60°</code> पर मिलेंगी।</p>\n<p>लंबाई जाँच: <code>PA = PB = r cot 30° = 5√3 ≈ 8.66 cm</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 4 (व्यास के सिरों पर रचना एवं स्पर्श रेखा):</strong> 6 cm त्रिज्या के वृत्त के केंद्र से 10 cm दूर स्थित बिंदु P से स्पर्श रेखाओं की रचना करें और उनकी लंबाई की जाँच करें।</p>\n<p><strong>हल:</strong> <code>OP = 10 cm</code> का लंब समद्विभाजक खींचकर मध्यबिंदु <code>M</code> ज्ञात करें (<code>OM = MP = 5 cm</code>)। <code>M</code> को केंद्र व <code>5 cm</code> त्रिज्या का वृत्त खींचकर मूल वृत्त के प्रतिच्छेद बिंदु <code>A</code> और <code>B</code> प्राप्त करें।</p>\n<p>गणनात्मक जाँच: <code>PA = PB = √(10² − 6²) = √(100 − 36) = √64 = 8 cm</code>।</p>\n</div>\n\n<h3>11.4 सामान्य गलतियाँ और परीक्षा सावधानियाँ (Common Traps)</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>गलत संख्या में चाप काटना:</strong> रेखाखंड विभाजन (<code>m:n</code>) में <code>m + n</code> चाप कटते हैं, जबकि समरूप त्रिभुज (<code>p/q</code>) में केवल <code>max(p, q)</code> चाप कटते हैं। दोनों को मिलाएँ नहीं!</li>\n  <li><strong>हर (q) के बजाय अंश (p) को C से मिलाना:</strong> समरूप त्रिभुज में हमेशा <strong>हर वाला बिंदु (B_q)</strong> ही बिंदु <code>C</code> से मिलाया जाता है।</li>\n  <li><strong>केंद्र कोण 180°−θ भूलना:</strong> यदि स्पर्श रेखाएँ <code>60°</code> पर झुकती हैं, तो केंद्र पर कोण <code>60°</code> नहीं बल्कि <strong><code>120°</code></strong> बनता है।</li>\n  <li><strong>अधिक मोटी पेंसिल या परकार हिल जाना:</strong> रचना के लिए हमेशा नुकीली पेंसिल (HB या H) रखें और चाप मिटाएँ नहीं (जाँचकर्ता चाप देखकर ही अंक देता है)।</li>\n  <li><strong>औचित्य (Justification) न लिखना:</strong> <code>∠OAP = 90°</code> अर्धवृत्त में स्थित कोण होने के कारण है — इसे एक पंक्ति में अवश्य लिखें।</li>\n</ul>\n</div>\n\n<h3>11.5 Expected 2027 बोर्ड रणनीति</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>अपेक्षित प्रश्न पैटर्न (कुल ~3 अंक):</strong></p>\n<ul>\n  <li><strong>1–2 MCQ (1 अंक प्रत्येक):</strong> चापों की न्यूनतम संख्या (<code>m+n</code> या <code>max(p,q)</code>), <code>p/q &lt; 1</code> vs <code>&gt; 1</code>, या झुकाव कोण से केंद्र कोण (<code>180° − θ</code>)।</li>\n  <li><strong>रचना अभ्यास टिप:</strong> यदि वैकल्पिक दीर्घ प्रश्न आता है तो साफ चाप, सही नामांकन (<code>A, B, C, P, O, M</code>), और 4–5 पंक्तियों में रचना के चरण लिखें।</li>\n</ul>\n</div>\n</section>",
+  "fullNotesHtmlEn": "<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>Chapter 11: Constructions</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB Board Weightage (Expected 2027):</strong> Approximately <strong>3 Marks</strong> (typically 1–2 conceptual/numerical MCQs and occasionally a ruler-and-compass construction question). The chapter covers three core constructions: (1) dividing a line segment in a ratio, (2) constructing a similar triangle using a scale factor, and (3) drawing tangents from an external point to a circle.\n</div>\n\n<h3>11.1 Core Constructions and Geometric Principles</h3>\n<p>Every geometric construction relies directly on a proven theorem—specifically the <strong>Basic Proportionality Theorem (Thales / BPT)</strong>, <strong>AA similarity</strong>, and the theorem that an <strong>angle in a semicircle is 90°</strong>. Full board credit requires a neat arc-preserved figure, concise <strong>steps of construction</strong>, and a brief <strong>justification</strong>.</p>\n<ul>\n  <li><strong>Internal Division of a Segment (m : n):</strong> Draw an acute ray <code>AX</code> from endpoint <code>A</code> of segment <code>AB</code>. Mark <strong><code>m + n</code></strong> equal arcs (<code>A₁, A₂, ..., A_{m+n}</code>) along <code>AX</code>. Join the last mark <code>A_{m+n}</code> to <code>B</code>, then draw a line through <code>A_m</code> parallel to <code>A_{m+n}B</code> meeting <code>AB</code> at <code>P</code>. Then <code>AP : PB = m : n</code>.</li>\n  <li><strong>Similar Triangle Construction (Scale Factor p/q):</strong> Draw an acute ray <code>BX</code> below side <code>BC</code> and mark <code>max(p, q)</code> equal arcs. Always join the <strong>denominator point <code>B_q</code></strong> to <code>C</code>, then draw a parallel line from the <strong>numerator point <code>B_p</code></strong>.</li>\n  <li><strong>Tangents from an External Point P:</strong> Join center <code>O</code> to <code>P</code> and construct its perpendicular bisector to locate midpoint <code>M</code>. Draw a circle centered at <code>M</code> with radius <code>OM</code> intersecting the given circle at <code>A</code> and <code>B</code>. Segments <code>PA</code> and <code>PB</code> are the required tangents.</li>\n</ul>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(124,58,237,0.04);\">\n<svg viewBox=\"0 0 560 265\" role=\"img\" aria-label=\"Division of line segment AB in ratio 2 to 3 construction\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <line x1=\"65\" y1=\"90\" x2=\"465\" y2=\"90\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n  <line x1=\"65\" y1=\"90\" x2=\"345\" y2=\"230\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <line x1=\"315\" y1=\"215\" x2=\"465\" y2=\"90\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <line x1=\"165\" y1=\"140\" x2=\"225\" y2=\"90\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-dasharray=\"6,4\"/>\n  <circle cx=\"65\" cy=\"90\" r=\"4.5\" fill=\"#2563eb\"/>\n  <circle cx=\"225\" cy=\"90\" r=\"5\" fill=\"#d97706\"/>\n  <circle cx=\"465\" cy=\"90\" r=\"4.5\" fill=\"#2563eb\"/>\n  <circle cx=\"115\" cy=\"115\" r=\"3.5\" fill=\"#059669\"/>\n  <circle cx=\"165\" cy=\"140\" r=\"4.5\" fill=\"#d97706\"/>\n  <circle cx=\"215\" cy=\"165\" r=\"3.5\" fill=\"#059669\"/>\n  <circle cx=\"265\" cy=\"190\" r=\"3.5\" fill=\"#059669\"/>\n  <circle cx=\"315\" cy=\"215\" r=\"4.5\" fill=\"#dc2626\"/>\n  <text x=\"54\" y=\"76\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">A</text>\n  <text x=\"210\" y=\"74\" font-size=\"13\" font-weight=\"700\" fill=\"#d97706\">P (Division point)</text>\n  <text x=\"462\" y=\"76\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">B</text>\n  <text x=\"132\" y=\"106\" font-size=\"12\" font-weight=\"600\" fill=\"#d97706\">2 parts</text>\n  <text x=\"326\" y=\"106\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">3 parts</text>\n  <text x=\"96\" y=\"132\" font-size=\"12\" fill=\"currentColor\">A₁</text>\n  <text x=\"142\" y=\"158\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">A₂</text>\n  <text x=\"196\" y=\"182\" font-size=\"12\" fill=\"currentColor\">A₃</text>\n  <text x=\"246\" y=\"207\" font-size=\"12\" fill=\"currentColor\">A₄</text>\n  <text x=\"296\" y=\"232\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">A₅</text>\n  <text x=\"348\" y=\"236\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">X (Acute ray)</text>\n  <text x=\"392\" y=\"168\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\">A₅B</text>\n  <text x=\"180\" y=\"128\" font-size=\"11\" font-weight=\"600\" fill=\"#d97706\">A₂P ∥ A₅B</text>\n  <text x=\"28\" y=\"26\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Construction: Internal division of AB in 2 : 3 ratio (using BPT / Thales Theorem)</text>\n  <text x=\"28\" y=\"45\" font-size=\"12\" opacity=\"0.85\" fill=\"currentColor\">Total equal arcs = m + n = 2 + 3 = 5 | AP : PB = AA₂ : A₂A₅ = 2 : 3</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">Fig. 11.1: Marking m + n = 5 equal arcs along acute ray AX and drawing A₂P ∥ A₅B to divide AB in 2 : 3.</figcaption>\n</figure>\n\n<h3>11.2 Quick Comparison Table of All Three Constructions</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Construction Type</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Min. Arcs on Ray</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Underlying Theorem</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Key Output</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Divide AB in ratio <code>m : n</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>m + n</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Thales / BPT</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">AP / PB = m / n</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Similar triangle (<code>p/q &lt; 1</code>)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>q</strong> (den. larger)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">AA Similarity</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">New triangle lies <em>inside</em> original</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Similar triangle (<code>p/q &gt; 1</code>)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>p</strong> (num. larger)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">AA Similarity</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">New triangle lies <em>outside</em> (larger)</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Tangents from external point</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">Perp. bisector of OP</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Angle in semicircle = 90°</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">∠OAP = ∠OBP = 90°, PA = PB</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>11.3 Step-by-Step Worked Examples &amp; Verifications</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 1 (Line Segment Division — Measurement Check):</strong> Draw a line segment AB of length 7.6 cm and divide it internally in the ratio 5 : 8. Calculate both parts.</p>\n<p><strong>Solution:</strong> Total equal divisions = <code>5 + 8 = 13</code>.</p>\n<p>Mark 13 equal arcs on acute ray <code>AX</code>. Join <code>A₁₃</code> to <code>B</code> and draw <code>A₅P ∥ A₁₃B</code>.</p>\n<p>Lengths: <code>AP = (5/13) × 7.6 ≈ 2.92 cm</code> and <code>PB = (8/13) × 7.6 ≈ 4.68 cm</code>. Check: <code>2.92 + 4.68 = 7.60 cm</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 2 (Similar Triangle with Scale Factor 3/4):</strong> Construct a triangle A'BC' similar to ΔABC whose sides are <code>3/4</code> of the corresponding sides of ΔABC.</p>\n<p><strong>Solution:</strong> Since <code>max(3, 4) = 4</code>, mark 4 equal arcs <code>B₁, B₂, B₃, B₄</code> on acute ray <code>BX</code>.</p>\n<p>Join denominator point <code>B₄</code> to <code>C</code>. Through numerator point <code>B₃</code>, draw <code>B₃C' ∥ B₄C</code> meeting <code>BC</code> at <code>C'</code>. Then draw <code>C'A' ∥ CA</code>.</p>\n<p>Because <code>3/4 &lt; 1</code>, <code>ΔA'BC'</code> lies inside <code>ΔABC</code> with <code>BC'/BC = 3/4</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 3 (Tangents Inclined at 60°):</strong> Draw a pair of tangents to a circle of radius 5 cm inclined to each other at an angle of 60°.</p>\n<p><strong>Solution:</strong> Using <code>∠AOB + ∠APB = 180°</code>, the central angle must be <code>∠AOB = 180° − 60° = 120°</code>.</p>\n<p>Draw two radii <code>OA</code> and <code>OB</code> separated by <code>120°</code>. Construct <code>90°</code> perpendiculars at <code>A</code> and <code>B</code>; they intersect at <code>P</code> forming <code>∠APB = 60°</code>.</p>\n<p>Verification: <code>PA = PB = r cot 30° = 5√3 ≈ 8.66 cm</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 4 (Length Verification of Constructed Tangents):</strong> From a point P located 10 cm away from the center of a circle of radius 6 cm, construct tangents PA and PB and verify their length.</p>\n<p><strong>Solution:</strong> Bisect <code>OP = 10 cm</code> to get midpoint <code>M</code> (<code>OM = MP = 5 cm</code>). Draw a circle centered at <code>M</code> of radius <code>5 cm</code> cutting the original circle at <code>A</code> and <code>B</code>.</p>\n<p>Calculated verification: <code>PA = PB = √(10² − 6²) = √64 = 8 cm</code>.</p>\n</div>\n\n<h3>11.4 Common Construction Traps &amp; Exam Errors</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>Confusing arc counts:</strong> Segment division in ratio <code>m:n</code> needs <code>m + n</code> arcs; similar triangle with scale factor <code>p/q</code> needs only <code>max(p, q)</code> arcs.</li>\n  <li><strong>Joining numerator instead of denominator:</strong> In similar triangles, always connect <strong><code>B_q</code> (denominator)</strong> to vertex <code>C</code> first.</li>\n  <li><strong>Wrong central angle for inclined tangents:</strong> If tangents meet at <code>60°</code>, the central angle is <strong><code>120°</code></strong> (<code>180° − 60°</code>), NOT <code>60°</code>.</li>\n  <li><strong>Erasing construction arcs:</strong> Never erase light compass arcs—examiners award marks specifically by verifying your arc intersections.</li>\n  <li><strong>Omitting justification:</strong> Always add one line citing why <code>∠OAP = 90°</code> (angle in a semicircle) or why <code>AP/PB = m/n</code> (BPT).</li>\n</ul>\n</div>\n\n<h3>11.5 Expected 2027 Board Exam Strategy</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>Expected Paper Pattern (~3 Marks):</strong></p>\n<ul>\n  <li><strong>1–2 MCQs (1 mark each):</strong> Minimum arcs needed (<code>m+n</code> or <code>max(p,q)</code>), interior vs. exterior similar triangle based on <code>p/q</code>, or central angle <code>180° − θ</code>.</li>\n  <li><strong>Presentation Checklist:</strong> Sharp pencil, preserved arcs, neat labels (<code>A, B, C, O, M, P</code>), and 4–5 crisp construction steps.</li>\n</ul>\n</div>\n</section>",
+  "unitLabelEn": "Unit III · Geometry & Coordinate Geometry",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-11-t1",
+      "code": "11.1",
+      "titleHi": "रचनाएँ — मुख्य अवधारणाएँ",
+      "titleEn": "Constructions — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-11-t1-s1",
+          "code": "11.1.1",
+          "titleHi": "ज्यामितीय रचना",
+          "titleEn": "Geometrical construction"
+        },
+        {
+          "id": "mathematics10-11-t1-s2",
+          "code": "11.1.2",
+          "titleHi": "परकार",
+          "titleEn": "Compass"
+        },
+        {
+          "id": "mathematics10-11-t1-s3",
+          "code": "11.1.3",
+          "titleHi": "सरल रूलर",
+          "titleEn": "Straight edge ruler"
+        },
+        {
+          "id": "mathematics10-11-t1-s4",
+          "code": "11.1.4",
+          "titleHi": "कोण समद्विभाजन",
+          "titleEn": "Angle bisector construction"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-11-t2",
+      "code": "11.2",
+      "titleHi": "रचनाएँ — प्रमुख तथ्य",
+      "titleEn": "Constructions — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-11-t2-s1",
+          "code": "11.2.1",
+          "titleHi": "लंब समद्विभाजन",
+          "titleEn": "Perpendicular bisector construction"
+        },
+        {
+          "id": "mathematics10-11-t2-s2",
+          "code": "11.2.2",
+          "titleHi": "स्पर्श रेखा की रचना",
+          "titleEn": "Construction of tangent"
+        },
+        {
+          "id": "mathematics10-11-t2-s3",
+          "code": "11.2.3",
+          "titleHi": "समबाहु त्रिभुज की रचना",
+          "titleEn": "Construction of equilateral triangle"
+        }
+      ]
+    }
+  ],
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "mathematics10-11-27m1",
+        "chapterId": 11,
+        "chapterTitle": "रचनाएँ",
+        "chapterTitleEn": "Constructions",
+        "topicId": "mathematics10-11-t1",
+        "subTopicId": "mathematics10-11-t1-s1",
+        "topicCode": "11.1.1",
+        "layer": 1,
+        "difficulty": "vvi",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "questionType": "mcq",
+        "q": "किसी रेखाखंड AB को 5 : 7 के अनुपात में आंतरिक विभाजित करने के लिए न्यूनकोण किरण AX पर न्यूनतम कितने बराबर चाप काटने होंगे?",
+        "question": "किसी रेखाखंड AB को 5 : 7 के अनुपात में आंतरिक विभाजित करने के लिए न्यूनकोण किरण AX पर न्यूनतम कितने बराबर चाप काटने होंगे?",
+        "questionEn": "To divide a line segment AB internally in the ratio 5 : 7, what is the minimum number of equal arcs needed on an acute ray AX?",
+        "options": [
+          "12",
+          "7",
+          "5",
+          "35"
+        ],
+        "optionsEn": [
+          "12",
+          "7",
+          "5",
+          "35"
+        ],
+        "ans": "12",
+        "correctIndex": 0,
+        "exp": "आंतरिक विभाजन में कुल चाप = m + n = 5 + 7 = 12।",
+        "explanation": "आंतरिक विभाजन में कुल चाप = m + n = 5 + 7 = 12।",
+        "explanationEn": "For internal division in ratio m : n, total equal arcs = m + n = 5 + 7 = 12."
+      },
+      {
+        "id": "mathematics10-11-27m2",
+        "chapterId": 11,
+        "chapterTitle": "रचनाएँ",
+        "chapterTitleEn": "Constructions",
+        "topicId": "mathematics10-11-t1",
+        "subTopicId": "mathematics10-11-t1-s1",
+        "topicCode": "11.1.2",
+        "layer": 1,
+        "difficulty": "vvi",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "questionType": "mcq",
+        "q": "एक दिए गए त्रिभुज ABC के समरूप ऐसा त्रिभुज बनाने के लिए जिसकी भुजाएँ 3/4 गुनी हों, किरण BX पर न्यूनतम कितने बराबर चाप लगाए जाएँगे?",
+        "question": "एक दिए गए त्रिभुज ABC के समरूप ऐसा त्रिभुज बनाने के लिए जिसकी भुजाएँ 3/4 गुनी हों, किरण BX पर न्यूनतम कितने बराबर चाप लगाए जाएँगे?",
+        "questionEn": "To construct a triangle similar to ΔABC with sides equal to 3/4 of the corresponding sides, how many equal arcs are marked on ray BX?",
+        "options": [
+          "3",
+          "4",
+          "7",
+          "12"
+        ],
+        "optionsEn": [
+          "3",
+          "4",
+          "7",
+          "12"
+        ],
+        "ans": "4",
+        "correctIndex": 1,
+        "exp": "समरूप त्रिभुज (p/q) में चापों की संख्या = max(p, q) = max(3, 4) = 4।",
+        "explanation": "समरूप त्रिभुज (p/q) में चापों की संख्या = max(p, q) = max(3, 4) = 4।",
+        "explanationEn": "Number of arcs for scale factor p/q is max(p, q) = max(3, 4) = 4."
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "mathematics10-11-27sq1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "question": "रेखाखंड AB को 2 : 3 के अनुपात में विभाजित करने में कुल कितने चाप काटे जाते हैं और A₂P ∥ A₅B का क्या औचित्य है?",
+        "questionEn": "How many equal arcs are marked to divide AB in ratio 2 : 3, and how is A₂P ∥ A₅B justified?",
+        "answerPoints": [
+          "कुल समान चापों की संख्या = m + n = 2 + 3 = 5 (A₁, A₂, A₃, A₄, A₅)।",
+          "थेल्स प्रमेय (BPT) के अनुसार, ΔAA₅B में A₂P ∥ A₅B होने पर AP / PB = AA₂ / A₂A₅ = 2 / 3।",
+          "अतः बिंदु P रेखाखंड AB को ठीक 2 : 3 में आंतरिक विभाजित करता है।"
+        ],
+        "answerPointsEn": [
+          "Total equal arcs = m + n = 2 + 3 = 5 (A₁ through A₅).",
+          "By Thales theorem (BPT) in ΔAA₅B, since A₂P ∥ A₅B, AP / PB = AA₂ / A₂A₅ = 2 / 3.",
+          "Thus point P divides segment AB internally in the exact ratio 2 : 3."
+        ]
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "mathematics10-11-27lq1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "question": "7.6 cm लंबा एक रेखाखंड AB खींचिए और इसे 5 : 8 के अनुपात में विभाजित कीजिए। दोनों भागों की गणना एवं रचना के चरण लिखिए। (5 अंक)",
+        "questionEn": "Draw a line segment AB of length 7.6 cm and divide it in the ratio 5 : 8. Write construction steps and calculate both parts. (5 marks)",
+        "answerPoints": [
+          "[1 अंक] AB = 7.6 cm खींचिए और A से न्यूनकोण किरण AX बनाइए।",
+          "[1 अंक] परकार से AX पर 5 + 8 = 13 बराबर चाप A₁, A₂, ..., A₁₃ काटिए।",
+          "[1 अंक] A₁₃ को B से मिलाइए और A₅ से A₁₃B के समानांतर A₅P खींचिए जो AB को P पर काटे।",
+          "[1 अंक] औचित्य: थेल्स प्रमेय (BPT) से AP / PB = AA₅ / A₅A₁₃ = 5 / 8।",
+          "[1 अंक] गणनात्मक जाँच: AP = (5/13)×7.6 ≈ 2.92 cm और PB = (8/13)×7.6 ≈ 4.68 cm।"
+        ],
+        "answerPointsEn": [
+          "[1 mark] Draw AB = 7.6 cm and draw an acute ray AX from A.",
+          "[1 mark] Mark 5 + 8 = 13 equal arcs A₁, A₂, ..., A₁₃ along AX.",
+          "[1 mark] Join A₁₃ to B and draw A₅P parallel to A₁₃B meeting AB at P.",
+          "[1 mark] Justification: By BPT, AP / PB = AA₅ / A₅A₁₃ = 5 / 8.",
+          "[1 mark] Calculated lengths: AP = (5/13)×7.6 ≈ 2.92 cm and PB = (8/13)×7.6 ≈ 4.68 cm."
+        ],
+        "topicId": "mathematics10-11-t1",
+        "topicCode": "11.1",
+        "subTopicId": "mathematics10-11-t1-s1"
+      }
+    ]
+  }
+}

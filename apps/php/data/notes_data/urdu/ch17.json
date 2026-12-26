@@ -1,0 +1,433 @@
+{
+  "id": 17,
+  "unitId": "urd-u2",
+  "unitLabel": "حصہ نظم و غزل (کہکشاں حصہ دوم)",
+  "titleHindi": "17. غزل — مرزا غالب و یگانہ چنگیزی",
+  "titleEnglish": "Ghazal (Mirza Ghalib & Yagana Changezi)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "مرزا اسد اللہ خان غالب اور یگانہ چنگیزی کی غزلیات، فلسفیانہ فکر اور خودداری کے اشعار کی تشریح۔",
+  "keyPointGroups": [
+    {
+      "heading": "مصنف / شاعر کا تعارف اور اہم نکات",
+      "points": [
+        "مرزا اسد اللہ خان غالب اور یگانہ چنگیزی کی غزلیات، فلسفیانہ فکر اور خودداری کے اشعار کی تشریح۔"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "مرکزی خیال",
+      "def": "مرزا اسد اللہ خان غالب اور یگانہ چنگیزی کی غزلیات، فلسفیانہ فکر اور خودداری کے اشعار کی تشریح۔"
+    }
+  ],
+  "table": {
+    "headers": [
+      "عنوان",
+      "تفصیل"
+    ],
+    "rows": [
+      [
+        "سبق / باب",
+        "17. غزل — مرزا غالب و یگانہ چنگیزی"
+      ],
+      [
+        "حصہ",
+        "حصہ نظم و غزل (کہکشاں حصہ دوم)"
+      ],
+      [
+        "بورڈ نمبر",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "مرزا اسد اللہ خان غالب اور یگانہ چنگیزی کی غزلیات، فلسفیانہ فکر اور خودداری کے اشعار کی تشریح۔"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "urd-ch17-mcq-1",
+      "q": "مرزا غالب کہاں پیدا ہوئے؟",
+      "options": [
+        "دہلی",
+        "آگرہ",
+        "لکھنؤ",
+        "پٹنہ"
+      ],
+      "ans": 1,
+      "exp": "غالب 1797 میں آگرہ میں پیدا ہوئے۔",
+      "explanation": "غالب 1797 میں آگرہ میں پیدا ہوئے۔",
+      "question": "مرزا غالب کہاں پیدا ہوئے؟",
+      "correctIndex": 1,
+      "questionEn": "Where was Mirza Ghalib born?",
+      "optionsEn": [
+        "Delhi",
+        "Agra",
+        "Lucknow",
+        "Patna"
+      ],
+      "explanationEn": "Mirza Asadullah Khan Ghalib was born in Agra on 27 December 1797.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch17-mcq-2",
+      "q": "مرزا غالب کا پورا نام کیا تھا؟",
+      "question": "مرزا غالب کا پورا نام کیا تھا؟",
+      "questionEn": "What was the full name of Mirza Ghalib?",
+      "options": [
+        "مرزا اسد اللہ خان",
+        "مرزا محمد علی",
+        "مرزا اکبر حسین",
+        "مرزا جعفر خان"
+      ],
+      "optionsEn": [
+        "Mirza Asadullah Khan",
+        "Mirza Muhammad Ali",
+        "Mirza Akbar Husain",
+        "Mirza Jafar Khan"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "مرزا غالب کا پورا نام مرزا اسد اللہ خان تھا؛ پہلے وہ \"اسد\" تخلص کرتے تھے۔",
+      "explanation": "مرزا غالب کا پورا نام مرزا اسد اللہ خان تھا؛ پہلے وہ \"اسد\" تخلص کرتے تھے۔",
+      "explanationEn": "His full name was Mirza Asadullah Khan; he initially used the pen name 'Asad' before adopting 'Ghalib'.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch17-mcq-3",
+      "q": "یگانہ چنگیزی کہاں پیدا ہوئے تھے؟",
+      "question": "یگانہ چنگیزی کہاں پیدا ہوئے تھے؟",
+      "questionEn": "Where was Yagana Changezi born?",
+      "options": [
+        "لاہور",
+        "آگرہ",
+        "عظیم آباد (پٹنہ)",
+        "بھوپال"
+      ],
+      "optionsEn": [
+        "Lahore",
+        "Agra",
+        "Azimabad (Patna)",
+        "Bhopal"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "یگانہ چنگیزی 1884 میں عظیم آباد (پٹنہ، بہار) میں پیدا ہوئے تھے۔",
+      "explanation": "یگانہ چنگیزی 1884 میں عظیم آباد (پٹنہ، بہار) میں پیدا ہوئے تھے۔",
+      "explanationEn": "Yagana Changezi was born in 1884 in Azimabad (Patna, Bihar).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch17-mcq-4",
+      "q": "مرزا غالب کی وفات کس سال ہوئی تھی؟",
+      "question": "مرزا غالب کی وفات کس سال ہوئی تھی؟",
+      "questionEn": "In which year did Mirza Ghalib pass away?",
+      "options": [
+        "1857",
+        "1845",
+        "1897",
+        "1869"
+      ],
+      "optionsEn": [
+        "1857",
+        "1845",
+        "1897",
+        "1869"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "مرزا غالب کی وفات 15 فروری 1869 کو دہلی میں ہوئی۔",
+      "explanation": "مرزا غالب کی وفات 15 فروری 1869 کو دہلی میں ہوئی۔",
+      "explanationEn": "Mirza Ghalib died on 15 February 1869 in Delhi.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch17-mcq-5",
+      "q": "یگانہ چنگیزی کا اصل نام کیا تھا؟",
+      "question": "یگانہ چنگیزی کا اصل نام کیا تھا؟",
+      "questionEn": "What was the real name of Yagana Changezi?",
+      "options": [
+        "مرزا واجد حسین",
+        "مرزا اسد اللہ",
+        "سید علی رضا",
+        "احمد حسین"
+      ],
+      "optionsEn": [
+        "Mirza Wajid Husain",
+        "Mirza Asadullah",
+        "Syed Ali Raza",
+        "Ahmad Husain"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "یگانہ چنگیزی کا اصل نام مرزا واجد حسین تھا؛ پہلے ان کا تخلص \"یاس\" تھا۔",
+      "explanation": "یگانہ چنگیزی کا اصل نام مرزا واجد حسین تھا؛ پہلے ان کا تخلص \"یاس\" تھا۔",
+      "explanationEn": "Yagana Changezi's real name was Mirza Wajid Husain; his earlier pen name was 'Yaas'.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch17-mcq-6",
+      "q": "مرزا غالب کو بہادر شاہ ظفر کی طرف سے کون سا خطاب ملا تھا؟",
+      "question": "مرزا غالب کو بہادر شاہ ظفر کی طرف سے کون سا خطاب ملا تھا؟",
+      "questionEn": "Which title did Bahadur Shah Zafar confer upon Mirza Ghalib?",
+      "options": [
+        "خدائے سخن",
+        "نجم الدولہ دبیر الملک نظام جنگ",
+        "لسان العصر",
+        "شاعرِ مشرق"
+      ],
+      "optionsEn": [
+        "Khuda-e-Sukhan",
+        "Najm-ud-Daula Dabir-ul-Mulk Nizam Jang",
+        "Lisan-ul-Asr",
+        "Shair-e-Mashriq"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "مغل دربار سے غالب کو \"نجم الدولہ دبیر الملک نظام جنگ\" کا خطاب عطا ہوا تھا۔",
+      "explanation": "مغل دربار سے غالب کو \"نجم الدولہ دبیر الملک نظام جنگ\" کا خطاب عطا ہوا تھا۔",
+      "explanationEn": "The Mughal court bestowed on Ghalib the title 'Najm-ud-Daula Dabir-ul-Mulk Nizam Jang'.",
+      "questionType": "mcq",
+      "difficulty": "hard",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch17-mcq-7",
+      "q": "یگانہ چنگیزی کے شعری مجموعے کا نام کیا ہے؟",
+      "question": "یگانہ چنگیزی کے شعری مجموعے کا نام کیا ہے؟",
+      "questionEn": "What is the title of Yagana Changezi's poetry collection?",
+      "options": [
+        "نقشِ فریادی",
+        "بانگِ درا",
+        "آیاتِ وجدانی",
+        "گلِ نغمہ"
+      ],
+      "optionsEn": [
+        "Naqsh-e-Faryadi",
+        "Bang-e-Dra",
+        "Aayat-e-Wajdani",
+        "Gul-e-Naghma"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "\"آیاتِ وجدانی\" اور \"ترانہ\" یگانہ چنگیزی کی مشہور شعری تصانیف ہیں۔",
+      "explanation": "\"آیاتِ وجدانی\" اور \"ترانہ\" یگانہ چنگیزی کی مشہور شعری تصانیف ہیں۔",
+      "explanationEn": "\"Aayat-e-Wajdani\" (along with \"Tarana\") is a famous poetry collection by Yagana Changezi.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch17-mcq-8",
+      "q": "اردو نثر میں غالب کے خطوط کو کیوں انقلابی حیثیت حاصل ہے؟",
+      "question": "اردو نثر میں غالب کے خطوط کو کیوں انقلابی حیثیت حاصل ہے؟",
+      "questionEn": "Why are Ghalib's letters considered revolutionary in Urdu prose?",
+      "options": [
+        "انہوں نے نثر بند کر دی تھی",
+        "وہ بہت لمبے القاب لکھتے تھے",
+        "وہ صرف فارسی میں لکھتے تھے",
+        "انہوں نے خطوط کو مراسلے کے بجائے مکالمہ بنا دیا"
+      ],
+      "optionsEn": [
+        "He stopped writing prose",
+        "He used lengthy titles",
+        "He wrote only in Persian",
+        "He turned letters from formal notes into lively conversation"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "غالب نے خود کہا تھا کہ \"میں نے مراسلے کو مکالمہ بنا دیا\"، جس سے اردو نثر میں سادگی اور بے تکلفی آئی۔",
+      "explanation": "غالب نے خود کہا تھا کہ \"میں نے مراسلے کو مکالمہ بنا دیا\"، جس سے اردو نثر میں سادگی اور بے تکلفی آئی۔",
+      "explanationEn": "Ghalib famously turned formal correspondence into warm, natural conversation, modernizing Urdu prose.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch17-mcq-9",
+      "q": "یگانہ چنگیزی کی شاعری کا سب سے نمایاں مزاج کیا ہے؟",
+      "question": "یگانہ چنگیزی کی شاعری کا سب سے نمایاں مزاج کیا ہے؟",
+      "questionEn": "What is the most prominent temperament of Yagana Changezi's poetry?",
+      "options": [
+        "خودداری، انا اور صاف گوئی",
+        "صرف خوشامد",
+        "انتہائی عاجزی اور رونا دھونا",
+        "صرف مزاح"
+      ],
+      "optionsEn": [
+        "Self-respect, pride, and bold candor",
+        "Pure flattery",
+        "Excessive lamentation",
+        "Pure comedy"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "یگانہ چنگیزی کی غزلوں میں خودداری، انانیت، جرات اور روایتی بندھنوں سے بغاوت ملتی ہے۔",
+      "explanation": "یگانہ چنگیزی کی غزلوں میں خودداری، انانیت، جرات اور روایتی بندھنوں سے بغاوت ملتی ہے۔",
+      "explanationEn": "Yagana's ghazals are defined by self-respect, fierce individuality, candor, and defiance of convention.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch17-mcq-10",
+      "q": "اردو ادب میں \"عودِ ہندی\" اور \"اردوئے معلیٰ\" کس کی تصانیف ہیں؟",
+      "question": "اردو ادب میں \"عودِ ہندی\" اور \"اردوئے معلیٰ\" کس کی تصانیف ہیں؟",
+      "questionEn": "Whose works are \"Ood-e-Hindi\" and \"Urdu-e-Mu'alla\"?",
+      "options": [
+        "میر تقی میر",
+        "مرزا غالب",
+        "ولی دکنی",
+        "اکبر الہ آبادی"
+      ],
+      "optionsEn": [
+        "Mir Taqi Mir",
+        "Mirza Ghalib",
+        "Wali Dakani",
+        "Akbar Allahabadi"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "یہ دونوں مرزا غالب کے اردو خطوط کے مشہور مجموعے ہیں۔",
+      "explanation": "یہ دونوں مرزا غالب کے اردو خطوط کے مشہور مجموعے ہیں۔",
+      "explanationEn": "Both are celebrated collections of Mirza Ghalib's Urdu letters.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch17-mcq-11",
+      "q": "یگانہ چنگیزی کو \"غالب شکن\" کیوں کہا گیا؟",
+      "question": "یگانہ چنگیزی کو \"غالب شکن\" کیوں کہا گیا؟",
+      "questionEn": "Why was Yagana Changezi sometimes called \"Ghalib-Shikan\"?",
+      "options": [
+        "وہ غالب کے شاگرد تھے",
+        "وہ غالب کے بھائی تھے",
+        "وہ غالب پر سخت تنقید کرنے والے منفرد شاعر تھے",
+        "انہوں نے غالب کی سوانح لکھی"
+      ],
+      "optionsEn": [
+        "He was Ghalib's pupil",
+        "He was Ghalib's brother",
+        "He was an outspoken critic who challenged Ghalib's supremacy",
+        "He wrote Ghalib's biography"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "غالب کے مقابلے میں اپنی جداگانہ ادبی حیثیت اور تنقید کی وجہ سے انہیں \"غالب شکن\" کے نام سے یاد کیا جاتا ہے۔",
+      "explanation": "غالب کے مقابلے میں اپنی جداگانہ ادبی حیثیت اور تنقید کی وجہ سے انہیں \"غالب شکن\" کے نام سے یاد کیا جاتا ہے۔",
+      "explanationEn": "Due to his bold criticism and assertion of independence against Ghalib's stature, he earned that label.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch17-mcq-12",
+      "q": "درج ذیل بیانات پر غور کریں: (A) غالب کی شاعری میں فلسفہ اور شوخی دونوں پائے جاتے ہیں۔ (B) یگانہ چنگیزی کا تعلق بنگال سے تھا۔",
+      "question": "درج ذیل بیانات پر غور کریں: (A) غالب کی شاعری میں فلسفہ اور شوخی دونوں پائے جاتے ہیں۔ (B) یگانہ چنگیزی کا تعلق بنگال سے تھا۔",
+      "questionEn": "Consider: (A) Ghalib's poetry combines philosophy and wit. (B) Yagana Changezi belonged to Bengal.",
+      "options": [
+        "دونوں درست ہیں",
+        "دونوں غلط ہیں",
+        "A غلط ہے لیکن B درست ہے",
+        "A درست ہے لیکن B غلط ہے"
+      ],
+      "optionsEn": [
+        "Both are correct",
+        "Both are incorrect",
+        "A is incorrect but B is correct",
+        "A is correct but B is incorrect"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "غالب کے یہاں فلسفہ اور شوخی دونوں ہیں، لیکن یگانہ چنگیزی عظیم آباد (پٹنہ، بہار) کے تھے۔",
+      "explanation": "غالب کے یہاں فلسفہ اور شوخی دونوں ہیں، لیکن یگانہ چنگیزی عظیم آباد (پٹنہ، بہار) کے تھے۔",
+      "explanationEn": "Ghalib indeed blends philosophy with wit, while Yagana hailed from Azimabad (Patna, Bihar), not Bengal.",
+      "questionType": "statement",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch17-mcq-13",
+      "q": "غالب کے ایک شعر میں کئی معانی نکالنے کی خوبی کو اردو تنقید میں کیا کہتے ہیں؟",
+      "question": "غالب کے ایک شعر میں کئی معانی نکالنے کی خوبی کو اردو تنقید میں کیا کہتے ہیں؟",
+      "questionEn": "What is the quality of packing multiple layers of meaning into a single couplet called in Urdu criticism?",
+      "options": [
+        "معنی آفرینی",
+        "تکرار",
+        "مبالغہ",
+        "ردیف"
+      ],
+      "optionsEn": [
+        "Ma'ani-aafreeni (depth/richness of meaning)",
+        "Repetition",
+        "Hyperbole",
+        "Radif"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "غالب کی سب سے بڑی خوبی \"معنی آفرینی\" ہے جس سے ہر بار پڑھنے پر نیا مفہوم سامنے آتا ہے۔",
+      "explanation": "غالب کی سب سے بڑی خوبی \"معنی آفرینی\" ہے جس سے ہر بار پڑھنے پر نیا مفہوم سامنے آتا ہے۔",
+      "explanationEn": "'Ma'ani-aafreeni' refers to creating layered, subtle meanings—one of Ghalib's greatest hallmarks.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "urd-ch17-sq-1",
+      "q": "غالب کے خطوط کے مجموعوں کے نام لکھیں۔",
+      "a": "عود ہندی اور اردوئے معلی۔",
+      "marks": 2,
+      "answerPoints": [
+        "عود ہندی اور اردوئے معلی۔"
+      ],
+      "questionEn": "Write the names of the collections of Mirza Ghalib's letters.",
+      "answerPointsEn": [
+        "Ghalib's two famous collections of Urdu letters are 'Ood-e-Hindi' and 'Urdu-e-Mu'alla'.",
+        "His letters revolutionized Urdu prose by turning formal correspondence into lively conversation."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "urd-ch17-lq-1",
+      "q": "مرزا غالب کی غزل گوئی کی خصوصیات بیان کریں۔",
+      "a": "غالب کی شاعری میں فلسفہ، شوخی، جدتِ بیان اور انسانی نفسیات کی گہرائی پائی جاتی ہے۔",
+      "marks": 5,
+      "answerPoints": [
+        "غالب کی شاعری میں فلسفہ، شوخی، جدتِ بیان اور انسانی نفسیات کی گہرائی پائی جاتی ہے۔"
+      ],
+      "questionEn": "Describe the characteristics of Mirza Ghalib's ghazal poetry.",
+      "answerPointsEn": [
+        "Philosophical depth and bold questioning of existence, destiny, and human desire.",
+        "Sparkling wit (shokhi), irony, and playful self-awareness.",
+        "Novelty of expression (jiddat-e-bayan), striking metaphors, and psychological insight.",
+        "Multi-layered couplets (ma'ani-aafreeni) that reveal fresh meanings on every reading."
+      ]
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Ghazal (Mirza Ghalib & Yagana Changezi) کا خلاصہ اور اہم سوالات"
+  ],
+  "fullNotesHtml": "<h2>17. غزل — مرزا غالب اور یگانہ چنگیزی (کہکشاں حصہ دوم)</h2>\n<p>یہ باب اردو غزل کی دو نہایت طاقتور اور جداگانہ آوازوں کو یکجا کرتا ہے: ایک طرف <strong>مرزا اسد اللہ خان غالب</strong> جن کی فلسفیانہ فکر اور شوخی نے اردو غزل کو عالمی وقار بخشا، اور دوسری طرف عظیم آباد (پٹنہ) کے فرزند <strong>یگانہ چنگیزی</strong> جن کی خودداری، جرات اور صاف گوئی نے روایتی غزل کو نیا لہجہ دیا۔</p>\n\n<h3>مرزا اسد اللہ خان غالب (1797&ndash;1869)</h3>\n<p>مرزا غالب <strong>27 دسمبر 1797</strong> کو <strong>آگرہ</strong> میں پیدا ہوئے، کم عمری میں دہلی منتقل ہوئے اور <strong>15 فروری 1869</strong> کو دہلی ہی میں وفات پائی۔ شروع میں وہ &laquo;اسد&raquo; تخلص کرتے تھے، بعد میں &laquo;غالب&raquo; اپنایا۔ مغل دربار سے انہیں <strong>نجم الدولہ دبیر الملک نظام جنگ</strong> کا خطاب ملا۔</p>\n<p><strong>غالب کی غزل گوئی کی اہم خصوصیات:</strong></p>\n<ul>\n  <li><strong>فلسفیانہ گہرائی:</strong> کائنات، تقدیر، وجود اور انسانی خواہشات پر باریک سوال اٹھانا۔</li>\n  <li><strong>معنی آفرینی:</strong> ایک ہی شعر میں کئی تہہ دار معانی سمو دینا۔</li>\n  <li><strong>شوخی اور ظرافت:</strong> غم اور الم کو بھی ہلکے طنز اور مسکراہٹ کے ساتھ بیان کرنا۔</li>\n  <li><strong>جدتِ بیان:</strong> نئے استعارے، منفرد تشبیہیں اور نفسیاتی باریک بینی۔</li>\n</ul>\n<p><strong>خطوطِ غالب:</strong> اردو نثر میں غالب کے دو مجموعے <strong>&laquo;عودِ ہندی&raquo;</strong> اور <strong>&laquo;اردوئے معلیٰ&raquo;</strong> سنگِ میل ہیں۔ انہوں نے روایتی القاب و آداب ختم کر کے &laquo;مراسلے کو مکالمہ بنا دیا&raquo;۔</p>\n\n<h3>یگانہ چنگیزی (1884&ndash;1956)</h3>\n<p>یگانہ چنگیزی کا اصل نام <strong>مرزا واجد حسین</strong> تھا۔ وہ <strong>1884</strong> میں <strong>عظیم آباد (پٹنہ، بہار)</strong> میں پیدا ہوئے۔ پہلے وہ &laquo;یاس&raquo; تخلص کرتے تھے۔ ان کا مشہور شعری مجموعہ <strong>&laquo;آیاتِ وجدانی&raquo;</strong> ہے۔ روایتی ادبی بت پرستی کے خلاف ان کی بے باک تنقید اور غالب کے مقابلے میں جداگانہ موقف کی وجہ سے انہیں &laquo;غالب شکن&raquo; بھی کہا گیا۔</p>\n<p><strong>یگانہ کی شاعری کی خصوصیات:</strong></p>\n<ul>\n  <li><strong>خودداری اور انا:</strong> انسان کی عزتِ نفس اور جراتِ اظہار پر زور۔</li>\n  <li><strong>صاف گوئی:</strong> کسی خوشامد یا بناوٹ کے بغیر دوٹوک بات کہنا۔</li>\n  <li><strong>جاندار لب و لہجہ:</strong> مضبوط، کڑک دار اور پر اعتماد آہنگ۔</li>\n</ul>\n\n<h3>غالب اور یگانہ کا تقابلی جائزہ</h3>\n<table>\n  <thead>\n    <tr><th>پہلو</th><th>مرزا غالب</th><th>یگانہ چنگیزی</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>پیدائش</td><td>آگرہ (1797)</td><td>عظیم آباد / پٹنہ (1884)</td></tr>\n    <tr><td>اصل نام</td><td>مرزا اسد اللہ خان</td><td>مرزا واجد حسین</td></tr>\n    <tr><td>مشہور تصانیف</td><td>دیوانِ غالب، عودِ ہندی، اردوئے معلیٰ</td><td>آیاتِ وجدانی، ترانہ</td></tr>\n    <tr><td>بنیادی مزاج</td><td>فلسفہ، شوخی، معنی آفرینی، جدت</td><td>خودداری، انا، بے باکی، صاف گوئی</td></tr>\n  </tbody>\n</table>\n\n<h3>اہم امتحانی نکات (BSEB Exam Pointers)</h3>\n<ul>\n  <li><strong>غالب کی جائے پیدائش:</strong> آگرہ (وفات: دہلی)۔</li>\n  <li><strong>یگانہ کی جائے پیدائش:</strong> عظیم آباد (پٹنہ، بہار)۔</li>\n  <li><strong>غالب کے خطوط کے مجموعے:</strong> <em>عودِ ہندی</em> اور <em>اردوئے معلیٰ</em>۔</li>\n  <li><strong>یگانہ کا شعری مجموعہ:</strong> <em>آیاتِ وجدانی</em>۔</li>\n</ul>\n<h3>غالب اور یگانہ کے لیے اہم ادبی اصطلاحات</h3>\n<table>\n  <thead>\n    <tr><th>اصطلاح</th><th>وضاحت</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>معنی آفرینی</td><td>ایک مختصر شعر میں کئی گہرے اور مختلف معانی پیدا کرنا</td></tr>\n    <tr><td>شوخی</td><td>سنجیدہ بات یا درد میں ہلکا سا طنز اور مسکراہٹ شامل کرنا</td></tr>\n    <tr><td>جدتِ بیان</td><td>پرانی بات کو بالکل نئے استعارے اور انوکھے انداز میں کہنا</td></tr>\n    <tr><td>خودداری</td><td>اپنی عزتِ نفس اور ادبی استقلال پر قائم رہنا (یگانہ کا نمایاں وصف)</td></tr>\n    <tr><td>مراسلہ / مکالمہ</td><td>غالب نے رسمی خط کو بے تکلف بات چیت کی صورت دی</td></tr>\n  </tbody>\n</table>\n<h3>امتحانی دہرائی: اکثر الجھانے والے نکات</h3>\n<ul>\n  <li><strong>پیدائش بمقابلہ وفات:</strong> غالب <strong>آگرہ</strong> میں پیدا ہوئے لیکن ان کا مزار اور وفات <strong>دہلی</strong> میں ہے (1869)۔</li>\n  <li><strong>پہلا تخلص:</strong> غالب پہلے <em>&laquo;اسد&raquo;</em> لکھتے تھے، اور یگانہ چنگیزی پہلے <em>&laquo;یاس&raquo;</em> تخلص کرتے تھے۔</li>\n  <li><strong>بہار سے تعلق:</strong> یاد رکھیں کہ یگانہ چنگیزی <strong>عظیم آباد (پٹنہ)</strong> کے فرزند ہیں، اس لیے بہار بورڈ کے پرچے میں ان پر معروضی سوال نہایت اہم رہتا ہے۔</li>\n</ul>",
+  "fullNotesHtmlEn": "<h2>17. Ghazal — Mirza Ghalib &amp; Yagana Changezi</h2>\n<p>This chapter pairs two remarkably powerful and distinct voices in the Urdu ghazal: <strong>Mirza Asadullah Khan Ghalib</strong>, whose philosophical brilliance and wit gave Urdu poetry universal stature, and <strong>Yagana Changezi</strong> of Azimabad (Patna), whose fierce self-respect and candor forged an unmistakably bold poetic tone.</p>\n\n<h3>Mirza Asadullah Khan Ghalib (1797&ndash;1869)</h3>\n<p>Born in <strong>Agra on 27 December 1797</strong>, Ghalib lived most of his creative life in Delhi and passed away there on <strong>15 February 1869</strong>. He initially used the pen name <em>Asad</em> before adopting <em>Ghalib</em>. The Mughal court granted him the title <em>Najm-ud-Daula Dabir-ul-Mulk Nizam Jang</em>.</p>\n<ul>\n  <li><strong>Philosophical depth:</strong> Questions fate, existence, and human longing with remarkable insight.</li>\n  <li><strong>Ma&rsquo;ani-aafreeni:</strong> Packs multiple layers of meaning into a single couplet.</li>\n  <li><strong>Wit (Shokhi):</strong> Blends sorrow with subtle irony and playful detachment.</li>\n  <li><strong>Prose revolution:</strong> His letter collections <em>Ood-e-Hindi</em> and <em>Urdu-e-Mu&rsquo;alla</em> turned formal correspondence into lively everyday conversation.</li>\n</ul>\n\n<h3>Yagana Changezi (1884&ndash;1956)</h3>\n<p>Yagana Changezi&rsquo;s real name was <strong>Mirza Wajid Husain</strong>. Born in <strong>Azimabad (Patna, Bihar)</strong> in 1884, he initially wrote under the pen name <em>Yaas</em>. His best-known poetry collection is <em>Aayat-e-Wajdani</em>. Because of his outspoken critique of literary idol-worship, he was famously labeled <em>Ghalib-Shikan</em>.</p>\n<ul>\n  <li><strong>Self-respect &amp; individuality:</strong> Celebrates dignity and fearless self-assertion.</li>\n  <li><strong>Candor:</strong> Rejects flattery and ornate pretense in favor of direct expression.</li>\n  <li><strong>Commanding voice:</strong> Crisp, vigorous diction with confident rhythm.</li>\n</ul>\n\n<h3>Comparison: Ghalib vs. Yagana Changezi</h3>\n<table>\n  <thead>\n    <tr><th>Dimension</th><th>Mirza Ghalib</th><th>Yagana Changezi</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Birthplace / Year</td><td>Agra (1797)</td><td>Azimabad / Patna (1884)</td></tr>\n    <tr><td>Full / Real Name</td><td>Mirza Asadullah Khan</td><td>Mirza Wajid Husain</td></tr>\n    <tr><td>Key Works</td><td>Diwan-e-Ghalib, Ood-e-Hindi, Urdu-e-Mu&rsquo;alla</td><td>Aayat-e-Wajdani, Tarana</td></tr>\n    <tr><td>Poetic Temperament</td><td>Philosophy, wit, layered meaning, innovation</td><td>Self-respect, boldness, direct candor</td></tr>\n  </tbody>\n</table>\n\n<h3>High-Yield BSEB Exam Pointers</h3>\n<ul>\n  <li><strong>Ghalib&rsquo;s birthplace:</strong> Agra (died in Delhi in 1869).</li>\n  <li><strong>Yagana&rsquo;s birthplace:</strong> Azimabad (Patna, Bihar).</li>\n  <li><strong>Ghalib&rsquo;s letters:</strong> <em>Ood-e-Hindi</em> and <em>Urdu-e-Mu&rsquo;alla</em>.</li>\n  <li><strong>Yagana&rsquo;s collection:</strong> <em>Aayat-e-Wajdani</em>.</li>\n</ul>\n<h3>Key Literary Terms for Ghalib &amp; Yagana</h3>\n<table>\n  <thead>\n    <tr><th>Term</th><th>Explanation</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Ma&rsquo;ani-aafreeni</td><td>Weaving multiple subtle meanings inside a single short couplet</td></tr>\n    <tr><td>Shokhi</td><td>Blending playful wit or gentle irony even into painful themes</td></tr>\n    <tr><td>Jiddat-e-bayan</td><td>Refreshing familiar ideas with bold, original metaphors</td></tr>\n    <tr><td>Khuddari</td><td>Fierce self-respect and independent conviction (Yagana&rsquo;s trademark)</td></tr>\n    <tr><td>Murasila to Mukalima</td><td>Ghalib&rsquo;s shift from stiff formal letters to warm dialogue</td></tr>\n  </tbody>\n</table>\n<h3>Quick Revision: Common Exam Confusions</h3>\n<ul>\n  <li><strong>Birthplace vs. Deathplace:</strong> Ghalib was born in <strong>Agra</strong> (1797) but died in <strong>Delhi</strong> (1869).</li>\n  <li><strong>Earlier Pen Names:</strong> Ghalib originally wrote as <em>Asad</em>; Yagana originally wrote as <em>Yaas</em>.</li>\n  <li><strong>Bihar Connection:</strong> Yagana Changezi was born in <strong>Azimabad (Patna)</strong>, making questions about him especially frequent in BSEB exams.</li>\n</ul>",
+  "ncertTopics": [
+    "مرزا غالب کی حیات اور خطوط نگاری / Mirza Ghalib's life and letter-writing",
+    "غالب کی فلسفیانہ شاعری اور شوخی / Ghalib's philosophical depth and wit",
+    "یگانہ چنگیزی کی خودداری اور منفرد لب و لہجہ / Yagana Changezi's self-respect and bold voice",
+    "عظیم آباد (پٹنہ) سے یگانہ کا تعلق / Yagana's connection to Azimabad (Patna)"
+  ]
+}

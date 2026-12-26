@@ -1,0 +1,500 @@
+{
+  "id": 28,
+  "unitId": "hin-u3",
+  "unitLabel": "हिंदी व्याकरण एवं रचना",
+  "titleHindi": "28. संधि, समास, उपसर्ग और प्रत्यय",
+  "titleEnglish": "Sandhi, Samas, Upsarg & Pratyay",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "संधि (स्वर, व्यंजन, विसर्ग), समास के 6 भेद (तत्पुरुष, कर्मधारय, द्विगु, द्वंद्व, बहुव्रीहि, अव्ययीभाव), उपसर्ग और प्रत्यय से जुड़े बोर्ड-स्तरीय नियम और अभ्यास प्रश्न।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "संधि (स्वर, व्यंजन, विसर्ग), समास के 6 भेद (तत्पुरुष, कर्मधारय, द्विगु, द्वंद्व, बहुव्रीहि, अव्ययीभाव), उपसर्ग और प्रत्यय से जुड़े बोर्ड-स्तरीय नियम और अभ्यास प्रश्न।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "संधि (स्वर, व्यंजन, विसर्ग), समास के 6 भेद (तत्पुरुष, कर्मधारय, द्विगु, द्वंद्व, बहुव्रीहि, अव्ययीभाव), उपसर्ग और प्रत्यय से जुड़े बोर्ड-स्तरीय नियम और अभ्यास प्रश्न।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "28. संधि, समास, उपसर्ग और प्रत्यय"
+      ],
+      [
+        "खंड",
+        "हिंदी व्याकरण एवं रचना"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "संधि (स्वर, व्यंजन, विसर्ग), समास के 6 भेद (तत्पुरुष, कर्मधारय, द्विगु, द्वंद्व, बहुव्रीहि, अव्ययीभाव), उपसर्ग और प्रत्यय से जुड़े बोर्ड-स्तरीय नियम और अभ्यास प्रश्न।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch28-mcq-1",
+      "q": "\"लंबोदर\" कौन-सा समास है?",
+      "options": [
+        "द्वंद्व",
+        "बहुव्रीहि",
+        "द्विगु",
+        "तत्पुरुष"
+      ],
+      "ans": 1,
+      "exp": "लंबोदर (गणेश) बहुव्रीहि समास है।",
+      "explanation": "लंबोदर (गणेश) बहुव्रीहि समास है।",
+      "question": "\"लंबोदर\" कौन-सा समास है?",
+      "correctIndex": 1,
+      "questionEn": "Which samas (compound) is lambodar?",
+      "optionsEn": [
+        "Dvandva",
+        "Bahuvrihi",
+        "Dvigu",
+        "Tatpurush"
+      ],
+      "explanationEn": "Lambodar (Ganesha) is a bahuvrihi samas.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "hin-ch28-mcq-2",
+      "q": "\"विद्या + आलय\" की संधि क्या होगी?",
+      "options": [
+        "विद्यालय",
+        "विद्याल",
+        "विदयालय",
+        "कोई नहीं"
+      ],
+      "ans": 0,
+      "exp": "दीर्घ स्वर संधि से विद्यालय बनता है।",
+      "explanation": "दीर्घ स्वर संधि से विद्यालय बनता है।",
+      "question": "\"विद्या + आलय\" की संधि क्या होगी?",
+      "correctIndex": 0,
+      "questionEn": "What will be the sandhi of vidya + alay?",
+      "optionsEn": [
+        "Vidyalay (school)",
+        "Vidyal",
+        "Vidayalay",
+        "None of these"
+      ],
+      "explanationEn": "By dirgha (long-vowel) sandhi, vidyalay is formed.",
+      "questionType": "mcq",
+      "topicId": "hin-28-t1",
+      "topicCode": "28.1",
+      "subTopicId": "hin-28-t1-s1"
+    },
+    {
+      "id": "hin-ch28-mcq-3",
+      "q": "\"प्रतिदिन\" में कौन-सा समास है?",
+      "options": [
+        "अव्ययीभाव",
+        "द्वंद्व",
+        "द्विगु",
+        "कर्मधारय"
+      ],
+      "ans": 0,
+      "exp": "\"प्रति\" अव्यय होने से अव्ययीभाव समास है।",
+      "explanation": "\"प्रति\" अव्यय होने से अव्ययीभाव समास है।",
+      "question": "\"प्रतिदिन\" में कौन-सा समास है?",
+      "correctIndex": 0,
+      "questionEn": "Which samas is there in pratidin?",
+      "optionsEn": [
+        "Avyayibhav",
+        "Dvandva",
+        "Dvigu",
+        "Karmadharay"
+      ],
+      "explanationEn": "Since prati is an avyay (indeclinable), it is an avyayibhav samas.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "hin-ch28-mcq-4",
+      "q": "‘विद्यालय’ शब्द का सही संधि-विच्छेद क्या है?",
+      "question": "‘विद्यालय’ शब्द का सही संधि-विच्छेद क्या है?",
+      "questionEn": "What is the correct sandhi-vicched of 'vidyalay'?",
+      "options": [
+        "विद्य + आलय",
+        "विद्या + लय",
+        "विद्या + आलय",
+        "विद् + आलय"
+      ],
+      "optionsEn": [
+        "Vidy + alay",
+        "Vidya + lay",
+        "Vidya + alay",
+        "Vid + alay"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "‘विद्यालय’ का संधि-विच्छेद ‘विद्या + आलय’ है; इसमें दीर्घ स्वर संधि (आ + आ = आ) है।",
+      "explanation": "‘विद्यालय’ का संधि-विच्छेद ‘विद्या + आलय’ है; इसमें दीर्घ स्वर संधि (आ + आ = आ) है।",
+      "explanationEn": "The sandhi-vicched of 'vidyalay' is 'vidya + alay'; it is a dirgha swar sandhi (aa + aa = aa).",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-28-t1",
+      "topicCode": "28.1",
+      "subTopicId": "hin-28-t1-s1"
+    },
+    {
+      "id": "hin-ch28-mcq-5",
+      "q": "‘सदैव’ शब्द का सही संधि-विच्छेद क्या है?",
+      "question": "‘सदैव’ शब्द का सही संधि-विच्छेद क्या है?",
+      "questionEn": "What is the correct sandhi-vicched of 'sadaiv'?",
+      "options": [
+        "सद + एव",
+        "सदै + व",
+        "सदा + ऐव",
+        "सदा + एव"
+      ],
+      "optionsEn": [
+        "Sad + ev",
+        "Sadai + v",
+        "Sada + aiv",
+        "Sada + ev"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "‘सदैव’ = सदा + एव; इसमें वृद्धि स्वर संधि (आ + ए = ऐ) है।",
+      "explanation": "‘सदैव’ = सदा + एव; इसमें वृद्धि स्वर संधि (आ + ए = ऐ) है।",
+      "explanationEn": "'Sadaiv' = sada + ev; it is a vriddhi swar sandhi (aa + e = ai).",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-28-t1",
+      "topicCode": "28.1",
+      "subTopicId": "hin-28-t1-s1"
+    },
+    {
+      "id": "hin-ch28-mcq-6",
+      "q": "‘निश्चय’ शब्द का सही संधि-विच्छेद क्या है?",
+      "question": "‘निश्चय’ शब्द का सही संधि-विच्छेद क्या है?",
+      "questionEn": "What is the correct sandhi-vicched of 'nishchay'?",
+      "options": [
+        "निः + चय",
+        "निश् + चय",
+        "निस + चय",
+        "नि + श्चय"
+      ],
+      "optionsEn": [
+        "Nih + chay",
+        "Nish + chay",
+        "Nis + chay",
+        "Ni + shchay"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "‘निश्चय’ = निः + चय; इसमें विसर्ग संधि है।",
+      "explanation": "‘निश्चय’ = निः + चय; इसमें विसर्ग संधि है।",
+      "explanationEn": "'Nishchay' = nih + chay; it is a visarga sandhi.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-28-t1",
+      "topicCode": "28.1",
+      "subTopicId": "hin-28-t1-s1"
+    },
+    {
+      "id": "hin-ch28-mcq-7",
+      "q": "‘स्वागत’ शब्द में कौन-सी संधि है?",
+      "question": "‘स्वागत’ शब्द में कौन-सी संधि है?",
+      "questionEn": "Which sandhi is present in the word 'swagat'?",
+      "options": [
+        "दीर्घ स्वर संधि",
+        "यण स्वर संधि",
+        "गुण स्वर संधि",
+        "वृद्धि स्वर संधि"
+      ],
+      "optionsEn": [
+        "Dirgha swar sandhi",
+        "Yan swar sandhi",
+        "Gun swar sandhi",
+        "Vriddhi swar sandhi"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "‘स्वागत’ = सु + आगत; इसमें यण स्वर संधि (उ + आ = वा) है।",
+      "explanation": "‘स्वागत’ = सु + आगत; इसमें यण स्वर संधि (उ + आ = वा) है।",
+      "explanationEn": "'Swagat' = su + agat; it has yan swar sandhi (u + aa = va).",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-28-t1",
+      "topicCode": "28.1",
+      "subTopicId": "hin-28-t1-s1"
+    },
+    {
+      "id": "hin-ch28-mcq-8",
+      "q": "‘राजपुत्र’ शब्द में कौन-सा समास है?",
+      "question": "‘राजपुत्र’ शब्द में कौन-सा समास है?",
+      "questionEn": "Which samas is present in the word 'rajputra'?",
+      "options": [
+        "द्विगु",
+        "बहुव्रीहि",
+        "तत्पुरुष",
+        "कर्मधारय"
+      ],
+      "optionsEn": [
+        "Dvigu",
+        "Bahuvrihi",
+        "Tatpurush",
+        "Karmadharay"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "‘राजपुत्र’ का विग्रह — राजा का पुत्र; संबंध तत्पुरुष समास।",
+      "explanation": "‘राजपुत्र’ का विग्रह — राजा का पुत्र; संबंध तत्पुरुष समास।",
+      "explanationEn": "The vigrah of 'rajputra' is 'raja ka putra' (king's son), making it a sambandh tatpurush samas.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch28-mcq-9",
+      "q": "‘चौराहा’ शब्द में कौन-सा समास है?",
+      "question": "‘चौराहा’ शब्द में कौन-सा समास है?",
+      "questionEn": "Which samas is present in the word 'chauraha'?",
+      "options": [
+        "कर्मधारय",
+        "बहुव्रीहि",
+        "तत्पुरुष",
+        "द्विगु"
+      ],
+      "optionsEn": [
+        "Karmadharay",
+        "Bahuvrihi",
+        "Tatpurush",
+        "Dvigu"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "‘चौराहा’ = चार राहों का समूह; प्रथम पद संख्यावाची होने से द्विगु समास।",
+      "explanation": "‘चौराहा’ = चार राहों का समूह; प्रथम पद संख्यावाची होने से द्विगु समास।",
+      "explanationEn": "'Chauraha' means a group of four roads; because the first word is numerical, it is a dvigu samas.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch28-mcq-10",
+      "q": "‘माता-पिता’ शब्द में कौन-सा समास है?",
+      "question": "‘माता-पिता’ शब्द में कौन-सा समास है?",
+      "questionEn": "Which samas is present in the word 'mata-pita'?",
+      "options": [
+        "द्वंद्व",
+        "बहुव्रीहि",
+        "तत्पुरुष",
+        "द्विगु"
+      ],
+      "optionsEn": [
+        "Dvandva",
+        "Bahuvrihi",
+        "Tatpurush",
+        "Dvigu"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "‘माता-पिता’ = माता और पिता; दोनों पद प्रधान होने से द्वंद्व समास।",
+      "explanation": "‘माता-पिता’ = माता और पिता; दोनों पद प्रधान होने से द्वंद्व समास।",
+      "explanationEn": "'Mata-pita' means mother and father; both parts are principal, so it is a dvandva samas.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch28-mcq-11",
+      "q": "‘नीलकमल’ शब्द में कौन-सा समास है?",
+      "question": "‘नीलकमल’ शब्द में कौन-सा समास है?",
+      "questionEn": "Which samas is present in the word 'neelkamal'?",
+      "options": [
+        "द्वंद्व",
+        "कर्मधारय",
+        "द्विगु",
+        "अव्ययीभाव"
+      ],
+      "optionsEn": [
+        "Dvandva",
+        "Karmadharay",
+        "Dvigu",
+        "Avyayibhav"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "‘नीलकमल’ = नीला है जो कमल; विशेषण-विशेष्य संबंध से कर्मधारय समास।",
+      "explanation": "‘नीलकमल’ = नीला है जो कमल; विशेषण-विशेष्य संबंध से कर्मधारय समास।",
+      "explanationEn": "'Neelkamal' means a lotus that is blue; due to the adjective-noun relation, it is a karmadharay samas.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch28-mcq-12",
+      "q": "‘अनुशासन’ शब्द में कौन-सा उपसर्ग जुड़ा है?",
+      "question": "‘अनुशासन’ शब्द में कौन-सा उपसर्ग जुड़ा है?",
+      "questionEn": "Which upsarg (prefix) is attached in the word 'anushasan'?",
+      "options": [
+        "अन",
+        "शन",
+        "अनु",
+        "अ"
+      ],
+      "optionsEn": [
+        "An",
+        "Shan",
+        "Anu",
+        "A"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "‘अनुशासन’ में सही उपसर्ग ‘अनु’ है।",
+      "explanation": "‘अनुशासन’ में सही उपसर्ग ‘अनु’ है।",
+      "explanationEn": "The correct upsarg (prefix) in 'anushasan' is 'anu'.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-28-t1",
+      "topicCode": "28.1",
+      "subTopicId": "hin-28-t1-s3"
+    },
+    {
+      "id": "hin-ch28-mcq-13",
+      "q": "‘सुंदरता’ शब्द में कौन-सा प्रत्यय जुड़ा है?",
+      "question": "‘सुंदरता’ शब्द में कौन-सा प्रत्यय जुड़ा है?",
+      "questionEn": "Which pratyay (suffix) is attached in the word 'sundarta'?",
+      "options": [
+        "आ",
+        "रता",
+        "सुंदर",
+        "ता"
+      ],
+      "optionsEn": [
+        "Aa",
+        "Rata",
+        "Sundar",
+        "Ta"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "‘सुंदरता’ में सही प्रत्यय ‘ता’ है।",
+      "explanation": "‘सुंदरता’ में सही प्रत्यय ‘ता’ है।",
+      "explanationEn": "The correct pratyay (suffix) in 'sundarta' is 'ta'.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-28-t1",
+      "topicCode": "28.1",
+      "subTopicId": "hin-28-t1-s4"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch28-sq-1",
+      "q": "उपसर्ग और प्रत्यय में क्या अंतर है?",
+      "a": "उपसर्ग शब्द के आरंभ में जुड़ता है (जैसे प्र + हार = प्रहार), जबकि प्रत्यय शब्द के अंत में जुड़ता है (जैसे लिख + आई = लिखाई)।",
+      "marks": 2,
+      "answerPoints": [
+        "उपसर्ग शब्द के आरंभ में जुड़ता है (जैसे प्र + हार = प्रहार), जबकि प्रत्यय शब्द के अंत में जुड़ता है (जैसे लिख + आई = लिखाई)।"
+      ],
+      "questionEn": "What is the difference between upsarg (prefix) and pratyay (suffix)?",
+      "answerPointsEn": [
+        "An upsarg joins before a word (e.g., pra + har = prahar), while a pratyay joins after it (e.g., likh + aai = likhai)."
+      ],
+      "topicId": "hin-28-t1",
+      "topicCode": "28.1",
+      "subTopicId": "hin-28-t1-s3"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch28-lq-1",
+      "q": "समास के छह भेदों को उदाहरण सहित समझाएँ।",
+      "a": "1. अव्ययीभाव (यथाशक्ति), 2. तत्पुरुष (राजपुत्र), 3. कर्मधारय (नीलकमल), 4. द्विगु (चौराहा), 5. द्वंद्व (माता-पिता), 6. बहुव्रीहि (दशानन)।",
+      "marks": 5,
+      "answerPoints": [
+        "1. अव्ययीभाव (यथाशक्ति), 2. तत्पुरुष (राजपुत्र), 3. कर्मधारय (नीलकमल), 4. द्विगु (चौराहा), 5. द्वंद्व (माता-पिता), 6. बहुव्रीहि (दशानन)।"
+      ],
+      "questionEn": "Explain the six types of samas (compound) with examples.",
+      "answerPointsEn": [
+        "1. Avyayibhav (yathashakti), 2. Tatpurush (rajputra), 3. Karmadharay (neelkamal), 4. Dvigu (chauraha), 5. Dvandva (mata-pita), 6. Bahuvrihi (dashanan)."
+      ],
+      "topicId": "hin-28-t1",
+      "topicCode": "28.1",
+      "subTopicId": "hin-28-t1-s2"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Sandhi, Samas, Upsarg & Pratyay का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>28. संधि, समास, उपसर्ग और प्रत्यय</h2><p>संधि, समास, उपसर्ग और प्रत्यय बिहार बोर्ड के व्याकरण खंड का वह भाग है जहाँ से MCQ में संधि-विच्छेद और समास-पहचान, जबकि LQ में समास के छह भेद नियमित रूप से पूछे जाते हैं। यह अध्याय तीनों संधि-भेद, छह समास-भेद और उपसर्ग-प्रत्यय के अंतर को उदाहरणों के साथ एक ही क्रम में रखता है।</p><h3>परिचय (Overview)</h3><p>संधि (स्वर, व्यंजन, विसर्ग), समास के 6 भेद (तत्पुरुष, कर्मधारय, द्विगु, द्वंद्व, बहुव्रीहि, अव्ययीभाव), उपसर्ग और प्रत्यय से जुड़े बोर्ड-स्तरीय नियम और अभ्यास प्रश्न।</p><h3>संधि — स्वर, व्यंजन और विसर्ग</h3><p>संधि दो वर्णों (ध्वनियों) के मेल को कहते हैं; संधि तोड़कर मूल रूप लिखना संधि-विच्छेद है। संधि के तीन भेद हैं — स्वर, व्यंजन, विसर्ग।</p><ul><li>स्वर संधि के प्रमुख रूप: दीर्घ (विद्या + आलय = विद्यालय), गुण (महा + ईश = महेश), वृद्धि (सदा + एव = सदैव), यण (सु + आगत = स्वागत), अयादि (पो + अन = पवन)।</li><li>व्यंजन संधि: जगत् + नाथ = जगन्नाथ; उत् + ज्वल = उज्ज्वल।</li><li>विसर्ग संधि: निः + चय = निश्चय; मनः + रथ = मनोरथ; दुः + कर = दुष्कर।</li></ul><h3>समास के छह भेद</h3><p>समास दो या अधिक पदों के मेल को कहते हैं; समास तोड़कर अर्थ स्पष्ट करना समास-विग्रह है। बिहार बोर्ड में समास के 6 भेद पूछे जाते हैं।</p><ul><li>अव्ययीभाव — पहला पद अव्यय: यथाशक्ति (शक्ति के अनुसार), प्रतिदिन (प्रत्येक दिन), आजन्म (जन्म से लेकर), भरपेट (पेट भरकर)।</li><li>तत्पुरुष — विभक्ति-चिह्न का लोप: राजपुत्र (राजा का पुत्र), गंगाजल (गंगा का जल), वनवास (वन में वास), रसोईघर (रसोई के लिए घर)।</li><li>कर्मधारय — विशेषण-विशेष्य या उपमेय-उपमान संबंध: नीलकमल (नीला है जो कमल), महादेव (महान है जो देव), चंद्रमुख (चंद्र के समान मुख), सद्गुण (सत् है जो गुण)।</li><li>द्विगु — पहला पद संख्यावाची: चौराहा (चार राहों का समूह), त्रिभुज (तीन भुजाओं का समाहार), नवरत्न (नौ रत्नों का समूह), सप्ताह (सात दिनों का समूह)।</li><li>द्वंद्व — दोनों पद प्रधान, बीच में ‘और’ लुप्त: माता-पिता, दिन-रात, सुख-दुख, पाप-पुण्य।</li><li>बहुव्रीहि — दोनों पद मिलकर तीसरे का बोध कराएँ: लंबोदर (लंबा है उदर जिसका — गणेश), दशानन (दस हैं आनन जिसके — रावण), पीतांबर (पीला है अंबर जिनका — श्रीकृष्ण), नीलकंठ (नीला है कंठ जिनका — शिव)।</li></ul><h3>उपसर्ग और प्रत्यय</h3><p>उपसर्ग शब्द (धातु) के आरंभ में और प्रत्यय अंत में जुड़ता है — यही दोनों का मूल अंतर है।</p><ul><li>उपसर्ग के उदाहरण: प्र + हार = प्रहार; अनु + शासन = अनुशासन; सु + गम = सुगम; बे + ईमान = बेईमान।</li><li>प्रत्यय के उदाहरण: लिख + आई = लिखाई; पढ़ + आई = पढ़ाई; सुंदर + ता = सुंदरता; बच + पन = बचपन; धन + वान = धनवान।</li><li>भेद पहचानने की तरकीब: जो अंश शब्द से पहले जुड़कर नया शब्द बनाए वह उपसर्ग है, और जो पीछे जुड़कर नया शब्द बनाए वह प्रत्यय है।</li></ul><h3>संधि-विच्छेद बनाम समास-विग्रह</h3><p>संधि में दो वर्णों (ध्वनियों) का मेल होता है और समास में दो या अधिक पदों का — यह अंतर-प्रश्न शॉर्ट में पूछा जाता है।</p><p>संधि तोड़ने को संधि-विच्छेद (विद्यालय = विद्या + आलय) और समास तोड़ने को समास-विग्रह (राजपुत्र = राजा का पुत्र) कहते हैं।</p><ul><li>पहचान: यदि टूटे हुए अंश स्वतंत्र शब्द हैं तो समास है; यदि टूटा रूप वर्ण-स्तर का है (अ, आ, त्, निः) तो संधि है।</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>संधि (स्वर, व्यंजन, विसर्ग), समास के 6 भेद (तत्पुरुष, कर्मधारय, द्विगु, द्वंद्व, बहुव्रीहि, अव्ययीभाव), उपसर्ग और प्रत्यय से जुड़े बोर्ड-स्तरीय नियम और अभ्यास प्रश्न।</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>संधि (स्वर, व्यंजन, विसर्ग), समास के 6 भेद (तत्पुरुष, कर्मधारय, द्विगु, द्वंद्व, बहुव्रीहि, अव्ययीभाव), उपसर्ग और प्रत्यय से जुड़े बोर्ड-स्तरीय नियम और अभ्यास प्रश्न।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>28. संधि, समास, उपसर्ग और प्रत्यय</td></tr><tr><td>खंड</td><td>हिंदी व्याकरण एवं रचना</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>उपसर्ग शब्द के आरंभ में जुड़ता है (जैसे प्र + हार = प्रहार), जबकि प्रत्यय शब्द के अंत में जुड़ता है (जैसे लिख + आई = लिखाई)।</li><li>1. अव्ययीभाव (यथाशक्ति), 2. तत्पुरुष (राजपुत्र), 3. कर्मधारय (नीलकमल), 4. द्विगु (चौराहा), 5. द्वंद्व (माता-पिता), 6. बहुव्रीहि (दशानन)।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>संधि — दो वर्णों (ध्वनियों) का मेल</li><li>संधि-विच्छेद — संधि को तोड़कर मूल रूप लिखना</li><li>समास — दो या अधिक पदों का मेल</li><li>समास-विग्रह — समास को तोड़कर अर्थ स्पष्ट करना</li><li>उपसर्ग — शब्द के आरंभ में जुड़ने वाला अंश</li><li>प्रत्यय — शब्द के अंत में जुड़ने वाला अंश</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>समास के छह भेद उदाहरण सहित लिखें — LQ के रूप में बार-बार पूछा गया है।</li><li>संधि के तीन भेद (स्वर, व्यंजन, विसर्ग) उदाहरण सहित समझाएँ।</li><li>उपसर्ग और प्रत्यय में अंतर स्पष्ट करें — SQ पक्ष का प्रश्न।</li><li>‘लंबोदर’ और ‘दशानन’ का समास-विग्रह करें।</li><li>‘विद्यालय’ और ‘सदैव’ का संधि-विच्छेद करें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>‘लंबोदर’ बहुव्रीहि है — ‘लंबा है उदर जिसका’ अर्थात् गणेश; इसे कर्मधारय समझना सबसे आम गलती है।</li><li>‘चौराहा’ द्विगु है (चार राहों का समूह), पर ‘चतुर्भुज’ बहुव्रीहि है (चार भुजाएँ जिनकी — विष्णु) — संख्या वाला पहला पद दोनों में अलग निर्णय करता है।</li><li>‘विद्यालय’ का विच्छेद ‘विद्या + आलय’ है, ‘विद्य + आलय’ नहीं — दीर्घ संधि में आ + आ = आ।</li><li>उपसर्ग पहले जुड़ता है और प्रत्यय बाद में — क्रम बदलने पर उत्तर अशुद्ध हो जाता है।</li><li>संधि (स्वर, व्यंजन, विसर्ग), समास के 6 भेद (तत्पुरुष, कर्मधारय, द्विगु, द्वंद्व, बहुव्रीहि, अव्ययीभाव), उपसर्ग और प्रत्यय से जुड़े बोर्ड-स्तरीय नियम और अभ्यास प्रश्न।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>इस खंड से समास के 6 भेद (5 अंक LQ) और संधि-विच्छेद (MCQ) नियमित रूप से पूछे जाते हैं। उत्तर में हर भेद का नाम, विग्रह-सूत्र और एक उदाहरण अवश्य लिखें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में परिभाषा या नियम लिखें; (2) भेदों की सूची उसी क्रम में दें जिस क्रम में तालिका में है — हर भेद के साथ एक उदाहरण अनिवार्य है; (3) अंत में एक व्यावहारिक निष्कर्ष लिखें। परिभाषा और उदाहरण के अभाव में अंक काटे जाते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Sandhi, Samas, Upsarg &amp; Pratyay का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Sandhi, Samas, Upsarg &amp; Pratyay</h2><p>Sandhi, samas, upsarg and pratyay form that part of the BSEB grammar section from which MCQs on sandhi-vicched and the identification of samas, and an LQ on the six types of samas, are asked regularly. This chapter arranges the three types of sandhi, the six types of samas and the difference of prefix and suffix with examples in a single order.</p><h3>Introduction (Overview)</h3><p>Sandhi (vowel, consonant, visarga), the six types of samas (tatpurush, karmadharay, dvigu, dvandva, bahuvrihi, avyayibhav), and board-level rules and practice questions on upsarg and pratyay.</p><h3>Sandhi - vowel, consonant and visarga</h3><p>Sandhi is the joining of two sounds; writing the original forms by breaking it is sandhi-vicched. Sandhi has three types - vowel, consonant and visarga.</p><ul><li>Chief forms of vowel sandhi: dirgha (vidya + alay = vidyalay), gun (maha + ish = Mahesh), vriddhi (sada + ev = sadaiv), yan (su + agat = svagat), ayadi (po + an = pavan).</li><li>Consonant sandhi: jagat + nath = Jagannath; ut + jwal = ujjwal.</li><li>Visarga sandhi: nih + chay = nishchay; manah + rath = manorath; duh + kar = dushkar.</li></ul><h3>The six types of samas</h3><p>Samas is the joining of two or more words; breaking a compound to clarify its meaning is samas-vigrah. The BSEB asks 6 types of samas.</p><ul><li>Avyayibhav - the first pad is an indeclinable: yathashakti (according to capacity), pratidin (every day), aajanma (from birth onwards), bharpet (with a full stomach).</li><li>Tatpurush - the case marker drops: rajputra (the king's son), gangajal (the Ganga's water), vanvas (residence in the forest), rasoi-ghar (a house for cooking).</li><li>Karmadharay - adjective-noun or standard-of-comparison relation: neelkamal (the blue one among lotuses), mahadev (the great among gods), chandramukh (a face like the moon), sadgun (a good quality).</li><li>Dvigu - the first pad is a numeral: chauraha (a group of four roads), tribhuj (a collection of three sides), navaratna (a group of nine gems), saptah (a group of seven days).</li><li>Dvandva - both pads are principal with 'and' dropped: mata-pita, din-rat, sukh-dukh, pap-punya.</li><li>Bahuvrihi - both pads point to a third: lambodar (whose belly is long - Ganesha), dashanan (whose faces are ten - Ravan), pitambar (whose garment is yellow - Shrikrishna), neelkanth (whose throat is blue - Shiva).</li></ul><h3>Upsarg (prefix) and pratyay (suffix)</h3><p>An upsarg joins before a word (root) and a pratyay after it - this is the basic difference between the two.</p><ul><li>Examples of upsarg: pra + har = prahar; anu + shasan = anushasan; su + gam = sugam; be + iman = beiman.</li><li>Examples of pratyay: likh + aai = likhai; padh + aai = padhai; sundar + ta = sundarta; bach + pan = bachpan; dhan + van = dhanvan.</li><li>Trick to tell them apart: the part that joins before a word to make a new word is an upsarg, and the one that joins after it is a pratyay.</li></ul><h3>Sandhi-vicched vs samas-vigrah</h3><p>In sandhi two sounds join, and in samas two or more words join - this difference is asked in short questions.</p><p>Breaking a sandhi is called sandhi-vicched (vidyalay = vidya + alay) and breaking a samas is called samas-vigrah (rajputra = raja ka putra).</p><ul><li>Identification: if the broken parts are independent words, it is a samas; if the break is at the sound level (a, aa, t, nih), it is a sandhi.</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Sandhi - the joining of two sounds</li><li>Sandhi-vicched - breaking a sandhi to write the original forms</li><li>Samas - the joining of two or more words</li><li>Samas-vigrah - breaking a compound to clarify the meaning</li><li>Upsarg - the part that joins at the beginning of a word</li><li>Pratyay - the part that joins at the end of a word</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>Write the six types of samas with examples - asked repeatedly as an LQ.</li><li>Explain the three types of sandhi (vowel, consonant, visarga) with examples.</li><li>Clarify the difference between upsarg and pratyay - a short-question topic.</li><li>Do the samas-vigrah of lambodar and dashanan.</li><li>Do the sandhi-vicched of vidyalay and sadaiv.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>Lambodar is bahuvrihi - 'whose belly is long', that is Ganesha; taking it as karmadharay is the commonest mistake.</li><li>Chauraha is dvigu (a group of four roads), but chaturbhuj is bahuvrihi (whose four arms - Vishnu) - a numeral first pad is judged differently in the two.</li><li>The vicched of vidyalay is vidya + alay, not vidya-half + alay - in dirgha sandhi aa + aa = aa.</li><li>An upsarg joins first and a pratyay afterwards - reversing the order makes the answer wrong.</li></ul><h3>Exam Writing Expansion</h3><p>From this section the six types of samas (5-mark LQ) and sandhi-vicched (MCQ) are asked regularly. In the answer write the name of each type, its vigrah formula and one example.</p><p>Answer-writing method: (1) write the definition or rule in the first line; (2) give the list of types in the same order as the table - one example with each type is compulsory; (3) end with a practical conclusion. Marks are cut in the absence of definition and examples.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Sandhi, Samas, Upsarg &amp; Pratyay का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — From this section the six types of samas (5-mark LQ) and sandhi-vicched (MCQ) are asked regularly. In the answer write the name of each type, its vigrah formula and one example.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-28-t1",
+      "code": "28.1",
+      "titleHi": "28. संधि, समास, उपसर्ग और प्रत्यय — मुख्य अवधारणाएँ",
+      "titleEn": "Sandhi, Samas, Upsarg & Pratyay — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-28-t1-s1",
+          "code": "28.1.1",
+          "titleHi": "स्वर, व्यंजन और विसर्ग संधि",
+          "titleEn": "Vowel, consonant and visarga sandhi"
+        },
+        {
+          "id": "hin-28-t1-s2",
+          "code": "28.1.2",
+          "titleHi": "समास के छह भेद",
+          "titleEn": "The six types of samas"
+        },
+        {
+          "id": "hin-28-t1-s3",
+          "code": "28.1.3",
+          "titleHi": "उपसर्ग",
+          "titleEn": "Upsarg (prefix)"
+        },
+        {
+          "id": "hin-28-t1-s4",
+          "code": "28.1.4",
+          "titleHi": "प्रत्यय",
+          "titleEn": "Pratyay (suffix)"
+        }
+      ]
+    },
+    {
+      "id": "hin-28-t2",
+      "code": "28.2",
+      "titleHi": "28. संधि, समास, उपसर्ग और प्रत्यय — प्रमुख तथ्य",
+      "titleEn": "Sandhi, Samas, Upsarg & Pratyay — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-28-t2-s1",
+          "code": "28.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-28-t2-s2",
+          "code": "28.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-28-t2-s3",
+          "code": "28.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-28-t2-s4",
+          "code": "28.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

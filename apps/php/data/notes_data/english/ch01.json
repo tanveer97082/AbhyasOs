@@ -1,0 +1,614 @@
+{
+  "id": 1,
+  "unitId": "eng-u1",
+  "unitLabel": "Prose (Rainbow Part II)",
+  "titleHindi": "1. Indian Civilization and Culture (भारतीय सभ्यता और संस्कृति) — Mahatma Gandhi",
+  "titleEnglish": "Indian Civilization and Culture — Mahatma Gandhi",
+  "bsebMarksRange": "5–7 Marks",
+  "overview": "Mahatma Gandhi’s essay \"Indian Civilization and Culture\" compares Indian moral civilization with Western material civilization. Gandhi argues that true civilization is \"that mode of conduct which points out to man the path of duty.\" While Western civilization worships machinery and endless wants, Indian civilization elevates moral being, self-restraint, and simple living.",
+  "keyPointGroups": [
+    {
+      "heading": "Author & Literary Context (लेखक परिचय)",
+      "points": [
+        "Author: Mahatma Gandhi (Mohandas Karamchand Gandhi, 1869–1948), known as the Father of the Nation (Bapu).",
+        "Autobiography: \"My Experiments with Truth\" (सत्य के साथ मेरे प्रयोग).",
+        "Journal: Young India (यंग इंडिया) — many of his essays were published here.",
+        "Core Philosophy: Truth (सत्य) and Non-violence (अहिंसा) as chief weapons against British rule."
+      ]
+    },
+    {
+      "heading": "Core Theme: Indian vs Western Civilization",
+      "points": [
+        "Civilization = \"Good conduct\" (सदाचार) and performance of duty & observance of morality.",
+        "Mind is a \"restless bird\" (बेचैन पक्षी): the more it gets, the more it wants, and still remains unsatisfied.",
+        "Indian ancestors set limits to indulgences because happiness is largely a mental condition.",
+        "Ancestors dissuaded us from luxuries and pleasures; they enjoyed true Home Rule (स्वराज) in villages.",
+        "Gandhi is not a hater of the West, but warns against blind imitation of Western materialism."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Civilization (सभ्यता)",
+      "def": "That mode of conduct which points out to man the path of duty; observance of morality."
+    },
+    {
+      "term": "Plain Living and High Thinking",
+      "def": "The motto of Western philosophers adopted by Gandhi as the ideal for Indian life."
+    },
+    {
+      "term": "Swaraj (Home Rule)",
+      "def": "Self-governance and moral self-control practiced in traditional Indian villages."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Aspect",
+      "Indian Civilization",
+      "Western Civilization"
+    ],
+    "rows": [
+      [
+        "Core Foundation",
+        "Morality & Soul-force (नैतिकता)",
+        "Materialism & Machinery (भौतिकवाद)"
+      ],
+      [
+        "Attitude to Wants",
+        "Restriction of wants (इच्छाओं पर नियंत्रण)",
+        "Indefinite multiplication of wants"
+      ],
+      [
+        "Ideal",
+        "Simple living, high thinking",
+        "Luxury and bodily comfort"
+      ],
+      [
+        "Result",
+        "Steadfast & immovable for thousands of years",
+        "Restless & prone to decay"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Gibbon is associated with Italy (Decline and Fall of the Roman Empire).",
+    "European civilization will mean ruin for India if we endeavour to copy it.",
+    "Pharaohs were rulers of ancient Egypt; Attic civilization belonged to Greece.",
+    "Gandhi’s chief weapons were Truth and Non-violence."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch1-mcq-1",
+      "q": "Who wrote \"Indian Civilization and Culture\"?",
+      "options": [
+        "Dr. Zakir Hussain",
+        "Mahatma Gandhi",
+        "Bertrand Russell",
+        "H. E. Bates"
+      ],
+      "ans": 1,
+      "exp": "Mahatma Gandhi wrote this essay.",
+      "explanation": "Mahatma Gandhi wrote this essay.",
+      "question": "Who wrote \"Indian Civilization and Culture\"?",
+      "correctIndex": 1,
+      "questionEn": "Who wrote \"Indian Civilization and Culture\"?",
+      "optionsEn": [
+        "Dr. Zakir Hussain",
+        "Mahatma Gandhi",
+        "Bertrand Russell",
+        "H. E. Bates"
+      ],
+      "explanationEn": "Mahatma Gandhi wrote this essay.",
+      "questionType": "mcq",
+      "topicId": "eng-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "eng-1-t1-s3"
+    },
+    {
+      "id": "eng-ch1-mcq-2",
+      "q": "Gandhi’s autobiography is titled:",
+      "options": [
+        "Discovery of India",
+        "My Experiments with Truth",
+        "Hind Swaraj",
+        "India Wins Freedom"
+      ],
+      "ans": 1,
+      "exp": "My Experiments with Truth is Gandhi’s autobiography.",
+      "explanation": "My Experiments with Truth is Gandhi’s autobiography.",
+      "question": "Gandhi’s autobiography is titled:",
+      "correctIndex": 1,
+      "questionEn": "Gandhi’s autobiography is titled:",
+      "optionsEn": [
+        "Discovery of India",
+        "My Experiments with Truth",
+        "Hind Swaraj",
+        "India Wins Freedom"
+      ],
+      "explanationEn": "My Experiments with Truth is Gandhi’s autobiography.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch1-mcq-3",
+      "q": "According to Gandhi, the mind is a:",
+      "options": [
+        "restless bird",
+        "calm ocean",
+        "wandering cloud",
+        "sharp sword"
+      ],
+      "ans": 0,
+      "exp": "Gandhi calls the mind a restless bird because the more it gets, the more it wants.",
+      "explanation": "Gandhi calls the mind a restless bird because the more it gets, the more it wants.",
+      "question": "According to Gandhi, the mind is a:",
+      "correctIndex": 0,
+      "questionEn": "According to Gandhi, the mind is a:",
+      "optionsEn": [
+        "restless bird",
+        "calm ocean",
+        "wandering cloud",
+        "sharp sword"
+      ],
+      "explanationEn": "Gandhi calls the mind a restless bird because the more it gets, the more it wants.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch1-mcq-4",
+      "q": "Civilization is that mode of conduct which points out to man:",
+      "options": [
+        "the path of wealth",
+        "the path of duty",
+        "the path of power",
+        "the path of luxury"
+      ],
+      "ans": 1,
+      "exp": "Civilization points out to man the path of duty.",
+      "explanation": "Civilization points out to man the path of duty.",
+      "question": "Civilization is that mode of conduct which points out to man:",
+      "correctIndex": 1,
+      "questionEn": "Civilization is that mode of conduct which points out to man:",
+      "optionsEn": [
+        "the path of wealth",
+        "the path of duty",
+        "the path of power",
+        "the path of luxury"
+      ],
+      "explanationEn": "Civilization points out to man the path of duty.",
+      "questionType": "mcq",
+      "topicId": "eng-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "eng-1-t1-s2"
+    },
+    {
+      "id": "eng-ch1-mcq-5",
+      "q": "Our ancestors dissuaded us from:",
+      "options": [
+        "education",
+        "luxuries and pleasures",
+        "agriculture",
+        "morality"
+      ],
+      "ans": 1,
+      "exp": "They saw that happiness is a mental condition, not dependent on luxuries.",
+      "explanation": "They saw that happiness is a mental condition, not dependent on luxuries.",
+      "question": "Our ancestors dissuaded us from:",
+      "correctIndex": 1,
+      "questionEn": "Our ancestors dissuaded us from:",
+      "optionsEn": [
+        "education",
+        "luxuries and pleasures",
+        "agriculture",
+        "morality"
+      ],
+      "explanationEn": "They saw that happiness is a mental condition, not dependent on luxuries.",
+      "questionType": "mcq",
+      "topicId": "eng-1-t2",
+      "topicCode": "1.2",
+      "subTopicId": "eng-1-t2-s4"
+    },
+    {
+      "id": "eng-ch1-mcq-6",
+      "q": "Pharaohs were rulers of ancient:",
+      "options": [
+        "Russia",
+        "Egypt",
+        "India",
+        "Greece"
+      ],
+      "ans": 1,
+      "exp": "Pharaohs were ancient Egyptian rulers.",
+      "explanation": "Pharaohs were ancient Egyptian rulers.",
+      "question": "Pharaohs were rulers of ancient:",
+      "correctIndex": 1,
+      "questionEn": "Pharaohs were rulers of ancient:",
+      "optionsEn": [
+        "Russia",
+        "Egypt",
+        "India",
+        "Greece"
+      ],
+      "explanationEn": "Pharaohs were ancient Egyptian rulers.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch1-mcq-7",
+      "q": "Gibbon is associated with:",
+      "options": [
+        "Italy",
+        "Sweden",
+        "Russia",
+        "America"
+      ],
+      "ans": 0,
+      "exp": "Edward Gibbon wrote about Rome/Italy.",
+      "explanation": "Edward Gibbon wrote about Rome/Italy.",
+      "question": "Gibbon is associated with:",
+      "correctIndex": 0,
+      "questionEn": "Gibbon is associated with:",
+      "optionsEn": [
+        "Italy",
+        "Sweden",
+        "Russia",
+        "America"
+      ],
+      "explanationEn": "Edward Gibbon wrote about Rome/Italy.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch1-mcq-8",
+      "q": "\"Plain living and high thinking\" is the motto of a:",
+      "options": [
+        "Eastern philosopher",
+        "Western philosopher",
+        "Indian saint",
+        "Greek king"
+      ],
+      "ans": 1,
+      "exp": "Gandhi quotes this as the motto of a Western philosopher.",
+      "explanation": "Gandhi quotes this as the motto of a Western philosopher.",
+      "question": "\"Plain living and high thinking\" is the motto of a:",
+      "correctIndex": 1,
+      "questionEn": "\"Plain living and high thinking\" is the motto of a:",
+      "optionsEn": [
+        "Eastern philosopher",
+        "Western philosopher",
+        "Indian saint",
+        "Greek king"
+      ],
+      "explanationEn": "Gandhi quotes this as the motto of a Western philosopher.",
+      "questionType": "mcq",
+      "topicId": "eng-1-t2",
+      "topicCode": "1.2",
+      "subTopicId": "eng-1-t2-s3"
+    },
+    {
+      "id": "eng-ch1-mcq-9",
+      "q": "Our ancestors enjoyed true:",
+      "options": [
+        "Home Rule",
+        "Industrialization",
+        "Capitalism",
+        "Imperialism"
+      ],
+      "ans": 0,
+      "exp": "They lived independently in villages and enjoyed true Home Rule.",
+      "explanation": "They lived independently in villages and enjoyed true Home Rule.",
+      "question": "Our ancestors enjoyed true:",
+      "correctIndex": 0,
+      "questionEn": "Our ancestors enjoyed true:",
+      "optionsEn": [
+        "Home Rule",
+        "Industrialization",
+        "Capitalism",
+        "Imperialism"
+      ],
+      "explanationEn": "They lived independently in villages and enjoyed true Home Rule.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch1-mcq-10",
+      "q": "The Gujarati equivalent for civilization means:",
+      "options": [
+        "good conduct",
+        "wealth",
+        "strength",
+        "education"
+      ],
+      "ans": 0,
+      "exp": "In Gujarati, civilization means good conduct (सदाचार).",
+      "explanation": "In Gujarati, civilization means good conduct (सदाचार).",
+      "question": "The Gujarati equivalent for civilization means:",
+      "correctIndex": 0,
+      "questionEn": "The Gujarati equivalent for civilization means:",
+      "optionsEn": [
+        "good conduct",
+        "wealth",
+        "strength",
+        "education"
+      ],
+      "explanationEn": "In Gujarati, civilization means good conduct (सदाचार).",
+      "questionType": "mcq",
+      "topicId": "eng-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "eng-1-t1-s2"
+    },
+    {
+      "id": "eng-ch1-mcq-11",
+      "q": "European civilization will mean ___ for India if we copy it:",
+      "options": [
+        "progress",
+        "ruin",
+        "peace",
+        "prosperity"
+      ],
+      "ans": 1,
+      "exp": "Gandhi warns that blind imitation of European civilization will mean ruin for India.",
+      "explanation": "Gandhi warns that blind imitation of European civilization will mean ruin for India.",
+      "question": "European civilization will mean ___ for India if we copy it:",
+      "correctIndex": 1,
+      "questionEn": "European civilization will mean ___ for India if we copy it:",
+      "optionsEn": [
+        "progress",
+        "ruin",
+        "peace",
+        "prosperity"
+      ],
+      "explanationEn": "Gandhi warns that blind imitation of European civilization will mean ruin for India.",
+      "questionType": "mcq",
+      "topicId": "eng-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "eng-1-t1-s2"
+    },
+    {
+      "id": "eng-ch1-mcq-12",
+      "q": "Mahatma Gandhi was more a ___ than a politician:",
+      "options": [
+        "spiritual leader",
+        "scientist",
+        "poet",
+        "novelist"
+      ],
+      "ans": 0,
+      "exp": "He was primarily a spiritual leader.",
+      "explanation": "He was primarily a spiritual leader.",
+      "question": "Mahatma Gandhi was more a ___ than a politician:",
+      "correctIndex": 0,
+      "questionEn": "Mahatma Gandhi was more a ___ than a politician:",
+      "optionsEn": [
+        "spiritual leader",
+        "scientist",
+        "poet",
+        "novelist"
+      ],
+      "explanationEn": "He was primarily a spiritual leader.",
+      "questionType": "mcq",
+      "topicId": "eng-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "eng-1-t1-s1"
+    },
+    {
+      "id": "eng-ch1-mcq-13",
+      "q": "According to Gandhi, why is happiness largely a mental condition?",
+      "question": "According to Gandhi, why is happiness largely a mental condition?",
+      "options": [
+        "Because wealth always increases happiness",
+        "Because our ancestors set limits to indulgences",
+        "Because machinery removes all wants",
+        "Because villages had no pleasures"
+      ],
+      "optionsEn": [
+        "Because wealth always increases happiness",
+        "Because our ancestors set limits to indulgences",
+        "Because machinery removes all wants",
+        "Because villages had no pleasures"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Gandhi notes that our ancestors set limits to indulgences because happiness is largely a mental condition.",
+      "explanation": "Gandhi notes that our ancestors set limits to indulgences because happiness is largely a mental condition.",
+      "explanationEn": "Gandhi notes that our ancestors set limits to indulgences because happiness is largely a mental condition.",
+      "questionEn": "According to Gandhi, why is happiness largely a mental condition?",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch1-mcq-14",
+      "q": "Gandhi's attitude to the West in this essay is best described as:",
+      "question": "Gandhi's attitude to the West in this essay is best described as:",
+      "options": [
+        "Blind imitation of Western materialism",
+        "Hatred of everything Western",
+        "Warning against blind imitation while learning what is good",
+        "Complete rejection of Indian village life"
+      ],
+      "optionsEn": [
+        "Blind imitation of Western materialism",
+        "Hatred of everything Western",
+        "Warning against blind imitation while learning what is good",
+        "Complete rejection of Indian village life"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Gandhi is not a hater of the West, but warns against blind imitation of Western materialism.",
+      "explanation": "Gandhi is not a hater of the West, but warns against blind imitation of Western materialism.",
+      "explanationEn": "Gandhi is not a hater of the West, but warns against blind imitation of Western materialism.",
+      "questionEn": "Gandhi's attitude to the West in this essay is best described as:",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "eng-1-t1-s1"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch1-sq-1",
+      "q": "How is Indian civilization different from European civilization?",
+      "a": "Indian civilization elevates the moral being and restricts wants, whereas European civilization is based on materialism and multiplies human wants.",
+      "marks": 2,
+      "answerPoints": [
+        "Indian civilization elevates the moral being and restricts wants, whereas European civilization is based on materialism and multiplies human wants."
+      ],
+      "questionEn": "How is Indian civilization different from European civilization?",
+      "answerPointsEn": [
+        "Indian civilization elevates the moral being and restricts wants, whereas European civilization is based on materialism and multiplies human wants."
+      ],
+      "topicId": "eng-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "eng-1-t1-s3"
+    },
+    {
+      "id": "eng-ch1-sq-2",
+      "q": "Why does Gandhi say that \"mind is a restless bird\"?",
+      "a": "Because the more the mind gets, the more it wants, and still remains unsatisfied.",
+      "marks": 2,
+      "answerPoints": [
+        "Because the more the mind gets, the more it wants, and still remains unsatisfied."
+      ],
+      "questionEn": "Why does Gandhi say that \"mind is a restless bird\"?",
+      "answerPointsEn": [
+        "Because the more the mind gets, the more it wants, and still remains unsatisfied."
+      ],
+      "topicId": "eng-1-t2",
+      "topicCode": "1.2",
+      "subTopicId": "eng-1-t2-s2"
+    },
+    {
+      "id": "eng-ch1-sq-3",
+      "q": "What is civilization in the real sense of the term?",
+      "a": "Civilization in the real sense consists not in the multiplication, but in the deliberate and voluntary restriction of wants.",
+      "marks": 2,
+      "answerPoints": [
+        "Civilization in the real sense consists not in the multiplication, but in the deliberate and voluntary restriction of wants."
+      ],
+      "questionEn": "What is civilization in the real sense of the term?",
+      "answerPointsEn": [
+        "Civilization in the real sense consists not in the multiplication, but in the deliberate and voluntary restriction of wants."
+      ],
+      "topicId": "eng-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "eng-1-t1-s2"
+    },
+    {
+      "id": "eng-ch1-sq-4",
+      "q": "Why did our ancestors dissuade us from luxuries and pleasures?",
+      "a": "Because they knew that happiness is largely a mental condition, not a result of wealth or luxuries.",
+      "marks": 2,
+      "answerPoints": [
+        "Because they knew that happiness is largely a mental condition, not a result of wealth or luxuries."
+      ],
+      "questionEn": "Why did our ancestors dissuade us from luxuries and pleasures?",
+      "answerPointsEn": [
+        "Because they knew that happiness is largely a mental condition, not a result of wealth or luxuries."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch1-lq-1",
+      "q": "Summarize the main ideas of Mahatma Gandhi’s essay \"Indian Civilization and Culture\".",
+      "a": "Mahatma Gandhi contrasts Indian moral civilization with Western materialism. He defines civilization as good conduct and duty. While great ancient civilizations like Rome and Greece perished, India’s foundation remains immovable because our ancestors prioritized self-restraint, village life, and spiritual values over machinery and greed. Gandhi urges Indians to cling to their own civilization while learning only what is good from the West.",
+      "marks": 5,
+      "answerPoints": [
+        "Mahatma Gandhi contrasts Indian moral civilization with Western materialism. He defines civilization as good conduct and duty. While great ancient civilizations like Rome and Greece perished, India’s foundation remains immovable because our ancestors prioritized self-restraint, village life, and spiritual values over machinery and greed. Gandhi urges Indians to cling to their own civilization while learning only what is good from the West."
+      ],
+      "questionEn": "Summarize the main ideas of Mahatma Gandhi’s essay \"Indian Civilization and Culture\".",
+      "answerPointsEn": [
+        "Mahatma Gandhi contrasts Indian moral civilization with Western materialism. He defines civilization as good conduct and duty. While great ancient civilizations like Rome and Greece perished, India’s foundation remains immovable because our ancestors prioritized self-restraint, village life, and spiritual values over machinery and greed. Gandhi urges Indians to cling to their own civilization while learning only what is good from the West."
+      ],
+      "topicId": "eng-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "eng-1-t1-s3"
+    },
+    {
+      "id": "eng-ch1-lq-2",
+      "q": "What does Gandhi say about the \"mind as a restless bird\" and \"Plain living and high thinking\"?",
+      "a": "Gandhi explains that human desires have no end; therefore, our ancestors set a limit to our indulgences. Happiness is a mental state, not a material one. Adopting the motto \"Plain living and high thinking,\" Gandhi advises avoiding blind imitation of Western luxury.",
+      "marks": 5,
+      "answerPoints": [
+        "Gandhi explains that human desires have no end; therefore, our ancestors set a limit to our indulgences. Happiness is a mental state, not a material one. Adopting the motto \"Plain living and high thinking,\" Gandhi advises avoiding blind imitation of Western luxury."
+      ],
+      "questionEn": "What does Gandhi say about the \"mind as a restless bird\" and \"Plain living and high thinking\"?",
+      "answerPointsEn": [
+        "Gandhi explains that human desires have no end; therefore, our ancestors set a limit to our indulgences. Happiness is a mental state, not a material one. Adopting the motto \"Plain living and high thinking,\" Gandhi advises avoiding blind imitation of Western luxury."
+      ],
+      "topicId": "eng-1-t2",
+      "topicCode": "1.2",
+      "subTopicId": "eng-1-t2-s3"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Summary of Indian Civilization and Culture (5 Marks)",
+    "Difference between Indian and Western civilization (2 Marks)"
+  ],
+  "fullNotesHtml": "<h2>1. Indian Civilization and Culture (भारतीय सभ्यता और संस्कृति) — Mahatma Gandhi</h2><p>महात्मा गांधी का निबंध “Indian Civilization and Culture” भारतीय और पश्चिमी सभ्यता के अंतर को नैतिकता के तराज़ू पर तौलता है। यहाँ सभ्यता का अर्थ भौतिक उन्नति नहीं, बल्कि कर्तव्य-पथ पर चलने वाला सदाचार है।</p><h3>लेखक परिचय</h3><p>मोहनदास करमचंद गांधी (1869–1948) भारत के राष्ट्रपिता (बापू) थे। उनकी आत्मकथा “My Experiments with Truth” (सत्य के साथ मेरे प्रयोग) है और उनके अनेक निबंध पत्रिका Young India (यंग इंडिया) में प्रकाशित हुए। सत्य और अहिंसा उनके प्रमुख अस्त्र थे, जिनसे उन्होंने ब्रिटिश शासन का विरोध किया। इस निबंध में वे राजनीतिज्ञ से अधिक नैतिक शिक्षक के रूप में बोलते हैं।</p><h3>केंद्रीय विषय</h3><p>केंद्रीय विचार यह है कि सभ्यता का मापदंड इच्छाओं की वृद्धि नहीं, कर्तव्य और नैतिकता है। गांधी के अनुसार मन बेचैन पक्षी है — जितना मिलता है, उतना और चाहता है और फिर भी असंतुष्ट रहता है। हमारे पूर्वजों ने सुख को मानसिक स्थिति मानकर भोगों पर सीमा लगाई और गाँवों में सच्चा स्वराज (Home Rule) भोगा। पश्चिम की भौतिकवादी सभ्यता मशीन और अंतहीन इच्छाओं की पूजा करती है, इसलिए उसका अंधानुकरण भारत के लिए विनाशकारी होगा। गांधी पश्चिम से घृणा नहीं करते; वे केवल अंधी नकल के विरुद्ध चेताते हैं।</p><h3>पाठ का सारांश</h3><p>गांधी सभ्यता को परिभाषित करते हुए कहते हैं कि सभ्यता “वह आचरण-पद्धति है जो मनुष्य को कर्तव्य का पथ दिखाती है” अर्थात् सदाचार और नैतिकता का पालन। गुजराती में सभ्यता का समकक्ष अर्थ भी अच्छा आचरण ही है। इसके विपरीत पश्चिमी सभ्यता शारीरिक सुख, मशीन और इच्छाओं के अंतहीन गुणन पर टिकी है। इसलिए एक ओर भारतीय सभ्यता नैतिकता और आत्म-संयम पर आधारित होकर हज़ारों वर्षों तक अटल रही, जबकि दूसरी ओर भौतिकवादी सभ्यता बेचैन है और क्षय की ओर बढ़ती है।</p><p>पाठ बताता है कि महान प्राचीन सभ्यताओं के पतन की ओर संकेत करते हुए भी भारत की नींव अडिग रही, क्योंकि हमारे पूर्वजों ने इच्छाओं पर नियंत्रण रखा, विलास और भोग से दूर रखा और सादा जीवन अपनाया। “Plain living and high thinking” पश्चिमी दार्शनिकों का motto गांधी के लिए भारतीय जीवन का आदर्श है। उन्होंने मशीन की पूजा के बजाय गाँवों के सरल, नैतिक जीवन को स्वराज का आधार बताया।</p><p>निष्कर्ष में गांधी भारतीयों से अपनी सभ्यता से चिपके रहने और पश्चिम से केवल अच्छी बातें सीखने का आग्रह करते हैं। उनका संदेश राष्ट्रवादी आत्मसम्मान का है: भारत को अच्छी नकल नहीं, आत्म-नियंत्रण चाहिए। परीक्षा में इसी तुलना — नैतिकता बनाम भौतिकवाद, इच्छा-संयम बनाम इच्छा-वृद्धि, स्थायित्व बनाम क्षय — को तालिका बनाकर लिखना सबसे प्रभावी तरीका है।</p><h3>मुख्य बिंदु</h3><h3>Author &amp; Literary Context (लेखक परिचय)</h3><ul><li>Author: Mahatma Gandhi (Mohandas Karamchand Gandhi, 1869–1948), known as the Father of the Nation (Bapu).</li><li>Autobiography: &quot;My Experiments with Truth&quot; (सत्य के साथ मेरे प्रयोग).</li><li>Journal: Young India (यंग इंडिया) — many of his essays were published here.</li><li>Core Philosophy: Truth (सत्य) and Non-violence (अहिंसा) as chief weapons against British rule.</li></ul><h3>Core Theme: Indian vs Western Civilization</h3><ul><li>Civilization = &quot;Good conduct&quot; (सदाचार) and performance of duty &amp; observance of morality.</li><li>Mind is a &quot;restless bird&quot; (बेचैन पक्षी): the more it gets, the more it wants, and still remains unsatisfied.</li><li>Indian ancestors set limits to indulgences because happiness is largely a mental condition.</li><li>Ancestors dissuaded us from luxuries and pleasures; they enjoyed true Home Rule (स्वराज) in villages.</li><li>Gandhi is not a hater of the West, but warns against blind imitation of Western materialism.</li></ul><h3>शब्दार्थ — मुख्य पद और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>Civilization (सभ्यता)</strong></td><td>That mode of conduct which points out to man the path of duty; observance of morality.</td></tr><tr><td><strong>Plain Living and High Thinking</strong></td><td>The motto of Western philosophers adopted by Gandhi as the ideal for Indian life.</td></tr><tr><td><strong>Swaraj (Home Rule)</strong></td><td>Self-governance and moral self-control practiced in traditional Indian villages.</td></tr></table><h3>तुलना / तथ्य-तालिका</h3><table><tr><th>Aspect</th><th>Indian Civilization</th><th>Western Civilization</th></tr><tr><td>Core Foundation</td><td>Morality &amp; Soul-force (नैतिकता)</td><td>Materialism &amp; Machinery (भौतिकवाद)</td></tr><tr><td>Attitude to Wants</td><td>Restriction of wants (इच्छाओं पर नियंत्रण)</td><td>Indefinite multiplication of wants</td></tr><tr><td>Ideal</td><td>Simple living, high thinking</td><td>Luxury and bodily comfort</td></tr><tr><td>Result</td><td>Steadfast &amp; immovable for thousands of years</td><td>Restless &amp; prone to decay</td></tr></table><h3>शैली और साहित्यिक विशेषताएँ</h3><ul><li>परिभाषा से तर्क: पहला वाक्य ही सभ्यता की परिभाषा देता है और पूरे निबंध की कसौटी बनता है।</li><li>तुलना-ढांचा: भारतीय बनाम पश्चिमी — हर अनुच्छेद इसी द्वंद्व पर आगे बढ़ता है।</li><li>रूपक: मन “बेचैन पक्षी” है; मानसिक स्थिति के रूप में सुख की अवधारणा।</li><li>उद्धरण-सूत्र: “Plain living and high thinking” जैसे सूत्र-वाक्य पूरे तर्क को समेटते हैं।</li><li>संयत परंतु दृढ़ स्वर: पश्चिम-घृणा नहीं, अंधानुकरण की चेतावनी।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Gibbon is associated with Italy (Decline and Fall of the Roman Empire).</li><li>European civilization will mean ruin for India if we endeavour to copy it.</li><li>Pharaohs were rulers of ancient Egypt; Attic civilization belonged to Greece.</li><li>Gandhi’s chief weapons were Truth and Non-violence.</li><li>ट्रैप: गांधी पश्चिम-विरोधी नहीं हैं — वे केवल अंधी नकल के विरुद्ध हैं।</li><li>ट्रैप: Gibbon का संबंध Italy/रोमन पतन से है, Pharaohs प्राचीन Egypt के शासक थे और Attic सभ्यता Greece की थी — इन तीनों को मिलाएँ नहीं।</li><li>ट्रैप: “Plain living and high thinking” पश्चिमी दार्शनिकों का motto है, गांधी ने उसे भारतीय आदर्श बनाया।</li><li>ट्रैप: सच्चा Home Rule गाँवों में भोगा गया — औद्योगीकरण या मशीन-पूजा से उलटा न लिखें।</li><li>ट्रैप: मुख्य अस्त्र Truth और Non-violence हैं, मशीन नहीं।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>लंबे उत्तर की शुरुआत परिभाषा से कीजिए: “सभ्यता वह आचरण-पद्धति है जो मनुष्य को कर्तव्य का पथ दिखाती है।” इसके बाद तुलना को चार स्तंभों में रखिए — आधार (नैतिकता बनाम भौतिकवाद), इच्छा (संयम बनाम वृद्धि), आदर्श (सादा जीवन बनाम विलास) और परिणाम (स्थायित्व बनाम क्षय)। प्रत्येक स्तंभ में एक-एक प्रमाण-पंक्ति जोड़िए: बेचैन पक्षी रूपक, गाँवों का स्वराज और पूर्वजों की सीमाएँ।</p><p>अंतिम अनुच्छेद में संतुलित निष्कर्ष लिखिए: गांधी पश्चिम के शत्रु नहीं हैं; वे केवल अंधी नकल के विरुद्ध हैं और भारत की नैतिक नींव से चिपके रहने की सलाह देते हैं। इस संतुलन-पंक्ति को छोड़ने से उत्तर एकतरफ़ा लग सकता है। समाप्ति वाक्य: “European civilization will mean ruin for India if we endeavour to copy it.”</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Summary of Indian Civilization and Culture (5 Marks)</li><li>Difference between Indian and Western civilization (2 Marks)</li></ul><p>5–7 अंकों के लिए: प्रस्तावना में परिभाषा, फिर तालिका (आधार / इच्छा के प्रति दृष्टि / आदर्श / परिणाम), फिर पूर्वजों और गाँवों का उदाहरण, अंत में अंधानुकरण की चेतावनी। रटने योग्य वाक्य: “Civilization is that mode of conduct which points out to man the path of duty.”</p>",
+  "fullNotesHtmlEn": "<h2>Indian Civilization and Culture — Mahatma Gandhi</h2><p>Mahatma Gandhi's essay &quot;Indian Civilization and Culture&quot; weighs Indian and Western civilization on the scale of morality. Here civilization does not mean material progress; it means good conduct that shows man the path of duty.</p><h3>Author Introduction</h3><p>Mohandas Karamchand Gandhi (1869-1948) was the Father of the Nation (Bapu). His autobiography is &quot;My Experiments with Truth&quot;, and many of his essays appeared in the journal Young India. Truth and Non-violence were his chief weapons against British rule. In this essay he speaks less as a politician and more as a moral teacher.</p><h3>Central Theme</h3><p>The central idea is that the measure of civilization is not the multiplication of wants but duty and morality. For Gandhi the mind is a restless bird: the more it gets, the more it wants, and still remains unsatisfied. Our ancestors, treating happiness as largely a mental condition, set limits to indulgences and enjoyed true Home Rule (Swaraj) in villages. Western material civilization worships machinery and endless wants, so copying it blindly would mean ruin for India. Gandhi is not a hater of the West; he warns only against blind imitation.</p><h3>Summary of the Chapter</h3><p>Gandhi defines civilization as &quot;that mode of conduct which points out to man the path of duty&quot; — good conduct and observance of morality. The Gujarati equivalent likewise means good conduct. Western civilization, by contrast, rests on bodily comfort, machinery and the indefinite multiplication of wants. Indian civilization therefore stands steadfast and immovable for thousands of years, while the materialist order remains restless and prone to decay.</p><p>The essay recalls great ancient civilizations such as Egypt of the Pharaohs, Greece of Attic civilization, and Rome associated with Gibbon's Decline — yet India's foundation remained unmoved because our ancestors restrained wants, dissuaded us from luxuries and pleasures, and chose simple village life. &quot;Plain living and high thinking&quot;, the motto of Western philosophers, becomes for Gandhi the ideal of Indian life. True Home Rule was enjoyed in those morally self-governed villages.</p><p>In conclusion Gandhi urges Indians to cling to their own civilization and learn only what is good from the West. His message is one of dignified self-respect: India needs self-restraint, not blind copying. For the examination, present the contrast — morality versus materialism, restriction versus multiplication of wants, steadfastness versus decay — preferably in a table. </p><h3>Key Points</h3><h3>Author &amp; Literary Context (लेखक परिचय)</h3><ul><li>Author: Mahatma Gandhi (Mohandas Karamchand Gandhi, 1869–1948), known as the Father of the Nation (Bapu).</li><li>Autobiography: &quot;My Experiments with Truth&quot; (सत्य के साथ मेरे प्रयोग).</li><li>Journal: Young India (यंग इंडिया) — many of his essays were published here.</li><li>Core Philosophy: Truth (सत्य) and Non-violence (अहिंसा) as chief weapons against British rule.</li></ul><h3>Core Theme: Indian vs Western Civilization</h3><ul><li>Civilization = &quot;Good conduct&quot; (सदाचार) and performance of duty &amp; observance of morality.</li><li>Mind is a &quot;restless bird&quot; (बेचैन पक्षी): the more it gets, the more it wants, and still remains unsatisfied.</li><li>Indian ancestors set limits to indulgences because happiness is largely a mental condition.</li><li>Ancestors dissuaded us from luxuries and pleasures; they enjoyed true Home Rule (स्वराज) in villages.</li><li>Gandhi is not a hater of the West, but warns against blind imitation of Western materialism.</li></ul><h3>Vocabulary — Key Terms and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>Civilization (सभ्यता)</strong></td><td>That mode of conduct which points out to man the path of duty; observance of morality.</td></tr><tr><td><strong>Plain Living and High Thinking</strong></td><td>The motto of Western philosophers adopted by Gandhi as the ideal for Indian life.</td></tr><tr><td><strong>Swaraj (Home Rule)</strong></td><td>Self-governance and moral self-control practiced in traditional Indian villages.</td></tr></table><h3>Comparison / Fact Table</h3><table><tr><th>Aspect</th><th>Indian Civilization</th><th>Western Civilization</th></tr><tr><td>Core Foundation</td><td>Morality &amp; Soul-force (नैतिकता)</td><td>Materialism &amp; Machinery (भौतिकवाद)</td></tr><tr><td>Attitude to Wants</td><td>Restriction of wants (इच्छाओं पर नियंत्रण)</td><td>Indefinite multiplication of wants</td></tr><tr><td>Ideal</td><td>Simple living, high thinking</td><td>Luxury and bodily comfort</td></tr><tr><td>Result</td><td>Steadfast &amp; immovable for thousands of years</td><td>Restless &amp; prone to decay</td></tr></table><h3>Style and Literary Features</h3><ul><li>Definition-led argument: the opening definition of civilization becomes the test for everything that follows.</li><li>Contrast structure: Indian versus Western is the framework of every paragraph.</li><li>Metaphor: the mind as a &quot;restless bird&quot;; happiness as a mental condition.</li><li>Aphorism: maxims such as &quot;Plain living and high thinking&quot; compress the whole argument.</li><li>Measured yet firm tone: not hatred of the West, but a warning against blind imitation.</li></ul><h3>Important Facts and Examination Traps</h3><ul><li>Gibbon is associated with Italy (Decline and Fall of the Roman Empire).</li><li>European civilization will mean ruin for India if we endeavour to copy it.</li><li>Pharaohs were rulers of ancient Egypt; Attic civilization belonged to Greece.</li><li>Gandhi’s chief weapons were Truth and Non-violence.</li><li>Trap: Gandhi is not anti-Western; he opposes blind imitation only.</li><li>Trap: Gibbon is linked with Italy/Rome's decline, Pharaohs ruled ancient Egypt, and Attic civilization belonged to Greece — do not interchange them.</li><li>Trap: &quot;Plain living and high thinking&quot; is the motto of Western philosophers, adopted by Gandhi as the Indian ideal.</li><li>Trap: True Home Rule was enjoyed in villages — do not reverse it with industrialization or machinery.</li><li>Trap: His chief weapons were Truth and Non-violence, not machinery.</li></ul><h3>Answer-Writing Expansion</h3><p>Open a long answer with the definition: &quot;Civilization is that mode of conduct which points out to man the path of duty.&quot; Then arrange the comparison in four columns — foundation (morality versus materialism), wants (restraint versus multiplication), ideal (simple living versus luxury), and result (steadfastness versus decay). Add one evidence line under each: the restless-bird metaphor, village Home Rule, and the ancestors' limits.</p><p>Write a balanced concluding paragraph: Gandhi is not an enemy of the West; he opposes only blind imitation and advises clinging to India's moral foundation. Omitting this balance makes the answer one-sided. Close with: &quot;European civilization will mean ruin for India if we endeavour to copy it.&quot;</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Summary of Indian Civilization and Culture (5 Marks)</li><li>Difference between Indian and Western civilization (2 Marks)</li></ul><p>For 5-7 marks: open with the definition, then a table (foundation / attitude to wants / ideal / result), then the ancestors-and-villages example, and close with the warning against blind imitation. Memorise: &quot;Civilization is that mode of conduct which points out to man the path of duty.&quot;</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-1-t1",
+      "code": "1.1",
+      "titleHi": "भारतीय सभ्यता और संस्कृति — मुख्य अवधारणाएँ",
+      "titleEn": "Indian Civilization and Culture — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-1-t1-s1",
+          "code": "1.1.1",
+          "titleHi": "गांधी जीवन परिचय",
+          "titleEn": "Mahatma Gandhi"
+        },
+        {
+          "id": "eng-1-t1-s2",
+          "code": "1.1.2",
+          "titleHi": "सभ्यता की परिभाषा: कर्तव्य मार्ग",
+          "titleEn": "Civilization as Path of Duty"
+        },
+        {
+          "id": "eng-1-t1-s3",
+          "code": "1.1.3",
+          "titleHi": "भारतीय बनाम पश्चिमी सभ्यता",
+          "titleEn": "Indian vs Western Civilization"
+        },
+        {
+          "id": "eng-1-t1-s4",
+          "code": "1.1.4",
+          "titleHi": "स्वराज और सादा जीवन",
+          "titleEn": "Swaraj and Simple Living"
+        }
+      ]
+    },
+    {
+      "id": "eng-1-t2",
+      "code": "1.2",
+      "titleHi": "भारतीय सभ्यता और संस्कृति — प्रमुख तथ्य",
+      "titleEn": "Indian Civilization and Culture — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-1-t2-s1",
+          "code": "1.2.1",
+          "titleHi": "सत्य और अहिंसा",
+          "titleEn": "Truth and Non-violence"
+        },
+        {
+          "id": "eng-1-t2-s2",
+          "code": "1.2.2",
+          "titleHi": "बेचैन पक्षी रूपक",
+          "titleEn": "Restless Bird Metaphor"
+        },
+        {
+          "id": "eng-1-t2-s3",
+          "code": "1.2.3",
+          "titleHi": "Plain Living सूत्र",
+          "titleEn": "Plain Living and High Thinking"
+        },
+        {
+          "id": "eng-1-t2-s4",
+          "code": "1.2.4",
+          "titleHi": "पूर्वज और सीमाएँ",
+          "titleEn": "Ancestors and Limits to Wants"
+        }
+      ]
+    }
+  ]
+}

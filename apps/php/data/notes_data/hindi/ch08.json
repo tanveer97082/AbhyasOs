@@ -1,0 +1,461 @@
+{
+  "id": 8,
+  "unitId": "hin-u1",
+  "unitLabel": "गद्य खंड (दिगंत भाग 2)",
+  "titleHindi": "8. सिपाही की माँ (मोहन राकेश)",
+  "titleEnglish": "Sipahi Ki Maa (Mohan Rakesh)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "द्वितीय विश्व युद्ध की पृष्ठभूमि पर आधारित एकांकी, जिसमें बिश्नी अपने बेटे मानक के युद्ध से लौटने की प्रतीक्षा करती है।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "द्वितीय विश्व युद्ध की पृष्ठभूमि पर आधारित एकांकी, जिसमें बिश्नी अपने बेटे मानक के युद्ध से लौटने की प्रतीक्षा करती है।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "द्वितीय विश्व युद्ध की पृष्ठभूमि पर आधारित एकांकी, जिसमें बिश्नी अपने बेटे मानक के युद्ध से लौटने की प्रतीक्षा करती है।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "8. सिपाही की माँ (मोहन राकेश)"
+      ],
+      [
+        "खंड",
+        "गद्य खंड (दिगंत भाग 2)"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "द्वितीय विश्व युद्ध की पृष्ठभूमि पर आधारित एकांकी, जिसमें बिश्नी अपने बेटे मानक के युद्ध से लौटने की प्रतीक्षा करती है।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch8-mcq-1",
+      "q": "\"सिपाही की माँ\" एकांकी में मानक की माँ का नाम क्या है?",
+      "options": [
+        "कुंती",
+        "बिश्नी",
+        "मुन्नी",
+        "दीनो"
+      ],
+      "ans": 1,
+      "exp": "बिश्नी मानक की माँ है।",
+      "explanation": "बिश्नी मानक की माँ है।",
+      "question": "\"सिपाही की माँ\" एकांकी में मानक की माँ का नाम क्या है?",
+      "correctIndex": 1,
+      "questionEn": "In the ekanki “Sipahi Ki Maa”, what is the name of Manak's mother?",
+      "optionsEn": [
+        "Kunti",
+        "Bishnee",
+        "Munni",
+        "Deeno"
+      ],
+      "explanationEn": "Bishnee is Manak's mother.",
+      "questionType": "mcq",
+      "topicId": "hin-8-t1",
+      "topicCode": "8.1"
+    },
+    {
+      "id": "hin-ch8-mcq-2",
+      "q": "“सिपाही की माँ” के लेखक कौन हैं?",
+      "question": "“सिपाही की माँ” के लेखक कौन हैं?",
+      "questionEn": "Who is the author of “Sipahi Ki Maa”?",
+      "options": [
+        "मोहन राकेश",
+        "जयशंकर प्रसाद",
+        "धर्मवीर भारती",
+        "विष्णु प्रभाकर"
+      ],
+      "optionsEn": [
+        "Mohan Rakesh",
+        "Jaishankar Prasad",
+        "Dharmveer Bharti",
+        "Vishnu Prabhakar"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "एकांकी मोहन राकेश की रचना है।",
+      "explanation": "एकांकी मोहन राकेश की रचना है।",
+      "explanationEn": "The ekanki is Mohan Rakesh's work.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-8-t1",
+      "topicCode": "8.1",
+      "subTopicId": "hin-8-t1-s1"
+    },
+    {
+      "id": "hin-ch8-mcq-3",
+      "q": "“सिपाही की माँ” किस विधा की रचना है?",
+      "question": "“सिपाही की माँ” किस विधा की रचना है?",
+      "questionEn": "Of which genre is “Sipahi Ki Maa”?",
+      "options": [
+        "कहानी",
+        "एकांकी",
+        "उपन्यास",
+        "निबंध"
+      ],
+      "optionsEn": [
+        "Story",
+        "Ekanki",
+        "Novel",
+        "Essay"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "यह एकांकी है — एक अंक की नाट्य-रचना।",
+      "explanation": "यह एकांकी है — एक अंक की नाट्य-रचना।",
+      "explanationEn": "It is an ekanki - a dramatic work in one act.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-8-t1",
+      "topicCode": "8.1"
+    },
+    {
+      "id": "hin-ch8-mcq-4",
+      "q": "एकांकी की पृष्ठभूमि कौन-सा युद्ध है?",
+      "question": "एकांकी की पृष्ठभूमि कौन-सा युद्ध है?",
+      "questionEn": "Which war is the background of the ekanki?",
+      "options": [
+        "प्रथम विश्व युद्ध",
+        "1857 का विद्रोह",
+        "द्वितीय विश्व युद्ध",
+        "कारगिल युद्ध"
+      ],
+      "optionsEn": [
+        "The First World War",
+        "The revolt of 1857",
+        "The Second World War",
+        "The Kargil war"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "पृष्ठभूमि द्वितीय विश्व युद्ध है।",
+      "explanation": "पृष्ठभूमि द्वितीय विश्व युद्ध है।",
+      "explanationEn": "The background is the Second World War.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch8-mcq-5",
+      "q": "मानक किस युद्ध में गया बताया गया है?",
+      "question": "मानक किस युद्ध में गया बताया गया है?",
+      "questionEn": "In which war is Manak said to have gone?",
+      "options": [
+        "लंका युद्ध",
+        "अफ़ग़ान युद्ध",
+        "नेपाल युद्ध",
+        "बर्मा युद्ध"
+      ],
+      "optionsEn": [
+        "The Lanka war",
+        "The Afghan war",
+        "The Nepal war",
+        "The Burma war"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "मानक बर्मा युद्ध में गया है, जिसकी चिट्ठी का इंतज़ार है।",
+      "explanation": "मानक बर्मा युद्ध में गया है, जिसकी चिट्ठी का इंतज़ार है।",
+      "explanationEn": "Manak has gone to the Burma war, whose letter is awaited.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch8-mcq-6",
+      "q": "बिश्नी की बेटी का नाम क्या है?",
+      "question": "बिश्नी की बेटी का नाम क्या है?",
+      "questionEn": "What is the name of Bishnee's daughter?",
+      "options": [
+        "मुन्नी",
+        "शीला",
+        "गुड्डी",
+        "राधा"
+      ],
+      "optionsEn": [
+        "Munni",
+        "Sheela",
+        "Guddi",
+        "Radha"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "बिश्नी और उसकी बेटी मुन्नी चिट्ठी का इंतज़ार करती हैं।",
+      "explanation": "बिश्नी और उसकी बेटी मुन्नी चिट्ठी का इंतज़ार करती हैं।",
+      "explanationEn": "Bishnee and her daughter Munni await the letter.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch8-mcq-7",
+      "q": "माँ-बेटी किसकी प्रतीक्षा करती हैं?",
+      "question": "माँ-बेटी किसकी प्रतीक्षा करती हैं?",
+      "questionEn": "Whom do the mother and daughter wait for?",
+      "options": [
+        "मानक के लौटने के त्योहार की",
+        "मानक की चिट्ठी की",
+        "सैनिक वेतन की",
+        "युद्ध-समाप्ति की घोषणा की"
+      ],
+      "optionsEn": [
+        "For a festival of Manak's return",
+        "Manak's letter",
+        "For soldiers' pay",
+        "For the announcement of the war's end"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "वे बर्मा गए मानक की चिट्ठी का इंतज़ार करती हैं।",
+      "explanation": "वे बर्मा गए मानक की चिट्ठी का इंतज़ार करती हैं।",
+      "explanationEn": "They await the letter of Manak who has gone to Burma.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch8-mcq-8",
+      "q": "मानक और दूसरा सिपाही एक-दूसरे को क्यों मारना चाहते हैं?",
+      "question": "मानक और दूसरा सिपाही एक-दूसरे को क्यों मारना चाहते हैं?",
+      "questionEn": "Why do Manak and the other soldier want to kill each other?",
+      "options": [
+        "क्योंकि दोनों एक ही गाँव के हैं",
+        "क्योंकि दोनों में व्यक्तिगत दुश्मनी है",
+        "क्योंकि दोनों दुश्मन देश के सैनिक हैं",
+        "क्योंकि दोनों अधिकारी हैं"
+      ],
+      "optionsEn": [
+        "Because both belong to the same village",
+        "Because there is personal enmity between them",
+        "Because both are soldiers of enemy countries",
+        "Because both are officers"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "दोनों युद्ध-क्षेत्र में दुश्मन सैनिक के रूप में आमने-सामने हैं।",
+      "explanation": "दोनों युद्ध-क्षेत्र में दुश्मन सैनिक के रूप में आमने-सामने हैं।",
+      "explanationEn": "Both stand face to face in the battlefield as enemy soldiers.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch8-mcq-9",
+      "q": "दोनों सैनिकों की समानता क्या बताई गई है?",
+      "question": "दोनों सैनिकों की समानता क्या बताई गई है?",
+      "questionEn": "What similarity of the two soldiers is stated?",
+      "options": [
+        "दोनों अधिकारी हैं",
+        "दोनों एक ही जाति से हैं",
+        "दोनों एक ही गाँव से हैं",
+        "दोनों गरीब परिवारों से हैं"
+      ],
+      "optionsEn": [
+        "Both are officers",
+        "Both belong to the same caste",
+        "Both belong to the same village",
+        "Both belong to poor families"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "यद्यपि दोनों गरीब परिवारों से हैं — यही विडंबना है।",
+      "explanation": "यद्यपि दोनों गरीब परिवारों से हैं — यही विडंबना है।",
+      "explanationEn": "Although both belong to poor families - this itself is the irony.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch8-mcq-10",
+      "q": "एकांकी का भाव-केंद्र क्या है?",
+      "question": "एकांकी का भाव-केंद्र क्या है?",
+      "questionEn": "What is the emotional centre of the ekanki?",
+      "options": [
+        "युद्ध की विभीषिका और माँ की ममता",
+        "युद्ध-विजय का उत्सव",
+        "सैनिकों का वेतन-विवाद",
+        "गाँव की राजनीति"
+      ],
+      "optionsEn": [
+        "The horror of war and a mother's love",
+        "Celebration of victory in war",
+        "Salary dispute of soldiers",
+        "Village politics"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "एकांकी युद्ध की विभीषिका और एक माँ की ममता को दर्शाता है।",
+      "explanation": "एकांकी युद्ध की विभीषिका और एक माँ की ममता को दर्शाता है।",
+      "explanationEn": "The ekanki shows the horror of war and a mother's love.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch8-mcq-11",
+      "q": "निम्न में से कौन-सा कथन सही नहीं है?",
+      "question": "निम्न में से कौन-सा कथन सही नहीं है?",
+      "questionEn": "Which of the following statements is NOT correct?",
+      "options": [
+        "बिश्नी मानक की माँ है",
+        "बिश्नी अपने बेटे के युद्ध जाने से प्रसन्न है",
+        "मुन्नी बिश्नी की बेटी है",
+        "मानक बर्मा युद्ध में गया है"
+      ],
+      "optionsEn": [
+        "Bishnee is Manak's mother",
+        "Bishnee is pleased at her son's going to war",
+        "Munni is Bishnee's daughter",
+        "Manak has gone to the Burma war"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "प्रसन्नता वाला कथन पाठ के विरुद्ध है; बिश्नी प्रतीक्षा और चिंता में है।",
+      "explanation": "प्रसन्नता वाला कथन पाठ के विरुद्ध है; बिश्नी प्रतीक्षा और चिंता में है।",
+      "explanationEn": "The pleasure statement is against the lesson; Bishnee is in waiting and anxiety.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch8-mcq-12",
+      "q": "‘सिपाही की माँ’ शीर्षक किसे केंद्र में लाता है?",
+      "question": "‘सिपाही की माँ’ शीर्षक किसे केंद्र में लाता है?",
+      "questionEn": "Whom does the title ‘Sipahi Ki Maa’ (Soldier's Mother) centre on?",
+      "options": [
+        "सिपाही की पत्नी को",
+        "सेनापति को",
+        "एक सिपाही की माँ को",
+        "युद्ध-क्षेत्र को"
+      ],
+      "optionsEn": [
+        "The soldier's wife",
+        "The commander",
+        "A soldier's mother",
+        "The battlefield"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "शीर्षक बिश्नी — सिपाही की माँ — को केंद्र में रखता है।",
+      "explanation": "शीर्षक बिश्नी — सिपाही की माँ — को केंद्र में रखता है।",
+      "explanationEn": "The title centres on Bishnee - the soldier's mother.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-8-t1",
+      "topicCode": "8.1"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch8-sq-1",
+      "q": "मानक और सिपाही एक-दूसरे को क्यों मारना चाहते हैं?",
+      "a": "दोनों युद्ध के मैदान में दुश्मन देश के सैनिक के रूप में आमने-सामने हैं, यद्यपि दोनों गरीब परिवारों से हैं।",
+      "marks": 2,
+      "answerPoints": [
+        "दोनों युद्ध के मैदान में दुश्मन देश के सैनिक के रूप में आमने-सामने हैं, यद्यपि दोनों गरीब परिवारों से हैं।"
+      ],
+      "questionEn": "Why do Manak and the soldier want to kill each other?",
+      "answerPointsEn": [
+        "Both are face to face in the battlefield as soldiers of enemy countries, although both belong to poor families."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch8-lq-1",
+      "q": "\"सिपाही की माँ\" एकांकी का सारांश लिखें।",
+      "a": "बिश्नी और उसकी बेटी मुन्नी बर्मा युद्ध में गए मानक की चिट्ठी का इंतज़ार करती हैं। यह एकांकी युद्ध की विभीषिका और एक माँ की ममता को दर्शाती है।",
+      "marks": 5,
+      "answerPoints": [
+        "बिश्नी और उसकी बेटी मुन्नी बर्मा युद्ध में गए मानक की चिट्ठी का इंतज़ार करती हैं। यह एकांकी युद्ध की विभीषिका और एक माँ की ममता को दर्शाती है।"
+      ],
+      "questionEn": "Write the summary of the ekanki “Sipahi Ki Maa”.",
+      "answerPointsEn": [
+        "Bishnee and her daughter Munni wait for the letter of Manak who has gone to the Burma war. This ekanki shows the horror of war and a mother's love."
+      ],
+      "topicId": "hin-8-t1",
+      "topicCode": "8.1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Sipahi Ki Maa (Mohan Rakesh) का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>8. सिपाही की माँ (मोहन राकेश)</h2><p>“सिपाही की माँ” मोहन राकेश का एकांकी है, जो द्वितीय विश्व युद्ध की पृष्ठभूमि पर बिश्नी के अपने बेटे मानक के युद्ध से लौटने की प्रतीक्षा की मार्मिक कथा है। एकांकी का भाव-केंद्र एक माँ की ममता और युद्ध की विभीषिका का टकराव है।</p><h3>परिचय (Overview)</h3><p>द्वितीय विश्व युद्ध की पृष्ठभूमि पर आधारित एकांकी, जिसमें बिश्नी अपने बेटे मानक के युद्ध से लौटने की प्रतीक्षा करती है।</p><h3>लेखक और विधा</h3><p>मोहन राकेश का “सिपाही की माँ” एकांकी है — एक ही अंक में पूर्ण नाट्य-रचना। इसकी पृष्ठभूमि द्वितीय विश्व युद्ध है, और केंद्र में एक सिपाही की माँ बिश्नी है, जो अपने बेटे मानक की प्रतीक्षा करती है। विधा संबंधी प्रश्न में ‘एकांकी’ ही उत्तर है।</p><h3>पात्र और प्रतीक्षा</h3><p>बिश्नी और उसकी बेटी मुन्नी बर्मा युद्ध में गए मानक की चिट्ठी का इंतज़ार करती हैं। प्रतीक्षा यहाँ केवल समय काटना नहीं, बल्कि आशा और आशंका के बीच झूलता मातृ-मन है। चिट्ठी का इंतज़ार ही एकांकी की गति और भावना दोनों का सूत्र है।</p><h3>युद्ध की विभीषिका</h3><p>मानक और दूसरा सिपाही एक-दूसरे को इसलिए मारना चाहते हैं क्योंकि दोनों युद्ध के मैदान में दुश्मन देश के सैनिक के रूप में आमने-सामने हैं, यद्यपि दोनों गरीब परिवारों से हैं। यह विडंबना युद्ध की विभीषिका को सबसे तीखे रूप में दिखाती है — गरीब के हाथ में हथियार, सामने भी गरीब।</p><h3>परीक्षा-योग्य बिंदु</h3><ul><li>पात्र-त्रिकोण: बिश्नी (माँ), मानक (बेटा, सिपाही), मुन्नी (बेटी)।</li><li>स्थान-पृष्ठभूमि: बर्मा युद्ध, द्वितीय विश्व युद्ध; प्रतीक्षा का विषय: मानक की चिट्ठी।</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>द्वितीय विश्व युद्ध की पृष्ठभूमि पर आधारित एकांकी, जिसमें बिश्नी अपने बेटे मानक के युद्ध से लौटने की प्रतीक्षा करती है।</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>द्वितीय विश्व युद्ध की पृष्ठभूमि पर आधारित एकांकी, जिसमें बिश्नी अपने बेटे मानक के युद्ध से लौटने की प्रतीक्षा करती है।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>8. सिपाही की माँ (मोहन राकेश)</td></tr><tr><td>खंड</td><td>गद्य खंड (दिगंत भाग 2)</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>दोनों युद्ध के मैदान में दुश्मन देश के सैनिक के रूप में आमने-सामने हैं, यद्यपि दोनों गरीब परिवारों से हैं।</li><li>बिश्नी और उसकी बेटी मुन्नी बर्मा युद्ध में गए मानक की चिट्ठी का इंतज़ार करती हैं। यह एकांकी युद्ध की विभीषिका और एक माँ की ममता को दर्शाती है।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>एकांकी — एक अंक की नाट्य-रचना</li><li>विभीषिका — युद्ध जैसी भयानक स्थिति</li><li>ममता — माँ का प्रेम</li><li>प्रतीक्षा — आने की राह देखना</li><li>सिपाही — सैनिक</li><li>पृष्ठभूमि — रचना का समयगत परिवेश</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>मानक की माँ का नाम क्या है? — बिश्नी लिखें।</li><li>बिश्नी और मुन्नी किसकी प्रतीक्षा करती हैं? — मानक की चिट्ठी लिखें।</li><li>मानक और सिपाही एक-दूसरे को क्यों मारना चाहते हैं? — दुश्मन सैनिक और दोनों गरीब परिवारों से, यही लिखें।</li><li>एकांकी की पृष्ठभूमि क्या है? — द्वितीय विश्व युद्ध, बर्मा युद्ध लिखें।</li><li>एकांकी का सारांश लिखें — लेखक, पात्र, प्रतीक्षा, युद्ध-विभीषिका और ममता लिखें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>माँ का नाम बिश्नी है — कुंती या मुन्नी नहीं।</li><li>मुन्नी मानक की बहन (बिश्नी की बेटी) है।</li><li>दोनों सैनिक गरीब परिवारों से हैं — यही विडंबना है।</li><li>द्वितीय विश्व युद्ध की पृष्ठभूमि पर आधारित एकांकी, जिसमें बिश्नी अपने बेटे मानक के युद्ध से लौटने की प्रतीक्षा करती है।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>इस एकांकी से सारांश (3–5 अंक) अपेक्षित है। उत्तर में लेखक, विधा, युद्ध-पृष्ठभूमि, पात्र-नाम और युद्ध-विभीषिका/ममता का द्वंद्व अवश्य लिखें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में लेखक और विधा लिखें; (2) केंद्रीय भाव/घटना को क्रम से तीन-चार बिंदुओं में विकसित करें — तथ्य-तालिका और मुख्य बिंदुओं का क्रम ही उत्तर की रूपरेखा है; (3) अंत में एक निष्कर्षात्मक पंक्ति लिखें। लंबी भूमिका से बचें — इस खंड में अंक तथ्यों के क्रम से मिलते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Sipahi Ki Maa (Mohan Rakesh) का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Sipahi Ki Maa (Mohan Rakesh)</h2><p>“Sipahi Ki Maa” is an ekanki (one-act play) of Mohan Rakesh, on the background of the Second World War, which is the poignant story of Bishnee's waiting for her son Manak to return from the war. The emotional centre of the ekanki is the clash between a mother's love and the horror of war.</p><h3>Introduction (Overview)</h3><p>An ekanki based on the background of the Second World War, in which Bishnee waits for her son Manak to return from the war.</p><h3>Author and genre</h3><p>Mohan Rakesh's “Sipahi Ki Maa” is an ekanki - a complete dramatic work in a single act. Its background is the Second World War, and at its centre is Bishnee, the mother of a soldier, who waits for her son Manak. In a genre question the answer is ‘ekanki’ alone.</p><h3>Characters and waiting</h3><p>Bishnee and her daughter Munni wait for the letter of Manak, who has gone to the Burma war. Waiting here is not merely passing time but a mother's heart swinging between hope and apprehension. Waiting for the letter is the thread of both the movement and the emotion of the ekanki.</p><h3>Horror of war</h3><p>Manak and the other soldier want to kill each other because both stand face to face in the battlefield as soldiers of enemy countries, although both belong to poor families. This irony shows the horror of war in its sharpest form - a weapon in a poor man's hand, and a poor man facing him.</p><h3>Examination-worthy points</h3><ul><li>Character triangle: Bishnee (mother), Manak (son, soldier), Munni (daughter).</li><li>Place-background: the Burma war, the Second World War; object of waiting: Manak's letter.</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Ekanki — a dramatic work in one act</li><li>Vibhishika — a terrible condition like war</li><li>Mamta — a mother's love</li><li>Prateeksha — waiting for someone's coming</li><li>Sipahi — a soldier</li><li>Prishthbhoomi — the temporal setting of the work</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>What is the name of Manak's mother? - write Bishnee.</li><li>Whom do Bishnee and Munni wait for? - write Manak's letter.</li><li>Why do Manak and the soldier want to kill each other? - write enemy soldiers and both from poor families.</li><li>What is the background of the ekanki? - write the Second World War, the Burma war.</li><li>Write the summary of the ekanki - write author, characters, waiting, horror of war and maternal love.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>The mother's name is Bishnee - not Kunti or Munni.</li><li>Munni is Manak's sister (Bishnee's daughter).</li><li>Both soldiers belong to poor families - this itself is the irony.</li></ul><h3>Exam Writing Expansion</h3><p>A summary (3-5 marks) is expected from this ekanki. In the answer definitely write the author, the genre, the war background, the characters' names and the conflict of war-horror and maternal love.</p><p>Answer-writing method: (1) write the author and genre in the first line; (2) develop the central idea/event in three-four points in order - the order of the fact table and key points is itself the outline of the answer; (3) end with one concluding line. Avoid a long introduction - in this section marks come from the order of facts.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Sipahi Ki Maa (Mohan Rakesh) का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — A summary (3-5 marks) is expected from this ekanki. In the answer definitely write the author, the genre, the war background, the characters' names and the conflict of war-horror and maternal love.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-8-t1",
+      "code": "8.1",
+      "titleHi": "8. सिपाही की माँ (मोहन राकेश) — मुख्य अवधारणाएँ",
+      "titleEn": "Sipahi Ki Maa (Mohan Rakesh) — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-8-t1-s1",
+          "code": "8.1.1",
+          "titleHi": "लेखक/कवि परिचय",
+          "titleEn": "Author introduction"
+        },
+        {
+          "id": "hin-8-t1-s2",
+          "code": "8.1.2",
+          "titleHi": "केंद्रीय भाव/विषय",
+          "titleEn": "Central idea"
+        },
+        {
+          "id": "hin-8-t1-s3",
+          "code": "8.1.3",
+          "titleHi": "पाठ का सारांश",
+          "titleEn": "Summary of the lesson"
+        },
+        {
+          "id": "hin-8-t1-s4",
+          "code": "8.1.4",
+          "titleHi": "शब्दावली और परिभाषाएँ",
+          "titleEn": "Vocabulary and definitions"
+        }
+      ]
+    },
+    {
+      "id": "hin-8-t2",
+      "code": "8.2",
+      "titleHi": "8. सिपाही की माँ (मोहन राकेश) — प्रमुख तथ्य",
+      "titleEn": "Sipahi Ki Maa (Mohan Rakesh) — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-8-t2-s1",
+          "code": "8.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-8-t2-s2",
+          "code": "8.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-8-t2-s3",
+          "code": "8.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-8-t2-s4",
+          "code": "8.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

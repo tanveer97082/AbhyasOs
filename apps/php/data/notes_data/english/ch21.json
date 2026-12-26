@@ -1,0 +1,507 @@
+{
+  "id": 21,
+  "unitId": "eng-u2",
+  "unitLabel": "Poetry (Rainbow Part II)",
+  "titleHindi": "21. My Grandmother’s House (मेरी दादी का घर) — Kamala Das",
+  "titleEnglish": "My Grandmother’s House — Kamala Das",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "Kamala Das’s autobiographical poem \"My Grandmother’s House\" expresses nostalgia for the unconditional love she received at her grandmother’s house in Malabar. After her grandmother’s death, the house fell into silence, and the poet now begs for love at strangers’ doors.",
+  "keyPointGroups": [
+    {
+      "heading": "Poetess & Imagery",
+      "points": [
+        "Poetess: Kamala Das (1934–2009), famous Indian English & Malayalam writer (pen name: Madhavikutty).",
+        "Imagery: Snakes moving among books, blind eyes of windows, frozen air, moon brooding behind dog.’"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Nostalgia",
+      "def": "A sentimental longing for the happiness of a past time or place."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Past",
+      "Present"
+    ],
+    "rows": [
+      [
+        "Warmth & unconditional love",
+        "Silence, darkness, and begging for love at strangers’ doors"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Kamala Das was shortlisted for the Nobel Prize in 1984.",
+    "She was too young to read the books when her grandmother died."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch21-mcq-1",
+      "q": "\"My Grandmother’s House\" is written by:",
+      "options": [
+        "Kamala Das",
+        "Germaine Greer",
+        "Pearl S. Buck",
+        "Dorothy L. Sayers"
+      ],
+      "ans": 0,
+      "exp": "Kamala Das wrote this autobiographical poem.",
+      "explanation": "Kamala Das wrote this autobiographical poem.",
+      "question": "\"My Grandmother’s House\" is written by:",
+      "correctIndex": 0,
+      "questionEn": "\"My Grandmother’s House\" is written by:",
+      "optionsEn": [
+        "Kamala Das",
+        "Germaine Greer",
+        "Pearl S. Buck",
+        "Dorothy L. Sayers"
+      ],
+      "explanationEn": "Kamala Das wrote this autobiographical poem.",
+      "questionType": "mcq",
+      "topicId": "eng-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "eng-21-t1-s2"
+    },
+    {
+      "id": "eng-ch21-mcq-2",
+      "q": "After the grandmother’s death, ___ moved among books:",
+      "options": [
+        "cats",
+        "snakes",
+        "mice",
+        "birds"
+      ],
+      "ans": 1,
+      "exp": "Snakes moved among books.",
+      "explanation": "Snakes moved among books.",
+      "question": "After the grandmother’s death, ___ moved among books:",
+      "correctIndex": 1,
+      "questionEn": "After the grandmother’s death, ___ moved among books:",
+      "optionsEn": [
+        "cats",
+        "snakes",
+        "mice",
+        "birds"
+      ],
+      "explanationEn": "Snakes moved among books.",
+      "questionType": "mcq",
+      "topicId": "eng-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "eng-21-t1-s2"
+    },
+    {
+      "id": "eng-ch21-mcq-3",
+      "q": "Kamala Das (1934-2009) wrote in English and Malayalam; her pen name was:",
+      "question": "Kamala Das (1934-2009) wrote in English and Malayalam; her pen name was:",
+      "options": [
+        "Anita Desai",
+        "Madhavikutty",
+        "Sarojini Naidu",
+        "Amrita Pritam"
+      ],
+      "optionsEn": [
+        "Anita Desai",
+        "Madhavikutty",
+        "Sarojini Naidu",
+        "Amrita Pritam"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Kamala Das, pen name Madhavikutty, was a famous Indian English and Malayalam writer.",
+      "explanation": "Kamala Das, pen name Madhavikutty, was a famous Indian English and Malayalam writer.",
+      "explanationEn": "Kamala Das, pen name Madhavikutty, was a famous Indian English and Malayalam writer.",
+      "questionEn": "Kamala Das (1934-2009) wrote in English and Malayalam; her pen name was:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "eng-21-t1-s1"
+    },
+    {
+      "id": "eng-ch21-mcq-4",
+      "q": "Kamala Das was shortlisted for the Nobel Prize in:",
+      "question": "Kamala Das was shortlisted for the Nobel Prize in:",
+      "options": [
+        "1948",
+        "1953",
+        "1984",
+        "2009"
+      ],
+      "optionsEn": [
+        "1948",
+        "1953",
+        "1984",
+        "2009"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "She was shortlisted for the Nobel Prize in 1984.",
+      "explanation": "She was shortlisted for the Nobel Prize in 1984.",
+      "explanationEn": "She was shortlisted for the Nobel Prize in 1984.",
+      "questionEn": "Kamala Das was shortlisted for the Nobel Prize in:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "eng-21-t1-s1"
+    },
+    {
+      "id": "eng-ch21-mcq-5",
+      "q": "'Nostalgia' means a sentimental longing for the happiness of a:",
+      "question": "'Nostalgia' means a sentimental longing for the happiness of a:",
+      "options": [
+        "past time or place",
+        "foreign country",
+        "rich house",
+        "future city"
+      ],
+      "optionsEn": [
+        "past time or place",
+        "foreign country",
+        "rich house",
+        "future city"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Nostalgia: sentimental longing for happiness of a past time or place.",
+      "explanation": "Nostalgia: sentimental longing for happiness of a past time or place.",
+      "explanationEn": "Nostalgia: sentimental longing for happiness of a past time or place.",
+      "questionEn": "'Nostalgia' means a sentimental longing for the happiness of a:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "eng-21-t1-s3"
+    },
+    {
+      "id": "eng-ch21-mcq-6",
+      "q": "The grandmother's house of the poem is in:",
+      "question": "The grandmother's house of the poem is in:",
+      "options": [
+        "Malabar",
+        "Delhi",
+        "Kerala town only",
+        "Bombay"
+      ],
+      "optionsEn": [
+        "Malabar",
+        "Delhi",
+        "Kerala town only",
+        "Bombay"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "The unconditional love was at her grandmother's house in Malabar.",
+      "explanation": "The unconditional love was at her grandmother's house in Malabar.",
+      "explanationEn": "The unconditional love was at her grandmother's house in Malabar.",
+      "questionEn": "The grandmother's house of the poem is in:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "eng-21-t1-s2"
+    },
+    {
+      "id": "eng-ch21-mcq-7",
+      "q": "After the grandmother's death, the house fell into:",
+      "question": "After the grandmother's death, the house fell into:",
+      "options": [
+        "festival and songs",
+        "silence and desertion",
+        "crowds of guests",
+        "music"
+      ],
+      "optionsEn": [
+        "festival and songs",
+        "silence and desertion",
+        "crowds of guests",
+        "music"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "After her death the house fell into silence and became deserted.",
+      "explanation": "After her death the house fell into silence and became deserted.",
+      "explanationEn": "After her death the house fell into silence and became deserted.",
+      "questionEn": "After the grandmother's death, the house fell into:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "eng-21-t1-s2"
+    },
+    {
+      "id": "eng-ch21-mcq-8",
+      "q": "A key image after her death is the __ of the windows.",
+      "question": "A key image after her death is the __ of the windows.",
+      "options": [
+        "open doors",
+        "broken roof",
+        "blind eyes",
+        "bright lamps"
+      ],
+      "optionsEn": [
+        "open doors",
+        "broken roof",
+        "blind eyes",
+        "bright lamps"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Imagery includes blind eyes of windows, frozen air, moon brooding.",
+      "explanation": "Imagery includes blind eyes of windows, frozen air, moon brooding.",
+      "explanationEn": "Imagery includes blind eyes of windows, frozen air, moon brooding.",
+      "questionEn": "A key image after her death is the __ of the windows.",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch21-mcq-9",
+      "q": "Which image from the key points shows the cold present house?",
+      "question": "Which image from the key points shows the cold present house?",
+      "options": [
+        "warm songs",
+        "unconditional love",
+        "childhood laughter",
+        "frozen air"
+      ],
+      "optionsEn": [
+        "warm songs",
+        "unconditional love",
+        "childhood laughter",
+        "frozen air"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Frozen air is listed among the present-house images.",
+      "explanation": "Frozen air is listed among the present-house images.",
+      "explanationEn": "Frozen air is listed among the present-house images.",
+      "questionEn": "Which image from the key points shows the cold present house?",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "eng-21-t1-s4"
+    },
+    {
+      "id": "eng-ch21-mcq-10",
+      "q": "The moon is pictured as ___ behind / over the silent house.",
+      "question": "The moon is pictured as ___ behind / over the silent house.",
+      "options": [
+        "brooding",
+        "smiling",
+        "dancing",
+        "melting"
+      ],
+      "optionsEn": [
+        "brooding",
+        "smiling",
+        "dancing",
+        "melting"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Imagery: moon brooding — listed with snakes among books and blind windows.",
+      "explanation": "Imagery: moon brooding — listed with snakes among books and blind windows.",
+      "explanationEn": "Imagery: moon brooding — listed with snakes among books and blind windows.",
+      "questionEn": "The moon is pictured as ___ behind / over the silent house.",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch21-mcq-11",
+      "q": "\"I beg now at strangers' doors\" means she now seeks small bits of affection in an:",
+      "question": "\"I beg now at strangers' doors\" means she now seeks small bits of affection in an:",
+      "options": [
+        "loving family",
+        "indifferent world",
+        "warm house",
+        "village festival"
+      ],
+      "optionsEn": [
+        "loving family",
+        "indifferent world",
+        "warm house",
+        "village festival"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "She lost unconditional love and now seeks small affection in an indifferent world.",
+      "explanation": "She lost unconditional love and now seeks small affection in an indifferent world.",
+      "explanationEn": "She lost unconditional love and now seeks small affection in an indifferent world.",
+      "questionEn": "\"I beg now at strangers' doors\" means she now seeks small bits of affection in an:",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-21-t2",
+      "topicCode": "21.2",
+      "subTopicId": "eng-21-t2-s2"
+    },
+    {
+      "id": "eng-ch21-mcq-12",
+      "q": "When her grandmother died, Kamala Das was ___ to read the books.",
+      "question": "When her grandmother died, Kamala Das was ___ to read the books.",
+      "options": [
+        "old enough",
+        "in school only",
+        "too young",
+        "not interested"
+      ],
+      "optionsEn": [
+        "old enough",
+        "in school only",
+        "too young",
+        "not interested"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "She was too young to read the books when her grandmother died.",
+      "explanation": "She was too young to read the books when her grandmother died.",
+      "explanationEn": "She was too young to read the books when her grandmother died.",
+      "questionEn": "When her grandmother died, Kamala Das was ___ to read the books.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "eng-21-t1-s1"
+    },
+    {
+      "id": "eng-ch21-mcq-13",
+      "q": "The Past–Present table contrasts warm unconditional love with:",
+      "question": "The Past–Present table contrasts warm unconditional love with:",
+      "options": [
+        "riches and fame",
+        "travel and adventure",
+        "new rituals",
+        "silence, darkness and begging for love at strangers' doors"
+      ],
+      "optionsEn": [
+        "riches and fame",
+        "travel and adventure",
+        "new rituals",
+        "silence, darkness and begging for love at strangers' doors"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Past: warmth and unconditional love; Present: silence, darkness, begging at strangers' doors.",
+      "explanation": "Past: warmth and unconditional love; Present: silence, darkness, begging at strangers' doors.",
+      "explanationEn": "Past: warmth and unconditional love; Present: silence, darkness, begging at strangers' doors.",
+      "questionEn": "The Past–Present table contrasts warm unconditional love with:",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "eng-21-t1-s4"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch21-sq-1",
+      "q": "Why does the poetess say \"I who have lost my way and beg now at strangers’ doors\"?",
+      "a": "Because after her grandmother’s death, she lost the pure, unconditional love she once had and now seeks small bits of affection in an indifferent world.",
+      "marks": 2,
+      "answerPoints": [
+        "Because after her grandmother’s death, she lost the pure, unconditional love she once had and now seeks small bits of affection in an indifferent world."
+      ],
+      "questionEn": "Why does the poetess say \"I who have lost my way and beg now at strangers’ doors\"?",
+      "answerPointsEn": [
+        "Because after her grandmother’s death, she lost the pure, unconditional love she once had and now seeks small bits of affection in an indifferent world."
+      ],
+      "topicId": "eng-21-t2",
+      "topicCode": "21.2",
+      "subTopicId": "eng-21-t2-s2"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch21-lq-1",
+      "q": "Summarize \"My Grandmother’s House\" by Kamala Das.",
+      "a": "Kamala Das fondly remembers her childhood in her grandmother’s house where she felt deeply loved. After her grandmother passed away, the house became silent and deserted, leaving the poetess yearning for that lost warmth.",
+      "marks": 5,
+      "answerPoints": [
+        "Kamala Das fondly remembers her childhood in her grandmother’s house where she felt deeply loved. After her grandmother passed away, the house became silent and deserted, leaving the poetess yearning for that lost warmth."
+      ],
+      "questionEn": "Summarize \"My Grandmother’s House\" by Kamala Das.",
+      "answerPointsEn": [
+        "Kamala Das fondly remembers her childhood in her grandmother’s house where she felt deeply loved. After her grandmother passed away, the house became silent and deserted, leaving the poetess yearning for that lost warmth."
+      ],
+      "topicId": "eng-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "eng-21-t1-s1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Summary of My Grandmother’s House"
+  ],
+  "fullNotesHtml": "<h2>21. My Grandmother’s House (मेरी दादी का घर) — Kamala Das</h2><p>“My Grandmother’s House” Kamala Das की आत्मकथात्मक कविता है — Malabar में दादी के घर मिले बिना-शर्त प्रेम की स्मृति (nostalgia) और दादी की मृत्यु के बाद उस प्रेम का खो जाना। अब कवयित्री अजनबियों के दरवाज़ों पर प्रेम की भीख माँगती है।</p><h3>कवि परिचय</h3><p>Kamala Das (1934–2009) प्रसिद्ध भारतीय अंग्रेज़ी और Malayalam लेखिका थीं; उनका उपनाम (pen name) Madhavikutty था। उन्हें 1984 में Nobel Prize के लिए shortlist किया गया था। यह कविता आत्मकथात्मक है: Malabar के दादी-घर की गर्माहट और वर्तमान का अकेलापन कवयित्री के निजी अनुभव में बँधा है।</p><h3>केंद्रीय भाव</h3><p>केंद्रीय भाव nostalgia है — अतीत के सुख की भावुक लालसा — जो Past और Present की तालिका में स्पष्ट है। अतीत में warmth और unconditional love था; वर्तमान में silence, darkness और अजनबियों के दरवाज़ों पर प्रेम की भीख है। दादी की मृत्यु के बाद घर मौन में डूब गया: किताबों के बीच साँप, खिड़कियों की अंधी आँखें, जमा हुआ वायु (frozen air), और घूरता चाँद — ये चित्र उस शून्य को दृश्य बनाते हैं। “I who have lost my way and beg now at strangers’ doors” का अर्थ है: शुद्ध प्रेम खोकर अब कवयित्री उदासीन दुनिया में प्रेम के छोटे टुकड़े खोजती है।</p><h3>कविता का सारांश — चरणबद्ध ढंग से</h3><p>पहला चरण अतीत का है: Malabar में दादी का घर, जहाँ कवयित्री को गहरा, बिना-शर्त प्रेम मिला। कविता आत्मकथात्मक है — यह स्मृति कल्पना नहीं, अनुभव है। इस चरण में place (Malabar) और भाव (unconditional love) लिखिए; यही Past स्तंभ है।</p><p>दूसरा चरण परिवर्तन का है: दादी की मृत्यु के बाद घर silence में डूब गया और वीरान हो गया। कवयित्री उस समय किताबें पढ़ने के लिए बहुत छोटी थी — तथ्य-सूची का यह विवरण घर की बची हुई वस्तुओं (books) के साथ जुड़ता है। Present स्तंभ के तीन शब्द लिखिए: silence, darkness, begging।</p><p>तीसरा चरण चित्रों और वर्तमान-भीख का है: किताबों के बीच रेंगते साँप, खिड़कियों की अंधी आँखें, frozen air, घूरता चाँद — ये चार चित्र Present की शून्यता को दृश्य बनाते हैं। अंत में कवयित्री कहती है कि वह रास्ता खोकर अजनबियों के दरवाज़ों पर प्रेम माँग रही है (SQ)। LQ-सारांश क्रम: दादी-घर का प्रेम → मृत्यु और मौन → वर्तमान चित्र → अजनबियों के दरवाज़ों पर भीख। निष्कर्ष: घर बचा है, प्रेम नहीं — और यही nostalgia का दर्द है।</p><h3>मुख्य बिंदु</h3><h3>Poetess &amp; Imagery</h3><ul><li>Poetess: Kamala Das (1934–2009), famous Indian English &amp; Malayalam writer (pen name: Madhavikutty).</li><li>Imagery: Snakes moving among books, blind eyes of windows, frozen air, moon brooding behind dog.’</li></ul><h3>कठिन शब्द और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>Nostalgia</strong></td><td>A sentimental longing for the happiness of a past time or place.</td></tr></table><h3>साहित्यिक उपकरण</h3><table><tr><th>उपकरण / Device</th><th>प्रमाण / Evidence</th></tr><tr><td><strong>चित्रण (Imagery)</strong></td><td>किताबों के बीच साँप, खिड़कियों की अंधी आँखें, frozen air, घूरता चाँद — Present की शून्यता के चार चित्र।</td></tr><tr><td><strong>प्रतीक (Symbol) — घर</strong></td><td>दादी का घर = बिना-शर्त प्रेम का स्थान; Present में वही घर silence का प्रतीक।</td></tr><tr><td><strong>रूपक (Metaphor) — अंधी आँखें</strong></td><td>खिड़कियों की ‘blind eyes’ — घर की दृष्टिहीन, वीरान स्थिति का रूपक।</td></tr><tr><td><strong>स्वर (Tone)</strong></td><td>Nostalgic और लालसायुक्त — अतीत की लालसा में वर्तमान की कमी।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Past</th><th>Present</th></tr><tr><td>Warmth &amp; unconditional love</td><td>Silence, darkness, and begging for love at strangers’ doors</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Kamala Das was shortlisted for the Nobel Prize in 1984.</li><li>She was too young to read the books when her grandmother died.</li><li>ट्रैप: घर Malabar में है; प्रेम unconditional था — शब्दशः लिखिए।</li><li>ट्रैप: दादी की मृत्यु के समय कवयित्री किताबें पढ़ने के लिए too young थी — यह तथ्य-सूची का बिंदु है।</li><li>ट्रैप: Present स्तंभ silence-darkness-begging है; Past स्तंभ warmth-unconditional love है — क्रम उलटना भूल है।</li><li>ट्रैप: चार Present-चित्र क्रम से याद रखिए — snakes among books, blind eyes, frozen air, brooding moon।</li><li>ट्रैप: Kamala Das (1934–2009), pen name Madhavikutty, Nobel shortlist 1984 — तीनों तथ्य एक साथ, अन्य लेखिकाओं से भ्रम न करें।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>प्रश्न-लेखन विस्तार: “I beg now at strangers’ doors” (SQ, 2 अंक) के उत्तर में कारण लिखिए — दादी की मृत्यु के बाद शुद्ध प्रेम खोना, और परिणाम — उदासीन दुनिया में प्रेम के छोटे टुकड़े खोजना। केवल पंक्ति दोहराना उत्तर नहीं है। LQ-सारांश में Past–Present तालिका को ही रूपरेखा बनाइए: प्रत्येक स्तंभ के तीन शब्द और चार Present-चित्र।</p><p>संदर्भ-प्रश्नों में nostalgia की परिभाषा (sentimental longing for past happiness) पहला प्रमाण है। MCQ में Malabar, too young और 1984 — ये तीन तथ्य सबसे अधिक पूछे जाते हैं। साथ ही blind eyes को metaphor और घर को symbol के रूप में पहचानिए — उपकरण-प्रश्न इसी भेद को परखते हैं।</p><p>त्वरित स्मरण: Kamala Das 1934–2009 Madhavikutty Nobel-shortlist 1984, Malabar दादी-घर unconditional love, मृत्यु के बाद silence, too young to read books, चार चित्र (साँप-अंधी खिड़कियाँ-frozen air-चाँद), strangers’ doors पर भीख।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Summary of My Grandmother’s House</li></ul><p>संभाव्य प्रश्न-2027: सारांश (LQ), strangers’ doors पंक्ति का अर्थ (SQ), nostalgia परिभाषा, Past–Present तालिका। तैयारी क्रम: अतीत-प्रेम → मृत्यु-मौन → चार चित्र → भीख-निष्कर्ष।</p>",
+  "fullNotesHtmlEn": "<h2>My Grandmother’s House — Kamala Das</h2><p>&quot;My Grandmother's House&quot; is Kamala Das's autobiographical poem — nostalgia for the unconditional love received at her grandmother's house in Malabar, and its loss after her grandmother's death. Now the poetess begs for love at strangers' doors.</p><h3>Poet Introduction</h3><p>Kamala Das (1934-2009) was a famous Indian English and Malayalam writer; her pen name was Madhavikutty. She was shortlisted for the Nobel Prize in 1984. This poem is autobiographical: the warmth of the grandmother's house in Malabar and present loneliness are bound in the poetess's personal experience.</p><h3>Central Idea</h3><p>The central feeling is nostalgia — a sentimental longing for past happiness — clear in the Past–Present table. The past had warmth and unconditional love; the present has silence, darkness and begging for love at strangers' doors. After the grandmother's death the house sank into silence: snakes moving among books, blind eyes of windows, frozen air, and the moon brooding — these images make that emptiness visible. &quot;I who have lost my way and beg now at strangers' doors&quot; means: having lost pure love, the poetess now seeks small bits of affection in an indifferent world.</p><h3>Summary of the Poem — Movement by Movement</h3><p>The first movement is the past: in Malabar the grandmother's house, where the poetess received deep, unconditional love. The poem is autobiographical — this memory is experience, not imagination. In this movement write place (Malabar) and feeling (unconditional love); this is the Past column.</p><p>The second movement is change: after the grandmother's death the house fell into silence and became deserted. The poetess was then too young to read the books — this fact-list detail joins the house's surviving objects (books). Write the Present column's three words: silence, darkness, begging.</p><p>The third movement is of images and present begging: snakes moving among books, blind eyes of windows, frozen air, the brooding moon — these four images make the present emptiness visible. Finally the poetess says she has lost her way and beg now at strangers' doors (SQ). The long summary runs: love at the grandmother's house, death and silence, present images, begging at strangers' doors. Conclude: the house survives, love does not — and that is nostalgia's pain.</p><h3>Key Points</h3><h3>Poetess &amp; Imagery</h3><ul><li>Poetess: Kamala Das (1934–2009), famous Indian English &amp; Malayalam writer (pen name: Madhavikutty).</li><li>Imagery: Snakes moving among books, blind eyes of windows, frozen air, moon brooding behind dog.’</li></ul><h3>Difficult Words and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>Nostalgia</strong></td><td>A sentimental longing for the happiness of a past time or place.</td></tr></table><h3>Literary Devices</h3><table><tr><th>उपकरण / Device</th><th>प्रमाण / Evidence</th></tr><tr><td><strong>Imagery</strong></td><td>Snakes among books, blind eyes of windows, frozen air, brooding moon — four pictures of present emptiness.</td></tr><tr><td><strong>Symbol — the house</strong></td><td>The grandmother's house equals the place of unconditional love; in the present the same house symbolizes silence.</td></tr><tr><td><strong>Metaphor — blind eyes</strong></td><td>The windows' blind eyes — a metaphor for the house's sightless, deserted state.</td></tr><tr><td><strong>Tone</strong></td><td>Nostalgic and yearning — longing for the past against present lack.</td></tr></table><h3>Fact Table</h3><table><tr><th>Past</th><th>Present</th></tr><tr><td>Warmth &amp; unconditional love</td><td>Silence, darkness, and begging for love at strangers’ doors</td></tr></table><h3>Important Facts and Examination Traps</h3><ul><li>Kamala Das was shortlisted for the Nobel Prize in 1984.</li><li>She was too young to read the books when her grandmother died.</li><li>Trap: the house is in Malabar; the love was unconditional — write it word for word.</li><li>Trap: at her grandmother's death the poetess was too young to read the books — a fact-list point.</li><li>Trap: the Present column is silence-darkness-begging; the Past column is warmth-unconditional love — reversing the order is an error.</li><li>Trap: remember the four present images in order — snakes among books, blind eyes, frozen air, brooding moon.</li><li>Trap: Kamala Das (1934-2009), pen name Madhavikutty, Nobel shortlist 1984 — all three facts together; do not confuse with other women writers.</li></ul><h3>Answer-Writing Expansion</h3><p>Answer-writing expansion: for &quot;I beg now at strangers' doors&quot; (SQ, 2 marks) write the reason — loss of pure love after the grandmother's death — and the result, seeking small bits of affection in an indifferent world. Merely repeating the line is not an answer. In the long summary make the Past–Present table itself the outline: three words per column and the four present images.</p><p>In reference questions the definition of nostalgia (sentimental longing for past happiness) is the first proof. In MCQs Malabar, too young and 1984 are the most tested facts. Also identify blind eyes as metaphor and the house as symbol — device questions test exactly this distinction.</p><p>Quick recall: Kamala Das 1934-2009, Madhavikutty, Nobel shortlist 1984, grandmother's house in Malabar with unconditional love, silence after her death, too young to read books, four images (snakes, blind windows, frozen air, moon), begging at strangers' doors.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Summary of My Grandmother’s House</li></ul><p>Probable 2027 questions: the summary (LQ), meaning of the strangers' doors line (SQ), nostalgia definition, Past–Present table. Prepare in order: past love, death-silence, four images, begging conclusion.</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-21-t1",
+      "code": "21.1",
+      "titleHi": "मेरी दादी का घर — मुख्य अवधारणाएँ",
+      "titleEn": "My Grandmother's House — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-21-t1-s1",
+          "code": "21.1.1",
+          "titleHi": "कवयित्री Kamala Das परिचय",
+          "titleEn": "Kamala Das"
+        },
+        {
+          "id": "eng-21-t1-s2",
+          "code": "21.1.2",
+          "titleHi": "Malabar दादी-घर",
+          "titleEn": "Grandmother's House in Malabar"
+        },
+        {
+          "id": "eng-21-t1-s3",
+          "code": "21.1.3",
+          "titleHi": "Nostalgia परिभाषा",
+          "titleEn": "Nostalgia"
+        },
+        {
+          "id": "eng-21-t1-s4",
+          "code": "21.1.4",
+          "titleHi": "Past–Present तालिका",
+          "titleEn": "Past Present Table"
+        }
+      ]
+    },
+    {
+      "id": "eng-21-t2",
+      "code": "21.2",
+      "titleHi": "मेरी दादी का घर — प्रमुख तथ्य",
+      "titleEn": "My Grandmother's House — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-21-t2-s1",
+          "code": "21.2.1",
+          "titleHi": "चार Present-चित्र",
+          "titleEn": "Four Present Images"
+        },
+        {
+          "id": "eng-21-t2-s2",
+          "code": "21.2.2",
+          "titleHi": "Strangers’ Doors भीख",
+          "titleEn": "Begging at Strangers' Doors"
+        },
+        {
+          "id": "eng-21-t2-s3",
+          "code": "21.2.3",
+          "titleHi": "Too Young to Read",
+          "titleEn": "Too Young to Read"
+        },
+        {
+          "id": "eng-21-t2-s4",
+          "code": "21.2.4",
+          "titleHi": "Madhavikutty उपनाम",
+          "titleEn": "Madhavikutty Pen Name"
+        }
+      ]
+    }
+  ]
+}

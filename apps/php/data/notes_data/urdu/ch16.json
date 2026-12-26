@@ -1,0 +1,433 @@
+{
+  "id": 16,
+  "unitId": "urd-u2",
+  "unitLabel": "حصہ نظم و غزل (کہکشاں حصہ دوم)",
+  "titleHindi": "16. غزل — ولی دکنی و میر تقی میر",
+  "titleEnglish": "Ghazal (Wali Dakani & Mir Taqi Mir)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "ولی دکنی (بابائے ریختہ) اور خدائے سخن میر تقی میر کی کلاسیکی غزلیات کی تشریح و مرکزی نکات۔",
+  "keyPointGroups": [
+    {
+      "heading": "مصنف / شاعر کا تعارف اور اہم نکات",
+      "points": [
+        "ولی دکنی (بابائے ریختہ) اور خدائے سخن میر تقی میر کی کلاسیکی غزلیات کی تشریح و مرکزی نکات۔"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "مرکزی خیال",
+      "def": "ولی دکنی (بابائے ریختہ) اور خدائے سخن میر تقی میر کی کلاسیکی غزلیات کی تشریح و مرکزی نکات۔"
+    }
+  ],
+  "table": {
+    "headers": [
+      "عنوان",
+      "تفصیل"
+    ],
+    "rows": [
+      [
+        "سبق / باب",
+        "16. غزل — ولی دکنی و میر تقی میر"
+      ],
+      [
+        "حصہ",
+        "حصہ نظم و غزل (کہکشاں حصہ دوم)"
+      ],
+      [
+        "بورڈ نمبر",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "ولی دکنی (بابائے ریختہ) اور خدائے سخن میر تقی میر کی کلاسیکی غزلیات کی تشریح و مرکزی نکات۔"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "urd-ch16-mcq-1",
+      "q": "\"خدائے سخن\" کس شاعر کو کہا جاتا ہے؟",
+      "options": [
+        "غالب",
+        "میر تقی میر",
+        "ولی دکنی",
+        "اقبال"
+      ],
+      "ans": 1,
+      "exp": "میر تقی میر کو خدائے سخن کہا جاتا ہے۔",
+      "explanation": "میر تقی میر کو خدائے سخن کہا جاتا ہے۔",
+      "question": "\"خدائے سخن\" کس شاعر کو کہا جاتا ہے؟",
+      "correctIndex": 1,
+      "questionEn": "Which poet is called \"Khuda-e-Sukhan\" (God of Poetry)?",
+      "optionsEn": [
+        "Mirza Ghalib",
+        "Mir Taqi Mir",
+        "Wali Dakani",
+        "Allama Iqbal"
+      ],
+      "explanationEn": "Mir Taqi Mir is universally honored with the title \"Khuda-e-Sukhan\" (God of Poetry) in Urdu literature.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch16-mcq-2",
+      "q": "اردو غزل کا \"باوا آدم\" یا \"بابائے ریختہ\" کسے کہا جاتا ہے؟",
+      "question": "اردو غزل کا \"باوا آدم\" یا \"بابائے ریختہ\" کسے کہا جاتا ہے؟",
+      "questionEn": "Who is called the \"Bawa Adam of Urdu Ghazal\" or \"Baba-e-Rekhta\"?",
+      "options": [
+        "ولی دکنی",
+        "میر تقی میر",
+        "مرزا غالب",
+        "داغ دہلوی"
+      ],
+      "optionsEn": [
+        "Wali Dakani",
+        "Mir Taqi Mir",
+        "Mirza Ghalib",
+        "Dagh Dehlvi"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "ولی دکنی کو اردو غزل کا باوا آدم اور بابائے ریختہ کہا جاتا ہے۔",
+      "explanation": "ولی دکنی کو اردو غزل کا باوا آدم اور بابائے ریختہ کہا جاتا ہے۔",
+      "explanationEn": "Wali Dakani is known as the Father of Urdu Ghazal (Baba-e-Rekhta).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch16-mcq-3",
+      "q": "میر تقی میر کی پیدائش کس شہر میں ہوئی تھی؟",
+      "question": "میر تقی میر کی پیدائش کس شہر میں ہوئی تھی؟",
+      "questionEn": "In which city was Mir Taqi Mir born?",
+      "options": [
+        "دہلی",
+        "لکھنؤ",
+        "آگرہ (اکبر آباد)",
+        "اورنگ آباد"
+      ],
+      "optionsEn": [
+        "Delhi",
+        "Lucknow",
+        "Agra (Akbarabad)",
+        "Aurangabad"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "میر تقی میر 1723 میں آگرہ (اکبر آباد) میں پیدا ہوئے تھے۔",
+      "explanation": "میر تقی میر 1723 میں آگرہ (اکبر آباد) میں پیدا ہوئے تھے۔",
+      "explanationEn": "Mir Taqi Mir was born in 1723 in Agra (Akbarabad).",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch16-mcq-4",
+      "q": "غزل کے پہلے شعر کو جس کے دونوں مصرعے ہم قافیہ ہوں، کیا کہتے ہیں؟",
+      "question": "غزل کے پہلے شعر کو جس کے دونوں مصرعے ہم قافیہ ہوں، کیا کہتے ہیں؟",
+      "questionEn": "What is the opening couplet of a ghazal called, whose both lines rhyme?",
+      "options": [
+        "مقطع",
+        "تخلص",
+        "ردیف",
+        "مطلع"
+      ],
+      "optionsEn": [
+        "Maqta",
+        "Takhallus",
+        "Radif",
+        "Matla"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "غزل کا پہلا شعر جس کے دونوں مصرعوں میں قافیہ اور ردیف ہو، \"مطلع\" کہلاتا ہے۔",
+      "explanation": "غزل کا پہلا شعر جس کے دونوں مصرعوں میں قافیہ اور ردیف ہو، \"مطلع\" کہلاتا ہے۔",
+      "explanationEn": "The first couplet of a ghazal, with rhyming end-words in both lines, is called a Matla.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch16-mcq-5",
+      "q": "غزل کے آخری شعر کو جس میں شاعر اپنا تخلص استعمال کرے، کیا کہتے ہیں؟",
+      "question": "غزل کے آخری شعر کو جس میں شاعر اپنا تخلص استعمال کرے، کیا کہتے ہیں؟",
+      "questionEn": "What is the final couplet of a ghazal containing the poet's pen name called?",
+      "options": [
+        "مقطع",
+        "مطلع",
+        "قافیہ",
+        "تشبیہ"
+      ],
+      "optionsEn": [
+        "Maqta",
+        "Matla",
+        "Qafiya",
+        "Tashbeeh"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "آخری شعر جس میں شاعر اپنا تخلص شامل کرتا ہے، \"مقطع\" کہلاتا ہے۔",
+      "explanation": "آخری شعر جس میں شاعر اپنا تخلص شامل کرتا ہے، \"مقطع\" کہلاتا ہے۔",
+      "explanationEn": "The concluding couplet featuring the poet's pen name (takhallus) is called a Maqta.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch16-mcq-6",
+      "q": "میر تقی میر کی مشہور خودنوشت سوانح عمری کا نام کیا ہے؟",
+      "question": "میر تقی میر کی مشہور خودنوشت سوانح عمری کا نام کیا ہے؟",
+      "questionEn": "What is the title of Mir Taqi Mir's famous autobiography?",
+      "options": [
+        "نکات الشعراء",
+        "ذکرِ میر",
+        "تلاشِ حق",
+        "آئینۂ اکبری"
+      ],
+      "optionsEn": [
+        "Nikat-ush-Shuara",
+        "Zikr-e-Mir",
+        "Talash-e-Haq",
+        "Ain-e-Akbari"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "\"ذکرِ میر\" میر تقی میر کی فارسی میں لکھی گئی مشہور خودنوشت ہے، جبکہ \"نکات الشعراء\" اردو شعراء کا تذکرہ ہے۔",
+      "explanation": "\"ذکرِ میر\" میر تقی میر کی فارسی میں لکھی گئی مشہور خودنوشت ہے، جبکہ \"نکات الشعراء\" اردو شعراء کا تذکرہ ہے۔",
+      "explanationEn": "\"Zikr-e-Mir\" is Mir's celebrated autobiography (in Persian), while \"Nikat-ush-Shuara\" is a biographical anthology.",
+      "questionType": "mcq",
+      "difficulty": "hard",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch16-mcq-7",
+      "q": "ولی دکنی کا تعلق بنیادی طور پر کس علاقے سے تھا؟",
+      "question": "ولی دکنی کا تعلق بنیادی طور پر کس علاقے سے تھا؟",
+      "questionEn": "Which region was Wali Dakani primarily associated with?",
+      "options": [
+        "بنگال",
+        "پنجاب",
+        "دکن / اورنگ آباد",
+        "بہار"
+      ],
+      "optionsEn": [
+        "Bengal",
+        "Punjab",
+        "Deccan / Aurangabad",
+        "Bihar"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "ولی دکنی دکن (اورنگ آباد) سے وابستہ تھے اور 1700 کے قریب دہلی آئے۔",
+      "explanation": "ولی دکنی دکن (اورنگ آباد) سے وابستہ تھے اور 1700 کے قریب دہلی آئے۔",
+      "explanationEn": "Wali Dakani hailed from the Deccan (Aurangabad) and famously visited Delhi around 1700.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch16-mcq-8",
+      "q": "میر کی شاعری کی سب سے بڑی خصوصیت \"سہلِ ممتنع\" سے کیا مراد ہے؟",
+      "question": "میر کی شاعری کی سب سے بڑی خصوصیت \"سہلِ ممتنع\" سے کیا مراد ہے؟",
+      "questionEn": "What is meant by \"sahl-e-mumtana\", a hallmark of Mir's poetry?",
+      "options": [
+        "انتہائی مشکل زبان",
+        "لمبی نظمیں لکھنا",
+        "صرف فارسی تراکیب",
+        "دیکھنے میں بہت سادہ مگر نقل کرنا تقریباً ناممکن"
+      ],
+      "optionsEn": [
+        "Extremely difficult language",
+        "Writing long narratives",
+        "Using only Persian compounds",
+        "Deceptively simple yet nearly impossible to imitate"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "ایسا شعر جو پڑھنے میں بے حد آسان لگے مگر اسی سادگی کے ساتھ ویسا شعر کہنا بہت مشکل ہو۔",
+      "explanation": "ایسا شعر جو پڑھنے میں بے حد آسان لگے مگر اسی سادگی کے ساتھ ویسا شعر کہنا بہت مشکل ہو۔",
+      "explanationEn": "Lines that appear effortlessly simple on the surface yet are extraordinarily difficult to imitate.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch16-mcq-9",
+      "q": "غزل کے ہر شعر میں قافیہ کے بعد بار بار دہرانے والے لفظ کو کیا کہتے ہیں؟",
+      "question": "غزل کے ہر شعر میں قافیہ کے بعد بار بار دہرانے والے لفظ کو کیا کہتے ہیں؟",
+      "questionEn": "What is the repeating word or phrase placed after the qafiya in a ghazal called?",
+      "options": [
+        "ردیف",
+        "مطلع",
+        "تخلص",
+        "استعارہ"
+      ],
+      "optionsEn": [
+        "Radif",
+        "Matla",
+        "Takhallus",
+        "Isti'ara"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "وہ لفظ یا الفاظ جو قافیہ کے بعد ہر شعر کے آخر میں ہو بہو آتے ہیں، ردیف کہلاتے ہیں۔",
+      "explanation": "وہ لفظ یا الفاظ جو قافیہ کے بعد ہر شعر کے آخر میں ہو بہو آتے ہیں، ردیف کہلاتے ہیں۔",
+      "explanationEn": "The exact word or phrase repeated after the rhyme (qafiya) is called the Radif.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch16-mcq-10",
+      "q": "ولی دکنی کا دیوان کس سال دہلی پہنچا جس نے شمالی ہند میں اردو غزل کو فروغ دیا؟",
+      "question": "ولی دکنی کا دیوان کس سال دہلی پہنچا جس نے شمالی ہند میں اردو غزل کو فروغ دیا؟",
+      "questionEn": "Around which century did Wali Dakani's Diwan reach Delhi, inspiring North Indian Urdu poetry?",
+      "options": [
+        "بیسویں صدی",
+        "اٹھارھویں صدی کی ابتدا (1719–1720)",
+        "سولھویں صدی",
+        "پندرھویں صدی"
+      ],
+      "optionsEn": [
+        "20th century",
+        "Early 18th century (1719–1720)",
+        "16th century",
+        "15th century"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "ولی کا دیوان 1719–1720 کے قریب دہلی پہنچا اور اس نے دہلی میں اردو غزل کی تحریک تیز کر دی۔",
+      "explanation": "ولی کا دیوان 1719–1720 کے قریب دہلی پہنچا اور اس نے دہلی میں اردو غزل کی تحریک تیز کر دی۔",
+      "explanationEn": "Wali's Diwan arrived in Delhi around 1719–1720, sparking a major flourishing of Urdu ghazal there.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch16-mcq-11",
+      "q": "درج ذیل بیانات پر غور کریں: (A) میر تقی میر کو خدائے سخن کہا جاتا ہے۔ (B) ولی دکنی کی شاعری صرف مرثیوں تک محدود تھی۔",
+      "question": "درج ذیل بیانات پر غور کریں: (A) میر تقی میر کو خدائے سخن کہا جاتا ہے۔ (B) ولی دکنی کی شاعری صرف مرثیوں تک محدود تھی۔",
+      "questionEn": "Consider: (A) Mir Taqi Mir is called Khuda-e-Sukhan. (B) Wali Dakani's poetry was limited only to marsiya.",
+      "options": [
+        "دونوں درست ہیں",
+        "A غلط ہے لیکن B درست ہے",
+        "A درست ہے لیکن B غلط ہے",
+        "دونوں غلط ہیں"
+      ],
+      "optionsEn": [
+        "Both are correct",
+        "A is incorrect but B is correct",
+        "A is correct but B is incorrect",
+        "Both are incorrect"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "میر کو خدائے سخن کہا جاتا ہے، جبکہ ولی دکنی بنیادی طور پر غزل کے عظیم شاعر تھے۔",
+      "explanation": "میر کو خدائے سخن کہا جاتا ہے، جبکہ ولی دکنی بنیادی طور پر غزل کے عظیم شاعر تھے۔",
+      "explanationEn": "Mir is indeed Khuda-e-Sukhan, while Wali Dakani is celebrated as the pioneer of Urdu ghazal.",
+      "questionType": "statement",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch16-mcq-12",
+      "q": "لفظ \"غزل\" کے لغوی معنی کیا ہیں؟",
+      "question": "لفظ \"غزل\" کے لغوی معنی کیا ہیں؟",
+      "questionEn": "What is the literal meaning of the word \"Ghazal\"?",
+      "options": [
+        "جنگ کا گیت",
+        "کہانی سنانا",
+        "تعریف بیان کرنا",
+        "عورتوں سے یا محبوب سے باتیں کرنا"
+      ],
+      "optionsEn": [
+        "War song",
+        "Telling a story",
+        "Delivering praise",
+        "Conversing with women / the beloved"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "عربی میں غزل کے لغوی معنی عورتوں سے باتیں کرنا یا حسن و عشق کا بیان ہیں۔",
+      "explanation": "عربی میں غزل کے لغوی معنی عورتوں سے باتیں کرنا یا حسن و عشق کا بیان ہیں۔",
+      "explanationEn": "Literally, 'ghazal' means conversing with women or expressing themes of love and beauty.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch16-mcq-13",
+      "q": "میر تقی میر اپنی آخری عمر میں دہلی سے کہاں منتقل ہو گئے تھے؟",
+      "question": "میر تقی میر اپنی آخری عمر میں دہلی سے کہاں منتقل ہو گئے تھے؟",
+      "questionEn": "Where did Mir Taqi Mir move from Delhi in his later years?",
+      "options": [
+        "لکھنؤ",
+        "پٹنہ",
+        "لاہور",
+        "بمبئی"
+      ],
+      "optionsEn": [
+        "Lucknow",
+        "Patna",
+        "Lahore",
+        "Bombay"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "دہلی کے اجڑنے کے بعد میر نواب آصف الدولہ کی دعوت پر لکھنؤ چلے گئے اور وہیں 1810 میں وفات پائی۔",
+      "explanation": "دہلی کے اجڑنے کے بعد میر نواب آصف الدولہ کی دعوت پر لکھنؤ چلے گئے اور وہیں 1810 میں وفات پائی۔",
+      "explanationEn": "After Delhi declined, Mir moved to Lucknow where he passed away in 1810.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "urd-ch16-sq-1",
+      "q": "ولی دکنی کو اردو شاعری میں کیا مقام حاصل ہے؟",
+      "a": "انہیں اردو غزل کا باوا آدم / بابائے ریختہ کہا جاتا ہے۔",
+      "marks": 2,
+      "answerPoints": [
+        "انہیں اردو غزل کا باوا آدم / بابائے ریختہ کہا جاتا ہے۔"
+      ],
+      "questionEn": "What position does Wali Dakani hold in Urdu poetry?",
+      "answerPointsEn": [
+        "Wali Dakani is honored as the 'Baba-e-Rekhta' / 'Bawa Adam of Urdu Ghazal' for giving the Urdu ghazal literary dignity and wide recognition.",
+        "His arrival in Delhi inspired classical poets of North India to adopt Urdu (Rekhta) as a serious medium of poetry."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "urd-ch16-lq-1",
+      "q": "میر تقی میر کی شاعری کی خصوصیات لکھیں۔",
+      "a": "میر کی شاعری میں سوز و گداز، سادگی، عشق کی گہرائی اور درد مندی نمایاں ہے۔",
+      "marks": 5,
+      "answerPoints": [
+        "میر کی شاعری میں سوز و گداز، سادگی، عشق کی گہرائی اور درد مندی نمایاں ہے۔"
+      ],
+      "questionEn": "Write the key characteristics of Mir Taqi Mir's poetry.",
+      "answerPointsEn": [
+        "Deep pathos, emotional intensity, and tender sorrow (soz-o-gudaz).",
+        "Remarkable simplicity, natural grace, and conversational Urdu (sahl-e-mumtana).",
+        "Depth of sincere love and sensitivity to human pain.",
+        "A reflective awareness of transience and the hardships of his era."
+      ]
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Ghazal (Wali Dakani & Mir Taqi Mir) کا خلاصہ اور اہم سوالات"
+  ],
+  "fullNotesHtml": "<h2>16. غزل — ولی دکنی اور میر تقی میر (کہکشاں حصہ دوم)</h2>\n<p>اردو غزل کی کلاسیکی بنیاد کو سمجھنے کے لیے <strong>ولی دکنی</strong> اور <strong>میر تقی میر</strong> دو سب سے اہم سنگِ میل ہیں۔ اگر ولی دکنی نے اردو غزل کو ادبی وقار اور رواج دیا، تو میر تقی میر نے اسے احساس کی گہرائی، سوز و گداز اور زبان کی لطافت کی معراج تک پہنچایا۔</p>\n\n<h3>غزل کا مختصر تعارف اور اجزا</h3>\n<p><strong>&laquo;غزل&raquo;</strong> کے لغوی معنی محبوب یا عورتوں سے باتیں کرنا ہیں۔ غزل کے ہر شعر کا مفہوم عموماً مکمل اور آزاد ہوتا ہے، اور تمام اشعار ایک ہی وزن اور قافیہ میں ہوتے ہیں۔</p>\n<ul>\n  <li><strong>مطلع:</strong> غزل کا پہلا شعر جس کے دونوں مصرعے ہم قافیہ و ہم ردیف ہوں۔</li>\n  <li><strong>قافیہ:</strong> ہم آواز الفاظ جو شعر کے آخر میں آتے ہیں۔</li>\n  <li><strong>ردیف:</strong> قافیہ کے بعد ہو بہو دہرایا جانے والا لفظ یا جملہ۔</li>\n  <li><strong>مقطع:</strong> غزل کا آخری شعر جس میں شاعر اپنا <strong>تخلص</strong> استعمال کرتا ہے۔</li>\n</ul>\n\n<h3>ولی دکنی: بابائے ریختہ</h3>\n<p>ولی دکنی کا تعلق دکن (اورنگ آباد) سے تھا۔ انہیں اردو غزل کا <strong>&laquo;باوا آدم&raquo;</strong> اور <strong>&laquo;بابائے ریختہ&raquo;</strong> کہا جاتا ہے۔ جب 1700 کے قریب وہ دہلی آئے اور 1719&ndash;1720 میں ان کا دیوان دہلی پہنچا، تو شمالی ہند کے شعراء نے فارسی کے بجائے اردو (ریختہ) میں غزل کہنا شروع کیا۔ ان کی شاعری میں <strong>خوشی، حسن، سادگی اور موسیقی</strong> کا خوشگوار رنگ نمایاں ہے۔</p>\n\n<h3>میر تقی میر: خدائے سخن</h3>\n<p><strong>میر تقی میر</strong> (1723&ndash;1810) آگرہ (اکبر آباد) میں پیدا ہوئے، جوانی اور عروج کا زمانہ دہلی میں گزارا، اور آخری عمر میں لکھنؤ منتقل ہو گئے۔ اردو ادب میں انہیں <strong>&laquo;خدائے سخن&raquo;</strong> کے لقب سے یاد کیا جاتا ہے۔ ان کی مشہور تصانیف میں <strong>ذکرِ میر</strong> (خودنوشت) اور <strong>نکات الشعراء</strong> (اردو شعراء کا تذکرہ) شامل ہیں۔</p>\n<p>میر کی غزل گوئی کی نمایاں خصوصیات:</p>\n<ul>\n  <li><strong>سوز و گداز:</strong> دل کی گہرائیوں سے نکلا ہوا درد اور دلی تڑپ۔</li>\n  <li><strong>سہلِ ممتنع:</strong> بظاہر انتہائی آسان اور سادہ زبان جس کی نقل کرنا بے حد مشکل ہے۔</li>\n  <li><strong>عہد کی عکاسی:</strong> اٹھارھویں صدی کی دہلی کی ویرانی اور انسانی بے ثباتی کا اثر۔</li>\n  <li><strong>خلوصِ عشق:</strong> عشق و احساس کی سچائی اور نرمی۔</li>\n</ul>\n\n<h3>ولی دکنی بمقابلہ میر تقی میر</h3>\n<table>\n  <thead>\n    <tr><th>پہلو</th><th>ولی دکنی</th><th>میر تقی میر</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>خطاب / مقام</td><td>باوا آدم / بابائے ریختہ</td><td>خدائے سخن</td></tr>\n    <tr><td>بنیادی علاقہ</td><td>دکن (اورنگ آباد)</td><td>آگرہ، دہلی اور لکھنؤ</td></tr>\n    <tr><td>مزاجِ شعر</td><td>حسن، نشاط، سادگی اور ترنم</td><td>سوز و گداز، غم، درد مندی اور سہلِ ممتنع</td></tr>\n    <tr><td>تاریخی کردار</td><td>شمالی ہند میں اردو غزل کو مقبول کیا</td><td>اردو غزل کو جذباتی کمال تک پہنچایا</td></tr>\n  </tbody>\n</table>\n\n<h3>اہم امتحانی نکات (BSEB Exam Pointers)</h3>\n<ul>\n  <li><strong>خدائے سخن:</strong> میر تقی میر۔</li>\n  <li><strong>بابائے ریختہ:</strong> ولی دکنی۔</li>\n  <li><strong>مطلع اور مقطع میں فرق:</strong> 2 نمبر کے سوال کے لیے انتہائی اہم۔</li>\n  <li><strong>میر کی مشہور کتابیں:</strong> <em>ذکرِ میر</em> (خودنوشت) اور <em>نکات الشعراء</em>۔</li>\n</ul>\n<h3>کلاسیکی غزل کے فنی اجزا (مختصر حوالہ)</h3>\n<table>\n  <thead>\n    <tr><th>اصطلاح</th><th>تعریف</th><th>اہمیت</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>مطلع</td><td>غزل کا پہلا شعر جس کے دونوں مصرعے ہم قافیہ ہوں</td><td>غزل کی پہچان اور وزن کا آغاز</td></tr>\n    <tr><td>مقطع</td><td>آخری شعر جس میں شاعر اپنا تخلص رکھے</td><td>غزل کا اختتام اور شاعر کی مہر</td></tr>\n    <tr><td>قافیہ</td><td>ردیف سے پہلے آنے والے ہم آواز الفاظ</td><td>موسیقیت اور آہنگ پیدا کرنا</td></tr>\n    <tr><td>ردیف</td><td>ہر قافیہ والے مصرعے کے آخر میں دہرانے والے لفظ</td><td>تکرار کے ذریعے ترنم بڑھانا</td></tr>\n    <tr><td>تخلص</td><td>شاعر کا مختصر قلمی نام (مثلاً: میر، ولی)</td><td>شخصی شناخت</td></tr>\n  </tbody>\n</table>\n<h3>تشریح لکھنے کا بہترین طریقہ (بورڈ ایگزام)</h3>\n<p>اگر امتحان میں ولی دکنی یا میر تقی میر کا کوئی شعر تشریح کے لیے آئے، تو پہلے <strong>حوالہ شاعر</strong> لکھیں (مثلاً: <em>یہ شعر اردو غزل کے خدائے سخن میر تقی میر کی غزل سے لیا گیا ہے</em>)، پھر شعر کے <strong>لغوی معنی</strong> آسان الفاظ میں لکھیں اور آخر میں اس کا <strong>مرکزی جذبہ اور فنی حسن</strong> (سادگی، سوز و گداز یا سہلِ ممتنع) بیان کریں۔ اس ترتیب سے پورے نمبر ملتے ہیں۔</p>",
+  "fullNotesHtmlEn": "<h2>16. Ghazal — Wali Dakani &amp; Mir Taqi Mir</h2>\n<p><strong>Wali Dakani</strong> and <strong>Mir Taqi Mir</strong> represent two foundational pillars of the classical Urdu ghazal. While Wali Dakani established the Urdu ghazal as a respected literary medium across North India, Mir Taqi Mir elevated it to unmatched heights of emotional depth, simplicity, and lyrical sorrow.</p>\n\n<h3>Structure &amp; Essentials of a Ghazal</h3>\n<p>Literally, <strong><em>ghazal</em></strong> means &ldquo;conversing with the beloved.&rdquo; Each couplet (<em>sher</em>) is usually self-contained in meaning while sharing a uniform meter and rhyme scheme.</p>\n<ul>\n  <li><strong>Matla:</strong> Opening couplet whose both lines share the same <em>qafiya</em> and <em>radif</em>.</li>\n  <li><strong>Qafiya:</strong> Rhyming words appearing just before the refrain.</li>\n  <li><strong>Radif:</strong> Exact word or phrase repeated identically at the end of rhyming lines.</li>\n  <li><strong>Maqta:</strong> Concluding couplet incorporating the poet&rsquo;s pen name (<em>takhallus</em>).</li>\n</ul>\n\n<h3>Wali Dakani: Baba-e-Rekhta</h3>\n<p>Hailing from the Deccan (Aurangabad), <strong>Wali Dakani</strong> is honored as the <strong>&ldquo;Father of Urdu Ghazal&rdquo; (<em>Bawa Adam / Baba-e-Rekhta</em>)</strong>. His visit to Delhi around 1700 and the arrival of his Diwan around 1719&ndash;1720 inspired North Indian poets to embrace Urdu (<em>Rekhta</em>) instead of relying solely on Persian. His verses sparkle with simplicity, melody, and delight in beauty.</p>\n\n<h3>Mir Taqi Mir: Khuda-e-Sukhan</h3>\n<p><strong>Mir Taqi Mir</strong> (1723&ndash;1810) was born in Agra (Akbarabad), flourished in Delhi, and spent his final years in Lucknow. Revered as <strong><em>Khuda-e-Sukhan</em> (&ldquo;God of Poetry&rdquo;)</strong>, he authored <em>Zikr-e-Mir</em> (autobiography) and <em>Nikat-ush-Shuara</em> (biographical anthology).</p>\n<ul>\n  <li><strong>Soz-o-Gudaz:</strong> Intense emotional tenderness and heartfelt pathos.</li>\n  <li><strong>Sahl-e-Mumtana:</strong> Deceptively simple, conversational Urdu that is nearly impossible to imitate.</li>\n  <li><strong>Historical echo:</strong> Quietly mirrors the turbulence and decline of 18th-century Delhi.</li>\n</ul>\n\n<h3>Wali Dakani vs. Mir Taqi Mir</h3>\n<table>\n  <thead>\n    <tr><th>Dimension</th><th>Wali Dakani</th><th>Mir Taqi Mir</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Title</td><td>Bawa Adam / Baba-e-Rekhta</td><td>Khuda-e-Sukhan</td></tr>\n    <tr><td>Primary Region</td><td>Deccan (Aurangabad)</td><td>Agra, Delhi, and Lucknow</td></tr>\n    <tr><td>Poetic Mood</td><td>Grace, joy in beauty, musicality</td><td>Pathos, sorrow, simplicity, emotional depth</td></tr>\n    <tr><td>Historical Role</td><td>Sparked Urdu ghazal in North India</td><td>Perfected emotional lyricism in Urdu ghazal</td></tr>\n  </tbody>\n</table>\n\n<h3>High-Yield BSEB Exam Pointers</h3>\n<ul>\n  <li><strong>Khuda-e-Sukhan:</strong> Mir Taqi Mir.</li>\n  <li><strong>Baba-e-Rekhta:</strong> Wali Dakani.</li>\n  <li><strong>Key Grammar/Form Terms:</strong> Know the definitions of <em>matla</em>, <em>maqta</em>, <em>qafiya</em>, and <em>radif</em>.</li>\n  <li><strong>Important Works of Mir:</strong> <em>Zikr-e-Mir</em> and <em>Nikat-ush-Shuara</em>.</li>\n</ul>\n<h3>Quick Reference: Structural Parts of a Ghazal</h3>\n<table>\n  <thead>\n    <tr><th>Term</th><th>Definition</th><th>Role</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Matla</td><td>Opening couplet with rhyming end-words in both lines</td><td>Sets meter and rhyme pattern</td></tr>\n    <tr><td>Maqta</td><td>Final couplet carrying the poet&rsquo;s pen name</td><td>Concludes ghazal with poet&rsquo;s signature</td></tr>\n    <tr><td>Qafiya</td><td>Rhyming words placed before the refrain</td><td>Creates musicality and harmony</td></tr>\n    <tr><td>Radif</td><td>Repeated word/phrase after the qafiya</td><td>Adds rhythmic continuity</td></tr>\n    <tr><td>Takhallus</td><td>Poet&rsquo;s short pen name (e.g., Mir, Wali)</td><td>Marks personal identity</td></tr>\n  </tbody>\n</table>\n<h3>How to Write a High-Scoring Explanation (Tashreeh)</h3>\n<p>When explaining a couplet by Wali Dakani or Mir Taqi Mir in the exam, follow a three-part structure: (1) state the <strong>reference</strong> (poet&rsquo;s name and title), (2) paraphrase the <strong>literal meaning</strong> clearly, and (3) discuss its <strong>emotional tone and poetic craft</strong> (such as <em>soz-o-gudaz</em> or <em>sahl-e-mumtana</em>).</p>",
+  "ncertTopics": [
+    "ولی دکنی (بابائے ریختہ) / Wali Dakani (Baba-e-Rekhta)",
+    "میر تقی میر (خدائے سخن) / Mir Taqi Mir (Khuda-e-Sukhan)",
+    "کلاسیکی غزل کا اسلوب و ساخت / Classical Ghazal style and structure",
+    "سوز و گداز اور سہلِ ممتنع / Soz-o-gudaz and sahl-e-mumtana"
+  ]
+}

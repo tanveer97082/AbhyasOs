@@ -1,0 +1,432 @@
+{
+  "id": 15,
+  "unitId": "urd-u2",
+  "unitLabel": "حصہ نظم و غزل (کہکشاں حصہ دوم)",
+  "titleHindi": "15. ہم نہیں جانتے (یوجینیو مونٹالے)",
+  "titleEnglish": "Hum Nahi Jante (Eugenio Montale)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "اطالوی شاعر یوجینیو مونٹالے کی نظم کا اردو ترجمہ (از زاہدہ زیدی)، جو زندگی کی بے ثباتی اور غیر یقینی کیفیت کو بیان کرتی ہے۔",
+  "keyPointGroups": [
+    {
+      "heading": "مصنف / شاعر کا تعارف اور اہم نکات",
+      "points": [
+        "اطالوی شاعر یوجینیو مونٹالے کی نظم کا اردو ترجمہ (از زاہدہ زیدی)، جو زندگی کی بے ثباتی اور غیر یقینی کیفیت کو بیان کرتی ہے۔"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "مرکزی خیال",
+      "def": "اطالوی شاعر یوجینیو مونٹالے کی نظم کا اردو ترجمہ (از زاہدہ زیدی)، جو زندگی کی بے ثباتی اور غیر یقینی کیفیت کو بیان کرتی ہے۔"
+    }
+  ],
+  "table": {
+    "headers": [
+      "عنوان",
+      "تفصیل"
+    ],
+    "rows": [
+      [
+        "سبق / باب",
+        "15. ہم نہیں جانتے (یوجینیو مونٹالے)"
+      ],
+      [
+        "حصہ",
+        "حصہ نظم و غزل (کہکشاں حصہ دوم)"
+      ],
+      [
+        "بورڈ نمبر",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "اطالوی شاعر یوجینیو مونٹالے کی نظم کا اردو ترجمہ (از زاہدہ زیدی)، جو زندگی کی بے ثباتی اور غیر یقینی کیفیت کو بیان کرتی ہے۔"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "urd-ch15-mcq-1",
+      "q": "یوجینیو مونٹالے کس زبان کے شاعر تھے؟",
+      "options": [
+        "فرانسیسی",
+        "اطالوی (Italian)",
+        "جرمن",
+        "انگریزی"
+      ],
+      "ans": 1,
+      "exp": "اطالوی شاعر، جنہیں 1975 میں نوبل انعام ملا۔",
+      "explanation": "اطالوی شاعر، جنہیں 1975 میں نوبل انعام ملا۔",
+      "question": "یوجینیو مونٹالے کس زبان کے شاعر تھے؟",
+      "correctIndex": 1,
+      "questionEn": "Which language was Eugenio Montale a poet of?",
+      "optionsEn": [
+        "French",
+        "Italian",
+        "German",
+        "English"
+      ],
+      "explanationEn": "Eugenio Montale was a celebrated Italian poet who won the Nobel Prize in Literature in 1975.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch15-mcq-2",
+      "q": "یوجینیو مونٹالے کو ادب کا نوبل انعام کس سال ملا تھا؟",
+      "question": "یوجینیو مونٹالے کو ادب کا نوبل انعام کس سال ملا تھا؟",
+      "questionEn": "In which year did Eugenio Montale win the Nobel Prize in Literature?",
+      "options": [
+        "1975",
+        "1965",
+        "1985",
+        "1955"
+      ],
+      "optionsEn": [
+        "1975",
+        "1965",
+        "1985",
+        "1955"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "اطالوی شاعر یوجینیو مونٹالے کو 1975 میں ادب کا نوبل انعام عطا کیا گیا تھا۔",
+      "explanation": "اطالوی شاعر یوجینیو مونٹالے کو 1975 میں ادب کا نوبل انعام عطا کیا گیا تھا۔",
+      "explanationEn": "The Italian poet Eugenio Montale was awarded the Nobel Prize in Literature in 1975.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch15-mcq-3",
+      "q": "نظم \"ہم نہیں جانتے\" کا اردو ترجمہ کس نے کیا؟",
+      "question": "نظم \"ہم نہیں جانتے\" کا اردو ترجمہ کس نے کیا؟",
+      "questionEn": "Who translated the poem \"Hum Nahi Jante\" into Urdu?",
+      "options": [
+        "قرۃ العین حیدر",
+        "عصمت چغتائی",
+        "زاہدہ زیدی",
+        "پروین شاکر"
+      ],
+      "optionsEn": [
+        "Qurratulain Hyder",
+        "Ismat Chughtai",
+        "Zahida Zaidi",
+        "Parveen Shakir"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "اس اطالوی نظم کا خوبصورت اردو ترجمہ زاہدہ زیدی نے کیا ہے۔",
+      "explanation": "اس اطالوی نظم کا خوبصورت اردو ترجمہ زاہدہ زیدی نے کیا ہے۔",
+      "explanationEn": "This Italian poem was gracefully translated into Urdu by Zahida Zaidi.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch15-mcq-4",
+      "q": "نظم \"ہم نہیں جانتے\" کس بنیادی انسانی کیفیت کو بیان کرتی ہے؟",
+      "question": "نظم \"ہم نہیں جانتے\" کس بنیادی انسانی کیفیت کو بیان کرتی ہے؟",
+      "questionEn": "Which fundamental human condition does \"Hum Nahi Jante\" express?",
+      "options": [
+        "مکمل طاقت و غرور",
+        "مالی خوشحالی",
+        "جنگ کی فتح",
+        "زندگی کی غیر یقینی کیفیت اور مستقبل سے لاعلمی"
+      ],
+      "optionsEn": [
+        "Absolute power and pride",
+        "Financial prosperity",
+        "Victory in war",
+        "Uncertainty of life and ignorance of the future"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "نظم انسانی بے بسی اور مستقبل کے بارے میں لاعلمی کو نہایت مؤثر انداز میں بیان کرتی ہے۔",
+      "explanation": "نظم انسانی بے بسی اور مستقبل کے بارے میں لاعلمی کو نہایت مؤثر انداز میں بیان کرتی ہے۔",
+      "explanationEn": "The poem poignantly captures human vulnerability and our inability to know what tomorrow holds.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch15-mcq-5",
+      "q": "یوجینیو مونٹالے کا تعلق کس ملک سے تھا؟",
+      "question": "یوجینیو مونٹالے کا تعلق کس ملک سے تھا؟",
+      "questionEn": "Which country did Eugenio Montale belong to?",
+      "options": [
+        "اٹلی",
+        "فرانس",
+        "اسپین",
+        "برطانیہ"
+      ],
+      "optionsEn": [
+        "Italy",
+        "France",
+        "Spain",
+        "United Kingdom"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "یوجینیو مونٹالے اٹلی (Italy) کے عظیم شاعر تھے۔",
+      "explanation": "یوجینیو مونٹالے اٹلی (Italy) کے عظیم شاعر تھے۔",
+      "explanationEn": "Eugenio Montale was a renowned poet from Italy.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch15-mcq-6",
+      "q": "زاہدہ زیدی کس یونیورسٹی میں انگریزی کی پروفیسر رہی تھیں؟",
+      "question": "زاہدہ زیدی کس یونیورسٹی میں انگریزی کی پروفیسر رہی تھیں؟",
+      "questionEn": "At which university did Zahida Zaidi serve as a professor of English?",
+      "options": [
+        "پٹنہ یونیورسٹی",
+        "علی گڑھ مسلم یونیورسٹی",
+        "آکسفورڈ",
+        "ممبئی یونیورسٹی"
+      ],
+      "optionsEn": [
+        "Patna University",
+        "Aligarh Muslim University",
+        "Oxford",
+        "Mumbai University"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "زاہدہ زیدی علی گڑھ مسلم یونیورسٹی میں انگریزی کی پروفیسر اور معروف ادیبہ تھیں۔",
+      "explanation": "زاہدہ زیدی علی گڑھ مسلم یونیورسٹی میں انگریزی کی پروفیسر اور معروف ادیبہ تھیں۔",
+      "explanationEn": "Zahida Zaidi was a noted writer and professor of English at Aligarh Muslim University.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch15-mcq-7",
+      "q": "نظم \"ہم نہیں جانتے\" میں \"ترجمہ شدہ ادب\" کی کون سی خوبی نمایاں ہے؟",
+      "question": "نظم \"ہم نہیں جانتے\" میں \"ترجمہ شدہ ادب\" کی کون سی خوبی نمایاں ہے؟",
+      "questionEn": "What quality of translated literature shines in \"Hum Nahi Jante\"?",
+      "options": [
+        "صرف مشکل الفاظ استعمال ہونا",
+        "اصل خیال کا مکمل بدل جانا",
+        "اصل نظم کا احساس و آہنگ اردو میں برقرار رہنا",
+        "مختصر مضمون میں تبدیلی"
+      ],
+      "optionsEn": [
+        "Using only obscure words",
+        "Completely altering the core thought",
+        "Preserving the original mood and emotion in Urdu",
+        "Turning verse into a brief essay"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "ایک اچھا ترجمہ اصل زبان کے جذبات، فکر اور موسیقیت کو دوسری زبان میں زندہ رکھتا ہے۔",
+      "explanation": "ایک اچھا ترجمہ اصل زبان کے جذبات، فکر اور موسیقیت کو دوسری زبان میں زندہ رکھتا ہے۔",
+      "explanationEn": "A fine translation keeps the thought, feeling, and quiet cadence of the original alive in the target language.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch15-mcq-8",
+      "q": "نظم \"ہم نہیں جانتے\" کا عنوان کس بات کی طرف اشارہ کرتا ہے؟",
+      "question": "نظم \"ہم نہیں جانتے\" کا عنوان کس بات کی طرف اشارہ کرتا ہے؟",
+      "questionEn": "What does the title \"Hum Nahi Jante\" (We Do Not Know) point toward?",
+      "options": [
+        "علم کا مکمل زوال",
+        "بچپن کی یادیں",
+        "سفر کی تھکن",
+        "انسان کی محدود سمجھ اور تقدیر کا راز"
+      ],
+      "optionsEn": [
+        "Complete collapse of science",
+        "Childhood memories",
+        "Fatigue of travel",
+        "Limits of human knowledge and the mystery of destiny"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "یہ عنوان انسانی عقل کی حدود اور آنے والے لمحوں کی غیر یقینی نوعیت کی عکاسی کرتا ہے۔",
+      "explanation": "یہ عنوان انسانی عقل کی حدود اور آنے والے لمحوں کی غیر یقینی نوعیت کی عکاسی کرتا ہے۔",
+      "explanationEn": "The title highlights the limits of human knowledge and the hidden mystery of future moments.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch15-mcq-9",
+      "q": "یوجینیو مونٹالے کی پیدائش کب ہوئی تھی؟",
+      "question": "یوجینیو مونٹالے کی پیدائش کب ہوئی تھی؟",
+      "questionEn": "When was Eugenio Montale born?",
+      "options": [
+        "1896",
+        "1920",
+        "1850",
+        "1945"
+      ],
+      "optionsEn": [
+        "1896",
+        "1920",
+        "1850",
+        "1945"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "مونٹالے 1896 میں اٹلی کے شہر جینوا میں پیدا ہوئے تھے۔",
+      "explanation": "مونٹالے 1896 میں اٹلی کے شہر جینوا میں پیدا ہوئے تھے۔",
+      "explanationEn": "Montale was born in 1896 in Genoa, Italy.",
+      "questionType": "mcq",
+      "difficulty": "hard",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch15-mcq-10",
+      "q": "درج ذیل میں سے کس نظم کی ہیئت \"ہم نہیں جانتے\" سے ملتی جلتی ہے؟",
+      "question": "درج ذیل میں سے کس نظم کی ہیئت \"ہم نہیں جانتے\" سے ملتی جلتی ہے؟",
+      "questionEn": "Which genre best matches the form of \"Hum Nahi Jante\"?",
+      "options": [
+        "پابند غزل",
+        "آزاد / جدید نظم",
+        "قصیدہ",
+        "مخمس"
+      ],
+      "optionsEn": [
+        "Strict classical ghazal",
+        "Free / modern verse",
+        "Qasida",
+        "Mukhammas"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "یہ ایک جدید آزاد نظم ہے جس کا اسلوب فکر انگیز اور وجودی ہے۔",
+      "explanation": "یہ ایک جدید آزاد نظم ہے جس کا اسلوب فکر انگیز اور وجودی ہے۔",
+      "explanationEn": "It is a modern free-verse poem with a reflective, existential tone.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch15-mcq-11",
+      "q": "درج ذیل بیانات پر غور کریں: (A) یوجینیو مونٹالے اطالوی شاعر تھے۔ (B) نظم \"ہم نہیں جانتے\" ان کی خود کی اردو تصنیف ہے۔",
+      "question": "درج ذیل بیانات پر غور کریں: (A) یوجینیو مونٹالے اطالوی شاعر تھے۔ (B) نظم \"ہم نہیں جانتے\" ان کی خود کی اردو تصنیف ہے۔",
+      "questionEn": "Consider: (A) Eugenio Montale was an Italian poet. (B) \"Hum Nahi Jante\" was originally written by him in Urdu.",
+      "options": [
+        "دونوں درست ہیں",
+        "A غلط ہے لیکن B درست ہے",
+        "A درست ہے لیکن B غلط ہے",
+        "دونوں غلط ہیں"
+      ],
+      "optionsEn": [
+        "Both are correct",
+        "A is incorrect but B is correct",
+        "A is correct but B is incorrect",
+        "Both are incorrect"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "مونٹالے اطالوی شاعر تھے؛ اردو میں یہ نظم زاہدہ زیدی کا ترجمہ ہے۔",
+      "explanation": "مونٹالے اطالوی شاعر تھے؛ اردو میں یہ نظم زاہدہ زیدی کا ترجمہ ہے۔",
+      "explanationEn": "Montale was an Italian poet; the Urdu text in the syllabus is Zahida Zaidi's translation.",
+      "questionType": "statement",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch15-mcq-12",
+      "q": "نظم \"ہم نہیں جانتے\" پڑھنے سے انسان میں کون سا مثبت شعور پیدا ہو سکتا ہے؟",
+      "question": "نظم \"ہم نہیں جانتے\" پڑھنے سے انسان میں کون سا مثبت شعور پیدا ہو سکتا ہے؟",
+      "questionEn": "What positive awareness can reading \"Hum Nahi Jante\" awaken?",
+      "options": [
+        "لاپروائی",
+        "تکبر اور خودغرضی",
+        "بے حسی",
+        "عاجزی اور وقت کی قدر"
+      ],
+      "optionsEn": [
+        "Carelessness",
+        "Arrogance and selfishness",
+        "Apathy",
+        "Humility and appreciation of time"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "یہ احساس کہ ہم کل نہیں جانتے انسان کو عاجزی اور موجودہ لمحے کی قدر سکھاتا ہے۔",
+      "explanation": "یہ احساس کہ ہم کل نہیں جانتے انسان کو عاجزی اور موجودہ لمحے کی قدر سکھاتا ہے۔",
+      "explanationEn": "Recognizing that tomorrow is uncertain teaches humility and deeper appreciation of the present moment.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch15-mcq-13",
+      "q": "کہکشاں حصہ دوم میں غیر ملکی زبان سے ترجمہ شدہ یہ نظم کس بات کی دلیل ہے؟",
+      "question": "کہکشاں حصہ دوم میں غیر ملکی زبان سے ترجمہ شدہ یہ نظم کس بات کی دلیل ہے؟",
+      "questionEn": "What does the inclusion of this translated foreign poem in Kahkashan Part II show?",
+      "options": [
+        "اردو ادب کی آفاقیت اور عالمی رابطہ",
+        "اردو میں شاعروں کی کمی",
+        "صرف مقامی موضوعات تک محدود ہونا",
+        "نثر کا خاتمہ"
+      ],
+      "optionsEn": [
+        "Universality and global openness of Urdu literature",
+        "Shortage of Urdu poets",
+        "Limitation to only local themes",
+        "End of prose"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "یہ ترجمہ ظاہر کرتا ہے کہ اردو ادب عالمی ادبی فکر اور انسانی تجربات کو کھلے دل سے اپناتا ہے۔",
+      "explanation": "یہ ترجمہ ظاہر کرتا ہے کہ اردو ادب عالمی ادبی فکر اور انسانی تجربات کو کھلے دل سے اپناتا ہے۔",
+      "explanationEn": "It shows Urdu literature's universal outlook and openness to world poetry and shared human themes.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "urd-ch15-sq-1",
+      "q": "نظم \"ہم نہیں جانتے\" کا ترجمہ کس نے کیا؟",
+      "a": "زاہدہ زیدی نے۔",
+      "marks": 2,
+      "answerPoints": [
+        "زاہدہ زیدی نے۔"
+      ],
+      "questionEn": "Who translated the poem \"Hum Nahi Jante\" into Urdu?",
+      "answerPointsEn": [
+        "The Urdu translation of Eugenio Montale's poem \"Hum Nahi Jante\" was done by Zahida Zaidi."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "urd-ch15-lq-1",
+      "q": "اس نظم کا خلاصہ لکھیں۔",
+      "a": "نظم انسانی بے بسی اور مستقبل سے لاعلمی کو نہایت خوبصورتی سے بیان کرتی ہے۔",
+      "marks": 5,
+      "answerPoints": [
+        "نظم انسانی بے بسی اور مستقبل سے لاعلمی کو نہایت خوبصورتی سے بیان کرتی ہے۔"
+      ],
+      "questionEn": "Write a summary of the poem \"Hum Nahi Jante\".",
+      "answerPointsEn": [
+        "The poem sensitively portrays human helplessness and our inability to predict the future.",
+        "It reflects on the fragility and uncertainty of life, reminding us that tomorrow remains hidden from human knowledge.",
+        "Despite the vast progress of human thought, existential mysteries remain beyond complete control.",
+        "Zahida Zaidi's graceful Urdu translation preserves the quiet, reflective intensity of Montale's original Italian verse."
+      ]
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Hum Nahi Jante (Eugenio Montale) کا خلاصہ اور اہم سوالات"
+  ],
+  "fullNotesHtml": "<h2>15. ہم نہیں جانتے — یوجینیو مونٹالے (ترجمہ: زاہدہ زیدی)</h2>\n<p><strong>&laquo;ہم نہیں جانتے&raquo;</strong> بیسویں صدی کے عظیم اطالوی شاعر <strong>یوجینیو مونٹالے (Eugenio Montale)</strong> کی ایک فکر انگیز اور وجودی نظم ہے، جس کا سلیس اور مؤثر اردو ترجمہ ممتاز ادیبہ <strong>زاہدہ زیدی</strong> نے کیا ہے۔ یہ نظم انسانی زندگی کی <strong>بے ثباتی، غیر یقینی کیفیت اور مستقبل سے لاعلمی</strong> کو نہایت لطیف اور گہرے انداز میں پیش کرتی ہے۔</p>\n\n<h3>شاعر کا تعارف: یوجینیو مونٹالے</h3>\n<p>یوجینیو مونٹالے 1896 میں اٹلی کے شہر <strong>جینوا (Genoa)</strong> میں پیدا ہوئے اور 1981 میں وفات پائی۔ وہ جدید اطالوی شاعری کے سب سے نمایاں ناموں میں شمار ہوتے ہیں۔ ان کی غیر معمولی شعری خدمات کے اعتراف میں انہیں <strong>1975 میں ادب کے نوبل انعام</strong> سے نوازا گیا۔ ان کی شاعری میں تنہائی، وقت کی بے رحمی اور انسانی تقدیر کی پیچیدگی گہرائی سے ملتی ہے۔</p>\n\n<h3>مترجم کا تعارف: زاہدہ زیدی</h3>\n<p><strong>زاہدہ زیدی</strong> اردو کی معروف شاعرہ، ڈرامہ نگار اور مترجم تھیں۔ وہ <strong>علی گڑھ مسلم یونیورسٹی</strong> میں انگریزی ادب کی پروفیسر رہیں۔ انہوں نے یورپی اور عالمی ادب کے کئی اہم فن پاروں کو اردو میں منتقل کیا، اور &laquo;ہم نہیں جانتے&raquo; کا ترجمہ ان کی شعری باریکی کا عمدہ نمونہ ہے۔</p>\n\n<h3>مرکزی خیال</h3>\n<p>نظم کا مرکزی خیال <strong>انسانی علم کی محدودیت اور آنے والے کل کی غیر یقینی کیفیت</strong> ہے۔ انسان خواہ کتنی ہی مادی یا سائنسی ترقی کر لے، وہ اس حقیقت سے انکار نہیں کر سکتا کہ اگلا لمحہ اس کے لیے پردے میں ہے۔ یہی احساس زندگی کی قدر اور انسان کی عاجزی کو نمایاں کرتا ہے۔</p>\n\n<h3>نظم کا خلاصہ اور فکری نکات</h3>\n<ul>\n  <li><strong>مستقبل کا راز:</strong> شاعر بار بار اس حقیقت کی طرف توجہ دلاتے ہیں کہ ہم نہیں جانتے کل ہمارے لیے کیا پیغام لے کر آئے گا۔</li>\n  <li><strong>بے بسی مگر وقار:</strong> نظم میں مایوسی کی چیخ پکار نہیں، بلکہ انسانی بے بسی کا ایک پرسکون اور فلسفیانہ اعتراف ہے۔</li>\n  <li><strong>آفاقی اپیل:</strong> چونکہ وقت اور موت کا خوف و حیرت ہر انسان کا مشترکہ تجربہ ہے، اس لیے اطالوی شاعری ہونے کے باوجود یہ نظم اردو قاری کو بھی اپنی لگتی ہے۔</li>\n  <li><strong>ترجمے کی کامیابی:</strong> زاہدہ زیدی نے اصل خیال کی گہرائی اور جذباتی آہنگ کو اردو میں پوری سچائی کے ساتھ برقرار رکھا ہے۔</li>\n</ul>\n\n<h3>اہم نکات کا خلاصہ جدول</h3>\n<table>\n  <thead>\n    <tr><th>معلومات</th><th>تفصیل</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>نظم کا عنوان</td><td>ہم نہیں جانتے (Hum Nahi Jante)</td></tr>\n    <tr><td>اصل شاعر</td><td>یوجینیو مونٹالے (Eugenio Montale)</td></tr>\n    <tr><td>زبان / ملک</td><td>اطالوی (اٹلی)</td></tr>\n    <tr><td>نوبل انعام</td><td>1975 (ادب کا نوبل انعام)</td></tr>\n    <tr><td>اردو مترجم</td><td>زاہدہ زیدی (علی گڑھ مسلم یونیورسٹی)</td></tr>\n    <tr><td>بنیادی موضوع</td><td>زندگی کی بے ثباتی اور مستقبل سے لاعلمی</td></tr>\n  </tbody>\n</table>\n\n<h3>اہم امتحانی نکات (BSEB Exam Pointers)</h3>\n<ul>\n  <li><strong>نوبل انعام کا سال:</strong> 1975 (بہت اہم معروضی سوال)۔</li>\n  <li><strong>اصل زبان:</strong> اطالوی (Italian)۔</li>\n  <li><strong>اردو ترجمہ کس نے کیا:</strong> زاہدہ زیدی نے۔</li>\n  <li><strong>جواب میں توجہ:</strong> یہ واضح ضرور کریں کہ اس نظم کی شمولیت اردو ادب کی آفاقیت اور عالمی شاعری سے رشتے کی دلیل ہے۔</li>\n</ul>\n<h3>مشکل الفاظ اور فکری اصطلاحات</h3>\n<table>\n  <thead>\n    <tr><th>لفظ / اصطلاح</th><th>مفہوم</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>بے ثباتی</td><td>ناپائیداری؛ ہر شے کا عارضی ہونا</td></tr>\n    <tr><td>غیر یقینی</td><td>ایسی حالت جس کے بارے میں کوئی یقینی علم نہ ہو</td></tr>\n    <tr><td>وجودی فکر</td><td>انسانی زندگی، معنی اور تقدیر سے متعلق گہرا فلسفیانہ شعور</td></tr>\n    <tr><td>آفاقیت</td><td>ہر دور اور ہر قوم کے انسان کے لیے قابلِ فہم ہونا</td></tr>\n    <tr><td>ترجمہ نگاری</td><td>ایک زبان کے خیال اور حسن کو دوسری زبان میں منتقل کرنے کا فن</td></tr>\n  </tbody>\n</table>\n<h3>امتحانی تجزیہ اور مشق</h3>\n<p>طلبہ بعض اوقات یوجینیو مونٹالے کی نظم کو &laquo;مایوس کن&raquo; سمجھ لیتے ہیں، مگر درست ادبی زاویہ یہ ہے کہ یہ نظم <strong>انسان کو حقیقت پسندی اور عاجزی</strong> کا سبق دیتی ہے۔ امتحان میں جواب لکھتے وقت درج ذیل تین نکات ضرور شامل کریں:</p>\n<ul>\n  <li>اصل نظم اٹلی کے نوبل انعام یافتہ (1975) شاعر یوجینیو مونٹالے نے اطالوی زبان میں لکھی۔</li>\n  <li>اردو زبان میں اس کا بامحاورہ اور حسین ترجمہ علی گڑھ مسلم یونیورسٹی کی پروفیسر <strong>زاہدہ زیدی</strong> نے کیا۔</li>\n  <li>نظم ہمیں یاد دلاتی ہے کہ کل غیر یقینی ہے، اس لیے انسان کو غرور ترک کر کے حال کی قدر کرنی چاہیے۔</li>\n</ul>",
+  "fullNotesHtmlEn": "<h2>15. Hum Nahi Jante (We Do Not Know) — Eugenio Montale</h2>\n<p><strong>&ldquo;Hum Nahi Jante&rdquo;</strong> is a deeply reflective poem by the celebrated Italian poet <strong>Eugenio Montale</strong>, rendered into graceful Urdu by the noted scholar and writer <strong>Zahida Zaidi</strong>. Included in the BSEB Class 12 Urdu syllabus, the poem captures the <strong>fragility of human existence, uncertainty of the future, and limits of human knowledge</strong>.</p>\n\n<h3>Poet Introduction: Eugenio Montale</h3>\n<p>Born in 1896 in <strong>Genoa, Italy</strong>, Eugenio Montale (1896&ndash;1981) is regarded as one of the finest European poets of the twentieth century. In recognition of his distinctive poetic voice and profound sensitivity to human vulnerability, he was awarded the <strong>Nobel Prize in Literature in 1975</strong>.</p>\n\n<h3>Translator Introduction: Zahida Zaidi</h3>\n<p><strong>Zahida Zaidi</strong> was an accomplished Urdu poet, playwright, and translator who taught English literature at <strong>Aligarh Muslim University</strong>. Her translation of &ldquo;Hum Nahi Jante&rdquo; preserves the quiet emotional cadence and existential depth of Montale&rsquo;s Italian original.</p>\n\n<h3>Central Theme</h3>\n<p>The poem revolves around <strong>human helplessness in the face of an unknown future</strong>. Regardless of how much knowledge or power human beings acquire, tomorrow remains hidden from view. This quiet realization inspires both existential awe and humility.</p>\n\n<h3>Summary &amp; Key Ideas</h3>\n<ul>\n  <li><strong>Mystery of tomorrow:</strong> The poem gently insists that we do not know what lies beyond the present moment.</li>\n  <li><strong>Quiet dignity:</strong> Rather than loud despair, the tone is calm, reflective, and philosophically mature.</li>\n  <li><strong>Universal resonance:</strong> Because uncertainty touches every human life, the poem speaks across languages and cultures.</li>\n  <li><strong>Art of translation:</strong> Zahida Zaidi succeeds in keeping both meaning and poetic mood intact in Urdu.</li>\n</ul>\n\n<h3>Quick Fact Table</h3>\n<table>\n  <thead>\n    <tr><th>Field</th><th>Detail</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Poem Title</td><td>Hum Nahi Jante</td></tr>\n    <tr><td>Original Poet</td><td>Eugenio Montale</td></tr>\n    <tr><td>Language / Country</td><td>Italian (Italy)</td></tr>\n    <tr><td>Nobel Prize</td><td>1975 (Nobel Prize in Literature)</td></tr>\n    <tr><td>Urdu Translator</td><td>Zahida Zaidi (Aligarh Muslim University)</td></tr>\n    <tr><td>Core Theme</td><td>Fragility of life and uncertainty of the future</td></tr>\n  </tbody>\n</table>\n\n<h3>High-Yield BSEB Exam Pointers</h3>\n<ul>\n  <li><strong>Nobel Year:</strong> 1975 (very common objective question).</li>\n  <li><strong>Original Language:</strong> Italian.</li>\n  <li><strong>Translator:</strong> Zahida Zaidi.</li>\n  <li><strong>Answer Tip:</strong> Mention that studying this translated poem demonstrates the universality and global openness of Urdu literature.</li>\n</ul>\n<h3>Key Vocabulary &amp; Critical Terms</h3>\n<table>\n  <thead>\n    <tr><th>Term</th><th>Meaning</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Be-sabaati</td><td>Impermanence; transience of worldly life</td></tr>\n    <tr><td>Ghair-yaqeeni</td><td>Uncertainty; inability to predict outcomes</td></tr>\n    <tr><td>Existential thought</td><td>Philosophical reflection on human existence and destiny</td></tr>\n    <tr><td>Universality</td><td>Relevance across cultures, languages, and eras</td></tr>\n    <tr><td>Literary translation</td><td>Conveying both meaning and mood across languages</td></tr>\n  </tbody>\n</table>\n<h3>Exam Analysis &amp; Writing Strategy</h3>\n<p>Students sometimes describe Montale&rsquo;s poem as purely pessimistic, but a stronger literary reading sees it as a lesson in <strong>humility and realism</strong>. For full credit in a 5-mark answer, include these three points:</p>\n<ul>\n  <li>Originally written in Italian by <strong>Eugenio Montale</strong>, winner of the <strong>1975 Nobel Prize in Literature</strong>.</li>\n  <li>Gracefully translated into Urdu by <strong>Zahida Zaidi</strong> (professor at Aligarh Muslim University).</li>\n  <li>Highlights the mystery of tomorrow so that readers avoid arrogance and cherish the present moment.</li>\n</ul>",
+  "ncertTopics": [
+    "یوجینیو مونٹالے اور نوبل انعام / Eugenio Montale and the Nobel Prize (1975)",
+    "زاہدہ زیدی کا اردو ترجمہ / Zahida Zaidi's Urdu translation",
+    "زندگی کی بے ثباتی اور غیر یقینی کیفیت / Fragility and uncertainty of life",
+    "نظم کا مرکزی خیال / Central theme of Hum Nahi Jante"
+  ]
+}

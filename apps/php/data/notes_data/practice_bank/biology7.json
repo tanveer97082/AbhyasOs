@@ -1,0 +1,2224 @@
+{
+  "subjectId": "biology7",
+  "totalMcqs": 66,
+  "mcqs": [
+    {
+      "id": "biology7-pb1",
+      "chapterId": 1,
+      "chapterTitle": "पादपों में पोषण",
+      "chapterTitleEn": "Nutrition in Plants",
+      "topicId": "biology7-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "प्रकाश-संश्लेषण में पत्तियाँ कार्बन डाइऑक्साइड और जल से सूर्य प्रकाश में क्या बनाती हैं?",
+      "questionEn": "In photosynthesis leaves make what from carbon dioxide and water in sunlight?",
+      "options": [
+        "प्रोटीन",
+        "ग्लूकोज (और ऑक्सीजन मुक्त होती है)",
+        "वसा",
+        "यूरिया"
+      ],
+      "optionsEn": [
+        "Protein",
+        "Glucose (and oxygen is released)",
+        "Fat",
+        "Urea"
+      ],
+      "correctIndex": 1,
+      "explanation": "क्लोरोफिल सूर्य प्रकाश अवशोषित करता है; पत्तियाँ CO2 और जल से ग्लूकोज बनाती हैं और O2 मुक्त होती है।",
+      "explanationEn": "Chlorophyll absorbs sunlight; leaves make glucose from CO2 and water and O2 is released.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb2",
+      "chapterId": 1,
+      "chapterTitle": "पादपों में पोषण",
+      "chapterTitleEn": "Nutrition in Plants",
+      "topicId": "biology7-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "केस: घड़े के आकार के पत्तों वाला पौधा कीड़ों को फँसाता है। यह पौधा नाइट्रोजन की कमी वाले दलदली स्थानों में उगता है, जहाँ वह—",
+      "questionEn": "Case: A pitcher-shaped leafed plant traps insects. Growing in nitrogen-poor marshy places, it—",
+      "options": [
+        "प्रकाश-संश्लेषण करता है पर नाइट्रोजन के लिए कीड़ों पर निर्भर है",
+        "कीड़ों को परागित करता है",
+        "केवल जल उबालता है",
+        "मिट्टी खोदा करता है"
+      ],
+      "optionsEn": [
+        "Photosynthesises but depends on insects for nitrogen",
+        "Pollinates insects",
+        "Only boils water",
+        "Digs soil"
+      ],
+      "correctIndex": 0,
+      "explanation": "नेपेंथीज (घटपर्णी) जैसा कीटभक्षी पौधा स्वयं भोजन बनाता है परंतु नाइट्रोजन की पूर्ति के लिए कीड़े खाता है।",
+      "explanationEn": "An insectivorous plant like Nepenthes makes its own food but eats insects to fulfil nitrogen needs.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology7-pb3",
+      "chapterId": 1,
+      "chapterTitle": "पादपों में पोषण",
+      "chapterTitleEn": "Nutrition in Plants",
+      "topicId": "biology7-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): पत्तियाँ हरी दिखती हैं।\nकारण (R): हरितलवक में क्लोरोफिल नामक हरा वर्णक सूर्य प्रकाश अवशोषित करता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Leaves appear green.\nReason (R): Chlorophyll, the green pigment in chloroplasts, absorbs sunlight.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "क्लोरोफिल की उपस्थिति के कारण पत्तियाँ हरी दिखती हैं और वही प्रकाश-संश्लेषण प्रारंभ करता है।",
+      "explanationEn": "Due to chlorophyll leaves appear green and it initiates photosynthesis.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology7-pb4",
+      "chapterId": 1,
+      "chapterTitle": "पादपों में पोषण",
+      "chapterTitleEn": "Nutrition in Plants",
+      "topicId": "biology7-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कथन I: रंध्रों (स्टोमेटा) से गैसों का विनिमय होता है। कथन II: क्लोरोफिल हरितलवक में पाया जाता है। कथन III: जड़ें प्रकाश-संश्लेषण करती हैं। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Gas exchange occurs through stomata. Statement II: Chlorophyll is found in chloroplasts. Statement III: Roots perform photosynthesis. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रकाश-संश्लेषण मुख्यतः पत्तियों में होता है, जड़ों में नहीं। रंध्र विनिमय और क्लोरोफिल-हरितलवक कथन सही हैं।",
+      "explanationEn": "Photosynthesis mainly occurs in leaves, not roots. Stomatal exchange and chlorophyll in chloroplast statements are correct.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology7-pb5",
+      "chapterId": 1,
+      "chapterTitle": "पादपों में पोषण",
+      "chapterTitleEn": "Nutrition in Plants",
+      "topicId": "biology7-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "अमरबेल (कस्कुटा) — परजीवी",
+        "कवक — मृतजीवी",
+        "अमरबेल — स्वपोषी",
+        "राइजोबियम — सहजीवी"
+      ],
+      "optionsEn": [
+        "Cuscuta — parasite",
+        "Fungi — saprotroph",
+        "Cuscuta — autotroph",
+        "Rhizobium — symbiont"
+      ],
+      "correctIndex": 2,
+      "explanation": "अमरबेल में क्लोरोफिल नहीं होता, इसलिए वह स्वयं भोजन नहीं बना सकती — वह परजीवी है, स्वपोषी नहीं।",
+      "explanationEn": "Cuscuta has no chlorophyll, so it cannot make its own food — it is a parasite, not an autotroph.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb6",
+      "chapterId": 1,
+      "chapterTitle": "पादपों में पोषण",
+      "chapterTitleEn": "Nutrition in Plants",
+      "topicId": "biology7-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "चित्र में वर्णित भाग पहचानिए: पत्ती की सतह पर छोटे छिद्र जिनके दोनों ओर द्वार-कोशिकाएँ (गार्ड सेल) होती हैं।",
+      "questionEn": "Identify the part described: small pores on the leaf surface flanked by guard cells on both sides.",
+      "options": [
+        "रंध्र (स्टोमेटा)",
+        "जाइलम",
+        "फ्लोएम",
+        "क्लोरोफिल"
+      ],
+      "optionsEn": [
+        "Stomata",
+        "Xylem",
+        "Phloem",
+        "Chlorophyll"
+      ],
+      "correctIndex": 0,
+      "explanation": "गार्ड कोशिकाओं से घिरे छोटे छिद्र रंध्र हैं; इन्हीं से CO2 अंदर और O2 बाहर जाती है।",
+      "explanationEn": "Small pores surrounded by guard cells are stomata; CO2 enters and O2 leaves through them.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb7",
+      "chapterId": 1,
+      "chapterTitle": "पादपों में पोषण",
+      "chapterTitleEn": "Nutrition in Plants",
+      "topicId": "biology7-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "पत्ती में स्टार्च (भोजन संग्रह) की उपस्थिति की जाँच में आयोडीन लगाने पर रंग बनता है—",
+      "questionEn": "On applying iodine to test starch (food storage) in a leaf, the colour obtained is—",
+      "options": [
+        "लाल",
+        "हरी",
+        "नीली-काली",
+        "पीली"
+      ],
+      "optionsEn": [
+        "Red",
+        "Green",
+        "Blue-black",
+        "Yellow"
+      ],
+      "correctIndex": 2,
+      "explanation": "आयोडीन स्टार्च से प्रतिक्रिया करके नीला-काला रंग देता है; इससे पत्ती में भोजन बना होने की पुष्टि होती है।",
+      "explanationEn": "Iodine reacts with starch to give blue-black colour; this confirms food formation in the leaf.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb8",
+      "chapterId": 1,
+      "chapterTitle": "पादपों में पोषण",
+      "chapterTitleEn": "Nutrition in Plants",
+      "topicId": "biology7-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: ब्रेड पर लगा काला कवक मृत जैव पदार्थ से भोजन लेता है। यह पोषण-विधि कहलाती है—",
+      "questionEn": "Case: The black fungus on bread takes food from dead organic matter. This mode of nutrition is called—",
+      "options": [
+        "स्वपोषी",
+        "परजीवी",
+        "मृतजीवी",
+        "सहजीवी"
+      ],
+      "optionsEn": [
+        "Autotrophic",
+        "Parasitic",
+        "Saprotrophic",
+        "Symbiotic"
+      ],
+      "correctIndex": 2,
+      "explanation": "मृत पदार्थों से भोजन लेने वाले जीव मृतजीवी कहलाते हैं — ब्रेड का कवक इसी प्रकार पोषण पाता है।",
+      "explanationEn": "Organisms taking food from dead matter are saprotrophs — bread mould feeds in this way.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology7-pb9",
+      "chapterId": 1,
+      "chapterTitle": "पादपों में पोषण",
+      "chapterTitleEn": "Nutrition in Plants",
+      "topicId": "biology7-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): राइजोबियम जीवाणु फलियों की जड़ों में रहने से मिट्टी की उर्वरता बढ़ाता है।\nकारण (R): राइजोबियम वायु की नाइट्रोजन को ऐसे यौगिकों में बदल देता है जिन्हें पौधे उपयोग कर सकें, और बदले में पौधे से भोजन पाता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Rhizobium bacteria living in legume roots increase soil fertility.\nReason (R): Rhizobium converts atmospheric nitrogen into compounds plants can use, and in return gets food from the plant.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "यह पारस्परिक लाभ सहजीवन है — जीवाणु नाइट्रोजन उपलब्ध कराता है और पौधा आश्रय व भोजन देता है।",
+      "explanationEn": "This mutual benefit is symbiosis — the bacterium provides nitrogen and the plant gives shelter and food.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology7-pb10",
+      "chapterId": 1,
+      "chapterTitle": "पादपों में पोषण",
+      "chapterTitleEn": "Nutrition in Plants",
+      "topicId": "biology7-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कथन I: प्रकाश-संश्लेषण के लिए सूर्य प्रकाश आवश्यक है। कथन II: रात में प्रकाश-संश्लेषण दिन से अधिक होता है। कथन III: प्रकाश-संश्लेषण में ऑक्सीजन मुक्त होती है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Sunlight is essential for photosynthesis. Statement II: Photosynthesis is more at night than by day. Statement III: Oxygen is released in photosynthesis. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और III",
+        "केवल II",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and III",
+        "Only II",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रकाश-संश्लेषण केवल दिन में सूर्य प्रकाश से होता है; इसलिए कथन II गलत है।",
+      "explanationEn": "Photosynthesis occurs only by day in sunlight; hence statement II is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology7-pb11",
+      "chapterId": 1,
+      "chapterTitle": "पादपों में पोषण",
+      "chapterTitleEn": "Nutrition in Plants",
+      "topicId": "biology7-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "निम्नलिखित में कौन-सा कथन असत्य है?",
+      "questionEn": "Which of the following statements is untrue?",
+      "options": [
+        "कस्कुटा परजीवी है और क्लोरोफिल रहित है",
+        "हरी पत्तियाँ स्वपोषी हैं",
+        "कस्कुटा स्वयं भोजन बना सकती है",
+        "कवक मृतजीवी हैं"
+      ],
+      "optionsEn": [
+        "Cuscuta is a parasite lacking chlorophyll",
+        "Green leaves are autotrophic",
+        "Cuscuta can make its own food",
+        "Fungi are saprotrophs"
+      ],
+      "correctIndex": 2,
+      "explanation": "कस्कुटा (अमरबेल) क्लोरोफिल रहित परजीवी है — वह स्वयं भोजन नहीं बना सकती।",
+      "explanationEn": "Cuscuta is a chlorophyll-less parasite — it cannot make its own food.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb12",
+      "chapterId": 2,
+      "chapterTitle": "जन्तुओं में पोषण",
+      "chapterTitleEn": "Nutrition in Animals",
+      "topicId": "biology7-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "छोटी आंत में उँगली-जैसे प्रवर्धन जो पचे भोजन के अवशोषण का क्षेत्रफल बढ़ाते हैं, कहलाते हैं—",
+      "questionEn": "The finger-like projections in the small intestine that increase the area for absorption of digested food are called—",
+      "options": [
+        "विलाई (विली)",
+        "रंध्र",
+        "केशिकाएँ",
+        "ग्लोमेरुलस"
+      ],
+      "optionsEn": [
+        "Villi",
+        "Stomata",
+        "Capillaries",
+        "Glomerulus"
+      ],
+      "correctIndex": 0,
+      "explanation": "विलाई अवशोषण क्षेत्र बढ़ाते हैं; इनसे पचे पदार्थ रक्त में जाते हैं। बड़ी आंत मुख्यतः जल अवशोषित करती है।",
+      "explanationEn": "Villi increase absorptive area; digested substances enter blood through them. The large intestine mainly absorbs water.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb13",
+      "chapterId": 2,
+      "chapterTitle": "जन्तुओं में पोषण",
+      "chapterTitleEn": "Nutrition in Animals",
+      "topicId": "biology7-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: गाय जुगाली करती है — वह आंशिक पचा भोजन मुँह में लाकर फिर चबाती है। उसके आमाशय के एक कक्ष में सेलुलोज़ के पाचन में सहायक हैं—",
+      "questionEn": "Case: A cow chews the cud — it brings partially digested food back to the mouth. In one chamber of its stomach, cellulose digestion is helped by—",
+      "options": [
+        "लार",
+        "रूमेन (आमाशय) के सूक्ष्मजीव",
+        "यकृत रस",
+        "अग्न्याशय रस"
+      ],
+      "optionsEn": [
+        "Saliva",
+        "Microorganisms in the rumen",
+        "Liver juice",
+        "Pancreatic juice"
+      ],
+      "correctIndex": 1,
+      "explanation": "गाय के रूमेन में विशेष जीवाणु सेलुलोज़ को पचाने में सहायता करते हैं, इसलिए घास पच पाती है।",
+      "explanationEn": "Special bacteria in the cow's rumen help digest cellulose, so grass gets digested.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology7-pb14",
+      "chapterId": 2,
+      "chapterTitle": "जन्तुओं में पोषण",
+      "chapterTitleEn": "Nutrition in Animals",
+      "topicId": "biology7-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अभिकथन (A): पाचन मुँह से प्रारंभ होता है।\nकारण (R): लार में एमाइलेज एंजाइम स्टार्च को शर्करा में बदलना प्रारंभ करता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Digestion begins in the mouth.\nReason (R): Amylase enzyme in saliva begins converting starch into sugar.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "मुँह में ही लार-स्राव से स्टार्च का आंशिक पाचन शुरू हो जाता है।",
+      "explanationEn": "Partial digestion of starch begins in the mouth itself through saliva secretion.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology7-pb15",
+      "chapterId": 2,
+      "chapterTitle": "जन्तुओं में पोषण",
+      "chapterTitleEn": "Nutrition in Animals",
+      "topicId": "biology7-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कथन I: बड़ी आंत जल का अवशोषण करती है। कथन II: छोटी आंत में भोजन का अवशोषण होता है। कथन III: आमाशय मुख्य अवशोषण अंग है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Large intestine absorbs water. Statement II: Absorption of food occurs in small intestine. Statement III: Stomach is the main absorptive organ. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "मुख्य अवशोषण छोटी आंत की विलाई से होता है, आमाशय से नहीं; बड़ी आंत जल अवशोषित करती है।",
+      "explanationEn": "Main absorption occurs through villi of small intestine, not stomach; large intestine absorbs water.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology7-pb16",
+      "chapterId": 2,
+      "chapterTitle": "जन्तुओं में पोषण",
+      "chapterTitleEn": "Nutrition in Animals",
+      "topicId": "biology7-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "इंसाइज़र — काटना",
+        "कैनाइन — फाड़ना",
+        "इंसाइज़र — फाड़ना",
+        "मोलर — पीसना"
+      ],
+      "optionsEn": [
+        "Incisor — cutting",
+        "Canine — tearing",
+        "Incisor — tearing",
+        "Molar — grinding"
+      ],
+      "correctIndex": 2,
+      "explanation": "फाड़ने का कार्य कैनाइन (श्वानदंत) करते हैं, इंसाइज़र (कृंतक) काटते हैं; इसलिए यह युग्म गलत है।",
+      "explanationEn": "Tearing is done by canines, incisors cut; hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb17",
+      "chapterId": 2,
+      "chapterTitle": "जन्तुओं में पोषण",
+      "chapterTitleEn": "Nutrition in Animals",
+      "topicId": "biology7-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "चित्र में वर्णित अंग पहचानिए: पेशीय थैली जिसमें भोजन कुछ समय रुककर हाइड्रोक्लोरिक अम्ल व पेप्सिन से मिलता है।",
+      "questionEn": "Identify the organ described: a muscular bag in which food stays some time and mixes with hydrochloric acid and pepsin.",
+      "options": [
+        "छोटी आंत",
+        "आमाशय (पेट)",
+        "यकृत",
+        "बड़ी आंत"
+      ],
+      "optionsEn": [
+        "Small intestine",
+        "Stomach",
+        "Liver",
+        "Large intestine"
+      ],
+      "correctIndex": 1,
+      "explanation": "HCl अम्ल और पेप्सिन प्रोटीन का पाचन आमाशय में प्रारंभ करते हैं।",
+      "explanationEn": "HCl acid and pepsin begin protein digestion in the stomach.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb18",
+      "chapterId": 2,
+      "chapterTitle": "जन्तुओं में पोषण",
+      "chapterTitleEn": "Nutrition in Animals",
+      "topicId": "biology7-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "यकृत द्वारा स्रावित पित्त रस (बाइल) का मुख्य कार्य है—",
+      "questionEn": "The main function of bile secreted by the liver is to—",
+      "options": [
+        "प्रोटीन पचाना",
+        "वसा को छोटे टुकड़ों में तोड़ना (इमल्सीकरण)",
+        "स्टार्च पचाना",
+        "जल अवशोषित करना"
+      ],
+      "optionsEn": [
+        "Digest protein",
+        "Break fat into small droplets (emulsification)",
+        "Digest starch",
+        "Absorb water"
+      ],
+      "correctIndex": 1,
+      "explanation": "पित्त में एंजाइम नहीं होता; यह वसा को छोटी बूँदों में बदलकर पाचन आसान करता है।",
+      "explanationEn": "Bile contains no enzyme; it breaks fat into small droplets making digestion easier.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb19",
+      "chapterId": 2,
+      "chapterTitle": "जन्तुओं में पोषण",
+      "chapterTitleEn": "Nutrition in Animals",
+      "topicId": "biology7-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "केस: दस्त (डायरिया) में बड़ी आंत से जल का पर्याप्त अवशोषण नहीं हो पाता। इसका परिणाम है—",
+      "questionEn": "Case: In diarrhoea the large intestine cannot absorb enough water. The result is—",
+      "options": [
+        "शरीर में जल की अत्यधिक वृद्धि",
+        "निर्जलन (dehydration)",
+        "अधिक पाचन",
+        "अधिक वृद्धि"
+      ],
+      "optionsEn": [
+        "Excess water in body",
+        "Dehydration",
+        "Excess digestion",
+        "Excess growth"
+      ],
+      "correctIndex": 1,
+      "explanation": "बड़ी आंत जल अवशोषित करती है; दस्त में जल हानि से निर्जलन हो सकता है, इसलिए ORS (ग्लूकोज़-लवण जल) दिया जाता है।",
+      "explanationEn": "Large intestine absorbs water; in diarrhoea water loss causes dehydration, so ORS (glucose-salt water) is given.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology7-pb20",
+      "chapterId": 2,
+      "chapterTitle": "जन्तुओं में पोषण",
+      "chapterTitleEn": "Nutrition in Animals",
+      "topicId": "biology7-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): यकृत पित्त रस स्रावित करता है जो छोटी आंत में पहुँचता है।\nकारण (R): पित्त वसा के पाचन में सहायता करता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Liver secretes bile juice which reaches the small intestine.\nReason (R): Bile helps in digestion of fat.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "यकृत से बना पित्त पित्ताशय से छोटी आंत में आकर वसा-पाचन में सहायता करता है।",
+      "explanationEn": "Bile made by the liver comes via gall bladder to the small intestine and helps fat digestion.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology7-pb21",
+      "chapterId": 2,
+      "chapterTitle": "जन्तुओं में पोषण",
+      "chapterTitleEn": "Nutrition in Animals",
+      "topicId": "biology7-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कथन I: अंतर्ग्रहण भोजन को मुँह से अंदर लेना है। कथन II: पाचन में बड़े अणु छोटे अणुओं में टूटते हैं। कथन III: अवशोषण में पचे पदार्थ रक्त में प्रवेश करते हैं। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Ingestion is taking food in through the mouth. Statement II: In digestion large molecules break into smaller ones. Statement III: In absorption digested substances enter the blood. Which statements are correct?",
+      "options": [
+        "I, II और III सभी",
+        "केवल I",
+        "केवल II",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III all",
+        "Only I",
+        "Only II",
+        "None"
+      ],
+      "correctIndex": 0,
+      "explanation": "तीनों कथन पाचन की सही अवस्थाएँ हैं — अंतर्ग्रहण, पाचन और अवशोषण।",
+      "explanationEn": "All three statements are correct stages of digestion — ingestion, digestion and absorption.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology7-pb22",
+      "chapterId": 2,
+      "chapterTitle": "जन्तुओं में पोषण",
+      "chapterTitleEn": "Nutrition in Animals",
+      "topicId": "biology7-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "पेप्सिन — आमाशय में प्रोटीन पाचन",
+        "ट्रिप्सिन — मुँह में स्टार्च पाचन",
+        "लाइपेज़ — वसा पाचन",
+        "एमाइलेज — लार में स्टार्च पाचन"
+      ],
+      "optionsEn": [
+        "Pepsin — protein digestion in stomach",
+        "Trypsin — starch digestion in mouth",
+        "Lipase — fat digestion",
+        "Amylase — starch digestion in saliva"
+      ],
+      "correctIndex": 1,
+      "explanation": "ट्रिप्सिन छोटी आंत में प्रोटीन पचाता है, मुँह में नहीं; मुँह में एमाइलेज स्टार्च पचाता है। इसलिए यह युग्म गलत है।",
+      "explanationEn": "Trypsin digests protein in the small intestine, not the mouth; amylase digests starch in the mouth. Hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb23",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में श्वसन",
+      "chapterTitleEn": "Respiration in Organisms",
+      "topicId": "biology7-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "वायुवीय श्वसन में ग्लूकोज़ का पूर्ण विघटन होकर बनता है—",
+      "questionEn": "In aerobic respiration glucose fully breaks down to form—",
+      "options": [
+        "अल्कोहल और CO2",
+        "CO2, जल और ऊर्जा",
+        "लैक्टिक अम्ल और ऊर्जा",
+        "केवल ऊर्जा"
+      ],
+      "optionsEn": [
+        "Alcohol and CO2",
+        "CO2, water and energy",
+        "Lactic acid and energy",
+        "Only energy"
+      ],
+      "correctIndex": 1,
+      "explanation": "ऑक्सीजन की उपस्थिति में ग्लूकोज़ → CO2 + जल + ऊर्जा बनती है; यह पूर्ण विघटन है।",
+      "explanationEn": "In presence of oxygen glucose → CO2 + water + energy; this is complete breakdown.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb24",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में श्वसन",
+      "chapterTitleEn": "Respiration in Organisms",
+      "topicId": "biology7-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: बेकर आटे में यीस्ट मिलाता है; फूलकर डबलरोटी बनती है। यीस्ट ऑक्सीजन की अनुपस्थिति में बनाता है—",
+      "questionEn": "Case: A baker adds yeast to dough; it rises into bread. In absence of oxygen yeast produces—",
+      "options": [
+        "केवल जल",
+        "अल्कोहल और CO2",
+        "ऑक्सीजन",
+        "प्रोटीन"
+      ],
+      "optionsEn": [
+        "Only water",
+        "Alcohol and CO2",
+        "Oxygen",
+        "Protein"
+      ],
+      "correctIndex": 1,
+      "explanation": "यीस्ट अवायुवीय श्वसन से अल्कोहल व CO2 बनाता है; CO2 के बुलबुले आटे को फुलाते हैं।",
+      "explanationEn": "Yeast by anaerobic respiration makes alcohol and CO2; CO2 bubbles raise the dough.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology7-pb25",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में श्वसन",
+      "chapterTitleEn": "Respiration in Organisms",
+      "topicId": "biology7-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): भारी व्यायाम के बाद पेशियों में ऐंठन (क्रैम्प) होती है।\nकारण (R): ऑक्सीजन की कमी में ग्लूकोज़ का अपूर्ण विघटन लैक्टिक अम्ल बनाता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Muscle cramps occur after heavy exercise.\nReason (R): In oxygen shortage incomplete breakdown of glucose forms lactic acid.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "लैक्टिक अम्ल के संचय से ऐंठन होती है; गर्म जल से स्नान व मालिश पेशियों को शिथिल करती है।",
+      "explanationEn": "Accumulation of lactic acid causes cramps; hot water bath and massage relax muscles.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology7-pb26",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में श्वसन",
+      "chapterTitleEn": "Respiration in Organisms",
+      "topicId": "biology7-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कथन I: अंतःश्वसन में वायु फेफड़ों के अंदर जाती है। कथन II: उच्छ्वसन की वायु में CO2 अधिक होती है। कथन III: कोशिकीय श्वसन केवल फेफड़ों में होता है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: In inhalation air goes into the lungs. Statement II: Exhaled air has more CO2. Statement III: Cellular respiration occurs only in lungs. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "कोशिकीय श्वसन प्रत्येक कोशिका में होता है, केवल फेफड़ों में नहीं; फेफड़े केवल गैस-विनिमय करते हैं।",
+      "explanationEn": "Cellular respiration occurs in every cell, not only lungs; lungs only exchange gases.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology7-pb27",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में श्वसन",
+      "chapterTitleEn": "Respiration in Organisms",
+      "topicId": "biology7-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "मछली — गलफड़े",
+        "केंचुआ — नम त्वचा",
+        "मनुष्य — फेफड़े",
+        "मक्खी — गलफड़े"
+      ],
+      "optionsEn": [
+        "Fish — gills",
+        "Earthworm — moist skin",
+        "Man — lungs",
+        "Fly — gills"
+      ],
+      "correctIndex": 3,
+      "explanation": "मक्खियों में श्वसन छिद्रों (स्पाइरेकल) व श्वासनलिकाओं से होता है, गलफड़ों से नहीं; इसलिए यह युग्म गलत है।",
+      "explanationEn": "Flies breathe through spiracles and tracheae, not gills; hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb28",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में श्वसन",
+      "chapterTitleEn": "Respiration in Organisms",
+      "topicId": "biology7-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "चित्र में वर्णित भाग पहचानिए: छाती के नीचे स्थित बड़ी पेशी जो फैलने पर छाती फैलती है और अंतःश्वसन होता है।",
+      "questionEn": "Identify the part described: the large muscle below the chest which on flattening expands the chest and inhalation occurs.",
+      "options": [
+        "मध्यपट (डायाफ्राम)",
+        "श्वासनली",
+        "वायुकोश",
+        "नासिका"
+      ],
+      "optionsEn": [
+        "Diaphragm",
+        "Trachea",
+        "Alveoli",
+        "Nostril"
+      ],
+      "correctIndex": 0,
+      "explanation": "मध्यपट के फैलने से वक्ष-गुहा बढ़ती है और वायु अंदर खिंचती है — यही अंतःश्वसन है।",
+      "explanationEn": "Flattening of diaphragm increases chest cavity and air is drawn in — this is inhalation.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb29",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में श्वसन",
+      "chapterTitleEn": "Respiration in Organisms",
+      "topicId": "biology7-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "फेफड़ों में लाखों वायुकोश (एल्वियोली) किस कार्य में सहायक हैं?",
+      "questionEn": "Millions of alveoli in the lungs help in which function?",
+      "options": [
+        "भोजन पचाना",
+        "रक्त व वायु के बीच गैस-विनिमय",
+        "रक्त बनाना",
+        "जल अवशोषण"
+      ],
+      "optionsEn": [
+        "Digesting food",
+        "Gas exchange between blood and air",
+        "Making blood",
+        "Absorbing water"
+      ],
+      "correctIndex": 1,
+      "explanation": "वायुकोशों की पतली भित्तियों से O2 रक्त में जाती है और CO2 बाहर आती है।",
+      "explanationEn": "Through thin walls of alveoli O2 goes into blood and CO2 comes out.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb30",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में श्वसन",
+      "chapterTitleEn": "Respiration in Organisms",
+      "topicId": "biology7-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "केस: दौड़ के तुरंत बाद साँस तेज़ी से चलती है। इसका कारण है—",
+      "questionEn": "Case: Breathing becomes fast immediately after running. The reason is—",
+      "options": [
+        "शरीर में CO2 घट जाना",
+        "पेशियों की बढ़ी ऑक्सीजन माँग",
+        "फेफड़ों का सिकुड़ना",
+        "रक्त का जम जाना"
+      ],
+      "optionsEn": [
+        "Decrease of CO2 in body",
+        "Increased oxygen demand of muscles",
+        "Shrinking of lungs",
+        "Clotting of blood"
+      ],
+      "correctIndex": 1,
+      "explanation": "व्यायाम में पेशियाँ अधिक ऊर्जा खर्च करती हैं, इसलिए अधिक O2 लेने के लिए श्वसन-दर बढ़ जाती है।",
+      "explanationEn": "In exercise muscles spend more energy, so breathing rate increases to take more O2.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology7-pb31",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में श्वसन",
+      "chapterTitleEn": "Respiration in Organisms",
+      "topicId": "biology7-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): श्वासनली में उपास्थि के वलय (रिंग) होते हैं।\nकारण (R): ये वलय वायु-मार्ग को ढहने से बचाते हैं ताकि वायु भीतर जा सके।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): The trachea has rings of cartilage.\nReason (R): These rings prevent the air passage from collapsing so air can pass in.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "कार्टिलेज वलय श्वासनली को खुला रखते हैं, इसलिए वायु बिना रुकावट फेफड़ों तक पहुँचती है।",
+      "explanationEn": "Cartilage rings keep the trachea open, so air reaches lungs without obstruction.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology7-pb32",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में श्वसन",
+      "chapterTitleEn": "Respiration in Organisms",
+      "topicId": "biology7-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कथन I: यीस्ट में अवायुवीय श्वसन होता है। कथन II: ऑक्सीजन की उपस्थिति में ग्लूकोज़ का पूर्ण विघटन होता है। कथन III: अवायुवीय श्वसन में अधिक ऊर्जा बनती है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Anaerobic respiration occurs in yeast. Statement II: In presence of oxygen glucose breaks down completely. Statement III: Anaerobic respiration produces more energy. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "अवायुवीय श्वसन में अपूर्ण विघटन से कम ऊर्जा बनती है, अधिक ऊर्जा वायुवीय श्वसन में बनती है।",
+      "explanationEn": "In anaerobic respiration incomplete breakdown gives less energy; more energy is obtained in aerobic respiration.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology7-pb33",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में श्वसन",
+      "chapterTitleEn": "Respiration in Organisms",
+      "topicId": "biology7-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "questionEn": "Which of the following statements is untrue?",
+      "options": [
+        "ऐंठन का कारण लैक्टिक अम्ल का संचय है",
+        "ऐंठन गर्म जल स्नान से शिथिल होती है",
+        "कोशिकीय श्वसन में भोजन का विघटन होता है",
+        "ऐंठन का कारण रक्त में अधिक ऑक्सीजन है"
+      ],
+      "optionsEn": [
+        "Cramp is caused by accumulation of lactic acid",
+        "Cramp relaxes by hot water bath",
+        "Food breakdown occurs in cellular respiration",
+        "Cramp is caused by excess oxygen in blood"
+      ],
+      "correctIndex": 3,
+      "explanation": "ऐंठन ऑक्सीजन की कमी में लैक्टिक अम्ल बनने से होती है, अधिक ऑक्सीजन से नहीं — यह कथन असत्य है।",
+      "explanationEn": "Cramps occur due to lactic acid formed in oxygen shortage, not excess oxygen — this statement is untrue.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb34",
+      "chapterId": 4,
+      "chapterTitle": "पादपों में जनन",
+      "chapterTitleEn": "Reproduction in Plants",
+      "topicId": "biology7-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "आलू द्वारा वर्धी प्रवर्धन में नया पौधा किससे बनता है?",
+      "questionEn": "In vegetative propagation by potato, the new plant develops from—",
+      "options": [
+        "जड़",
+        "तने की आँखें (कलिकाएँ)",
+        "बीज",
+        "फूल"
+      ],
+      "optionsEn": [
+        "Root",
+        "Stem eyes (buds)",
+        "Seed",
+        "Flower"
+      ],
+      "correctIndex": 1,
+      "explanation": "आलू भूमिगत तना है; उसकी आँखों में कलिकाएँ होती हैं जिनसे नए पौधे उगते हैं।",
+      "explanationEn": "Potato is an underground stem; buds in its eyes grow into new plants.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb35",
+      "chapterId": 4,
+      "chapterTitle": "पादपों में जनन",
+      "chapterTitleEn": "Reproduction in Plants",
+      "topicId": "biology7-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Practice",
+      "question": "केस: ब्रायोफिल्लम की पत्ती के किनारों की खाँचों से छोटी कलिकाएँ गिरकर भूमि पर नए पौधे बनाती हैं। यह विधि है—",
+      "questionEn": "Case: Small buds in the notches of Bryophyllum leaf fall on soil and form new plants. This method is—",
+      "options": [
+        "वर्धी प्रवर्धन (पत्ती द्वारा)",
+        "परागण",
+        "निषेचन",
+        "बीज प्रकीर्णन"
+      ],
+      "optionsEn": [
+        "Vegetative propagation (by leaf)",
+        "Pollination",
+        "Fertilisation",
+        "Seed dispersal"
+      ],
+      "correctIndex": 0,
+      "explanation": "पत्ती की खाँचों से कलिकाएँ बनकर पौधा उगना वर्धी प्रवर्धन का उदाहरण है।",
+      "explanationEn": "Buds forming in leaf notches and growing into plant is an example of vegetative propagation.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology7-pb36",
+      "chapterId": 4,
+      "chapterTitle": "पादपों में जनन",
+      "chapterTitleEn": "Reproduction in Plants",
+      "topicId": "biology7-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): पर-परागण से संततियों में विविधता आती है।\nकारण (R): पर-परागण में पराग भिन्न पौधे के फूल तक पहुँचता है, इसलिए आनुवंशिक मिश्रण होता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Cross-pollination brings variation in offspring.\nReason (R): In cross-pollination pollen reaches flower of a different plant, so genetic mixing occurs.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "भिन्न पौधों के युग्मकों के मेल से लक्षणों की विविधता बढ़ती है, जो स्व-परागण में कम होती है।",
+      "explanationEn": "Fusion of gametes of different plants increases trait variation, which is less in self-pollination.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology7-pb37",
+      "chapterId": 4,
+      "chapterTitle": "पादपों में जनन",
+      "chapterTitleEn": "Reproduction in Plants",
+      "topicId": "biology7-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कथन I: पुंकेसर नर जनन अंग है। कथन II: स्त्रीकेसर मादा जनन अंग है। कथन III: निषेचन बीजांड में होता है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Stamen is the male reproductive part. Statement II: Pistil is the female reproductive part. Statement III: Fertilisation occurs in the ovule. Which statements are correct?",
+      "options": [
+        "I, II और III सभी",
+        "केवल I",
+        "केवल II",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III all",
+        "Only I",
+        "Only II",
+        "None"
+      ],
+      "correctIndex": 0,
+      "explanation": "तीनों कथन फूल की जनन-संरचना के सही वर्णन हैं।",
+      "explanationEn": "All three statements correctly describe the flower's reproductive structure.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology7-pb38",
+      "chapterId": 4,
+      "chapterTitle": "पादपों में जनन",
+      "chapterTitleEn": "Reproduction in Plants",
+      "topicId": "biology7-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "आलू — जड़ द्वारा प्रवर्धन",
+        "अदरक — भूमिगत तने द्वारा",
+        "ब्रायोफिल्लम — पत्ती द्वारा",
+        "प्याज़ — शल्कपत्र (बल्ब) द्वारा"
+      ],
+      "optionsEn": [
+        "Potato — propagation by root",
+        "Ginger — by underground stem",
+        "Bryophyllum — by leaf",
+        "Onion — by bulb scales"
+      ],
+      "correctIndex": 0,
+      "explanation": "आलू तने द्वारा प्रवर्धित होता है, जड़ द्वारा नहीं; इसलिए यह युग्म गलत है।",
+      "explanationEn": "Potato propagates by stem, not by root; hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb39",
+      "chapterId": 4,
+      "chapterTitle": "पादपों में जनन",
+      "chapterTitleEn": "Reproduction in Plants",
+      "topicId": "biology7-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "चित्र में वर्णित भाग पहचानिए: स्त्रीकेसर का वह चिपचिपा ऊपरी भाग जहाँ पराग-कण आकर चिपकते हैं।",
+      "questionEn": "Identify the part described: the sticky upper part of the pistil where pollen grains stick.",
+      "options": [
+        "वर्तिका",
+        "वर्तिकाग्र (स्टिग्मा)",
+        "अंडाशय",
+        "बीजांड"
+      ],
+      "optionsEn": [
+        "Style",
+        "Stigma",
+        "Ovary",
+        "Ovule"
+      ],
+      "correctIndex": 1,
+      "explanation": "वर्तिकाग्र पराग ग्रहण करता है; परागनलिका वर्तिका से होकर बीजांड तक जाती है।",
+      "explanationEn": "Stigma receives pollen; pollen tube goes through style to the ovule.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb40",
+      "chapterId": 4,
+      "chapterTitle": "पादपों में जनन",
+      "chapterTitleEn": "Reproduction in Plants",
+      "topicId": "biology7-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "निषेचन किसे कहते हैं?",
+      "questionEn": "What is fertilisation?",
+      "options": [
+        "पराग का वर्तिकाग्र पर पड़ना",
+        "नर व मादा युग्मकों का संलयन, जिससे युग्मजनन (ज़ाइगोट) बनता है",
+        "बीज का अंकुरण",
+        "फूल का मुरझाना"
+      ],
+      "optionsEn": [
+        "Pollen falling on stigma",
+        "Fusion of male and female gametes forming zygote",
+        "Germination of seed",
+        "Withering of flower"
+      ],
+      "correctIndex": 1,
+      "explanation": "युग्मकों के संलयन से ज़ाइगोट बनता है; ज़ाइगोट बढ़कर भ्रूण व बीज बनता है। पराग का पड़ना केवल परागण है।",
+      "explanationEn": "Fusion of gametes forms zygote; zygote develops into embryo and seed. Pollen falling is only pollination.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb41",
+      "chapterId": 4,
+      "chapterTitle": "पादपों में जनन",
+      "chapterTitleEn": "Reproduction in Plants",
+      "topicId": "biology7-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: मधुमक्खी रस पीने फूल पर आती है और पराग दूसरे फूल तक ले जाती है। यह परागण है—",
+      "questionEn": "Case: A bee visits a flower for nectar and carries pollen to another flower. This pollination is—",
+      "options": [
+        "स्व-परागण",
+        "पर-परागण",
+        "निषेचन",
+        "वर्धी प्रवर्धन"
+      ],
+      "optionsEn": [
+        "Self-pollination",
+        "Cross-pollination",
+        "Fertilisation",
+        "Vegetative propagation"
+      ],
+      "correctIndex": 1,
+      "explanation": "भिन्न फूल तक पराग पहुँचना पर-परागण कहलाता है; मधुमक्खियाँ इसके सामान्य वाहक हैं।",
+      "explanationEn": "Pollen reaching a different flower is cross-pollination; bees are its common agents.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology7-pb42",
+      "chapterId": 4,
+      "chapterTitle": "पादपों में जनन",
+      "chapterTitleEn": "Reproduction in Plants",
+      "topicId": "biology7-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अभिकथन (A): फर्न और कवकों में बीजाणुओं (स्पोर) द्वारा अलैंगिक जनन होता है।\nकारण (R): बीजाणुधानियों में अनेक सूक्ष्म बीजाणु बनते हैं जो अनुकूल दशाओं में अंकुरित होते हैं।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): In ferns and fungi asexual reproduction occurs through spores.\nReason (R): Numerous microscopic spores form in sporangia which germinate under favourable conditions.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "बीजाणुओं से अनेक नए जीव बनते हैं, इसलिए यह अलैंगिक जनन की विधि है।",
+      "explanationEn": "Many new organisms form from spores, so this is a mode of asexual reproduction.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology7-pb43",
+      "chapterId": 4,
+      "chapterTitle": "पादपों में जनन",
+      "chapterTitleEn": "Reproduction in Plants",
+      "topicId": "biology7-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कथन I: स्व-परागण एक ही फूल में होता है। कथन II: पर-परागण भिन्न पौधों के बीच होता है। कथन III: दोनों परागणों में आनुवंशिक मिश्रण समान होता है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Self-pollination occurs within the same flower. Statement II: Cross-pollination occurs between different plants. Statement III: Both pollinations have equal genetic mixing. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "स्व-परागण में आनुवंशिक मिश्रण नहीं होता, जबकि पर-परागण में होता है; इसलिए कथन III गलत है।",
+      "explanationEn": "Self-pollination has no genetic mixing, while cross-pollination does; hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology7-pb44",
+      "chapterId": 4,
+      "chapterTitle": "पादपों में जनन",
+      "chapterTitleEn": "Reproduction in Plants",
+      "topicId": "biology7-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "नारियल — जल द्वारा प्रकीर्णन",
+        "क्सैंथियम — जन्तुओं द्वारा (हुक)",
+        "मैप्ल — वायु द्वारा (पंख)",
+        "नारियल — वायु द्वारा प्रकीर्णन"
+      ],
+      "optionsEn": [
+        "Coconut — dispersal by water",
+        "Xanthium — by animals (hooks)",
+        "Maple — by wind (winged)",
+        "Coconut — dispersal by wind"
+      ],
+      "correctIndex": 3,
+      "explanation": "नारियल जल द्वारा फैलता है, वायु द्वारा नहीं; मेपल के पंखयुक्त बीज वायु से फैलते हैं।",
+      "explanationEn": "Coconut disperses by water, not wind; winged maple seeds disperse by wind.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb45",
+      "chapterId": 5,
+      "chapterTitle": "मौसम, जलवायु एवं अनुकूलन",
+      "chapterTitleEn": "Weather, Climate and Adaptations of Animals to Climate",
+      "topicId": "biology7-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "मौसम और जलवायु में सही अंतर है—",
+      "questionEn": "The correct difference between weather and climate is—",
+      "options": [
+        "दोनों एक ही हैं",
+        "मौसम अल्पकालिक (दिनों का), जलवायु दीर्घकालिक (25 वर्षों से अधिक) पैटर्न है",
+        "जलवायु केवल एक दिन की होती है",
+        "मौसम 25 वर्षों का होता है"
+      ],
+      "optionsEn": [
+        "Both are same",
+        "Weather is short-term (of days), climate is long-term (over 25 years) pattern",
+        "Climate is of one day only",
+        "Weather is of 25 years"
+      ],
+      "correctIndex": 1,
+      "explanation": "मौसम दिन-दर-दिन बदलता है, जबकि किसी स्थान की जलवायु 25 वर्षों से अधिक के पैटर्न से जानी जाती है।",
+      "explanationEn": "Weather changes day to day, while a place's climate is known from a pattern over 25 years or more.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb46",
+      "chapterId": 5,
+      "chapterTitle": "मौसम, जलवायु एवं अनुकूलन",
+      "chapterTitleEn": "Weather, Climate and Adaptations of Animals to Climate",
+      "topicId": "biology7-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "केस: ऊँट के कूबड़ में मिट्टी नहीं, वसा (फैट) संचित होती है जो ऊर्जा देती है; पसीने की ग्रंथियाँ कम होती हैं। यह अनुकूलन है—",
+      "questionEn": "Case: The camel's hump stores fat, not water, which gives energy; sweat glands are fewer. This adaptation is for—",
+      "options": [
+        "ध्रुवीय प्रदेश",
+        "मरुस्थल",
+        "वर्षावन",
+        "बर्फ़ीले पर्वत"
+      ],
+      "optionsEn": [
+        "Polar region",
+        "Desert",
+        "Rainforest",
+        "Snowy mountains"
+      ],
+      "correctIndex": 1,
+      "explanation": "ऊँट मरुस्थल का जीव है — वसा-संग्रह, कम पसीना और कम जल-हानि उसे रेगिस्तान में जीवित रखते हैं।",
+      "explanationEn": "Camel is a desert animal — fat storage, less sweating and less water loss keep it alive in the desert.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology7-pb47",
+      "chapterId": 5,
+      "chapterTitle": "मौसम, जलवायु एवं अनुकूलन",
+      "chapterTitleEn": "Weather, Climate and Adaptations of Animals to Climate",
+      "topicId": "biology7-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): ध्रुवीय भालू का सफ़ेद फर उसे छिपाव देता है।\nकारण (R): सफ़ेद फर बर्फ़ के रंग से मिल जाता है, इसलिए भालू शिकार को दूर से दिखाई नहीं देता।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): The polar bear's white fur camouflages it.\nReason (R): White fur matches snow colour, so the bear is not easily seen by prey from far.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "बर्फ़ से मेल खाने वाला रंग छिपाव है और मोटी चर्बी ठंड से बचाती है।",
+      "explanationEn": "Colour matching snow is camouflage and thick fat protects from cold.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology7-pb48",
+      "chapterId": 5,
+      "chapterTitle": "मौसम, जलवायु एवं अनुकूलन",
+      "chapterTitleEn": "Weather, Climate and Adaptations of Animals to Climate",
+      "topicId": "biology7-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कथन I: मौसम अल्पकालिक होता है। कथन II: जलवायु दीर्घकालिक होती है। कथन III: एक दिन की वर्षा किसी स्थान की जलवायु कहलाती है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Weather is short-term. Statement II: Climate is long-term. Statement III: One day's rain is called a place's climate. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "एक दिन की घटना मौसम है, जलवायु नहीं; जलवायु दीर्घकालिक पैटर्न है।",
+      "explanationEn": "One day's event is weather, not climate; climate is a long-term pattern.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology7-pb49",
+      "chapterId": 5,
+      "chapterTitle": "मौसम, जलवायु एवं अनुकूलन",
+      "chapterTitleEn": "Weather, Climate and Adaptations of Animals to Climate",
+      "topicId": "biology7-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "ऊँट — मरुस्थल",
+        "ध्रुवीय भालू — ध्रुवीय प्रदेश",
+        "मेंढक — जल व स्थल",
+        "पेंगुइन — मरुस्थल"
+      ],
+      "optionsEn": [
+        "Camel — desert",
+        "Polar bear — polar region",
+        "Frog — water and land",
+        "Penguin — desert"
+      ],
+      "correctIndex": 3,
+      "explanation": "पेंगुइन ध्रुवीय ठंडे प्रदेश का पक्षी है, मरुस्थल का नहीं; इसलिए यह युग्म गलत है।",
+      "explanationEn": "Penguin is a polar cold-region bird, not of the desert; hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb50",
+      "chapterId": 5,
+      "chapterTitle": "मौसम, जलवायु एवं अनुकूलन",
+      "chapterTitleEn": "Weather, Climate and Adaptations of Animals to Climate",
+      "topicId": "biology7-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "चित्र में वर्णित अनुकूलन पहचानिए: मेंढक के पैरों की उँगलियों के बीच पतली झिल्ली जो तैरने में सहायता करती है।",
+      "questionEn": "Identify the adaptation described: thin membrane between the frog's toe fingers that helps in swimming.",
+      "options": [
+        "जालदार पैर (वेब्ड फुट)",
+        "काँटेदार पत्तियाँ",
+        "कूबड़",
+        "सफ़ेद फर"
+      ],
+      "optionsEn": [
+        "Webbed feet",
+        "Spiny leaves",
+        "Hump",
+        "White fur"
+      ],
+      "correctIndex": 0,
+      "explanation": "जालदार पैर मेंढक को जल में तैरने में सहायता करते हैं; नम त्वचा से श्वसन भी होता है।",
+      "explanationEn": "Webbed feet help the frog swim in water; breathing also occurs through moist skin.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb51",
+      "chapterId": 5,
+      "chapterTitle": "मौसम, जलवायु एवं अनुकूलन",
+      "chapterTitleEn": "Weather, Climate and Adaptations of Animals to Climate",
+      "topicId": "biology7-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "प्रवासी पक्षी लंबी दूरी तय करके क्यों उड़ते हैं?",
+      "questionEn": "Why do migratory birds fly long distances?",
+      "options": [
+        "केवल खेल के लिए",
+        "अनुकूल जलवायु, भोजन और प्रजनन स्थल खोजने के लिए",
+        "शिकार से बचने के लिए घर छोड़ने",
+        "मौसम बदलने के लिए"
+      ],
+      "optionsEn": [
+        "Only for play",
+        "To find favourable climate, food and breeding sites",
+        "To escape prey by leaving home",
+        "To change the weather"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रवासी पक्षी ऋतु अनुसार अनुकूल जलवायु, भोजन की खोज और प्रजनन के लिए लंबी यात्रा करते हैं।",
+      "explanationEn": "Migratory birds travel long distances seasonally for favourable climate, food search and breeding.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb52",
+      "chapterId": 5,
+      "chapterTitle": "मौसम, जलवायु एवं अनुकूलन",
+      "chapterTitleEn": "Weather, Climate and Adaptations of Animals to Climate",
+      "topicId": "biology7-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: पर्वतीय बकरी के मजबूत खुर और मोटे फर उसे चट्टानी ढलानों पर संतुलन व गर्माहट देते हैं। यह अनुकूलन है—",
+      "questionEn": "Case: The mountain goat's strong hooves and thick fur give it grip and warmth on rocky slopes. This is adaptation to—",
+      "options": [
+        "मरुस्थल",
+        "पर्वतीय प्रदेश",
+        "जलीय आवास",
+        "मैदान"
+      ],
+      "optionsEn": [
+        "Desert",
+        "Mountainous region",
+        "Aquatic habitat",
+        "Plains"
+      ],
+      "correctIndex": 1,
+      "explanation": "मज़बूत खुर फिसलन रोकते हैं और मोटा फर ठंड से बचाता है — ये पर्वतीय अनुकूलन हैं।",
+      "explanationEn": "Strong hooves prevent slipping and thick fur protects from cold — these are mountain adaptations.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology7-pb53",
+      "chapterId": 5,
+      "chapterTitle": "मौसम, जलवायु एवं अनुकूलन",
+      "chapterTitleEn": "Weather, Climate and Adaptations of Animals to Climate",
+      "topicId": "biology7-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): ऊँट के लंबे पैर उसे रेत की गर्मी से दूर रखते हैं।\nकारण (R): लंबे पैरों के कारण शरीर भूमि से ऊपर रहता है और गर्मी कम लगती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Camel's long legs keep it away from hot sand.\nReason (R): Due to long legs the body stays above the ground and heat affects less.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "ऊँचे पैर मरुस्थल में ताप से बचाव का अनुकूलन हैं, जैसे कूबड़ में वसा-संग्रह है।",
+      "explanationEn": "Long legs are an adaptation against heat in desert, like fat storage in the hump.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology7-pb54",
+      "chapterId": 5,
+      "chapterTitle": "मौसम, जलवायु एवं अनुकूलन",
+      "chapterTitleEn": "Weather, Climate and Adaptations of Animals to Climate",
+      "topicId": "biology7-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कथन I: ऊँट में पसीने की ग्रंथियाँ कम होती हैं। कथन II: ध्रुवीय भालू के सफ़ेद फर होते हैं। कथन III: मेंढक शीतनिद्रा (hibernation) कर सकता है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Camel has fewer sweat glands. Statement II: Polar bear has white fur. Statement III: Frog can hibernate. Which statements are correct?",
+      "options": [
+        "I, II और III सभी",
+        "केवल I",
+        "केवल II",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III all",
+        "Only I",
+        "Only II",
+        "None"
+      ],
+      "correctIndex": 0,
+      "explanation": "तीनों कथन संबंधित जीवों के ज्ञात अनुकूलनों का सही वर्णन करते हैं।",
+      "explanationEn": "All three statements correctly describe known adaptations of the respective animals.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology7-pb55",
+      "chapterId": 5,
+      "chapterTitle": "मौसम, जलवायु एवं अनुकूलन",
+      "chapterTitleEn": "Weather, Climate and Adaptations of Animals to Climate",
+      "topicId": "biology7-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "question": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "questionEn": "Which of the following statements is untrue?",
+      "options": [
+        "ऊँट के कूबड़ में वसा संचित होती है",
+        "ऊँट के कूबड़ में जल भंडार होता है",
+        "ध्रुवीय भालू की चर्बी ठंड से बचाती है",
+        "मेंढक की नम त्वचा श्वसन में सहायता करती है"
+      ],
+      "optionsEn": [
+        "Fat is stored in camel's hump",
+        "Water is stored in camel's hump",
+        "Polar bear's fat protects from cold",
+        "Frog's moist skin helps in breathing"
+      ],
+      "correctIndex": 1,
+      "explanation": "कूबड़ में जल नहीं, वसा संचित होती है — यह कथन असत्य है।",
+      "explanationEn": "The hump stores fat, not water — this statement is untrue.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb56",
+      "chapterId": 6,
+      "chapterTitle": "वन — हमारा जीवन-रक्षक",
+      "chapterTitleEn": "Forests: Our Lifeline",
+      "topicId": "biology7-6-t1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "वन-तल (forest floor) पर मुख्यतः पाए जाते हैं—",
+      "questionEn": "On the forest floor mainly found are—",
+      "options": [
+        "केवल ऊँचे वृक्ष",
+        "गिरे पत्ते, मृत जन्तु और अपघटक",
+        "केवल पक्षी",
+        "केवल बादल"
+      ],
+      "optionsEn": [
+        "Only tall trees",
+        "Fallen leaves, dead animals and decomposers",
+        "Only birds",
+        "Only clouds"
+      ],
+      "correctIndex": 1,
+      "explanation": "वन-तल पर गिरे पत्ते व मृत पदार्थ होते हैं जिन्हें कवक-बैक्टीरिया अपघटित करके मिट्टी उर्वर बनाते हैं।",
+      "explanationEn": "Forest floor has fallen leaves and dead matter which fungi-bacteria decompose making soil fertile.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb57",
+      "chapterId": 6,
+      "chapterTitle": "वन — हमारा जीवन-रक्षक",
+      "chapterTitleEn": "Forests: Our Lifeline",
+      "topicId": "biology7-6-t1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: जंगल के सबसे ऊपरी भाग में बड़े वृक्षों के फैले शिखर सूर्य प्रकाश ग्रहण करते हैं और वहाँ पक्षी व बंदर रहते हैं। यह स्तर है—",
+      "questionEn": "Case: In the topmost part of forest, spreading crowns of big trees receive sunlight and birds and monkeys live there. This layer is—",
+      "options": [
+        "वन-तल",
+        "वन छत्र (केनोपी)",
+        "अधःस्तरीय वनस्पति",
+        "मृदा"
+      ],
+      "optionsEn": [
+        "Forest floor",
+        "Canopy",
+        "Understorey vegetation",
+        "Soil"
+      ],
+      "correctIndex": 1,
+      "explanation": "सबसे ऊपर के बड़े वृक्षों का स्तर वन छत्र कहलाता है; उसके नीचे छोटी वनस्पति (अधःस्तर) होती है।",
+      "explanationEn": "The top layer of big trees is canopy; below it is smaller vegetation (understorey).",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology7-pb58",
+      "chapterId": 6,
+      "chapterTitle": "वन — हमारा जीवन-रक्षक",
+      "chapterTitleEn": "Forests: Our Lifeline",
+      "topicId": "biology7-6-t1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अभिकथन (A): अपघटक वन में पोषक चक्र चलाते हैं।\nकारण (R): कवक और बैक्टीरिया मृत पादप-जन्तुओं का अपघटन करके पोषक तत्व मिट्टी में लौटाते हैं।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Decomposers run nutrient cycling in forests.\nReason (R): Fungi and bacteria decompose dead plants and animals and return nutrients to soil.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "अपघटन से पोषक तत्व पुनः पौधों को उपलब्ध होते हैं, जिससे वन चक्र चलता रहता है।",
+      "explanationEn": "Decomposition returns nutrients to plants, so the forest cycle continues.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology7-pb59",
+      "chapterId": 6,
+      "chapterTitle": "वन — हमारा जीवन-रक्षक",
+      "chapterTitleEn": "Forests: Our Lifeline",
+      "topicId": "biology7-6-t2",
+      "topicCode": "6.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कथन I: वन छत्र सबसे ऊपर होता है। कथन II: अधःस्तरीय वनस्पति छोटी होती है। कथन III: वन-तल पर केवल जीवित जन्तु रहते हैं। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Canopy is at the very top. Statement II: Understorey vegetation is small. Statement III: Only living animals live on the forest floor. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "वन-तल पर गिरे पत्ते व मृत पदार्थ भी होते हैं, केवल जीवित जन्तु नहीं; इसलिए कथन III गलत है।",
+      "explanationEn": "Forest floor also has fallen leaves and dead matter, not only living animals; hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology7-pb60",
+      "chapterId": 6,
+      "chapterTitle": "वन — हमारा जीवन-रक्षक",
+      "chapterTitleEn": "Forests: Our Lifeline",
+      "topicId": "biology7-6-t2",
+      "topicCode": "6.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "उत्पादक — हरे पौधे",
+        "अपघटक — कवक व बैक्टीरिया",
+        "शाकाहारी — हिरन",
+        "अपघटक — शेर"
+      ],
+      "optionsEn": [
+        "Producer — green plants",
+        "Decomposer — fungi and bacteria",
+        "Herbivore — deer",
+        "Decomposer — lion"
+      ],
+      "correctIndex": 3,
+      "explanation": "शेर मांसाहारी उपभोक्ता है, अपघटक नहीं; अपघटक कवक व बैक्टीरिया हैं। इसलिए यह युग्म गलत है।",
+      "explanationEn": "Lion is a carnivore consumer, not a decomposer; decomposers are fungi and bacteria. Hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb61",
+      "chapterId": 6,
+      "chapterTitle": "वन — हमारा जीवन-रक्षक",
+      "chapterTitleEn": "Forests: Our Lifeline",
+      "topicId": "biology7-6-t1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "चित्र में वर्णित व्यवस्था पहचानिए: अनेक खाद्य श्रृंखलाओं का जाल जिसमें एक जीव कई श्रृंखलाओं से जुड़ा दिखाया गया है।",
+      "questionEn": "Identify the arrangement described: a web of many food chains in which one organism is shown linked to several chains.",
+      "options": [
+        "खाद्य श्रृंखला",
+        "खाद्य जाल",
+        "जैव विविधता",
+        "वन छत्र"
+      ],
+      "optionsEn": [
+        "Food chain",
+        "Food web",
+        "Biodiversity",
+        "Canopy"
+      ],
+      "correctIndex": 1,
+      "explanation": "अनेक परस्पर जुड़ी खाद्य श्रृंखलाओं का तंत्र खाद्य जाल कहलाता है।",
+      "explanationEn": "The system of many interconnected food chains is called a food web.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb62",
+      "chapterId": 6,
+      "chapterTitle": "वन — हमारा जीवन-रक्षक",
+      "chapterTitleEn": "Forests: Our Lifeline",
+      "topicId": "biology7-6-t2",
+      "topicCode": "6.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "वन की मृदा का ऊपरी भाग (ह्यूमस युक्त) उर्वर क्यों होता है?",
+      "questionEn": "Why is the top soil layer (with humus) of a forest fertile?",
+      "options": [
+        "केवल रेत से",
+        "गिरे पत्तों के अपघटन से बने ह्यूमस से",
+        "केवल वर्षा से",
+        "केवल पत्थरों से"
+      ],
+      "optionsEn": [
+        "Only from sand",
+        "From humus formed by decomposition of fallen leaves",
+        "Only from rain",
+        "Only from stones"
+      ],
+      "correctIndex": 1,
+      "explanation": "गिरे पत्तों के अपघटन से ह्यूमस बनता है जो मृदा को पोषक व उर्वर बनाता है।",
+      "explanationEn": "Humus formed by decomposition of fallen leaves makes the soil nutrient-rich and fertile.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology7-pb63",
+      "chapterId": 6,
+      "chapterTitle": "वन — हमारा जीवन-रक्षक",
+      "chapterTitleEn": "Forests: Our Lifeline",
+      "topicId": "biology7-6-t2",
+      "topicCode": "6.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "केस: वन काटे जाने के बाद वर्षा में मिट्टी बह जाती है और बाढ़ आती है। इसका कारण है—",
+      "questionEn": "Case: After forests are cut, soil washes away and floods occur in rain. The reason is—",
+      "options": [
+        "वृक्षों की कमी से मृदा-अपरदन बढ़ना",
+        "वर्षा बंद हो जाना",
+        "मिट्टी का भारी होना",
+        "बड़े वृक्षों का बढ़ना"
+      ],
+      "optionsEn": [
+        "Due to less trees, soil erosion increases",
+        "Due to stoppage of rain",
+        "Due to soil becoming heavy",
+        "Due to growth of big trees"
+      ],
+      "correctIndex": 0,
+      "explanation": "वृक्षों की जड़ें मिट्टी बाँधती हैं; उनके कटने से अपरदन व बाढ़ बढ़ती है — यह वनोन्मूलन का परिणाम है।",
+      "explanationEn": "Tree roots bind soil; their cutting increases erosion and floods — this is a result of deforestation.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology7-pb64",
+      "chapterId": 6,
+      "chapterTitle": "वन — हमारा जीवन-रक्षक",
+      "chapterTitleEn": "Forests: Our Lifeline",
+      "topicId": "biology7-6-t1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): वन जल-चक्र को प्रभावित करते हैं।\nकारण (R): वृक्ष वाष्पोत्सर्जन द्वारा वायु में जलवाष्प छोड़ते हैं, जिससे वर्षा में सहायता मिलती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Forests influence the water cycle.\nReason (R): Trees release water vapour through transpiration, which helps in rainfall.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "वाष्पोत्सर्जन से वायु आर्द्र होती है और वन वर्षा-चक्र बनाए रखने में सहायता करते हैं।",
+      "explanationEn": "Transpiration humidifies air and forests help maintain the rain cycle.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology7-pb65",
+      "chapterId": 6,
+      "chapterTitle": "वन — हमारा जीवन-रक्षक",
+      "chapterTitleEn": "Forests: Our Lifeline",
+      "topicId": "biology7-6-t1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कथन I: हरे पौधे उत्पादक होते हैं। कथन II: अपघटक मृत पदार्थों को सड़ाते हैं। कथन III: वन में केवल एक ही प्रकार की प्रजाति होती है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Green plants are producers. Statement II: Decomposers decay dead matter. Statement III: Forest has only one type of species. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "वन में अनेक प्रजातियाँ रहती हैं (जैव विविधता), केवल एक प्रकार नहीं; इसलिए कथन III गलत है।",
+      "explanationEn": "Forest has many species (biodiversity), not only one type; hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology7-pb66",
+      "chapterId": 6,
+      "chapterTitle": "वन — हमारा जीवन-रक्षक",
+      "chapterTitleEn": "Forests: Our Lifeline",
+      "topicId": "biology7-6-t2",
+      "topicCode": "6.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "जैव विविधता का अर्थ है— किसी क्षेत्र में पाए जाने वाले—",
+      "questionEn": "Biodiversity means — found in an area are—",
+      "options": [
+        "केवल वृक्ष",
+        "पादपों, जन्तुओं और सूक्ष्मजीवों की विविधता",
+        "केवल मनुष्य",
+        "केवल पत्थर और मिट्टी"
+      ],
+      "optionsEn": [
+        "Only trees",
+        "Variety of plants, animals and microorganisms",
+        "Only humans",
+        "Only stones and soil"
+      ],
+      "correctIndex": 1,
+      "explanation": "किसी क्षेत्र में पादपों, जन्तुओं व सूक्ष्मजीवों की विविधता जैव विविधता कहलाती है, जो पारिस्थितिकी संतुलन के लिए आवश्यक है।",
+      "explanationEn": "Variety of plants, animals and microorganisms in an area is biodiversity, essential for ecological balance.",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "biology7-pb-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "स्वपोषी और परपोषी पोषण में अंतर स्पष्ट कीजिए।",
+      "questionEn": "Distinguish between autotrophic and heterotrophic nutrition.",
+      "answerPoints": [
+        "स्वपोषी में हरे पौधे सूर्य प्रकाश से स्वयं भोजन बनाते हैं — हरी पत्तियाँ।",
+        "परपोषी अपना भोजन स्वयं नहीं बनाते, तैयार भोजन लेते हैं — जन्तु व कवक।",
+        "स्वपोषी उत्पादक कहलाते हैं; परपोषी उन पर निर्भर रहते हैं।"
+      ],
+      "answerPointsEn": [
+        "In autotrophic nutrition green plants make their own food in sunlight — green leaves.",
+        "Heterotrophs do not make their own food, they take ready food — animals and fungi.",
+        "Autotrophs are called producers; heterotrophs depend on them."
+      ]
+    },
+    {
+      "id": "biology7-pb-s2",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "परजीवी और मृतजीवी में अंतर अमरबेल व ब्रेड-कवक के उदाहरणों से दीजिए।",
+      "questionEn": "Distinguish between parasite and saprotroph with examples of Cuscuta and bread mould.",
+      "answerPoints": [
+        "अमरबेल जीवित पोषक पौधे से भोजन चूसती है (परजीवी) और क्लोरोफिल रहित है।",
+        "ब्रेड का कवक मृत जैव पदार्थ से भोजन लेता है (मृतजीवी)।",
+        "परजीवी पोषक को हानि पहुँचाता है; मृतजीवी पदार्थ सड़ाकर पोषक लौटाता है।"
+      ],
+      "answerPointsEn": [
+        "Cuscuta sucks food from a living host plant (parasite) and lacks chlorophyll.",
+        "Bread mould takes food from dead organic matter (saprotroph).",
+        "Parasite harms the host; saprotroph decays matter and returns nutrients."
+      ]
+    },
+    {
+      "id": "biology7-pb-s3",
+      "year": "Practice",
+      "marks": 2,
+      "question": "कृंतक, श्वानदंत और चर्वणक दाँतों के कार्य लिखिए। लार का एक कार्य भी दीजिए।",
+      "questionEn": "Write functions of incisors, canines and molars. Also give one function of saliva.",
+      "answerPoints": [
+        "कृंतक (इंसाइज़र) काटते हैं, श्वानदंत (कैनाइन) फाड़ते हैं, चर्वणक (मोलर/प्रीमोलर) चबा-पीसते हैं।",
+        "लार में एमाइलेज एंजाइम स्टार्च को शर्करा में बदलना प्रारंभ करता है।",
+        "दाँतों के प्रकार भोजन की प्रकृति अनुसार पाचन की सहायता करते हैं।"
+      ],
+      "answerPointsEn": [
+        "Incisors cut, canines tear, molars/premolars chew and grind.",
+        "Amylase enzyme in saliva begins converting starch into sugar.",
+        "Types of teeth help digestion according to nature of food."
+      ]
+    },
+    {
+      "id": "biology7-pb-s4",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "छोटी आंत की विलाई और बड़ी आंत के कार्यों में अंतर दीजिए।",
+      "questionEn": "Give differences between functions of villi of small intestine and large intestine.",
+      "answerPoints": [
+        "विलाई पचे भोजन (ग्लूकोज़, अमीनो अम्ल आदि) का अवशोषण रक्त में कराती हैं।",
+        "बड़ी आंत शेष जल का अवशोषण करती है और मल बनाती है।",
+        "दस्त में बड़ी आंत का जल-अवशोषण घटने से निर्जलन होता है।"
+      ],
+      "answerPointsEn": [
+        "Villi absorb digested food (glucose, amino acids etc.) into blood.",
+        "Large intestine absorbs remaining water and forms faeces.",
+        "In diarrhoea reduced water absorption in large intestine causes dehydration."
+      ]
+    },
+    {
+      "id": "biology7-pb-s5",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "वायुवीय और अवायुवीय श्वसन की तुलना यीस्ट व पेशियों के उदाहरणों से कीजिए।",
+      "questionEn": "Compare aerobic and anaerobic respiration with examples of yeast and muscles.",
+      "answerPoints": [
+        "ऑक्सीजन में ग्लूकोज़ पूर्णतः → CO2 + जल + अधिक ऊर्जा (वायुवीय)।",
+        "यीस्ट बिना ऑक्सीजन ग्लूकोज़ → अल्कोहल + CO2 + कम ऊर्जा (अवायुवीय)।",
+        "पेशियों में ऑक्सीजन-कमी से लैक्टिक अम्ल बनता है जिससे ऐंठन होती है।"
+      ],
+      "answerPointsEn": [
+        "In oxygen glucose completely → CO2 + water + more energy (aerobic).",
+        "Yeast without oxygen glucose → alcohol + CO2 + less energy (anaerobic).",
+        "In muscles oxygen shortage forms lactic acid causing cramps."
+      ]
+    },
+    {
+      "id": "biology7-pb-s6",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "शब्दों में वर्णित कीजिए: अंतःश्वसन में मध्यपट व वक्ष-गुहा में क्या परिवर्तन होता है? वायुकोश का कार्य लिखिए।",
+      "questionEn": "Describe in words: what changes occur in diaphragm and chest cavity in inhalation? Write function of alveoli.",
+      "answerPoints": [
+        "अंतःश्वसन में मध्यपट फैलता (चपटा) है, वक्ष-गुहा बढ़ती है और वायु अंदर जाती है।",
+        "उच्छ्वसन में मध्यपट गुंबदाकार होता है, वायु CO2 सहित बाहर आती है।",
+        "वायुकोशों की पतली भित्तियों से O2 रक्त में और CO2 वायु में विनिमय होता है।"
+      ],
+      "answerPointsEn": [
+        "In inhalation diaphragm flattens, chest cavity enlarges and air enters.",
+        "In exhalation diaphragm becomes dome-shaped, air with CO2 leaves.",
+        "O2 into blood and CO2 into air exchange through thin alveolar walls."
+      ]
+    },
+    {
+      "id": "biology7-pb-s7",
+      "year": "Practice",
+      "marks": 2,
+      "question": "आलू और ब्रायोफिल्लम द्वारा वर्धी प्रवर्धन स्पष्ट कीजिए। इसका एक लाभ लिखिए।",
+      "questionEn": "Explain vegetative propagation by potato and Bryophyllum. Write one advantage.",
+      "answerPoints": [
+        "आलू भूमिगत तने की आँखों (कलिकाओं) से नया पौधा उगता है।",
+        "ब्रायोफिल्लम की पत्ती की खाँचों की कलिकाएँ गिरकर पौधे बनाती हैं।",
+        "लाभ — संतति जनक समान होती है और बीज के बिना तीव्र गुणन संभव है।"
+      ],
+      "answerPointsEn": [
+        "New plant grows from eyes (buds) of potato underground stem.",
+        "Buds in notches of Bryophyllum leaves fall and form plants.",
+        "Advantage — offspring is identical to parent and rapid multiplication without seed is possible."
+      ]
+    },
+    {
+      "id": "biology7-pb-s8",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "मौसम और जलवायु में अंतर दीजिए। ऊँट और ध्रुवीय भालू के दो-दो अनुकूलन लिखिए।",
+      "questionEn": "Distinguish between weather and climate. Write two adaptations each of camel and polar bear.",
+      "answerPoints": [
+        "मौसम अल्पकालिक दिन-दिन का होता है; जलवायु 25 वर्षों से अधिक का पैटर्न है।",
+        "ऊँट — कूबड़ में वसा-संग्रह, कम पसीना, लंबे पैर (मरुस्थल)।",
+        "ध्रुवीय भालू — सफ़ेद फर (छिपाव), मोटी चर्बी (ठंड से बचाव)।"
+      ],
+      "answerPointsEn": [
+        "Weather is short-term day-to-day; climate is pattern over 25 years or more.",
+        "Camel — fat in hump, less sweating, long legs (desert).",
+        "Polar bear — white fur (camouflage), thick fat (protection from cold)."
+      ]
+    },
+    {
+      "id": "biology7-pb-s9",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "वन के तीन स्तर — छत्र, अधःस्तरीय वनस्पति और वन-तल — के कार्य लिखिए।",
+      "questionEn": "Write functions of three forest layers — canopy, understorey vegetation and forest floor.",
+      "answerPoints": [
+        "वन छत्र सबसे ऊपर के बड़े वृक्षों का स्तर है जहाँ पक्षी-बंदर रहते हैं।",
+        "अधःस्तरीय छोटी वनस्पति छत्र के नीचे रहती है।",
+        "वन-तल पर गिरे पत्ते अपघटित होकर ह्यूमस बनाते हैं जो मृदा उर्वर करता है।"
+      ],
+      "answerPointsEn": [
+        "Canopy is the top layer of big trees where birds and monkeys live.",
+        "Understorey small vegetation lives below canopy.",
+        "Fallen leaves on forest floor decompose forming humus which makes soil fertile."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "biology7-pb-l1",
+      "year": "Exemplar",
+      "marks": 5,
+      "question": "प्रकाश-संश्लेषण की प्रक्रिया आवश्यकता व परिणाम सहित समझाइए। रंध्र व क्लोरोफिल की भूमिका लिखिए। अमरबेल व घटपर्णी के अपवाद भी स्पष्ट कीजिए।",
+      "questionEn": "Explain photosynthesis process with requirements and outcomes. Write roles of stomata and chlorophyll. Also explain exceptions of Cuscuta and pitcher plant.",
+      "answerPoints": [
+        "आवश्यकताएँ — सूर्य प्रकाश, CO2, जल और क्लोरोफिल; मुख्य स्थल हरी पत्तियों के हरितलवक।",
+        "प्रक्रिया — पत्तियाँ CO2 (रंध्रों से) व जल (जड़ों से) से ग्लूकोज़ बनाती हैं और O2 मुक्त होती है।",
+        "रंध्र (गार्ड कोशिकाओं युक्त छिद्र) — गैस-विनिमय का द्वार; इन्हीं से CO2 अंदर आती है।",
+        "क्लोरोफिल — हरा वर्णक जो प्रकाश अवशोषित कर ऊर्जा देता है; स्टार्च जाँच में आयोडीन नीला-काला रंग देता है।",
+        "उत्पाद — ग्लूकोज़ से स्टार्च, प्रोटीन व वसा बनते हैं; ऑक्सीजन वायुमंडल के लिए जीवनदायी है।",
+        "अमरबेल (कस्कुटा) — क्लोरोफिल रहित परजीवी, पोषक से भोजन चूसती है, स्वयं नहीं बनाती।",
+        "घटपर्णी (नेपेंथीज) — स्वयं भोजन बनाती है पर नाइट्रोजन-कमी में कीड़े खाती है; कवक मृतजीवी हैं।",
+        "राइजोबियम सहजीवन — दलहन जड़ों में नाइट्रोजन उपलब्ध कराता है, पारस्परिक लाभ।"
+      ],
+      "answerPointsEn": [
+        "Requirements — sunlight, CO2, water and chlorophyll; main site chloroplasts of green leaves.",
+        "Process — leaves make glucose from CO2 (via stomata) and water (from roots) and O2 is released.",
+        "Stomata (pores with guard cells) — gateway for gas exchange; CO2 enters through them.",
+        "Chlorophyll — green pigment absorbing light giving energy; iodine test for starch gives blue-black colour.",
+        "Products — starch, proteins and fats made from glucose; oxygen is life-giving for atmosphere.",
+        "Cuscuta — chlorophyll-less parasite, sucks food from host, does not make itself.",
+        "Nepenthes (pitcher plant) — makes own food but eats insects in nitrogen shortage; fungi are saprotrophs.",
+        "Rhizobium symbiosis — provides nitrogen in legume roots, mutual benefit."
+      ]
+    },
+    {
+      "id": "biology7-pb-l2",
+      "year": "Practice",
+      "marks": 5,
+      "question": "मानव पाचन तंत्र में भोजन का मार्ग मुँह से बड़ी आंत तक क्रमवार समझाइए। प्रत्येक अंग व उसके स्रावों के कार्य लिखिए।",
+      "questionEn": "Explain path of food in human digestive system from mouth to large intestine sequentially. Write function of each organ and its secretions.",
+      "answerPoints": [
+        "मुँह — अंतर्ग्रहण; दाँत चबाते हैं, लार का एमाइलेज स्टार्च-पाचन प्रारंभ करता है।",
+        "आमाशय — पेशीय थैली; HCl अम्ल व पेप्सिन प्रोटीन-पाचन प्रारंभ करते हैं, भोजन लुगदी बनता है।",
+        "यकृत — पित्त रस (बाइल) बना छोटी आंत को भेजता है; वसा का इमल्सीकरण, कोई एंजाइम नहीं।",
+        "अग्न्याशय — ट्रिप्सिन (प्रोटीन), लाइपेज़ (वसा) व एमाइलेज (स्टार्च) छोटी आंत को देता है।",
+        "छोटी आंत — पूर्ण पाचन व विलाई से अवशोषण; पचे पदार्थ रक्त में जाते हैं, क्षेत्रफल अधिक।",
+        "गाय का रूमेन — विशेष जीवाणु सेलुलोज़ पचाते हैं, इसलिए जुगाली की जाती है।",
+        "बड़ी आंत — जल अवशोषण व मल-निर्माण; दस्त में जल-हानि से निर्जलन होता है।",
+        "अवशोषित पोषक रक्त से शरीर की कोशिकाओं तक पहुँचते हैं जहाँ ऊर्जा व वृद्धि होती है।"
+      ],
+      "answerPointsEn": [
+        "Mouth — ingestion; teeth chew, salivary amylase begins starch digestion.",
+        "Stomach — muscular bag; HCl acid and pepsin begin protein digestion, food becomes paste.",
+        "Liver — makes bile sent to small intestine; emulsifies fat, no enzyme.",
+        "Pancreas — gives trypsin (protein), lipase (fat) and amylase (starch) to small intestine.",
+        "Small intestine — complete digestion and absorption by villi; digested substances enter blood, large area.",
+        "Cow rumen — special bacteria digest cellulose, hence cud chewing.",
+        "Large intestine — water absorption and faeces formation; diarrhoea water loss causes dehydration.",
+        "Absorbed nutrients reach body cells through blood where energy and growth occur."
+      ]
+    },
+    {
+      "id": "biology7-pb-l3",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "श्वसन के प्रकार, श्वास-प्रक्रिया और विभिन्न जीवों के श्वसन-अंगों की तुलना बिंदुओं में कीजिए। ऐंठन का कारण भी लिखिए।",
+      "questionEn": "Compare types of respiration, breathing process and respiratory organs of different organisms in points. Also write cause of cramps.",
+      "answerPoints": [
+        "वायुवीय श्वसन — O2 उपस्थिति में ग्लूकोज़ → CO2 + जल + अधिक ऊर्जा (पूर्ण विघटन)।",
+        "अवायुवीय श्वसन — O2 अनुपस्थिति में अल्कोहल/लैक्टिक अम्ल + कम ऊर्जा (अपूर्ण विघटन)।",
+        "यीस्ट अवायुवीय से अल्कोहल व CO2 बनाता है — ब्रेड फूलती है, उद्योगों में उपयोग।",
+        "अंतःश्वसन — मध्यपट फैलता है, वक्ष-गुहा बढ़ती है, वायु नासिका-श्वासनली से फेफड़ों में जाती है।",
+        "उच्छ्वसन — मध्यपट गुंबदाकार, वायु CO2 सहित बाहर; श्वासनली के कार्टिलेज वलय मार्ग खुला रखते हैं।",
+        "वायुकोश — लाखों पतली भित्तियों से गैस-विनिमय; दौड़ के बाद O2-माँग बढ़ने से साँस तेज़ होती है।",
+        "अन्य जीव — मछली गलफड़े, केंचुआ नम त्वचा, मेंढक त्वचा/फेफड़े, कीट स्पाइरेकल-श्वासनलिकाएँ।",
+        "ऐंठन — भारी व्यायाम में लैक्टिक अम्ल संचय; गर्म जल स्नान व मालिश से शिथिलता मिलती है।"
+      ],
+      "answerPointsEn": [
+        "Aerobic respiration — in O2 glucose → CO2 + water + more energy (complete breakdown).",
+        "Anaerobic respiration — in absence of O2 alcohol/lactic acid + less energy (incomplete breakdown).",
+        "Yeast anaerobically makes alcohol and CO2 — bread rises, used in industries.",
+        "Inhalation — diaphragm flattens, chest cavity enlarges, air through nostrils-trachea into lungs.",
+        "Exhalation — diaphragm dome-shaped, air with CO2 out; cartilage rings keep trachea open.",
+        "Alveoli — gas exchange through millions of thin walls; after running breathing fastens due to O2 demand.",
+        "Other organisms — fish gills, earthworm moist skin, frog skin/lungs, insects spiracles-tracheae.",
+        "Cramps — lactic acid accumulation in heavy exercise; hot bath and massage relax."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "id": 19,
+  "unitId": "eng-u2",
+  "unitLabel": "Poetry (Rainbow Part II)",
+  "titleHindi": "19. Fire-Hymn (अग्नि-स्तवन) — Keki N. Daruwalla",
+  "titleEnglish": "Fire-Hymn — Keki N. Daruwalla",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "Keki N. Daruwalla, a Parsi (Zoroastrian) poet, reflects on a childhood visit to a burning ghat with his father, where he saw half-burnt limbs. Later, forced by circumstances to cremate his own first-born child, he begs forgiveness from Fire for breaking his Zoroastrian faith.",
+  "keyPointGroups": [
+    {
+      "heading": "Poet & Cultural Context",
+      "points": [
+        "Poet: Keki N. Daruwalla (born 1937), Indian English poet and IPS officer.",
+        "Religion: Zoroastrian (Parsi) — Parsis dispose of their dead in the \"Tower of Silence\", not by fire.",
+        "Conflict: He swore to save fire from the sin of forgetfulness, yet had to cremate his own child because the nearest Tower of Silence was 1000 miles away."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Tower of Silence",
+      "def": "A circular raised structure used by Zoroastrians (Parsis) for excarnation of the dead."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Event",
+      "Significance"
+    ],
+    "rows": [
+      [
+        "Burning Ghat",
+        "Saw red-hot embers and half-cooked limbs"
+      ],
+      [
+        "Consigning his child to flames",
+        "Broke Parsi tradition; asked Fire for forgiveness"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Keki N. Daruwalla is a Parsi/Zoroastrian poet.",
+    "The nearest Tower of Silence was a thousand miles away."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch19-mcq-1",
+      "q": "\"Fire-Hymn\" is written by:",
+      "options": [
+        "Keki N. Daruwalla",
+        "Kamala Das",
+        "T. S. Eliot",
+        "D. H. Lawrence"
+      ],
+      "ans": 0,
+      "exp": "Keki N. Daruwalla wrote Fire-Hymn.",
+      "explanation": "Keki N. Daruwalla wrote Fire-Hymn.",
+      "question": "\"Fire-Hymn\" is written by:",
+      "correctIndex": 0,
+      "questionEn": "\"Fire-Hymn\" is written by:",
+      "optionsEn": [
+        "Keki N. Daruwalla",
+        "Kamala Das",
+        "T. S. Eliot",
+        "D. H. Lawrence"
+      ],
+      "explanationEn": "Keki N. Daruwalla wrote Fire-Hymn.",
+      "questionType": "mcq",
+      "topicId": "eng-19-t1",
+      "topicCode": "19.1",
+      "subTopicId": "eng-19-t1-s1"
+    },
+    {
+      "id": "eng-ch19-mcq-2",
+      "q": "Parsis dispose of their dead in the:",
+      "options": [
+        "river",
+        "Tower of Silence",
+        "graveyard",
+        "temple"
+      ],
+      "ans": 1,
+      "exp": "They use the Tower of Silence.",
+      "explanation": "They use the Tower of Silence.",
+      "question": "Parsis dispose of their dead in the:",
+      "correctIndex": 1,
+      "questionEn": "Parsis dispose of their dead in the:",
+      "optionsEn": [
+        "river",
+        "Tower of Silence",
+        "graveyard",
+        "temple"
+      ],
+      "explanationEn": "They use the Tower of Silence.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch19-mcq-3",
+      "q": "Keki N. Daruwalla (born 1937) was an Indian English poet and ___ officer.",
+      "question": "Keki N. Daruwalla (born 1937) was an Indian English poet and ___ officer.",
+      "options": [
+        "army",
+        "naval",
+        "school",
+        "IPS"
+      ],
+      "optionsEn": [
+        "army",
+        "naval",
+        "school",
+        "IPS"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Daruwalla (born 1937) was an Indian English poet and IPS officer.",
+      "explanation": "Daruwalla (born 1937) was an Indian English poet and IPS officer.",
+      "explanationEn": "Daruwalla (born 1937) was an Indian English poet and IPS officer.",
+      "questionEn": "Keki N. Daruwalla (born 1937) was an Indian English poet and ___ officer.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-19-t1",
+      "topicCode": "19.1",
+      "subTopicId": "eng-19-t1-s1"
+    },
+    {
+      "id": "eng-ch19-mcq-4",
+      "q": "Daruwalla's religion, emphasized in the poem, is:",
+      "question": "Daruwalla's religion, emphasized in the poem, is:",
+      "options": [
+        "Zoroastrian (Parsi)",
+        "Hindu",
+        "Muslim",
+        "Sikh"
+      ],
+      "optionsEn": [
+        "Zoroastrian (Parsi)",
+        "Hindu",
+        "Muslim",
+        "Sikh"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "He is a Parsi (Zoroastrian) poet.",
+      "explanation": "He is a Parsi (Zoroastrian) poet.",
+      "explanationEn": "He is a Parsi (Zoroastrian) poet.",
+      "questionEn": "Daruwalla's religion, emphasized in the poem, is:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-19-t1",
+      "topicCode": "19.1",
+      "subTopicId": "eng-19-t1-s1"
+    },
+    {
+      "id": "eng-ch19-mcq-5",
+      "q": "A 'Tower of Silence' is a circular raised structure used by Zoroastrians for:",
+      "question": "A 'Tower of Silence' is a circular raised structure used by Zoroastrians for:",
+      "options": [
+        "burning the dead",
+        "excarnation of the dead",
+        "burying the dead",
+        "storing grain"
+      ],
+      "optionsEn": [
+        "burning the dead",
+        "excarnation of the dead",
+        "burying the dead",
+        "storing grain"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Tower of Silence: a circular raised structure for excarnation of the dead.",
+      "explanation": "Tower of Silence: a circular raised structure for excarnation of the dead.",
+      "explanationEn": "Tower of Silence: a circular raised structure for excarnation of the dead.",
+      "questionEn": "A 'Tower of Silence' is a circular raised structure used by Zoroastrians for:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-19-t1",
+      "topicCode": "19.1",
+      "subTopicId": "eng-19-t1-s2"
+    },
+    {
+      "id": "eng-ch19-mcq-6",
+      "q": "The nearest Tower of Silence was ___ miles away when the poet's child died.",
+      "question": "The nearest Tower of Silence was ___ miles away when the poet's child died.",
+      "options": [
+        "ten",
+        "a hundred",
+        "a thousand",
+        "five"
+      ],
+      "optionsEn": [
+        "ten",
+        "a hundred",
+        "a thousand",
+        "five"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "The nearest Tower of Silence was a thousand miles away.",
+      "explanation": "The nearest Tower of Silence was a thousand miles away.",
+      "explanationEn": "The nearest Tower of Silence was a thousand miles away.",
+      "questionEn": "The nearest Tower of Silence was ___ miles away when the poet's child died.",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-19-t1",
+      "topicCode": "19.1",
+      "subTopicId": "eng-19-t1-s2"
+    },
+    {
+      "id": "eng-ch19-mcq-7",
+      "q": "As a child at the burning ghat, the poet saw:",
+      "question": "As a child at the burning ghat, the poet saw:",
+      "options": [
+        "fresh flowers only",
+        "a tall tower",
+        "a quiet river",
+        "red-hot embers and half-cooked limbs"
+      ],
+      "optionsEn": [
+        "fresh flowers only",
+        "a tall tower",
+        "a quiet river",
+        "red-hot embers and half-cooked limbs"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "He saw red-hot embers and half-cooked limbs at a burning ghat.",
+      "explanation": "He saw red-hot embers and half-cooked limbs at a burning ghat.",
+      "explanationEn": "He saw red-hot embers and half-cooked limbs at a burning ghat.",
+      "questionEn": "As a child at the burning ghat, the poet saw:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-19-t1",
+      "topicCode": "19.1",
+      "subTopicId": "eng-19-t1-s3"
+    },
+    {
+      "id": "eng-ch19-mcq-8",
+      "q": "Why did the poet consign his first-born to the flames?",
+      "question": "Why did the poet consign his first-born to the flames?",
+      "options": [
+        "Because the nearest Tower of Silence was a thousand miles away",
+        "Because he rejected his faith",
+        "Because of a ritual dream",
+        "Because the child wished it"
+      ],
+      "optionsEn": [
+        "Because the nearest Tower of Silence was a thousand miles away",
+        "Because he rejected his faith",
+        "Because of a ritual dream",
+        "Because the child wished it"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Forced by distance, he had no other choice; the Tower was a thousand miles away.",
+      "explanation": "Forced by distance, he had no other choice; the Tower was a thousand miles away.",
+      "explanationEn": "Forced by distance, he had no other choice; the Tower was a thousand miles away.",
+      "questionEn": "Why did the poet consign his first-born to the flames?",
+      "difficulty": "vvi",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch19-mcq-9",
+      "q": "Before Fire, the poet begs ___ for breaking Parsi tradition.",
+      "question": "Before Fire, the poet begs ___ for breaking Parsi tradition.",
+      "options": [
+        "thanks",
+        "forgiveness",
+        "permission",
+        "blessing"
+      ],
+      "optionsEn": [
+        "thanks",
+        "forgiveness",
+        "permission",
+        "blessing"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "He begs Fire for forgiveness for breaking his Zoroastrian faith.",
+      "explanation": "He begs Fire for forgiveness for breaking his Zoroastrian faith.",
+      "explanationEn": "He begs Fire for forgiveness for breaking his Zoroastrian faith.",
+      "questionEn": "Before Fire, the poet begs ___ for breaking Parsi tradition.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-19-t2",
+      "topicCode": "19.2",
+      "subTopicId": "eng-19-t2-s3"
+    },
+    {
+      "id": "eng-ch19-mcq-10",
+      "q": "He had sworn to save fire from the sin of:",
+      "question": "He had sworn to save fire from the sin of:",
+      "options": [
+        "anger",
+        "smoke",
+        "forgetfulness",
+        "travel"
+      ],
+      "optionsEn": [
+        "anger",
+        "smoke",
+        "forgetfulness",
+        "travel"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "He swore to save fire from the sin of forgetfulness.",
+      "explanation": "He swore to save fire from the sin of forgetfulness.",
+      "explanationEn": "He swore to save fire from the sin of forgetfulness.",
+      "questionEn": "He had sworn to save fire from the sin of:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-19-t2",
+      "topicCode": "19.2",
+      "subTopicId": "eng-19-t2-s2"
+    },
+    {
+      "id": "eng-ch19-mcq-11",
+      "q": "Parsis do NOT dispose of their dead by:",
+      "question": "Parsis do NOT dispose of their dead by:",
+      "options": [
+        "Tower of Silence",
+        "excarnation",
+        "exposure in the Tower",
+        "fire"
+      ],
+      "optionsEn": [
+        "Tower of Silence",
+        "excarnation",
+        "exposure in the Tower",
+        "fire"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Parsis use the Tower of Silence, not fire, to dispose of the dead.",
+      "explanation": "Parsis use the Tower of Silence, not fire, to dispose of the dead.",
+      "explanationEn": "Parsis use the Tower of Silence, not fire, to dispose of the dead.",
+      "questionEn": "Parsis do NOT dispose of their dead by:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch19-mcq-12",
+      "q": "The guilt in \"Fire-Hymn\" arises because cremating his child:",
+      "question": "The guilt in \"Fire-Hymn\" arises because cremating his child:",
+      "options": [
+        "broke Parsi tradition",
+        "pleased his faith",
+        "saved Fire",
+        "followed custom fully"
+      ],
+      "optionsEn": [
+        "broke Parsi tradition",
+        "pleased his faith",
+        "saved Fire",
+        "followed custom fully"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "It broke Parsi tradition, so he seeks forgiveness from Fire.",
+      "explanation": "It broke Parsi tradition, so he seeks forgiveness from Fire.",
+      "explanationEn": "It broke Parsi tradition, so he seeks forgiveness from Fire.",
+      "questionEn": "The guilt in \"Fire-Hymn\" arises because cremating his child:",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-19-t2",
+      "topicCode": "19.2",
+      "subTopicId": "eng-19-t2-s1"
+    },
+    {
+      "id": "eng-ch19-mcq-13",
+      "q": "Years later, the childhood shock at the burning ghat returned when he had to cremate:",
+      "question": "Years later, the childhood shock at the burning ghat returned when he had to cremate:",
+      "options": [
+        "his father",
+        "his own first-born child",
+        "a stranger",
+        "his friend"
+      ],
+      "optionsEn": [
+        "his father",
+        "his own first-born child",
+        "a stranger",
+        "his friend"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Forced to cremate his own first-born child, he feels the earlier shock return.",
+      "explanation": "Forced to cremate his own first-born child, he feels the earlier shock return.",
+      "explanationEn": "Forced to cremate his own first-born child, he feels the earlier shock return.",
+      "questionEn": "Years later, the childhood shock at the burning ghat returned when he had to cremate:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-19-t1",
+      "topicCode": "19.1",
+      "subTopicId": "eng-19-t1-s3"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch19-sq-1",
+      "q": "Why did the poet consign his first-born to the flames?",
+      "a": "Because the nearest Tower of Silence was a thousand miles away, leaving him no other choice.",
+      "marks": 2,
+      "answerPoints": [
+        "Because the nearest Tower of Silence was a thousand miles away, leaving him no other choice."
+      ],
+      "questionEn": "Why did the poet consign his first-born to the flames?",
+      "answerPointsEn": [
+        "Because the nearest Tower of Silence was a thousand miles away, leaving him no other choice."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch19-lq-1",
+      "q": "Summarize \"Fire-Hymn\" by Keki N. Daruwalla.",
+      "a": "The poet recalls seeing a burning ghat as a child and feeling shocked by the half-burnt limbs. Years later, he is forced to cremate his own first-born child because the Tower of Silence was too far, leading him to seek forgiveness from Fire.",
+      "marks": 5,
+      "answerPoints": [
+        "The poet recalls seeing a burning ghat as a child and feeling shocked by the half-burnt limbs. Years later, he is forced to cremate his own first-born child because the Tower of Silence was too far, leading him to seek forgiveness from Fire."
+      ],
+      "questionEn": "Summarize \"Fire-Hymn\" by Keki N. Daruwalla.",
+      "answerPointsEn": [
+        "The poet recalls seeing a burning ghat as a child and feeling shocked by the half-burnt limbs. Years later, he is forced to cremate his own first-born child because the Tower of Silence was too far, leading him to seek forgiveness from Fire."
+      ],
+      "topicId": "eng-19-t1",
+      "topicCode": "19.1",
+      "subTopicId": "eng-19-t1-s1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Why Daruwalla consigned his child to flames"
+  ],
+  "fullNotesHtml": "<h2>19. Fire-Hymn (अग्नि-स्तवन) — Keki N. Daruwalla</h2><p>“Fire-Hymn” Keki N. Daruwalla की वह प्रार्थना-कविता है जिसमें Parsi कवि अग्नि से क्षमा माँगता है। बचपन में burning ghat पर देखे half-burnt अंग कवि के मन में बैठ गए; वर्षों बाद अपने पहले बच्चे का दाह-संस्कार करना पड़ा, क्योंकि निकटतम Tower of Silence हज़ार मील दूर था।</p><h3>कवि परिचय</h3><p>Keki N. Daruwalla (जन्म 1937) भारतीय अंग्रेज़ी कवि और IPS officer हैं; वे Parsi (Zoroastrian) हैं। Parsi परंपरा में मृतकों का संस्कार अग्नि से नहीं, Tower of Silence में excarnation द्वारा होता है। कवि ने अग्नि को भूल के पाप (sin of forgetfulness) से बचाने की शपथ ली थी, परंतु परिस्थिति ने उसे अपने बच्चे का दाह करने पर मजबूर किया — यही अंतर्द्वंद्व कविता का केंद्र है।</p><h3>केंद्रीय भाव</h3><p>केंद्रीय भाव अपराध-बोध (guilt) और क्षमा-याचना है। कवि अग्नि को पवित्र मानता है, इसलिए अपने बच्चे को अग्नि में सौंपना उसकी Zoroastrian आस्था का उल्लंघन लगता है; फिर भी निकटतम Tower of Silence हज़ार मील दूर होने से दूसरा मार्ग नहीं था। कविता का संघर्ष इसी में है: श्रद्धा बनाम विवशता। Fire से क्षमा माँगकर कवि दोनों के प्रति निष्ठा रखता है — अग्नि के प्रति श्रद्धा, और बच्चे के प्रति कर्तव्य। स्वर गंभीर, पश्चात्तापपूर्ण और प्रार्थनात्मक है।</p><h3>कविता का सारांश — चरणबद्ध ढंग से</h3><p>पहला चरण बचपन-स्मृति का है: पिता के साथ burning ghat की यात्रा, जहाँ कवि ने red-hot embers और half-cooked limbs देखे। यह दृश्य बालक के मन में बैठ गया — अग्नि का पहला सामना भय और विस्मय का था। तालिका ‘Burning Ghat’ पंक्ति में यही घटना significance के साथ दर्ज है।</p><p>दूसरा चरण परंपरा और शपथ का है: कवि Parsi है; Parsi मृतकों को Tower of Silence में रखते हैं, अग्नि से नहीं। कवि ने अग्नि को भूल के पाप से बचाने की शपथ ली थी — अर्थात् अग्नि को अनादर से बचाना उसकी धार्मिक प्रतिज्ञा थी। इस चरण में religion और pratigya दोनों लिखिए।</p><p>तीसरा चरण विवशता और क्षमा-याचना का है: परिस्थितियों ने कवि को अपने पहले बच्चे का दाह (first-born को flames में सौंपना) करने पर मजबूर किया, क्योंकि निकटतम Tower of Silence हज़ार मील दूर था। कवि अग्नि से अपने Zoroastrian विश्वास को तोड़ने के लिए क्षमा माँगता है। LQ-सारांश क्रम: बचपन-दर्शन → परंपरा-शपथ → विवश दाह → क्षमा-याचना। निष्कर्ष: कविता दाह का नहीं, टूटे विश्वास और क्षमा का गीत है — इसीलिए hymn है।</p><h3>मुख्य बिंदु</h3><h3>Poet &amp; Cultural Context</h3><ul><li>Poet: Keki N. Daruwalla (born 1937), Indian English poet and IPS officer.</li><li>Religion: Zoroastrian (Parsi) — Parsis dispose of their dead in the &quot;Tower of Silence&quot;, not by fire.</li><li>Conflict: He swore to save fire from the sin of forgetfulness, yet had to cremate his own child because the nearest Tower of Silence was 1000 miles away.</li></ul><h3>कठिन शब्द और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>Tower of Silence</strong></td><td>A circular raised structure used by Zoroastrians (Parsis) for excarnation of the dead.</td></tr></table><h3>साहित्यिक उपकरण</h3><table><tr><th>उपकरण / Device</th><th>प्रमाण / Evidence</th></tr><tr><td><strong>चित्रण (Imagery)</strong></td><td>Burning ghat के red-hot embers और half-cooked limbs — दृश्य भय को ठोस बनाता है।</td></tr><tr><td><strong>प्रतीक (Symbol) — अग्नि</strong></td><td>पवित्र अग्नि, जिससे क्षमा माँगी जाती है — श्रद्धा का प्रतीक।</td></tr><tr><td><strong>संबोधन (Apostrophe)</strong></td><td>अग्नि को संबोधित प्रार्थना (hymn) — ‘Forgive’, क्षमा-याचना का संबोधन-रूप।</td></tr><tr><td><strong>स्वर (Tone)</strong></td><td>पश्चात्ताप और गंभीरता — अपराध-बोध से भरी प्रार्थना, विजय-भाव नहीं।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Event</th><th>Significance</th></tr><tr><td>Burning Ghat</td><td>Saw red-hot embers and half-cooked limbs</td></tr><tr><td>Consigning his child to flames</td><td>Broke Parsi tradition; asked Fire for forgiveness</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Keki N. Daruwalla is a Parsi/Zoroastrian poet.</li><li>The nearest Tower of Silence was a thousand miles away.</li><li>ट्रैप: Parsi dead को Tower of Silence में रखते हैं, अग्नि में नहीं — ‘not by fire’ अवश्य लिखिए।</li><li>ट्रैप: निकटतम Tower हज़ार मील दूर था — संख्या (a thousand miles) शब्दशः याद रखिए।</li><li>ट्रैप: बचपन का दृश्य burning ghat पर पिता के साथ है; half-burnt limbs उसी घटना के हैं।</li><li>ट्रैप: स्वयं दाह अपने first-born का किया गया, पिता/मित्र का नहीं।</li><li>ट्रैप: शपथ fire को forgetfulness के sin से बचाने की थी; क्षमा उसी उल्लंघन के लिए माँगी गई।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>प्रश्न-लेखन विस्तार: “Why did the poet consign his first-born to the flames?” (SQ, 2 अंक) के उत्तर में दूरी (a thousand miles) एकमात्र कारण है — आस्था-त्याग या रिवाज़ का उल्लेख न करें। LQ-सारांश में चार चरण क्रम से लिखिए: बचपन-दर्शन, परंपरा-शपथ, विवश दाह, क्षमा-याचना। प्रत्येक चरण में एक तालिका-शब्द (embers, Tower, flames, forgiveness) जोड़िए।</p><p>संदर्भ-प्रश्नों में Tower of Silence की परिभाषा (circular raised structure, excarnation) पहला प्रमाण है। MCQ में ‘Parsis dispose by fire’ जैसा विकल्प हमेशा गलत है; सही विकल्प Tower होगा। साथ ही Daruwalla के तथ्य (born 1937, IPS) को अन्य कवियों के तथ्यों से अलग रखिए।</p><p>त्वरित स्मरण: Daruwalla जन्म 1937 IPS Parsi कवि, Tower of Silence = excarnation-स्थान (अग्नि नहीं), बचपन में burning ghat (embers, half-cooked limbs), शपथ forgetfulness से अग्नि-रक्षा, हज़ार मील दूरी के कारण first-born का दाह, Fire से क्षमा।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Why Daruwalla consigned his child to flames</li></ul><p>संभाव्य प्रश्न-2027: सारांश (LQ), first-born को flames में क्यों सौंपा (SQ), Tower परिभाषा, क्षमा-याचना का कारण। तैयारी क्रम: बचपन-दर्शन → परंपरा-शपथ → दूरी-विवशता → क्षमा।</p>",
+  "fullNotesHtmlEn": "<h2>Fire-Hymn — Keki N. Daruwalla</h2><p>&quot;Fire-Hymn&quot; is Keki N. Daruwalla's prayer-poem in which a Parsi poet begs forgiveness from Fire. The half-burnt limbs seen in childhood at a burning ghat stayed in his mind; years later he had to cremate his own first-born child, because the nearest Tower of Silence was a thousand miles away.</p><h3>Poet Introduction</h3><p>Keki N. Daruwalla (born 1937) is an Indian English poet and IPS officer; he is a Parsi (Zoroastrian). In Parsi tradition the dead are not cremated by fire but receive excarnation in the Tower of Silence. The poet had sworn to save fire from the sin of forgetfulness, yet circumstances forced him to cremate his own child — this inner conflict is the poem's centre.</p><h3>Central Idea</h3><p>The central feeling is guilt and a plea for forgiveness. The poet regards Fire as sacred, so consigning his child to flames feels like a breach of his Zoroastrian faith; yet with the nearest Tower of Silence a thousand miles away there was no other way. The poem's conflict is precisely this: reverence versus compulsion. Begging forgiveness from Fire, the poet keeps faith with both — reverence for Fire, and duty to the child. The tone is grave, remorseful and prayerful.</p><h3>Summary of the Poem — Movement by Movement</h3><p>The first movement is childhood memory: a visit with his father to a burning ghat, where the poet saw red-hot embers and half-cooked limbs. This sight settled in the child's mind — the first encounter with fire was of fear and wonder. The table records this very event under Burning Ghat with its significance.</p><p>The second movement is tradition and vow: the poet is a Parsi; Parsis place their dead in the Tower of Silence, not in fire. The poet had sworn to save fire from the sin of forgetfulness — that is, to guard Fire from dishonour was his religious pledge. In this movement write both religion and pledge.</p><p>The third movement is compulsion and plea: circumstances forced the poet to cremate his own first-born child (consigning him to flames), because the nearest Tower of Silence was a thousand miles away. The poet begs Fire for forgiveness for breaking his Zoroastrian faith. The long summary runs: childhood sight, tradition and vow, compelled cremation, plea for forgiveness. Conclude: the poem is not a song of cremation but of broken faith and forgiveness — hence a hymn.</p><h3>Key Points</h3><h3>Poet &amp; Cultural Context</h3><ul><li>Poet: Keki N. Daruwalla (born 1937), Indian English poet and IPS officer.</li><li>Religion: Zoroastrian (Parsi) — Parsis dispose of their dead in the &quot;Tower of Silence&quot;, not by fire.</li><li>Conflict: He swore to save fire from the sin of forgetfulness, yet had to cremate his own child because the nearest Tower of Silence was 1000 miles away.</li></ul><h3>Difficult Words and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>Tower of Silence</strong></td><td>A circular raised structure used by Zoroastrians (Parsis) for excarnation of the dead.</td></tr></table><h3>Literary Devices</h3><table><tr><th>उपकरण / Device</th><th>प्रमाण / Evidence</th></tr><tr><td><strong>Imagery</strong></td><td>Red-hot embers and half-cooked limbs at the burning ghat make visual fear concrete.</td></tr><tr><td><strong>Symbol — Fire</strong></td><td>Before the cremation a sacred Fire; forgiveness is sought from it — symbol of reverence.</td></tr><tr><td><strong>Apostrophe</strong></td><td>A prayer addressed to Fire (hymn) — the plea for forgiveness is in address form.</td></tr><tr><td><strong>Tone</strong></td><td>Remorseful and grave — a prayer full of guilt, not triumph.</td></tr></table><h3>Fact Table</h3><table><tr><th>Event</th><th>Significance</th></tr><tr><td>Burning Ghat</td><td>Saw red-hot embers and half-cooked limbs</td></tr><tr><td>Consigning his child to flames</td><td>Broke Parsi tradition; asked Fire for forgiveness</td></tr></table><h3>Important Facts and Examination Traps</h3><ul><li>Keki N. Daruwalla is a Parsi/Zoroastrian poet.</li><li>The nearest Tower of Silence was a thousand miles away.</li><li>Trap: Parsis place the dead in the Tower of Silence, not by fire — always write not by fire.</li><li>Trap: the nearest Tower was a thousand miles away — remember the number word for word.</li><li>Trap: the childhood sight is at a burning ghat with his father; the half-burnt limbs belong to that event.</li><li>Trap: he himself cremated his own first-born, not his father or a friend.</li><li>Trap: the vow was to save fire from the sin of forgetfulness; forgiveness is sought for that very breach.</li></ul><h3>Answer-Writing Expansion</h3><p>Answer-writing expansion: for &quot;Why did the poet consign his first-born to the flames?&quot; (SQ, 2 marks) distance (a thousand miles) is the sole reason — do not mention abandonment of faith or custom. In the long summary write the four movements in order: childhood sight, tradition and vow, compelled cremation, plea for forgiveness. Add a table-word to each (embers, Tower, flames, forgiveness).</p><p>In reference questions the definition of Tower of Silence (circular raised structure, excarnation) is the first proof. In MCQs the option &quot;Parsis dispose by fire&quot; is always wrong; the correct option will be the Tower. Also keep Daruwalla's facts (born 1937, IPS) separate from other poets' facts.</p><p>Quick recall: Daruwalla born 1937, IPS, Parsi poet; Tower of Silence equals place of excarnation (not fire); childhood burning ghat (embers, half-cooked limbs); vow to save Fire from forgetfulness; first-born cremated because of a thousand miles' distance; forgiveness sought from Fire.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Why Daruwalla consigned his child to flames</li></ul><p>Probable 2027 questions: the summary (LQ), why the first-born was consigned to flames (SQ), Tower definition, reason for the plea. Prepare in order: childhood sight, tradition-vow, distance-compulsion, forgiveness.</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-19-t1",
+      "code": "19.1",
+      "titleHi": "अग्नि-भजन — मुख्य अवधारणाएँ",
+      "titleEn": "Fire-Hymn — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-19-t1-s1",
+          "code": "19.1.1",
+          "titleHi": "कवि Keki N. Daruwalla परिचय",
+          "titleEn": "Keki N. Daruwalla"
+        },
+        {
+          "id": "eng-19-t1-s2",
+          "code": "19.1.2",
+          "titleHi": "Tower of Silence",
+          "titleEn": "Tower of Silence"
+        },
+        {
+          "id": "eng-19-t1-s3",
+          "code": "19.1.3",
+          "titleHi": "Burning Ghat बचपन-दर्शन",
+          "titleEn": "Burning Ghat Childhood Sight"
+        },
+        {
+          "id": "eng-19-t1-s4",
+          "code": "19.1.4",
+          "titleHi": "First-Born का दाह",
+          "titleEn": "Cremation of First-Born"
+        }
+      ]
+    },
+    {
+      "id": "eng-19-t2",
+      "code": "19.2",
+      "titleHi": "अग्नि-भजन — प्रमुख तथ्य",
+      "titleEn": "Fire-Hymn — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-19-t2-s1",
+          "code": "19.2.1",
+          "titleHi": "Fire से क्षमा-याचना",
+          "titleEn": "Forgiveness from Fire"
+        },
+        {
+          "id": "eng-19-t2-s2",
+          "code": "19.2.2",
+          "titleHi": "Forgetfulness का Sin",
+          "titleEn": "Sin of Forgetfulness"
+        },
+        {
+          "id": "eng-19-t2-s3",
+          "code": "19.2.3",
+          "titleHi": "Parsi परंपरा",
+          "titleEn": "Parsi Tradition"
+        },
+        {
+          "id": "eng-19-t2-s4",
+          "code": "19.2.4",
+          "titleHi": "हज़ार मील दूरी",
+          "titleEn": "Thousand Miles Distance"
+        }
+      ]
+    }
+  ]
+}

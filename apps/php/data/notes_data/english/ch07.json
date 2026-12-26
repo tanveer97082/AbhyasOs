@@ -1,0 +1,509 @@
+{
+  "id": 7,
+  "unitId": "eng-u1",
+  "unitLabel": "Prose (Rainbow Part II)",
+  "titleHindi": "7. A Child is Born (एक बच्चे का जन्म) — Germaine Greer",
+  "titleEnglish": "A Child is Born — Germaine Greer",
+  "bsebMarksRange": "4–5 Marks",
+  "overview": "Germaine Greer’s essay \"A Child is Born\" explores how traditional societies (like India and Bangladesh) support pregnant women and new mothers through community care, rituals, and family support, contrasting this with the isolation of modern Western hospital births.",
+  "keyPointGroups": [
+    {
+      "heading": "Author & Key Observations",
+      "points": [
+        "Author: Germaine Greer (born 1939), Australian feminist writer.",
+        "Traditional societies: Pregnancy is a family and community celebration; the mother is never alone.",
+        "In India/Bangladesh: A pregnant woman often goes to her mother’s house for the birth of her first child.",
+        "Sylheti women: Return to their parental home for childbirth."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Technocratic Birth",
+      "def": "Modern Western hospital-centered childbirth that often isolates the mother from family support."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Aspect",
+      "Traditional Society",
+      "Modern Western Society"
+    ],
+    "rows": [
+      [
+        "Support",
+        "Entire family & community",
+        "Isolated in hospital"
+      ],
+      [
+        "Naming Ceremony",
+        "Celebrated with songs & rituals",
+        "Formal/private"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Germaine Greer is an Australian writer and feminist.",
+    "In traditional societies, the whole matter of pregnancy is one of celebration."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch7-mcq-1",
+      "q": "\"A Child is Born\" is written by:",
+      "options": [
+        "Germaine Greer",
+        "Dorothy L. Sayers",
+        "Pearl S. Buck",
+        "Kamala Das"
+      ],
+      "ans": 0,
+      "exp": "Germaine Greer wrote this essay.",
+      "explanation": "Germaine Greer wrote this essay.",
+      "question": "\"A Child is Born\" is written by:",
+      "correctIndex": 0,
+      "questionEn": "\"A Child is Born\" is written by:",
+      "optionsEn": [
+        "Germaine Greer",
+        "Dorothy L. Sayers",
+        "Pearl S. Buck",
+        "Kamala Das"
+      ],
+      "explanationEn": "Germaine Greer wrote this essay.",
+      "questionType": "mcq",
+      "topicId": "eng-7-t1",
+      "topicCode": "7.1",
+      "subTopicId": "eng-7-t1-s1"
+    },
+    {
+      "id": "eng-ch7-mcq-2",
+      "q": "Germaine Greer is an ___ writer:",
+      "options": [
+        "American",
+        "Australian",
+        "Indian",
+        "British"
+      ],
+      "ans": 1,
+      "exp": "She is an Australian feminist writer.",
+      "explanation": "She is an Australian feminist writer.",
+      "question": "Germaine Greer is an ___ writer:",
+      "correctIndex": 1,
+      "questionEn": "Germaine Greer is an ___ writer:",
+      "optionsEn": [
+        "American",
+        "Australian",
+        "Indian",
+        "British"
+      ],
+      "explanationEn": "She is an Australian feminist writer.",
+      "questionType": "mcq",
+      "topicId": "eng-7-t1",
+      "topicCode": "7.1",
+      "subTopicId": "eng-7-t1-s1"
+    },
+    {
+      "id": "eng-ch7-mcq-3",
+      "q": "In traditional societies, a pregnant woman is:",
+      "options": [
+        "isolated",
+        "supported by the whole family",
+        "ignored",
+        "sent away"
+      ],
+      "ans": 1,
+      "exp": "She receives full emotional and physical support from her family.",
+      "explanation": "She receives full emotional and physical support from her family.",
+      "question": "In traditional societies, a pregnant woman is:",
+      "correctIndex": 1,
+      "questionEn": "In traditional societies, a pregnant woman is:",
+      "optionsEn": [
+        "isolated",
+        "supported by the whole family",
+        "ignored",
+        "sent away"
+      ],
+      "explanationEn": "She receives full emotional and physical support from her family.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch7-mcq-4",
+      "q": "For the birth of her first child, a pregnant woman in India/Bangladesh often goes to:",
+      "question": "For the birth of her first child, a pregnant woman in India/Bangladesh often goes to:",
+      "options": [
+        "Her husband's office",
+        "A distant hospital alone",
+        "Her neighbour's house",
+        "Her mother's house"
+      ],
+      "optionsEn": [
+        "Her husband's office",
+        "A distant hospital alone",
+        "Her neighbour's house",
+        "Her mother's house"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "In India/Bangladesh a pregnant woman often goes to her mother's house for the birth of her first child.",
+      "explanation": "In India/Bangladesh a pregnant woman often goes to her mother's house for the birth of her first child.",
+      "explanationEn": "In India/Bangladesh a pregnant woman often goes to her mother's house for the birth of her first child.",
+      "questionEn": "For the birth of her first child, a pregnant woman in India/Bangladesh often goes to:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-7-t1",
+      "topicCode": "7.1",
+      "subTopicId": "eng-7-t1-s3"
+    },
+    {
+      "id": "eng-ch7-mcq-5",
+      "q": "Sylheti women, according to Greer, return for childbirth to:",
+      "question": "Sylheti women, according to Greer, return for childbirth to:",
+      "options": [
+        "Their parental home",
+        "Their in-laws' village",
+        "A maternity ward alone",
+        "Their husband's workplace"
+      ],
+      "optionsEn": [
+        "Their parental home",
+        "Their in-laws' village",
+        "A maternity ward alone",
+        "Their husband's workplace"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Sylheti women return to their parental home for childbirth.",
+      "explanation": "Sylheti women return to their parental home for childbirth.",
+      "explanationEn": "Sylheti women return to their parental home for childbirth.",
+      "questionEn": "Sylheti women, according to Greer, return for childbirth to:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-7-t2",
+      "topicCode": "7.2",
+      "subTopicId": "eng-7-t2-s2"
+    },
+    {
+      "id": "eng-ch7-mcq-6",
+      "q": "'Technocratic birth' means:",
+      "question": "'Technocratic birth' means:",
+      "options": [
+        "Birth celebrated by the whole village",
+        "Modern Western hospital-centred childbirth that often isolates the mother",
+        "Birth at the mother's house",
+        "Traditional ritual birth"
+      ],
+      "optionsEn": [
+        "Birth celebrated by the whole village",
+        "Modern Western hospital-centred childbirth that often isolates the mother",
+        "Birth at the mother's house",
+        "Traditional ritual birth"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Technocratic birth is modern Western hospital-centred childbirth that often isolates the mother from family support.",
+      "explanation": "Technocratic birth is modern Western hospital-centred childbirth that often isolates the mother from family support.",
+      "explanationEn": "Technocratic birth is modern Western hospital-centred childbirth that often isolates the mother from family support.",
+      "questionEn": "'Technocratic birth' means:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-7-t1",
+      "topicCode": "7.1",
+      "subTopicId": "eng-7-t1-s3"
+    },
+    {
+      "id": "eng-ch7-mcq-7",
+      "q": "In traditional societies the naming ceremony is celebrated with:",
+      "question": "In traditional societies the naming ceremony is celebrated with:",
+      "options": [
+        "Formal hospital papers only",
+        "Silence and isolation",
+        "Songs and rituals",
+        "Commercial advertising"
+      ],
+      "optionsEn": [
+        "Formal hospital papers only",
+        "Silence and isolation",
+        "Songs and rituals",
+        "Commercial advertising"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "The naming ceremony in traditional society is celebrated with songs and rituals.",
+      "explanation": "The naming ceremony in traditional society is celebrated with songs and rituals.",
+      "explanationEn": "The naming ceremony in traditional society is celebrated with songs and rituals.",
+      "questionEn": "In traditional societies the naming ceremony is celebrated with:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-7-t1",
+      "topicCode": "7.1",
+      "subTopicId": "eng-7-t1-s4"
+    },
+    {
+      "id": "eng-ch7-mcq-8",
+      "q": "In modern Western society, support at childbirth is typically:",
+      "question": "In modern Western society, support at childbirth is typically:",
+      "options": [
+        "The whole family and community",
+        "Songs at the mother's home",
+        "Relatives at the parental home",
+        "Isolated in hospital"
+      ],
+      "optionsEn": [
+        "The whole family and community",
+        "Songs at the mother's home",
+        "Relatives at the parental home",
+        "Isolated in hospital"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "In modern Western society the mother is often isolated in hospital.",
+      "explanation": "In modern Western society the mother is often isolated in hospital.",
+      "explanationEn": "In modern Western society the mother is often isolated in hospital.",
+      "questionEn": "In modern Western society, support at childbirth is typically:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-7-t1",
+      "topicCode": "7.1",
+      "subTopicId": "eng-7-t1-s2"
+    },
+    {
+      "id": "eng-ch7-mcq-9",
+      "q": "Greer states that in traditional societies the whole matter of pregnancy is one of:",
+      "question": "Greer states that in traditional societies the whole matter of pregnancy is one of:",
+      "options": [
+        "Celebration",
+        "Fear and secrecy",
+        "Medical treatment only",
+        "Formal registration"
+      ],
+      "optionsEn": [
+        "Celebration",
+        "Fear and secrecy",
+        "Medical treatment only",
+        "Formal registration"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "In traditional societies the whole matter of pregnancy is one of celebration.",
+      "explanation": "In traditional societies the whole matter of pregnancy is one of celebration.",
+      "explanationEn": "In traditional societies the whole matter of pregnancy is one of celebration.",
+      "questionEn": "Greer states that in traditional societies the whole matter of pregnancy is one of:",
+      "difficulty": "vvi",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch7-mcq-10",
+      "q": "Which contrast does Greer's essay mainly draw?",
+      "question": "Which contrast does Greer's essay mainly draw?",
+      "options": [
+        "Village versus city farming",
+        "Traditional community-supported birth versus isolated modern hospital birth",
+        "Home birth versus school birth",
+        "Rituals versus naming"
+      ],
+      "optionsEn": [
+        "Village versus city farming",
+        "Traditional community-supported birth versus isolated modern hospital birth",
+        "Home birth versus school birth",
+        "Rituals versus naming"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Greer contrasts community-supported traditional childbirth with the isolation of modern Western hospital births.",
+      "explanation": "Greer contrasts community-supported traditional childbirth with the isolation of modern Western hospital births.",
+      "explanationEn": "Greer contrasts community-supported traditional childbirth with the isolation of modern Western hospital births.",
+      "questionEn": "Which contrast does Greer's essay mainly draw?",
+      "difficulty": "vvi",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch7-mcq-11",
+      "q": "Which statement is TRUE of traditional childbirth in the essay?",
+      "question": "Which statement is TRUE of traditional childbirth in the essay?",
+      "options": [
+        "The mother is sent away",
+        "The family ignores pregnancy",
+        "The mother is never alone",
+        "Birth is only a clinical event"
+      ],
+      "optionsEn": [
+        "The mother is sent away",
+        "The family ignores pregnancy",
+        "The mother is never alone",
+        "Birth is only a clinical event"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "In traditional societies pregnancy is a family and community celebration; the mother is never alone.",
+      "explanation": "In traditional societies pregnancy is a family and community celebration; the mother is never alone.",
+      "explanationEn": "In traditional societies pregnancy is a family and community celebration; the mother is never alone.",
+      "questionEn": "Which statement is TRUE of traditional childbirth in the essay?",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-7-t1",
+      "topicCode": "7.1",
+      "subTopicId": "eng-7-t1-s2"
+    },
+    {
+      "id": "eng-ch7-mcq-12",
+      "q": "Germaine Greer was born in:",
+      "question": "Germaine Greer was born in:",
+      "options": [
+        "1893",
+        "1938",
+        "1950",
+        "1939"
+      ],
+      "optionsEn": [
+        "1893",
+        "1938",
+        "1950",
+        "1939"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Germaine Greer (born 1939) is an Australian feminist writer.",
+      "explanation": "Germaine Greer (born 1939) is an Australian feminist writer.",
+      "explanationEn": "Germaine Greer (born 1939) is an Australian feminist writer.",
+      "questionEn": "Germaine Greer was born in:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-7-t1",
+      "topicCode": "7.1",
+      "subTopicId": "eng-7-t1-s1"
+    },
+    {
+      "id": "eng-ch7-mcq-13",
+      "q": "In traditional societies pregnancy is treated as:",
+      "question": "In traditional societies pregnancy is treated as:",
+      "options": [
+        "A family and community celebration",
+        "A private hospital matter",
+        "A formal legal process only",
+        "An occasion for isolation"
+      ],
+      "optionsEn": [
+        "A family and community celebration",
+        "A private hospital matter",
+        "A formal legal process only",
+        "An occasion for isolation"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Traditional societies treat pregnancy as a family and community celebration.",
+      "explanation": "Traditional societies treat pregnancy as a family and community celebration.",
+      "explanationEn": "Traditional societies treat pregnancy as a family and community celebration.",
+      "questionEn": "In traditional societies pregnancy is treated as:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch7-sq-1",
+      "q": "How are pregnant women treated in traditional societies according to Germaine Greer?",
+      "a": "They are surrounded by family care, rituals, and community support, reducing their fear and anxiety.",
+      "marks": 2,
+      "answerPoints": [
+        "They are surrounded by family care, rituals, and community support, reducing their fear and anxiety."
+      ],
+      "questionEn": "How are pregnant women treated in traditional societies according to Germaine Greer?",
+      "answerPointsEn": [
+        "They are surrounded by family care, rituals, and community support, reducing their fear and anxiety."
+      ],
+      "topicId": "eng-7-t1",
+      "topicCode": "7.1",
+      "subTopicId": "eng-7-t1-s1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch7-lq-1",
+      "q": "Summarize \"A Child is Born\" by Germaine Greer.",
+      "a": "Germaine Greer compares childbirth in traditional societies with modern Western societies. In traditional cultures, childbirth is a collective celebration where the mother is cared for by relatives, whereas modern Western hospitals often treat birth as a clinical, isolating event.",
+      "marks": 5,
+      "answerPoints": [
+        "Germaine Greer compares childbirth in traditional societies with modern Western societies. In traditional cultures, childbirth is a collective celebration where the mother is cared for by relatives, whereas modern Western hospitals often treat birth as a clinical, isolating event."
+      ],
+      "questionEn": "Summarize \"A Child is Born\" by Germaine Greer.",
+      "answerPointsEn": [
+        "Germaine Greer compares childbirth in traditional societies with modern Western societies. In traditional cultures, childbirth is a collective celebration where the mother is cared for by relatives, whereas modern Western hospitals often treat birth as a clinical, isolating event."
+      ],
+      "topicId": "eng-7-t1",
+      "topicCode": "7.1",
+      "subTopicId": "eng-7-t1-s1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Comparison of traditional vs modern childbirth"
+  ],
+  "fullNotesHtml": "<h2>7. A Child is Born (एक बच्चे का जन्म) — Germaine Greer</h2><p>Germaine Greer का निबंध “A Child is Born” पारंपरिक समाजों में गर्भवती और नवजात-माता के सामुदायिक समर्थन की तुलना आधुनिक पश्चिमी अस्पताल-जन्म की एकाकी व्यवस्था से करता है।</p><h3>लेखक परिचय</h3><p>Germaine Greer (जन्म 1939) ऑस्ट्रेलियाई नारीवादी लेखिका हैं। इस निबंध में वे सांस्कृतिक पर्यवेक्षक के रूप में बोलती हैं — भारत और बांग्लादेश के प्रसव-संस्कारों को वे आधुनिक पश्चिमी “technocratic birth” के सामने रखती हैं। उनका प्रश्न केवल चिकित्सा का नहीं, देखभाल की संस्कृति का है।</p><h3>केंद्रीय विषय</h3><p>केंद्रीय विचार है कि पारंपरिक समाजों में गर्भावस्था उत्सव है: माँ अकेली नहीं होती, परिवार और समुदाय उसे घेरे रहते हैं, संस्कार और गीत होते हैं। आधुनिक पश्चिमी अस्पताल-जन्म (technocratic birth) माँ को परिवार-समर्थन से अलग कर देता है। Greer का संतुलन स्पष्ट है: वे परंपरा की सामुदायिक देखभाल को आधुनिक एकाकीपन के सामने रखती हैं।</p><h3>पाठ का सारांश</h3><p>पारंपरिक समाजों में गर्भवती महिला परिवार और समुदाय का केंद्र होती है। भारत-बांग्लादेश में वह विशेषकर पहले बच्चे के लिए प्रायः अपने मायके (माँ के घर) जाती है; Sylheti महिलाएँ भी प्रसव के लिए अपने माता-पिता के घर लौटती हैं। बच्चे का नामकरण गीतों और संस्कारों से मनाया जाता है।</p><p>इसके विपरीत आधुनिक पश्चिमी समाज में प्रसव अस्पताल-केंद्रित और औपचारिक है; माँ परिवार से अलग, एकाकी रहती है। Greer इसे “technocratic birth” कहती हैं — तकनीक प्रधान, देखभाल गौण। तुलना का आधार समर्थन है: पूरा परिवार बनाम अस्पताल की औपचारिकता।</p><p>सारांश में तुलना-तालिका बनाइए — समर्थन (परिवार/समुदाय बनाम एकाकी अस्पताल), स्थान (मायका बनाम अस्पताल), नामकरण (गीत-संस्कार बनाम औपचारिक/निजी) — और निष्कर्ष: पारंपरिक समाज में गर्भावस्था उत्सव है, माँ कभी अकेली नहीं।</p><h3>मुख्य बिंदु</h3><h3>Author &amp; Key Observations</h3><ul><li>Author: Germaine Greer (born 1939), Australian feminist writer.</li><li>Traditional societies: Pregnancy is a family and community celebration; the mother is never alone.</li><li>In India/Bangladesh: A pregnant woman often goes to her mother’s house for the birth of her first child.</li><li>Sylheti women: Return to their parental home for childbirth.</li></ul><h3>शब्दार्थ — मुख्य पद और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>Technocratic Birth</strong></td><td>Modern Western hospital-centered childbirth that often isolates the mother from family support.</td></tr></table><h3>तुलना / तथ्य-तालिका</h3><table><tr><th>Aspect</th><th>Traditional Society</th><th>Modern Western Society</th></tr><tr><td>Support</td><td>Entire family &amp; community</td><td>Isolated in hospital</td></tr><tr><td>Naming Ceremony</td><td>Celebrated with songs &amp; rituals</td><td>Formal/private</td></tr></table><h3>शैली और साहित्यिक विशेषताएँ</h3><ul><li>तुलना-ढांचा: पारंपरिक बनाम आधुनिक — हर बिंदु इसी द्वंद्व पर।</li><li>सांस्कृतिक पर्यवेक्षण: भारत, बांग्लादेश और Sylheti उदाहरण सामान्य सिद्धांत को ठोस बनाते हैं।</li><li>परिभाषा-शब्द: “technocratic birth” पूरे निबंध का तुलनात्मक चिह्न है।</li><li>तालिका-योग्य अवलोकन: समर्थन, स्थान और नामकरण संस्कार।</li><li>नारीवादी दृष्टि (author-fact): देखभाल-संस्कृति को चिकित्सा-तकनीक से ऊपर रखना।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Germaine Greer is an Australian writer and feminist.</li><li>In traditional societies, the whole matter of pregnancy is one of celebration.</li><li>ट्रैप: पहले बच्चे के लिए माँ के घर जाने की बात भारत/बांग्लादेश के संदर्भ में है; Sylheti महिलाएँ parental home लौटती हैं।</li><li>ट्रैप: नामकरण पारंपरिक समाज में गीतों-संस्कारों से होता है, आधुनिक समाज में औपचारिक/निजी है — उलटा न करें।</li><li>ट्रैप: “technocratic birth” माँ को अलग करने वाले अस्पताल-जन्म को कहते हैं, पारंपरिक उत्सव को नहीं।</li><li>ट्रैप: Greer Australian (जन्म 1939) नारीवादी लेखिका हैं — American या British नहीं।</li><li>ट्रैप: पारंपरिक समाज में माँ अकेली नहीं होती; एकाकीपन आधुनिक पश्चिमी पक्ष है।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>तुलना-उत्तर की शुरुआत परिभाषा से कीजिए: पारंपरिक समाज में प्रसव सामुदायिक उत्सव है, जबकि आधुनिक पश्चिमी “technocratic birth” माँ को परिवार से अलग कर देता है। फिर स्थान के उदाहरण रखिए — भारत/बांग्लादेश में मायके जाना (विशेषकर पहले बच्चे के लिए) और Sylheti महिलाओं का parental home लौटना।</p><p>नामकरण संस्कार की पंक्ति (गीत और संस्कार बनाम औपचारिक/निजी) तुलना को पूर्ण करती है। अंत-पंक्ति: पारंपरिक समाज में गर्भावस्था उत्सव है और माँ कभी अकेली नहीं होती — यही Greer का केंद्रीय दावा है।</p><p>आम भूलों से बचिए: समर्थन की दिशा (पारंपरिक पक्ष में परिवार-समुदाय, आधुनिक पक्ष में अस्पताल-एकाकीपन) और नामकरण संस्कार का पक्ष (गीत-संस्कार बनाम औपचारिक/निजी)। तुलना-प्रश्न में पक्ष उलटना सबसे बड़ी भूल है; तालिका बनाते समय प्रत्येक पंक्ति के दोनों स्तंभों को शीर्षक से मिलाकर जाँचिए।</p><p>त्वरित स्मरण: मायके में प्रसव (पहला बच्चा), Sylheti parental home, गीत-संस्कार से नामकरण बनाम अस्पताल का औपचारिक एकाकीपन — बस यही तुलना तीन पंक्तियों में उत्तर बन जाती है।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Comparison of traditional vs modern childbirth</li></ul><p>तुलना-प्रश्न (4–5 अंक) के लिए तीन पंक्तियों की तालिका: Support / Naming Ceremony / स्थान। प्रत्येक पंक्ति में पारंपरिक पक्ष पहले, आधुनिक पक्ष बाद में — क्रम भूलना सबसे बड़ी भूल है।</p>",
+  "fullNotesHtmlEn": "<h2>A Child is Born — Germaine Greer</h2><p>Germaine Greer's essay &quot;A Child is Born&quot; compares the community support for pregnant women and new mothers in traditional societies with the isolation of modern Western hospital births.</p><h3>Author Introduction</h3><p>Germaine Greer (born 1939) is an Australian feminist writer. Here she writes as a cultural observer, setting the childbirth customs of India and Bangladesh against modern Western &quot;technocratic birth&quot;. Her question is not only medical but about a culture of care.</p><h3>Central Theme</h3><p>The central idea is that in traditional societies pregnancy is a celebration: the mother is never alone, surrounded by family and community with rituals and songs. Modern Western hospital birth — technocratic birth — isolates the mother from family support. Greer's balance is clear: she sets traditional community care against modern isolation.</p><h3>Summary of the Chapter</h3><p>In traditional societies the pregnant woman is the centre of family and community. In India/Bangladesh she often goes to her mother's house for her first child; Sylheti women too return to their parental home for childbirth. The naming ceremony is celebrated with songs and rituals.</p><p>By contrast, in modern Western society birth is hospital-centred and formal; the mother remains isolated from family. Greer calls this &quot;technocratic birth&quot; — technique dominant, care secondary. The basis of comparison is support: the whole family versus hospital formality.</p><p>For a summary make a comparison table — support (family/community versus isolated hospital), place (mother's home versus hospital), naming (songs and rituals versus formal/private) — and conclude: in traditional society pregnancy is a celebration and the mother is never alone.</p><h3>Key Points</h3><h3>Author &amp; Key Observations</h3><ul><li>Author: Germaine Greer (born 1939), Australian feminist writer.</li><li>Traditional societies: Pregnancy is a family and community celebration; the mother is never alone.</li><li>In India/Bangladesh: A pregnant woman often goes to her mother’s house for the birth of her first child.</li><li>Sylheti women: Return to their parental home for childbirth.</li></ul><h3>Vocabulary — Key Terms and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>Technocratic Birth</strong></td><td>Modern Western hospital-centered childbirth that often isolates the mother from family support.</td></tr></table><h3>Comparison / Fact Table</h3><table><tr><th>Aspect</th><th>Traditional Society</th><th>Modern Western Society</th></tr><tr><td>Support</td><td>Entire family &amp; community</td><td>Isolated in hospital</td></tr><tr><td>Naming Ceremony</td><td>Celebrated with songs &amp; rituals</td><td>Formal/private</td></tr></table><h3>Style and Literary Features</h3><ul><li>Comparison frame: traditional versus modern — every point turns on this contrast.</li><li>Cultural observation: examples from India, Bangladesh and the Sylheti women ground the general claim.</li><li>Key term: &quot;technocratic birth&quot; is the essay's comparative label.</li><li>Table-ready observations: support, place, and naming rituals.</li><li>Feminist viewpoint (author fact): placing a culture of care above medical technique.</li></ul><h3>Important Facts and Examination Traps</h3><ul><li>Germaine Greer is an Australian writer and feminist.</li><li>In traditional societies, the whole matter of pregnancy is one of celebration.</li><li>Trap: going to her mother's house for the first child belongs to the India/Bangladesh context; Sylheti women return to their parental home.</li><li>Trap: naming is with songs and rituals traditionally, formal/private in modern society — do not reverse it.</li><li>Trap: &quot;technocratic birth&quot; means the isolating hospital birth, not the traditional celebration.</li><li>Trap: Greer is an Australian (born 1939) feminist writer — not American or British.</li><li>Trap: in traditional society the mother is never alone; isolation belongs to the modern Western side.</li></ul><h3>Answer-Writing Expansion</h3><p>Begin a comparison answer with definitions: in traditional society childbirth is a community celebration, while modern Western &quot;technocratic birth&quot; isolates the mother from family. Then give place examples — going to her mother's house in India/Bangladesh (especially for the first child) and Sylheti women returning to their parental home.</p><p>The naming-ceremony line (songs and rituals versus formal/private) completes the comparison. Closing line: in traditional society pregnancy is a celebration and the mother is never alone — that is Greer's central claim.</p><p>Avoid the common errors: the direction of support (family-community on the traditional side, hospital isolation on the modern side) and the naming side (songs and rituals versus formal/private). In comparison questions reversing the sides is the gravest error; while making the table, check both columns of every row against its heading.</p><p>Quick recall: birth at her mother's house (first child), Sylheti parental home, naming with songs and rituals versus hospital formality and isolation — that comparison in three rows is the whole answer.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Comparison of traditional vs modern childbirth</li></ul><p>For the comparison question (4-5 marks) make a three-row table: Support / Naming Ceremony / Place. Put the traditional side first in every row — reversing the order is the gravest error.</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-7-t1",
+      "code": "7.1",
+      "titleHi": "एक बच्चे का जन्म — मुख्य अवधारणाएँ",
+      "titleEn": "A Child is Born — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-7-t1-s1",
+          "code": "7.1.1",
+          "titleHi": "Germaine Greer परिचय",
+          "titleEn": "Germaine Greer"
+        },
+        {
+          "id": "eng-7-t1-s2",
+          "code": "7.1.2",
+          "titleHi": "पारंपरिक प्रसव समर्थन",
+          "titleEn": "Traditional Childbirth Support"
+        },
+        {
+          "id": "eng-7-t1-s3",
+          "code": "7.1.3",
+          "titleHi": "Technocratic Birth",
+          "titleEn": "Technocratic Birth"
+        },
+        {
+          "id": "eng-7-t1-s4",
+          "code": "7.1.4",
+          "titleHi": "नामकरण संस्कार तुलना",
+          "titleEn": "Naming Ceremony Comparison"
+        }
+      ]
+    },
+    {
+      "id": "eng-7-t2",
+      "code": "7.2",
+      "titleHi": "एक बच्चे का जन्म — प्रमुख तथ्य",
+      "titleEn": "A Child is Born — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-7-t2-s1",
+          "code": "7.2.1",
+          "titleHi": "मायके में प्रसव",
+          "titleEn": "Birth at Mother's House"
+        },
+        {
+          "id": "eng-7-t2-s2",
+          "code": "7.2.2",
+          "titleHi": "Sylheti महिलाएँ",
+          "titleEn": "Sylheti Women"
+        },
+        {
+          "id": "eng-7-t2-s3",
+          "code": "7.2.3",
+          "titleHi": "अस्पताल एकाकीपन",
+          "titleEn": "Hospital Isolation"
+        },
+        {
+          "id": "eng-7-t2-s4",
+          "code": "7.2.4",
+          "titleHi": "उत्सव के रूप में गर्भावस्था",
+          "titleEn": "Pregnancy as Celebration"
+        }
+      ]
+    }
+  ]
+}

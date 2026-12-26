@@ -1,0 +1,538 @@
+{
+  "id": 6,
+  "unitId": "eng-u1",
+  "unitLabel": "Prose (Rainbow Part II)",
+  "titleHindi": "6. The Artist (कलाकार) — Shiga Naoya",
+  "titleEnglish": "The Artist — Shiga Naoya",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "\"The Artist\" is a touching short story by Japanese writer Shiga Naoya. It tells the story of Seibei, a 12-year-old boy passionate about collecting and polishing gourds (कद्दू/लौकी). His father and teacher suppress his artistic talent, forcing him to give up gourds and turn to painting pictures.",
+  "keyPointGroups": [
+    {
+      "heading": "Story & Characters",
+      "points": [
+        "Author: Shiga Naoya (1883–1971), famous Japanese short-story writer.",
+        "Seibei: A 12-year-old schoolboy obsessed with gourds (Bakin gourds).",
+        "Conflict: His ethics teacher catches him polishing a gourd in class and confiscates it; his father smashes all his gourds with a hammer.",
+        "Irony: The confiscated gourd, bought by Seibei for 10 sen, is later sold by a curio-dealer for 600 yen!"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Curio-dealer",
+      "def": "A person who buys and sells rare, artistic, or antique objects."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Item",
+      "Detail"
+    ],
+    "rows": [
+      [
+        "Seibei’s Age",
+        "12 years old"
+      ],
+      [
+        "Seibei’s Passion",
+        "Collecting and polishing gourds"
+      ],
+      [
+        "Price Seibei paid",
+        "10 sen"
+      ],
+      [
+        "Final selling price",
+        "600 yen (by the curio-dealer)"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Seibei lived in a harbour town in Japan.",
+    "He used to buy gourds for a few sen and polish them with tea-leaves."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch6-mcq-1",
+      "q": "\"The Artist\" is written by:",
+      "options": [
+        "Shiga Naoya",
+        "Pearl S. Buck",
+        "Anton Chekhov",
+        "H. E. Bates"
+      ],
+      "ans": 0,
+      "exp": "Japanese writer Shiga Naoya wrote The Artist.",
+      "explanation": "Japanese writer Shiga Naoya wrote The Artist.",
+      "question": "\"The Artist\" is written by:",
+      "correctIndex": 0,
+      "questionEn": "\"The Artist\" is written by:",
+      "optionsEn": [
+        "Shiga Naoya",
+        "Pearl S. Buck",
+        "Anton Chekhov",
+        "H. E. Bates"
+      ],
+      "explanationEn": "Japanese writer Shiga Naoya wrote The Artist.",
+      "questionType": "mcq",
+      "topicId": "eng-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "eng-6-t1-s1"
+    },
+    {
+      "id": "eng-ch6-mcq-2",
+      "q": "Seibei was a ___ year old Japanese boy:",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "ans": 1,
+      "exp": "Seibei was 12 years old.",
+      "explanation": "Seibei was 12 years old.",
+      "question": "Seibei was a ___ year old Japanese boy:",
+      "correctIndex": 1,
+      "questionEn": "Seibei was a ___ year old Japanese boy:",
+      "optionsEn": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "explanationEn": "Seibei was 12 years old.",
+      "questionType": "mcq",
+      "topicId": "eng-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "eng-6-t1-s2"
+    },
+    {
+      "id": "eng-ch6-mcq-3",
+      "q": "Seibei was passionately interested in:",
+      "options": [
+        "stamps",
+        "gourds",
+        "coins",
+        "kites"
+      ],
+      "ans": 1,
+      "exp": "He loved collecting and polishing gourds.",
+      "explanation": "He loved collecting and polishing gourds.",
+      "question": "Seibei was passionately interested in:",
+      "correctIndex": 1,
+      "questionEn": "Seibei was passionately interested in:",
+      "optionsEn": [
+        "stamps",
+        "gourds",
+        "coins",
+        "kites"
+      ],
+      "explanationEn": "He loved collecting and polishing gourds.",
+      "questionType": "mcq",
+      "topicId": "eng-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "eng-6-t1-s2"
+    },
+    {
+      "id": "eng-ch6-mcq-4",
+      "q": "How much did Seibei pay for the special gourd?",
+      "options": [
+        "5 sen",
+        "10 sen",
+        "50 sen",
+        "100 yen"
+      ],
+      "ans": 1,
+      "exp": "He bought it for 10 sen.",
+      "explanation": "He bought it for 10 sen.",
+      "question": "How much did Seibei pay for the special gourd?",
+      "correctIndex": 1,
+      "questionEn": "How much did Seibei pay for the special gourd?",
+      "optionsEn": [
+        "5 sen",
+        "10 sen",
+        "50 sen",
+        "100 yen"
+      ],
+      "explanationEn": "He bought it for 10 sen.",
+      "questionType": "mcq",
+      "topicId": "eng-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "eng-6-t1-s2"
+    },
+    {
+      "id": "eng-ch6-mcq-5",
+      "q": "The curio-dealer finally sold the gourd for:",
+      "options": [
+        "50 yen",
+        "600 yen",
+        "100 yen",
+        "1000 yen"
+      ],
+      "ans": 1,
+      "exp": "He sold it to a wealthy collector for 600 yen.",
+      "explanation": "He sold it to a wealthy collector for 600 yen.",
+      "question": "The curio-dealer finally sold the gourd for:",
+      "correctIndex": 1,
+      "questionEn": "The curio-dealer finally sold the gourd for:",
+      "optionsEn": [
+        "50 yen",
+        "600 yen",
+        "100 yen",
+        "1000 yen"
+      ],
+      "explanationEn": "He sold it to a wealthy collector for 600 yen.",
+      "questionType": "mcq",
+      "topicId": "eng-6-t2",
+      "topicCode": "6.2",
+      "subTopicId": "eng-6-t2-s1"
+    },
+    {
+      "id": "eng-ch6-mcq-6",
+      "q": "Seibei lived in:",
+      "question": "Seibei lived in:",
+      "options": [
+        "A village in China",
+        "Delhi",
+        "A harbour town in Japan",
+        "A mountain town in Korea"
+      ],
+      "optionsEn": [
+        "A village in China",
+        "Delhi",
+        "A harbour town in Japan",
+        "A mountain town in Korea"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Seibei lived in a harbour town in Japan.",
+      "explanation": "Seibei lived in a harbour town in Japan.",
+      "explanationEn": "Seibei lived in a harbour town in Japan.",
+      "questionEn": "Seibei lived in:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "eng-6-t1-s2"
+    },
+    {
+      "id": "eng-ch6-mcq-7",
+      "q": "Seibei polished his gourds with:",
+      "question": "Seibei polished his gourds with:",
+      "options": [
+        "Oil",
+        "Sandpaper",
+        "Perfume",
+        "Tea-leaves"
+      ],
+      "optionsEn": [
+        "Oil",
+        "Sandpaper",
+        "Perfume",
+        "Tea-leaves"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "He bought gourds for a few sen and polished them with tea-leaves.",
+      "explanation": "He bought gourds for a few sen and polished them with tea-leaves.",
+      "explanationEn": "He bought gourds for a few sen and polished them with tea-leaves.",
+      "questionEn": "Seibei polished his gourds with:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "eng-6-t1-s2"
+    },
+    {
+      "id": "eng-ch6-mcq-8",
+      "q": "Who confiscated Seibei's gourd while he was polishing it in class?",
+      "question": "Who confiscated Seibei's gourd while he was polishing it in class?",
+      "options": [
+        "His ethics teacher",
+        "His father",
+        "The curio-dealer",
+        "A friend"
+      ],
+      "optionsEn": [
+        "His ethics teacher",
+        "His father",
+        "The curio-dealer",
+        "A friend"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "His ethics teacher caught him polishing a gourd in class and confiscated it.",
+      "explanation": "His ethics teacher caught him polishing a gourd in class and confiscated it.",
+      "explanationEn": "His ethics teacher caught him polishing a gourd in class and confiscated it.",
+      "questionEn": "Who confiscated Seibei's gourd while he was polishing it in class?",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "eng-6-t1-s2"
+    },
+    {
+      "id": "eng-ch6-mcq-9",
+      "q": "Seibei's father responded to the teacher's complaint by:",
+      "question": "Seibei's father responded to the teacher's complaint by:",
+      "options": [
+        "Buying more gourds",
+        "Smashing all Seibei's gourds with a hammer",
+        "Sending Seibei to art school",
+        "Hiding the gourd"
+      ],
+      "optionsEn": [
+        "Buying more gourds",
+        "Smashing all Seibei's gourds with a hammer",
+        "Sending Seibei to art school",
+        "Hiding the gourd"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "His father smashed all his gourds with a hammer.",
+      "explanation": "His father smashed all his gourds with a hammer.",
+      "explanationEn": "His father smashed all his gourds with a hammer.",
+      "questionEn": "Seibei's father responded to the teacher's complaint by:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "eng-6-t1-s2"
+    },
+    {
+      "id": "eng-ch6-mcq-10",
+      "q": "A 'curio-dealer' is a person who:",
+      "question": "A 'curio-dealer' is a person who:",
+      "options": [
+        "Teaches ethics",
+        "Repairs hammers",
+        "Buys and sells rare, artistic or antique objects",
+        "Sells tea-leaves"
+      ],
+      "optionsEn": [
+        "Teaches ethics",
+        "Repairs hammers",
+        "Buys and sells rare, artistic or antique objects",
+        "Sells tea-leaves"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "A curio-dealer buys and sells rare, artistic, or antique objects.",
+      "explanation": "A curio-dealer buys and sells rare, artistic, or antique objects.",
+      "explanationEn": "A curio-dealer buys and sells rare, artistic, or antique objects.",
+      "questionEn": "A 'curio-dealer' is a person who:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-6-t2",
+      "topicCode": "6.2",
+      "subTopicId": "eng-6-t2-s1"
+    },
+    {
+      "id": "eng-ch6-mcq-11",
+      "q": "After being forced to give up gourds, Seibei turned to:",
+      "question": "After being forced to give up gourds, Seibei turned to:",
+      "options": [
+        "Collecting stamps",
+        "Keeping hens",
+        "Carving wood",
+        "Painting pictures"
+      ],
+      "optionsEn": [
+        "Collecting stamps",
+        "Keeping hens",
+        "Carving wood",
+        "Painting pictures"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Forced to give up gourds, Seibei turned to painting pictures.",
+      "explanation": "Forced to give up gourds, Seibei turned to painting pictures.",
+      "explanationEn": "Forced to give up gourds, Seibei turned to painting pictures.",
+      "questionEn": "After being forced to give up gourds, Seibei turned to:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "eng-6-t1-s2"
+    },
+    {
+      "id": "eng-ch6-mcq-12",
+      "q": "The final irony of the confiscated gourd is that it was later sold by:",
+      "question": "The final irony of the confiscated gourd is that it was later sold by:",
+      "options": [
+        "A curio-dealer for 600 yen",
+        "Seibei's father for 10 sen",
+        "The ethics teacher for 600 yen",
+        "Seibei himself for a few sen"
+      ],
+      "optionsEn": [
+        "A curio-dealer for 600 yen",
+        "Seibei's father for 10 sen",
+        "The ethics teacher for 600 yen",
+        "Seibei himself for a few sen"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "The confiscated gourd, bought by Seibei for 10 sen, was later sold by a curio-dealer for 600 yen.",
+      "explanation": "The confiscated gourd, bought by Seibei for 10 sen, was later sold by a curio-dealer for 600 yen.",
+      "explanationEn": "The confiscated gourd, bought by Seibei for 10 sen, was later sold by a curio-dealer for 600 yen.",
+      "questionEn": "The final irony of the confiscated gourd is that it was later sold by:",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "eng-6-t1-s4"
+    },
+    {
+      "id": "eng-ch6-mcq-13",
+      "q": "Seibei collected and polished which kind of gourds?",
+      "question": "Seibei collected and polished which kind of gourds?",
+      "options": [
+        "Bottle gourds for vegetables only",
+        "Bakin gourds",
+        "Pumpkins",
+        "Round sweet gourds"
+      ],
+      "optionsEn": [
+        "Bottle gourds for vegetables only",
+        "Bakin gourds",
+        "Pumpkins",
+        "Round sweet gourds"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Seibei, a 12-year-old schoolboy, was obsessed with gourds (Bakin gourds).",
+      "explanation": "Seibei, a 12-year-old schoolboy, was obsessed with gourds (Bakin gourds).",
+      "explanationEn": "Seibei, a 12-year-old schoolboy, was obsessed with gourds (Bakin gourds).",
+      "questionEn": "Seibei collected and polished which kind of gourds?",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "eng-6-t1-s2"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch6-sq-1",
+      "q": "What was Seibei’s hobby and why did his father dislike it?",
+      "a": "Seibei’s hobby was collecting and polishing gourds. His father disliked it because he thought it was a useless pastime that distracted Seibei from his studies.",
+      "marks": 2,
+      "answerPoints": [
+        "Seibei’s hobby was collecting and polishing gourds. His father disliked it because he thought it was a useless pastime that distracted Seibei from his studies."
+      ],
+      "questionEn": "What was Seibei’s hobby and why did his father dislike it?",
+      "answerPointsEn": [
+        "Seibei’s hobby was collecting and polishing gourds. His father disliked it because he thought it was a useless pastime that distracted Seibei from his studies."
+      ],
+      "topicId": "eng-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "eng-6-t1-s2"
+    },
+    {
+      "id": "eng-ch6-sq-2",
+      "q": "What happened to the gourd confiscated by the ethics teacher?",
+      "a": "The teacher gave it to the school porter, who sold it to a curio-dealer for 50 yen, and the curio-dealer sold it to a wealthy collector for 600 yen.",
+      "marks": 2,
+      "answerPoints": [
+        "The teacher gave it to the school porter, who sold it to a curio-dealer for 50 yen, and the curio-dealer sold it to a wealthy collector for 600 yen."
+      ],
+      "questionEn": "What happened to the gourd confiscated by the ethics teacher?",
+      "answerPointsEn": [
+        "The teacher gave it to the school porter, who sold it to a curio-dealer for 50 yen, and the curio-dealer sold it to a wealthy collector for 600 yen."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch6-lq-1",
+      "q": "Summarize \"The Artist\" by Shiga Naoya.",
+      "a": "Seibei, a 12-year-old Japanese boy, has an extraordinary eye for gourds. When his ethics teacher catches him polishing a gourd in class, he confiscates it and complains to Seibei’s father, who smashes all his gourds. Ironically, the confiscated gourd turns out to be a priceless piece sold for 600 yen. The story highlights how adults often crush children’s natural artistic talents.",
+      "marks": 5,
+      "answerPoints": [
+        "Seibei, a 12-year-old Japanese boy, has an extraordinary eye for gourds. When his ethics teacher catches him polishing a gourd in class, he confiscates it and complains to Seibei’s father, who smashes all his gourds. Ironically, the confiscated gourd turns out to be a priceless piece sold for 600 yen. The story highlights how adults often crush children’s natural artistic talents."
+      ],
+      "questionEn": "Summarize \"The Artist\" by Shiga Naoya.",
+      "answerPointsEn": [
+        "Seibei, a 12-year-old Japanese boy, has an extraordinary eye for gourds. When his ethics teacher catches him polishing a gourd in class, he confiscates it and complains to Seibei’s father, who smashes all his gourds. Ironically, the confiscated gourd turns out to be a priceless piece sold for 600 yen. The story highlights how adults often crush children’s natural artistic talents."
+      ],
+      "topicId": "eng-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "eng-6-t1-s1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Character of Seibei",
+    "Irony of the 600 yen gourd"
+  ],
+  "fullNotesHtml": "<h2>6. The Artist (कलाकार) — Shiga Naoya</h2><p>Shiga Naoya की लघुकथा “The Artist” एक 12 वर्षीय जापानी बालक Seibei की लौकी (gourd) के प्रति कलात्मक लगन और वयस्कों द्वारा उसकी दबाई जाने की मार्मिक कथा है।</p><h3>लेखक परिचय</h3><p>Shiga Naoya (1883–1971) प्रसिद्ध जापानी लघुकथा-लेखक थे। उनकी कहानियाँ संयत, सूक्ष्म अवलोकन के लिए जानी जाती हैं। इस कथा में वे एक बालक की सौंदर्य-दृष्टि और विद्यालय-परिवार के दबाव का टकराव शांत स्वर में रखते हैं — यही शांत स्वर व्यंग्य को गहरा करता है।</p><h3>केंद्रीय विषय</h3><p>केंद्रीय विषय है कि बच्चों की स्वाभाविक कलात्मक प्रतिभा को वयस्क उपयोगिता के नाम पर कुचल देते हैं। Seibei लौकी इकट्ठा और चमकाने में असाधारण दृष्टि रखता है, परंतु शिक्षक और पिता उसे पढ़ाई से भटकाव मानते हैं। विडंबना यह है कि ज़ब्त की गई वही लौकी बाज़ार में अमूल्य निकलती है — दृष्टि बालक की doğru थी, वयस्कों की नहीं।</p><h3>पाठ का सारांश</h3><p>Seibei बंदरगाह-नगर (harbour town) में रहता है और कुछ sen में लौकियाँ खरीदकर चाय की पत्तियों से चमकाता है। उसकी दृष्टि इतनी सूक्ष्म है कि वह Bakin gourds की पहचान रखता है। यह शौक उसके लिए खेल नहीं, सौंदर्य-साधना है।</p><p>कक्षा में लौकी चमकाते हुए उसके नैतिकता-शिक्षक (ethics teacher) उसे पकड़ते हैं और लौकी ज़ब्त कर लेते हैं। शिकायत पिता तक जाती है और पिता हथौड़े से उसकी सारी लौकियाँ तोड़ डालते हैं। दबाव में Seibei लौकी छोड़कर चित्र बनाने लगता है — प्रतिभा दबती है, मिटती नहीं।</p><p>विडंबना अंत में खुलती है: Seibei ने 10 sen में खरीदी विशेष लौकी curio-dealer (विरल वस्तुओं का व्यापारी) से 600 yen में बिकती है। सारांश में आयु (12), चमकाना (चाय-पत्ती), ज़ब्ती, तोड़फोड़ और 10 sen → 600 yen की विडंबना — ये पाँच बिंदु क्रम से लिखिए।</p><h3>मुख्य बिंदु</h3><h3>Story &amp; Characters</h3><ul><li>Author: Shiga Naoya (1883–1971), famous Japanese short-story writer.</li><li>Seibei: A 12-year-old schoolboy obsessed with gourds (Bakin gourds).</li><li>Conflict: His ethics teacher catches him polishing a gourd in class and confiscates it; his father smashes all his gourds with a hammer.</li><li>Irony: The confiscated gourd, bought by Seibei for 10 sen, is later sold by a curio-dealer for 600 yen!</li></ul><h3>शब्दार्थ — मुख्य पद और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>Curio-dealer</strong></td><td>A person who buys and sells rare, artistic, or antique objects.</td></tr></table><h3>तुलना / तथ्य-तालिका</h3><table><tr><th>Item</th><th>Detail</th></tr><tr><td>Seibei’s Age</td><td>12 years old</td></tr><tr><td>Seibei’s Passion</td><td>Collecting and polishing gourds</td></tr><tr><td>Price Seibei paid</td><td>10 sen</td></tr><tr><td>Final selling price</td><td>600 yen (by the curio-dealer)</td></tr></table><h3>शैली और साहित्यिक विशेषताएँ</h3><ul><li>विडंबना-संरचना: ज़ब्त लौकी ही सबसे मूल्यवान निकलती है — कथा का प्रहार-बिंदु।</li><li>सूक्ष्म विवरण: चाय-पत्ती से चमकाना, sen–yen की कीमतें — यथार्थ की कसौटी।</li><li>संयत स्वर: लेखक उपदेश नहीं देता, घटना स्वयं बोलती है।</li><li>प्रतीक: लौकी = बालक की सौंदर्य-दृष्टि; हथौड़ा = वयस्क उपयोगितावाद।</li><li>शीर्षक-व्यंग्य: असली “Artist” Seibei है, दबाने वाले नहीं।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Seibei lived in a harbour town in Japan.</li><li>He used to buy gourds for a few sen and polish them with tea-leaves.</li><li>ट्रैप: आयु 12 वर्ष है; लौकी चमकाने में चाय-पत्ती का प्रयोग होता है, तेल का नहीं।</li><li>ट्रैप: ज़ब्ती नैतिकता-शिक्षक ने की, पिता ने सारी लौकियाँ हथौड़े से तोड़ीं — दोनों घटनाएँ अलग-अलग हैं।</li><li>ट्रैप: कीमतें 10 sen (Seibei का मूल्य) और 600 yen (dealer का विक्रय) — इकाइयाँ न बदलें।</li><li>ट्रैप: लौकी छोड़कर Seibei चित्रकला की ओर गया — मुर्गीपालन या डाक-टिकट नहीं।</li><li>ट्रैप: curio-dealer विरल/प्राचीन वस्तुओं का व्यापारी है; अंतिम विक्रय उसी ने किया।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>सारांश की शुरुआत Seibei की पहचान से कीजिए: 12 वर्षीय बालक, बंदरगाह-नगर का निवासी, जो चाय की पत्तियों से लौकियाँ चमकाता है और Bakin gourds पहचानता है। उसकी दृष्टि को “शौक” न कहकर सौंदर्य-प्रतिभा कहिए — यही कथा का दावा है।</p><p>फिर दबाव के दो क्रम लिखिए: ethics teacher की ज़ब्ती (कक्षा में चमकाते पकड़ा जाना) और पिता का हथौड़ा (सारी लौकियाँ तोड़ना)। अंत में विडंबना: 10 sen में खरीदी लौकी dealer से 600 yen में बिकी; लौकी छोड़कर चित्रकला की ओर मुड़ना प्रतिभा के जीवित रहने का संकेत है।</p><p>आम भूलों से बचिए: कीमतों की इकाइयाँ (10 sen बनाम 600 yen), ज़ब्ती और तोड़फोड़ की अलग-अलग घटनाएँ, तथा चमकाने की विधि (चाय-पत्ती)। MCQ में विकल्प अक्सर केवल इकाई या कर्ता बदलकर दिए जाते हैं, इसलिए नाम, संख्या और इकाई — तीनों को उत्तर से पहले मन-ही-मन दोहराइए।</p><p>त्वरित स्मरण: 12 वर्ष, चाय-पत्ती से चमक, ethics teacher द्वारा ज़ब्ती, पिता का हथौड़ा, फिर चित्रकला — और अंत में 10 sen से 600 yen की विडंबना। उत्तर लिखने से पहले इस पाँच-कड़ी क्रम को दोहराइए; MCQ के अधिकांश विकल्प इसी क्रम के किसी एक बिंदु को बदलकर बनाए गए हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Character of Seibei</li><li>Irony of the 600 yen gourd</li></ul><p>सारांश/चरित्र (4–6 अंक): Seibei की दृष्टि (चाय-पत्ती चमक, Bakin पहचान) → दबाव (teacher ज़ब्ती, पिता हथौड़ा) → परिणाम (चित्रकला की ओर) → विडंबना (10 sen से 600 yen)। अंत-पंक्ति: वयस्क उपयोगिता ने प्रतिभा को कुचला।</p>",
+  "fullNotesHtmlEn": "<h2>The Artist — Shiga Naoya</h2><p>Shiga Naoya's short story &quot;The Artist&quot; is a touching account of Seibei, a 12-year-old Japanese boy's passion for gourds, suppressed by adults.</p><h3>Author Introduction</h3><p>Shiga Naoya (1883-1971) was a famous Japanese short-story writer, known for restrained, fine observation. Here he sets a boy's aesthetic eye against the pressure of school and family in a quiet tone — and that quietness deepens the irony.</p><h3>Central Theme</h3><p>The central subject is that adults crush a child's natural artistic talent in the name of usefulness. Seibei has an extraordinary eye for gourds, but teacher and father treat it as a distraction from studies. The irony is that the very confiscated gourd proves priceless in the market — the boy's eye was right, the adults' was not.</p><h3>Summary of the Chapter</h3><p>Seibei lives in a harbour town, buys gourds for a few sen and polishes them with tea-leaves. His eye is so fine that he knows Bakin gourds. For him this is not a pastime but an aesthetic pursuit.</p><p>His ethics teacher catches him polishing a gourd in class and confiscates it. The complaint reaches his father, who smashes all the gourds with a hammer. Under pressure Seibei gives up gourds and turns to painting pictures — talent is suppressed, not extinguished.</p><p>The irony opens at the end: the special gourd Seibei bought for 10 sen is sold by a curio-dealer for 600 yen. In a summary write in order age (12), polishing (tea-leaves), confiscation, smashing, and the 10 sen to 600 yen irony.</p><h3>Key Points</h3><h3>Story &amp; Characters</h3><ul><li>Author: Shiga Naoya (1883–1971), famous Japanese short-story writer.</li><li>Seibei: A 12-year-old schoolboy obsessed with gourds (Bakin gourds).</li><li>Conflict: His ethics teacher catches him polishing a gourd in class and confiscates it; his father smashes all his gourds with a hammer.</li><li>Irony: The confiscated gourd, bought by Seibei for 10 sen, is later sold by a curio-dealer for 600 yen!</li></ul><h3>Vocabulary — Key Terms and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>Curio-dealer</strong></td><td>A person who buys and sells rare, artistic, or antique objects.</td></tr></table><h3>Comparison / Fact Table</h3><table><tr><th>Item</th><th>Detail</th></tr><tr><td>Seibei’s Age</td><td>12 years old</td></tr><tr><td>Seibei’s Passion</td><td>Collecting and polishing gourds</td></tr><tr><td>Price Seibei paid</td><td>10 sen</td></tr><tr><td>Final selling price</td><td>600 yen (by the curio-dealer)</td></tr></table><h3>Style and Literary Features</h3><ul><li>Ironic structure: the confiscated gourd proves the most valuable — the story's sting.</li><li>Minute detail: polishing with tea-leaves, sen-to-yen prices — the test of realism.</li><li>Restrained tone: the writer does not preach; the incident itself speaks.</li><li>Symbol: gourd as the boy's aesthetic eye; hammer as adult utilitarianism.</li><li>Title irony: the true &quot;Artist&quot; is Seibei, not those who suppress him.</li></ul><h3>Important Facts and Examination Traps</h3><ul><li>Seibei lived in a harbour town in Japan.</li><li>He used to buy gourds for a few sen and polish them with tea-leaves.</li><li>Trap: Seibei is 12; he polishes with tea-leaves, not oil.</li><li>Trap: the ethics teacher confiscated the gourd, the father smashed all gourds with a hammer — two distinct events.</li><li>Trap: prices are 10 sen (Seibei's) and 600 yen (the dealer's sale) — do not swap units.</li><li>Trap: after gourds Seibei turned to painting pictures — not hens or stamps.</li><li>Trap: a curio-dealer trades in rare/antique objects; he made the final sale.</li></ul><h3>Answer-Writing Expansion</h3><p>Begin a summary with Seibei's identity: a 12-year-old boy of a harbour town who polishes gourds with tea-leaves and recognises Bakin gourds. Call his eye not a &quot;hobby&quot; but aesthetic talent — that is the story's claim.</p><p>Then write the two pressures in order: the ethics teacher's confiscation (caught polishing in class) and the father's hammer (all gourds smashed). Close with the irony: a gourd bought for 10 sen sold through a dealer for 600 yen; turning to painting after giving up gourds signals talent surviving.</p><p>Avoid the common errors: the units of price (10 sen versus 600 yen), the separate events of confiscation and smashing, and the polishing method (tea-leaves). MCQ options often change only the unit or the doer, so silently repeat name, number and unit — all three — before answering.</p><p>Quick recall: 12 years old, tea-leaf polish, ethics teacher's confiscation, father's hammer, then painting — and finally the 10 sen to 600 yen irony. Repeat this five-link chain before writing; most MCQ distractors are made by altering just one link of it.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Character of Seibei</li><li>Irony of the 600 yen gourd</li></ul><p>For summary/character (4-6 marks): Seibei's eye (tea-leaf polish, Bakin recognition), pressure (teacher's confiscation, father's hammer), consequence (turn to painting), irony (10 sen to 600 yen). Close with: adult utility crushed talent.</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-6-t1",
+      "code": "6.1",
+      "titleHi": "कलाकार — मुख्य अवधारणाएँ",
+      "titleEn": "The Artist — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-6-t1-s1",
+          "code": "6.1.1",
+          "titleHi": "Shiga Naoya परिचय",
+          "titleEn": "Shiga Naoya"
+        },
+        {
+          "id": "eng-6-t1-s2",
+          "code": "6.1.2",
+          "titleHi": "Seibei और लौकी लगन",
+          "titleEn": "Seibei and Gourds"
+        },
+        {
+          "id": "eng-6-t1-s3",
+          "code": "6.1.3",
+          "titleHi": "विद्यालय-पारिवारिक दबाव",
+          "titleEn": "School and Family Pressure"
+        },
+        {
+          "id": "eng-6-t1-s4",
+          "code": "6.1.4",
+          "titleHi": "600 yen विडंबना",
+          "titleEn": "600 Yen Irony"
+        }
+      ]
+    },
+    {
+      "id": "eng-6-t2",
+      "code": "6.2",
+      "titleHi": "कलाकार — प्रमुख तथ्य",
+      "titleEn": "The Artist — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-6-t2-s1",
+          "code": "6.2.1",
+          "titleHi": "Curio-dealer",
+          "titleEn": "Curio-dealer"
+        },
+        {
+          "id": "eng-6-t2-s2",
+          "code": "6.2.2",
+          "titleHi": "बंदरगाह नगर पृष्ठभूमि",
+          "titleEn": "Harbour Town Background"
+        },
+        {
+          "id": "eng-6-t2-s3",
+          "code": "6.2.3",
+          "titleHi": "चाय-पत्ती से चमक",
+          "titleEn": "Tea-leaf Polishing"
+        },
+        {
+          "id": "eng-6-t2-s4",
+          "code": "6.2.4",
+          "titleHi": "चित्रकला की ओर मोड़",
+          "titleEn": "Turn to Painting"
+        }
+      ]
+    }
+  ]
+}

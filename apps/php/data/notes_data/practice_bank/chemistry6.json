@@ -1,0 +1,2197 @@
+{
+  "subjectId": "chemistry6",
+  "totalMcqs": 65,
+  "mcqs": [
+    {
+      "id": "chemistry6-pb1",
+      "chapterId": 1,
+      "chapterTitle": "पदार्थों का वर्गीकरण",
+      "chapterTitleEn": "Sorting Materials into Groups",
+      "topicId": "chemistry6-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "रोज़मर्रा की भाषा में पदार्थ किसे कहते हैं?",
+      "questionEn": "In everyday language, what is matter?",
+      "options": [
+        "जिसका कुछ द्रव्यमान हो और जो स्थान घेरती हो, जैसे लकड़ी, पानी और वायु",
+        "केवल ठोस और भारी वस्तुएँ",
+        "केवल रंगीन वस्तुएँ",
+        "केवल वही जो हाथ से पकड़ी जा सके"
+      ],
+      "optionsEn": [
+        "जिसका कुछ द्रव्यमान हो और जो स्थान घेरती हो, जैसे लकड़ी, पानी और वायु",
+        "केवल ठोस और भारी वस्तुएँ",
+        "केवल रंगीन वस्तुएँ",
+        "केवल वही जो हाथ से पकड़ी जा सके"
+      ],
+      "correctIndex": 0,
+      "explanation": "जिस वस्तु में द्रव्य हो और जो जगह घेरे, वह पदार्थ है — वायु भी पदार्थ है।",
+      "explanationEn": "Anything that has mass and occupies space is matter — air is also matter.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb2",
+      "chapterId": 1,
+      "chapterTitle": "पदार्थों का वर्गीकरण",
+      "chapterTitleEn": "Sorting Materials into Groups",
+      "topicId": "chemistry6-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "सुनार की दुकान में पॉलिश किए ताँबे के बर्तन चमक रहे हैं। ये किस गुण के कारण चमकदार कहलाएँगे?",
+      "questionEn": "Polished copper vessels shine. Because of which property are they called lustrous?",
+      "options": [
+        "सतह से प्रकाश परावर्तित होने के कारण",
+        "केवल भारी होने के कारण",
+        "केवल नया होने के कारण",
+        "पानी में तैरने के कारण"
+      ],
+      "optionsEn": [
+        "सतह से प्रकाश परावर्तित होने के कारण",
+        "केवल भारी होने के कारण",
+        "केवल नया होने के कारण",
+        "पानी में तैरने के कारण"
+      ],
+      "correctIndex": 0,
+      "explanation": "चमकदार पदार्थों की सतह प्रकाश को परावर्तित करके चमक देती है, जैसे पॉलिश की धातु।",
+      "explanationEn": "Lustrous materials reflect light from their surface and shine, like polished metal.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry6-pb3",
+      "chapterId": 1,
+      "chapterTitle": "पदार्थों का वर्गीकरण",
+      "chapterTitleEn": "Sorting Materials into Groups",
+      "topicId": "chemistry6-1-t3",
+      "topicCode": "1.3.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "काँच और साफ़ पानी पर कौन-सा कथन सही है?",
+      "questionEn": "Which statement about glass and clean water is correct?",
+      "options": [
+        "काँच पारदर्शी है, इसलिए उसके पार देख सकते हैं",
+        "काँच अपारदर्शी है",
+        "साफ़ पानी अपारदर्शी है",
+        "पारदर्शी पदार्थ से आर-पार बिल्कुल नहीं दिखता"
+      ],
+      "optionsEn": [
+        "काँच पारदर्शी है, इसलिए उसके पार देख सकते हैं",
+        "काँच अपारदर्शी है",
+        "साफ़ पानी अपारदर्शी है",
+        "पारदर्शी पदार्थ से आर-पार बिल्कुल नहीं दिखता"
+      ],
+      "correctIndex": 0,
+      "explanation": "पारदर्शी पदार्थ से वस्तुएँ स्पष्ट दिखती हैं; तेल लगे कागज़ जैसे पदार्थ अर्धपारदर्शी होते हैं।",
+      "explanationEn": "Through transparent materials objects are seen clearly; oily paper is translucent.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry6-pb4",
+      "chapterId": 1,
+      "chapterTitle": "पदार्थों का वर्गीकरण",
+      "chapterTitleEn": "Sorting Materials into Groups",
+      "topicId": "chemistry6-1-t4",
+      "topicCode": "1.4.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "नमक और चीनी डालने पर पानी में घुल जाती हैं, जबकि रेत नहीं घुलती। नमक और चीनी किस प्रकार के पदार्थ हैं?",
+      "questionEn": "Salt and sugar dissolve in water but sand does not. Salt and sugar are —",
+      "options": [
+        "जल में घुलनशील",
+        "जल में अघुलनशील",
+        "चुंबकीय",
+        "भारी गैसें"
+      ],
+      "optionsEn": [
+        "जल में घुलनशील",
+        "जल में अघुलनशील",
+        "चुंबकीय",
+        "भारी गैसें"
+      ],
+      "correctIndex": 0,
+      "explanation": "जो पदार्थ पानी में घुल जाते हैं वे घुलनशील हैं; रेत अघुलनशील है।",
+      "explanationEn": "Substances that dissolve in water are soluble; sand is insoluble.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb5",
+      "chapterId": 1,
+      "chapterTitle": "पदार्थों का वर्गीकरण",
+      "chapterTitleEn": "Sorting Materials into Groups",
+      "topicId": "chemistry6-1-t5",
+      "topicCode": "1.5.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "तालाब में लकड़ी का टुकड़ा तैरता है पर पत्थर डूब जाता है। इसका सबसे सही कारण है —",
+      "questionEn": "A piece of wood floats in a pond but a stone sinks. The best reason is —",
+      "options": [
+        "लकड़ी पानी से हल्की और पत्थर भारी होता है",
+        "लकड़ी रंगीन होती है",
+        "पत्थर ठंडा होता है",
+        "लकड़ी नरम होती है"
+      ],
+      "optionsEn": [
+        "लकड़ी पानी से हल्की और पत्थर भारी होता है",
+        "लकड़ी रंगीन होती है",
+        "पत्थर ठंडा होता है",
+        "लकड़ी नरम होती है"
+      ],
+      "correctIndex": 0,
+      "explanation": "जल से हल्की वस्तु तैरती है और भारी वस्तु डूबती है।",
+      "explanationEn": "An object lighter than water floats and a heavier one sinks.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry6-pb6",
+      "chapterId": 1,
+      "chapterTitle": "पदार्थों का वर्गीकरण",
+      "chapterTitleEn": "Sorting Materials into Groups",
+      "topicId": "chemistry6-1-t6",
+      "topicCode": "1.6.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "लोहे की कील और लकड़ी की छड़ी में से चुंबक किसको आकर्षित करेगा?",
+      "questionEn": "Out of an iron nail and a wooden stick, which will a magnet attract?",
+      "options": [
+        "लोहे की कील को",
+        "लकड़ी की छड़ी को",
+        "दोनों को",
+        "किसी को नहीं"
+      ],
+      "optionsEn": [
+        "लोहे की कील को",
+        "लकड़ी की छड़ी को",
+        "दोनों को",
+        "किसी को नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "लोहा चुंबकीय पदार्थ है; लकड़ी चुंबक से आकर्षित नहीं होती।",
+      "explanationEn": "Iron is a magnetic material; wood is not attracted by a magnet.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb7",
+      "chapterId": 1,
+      "chapterTitle": "पदार्थों का वर्गीकरण",
+      "chapterTitleEn": "Sorting Materials into Groups",
+      "topicId": "chemistry6-1-t7",
+      "topicCode": "1.7.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "लोहा दबाने पर नहीं दबता, जबकि स्पंज दब जाता है। लोहा है —",
+      "questionEn": "Iron does not get pressed on pressing, while a sponge does. Iron is —",
+      "options": [
+        "कठोर पदार्थ",
+        "नरम पदार्थ",
+        "पारदर्शी पदार्थ",
+        "घुलनशील पदार्थ"
+      ],
+      "optionsEn": [
+        "कठोर पदार्थ",
+        "नरम पदार्थ",
+        "पारदर्शी पदार्थ",
+        "घुलनशील पदार्थ"
+      ],
+      "correctIndex": 0,
+      "explanation": "जो पदार्थ आसानी से न दबे उसे कठोर कहते हैं; स्पंज नरम है।",
+      "explanationEn": "A material that is not easily pressed is hard; a sponge is soft.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb8",
+      "chapterId": 1,
+      "chapterTitle": "पदार्थों का वर्गीकरण",
+      "chapterTitleEn": "Sorting Materials into Groups",
+      "topicId": "chemistry6-1-t8",
+      "topicCode": "1.8.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "ठोस, द्रव और गैस के उदाहरणों का कौन-सा समूह सही है?",
+      "questionEn": "Which grouping of solid, liquid and gas examples is correct?",
+      "options": [
+        "ठोस—पत्थर, द्रव—पानी, गैस—वायु",
+        "ठोस—पानी, द्रव—वायु, गैस—पत्थर",
+        "ठोस—वायु, द्रव—पत्थर, गैस—पानी",
+        "तीनों ठोस हैं"
+      ],
+      "optionsEn": [
+        "ठोस—पत्थर, द्रव—पानी, गैस—वायु",
+        "ठोस—पानी, द्रव—वायु, गैस—पत्थर",
+        "ठोस—वायु, द्रव—पत्थर, गैस—पानी",
+        "तीनों ठोस हैं"
+      ],
+      "correctIndex": 0,
+      "explanation": "पत्थर ठोस, पानी द्रव और वायु गैस का उदाहरण है।",
+      "explanationEn": "Stone is a solid, water is a liquid and air is a gas.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry6-pb9",
+      "chapterId": 1,
+      "chapterTitle": "पदार्थों का वर्गीकरण",
+      "chapterTitleEn": "Sorting Materials into Groups",
+      "topicId": "chemistry6-1-t9",
+      "topicCode": "1.9.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): पॉलिश किया लोहा चमकता है। कारण (R): उसकी सतह प्रकाश को परावर्तित करती है।",
+      "questionEn": "Assertion (A): Polished iron shines. Reason (R): Its surface reflects light.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही हैं पर R, A की व्याख्या नहीं है",
+        "A सही है, R गलत है",
+        "A गलत है, R सही है"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही हैं पर R, A की व्याख्या नहीं है",
+        "A सही है, R गलत है",
+        "A गलत है, R सही है"
+      ],
+      "correctIndex": 0,
+      "explanation": "चमक का कारण प्रकाश का परावर्तन है, इसलिए दोनों सही हैं और R व्याख्या करता है।",
+      "explanationEn": "Shine is due to reflection of light, so both are true and R explains A.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry6-pb10",
+      "chapterId": 1,
+      "chapterTitle": "पदार्थों का वर्गीकरण",
+      "chapterTitleEn": "Sorting Materials into Groups",
+      "topicId": "chemistry6-1-t10",
+      "topicCode": "1.10.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "वायु अदृश्य है",
+        "वायु का कोई द्रव्यमान नहीं होता",
+        "वायु स्थान घेरती है",
+        "गुब्बारे में भरी वायु का भार बढ़ा देती है"
+      ],
+      "optionsEn": [
+        "वायु अदृश्य है",
+        "वायु का कोई द्रव्यमान नहीं होता",
+        "वायु स्थान घेरती है",
+        "गुब्बारे में भरी वायु का भार बढ़ा देती है"
+      ],
+      "correctIndex": 1,
+      "explanation": "वायु का द्रव्यमान होता है — भरे गुब्बारे का भार खाली गुब्बारे से अधिक होता है, इसलिए कथन गलत है।",
+      "explanationEn": "Air has mass — an inflated balloon weighs more than an empty one, so the statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb11",
+      "chapterId": 1,
+      "chapterTitle": "पदार्थों का वर्गीकरण",
+      "chapterTitleEn": "Sorting Materials into Groups",
+      "topicId": "chemistry6-1-t11",
+      "topicCode": "1.11.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "सीता रेत और पानी मिलाती है। कुछ देर रखने पर रेत नीचे बैठ जाती है। रेत के बारे में सही निष्कर्ष है —",
+      "questionEn": "Sita mixes sand and water. After some time sand settles down. The correct conclusion about sand is —",
+      "options": [
+        "रेत पानी में अघुलनशील है और पानी से भारी है",
+        "रेत पानी में घुल जाती है",
+        "रेत वाष्प बनकर उड़ जाती है",
+        "रेत चुंबकीय है"
+      ],
+      "optionsEn": [
+        "रेत पानी में अघुलनशील है और पानी से भारी है",
+        "रेत पानी में घुल जाती है",
+        "रेत वाष्प बनकर उड़ जाती है",
+        "रेत चुंबकीय है"
+      ],
+      "correctIndex": 0,
+      "explanation": "रेत घुलती नहीं और भारी होने से तल पर बैठ जाती है।",
+      "explanationEn": "Sand does not dissolve and settles at the bottom because it is heavy.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry6-pb12",
+      "chapterId": 2,
+      "chapterTitle": "पदार्थों का पृथक्करण",
+      "chapterTitleEn": "Separation of Substances",
+      "topicId": "chemistry6-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "दाल में से कंकड़ बीनकर निकालने की विधि को क्या कहते हैं?",
+      "questionEn": "Picking out stones from dal by hand is called —",
+      "options": [
+        "हस्त चयन",
+        "छानना",
+        "वाष्पीकरण",
+        "निथारना"
+      ],
+      "optionsEn": [
+        "हस्त चयन",
+        "छानना",
+        "वाष्पीकरण",
+        "निथारना"
+      ],
+      "correctIndex": 0,
+      "explanation": "आँखों से देखकर हाथ से अलग करना हस्त चयन कहलाता है।",
+      "explanationEn": "Separating by seeing and picking with hands is handpicking.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb13",
+      "chapterId": 2,
+      "chapterTitle": "पदार्थों का पृथक्करण",
+      "chapterTitleEn": "Separation of Substances",
+      "topicId": "chemistry6-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसान हवा में अनाज उछालता है तो हल्की भूसी उड़ जाती है और भारी दाने नीचे गिरते हैं। यह विधि है —",
+      "questionEn": "A farmer tosses grain in wind; light husk flies away and heavy grains fall. This method is —",
+      "options": [
+        "ओसाई (विनोइंग)",
+        "छानना",
+        "वाष्पीकरण",
+        "हस्त चयन"
+      ],
+      "optionsEn": [
+        "ओसाई (विनोइंग)",
+        "छानना",
+        "वाष्पीकरण",
+        "हस्त चयन"
+      ],
+      "correctIndex": 0,
+      "explanation": "वायु प्रवाह से हल्के और भारी कण अलग करना ओसाई है।",
+      "explanationEn": "Separating light and heavy particles by air current is winnowing.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry6-pb14",
+      "chapterId": 2,
+      "chapterTitle": "पदार्थों का पृथक्करण",
+      "chapterTitleEn": "Separation of Substances",
+      "topicId": "chemistry6-2-t3",
+      "topicCode": "2.3.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "आटे में से बड़े कण अलग करने के लिए छलनी का प्रयोग कहलाता है —",
+      "questionEn": "Using a sieve to separate larger particles from flour is called —",
+      "options": [
+        "छानना",
+        "निथारना",
+        "उत्क्षेपण",
+        "हस्त चयन"
+      ],
+      "optionsEn": [
+        "छानना",
+        "निथारना",
+        "उत्क्षेपण",
+        "हस्त चयन"
+      ],
+      "correctIndex": 0,
+      "explanation": "आकार के आधार पर छलनी से अलग करना छानना है।",
+      "explanationEn": "Separating by size using a sieve is sieving.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb15",
+      "chapterId": 2,
+      "chapterTitle": "पदार्थों का पृथक्करण",
+      "chapterTitleEn": "Separation of Substances",
+      "topicId": "chemistry6-2-t4",
+      "topicCode": "2.4.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "गंदले पानी को कपड़े से गुजारकर साफ़ करने की विधि है —",
+      "questionEn": "Passing muddy water through cloth to clean it is —",
+      "options": [
+        "छनाई (फिल्ट्रेशन)",
+        "वाष्पीकरण",
+        "ओसाई",
+        "हस्त चयन"
+      ],
+      "optionsEn": [
+        "छनाई (फिल्ट्रेशन)",
+        "वाष्पीकरण",
+        "ओसाई",
+        "हस्त चयन"
+      ],
+      "correctIndex": 0,
+      "explanation": "मिट्टी के कण कपड़े में रुक जाते हैं और साफ़ पानी निकलता है — यह छनाई है।",
+      "explanationEn": "Mud particles are retained by the cloth and clean water passes — this is filtration.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb16",
+      "chapterId": 2,
+      "chapterTitle": "पदार्थों का पृथक्करण",
+      "chapterTitleEn": "Separation of Substances",
+      "topicId": "chemistry6-2-t5",
+      "topicCode": "2.5.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "समुद्र के पानी से नमक पाने के लिए पानी को धूप में सुखाते हैं। इसमें प्रयुक्त विधि है —",
+      "questionEn": "To obtain salt from seawater water is dried in sun. The method used is —",
+      "options": [
+        "वाष्पीकरण",
+        "छानना",
+        "निथारना",
+        "हस्त चयन"
+      ],
+      "optionsEn": [
+        "वाष्पीकरण",
+        "छानना",
+        "निथारना",
+        "हस्त चयन"
+      ],
+      "correctIndex": 0,
+      "explanation": "पानी वाष्प बनकर उड़ जाता है और नमक पीछे रह जाता है — वाष्पीकरण।",
+      "explanationEn": "Water evaporates away leaving salt behind — evaporation.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb17",
+      "chapterId": 2,
+      "chapterTitle": "पदार्थों का पृथक्करण",
+      "chapterTitleEn": "Separation of Substances",
+      "topicId": "chemistry6-2-t6",
+      "topicCode": "2.6.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "मिट्टी मिले पानी को स्थिर रखकर ऊपर का साफ़ पानी धीरे-धीरे अलग करना क्या कहलाता है?",
+      "questionEn": "Keeping muddy water still and slowly pouring off the clear water above is called —",
+      "options": [
+        "निथारना (डिकैन्टेशन)",
+        "छानना",
+        "ओसाई",
+        "वाष्पीकरण"
+      ],
+      "optionsEn": [
+        "निथारना (डिकैन्टेशन)",
+        "छानना",
+        "ओसाई",
+        "वाष्पीकरण"
+      ],
+      "correctIndex": 0,
+      "explanation": "तलछट हिलाए बिना ऊपर का द्रव डालना निथारना है।",
+      "explanationEn": "Pouring off the liquid without disturbing the sediment is decantation.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb18",
+      "chapterId": 2,
+      "chapterTitle": "पदार्थों का पृथक्करण",
+      "chapterTitleEn": "Separation of Substances",
+      "topicId": "chemistry6-2-t7",
+      "topicCode": "2.7.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "तलछटन (सेडिमेंटेशन) पर कौन-सा कथन सही है?",
+      "questionEn": "Which statement about sedimentation is correct?",
+      "options": [
+        "भारी कण गुरुत्व से नीचे बैठ जाते हैं",
+        "हल्के कण ऊपर उड़ जाते हैं",
+        "पानी भाप बन जाता है",
+        "रंग बदल जाता है"
+      ],
+      "optionsEn": [
+        "भारी कण गुरुत्व से नीचे बैठ जाते हैं",
+        "हल्के कण ऊपर उड़ जाते हैं",
+        "पानी भाप बन जाता है",
+        "रंग बदल जाता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "मिट्टी जैसे भारी कण पानी में नीचे बैठ जाते हैं — यही तलछटन है।",
+      "explanationEn": "Heavy particles like mud settle down in water — this is sedimentation.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry6-pb19",
+      "chapterId": 2,
+      "chapterTitle": "पदार्थों का पृथक्करण",
+      "chapterTitleEn": "Separation of Substances",
+      "topicId": "chemistry6-2-t8",
+      "topicCode": "2.8.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "गेहूँ की बालियों को पीटकर दाने अलग करने की क्रिया को कहते हैं —",
+      "questionEn": "Beating wheat ears to separate grains is called —",
+      "options": [
+        "झाड़ना (थ्रेशिंग)",
+        "बुनाई",
+        "कताई",
+        "छनाई"
+      ],
+      "optionsEn": [
+        "झाड़ना (थ्रेशिंग)",
+        "बुनाई",
+        "कताई",
+        "छनाई"
+      ],
+      "correctIndex": 0,
+      "explanation": "पीटकर या रगड़कर दाने अलग करना झाड़ना है।",
+      "explanationEn": "Separating grains by beating or rubbing is threshing.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb20",
+      "chapterId": 2,
+      "chapterTitle": "पदार्थों का पृथक्करण",
+      "chapterTitleEn": "Separation of Substances",
+      "topicId": "chemistry6-2-t9",
+      "topicCode": "2.9.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "रेत में मिली लोहे की बुरादे को किस विधि से सबसे आसानी से अलग करेंगे?",
+      "questionEn": "How can iron filings mixed with sand be separated most easily?",
+      "options": [
+        "चुंबक चलाकर",
+        "छानकर",
+        "उबालकर",
+        "हाथ से बीनकर"
+      ],
+      "optionsEn": [
+        "चुंबक चलाकर",
+        "छानकर",
+        "उबालकर",
+        "हाथ से बीनकर"
+      ],
+      "correctIndex": 0,
+      "explanation": "लोहा चुंबक से आकर्षित होता है, इसलिए चुंबक चलाने से अलग हो जाता है।",
+      "explanationEn": "Iron is attracted by a magnet, so it can be separated with a magnet.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb21",
+      "chapterId": 2,
+      "chapterTitle": "पदार्थों का पृथक्करण",
+      "chapterTitleEn": "Separation of Substances",
+      "topicId": "chemistry6-2-t10",
+      "topicCode": "2.10.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): छानने से आटे के बड़े कण अलग हो जाते हैं। कारण (R): बड़े और छोटे कणों का आकार अलग-अलग होता है।",
+      "questionEn": "Assertion (A): Sieving separates larger flour particles. Reason (R): Large and small particles differ in size.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही हैं पर R व्याख्या नहीं है",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही हैं पर R व्याख्या नहीं है",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "आकार का अंतर ही छानने का आधार है, इसलिए R व्याख्या करता है।",
+      "explanationEn": "Difference in particle size is the basis of sieving, so R explains A.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry6-pb22",
+      "chapterId": 2,
+      "chapterTitle": "पदार्थों का पृथक्करण",
+      "chapterTitleEn": "Separation of Substances",
+      "topicId": "chemistry6-2-t11",
+      "topicCode": "2.11.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "एक छात्र गंदले पानी को पहले रखता है, फिर ऊपर का पानी छानता है। चरणों का सही क्रम है —",
+      "questionEn": "A student first keeps muddy water aside, then filters the clear water above. The correct order is —",
+      "options": [
+        "तलछटन फिर छनाई",
+        "छनाई फिर तलछटन",
+        "वाष्पीकरण फिर तलछटन",
+        "हस्त चयन फिर ओसाई"
+      ],
+      "optionsEn": [
+        "तलछटन फिर छनाई",
+        "छनाई फिर तलछटन",
+        "वाष्पीकरण फिर तलछटन",
+        "हस्त चयन फिर ओसाई"
+      ],
+      "correctIndex": 0,
+      "explanation": "पहले मिट्टी बैठती है (तलछटन), फिर साफ़ पानी छानते हैं।",
+      "explanationEn": "First mud settles (sedimentation), then the clear water is filtered.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry6-pb23",
+      "chapterId": 3,
+      "chapterTitle": "हमारे आस-पास के परिवर्तन",
+      "chapterTitleEn": "Changes Around Us",
+      "topicId": "chemistry6-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "बर्फ का पिघलकर पानी बनना किस प्रकार का परिवर्तन है?",
+      "questionEn": "Melting of ice into water is which type of change?",
+      "options": [
+        "उत्क्रमणीय परिवर्तन",
+        "अनुत्क्रमणीय परिवर्तन",
+        "केवल रमणीय परिवर्तन",
+        "कोई परिवर्तन नहीं"
+      ],
+      "optionsEn": [
+        "उत्क्रमणीय परिवर्तन",
+        "अनुत्क्रमणीय परिवर्तन",
+        "केवल रमणीय परिवर्तन",
+        "कोई परिवर्तन नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "पानी को जमाकर बर्फ वापस पायी जा सकती है, इसलिए परिवर्तन उत्क्रमणीय है।",
+      "explanationEn": "Water can be frozen back to ice, so the change is reversible.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb24",
+      "chapterId": 3,
+      "chapterTitle": "हमारे आस-पास के परिवर्तन",
+      "chapterTitleEn": "Changes Around Us",
+      "topicId": "chemistry6-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कागज़ का जलकर राख बनना है —",
+      "questionEn": "Burning of paper to ash is —",
+      "options": [
+        "अनुत्क्रमणीय परिवर्तन",
+        "उत्क्रमणीय परिवर्तन",
+        "केवल आकार बदलना",
+        "कोई परिवर्तन नहीं"
+      ],
+      "optionsEn": [
+        "अनुत्क्रमणीय परिवर्तन",
+        "उत्क्रमणीय परिवर्तन",
+        "केवल आकार बदलना",
+        "कोई परिवर्तन नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "राख से कागज़ वापस नहीं बन सकता, इसलिए परिवर्तन अनुत्क्रमणीय है।",
+      "explanationEn": "Paper cannot be obtained back from ash, so the change is irreversible.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb25",
+      "chapterId": 3,
+      "chapterTitle": "हमारे आस-पास के परिवर्तन",
+      "chapterTitleEn": "Changes Around Us",
+      "topicId": "chemistry6-3-t3",
+      "topicCode": "3.3.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "मोम के पिघलने के बारे में सही कथन है —",
+      "questionEn": "Which statement about melting wax is correct?",
+      "options": [
+        "ठोस मोम गर्म करने पर द्रव बनता है",
+        "मोम का रंग बदल जाता है",
+        "मोम गायब हो जाता है",
+        "मोम से नया पदार्थ बनता है"
+      ],
+      "optionsEn": [
+        "ठोस मोम गर्म करने पर द्रव बनता है",
+        "मोम का रंग बदल जाता है",
+        "मोम गायब हो जाता है",
+        "मोम से नया पदार्थ बनता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "गर्मी से ठोस मोम पिघलकर द्रव बनता है; ठंडा करने पर वापस ठोस हो जाता है।",
+      "explanationEn": "On heating solid wax melts into liquid; on cooling it becomes solid again.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry6-pb26",
+      "chapterId": 3,
+      "chapterTitle": "हमारे आस-पास के परिवर्तन",
+      "chapterTitleEn": "Changes Around Us",
+      "topicId": "chemistry6-3-t4",
+      "topicCode": "3.4.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "पानी का जमकर बर्फ बनना कहलाता है —",
+      "questionEn": "Freezing of water into ice is called —",
+      "options": [
+        "जमन (फ्रीज़िंग)",
+        "वाष्पीकरण",
+        "संघनन",
+        "पिघलना"
+      ],
+      "optionsEn": [
+        "जमन (फ्रीज़िंग)",
+        "वाष्पीकरण",
+        "संघनन",
+        "पिघलना"
+      ],
+      "correctIndex": 0,
+      "explanation": "द्रव का ठंडा होकर ठोस बनना जमन है।",
+      "explanationEn": "A liquid becoming solid on cooling is freezing.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb27",
+      "chapterId": 3,
+      "chapterTitle": "हमारे आस-पास के परिवर्तन",
+      "chapterTitleEn": "Changes Around Us",
+      "topicId": "chemistry6-3-t5",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "ठंडे गिलास की बाहरी सतह पर पानी की बूंदें जम जाती हैं। ये बूंदें आती हैं —",
+      "questionEn": "Water droplets collect on the outer surface of a cold glass. These droplets come from —",
+      "options": [
+        "वायु की जलवाष्प के संघनन से",
+        "गिलास के अंदर से रिसकर",
+        "बर्फ पिघलने से",
+        "बारिश से"
+      ],
+      "optionsEn": [
+        "वायु की जलवाष्प के संघनन से",
+        "गिलास के अंदर से रिसकर",
+        "बर्फ पिघलने से",
+        "बारिश से"
+      ],
+      "correctIndex": 0,
+      "explanation": "वायु में उपस्थित जलवाष्प ठंडी सतह पर संघनित होकर द्रव बूंदें बनाती है।",
+      "explanationEn": "Water vapour present in air condenses on the cold surface into liquid droplets.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry6-pb28",
+      "chapterId": 3,
+      "chapterTitle": "हमारे आस-पास के परिवर्तन",
+      "chapterTitleEn": "Changes Around Us",
+      "topicId": "chemistry6-3-t6",
+      "topicCode": "3.6.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "आम का पकना किस प्रकार का परिवर्तन है?",
+      "questionEn": "Ripening of a mango is which type of change?",
+      "options": [
+        "अनुत्क्रमणीय परिवर्तन",
+        "उत्क्रमणीय परिवर्तन",
+        "केवल रंग बदलना",
+        "कोई परिवर्तन नहीं"
+      ],
+      "optionsEn": [
+        "अनुत्क्रमणीय परिवर्तन",
+        "उत्क्रमणीय परिवर्तन",
+        "केवल रंग बदलना",
+        "कोई परिवर्तन नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "पका आम वापस कच्चा नहीं हो सकता, इसलिए परिवर्तन अनुत्क्रमणीय है।",
+      "explanationEn": "A ripe mango cannot become raw again, so the change is irreversible.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb29",
+      "chapterId": 3,
+      "chapterTitle": "हमारे आस-पास के परिवर्तन",
+      "chapterTitleEn": "Changes Around Us",
+      "topicId": "chemistry6-3-t7",
+      "topicCode": "3.7.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "आटे का रोटी बनने के बारे में सही कथन है —",
+      "questionEn": "Which statement about dough becoming bread is correct?",
+      "options": [
+        "नया पदार्थ बनता है और परिवर्तन अनुत्क्रमणीय है",
+        "केवल आकार बदलता है",
+        "आटा वापस आसानी से मिल जाता है",
+        "कोई परिवर्तन नहीं होता"
+      ],
+      "optionsEn": [
+        "नया पदार्थ बनता है और परिवर्तन अनुत्क्रमणीय है",
+        "केवल आकार बदलता है",
+        "आटा वापस आसानी से मिल जाता है",
+        "कोई परिवर्तन नहीं होता"
+      ],
+      "correctIndex": 0,
+      "explanation": "पकाने पर स्वाद, गंध और रूप बदलते हैं और आटा वापस नहीं मिलता।",
+      "explanationEn": "On cooking taste, smell and form change and dough is not recovered.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry6-pb30",
+      "chapterId": 3,
+      "chapterTitle": "हमारे आस-पास के परिवर्तन",
+      "chapterTitleEn": "Changes Around Us",
+      "topicId": "chemistry6-3-t8",
+      "topicCode": "3.8.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "भोजन के पकने पर गंध और स्वाद बदलना किसका संकेत है?",
+      "questionEn": "Change in smell and taste on cooking food indicates —",
+      "options": [
+        "नया पदार्थ बन रहा है",
+        "केवल ताप बढ़ रहा है",
+        "कुछ नहीं बदला",
+        "केवल आकार बदला"
+      ],
+      "optionsEn": [
+        "नया पदार्थ बन रहा है",
+        "केवल ताप बढ़ रहा है",
+        "कुछ नहीं बदला",
+        "केवल आकार बदला"
+      ],
+      "correctIndex": 0,
+      "explanation": "गंध-स्वाद में स्थायी बदलाव नए पदार्थ बनने का संकेत है।",
+      "explanationEn": "A permanent change in smell and taste shows a new substance is formed.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb31",
+      "chapterId": 3,
+      "chapterTitle": "हमारे आस-पास के परिवर्तन",
+      "chapterTitleEn": "Changes Around Us",
+      "topicId": "chemistry6-3-t9",
+      "topicCode": "3.9.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): बर्फ पिघलना उत्क्रमणीय है। कारण (R): पानी को ठंडा करके फिर जमाया जा सकता है।",
+      "questionEn": "Assertion (A): Melting of ice is reversible. Reason (R): Water can be cooled and frozen again.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "पानी जमकर बर्फ बन सकता है, इसलिए मूल अवस्था वापस मिलती है।",
+      "explanationEn": "Water can freeze again into ice, so the original state is recovered.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry6-pb32",
+      "chapterId": 3,
+      "chapterTitle": "हमारे आस-पास के परिवर्तन",
+      "chapterTitleEn": "Changes Around Us",
+      "topicId": "chemistry6-3-t10",
+      "topicCode": "3.10.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "कागज़ जलना उत्क्रमणीय है",
+        "बर्फ पिघलना उत्क्रमणीय है",
+        "मोम पिघलना उत्क्रमणीय है",
+        "आम पकना अनुत्क्रमणीय है"
+      ],
+      "optionsEn": [
+        "कागज़ जलना उत्क्रमणीय है",
+        "बर्फ पिघलना उत्क्रमणीय है",
+        "मोम पिघलना उत्क्रमणीय है",
+        "आम पकना अनुत्क्रमणीय है"
+      ],
+      "correctIndex": 0,
+      "explanation": "कागज़ जलकर राख बनने से वापस कागज़ नहीं बनता, इसलिए यह कथन गलत है।",
+      "explanationEn": "Paper burnt to ash cannot become paper again, so this statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb33",
+      "chapterId": 3,
+      "chapterTitle": "हमारे आस-पास के परिवर्तन",
+      "chapterTitleEn": "Changes Around Us",
+      "topicId": "chemistry6-3-t11",
+      "topicCode": "3.11.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "मोमबत्ती जलने पर मोम पिघलता भी है और बाती भी जलती है। सही वर्गीकरण है —",
+      "questionEn": "A candle melts wax and also its wick burns. The correct classification is —",
+      "options": [
+        "मोम पिघलना उत्क्रमणीय, बाती जलना अनुत्क्रमणीय",
+        "दोनों उत्क्रमणीय",
+        "दोनों अनुत्क्रमणीय",
+        "दोनों में कोई परिवर्तन नहीं"
+      ],
+      "optionsEn": [
+        "मोम पिघलना उत्क्रमणीय, बाती जलना अनुत्क्रमणीय",
+        "दोनों उत्क्रमणीय",
+        "दोनों अनुत्क्रमणीय",
+        "दोनों में कोई परिवर्तन नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "पिघला मोम जम सकता है पर जली बाती वापस नहीं मिलती।",
+      "explanationEn": "Melted wax can solidify again but the burnt wick cannot be recovered.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry6-pb34",
+      "chapterId": 4,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry6-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "रेशा किसे कहते हैं?",
+      "questionEn": "What is a fibre?",
+      "options": [
+        "धागा बनाने योग्य लंबी और पतली संरचना",
+        "बुना हुआ कपड़ा",
+        "कताई का पहिया",
+        "बुनाई का फ्रेम"
+      ],
+      "optionsEn": [
+        "धागा बनाने योग्य लंबी और पतली संरचना",
+        "बुना हुआ कपड़ा",
+        "कताई का पहिया",
+        "बुनाई का फ्रेम"
+      ],
+      "correctIndex": 0,
+      "explanation": "लंबी पतली प्राकृतिक या कृत्रिम संरचना जिससे धागा बनता है, रेशा है।",
+      "explanationEn": "A long thin natural or artificial strand from which yarn is made is a fibre.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb35",
+      "chapterId": 4,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry6-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कपास किस प्रकार का रेशा है और कहाँ से मिलता है?",
+      "questionEn": "What type of fibre is cotton and where does it come from?",
+      "options": [
+        "पौधा रेशा, कपास के फल से",
+        "जन्तु रेशा, भेड़ के बाल से",
+        "खनिज रेशा, चट्टान से",
+        "कृत्रिम रेशा, कारखाने से"
+      ],
+      "optionsEn": [
+        "पौधा रेशा, कपास के फल से",
+        "जन्तु रेशा, भेड़ के बाल से",
+        "खनिज रेशा, चट्टान से",
+        "कृत्रिम रेशा, कारखाने से"
+      ],
+      "correctIndex": 0,
+      "explanation": "कपास कपास के पौधे के फल (ढेंढी) से मिलता है, इसलिए पौधा रेशा है।",
+      "explanationEn": "Cotton is obtained from the fruit boll of the cotton plant, so it is a plant fibre.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb36",
+      "chapterId": 4,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry6-4-t3",
+      "topicCode": "4.3.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "ऊन किससे प्राप्त होता है?",
+      "questionEn": "From what is wool obtained?",
+      "options": [
+        "भेड़ आदि के बालों से",
+        "कपास के फल से",
+        "जूट के तने से",
+        "अलसी के बीज से"
+      ],
+      "optionsEn": [
+        "भेड़ आदि के बालों से",
+        "कपास के फल से",
+        "जूट के तने से",
+        "अलसी के बीज से"
+      ],
+      "correctIndex": 0,
+      "explanation": "ऊन जन्तु रेशा है, जो भेड़ के बालों से मिलता है।",
+      "explanationEn": "Wool is an animal fibre obtained from sheep hair.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb37",
+      "chapterId": 4,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry6-4-t4",
+      "topicCode": "4.4.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "जूट के बारे में सही कथन है —",
+      "questionEn": "Which statement about jute is correct?",
+      "options": [
+        "यह पौधे के तने से मिलता है और रस्सी-बोरे बनते हैं",
+        "यह भेड़ के बाल से मिलता है",
+        "यह केवल रेशम का कीड़ा देता है",
+        "यह कृत्रिम रेशा है"
+      ],
+      "optionsEn": [
+        "यह पौधे के तने से मिलता है और रस्सी-बोरे बनते हैं",
+        "यह भेड़ के बाल से मिलता है",
+        "यह केवल रेशम का कीड़ा देता है",
+        "यह कृत्रिम रेशा है"
+      ],
+      "correctIndex": 0,
+      "explanation": "जूट पौधा रेशा है; इसके रेशों से रस्सियाँ और बोरे बनते हैं।",
+      "explanationEn": "Jute is a plant fibre; ropes and sacks are made from it.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry6-pb38",
+      "chapterId": 4,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry6-4-t5",
+      "topicCode": "4.5.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "रेशों से धागा (सूत) बनाने की क्रिया कहलाती है —",
+      "questionEn": "Making yarn from fibres is called —",
+      "options": [
+        "कताई",
+        "बुनाई",
+        "बुनना (निटिंग)",
+        "छनाई"
+      ],
+      "optionsEn": [
+        "कताई",
+        "बुनाई",
+        "बुनना (निटिंग)",
+        "छनाई"
+      ],
+      "correctIndex": 0,
+      "explanation": "रेशों को ऐंठकर लंबा धागा बनाना कताई है।",
+      "explanationEn": "Twisting fibres into long yarn is spinning.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb39",
+      "chapterId": 4,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry6-4-t6",
+      "topicCode": "4.6.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "question": "दो धागों के समूहों को आपस में गूँथकर कपड़ा बनाने की क्रिया है —",
+      "questionEn": "Weaving cloth by interlacing two sets of yarns is —",
+      "options": [
+        "बुनाई (वीविंग)",
+        "कताई",
+        "ओसाई",
+        "छानना"
+      ],
+      "optionsEn": [
+        "बुनाई (वीविंग)",
+        "कताई",
+        "ओसाई",
+        "छानना"
+      ],
+      "correctIndex": 0,
+      "explanation": "ताना और बाना गूँथकर कपड़ा बनाने को बुनाई कहते हैं।",
+      "explanationEn": "Making cloth by interlacing warp and weft is weaving.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb40",
+      "chapterId": 4,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry6-4-t7",
+      "topicCode": "4.7.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "स्वेटर बुनना किस विधि का उदाहरण है, जिसमें धागे के फंदे आपस में फँसते हैं?",
+      "questionEn": "Knitting a sweater by interlocking loops of yarn is an example of —",
+      "options": [
+        "बुनना (निटिंग)",
+        "बुनाई",
+        "कताई",
+        "गिनिंग"
+      ],
+      "optionsEn": [
+        "बुनना (निटिंग)",
+        "बुनाई",
+        "कताई",
+        "गिनिंग"
+      ],
+      "correctIndex": 0,
+      "explanation": "फंदों को आपस में फँसाकर कपड़ा बनाना बुनना (निटिंग) है।",
+      "explanationEn": "Making fabric by interlocking loops is knitting.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb41",
+      "chapterId": 4,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry6-4-t8",
+      "topicCode": "4.8.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कपास को बीजों से अलग करने की क्रिया कहलाती है —",
+      "questionEn": "Separating cotton fibres from seeds is called —",
+      "options": [
+        "गिनिंग",
+        "कताई",
+        "बुनाई",
+        "झाड़ना"
+      ],
+      "optionsEn": [
+        "गिनिंग",
+        "कताई",
+        "बुनाई",
+        "झाड़ना"
+      ],
+      "correctIndex": 0,
+      "explanation": "कपास के रेशों को बीजों से अलग करना गिनिंग है।",
+      "explanationEn": "Separating cotton fibres from seeds is ginning.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb42",
+      "chapterId": 4,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry6-4-t9",
+      "topicCode": "4.9.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अभिकथन (A): ऊन सर्दियों के कपड़ों के लिए अच्छा है। कारण (R): ऊन के रेशे हवा को रोककर शरीर को गर्म रखते हैं।",
+      "questionEn": "Assertion (A): Wool is good for winter clothes. Reason (R): Wool fibres trap air and keep the body warm.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "ऊन हवा रोककर गर्मी बनाए रखता है, इसलिए दोनों सही हैं।",
+      "explanationEn": "Wool traps air and retains warmth, so both are true.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry6-pb43",
+      "chapterId": 4,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry6-4-t10",
+      "topicCode": "4.10.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "जूट जानवर के बालों से मिलता है",
+        "कपास पौधा रेशा है",
+        "ऊन जन्तु रेशा है",
+        "रेशम रेशम के कीड़े से मिलता है"
+      ],
+      "optionsEn": [
+        "जूट जानवर के बालों से मिलता है",
+        "कपास पौधा रेशा है",
+        "ऊन जन्तु रेशा है",
+        "रेशम रेशम के कीड़े से मिलता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "जूट पौधे के तने से मिलता है, जानवर के बाल से नहीं; कथन गलत है।",
+      "explanationEn": "Jute is obtained from a plant stem, not animal hair; the statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb44",
+      "chapterId": 4,
+      "chapterTitle": "रेशे से वस्त्र",
+      "chapterTitleEn": "Fibre to Fabric",
+      "topicId": "chemistry6-4-t11",
+      "topicCode": "4.11.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसान कपास चुनता है, धागा बनता है और फिर कपड़ा बुनता है। चरणों का सही क्रम है —",
+      "questionEn": "A farmer picks cotton, yarn is made and then cloth is woven. The correct order is —",
+      "options": [
+        "रेशा चुनना → कताई → बुनाई",
+        "बुनाई → कताई → रेशा",
+        "कताई → रेशा → बुनाई",
+        "रेशा → बुनाई → कताई"
+      ],
+      "optionsEn": [
+        "रेशा चुनना → कताई → बुनाई",
+        "बुनाई → कताई → रेशा",
+        "कताई → रेशा → बुनाई",
+        "रेशा → बुनाई → कताई"
+      ],
+      "correctIndex": 0,
+      "explanation": "पहले रेशा मिलता है, फिर कताई से सूत और फिर बुनाई से कपड़ा बनता है।",
+      "explanationEn": "First fibre is obtained, then yarn by spinning and cloth by weaving.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry6-pb45",
+      "chapterId": 5,
+      "chapterTitle": "वायु हमारे आस-पास",
+      "chapterTitleEn": "Air Around Us",
+      "topicId": "chemistry6-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "वायु किसका मिश्रण है?",
+      "questionEn": "Air is a mixture of —",
+      "options": [
+        "कई गैसों का",
+        "केवल ऑक्सीजन का",
+        "केवल नाइट्रोजन का",
+        "केवल कार्बन डाइऑक्साइड का"
+      ],
+      "optionsEn": [
+        "कई गैसों का",
+        "केवल ऑक्सीजन का",
+        "केवल नाइट्रोजन का",
+        "केवल कार्बन डाइऑक्साइड का"
+      ],
+      "correctIndex": 0,
+      "explanation": "वायु नाइट्रोजन, ऑक्सीजन, कार्बन डाइऑक्साइड, जलवाष्प आदि का मिश्रण है।",
+      "explanationEn": "Air is a mixture of nitrogen, oxygen, carbon dioxide, water vapour and others.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb46",
+      "chapterId": 5,
+      "chapterTitle": "वायु हमारे आस-पास",
+      "chapterTitleEn": "Air Around Us",
+      "topicId": "chemistry6-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "मोमबत्ती को जार से ढकने पर कुछ देर में वह बुझ जाती है। इससे सिद्ध होता है कि —",
+      "questionEn": "A candle covered by a jar goes out after a while. This proves that —",
+      "options": [
+        "जलने के लिए ऑक्सीजन आवश्यक है",
+        "मोमबत्ती को रोशनी चाहिए",
+        "जार ठंडा होता है",
+        "वायु जलने में बाधा है"
+      ],
+      "optionsEn": [
+        "जलने के लिए ऑक्सीजन आवश्यक है",
+        "मोमबत्ती को रोशनी चाहिए",
+        "जार ठंडा होता है",
+        "वायु जलने में बाधा है"
+      ],
+      "correctIndex": 0,
+      "explanation": "ढके जार में ऑक्सीजन समाप्त होते ही मोमबत्ती बुझ जाती है — जलने के लिए ऑक्सीजन चाहिए।",
+      "explanationEn": "When oxygen in the covered jar is exhausted the candle goes out — burning needs oxygen.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry6-pb47",
+      "chapterId": 5,
+      "chapterTitle": "वायु हमारे आस-पास",
+      "chapterTitleEn": "Air Around Us",
+      "topicId": "chemistry6-5-t3",
+      "topicCode": "5.3.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "वायु में नाइट्रोजन की मात्रा के बारे में सही कथन है —",
+      "questionEn": "Which statement about nitrogen in air is correct?",
+      "options": [
+        "लगभग 78 प्रतिशत, यह सबसे अधिक है",
+        "लगभग 21 प्रतिशत",
+        "लगभग 0.04 प्रतिशत",
+        "वायु में नहीं होती"
+      ],
+      "optionsEn": [
+        "लगभग 78 प्रतिशत, यह सबसे अधिक है",
+        "लगभग 21 प्रतिशत",
+        "लगभग 0.04 प्रतिशत",
+        "वायु में नहीं होती"
+      ],
+      "correctIndex": 0,
+      "explanation": "वायु में लगभग 78% नाइट्रोजन होती है, जो सबसे अधिक घटक है।",
+      "explanationEn": "Air contains about 78% nitrogen, the largest component.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry6-pb48",
+      "chapterId": 5,
+      "chapterTitle": "वायु हमारे आस-पास",
+      "chapterTitleEn": "Air Around Us",
+      "topicId": "chemistry6-5-t4",
+      "topicCode": "5.4.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "पौधे प्रकाश-संश्लेषण में कौन-सी गैस लेकर ऑक्सीजन छोड़ते हैं?",
+      "questionEn": "In photosynthesis plants take in which gas and release oxygen?",
+      "options": [
+        "कार्बन डाइऑक्साइड लेकर ऑक्सीजन",
+        "ऑक्सीजन लेकर कार्बन डाइऑक्साइड",
+        "नाइट्रोजन लेकर ऑक्सीजन",
+        "जलवाष्प लेकर नाइट्रोजन"
+      ],
+      "optionsEn": [
+        "कार्बन डाइऑक्साइड लेकर ऑक्सीजन",
+        "ऑक्सीजन लेकर कार्बन डाइऑक्साइड",
+        "नाइट्रोजन लेकर ऑक्सीजन",
+        "जलवाष्प लेकर नाइट्रोजन"
+      ],
+      "correctIndex": 0,
+      "explanation": "पौधे CO2 लेते हैं और ऑक्सीजन छोड़ते हैं।",
+      "explanationEn": "Plants take in CO2 and release oxygen.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb49",
+      "chapterId": 5,
+      "chapterTitle": "वायु हमारे आस-पास",
+      "chapterTitleEn": "Air Around Us",
+      "topicId": "chemistry6-5-t5",
+      "topicCode": "5.5.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "वायु में जलवाष्प की उपस्थिति का प्रमाण है —",
+      "questionEn": "Presence of water vapour in air is proved by —",
+      "options": [
+        "ठंडे गिलास पर बूंदें जमना",
+        "मोमबत्ती का जलना",
+        "कागज़ का रंग",
+        "लोहे का चुंबक"
+      ],
+      "optionsEn": [
+        "ठंडे गिलास पर बूंदें जमना",
+        "मोमबत्ती का जलना",
+        "कागज़ का रंग",
+        "लोहे का चुंबक"
+      ],
+      "correctIndex": 0,
+      "explanation": "ठंडी सतह पर जलवाष्प संघनित होकर बूंदें बनाती है।",
+      "explanationEn": "Water vapour condenses on a cold surface forming droplets.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb50",
+      "chapterId": 5,
+      "chapterTitle": "वायु हमारे आस-पास",
+      "chapterTitleEn": "Air Around Us",
+      "topicId": "chemistry6-5-t6",
+      "topicCode": "5.6.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "वायु पर कौन-सा कथन सही है?",
+      "questionEn": "Which statement about air is correct?",
+      "options": [
+        "वायु अदृश्य है पर स्थान घेरती है और उसका द्रव्यमान है",
+        "वायु का कोई अस्तित्व नहीं",
+        "वायु केवल ऑक्सीजन है",
+        "वायु ठोस है"
+      ],
+      "optionsEn": [
+        "वायु अदृश्य है पर स्थान घेरती है और उसका द्रव्यमान है",
+        "वायु का कोई अस्तित्व नहीं",
+        "वायु केवल ऑक्सीजन है",
+        "वायु ठोस है"
+      ],
+      "correctIndex": 0,
+      "explanation": "वायु दिखती नहीं पर स्थान घेरती है और भरे गुब्बारे से उसका द्रव्यमान सिद्ध होता है।",
+      "explanationEn": "Air is invisible but occupies space and has mass, shown by a filled balloon.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry6-pb51",
+      "chapterId": 5,
+      "chapterTitle": "वायु हमारे आस-पास",
+      "chapterTitleEn": "Air Around Us",
+      "topicId": "chemistry6-5-t7",
+      "topicCode": "5.7.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): ढकी मोमबत्ती बुझ जाती है। कारण (R): जार के अंदर ऑक्सीजन समाप्त हो जाती है।",
+      "questionEn": "Assertion (A): A covered candle goes out. Reason (R): Oxygen inside the jar is exhausted.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "ऑक्सीजन समाप्त होना ही बुझने का कारण है।",
+      "explanationEn": "Exhaustion of oxygen is the reason for extinguishing.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry6-pb52",
+      "chapterId": 5,
+      "chapterTitle": "वायु हमारे आस-पास",
+      "chapterTitleEn": "Air Around Us",
+      "topicId": "chemistry6-5-t8",
+      "topicCode": "5.8.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "वायु एक शुद्ध पदार्थ है",
+        "वायु में नाइट्रोजन सबसे अधिक है",
+        "मनुष्य साँस में ऑक्सीजन लेता है",
+        "वायु में धूल के कण हो सकते हैं"
+      ],
+      "optionsEn": [
+        "वायु एक शुद्ध पदार्थ है",
+        "वायु में नाइट्रोजन सबसे अधिक है",
+        "मनुष्य साँस में ऑक्सीजन लेता है",
+        "वायु में धूल के कण हो सकते हैं"
+      ],
+      "correctIndex": 0,
+      "explanation": "वायु कई गैसों का मिश्रण है, शुद्ध पदार्थ नहीं; कथन गलत है।",
+      "explanationEn": "Air is a mixture of many gases, not a pure substance; the statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb53",
+      "chapterId": 5,
+      "chapterTitle": "वायु हमारे आस-पास",
+      "chapterTitleEn": "Air Around Us",
+      "topicId": "chemistry6-5-t9",
+      "topicCode": "5.9.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "श्वास एक नली से चूने के पानी में प्रवाहित करने पर वह दूधिया हो जाता है। इससे सिद्ध होता है —",
+      "questionEn": "Breath passed through lime water turns it milky. This proves —",
+      "options": [
+        "श्वास में कार्बन डाइऑक्साइड अधिक है",
+        "श्वास में ऑक्सीजन अधिक है",
+        "चूने का पानी रंगीन है",
+        "वायु में नाइट्रोजन नहीं"
+      ],
+      "optionsEn": [
+        "श्वास में कार्बन डाइऑक्साइड अधिक है",
+        "श्वास में ऑक्सीजन अधिक है",
+        "चूने का पानी रंगीन है",
+        "वायु में नाइट्रोजन नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "CO2 चूने के पानी को दूधिया करता है; श्वास में CO2 अधिक होती है।",
+      "explanationEn": "CO2 turns lime water milky; exhaled breath has more CO2.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry6-pb54",
+      "chapterId": 5,
+      "chapterTitle": "वायु हमारे आस-पास",
+      "chapterTitleEn": "Air Around Us",
+      "topicId": "chemistry6-5-t10",
+      "topicCode": "5.10.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "निम्न में कौन-सा युग्म सही है?",
+      "questionEn": "Which pair is correct?",
+      "options": [
+        "नाइट्रोजन — उर्वरकों में उपयोग, ऑक्सीजन — साँस और दहन",
+        "नाइट्रोजन — साँस, ऑक्सीजन — उर्वरक",
+        "दोनों — केवल दहन",
+        "दोनों — केवल रंग"
+      ],
+      "optionsEn": [
+        "नाइट्रोजन — उर्वरकों में उपयोग, ऑक्सीजन — साँस और दहन",
+        "नाइट्रोजन — साँस, ऑक्सीजन — उर्वरक",
+        "दोनों — केवल दहन",
+        "दोनों — केवल रंग"
+      ],
+      "correctIndex": 0,
+      "explanation": "नाइट्रोजन उर्वरक बनाती है, ऑक्सीजन साँस और जलने में सहायक है।",
+      "explanationEn": "Nitrogen is used in fertilisers; oxygen supports breathing and burning.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry6-pb55",
+      "chapterId": 5,
+      "chapterTitle": "वायु हमारे आस-पास",
+      "chapterTitleEn": "Air Around Us",
+      "topicId": "chemistry6-5-t11",
+      "topicCode": "5.11.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "सूर्य की किरण में चमकते छोटे कण वायु में किसकी उपस्थिति दिखाते हैं?",
+      "questionEn": "Tiny particles shining in a sunbeam show the presence of what in air?",
+      "options": [
+        "धूल और धुएँ के कण",
+        "केवल ऑक्सीजन",
+        "केवल नाइट्रोजन",
+        "शुद्ध वायु"
+      ],
+      "optionsEn": [
+        "धूल और धुएँ के कण",
+        "केवल ऑक्सीजन",
+        "केवल नाइट्रोजन",
+        "शुद्ध वायु"
+      ],
+      "correctIndex": 0,
+      "explanation": "वायु में धूल और धुएँ के सूक्ष्म कण होते हैं जो किरण में दिखाई देते हैं।",
+      "explanationEn": "Air contains tiny dust and smoke particles visible in a beam of light.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb56",
+      "chapterId": 6,
+      "chapterTitle": "जल",
+      "chapterTitleEn": "Water",
+      "topicId": "chemistry6-6-t1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "समुद्र, नदियों और झीलों से पानी भाप बनकर ऊपर उठना कहलाता है —",
+      "questionEn": "Water rising as vapour from seas, rivers and lakes is called —",
+      "options": [
+        "वाष्पीकरण",
+        "संघनन",
+        "वर्षा",
+        "जमन"
+      ],
+      "optionsEn": [
+        "वाष्पीकरण",
+        "संघनन",
+        "वर्षा",
+        "जमन"
+      ],
+      "correctIndex": 0,
+      "explanation": "द्रव से वाष्प बनने की क्रिया वाष्पीकरण है।",
+      "explanationEn": "Conversion of liquid into vapour is evaporation.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb57",
+      "chapterId": 6,
+      "chapterTitle": "जल",
+      "chapterTitleEn": "Water",
+      "topicId": "chemistry6-6-t2",
+      "topicCode": "6.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "वायु में ऊपर उठी जलवाष्प का ठंडी होकर बादल बनना कहलाता है —",
+      "questionEn": "Cooling of water vapour in air into clouds is called —",
+      "options": [
+        "संघनन",
+        "वाष्पीकरण",
+        "वर्षण",
+        "छनाई"
+      ],
+      "optionsEn": [
+        "संघनन",
+        "वाष्पीकरण",
+        "वर्षण",
+        "छनाई"
+      ],
+      "correctIndex": 0,
+      "explanation": "वाष्प का ठंडा होकर द्रव बूंदें बनाना संघनन है।",
+      "explanationEn": "Vapour cooling into liquid droplets is condensation.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb58",
+      "chapterId": 6,
+      "chapterTitle": "जल",
+      "chapterTitleEn": "Water",
+      "topicId": "chemistry6-6-t3",
+      "topicCode": "6.3.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "बादलों से पानी का वर्षा, हिम या ओलों के रूप में गिरना कहलाता है —",
+      "questionEn": "Falling of water from clouds as rain, snow or hail is called —",
+      "options": [
+        "वर्षण (प्रेसिपिटेशन)",
+        "वाष्पीकरण",
+        "संघनन",
+        "छनाई"
+      ],
+      "optionsEn": [
+        "वर्षण (प्रेसिपिटेशन)",
+        "वाष्पीकरण",
+        "संघनन",
+        "छनाई"
+      ],
+      "correctIndex": 0,
+      "explanation": "बादलों से जल का गिरना वर्षण है।",
+      "explanationEn": "Water falling from clouds is precipitation.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb59",
+      "chapterId": 6,
+      "chapterTitle": "जल",
+      "chapterTitleEn": "Water",
+      "topicId": "chemistry6-6-t4",
+      "topicCode": "6.4.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "पीने योग्य (पोटेबल) जल के बारे में सही कथन है —",
+      "questionEn": "Which statement about potable water is correct?",
+      "options": [
+        "साफ़, बिना हानिकारक कीटाणुओं वाला जल",
+        "केवल रंगीन जल",
+        "केवल गर्म जल",
+        "गंदला जल"
+      ],
+      "optionsEn": [
+        "साफ़, बिना हानिकारक कीटाणुओं वाला जल",
+        "केवल रंगीन जल",
+        "केवल गर्म जल",
+        "गंदला जल"
+      ],
+      "correctIndex": 0,
+      "explanation": "पीने का पानी साफ़ और कीटाणुरहित होना चाहिए।",
+      "explanationEn": "Drinking water should be clean and free from harmful germs.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry6-pb60",
+      "chapterId": 6,
+      "chapterTitle": "जल",
+      "chapterTitleEn": "Water",
+      "topicId": "chemistry6-6-t5",
+      "topicCode": "6.5.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "मिट्टी के नीचे रंध्रों में संचित जल को कहते हैं —",
+      "questionEn": "Water stored below soil in pores is called —",
+      "options": [
+        "भौम जल",
+        "वाष्प",
+        "वर्षा जल",
+        "धरातलीय जल"
+      ],
+      "optionsEn": [
+        "भौम जल",
+        "वाष्प",
+        "वर्षा जल",
+        "धरातलीय जल"
+      ],
+      "correctIndex": 0,
+      "explanation": "भूमि के नीचे संचित जल भौम जल है, जो कुओं से मिलता है।",
+      "explanationEn": "Water stored underground is groundwater, obtained from wells.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb61",
+      "chapterId": 6,
+      "chapterTitle": "जल",
+      "chapterTitleEn": "Water",
+      "topicId": "chemistry6-6-t6",
+      "topicCode": "6.6.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "गंदले पानी को पहले छानकर फिर उबालने से वह पीने योग्य बनता है। उबालने का मुख्य उद्देश्य है —",
+      "questionEn": "After filtering, boiling muddy water makes it drinkable. The main purpose of boiling is —",
+      "options": [
+        "कीटाणुओं को मारना",
+        "रंग बदलना",
+        "नमक निकालना",
+        "मिट्टी घोलना"
+      ],
+      "optionsEn": [
+        "कीटाणुओं को मारना",
+        "रंग बदलना",
+        "नमक निकालना",
+        "मिट्टी घोलना"
+      ],
+      "correctIndex": 0,
+      "explanation": "उबालने से हानिकारक कीटाणु मर जाते हैं; पहले छानने से मिट्टी निकलती है।",
+      "explanationEn": "Boiling kills harmful germs; filtering first removes mud.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry6-pb62",
+      "chapterId": 6,
+      "chapterTitle": "जल",
+      "chapterTitleEn": "Water",
+      "topicId": "chemistry6-6-t7",
+      "topicCode": "6.7.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "जल बचाने का सही उपाय है —",
+      "questionEn": "Which is a correct way to save water?",
+      "options": [
+        "नल का रिसाव ठीक करना और टूटी टोंटी बंद रखना",
+        "नल खुला छोड़ना",
+        "रोज़ अधिक पानी बहाना",
+        "कपड़े नल के नीचे धोना"
+      ],
+      "optionsEn": [
+        "नल का रिसाव ठीक करना और टूटी टोंटी बंद रखना",
+        "नल खुला छोड़ना",
+        "रोज़ अधिक पानी बहाना",
+        "कपड़े नल के नीचे धोना"
+      ],
+      "correctIndex": 0,
+      "explanation": "रिसाव रोकना और नल बंद रखना जल बचाता है।",
+      "explanationEn": "Repairing leaks and keeping taps closed saves water.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry6-pb63",
+      "chapterId": 6,
+      "chapterTitle": "जल",
+      "chapterTitleEn": "Water",
+      "topicId": "chemistry6-6-t8",
+      "topicCode": "6.8.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): तार पर सूखते कपड़े से पानी गायब हो जाता है। कारण (R): पानी वाष्प बनकर वायु में मिल जाता है।",
+      "questionEn": "Assertion (A): Water disappears from clothes drying on a line. Reason (R): Water evaporates into air as vapour.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "पानी नष्ट नहीं होता, वाष्प बनकर वायु में चला जाता है।",
+      "explanationEn": "Water is not destroyed; it evaporates into the air.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry6-pb64",
+      "chapterId": 6,
+      "chapterTitle": "जल",
+      "chapterTitleEn": "Water",
+      "topicId": "chemistry6-6-t9",
+      "topicCode": "6.9.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "भौम जल केवल कुओं में ही मिल सकता है",
+        "वाष्पीकरण से जलचक्र चलता है",
+        "वर्षा से नदियाँ भरती हैं",
+        "जल की बचत आवश्यक है"
+      ],
+      "optionsEn": [
+        "भौम जल केवल कुओं में ही मिल सकता है",
+        "वाष्पीकरण से जलचक्र चलता है",
+        "वर्षा से नदियाँ भरती हैं",
+        "जल की बचत आवश्यक है"
+      ],
+      "correctIndex": 0,
+      "explanation": "भौम जल नलकूपों व हैंडपंपों से भी मिलता है, केवल कुओं से नहीं; कथन गलत है।",
+      "explanationEn": "Groundwater is also obtained from tubewells and handpumps, not only wells; the statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry6-pb65",
+      "chapterId": 6,
+      "chapterTitle": "जल",
+      "chapterTitleEn": "Water",
+      "topicId": "chemistry6-6-t10",
+      "topicCode": "6.10.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "गर्मियों में मिट्टी के घड़े का पानी ठंडा लगता है क्योंकि —",
+      "questionEn": "In summer water in an earthen pot feels cool because —",
+      "options": [
+        "घड़े के रंध्रों से पानी वाष्पित होकर ठंडक देता है",
+        "घड़ा बर्फ बन जाता है",
+        "पानी जम जाता है",
+        "घड़ा रंग देता है"
+      ],
+      "optionsEn": [
+        "घड़े के रंध्रों से पानी वाष्पित होकर ठंडक देता है",
+        "घड़ा बर्फ बन जाता है",
+        "पानी जम जाता है",
+        "घड़ा रंग देता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "रंध्रों से वाष्पीकरण होने पर ऊष्मा ली जाती है और पानी ठंडा हो जाता है।",
+      "explanationEn": "Evaporation through pores takes heat away and water becomes cool.",
+      "questionType": "case-based"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "chemistry6-pb-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "ओसाई और झाड़ना द्वारा अनाज को भूसी और डंठल से कैसे अलग करते हैं? उदाहरण सहित समझाइए।",
+      "questionEn": "How are grains separated from husk and stalk by winnowing and threshing? Explain with examples.",
+      "answerPoints": [
+        "झाड़ने में बालियों को पीटकर/रगड़कर दाने निकाले जाते हैं।",
+        "ओसाई में मिश्रण को हवा में उछालते हैं; हल्की भूसी उड़ जाती है, भारी दाने नीचे गिरते हैं।",
+        "उदाहरण: गेहूँ की बालियों से दाने अलग करना।"
+      ],
+      "answerPointsEn": [
+        "Threshing beats or rubs ears to free grains.",
+        "In winnowing the mixture is tossed in wind; light husk flies away, heavy grains fall.",
+        "Example: separating wheat grains from ears."
+      ]
+    },
+    {
+      "id": "chemistry6-pb-s2",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "बर्फ का पिघलना उत्क्रमणीय और कागज़ का जलना अनुत्क्रमणीय परिवर्तन क्यों कहलाता है? कारण दीजिए।",
+      "questionEn": "Why is melting of ice reversible and burning of paper irreversible? Give reasons.",
+      "answerPoints": [
+        "बर्फ पिघलकर पानी बनती है और पानी को जमाकर बर्फ वापस मिल सकती है।",
+        "कागज़ जलकर राख बनता है; राख से कागज़ वापस नहीं बन सकता।",
+        "नया पदार्थ बनना और मूल पदार्थ न मिलना अनुत्क्रमणीयता दर्शाता है।"
+      ],
+      "answerPointsEn": [
+        "Ice melts to water and water can be frozen back to ice.",
+        "Paper burns to ash; paper cannot be recovered from ash.",
+        "Formation of a new substance shows irreversibility."
+      ]
+    },
+    {
+      "id": "chemistry6-pb-s3",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "पारदर्शी, अर्धपारदर्शी और अपारदर्शी पदार्थों में उदाहरण सहित अंतर स्पष्ट कीजिए।",
+      "questionEn": "Distinguish transparent, translucent and opaque materials with examples.",
+      "answerPoints": [
+        "पारदर्शी: काँच, साफ़ पानी — आर-पार स्पष्ट दिखता है।",
+        "अर्धपारदर्शी: तेल लगा कागज़, धुँधला काँच — धुँधला दिखता है।",
+        "अपारदर्शी: गत्ता, लकड़ी — आर-पार नहीं दिखता।"
+      ],
+      "answerPointsEn": [
+        "Transparent: glass, clean water — objects seen clearly.",
+        "Translucent: oily paper, frosted glass — objects seen blurred.",
+        "Opaque: cardboard, wood — nothing seen through."
+      ]
+    },
+    {
+      "id": "chemistry6-pb-s4",
+      "year": "Practice",
+      "marks": 2,
+      "question": "मिट्टी मिले गंदले पानी से साफ़ पानी किन दो क्रमिक चरणों में प्राप्त करेंगे? वर्णन कीजिए।",
+      "questionEn": "In which two successive steps can clean water be obtained from muddy water? Describe.",
+      "answerPoints": [
+        "पहले तलछटन: पानी को स्थिर रखने पर मिट्टी नीचे बैठती है।",
+        "फिर निथारकर ऊपर का पानी अलग करते हैं या कपड़े/छन्नी से छानते हैं।",
+        "छनाई से बचे कण रुक जाते हैं और साफ़ पानी मिलता है।"
+      ],
+      "answerPointsEn": [
+        "First sedimentation: on keeping still, mud settles down.",
+        "Then decant the clear water above or filter through cloth/sieve.",
+        "Filtration retains remaining particles and gives clean water."
+      ]
+    },
+    {
+      "id": "chemistry6-pb-s5",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "वायु की संरचना प्रमुख गैसों के प्रतिशत सहित लिखिए और प्रत्येक का एक उपयोग बताइए।",
+      "questionEn": "Write the composition of air with percentages of major gases and one use of each.",
+      "answerPoints": [
+        "नाइट्रोजन लगभग 78% — उर्वरक बनाने में।",
+        "ऑक्सीजन लगभग 21% — साँस लेने और जलने में।",
+        "कार्बन डाइऑक्साइड लगभग 0.04% — पौधों का भोजन बनाने में; जलवाष्प और धूल भी थोड़ी मात्रा में।"
+      ],
+      "answerPointsEn": [
+        "Nitrogen about 78% — used in fertilisers.",
+        "Oxygen about 21% — used in breathing and burning.",
+        "Carbon dioxide about 0.04% — used by plants for food; water vapour and dust in small amounts."
+      ]
+    },
+    {
+      "id": "chemistry6-pb-s6",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "जल चक्र के प्रमुख चरणों का क्रम सहित वर्णन कीजिए।",
+      "questionEn": "Describe the main steps of the water cycle in order.",
+      "answerPoints": [
+        "समुद्र-नदियों से पानी का वाष्पन होता है।",
+        "वाष्प ऊपर उठकर ठंडी होकर संघनित होती है और बादल बनते हैं।",
+        "बादलों से वर्षण (वर्षा/हिम) द्वारा जल पृथ्वी पर लौटता है और चक्र चलता है।"
+      ],
+      "answerPointsEn": [
+        "Water evaporates from seas and rivers.",
+        "Vapour rises, cools and condenses into clouds.",
+        "Water returns to Earth as precipitation and the cycle continues."
+      ]
+    },
+    {
+      "id": "chemistry6-pb-s7",
+      "year": "Practice",
+      "marks": 2,
+      "question": "कपास से कपड़ा बनने के चरणों को क्रम में उदाहरण सहित लिखिए।",
+      "questionEn": "Write in order the steps from cotton to cloth with examples.",
+      "answerPoints": [
+        "कपास के फल से रेशे मिलते हैं और बीज अलग होते हैं (गिनिंग)।",
+        "रेशों की कताई से सूत (धागा) बनता है।",
+        "सूत की बुनाई/बुनने से कपड़ा बनता है।"
+      ],
+      "answerPointsEn": [
+        "Fibres are obtained from cotton bolls and seeds separated (ginning).",
+        "Yarn is made by spinning fibres.",
+        "Cloth is made by weaving or knitting yarn."
+      ]
+    },
+    {
+      "id": "chemistry6-pb-s8",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "घुलनशील और अघुलनशील पदार्थों से आप क्या समझते हैं? दो-दो उदाहरण दीजिए।",
+      "questionEn": "What do you mean by soluble and insoluble substances? Give two examples each.",
+      "answerPoints": [
+        "जो पदार्थ पानी में घुल जाते हैं वे घुलनशील हैं — नमक, चीनी।",
+        "जो पानी में नहीं घुलते वे अघुलनशील हैं — रेत, मिट्टी।",
+        "घुलने पर तलछट नहीं बैठती; अघुलनशील कण नीचे बैठते हैं या छन जाते हैं।"
+      ],
+      "answerPointsEn": [
+        "Substances dissolving in water are soluble — salt, sugar.",
+        "Those not dissolving are insoluble — sand, mud.",
+        "Soluble substances leave no sediment; insoluble particles settle or are filtered."
+      ]
+    },
+    {
+      "id": "chemistry6-pb-s9",
+      "year": "Practice",
+      "marks": 2,
+      "question": "ढकी मोमबत्ती के बुझने वाला प्रयोग ऑक्सीजन की आवश्यकता कैसे सिद्ध करता है?",
+      "questionEn": "How does the covered-candle experiment prove the need for oxygen?",
+      "answerPoints": [
+        "जली मोमबत्ती को जार से ढकते हैं; कुछ देर में ज्वाला बुझ जाती है।",
+        "जार के अंदर की ऑक्सीजन समाप्त हो जाती है, इसलिए दहन रुकता है।",
+        "खुली हवा में ऑक्सीजन मिलती रहती है और मोमबत्ती जलती रहती है।"
+      ],
+      "answerPointsEn": [
+        "A burning candle is covered with a jar; the flame goes out after a while.",
+        "Oxygen inside the jar is exhausted, so burning stops.",
+        "In open air oxygen keeps coming and the candle keeps burning."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "chemistry6-pb-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "पदार्थों के वर्गीकरण के आधारों (चमक, कठोरता, घुलनशीलता, तैरना-डूबना) को प्रयोग और उदाहरणों सहित समझाइए।",
+      "questionEn": "Explain the bases of classifying materials (lustre, hardness, solubility, floating-sinking) with experiments and examples.",
+      "answerPoints": [
+        "चमक: पॉलिश धातु चमकदार, रबर-लकड़ी चमकरहित।",
+        "कठोरता: लोहा-पत्थर कठोर, स्पंज-कपड़ा नरम।",
+        "घुलनशीलता: नमक-चीनी घुलते हैं, रेत-मिट्टी नहीं घुलती।",
+        "तैरना-डूबना: लकड़ी तैरती है, पत्थर डूबता है — जल से हल्के-भारी पर निर्भर।",
+        "चुंबकत्व: लोहा आकर्षित, लकड़ी नहीं — वर्गीकरण का एक अन्य आधार।"
+      ],
+      "answerPointsEn": [
+        "Lustre: polished metal lustrous, rubber-wood dull.",
+        "Hardness: iron-stone hard, sponge-cloth soft.",
+        "Solubility: salt-sugar dissolve, sand-mud do not.",
+        "Floating-sinking: wood floats, stone sinks — depends on density in water.",
+        "Magnetism: iron attracted, wood not — another basis."
+      ]
+    },
+    {
+      "id": "chemistry6-pb-l2",
+      "year": "Exemplar",
+      "marks": 5,
+      "question": "आवश्यकता अनुसार उपयुक्त पृथक्करण विधि चुनकर समझाइए: (i) रेत और पानी (ii) समुद्री जल से नमक (iii) भूसी और अनाज (iv) रेत में लोहा।",
+      "questionEn": "Choosing suitable separation methods, explain: (i) sand and water (ii) salt from seawater (iii) husk and grain (iv) iron in sand.",
+      "answerPoints": [
+        "(i) रेत तलछटित कर छनाई से अलग होती है।",
+        "(ii) वाष्पीकरण से पानी उड़ता है, नमक पीछे रहता है।",
+        "(iii) झाड़ने के बाद ओसाई से हल्की भूसी हवा में उड़ती है।",
+        "(iv) चुंबक चलाने से लोहे की बुराद अलग होती है।",
+        "प्रत्येक विधि गुणों (आकार, वाष्पशीलता, भार, चुंबकत्व) के अंतर पर आधारित है।"
+      ],
+      "answerPointsEn": [
+        "(i) Sand is separated by sedimentation and filtration.",
+        "(ii) By evaporation water flies away leaving salt.",
+        "(iii) After threshing, winnowing blows away light husk.",
+        "(iv) A magnet separates iron filings from sand.",
+        "Each method depends on a property difference (size, volatility, weight, magnetism)."
+      ]
+    },
+    {
+      "id": "chemistry6-pb-l3",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "उत्क्रमणीय और अनुत्क्रमणीय परिवर्तनों को उदाहरणों सहित समझाइए तथा दैनिक जीवन से चार-चार उदाहरण दीजिए।",
+      "questionEn": "Explain reversible and irreversible changes with examples and give four daily-life examples of each.",
+      "answerPoints": [
+        "उत्क्रमणीय: मूल अवस्था/पदार्थ वापस पाया जा सके — बर्फ पिघलना, मोम पिघलना, पानी जमना।",
+        "अनुत्क्रमणीय: मूल पदार्थ वापस न मिले — कागज़ जलना, भोजन पकना, आम पकना, दही बनना।",
+        "उत्क्रमणीय में केवल अवस्था/आकार बदलता है; अनुत्क्रमणीय में नया पदार्थ बनता है।",
+        "निर्णय का आधार: परिवर्तन उलटकर मूल वस्तु मिलती है या नहीं।",
+        "दैनिक उदाहरण: बर्फ जमना-पिघलना (उत्क्रमणीय) और कागज़ जलना (अनुत्क्रमणीय) का प्रयोग-निरीक्षण।"
+      ],
+      "answerPointsEn": [
+        "Reversible: original state/substance recovered — ice melting, wax melting, water freezing.",
+        "Irreversible: original substance not recovered — paper burning, cooking, mango ripening, curd formation.",
+        "In reversible only state/size changes; in irreversible a new substance forms.",
+        "Decision basis: whether the original object is recovered on reversing.",
+        "Daily examples: ice freezing-melting (reversible) and paper burning (irreversible) observed experimentally."
+      ]
+    },
+    {
+      "id": "chemistry6-pb-l4",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "जल चक्र का वर्णन कीजिए और जल संरक्षण के दैनिक जीवन के उपाय उदाहरण सहित लिखिए।",
+      "questionEn": "Describe the water cycle and write daily-life water conservation measures with examples.",
+      "answerPoints": [
+        "वाष्पन: समुद्र-नदियों से जलवाष्प बनता है।",
+        "संघनन: ऊपर ठंडी वायु में वाष्प बादल बनाती है।",
+        "वर्षण: वर्षा/हिम से जल लौटता है और नदियाँ-भौम जल भरते हैं।",
+        "संरक्षण: नल बंद रखना, रिसाव ठीक करना, बूँद-बूँद सिंचाई, वर्षा जल संचयन।",
+        "वाष्पन से घड़े का पानी ठंडा होना भी इसी चक्र की क्रिया है।"
+      ],
+      "answerPointsEn": [
+        "Evaporation: water vapour forms from seas and rivers.",
+        "Condensation: vapour cools into clouds in upper air.",
+        "Precipitation: rain/snow returns water filling rivers and groundwater.",
+        "Conservation: keep taps closed, repair leaks, drip irrigation, rainwater harvesting.",
+        "Evaporative cooling of pot water is also part of this cycle."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,971 @@
+{
+  "id": 8,
+  "unitId": "unit-8",
+  "unitLabel": "इकाई VIII · मानव कल्याण में जीव विज्ञान",
+  "titleHindi": "मानव स्वास्थ्य और रोग",
+  "titleEnglish": "Human Health and Disease",
+  "bsebMarksRange": "6–8 अंक",
+  "overview": "अच्छे स्वास्थ्य का मतलब केवल बीमारी न होना नहीं, बल्कि शरीर, दिमाग और समाज — तीनों तरह से फिट रहना है। इस अध्याय में हम रोजमर्रा की बीमारियों (टाइफाइड, मलेरिया, निमोनिया, फाइलेरिया), शरीर के सुरक्षा गार्ड (प्रतिरक्षा तंत्र व एंटीबॉडी), AIDS, कैंसर और नशे (ड्रग्स/शराब) के खतरों को आसान भाषा में पढ़ेंगे।",
+  "keyPointGroups": [
+    {
+      "heading": "1. सामान्य संक्रामक बीमारियाँ (Common Human Diseases)",
+      "points": [
+        "टाइफाइड (साल्मोनेला टाइफी जीवाणु): गंदे पानी व खाने से फैलता है; गंभीर होने पर आँत में छेद हो सकता है। पक्की जांच: विडाल टेस्ट (Widal Test)।",
+        "निमोनिया (स्ट्रेप्टोकोकस निमोनी / हीमोफिलस इन्फ्लुएंजी): फेफड़ों के हवा के गुब्बारों (Alveoli) में पानी/तरल भर जाता है, जिससे साँस लेने में दिक्कत होती है।",
+        "मलेरिया (प्लाज्मोडियम प्रोटोजोआ — वाइवैक्स, मलेरी, फैल्सीपेरम): इसे मादा एनोफिलीज मच्छर फैलाती है; इसकी संक्रामक अवस्था स्पोरोजोइट है। जब RBC फटती है तो \"हीमोजोइन\" नाम का जहर निकलता है जिससे हर 3–4 दिन पर कंपकंपी के साथ तेज बुखार आता है।",
+        "अन्य जरूरी रोग: अमीबता (एंटअमीबा हिस्टोलिटिका — घरेलू मक्खी वाहक), एस्कैरिएसिस (एस्कैरिस गोलकृमि), फाइलेरिया / हाथीपाँव (वुचेरेरिया बैंक्रोफ्टाई — मादा क्यूलेक्स मच्छर), दाद (माइक्रोस्पोरम, ट्राइकोफाइटॉन, एपिडर्मोफाइटॉन कवक)।"
+      ]
+    },
+    {
+      "heading": "2. शरीर का सुरक्षा कवच — प्रतिरक्षा तंत्र (Immunity & Antibody)",
+      "points": [
+        "सहज प्रतिरक्षा (जन्म से मिलने वाली सुरक्षा): इसके 4 बैरियर (रोक) हैं — (1) शारीरिक (त्वचा, नाक/गले का बलगम), (2) कार्यिकीय (पेट का HCl अम्ल, लार, आँसू), (3) कोशिकीय (WBC जैसे न्यूट्रोफिल, मोनोसाइट, NK कोशिका), और (4) साइटोकाइन (वायरस लगी कोशिकाओं से निकलने वाला इंटरफेरॉन)।",
+        "उपार्जित प्रतिरक्षा (जो शरीर सीखता है — इसमें याददाश्त होती है): B-लिम्फोसाइट खून में एंटीबॉडी बनाती हैं (तरल प्रतिरक्षा) और T-लिम्फोसाइट सीधे दुश्मन से लड़ती हैं (कोशिका माध्यित — यही किडनी/अंग प्रत्यारोपण को रिजेक्ट करने के लिए जिम्मेदार है!)।",
+        "प्रतिरक्षी / एंटीबॉडी (Ig) की बनावट: यह अंग्रेजी के \"Y\" आकार की होती है जिसमें 2 भारी (Heavy) और 2 हल्की (Light) चेन होती हैं — इसलिए इसे H₂L₂ कहते हैं। मुख्य प्रकार: IgA (माँ के दूध में), IgM, IgE (एलर्जी में), IgG (माँ से बच्चे में जाती है)।"
+      ]
+    },
+    {
+      "heading": "3. AIDS, कैंसर और नशे (Drugs & Alcohol) के खतरे",
+      "points": [
+        "AIDS (Acquired Immuno Deficiency Syndrome): यह HIV (रिट्रोवायरस — RNA + रिवर्स ट्रांसक्रिप्टेज़ एंजाइम) से होता है। HIV पहले मैक्रोफेज को अपनी फैक्ट्री बनाता है और फिर सहायक T-कोशिकाओं (TH) को खत्म कर शरीर की ताकत छीन लेता है। जांच: ELISA टेस्ट।",
+        "कैंसर: सामान्य कोशिकाएँ पास आने पर बढ़ना बंद कर देती हैं (Contact inhibition), लेकिन कैंसर कोशिकाओं में यह ब्रेक फेल हो जाता है और वे गांठ (Tumor) बना लेती हैं। खतरनाक (दुर्दम) कैंसर का खून के रास्ते दूसरे अंगों तक फैलना मेटास्टेसिस (Metastasis) कहलाता है। जांच: बायोप्सी, CT स्कैन, MRI।",
+        "प्रमुख नशीले पदार्थ (VVI): ओपियोइड (हेरोइन/स्मैक — अफीम के पौधे पैपेवर सोम्निफेरम से), कैनबिनोइड (चरस, गांजा, हशीश — भांग/कैनबिस सैटाइवा से), कोकेन/कोक (एरिथ्रोजाइलम कोका से — दिमाग के डोपामाइन को बिगाड़ती है)।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "इंटरफेरॉन",
+      "englishTerm": "Interferons",
+      "definition": "जब किसी कोशिका पर वायरस हमला करता है, तो वह खास प्रोटीन छोड़ती है जो पड़ोसी स्वस्थ कोशिकाओं को सतर्क कर वायरस से बचा लेता है।"
+    },
+    {
+      "term": "मेटास्टेसिस",
+      "englishTerm": "Metastasis",
+      "definition": "कैंसर का सबसे खतरनाक गुण — इसमें कैंसर कोशिकाएँ मुख्य गांठ से टूटकर खून के जरिए शरीर के नए हिस्सों में पहुँचती हैं और वहाँ नई गांठ बना देती हैं।"
+    },
+    {
+      "term": "सक्रिय व निष्क्रिय प्रतिरक्षा",
+      "englishTerm": "Active & Passive Immunity",
+      "definition": "जब हमारा शरीर खुद लड़कर एंटीबॉडी बनाए तो सक्रिय प्रतिरक्षा (जैसे टीका लगवाना), और जब बाहर से बनी-बनाई एंटीबॉडी दी जाए तो निष्क्रिय प्रतिरक्षा (जैसे माँ का दूध IgA या टिटनेस का इंजेक्शन)।"
+    },
+    {
+      "term": "एलर्जी",
+      "englishTerm": "Allergy",
+      "definition": "धूल या परागकण जैसी सामान्य चीजों के प्रति शरीर का जरूरत से ज्यादा भड़क जाना; इसमें IgE एंटीबॉडी और मास्ट कोशिकाओं से हिस्टामीन व सेरोटोनिन निकलते हैं।"
+    }
+  ],
+  "table": {
+    "title": "मानव की प्रमुख बीमारियाँ, रोगाणु और याद रखने योग्य जांच (BSEB VVI)",
+    "headers": [
+      "रोग का नाम",
+      "किससे होता है? (रोगाणु)",
+      "असर वाला अंग / वाहक",
+      "खास जांच / बोर्ड तथ्य"
+    ],
+    "rows": [
+      [
+        "टाइफाइड",
+        "साल्मोनेला टाइफी (जीवाणु)",
+        "छोटी आँत (गंदा पानी/खाना)",
+        "विडाल टेस्ट (Widal Test)"
+      ],
+      [
+        "मलेरिया",
+        "प्लाज्मोडियम (प्रोटोजोआ)",
+        "लिवर व RBC (मादा एनोफिलीज)",
+        "हीमोजोइन जहर; P. फैल्सीपेरम सबसे घातक"
+      ],
+      [
+        "फाइलेरिया",
+        "वुचेरेरिया बैंक्रोफ्टाई (कृमि)",
+        "लसीका नलियाँ (मादा क्यूलेक्स)",
+        "पैर हाथी जैसा मोटा सूज जाता है (हाथीपाँव)"
+      ],
+      [
+        "अमीबता",
+        "एंटअमीबा हिस्टोलिटिका (प्रोटोजोआ)",
+        "बड़ी आँत (घरेलू मक्खी वाहक)",
+        "मल में आँव और खून के थक्के आना"
+      ],
+      [
+        "AIDS",
+        "HIV (रिट्रोवायरस)",
+        "सहायक T-कोशिका व मैक्रोफेज",
+        "ELISA टेस्ट; 1 दिसंबर विश्व एड्स दिवस"
+      ],
+      [
+        "दाद (Ringworm)",
+        "माइक्रोस्पोरम, ट्राइकोफाइटॉन (कवक)",
+        "त्वचा, नाखून व सिर की खाल",
+        "सूखे पपड़ीदार गोल चकत्ते व तेज खुजली"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "मैरी मैलोन (जिन्हें \"टाइफाइड मैरी\" कहा गया) एक रसोइया थीं, जो खुद बीमार हुए बिना सालों तक खाने के जरिए लोगों को टाइफाइड बाँटती रहीं।",
+    "प्राथमिक लसीकाभ अंग (जहाँ सैनिक कोशिकाएँ पैदा होती हैं) = अस्थि मज्जा (Bone marrow) और थाइमस। द्वितीयक अंग (लड़ाई का मैदान) = प्लीहा, लसीका ग्रंथि, टॉन्सिल और MALT (कुल लसीका ऊतक का 50%)।",
+    "तंबाकू का निकोटीन अधिवृक्क ग्रंथि से एड्रिनेलीन व नॉरएड्रिनेलीन छुड़वाता है, जिससे बीपी और दिल की धड़कन बढ़ जाती है।",
+    "कैंसर के इलाज में α-इंटरफेरॉन दिया जाता है ताकि सोया हुआ प्रतिरक्षा तंत्र जागकर कैंसर गांठ को खत्म कर सके।"
+  ],
+  "diagram": {
+    "title": "प्रतिरक्षी अणु (Antibody — H₂L₂) की संरचना",
+    "subtitle": "2 भारी चेन, 2 हल्की चेन, डाइसल्फाइड बंध और एंटीजन जुड़ने की जगह",
+    "caption": "चित्र 8.1: प्रतिरक्षी (Antibody / Ig) का Y-आकार का साफ नामांकित चित्र (BSEB 5-Mark VVI)",
+    "labels": [
+      {
+        "id": "antigen_site",
+        "label": "प्रतिजन बंधन स्थल (Paratope)",
+        "detail": "Y के ऊपरी सिरों पर बना ताला-चाबी जैसा हिस्सा जहाँ दुश्मन रोगाणु (एंटीजन) पकड़ा जाता है।"
+      },
+      {
+        "id": "light_chain",
+        "label": "2 हल्की शृंखलाएँ (Light Chains)",
+        "detail": "दो छोटी प्रोटीन चेन जो बाहरी किनारों पर डाइसल्फाइड बंध से जुड़ी रहती हैं।"
+      },
+      {
+        "id": "heavy_chain",
+        "label": "2 भारी शृंखलाएँ (Heavy Chains)",
+        "detail": "दो लंबी प्रोटीन चेन जो मिलकर पूरा Y-आकार का ढाँचा (H₂L₂) बनाती हैं।"
+      },
+      {
+        "id": "disulfide",
+        "label": "डाइसल्फाइड बंध (-S-S-)",
+        "detail": "मजबूत रासायनिक जोड़ जो भारी और हल्की चेन को आपस में बाँधे रखते हैं।"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "ch8-m1",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "biology-8-t1",
+      "subTopicId": "biology-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2011, 2015, 2019, 2023, 2025",
+      "question": "टाइफाइड ज्वर किस जीवाणु से होता है तथा इसकी पुष्टि किस परीक्षण से की जाती है?",
+      "questionEn": "Typhoid fever is caused by which bacterium and confirmed by which diagnostic test?",
+      "options": [
+        "प्लाज्मोडियम — ELISA",
+        "साल्मोनेला टाइफी — विडाल परीक्षण (Widal Test)",
+        "HIV — पश्चिमी ब्लॉट",
+        "वुचेरेरिया — रक्त लेप"
+      ],
+      "optionsEn": [
+        "Plasmodium — ELISA",
+        "Salmonella typhi — Widal Test",
+        "HIV — Western Blot",
+        "Wuchereria — Blood smear"
+      ],
+      "correctIndex": 1,
+      "explanation": "टाइफाइड साल्मोनेला टाइफी जीवाणु से दूषित भोजन/जल द्वारा फैलता है और इसकी पुष्टि विडाल परीक्षण से होती है।",
+      "explanationEn": "Typhoid is caused by Salmonella typhi through contaminated food/water and confirmed by the Widal test.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch8-m2",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "biology-8-t1",
+      "subTopicId": "biology-8-t1-s2",
+      "topicCode": "8.1.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "question": "मलेरिया रोग में ठिठुरन व उच्च ज्वर किस विषैले पदार्थ के रक्त में मुक्त होने से आता है?",
+      "questionEn": "Chills and high fever in malaria occur due to the release of which toxic substance into the blood?",
+      "options": [
+        "हिस्टैमीन",
+        "हीमोजोइन (Haemozoin)",
+        "इंटरफेरॉन",
+        "सेरोटोनिन"
+      ],
+      "optionsEn": [
+        "Histamine",
+        "Haemozoin",
+        "Interferon",
+        "Serotonin"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्लाज्मोडियम से संक्रमित RBC फटने पर हीमोजोइन नामक विषैला पदार्थ निकलता है जिससे हर 3–4 दिन में कंपकंपी व तेज बुखार आता है।",
+      "explanationEn": "Rupture of Plasmodium-infected RBCs releases toxic haemozoin, causing chills and high fever every 3–4 days.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch8-m3",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "biology-8-t4",
+      "subTopicId": "biology-8-t4-s1",
+      "topicCode": "8.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2017, 2021, 2024, 2026",
+      "question": "AIDS का कारक HIV विषाणु (पश्चविषाणु) शरीर की किन कोशिकाओं को नष्ट करता है?",
+      "questionEn": "HIV (a retrovirus causing AIDS) progressively destroys which cells of the human body?",
+      "options": [
+        "RBC को",
+        "सहायक T-लसीकाणु (Helper T-lymphocytes) — जाँच: ELISA",
+        "प्लेटलेट्स को",
+        "तंत्रिका कोशिकाओं को"
+      ],
+      "optionsEn": [
+        "RBCs",
+        "Helper T-lymphocytes (Test: ELISA)",
+        "Platelets",
+        "Neurons"
+      ],
+      "correctIndex": 1,
+      "explanation": "HIV सहायक T-कोशिकाओं (TH) की संख्या घटाकर प्रतिरक्षा समाप्त कर देता है; इसकी व्यापक जाँच ELISA है।",
+      "explanationEn": "HIV reduces Helper T-lymphocyte (TH) count, collapsing immunity; widely diagnosed via ELISA.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch8-m4",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "biology-8-t2",
+      "subTopicId": "biology-8-t2-s1",
+      "topicCode": "8.2.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2017, 2020, 2023",
+      "question": "एक प्रतिरक्षी (Antibody) अणु की संरचना को किस सूत्र द्वारा दर्शाया जाता है?",
+      "questionEn": "The structure of an antibody molecule is represented by which formula?",
+      "options": [
+        "H₂L₂ (2 भारी + 2 हल्की शृंखलाएँ)",
+        "H₁L₁",
+        "H₄L₂",
+        "H₂L₄"
+      ],
+      "optionsEn": [
+        "H₂L₂ (2 Heavy + 2 Light chains)",
+        "H₁L₁",
+        "H₄L₂",
+        "H₂L₄"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रत्येक प्रतिरक्षी अणु में 2 लंबी भारी (Heavy) तथा 2 छोटी हल्की (Light) पॉलीपेप्टाइड शृंखलाएँ (H₂L₂) होती हैं।",
+      "explanationEn": "Each antibody molecule contains 2 long heavy (H) chains and 2 short light (L) polypeptide chains (H₂L₂).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch8-m5",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "biology-8-t2",
+      "subTopicId": "biology-8-t2-s1",
+      "topicCode": "8.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2014, 2018, 2022, 2025",
+      "question": "एलर्जी (प्रत्यूर्जता) प्रतिक्रिया में कौन-सी प्रतिरक्षी तथा कौन-से रसायन मुख्य रूप से भाग लेते हैं?",
+      "questionEn": "Which antibody and chemicals primarily mediate an allergic reaction?",
+      "options": [
+        "IgA व इंसुलिन",
+        "IgE प्रतिरक्षी तथा मास्ट कोशिकाओं से हिस्टैमीन व सेरोटोनिन",
+        "IgG व ऑक्सीटोसिन",
+        "IgM व थायरॉक्सिन"
+      ],
+      "optionsEn": [
+        "IgA and Insulin",
+        "IgE antibody and Histamine & Serotonin from mast cells",
+        "IgG and Oxytocin",
+        "IgM and Thyroxine"
+      ],
+      "correctIndex": 1,
+      "explanation": "एलर्जी में IgE प्रतिरक्षी बनती है और मास्ट कोशिकाएँ हिस्टैमीन व सेरोटोनिन स्रावित करती हैं।",
+      "explanationEn": "IgE antibodies are produced during allergy and mast cells release histamine and serotonin.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch8-m6",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "biology-8-t1",
+      "subTopicId": "biology-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2018, 2021, 2024",
+      "question": "विषाणु-संक्रमित कोशिकाओं द्वारा स्रावित कौन-सा प्रोटीन अन्य स्वस्थ कोशिकाओं को विषाणु संक्रमण से बचाता है?",
+      "questionEn": "Which protein secreted by virus-infected cells protects other healthy cells from viral infection?",
+      "options": [
+        "इंटरफेरॉन (Interferon)",
+        "एंटीबायोटिक",
+        "कोलैजन",
+        "हीमोग्लोबिन"
+      ],
+      "optionsEn": [
+        "Interferon",
+        "Antibiotic",
+        "Collagen",
+        "Haemoglobin"
+      ],
+      "correctIndex": 0,
+      "explanation": "इंटरफेरॉन साइटोकाइन रोध है जो स्वस्थ कोशिकाओं को विषाणु आक्रमण से सुरक्षित करता है।",
+      "explanationEn": "Interferons act as a cytokine barrier protecting non-infected cells from further viral attack.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch8-m7",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "biology-8-t1",
+      "subTopicId": "biology-8-t1-s2",
+      "topicCode": "8.1.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2019, 2022, 2025",
+      "question": "हाथीपाँव / फाइलेरियासिस (Elephantiasis) किस कृमि द्वारा होता है?",
+      "questionEn": "Elephantiasis (Filariasis) is caused by which helminth?",
+      "options": [
+        "एस्केरिस",
+        "वुचेरेरिया बैन्क्रॉफ्टाई (Wuchereria bancrofti)",
+        "एंटअमीबा हिस्टोलिटिका",
+        "ट्राइकोफाइटॉन"
+      ],
+      "optionsEn": [
+        "Ascaris",
+        "Wuchereria bancrofti",
+        "Entamoeba histolytica",
+        "Trichophyton"
+      ],
+      "correctIndex": 1,
+      "explanation": "वुचेरेरिया (मादा क्यूलेक्स मच्छर वाहक) निचले पैरों की लसीका वाहिनियों में दीर्घकालिक सूजन उत्पन्न करता है।",
+      "explanationEn": "Wuchereria (transmitted by female Culex mosquito) causes chronic inflammation of lower limb lymphatic vessels.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch8-m8",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "biology-8-t5",
+      "subTopicId": "biology-8-t5-s1",
+      "topicCode": "8.5.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2014, 2019, 2023, 2026",
+      "question": "हेरोइन (स्मैक) तथा कोकीन क्रमशः किन पादपों से प्राप्त होते हैं?",
+      "questionEn": "Heroin (smack) and Cocaine are obtained respectively from which plants?",
+      "options": [
+        "अफीम पोस्ता (Papaver somniferum) तथा एरिथ्रोजाइलम कोका",
+        "भाँग तथा धतूरा",
+        "तंबाकू तथा चाय",
+        "नीम तथा तुलसी"
+      ],
+      "optionsEn": [
+        "Opium poppy (Papaver somniferum) and Erythroxylum coca",
+        "Cannabis and Datura",
+        "Tobacco and Tea",
+        "Neem and Tulsi"
+      ],
+      "correctIndex": 0,
+      "explanation": "हेरोइन मॉर्फीन के एसीटिलीकरण से (पोस्ता पादप) तथा कोकीन कोका पादप (Erythroxylum coca) से प्राप्त होती है।",
+      "explanationEn": "Heroin is obtained by acetylation of morphine (poppy plant) and cocaine from the coca plant (Erythroxylum coca).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch8-m9",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "biology-8-t3",
+      "subTopicId": "biology-8-t3-s1",
+      "topicCode": "8.3.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "question": "तपेदिक (TB) से बचाव का टीका BCG किस रोगजनक के विरुद्ध दिया जाता है तथा विश्व एड्स दिवस कब मनाया जाता है?",
+      "questionEn": "BCG vaccine is given against which pathogen, and when is World AIDS Day observed?",
+      "options": [
+        "माइकोबैक्टीरियम ट्यूबरकुलोसिस — 1 दिसंबर",
+        "साल्मोनेला टाइफी — 5 जून",
+        "विब्रियो कोलेरी — 11 जुलाई",
+        "राइनोवायरस — 7 अप्रैल"
+      ],
+      "optionsEn": [
+        "Mycobacterium tuberculosis — 1 December",
+        "Salmonella typhi — 5 June",
+        "Vibrio cholerae — 11 July",
+        "Rhinovirus — 7 April"
+      ],
+      "correctIndex": 0,
+      "explanation": "BCG (Bacillus Calmette-Guérin) टी.बी. का टीका है तथा 1 दिसंबर को विश्व एड्स दिवस मनाया जाता है।",
+      "explanationEn": "BCG (Bacillus Calmette-Guérin) protects against tuberculosis, and World AIDS Day is observed on 1 December.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch8-m10",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "biology-8-t1",
+      "subTopicId": "biology-8-t1-s2",
+      "topicCode": "8.1.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2020, 2024, 2026",
+      "question": "अमीबीय पेचिश (Amoebiasis) का रोगजनक तथा इसका प्रमुख यांत्रिक वाहक कौन है?",
+      "questionEn": "What is the causative pathogen and main mechanical carrier of Amoebiasis?",
+      "options": [
+        "एंटअमीबा हिस्टोलिटिका तथा घरेलू मक्खी",
+        "प्लाज्मोडियम तथा मादा एनाफिलीज",
+        "वुचेरेरिया तथा मादा क्यूलेक्स",
+        "एस्कैरिस तथा चूहा"
+      ],
+      "optionsEn": [
+        "Entamoeba histolytica and Housefly",
+        "Plasmodium and Female Anopheles",
+        "Wuchereria and Female Culex",
+        "Ascaris and Rat"
+      ],
+      "correctIndex": 0,
+      "explanation": "एंटअमीबा हिस्टोलिटिका (बड़ी आँत में संक्रमण) घरेलू मक्खी द्वारा भोजन व जल संदूषित कर फैलता है।",
+      "explanationEn": "Entamoeba histolytica infects the large intestine and spreads via houseflies contaminating food and water.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch8-m11",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "biology-8-t2",
+      "subTopicId": "biology-8-t2-s2",
+      "topicCode": "8.2.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2021",
+      "question": "निम्नलिखित में से कौन-सा एक स्वप्रतिरक्षा रोग (Auto-immune Disease) का उदाहरण है?",
+      "questionEn": "Which of the following is an example of an Auto-immune Disease?",
+      "options": [
+        "टाइफाइड",
+        "रूमेटॉइड आर्थराइटिस (आमावती संधिशोथ)",
+        "मलेरिया",
+        "दाद (रिंगवर्म)"
+      ],
+      "optionsEn": [
+        "Typhoid",
+        "Rheumatoid Arthritis",
+        "Malaria",
+        "Ringworm"
+      ],
+      "correctIndex": 1,
+      "explanation": "रूमेटॉइड आर्थराइटिस में शरीर का प्रतिरक्षा तंत्र अपनी ही कोशिकाओं पर आक्रमण कर देता है।",
+      "explanationEn": "In Rheumatoid Arthritis, the body's immune system attacks its own self-cells.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch8-m12",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "biology-8-t4",
+      "subTopicId": "biology-8-t4-s1",
+      "topicCode": "8.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2023",
+      "question": "कैंसर के निदान की सबसे सुरक्षित तकनीक (बिना आयनकारी विकिरण वाली) कौन-सी है?",
+      "questionEn": "Which is the safest technique (without ionising radiation) used for detecting cancer?",
+      "options": [
+        "एक्स-रे (X-ray)",
+        "CT स्कैन",
+        "MRI (चुंबकीय अनुनाद प्रतिबिंबन)",
+        "रेडियोथेरेपी"
+      ],
+      "optionsEn": [
+        "X-ray",
+        "CT Scan",
+        "MRI (Magnetic Resonance Imaging)",
+        "Radiotherapy"
+      ],
+      "correctIndex": 2,
+      "explanation": "MRI में प्रबल चुंबकीय क्षेत्र व गैर-आयनकारी विकिरण का उपयोग होता है, अतः यह सबसे सुरक्षित है।",
+      "explanationEn": "MRI uses strong magnetic fields and non-ionising radiation, making it the safest diagnostic imaging tool.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch8-m13",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "biology-8-t2",
+      "subTopicId": "biology-8-t2-s1",
+      "topicCode": "8.2.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2025",
+      "question": "माँ के प्रारंभिक पीले दूध (कोलोस्ट्रम) में प्रचुर मात्रा में कौन-सी प्रतिरक्षी पाई जाती है?",
+      "questionEn": "Which antibody is abundantly present in the mother's initial yellowish milk (colostrum)?",
+      "options": [
+        "IgA",
+        "IgE",
+        "IgM",
+        "IgD"
+      ],
+      "optionsEn": [
+        "IgA",
+        "IgE",
+        "IgM",
+        "IgD"
+      ],
+      "correctIndex": 0,
+      "explanation": "कोलोस्ट्रम में IgA प्रतिरक्षी नवजात शिशु को निष्क्रिय प्रतिरक्षा प्रदान करती है।",
+      "explanationEn": "Colostrum contains abundant IgA antibodies providing passive immunity to the newborn infant.",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "ch8-s1",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "marks": 2,
+      "question": "सक्रिय प्रतिरक्षा (Active Immunity) तथा निष्क्रिय प्रतिरक्षा (Passive Immunity) में अंतर लिखें।",
+      "answerPoints": [
+        "सक्रिय प्रतिरक्षा: प्रतिजन (रोगाणु/टीका) से शरीर स्वयं प्रतिरक्षी बनाता है; प्रभाव धीमा पर दीर्घकालिक स्मृति।",
+        "निष्क्रिय प्रतिरक्षा: शरीर को बनी-बनाई प्रतिरक्षी दी जाती है (माँ का कोलोस्ट्रम IgA, टिटनेस एंटीटॉक्सिन); त्वरित पर अल्पकालिक।"
+      ],
+      "questionEn": "Differentiate between Active Immunity and Passive Immunity.",
+      "answerPointsEn": [
+        "Active Immunity: Host produces its own antibodies upon antigen exposure (infection/vaccine); slow onset but long-lasting memory.",
+        "Passive Immunity: Ready-made antibodies are directly administered (mother's colostrum IgA, tetanus antitoxin); rapid but short-lived."
+      ],
+      "variants": [],
+      "topicId": "biology-8-t2",
+      "topicCode": "8.2",
+      "subTopicId": "biology-8-t2-s1"
+    },
+    {
+      "id": "ch8-s2",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "marks": 2,
+      "question": "कैंसर कोशिकाएँ सामान्य कोशिकाओं से कैसे भिन्न होती हैं? सुदम व दुर्दम अर्बुद में अंतर लिखें।",
+      "answerPoints": [
+        "सामान्य कोशिकाओं में संस्पर्श संदमन (Contact inhibition) होता है जो कैंसर कोशिकाओं में नष्ट हो जाता है।",
+        "सुदम अर्बुद (Benign) एक ही स्थान तक सीमित रहता है, जबकि दुर्दम अर्बुद (Malignant) मेटास्टेसिस द्वारा रक्त से अन्य अंगों में फैल जाता है।"
+      ],
+      "questionEn": "How do cancer cells differ from normal cells? Differentiate between Benign and Malignant tumours.",
+      "answerPointsEn": [
+        "Normal cells show Contact Inhibition, which is lost in cancer cells leading to uncontrolled division.",
+        "Benign tumours remain confined to their original site, whereas Malignant tumours spread via blood to distant organs by Metastasis."
+      ],
+      "variants": [],
+      "topicId": "biology-8-t4",
+      "topicCode": "8.4",
+      "subTopicId": "biology-8-t4-s1"
+    },
+    {
+      "id": "ch8-s3",
+      "year": "BSEB 2014, 2018, 2022, 2026",
+      "marks": 2,
+      "question": "प्रतिरक्षी (Antibody) अणु की संरचना का स्वच्छ नामांकित चित्र बनाएँ।",
+      "answerPoints": [
+        "Y-आकार का ग्लाइकोप्रोटीन अणु (H₂L₂): 2 भारी व 2 हल्की शृंखलाएँ डाइसल्फाइड बंधों से जुड़ी होती हैं।",
+        "ऊपरी भुजाओं के सिरों पर प्रतिजन बंधन स्थल (Antigen binding site) होते हैं। प्रकार: IgG, IgA, IgM, IgE, IgD।"
+      ],
+      "questionEn": "Draw a neat labelled diagram of the structure of an Antibody molecule.",
+      "answerPointsEn": [
+        "Y-shaped glycoprotein molecule (H₂L₂): 2 heavy and 2 light polypeptide chains linked by disulphide bonds.",
+        "Upper arm tips carry antigen-binding sites. 5 types: IgG, IgA, IgM, IgE, IgD."
+      ],
+      "variants": [],
+      "topicId": "biology-8-t2",
+      "topicCode": "8.2",
+      "subTopicId": "biology-8-t2-s1"
+    },
+    {
+      "id": "ch8-s4",
+      "year": "BSEB 2015, 2019, 2023",
+      "marks": 2,
+      "question": "इंटरफेरॉन क्या है? एलर्जी के लक्षण व उपचार लिखें।",
+      "answerPoints": [
+        "इंटरफेरॉन: विषाणु-संक्रमित कोशिकाओं से स्रावित सुरक्षात्मक प्रोटीन जो स्वस्थ कोशिकाओं को बचाता है।",
+        "एलर्जी लक्षण: छींकना, आँखों से पानी, साँस फूलना; उपचार: एंटीहिस्टैमीन, एड्रीनेलिन एवं स्टेरॉइड।"
+      ],
+      "questionEn": "What is Interferon? Write symptoms and treatment of Allergy.",
+      "answerPointsEn": [
+        "Interferon: Protective cytokine protein secreted by virus-infected cells that shields healthy cells from viral infection.",
+        "Allergy symptoms: Sneezing, watery eyes, breathing difficulty; Treatment: Anti-histamines, adrenaline, and steroids."
+      ],
+      "variants": []
+    },
+    {
+      "id": "ch8-s5",
+      "year": "BSEB 2014, 2018, 2022, 2025",
+      "marks": 2,
+      "question": "निम्नलिखित का पूरा नाम लिखें: (a) ELISA (b) NACO (c) BCG (d) MALT।",
+      "answerPoints": [
+        "ELISA: Enzyme Linked Immuno-Sorbent Assay | NACO: National AIDS Control Organisation।",
+        "BCG: Bacillus Calmette-Guérin | MALT: Mucosa-Associated Lymphoid Tissue (लसीकाभ ऊतक का 50%)।"
+      ],
+      "questionEn": "Write the full forms of: (a) ELISA (b) NACO (c) BCG (d) MALT.",
+      "answerPointsEn": [
+        "ELISA: Enzyme Linked Immuno-Sorbent Assay | NACO: National AIDS Control Organisation.",
+        "BCG: Bacillus Calmette-Guérin | MALT: Mucosa-Associated Lymphoid Tissue (50% of lymphoid tissue)."
+      ],
+      "variants": []
+    },
+    {
+      "id": "ch8-s6",
+      "question": "अंग प्रत्यारोपण (Organ Transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा उत्तरदायी है? इसमें कौन-सी दवा दी जाती है?",
+      "questionEn": "Which immunity is responsible for graft rejection in organ transplants? Which drug is used to prevent it?",
+      "answerPoints": [
+        "कोशिका माध्यित प्रतिरक्षा (Cell-Mediated Immunity / T-लसीकाणु) स्व व पर-कोशिका में भेद कर अंग अस्वीकृति करती है।",
+        "रोगी को जीवन भर प्रतिरक्षा निरोधक (Immunosuppressant) औषधि साइक्लोस्पोरिन-A दी जाती है।"
+      ],
+      "answerPointsEn": [
+        "Cell-Mediated Immunity (CMI / T-lymphocytes) differentiates between self and non-self and causes graft rejection.",
+        "Patients are given immunosuppressant drugs like Cyclosporin-A throughout life."
+      ],
+      "year": "BSEB 2022",
+      "variants": [],
+      "topicId": "biology-8-t2",
+      "topicCode": "8.2",
+      "subTopicId": "biology-8-t2-s1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "ch8-l1",
+      "year": "BSEB 2011, 2015, 2019, 2022, 2025",
+      "marks": 5,
+      "question": "मलेरिया परजीवी (प्लाज्मोडियम) के जीवन चक्र का सचित्र वर्णन करें।",
+      "answerPoints": [
+        "द्विपोषकीय परजीवी: प्राथमिक पोषी मादा एनोफिलीज मच्छर तथा द्वितीयक पोषी मानव।",
+        "1. मच्छर के काटने से संक्रामक अवस्था स्पोरोजोइट मानव रक्त में प्रवेश कर यकृत कोशिकाओं में अलैंगिक गुणन करती है।",
+        "2. परजीवी RBC पर आक्रमण करते हैं; RBC फटने पर हीमोजोइन मुक्त होता है जिससे ठिठुरन व तेज बुखार आता है।",
+        "3. RBC में युग्मकजनक (Gametocytes) बनते हैं जो मच्छर के रक्त चूसने पर उसकी आँत में निषेचित होकर स्पोरोजोइट बनाकर लार ग्रंथियों में एकत्र हो जाते हैं।"
+      ],
+      "questionEn": "Describe the life cycle of the malaria parasite (Plasmodium) with a labelled diagram.",
+      "answerPointsEn": [
+        "Digenetic parasite: Primary host is Female Anopheles mosquito and secondary host is Human.",
+        "1. Through mosquito bite, infectious sporozoites enter human blood and multiply asexually in liver cells.",
+        "2. Parasites attack RBCs; rupture of RBCs releases haemozoin causing recurring chills and high fever.",
+        "3. Gametocytes form in RBCs; when ingested by mosquito, fertilisation occurs in its gut forming sporozoites that migrate to salivary glands."
+      ],
+      "variants": []
+    },
+    {
+      "id": "ch8-l2",
+      "year": "BSEB 2012, 2016, 2020, 2023, 2026",
+      "marks": 5,
+      "question": "AIDS क्या है? इसके संचरण के माध्यम, रोगजनकता (HIV प्रतिकृति), जाँच एवं रोकथाम का विस्तार से वर्णन करें।",
+      "variants": [
+        {
+          "question": "किशोरावस्था में ड्रग एवं अल्कोहल के कुप्रयोग के कारण, दुष्प्रभाव एवं रोकथाम के उपाय लिखें।",
+          "year": "BSEB 2014, 2018, 2021, 2024"
+        }
+      ],
+      "answerPoints": [
+        "पूरा नाम: उपार्जित प्रतिरक्षा न्यूनता संलक्षण (HIV पश्चविषाणु द्वारा)। संचरण: असुरक्षित यौन संबंध, संक्रमित रक्त/सुई, संक्रमित माता से अपरा द्वारा।",
+        "क्रियाविधि: HIV वृहद्भक्षकाणु व सहायक T-लसीकाणु में रिवर्स ट्रांसक्रिप्टेज से वायरल DNA बनाकर संख्या घटाता है।",
+        "जाँच: ELISA परीक्षण; उपचार: एंटी-रेट्रोवायरल औषधियाँ (आंशिक प्रभावी); रोकथाम: NACO जागरूकता, सुरक्षित रक्त, डिस्पोजेबल सुई।"
+      ],
+      "questionEn": "What is AIDS? Describe in detail its modes of transmission, pathogenesis (HIV replication), diagnosis, and prevention.",
+      "answerPointsEn": [
+        "Full form: Acquired Immuno Deficiency Syndrome (caused by HIV retrovirus). Transmission: Unprotected sex, infected blood/needles, mother to foetus via placenta.",
+        "Mechanism: HIV enters macrophages and helper T-lymphocytes, synthesising viral DNA via reverse transcriptase and destroying TH cells.",
+        "Diagnosis: ELISA test; Treatment: Anti-retroviral drugs (partially effective); Prevention: NACO awareness, screened blood, disposable needles."
+      ],
+      "topicId": "biology-8-t4",
+      "topicCode": "8.4",
+      "subTopicId": "biology-8-t4-s1"
+    }
+  ],
+  "extras": {
+    "flowchartTitle": "मलेरिया परजीवी (प्लाज्मोडियम) का जीवन चक्र",
+    "flowchartSteps": "मादा एनोफिलीज का काटना ➔ स्पोरोजोइट खून में ➔ लिवर में संख्या बढ़ना ➔ RBC फटना व हीमोजोइन (कँपकँपी वाला बुखार) ➔ युग्मकजनक ➔ मच्छर की आँत में निषेचन ➔ लार ग्रंथि में स्पोरोजोइट",
+    "ncertHighlight": "NCERT पक्का तथ्य: टाइफाइड की जाँच विडाल टेस्ट से और AIDS की जाँच ELISA से होती है। एंटीबॉडी की बनावट H₂L₂ होती है; माँ के पहले दूध (कोलोस्ट्रम) में IgA और एलर्जी में IgE एंटीबॉडी होती है।",
+    "comparisonPair": {
+      "sectionTitle": "सक्रिय प्रतिरक्षा बनाम निष्क्रिय प्रतिरक्षा (VVI अंतर)",
+      "leftTitle": "(A) सक्रिय प्रतिरक्षा (Active Immunity)",
+      "leftPoints": [
+        "रोगाणु या टीका लगने पर हमारा शरीर खुद अपनी एंटीबॉडी बनाता है।",
+        "असर आने में थोड़ा वक्त लगता है, लेकिन शरीर इसे लंबे समय तक याद रखता है।",
+        "उदाहरण: किसी बीमारी से ठीक होना, पोलियो या हेपेटाइटिस का टीका लगवाना।"
+      ],
+      "rightTitle": "(B) निष्क्रिय प्रतिरक्षा (Passive Immunity)",
+      "rightPoints": [
+        "शरीर को बाहर से सीधे बनी-बनाई एंटीबॉडी दी जाती है।",
+        "तुरंत असर करती है, लेकिन इसका सुरक्षा असर कम समय तक रहता है।",
+        "उदाहरण: माँ के कोलोस्ट्रम में IgA, प्लेसेंटा से बच्चे को IgG, टिटनेस का एंटीटॉक्सिन इंजेक्शन।"
+      ]
+    }
+  },
+  "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"8.1\" data-section=\"theory\"><h2>8.1 मानव में सामान्य रोग (टाइफाइड, निमोनिया, मलेरिया, अमीबता) (Common Diseases in Humans)</h2>\n<p class=\"ncert-overview-lead\"><strong>अध्याय परिचय:</strong> अच्छे स्वास्थ्य का मतलब केवल बीमारी न होना नहीं, बल्कि शरीर, दिमाग और समाज — तीनों तरह से फिट रहना है। इस अध्याय में हम रोजमर्रा की बीमारियों (टाइफाइड, मलेरिया, निमोनिया, फाइलेरिया), शरीर के सुरक्षा गार्ड (प्रतिरक्षा तंत्र व एंटीबॉडी), AIDS, कैंसर और नशे (ड्रग्स/शराब) के खतरों को आसान भाषा में पढ़ेंगे।</p>\n<p class=\"ncert-concept-lead\">Typhoid (Salmonella, Widal test), Malaria (Plasmodium vivax/falciparum — sporozoite), Amoebiasis, Ascariasis, Filariasis, Ringworm.</p>\n<div data-pdf-block=\"true\" data-pdf-gap=\"2\" class=\"box-ncert print-avoid-break\"><span class=\"box-title\">⭐ स्वास्थ्य की परिभाषा — WHO (World Health Organization)</span>• <b>WHO (विश्व स्वास्थ्य संगठन, मुख्यालय — जिनेवा, स्विट्जरलैंड)</b> के अनुसार: स्वास्थ्य का अर्थ केवल रोग या बीमारी का न होना नहीं है, बल्कि व्यक्ति का <b>पूर्ण शारीरिक, मानसिक तथा सामाजिक</b> (व भावनात्मक/व्यावहारिक) रूप से स्वस्थ होना ही वास्तविक स्वास्थ्य है।<br/>• <b>अच्छे स्वास्थ्य के 3 मूल मंत्र:</b> (1) संतुलित आहार (Balanced Diet), (2) व्यक्तिगत व सामुदायिक स्वच्छता (Personal Hygiene), (3) नियमित व्यायाम एवं योग।</div>\n<ul class=\"pl-5 list-disc space-y-1 marker:text-[#14532d]\"><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>रोग (Disease):</b> शरीर के किसी अंग या तंत्र की सामान्य कार्यप्रणाली में गड़बड़ी जिससे विशेष लक्षण दिखाई देते हैं, रोग कहलाता है। यह मुख्यतः <b>दो प्रकार</b> का होता है:</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>(i) जन्मजात या आनुवंशिक रोग (Congenital / Genetic Diseases):</b> जो जन्म से ही माता-पिता (जनक) से संतान में आते हैं। उदाहरण — <b>हीमोफीलिया, वर्णांधता (Colour Blindness), सिकल सेल एनीमिया, डाउन सिंड्रोम</b>।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>(ii) उपार्जित रोग (Acquired Diseases):</b> जो जन्म के बाद जीवनकाल में होते हैं। इसके 2 उप-प्रकार हैं —<br/><b>(a) संक्रामक रोग (Infectious):</b> एक व्यक्ति से दूसरे व्यक्ति में आसानी से फैलते हैं। उदा. <b>हैजा, चेचक, मलेरिया, जुखाम, खाँसी, टी.बी. (तपेदिक), टाइफाइड, एड्स (AIDS)</b>।<br/><b>(b) असंक्रामक रोग (Non-infectious):</b> एक से दूसरे व्यक्ति में नहीं फैलते। उदा. <b>मधुमेह (Diabetes), कैंसर, एलर्जी, चोट, हृदय रोग, श्वसन रोग</b>।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>रोगजनक (Pathogen):</b> रोग उत्पन्न करने वाले कारक। ये <b>जैविक</b> (जीवाणु, विषाणु, कवक, प्रोटोजोआ, कृमि) या <b>अजैविक</b> (धूल, धूप, हानिकारक रसायन, विकिरण) हो सकते हैं।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>रोगवाहक (Vector):</b> ऐसे जीव जो स्वयं रोग उत्पन्न नहीं करते, पर रोगजनक को एक व्यक्ति से दूसरे स्वस्थ व्यक्ति तक पहुँचाते हैं। उदा. <b>मादा एनाफिलीज मच्छर</b> (मलेरिया वाहक), <b>मादा क्यूलेक्स मच्छर</b> (फाइलेरिया वाहक), <b>घरेलू मक्खी</b> (अमीबिएसिस वाहक)।</li></ul><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg viewBox=\"0 0 680 220\" class=\"w-full h-auto\" role=\"img\" aria-label=\"Antibody Structure H2L2 and Allergy Mechanism\"><rect x=\"6\" y=\"6\" width=\"668\" height=\"208\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"></rect><text x=\"175\" y=\"25\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">प्रतिरक्षी अणु की संरचना (H₂L₂)</text><path d=\"M 162 192 L 162 115 L 116 66\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M 188 192 L 188 115 L 234 66\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M 134 114 L 94 74\" fill=\"none\" stroke=\"#0d9488\" stroke-width=\"8\" stroke-linecap=\"round\"></path><path d=\"M 216 114 L 256 74\" fill=\"none\" stroke=\"#0d9488\" stroke-width=\"8\" stroke-linecap=\"round\"></path><line x1=\"166\" y1=\"128\" x2=\"184\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"2.5\"></line><line x1=\"166\" y1=\"138\" x2=\"184\" y2=\"138\" stroke=\"#dc2626\" stroke-width=\"2.5\"></line><line x1=\"130\" y1=\"103\" x2=\"144\" y2=\"92\" stroke=\"#dc2626\" stroke-width=\"2.2\"></line><line x1=\"220\" y1=\"103\" x2=\"206\" y2=\"92\" stroke=\"#dc2626\" stroke-width=\"2.2\"></line><circle cx=\"105\" cy=\"56\" r=\"10\" fill=\"#fef08a\" stroke=\"#ca8a04\" stroke-width=\"1.5\"></circle><circle cx=\"245\" cy=\"56\" r=\"10\" fill=\"#fef08a\" stroke=\"#ca8a04\" stroke-width=\"1.5\"></circle><text x=\"175\" y=\"47\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"700\" fill=\"#854d0e\">प्रतिजन बंधन स्थल (Antigen Binding Site)</text><text x=\"58\" y=\"96\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"700\" fill=\"#0f766e\">हल्की शृंखला (L)</text><text x=\"292\" y=\"96\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"700\" fill=\"#0f766e\">हल्की शृंखला (L)</text><text x=\"275\" y=\"156\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"700\" fill=\"#1d4ed8\">भारी शृंखला (H)</text><text x=\"80\" y=\"144\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"700\" fill=\"#dc2626\">डाइसल्फाइड बंध (–S–S–)</text><text x=\"175\" y=\"206\" text-anchor=\"middle\" font-size=\"8.8\" fill=\"#334155\">5 प्रकार: IgG, IgA, IgM, IgE, IgD</text><line x1=\"352\" y1=\"22\" x2=\"352\" y2=\"200\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"></line><text x=\"515\" y=\"25\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#991b1b\">एलर्जी (Allergy) की क्रियाविधि</text><rect x=\"378\" y=\"38\" width=\"274\" height=\"32\" rx=\"6\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"1.3\"></rect><text x=\"515\" y=\"58\" text-anchor=\"middle\" font-size=\"9.3\" font-weight=\"700\" fill=\"#713f12\">एलर्जेन (धूल, परागकण, चिंचड़ी) शरीर में प्रवेश</text><line x1=\"515\" y1=\"70\" x2=\"515\" y2=\"84\" stroke=\"#991b1b\" stroke-width=\"2\"></line><rect x=\"378\" y=\"85\" width=\"274\" height=\"34\" rx=\"6\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.3\"></rect><text x=\"515\" y=\"106\" text-anchor=\"middle\" font-size=\"9.3\" font-weight=\"700\" fill=\"#991b1b\">IgE प्रतिरक्षी निर्माण → मास्ट कोशिका (Mast Cell) सक्रिय</text><line x1=\"515\" y1=\"119\" x2=\"515\" y2=\"133\" stroke=\"#991b1b\" stroke-width=\"2\"></line><rect x=\"378\" y=\"134\" width=\"274\" height=\"32\" rx=\"6\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"1.3\"></rect><text x=\"515\" y=\"154\" text-anchor=\"middle\" font-size=\"9.3\" font-weight=\"700\" fill=\"#9a3412\">हिस्टामीन (Histamine) व सेरोटोनिन का तीव्र स्राव</text><line x1=\"515\" y1=\"166\" x2=\"515\" y2=\"177\" stroke=\"#0f766e\" stroke-width=\"2\"></line><rect x=\"378\" y=\"178\" width=\"274\" height=\"28\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.3\"></rect><text x=\"515\" y=\"196\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"700\" fill=\"#14532d\">उपचार: एंटी-हिस्टामीन, एड्रिनेलीन, स्टेरॉइड्स</text></svg></div><div class=\"table-scroll-wrap\" data-section=\"tables\"><table class=\"bio-table\" data-pdf-table=\"true\"><thead><tr><th>संक्षिप्त रूप</th><th>पूर्ण रूप (Full Form)</th><th>संक्षिप्त रूप</th><th>पूर्ण रूप (Full Form)</th></tr></thead><tbody><tr><td class=\"font-bold\">1. WHO</td><td>World Health Organization</td><td class=\"font-bold\">18. CNS</td><td>Central Nervous System</td></tr><tr><td class=\"font-bold\">2. HIV</td><td>Human Immunodeficiency Virus</td><td class=\"font-bold\">19. PNS</td><td>Peripheral Nervous System</td></tr><tr><td class=\"font-bold\">3. DNA</td><td>Deoxyribonucleic Acid</td><td class=\"font-bold\">20. CDRI</td><td>Central Drug Research Institute (लखनऊ)</td></tr><tr><td class=\"font-bold\">4. HGP</td><td>Human Genome Project</td><td class=\"font-bold\">21. RBC</td><td>Red Blood Corpuscles / Cells</td></tr><tr><td class=\"font-bold\">5. AIDS</td><td>Acquired Immuno Deficiency Syndrome</td><td class=\"font-bold\">22. WBC</td><td>White Blood Corpuscles / Cells</td></tr><tr><td class=\"font-bold\">6. CMI</td><td>Cell-Mediated Immunity</td><td class=\"font-bold\">23. BCG</td><td>Bacillus Calmette-Guérin</td></tr><tr><td class=\"font-bold\">7. NACO</td><td>National AIDS Control Organisation</td><td class=\"font-bold\">24. ELISA</td><td>Enzyme Linked Immuno-Sorbent Assay</td></tr><tr><td class=\"font-bold\">8. RNA</td><td>Ribonucleic Acid</td><td class=\"font-bold\">25. ICMR</td><td>Indian Council of Medical Research</td></tr><tr><td class=\"font-bold\">9. IVF</td><td>In-Vitro Fertilisation</td><td class=\"font-bold\">26. tRNA</td><td>Transfer Ribonucleic Acid</td></tr><tr><td class=\"font-bold\">10. GIFT</td><td>Gamete Intra Fallopian Transfer</td><td class=\"font-bold\">27. TB</td><td>Tuberculosis (तपेदिक / क्षय रोग)</td></tr><tr><td class=\"font-bold\">11. ZIFT</td><td>Zygote Intra Fallopian Transfer</td><td class=\"font-bold\">28. GMO</td><td>Genetically Modified Organism</td></tr><tr><td class=\"font-bold\">12. IUT</td><td>Intra Uterine Transfer</td><td class=\"font-bold\">29. STD</td><td>Sexually Transmitted Disease</td></tr><tr><td class=\"font-bold\">13. AI</td><td>Artificial Insemination</td><td class=\"font-bold\">30. IMR</td><td>Infant Mortality Rate</td></tr><tr><td class=\"font-bold\">14. ATP</td><td>Adenosine Triphosphate</td><td class=\"font-bold\">31. ECG</td><td>Electrocardiograph / Electrocardiogram</td></tr><tr><td class=\"font-bold\">15. ADP</td><td>Adenosine Diphosphate</td><td class=\"font-bold\">32. MMC</td><td>Megaspore / Microspore Mother Cell</td></tr><tr><td class=\"font-bold\">16. PCR</td><td>Polymerase Chain Reaction</td><td class=\"font-bold\">33. IUDs / MTP</td><td>Intra Uterine Devices / Medical Termination of Pregnancy</td></tr><tr><td class=\"font-bold\">17. MALT</td><td>Mucosa-Associated Lymphoid Tissue (50%)</td><td class=\"font-bold\">एक्स्ट्रा</td><td>1 दिसंबर = विश्व एड्स दिवस | WHO मुख्यालय = जिनेवा</td></tr></tbody></table></div></section><section>\n<div data-pdf-block=\"true\" data-pdf-gap=\"2\" class=\"box-vvi print-avoid-break\"><span class=\"box-title\">🔥 मलेरिया (Malaria) एवं प्लाज्मोडियम का द्वि-परपोषी जीवन चक्र — 5-Mark VVI</span>• <b>रोगजनक:</b> <i>प्लाज्मोडियम (Plasmodium)</i> प्रोटोजोआ की 4 जातियाँ — <i>P. vivax</i>, <i>P. malariae</i>, <i>P. ovale</i> तथा <b><i>P. falciparum</i> (सबसे घातक / दुर्दम मलेरिया — जानलेवा!)</b>।<br/>• <b>द्वि-परपोषी (Digenetic):</b> जीवन चक्र दो पोषकों में पूरा होता है — (1) <b>मादा एनाफिलीज मच्छर</b> (रोगवाहक + इसके आमाशय में <b>लैंगिक जनन</b>), (2) <b>मानव</b> (यकृत व RBC में <b>अलैंगिक जनन</b>)।<br/>• <b>संक्रमण का क्रम:</b> मादा एनाफिलीज काटने पर लार से संक्रामक अवस्था <b>स्पोरोजोइट्स (Sporozoites)</b> मानव रक्त में प्रवेश → <b>यकृत (Liver)</b> कोशिकाओं में अलैंगिक गुणन → <b>मीरोजोइट्स</b> रक्त की <b>RBC</b> पर आक्रमण → RBC फटने से विषैला पदार्थ <b>हीमोजोइन (Haemozoin)</b> मुक्त → हर <b>3–4 दिन पर कंपकंपी (ठिठुरन) व तेज बुखार!</b><br/>• <b>मच्छर में चक्र:</b> RBC में नर-मादा <b>युग्मकजनक (Gametocytes)</b> बनते हैं → मच्छर रक्त चूसता है → मच्छर के आमाशय में निषेचन व परिवर्धन → नए <b>स्पोरोजोइट्स</b> बनते हैं → मच्छर की <b>लार ग्रंथियों</b> में एकत्र हो जाते हैं।<br/>• <b>रोकथाम:</b> जलजमाव न होने दें, मच्छरदानी व कीटनाशी छिड़काव, तालाबों में मच्छर लार्वा खाने वाली <b>गैम्बूसिया मछली (Gambusia)</b> छोड़ना।</div><img alt=\"चित्र 8.1: मलेरिया परजीवी (Plasmodium) का द्वि-परपोषी जीवन चक्र — मानव (अलैंगिक) व मादा एनाफिलीज (लैंगिक)\" class=\"ncert-custom-img\" style=\"display:none\"/><img alt=\"चित्र 8.2: प्रतिरक्षी अणु (Antibody — H₂L₂) की संरचना तथा एलर्जी (IgE → मास्ट कोशिका → हिस्टामीन) क्रियाविधि\" class=\"ncert-custom-img\" style=\"display:none\"/><img alt=\"चित्र 8.3: HIV (रेट्रोवायरस) द्वारा प्रतिरक्षा ह्रास एवं प्रमुख ड्रग्स के पादप स्रोत व लक्ष्य अंग\" class=\"ncert-custom-img\" style=\"display:none\"/><div class=\"diagram-caption flex flex-wrap items-center justify-between gap-2\"><span class=\"flex-1 text-center\">चित्र 8.3: HIV (रेट्रोवायरस) द्वारा प्रतिरक्षा ह्रास एवं प्रमुख ड्रग्स के पादप स्रोत व लक्ष्य अंग</span></div></section>\n<ul><li>टाइफाइड (साल्मोनेला टाइफी जीवाणु): गंदे पानी व खाने से फैलता है; गंभीर होने पर आँत में छेद हो सकता है। पक्की जांच: विडाल टेस्ट (Widal Test)।</li><li>निमोनिया (स्ट्रेप्टोकोकस निमोनी / हीमोफिलस इन्फ्लुएंजी): फेफड़ों के हवा के गुब्बारों (Alveoli) में पानी/तरल भर जाता है, जिससे साँस लेने में दिक्कत होती है।</li><li>मलेरिया (प्लाज्मोडियम प्रोटोजोआ — वाइवैक्स, मलेरी, फैल्सीपेरम): इसे मादा एनोफिलीज मच्छर फैलाती है; इसकी संक्रामक अवस्था स्पोरोजोइट है। जब RBC फटती है तो \"हीमोजोइन\" नाम का जहर निकलता है जिससे हर 3–4 दिन पर कंपकंपी के साथ तेज बुखार आता है।</li><li>अन्य जरूरी रोग: अमीबता (एंटअमीबा हिस्टोलिटिका — घरेलू मक्खी वाहक), एस्कैरिएसिस (एस्कैरिस गोलकृमि), फाइलेरिया / हाथीपाँव (वुचेरेरिया बैंक्रोफ्टाई — मादा क्यूलेक्स मच्छर), दाद (माइक्रोस्पोरम, ट्राइकोफाइटॉन, एपिडर्मोफाइटॉन कवक)।</li></ul>\n<ul><li><strong>इंटरफेरॉन (Interferons):</strong> जब किसी कोशिका पर वायरस हमला करता है, तो वह खास प्रोटीन छोड़ती है जो पड़ोसी स्वस्थ कोशिकाओं को सतर्क कर वायरस से बचा लेता है।</li></ul>\n<div id=\"chapter-8-diagram-1\" data-pdf-block=\"true\" data-pdf-gap=\"2.2\" class=\"diagram-slot print-avoid-break\"><div class=\"diagram-slot-body\"><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg viewBox=\"0 0 680 235\" class=\"w-full h-auto\" role=\"img\" aria-label=\"Plasmodium Life Cycle\"><rect x=\"6\" y=\"6\" width=\"668\" height=\"223\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"></rect><text x=\"340\" y=\"25\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#14532d\">प्लाज्मोडियम (मलेरिया परजीवी) का जीवन चक्र — 5-Mark VVI</text><rect x=\"20\" y=\"38\" width=\"315\" height=\"178\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.5\"></rect><text x=\"177\" y=\"55\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#854d0e\">मानव पोषी (अलैंगिक जनन — यकृत व RBC)</text><rect x=\"34\" y=\"66\" width=\"132\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#eab308\" stroke-width=\"1.3\"></rect><text x=\"100\" y=\"81\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#1e293b\">1. स्पोरोजोइट्स प्रवेश</text><text x=\"100\" y=\"95\" text-anchor=\"middle\" font-size=\"8.3\" fill=\"#475569\">मच्छर के काटने से रक्त में</text><rect x=\"190\" y=\"66\" width=\"132\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#eab308\" stroke-width=\"1.3\"></rect><text x=\"256\" y=\"81\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#1e293b\">2. यकृत (Liver) में गुणन</text><text x=\"256\" y=\"95\" text-anchor=\"middle\" font-size=\"8.3\" fill=\"#475569\">अलैंगिक जनन → मीरोजोइट्स</text><line x1=\"166\" y1=\"84\" x2=\"188\" y2=\"84\" stroke=\"#ca8a04\" stroke-width=\"2\"></line><polygon points=\"184,80 191,84 184,88\" fill=\"#ca8a04\"></polygon><rect x=\"190\" y=\"118\" width=\"132\" height=\"42\" rx=\"6\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.4\"></rect><text x=\"256\" y=\"134\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#991b1b\">3. RBC फटना + हीमोजोइन</text><text x=\"256\" y=\"148\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#7f1d1d\">हर 3–4 दिन ठिठुरन व बुखार!</text><line x1=\"256\" y1=\"102\" x2=\"256\" y2=\"116\" stroke=\"#dc2626\" stroke-width=\"2\"></line><polygon points=\"252,112 256,119 260,112\" fill=\"#dc2626\"></polygon><rect x=\"34\" y=\"168\" width=\"288\" height=\"36\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.3\"></rect><text x=\"178\" y=\"183\" text-anchor=\"middle\" font-size=\"9.3\" font-weight=\"700\" fill=\"#1e3a8a\">4. RBC में नर व मादा युग्मकजनक (Gametocytes) निर्माण</text><text x=\"178\" y=\"196\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#1d4ed8\">रक्त चूसने पर मादा एनाफिलीज के आमाशय में प्रवेश →</text><line x1=\"256\" y1=\"160\" x2=\"256\" y2=\"167\" stroke=\"#2563eb\" stroke-width=\"2\"></line><rect x=\"355\" y=\"38\" width=\"305\" height=\"178\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"></rect><text x=\"507\" y=\"55\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#166534\">मादा एनाफिलीज मच्छर (लैंगिक जनन व वाहक)</text><rect x=\"372\" y=\"156\" width=\"272\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"1.3\"></rect><text x=\"508\" y=\"173\" text-anchor=\"middle\" font-size=\"9.3\" font-weight=\"700\" fill=\"#14532d\">5. मच्छर के आमाशय (Gut) में निषेचन</text><text x=\"508\" y=\"188\" text-anchor=\"middle\" font-size=\"8.3\" fill=\"#334155\">नर + मादा युग्मक → युग्मनज → ऊसिस्ट विकास</text><rect x=\"372\" y=\"72\" width=\"272\" height=\"46\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.4\"></rect><text x=\"508\" y=\"90\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#14532d\">6. परिपक्व स्पोरोजोइट्स → लार ग्रंथि</text><text x=\"508\" y=\"105\" text-anchor=\"middle\" font-size=\"8.3\" fill=\"#166534\">अगले स्वस्थ व्यक्ति को काटने पर चक्र पुनः शुरू</text><line x1=\"508\" y1=\"156\" x2=\"508\" y2=\"122\" stroke=\"#15803d\" stroke-width=\"2.2\"></line><polygon points=\"504,126 508,118 512,126\" fill=\"#15803d\"></polygon><line x1=\"322\" y1=\"184\" x2=\"368\" y2=\"184\" stroke=\"#2563eb\" stroke-width=\"2.5\"></line><polygon points=\"365,179 374,184 365,189\" fill=\"#2563eb\"></polygon><line x1=\"372\" y1=\"84\" x2=\"326\" y2=\"84\" stroke=\"#15803d\" stroke-width=\"2.5\"></line><polygon points=\"329,79 320,84 329,89\" fill=\"#15803d\"></polygon></svg></div>\n<div class=\"my-2 table-wrapper-block\"><div data-pdf-block=\"true\" data-pdf-keep-with-next=\"true\" data-pdf-gap=\"1\" class=\"text-[0.95em] font-bold font-noto text-[#1e3a8a] mb-1\">सारणी 8.1: प्रमुख संक्रामक रोग — रोगजनक, संचरण, लक्षण एवं उपचार/बचाव</div><div class=\"overflow-x-auto\"><table class=\"bio-table\" data-pdf-table=\"true\"><thead><tr><th>रोग का नाम</th><th>रोगजनक व प्रकार</th><th>प्रभावित अंग व संचरण</th><th>मुख्य लक्षण, जाँच व उपचार</th></tr></thead><tbody><tr><td class=\"font-bold text-slate-950\">टाइफाइड (Typhoid)</td><td><i>साल्मोनेला टाइफी (Salmonella typhi)</i> — जीवाणु</td><td><b>छोटी आँत</b> (फिर रक्त से अन्य अंग); संदूषित जल व भोजन</td><td>लगातार उच्च ज्वर (<b>39°–40°C</b>), कमजोरी, पेट दर्द, कब्ज, सिरदर्द, भूख न लगना; गंभीर में आँत में छेद। जाँच: <b>विडाल टेस्ट (Widal Test)</b>। बचाव: उबला पानी, साफ भोजन। <i>(NCERT: मैरी मैलोन / टाइफाइड मैरी प्रसिद्ध वाहक)</i></td></tr><tr><td class=\"font-bold text-slate-950\">निमोनिया (Pneumonia)</td><td><i>स्ट्रेप्टोकोकस निमोनी (Streptococcus pneumoniae)</i> व <i>हीमोफिलस इन्फ्लुएंजी</i> — जीवाणु</td><td>फेफड़ों की <b>कूपिकाएँ (Alveoli)</b> (तरल भरना); बिंदुकणों (Droplets) व संक्रमित बर्तन</td><td>ज्वर, ठिठुरन, खाँसी, सिरदर्द, साँस लेने में दिक्कत; गंभीर में होंठ व नाखून नीले-धूसर। उपचार: विश्राम, प्रतिजैविक (Antibiotics)।</td></tr><tr><td class=\"font-bold text-slate-950\">तपेदिक / टी.बी. (Tuberculosis)</td><td><i>माइकोबैक्टीरियम ट्यूबरकुलोसिस (Mycobacterium tuberculosis)</i> — जीवाणु</td><td>मुख्यतः <b>फेफड़े</b> (<b>ट्यूबरकुलिन</b> विष बनता है); वायु/खाँसी बिंदुकण</td><td>लगातार खाँसी, <b>रक्तयुक्त बलगम</b>, वजन घटना, शाम को हल्का बुखार। टीका: <b>BCG (Bacillus Calmette-Guérin)</b>; प्रतिजैविक: <b>स्ट्रेप्टोमाइसीन (Streptomycin)</b>।</td></tr><tr><td class=\"font-bold text-slate-950\">हैजा (Cholera)</td><td><i>विब्रियो कोलेरी (Vibrio cholerae)</i> — जीवाणु</td><td><b>छोटी आँत</b>; संदूषित जल व भोजन</td><td>बार-बार पतले दस्त (चावल के माड़ जैसा), उल्टी, निर्जलीकरण, आँखें धँसना। उपचार: ORS घोल व स्वच्छ जल।</td></tr><tr><td class=\"font-bold text-slate-950\">एंथ्रेक्स (Anthrax)</td><td><i>बैसिलस एंथ्रेसिस (Bacillus anthracis)</i> — जीवाणु</td><td>पालतू पशुओं (गाय/भैंस/भेड़) से मानव त्वचा/फेफड़ों में</td><td>त्वचा पर काले फफोले, ज्वर, श्वसन कष्ट। उपचार: एंथ्रेक्स टीका व प्रतिजैविक।</td></tr><tr><td class=\"font-bold text-slate-950\">साधारण जुखाम (Common Cold)</td><td><b>राइनोवायरस (Rhino viruses)</b> — विषाणु</td><td>केवल <b>नाक व श्वसन मार्ग</b> (फेफड़ों को नहीं); छींक/बिंदुकण</td><td>नाक बंद व स्राव, गले में खराश, खाँसी, सिरदर्द, थकान। सामान्यतः <b>3–7 दिन</b> में स्वतः ठीक।</td></tr><tr><td class=\"font-bold text-slate-950\">अमीबीय पेचिश (Amoebiasis)</td><td><i>एंटअमीबा हिस्टोलिटिका (Entamoeba histolytica)</i> — प्रोटोजोआ</td><td><b>बड़ी आँत</b> में संक्रमण/फोड़े; वाहक: <b>घरेलू मक्खी</b></td><td>कब्ज, पेट में ऐंठन व दर्द, <b>अधिक श्लेष्मा व रुधिर के थक्के वाला मल</b>। बचाव: खुले में शौच न करना, सब्जियाँ KMnO<sub>4</sub> से धोना, ORS। दवा: एमीटीन (सावधानी से), वायोफॉर्म, चीनोफॉर्म, डायडोक्वीन।</td></tr><tr><td class=\"font-bold text-slate-950\">हाथीपाँव / फाइलेरियासिस</td><td><i>वुचेरेरिया बैन्क्रॉफ्टाई (W. bancrofti)</i> व <i>W. malayi</i> — कृमि</td><td>निचले अंगों की <b>लसीका वाहिनियाँ</b> व जननांग; वाहक: <b>मादा क्यूलेक्स मच्छर</b></td><td>पैरों में वर्षों तक धीरे-धीरे अत्यधिक सूजन (हाथी के पैर जैसा मोटा) व जननांग विरूपता।</td></tr><tr><td class=\"font-bold text-slate-950\">एस्कैरिएसिस (Ascariasis)</td><td><i>एस्कैरिस ल्यूम्ब्रिकॉइड्स (Ascaris lumbricoides)</i> — गोलकृमि</td><td>बच्चों की <b>आँत</b> में अंतःपरजीवी; दूषित मिट्टी/सब्जी/जल से अंडे</td><td>आंतरिक रक्तस्राव, पेशीय दर्द, ज्वर, अरक्तता (एनीमिया), आंत्र मार्ग में अवरोध।</td></tr><tr><td class=\"font-bold text-slate-950\">दाद (Ringworm)</td><td><i>माइक्रोस्पोरम, ट्राइकोफाइटॉन, एपिडर्मोफाइटॉन</i> — कवक</td><td>त्वचा, नाखून, शिरोवल्क (कमर/अँगुलियों की सिलवटों में नमी व ऊष्मा से)</td><td>सूखे, शल्की (Scaly) विक्षत तथा तीव्र खुजली। संक्रमित तौलिया/कपड़े/कंघी से प्रसार।</td></tr></tbody></table></div>\n<section class=\"ncert-subtopic\" data-topic-code=\"8.2\" data-section=\"theory\"><h2>8.2 प्रतिरक्षा (सहज व उपार्जित, IgA/IgG/IgM/IgE) (Immunity (Innate &amp; Acquired, Antibodies))</h2>\n<div class=\"math-eq-callout\">H₂L₂ antibody structure; Humoral (B-cells) vs Cell-mediated (T-cells — graft rejection); Active vs Passive immunity; Vaccination.</div>\n<ul><li>सहज प्रतिरक्षा (जन्म से मिलने वाली सुरक्षा): इसके 4 बैरियर (रोक) हैं — (1) शारीरिक (त्वचा, नाक/गले का बलगम), (2) कार्यिकीय (पेट का HCl अम्ल, लार, आँसू), (3) कोशिकीय (WBC जैसे न्यूट्रोफिल, मोनोसाइट, NK कोशिका), और (4) साइटोकाइन (वायरस लगी कोशिकाओं से निकलने वाला इंटरफेरॉन)।</li><li>उपार्जित प्रतिरक्षा (जो शरीर सीखता है — इसमें याददाश्त होती है): B-लिम्फोसाइट खून में एंटीबॉडी बनाती हैं (तरल प्रतिरक्षा) और T-लिम्फोसाइट सीधे दुश्मन से लड़ती हैं (कोशिका माध्यित — यही किडनी/अंग प्रत्यारोपण को रिजेक्ट करने के लिए जिम्मेदार है!)।</li><li>प्रतिरक्षी / एंटीबॉडी (Ig) की बनावट: यह अंग्रेजी के \"Y\" आकार की होती है जिसमें 2 भारी (Heavy) और 2 हल्की (Light) चेन होती हैं — इसलिए इसे H₂L₂ कहते हैं। मुख्य प्रकार: IgA (माँ के दूध में), IgM, IgE (एलर्जी में), IgG (माँ से बच्चे में जाती है)।</li></ul>\n<ul><li><strong>सक्रिय व निष्क्रिय प्रतिरक्षा (Active & Passive Immunity):</strong> जब हमारा शरीर खुद लड़कर एंटीबॉडी बनाए तो सक्रिय प्रतिरक्षा (जैसे टीका लगवाना), और जब बाहर से बनी-बनाई एंटीबॉडी दी जाए तो निष्क्रिय प्रतिरक्षा (जैसे माँ का दूध IgA या टिटनेस का इंजेक्शन)।</li></ul>\n<div class=\"diagram-caption flex flex-wrap items-center justify-between gap-2\"><span class=\"flex-1 text-center\">चित्र 8.1: मलेरिया परजीवी (Plasmodium) का द्वि-परपोषी जीवन चक्र — मानव (अलैंगिक) व मादा एनाफिलीज (लैंगिक)</span></div></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"8.3\" data-section=\"theory\"><h2>8.3 एलर्जी, स्व-प्रतिरक्षा एवं लसीकाभ अंग (Allergies, Auto-Immunity &amp; Lymphoid Organs)</h2>\n<p class=\"ncert-concept-lead\">IgE + histamine/serotonin; Rheumatoid arthritis; Primary (Bone marrow, Thymus) & Secondary (Spleen, MALT) organs.</p>\n<ul><li>प्राथमिक लसीकाभ अंग (जहाँ सैनिक कोशिकाएँ पैदा होती हैं) = अस्थि मज्जा (Bone marrow) और थाइमस। द्वितीयक अंग (लड़ाई का मैदान) = प्लीहा, लसीका ग्रंथि, टॉन्सिल और MALT (कुल लसीका ऊतक का 50%)।</li><li>कैंसर के इलाज में α-इंटरफेरॉन दिया जाता है ताकि सोया हुआ प्रतिरक्षा तंत्र जागकर कैंसर गांठ को खत्म कर सके।</li></ul>\n<ul><li><strong>एलर्जी (Allergy):</strong> धूल या परागकण जैसी सामान्य चीजों के प्रति शरीर का जरूरत से ज्यादा भड़क जाना; इसमें IgE एंटीबॉडी और मास्ट कोशिकाओं से हिस्टामीन व सेरोटोनिन निकलते हैं।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"8.4\" data-section=\"theory\"><h2>8.4 एड्स (HIV रेट्रोवायरस) एवं कैंसर (AIDS &amp; Cancer)</h2>\n<p class=\"ncert-concept-lead\">HIV attacks helper T-cells (ELISA test); Benign vs Malignant tumours (Metastasis); Oncogenes, Biopsy, Chemotherapy.</p>\n<ul><li>AIDS (Acquired Immuno Deficiency Syndrome): यह HIV (रिट्रोवायरस — RNA + रिवर्स ट्रांसक्रिप्टेज़ एंजाइम) से होता है। HIV पहले मैक्रोफेज को अपनी फैक्ट्री बनाता है और फिर सहायक T-कोशिकाओं (TH) को खत्म कर शरीर की ताकत छीन लेता है। जांच: ELISA टेस्ट।</li><li>कैंसर: सामान्य कोशिकाएँ पास आने पर बढ़ना बंद कर देती हैं (Contact inhibition), लेकिन कैंसर कोशिकाओं में यह ब्रेक फेल हो जाता है और वे गांठ (Tumor) बना लेती हैं। खतरनाक (दुर्दम) कैंसर का खून के रास्ते दूसरे अंगों तक फैलना मेटास्टेसिस (Metastasis) कहलाता है। जांच: बायोप्सी, CT स्कैन, MRI।</li><li>प्रमुख नशीले पदार्थ (VVI): ओपियोइड (हेरोइन/स्मैक — अफीम के पौधे पैपेवर सोम्निफेरम से), कैनबिनोइड (चरस, गांजा, हशीश — भांग/कैनबिस सैटाइवा से), कोकेन/कोक (एरिथ्रोजाइलम कोका से — दिमाग के डोपामाइन को बिगाड़ती है)।</li></ul>\n<ul><li><strong>मेटास्टेसिस (Metastasis):</strong> कैंसर का सबसे खतरनाक गुण — इसमें कैंसर कोशिकाएँ मुख्य गांठ से टूटकर खून के जरिए शरीर के नए हिस्सों में पहुँचती हैं और वहाँ नई गांठ बना देती हैं।</li></ul>\n<div class=\"diagram-caption flex flex-wrap items-center justify-between gap-2\"><span class=\"flex-1 text-center\">चित्र 8.2: प्रतिरक्षी अणु (Antibody — H₂L₂) की संरचना तथा एलर्जी (IgE → मास्ट कोशिका → हिस्टामीन) क्रियाविधि</span></div></div><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg viewBox=\"0 0 680 215\" class=\"w-full h-auto\" role=\"img\" aria-label=\"HIV Retrovirus Pathway and Drugs Sources\"><rect x=\"6\" y=\"6\" width=\"668\" height=\"203\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"></rect><text x=\"175\" y=\"25\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"#991b1b\">HIV रेट्रोवायरस प्रतिकृति (ELISA जाँच)</text><rect x=\"24\" y=\"36\" width=\"300\" height=\"32\" rx=\"6\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.3\"></rect><text x=\"174\" y=\"56\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#7f1d1d\">HIV (RNA कोर) → मैक्रोफेज व सहायक T₄ कोशिका में प्रवेश</text><line x1=\"174\" y1=\"68\" x2=\"174\" y2=\"82\" stroke=\"#dc2626\" stroke-width=\"2\"></line><rect x=\"24\" y=\"83\" width=\"300\" height=\"34\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.3\"></rect><text x=\"174\" y=\"98\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#92400e\">रिवर्स ट्रांसक्रिप्टेज़ द्वारा वायरल RNA → वायरल DNA</text><text x=\"174\" y=\"111\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#78350f\">पोषी DNA में समावेश → अनगिनत नए HIV कण बनते हैं</text><line x1=\"174\" y1=\"117\" x2=\"174\" y2=\"131\" stroke=\"#dc2626\" stroke-width=\"2\"></line><rect x=\"24\" y=\"132\" width=\"300\" height=\"32\" rx=\"6\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"1.3\"></rect><text x=\"174\" y=\"152\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#9a3412\">सहायक T-कोशिकाएँ (TH) नष्ट → प्रतिरक्षा तंत्र ध्वस्त (AIDS)</text><rect x=\"24\" y=\"172\" width=\"300\" height=\"26\" rx=\"5\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1\"></rect><text x=\"174\" y=\"189\" text-anchor=\"middle\" font-size=\"8.6\" font-weight=\"700\" fill=\"#334155\">1 दिसंबर: विश्व एड्स दिवस | संस्था: NACO</text><line x1=\"342\" y1=\"20\" x2=\"342\" y2=\"198\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"></line><text x=\"510\" y=\"25\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"#14532d\">प्रमुख ड्रग्स — पादप स्रोत व लक्ष्य अंग</text><rect x=\"358\" y=\"38\" width=\"302\" height=\"34\" rx=\"6\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.2\"></rect><text x=\"509\" y=\"52\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#854d0e\">ओपियोइड्स (हेरोइन/स्मैक) — Papaver somniferum</text><text x=\"509\" y=\"65\" text-anchor=\"middle\" font-size=\"8.3\" fill=\"#713f12\">लक्ष्य: CNS व जठरांत्र (अवसादक)</text><rect x=\"358\" y=\"80\" width=\"302\" height=\"34\" rx=\"6\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.2\"></rect><text x=\"509\" y=\"94\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#166534\">कैनाबिनोइड्स (भाँग/चरस/गाँजा) — Cannabis sativa</text><text x=\"509\" y=\"107\" text-anchor=\"middle\" font-size=\"8.3\" fill=\"#14532d\">लक्ष्य: हृदय वाहिका तंत्र (Cardiovascular)</text><rect x=\"358\" y=\"122\" width=\"302\" height=\"34\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.2\"></rect><text x=\"509\" y=\"136\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#1e3a8a\">कोकीन / क्रैक — Erythroxylum coca</text><text x=\"509\" y=\"149\" text-anchor=\"middle\" font-size=\"8.3\" fill=\"#1d4ed8\">लक्ष्य: डोपामाइन परिवहन बाधा (CNS उद्दीपक)</text><rect x=\"358\" y=\"164\" width=\"302\" height=\"34\" rx=\"6\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.2\"></rect><text x=\"509\" y=\"178\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#991b1b\">तंबाकू (निकोटीन) — Nicotiana tabacum</text><text x=\"509\" y=\"191\" text-anchor=\"middle\" font-size=\"8.3\" fill=\"#7f1d1d\">अधिवृक्क उद्दीपन (BP↑) + CO↑ / O₂↓ + कैंसर</text></svg></div><div class=\"table-scroll-wrap\" data-section=\"tables\"><table class=\"bio-table\" data-pdf-table=\"true\"><thead><tr><th>वर्ग / ड्रग</th><th>पादप स्रोत</th><th>शरीर पर प्रभाव एवं मुख्य तथ्य</th></tr></thead><tbody><tr><td class=\"font-bold text-slate-950\">ओपियोइड्स (मॉर्फीन, हेरोइन/स्मैक, कोडीन)</td><td>पोस्त पादप <i>पैपेवर सोम्नीफेरम (Papaver somniferum)</i> का लेटेक्स</td><td><b>CNS व जठरांत्र (GI)</b> ग्राही से जुड़ते हैं (अवसादक — शारीरिक क्रियाएँ धीमी)। <b>हेरोइन / स्मैक / ब्राउन शुगर</b> = मॉर्फीन के <b>डाईएसिटिलीकरण</b> से बना सफेद, गंधहीन, तीखा रवेदार यौगिक (डाईएसिटिल मॉर्फीन)। <b>कोडीन</b> = मेथिल मॉर्फीन (कफ सिरप में)।</td></tr><tr><td class=\"font-bold text-slate-950\">कैनाबिनोइड्स (भाँग, हशीश, चरस, गाँजा, मारिजुआना)</td><td><i>कैनाबिस सैटाइवा (Cannabis sativa)</i> के पुष्पक्रम, पत्ती व राल</td><td>मुख्यतः <b>हृदय वाहिका तंत्र (Cardiovascular System)</b> को प्रभावित करते हैं। अंतःश्वसन या मुँह द्वारा लिए जाते हैं।</td></tr><tr><td class=\"font-bold text-slate-950\">कोका एल्केलॉइड्स (कोकीन / कोक / क्रैक)</td><td>दक्षिण अमेरिका का <i>एरिथ्रोजाइलम कोका (Erythroxylum coca)</i></td><td>तंत्रिका प्रेषक <b>डोपामाइन (Dopamine)</b> के परिवहन में बाधा → CNS पर तीव्र उद्दीपन, सुखाभास (Euphoria) व अधिक मात्रा में <b>विभ्रम (Hallucination)</b>।</td></tr><tr><td class=\"font-bold text-slate-950\">उत्तेजक व तंबाकू (Tobacco)</td><td>कॉफी (<b>कैफीन</b>), चाय (<b>थीन</b>); तंबाकू: <i>निकोटियाना टैबेकम (Nicotiana tabacum)</i> (~400 वर्ष उपयोग)</td><td>तंबाकू का <b>निकोटीन</b> अधिवृक्क ग्रंथि को उद्दीपित कर एड्रिनेलीन छोड़ता है → <b>BP व हृदय स्पंदन दर वृद्धि</b>। धूम्रपान से रक्त में <b>CO बढ़ती है व O<sub>2</sub> घटती है</b>; मुँह, गले व फेफड़ों का कैंसर।</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"8.5\" data-section=\"theory\"><h2>8.5 ड्रग और ऐल्कोहॉल कुप्रयोग (Drugs and Alcohol Abuse)</h2>\n<p class=\"ncert-concept-lead\">Opioids (Heroin/Smack), Cannabinoids, Coca alkaloids (Cocaine), Hallucinogens, Tobacco (Nicotine); Addiction & prevention.</p>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> ड्रग और ऐल्कोहॉल कुप्रयोग अध्याय 8 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Opioids (Heroin/Smack), Cannabinoids, Coca alkaloids (Cocaine), Hallucinogens, Tobacco (Nicotine); Addiction & prevention.</li>\n            <li><strong>बोर्ड परीक्षा फोकस:</strong> इस NCERT उप-टॉपिक की परिभाषा, SI मात्रक, शर्तें एवं व्यंजक 1-अंक, 2-अंक तथा 5-अंक के प्रश्नों के लिए अत्यंत उपयोगी हैं।</li>\n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 8.5)</div>\n    <div class=\"ncert-intext-q\">एलर्जी (प्रत्यूर्जता) प्रतिक्रिया में कौन-सी प्रतिरक्षी तथा कौन-से रसायन मुख्य रूप से भाग लेते हैं?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">IgE प्रतिरक्षी तथा मास्ट कोशिकाओं से हिस्टैमीन व सेरोटोनिन — एलर्जी में IgE प्रतिरक्षी बनती है और मास्ट कोशिकाएँ हिस्टैमीन व सेरोटोनिन स्रावित करती हैं।</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>परीक्षा-उपयोगी मुख्य तथ्य (Board VVI One-Liners)</h3><ul><li>मैरी मैलोन (जिन्हें \"टाइफाइड मैरी\" कहा गया) एक रसोइया थीं, जो खुद बीमार हुए बिना सालों तक खाने के जरिए लोगों को टाइफाइड बाँटती रहीं।</li><li>तंबाकू का निकोटीन अधिवृक्क ग्रंथि से एड्रिनेलीन व नॉरएड्रिनेलीन छुड़वाता है, जिससे बीपी और दिल की धड़कन बढ़ जाती है।</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"8.EX\" data-section=\"theory\">\n    <h2>📘 NCERT हल किए गए उदाहरण (Solved Examples — अध्याय 8)</h2>\n    <p class=\"ncert-sec-intro\">बोर्ड परीक्षा में पूरे अंक पाने हेतु चरण-दर-चरण हल, सूत्र एवं व्यंजक:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 8.1</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">मलेरिया परजीवी (प्लाज्मोडियम) के जीवन चक्र का सचित्र वर्णन करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>द्विपोषकीय परजीवी: प्राथमिक पोषी मादा एनोफिलीज मच्छर तथा द्वितीयक पोषी मानव।</li><li>1. मच्छर के काटने से संक्रामक अवस्था स्पोरोजोइट मानव रक्त में प्रवेश कर यकृत कोशिकाओं में अलैंगिक गुणन करती है।</li><li>2. परजीवी RBC पर आक्रमण करते हैं; RBC फटने पर हीमोजोइन मुक्त होता है जिससे ठिठुरन व तेज बुखार आता है।</li><li>3. RBC में युग्मकजनक (Gametocytes) बनते हैं जो मच्छर के रक्त चूसने पर उसकी आँत में निषेचित होकर स्पोरोजोइट बनाकर लार ग्रंथियों में एकत्र हो जाते हैं।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 8.2</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">AIDS क्या है? इसके संचरण के माध्यम, रोगजनकता (HIV प्रतिकृति), जाँच एवं रोकथाम का विस्तार से वर्णन करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>पूरा नाम: उपार्जित प्रतिरक्षा न्यूनता संलक्षण (HIV पश्चविषाणु द्वारा)। संचरण: असुरक्षित यौन संबंध, संक्रमित रक्त/सुई, संक्रमित माता से अपरा द्वारा।</li><li>क्रियाविधि: HIV वृहद्भक्षकाणु व सहायक T-लसीकाणु में रिवर्स ट्रांसक्रिप्टेज से वायरल DNA बनाकर संख्या घटाता है।</li><li>जाँच: ELISA परीक्षण; उपचार: एंटी-रेट्रोवायरल औषधियाँ (आंशिक प्रभावी); रोकथाम: NACO जागरूकता, सुरक्षित रक्त, डिस्पोजेबल सुई।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 8.3</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">सक्रिय प्रतिरक्षा (Active Immunity) तथा निष्क्रिय प्रतिरक्षा (Passive Immunity) में अंतर लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>सक्रिय प्रतिरक्षा: प्रतिजन (रोगाणु/टीका) से शरीर स्वयं प्रतिरक्षी बनाता है; प्रभाव धीमा पर दीर्घकालिक स्मृति।</li><li>निष्क्रिय प्रतिरक्षा: शरीर को बनी-बनाई प्रतिरक्षी दी जाती है (माँ का कोलोस्ट्रम IgA, टिटनेस एंटीटॉक्सिन); त्वरित पर अल्पकालिक।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 8.4</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">कैंसर कोशिकाएँ सामान्य कोशिकाओं से कैसे भिन्न होती हैं? सुदम व दुर्दम अर्बुद में अंतर लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>सामान्य कोशिकाओं में संस्पर्श संदमन (Contact inhibition) होता है जो कैंसर कोशिकाओं में नष्ट हो जाता है।</li><li>सुदम अर्बुद (Benign) एक ही स्थान तक सीमित रहता है, जबकि दुर्दम अर्बुद (Malignant) मेटास्टेसिस द्वारा रक्त से अन्य अंगों में फैल जाता है।</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"8.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT अंतिम अभ्यास प्रश्नोत्तर (Final Chapter-End Exercise — अध्याय 8)</h2>\n    <p class=\"ncert-sec-intro\">संपूर्ण बोर्ड-स्तरीय उत्तर देखने के लिए किसी भी NCERT अभ्यास प्रश्न पर टैप करें:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 8.1</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">सक्रिय प्रतिरक्षा (Active Immunity) तथा निष्क्रिय प्रतिरक्षा (Passive Immunity) में अंतर लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>सक्रिय प्रतिरक्षा: प्रतिजन (रोगाणु/टीका) से शरीर स्वयं प्रतिरक्षी बनाता है; प्रभाव धीमा पर दीर्घकालिक स्मृति।</li><li>निष्क्रिय प्रतिरक्षा: शरीर को बनी-बनाई प्रतिरक्षी दी जाती है (माँ का कोलोस्ट्रम IgA, टिटनेस एंटीटॉक्सिन); त्वरित पर अल्पकालिक।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 8.2</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">कैंसर कोशिकाएँ सामान्य कोशिकाओं से कैसे भिन्न होती हैं? सुदम व दुर्दम अर्बुद में अंतर लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>सामान्य कोशिकाओं में संस्पर्श संदमन (Contact inhibition) होता है जो कैंसर कोशिकाओं में नष्ट हो जाता है।</li><li>सुदम अर्बुद (Benign) एक ही स्थान तक सीमित रहता है, जबकि दुर्दम अर्बुद (Malignant) मेटास्टेसिस द्वारा रक्त से अन्य अंगों में फैल जाता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 8.3</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">प्रतिरक्षी (Antibody) अणु की संरचना का स्वच्छ नामांकित चित्र बनाएँ।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>Y-आकार का ग्लाइकोप्रोटीन अणु (H₂L₂): 2 भारी व 2 हल्की शृंखलाएँ डाइसल्फाइड बंधों से जुड़ी होती हैं।</li><li>ऊपरी भुजाओं के सिरों पर प्रतिजन बंधन स्थल (Antigen binding site) होते हैं। प्रकार: IgG, IgA, IgM, IgE, IgD।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 8.4</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">इंटरफेरॉन क्या है? एलर्जी के लक्षण व उपचार लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>इंटरफेरॉन: विषाणु-संक्रमित कोशिकाओं से स्रावित सुरक्षात्मक प्रोटीन जो स्वस्थ कोशिकाओं को बचाता है।</li><li>एलर्जी लक्षण: छींकना, आँखों से पानी, साँस फूलना; उपचार: एंटीहिस्टैमीन, एड्रीनेलिन एवं स्टेरॉइड।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 8.5</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">निम्नलिखित का पूरा नाम लिखें: (a) ELISA (b) NACO (c) BCG (d) MALT।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>ELISA: Enzyme Linked Immuno-Sorbent Assay | NACO: National AIDS Control Organisation।</li><li>BCG: Bacillus Calmette-Guérin | MALT: Mucosa-Associated Lymphoid Tissue (लसीकाभ ऊतक का 50%)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 8.6</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">अंग प्रत्यारोपण (Organ Transplant) की अस्वीकृति के लिए कौन-सी प्रतिरक्षा उत्तरदायी है? इसमें कौन-सी दवा दी जाती है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>कोशिका माध्यित प्रतिरक्षा (Cell-Mediated Immunity / T-लसीकाणु) स्व व पर-कोशिका में भेद कर अंग अस्वीकृति करती है।</li><li>रोगी को जीवन भर प्रतिरक्षा निरोधक (Immunosuppressant) औषधि साइक्लोस्पोरिन-A दी जाती है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 8.7</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">मलेरिया परजीवी (प्लाज्मोडियम) के जीवन चक्र का सचित्र वर्णन करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>द्विपोषकीय परजीवी: प्राथमिक पोषी मादा एनोफिलीज मच्छर तथा द्वितीयक पोषी मानव।</li><li>1. मच्छर के काटने से संक्रामक अवस्था स्पोरोजोइट मानव रक्त में प्रवेश कर यकृत कोशिकाओं में अलैंगिक गुणन करती है।</li><li>2. परजीवी RBC पर आक्रमण करते हैं; RBC फटने पर हीमोजोइन मुक्त होता है जिससे ठिठुरन व तेज बुखार आता है।</li><li>3. RBC में युग्मकजनक (Gametocytes) बनते हैं जो मच्छर के रक्त चूसने पर उसकी आँत में निषेचित होकर स्पोरोजोइट बनाकर लार ग्रंथियों में एकत्र हो जाते हैं।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 8.8</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">AIDS क्या है? इसके संचरण के माध्यम, रोगजनकता (HIV प्रतिकृति), जाँच एवं रोकथाम का विस्तार से वर्णन करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>पूरा नाम: उपार्जित प्रतिरक्षा न्यूनता संलक्षण (HIV पश्चविषाणु द्वारा)। संचरण: असुरक्षित यौन संबंध, संक्रमित रक्त/सुई, संक्रमित माता से अपरा द्वारा।</li><li>क्रियाविधि: HIV वृहद्भक्षकाणु व सहायक T-लसीकाणु में रिवर्स ट्रांसक्रिप्टेज से वायरल DNA बनाकर संख्या घटाता है।</li><li>जाँच: ELISA परीक्षण; उपचार: एंटी-रेट्रोवायरल औषधियाँ (आंशिक प्रभावी); रोकथाम: NACO जागरूकता, सुरक्षित रक्त, डिस्पोजेबल सुई।</li></ul>\n        </details>\n      </div>\n  </section></div>",
+  "unitLabelEn": "Unit VIII · Biology in Human Welfare",
+  "overviewEn": "Infectious diseases (typhoid, malaria, amoebiasis, filariasis), innate & acquired immunity, antibody structure (H₂L₂), vaccination, allergy, AIDS (HIV retrovirus), cancer, and drug/alcohol abuse.",
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Common Human Diseases & Immunity",
+      "points": [
+        "Typhoid: Salmonella typhi (confirmed by Widal test). Pneumonia: Streptococcus pneumoniae. Malaria: Plasmodium falciparum (malignant), vector female Anopheles, infective stage Sporozoite, toxin Haemozoin.",
+        "Amoebiasis: Entamoeba histolytica. Filariasis/Elephantiasis: Wuchereria bancrofti (vector Culex mosquito).",
+        "Antibody (Immunoglobulin) structure: H₂L₂ (2 heavy + 2 light chains). B-lymphocytes give humoral immunity; T-lymphocytes give cell-mediated immunity (graft rejection)."
+      ]
+    },
+    {
+      "heading": "2. AIDS, Cancer & Drug Abuse",
+      "points": [
+        "AIDS: Caused by HIV retrovirus (RNA genome + reverse transcriptase); attacks Helper T-lymphocytes (CD4); diagnosed by ELISA.",
+        "Cancer: Loss of contact inhibition; benign vs malignant tumours (metastasis); oncogenes; treated by surgery, radiotherapy, chemotherapy, α-interferon.",
+        "Drugs: Opioids/Heroin (Papaver somniferum), Cannabinoids (Cannabis sativa), Coca alkaloid/Cocaine (Erythroxylum coca)."
+      ]
+    }
+  ],
+  "tableEn": {
+    "title": "Major Pathogens & Diagnostic Tests (BSEB VVI)",
+    "headers": [
+      "Disease",
+      "Pathogen",
+      "Test / Vector"
+    ],
+    "rows": [
+      [
+        "Typhoid",
+        "Salmonella typhi (Bacteria)",
+        "Widal Test (Contaminated food/water)"
+      ],
+      [
+        "Malaria",
+        "Plasmodium spp. (Protozoa)",
+        "Female Anopheles mosquito (Sporozoite)"
+      ],
+      [
+        "AIDS",
+        "HIV (Retrovirus)",
+        "ELISA Test (Destroys Helper T-cells)"
+      ],
+      [
+        "Filariasis",
+        "Wuchereria bancrofti (Helminth)",
+        "Female Culex mosquito"
+      ]
+    ]
+  },
+  "importantFactsEn": [
+    "Widal test confirms Typhoid; ELISA screens HIV/AIDS; Biopsy confirms Cancer.",
+    "Interferons are cytokine barriers secreted by virus-infected cells protecting non-infected cells.",
+    "Heroin (Smack) is diacetylmorphine obtained by acetylation of morphine from Papaver somniferum."
+  ],
+  "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"8.1\" data-section=\"theory\"><h2>8.1 Common Diseases in Humans</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Infectious diseases (typhoid, malaria, amoebiasis, filariasis), innate & acquired immunity, antibody structure (H₂L₂), vaccination, allergy, AIDS (HIV retrovirus), cancer, and drug/alcohol abuse.</p>\n<p class=\"ncert-concept-lead\">Typhoid (Salmonella, Widal test), Malaria (Plasmodium vivax/falciparum — sporozoite), Amoebiasis, Ascariasis, Filariasis, Ringworm.</p>\n<div class=\"callout callout-amber\">\n  <div class=\"callout-title\">⭐ Definition of Health — WHO (World Health Organization)</div>\n  <p>• According to <strong>WHO</strong> (Headquarters — <strong>Geneva, Switzerland</strong>): Health does not simply mean ‘absence of disease’ or physical fitness; it is a state of complete <strong>physical, mental, and social</strong> (and emotional/behavioural) well-being.<br/>\n  • <strong>3 Pillars of Good Health:</strong> (1) Balanced Diet, (2) Personal &amp; Community Hygiene, (3) Regular Exercise and Yoga.</p>\n</div>\n<ul>\n  <li><strong>Disease:</strong> When the functioning of one or more organs or systems of the body is adversely affected, characterised by various signs and symptoms. Primarily of two types:</li>\n  <li><strong>(i) Congenital / Genetic Diseases:</strong> Present from birth, inherited from parents to offspring. Examples — Haemophilia, Colour Blindness, Sickle-cell anaemia, Down's syndrome.</li>\n  <li><strong>(ii) Acquired Diseases:</strong> Develop during life after birth. Two sub-types —<br/>\n  <strong>(a) Infectious (Communicable) Diseases:</strong> Easily transmitted from one person to another. E.g., Cholera, Smallpox, Malaria, Common cold, Cough, TB, Typhoid, AIDS.<br/>\n  <strong>(b) Non-infectious Diseases:</strong> Do not spread from person to person. E.g., Diabetes, Cancer, Allergy, Injury, Heart disease, Respiratory disorders.</li>\n  <li><strong>Pathogen:</strong> Disease-causing agents. May be biotic (bacteria, viruses, fungi, protozoans, helminths) or abiotic (dust, heat, harmful chemicals, radiation).</li>\n  <li><strong>Vector:</strong> Organisms that do not cause disease themselves but transmit pathogens from an infected person to a healthy person. E.g., Female <em>Anopheles</em> mosquito (Malaria), Female <em>Culex</em> mosquito (Filariasis), Housefly (Amoebiasis).</li>\n</ul>\n<p>• <strong>Pathogen:</strong> 4 species of protozoan <em>Plasmodium</em> — <em>P. vivax</em>, <em>P. malariae</em>, <em>P. ovale</em>, and <strong><em>P. falciparum</em> (most serious / malignant malaria — fatal!)</strong>.<br/>\n  • <strong>Digenetic:</strong> Completes life cycle in two hosts — (1) <strong>Female <em>Anopheles</em> mosquito</strong> (vector + sexual reproduction in gut), (2) <strong>Human</strong> (asexual reproduction in liver &amp; RBCs).<br/>\n  • <strong>Infection Sequence:</strong> Bite of female <em>Anopheles</em> injects infectious <strong>Sporozoites</strong> into human blood → asexual multiplication in <strong>liver cells</strong> → merozoites attack RBCs → rupture of RBCs releases toxic <strong>Haemozoin</strong> → recurring chills and high fever every <strong>3–4 days</strong>!<br/>\n  • <strong>Mosquito Cycle:</strong> Male &amp; female <strong>Gametocytes</strong> develop in RBCs → ingested by mosquito with blood meal → fertilisation &amp; development in mosquito gut → new sporozoites migrate to salivary glands.<br/>\n  • <strong>Prevention:</strong> Avoid water stagnation, use mosquito nets &amp; insecticides, introduce larvivorous <strong><em>Gambusia</em> fish</strong> in ponds.</p>\n\n\n\n  \n\n<ul><li>Typhoid: Salmonella typhi (confirmed by Widal test). Pneumonia: Streptococcus pneumoniae. Malaria: Plasmodium falciparum (malignant), vector female Anopheles, infective stage Sporozoite, toxin Haemozoin.</li><li>Amoebiasis: Entamoeba histolytica. Filariasis/Elephantiasis: Wuchereria bancrofti (vector Culex mosquito).</li></ul>\n<div class=\"diagram-card\">\n  <svg viewBox=\"0 0 680 235\" class=\"w-full h-auto\" role=\"img\" aria-label=\"Plasmodium Life Cycle\"><rect x=\"6\" y=\"6\" width=\"668\" height=\"223\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"></rect><text x=\"340\" y=\"25\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#14532d\">Life Cycle of Plasmodium (Malaria Parasite) — 5-Mark VVI</text><rect x=\"20\" y=\"38\" width=\"315\" height=\"178\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.5\"></rect><text x=\"177\" y=\"55\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#854d0e\">Human Host (Asexual Reproduction — Liver & RBC)</text><rect x=\"34\" y=\"66\" width=\"132\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#eab308\" stroke-width=\"1.3\"></rect><text x=\"100\" y=\"81\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#1e293b\">1. Sporozoites Enter</text><text x=\"100\" y=\"95\" text-anchor=\"middle\" font-size=\"8.3\" fill=\"#475569\">Into blood via mosquito bite</text><rect x=\"190\" y=\"66\" width=\"132\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#eab308\" stroke-width=\"1.3\"></rect><text x=\"256\" y=\"81\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#1e293b\">2. Multiplication in Liver</text><text x=\"256\" y=\"95\" text-anchor=\"middle\" font-size=\"8.3\" fill=\"#475569\">Asexual → Merozoites</text><line x1=\"166\" y1=\"84\" x2=\"188\" y2=\"84\" stroke=\"#ca8a04\" stroke-width=\"2\"></line><polygon points=\"184,80 191,84 184,88\" fill=\"#ca8a04\"></polygon><rect x=\"190\" y=\"118\" width=\"132\" height=\"42\" rx=\"6\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.4\"></rect><text x=\"256\" y=\"134\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#991b1b\">3. RBC Rupture + Haemozoin</text><text x=\"256\" y=\"148\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#7f1d1d\">Chills & fever every 3–4 days!</text><line x1=\"256\" y1=\"102\" x2=\"256\" y2=\"116\" stroke=\"#dc2626\" stroke-width=\"2\"></line><polygon points=\"252,112 256,119 260,112\" fill=\"#dc2626\"></polygon><rect x=\"34\" y=\"168\" width=\"288\" height=\"36\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.3\"></rect><text x=\"178\" y=\"183\" text-anchor=\"middle\" font-size=\"9.3\" font-weight=\"700\" fill=\"#1e3a8a\">4. Male & Female Gametocytes form in RBCs</text><text x=\"178\" y=\"196\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#1d4ed8\">Enter Female Anopheles gut on blood meal →</text><line x1=\"256\" y1=\"160\" x2=\"256\" y2=\"167\" stroke=\"#2563eb\" stroke-width=\"2\"></line><rect x=\"355\" y=\"38\" width=\"305\" height=\"178\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"></rect><text x=\"507\" y=\"55\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#166534\">Female Anopheles Mosquito (Sexual Stage & Vector)</text><rect x=\"372\" y=\"156\" width=\"272\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"1.3\"></rect><text x=\"508\" y=\"173\" text-anchor=\"middle\" font-size=\"9.3\" font-weight=\"700\" fill=\"#14532d\">5. Fertilisation in Mosquito Gut</text><text x=\"508\" y=\"188\" text-anchor=\"middle\" font-size=\"8.3\" fill=\"#334155\">Male + Female gametes → Zygote → Oocyst</text><rect x=\"372\" y=\"72\" width=\"272\" height=\"46\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.4\"></rect><text x=\"508\" y=\"90\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#14532d\">6. Mature Sporozoites → Salivary Glands</text><text x=\"508\" y=\"105\" text-anchor=\"middle\" font-size=\"8.3\" fill=\"#166534\">Cycle restarts upon biting next healthy host</text><line x1=\"508\" y1=\"156\" x2=\"508\" y2=\"122\" stroke=\"#15803d\" stroke-width=\"2.2\"></line><polygon points=\"504,126 508,118 512,126\" fill=\"#15803d\"></polygon><line x1=\"322\" y1=\"184\" x2=\"368\" y2=\"184\" stroke=\"#2563eb\" stroke-width=\"2.5\"></line><polygon points=\"365,179 374,184 365,189\" fill=\"#2563eb\"></polygon><line x1=\"372\" y1=\"84\" x2=\"326\" y2=\"84\" stroke=\"#15803d\" stroke-width=\"2.5\"></line><polygon points=\"329,79 320,84 329,89\" fill=\"#15803d\"></polygon></svg>\n  \n  <div class=\"diagram-caption\">Figure 8.1: Digenetic Life Cycle of Malaria Parasite (Plasmodium) — Human (Asexual) &amp; Female Anopheles (Sexual)</div>\n<div class=\"table-caption\">Table 8.1: Major Infectious Diseases — Pathogen, Transmission, Symptoms &amp; Treatment/Prevention</div>\n<table class=\"notes-table\">\n  <thead><tr><th>Disease</th><th>Pathogen &amp; Type</th><th>Target Organ &amp; Spread</th><th>Key Symptoms, Diagnosis &amp; Treatment</th></tr></thead>\n  <tbody>\n    <tr><td><strong>Typhoid</strong></td><td><em>Salmonella typhi</em> — Bacterium</td><td>Small intestine (then blood to organs); contaminated food &amp; water</td><td>Sustained high fever (39°–40°C), weakness, stomach pain, constipation, headache, loss of appetite; intestinal perforation in severe cases. Diagnosis: <strong>Widal Test</strong>. Prevention: Boiled water, clean food. (NCERT: <strong>Mary Mallon / Typhoid Mary</strong>, classic carrier)</td></tr>\n    <tr><td><strong>Pneumonia</strong></td><td><em>Streptococcus pneumoniae</em> &amp; <em>Haemophilus influenzae</em> — Bacteria</td><td><strong>Alveoli of lungs</strong> (fluid-filled); droplets &amp; shared utensils</td><td>Fever, chills, cough, headache, breathing trouble; lips &amp; fingernails turn grey-bluish in severe cases. Treatment: Rest &amp; antibiotics.</td></tr>\n    <tr><td><strong>Tuberculosis (TB)</strong></td><td><em>Mycobacterium tuberculosis</em> — Bacterium</td><td>Mainly lungs (produces tuberculin toxin); air/cough droplets</td><td>Persistent cough, blood-stained sputum, weight loss, mild evening fever. Vaccine: <strong>BCG</strong> (Bacillus Calmette-Guérin); Antibiotic: <strong>Streptomycin</strong>.</td></tr>\n    <tr><td><strong>Cholera</strong></td><td><em>Vibrio cholerae</em> — Bacterium</td><td>Small intestine; contaminated water &amp; food</td><td>Frequent watery diarrhoea (rice-water stools), vomiting, dehydration, sunken eyes. Treatment: <strong>ORS</strong> solution &amp; clean water.</td></tr>\n    <tr><td><strong>Anthrax</strong></td><td><em>Bacillus anthracis</em> — Bacterium</td><td>From domestic cattle/sheep to human skin/lungs</td><td>Black skin blisters, fever, respiratory distress. Treatment: Anthrax vaccine &amp; antibiotics.</td></tr>\n    <tr><td><strong>Common Cold</strong></td><td><strong>Rhino viruses</strong> — Virus</td><td>Nose &amp; respiratory passage only (<strong>not the lungs</strong>); sneezing/droplets</td><td>Nasal congestion &amp; discharge, sore throat, hoarseness, cough, headache, tiredness. Usually resolves in 3–7 days.</td></tr>\n    <tr><td><strong>Amoebiasis (Amoebic Dysentery)</strong></td><td><em>Entamoeba histolytica</em> — Protozoan</td><td>Large intestine ulcers; mechanical carrier: <strong>Housefly</strong></td><td>Constipation, abdominal pain &amp; cramps, stools with excess mucus and blood clots. Prevention: Avoid open defecation, wash vegetables in KMnO<sub>4</sub>, ORS. Drugs: Emetine (cautiously), Vioform, Chiniofon, Diodoquin.</td></tr>\n    <tr><td><strong>Elephantiasis / Filariasis</strong></td><td><em>Wuchereria bancrofti</em> &amp; <em>W. malayi</em> — Helminth</td><td>Lymphatic vessels of lower limbs &amp; genital organs; Vector: <strong>Female Culex</strong></td><td>Slowly developing chronic inflammation causing gross swelling of legs (elephant-like) and genital deformities over years.</td></tr>\n    <tr><td><strong>Ascariasis</strong></td><td><em>Ascaris lumbricoides</em> — Roundworm</td><td>Endoparasite in children's intestine; eggs via contaminated soil/veggies/water</td><td>Internal bleeding, muscular pain, fever, anaemia, and blockage of intestinal passage.</td></tr>\n    <tr><td><strong>Ringworm</strong></td><td><em>Microsporum, Trichophyton, Epidermophyton</em> — Fungi</td><td>Skin, nails, scalp (heat &amp; moisture in groin/toe folds)</td><td>Dry, scaly lesions with intense itching. Spreads via infected towels, clothes, or combs.</td></tr>\n  </tbody>\n</table>\n\n<div class=\"callout callout-rose\">\n  <div class=\"callout-title\">🔥 Malaria &amp; Digenetic Life Cycle of <em>Plasmodium</em> — 5-Mark VVI</div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"8.2\" data-section=\"theory\"><h2>8.2 Immunity (Innate &amp; Acquired, Antibodies)</h2>\n<div class=\"math-eq-callout\">H₂L₂ antibody structure; Humoral (B-cells) vs Cell-mediated (T-cells — graft rejection); Active vs Passive immunity; Vaccination.</div>\n<div class=\"callout callout-emerald\">\n  <div class=\"callout-title\">⭐ Immunology (Father: Edward Jenner)</div>\n  <p>The overall ability of the host to fight disease-causing organisms is called <strong>Immunity</strong>. It is of 2 types:<br/>\n  • <strong>(1) Innate Immunity:</strong> Present at birth, <strong>non-specific</strong>. Consists of <strong>4 Barriers</strong>: (i) <strong>Physical barriers:</strong> Skin and mucus coating of respiratory, gastrointestinal, and urogenital tracts. (ii) <strong>Physiological barriers:</strong> Acid (HCl) in stomach, saliva in mouth, tears from eyes. (iii) <strong>Cellular barriers:</strong> Blood WBCs — PMNL (neutrophils), monocytes, NK (natural killer) cells, and tissue macrophages. (iv) <strong>Cytokine barriers:</strong> <strong>Interferon</strong> proteins secreted by virus-infected cells protecting non-infected cells from viral infection.<br/>\n  • <strong>(2) Acquired Immunity:</strong> <strong>Pathogen-specific</strong> and characterised by <strong>memory</strong>. First encounter triggers a low-intensity <strong>primary response</strong>, while subsequent encounter with the same pathogen elicits a highly intensified <strong>secondary (anamnestic) response</strong>.</p>\n</div>\n<ul>\n  <li><strong>B-Lymphocytes (Humoral Immunity):</strong> Plasma B-cells in blood act as antibody factories. Produce 5 classes of antibodies — <strong>IgA, IgD, IgE, IgM, IgG</strong> (Mnemonic: <strong>GAMDE</strong>).</li>\n  <li><strong>Structure of Antibody Molecule (H<sub>2</sub>L<sub>2</sub>):</strong> Each antibody is a Y-shaped glycoprotein with 4 polypeptide chains — <strong>2 heavy (H)</strong> long chains and <strong>2 light (L)</strong> short chains linked by <strong>disulphide bonds (–S–S–)</strong>. Upper tips bear <strong>antigen-binding sites</strong>.</li>\n  <li><strong>T-Lymphocytes (Cell-Mediated Immunity / CMI):</strong> Do not secrete antibodies themselves but help B-cells produce them; responsible for <strong>graft rejection</strong> in organ transplants. 4 types: (1) <strong>Killer/Cytotoxic T-cells</strong> (destroy infected/cancer cells); (2) <strong>Helper T-cells (T<sub>H</sub>)</strong> (activate B-cells — primary target of HIV!); (3) <strong>Suppressor T-cells</strong> (regulate immunity to protect self-cells); (4) <strong>Memory T-cells</strong> (remember future infections).</li>\n  <li><strong>Active vs Passive Immunity (2-Mark VVI):</strong> In <strong>Active immunity</strong>, host body produces its own antibodies on antigen exposure (infection/vaccine) — slow but long-lasting. In <strong>Passive immunity</strong>, ready-made antibodies are directly given — fast but short-lived; e.g., <strong>IgA in mother's yellowish colostrum</strong>, <strong>IgG across placenta</strong>, and tetanus/snakebite antitoxin.</li>\n  <li><strong>Vaccination:</strong> Introducing antigenic proteins or inactivated/weakened pathogens to generate memory B and T cells — based on <strong>Active Immunisation</strong>.</li>\n  <li><strong>Allergy:</strong> Exaggerated immune response to certain environmental antigens (allergens: dust, pollen, mites). Produces <strong>IgE antibodies</strong> and stimulates <strong>Mast cells</strong> to release <strong>histamine and serotonin</strong> → sneezing, watery eyes, running nose, breathing difficulty. Drugs: <strong>Anti-histamines, Adrenaline, Steroids</strong>.</li>\n  <li><strong>Auto-immune Disease:</strong> Body's immune system attacks self-cells; e.g., <strong>Rheumatoid Arthritis</strong>.</li>\n  <li><strong>Lymphoid Organs:</strong> (a) <strong>Primary lymphoid organs:</strong> <strong>Bone marrow</strong> and <strong>Thymus</strong> — where lymphocytes originate and mature. (b) <strong>Secondary lymphoid organs:</strong> Spleen, lymph nodes, tonsils, Peyer's patches of small intestine, appendix, and <strong>MALT</strong> (Mucosa-Associated Lymphoid Tissue — constitutes <strong>50%</strong> of total lymphoid tissue).</li>\n</ul>\n\n\n  \n</div>\n<ul><li>Antibody (Immunoglobulin) structure: H₂L₂ (2 heavy + 2 light chains). B-lymphocytes give humoral immunity; T-lymphocytes give cell-mediated immunity (graft rejection).</li></ul>\n<div class=\"diagram-card\">\n  <svg viewBox=\"0 0 680 220\" class=\"w-full h-auto\" role=\"img\" aria-label=\"Antibody Structure H2L2 and Allergy Mechanism\"><rect x=\"6\" y=\"6\" width=\"668\" height=\"208\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"></rect><text x=\"175\" y=\"25\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">Structure of Antibody Molecule (H₂L₂)</text><path d=\"M 162 192 L 162 115 L 116 66\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M 188 192 L 188 115 L 234 66\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M 134 114 L 94 74\" fill=\"none\" stroke=\"#0d9488\" stroke-width=\"8\" stroke-linecap=\"round\"></path><path d=\"M 216 114 L 256 74\" fill=\"none\" stroke=\"#0d9488\" stroke-width=\"8\" stroke-linecap=\"round\"></path><line x1=\"166\" y1=\"128\" x2=\"184\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"2.5\"></line><line x1=\"166\" y1=\"138\" x2=\"184\" y2=\"138\" stroke=\"#dc2626\" stroke-width=\"2.5\"></line><line x1=\"130\" y1=\"103\" x2=\"144\" y2=\"92\" stroke=\"#dc2626\" stroke-width=\"2.2\"></line><line x1=\"220\" y1=\"103\" x2=\"206\" y2=\"92\" stroke=\"#dc2626\" stroke-width=\"2.2\"></line><circle cx=\"105\" cy=\"56\" r=\"10\" fill=\"#fef08a\" stroke=\"#ca8a04\" stroke-width=\"1.5\"></circle><circle cx=\"245\" cy=\"56\" r=\"10\" fill=\"#fef08a\" stroke=\"#ca8a04\" stroke-width=\"1.5\"></circle><text x=\"175\" y=\"47\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"700\" fill=\"#854d0e\">Antigen Binding Site</text><text x=\"58\" y=\"96\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"700\" fill=\"#0f766e\">Light Chain (L)</text><text x=\"292\" y=\"96\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"700\" fill=\"#0f766e\">Light Chain (L)</text><text x=\"275\" y=\"156\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"700\" fill=\"#1d4ed8\">Heavy Chain (H)</text><text x=\"80\" y=\"144\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"700\" fill=\"#dc2626\">Disulphide Bond (–S–S–)</text><text x=\"175\" y=\"206\" text-anchor=\"middle\" font-size=\"8.8\" fill=\"#334155\">5 Types: IgG, IgA, IgM, IgE, IgD</text><line x1=\"352\" y1=\"22\" x2=\"352\" y2=\"200\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"></line><text x=\"515\" y=\"25\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#991b1b\">Mechanism of Allergy</text><rect x=\"378\" y=\"38\" width=\"274\" height=\"32\" rx=\"6\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"1.3\"></rect><text x=\"515\" y=\"58\" text-anchor=\"middle\" font-size=\"9.3\" font-weight=\"700\" fill=\"#713f12\">Allergen (dust, pollen, mites) enters body</text><line x1=\"515\" y1=\"70\" x2=\"515\" y2=\"84\" stroke=\"#991b1b\" stroke-width=\"2\"></line><rect x=\"378\" y=\"85\" width=\"274\" height=\"34\" rx=\"6\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.3\"></rect><text x=\"515\" y=\"106\" text-anchor=\"middle\" font-size=\"9.3\" font-weight=\"700\" fill=\"#991b1b\">IgE antibody formed → Mast Cell activated</text><line x1=\"515\" y1=\"119\" x2=\"515\" y2=\"133\" stroke=\"#991b1b\" stroke-width=\"2\"></line><rect x=\"378\" y=\"134\" width=\"274\" height=\"32\" rx=\"6\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"1.3\"></rect><text x=\"515\" y=\"154\" text-anchor=\"middle\" font-size=\"9.3\" font-weight=\"700\" fill=\"#9a3412\">Rapid release of Histamine & Serotonin</text><line x1=\"515\" y1=\"166\" x2=\"515\" y2=\"177\" stroke=\"#0f766e\" stroke-width=\"2\"></line><rect x=\"378\" y=\"178\" width=\"274\" height=\"28\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.3\"></rect><text x=\"515\" y=\"196\" text-anchor=\"middle\" font-size=\"8.8\" font-weight=\"700\" fill=\"#14532d\">Treatment: Anti-histamine, Adrenaline, Steroids</text></svg>\n  \n  <div class=\"diagram-caption\">Figure 8.2: Structure of Antibody Molecule (H2L2) and Mechanism of Allergy (IgE → Mast Cell → Histamine)</div>\n<div class=\"table-caption\">Table 8.3: Bihar Board VVI — 33 Important Abbreviations (Full Forms Bank)</div>\n<table class=\"notes-table\">\n  <thead><tr><th>Abbr.</th><th>Full Form</th><th>Abbr.</th><th>Full Form</th></tr></thead>\n  <tbody>\n    <tr><td>1. WHO</td><td>World Health Organization</td><td>18. CNS</td><td>Central Nervous System</td></tr>\n    <tr><td>2. HIV</td><td>Human Immunodeficiency Virus</td><td>19. PNS</td><td>Peripheral Nervous System</td></tr>\n    <tr><td>3. DNA</td><td>Deoxyribonucleic Acid</td><td>20. CDRI</td><td>Central Drug Research Institute (Lucknow)</td></tr>\n    <tr><td>4. HGP</td><td>Human Genome Project</td><td>21. RBC</td><td>Red Blood Corpuscles / Cells</td></tr>\n    <tr><td>5. AIDS</td><td>Acquired Immuno Deficiency Syndrome</td><td>22. WBC</td><td>White Blood Corpuscles / Cells</td></tr>\n    <tr><td>6. CMI</td><td>Cell-Mediated Immunity</td><td>23. BCG</td><td>Bacillus Calmette-Guérin</td></tr>\n    <tr><td>7. NACO</td><td>National AIDS Control Organisation</td><td>24. ELISA</td><td>Enzyme Linked Immuno-Sorbent Assay</td></tr>\n    <tr><td>8. RNA</td><td>Ribonucleic Acid</td><td>25. ICMR</td><td>Indian Council of Medical Research</td></tr>\n    <tr><td>9. IVF</td><td>In-Vitro Fertilisation</td><td>26. tRNA</td><td>Transfer Ribonucleic Acid</td></tr>\n    <tr><td>10. GIFT</td><td>Gamete Intra Fallopian Transfer</td><td>27. TB</td><td>Tuberculosis</td></tr>\n    <tr><td>11. ZIFT</td><td>Zygote Intra Fallopian Transfer</td><td>28. GMO</td><td>Genetically Modified Organism</td></tr>\n    <tr><td>12. IUT</td><td>Intra Uterine Transfer</td><td>29. STD</td><td>Sexually Transmitted Disease</td></tr>\n    <tr><td>13. AI</td><td>Artificial Insemination</td><td>30. IMR</td><td>Infant Mortality Rate</td></tr>\n    <tr><td>14. ATP</td><td>Adenosine Triphosphate</td><td>31. ECG</td><td>Electrocardiograph / Electrocardiogram</td></tr>\n    <tr><td>15. ADP</td><td>Adenosine Diphosphate</td><td>32. MMC</td><td>Megaspore / Microspore Mother Cell</td></tr>\n    <tr><td>16. PCR</td><td>Polymerase Chain Reaction</td><td>33. IUDs / MTP</td><td>Intra Uterine Devices / Medical Termination of Pregnancy</td></tr>\n    <tr><td>17. MALT</td><td>Mucosa-Associated Lymphoid Tissue (50%)</td><td>Extra</td><td>1 Dec = World AIDS Day | WHO HQ = Geneva</td></tr>\n  </tbody>\n</table>\n</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (8.2)</div>\n    <div class=\"ncert-intext-q\">Differentiate between Active Immunity and Passive Immunity.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Active Immunity: Host produces its own antibodies upon antigen exposure (infection/vaccine); slow onset but long-lasting memory. Passive Immunity: Ready-made antibodies are directly administered (mother's colostrum IgA, tetanus antitoxin); rapid but short-lived.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"8.3\" data-section=\"theory\"><h2>8.3 Allergies, Auto-Immunity &amp; Lymphoid Organs</h2>\n<p class=\"ncert-concept-lead\">IgE + histamine/serotonin; Rheumatoid arthritis; Primary (Bone marrow, Thymus) & Secondary (Spleen, MALT) organs.</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Allergies, Auto-Immunity & Lymphoid Organs forms a foundational board topic under Chapter 8. Key relation: IgE + histamine/serotonin; Rheumatoid arthritis; Primary (Bone marrow, Thymus) & Secondary (Spleen, MALT) organs.</li>\n            <li><strong>Board Exam Focus:</strong> Memorize the exact definitions, SI units, boundary conditions, and formula derivations from this NCERT section for 1M, 2M, and 5M BSEB questions.</li>\n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"8.4\" data-section=\"theory\"><h2>8.4 AIDS &amp; Cancer</h2>\n<p class=\"ncert-concept-lead\">HIV attacks helper T-cells (ELISA test); Benign vs Malignant tumours (Metastasis); Oncogenes, Biopsy, Chemotherapy.</p>\n<div class=\"callout callout-blue\">\n  <div class=\"callout-title\">🔹 Major Sexually Transmitted Diseases (STDs) &amp; Hepatitis</div>\n  <p>• <strong>Major STD Pathogens:</strong> (1) <em>Candida albicans</em> (fungus), (2) <em>Trichomonas vaginalis</em> (protozoan), (3) <em>Neisseria gonorrhoeae</em> (Gonorrhoea — bacterium), (4) <em>Treponema pallidum</em> (Syphilis — bacterium), (5) HPV (Genital warts), (6) HIV (AIDS).<br/>\n  • <strong>Hepatitis:</strong> Affects the <strong>liver</strong>. Hepatitis-A spreads via contaminated food/water, while Hepatitis-B spreads via infected blood, saliva, and sexual contact (effective vaccine available). Liver damage elevates blood <strong>bilirubin</strong>, yellowing skin and eyes (<strong>Jaundice</strong>).</p>\n</div>\n\n<div class=\"callout callout-rose\">\n  <div class=\"callout-title\">🔥 AIDS (Acquired Immuno Deficiency Syndrome) &amp; HIV — 5-Mark VVI</div>\n  <p>• <strong>Causative Agent:</strong> <strong>HIV (Human Immunodeficiency Virus)</strong> — a <strong>retrovirus</strong> having an RNA genome and <strong>Reverse Transcriptase</strong> enzyme. First reported in <strong>1981</strong> (origin traced to Africa).<br/>\n  • <strong>4 Modes of Transmission:</strong> (1) Unprotected sexual contact with infected person, (2) Transfusion of contaminated blood/blood products, (3) Sharing infected needles/syringes, (4) Infected mother to foetus via placenta. (Does NOT spread by touch, sharing food, or mosquitoes!)<br/>\n  • <strong>Pathogenesis:</strong> HIV enters <strong>Macrophages (HIV factory)</strong> and <strong>Helper T-lymphocytes (T<sub>4</sub> / T<sub>H</sub> cells)</strong>, producing viral DNA via reverse transcriptase → progressive drop in T<sub>H</sub> cell count → immune collapse, making even minor infections (TB, <em>Toxoplasma</em>, etc.) fatal.<br/>\n  • <strong>Diagnosis &amp; Awareness:</strong> Diagnostic test = <strong>ELISA</strong> (Enzyme Linked Immuno-Sorbent Assay); National body = <strong>NACO</strong>; <strong>1 December = World AIDS Day</strong>.</p>\n</div>\n<ul>\n  <li><strong>Definition:</strong> Normal cells exhibit <strong>Contact Inhibition</strong> which prevents uncontrolled division. Cancer cells lose this property and divide uncontrollably to form a mass of cells called a <strong>Tumour</strong>.</li>\n  <li><strong>2 Types of Tumours (2-Mark VVI):</strong> (1) <strong>Benign Tumour:</strong> Remains confined to its original location, does not spread to other body parts, causes little damage (e.g., ordinary wart). (2) <strong>Malignant Tumour:</strong> Grows rapidly and spreads via blood to distant sites to form new tumours — this dreaded property is called <strong>Metastasis</strong>!</li>\n  <li><strong>5 Major Types of Cancer:</strong> (1) <strong>Carcinoma</strong> (epithelial tissue/skin), (2) <strong>Sarcoma</strong> (connective tissue/bone/muscle), (3) <strong>Lymphoma</strong> (lymphatic system), (4) <strong>Lipoma/Liposarcoma</strong> (adipose tissue), (5) <strong>Leukaemia</strong> (blood cancer — abnormal WBC rise).</li>\n  <li><strong>Carcinogens, Diagnosis &amp; Treatment:</strong> Causes — ionising radiation (X-rays, γ-rays), non-ionising UV rays, tobacco smoke, activation of cellular oncogenes (c-onc). Diagnosis — Biopsy (histopathology), blood/bone marrow tests, X-ray, CT scan, and <strong>MRI</strong> (safest, uses non-ionising magnetic fields). Treatment — Surgery, Radiotherapy, Chemotherapy, and Immunotherapy (<strong>α-interferon</strong>).</li>\n</ul>\n<ul><li>AIDS: Caused by HIV retrovirus (RNA genome + reverse transcriptase); attacks Helper T-lymphocytes (CD4); diagnosed by ELISA.</li><li>Cancer: Loss of contact inhibition; benign vs malignant tumours (metastasis); oncogenes; treated by surgery, radiotherapy, chemotherapy, α-interferon.</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (8.4)</div>\n    <div class=\"ncert-intext-q\">How do cancer cells differ from normal cells? Differentiate between Benign and Malignant tumours.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Normal cells show Contact Inhibition, which is lost in cancer cells leading to uncontrolled division. Benign tumours remain confined to their original site, whereas Malignant tumours spread via blood to distant organs by Metastasis.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"8.5\" data-section=\"theory\"><h2>8.5 Drugs and Alcohol Abuse</h2>\n<p class=\"ncert-concept-lead\">Opioids (Heroin/Smack), Cannabinoids, Coca alkaloids (Cocaine), Hallucinogens, Tobacco (Nicotine); Addiction & prevention.</p>\n<ul><li>Drugs: Opioids/Heroin (Papaver somniferum), Cannabinoids (Cannabis sativa), Coca alkaloid/Cocaine (Erythroxylum coca).</li></ul>\n<div class=\"diagram-card\">\n  <svg viewBox=\"0 0 680 215\" class=\"w-full h-auto\" role=\"img\" aria-label=\"HIV Retrovirus Pathway and Drugs Sources\"><rect x=\"6\" y=\"6\" width=\"668\" height=\"203\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"></rect><text x=\"175\" y=\"25\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"#991b1b\">HIV Retrovirus Replication (ELISA Test)</text><rect x=\"24\" y=\"36\" width=\"300\" height=\"32\" rx=\"6\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.3\"></rect><text x=\"174\" y=\"56\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#7f1d1d\">HIV (RNA core) → Enters Macrophage & Helper T₄ cell</text><line x1=\"174\" y1=\"68\" x2=\"174\" y2=\"82\" stroke=\"#dc2626\" stroke-width=\"2\"></line><rect x=\"24\" y=\"83\" width=\"300\" height=\"34\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.3\"></rect><text x=\"174\" y=\"98\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#92400e\">Viral RNA → Viral DNA via Reverse Transcriptase</text><text x=\"174\" y=\"111\" text-anchor=\"middle\" font-size=\"8.2\" fill=\"#78350f\">Incorporates into host DNA → Countless new HIV</text><line x1=\"174\" y1=\"117\" x2=\"174\" y2=\"131\" stroke=\"#dc2626\" stroke-width=\"2\"></line><rect x=\"24\" y=\"132\" width=\"300\" height=\"32\" rx=\"6\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"1.3\"></rect><text x=\"174\" y=\"152\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#9a3412\">Helper T-cells (TH) destroyed → Immunity collapses (AIDS)</text><rect x=\"24\" y=\"172\" width=\"300\" height=\"26\" rx=\"5\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1\"></rect><text x=\"174\" y=\"189\" text-anchor=\"middle\" font-size=\"8.6\" font-weight=\"700\" fill=\"#334155\">1 Dec: World AIDS Day | Agency: NACO</text><line x1=\"342\" y1=\"20\" x2=\"342\" y2=\"198\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"></line><text x=\"510\" y=\"25\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"#14532d\">Major Drugs — Plant Source & Target Organ</text><rect x=\"358\" y=\"38\" width=\"302\" height=\"34\" rx=\"6\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.2\"></rect><text x=\"509\" y=\"52\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#854d0e\">Opioids (Heroin/Smack) — Papaver somniferum</text><text x=\"509\" y=\"65\" text-anchor=\"middle\" font-size=\"8.3\" fill=\"#713f12\">Target: CNS & GI tract (Depressant)</text><rect x=\"358\" y=\"80\" width=\"302\" height=\"34\" rx=\"6\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.2\"></rect><text x=\"509\" y=\"94\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#166534\">Cannabinoids (Bhang/Charas/Ganja) — Cannabis sativa</text><text x=\"509\" y=\"107\" text-anchor=\"middle\" font-size=\"8.3\" fill=\"#14532d\">Target: Cardiovascular System</text><rect x=\"358\" y=\"122\" width=\"302\" height=\"34\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.2\"></rect><text x=\"509\" y=\"136\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#1e3a8a\">Cocaine / Crack — Erythroxylum coca</text><text x=\"509\" y=\"149\" text-anchor=\"middle\" font-size=\"8.3\" fill=\"#1d4ed8\">Target: Blocks Dopamine transport (CNS stimulant)</text><rect x=\"358\" y=\"164\" width=\"302\" height=\"34\" rx=\"6\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.2\"></rect><text x=\"509\" y=\"178\" text-anchor=\"middle\" font-size=\"9.2\" font-weight=\"700\" fill=\"#991b1b\">Tobacco (Nicotine) — Nicotiana tabacum</text><text x=\"509\" y=\"191\" text-anchor=\"middle\" font-size=\"8.3\" fill=\"#7f1d1d\">Adrenal stimulation (BP↑) + CO↑ / O₂↓ + Cancer</text></svg>\n  \n  <div class=\"diagram-caption\">Figure 8.3: HIV (Retrovirus) Immune Collapse &amp; Plant Sources / Target Organs of Major Drugs</div>\n<div class=\"table-caption\">Table 8.2: Major Abused Drugs &amp; Tobacco — Plant Source &amp; Physiological Effects</div>\n<table class=\"notes-table\">\n  <thead><tr><th>Class / Drug</th><th>Plant Source</th><th>Effects on Body &amp; Key Facts</th></tr></thead>\n  <tbody>\n    <tr><td><strong>Opioids</strong> (Morphine, Heroin/Smack, Codeine)</td><td>Latex of poppy plant <strong><em>Papaver somniferum</em></strong></td><td>Bind to CNS &amp; GI tract receptors (<strong>depressant</strong> — slows body functions). <strong>Heroin / Smack / Brown sugar</strong> = white, odourless, bitter crystalline <strong>diacetylmorphine</strong> (acetylation of morphine). Codeine = methyl morphine (cough syrups).</td></tr>\n    <tr><td><strong>Cannabinoids</strong> (Bhang, Hashish, Charas, Ganja, Marijuana)</td><td>Inflorescence, leaves &amp; resin of <strong><em>Cannabis sativa</em></strong></td><td>Primarily affect the <strong>Cardiovascular System</strong>. Taken by inhalation or oral ingestion.</td></tr>\n    <tr><td><strong>Coca Alkaloids</strong> (Cocaine / Coke / Crack)</td><td>South American plant <strong><em>Erythroxylum coca</em></strong></td><td>Interferes with transport of neurotransmitter <strong>Dopamine</strong> → potent CNS stimulant, euphoria, and <strong>hallucinations</strong> in excessive dosage.</td></tr>\n    <tr><td><strong>Stimulants &amp; Tobacco</strong></td><td>Coffee (Caffeine), Tea (Theine); Tobacco: <strong><em>Nicotiana tabacum</em></strong> (~400 yrs use)</td><td>Nicotine stimulates adrenal gland to release adrenaline → raises BP &amp; heart rate. Smoking increases blood <strong>CO</strong> and reduces O<sub>2</sub>; causes oral, throat, and lung cancer.</td></tr>\n  </tbody>\n</table>\n\n\n  \n</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (8.5)</div>\n    <div class=\"ncert-intext-q\">Which antibody and chemicals primarily mediate an allergic reaction?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">IgE antibody and Histamine & Serotonin from mast cells — IgE antibodies are produced during allergy and mast cells release histamine and serotonin.</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3><ul><li>Widal test confirms Typhoid; ELISA screens HIV/AIDS; Biopsy confirms Cancer.</li><li>Interferons are cytokine barriers secreted by virus-infected cells protecting non-infected cells.</li><li>Heroin (Smack) is diacetylmorphine obtained by acetylation of morphine from Papaver somniferum.</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"8.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 8)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 8.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Describe the life cycle of the malaria parasite (Plasmodium) with a labelled diagram.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Digenetic parasite: Primary host is Female Anopheles mosquito and secondary host is Human.</li><li>1. Through mosquito bite, infectious sporozoites enter human blood and multiply asexually in liver cells.</li><li>2. Parasites attack RBCs; rupture of RBCs releases haemozoin causing recurring chills and high fever.</li><li>3. Gametocytes form in RBCs; when ingested by mosquito, fertilisation occurs in its gut forming sporozoites that migrate to salivary glands.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 8.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">What is AIDS? Describe in detail its modes of transmission, pathogenesis (HIV replication), diagnosis, and prevention.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Full form: Acquired Immuno Deficiency Syndrome (caused by HIV retrovirus). Transmission: Unprotected sex, infected blood/needles, mother to foetus via placenta.</li><li>Mechanism: HIV enters macrophages and helper T-lymphocytes, synthesising viral DNA via reverse transcriptase and destroying TH cells.</li><li>Diagnosis: ELISA test; Treatment: Anti-retroviral drugs (partially effective); Prevention: NACO awareness, screened blood, disposable needles.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 8.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Differentiate between Active Immunity and Passive Immunity.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Active Immunity: Host produces its own antibodies upon antigen exposure (infection/vaccine); slow onset but long-lasting memory.</li><li>Passive Immunity: Ready-made antibodies are directly administered (mother's colostrum IgA, tetanus antitoxin); rapid but short-lived.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 8.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">How do cancer cells differ from normal cells? Differentiate between Benign and Malignant tumours.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Normal cells show Contact Inhibition, which is lost in cancer cells leading to uncontrolled division.</li><li>Benign tumours remain confined to their original site, whereas Malignant tumours spread via blood to distant organs by Metastasis.</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"8.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 8)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 8.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Differentiate between Active Immunity and Passive Immunity.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Active Immunity: Host produces its own antibodies upon antigen exposure (infection/vaccine); slow onset but long-lasting memory.</li><li>Passive Immunity: Ready-made antibodies are directly administered (mother's colostrum IgA, tetanus antitoxin); rapid but short-lived.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 8.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">How do cancer cells differ from normal cells? Differentiate between Benign and Malignant tumours.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Normal cells show Contact Inhibition, which is lost in cancer cells leading to uncontrolled division.</li><li>Benign tumours remain confined to their original site, whereas Malignant tumours spread via blood to distant organs by Metastasis.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 8.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Draw a neat labelled diagram of the structure of an Antibody molecule.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Y-shaped glycoprotein molecule (H₂L₂): 2 heavy and 2 light polypeptide chains linked by disulphide bonds.</li><li>Upper arm tips carry antigen-binding sites. 5 types: IgG, IgA, IgM, IgE, IgD.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 8.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is Interferon? Write symptoms and treatment of Allergy.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Interferon: Protective cytokine protein secreted by virus-infected cells that shields healthy cells from viral infection.</li><li>Allergy symptoms: Sneezing, watery eyes, breathing difficulty; Treatment: Anti-histamines, adrenaline, and steroids.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 8.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write the full forms of: (a) ELISA (b) NACO (c) BCG (d) MALT.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>ELISA: Enzyme Linked Immuno-Sorbent Assay | NACO: National AIDS Control Organisation.</li><li>BCG: Bacillus Calmette-Guérin | MALT: Mucosa-Associated Lymphoid Tissue (50% of lymphoid tissue).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 8.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Which immunity is responsible for graft rejection in organ transplants? Which drug is used to prevent it?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Cell-Mediated Immunity (CMI / T-lymphocytes) differentiates between self and non-self and causes graft rejection.</li><li>Patients are given immunosuppressant drugs like Cyclosporin-A throughout life.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 8.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Describe the life cycle of the malaria parasite (Plasmodium) with a labelled diagram.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Digenetic parasite: Primary host is Female Anopheles mosquito and secondary host is Human.</li><li>1. Through mosquito bite, infectious sporozoites enter human blood and multiply asexually in liver cells.</li><li>2. Parasites attack RBCs; rupture of RBCs releases haemozoin causing recurring chills and high fever.</li><li>3. Gametocytes form in RBCs; when ingested by mosquito, fertilisation occurs in its gut forming sporozoites that migrate to salivary glands.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 8.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is AIDS? Describe in detail its modes of transmission, pathogenesis (HIV replication), diagnosis, and prevention.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Full form: Acquired Immuno Deficiency Syndrome (caused by HIV retrovirus). Transmission: Unprotected sex, infected blood/needles, mother to foetus via placenta.</li><li>Mechanism: HIV enters macrophages and helper T-lymphocytes, synthesising viral DNA via reverse transcriptase and destroying TH cells.</li><li>Diagnosis: ELISA test; Treatment: Anti-retroviral drugs (partially effective); Prevention: NACO awareness, screened blood, disposable needles.</li></ul>\n        </details>\n      </div>\n  </section></div>",
+  "unitEn": "Unit VIII · Biology in Human Welfare",
+  "boardWeightageEn": "6–8 Marks",
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "ch8-e1",
+        "chapterId": 8,
+        "chapterTitle": "अध्याय 8",
+        "chapterTitleEn": "Chapter 8",
+        "topicId": "biology-8-t3",
+        "subTopicId": "biology-8-t3-s1",
+        "topicCode": "8.3",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "निम्नलिखित में से कौन-से प्राथमिक लसीकाभ अंग (Primary Lymphoid Organs) हैं?",
+        "questionEn": "Which of the following are Primary Lymphoid Organs?",
+        "options": [
+          "अस्थि मज्जा व थाइमस",
+          "प्लीहा व टॉन्सिल",
+          "लसीका पर्व व परिशेषिका",
+          "पेयर पैचेज व MALT"
+        ],
+        "optionsEn": [
+          "Bone marrow and Thymus",
+          "Spleen and Tonsils",
+          "Lymph nodes and Appendix",
+          "Peyer's patches and MALT"
+        ],
+        "correctIndex": 0,
+        "explanation": "अस्थि मज्जा व थाइमस प्राथमिक लसीकाभ अंग हैं जहाँ लसीकाणु उत्पन्न व परिपक्व होते हैं।",
+        "explanationEn": "Bone marrow and thymus are primary lymphoid organs where lymphocytes originate and mature.",
+        "questionType": "mcq"
+      },
+      {
+        "id": "ch8-e2",
+        "chapterId": 8,
+        "chapterTitle": "अध्याय 8",
+        "chapterTitleEn": "Chapter 8",
+        "topicId": "biology-8-t1",
+        "subTopicId": "biology-8-t1-s1",
+        "topicCode": "8.1.1",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "निमोनिया रोग मानव शरीर के किस भाग को मुख्यतः संक्रमित करता है?",
+        "questionEn": "Pneumonia primarily infects which part of the human body?",
+        "options": [
+          "केवल नाक",
+          "फेफड़ों की वायु कूपिकाएँ (Alveoli)",
+          "छोटी आँत",
+          "यकृत"
+        ],
+        "optionsEn": [
+          "Nose only",
+          "Alveoli of the lungs",
+          "Small intestine",
+          "Liver"
+        ],
+        "correctIndex": 1,
+        "explanation": "निमोनिया (Streptococcus pneumoniae) में फेफड़ों की कूपिकाओं में तरल भर जाता है।",
+        "explanationEn": "In pneumonia (Streptococcus pneumoniae), the alveoli of the lungs get filled with fluid.",
+        "questionType": "mcq"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "ch8-es1",
+        "question": "सहज प्रतिरक्षा (Innate Immunity) के चारों रोधों के नाम एवं एक-एक उदाहरण लिखें।",
+        "questionEn": "Name the four barriers of Innate Immunity with one example each.",
+        "answerPoints": [
+          "(1) शारीरिक रोध: त्वचा व श्लेष्मा; (2) कायिकीय रोध: आमाशय का HCl, आँसू व लार।",
+          "(3) कोशिकीय रोध: PMNL न्यूट्रोफिल, मोनोसाइट, NK कोशिका व वृहद्भक्षकाणु; (4) साइटोकाइन रोध: इंटरफेरॉन।"
+        ],
+        "answerPointsEn": [
+          "(1) Physical barriers: Skin & mucus; (2) Physiological barriers: Stomach HCl, tears & saliva.",
+          "(3) Cellular barriers: PMNL neutrophils, monocytes, NK cells & macrophages; (4) Cytokine barriers: Interferons."
+        ],
+        "year": "Expected 2027",
+        "variants": [],
+        "topicId": "biology-8-t2",
+        "topicCode": "8.2",
+        "subTopicId": "biology-8-t2-s1"
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "ch8-el1",
+        "question": "प्रमुख नशीले पदार्थों (ओपियोइड्स, कैनाबिनोइड्स एवं कोकीन) के पादप स्रोत व शरीर पर दुष्प्रभावों का वर्णन करें तथा किशोरावस्था में इनकी रोकथाम के उपाय लिखें।",
+        "questionEn": "Describe the plant sources and harmful physiological effects of Opioids, Cannabinoids, and Cocaine, along with prevention measures during adolescence.",
+        "answerPoints": [
+          "ओपियोइड्स (Papaver somniferum — हेरोइन/मॉर्फीन: CNS अवसादक), कैनाबिनोइड्स (Cannabis sativa — हृदय वाहिका तंत्र), कोकीन (Erythroxylum coca — डोपामाइन परिवहन बाधा व विभ्रम)।",
+          "तंबाकू (निकोटीन — BP वृद्धि, CO बढ़ना, फेफड़े/मुख का कैंसर) तथा एल्कोहल (यकृत सिरोसिस)।",
+          "रोकथाम: अनुचित समकक्षी दबाव से बचना, परामर्श व शिक्षा, माता-पिता से संवाद व व्यावसायिक चिकित्सा सहायता।"
+        ],
+        "answerPointsEn": [
+          "Opioids (Papaver somniferum — heroin/morphine: CNS depressant), Cannabinoids (Cannabis sativa — cardiovascular system), Cocaine (Erythroxylum coca — blocks dopamine transport & hallucinations).",
+          "Tobacco (nicotine — elevated BP, high CO, oral/lung cancer) and Alcohol (liver cirrhosis).",
+          "Prevention: Avoiding undue peer pressure, education & counselling, parental communication, and professional medical help."
+        ],
+        "year": "Expected 2027",
+        "variants": []
+      }
+    ]
+  },
+  "ncertTopics": [
+    {
+      "id": "biology-8-t1",
+      "code": "8.1",
+      "titleEn": "Common Diseases in Humans",
+      "titleHi": "मानव में सामान्य रोग (टाइफाइड, निमोनिया, मलेरिया, अमीबता)",
+      "subTopics": [
+        {
+          "id": "biology-8-t1-s1",
+          "code": "8.1.1",
+          "titleEn": "Common Diseases in Humans",
+          "titleHi": "मानव में सामान्य रोग (टाइफाइड, निमोनिया, मलेरिया, अमीबता)"
+        }
+      ]
+    },
+    {
+      "id": "biology-8-t2",
+      "code": "8.2",
+      "titleEn": "Immunity (Innate & Acquired, Antibodies)",
+      "titleHi": "प्रतिरक्षा (सहज व उपार्जित, IgA/IgG/IgM/IgE)",
+      "subTopics": [
+        {
+          "id": "biology-8-t2-s1",
+          "code": "8.2.1",
+          "titleEn": "Immunity (Innate & Acquired, Antibodies)",
+          "titleHi": "प्रतिरक्षा (सहज व उपार्जित, IgA/IgG/IgM/IgE)"
+        }
+      ]
+    },
+    {
+      "id": "biology-8-t3",
+      "code": "8.3",
+      "titleEn": "Allergies, Auto-Immunity & Lymphoid Organs",
+      "titleHi": "एलर्जी, स्व-प्रतिरक्षा एवं लसीकाभ अंग",
+      "subTopics": [
+        {
+          "id": "biology-8-t3-s1",
+          "code": "8.3.1",
+          "titleEn": "Allergies, Auto-Immunity & Lymphoid Organs",
+          "titleHi": "एलर्जी, स्व-प्रतिरक्षा एवं लसीकाभ अंग"
+        }
+      ]
+    },
+    {
+      "id": "biology-8-t4",
+      "code": "8.4",
+      "titleEn": "AIDS & Cancer",
+      "titleHi": "एड्स (HIV रेट्रोवायरस) एवं कैंसर",
+      "subTopics": [
+        {
+          "id": "biology-8-t4-s1",
+          "code": "8.4.1",
+          "titleEn": "AIDS & Cancer",
+          "titleHi": "एड्स (HIV रेट्रोवायरस) एवं कैंसर"
+        }
+      ]
+    },
+    {
+      "id": "biology-8-t5",
+      "code": "8.5",
+      "titleEn": "Drugs and Alcohol Abuse",
+      "titleHi": "ड्रग और ऐल्कोहॉल कुप्रयोग",
+      "subTopics": [
+        {
+          "id": "biology-8-t5-s1",
+          "code": "8.5.1",
+          "titleEn": "Drugs and Alcohol Abuse",
+          "titleHi": "ड्रग और ऐल्कोहॉल कुप्रयोग"
+        }
+      ]
+    }
+  ]
+}

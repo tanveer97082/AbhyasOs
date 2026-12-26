@@ -1,0 +1,433 @@
+{
+  "id": 12,
+  "unitId": "urd-u2",
+  "unitLabel": "حصہ نظم و غزل (کہکشاں حصہ دوم)",
+  "titleHindi": "12. کھیتی (عمیق حنفی)",
+  "titleEnglish": "Kheti (Ameeq Hanafi)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "عمیق حنفی کی نظم \"کھیتی\" جو وقت کی روانی، فطرت کے بدلتے موسموں اور انسانی زندگی کی علامت ہے۔",
+  "keyPointGroups": [
+    {
+      "heading": "مصنف / شاعر کا تعارف اور اہم نکات",
+      "points": [
+        "عمیق حنفی کی نظم \"کھیتی\" جو وقت کی روانی، فطرت کے بدلتے موسموں اور انسانی زندگی کی علامت ہے۔"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "مرکزی خیال",
+      "def": "عمیق حنفی کی نظم \"کھیتی\" جو وقت کی روانی، فطرت کے بدلتے موسموں اور انسانی زندگی کی علامت ہے۔"
+    }
+  ],
+  "table": {
+    "headers": [
+      "عنوان",
+      "تفصیل"
+    ],
+    "rows": [
+      [
+        "سبق / باب",
+        "12. کھیتی (عمیق حنفی)"
+      ],
+      [
+        "حصہ",
+        "حصہ نظم و غزل (کہکشاں حصہ دوم)"
+      ],
+      [
+        "بورڈ نمبر",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "عمیق حنفی کی نظم \"کھیتی\" جو وقت کی روانی، فطرت کے بدلتے موسموں اور انسانی زندگی کی علامت ہے۔"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "urd-ch12-mcq-1",
+      "q": "نظم \"کھیتی\" کے شاعر کون ہیں؟",
+      "options": [
+        "عمیق حنفی",
+        "اکبر الہ آبادی",
+        "ظفر کمالی",
+        "جعفری"
+      ],
+      "ans": 0,
+      "exp": "عمیق حنفی۔",
+      "explanation": "عمیق حنفی۔",
+      "question": "نظم \"کھیتی\" کے شاعر کون ہیں؟",
+      "correctIndex": 0,
+      "questionEn": "Who is the poet of the poem \"Kheti\"?",
+      "optionsEn": [
+        "Ameeq Hanafi",
+        "Akbar Allahabadi",
+        "Zafar Kamali",
+        "Ali Sardar Jafri"
+      ],
+      "explanationEn": "The poem \"Kheti\" (The Harvest/Cultivation) is written by the prominent modernist Urdu poet Ameeq Hanafi.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch12-mcq-2",
+      "q": "نظم \"کھیتی\" اردو شاعری کی کس صنف میں شامل ہے؟",
+      "question": "نظم \"کھیتی\" اردو شاعری کی کس صنف میں شامل ہے؟",
+      "questionEn": "Which poetic genre does the poem \"Kheti\" belong to in Urdu poetry?",
+      "options": [
+        "غزل",
+        "آزاد نظم",
+        "مرثیہ",
+        "قصیدہ"
+      ],
+      "optionsEn": [
+        "Ghazal",
+        "Azad Nazm (Free Verse)",
+        "Marsiya",
+        "Qasida"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "نظم \"کھیتی\" ایک آزاد نظم ہے جس میں قافیے اور مصرعوں کی یکساں لمبائی کی پابندی نہیں ہوتی۔",
+      "explanation": "نظم \"کھیتی\" ایک آزاد نظم ہے جس میں قافیے اور مصرعوں کی یکساں لمبائی کی پابندی نہیں ہوتی۔",
+      "explanationEn": "\"Kheti\" is written in Azad Nazm (free verse), which does not follow a strict rhyme scheme or equal line lengths.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch12-mcq-3",
+      "q": "عمیق حنفی کا اصل نام کیا تھا؟",
+      "question": "عمیق حنفی کا اصل نام کیا تھا؟",
+      "questionEn": "What was the real name of Ameeq Hanafi?",
+      "options": [
+        "علی عباس",
+        "محمد اسلم",
+        "عبدالعزیز حنفی",
+        "احمد فراز"
+      ],
+      "optionsEn": [
+        "Ali Abbas",
+        "Muhammad Aslam",
+        "Abdul Aziz Hanafi",
+        "Ahmad Faraz"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "عمیق حنفی کا اصل نام عبدالعزیز حنفی تھا۔",
+      "explanation": "عمیق حنفی کا اصل نام عبدالعزیز حنفی تھا۔",
+      "explanationEn": "Ameeq Hanafi's real name was Abdul Aziz Hanafi.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch12-mcq-4",
+      "q": "نظم \"کھیتی\" میں شاعر نے کس بنیادی چیز کو \"کھیتی\" سے تشبیہ دی ہے؟",
+      "question": "نظم \"کھیتی\" میں شاعر نے کس بنیادی چیز کو \"کھیتی\" سے تشبیہ دی ہے؟",
+      "questionEn": "In the poem \"Kheti\", what fundamental concept does the poet compare to a cultivated field?",
+      "options": [
+        "دولت",
+        "دوستی",
+        "سفر",
+        "وقت"
+      ],
+      "optionsEn": [
+        "Wealth",
+        "Friendship",
+        "Journey",
+        "Time"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "نظم \"کھیتی\" میں وقت کو کھیتی سے تشبیہ دی گئی ہے جہاں لمحے اگتے اور کٹتے ہیں۔",
+      "explanation": "نظم \"کھیتی\" میں وقت کو کھیتی سے تشبیہ دی گئی ہے جہاں لمحے اگتے اور کٹتے ہیں۔",
+      "explanationEn": "In the poem, time is compared to a field where moments grow, ripen, and are harvested.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch12-mcq-5",
+      "q": "آزاد نظم کی سب سے نمایاں فنی خصوصیت کیا ہوتی ہے؟",
+      "question": "آزاد نظم کی سب سے نمایاں فنی خصوصیت کیا ہوتی ہے؟",
+      "questionEn": "What is the most prominent technical characteristic of Azad Nazm?",
+      "options": [
+        "مصرعے چھوٹے بڑے اور قافیہ غیر مقید ہوتا ہے",
+        "ہر شعر میں ردیف لازمی ہے",
+        "مصرعے برابر لمبے ہوتے ہیں",
+        "صرف دو مصرعے ہوتے ہیں"
+      ],
+      "optionsEn": [
+        "Lines vary in length and rhyme is not fixed",
+        "Radif is mandatory in every couplet",
+        "All lines have equal length",
+        "It consists of only two lines"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "آزاد نظم میں وزن برقرار رہتا ہے لیکن مصرعے چھوٹے بڑے ہوتے ہیں اور قافیہ کی پابندی نہیں ہوتی۔",
+      "explanation": "آزاد نظم میں وزن برقرار رہتا ہے لیکن مصرعے چھوٹے بڑے ہوتے ہیں اور قافیہ کی پابندی نہیں ہوتی۔",
+      "explanationEn": "In Azad Nazm, rhythm/meter is maintained, but line lengths vary and strict end-rhyme is not required.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch12-mcq-6",
+      "q": "عمیق حنفی کا تعلق اردو ادب کے کس ادبی رجحان سے تھا؟",
+      "question": "عمیق حنفی کا تعلق اردو ادب کے کس ادبی رجحان سے تھا؟",
+      "questionEn": "With which literary movement of Urdu literature was Ameeq Hanafi associated?",
+      "options": [
+        "دبستانِ لکھنؤ",
+        "جدیدیت",
+        "علی گڑھ تحریک",
+        "رومانوی تحریک"
+      ],
+      "optionsEn": [
+        "Lucknow School",
+        "Modernism (Jadeediyat)",
+        "Aligarh Movement",
+        "Romantic Movement"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "عمیق حنفی جدیدیت کے اہم شاعر اور نقاد کے طور پر جانے جاتے ہیں۔",
+      "explanation": "عمیق حنفی جدیدیت کے اہم شاعر اور نقاد کے طور پر جانے جاتے ہیں۔",
+      "explanationEn": "Ameeq Hanafi is recognized as a major poet and critic of Urdu Modernism (Jadeediyat).",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch12-mcq-7",
+      "q": "نظم \"کھیتی\" میں \"فصل کا کٹنا\" کس حقیقت کی علامت ہے؟",
+      "question": "نظم \"کھیتی\" میں \"فصل کا کٹنا\" کس حقیقت کی علامت ہے؟",
+      "questionEn": "In the poem \"Kheti\", what reality does the \"harvesting of the crop\" symbolize?",
+      "options": [
+        "بارش کی آمد",
+        "خوشیوں کی ابتدا",
+        "وقت کے گزرنے اور انجام کا آنا",
+        "تجارت کا آغاز"
+      ],
+      "optionsEn": [
+        "Arrival of rain",
+        "Beginning of festivities",
+        "Passage of time and the inevitable end",
+        "Start of trade"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "فصل کا کٹنا انسانی زندگی کے ایک مرحلے کے اختتام اور وقت کی روانی کی علامت ہے۔",
+      "explanation": "فصل کا کٹنا انسانی زندگی کے ایک مرحلے کے اختتام اور وقت کی روانی کی علامت ہے۔",
+      "explanationEn": "Harvesting symbolizes the completion of a stage in human life and the unstoppable flow of time.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch12-mcq-8",
+      "q": "عمیق حنفی کی پیدائش کس شہر میں ہوئی؟",
+      "question": "عمیق حنفی کی پیدائش کس شہر میں ہوئی؟",
+      "questionEn": "In which city was Ameeq Hanafi born?",
+      "options": [
+        "لکھنؤ",
+        "پٹنہ",
+        "لاہور",
+        "مئو (اندور)"
+      ],
+      "optionsEn": [
+        "Lucknow",
+        "Patna",
+        "Lahore",
+        "Mhow (Indore)"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "عمیق حنفی کی پیدائش مئو (موجودہ مدھیہ پردیش، اندور کے قریب) میں 1928 میں ہوئی۔",
+      "explanation": "عمیق حنفی کی پیدائش مئو (موجودہ مدھیہ پردیش، اندور کے قریب) میں 1928 میں ہوئی۔",
+      "explanationEn": "Ameeq Hanafi was born in Mhow (near Indore, Madhya Pradesh) in 1928.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch12-mcq-9",
+      "q": "مندرجہ ذیل میں سے کون سا شعری مجموعہ عمیق حنفی کا ہے؟",
+      "question": "مندرجہ ذیل میں سے کون سا شعری مجموعہ عمیق حنفی کا ہے؟",
+      "questionEn": "Which of the following poetry collections belongs to Ameeq Hanafi?",
+      "options": [
+        "سندباد",
+        "بانگِ درا",
+        "آتشِ گل",
+        "دیوانِ غالب"
+      ],
+      "optionsEn": [
+        "Sindbad",
+        "Bang-e-Dra",
+        "Atish-e-Gul",
+        "Diwan-e-Ghalib"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "\"سندباد\" عمیق حنفی کا مشہور شعری مجموعہ ہے، جبکہ باقی اقبال، جگر اور غالب کے ہیں۔",
+      "explanation": "\"سندباد\" عمیق حنفی کا مشہور شعری مجموعہ ہے، جبکہ باقی اقبال، جگر اور غالب کے ہیں۔",
+      "explanationEn": "\"Sindbad\" is a famous collection by Ameeq Hanafi; the others belong to Iqbal, Jigar, and Ghalib.",
+      "questionType": "mcq",
+      "difficulty": "hard",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch12-mcq-10",
+      "q": "نظم \"کھیتی\" میں زمین کی کون سی خصوصیت کو علامتی انداز میں پیش کیا گیا ہے؟",
+      "question": "نظم \"کھیتی\" میں زمین کی کون سی خصوصیت کو علامتی انداز میں پیش کیا گیا ہے؟",
+      "questionEn": "Which quality of the earth is presented symbolically in the poem \"Kheti\"?",
+      "options": [
+        "صرف بنجر پن",
+        "تخلیقی اور پیداواری قوت",
+        "سردی اور برف باری",
+        "معدنی دولت"
+      ],
+      "optionsEn": [
+        "Mere barrenness",
+        "Creative and productive power",
+        "Cold and snowfall",
+        "Mineral wealth"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "زمین کی زرخیزی کو لمحوں اور زندگی کے نئے امکانات پیدا کرنے کی علامت بنایا گیا ہے۔",
+      "explanation": "زمین کی زرخیزی کو لمحوں اور زندگی کے نئے امکانات پیدا کرنے کی علامت بنایا گیا ہے۔",
+      "explanationEn": "The fertility of the earth symbolizes the continuous generation of moments and new possibilities in life.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch12-mcq-11",
+      "q": "درج ذیل بیانات پر غور کریں: (A) نظم \"کھیتی\" علامتی ہے۔ (B) اس میں وقت کو ایک بہتی ندی کہا گیا ہے۔",
+      "question": "درج ذیل بیانات پر غور کریں: (A) نظم \"کھیتی\" علامتی ہے۔ (B) اس میں وقت کو ایک بہتی ندی کہا گیا ہے۔",
+      "questionEn": "Consider the statements: (A) The poem \"Kheti\" is symbolic. (B) It explicitly compares time to a flowing river.",
+      "options": [
+        "A اور B دونوں درست ہیں",
+        "A غلط ہے لیکن B درست ہے",
+        "A درست ہے لیکن B غلط ہے",
+        "دونوں غلط ہیں"
+      ],
+      "optionsEn": [
+        "Both A and B are correct",
+        "A is incorrect but B is correct",
+        "A is correct but B is incorrect",
+        "Both are incorrect"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "نظم یقیناً علامتی ہے، لیکن اس میں وقت کو ندی نہیں بلکہ \"کھیتی\" سے تشبیہ دی گئی ہے۔",
+      "explanation": "نظم یقیناً علامتی ہے، لیکن اس میں وقت کو ندی نہیں بلکہ \"کھیتی\" سے تشبیہ دی گئی ہے۔",
+      "explanationEn": "The poem is indeed symbolic, but it compares time to a cultivated field (kheti), not a flowing river.",
+      "questionType": "statement",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch12-mcq-12",
+      "q": "عمیق حنفی نے شاعری کے ساتھ ساتھ اور کون سی ادبی خدمت انجام دی؟",
+      "question": "عمیق حنفی نے شاعری کے ساتھ ساتھ اور کون سی ادبی خدمت انجام دی؟",
+      "questionEn": "Besides poetry, what other major literary service did Ameeq Hanafi perform?",
+      "options": [
+        "صرف افسانہ نگاری",
+        "خطاطی",
+        "ڈرامہ اداکاری",
+        "تنقید، ترجمہ اور ریڈیائی نشریات"
+      ],
+      "optionsEn": [
+        "Only short story writing",
+        "Calligraphy",
+        "Stage acting",
+        "Criticism, translation, and radio broadcasting"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "عمیق حنفی آل انڈیا ریڈیو سے وابستہ رہے اور شاعری کے ساتھ تنقید اور ترجمہ بھی کیا۔",
+      "explanation": "عمیق حنفی آل انڈیا ریڈیو سے وابستہ رہے اور شاعری کے ساتھ تنقید اور ترجمہ بھی کیا۔",
+      "explanationEn": "Ameeq Hanafi was associated with All India Radio and contributed extensively to criticism and translation.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch12-mcq-13",
+      "q": "نظم \"کھیتی\" کا مجموعی لہجہ کیسا ہے؟",
+      "question": "نظم \"کھیتی\" کا مجموعی لہجہ کیسا ہے؟",
+      "questionEn": "What is the overall tone of the poem \"Kheti\"?",
+      "options": [
+        "فلسفیانہ اور غور و فکر والا",
+        "طنزیہ اور مزاحیہ",
+        "جنگجویانہ",
+        "خالص سیاسی"
+      ],
+      "optionsEn": [
+        "Philosophical and contemplative",
+        "Satirical and comic",
+        "Militaristic",
+        "Purely political"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "نظم میں وقت، فطرت اور انسانی زندگی پر گہرا فلسفیانہ غور و فکر ملتا ہے۔",
+      "explanation": "نظم میں وقت، فطرت اور انسانی زندگی پر گہرا فلسفیانہ غور و فکر ملتا ہے۔",
+      "explanationEn": "The poem carries a deeply philosophical and reflective tone regarding time, nature, and human existence.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "urd-ch12-sq-1",
+      "q": "نظم \"کھیتی\" کس قسم کی نظم ہے؟",
+      "a": "آزاد نظم ہے۔",
+      "marks": 2,
+      "answerPoints": [
+        "آزاد نظم ہے۔"
+      ],
+      "questionEn": "What type of poem is \"Kheti\"?",
+      "answerPointsEn": [
+        "\"Kheti\" is an Azad Nazm (free verse poem) without a fixed rhyme scheme or uniform line length.",
+        "It uses symbolic imagery of farming and cultivation to depict the passage of time and human existence."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "urd-ch12-lq-1",
+      "q": "نظم \"کھیتی\" کا مرکزی خیال بیان کریں۔",
+      "a": "اس نظم میں وقت کو ایک کھیتی سے تشبیہ دی گئی ہے جہاں لمحے اگتے اور کٹتے رہتے ہیں۔",
+      "marks": 5,
+      "answerPoints": [
+        "اس نظم میں وقت کو ایک کھیتی سے تشبیہ دی گئی ہے جہاں لمحے اگتے اور کٹتے رہتے ہیں۔"
+      ],
+      "questionEn": "State the central theme of the poem \"Kheti\".",
+      "answerPointsEn": [
+        "Time is compared to a cultivated field (kheti) where moments sprout, grow, ripen, and are eventually harvested.",
+        "The poem highlights the continuous cycle of nature, seasons, and human effort.",
+        "Through farming imagery, Ameeq Hanafi conveys that human life is transient yet meaningful through action and perseverance.",
+        "Both creation and decay coexist in the natural rhythm of time."
+      ]
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Kheti (Ameeq Hanafi) کا خلاصہ اور اہم سوالات"
+  ],
+  "fullNotesHtml": "<h2>12. کھیتی — عمیق حنفی (کہکشاں حصہ دوم)</h2>\n<p><strong>&laquo;کھیتی&raquo;</strong> جدید اردو شاعری کے نمائندہ شاعر <strong>عمیق حنفی</strong> کی ایک مشہور <strong>آزاد نظم</strong> ہے۔ بہار بورڈ (BSEB) کلاس 12 کے نصاب میں یہ نظم اپنی گہری علامت نگاری، فلسفیانہ فکر اور فطری منظر کشی کی وجہ سے خاص اہمیت رکھتی ہے۔ اس نظم میں شاعر نے وقت اور انسانی زندگی کے مسلسل سفر کو ایک زرعی کھیت (کھیتی) کے استعارے میں ڈھال کر پیش کیا ہے۔</p>\n\n<h3>شاعر کا تعارف (عمیق حنفی)</h3>\n<p>عمیق حنفی کا اصل نام <strong>عبدالعزیز حنفی</strong> تھا۔ وہ 1928 میں مئو (اندور کے قریب، مدھیہ پردیش) میں پیدا ہوئے۔ اردو ادب میں انہیں <strong>جدیدیت (Jadeediyat)</strong> کے اہم ستونوں میں شمار کیا جاتا ہے۔ وہ ایک ممتاز شاعر ہونے کے ساتھ ساتھ صاحبِ بصیرت نقاد، مترجم اور براڈکاسٹر بھی تھے اور آل انڈیا ریڈیو سے طویل عرصے تک وابستہ رہے۔ ان کے مشہور شعری مجموعوں میں <strong>سندباد</strong>، <strong>شہرزاد</strong> اور <strong>سلسلہ روز و شب</strong> شامل ہیں۔ ان کی شاعری میں کلاسیکی تہذیب کا شعور اور جدید انسان کی ذہنی کشمکش دونوں کا حسین امتزاج ملتا ہے۔</p>\n\n<h3>صنفِ سخن: آزاد نظم</h3>\n<p>&laquo;کھیتی&raquo; ہیئت کے اعتبار سے ایک <strong>آزاد نظم</strong> ہے۔ آزاد نظم کی اہم خصوصیات درج ذیل ہیں:</p>\n<ul>\n  <li>مصرعوں کی لمبائی یکساں نہیں ہوتی؛ خیال کی رفتار کے مطابق مصرعے چھوٹے یا بڑے ہوتے ہیں۔</li>\n  <li>اس میں قافیہ اور ردیف کی روایتی پابندی ضروری نہیں ہوتی۔</li>\n  <li>نظم میں ایک مخصوص عروضی وزن اور داخلی موسیقیت (آہنگ) برقرار رہتا ہے۔</li>\n  <li>خیال کا تسلسل پوری نظم کو ایک وحدت میں پروئے رکھتا ہے۔</li>\n</ul>\n\n<h3>مرکزی خیال</h3>\n<p>نظم &laquo;کھیتی&raquo; کا مرکزی خیال <strong>وقت کی روانی، فطرت کے بدلتے موسموں اور انسانی زندگی کی ناپائیداری</strong> ہے۔ شاعر بتاتے ہیں کہ وقت ایک ایسی کھیتی ہے جہاں لمحے بیج کی طرح بوئے جاتے ہیں، حالات و موسم کی دھوپ چھاؤں میں پلتے بڑھتے ہیں اور آخرکار فصل کی طرح کٹ جاتے ہیں۔ جس طرح کسان موسموں کے ساتھ مل کر محنت کرتا ہے، اسی طرح انسان بھی وقت کے دھارے میں اپنے عمل اور تجربے کی کاشت کرتا ہے۔</p>\n\n<h3>نظم کا تفصیلی خلاصہ اور فکری ارتقا</h3>\n<p>نظم کی ابتدا فطرت اور زمین کی تخلیقی قوت کے تصور سے ہوتی ہے۔ شاعر نے وقت کو کسی ٹھوس گھڑی یا کیلنڈر کے بجائے ایک زندہ کھیت کی صورت میں دکھایا ہے۔ اس کھیت میں:</p>\n<ul>\n  <li><strong>بیج بونا:</strong> نئے دن، نئے ارادوں اور انسانی امکانات کی ابتدا کو ظاہر کرتا ہے۔</li>\n  <li><strong>پانی اور دھوپ:</strong> زندگی کے خوشگوار اور تلخ تجربات کی علامت ہیں جو انسان کو پختہ بناتے ہیں۔</li>\n  <li><strong>موسموں کا تغیر:</strong> بہار، گرمی، برسات اور خزاں کی گردش وقت کی لازوال حرکت کو واضح کرتی ہے۔</li>\n  <li><strong>کٹائی:</strong> ایک عہد یا زندگی کے ایک مرحلے کے اختتام اور اگلے مرحلے کے آغاز کی طرف اشارہ کرتی ہے۔</li>\n</ul>\n<p>اس طرح شاعر مایوسی کے بجائے زندگی کی حرکیت اور فطرت کے توازن کو ایک فکری گہرائی کے ساتھ پیش کرتے ہیں۔</p>\n\n<h3>شعری محاسن و علامت نگاری</h3>\n<table>\n  <thead>\n    <tr><th>علامت / استعارہ</th><th>لغوی مفہوم</th><th>نظمیہ و علامتی معنی</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>کھیتی</td><td>اناج اگانے کا کھیت</td><td>وقت اور انسانی زندگی کا وسیع میدان</td></tr>\n    <tr><td>بیج / پودے</td><td>ننھی کونپلیں</td><td>لمحے، نئے خیالات اور امکانات</td></tr>\n    <tr><td>موسموں کی تبدیلی</td><td>سردی، گرمی، برسات</td><td>زندگی کے نشیب و فراز اور حالات کی تبدیلی</td></tr>\n    <tr><td>فصل کی کٹائی</td><td>تیار اناج کاٹنا</td><td>وقت کا گزرنا اور کسی مرحلے کا انجام</td></tr>\n    <tr><td>کسان / محنت</td><td>کھیتی باڑی کا عمل</td><td>انسان کی جدوجہد اور عمل کا تسلسل</td></tr>\n  </tbody>\n</table>\n\n<h3>اہم امتحانی نکات (BSEB Exam Pointers)</h3>\n<ul>\n  <li><strong>مصنف کا نام:</strong> &laquo;کھیتی&raquo; کے شاعر عمیق حنفی ہیں (اصل نام: عبدالعزیز حنفی)۔</li>\n  <li><strong>صنف:</strong> یہ ایک آزاد نظم ہے، غزل یا پابند نظم نہیں۔</li>\n  <li><strong>ادبی رجحان:</strong> عمیق حنفی جدیدیت کے اہم شاعر ہیں۔</li>\n  <li><strong>عام غلطی سے بچیں:</strong> طلبہ اکثر &laquo;کھیتی&raquo; کو صرف زراعت یا دیہی زندگی کی نظم سمجھ لیتے ہیں، جبکہ امتحان میں اس کے <strong>علامتی اور فلسفیانہ پہلو (وقت کا استعارہ)</strong> پر نمبر ملتے ہیں۔</li>\n  <li><strong>مشہور تصنیف:</strong> &laquo;سندباد&raquo; عمیق حنفی کا نمائندہ شعری مجموعہ ہے، جس کا ذکر معروضی سوالات میں اکثر آتا ہے۔</li>\n</ul>",
+  "fullNotesHtmlEn": "<h2>12. Kheti (The Harvest) — Ameeq Hanafi</h2>\n<p><strong>&ldquo;Kheti&rdquo;</strong> is a celebrated <strong>Azad Nazm (free verse poem)</strong> by the prominent modernist Urdu poet <strong>Ameeq Hanafi</strong>. Included in the BSEB Class 12 Urdu syllabus (<em>Kahkashan Part II</em>), this poem stands out for its layered symbolism, philosophical depth, and natural imagery. Rather than treating time as an abstract number on a clock, the poet presents time and human life as a living, cultivated field.</p>\n\n<h3>Poet Introduction (Ameeq Hanafi)</h3>\n<p>Ameeq Hanafi&rsquo;s real name was <strong>Abdul Aziz Hanafi</strong>. Born in 1928 in Mhow (near Indore, Madhya Pradesh), he is widely recognized as a leading figure of <strong>Urdu Modernism (Jadeediyat)</strong>. Alongside poetry, he was an accomplished literary critic, translator, and broadcaster who served for many years at All India Radio. His notable poetry collections include <em>Sindbad</em>, <em>Shahrazad</em>, and <em>Silsila-e-Roz-o-Shab</em>. His writing blends classical cultural awareness with the reflective sensibility of modern life.</p>\n\n<h3>Poetic Form: Azad Nazm (Free Verse)</h3>\n<p>Structurally, &ldquo;Kheti&rdquo; belongs to the genre of <strong>Azad Nazm</strong>. Its defining features are:</p>\n<ul>\n  <li>Lines vary in length according to the natural flow of thought and emotion.</li>\n  <li>There is no rigid obligation to maintain end-rhyme (<em>qafiya</em>) or refrain (<em>radif</em>).</li>\n  <li>An internal poetic rhythm and musicality (<em>ahang</em>) still binds the poem together.</li>\n  <li>A single, unified thematic thread connects the opening to the closing lines.</li>\n</ul>\n\n<h3>Central Theme</h3>\n<p>The central theme of &ldquo;Kheti&rdquo; is <strong>the unstoppable flow of time, the cyclical change of seasons, and the transience of human existence</strong>. Ameeq Hanafi compares time to a fertile field where moments sprout like seeds, mature through varying conditions of light and shade, and are eventually harvested. Human effort gives meaning to this cycle, just as a farmer&rsquo;s labor gives purpose to the changing seasons.</p>\n\n<h3>Summary &amp; Thought Progression</h3>\n<p>The poem unfolds through vivid agricultural imagery that doubles as a metaphor for existence:</p>\n<ul>\n  <li><strong>Sowing of seeds:</strong> Represents the birth of new days, moments, hopes, and possibilities.</li>\n  <li><strong>Sun, rain, and soil:</strong> Symbolize life&rsquo;s diverse experiences&mdash;both nurturing and harsh&mdash;that shape human maturity.</li>\n  <li><strong>Changing seasons:</strong> Spring, summer, monsoon, and autumn reflect the eternal movement and unpredictability of time.</li>\n  <li><strong>Harvesting the crop:</strong> Signifies the completion of a chapter in life, the passing of moments, and the quiet transition into the next cycle.</li>\n</ul>\n<p>Instead of striking a purely pessimistic note, the poem invites thoughtful acceptance of change, continuity, and human effort within nature&rsquo;s larger rhythm.</p>\n\n<h3>Symbolism &amp; Literary Devices Table</h3>\n<table>\n  <thead>\n    <tr><th>Image / Metaphor</th><th>Literal Meaning</th><th>Symbolic Meaning in the Poem</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Kheti (Field)</td><td>Cultivated farmland</td><td>Time and the expanse of human life</td></tr>\n    <tr><td>Seeds / Sprouts</td><td>Young plants</td><td>Moments, thoughts, and emerging possibilities</td></tr>\n    <tr><td>Changing Seasons</td><td>Cycle of weather</td><td>Ups and downs of existence and passage of eras</td></tr>\n    <tr><td>Harvesting</td><td>Reaping mature crops</td><td>Passing of time and culmination of life stages</td></tr>\n    <tr><td>Cultivation / Labor</td><td>Farming effort</td><td>Continuous human action and perseverance</td></tr>\n  </tbody>\n</table>\n\n<h3>High-Yield BSEB Exam Pointers</h3>\n<ul>\n  <li><strong>Poet &amp; Real Name:</strong> Ameeq Hanafi (Abdul Aziz Hanafi).</li>\n  <li><strong>Genre:</strong> Azad Nazm (free verse) &mdash; frequently asked as a 1-mark objective or 2-mark short question.</li>\n  <li><strong>Literary Movement:</strong> Modernism (<em>Jadeediyat</em>).</li>\n  <li><strong>Famous Collection:</strong> <em>Sindbad</em> is commonly tested in objective questions.</li>\n  <li><strong>Common Mistake to Avoid:</strong> Do not reduce the poem to a literal description of village farming; always emphasize its <strong>symbolic comparison of time with a cultivated field</strong> to earn full marks in long-answer questions.</li>\n</ul>",
+  "ncertTopics": [
+    "عمیق حنفی کا تعارف / Introduction to Ameeq Hanafi",
+    "آزاد نظم کی ہیئت اور خصوصیات / Form and features of Azad Nazm",
+    "کھیتی کی علامت اور مرکزی خیال / Symbolism and central theme of Kheti",
+    "وقت کی روانی اور موسموں کا استعارہ / Passage of time and metaphor of seasons"
+  ]
+}

@@ -2264,7 +2264,8 @@ async function loadFeeds() {
   const box = document.getElementById('wpNoticesList');
   renderSkeletonRows(box, 4);
   try {
-    const res = await api('/api/feeds/official?type=notices');
+    // Feed response is cached for 30 min; cache-bust so admin sees edits immediately.
+    const res = await api(`/api/feeds/official?type=notices&_=${Date.now()}`);
     loadedNotices = Array.isArray(res.data) ? res.data : [];
     renderNoticesList();
   } catch (err) {

@@ -1,0 +1,514 @@
+{
+  "id": 23,
+  "unitId": "eng-u3",
+  "unitLabel": "Story of English",
+  "titleHindi": "23. English as a World Language & Future of English",
+  "titleEnglish": "English as a World Language & Future of English",
+  "bsebMarksRange": "5–8 Marks",
+  "overview": "English is today the most widely used global language—spoken as a first language (L1) in UK, USA, Canada, Australia; as a second language (L2) in India, Nigeria, Singapore; and as a foreign language (FL) in China, Japan, Russia. Its future in India is bright as a link language for science, technology, and global trade.",
+  "keyPointGroups": [
+    {
+      "heading": "Global Status of English",
+      "points": [
+        "L1 (Mother Tongue): UK, USA, Australia, New Zealand, Canada.",
+        "L2 (Second Language): India, Pakistan, Nigeria, Singapore.",
+        "FL (Foreign Language): China, Japan, Russia, Saudi Arabia.",
+        "Window to the World: Jawaharlal Nehru called English a window to the modern world."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Lingua Franca",
+      "def": "A common link language used between speakers of different native languages."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Category",
+      "Countries"
+    ],
+    "rows": [
+      [
+        "L1 (First Language)",
+        "UK, USA, Canada, Australia"
+      ],
+      [
+        "L2 (Second Language)",
+        "India, Nigeria, Singapore"
+      ],
+      [
+        "FL (Foreign Language)",
+        "China, Japan, France"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "English is an international link language.",
+    "Indian English has its own recognized variety."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch23-mcq-1",
+      "q": "In India, English is used as a:",
+      "options": [
+        "First Language",
+        "Second Language",
+        "Dead Language",
+        "Regional Dialect"
+      ],
+      "ans": 1,
+      "exp": "English is a Second Language (L2) in India.",
+      "explanation": "English is a Second Language (L2) in India.",
+      "question": "In India, English is used as a:",
+      "correctIndex": 1,
+      "questionEn": "In India, English is used as a:",
+      "optionsEn": [
+        "First Language",
+        "Second Language",
+        "Dead Language",
+        "Regional Dialect"
+      ],
+      "explanationEn": "English is a Second Language (L2) in India.",
+      "questionType": "mcq",
+      "topicId": "eng-23-t1",
+      "topicCode": "23.1",
+      "subTopicId": "eng-23-t1-s4"
+    },
+    {
+      "id": "eng-ch23-mcq-2",
+      "q": "English is a window to the:",
+      "options": [
+        "past",
+        "modern world",
+        "village",
+        "sky"
+      ],
+      "ans": 1,
+      "exp": "English serves as a window to the modern world.",
+      "explanation": "English serves as a window to the modern world.",
+      "question": "English is a window to the:",
+      "correctIndex": 1,
+      "questionEn": "English is a window to the:",
+      "optionsEn": [
+        "past",
+        "modern world",
+        "village",
+        "sky"
+      ],
+      "explanationEn": "English serves as a window to the modern world.",
+      "questionType": "mcq",
+      "topicId": "eng-23-t1",
+      "topicCode": "23.1",
+      "subTopicId": "eng-23-t1-s3"
+    },
+    {
+      "id": "eng-ch23-mcq-3",
+      "q": "Which country is an L1 (first language) country for English?",
+      "question": "Which country is an L1 (first language) country for English?",
+      "questionEn": "Which country is an L1 (first language) country for English?",
+      "options": [
+        "China",
+        "India",
+        "USA",
+        "Nigeria"
+      ],
+      "optionsEn": [
+        "China",
+        "India",
+        "USA",
+        "Nigeria"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "The USA is listed as an L1 country.",
+      "explanation": "The USA is listed as an L1 country.",
+      "explanationEn": "The USA is listed as an L1 country.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-23-t1",
+      "topicCode": "23.1",
+      "subTopicId": "eng-23-t1-s4"
+    },
+    {
+      "id": "eng-ch23-mcq-4",
+      "q": "Which group shows L2 countries?",
+      "question": "Which group shows L2 countries?",
+      "questionEn": "Which group shows L2 countries?",
+      "options": [
+        "UK, USA, Canada",
+        "China, Japan, Russia",
+        "France, Germany, Italy",
+        "India, Pakistan, Nigeria"
+      ],
+      "optionsEn": [
+        "UK, USA, Canada",
+        "China, Japan, Russia",
+        "France, Germany, Italy",
+        "India, Pakistan, Nigeria"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "India, Pakistan and Nigeria are L2 countries.",
+      "explanation": "India, Pakistan and Nigeria are L2 countries.",
+      "explanationEn": "India, Pakistan and Nigeria are L2 countries.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch23-mcq-5",
+      "q": "China, Japan and Russia use English mainly as a:",
+      "question": "China, Japan and Russia use English mainly as a:",
+      "questionEn": "China, Japan and Russia use English mainly as a:",
+      "options": [
+        "foreign language",
+        "first language",
+        "second language",
+        "dead language"
+      ],
+      "optionsEn": [
+        "foreign language",
+        "first language",
+        "second language",
+        "dead language"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "China, Japan and Russia are FL (foreign language) countries.",
+      "explanation": "China, Japan and Russia are FL (foreign language) countries.",
+      "explanationEn": "China, Japan and Russia are FL (foreign language) countries.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-23-t1",
+      "topicCode": "23.1",
+      "subTopicId": "eng-23-t1-s4"
+    },
+    {
+      "id": "eng-ch23-mcq-6",
+      "q": "A 'lingua franca' is a:",
+      "question": "A 'lingua franca' is a:",
+      "questionEn": "A 'lingua franca' is a:",
+      "options": [
+        "rare dialect",
+        "common link language between speakers of different native languages",
+        "secret code",
+        "ancient language"
+      ],
+      "optionsEn": [
+        "rare dialect",
+        "common link language between speakers of different native languages",
+        "secret code",
+        "ancient language"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "A lingua franca is a common link language.",
+      "explanation": "A lingua franca is a common link language.",
+      "explanationEn": "A lingua franca is a common link language.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "eng-23-t1",
+      "topicCode": "23.1",
+      "subTopicId": "eng-23-t1-s2"
+    },
+    {
+      "id": "eng-ch23-mcq-7",
+      "q": "Who called English a window to the modern world?",
+      "question": "Who called English a window to the modern world?",
+      "questionEn": "Who called English a window to the modern world?",
+      "options": [
+        "Mahatma Gandhi",
+        "Dr Zakir Hussain",
+        "Jawaharlal Nehru",
+        "Bertrand Russell"
+      ],
+      "optionsEn": [
+        "Mahatma Gandhi",
+        "Dr Zakir Hussain",
+        "Jawaharlal Nehru",
+        "Bertrand Russell"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Jawaharlal Nehru called English a window to the modern world.",
+      "explanation": "Jawaharlal Nehru called English a window to the modern world.",
+      "explanationEn": "Jawaharlal Nehru called English a window to the modern world.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "eng-23-t1",
+      "topicCode": "23.1",
+      "subTopicId": "eng-23-t1-s3"
+    },
+    {
+      "id": "eng-ch23-mcq-8",
+      "q": "In India English is essential for higher education mainly because it is a:",
+      "question": "In India English is essential for higher education mainly because it is a:",
+      "questionEn": "In India English is essential for higher education mainly because it is a:",
+      "options": [
+        "mother tongue",
+        "regional dialect",
+        "language of the court only",
+        "link language across diverse states and a medium of science and trade"
+      ],
+      "optionsEn": [
+        "mother tongue",
+        "regional dialect",
+        "language of the court only",
+        "link language across diverse states and a medium of science and trade"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "English is a link language and is essential for higher education, science, IT and trade.",
+      "explanation": "English is a link language and is essential for higher education, science, IT and trade.",
+      "explanationEn": "English is a link language and is essential for higher education, science, IT and trade.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-23-t1",
+      "topicCode": "23.1",
+      "subTopicId": "eng-23-t1-s4"
+    },
+    {
+      "id": "eng-ch23-mcq-9",
+      "q": "Which statement about Indian English is correct (per the chapter)?",
+      "question": "Which statement about Indian English is correct (per the chapter)?",
+      "questionEn": "Which statement about Indian English is correct (per the chapter)?",
+      "options": [
+        "It has its own recognised variety",
+        "It is not recognised anywhere",
+        "It is identical to American English",
+        "It is a dead variety"
+      ],
+      "optionsEn": [
+        "It has its own recognised variety",
+        "It is not recognised anywhere",
+        "It is identical to American English",
+        "It is a dead variety"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Indian English has its own recognised variety.",
+      "explanation": "Indian English has its own recognised variety.",
+      "explanationEn": "Indian English has its own recognised variety.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-23-t1",
+      "topicCode": "23.1",
+      "subTopicId": "eng-23-t1-s4"
+    },
+    {
+      "id": "eng-ch23-mcq-10",
+      "q": "Which is listed as an L1 country in the table rows?",
+      "question": "Which is listed as an L1 country in the table rows?",
+      "questionEn": "Which is listed as an L1 country in the table rows?",
+      "options": [
+        "Singapore",
+        "Australia",
+        "Saudi Arabia",
+        "Pakistan"
+      ],
+      "optionsEn": [
+        "Singapore",
+        "Australia",
+        "Saudi Arabia",
+        "Pakistan"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Australia appears in the L1 row.",
+      "explanation": "Australia appears in the L1 row.",
+      "explanationEn": "Australia appears in the L1 row.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch23-mcq-11",
+      "q": "English dominates / is dominant in which areas (per the short answer)?",
+      "question": "English dominates / is dominant in which areas (per the short answer)?",
+      "questionEn": "English dominates / is dominant in which areas (per the short answer)?",
+      "options": [
+        "only villages",
+        "only courts",
+        "science, business and the internet",
+        "only schools"
+      ],
+      "optionsEn": [
+        "only villages",
+        "only courts",
+        "science, business and the internet",
+        "only schools"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "English dominates science, business and the internet.",
+      "explanation": "English dominates science, business and the internet.",
+      "explanationEn": "English dominates science, business and the internet.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-23-t1",
+      "topicCode": "23.1",
+      "subTopicId": "eng-23-t1-s4"
+    },
+    {
+      "id": "eng-ch23-mcq-12",
+      "q": "The future of English in India is described as:",
+      "question": "The future of English in India is described as:",
+      "questionEn": "The future of English in India is described as:",
+      "options": [
+        "dark",
+        "uncertain",
+        "finished",
+        "bright"
+      ],
+      "optionsEn": [
+        "dark",
+        "uncertain",
+        "finished",
+        "bright"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "The future of English in India is bright.",
+      "explanation": "The future of English in India is bright.",
+      "explanationEn": "The future of English in India is bright.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "eng-23-t1",
+      "topicCode": "23.1",
+      "subTopicId": "eng-23-t1-s4"
+    },
+    {
+      "id": "eng-ch23-mcq-13",
+      "q": "New Zealand is listed in which category?",
+      "question": "New Zealand is listed in which category?",
+      "questionEn": "New Zealand is listed in which category?",
+      "options": [
+        "L1",
+        "L2",
+        "FL",
+        "None"
+      ],
+      "optionsEn": [
+        "L1",
+        "L2",
+        "FL",
+        "None"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "New Zealand is listed among L1 countries.",
+      "explanation": "New Zealand is listed among L1 countries.",
+      "explanationEn": "New Zealand is listed among L1 countries.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch23-sq-1",
+      "q": "Why is English called a World Language?",
+      "a": "Because it is spoken across all continents as a first, second, or foreign language and dominates science, business, and the internet.",
+      "marks": 2,
+      "answerPoints": [
+        "Because it is spoken across all continents as a first, second, or foreign language and dominates science, business, and the internet."
+      ],
+      "questionEn": "Why is English called a World Language?",
+      "answerPointsEn": [
+        "Because it is spoken across all continents as a first, second, or foreign language and dominates science, business, and the internet."
+      ],
+      "topicId": "eng-23-t1",
+      "topicCode": "23.1",
+      "subTopicId": "eng-23-t1-s4"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch23-lq-1",
+      "q": "Write a note on the future of English in India.",
+      "a": "English has a bright future in India because it acts as a link language across diverse states, is essential for higher education, science, IT, and international trade, and has produced globally acclaimed Indian English writers.",
+      "marks": 5,
+      "answerPoints": [
+        "English has a bright future in India because it acts as a link language across diverse states, is essential for higher education, science, IT, and international trade, and has produced globally acclaimed Indian English writers."
+      ],
+      "questionEn": "Write a note on the future of English in India.",
+      "answerPointsEn": [
+        "English has a bright future in India because it acts as a link language across diverse states, is essential for higher education, science, IT, and international trade, and has produced globally acclaimed Indian English writers."
+      ],
+      "topicId": "eng-23-t1",
+      "topicCode": "23.1",
+      "subTopicId": "eng-23-t1-s4"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Future of English in India (5 Marks)"
+  ],
+  "fullNotesHtml": "<h2>23. English as a World Language &amp; Future of English</h2><p>आज अंग्रेज़ी केवल इंग्लैंड की भाषा नहीं रही। वह विश्व के लगभग हर महाद्वीप में किसी-न-किसी रूप में बोली और समझी जाती है — कहीं मातृभाषा के रूप में, कहीं दूसरी भाषा के रूप में और कहीं विदेशी भाषा के रूप में। इस अध्याय में इसी वैश्विक स्थिति और भारत में इसके भविष्य को समझना है।</p><h3>परिचय (Overview)</h3><p>English is today the most widely used global language—spoken as a first language (L1) in UK, USA, Canada, Australia; as a second language (L2) in India, Nigeria, Singapore; and as a foreign language (FL) in China, Japan, Russia. Its future in India is bright as a link language for science, technology, and global trade.</p><h3>L1, L2 और FL — तीन श्रेणियाँ</h3><ul><li>L1 (First Language / मातृभाषा): जिन देशों में लोग जन्म से अंग्रेज़ी घर में बोलते हैं — UK, USA, Canada, Australia और New Zealand।</li><li>L2 (Second Language / द्वितीय भाषा): जहाँ अंग्रेज़ी स्कूल, कार्यालय और उच्च शिक्षा की मुख्य सहायक भाषा है, परंतु मातृभाषा नहीं — India, Pakistan, Nigeria और Singapore। भारत में अंग्रेज़ी इसी श्रेणी में है, इसलिए भारत को L2 देश कहना सही है।</li><li>FL (Foreign Language / विदेशी भाषा): जहाँ अंग्रेज़ी मुख्यतः विदेशी संपर्क और शिक्षा के लिए सीखी जाती है — China, Japan, Russia और Saudi Arabia। तीनों श्रेणियाँ एक साथ मिलकर ही अंग्रेज़ी को विश्व-भाषा बनाती हैं।</li></ul><h3>Lingua Franca और Link Language का अर्थ</h3><p>Lingua Franca का अर्थ है वह साझा संपर्क-भाषा जिससे भिन्न मातृभाषाओं वाले लोग आपस में बात कर सकें। भारत जैसे बहुभाषी देश में अंग्रेज़ी यही कार्य करती है — दक्षिण का व्यक्ति उत्तर के व्यक्ति से, और वैज्ञानिक विश्व से जुड़ सकता है। Jawaharlal Nehru ने अंग्रेज़ी को modern world की खिड़की (window to the modern world) कहा है; यह पंक्ति परीक्षा में बार-बार पूछी जाती है।</p><ul><li>ध्यान दें: खिड़की रूपक का अर्थ है ज्ञान, विज्ञान और विश्व-संस्कृति तक पहुँच — अंग्रेज़ी स्वयं कोई विषय नहीं, द्वार है।</li></ul><h3>भारत में अंग्रेज़ी का भविष्य</h3><p>भारत में अंग्रेज़ी का भविष्य उज्ज्वल इसलिए है कि यह विविध राज्यों के बीच संपर्क-भाषा है, उच्च शिक्षा, विज्ञान, सूचना-प्रौद्योगिकी और अंतरराष्ट्रीय व्यापार के लिए आवश्यक है, और इसने विश्व-प्रसिद्ध Indian English writers को जन्म दिया है। Short Question में पूछा जाता है कि अंग्रेज़ी विश्व-भाषा क्यों कहलाती है — उत्तर है: क्योंकि यह सभी महाद्वीपों में L1, L2 या FL के रूप में बोली जाती है और विज्ञान, व्यवसाय तथा internet पर हावी है।</p><ul><li>साथ में यह तथ्य भी लिखें कि Indian English की अपनी मान्यता-प्राप्त variety है — अर्थात् भारत में बोली जाने वाली अंग्रेज़ी का अपना स्वरूप विश्व में स्वीकार किया जाता है।</li></ul><h3>उत्तर लिखने की विधि</h3><ul><li>Long answer की शुरुआत L1/L2/FL तालिका से करें, फिर link language वाला कार्य बताएँ, और अंत में भारत के भविष्य के तीन कारण दें — शिक्षा, विज्ञान-तकनीक और व्यापार।</li><li>यदि प्रश्न केवल एक देश की श्रेणी पूछे तो तालिका की पंक्ति देखकर एक शब्द में उत्तर दें।</li></ul><h3>श्रेणियों के कार्यात्मक उदाहरण</h3><ul><li>L1 उदाहरण: USA का विद्यार्थी घर पर अंग्रेज़ी बोलता है — अंग्रेज़ी उसकी मातृभाषा है। L2 उदाहरण: भारत का विद्यार्थी हिंदी/मातृभाषा घर में और अंग्रेज़ी विद्यालय-कार्यालय में बोलता है। FL उदाहरण: चीन का विद्यार्थी अंग्रेज़ी मुख्यतः विदेशी संपर्क के लिए सीखता है।</li><li>परीक्षा में देश दिया हो तो यही तीनों पहचान-चिह्न लगाएँ: घर की भाषा = L1, शिक्षा-कार्यालय की सहायक भाषा = L2, विदेशी संपर्क के लिए सीखी गई भाषा = FL।</li></ul><h3>मुख्य बिंदु</h3><h3>Global Status of English</h3><ul><li>L1 (Mother Tongue): UK, USA, Australia, New Zealand, Canada.</li><li>L2 (Second Language): India, Pakistan, Nigeria, Singapore.</li><li>FL (Foreign Language): China, Japan, Russia, Saudi Arabia.</li><li>Window to the World: Jawaharlal Nehru called English a window to the modern world.</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>Lingua Franca</td><td>A common link language used between speakers of different native languages.</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Category</th><th>Countries</th></tr><tr><td>L1 (First Language)</td><td>UK, USA, Canada, Australia</td></tr><tr><td>L2 (Second Language)</td><td>India, Nigeria, Singapore</td></tr><tr><td>FL (Foreign Language)</td><td>China, Japan, France</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>भारत में अंग्रेज़ी L2 है, L1 नहीं — यह सबसे सामान्य trap है।</li><li>‘Window to the modern world’ कहना Nehru का है, Gandhi का नहीं।</li><li>China और Japan में अंग्रेज़ी FL है; Singapore में L2 — श्रेणियाँ देश के अनुसार बदलती हैं।</li><li>English is an international link language.</li><li>Indian English has its own recognized variety.</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>पाँच अंकों के उत्तर में L1/L2/FL के देशों के नाम और भारत के भविष्य के कारण — संपर्क-भाषा, उच्च शिक्षा, विज्ञान-तकनीक, IT और व्यापार — अवश्य शामिल करें।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Future of English in India (5 Marks)</li><li>Marks range (BSEB): 5–8 Marks — पाँच अंकों के उत्तर में L1/L2/FL के देशों के नाम और भारत के भविष्य के कारण — संपर्क-भाषा, उच्च शिक्षा, विज्ञान-तकनीक, IT और व्यापार — अवश्य शामिल करें।</li></ul>",
+  "fullNotesHtmlEn": "<h2>English as a World Language &amp; Future of English</h2><p>Today English is no longer merely the language of England. It is spoken and understood in some form on almost every continent of the world - somewhere as a mother tongue, somewhere as a second language and somewhere as a foreign language. This chapter explains this global position and the future of English in India.</p><h3>Introduction (Overview)</h3><p>English is today the most widely used global language—spoken as a first language (L1) in UK, USA, Canada, Australia; as a second language (L2) in India, Nigeria, Singapore; and as a foreign language (FL) in China, Japan, Russia. Its future in India is bright as a link language for science, technology, and global trade.</p><h3>L1, L2 and FL - the three categories</h3><ul><li>L1 (First Language / mother tongue): countries where people speak English at home from birth - the UK, the USA, Canada, Australia and New Zealand.</li><li>L2 (Second Language): where English is the chief supporting language of school, office and higher education but not the mother tongue - India, Pakistan, Nigeria and Singapore. In India English falls in this very category, so calling India an L2 country is correct.</li><li>FL (Foreign Language): where English is learnt mainly for foreign contact and education - China, Japan, Russia and Saudi Arabia. All three categories together make English a world language.</li></ul><h3>Meaning of lingua franca and link language</h3><p>Lingua franca means that common link language by which people of different mother tongues can talk to one another. In a multilingual country like India English performs exactly this function - a man of the south can connect with a man of the north, and a scientist with the world. Jawaharlal Nehru called English a window to the modern world; this line is repeatedly asked in the examination.</p><ul><li>Note: the window metaphor means access to knowledge, science and world culture - English itself is not a subject, it is a doorway.</li></ul><h3>Future of English in India</h3><p>The future of English in India is bright because it is a link language among the diverse states, is essential for higher education, science, information technology and international trade, and has produced world-famous Indian English writers. The short question asks why English is called a world language - the answer is that it is spoken on all continents as L1, L2 or FL and dominates science, business and the internet.</p><ul><li>Also write the fact that Indian English has its own recognised variety - that is, the form of English spoken in India is accepted in the world.</li></ul><h3>How to write the answer</h3><ul><li>Begin a long answer with the L1/L2/FL table, then describe its link-language function, and at the end give three reasons for its future in India - education, science-technology and trade.</li><li>If the question asks only the category of one country, answer in one word by looking at the table row.</li></ul><h3>Working examples of the categories</h3><ul><li>L1 example: a student in the USA speaks English at home - English is his mother tongue. L2 example: a student in India speaks Hindi/the mother tongue at home and English at school and office. FL example: a student in China learns English mainly for foreign contact.</li><li>In the examination, if a country is given, apply these three marks of identity: the language of the home = L1, the supporting language of education and office = L2, a language learnt for foreign contact = FL.</li></ul><h3>Key Points</h3><h3>Global Status of English</h3><ul><li>L1 (Mother Tongue): UK, USA, Australia, New Zealand, Canada.</li><li>L2 (Second Language): India, Pakistan, Nigeria, Singapore.</li><li>FL (Foreign Language): China, Japan, Russia, Saudi Arabia.</li><li>Window to the World: Jawaharlal Nehru called English a window to the modern world.</li></ul><h3>Vocabulary and Definitions</h3><table><tr><th>Term</th><th>Definition</th></tr><tr><td>Lingua Franca</td><td>A common link language used between speakers of different native languages.</td></tr></table><h3>Fact Table</h3><table><tr><th>Category</th><th>Countries</th></tr><tr><td>L1 (First Language)</td><td>UK, USA, Canada, Australia</td></tr><tr><td>L2 (Second Language)</td><td>India, Nigeria, Singapore</td></tr><tr><td>FL (Foreign Language)</td><td>China, Japan, France</td></tr></table><h3>Important Facts and Exam Traps</h3><ul><li>In India English is L2, not L1 - this is the most common trap.</li><li>Calling English a window to the modern world is Nehru's statement, not Gandhi's.</li><li>In China and Japan English is FL; in Singapore it is L2 - the categories change by country.</li><li>English is an international link language.</li><li>Indian English has its own recognized variety.</li></ul><h3>Exam Writing Expansion</h3><p>In a five-mark answer definitely include the countries of L1, L2 and FL and the reasons for the future of English in India - link language, higher education, science-technology, IT and trade.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Future of English in India (5 Marks)</li><li>Marks range (BSEB): 5–8 Marks — In a five-mark answer definitely include the countries of L1, L2 and FL and the reasons for the future of English in India - link language, higher education, science-technology, IT and trade.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "eng-23-t1",
+      "code": "23.1",
+      "titleHi": "विश्व-भाषा के रूप में अंग्रेज़ी — मुख्य अवधारणाएँ",
+      "titleEn": "English as a World Language — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-23-t1-s1",
+          "code": "23.1.1",
+          "titleHi": "L1, L2 और FL श्रेणियाँ",
+          "titleEn": "L1, L2 and FL categories"
+        },
+        {
+          "id": "eng-23-t1-s2",
+          "code": "23.1.2",
+          "titleHi": "Lingua Franca का अर्थ",
+          "titleEn": "Meaning of lingua franca"
+        },
+        {
+          "id": "eng-23-t1-s3",
+          "code": "23.1.3",
+          "titleHi": "Window to the Modern World",
+          "titleEn": "Window to the Modern World"
+        },
+        {
+          "id": "eng-23-t1-s4",
+          "code": "23.1.4",
+          "titleHi": "Indian English variety",
+          "titleEn": "Indian English variety"
+        }
+      ]
+    },
+    {
+      "id": "eng-23-t2",
+      "code": "23.2",
+      "titleHi": "विश्व-भाषा के रूप में अंग्रेज़ी — प्रमुख तथ्य",
+      "titleEn": "English as a World Language — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-23-t2-s1",
+          "code": "23.2.1",
+          "titleHi": "भारत में अंग्रेज़ी L2",
+          "titleEn": "English in India as L2"
+        },
+        {
+          "id": "eng-23-t2-s2",
+          "code": "23.2.2",
+          "titleHi": "संपर्क-भाषा का कार्य",
+          "titleEn": "Link-language function"
+        },
+        {
+          "id": "eng-23-t2-s3",
+          "code": "23.2.3",
+          "titleHi": "विज्ञान और internet में वर्चस्व",
+          "titleEn": "Dominance in science and the internet"
+        },
+        {
+          "id": "eng-23-t2-s4",
+          "code": "23.2.4",
+          "titleHi": "भारत में भविष्य",
+          "titleEn": "Future in India"
+        }
+      ]
+    }
+  ]
+}

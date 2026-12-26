@@ -1,0 +1,486 @@
+{
+  "id": 30,
+  "unitId": "eng-u4",
+  "unitLabel": "English Grammar & Composition",
+  "titleHindi": "30. Synthesis, Transformation, Idioms, Antonyms & Synonyms",
+  "titleEnglish": "Synthesis, Transformation, Idioms, Antonyms & Synonyms",
+  "bsebMarksRange": "5–8 Marks",
+  "overview": "Covers Sentence Combination (Synthesis), Removal of \"too\", Degree of Comparison, Question Tags, Spelling Correction, Idioms & Phrases, and Antonyms/Synonyms.",
+  "keyPointGroups": [
+    {
+      "heading": "Key Grammar Tools",
+      "points": [
+        "Remove \"too\": \"He is too weak to walk\" -> \"He is so weak that he cannot walk.\"",
+        "Question Tag: Positive statement -> Negative tag (\"He is happy, isn’t he?\"); Negative statement -> Positive tag.",
+        "Idioms: \"A bed of roses\" (comfortable), \"At a stone’s throw\" (very near), \"Break into\" (enter by force)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Synthesis",
+      "def": "Combining two or more simple sentences into one simple, compound, or complex sentence."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Word",
+      "Synonym",
+      "Antonym"
+    ],
+    "rows": [
+      [
+        "Brave",
+        "Courageous",
+        "Coward"
+      ],
+      [
+        "Ancient",
+        "Old",
+        "Modern"
+      ],
+      [
+        "Expand",
+        "Enlarge",
+        "Contract"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Negative words like \"hardly, seldom, never\" take a positive question tag."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch30-mcq-1",
+      "q": "Choose the correctly spelt word:",
+      "options": [
+        "Comittee",
+        "Committee",
+        "Comitee",
+        "Commitee"
+      ],
+      "ans": 1,
+      "exp": "Committee has double m, double t, double e.",
+      "explanation": "Committee has double m, double t, double e.",
+      "question": "Choose the correctly spelt word:",
+      "correctIndex": 1,
+      "questionEn": "Choose the correctly spelt word:",
+      "optionsEn": [
+        "Comittee",
+        "Committee",
+        "Comitee",
+        "Commitee"
+      ],
+      "explanationEn": "Committee has double m, double t, double e.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch30-mcq-2",
+      "q": "Antonym of \"Ancient\" is:",
+      "options": [
+        "Old",
+        "Modern",
+        "Past",
+        "Antique"
+      ],
+      "ans": 1,
+      "exp": "Modern is the antonym of Ancient.",
+      "explanation": "Modern is the antonym of Ancient.",
+      "question": "Antonym of \"Ancient\" is:",
+      "correctIndex": 1,
+      "questionEn": "Antonym of \"Ancient\" is:",
+      "optionsEn": [
+        "Old",
+        "Modern",
+        "Past",
+        "Antique"
+      ],
+      "explanationEn": "Modern is the antonym of Ancient.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch30-mcq-3",
+      "q": "Synonym of \"Brave\" is:",
+      "question": "Synonym of \"Brave\" is:",
+      "questionEn": "Synonym of \"Brave\" is:",
+      "options": [
+        "Coward",
+        "Afraid",
+        "Weak",
+        "Courageous"
+      ],
+      "optionsEn": [
+        "Coward",
+        "Afraid",
+        "Weak",
+        "Courageous"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Brave = Courageous (synonym).",
+      "explanation": "Brave = Courageous (synonym).",
+      "explanationEn": "Brave = Courageous (synonym).",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch30-mcq-4",
+      "q": "Antonym of \"Expand\" is:",
+      "question": "Antonym of \"Expand\" is:",
+      "questionEn": "Antonym of \"Expand\" is:",
+      "options": [
+        "Contract",
+        "Enlarge",
+        "Extend",
+        "Spread"
+      ],
+      "optionsEn": [
+        "Contract",
+        "Enlarge",
+        "Extend",
+        "Spread"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Expand antonym is Contract.",
+      "explanation": "Expand antonym is Contract.",
+      "explanationEn": "Expand antonym is Contract.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch30-mcq-5",
+      "q": "Synonym of \"Ancient\" is:",
+      "question": "Synonym of \"Ancient\" is:",
+      "questionEn": "Synonym of \"Ancient\" is:",
+      "options": [
+        "Modern",
+        "Old",
+        "New",
+        "Recent"
+      ],
+      "optionsEn": [
+        "Modern",
+        "Old",
+        "New",
+        "Recent"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Ancient = Old (synonym).",
+      "explanation": "Ancient = Old (synonym).",
+      "explanationEn": "Ancient = Old (synonym).",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch30-mcq-6",
+      "q": "\"A bed of roses\" means:",
+      "question": "\"A bed of roses\" means:",
+      "questionEn": "\"A bed of roses\" means:",
+      "options": [
+        "a flower garden",
+        "a thorny path",
+        "a comfortable situation",
+        "a hard bed"
+      ],
+      "optionsEn": [
+        "a flower garden",
+        "a thorny path",
+        "a comfortable situation",
+        "a hard bed"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "A bed of roses = comfortable situation.",
+      "explanation": "A bed of roses = comfortable situation.",
+      "explanationEn": "A bed of roses = comfortable situation.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch30-mcq-7",
+      "q": "\"At a stone's throw\" means:",
+      "question": "\"At a stone's throw\" means:",
+      "questionEn": "\"At a stone's throw\" means:",
+      "options": [
+        "very far",
+        "by throwing stones",
+        "at a shop",
+        "very near"
+      ],
+      "optionsEn": [
+        "very far",
+        "by throwing stones",
+        "at a shop",
+        "very near"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "At a stone's throw = very near.",
+      "explanation": "At a stone's throw = very near.",
+      "explanationEn": "At a stone's throw = very near.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch30-mcq-8",
+      "q": "\"Break into\" (a house) means:",
+      "question": "\"Break into\" (a house) means:",
+      "questionEn": "\"Break into\" (a house) means:",
+      "options": [
+        "enter by force",
+        "break into pieces",
+        "knock politely",
+        "divide"
+      ],
+      "optionsEn": [
+        "enter by force",
+        "break into pieces",
+        "knock politely",
+        "divide"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Break into = enter by force.",
+      "explanation": "Break into = enter by force.",
+      "explanationEn": "Break into = enter by force.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch30-mcq-9",
+      "q": "Remove 'too': \"He is too weak to walk\" becomes:",
+      "question": "Remove 'too': \"He is too weak to walk\" becomes:",
+      "questionEn": "Remove 'too': \"He is too weak to walk\" becomes:",
+      "options": [
+        "He is very weak to walk.",
+        "He is so weak that he cannot walk.",
+        "He is too weak and cannot walk to.",
+        "So weak he walks."
+      ],
+      "optionsEn": [
+        "He is very weak to walk.",
+        "He is so weak that he cannot walk.",
+        "He is too weak and cannot walk to.",
+        "So weak he walks."
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Too weak to walk -> so weak that he cannot walk.",
+      "explanation": "Too weak to walk -> so weak that he cannot walk.",
+      "explanationEn": "Too weak to walk -> so weak that he cannot walk.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "eng-ch30-mcq-10",
+      "q": "Question tag: \"He is happy, ___?\"",
+      "question": "Question tag: \"He is happy, ___?\"",
+      "questionEn": "Question tag: \"He is happy, ___?\"",
+      "options": [
+        "is he not",
+        "doesn't he",
+        "isn't he",
+        "aren't he"
+      ],
+      "optionsEn": [
+        "is he not",
+        "doesn't he",
+        "isn't he",
+        "aren't he"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Positive statement takes negative tag: isn't he?",
+      "explanation": "Positive statement takes negative tag: isn't he?",
+      "explanationEn": "Positive statement takes negative tag: isn't he?",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "eng-ch30-mcq-11",
+      "q": "Question tag: \"He hardly works, ___?\"",
+      "question": "Question tag: \"He hardly works, ___?\"",
+      "questionEn": "Question tag: \"He hardly works, ___?\"",
+      "options": [
+        "doesn't he",
+        "isn't he",
+        "did he not",
+        "does he"
+      ],
+      "optionsEn": [
+        "doesn't he",
+        "isn't he",
+        "did he not",
+        "does he"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Hardly is negative, so positive tag: does he?",
+      "explanation": "Hardly is negative, so positive tag: does he?",
+      "explanationEn": "Hardly is negative, so positive tag: does he?",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "eng-30-t2",
+      "topicCode": "30.2",
+      "subTopicId": "eng-30-t2-s4"
+    },
+    {
+      "id": "eng-ch30-mcq-12",
+      "q": "Combine: \"He was ill. He could not come.\" ->",
+      "question": "Combine: \"He was ill. He could not come.\" ->",
+      "questionEn": "Combine: \"He was ill. He could not come.\" ->",
+      "options": [
+        "Being ill, he could not come.",
+        "He was ill but he came.",
+        "Ill he could come.",
+        "He ill could not come."
+      ],
+      "optionsEn": [
+        "Being ill, he could not come.",
+        "He was ill but he came.",
+        "Ill he could come.",
+        "He ill could not come."
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Synthesis: Being ill, he could not come.",
+      "explanation": "Synthesis: Being ill, he could not come.",
+      "explanationEn": "Synthesis: Being ill, he could not come.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch30-mcq-13",
+      "q": "Which spelling of 'separate' is correct?",
+      "question": "Which spelling of 'separate' is correct?",
+      "questionEn": "Which spelling of 'separate' is correct?",
+      "options": [
+        "Seperate",
+        "Separate",
+        "Separete",
+        "Seprate"
+      ],
+      "optionsEn": [
+        "Seperate",
+        "Separate",
+        "Separete",
+        "Seprate"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Separate is the correct spelling.",
+      "explanation": "Separate is the correct spelling.",
+      "explanationEn": "Separate is the correct spelling.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch30-sq-1",
+      "q": "Combine into one sentence: \"He worked hard. He wanted to pass.\"",
+      "a": "He worked hard to pass. (or: He worked hard so that he might pass.)",
+      "marks": 2,
+      "answerPoints": [
+        "He worked hard to pass. (or: He worked hard so that he might pass.)"
+      ],
+      "questionEn": "Combine into one sentence: \"He worked hard. He wanted to pass.\"",
+      "answerPointsEn": [
+        "He worked hard to pass. (or: He worked hard so that he might pass.)"
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch30-lq-1",
+      "q": "Explain the rules of Question Tags with examples.",
+      "a": "A positive sentence takes a negative tag (e.g., \"You know him, don’t you?\") and a negative sentence takes a positive tag (e.g., \"He didn’t come, did he?\"). Always use a pronoun in the tag.",
+      "marks": 5,
+      "answerPoints": [
+        "A positive sentence takes a negative tag (e.g., \"You know him, don’t you?\") and a negative sentence takes a positive tag (e.g., \"He didn’t come, did he?\"). Always use a pronoun in the tag."
+      ],
+      "questionEn": "Explain the rules of Question Tags with examples.",
+      "answerPointsEn": [
+        "A positive sentence takes a negative tag (e.g., \"You know him, don’t you?\") and a negative sentence takes a positive tag (e.g., \"He didn’t come, did he?\"). Always use a pronoun in the tag."
+      ],
+      "topicId": "eng-30-t1",
+      "topicCode": "30.1",
+      "subTopicId": "eng-30-t1-s4"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Spelling, Idioms & Synthesis MCQs"
+  ],
+  "fullNotesHtml": "<h2>30. Synthesis, Transformation, Idioms, Antonyms &amp; Synonyms</h2><p>इस अध्याय में वाक्य-संयोजन (Synthesis), too का निष्कासन (Removal of too), तुलना की डिग्री, Question Tag, वर्तनी, मुहावरे और पर्याय-विलोम — ये सभी छोटे परंतु अंकदायी कौशल एक साथ आते हैं। इनमें से प्रत्येक का नियम छोटा है, इसलिए इन्हें क्रम से अभ्यास करना ही अंक लाता है।</p><h3>परिचय (Overview)</h3><p>Covers Sentence Combination (Synthesis), Removal of &quot;too&quot;, Degree of Comparison, Question Tags, Spelling Correction, Idioms &amp; Phrases, and Antonyms/Synonyms.</p><h3>Synthesis और Removal of ‘too’</h3><p>Synthesis का अर्थ है दो या अधिक सरल वाक्यों को एक सरल, संयुक्त या मिश्र वाक्य में जोड़ना। ‘He worked hard. He wanted to pass’ → ‘He worked hard to pass’ (अथवा ‘so that he might pass’)।</p><ul><li>‘Too … to’ हटाने का रूप: ‘He is too weak to walk’ → ‘He is so weak that he cannot walk.’ संरचना याद रखें — too + adjective + to + V1 के स्थान पर so + adjective + that + cannot + V1 आता है।</li></ul><h3>Question Tag के नियम</h3><ul><li>सकारात्मक (positive) वाक्य के साथ नकारात्मक tag आता है — ‘He is happy, isn’t he?’; नकारात्मक वाक्य के साथ सकारात्मक tag — ‘He didn’t come, did he?’</li><li>Tag में सदैव सर्वनाम (pronoun) आता है। hardly, seldom, never जैसे नकारात्मक शब्दों वाले वाक्य नकारात्मक माने जाते हैं, इसलिए उनके साथ सकारात्मक tag लगता है — ‘He hardly works, does he?’</li></ul><h3>Idioms, Synonyms, Antonyms और वर्तनी</h3><ul><li>‘A bed of roses’ का अर्थ आरामदायक स्थिति; ‘At a stone’s throw’ का अर्थ बहुत निकट; ‘Break into’ का अर्थ बलपूर्वक अंदर घुसना।</li><li>तालिका: Brave ↔ Coward (पर्याय Courageous), Ancient (पर्याय Old) ↔ Modern, Expand (पर्याय Enlarge) ↔ Contract। पर्याय और विलोम को जोड़े में याद करें।</li><li>वर्तनी का नियम-आधारित अभ्यास करें — Committee में double m, double t, double e आता है; इसी प्रकार double letters वाले शब्दों को भागों में बाँटकर याद करें।</li></ul><h3>Degree Comparison और अभ्यास-शब्द</h3><ul><li>Degrees: Positive — good, big; Comparative — better, bigger (दो की तुलना, than के साथ); Superlative — best, biggest (सबसे, the के साथ)। ‘Ram is taller than Shyam’ परंतु ‘Shyam is the tallest boy in the class’।</li><li>Synthesis प्रकार: Participle से — ‘Being tired, he sat down’; Infinitive से — ‘He worked hard to pass’; Adverb clause से — ‘As he was ill, he could not come’।</li><li>वर्तनी अभ्यास-शब्द: necessary (एक c, दो s), occurrence (दो c, दो r), independent (independent = स्व-निर्भर) — भागों में बाँटकर लिखें।</li></ul><h3>रूपांतरण Checklist</h3><ul><li>Too हटाना: too + adj + to + V1 → so + adj + that + cannot + V1। Synthesis: कारण हो तो as/because, उद्देश्य हो तो to/so that, साथ की घटना हो तो being + V3।</li><li>Question Tag क्रम: (1) auxiliary खोजें, (2) polarity उलटें (hardly/never को नकारात्मक मानें), (3) pronoun लगाएँ। Antonym/Synonym हमेशा जोड़े में याद करें।</li></ul><h3>मुख्य बिंदु</h3><h3>Key Grammar Tools</h3><ul><li>Remove &quot;too&quot;: &quot;He is too weak to walk&quot; -&gt; &quot;He is so weak that he cannot walk.&quot;</li><li>Question Tag: Positive statement -&gt; Negative tag (&quot;He is happy, isn’t he?&quot;); Negative statement -&gt; Positive tag.</li><li>Idioms: &quot;A bed of roses&quot; (comfortable), &quot;At a stone’s throw&quot; (very near), &quot;Break into&quot; (enter by force).</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>Synthesis</td><td>Combining two or more simple sentences into one simple, compound, or complex sentence.</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Word</th><th>Synonym</th><th>Antonym</th></tr><tr><td>Brave</td><td>Courageous</td><td>Coward</td></tr><tr><td>Ancient</td><td>Old</td><td>Modern</td></tr><tr><td>Expand</td><td>Enlarge</td><td>Contract</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Hardly/seldom/never वाले वाक्य नकारात्मक होते हैं — tag सकारात्मक लगेगा।</li><li>Too हटाने पर so … that … cannot बनता है; ‘so weak to walk’ गलत है।</li><li>Antonym में पर्याय न चुनें — Ancient का विलोम Modern है, Old नहीं।</li><li>Negative words like &quot;hardly, seldom, never&quot; take a positive question tag.</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>वर्तनी, मुहावरों और Synthesis के MCQ अपेक्षित हैं। पर्याय-विलोम तालिका, तीन मुहावरे और Question Tag के दो नियम रट लें।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Spelling, Idioms &amp; Synthesis MCQs</li><li>Marks range (BSEB): 5–8 Marks — वर्तनी, मुहावरों और Synthesis के MCQ अपेक्षित हैं। पर्याय-विलोम तालिका, तीन मुहावरे और Question Tag के दो नियम रट लें।</li></ul>",
+  "fullNotesHtmlEn": "<h2>Synthesis, Transformation, Idioms, Antonyms &amp; Synonyms</h2><p>In this chapter sentence combination (synthesis), removal of too, degrees of comparison, question tags, spelling, idioms and synonyms-antonyms - all these small but mark-bearing skills come together. The rule of each is small, so practising them in order itself brings marks.</p><h3>Introduction (Overview)</h3><p>Covers Sentence Combination (Synthesis), Removal of &quot;too&quot;, Degree of Comparison, Question Tags, Spelling Correction, Idioms &amp; Phrases, and Antonyms/Synonyms.</p><h3>Synthesis and removal of 'too'</h3><p>Synthesis means combining two or more simple sentences into one simple, compound or complex sentence. 'He worked hard. He wanted to pass' to 'He worked hard to pass' (or 'so that he might pass').</p><ul><li>The form of removing 'too .. to': 'He is too weak to walk' to 'He is so weak that he cannot walk.' Remember the structure - in place of too + adjective + to + V1 comes so + adjective + that + cannot + V1.</li></ul><h3>Rules of question tags</h3><ul><li>With a positive sentence comes a negative tag - 'He is happy, isn't he?'; with a negative sentence a positive tag - 'He didn't come, did he?'</li><li>In the tag always comes a pronoun. Sentences with negative words like hardly, seldom, never are taken as negative, so with them comes a positive tag - 'He hardly works, does he?'</li></ul><h3>Idioms, synonyms, antonyms and spelling</h3><ul><li>'A bed of roses' means a comfortable situation; 'At a stone's throw' means very near; 'Break into' means to enter by force.</li><li>Table: Brave (synonym Courageous) antonym Coward, Ancient (synonym Old) antonym Modern, Expand (synonym Enlarge) antonym Contract. Memorise synonyms and antonyms in pairs.</li><li>Practise spelling on a rule basis - in Committee come double m, double t, double e; in the same way memorise double-letter words by breaking them into parts.</li></ul><h3>Degree comparison and practice words</h3><ul><li>Degrees: Positive - good, big; Comparative - better, bigger (comparison of two, with than); Superlative - best, biggest (greatest, with the). 'Ram is taller than Shyam' but 'Shyam is the tallest boy in the class'.</li><li>Types of synthesis: with a participle - 'Being tired, he sat down'; with an infinitive - 'He worked hard to pass'; with an adverb clause - 'As he was ill, he could not come'.</li><li>Spelling practice words: necessary (one c, two s), occurrence (two c, two r), independent - write them broken into parts.</li></ul><h3>Transformation checklist</h3><ul><li>Removing too: too + adj + to + V1 to so + adj + that + cannot + V1. Synthesis: for a reason as/because, for a purpose to/so that, for a simultaneous action being + V3.</li><li>Question-tag order: (1) find the auxiliary, (2) reverse the polarity (take hardly/never as negative), (3) put a pronoun. Always memorise antonyms/synonyms in pairs.</li></ul><h3>Key Points</h3><h3>Key Grammar Tools</h3><ul><li>Remove &quot;too&quot;: &quot;He is too weak to walk&quot; -&gt; &quot;He is so weak that he cannot walk.&quot;</li><li>Question Tag: Positive statement -&gt; Negative tag (&quot;He is happy, isn’t he?&quot;); Negative statement -&gt; Positive tag.</li><li>Idioms: &quot;A bed of roses&quot; (comfortable), &quot;At a stone’s throw&quot; (very near), &quot;Break into&quot; (enter by force).</li></ul><h3>Vocabulary and Definitions</h3><table><tr><th>Term</th><th>Definition</th></tr><tr><td>Synthesis</td><td>Combining two or more simple sentences into one simple, compound, or complex sentence.</td></tr></table><h3>Fact Table</h3><table><tr><th>Word</th><th>Synonym</th><th>Antonym</th></tr><tr><td>Brave</td><td>Courageous</td><td>Coward</td></tr><tr><td>Ancient</td><td>Old</td><td>Modern</td></tr><tr><td>Expand</td><td>Enlarge</td><td>Contract</td></tr></table><h3>Important Facts and Exam Traps</h3><ul><li>Sentences with hardly/seldom/never are negative - the tag will be positive.</li><li>On removing too, so ... that ... cannot is formed; 'so weak to walk' is wrong.</li><li>In an antonym do not choose a synonym - the antonym of Ancient is Modern, not Old.</li><li>Negative words like &quot;hardly, seldom, never&quot; take a positive question tag.</li></ul><h3>Exam Writing Expansion</h3><p>MCQs of spelling, idioms and synthesis are expected. Memorise the synonym-antonym table, the three idioms and the two rules of question tags.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Spelling, Idioms &amp; Synthesis MCQs</li><li>Marks range (BSEB): 5–8 Marks — MCQs of spelling, idioms and synthesis are expected. Memorise the synonym-antonym table, the three idioms and the two rules of question tags.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "eng-30-t1",
+      "code": "30.1",
+      "titleHi": "Synthesis और Transformation — मुख्य अवधारणाएँ",
+      "titleEn": "Synthesis and Transformation — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-30-t1-s1",
+          "code": "30.1.1",
+          "titleHi": "Synthesis की परिभाषा",
+          "titleEn": "Definition of synthesis"
+        },
+        {
+          "id": "eng-30-t1-s2",
+          "code": "30.1.2",
+          "titleHi": "Removal of too",
+          "titleEn": "Removal of too"
+        },
+        {
+          "id": "eng-30-t1-s3",
+          "code": "30.1.3",
+          "titleHi": "Degree of Comparison",
+          "titleEn": "Degree of comparison"
+        },
+        {
+          "id": "eng-30-t1-s4",
+          "code": "30.1.4",
+          "titleHi": "Question Tag नियम",
+          "titleEn": "Question tag rules"
+        }
+      ]
+    },
+    {
+      "id": "eng-30-t2",
+      "code": "30.2",
+      "titleHi": "Synthesis और Transformation — प्रमुख तथ्य",
+      "titleEn": "Synthesis and Transformation — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-30-t2-s1",
+          "code": "30.2.1",
+          "titleHi": "Idioms और Phrases",
+          "titleEn": "Idioms and phrases"
+        },
+        {
+          "id": "eng-30-t2-s2",
+          "code": "30.2.2",
+          "titleHi": "Synonyms और Antonyms",
+          "titleEn": "Synonyms and antonyms"
+        },
+        {
+          "id": "eng-30-t2-s3",
+          "code": "30.2.3",
+          "titleHi": "वर्तनी सुधार",
+          "titleEn": "Spelling correction"
+        },
+        {
+          "id": "eng-30-t2-s4",
+          "code": "30.2.4",
+          "titleHi": "Hardly/Never का tag",
+          "titleEn": "Tag with hardly/never"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,992 @@
+{
+  "id": 1,
+  "unitId": "chem-u1",
+  "unitLabel": "भौतिक रसायन — अध्याय 1",
+  "titleHindi": "ठोस अवस्था",
+  "titleEnglish": "The Solid State",
+  "bsebMarksRange": "4 अंक",
+  "overview": "क्रिस्टलीय व अक्रिस्टलीय ठोस, एकक कोष्ठिका (SCC, BCC, FCC), संकुलन क्षमता, ब्रेवैस जालक (14), बिंदु दोष (शॉटकी व फ्रेंकल, F-केंद्र), तथा ठोसों के चुंबकीय गुण।",
+  "keyPointGroups": [
+    {
+      "heading": "1. क्रिस्टल जालक, संकुलन क्षमता एवं बिंदु दोष",
+      "points": [
+        "कुल क्रिस्टल तंत्र = 7 तथा ब्रेवे जालक (Bravais Lattices) = 14।",
+        "संकुलन क्षमता: SCC = 52.4% (Z=1), BCC = 68% (Z=2), FCC/CCP = 74% (Z=4)।",
+        "क्रिस्टल घनत्व d = (Z × M) / (a³ × NA)।",
+        "शॉट्की दोष में घनत्व घटता है (NaCl, KCl, CsCl); फ्रेंकल दोष में घनत्व अपरिवर्तित रहता है (ZnS, AgCl, AgBr)। AgBr दोनों दोष दिखाता है।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "शॉट्की दोष",
+      "englishTerm": "Schottky Defect",
+      "definition": "क्रिस्टल से समान संख्या में धनायन व ऋणायन का लुप्त होना — घनत्व घटता है।"
+    },
+    {
+      "term": "फ्रेंकल दोष",
+      "englishTerm": "Frenkel Defect",
+      "definition": "छोटे धनायन का अपने स्थान से हटकर अंतराकाशी स्थल में जाना — घनत्व समान रहता है।"
+    }
+  ],
+  "table": {
+    "title": "घनीय एकक कोष्ठिका तुलना",
+    "headers": [
+      "कोष्ठिका",
+      "परमाणु संख्या (Z)",
+      "a और r संबंध",
+      "संकुलन क्षमता"
+    ],
+    "rows": [
+      [
+        "सरल घनीय (SCC)",
+        "1",
+        "a = 2r",
+        "52.4%"
+      ],
+      [
+        "अंतःकेंद्रित (BCC)",
+        "2",
+        "a = 4r/√3",
+        "68%"
+      ],
+      [
+        "फलक केंद्रित (FCC)",
+        "4",
+        "a = 2√2 r",
+        "74%"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "काँच (Glass) एक अक्रिस्टलीय ठोस / अतिशीतित द्रव (Supercooled Liquid) है।",
+    "F-केंद्र (अयुग्मित इलेक्ट्रॉन द्वारा घिरी ऋणायन रिक्तिका) क्रिस्टलों को रंग प्रदान करते हैं।"
+  ],
+  "diagram": {
+    "title": "ठोस अवस्था — NCERT SVG आरेख",
+    "caption": "चित्र 1.1: ठोस अवस्था",
+    "svgMarkup": "<svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">घनीय एकक कोष्ठिकाएँ: SCC (52.4%), BCC (68%) एवं FCC (74%)</text><rect x=\"55\" y=\"65\" width=\"95\" height=\"95\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"65\" r=\"7\" fill=\"#1d4ed8\"/><circle cx=\"150\" cy=\"65\" r=\"7\" fill=\"#1d4ed8\"/><circle cx=\"55\" cy=\"160\" r=\"7\" fill=\"#1d4ed8\"/><circle cx=\"150\" cy=\"160\" r=\"7\" fill=\"#1d4ed8\"/><text x=\"102\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">SCC: Z=1, a=2r</text><text x=\"102\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">PE = 52.4%</text><rect x=\"260\" y=\"65\" width=\"95\" height=\"95\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"2\"/><circle cx=\"260\" cy=\"65\" r=\"7\" fill=\"#059669\"/><circle cx=\"355\" cy=\"65\" r=\"7\" fill=\"#059669\"/><circle cx=\"260\" cy=\"160\" r=\"7\" fill=\"#059669\"/><circle cx=\"355\" cy=\"160\" r=\"7\" fill=\"#059669\"/><circle cx=\"307\" cy=\"112\" r=\"9\" fill=\"#dc2626\"/><text x=\"307\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#065f46\">BCC: Z=2, √3a=4r</text><text x=\"307\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">PE = 68% (CN=8)</text><rect x=\"465\" y=\"65\" width=\"95\" height=\"95\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/><circle cx=\"465\" cy=\"65\" r=\"7\" fill=\"#d97706\"/><circle cx=\"560\" cy=\"65\" r=\"7\" fill=\"#d97706\"/><circle cx=\"465\" cy=\"160\" r=\"7\" fill=\"#d97706\"/><circle cx=\"560\" cy=\"160\" r=\"7\" fill=\"#d97706\"/><circle cx=\"512\" cy=\"65\" r=\"6\" fill=\"#dc2626\"/><circle cx=\"512\" cy=\"160\" r=\"6\" fill=\"#dc2626\"/><circle cx=\"465\" cy=\"112\" r=\"6\" fill=\"#dc2626\"/><circle cx=\"560\" cy=\"112\" r=\"6\" fill=\"#dc2626\"/><circle cx=\"512\" cy=\"112\" r=\"7\" fill=\"#7c3aed\"/><text x=\"512\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400e\">FCC: Z=4, √2a=4r</text><text x=\"512\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">PE = 74% (CN=12)</text></svg>"
+  },
+  "mcqs": [
+    {
+      "id": "chem1-m1",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "chemistry-1-t2",
+      "subTopicId": "chemistry-1-t2-s1",
+      "topicCode": "1.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "question": "निम्नलिखित में से कौन अक्रिस्टलीय (Amorphous) ठोस पदार्थ है?",
+      "questionEn": "Which of the following is an amorphous solid?",
+      "options": [
+        "काँच (Glass)",
+        "हीरा (Diamond)",
+        "ग्रेफाइट (Graphite)",
+        "साधारण नमक (NaCl)"
+      ],
+      "optionsEn": [
+        "Glass",
+        "Diamond",
+        "Graphite",
+        "Common salt (NaCl)"
+      ],
+      "correctIndex": 0,
+      "explanation": "काँच में लघु परासी व्यवस्था होती है, अतः यह अक्रिस्टलीय ठोस (अतिशीतित द्रव) है।",
+      "explanationEn": "Glass has short-range order and is an amorphous solid (supercooled liquid).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem1-m2",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "chemistry-1-t4",
+      "subTopicId": "chemistry-1-t4-s1",
+      "topicCode": "1.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "question": "रवादार ठोसों में कुल ब्रेवैस जालकों (Bravais Lattices) की संख्या कितनी होती है?",
+      "questionEn": "What is the total number of Bravais lattices in crystals?",
+      "options": [
+        "14",
+        "7",
+        "3",
+        "23"
+      ],
+      "optionsEn": [
+        "14",
+        "7",
+        "3",
+        "23"
+      ],
+      "correctIndex": 0,
+      "explanation": "7 मूल क्रिस्टल तंत्रों से कुल 14 ब्रेवैस जालक बनते हैं।",
+      "explanationEn": "7 crystal systems give rise to 14 Bravais lattices in total.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem1-m3",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "chemistry-1-t4",
+      "subTopicId": "chemistry-1-t4-s1",
+      "topicCode": "1.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2014, 2018, 2022, 2026",
+      "question": "किस आयनिक क्रिस्टल में शॉटकी एवं फ्रेंकल दोनों प्रकार के दोष पाए जाते हैं?",
+      "questionEn": "Which ionic crystal exhibits both Schottky and Frenkel defects?",
+      "options": [
+        "AgBr",
+        "NaCl",
+        "ZnS",
+        "KCl"
+      ],
+      "optionsEn": [
+        "AgBr",
+        "NaCl",
+        "ZnS",
+        "KCl"
+      ],
+      "correctIndex": 0,
+      "explanation": "AgBr में धनायन-ऋणायन आकार अनुपात मध्यवर्ती होने से दोनों दोष पाए जाते हैं।",
+      "explanationEn": "AgBr exhibits both Schottky and Frenkel defects.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem1-m4",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "chemistry-1-t7",
+      "subTopicId": "chemistry-1-t7-s1",
+      "topicCode": "1.7",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2019, 2023",
+      "question": "फलक केंद्रित घनीय (FCC / HCP) जालक में संकुलन क्षमता तथा समन्वय संख्या क्रमशः होती है:",
+      "questionEn": "Packing efficiency and coordination number in an FCC/HCP lattice are respectively:",
+      "options": [
+        "74% तथा 12",
+        "68% तथा 8",
+        "52.4% तथा 6",
+        "74% तथा 8"
+      ],
+      "optionsEn": [
+        "74% and 12",
+        "68% and 8",
+        "52.4% and 6",
+        "74% and 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "FCC/HCP में संकुलन क्षमता 74% तथा समन्वय संख्या 12 होती है।",
+      "explanationEn": "FCC/HCP has 74% packing efficiency and coordination number 12.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem1-m5",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "chemistry-1-t5",
+      "subTopicId": "chemistry-1-t5-s1",
+      "topicCode": "1.5",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2016, 2020, 2024",
+      "question": "काय केंद्रित घनीय (BCC) एकक कोष्ठिका में परमाणुओं की संख्या (Z) एवं खाली जगह का प्रतिशत होता है:",
+      "questionEn": "In a BCC unit cell, number of atoms (Z) and percentage of empty space are:",
+      "options": [
+        "Z = 2 तथा 32%",
+        "Z = 4 तथा 26%",
+        "Z = 1 तथा 47.6%",
+        "Z = 2 तथा 68%"
+      ],
+      "optionsEn": [
+        "Z = 2 and 32%",
+        "Z = 4 and 26%",
+        "Z = 1 and 47.6%",
+        "Z = 2 and 68%"
+      ],
+      "correctIndex": 0,
+      "explanation": "BCC में Z = 2, भरा स्थान = 68%, अतः रिक्त स्थान = 100 - 68 = 32%।",
+      "explanationEn": "In BCC, Z = 2 and packing efficiency = 68%, leaving 32% empty space.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem1-u1",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "chemistry-1-t4",
+      "subTopicId": "chemistry-1-t4-s1",
+      "topicCode": "1.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2021",
+      "question": "शॉटकी दोष (Schottky Defect) के कारण क्रिस्टल का घनत्व:",
+      "questionEn": "Due to Schottky defect, the density of a crystal:",
+      "options": [
+        "घट जाता है",
+        "बढ़ जाता है",
+        "अपरिवर्तित रहता है",
+        "शून्य हो जाता है"
+      ],
+      "optionsEn": [
+        "Decreases",
+        "Increases",
+        "Remains unchanged",
+        "Becomes zero"
+      ],
+      "correctIndex": 0,
+      "explanation": "समान संख्या में धनायन व ऋणायन क्रिस्टल से बाहर निकलने पर घनत्व घटता है।",
+      "explanationEn": "Equal cations and anions leave the lattice, so density decreases.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem1-u2",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "chemistry-1-t4",
+      "subTopicId": "chemistry-1-t4-s1",
+      "topicCode": "1.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2023",
+      "question": "NaCl क्रिस्टल में Na⁺ तथा Cl⁻ की समन्वय संख्या होती है:",
+      "questionEn": "The coordination number of Na⁺ and Cl⁻ in NaCl crystal is:",
+      "options": [
+        "6 : 6",
+        "8 : 8",
+        "4 : 4",
+        "12 : 12"
+      ],
+      "optionsEn": [
+        "6 : 6",
+        "8 : 8",
+        "4 : 4",
+        "12 : 12"
+      ],
+      "correctIndex": 0,
+      "explanation": "NaCl (रॉक सॉल्ट) संरचना में प्रत्येक आयन 6 विपरीत आयनों से घिरा होता है (CsCl में 8:8)।",
+      "explanationEn": "In NaCl rock-salt lattice each ion has coordination number 6 (CsCl is 8:8).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem1-u3",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "chemistry-1-t6",
+      "subTopicId": "chemistry-1-t6-s1",
+      "topicCode": "1.6",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2025",
+      "question": "षट्कोणीय निबिड़ संकुलित (hcp) संरचना में प्रत्येक परमाणु की उपसहसंयोजन संख्या है:",
+      "questionEn": "The coordination number of each atom in hexagonal close packed (hcp) structure is:",
+      "options": [
+        "12",
+        "8",
+        "6",
+        "4"
+      ],
+      "optionsEn": [
+        "12",
+        "8",
+        "6",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "hcp तथा ccp दोनों में समन्वय संख्या 12 होती है।",
+      "explanationEn": "Coordination number in both hcp and ccp structures is 12.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem1-m9",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "chemistry-1-t3",
+      "subTopicId": "chemistry-1-t3-s1",
+      "topicCode": "1.3.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2020, 2024",
+      "question": "निम्नलिखित में से कौन-सा यौगिक शॉटकी तथा फ्रेंकल दोनों दोष दर्शाता है?",
+      "questionEn": "Which compound shows both Schottky and Frenkel defects?",
+      "options": [
+        "NaCl",
+        "ZnS",
+        "AgBr",
+        "CsCl"
+      ],
+      "optionsEn": [
+        "NaCl",
+        "ZnS",
+        "AgBr",
+        "CsCl"
+      ],
+      "correctIndex": 2,
+      "explanation": "AgBr दोनों प्रकार के बिंदु दोष (शॉटकी एवं फ्रेंकल) दर्शाता है।",
+      "explanationEn": "AgBr exhibits both Schottky and Frenkel defects.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem1-m10",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "chemistry-1-t5",
+      "subTopicId": "chemistry-1-t5-s1",
+      "topicCode": "1.5",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2016, 2021",
+      "question": "फलक केंद्रित घनीय (FCC) एकक कोष्ठिका में परमाणुओं की संख्या (Z) एवं संकुलन क्षमता होती है:",
+      "questionEn": "Number of atoms (Z) and packing efficiency in an FCC unit cell are:",
+      "options": [
+        "Z = 1, 52.4%",
+        "Z = 2, 68%",
+        "Z = 4, 74%",
+        "Z = 6, 74%"
+      ],
+      "optionsEn": [
+        "Z = 1, 52.4%",
+        "Z = 2, 68%",
+        "Z = 4, 74%",
+        "Z = 6, 74%"
+      ],
+      "correctIndex": 2,
+      "explanation": "FCC में Z = 8×(1/8) + 6×(1/2) = 4 तथा संकुलन क्षमता 74% है।",
+      "explanationEn": "FCC has Z=4 and 74% packing efficiency.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem1-m11",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "chemistry-1-t4",
+      "subTopicId": "chemistry-1-t4-s1",
+      "topicCode": "1.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2018, 2023",
+      "question": "ब्रेवैस जालकों (Bravais Lattices) की कुल संख्या होती है:",
+      "questionEn": "Total number of Bravais lattices is:",
+      "options": [
+        "7",
+        "14",
+        "23",
+        "32"
+      ],
+      "optionsEn": [
+        "7",
+        "14",
+        "23",
+        "32"
+      ],
+      "correctIndex": 1,
+      "explanation": "7 क्रिस्टल तंत्रों से कुल 14 ब्रेवैस जालक बनते हैं।",
+      "explanationEn": "There are 7 crystal systems giving 14 Bravais lattices.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem1-m12",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "chemistry-1-t5",
+      "subTopicId": "chemistry-1-t5-s1",
+      "topicCode": "1.5",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2019, 2025",
+      "question": "hcp (षट्कोणीय निबिड़ संकुलन) में किसी परमाणु की उपसहसंयोजन संख्या होती है:",
+      "questionEn": "Coordination number of an atom in hcp structure is:",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "optionsEn": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "hcp तथा ccp (fcc) दोनों में समन्वय संख्या 12 होती है।",
+      "explanationEn": "Both hcp and ccp have coordination number 12.",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "chem1-s1",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "variants": [],
+      "question": "शॉटकी दोष तथा फ्रेंकल दोष में दो प्रमुख अंतर लिखें।",
+      "questionEn": "Write two main differences between Schottky and Frenkel defects.",
+      "answerPoints": [
+        "1. शॉटकी दोष में धनायन व ऋणायन क्रिस्टल से बाहर निकल जाते हैं जिससे घनत्व घटता है (उदा. NaCl); फ्रेंकल दोष में धनायन अंतराकाशी स्थल में चला जाता है जिससे घनत्व अपरिवर्तित रहता है (उदा. ZnS)।",
+        "2. शॉटकी दोष उच्च समन्वय संख्या वाले क्रिस्टलों में होता है, जबकि फ्रेंकल दोष निम्न समन्वय संख्या वाले क्रिस्टलों में होता है।"
+      ],
+      "answerPointsEn": [
+        "1. In Schottky defect ions leave the lattice decreasing density (NaCl); in Frenkel defect cation shifts to interstitial site keeping density unchanged (ZnS).",
+        "2. Schottky occurs in high coordination solids; Frenkel in low coordination solids with large size difference."
+      ]
+    },
+    {
+      "id": "chem1-s2",
+      "year": "BSEB 2014, 2018, 2023",
+      "variants": [],
+      "question": "क्रिस्टलीय तथा अक्रिस्टलीय ठोसों में दो अंतर लिखें।",
+      "questionEn": "Write two differences between crystalline and amorphous solids.",
+      "answerPoints": [
+        "1. क्रिस्टलीय ठोसों में दीर्घ परासी व्यवस्था व निश्चित गलनांक होता है (NaCl, हीरा); अक्रिस्टलीय में लघु परासी व्यवस्था व अनिश्चित गलनांक होता है (काँच, रबड़)।",
+        "2. क्रिस्टलीय ठोस विषमदैशिक (Anisotropic) जबकि अक्रिस्टलीय समदैशिक (Isotropic) होते हैं।"
+      ],
+      "answerPointsEn": [
+        "1. Crystalline solids have long-range order and sharp melting points (NaCl, diamond); amorphous have short-range order and soften over a range (glass, rubber).",
+        "2. Crystalline solids are anisotropic whereas amorphous solids are isotropic."
+      ],
+      "topicId": "chemistry-1-t2",
+      "topicCode": "1.2",
+      "subTopicId": "chemistry-1-t2-s1"
+    },
+    {
+      "id": "chem1-s3",
+      "year": "BSEB 2015, 2019, 2025",
+      "variants": [],
+      "question": "F-केंद्र (F-Centre) क्या है? इसके कारण NaCl पीला क्यों दिखाई देता है?",
+      "questionEn": "What is an F-centre? Why does NaCl appear yellow due to it?",
+      "answerPoints": [
+        "धातु आधिक्य दोष में ऋणायन रिक्ति में फँसा अयुग्मित इलेक्ट्रॉन F-केंद्र कहलाता है। जब NaCl को Na वाष्प में गर्म करते हैं, तो Cl⁻ स्थान पर इलेक्ट्रॉन फँसकर दृश्य प्रकाश अवशोषित करता है और पीला रंग देता है।"
+      ],
+      "answerPointsEn": [
+        "An unpaired electron trapped in an anionic vacancy due to metal excess defect is an F-centre. In NaCl heated in Na vapour, trapped electrons absorb light and impart yellow colour."
+      ]
+    },
+    {
+      "id": "chem1-su1",
+      "year": "BSEB 2022",
+      "variants": [],
+      "question": "काँच को अतिशीतित द्रव (Supercooled Liquid) क्यों माना जाता है?",
+      "questionEn": "Why is glass considered a supercooled liquid?",
+      "answerPoints": [
+        "काँच एक अक्रिस्टलीय ठोस है जिसमें द्रवों की भाँति अत्यंत मंद गति से प्रवाहित होने की प्रवृत्ति होती है (पुरानी इमारतों की खिड़कियों के शीशे नीचे से मोटे हो जाते हैं)।"
+      ],
+      "answerPointsEn": [
+        "Glass is an amorphous solid that retains a tendency to flow very slowly like liquids, seen in ancient windowpanes becoming thicker at the bottom."
+      ]
+    },
+    {
+      "id": "chem1-s5",
+      "year": "BSEB 2017, 2022",
+      "marks": 2,
+      "question": "F-केंद्र (F-Centre) क्या है? यह NaCl को पीला रंग क्यों देता है?",
+      "questionEn": "What is an F-centre? Why does it impart yellow colour to NaCl?",
+      "answerPoints": [
+        "जब NaCl क्रिस्टल को Na वाष्प में गर्म किया जाता है, तो ऋणायनिक रिक्ति में अयुग्मित इलेक्ट्रॉन फँस जाता है जिसे F-केंद्र (Farbe = रंग) कहते हैं। यह दृश्य प्रकाश अवशोषित कर उत्तेजित होता है और NaCl को पीला रंग देता है।"
+      ],
+      "answerPointsEn": [
+        "Anion vacancy occupied by an unpaired electron is an F-centre. Excitation by absorbing visible light imparts yellow colour to NaCl."
+      ],
+      "variants": []
+    },
+    {
+      "id": "chem1-s6",
+      "year": "BSEB 2019, 2025",
+      "marks": 2,
+      "question": "काँच को अतिशीतित द्रव (Supercooled Liquid) क्यों माना जाता है?",
+      "questionEn": "Why is glass considered a supercooled liquid?",
+      "answerPoints": [
+        "काँच अक्रिस्टलीय ठोस है जिसमें द्रवों के समान मंद प्रवाह की प्रवृत्ति होती है। पुरानी इमारतों की खिड़कियों के शीशे नीचे से मोटे और ऊपर से पतले हो जाते हैं।"
+      ],
+      "answerPointsEn": [
+        "Glass is an amorphous solid that exhibits slow fluidity like liquids; old window panes become thicker at the bottom over years."
+      ],
+      "variants": []
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "chem1-l1",
+      "year": "BSEB 2013, 2018, 2022, 2026",
+      "variants": [],
+      "question": "सरल घनीय (SCC), काय केंद्रित (BCC) तथा फलक केंद्रित (FCC) एकक कोष्ठिकाओं में संकुलन क्षमता (Packing Efficiency) की गणना करें।",
+      "questionEn": "Calculate the packing efficiency in Simple Cubic (SCC), Body-Centred Cubic (BCC), and Face-Centred Cubic (FCC) unit cells.",
+      "answerPoints": [
+        "1. SCC: Z = 1, a = 2r ⇒ PE = [(1 × 4/3πr³) / (2r)³] × 100 = 52.4%।",
+        "2. BCC: Z = 2, √3a = 4r ⇒ a = 4r/√3 ⇒ PE = [(2 × 4/3πr³) / (4r/√3)³] × 100 = 68%।",
+        "3. FCC: Z = 4, √2a = 4r ⇒ a = 2√2r ⇒ PE = [(4 × 4/3πr³) / (2√2r)³] × 100 = 74%।"
+      ],
+      "answerPointsEn": [
+        "1. SCC: Z = 1, a = 2r ⇒ PE = [(4/3πr³)/(8r³)] × 100 = 52.4%.",
+        "2. BCC: Z = 2, a = 4r/√3 ⇒ PE = [(2 × 4/3πr³)/(64r³/3√3)] × 100 = 68%.",
+        "3. FCC: Z = 4, a = 2√2r ⇒ PE = [(4 × 4/3πr³)/(16√2r³)] × 100 = 74%."
+      ],
+      "topicId": "chemistry-1-t7",
+      "topicCode": "1.7",
+      "subTopicId": "chemistry-1-t7-s1"
+    },
+    {
+      "id": "chem1-l2",
+      "year": "BSEB 2015, 2020, 2024",
+      "variants": [],
+      "question": "क्रिस्टलों में बिंदु दोष क्या हैं? रससमीकरणमितीय (शॉटकी व फ्रेंकल) तथा अरससमीकरणमितीय दोषों का वर्णन करें।",
+      "questionEn": "What are point defects in crystals? Describe stoichiometric (Schottky & Frenkel) and non-stoichiometric defects.",
+      "answerPoints": [
+        "बिंदु दोष: क्रिस्टल जालक में किसी परमाणु/आयन के आदर्श क्रम में विचलन। रससमीकरणमितीय दोष में सूत्र अनुपात अपरिवर्तित रहता है (शॉटकी: घनत्व घटता है; फ्रेंकल: घनत्व समान)। अरससमीकरणमितीय दोष में धातु आधिक्य (F-केंद्र) या धातु न्यूनता दोष (FeO) उत्पन्न होते हैं।"
+      ],
+      "answerPointsEn": [
+        "Point defects are irregularities around a lattice point. Stoichiometric defects preserve formula ratio (Schottky lowers density; Frenkel preserves density). Non-stoichiometric defects include metal excess (F-centre) and metal deficiency (FeO)."
+      ],
+      "topicId": "chemistry-1-t4",
+      "topicCode": "1.4",
+      "subTopicId": "chemistry-1-t4-s1"
+    },
+    {
+      "id": "chem1-l3",
+      "year": "BSEB 2016, 2021, 2025",
+      "marks": 5,
+      "question": "क्रिस्टलीय एवं अक्रिस्टलीय ठोस में पाँच अंतर लिखें। क्रिस्टल में शॉटकी, फ्रेंकल तथा धातु आधिक्य दोष का सचित्र वर्णन करें।",
+      "questionEn": "Write five differences between crystalline and amorphous solids. Explain Schottky, Frenkel, and metal excess defects.",
+      "answerPoints": [
+        "1. अंतर: व्यवस्था (दीर्घ बनाम लघु परासी), गलनांक (तीक्ष्ण बनाम परास), प्रकृति (विषमदैशिक बनाम समदैशिक), विदलन (सपाट बनाम अनियमित), उदाहरण (NaCl बनाम काँच)।",
+        "2. शॉटकी दोष: समान संख्या में धनायन-ऋणायन गायब ⇒ घनत्व घटता है (NaCl)।",
+        "3. फ्रेंकल दोष: छोटा धनायन अंतराकाशी स्थल में ⇒ घनत्व समान (ZnS)।",
+        "4. धातु आधिक्य: ऋणायन रिक्ति में इलेक्ट्रॉन (F-केंद्र) या अतिरिक्त धनायन (ZnO गर्म करने पर पीला)।"
+      ],
+      "answerPointsEn": [
+        "1. Five differences: long vs short-range order, sharp vs range melting point, anisotropic vs isotropic, clean vs irregular cleavage, examples.",
+        "2. Schottky: equal cation-anion vacancies, density decreases.",
+        "3. Frenkel: cation displaced to interstitial site, density unchanged.",
+        "4. Metal excess: F-centres or extra interstitial cations (ZnO turns yellow on heating)."
+      ],
+      "variants": [],
+      "topicId": "chemistry-1-t2",
+      "topicCode": "1.2",
+      "subTopicId": "chemistry-1-t2-s1"
+    }
+  ],
+  "extras": null,
+  "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"1.1\" data-section=\"theory\"><h2>1.1 ठोस अवस्था के सामान्य अभिलक्षण (General Characteristics of Solid State)</h2>\n<p class=\"ncert-overview-lead\"><strong>अध्याय परिचय:</strong> क्रिस्टलीय व अक्रिस्टलीय ठोस, एकक कोष्ठिका (SCC, BCC, FCC), संकुलन क्षमता, ब्रेवैस जालक (14), बिंदु दोष (शॉटकी व फ्रेंकल, F-केंद्र), तथा ठोसों के चुंबकीय गुण।</p>\n<p class=\"ncert-concept-lead\">Definite mass, volume, shape; short intermolecular distances; strong forces.</p>\n<ul><li>काँच (Glass) एक अक्रिस्टलीय ठोस / अतिशीतित द्रव (Supercooled Liquid) है।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.2\" data-section=\"theory\"><h2>1.2 अक्रिस्टलीय तथा क्रिस्टलीय ठोस (Amorphous and Crystalline Solids)</h2>\n<p class=\"ncert-concept-lead\">Crystalline: long-range order, sharp m.p., anisotropic; Amorphous: pseudo-solids, isotropic.</p>\n<ul><li><b>क्रिस्टलीय ठोस (वास्तविक ठोस):</b> दीर्घ परासी व्यवस्था, निश्चित तीक्ष्ण गलनांक, <b>विषमदैशिक (Anisotropic)</b> प्रकृति। उदाहरण: NaCl, हीरा, क्वार्ट्ज।</li><li><b>अक्रिस्टलीय ठोस (आभासी ठोस / अतिशीतित द्रव):</b> लघु परासी व्यवस्था, परास में पिघलते हैं, <b>समदैशिक (Isotropic)</b>। उदाहरण: काँच (Glass), रबड़, प्लास्टिक।</li><li><b>ब्रेवैस जालक (Bravais Lattices):</b> 7 मूल क्रिस्टल तंत्र तथा कुल <b>14 ब्रेवैस जालक</b> होते हैं। घनत्व सूत्र: <b>d = (Z × M) / (a³ × N<sub>A</sub>)</b>।</li></ul>\n<div class=\"notes-section\" data-section=\"theory\">\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 1.2)</div>\n    <div class=\"ncert-intext-q\">क्रिस्टलीय तथा अक्रिस्टलीय ठोसों में दो अंतर लिखें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">1. क्रिस्टलीय ठोसों में दीर्घ परासी व्यवस्था व निश्चित गलनांक होता है (NaCl, हीरा); अक्रिस्टलीय में लघु परासी व्यवस्था व अनिश्चित गलनांक होता है (काँच, रबड़)। 2. क्रिस्टलीय ठोस विषमदैशिक (Anisotropic) जबकि अक्रिस्टलीय समदैशिक (Isotropic) होते हैं।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.3\" data-section=\"theory\"><h2>1.3 क्रिस्टलीय ठोसों का वर्गीकरण (Classification of Crystalline Solids)</h2>\n<p class=\"ncert-concept-lead\">Molecular, Ionic (NaCl), Metallic (Fe, Cu), Covalent/Network (Diamond, Quartz).</p>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> क्रिस्टलीय ठोसों का वर्गीकरण अध्याय 1 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Molecular, Ionic (NaCl), Metallic (Fe, Cu), Covalent/Network (Diamond, Quartz).</li>\n            <li><strong>बोर्ड परीक्षा फोकस:</strong> इस NCERT उप-टॉपिक की परिभाषा, SI मात्रक, शर्तें एवं व्यंजक 1-अंक, 2-अंक तथा 5-अंक के प्रश्नों के लिए अत्यंत उपयोगी हैं।</li>\n          </ul>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>क्रिस्टल तंत्र</th><th>अक्षीय दूरियाँ</th><th>अक्षीय कोण</th><th>उदाहरण</th></tr></thead><tbody><tr><td>घनीय (Cubic)</td><td>a = b = c</td><td>α = β = γ = 90°</td><td>NaCl, ZnS, Cu, हीरा</td></tr><tr><td>द्विसमलम्बाक्ष (Tetragonal)</td><td>a = b ≠ c</td><td>α = β = γ = 90°</td><td>सफेद टिन, SnO₂, TiO₂</td></tr><tr><td>विषमलम्बाक्ष (Orthorhombic)</td><td>a ≠ b ≠ c</td><td>α = β = γ = 90°</td><td>विषमलम्बाक्ष गंधक, KNO₃, BaSO₄</td></tr><tr><td>षट्कोणीय (Hexagonal)</td><td>a = b ≠ c</td><td>α = β = 90°, γ = 120°</td><td>ग्रेफाइट, ZnO, CdS</td></tr><tr><td>त्रिनताक्ष (Triclinic — सर्वाधिक असममित)</td><td>a ≠ b ≠ c</td><td>α ≠ β ≠ γ ≠ 90°</td><td>K₂Cr₂O₇, CuSO₄· 5H₂O</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.4\" data-section=\"theory\"><h2>1.4 क्रिस्टल जालक तथा एकक कोष्ठिकाएँ (Crystal Lattices and Unit Cells)</h2>\n<p class=\"ncert-concept-lead\">7 Crystal Systems & 14 Bravais Lattices (a, b, c; α, β, γ).</p>\n<ul><li>कुल क्रिस्टल तंत्र = 7 तथा ब्रेवे जालक (Bravais Lattices) = 14।</li><li>क्रिस्टल घनत्व d = (Z × M) / (a³ × NA)।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 1.4)</div>\n    <div class=\"ncert-intext-q\">शॉटकी दोष तथा फ्रेंकल दोष में दो प्रमुख अंतर लिखें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">1. शॉटकी दोष में धनायन व ऋणायन क्रिस्टल से बाहर निकल जाते हैं जिससे घनत्व घटता है (उदा. NaCl); फ्रेंकल दोष में धनायन अंतराकाशी स्थल में चला जाता है जिससे घनत्व अपरिवर्तित रहता है (उदा. ZnS)। 2. शॉटकी दोष उच्च समन्वय संख्या वाले क्रिस्टलों में होता है, जबकि फ्रेंकल दोष निम्न समन्वय संख्या वाले क्रिस्टलों में होता है।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.5\" data-section=\"theory\"><h2>1.5 एकक कोष्ठिका में परमाणुओं की संख्या (Z) (Number of Atoms in a Unit Cell)</h2>\n<div class=\"math-eq-callout\">Primitive/SC: Z = 1; BCC: Z = 2; FCC: Z = 4</div>\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 NCERT अपवाद एवं BSEB बोर्ड परीक्षा टिप</span><p>F-केंद्र (F-Centre): ऋणायनिक रिक्ति में फँसा अयुग्मित इलेक्ट्रॉन क्रिस्टल को रंग देता है (NaCl पीला, LiCl गुलाबी, KCl बैंगनी)। AgBr में शॉट्की व फ्रेंकल दोनों दोष पाए जाते हैं।</p></div><div class=\"notes-section\" data-section=\"theory\"><h4>शिक्षक शैली गहन NCERT विश्लेषण: संकुलन क्षमता, घनत्व समीकरण एवं क्रिस्टल दोष</h4><p><b>ठोस अवस्था का मूल सिद्धांत:</b> किसी क्रिस्टल का घनत्व d = (Z × M)/(a³ × N<sub>A</sub>) सूत्र से ज्ञात होता है जहाँ Z एकक कोष्ठिका में परमाणुओं की संख्या (SCC=1, BCC=2, FCC=4), M मोलर द्रव्यमान, a कोर लंबाई (cm में) तथा N<sub>A</sub> = 6.022× 10²³ है। निबिड़ संकुलित संरचना (hcp या ccp/fcc) में यदि N गोले हों, तो <b>अष्टफलकीय रिक्तियाँ = N</b> और <b>चतुष्फलकीय रिक्तियाँ = 2N</b> होती हैं!</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">🧪 अनिवार्य NCERT सूत्र एवं त्रिज्या संबंध</span><ul><li><b>कोर लंबाई (a) व त्रिज्या (r):</b> SCC: a = 2r; BCC: a = 4r/√3; FCC: a = 2√2r।</li><li><b>त्रिज्या अनुपात नियम (r₊/r₋):</b> 0.225-0.414 (चतुष्फलकीय, CN=4, ZnS); 0.414-0.732 (अष्टफलकीय, CN=6, NaCl); 0.732-1 (घनीय, CN=8, CsCl)।</li><li><b>अ-रससमीकरणमितीय दोष:</b> धातु आधिक्य दोष में ऋणायनिक रिक्ति में फँसा इलेक्ट्रॉन <b>F-केंद्र</b> बनाता है जो क्रिस्टल को रंग देता है (NaCl पीला, KCl बैंगनी, LiCl गुलाबी)।</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">घनीय एकक कोष्ठिकाएँ: SCC (52.4%), BCC (68%) एवं FCC (74%)</text><rect x=\"55\" y=\"65\" width=\"95\" height=\"95\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"65\" r=\"7\" fill=\"#1d4ed8\"/><circle cx=\"150\" cy=\"65\" r=\"7\" fill=\"#1d4ed8\"/><circle cx=\"55\" cy=\"160\" r=\"7\" fill=\"#1d4ed8\"/><circle cx=\"150\" cy=\"160\" r=\"7\" fill=\"#1d4ed8\"/><text x=\"102\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">SCC: Z=1, a=2r</text><text x=\"102\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">PE = 52.4%</text><rect x=\"260\" y=\"65\" width=\"95\" height=\"95\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"2\"/><circle cx=\"260\" cy=\"65\" r=\"7\" fill=\"#059669\"/><circle cx=\"355\" cy=\"65\" r=\"7\" fill=\"#059669\"/><circle cx=\"260\" cy=\"160\" r=\"7\" fill=\"#059669\"/><circle cx=\"355\" cy=\"160\" r=\"7\" fill=\"#059669\"/><circle cx=\"307\" cy=\"112\" r=\"9\" fill=\"#dc2626\"/><text x=\"307\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#065f46\">BCC: Z=2, √3a=4r</text><text x=\"307\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">PE = 68% (CN=8)</text><rect x=\"465\" y=\"65\" width=\"95\" height=\"95\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/><circle cx=\"465\" cy=\"65\" r=\"7\" fill=\"#d97706\"/><circle cx=\"560\" cy=\"65\" r=\"7\" fill=\"#d97706\"/><circle cx=\"465\" cy=\"160\" r=\"7\" fill=\"#d97706\"/><circle cx=\"560\" cy=\"160\" r=\"7\" fill=\"#d97706\"/><circle cx=\"512\" cy=\"65\" r=\"6\" fill=\"#dc2626\"/><circle cx=\"512\" cy=\"160\" r=\"6\" fill=\"#dc2626\"/><circle cx=\"465\" cy=\"112\" r=\"6\" fill=\"#dc2626\"/><circle cx=\"560\" cy=\"112\" r=\"6\" fill=\"#dc2626\"/><circle cx=\"512\" cy=\"112\" r=\"7\" fill=\"#7c3aed\"/><text x=\"512\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400e\">FCC: Z=4, √2a=4r</text><text x=\"512\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">PE = 74% (CN=12)</text></svg><div class=\"diagram-caption\">चित्र 1.1: घनीय एकक कोष्ठिकाएँ: SCC (52.4%), BCC (68%) एवं FCC (74%)</div>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">SCC, BCC तथा FCC एकक कोष्ठिका तुलना (BSEB VVI)</div><table class=\"bio-table\"><thead><tr><th>जालक प्रकार</th><th>परमाणु संख्या (Z)</th><th>संकुलन क्षमता</th><th>त्रिज्या संबंध</th><th>समन्वय संख्या</th></tr></thead><tbody><tr><td>SCC (सरल घनीय)</td><td>1</td><td>52.4%</td><td>r = a / 2</td><td>6</td></tr><tr><td>BCC (काय केंद्रित)</td><td>2</td><td>68%</td><td>r = √3a / 4</td><td>8</td></tr><tr><td>FCC / CCP / HCP</td><td>4</td><td>74%</td><td>r = a / (2√2)</td><td>12</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>कोष्ठिका</th><th>Z (परमाणु)</th><th>a-r संबंध</th><th>पैकिंग दक्षता</th><th>उदाहरण</th></tr></thead><tbody><tr><td>SCC (सरल)</td><td>1</td><td>a = 2r</td><td>52.4% (CN=6)</td><td>Po</td></tr><tr><td>BCC (अंतः केंद्रित)</td><td>2</td><td>√3a = 4r</td><td>68.0% (CN=8)</td><td>Na, K, Fe, Cr</td></tr><tr><td>FCC / CCP</td><td>4</td><td>√2a = 4r</td><td>74.0% (CN=12)</td><td>Cu, Ag, Au, Al</td></tr><tr><td>HCP</td><td>6</td><td>a = 2r</td><td>74.0% (CN=12)</td><td>Mg, Zn</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.6\" data-section=\"theory\"><h2>1.6 निवीड संकुलित संरचनाएँ (hcp एवं ccp) (Close Packed Structures)</h2>\n<div class=\"math-eq-callout\">Tetrahedral voids = 2N; Octahedral voids = N; Coordination number = 12</div>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> निवीड संकुलित संरचनाएँ (hcp एवं ccp) अध्याय 1 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Tetrahedral voids = 2N; Octahedral voids = N; Coordination number = 12</li>\n            \n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 1.6)</div>\n    <div class=\"ncert-intext-q\">शॉटकी दोष (Schottky Defect) के कारण क्रिस्टल का घनत्व:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">घट जाता है — समान संख्या में धनायन व ऋणायन क्रिस्टल से बाहर निकलने पर घनत्व घटता है।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.7\" data-section=\"theory\"><h2>1.7 संकुलन क्षमता (Packing Efficiency) (Packing Efficiency)</h2>\n<div class=\"math-eq-callout\">FCC/hcp: 74% (a = 2√2 r); BCC: 68% (√3 a = 4r); Simple Cubic: 52.4% (a = 2r)</div>\n<ul><li><b>सरल घनीय (SCC):</b> Z = 1, संकुलन क्षमता = <b>52.4%</b>, रिक्त स्थान = 47.6%, समन्वय संख्या = 6।</li><li><b>काय केंद्रित घनीय (BCC):</b> Z = 2, संकुलन क्षमता = <b>68%</b>, रिक्त स्थान = 32%, समन्वय संख्या = 8।</li><li><b>फलक केंद्रित घनीय (FCC / CCP / HCP):</b> Z = 4, संकुलन क्षमता = <b>74%</b>, रिक्त स्थान = 26%, समन्वय संख्या = 12 (hcp एवं ccp दोनों में)।</li><li><b>रिक्तियाँ (Voids):</b> N गोलों के लिए अष्टफलकीय रिक्ति = N तथा चतुष्फलकीय रिक्ति = <b>2N</b>।</li></ul></div>\n<div class=\"notes-section\" data-section=\"theory\">\n<ul><li>संकुलन क्षमता: SCC = 52.4% (Z=1), BCC = 68% (Z=2), FCC/CCP = 74% (Z=4)।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.8\" data-section=\"theory\"><h2>1.8 एकक कोष्ठिका विमा संबंधी गणनाएँ (घनत्व सूत्र) (Calculations Involving Unit Cell Dimensions)</h2>\n<div class=\"math-eq-callout\">Density d = (Z × M) / (a³ × N_A)</div>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> एकक कोष्ठिका विमा संबंधी गणनाएँ (घनत्व सूत्र) अध्याय 1 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Density d = (Z × M) / (a³ × N_A)</li>\n            \n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 1.8)</div>\n    <div class=\"ncert-intext-q\">षट्कोणीय निबिड़ संकुलित (hcp) संरचना में प्रत्येक परमाणु की उपसहसंयोजन संख्या है:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">12 — hcp तथा ccp दोनों में समन्वय संख्या 12 होती है।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.9\" data-section=\"theory\"><h2>1.9 ठोसों में अपूर्णताएँ (शॉट्की, फ्रेंकेल एवं F-केंद्र) (Imperfections in Solids)</h2>\n<p class=\"ncert-concept-lead\">Schottky (density decreases, NaCl); Frenkel (density unchanged, AgBr); F-centres give colour.</p>\n<ul><li><b>शॉटकी दोष (Schottky Defect):</b> समान संख्या में धनायन व ऋणायन जालक से गायब होते हैं ⇒ <b>घनत्व घटता है</b>। उदाहरण: NaCl, KCl, CsCl, AgBr।</li><li><b>फ्रेंकल दोष (Frenkel Defect):</b> छोटा धनायन अपना स्थान छोड़ अंतराकाशी स्थल में चला जाता है ⇒ <b>घनत्व अपरिवर्तित रहता है</b>। उदाहरण: ZnS, AgCl, AgI, <b>AgBr (दोनों दोष दर्शाता है ⭐ VVI)</b>।</li><li><b>F-केंद्र (Farbe Center):</b> ऋणायन रिक्ति में फँसा अयुग्मित इलेक्ट्रॉन क्रिस्टल को रंग देता है (NaCl को पीला, LiCl को गुलाबी)।</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 टीचर ट्रिक (Ch-01):</b> <b>AgBr</b> शॉटकी व फ्रेंकल दोनों दिखाता है! याद रखें <b>S-B-F = 1-2-4 = 52%-68%-74%</b> और काँच एक अक्रिस्टलीय (अतिशीतित द्रव) ठोस है!</div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT मानक मान, सूत्र एवं प्रमुख अभिक्रिया सिद्धांत</span><p>घनत्व सूत्र: d = (Z × M) / (a³ × N<sub>A</sub>), जहाँ N<sub>A</sub> = 6.022×10²³ mol⁻¹ | 7 क्रिस्टल तंत्र व 14 ब्रेवेस जालक | चतुष्फलकीय रिक्तियाँ = 2N, अष्टफलकीय रिक्तियाँ = N</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB टॉपर NCERT अपवाद एवं स्कोरिंग मंत्र</span><p>BSEB बोर्ड का 100% पसंदीदा प्रश्न: <strong>AgBr</strong> एकमात्र ऐसा हैलाइड है जो <strong>शॉटकी तथा फ्रेंकल दोनों दोष</strong> दर्शाता है! और NaCl में Na⁺ की समन्वय संख्या 6 (6:6) तथा CsCl में 8 (8:8) होती है।</p></div>\n<ul><li>शॉट्की दोष में घनत्व घटता है (NaCl, KCl, CsCl); फ्रेंकल दोष में घनत्व अपरिवर्तित रहता है (ZnS, AgCl, AgBr)। AgBr दोनों दोष दिखाता है।</li></ul>\n<ul><li><strong>शॉट्की दोष (Schottky Defect):</strong> क्रिस्टल से समान संख्या में धनायन व ऋणायन का लुप्त होना — घनत्व घटता है।</li><li><strong>फ्रेंकल दोष (Frenkel Defect):</strong> छोटे धनायन का अपने स्थान से हटकर अंतराकाशी स्थल में जाना — घनत्व समान रहता है।</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">शॉट्की दोष (घनत्व घटता है) बनाम फ्रेंकल दोष (घनत्व अपरिवर्तित)</text><rect x=\"40\" y=\"48\" width=\"250\" height=\"122\" rx=\"6\" fill=\"#fee2e2\" fill-opacity=\"0.35\" stroke=\"#dc2626\"/><text x=\"165\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#991b1b\">Schottky (NaCl, KCl, CsCl, AgBr)</text><text x=\"165\" y=\"96\" text-anchor=\"middle\" font-size=\"12\" font-family=\"monospace\">M⁺  X⁻  [ ]  X⁻</text><text x=\"165\" y=\"122\" text-anchor=\"middle\" font-size=\"12\" font-family=\"monospace\">X⁻  M⁺  X⁻  [ ]</text><text x=\"165\" y=\"152\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">समान संख्या में M⁺ व X⁻ गायब → घनत्व ↓</text><rect x=\"335\" y=\"48\" width=\"265\" height=\"122\" rx=\"6\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1d4ed8\"/><text x=\"467\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">Frenkel (ZnS, AgCl, AgBr, AgI)</text><text x=\"467\" y=\"96\" text-anchor=\"middle\" font-size=\"12\" font-family=\"monospace\">M⁺  X⁻  [ ]  X⁻</text><text x=\"467\" y=\"114\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">↘ M⁺ (interstitial)</text><text x=\"467\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-family=\"monospace\">X⁻  M⁺  X⁻  M⁺</text><text x=\"467\" y=\"158\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">अंतराकाशी स्थान में धनायन → घनत्व नियत</text><text x=\"320\" y=\"196\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">★ AgBr दोनों (शॉट्की एवं फ्रेंकल) दोष दर्शाता है!</text></svg><div class=\"diagram-caption\">चित्र 1.2: शॉट्की दोष (घनत्व घटता है) बनाम फ्रेंकल दोष (घनत्व अपरिवर्तित)</div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.10\" data-section=\"theory\"><h2>1.10 वैद्युत गुण (चालक, अर्धचालक, डोपिंग) (Electrical Properties)</h2>\n<p class=\"ncert-concept-lead\">Band theory; n-type (Group 15 doped) & p-type (Group 13 doped) semiconductors.</p>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> वैद्युत गुण (चालक, अर्धचालक, डोपिंग) अध्याय 1 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Band theory; n-type (Group 15 doped) & p-type (Group 13 doped) semiconductors.</li>\n            \n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 1.10)</div>\n    <div class=\"ncert-intext-q\">फलक केंद्रित घनीय (FCC) एकक कोष्ठिका में परमाणुओं की संख्या (Z) एवं संकुलन क्षमता होती है:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">Z = 4, 74% — FCC में Z = 8×(1/8) + 6×(1/2) = 4 तथा संकुलन क्षमता 74% है।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.11\" data-section=\"theory\"><h2>1.11 चुंबकीय गुण (Magnetic Properties)</h2>\n<p class=\"ncert-concept-lead\">Paramagnetic, Diamagnetic, Ferromagnetic, Antiferromagnetic & Ferrimagnetic solids.</p>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> चुंबकीय गुण अध्याय 1 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Paramagnetic, Diamagnetic, Ferromagnetic, Antiferromagnetic & Ferrimagnetic solids.</li>\n            \n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 1.11)</div>\n    <div class=\"ncert-intext-q\">ब्रेवैस जालकों (Bravais Lattices) की कुल संख्या होती है:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">14 — 7 क्रिस्टल तंत्रों से कुल 14 ब्रेवैस जालक बनते हैं।</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>परीक्षा-उपयोगी मुख्य तथ्य (Board VVI One-Liners)</h3><ul><li>F-केंद्र (अयुग्मित इलेक्ट्रॉन द्वारा घिरी ऋणायन रिक्तिका) क्रिस्टलों को रंग प्रदान करते हैं।</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"1.EX\" data-section=\"theory\">\n    <h2>📘 NCERT हल किए गए उदाहरण (Solved Examples — अध्याय 1)</h2>\n    <p class=\"ncert-sec-intro\">बोर्ड परीक्षा में पूरे अंक पाने हेतु चरण-दर-चरण हल, सूत्र एवं व्यंजक:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 1.1</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">सरल घनीय (SCC), काय केंद्रित (BCC) तथा फलक केंद्रित (FCC) एकक कोष्ठिकाओं में संकुलन क्षमता (Packing Efficiency) की गणना करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>1. SCC: Z = 1, a = 2r ⇒ PE = [(1 × 4/3πr³) / (2r)³] × 100 = 52.4%।</li><li>2. BCC: Z = 2, √3a = 4r ⇒ a = 4r/√3 ⇒ PE = [(2 × 4/3πr³) / (4r/√3)³] × 100 = 68%।</li><li>3. FCC: Z = 4, √2a = 4r ⇒ a = 2√2r ⇒ PE = [(4 × 4/3πr³) / (2√2r)³] × 100 = 74%।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 1.2</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">क्रिस्टलों में बिंदु दोष क्या हैं? रससमीकरणमितीय (शॉटकी व फ्रेंकल) तथा अरससमीकरणमितीय दोषों का वर्णन करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>बिंदु दोष: क्रिस्टल जालक में किसी परमाणु/आयन के आदर्श क्रम में विचलन। रससमीकरणमितीय दोष में सूत्र अनुपात अपरिवर्तित रहता है (शॉटकी: घनत्व घटता है; फ्रेंकल: घनत्व समान)। अरससमीकरणमितीय दोष में धातु आधिक्य (F-केंद्र) या धातु न्यूनता दोष (FeO) उत्पन्न होते हैं।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 1.3</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">शॉटकी दोष तथा फ्रेंकल दोष में दो प्रमुख अंतर लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>1. शॉटकी दोष में धनायन व ऋणायन क्रिस्टल से बाहर निकल जाते हैं जिससे घनत्व घटता है (उदा. NaCl); फ्रेंकल दोष में धनायन अंतराकाशी स्थल में चला जाता है जिससे घनत्व अपरिवर्तित रहता है (उदा. ZnS)।</li><li>2. शॉटकी दोष उच्च समन्वय संख्या वाले क्रिस्टलों में होता है, जबकि फ्रेंकल दोष निम्न समन्वय संख्या वाले क्रिस्टलों में होता है।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 1.4</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">क्रिस्टलीय तथा अक्रिस्टलीय ठोसों में दो अंतर लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>1. क्रिस्टलीय ठोसों में दीर्घ परासी व्यवस्था व निश्चित गलनांक होता है (NaCl, हीरा); अक्रिस्टलीय में लघु परासी व्यवस्था व अनिश्चित गलनांक होता है (काँच, रबड़)।</li><li>2. क्रिस्टलीय ठोस विषमदैशिक (Anisotropic) जबकि अक्रिस्टलीय समदैशिक (Isotropic) होते हैं।</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"1.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT अंतिम अभ्यास प्रश्नोत्तर (Final Chapter-End Exercise — अध्याय 1)</h2>\n    <p class=\"ncert-sec-intro\">संपूर्ण बोर्ड-स्तरीय उत्तर देखने के लिए किसी भी NCERT अभ्यास प्रश्न पर टैप करें:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.1</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">शॉटकी दोष तथा फ्रेंकल दोष में दो प्रमुख अंतर लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. शॉटकी दोष में धनायन व ऋणायन क्रिस्टल से बाहर निकल जाते हैं जिससे घनत्व घटता है (उदा. NaCl); फ्रेंकल दोष में धनायन अंतराकाशी स्थल में चला जाता है जिससे घनत्व अपरिवर्तित रहता है (उदा. ZnS)।</li><li>2. शॉटकी दोष उच्च समन्वय संख्या वाले क्रिस्टलों में होता है, जबकि फ्रेंकल दोष निम्न समन्वय संख्या वाले क्रिस्टलों में होता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.2</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">क्रिस्टलीय तथा अक्रिस्टलीय ठोसों में दो अंतर लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. क्रिस्टलीय ठोसों में दीर्घ परासी व्यवस्था व निश्चित गलनांक होता है (NaCl, हीरा); अक्रिस्टलीय में लघु परासी व्यवस्था व अनिश्चित गलनांक होता है (काँच, रबड़)।</li><li>2. क्रिस्टलीय ठोस विषमदैशिक (Anisotropic) जबकि अक्रिस्टलीय समदैशिक (Isotropic) होते हैं।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.3</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">F-केंद्र (F-Centre) क्या है? इसके कारण NaCl पीला क्यों दिखाई देता है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>धातु आधिक्य दोष में ऋणायन रिक्ति में फँसा अयुग्मित इलेक्ट्रॉन F-केंद्र कहलाता है। जब NaCl को Na वाष्प में गर्म करते हैं, तो Cl⁻ स्थान पर इलेक्ट्रॉन फँसकर दृश्य प्रकाश अवशोषित करता है और पीला रंग देता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.4</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">काँच को अतिशीतित द्रव (Supercooled Liquid) क्यों माना जाता है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>काँच एक अक्रिस्टलीय ठोस है जिसमें द्रवों की भाँति अत्यंत मंद गति से प्रवाहित होने की प्रवृत्ति होती है (पुरानी इमारतों की खिड़कियों के शीशे नीचे से मोटे हो जाते हैं)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.5</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">F-केंद्र (F-Centre) क्या है? यह NaCl को पीला रंग क्यों देता है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>जब NaCl क्रिस्टल को Na वाष्प में गर्म किया जाता है, तो ऋणायनिक रिक्ति में अयुग्मित इलेक्ट्रॉन फँस जाता है जिसे F-केंद्र (Farbe = रंग) कहते हैं। यह दृश्य प्रकाश अवशोषित कर उत्तेजित होता है और NaCl को पीला रंग देता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.6</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">काँच को अतिशीतित द्रव (Supercooled Liquid) क्यों माना जाता है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>काँच अक्रिस्टलीय ठोस है जिसमें द्रवों के समान मंद प्रवाह की प्रवृत्ति होती है। पुरानी इमारतों की खिड़कियों के शीशे नीचे से मोटे और ऊपर से पतले हो जाते हैं।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.7</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">सरल घनीय (SCC), काय केंद्रित (BCC) तथा फलक केंद्रित (FCC) एकक कोष्ठिकाओं में संकुलन क्षमता (Packing Efficiency) की गणना करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. SCC: Z = 1, a = 2r ⇒ PE = [(1 × 4/3πr³) / (2r)³] × 100 = 52.4%।</li><li>2. BCC: Z = 2, √3a = 4r ⇒ a = 4r/√3 ⇒ PE = [(2 × 4/3πr³) / (4r/√3)³] × 100 = 68%।</li><li>3. FCC: Z = 4, √2a = 4r ⇒ a = 2√2r ⇒ PE = [(4 × 4/3πr³) / (2√2r)³] × 100 = 74%।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.8</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">क्रिस्टलों में बिंदु दोष क्या हैं? रससमीकरणमितीय (शॉटकी व फ्रेंकल) तथा अरससमीकरणमितीय दोषों का वर्णन करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>बिंदु दोष: क्रिस्टल जालक में किसी परमाणु/आयन के आदर्श क्रम में विचलन। रससमीकरणमितीय दोष में सूत्र अनुपात अपरिवर्तित रहता है (शॉटकी: घनत्व घटता है; फ्रेंकल: घनत्व समान)। अरससमीकरणमितीय दोष में धातु आधिक्य (F-केंद्र) या धातु न्यूनता दोष (FeO) उत्पन्न होते हैं।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.9</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">क्रिस्टलीय एवं अक्रिस्टलीय ठोस में पाँच अंतर लिखें। क्रिस्टल में शॉटकी, फ्रेंकल तथा धातु आधिक्य दोष का सचित्र वर्णन करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. अंतर: व्यवस्था (दीर्घ बनाम लघु परासी), गलनांक (तीक्ष्ण बनाम परास), प्रकृति (विषमदैशिक बनाम समदैशिक), विदलन (सपाट बनाम अनियमित), उदाहरण (NaCl बनाम काँच)।</li><li>2. शॉटकी दोष: समान संख्या में धनायन-ऋणायन गायब ⇒ घनत्व घटता है (NaCl)।</li><li>3. फ्रेंकल दोष: छोटा धनायन अंतराकाशी स्थल में ⇒ घनत्व समान (ZnS)।</li><li>4. धातु आधिक्य: ऋणायन रिक्ति में इलेक्ट्रॉन (F-केंद्र) या अतिरिक्त धनायन (ZnO गर्म करने पर पीला)।</li></ul>\n        </details>\n      </div>\n  </section></div></div></div>",
+  "unitLabelEn": "Physical Chemistry — Chapter 1",
+  "overviewEn": "Crystalline & amorphous solids, unit cells (SCC, BCC, FCC), packing efficiency, 14 Bravais lattices, point defects (Schottky, Frenkel, F-center), and magnetic properties of solids.",
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Unit Cells, Packing & Defects",
+      "points": [
+        "Number of atoms per unit cell (Z): SC = 1 (52.4%), BCC = 2 (68%), FCC/CCP = 4 (74%).",
+        "Density of crystal: d = (Z × M) / (a³ × NA). Tetrahedral voids = 2N, Octahedral voids = N.",
+        "Schottky defect: Equal cations & anions missing → density DECREASES (NaCl, KCl, CsCl, AgBr). Frenkel defect: Cation shifts to interstitial site → density UNCHANGED (ZnS, AgCl, AgBr, AgI)."
+      ]
+    }
+  ],
+  "tableEn": {
+    "title": "Unit Cell Properties (BSEB VVI)",
+    "headers": [
+      "Unit Cell",
+      "Atoms (Z)",
+      "Relation (a & r)",
+      "Packing Efficiency"
+    ],
+    "rows": [
+      [
+        "Simple Cubic (SC)",
+        "1",
+        "a = 2r",
+        "52.4%"
+      ],
+      [
+        "Body-Centered (BCC)",
+        "2",
+        "a = 4r/√3",
+        "68%"
+      ],
+      [
+        "Face-Centered (FCC)",
+        "4",
+        "a = 2√2 r",
+        "74%"
+      ]
+    ]
+  },
+  "importantFactsEn": [
+    "AgBr exhibits BOTH Schottky and Frenkel defects.",
+    "F-centres (anionic sites occupied by unpaired electrons) impart yellow colour to NaCl.",
+    "There are 7 crystal systems and 14 Bravais lattices."
+  ],
+  "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"1.1\" data-section=\"theory\"><h2>1.1 General Characteristics of Solid State</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Crystalline & amorphous solids, unit cells (SCC, BCC, FCC), packing efficiency, 14 Bravais lattices, point defects (Schottky, Frenkel, F-center), and magnetic properties of solids.</p>\n<p class=\"ncert-concept-lead\">Definite mass, volume, shape; short intermolecular distances; strong forces.</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> General Characteristics of Solid State forms a foundational board topic under Chapter 1. Key relation: Definite mass, volume, shape; short intermolecular distances; strong forces.</li>\n            <li><strong>Board Exam Focus:</strong> Memorize the exact definitions, SI units, boundary conditions, and formula derivations from this NCERT section for 1M, 2M, and 5M BSEB questions.</li>\n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.2\" data-section=\"theory\"><h2>1.2 Amorphous and Crystalline Solids</h2>\n<p class=\"ncert-concept-lead\">Crystalline: long-range order, sharp m.p., anisotropic; Amorphous: pseudo-solids, isotropic.</p>\n<ul><li><b>Crystalline Solids (True Solids):</b> Long-range order, sharp melting point, <b>anisotropic</b> nature. Examples: NaCl, diamond, quartz.</li><li><b>Amorphous Solids (Pseudo-solids / Supercooled liquids):</b> Short-range order, soften over temperature range, <b>isotropic</b>. Examples: Glass, rubber, plastic.</li><li><b>Bravais Lattices:</b> 7 crystal systems and total <b>14 Bravais lattices</b>. Density formula: <b>d = (Z × M) / (a³ × N<sub>A</sub>)</b>.</li></ul>\n<div class=\"notes-section\" data-section=\"theory\">\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (1.2)</div>\n    <div class=\"ncert-intext-q\">Write two differences between crystalline and amorphous solids.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">1. Crystalline solids have long-range order and sharp melting points (NaCl, diamond); amorphous have short-range order and soften over a range (glass, rubber). 2. Crystalline solids are anisotropic whereas amorphous solids are isotropic.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.3\" data-section=\"theory\"><h2>1.3 Classification of Crystalline Solids</h2>\n<p class=\"ncert-concept-lead\">Molecular, Ionic (NaCl), Metallic (Fe, Cu), Covalent/Network (Diamond, Quartz).</p>\n<ul><li>F-centres (anionic sites occupied by unpaired electrons) impart yellow colour to NaCl.</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Crystal System</th><th>Axial Lengths</th><th>Axial Angles</th><th>Examples</th></tr></thead><tbody><tr><td>Cubic (Most symmetric)</td><td>a = b = c</td><td>α = β = γ = 90°</td><td>NaCl, ZnS, Cu, Diamond</td></tr><tr><td>Tetragonal</td><td>a = b ≠ c</td><td>α = β = γ = 90°</td><td>White tin, SnO₂, TiO₂</td></tr><tr><td>Orthorhombic</td><td>a ≠ b ≠ c</td><td>α = β = γ = 90°</td><td>Rhombic sulphur, KNO₃, BaSO₄</td></tr><tr><td>Hexagonal</td><td>a = b ≠ c</td><td>α = β = 90°, γ = 120°</td><td>Graphite, ZnO, CdS</td></tr><tr><td>Triclinic (Most unsymmetric)</td><td>a ≠ b ≠ c</td><td>α ≠ β ≠ γ ≠ 90°</td><td>K₂Cr₂O₇, CuSO₄· 5H₂O</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.4\" data-section=\"theory\"><h2>1.4 Crystal Lattices and Unit Cells</h2>\n<p class=\"ncert-concept-lead\">7 Crystal Systems & 14 Bravais Lattices (a, b, c; α, β, γ).</p>\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB Topper NCERT Exception &amp; Scoring Tip</span><p>BSEB's all-time favourite MCQ: <strong>AgBr</strong> exhibits <strong>BOTH Schottky and Frenkel defects</strong>! Also coordination number in NaCl is 6:6 and in CsCl is 8:8.</p></div>\n<ul><li>Density of crystal: d = (Z × M) / (a³ × NA). Tetrahedral voids = 2N, Octahedral voids = N.</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (1.4)</div>\n    <div class=\"ncert-intext-q\">Write two main differences between Schottky and Frenkel defects.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">1. In Schottky defect ions leave the lattice decreasing density (NaCl); in Frenkel defect cation shifts to interstitial site keeping density unchanged (ZnS). 2. Schottky occurs in high coordination solids; Frenkel in low coordination solids with large size difference.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.5\" data-section=\"theory\"><h2>1.5 Number of Atoms in a Unit Cell</h2>\n<div class=\"math-eq-callout\">Primitive/SC: Z = 1; BCC: Z = 2; FCC: Z = 4</div>\n<ul><li>Number of atoms per unit cell (Z): SC = 1 (52.4%), BCC = 2 (68%), FCC/CCP = 4 (74%).</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.6\" data-section=\"theory\"><h2>1.6 Close Packed Structures</h2>\n<div class=\"math-eq-callout\">Tetrahedral voids = 2N; Octahedral voids = N; Coordination number = 12</div>\n<div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 NCERT Exceptions & BSEB Board Exam Tip</span><p>F-Centre: Unpaired electron trapped in an anionic vacancy imparts colour (NaCl yellow, LiCl pink, KCl violet). AgBr is the classic NCERT exception showing BOTH Schottky & Frenkel defects.</p></div><div class=\"notes-section\" data-section=\"theory\"><h4>Teacher-Style In-Depth NCERT Analysis: Packing Efficiency, Density &amp; Crystal Defects</h4><p><b>Core Solid State Principles:</b> Crystal density follows d = (Z × M)/(a³ × N<sub>A</sub>), where Z = atoms per unit cell (SCC=1, BCC=2, FCC=4), M = molar mass, a = edge length (in cm), N<sub>A</sub> = 6.022× 10²³. In any close-packed structure (hcp or ccp/fcc) with N spheres, <b>Octahedral voids = N</b> and <b>Tetrahedral voids = 2N</b>.</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">🧪 Essential NCERT Formulas &amp; Radius Relations</span><ul><li><b>Edge (a) vs Radius (r):</b> SCC: a=2r; BCC: a=4r/√3; FCC: a=2√2r.</li><li><b>Radius Ratio (r₊/r₋):</b> 0.225-0.414 (Tetrahedral, CN=4, ZnS); 0.414-0.732 (Octahedral, CN=6, NaCl); 0.732-1 (Cubic, CN=8, CsCl).</li><li><b>Non-Stoichiometric Defect:</b> Anion vacancy trapping an unpaired electron forms an <b>F-centre</b> imparting colour (NaCl yellow, KCl violet, LiCl pink).</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (1.6)</div>\n    <div class=\"ncert-intext-q\">Due to Schottky defect, the density of a crystal:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Decreases — Equal cations and anions leave the lattice, so density decreases.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.7\" data-section=\"theory\"><h2>1.7 Packing Efficiency</h2>\n<div class=\"math-eq-callout\">FCC/hcp: 74% (a = 2√2 r); BCC: 68% (√3 a = 4r); Simple Cubic: 52.4% (a = 2r)</div>\n<ul><li><b>Simple Cubic (SCC):</b> Z = 1, packing efficiency = <b>52.4%</b>, empty space = 47.6%, coordination number = 6.</li><li><b>Body-Centred Cubic (BCC):</b> Z = 2, packing efficiency = <b>68%</b>, empty space = 32%, coordination number = 8.</li><li><b>Face-Centred Cubic (FCC / CCP / HCP):</b> Z = 4, packing efficiency = <b>74%</b>, empty space = 26%, coordination number = 12.</li><li><b>Voids:</b> For N spheres, octahedral voids = N and tetrahedral voids = <b>2N</b>.</li></ul></div>\n<div class=\"notes-section\" data-section=\"theory\">\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Cubic Unit Cells: SCC (52.4%), BCC (68%) & FCC (74%) Packing</text><rect x=\"55\" y=\"65\" width=\"95\" height=\"95\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"65\" r=\"7\" fill=\"#1d4ed8\"/><circle cx=\"150\" cy=\"65\" r=\"7\" fill=\"#1d4ed8\"/><circle cx=\"55\" cy=\"160\" r=\"7\" fill=\"#1d4ed8\"/><circle cx=\"150\" cy=\"160\" r=\"7\" fill=\"#1d4ed8\"/><text x=\"102\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">SCC: Z=1, a=2r</text><text x=\"102\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">PE = 52.4%</text><rect x=\"260\" y=\"65\" width=\"95\" height=\"95\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"2\"/><circle cx=\"260\" cy=\"65\" r=\"7\" fill=\"#059669\"/><circle cx=\"355\" cy=\"65\" r=\"7\" fill=\"#059669\"/><circle cx=\"260\" cy=\"160\" r=\"7\" fill=\"#059669\"/><circle cx=\"355\" cy=\"160\" r=\"7\" fill=\"#059669\"/><circle cx=\"307\" cy=\"112\" r=\"9\" fill=\"#dc2626\"/><text x=\"307\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#065f46\">BCC: Z=2, √3a=4r</text><text x=\"307\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">PE = 68% (CN=8)</text><rect x=\"465\" y=\"65\" width=\"95\" height=\"95\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/><circle cx=\"465\" cy=\"65\" r=\"7\" fill=\"#d97706\"/><circle cx=\"560\" cy=\"65\" r=\"7\" fill=\"#d97706\"/><circle cx=\"465\" cy=\"160\" r=\"7\" fill=\"#d97706\"/><circle cx=\"560\" cy=\"160\" r=\"7\" fill=\"#d97706\"/><circle cx=\"512\" cy=\"65\" r=\"6\" fill=\"#dc2626\"/><circle cx=\"512\" cy=\"160\" r=\"6\" fill=\"#dc2626\"/><circle cx=\"465\" cy=\"112\" r=\"6\" fill=\"#dc2626\"/><circle cx=\"560\" cy=\"112\" r=\"6\" fill=\"#dc2626\"/><circle cx=\"512\" cy=\"112\" r=\"7\" fill=\"#7c3aed\"/><text x=\"512\" y=\"182\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400e\">FCC: Z=4, √2a=4r</text><text x=\"512\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">PE = 74% (CN=12)</text></svg><div class=\"diagram-caption\">Figure 1.1: Cubic Unit Cells: SCC (52.4%), BCC (68%) & FCC (74%) Packing</div>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">Comparison of SCC, BCC & FCC Unit Cells (BSEB VVI)</div><table class=\"bio-table\"><thead><tr><th>Unit Cell Type</th><th>Atoms/Cell (Z)</th><th>Packing Efficiency</th><th>Radius Relation</th><th>Coord. Number</th></tr></thead><tbody><tr><td>SCC (Simple Cubic)</td><td>1</td><td>52.4%</td><td>r = a / 2</td><td>6</td></tr><tr><td>BCC (Body-Centred)</td><td>2</td><td>68%</td><td>r = √3a / 4</td><td>8</td></tr><tr><td>FCC / CCP / HCP</td><td>4</td><td>74%</td><td>r = a / (2√2)</td><td>12</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Unit Cell</th><th>Z (Atoms)</th><th>a-r Relation</th><th>Packing Eff.</th><th>Examples</th></tr></thead><tbody><tr><td>SCC (Simple)</td><td>1</td><td>a = 2r</td><td>52.4% (CN=6)</td><td>Po</td></tr><tr><td>BCC (Body-centred)</td><td>2</td><td>√3a = 4r</td><td>68.0% (CN=8)</td><td>Na, K, Fe, Cr</td></tr><tr><td>FCC / CCP</td><td>4</td><td>√2a = 4r</td><td>74.0% (CN=12)</td><td>Cu, Ag, Au, Al</td></tr><tr><td>HCP</td><td>6</td><td>a = 2r</td><td>74.0% (CN=12)</td><td>Mg, Zn</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.8\" data-section=\"theory\"><h2>1.8 Calculations Involving Unit Cell Dimensions</h2>\n<div class=\"math-eq-callout\">Density d = (Z × M) / (a³ × N_A)</div>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Calculations Involving Unit Cell Dimensions forms a foundational board topic under Chapter 1. Key relation: Density d = (Z × M) / (a³ × N_A)</li>\n            \n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (1.8)</div>\n    <div class=\"ncert-intext-q\">The coordination number of each atom in hexagonal close packed (hcp) structure is:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">12 — Coordination number in both hcp and ccp structures is 12.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.9\" data-section=\"theory\"><h2>1.9 Imperfections in Solids</h2>\n<p class=\"ncert-concept-lead\">Schottky (density decreases, NaCl); Frenkel (density unchanged, AgBr); F-centres give colour.</p>\n<ul><li><b>Schottky Defect:</b> Equal number of cations & anions missing ⇒ <b>density decreases</b>. Examples: NaCl, KCl, CsCl, AgBr.</li><li><b>Frenkel Defect:</b> Smaller cation moves to interstitial site ⇒ <b>density unchanged</b>. Examples: ZnS, AgCl, AgI, <b>AgBr (shows BOTH defects ⭐ VVI)</b>.</li><li><b>F-Center (Colour Center):</b> Unpaired electron trapped in anionic vacancy imparts colour (NaCl yellow, LiCl pink).</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 Teacher Trick (Ch-01):</b> <b>AgBr</b> exhibits BOTH Schottky and Frenkel defects! Memorize <b>SCC-BCC-FCC = 1-2-4 = 52.4%-68%-74%</b> and Glass is an amorphous supercooled liquid!</div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT Exact Values, Formulas & Key Chemical Principles</span><p>Density formula: d = (Z × M) / (a³ × N<sub>A</sub>), where N<sub>A</sub> = 6.022×10²³ mol⁻¹ | 7 Crystal Systems & 14 Bravais Lattices | Tetrahedral voids = 2N, Octahedral voids = N</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n<ul><li>Schottky defect: Equal cations & anions missing → density DECREASES (NaCl, KCl, CsCl, AgBr). Frenkel defect: Cation shifts to interstitial site → density UNCHANGED (ZnS, AgCl, AgBr, AgI).</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Schottky Defect (Density Decreases) vs Frenkel Defect (Density Unchanged)</text><rect x=\"40\" y=\"48\" width=\"250\" height=\"122\" rx=\"6\" fill=\"#fee2e2\" fill-opacity=\"0.35\" stroke=\"#dc2626\"/><text x=\"165\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#991b1b\">Schottky (NaCl, KCl, CsCl, AgBr)</text><text x=\"165\" y=\"96\" text-anchor=\"middle\" font-size=\"12\" font-family=\"monospace\">M⁺  X⁻  [ ]  X⁻</text><text x=\"165\" y=\"122\" text-anchor=\"middle\" font-size=\"12\" font-family=\"monospace\">X⁻  M⁺  X⁻  [ ]</text><text x=\"165\" y=\"152\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">Equal M⁺ & X⁻ missing → Density ↓</text><rect x=\"335\" y=\"48\" width=\"265\" height=\"122\" rx=\"6\" fill=\"#dbeafe\" fill-opacity=\"0.35\" stroke=\"#1d4ed8\"/><text x=\"467\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">Frenkel (ZnS, AgCl, AgBr, AgI)</text><text x=\"467\" y=\"96\" text-anchor=\"middle\" font-size=\"12\" font-family=\"monospace\">M⁺  X⁻  [ ]  X⁻</text><text x=\"467\" y=\"114\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">↘ M⁺ (interstitial)</text><text x=\"467\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-family=\"monospace\">X⁻  M⁺  X⁻  M⁺</text><text x=\"467\" y=\"158\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">Cation moves to interstitial site → Density same</text><text x=\"320\" y=\"196\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">★ AgBr shows BOTH Schottky and Frenkel defects!</text></svg><div class=\"diagram-caption\">Figure 1.2: Schottky Defect (Density Decreases) vs Frenkel Defect (Density Unchanged)</div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.10\" data-section=\"theory\"><h2>1.10 Electrical Properties</h2>\n<p class=\"ncert-concept-lead\">Band theory; n-type (Group 15 doped) & p-type (Group 13 doped) semiconductors.</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Electrical Properties forms a foundational board topic under Chapter 1. Key relation: Band theory; n-type (Group 15 doped) & p-type (Group 13 doped) semiconductors.</li>\n            \n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (1.10)</div>\n    <div class=\"ncert-intext-q\">Number of atoms (Z) and packing efficiency in an FCC unit cell are:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Z = 4, 74% — FCC has Z=4 and 74% packing efficiency.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.11\" data-section=\"theory\"><h2>1.11 Magnetic Properties</h2>\n<p class=\"ncert-concept-lead\">Paramagnetic, Diamagnetic, Ferromagnetic, Antiferromagnetic & Ferrimagnetic solids.</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Magnetic Properties forms a foundational board topic under Chapter 1. Key relation: Paramagnetic, Diamagnetic, Ferromagnetic, Antiferromagnetic & Ferrimagnetic solids.</li>\n            \n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (1.11)</div>\n    <div class=\"ncert-intext-q\">Total number of Bravais lattices is:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">14 — There are 7 crystal systems giving 14 Bravais lattices.</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3><ul><li>AgBr exhibits BOTH Schottky and Frenkel defects.</li><li>There are 7 crystal systems and 14 Bravais lattices.</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"1.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 1)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 1.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Calculate the packing efficiency in Simple Cubic (SCC), Body-Centred Cubic (BCC), and Face-Centred Cubic (FCC) unit cells.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>1. SCC: Z = 1, a = 2r ⇒ PE = [(4/3πr³)/(8r³)] × 100 = 52.4%.</li><li>2. BCC: Z = 2, a = 4r/√3 ⇒ PE = [(2 × 4/3πr³)/(64r³/3√3)] × 100 = 68%.</li><li>3. FCC: Z = 4, a = 2√2r ⇒ PE = [(4 × 4/3πr³)/(16√2r³)] × 100 = 74%.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 1.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">What are point defects in crystals? Describe stoichiometric (Schottky & Frenkel) and non-stoichiometric defects.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Point defects are irregularities around a lattice point. Stoichiometric defects preserve formula ratio (Schottky lowers density; Frenkel preserves density). Non-stoichiometric defects include metal excess (F-centre) and metal deficiency (FeO).</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 1.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write two main differences between Schottky and Frenkel defects.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>1. In Schottky defect ions leave the lattice decreasing density (NaCl); in Frenkel defect cation shifts to interstitial site keeping density unchanged (ZnS).</li><li>2. Schottky occurs in high coordination solids; Frenkel in low coordination solids with large size difference.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 1.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write two differences between crystalline and amorphous solids.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>1. Crystalline solids have long-range order and sharp melting points (NaCl, diamond); amorphous have short-range order and soften over a range (glass, rubber).</li><li>2. Crystalline solids are anisotropic whereas amorphous solids are isotropic.</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"1.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 1)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write two main differences between Schottky and Frenkel defects.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. In Schottky defect ions leave the lattice decreasing density (NaCl); in Frenkel defect cation shifts to interstitial site keeping density unchanged (ZnS).</li><li>2. Schottky occurs in high coordination solids; Frenkel in low coordination solids with large size difference.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write two differences between crystalline and amorphous solids.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Crystalline solids have long-range order and sharp melting points (NaCl, diamond); amorphous have short-range order and soften over a range (glass, rubber).</li><li>2. Crystalline solids are anisotropic whereas amorphous solids are isotropic.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is an F-centre? Why does NaCl appear yellow due to it?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>An unpaired electron trapped in an anionic vacancy due to metal excess defect is an F-centre. In NaCl heated in Na vapour, trapped electrons absorb light and impart yellow colour.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why is glass considered a supercooled liquid?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Glass is an amorphous solid that retains a tendency to flow very slowly like liquids, seen in ancient windowpanes becoming thicker at the bottom.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is an F-centre? Why does it impart yellow colour to NaCl?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Anion vacancy occupied by an unpaired electron is an F-centre. Excitation by absorbing visible light imparts yellow colour to NaCl.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why is glass considered a supercooled liquid?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Glass is an amorphous solid that exhibits slow fluidity like liquids; old window panes become thicker at the bottom over years.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Calculate the packing efficiency in Simple Cubic (SCC), Body-Centred Cubic (BCC), and Face-Centred Cubic (FCC) unit cells.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. SCC: Z = 1, a = 2r ⇒ PE = [(4/3πr³)/(8r³)] × 100 = 52.4%.</li><li>2. BCC: Z = 2, a = 4r/√3 ⇒ PE = [(2 × 4/3πr³)/(64r³/3√3)] × 100 = 68%.</li><li>3. FCC: Z = 4, a = 2√2r ⇒ PE = [(4 × 4/3πr³)/(16√2r³)] × 100 = 74%.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What are point defects in crystals? Describe stoichiometric (Schottky & Frenkel) and non-stoichiometric defects.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Point defects are irregularities around a lattice point. Stoichiometric defects preserve formula ratio (Schottky lowers density; Frenkel preserves density). Non-stoichiometric defects include metal excess (F-centre) and metal deficiency (FeO).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write five differences between crystalline and amorphous solids. Explain Schottky, Frenkel, and metal excess defects.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Five differences: long vs short-range order, sharp vs range melting point, anisotropic vs isotropic, clean vs irregular cleavage, examples.</li><li>2. Schottky: equal cation-anion vacancies, density decreases.</li><li>3. Frenkel: cation displaced to interstitial site, density unchanged.</li><li>4. Metal excess: F-centres or extra interstitial cations (ZnO turns yellow on heating).</li></ul>\n        </details>\n      </div>\n  </section></div></div></div></div>",
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "chem1-27m1",
+        "chapterId": 1,
+        "chapterTitle": "अध्याय 1",
+        "chapterTitleEn": "Chapter 1",
+        "topicId": "chemistry-1-t5",
+        "subTopicId": "chemistry-1-t5-s1",
+        "topicCode": "1.5",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "यदि किसी घनीय क्रिस्टल में N परमाणु हों, तो उसमें चतुष्फलकीय रिक्तियों की संख्या होगी:",
+        "questionEn": "If a close-packed crystal has N atoms, the number of tetrahedral voids is:",
+        "options": [
+          "2N",
+          "N",
+          "N/2",
+          "4N"
+        ],
+        "optionsEn": [
+          "2N",
+          "N",
+          "N/2",
+          "4N"
+        ],
+        "correctIndex": 0,
+        "explanation": "N गोलों के लिए अष्टफलकीय रिक्ति = N तथा चतुष्फलकीय रिक्ति = 2N होती है।",
+        "explanationEn": "For N spheres, octahedral voids = N and tetrahedral voids = 2N.",
+        "questionType": "mcq"
+      },
+      {
+        "id": "chem1-27m2",
+        "chapterId": 1,
+        "chapterTitle": "अध्याय 1",
+        "chapterTitleEn": "Chapter 1",
+        "topicId": "chemistry-1-t11",
+        "subTopicId": "chemistry-1-t11-s1",
+        "topicCode": "1.11",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "निम्नलिखित में कौन लौहचुंबकीय (Ferromagnetic) ऑक्साइड है जिसका उपयोग ऑडियो टेप में होता है?",
+        "questionEn": "Which of the following is a ferromagnetic oxide used in magnetic tapes?",
+        "options": [
+          "CrO₂",
+          "TiO₂",
+          "MnO",
+          "NaCl"
+        ],
+        "optionsEn": [
+          "CrO₂",
+          "TiO₂",
+          "MnO",
+          "NaCl"
+        ],
+        "correctIndex": 0,
+        "explanation": "क्रोमियम डाइऑक्साइड (CrO₂) प्रबल लौहचुंबकीय पदार्थ है।",
+        "explanationEn": "Chromium dioxide (CrO₂) is strongly ferromagnetic and used in magnetic tapes.",
+        "questionType": "mcq"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "chem1-27s1",
+        "year": "Expected 2027",
+        "variants": [],
+        "question": "एकक कोष्ठिका के घनत्व का सूत्र लिखें तथा प्रत्येक पद को स्पष्ट करें।",
+        "questionEn": "Write the formula for density of a unit cell and explain each term.",
+        "answerPoints": [
+          "घनत्व d = (Z × M) / (a³ × NA), जहाँ Z = प्रति कोष्ठिका परमाणु, M = मोलर द्रव्यमान, a = कोर की लंबाई तथा NA = आवोगाद्रो संख्या (6.022×10²³)।"
+        ],
+        "answerPointsEn": [
+          "Density d = (Z × M)/(a³ × NA), where Z = atoms per unit cell, M = molar mass, a = edge length, and NA = Avogadro constant (6.022×10²³)."
+        ],
+        "topicId": "chemistry-1-t8",
+        "topicCode": "1.8",
+        "subTopicId": "chemistry-1-t8-s1"
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "chem1-27l1",
+        "year": "Expected 2027",
+        "variants": [],
+        "question": "विद्युत गुणों के आधार पर चालक, कुचालक व अर्धचालक तथा n-प्रकार व p-प्रकार अर्धचालकों की व्याख्या करें।",
+        "questionEn": "Explain conductors, insulators, semiconductors, and n-type/p-type semiconductors based on band theory.",
+        "answerPoints": [
+          "चालक में संयोजकता व चालन बैंड अतिव्यापित होते हैं; कुचालक में ऊर्जा अंतराल बड़ा; अर्धचालक में छोटा। वर्ग 15 अशुद्धि से n-प्रकार (इलेक्ट्रॉन) तथा वर्ग 13 से p-प्रकार (कोटर) अर्धचालक बनता है।"
+        ],
+        "answerPointsEn": [
+          "Conductors have overlapping valence & conduction bands; insulators have large gap; semiconductors have small gap. Group 15 doping creates n-type (electrons) and Group 13 creates p-type (holes)."
+        ]
+      }
+    ]
+  },
+  "secondaryTable": {
+    "title": "एकक कोष्ठिका पैकिंग दक्षता व समन्वय संख्या (NCERT)",
+    "headers": [
+      "कोष्ठिका",
+      "Z (परमाणु)",
+      "a-r संबंध",
+      "पैकिंग दक्षता",
+      "उदाहरण"
+    ],
+    "rows": [
+      [
+        "SCC (सरल)",
+        "1",
+        "a = 2r",
+        "52.4% (CN=6)",
+        "Po"
+      ],
+      [
+        "BCC (अंतः केंद्रित)",
+        "2",
+        "√3a = 4r",
+        "68.0% (CN=8)",
+        "Na, K, Fe, Cr"
+      ],
+      [
+        "FCC / CCP",
+        "4",
+        "√2a = 4r",
+        "74.0% (CN=12)",
+        "Cu, Ag, Au, Al"
+      ],
+      [
+        "HCP",
+        "6",
+        "a = 2r",
+        "74.0% (CN=12)",
+        "Mg, Zn"
+      ]
+    ]
+  },
+  "secondaryTableEn": {
+    "title": "Unit Cell Packing Efficiency & Coordination Number (NCERT)",
+    "headers": [
+      "Unit Cell",
+      "Z (Atoms)",
+      "a-r Relation",
+      "Packing Eff.",
+      "Examples"
+    ],
+    "rows": [
+      [
+        "SCC (Simple)",
+        "1",
+        "a = 2r",
+        "52.4% (CN=6)",
+        "Po"
+      ],
+      [
+        "BCC (Body-centred)",
+        "2",
+        "√3a = 4r",
+        "68.0% (CN=8)",
+        "Na, K, Fe, Cr"
+      ],
+      [
+        "FCC / CCP",
+        "4",
+        "√2a = 4r",
+        "74.0% (CN=12)",
+        "Cu, Ag, Au, Al"
+      ],
+      [
+        "HCP",
+        "6",
+        "a = 2r",
+        "74.0% (CN=12)",
+        "Mg, Zn"
+      ]
+    ]
+  },
+  "ncertTopics": [
+    {
+      "id": "chemistry-1-t1",
+      "code": "1.1",
+      "titleEn": "General Characteristics of Solid State",
+      "titleHi": "ठोस अवस्था के सामान्य अभिलक्षण",
+      "subTopics": [
+        {
+          "id": "chemistry-1-t1-s1",
+          "code": "1.1.1",
+          "titleEn": "General Characteristics of Solid State",
+          "titleHi": "ठोस अवस्था के सामान्य अभिलक्षण"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-1-t2",
+      "code": "1.2",
+      "titleEn": "Amorphous and Crystalline Solids",
+      "titleHi": "अक्रिस्टलीय तथा क्रिस्टलीय ठोस",
+      "subTopics": [
+        {
+          "id": "chemistry-1-t2-s1",
+          "code": "1.2.1",
+          "titleEn": "Amorphous and Crystalline Solids",
+          "titleHi": "अक्रिस्टलीय तथा क्रिस्टलीय ठोस"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-1-t3",
+      "code": "1.3",
+      "titleEn": "Classification of Crystalline Solids",
+      "titleHi": "क्रिस्टलीय ठोसों का वर्गीकरण",
+      "subTopics": [
+        {
+          "id": "chemistry-1-t3-s1",
+          "code": "1.3.1",
+          "titleEn": "Classification of Crystalline Solids",
+          "titleHi": "क्रिस्टलीय ठोसों का वर्गीकरण"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-1-t4",
+      "code": "1.4",
+      "titleEn": "Crystal Lattices and Unit Cells",
+      "titleHi": "क्रिस्टल जालक तथा एकक कोष्ठिकाएँ",
+      "subTopics": [
+        {
+          "id": "chemistry-1-t4-s1",
+          "code": "1.4.1",
+          "titleEn": "Crystal Lattices and Unit Cells",
+          "titleHi": "क्रिस्टल जालक तथा एकक कोष्ठिकाएँ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-1-t5",
+      "code": "1.5",
+      "titleEn": "Number of Atoms in a Unit Cell",
+      "titleHi": "एकक कोष्ठिका में परमाणुओं की संख्या (Z)",
+      "subTopics": [
+        {
+          "id": "chemistry-1-t5-s1",
+          "code": "1.5.1",
+          "titleEn": "Number of Atoms in a Unit Cell",
+          "titleHi": "एकक कोष्ठिका में परमाणुओं की संख्या (Z)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-1-t6",
+      "code": "1.6",
+      "titleEn": "Close Packed Structures",
+      "titleHi": "निवीड संकुलित संरचनाएँ (hcp एवं ccp)",
+      "subTopics": [
+        {
+          "id": "chemistry-1-t6-s1",
+          "code": "1.6.1",
+          "titleEn": "Close Packed Structures",
+          "titleHi": "निवीड संकुलित संरचनाएँ (hcp एवं ccp)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-1-t7",
+      "code": "1.7",
+      "titleEn": "Packing Efficiency",
+      "titleHi": "संकुलन क्षमता (Packing Efficiency)",
+      "subTopics": [
+        {
+          "id": "chemistry-1-t7-s1",
+          "code": "1.7.1",
+          "titleEn": "Packing Efficiency",
+          "titleHi": "संकुलन क्षमता (Packing Efficiency)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-1-t8",
+      "code": "1.8",
+      "titleEn": "Calculations Involving Unit Cell Dimensions",
+      "titleHi": "एकक कोष्ठिका विमा संबंधी गणनाएँ (घनत्व सूत्र)",
+      "subTopics": [
+        {
+          "id": "chemistry-1-t8-s1",
+          "code": "1.8.1",
+          "titleEn": "Calculations Involving Unit Cell Dimensions",
+          "titleHi": "एकक कोष्ठिका विमा संबंधी गणनाएँ (घनत्व सूत्र)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-1-t9",
+      "code": "1.9",
+      "titleEn": "Imperfections in Solids",
+      "titleHi": "ठोसों में अपूर्णताएँ (शॉट्की, फ्रेंकेल एवं F-केंद्र)",
+      "subTopics": [
+        {
+          "id": "chemistry-1-t9-s1",
+          "code": "1.9.1",
+          "titleEn": "Imperfections in Solids",
+          "titleHi": "ठोसों में अपूर्णताएँ (शॉट्की, फ्रेंकेल एवं F-केंद्र)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-1-t10",
+      "code": "1.10",
+      "titleEn": "Electrical Properties",
+      "titleHi": "वैद्युत गुण (चालक, अर्धचालक, डोपिंग)",
+      "subTopics": [
+        {
+          "id": "chemistry-1-t10-s1",
+          "code": "1.10.1",
+          "titleEn": "Electrical Properties",
+          "titleHi": "वैद्युत गुण (चालक, अर्धचालक, डोपिंग)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-1-t11",
+      "code": "1.11",
+      "titleEn": "Magnetic Properties",
+      "titleHi": "चुंबकीय गुण",
+      "subTopics": [
+        {
+          "id": "chemistry-1-t11-s1",
+          "code": "1.11.1",
+          "titleEn": "Magnetic Properties",
+          "titleHi": "चुंबकीय गुण"
+        }
+      ]
+    }
+  ]
+}

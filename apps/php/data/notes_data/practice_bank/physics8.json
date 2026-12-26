@@ -1,0 +1,2353 @@
+{
+  "subjectId": "physics8",
+  "totalMcqs": 65,
+  "mcqs": [
+    {
+      "id": "physics8-pb1",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "बल (Force) का SI मात्रक क्या है?",
+      "questionEn": "What is the SI unit of force?",
+      "options": [
+        "पास्कल (Pa)",
+        "न्यूटन (N)",
+        "जूल (J)",
+        "वाट (W)"
+      ],
+      "optionsEn": [
+        "Pascal (Pa)",
+        "Newton (N)",
+        "Joule (J)",
+        "Watt (W)"
+      ],
+      "correctIndex": 1,
+      "explanation": "बल का SI मात्रक न्यूटन (N) है। दाब का मात्रक पास्कल (N/m²) तथा कार्य/ऊर्जा का मात्रक जूल होता है।",
+      "explanationEn": "The SI unit of force is the newton (N). Pressure is measured in pascal (N/m²) and work/energy in joule.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb2",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "topicCode": "1.1.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसी पृष्ठ के एकांक क्षेत्रफल पर लगने वाले लंबवत बल को क्या कहते हैं?",
+      "questionEn": "What is the perpendicular force acting per unit area of a surface called?",
+      "options": [
+        "दाब (Pressure)",
+        "घर्षण",
+        "संवेग",
+        "त्वरण"
+      ],
+      "optionsEn": [
+        "Pressure",
+        "Friction",
+        "Momentum",
+        "Acceleration"
+      ],
+      "correctIndex": 0,
+      "explanation": "दाब = बल / क्षेत्रफल (P = F / A)। क्षेत्रफल कम होने पर उसी बल से दाब बढ़ जाता है।",
+      "explanationEn": "Pressure = Force / Area (P = F / A). For the same force, smaller contact area produces greater pressure.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb3",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "topicCode": "1.1.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "यदि 2 m² क्षेत्रफल पर 500 N का बल लंबवत लगाया जाए, तो उत्पन्न दाब कितना होगा?",
+      "questionEn": "If a perpendicular force of 500 N acts on an area of 2 m², calculate the pressure produced.",
+      "options": [
+        "1000 Pa",
+        "500 Pa",
+        "250 Pa",
+        "25 Pa"
+      ],
+      "optionsEn": [
+        "1000 Pa",
+        "500 Pa",
+        "250 Pa",
+        "25 Pa"
+      ],
+      "correctIndex": 2,
+      "explanation": "दाब P = F / A = 500 N / 2 m² = 250 N/m² = 250 Pa।",
+      "explanationEn": "Pressure P = F / A = 500 N / 2 m² = 250 N/m² = 250 Pa.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics8-pb4",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t2",
+      "topicCode": "1.2.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सूखे बालों में प्लास्टिक की कंघी फेरने के बाद वह कागज के छोटे टुकड़ों को बिना छुए अपनी ओर खींचती है। यह किस बल के कारण होता है?",
+      "questionEn": "After combing dry hair, a plastic comb attracts tiny pieces of paper without touching them. Which force causes this?",
+      "options": [
+        "पेशीय बल",
+        "चुम्बकीय बल",
+        "घर्षण बल",
+        "स्थिरवैद्युत बल (Electrostatic force)"
+      ],
+      "optionsEn": [
+        "Muscular force",
+        "Magnetic force",
+        "Frictional force",
+        "Electrostatic force"
+      ],
+      "correctIndex": 3,
+      "explanation": "रगड़ने से कंघी आवेशित हो जाती है और आवेशित वस्तु द्वारा दूसरी वस्तु पर लगाया गया असंपर्क बल स्थिरवैद्युत बल कहलाता है।",
+      "explanationEn": "Rubbing charges the comb; the non-contact force exerted by a charged body on another body is electrostatic force.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb5",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "topicCode": "1.1.4",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा एक संपर्क बल (Contact force) का उदाहरण है?",
+      "questionEn": "Which of the following is an example of a contact force?",
+      "options": [
+        "पेशीय बल (Muscular force)",
+        "गुरुत्वाकर्षण बल",
+        "चुम्बकीय बल",
+        "स्थिरवैद्युत बल"
+      ],
+      "optionsEn": [
+        "Muscular force",
+        "Gravitational force",
+        "Magnetic force",
+        "Electrostatic force"
+      ],
+      "correctIndex": 0,
+      "explanation": "पेशीय बल और घर्षण बल केवल तभी लगते हैं जब दो वस्तुएँ भौतिक संपर्क में हों, जबकि गुरुत्वीय, चुम्बकीय और स्थिरवैद्युत बल असंपर्क बल हैं।",
+      "explanationEn": "Muscular and frictional forces act only when objects are in physical contact, whereas gravitational, magnetic, and electrostatic forces are non-contact forces.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb6",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "topicCode": "1.1.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "केस: कुली भारी बोझ सिर पर रखते समय सिर पर गोल कपड़ा (पगड़ी) लपेट लेते हैं। ऐसा करने से कुली को क्या लाभ होता है?",
+      "questionEn": "Case: Porters place a round piece of cloth on their heads when carrying heavy loads. How does this help the porter?",
+      "options": [
+        "बोझ का वजन कम हो जाता है",
+        "संपर्क क्षेत्रफल बढ़ने से सिर पर लगने वाला दाब कम हो जाता है",
+        "घर्षण बिल्कुल शून्य हो जाता है",
+        "गुरुत्व बल समाप्त हो जाता है"
+      ],
+      "optionsEn": [
+        "It reduces the weight of the load",
+        "Increasing the contact area reduces the pressure on the head",
+        "Friction becomes zero",
+        "Gravitational pull disappears"
+      ],
+      "correctIndex": 1,
+      "explanation": "कपड़ा रखने से बोझ और सिर के बीच का संपर्क क्षेत्रफल बढ़ जाता है, जिससे P = F/A के अनुसार दाब घट जाता है और बोझ उठाना आसान होता है।",
+      "explanationEn": "The cloth increases the area of contact between the load and the head, reducing pressure (P = F/A) and making it easier to carry.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics8-pb7",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "topicCode": "1.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "द्रव बर्तन की दीवारों तथा तली पर दाब डालते हैं। द्रव के भीतर गहराई बढ़ने पर द्रव का दाब कैसे बदलता है?",
+      "questionEn": "Liquids exert pressure on the walls and bottom of their container. How does liquid pressure change with increasing depth?",
+      "options": [
+        "कम होता है",
+        "समान रहता है",
+        "बढ़ता जाता है",
+        "शून्य हो जाता है"
+      ],
+      "optionsEn": [
+        "Decreases",
+        "Remains the same",
+        "Increases",
+        "Becomes zero"
+      ],
+      "correctIndex": 2,
+      "explanation": "गहराई बढ़ने के साथ ऊपर स्थित द्रव स्तंभ का भार बढ़ता है, इसलिए अधिक गहराई पर द्रव अधिक दाब डालता है (बाँध की दीवार नीचे से चौड़ी बनाई जाती है)।",
+      "explanationEn": "As depth increases, the weight of the liquid column above increases, so liquid pressure increases with depth (hence dam walls are thicker at the bottom).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb8",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "topicCode": "1.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "वायुमंडलीय दाब इतना अधिक होने के बावजूद हमारा शरीर पिचकता क्यों नहीं है?",
+      "questionEn": "Even though atmospheric pressure is very large, why is our body not crushed by it?",
+      "options": [
+        "क्योंकि पृथ्वी पर वायुमंडलीय दाब केवल समुद्र पर लगता है",
+        "क्योंकि हमारी त्वचा लोहे की बनी होती है",
+        "क्योंकि हवा ऊपर से नीचे कोई दाब नहीं डालती",
+        "क्योंकि हमारे शरीर के भीतर का दाब भी वायुमंडलीय दाब के बराबर होता है और बाहर के दाब को संतुलित करता है"
+      ],
+      "optionsEn": [
+        "Because atmospheric pressure acts only over oceans",
+        "Because human skin is made of iron",
+        "Because air exerts no downward pressure",
+        "Because the pressure inside our body equals atmospheric pressure and balances it"
+      ],
+      "correctIndex": 3,
+      "explanation": "हमारे शरीर के भीतर रक्त और कोशिकाओं का दाब बाहर के वायुमंडलीय दाब को संतुलित कर देता है।",
+      "explanationEn": "Internal pressure of fluids and blood inside our body balances the outside atmospheric pressure.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb9",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "बल के प्रभावों के बारे में कथनों पर विचार कीजिए:\nकथन I: बल किसी स्थिर वस्तु को गति में ला सकता है।\nकथन II: बल किसी गतिमान वस्तु की दिशा और आकृति बदल सकता है।\nकथन III: किसी वस्तु पर समान परिमाण के दो बल विपरीत दिशाओं में लगें तो कुल परिणामी बल दोनों के योग के बराबर होता है।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the statements on effects of force:\nStatement I: Force can move a stationary object.\nStatement II: Force can change the direction and shape of a moving object.\nStatement III: Two equal forces acting in opposite directions add up to twice the force.\nWhich statements are correct?",
+      "options": [
+        "केवल I और II",
+        "केवल II और III",
+        "केवल I और III",
+        "I, II और III सभी"
+      ],
+      "optionsEn": [
+        "Only I and II",
+        "Only II and III",
+        "Only I and III",
+        "All I, II and III"
+      ],
+      "correctIndex": 0,
+      "explanation": "विपरीत दिशाओं में लगने वाले समान बल एक दूसरे को निरस्त कर देते हैं (परिणामी बल = शून्य), अतः कथन III गलत है और I व II सही हैं।",
+      "explanationEn": "Equal forces acting in opposite directions cancel out (net force = 0), so Statement III is false and I and II are true.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics8-pb10",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "topicCode": "1.1.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "एक ईंट का भार 30 N है। जब इसे 0.02 m² क्षेत्रफल वाले छोटे फलक पर मेज पर रखा जाता है, तो मेज पर कितना दाब लगेगा?",
+      "questionEn": "A brick weighs 30 N. When it rests on a table on its smaller face of area 0.02 m², calculate the pressure exerted on the table.",
+      "options": [
+        "600 Pa",
+        "1500 Pa",
+        "150 Pa",
+        "60 Pa"
+      ],
+      "optionsEn": [
+        "600 Pa",
+        "1500 Pa",
+        "150 Pa",
+        "60 Pa"
+      ],
+      "correctIndex": 1,
+      "explanation": "दाब P = F / A = 30 N / 0.02 m² = 1500 Pa।",
+      "explanationEn": "Pressure P = F / A = 30 N / 0.02 m² = 1500 Pa.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics8-pb11",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "topicCode": "1.1.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "अभिकथन (A): नुकीली पिन की नोक से कागज में छेद करना आसान होता है।\nकारण (R): नोक का क्षेत्रफल अत्यंत कम होने से थोड़ा-सा बल भी बहुत अधिक दाब उत्पन्न करता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): It is easy to pierce paper using the sharp tip of a pin.\nReason (R): Due to the extremely small area of the tip, even a small force produces very high pressure.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "दाब क्षेत्रफल के व्युत्क्रमानुपाती है (P = F/A); कम क्षेत्रफल से अधिक दाब बनता है, अतः R, A की सही व्याख्या है।",
+      "explanationEn": "Pressure is inversely proportional to area (P = F/A); tiny area yields huge pressure, so R correctly explains A.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics8-pb12",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "पेड़ से पके हुए फल का जमीन पर गिरना किस बल के कारण होता है?",
+      "questionEn": "Which force causes a ripe fruit to fall from a tree onto the ground?",
+      "options": [
+        "स्थिरवैद्युत बल",
+        "चुम्बकीय बल",
+        "गुरुत्वाकर्षण बल",
+        "पेशीय बल"
+      ],
+      "optionsEn": [
+        "Electrostatic force",
+        "Magnetic force",
+        "Gravitational force",
+        "Muscular force"
+      ],
+      "correctIndex": 2,
+      "explanation": "पृथ्वी प्रत्येक वस्तु को अपने केंद्र की ओर आकर्षित करती है; इस आकर्षण बल को गुरुत्व या गुरुत्वाकर्षण बल कहते हैं।",
+      "explanationEn": "Earth pulls every object towards itself by the force of gravity (gravitational force).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb13",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t2",
+      "topicCode": "1.2.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): दो चुम्बक एक दूसरे को बिना भौतिक स्पर्श के आकर्षित या प्रतिकर्षित कर सकते हैं।\nकारण (R): चुम्बकीय बल केवल तभी कार्य करता है जब दोनों चुम्बक आपस में चिपके हों।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Two magnets can attract or repel each other without physical contact.\nReason (R): Magnetic force acts only when the two magnets are touching each other.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "A सही है कि चुम्बक बिना छुए भी बल लगाते हैं, परंतु R गलत है क्योंकि चुम्बकीय बल एक असंपर्क (non-contact) बल है।",
+      "explanationEn": "A is true, but R is false because magnetic force is a non-contact force that acts at a distance.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics8-pb14",
+      "chapterId": 2,
+      "chapterTitle": "घर्षण",
+      "chapterTitleEn": "Friction",
+      "topicId": "physics8-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "संपर्क में रखी दो सतहों के बीच सापेक्ष गति का विरोध करने वाला बल सदैव किस दिशा में कार्य करता है?",
+      "questionEn": "In which direction does the force of friction always act between two surfaces in contact?",
+      "options": [
+        "गति की दिशा में",
+        "गति की दिशा के ठीक लंबवत ऊपर",
+        "सापेक्ष गति की दिशा के विपरीत",
+        "केवल नीचे की ओर"
+      ],
+      "optionsEn": [
+        "In the direction of motion",
+        "Vertically upward perpendicular to motion",
+        "Opposite to the direction of relative motion",
+        "Only downwards"
+      ],
+      "correctIndex": 2,
+      "explanation": "घर्षण बल दो सतहों की अनियमितताओं के फँसने से उत्पन्न होता है और सदैव गति या गति की प्रवृत्ति के विपरीत दिशा में लगता है।",
+      "explanationEn": "Friction arises from interlocking of surface irregularities and always opposes relative motion or tendency of motion.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb15",
+      "chapterId": 2,
+      "chapterTitle": "घर्षण",
+      "chapterTitleEn": "Friction",
+      "topicId": "physics8-2-t1",
+      "topicCode": "2.1.4",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "स्थैतिक घर्षण, सर्पी घर्षण और लोटनिक घर्षण को उनके परिमाण के घटते क्रम में व्यवस्थित कीजिए।",
+      "questionEn": "Arrange static friction, sliding friction, and rolling friction in decreasing order of their magnitude.",
+      "options": [
+        "लोटनिक > सर्पी > स्थैतिक",
+        "सर्पी > स्थैतिक > लोटनिक",
+        "लोटनिक > स्थैतिक > सर्पी",
+        "स्थैतिक > सर्पी > लोटनिक"
+      ],
+      "optionsEn": [
+        "Rolling > Sliding > Static",
+        "Sliding > Static > Rolling",
+        "Rolling > Static > Sliding",
+        "Static > Sliding > Rolling"
+      ],
+      "correctIndex": 3,
+      "explanation": "रुकी हुई वस्तु को हिलाने (स्थैतिक घर्षण) में सर्वाधिक बल लगता है, फिसलने (सर्पी) में उससे कम, और लुढ़कने (लोटनिक) में सबसे कम।",
+      "explanationEn": "Static friction is greatest, sliding friction is slightly smaller, and rolling friction is the smallest of the three.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb16",
+      "chapterId": 2,
+      "chapterTitle": "घर्षण",
+      "chapterTitleEn": "Friction",
+      "topicId": "physics8-2-t2",
+      "topicCode": "2.2.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "साइकिल के पहिये की धुरी और छत के पंखों में घर्षण कम करने के लिए किसका उपयोग किया जाता है?",
+      "questionEn": "What is used in bicycle axles and ceiling fans to reduce friction?",
+      "options": [
+        "बॉल बेयरिंग (Ball bearings)",
+        "रेत का कागज",
+        "टायर के खाँचे",
+        "रबड़ के ब्रेक"
+      ],
+      "optionsEn": [
+        "Ball bearings",
+        "Sandpaper",
+        "Tyre treads",
+        "Rubber brakes"
+      ],
+      "correctIndex": 0,
+      "explanation": "बॉल बेयरिंग सर्पी घर्षण को लोटनिक घर्षण में बदल देते हैं, जिससे घर्षण बहुत कम हो जाता है और पुर्जे कम घिसते हैं।",
+      "explanationEn": "Ball bearings replace sliding friction with rolling friction, greatly reducing friction and wear.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb17",
+      "chapterId": 2,
+      "chapterTitle": "घर्षण",
+      "chapterTitleEn": "Friction",
+      "topicId": "physics8-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कैरम बोर्ड पर महीन पाउडर छिड़कने से स्ट्राइकर आसानी से क्यों फिसलता है?",
+      "questionEn": "Why does the striker slide smoothly when fine powder is sprinkled on a carrom board?",
+      "options": [
+        "पाउडर घर्षण बढ़ा देता है",
+        "पाउडर सतह की अनियमितताओं को भरकर घर्षण कम कर देता है",
+        "पाउडर स्ट्राइकर का भार बढ़ा देता है",
+        "पाउडर चुम्बकीय बल लगाता है"
+      ],
+      "optionsEn": [
+        "Powder increases friction",
+        "Powder fills surface irregularities and reduces friction",
+        "Powder increases the weight of the striker",
+        "Powder applies magnetic force"
+      ],
+      "correctIndex": 1,
+      "explanation": "महीन पाउडर एक शुष्क स्नेहक (lubricant) की तरह सतह की खुरदराहट कम कर घर्षण घटा देता है।",
+      "explanationEn": "Fine powder acts like a dry lubricant, smoothing surface roughness and reducing friction.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb18",
+      "chapterId": 2,
+      "chapterTitle": "घर्षण",
+      "chapterTitleEn": "Friction",
+      "topicId": "physics8-2-t2",
+      "topicCode": "2.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "हवाई जहाज, तेज नाव और मछलियों का शरीर धारा-रेखित (Streamlined) क्यों बनाया/होता है?",
+      "questionEn": "Why do aeroplanes, speedboats, and fish have streamlined bodies?",
+      "options": [
+        "केवल सुंदर दिखने के लिए",
+        "गुरुत्वाकर्षण बल बढ़ाने के लिए",
+        "तरल घर्षण (Drag) को कम करने के लिए",
+        "ध्वनि बढ़ाने के लिए"
+      ],
+      "optionsEn": [
+        "Only for appearance",
+        "To increase gravitational pull",
+        "To reduce fluid friction (drag)",
+        "To increase sound"
+      ],
+      "correctIndex": 2,
+      "explanation": "वायु या जल जैसे तरल पदार्थों में गति करते समय लगने वाले तरल घर्षण (कर्षण/drag) को न्यूनतम रखने के लिए आकृति धारा-रेखित रखी जाती है।",
+      "explanationEn": "A streamlined shape minimises fluid friction (drag) while moving through air or water.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb19",
+      "chapterId": 2,
+      "chapterTitle": "घर्षण",
+      "chapterTitleEn": "Friction",
+      "topicId": "physics8-2-t1",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "केस: एक खिलौना कार को समान बल से धकेलकर (i) संगमरमर के सूखे फर्श, (ii) समाचार-पत्र, और (iii) खुरदरे तौलिये पर छोड़ा गया। किस सतह पर कार सबसे दूर तक जाएगी?",
+      "questionEn": "Case: A toy car is released with the same push onto (i) dry marble floor, (ii) newspaper, and (iii) rough towel. On which surface will the car travel the farthest?",
+      "options": [
+        "खुरदरे तौलिये पर",
+        "समाचार-पत्र पर",
+        "तीनों पर बराबर दूरी",
+        "संगमरमर के सूखे फर्श पर"
+      ],
+      "optionsEn": [
+        "Rough towel",
+        "Newspaper",
+        "Equal distance on all three",
+        "Dry marble floor"
+      ],
+      "correctIndex": 3,
+      "explanation": "संगमरमर का फर्श सबसे चिकना है, अतः वहाँ घर्षण बल सबसे कम लगेगा और कार सबसे अधिक दूरी तय करेगी।",
+      "explanationEn": "The dry marble floor is smoothest, exerting the least friction so the car travels the farthest.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics8-pb20",
+      "chapterId": 2,
+      "chapterTitle": "घर्षण",
+      "chapterTitleEn": "Friction",
+      "topicId": "physics8-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "घर्षण के बारे में कथनों पर विचार कीजिए:\nकथन I: घर्षण के बिना हम जमीन पर चल नहीं सकते और न ही कागज पर पेन से लिख सकते हैं।\nकथन II: जूतों के तलवों और वाहनों के टायरों में खाँचे (Treads) घर्षण बढ़ाने के लिए बनाए जाते हैं।\nकथन III: घर्षण बल सदैव केवल हानिकारक होता है।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the statements about friction:\nStatement I: Without friction we cannot walk on the ground or write with a pen on paper.\nStatement II: Grooves (treads) on shoe soles and tyres are made to increase friction.\nStatement III: Friction is always only harmful.\nWhich statements are correct?",
+      "options": [
+        "केवल I और II",
+        "केवल II और III",
+        "केवल I और III",
+        "I, II और III सभी"
+      ],
+      "optionsEn": [
+        "Only I and II",
+        "Only II and III",
+        "Only I and III",
+        "All I, II and III"
+      ],
+      "correctIndex": 0,
+      "explanation": "घर्षण एक अनिवार्य मित्र भी है और शत्रु भी — चलना, लिखना, ब्रेक लगाना घर्षण के बिना असंभव है। अतः कथन III गलत है और I व II सही हैं।",
+      "explanationEn": "Friction is a necessary evil—walking, writing, and braking rely on it. Hence Statement III is false and I and II are true.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics8-pb21",
+      "chapterId": 2,
+      "chapterTitle": "घर्षण",
+      "chapterTitleEn": "Friction",
+      "topicId": "physics8-2-t1",
+      "topicCode": "2.1.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "एक भारी बक्सा फर्श पर रखा है। उसे खिसकना शुरू करने के लिए कम से कम 45 N बल की आवश्यकता होती है, परंतु खिसकने के बाद गति बनाए रखने के लिए केवल 38 N बल चाहिए। यहाँ स्थैतिक और सर्पी घर्षण में कितना अंतर है?",
+      "questionEn": "A heavy box on a floor needs at least 45 N to start moving, but only 38 N to keep sliding at steady speed. What is the difference between maximum static friction and sliding friction here?",
+      "options": [
+        "83 N",
+        "7 N",
+        "45 N",
+        "38 N"
+      ],
+      "optionsEn": [
+        "83 N",
+        "7 N",
+        "45 N",
+        "38 N"
+      ],
+      "correctIndex": 1,
+      "explanation": "अधिकतम स्थैतिक घर्षण = 45 N और सर्पी घर्षण = 38 N; दोनों का अंतर = 45 - 38 = 7 N।",
+      "explanationEn": "Limiting static friction = 45 N and sliding friction = 38 N; difference = 45 - 38 = 7 N.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics8-pb22",
+      "chapterId": 2,
+      "chapterTitle": "घर्षण",
+      "chapterTitleEn": "Friction",
+      "topicId": "physics8-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): मशीनों के गतिशील पुर्जों के बीच ग्रीस या तेल (स्नेहक) लगाया जाता है।\nकारण (R): स्नेहक दोनों सतहों के बीच एक पतली परत बनाकर अनियमितताओं के सीधे फँसाव को कम कर देता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Grease or oil (lubricant) is applied between moving parts of machines.\nReason (R): A lubricant forms a thin layer between surfaces, preventing direct interlocking of irregularities.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "तेल या ग्रीस की पतली परत सतहों को आपस में सीधे रगड़ने से बचाती है, जिससे घर्षण और टूट-फूट घटते हैं।",
+      "explanationEn": "A thin film of oil or grease keeps surface irregularities from interlocking directly, reducing friction and wear.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics8-pb23",
+      "chapterId": 2,
+      "chapterTitle": "घर्षण",
+      "chapterTitleEn": "Friction",
+      "topicId": "physics8-2-t1",
+      "topicCode": "2.1.4",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "भारी सूटकेसों में पहिये क्यों लगाए जाते हैं?",
+      "questionEn": "Why are heavy suitcases fitted with wheels?",
+      "options": [
+        "सूटकेस को भारी करने के लिए",
+        "केवल दिखावे के लिए",
+        "लोटनिक घर्षण सर्पी घर्षण से बहुत कम होता है, जिससे खींचना आसान होता है",
+        "स्थैतिक घर्षण बढ़ाने के लिए"
+      ],
+      "optionsEn": [
+        "To make the suitcase heavier",
+        "Only for appearance",
+        "Rolling friction is much smaller than sliding friction, making pulling easy",
+        "To increase static friction"
+      ],
+      "correctIndex": 2,
+      "explanation": "पहिये लगाने से सूटकेस को घसीटने (सर्पी) के बजाय लुढ़काना (लोटनिक) पड़ता है, जहाँ घर्षण बहुत कम होता है।",
+      "explanationEn": "Wheels convert sliding into rolling, and rolling friction is much smaller than sliding friction.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb24",
+      "chapterId": 2,
+      "chapterTitle": "घर्षण",
+      "chapterTitleEn": "Friction",
+      "topicId": "physics8-2-t2",
+      "topicCode": "2.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "वायुमंडल में प्रवेश करने वाले उल्कापिंड (Meteors) नीचे गिरते समय क्यों जल उठते हैं?",
+      "questionEn": "Why do meteors burn up upon entering Earth’s atmosphere?",
+      "options": [
+        "चन्द्रमा के प्रकाश से",
+        "समुद्र की नमी से",
+        "पृथ्वी के चुम्बकीय क्षेत्र से",
+        "वायु के अत्यधिक घर्षण से उत्पन्न भारी ऊष्मा के कारण"
+      ],
+      "optionsEn": [
+        "Due to moonlight",
+        "Due to ocean moisture",
+        "Due to Earth’s magnetic field",
+        "Due to intense heat produced by air friction (drag)"
+      ],
+      "correctIndex": 3,
+      "explanation": "तेज गति से वायुमंडल में आने पर हवा के साथ घर्षण (कर्षण) से इतनी अधिक ऊष्मा उत्पन्न होती है कि उल्कापिंड जलकर राख हो जाते हैं।",
+      "explanationEn": "High-speed friction with atmospheric air generates intense heat, causing meteors to glow and burn up.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb25",
+      "chapterId": 2,
+      "chapterTitle": "घर्षण",
+      "chapterTitleEn": "Friction",
+      "topicId": "physics8-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): गीले या चिकने संगमरमर के फर्श पर फिसलने की संभावना बढ़ जाती है।\nकारण (R): फर्श पर पानी की परत घर्षण को बहुत बढ़ा देती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Chances of slipping increase on a wet or soapy marble floor.\nReason (R): A layer of water on the floor greatly increases friction.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "A सही है कि गीले फर्श पर फिसलन बढ़ती है, परंतु R गलत है क्योंकि पानी सतह के बीच घर्षण को बहुत कम कर देता है, बढ़ाता नहीं।",
+      "explanationEn": "A is true, but R is false because water reduces—not increases—friction between feet and floor.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics8-pb26",
+      "chapterId": 2,
+      "chapterTitle": "घर्षण",
+      "chapterTitleEn": "Friction",
+      "topicId": "physics8-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "कबड्डी के खिलाड़ी अपने हाथों पर मिट्टी क्यों मलते हैं?",
+      "questionEn": "Why do kabaddi players rub their hands with soil?",
+      "options": [
+        "विरोधी को पकड़ने के लिए घर्षण बढ़ाने हेतु",
+        "हाथों का घर्षण शून्य करने के लिए",
+        "हाथों को ठंडा रखने के लिए",
+        "हाथों का भार बढ़ाने के लिए"
+      ],
+      "optionsEn": [
+        "To increase friction for a better grip on opponents",
+        "To reduce friction to zero",
+        "To cool their hands",
+        "To increase hand weight"
+      ],
+      "correctIndex": 0,
+      "explanation": "मिट्टी पसीने की चिकनाई सोखकर हाथों और विरोधी के बीच घर्षण बढ़ा देती है, जिससे पकड़ मजबूत रहती है।",
+      "explanationEn": "Soil absorbs sweat and increases friction between hands and opponent, ensuring a firm grip.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb27",
+      "chapterId": 3,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics8-3-t1",
+      "topicCode": "3.1.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "ध्वनि सदैव किस कारण उत्पन्न होती है?",
+      "questionEn": "How is sound always produced?",
+      "options": [
+        "स्थिर वस्तुओं से",
+        "वस्तुओं के कंपन (Vibration) से",
+        "प्रकाश के परावर्तन से",
+        "केवल ऊष्मा से"
+      ],
+      "optionsEn": [
+        "By stationary objects",
+        "By vibrating objects",
+        "By reflection of light",
+        "Only by heat"
+      ],
+      "correctIndex": 1,
+      "explanation": "किसी वस्तु की आगे-पीछे या ऊपर-नीचे तीव्र गति (कंपन) ध्वनि उत्पन्न करती है; कंपन रुकते ही ध्वनि बंद हो जाती है।",
+      "explanationEn": "To-and-fro or back-and-forth rapid motion (vibration) of an object produces sound; stopping vibration stops the sound.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb28",
+      "chapterId": 3,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics8-3-t2",
+      "topicCode": "3.2.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "मानव कान के लिए ध्वनि की श्रव्य आवृत्ति का परिसर (Audible range) कितना होता है?",
+      "questionEn": "What is the audible frequency range of sound for human ears?",
+      "options": [
+        "2 Hz से 200 Hz",
+        "200 Hz से 2000 Hz",
+        "20 Hz से 20,000 Hz",
+        "20,000 Hz से अधिक"
+      ],
+      "optionsEn": [
+        "2 Hz to 200 Hz",
+        "200 Hz to 2000 Hz",
+        "20 Hz to 20,000 Hz",
+        "Above 20,000 Hz"
+      ],
+      "correctIndex": 2,
+      "explanation": "मनुष्य केवल 20 Hz से 20,000 Hz (20 kHz) के बीच की आवृत्ति वाली ध्वनि ही सुन सकता है।",
+      "explanationEn": "Human ears can detect sound frequencies only between 20 Hz and 20,000 Hz (20 kHz).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb29",
+      "chapterId": 3,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics8-3-t1",
+      "topicCode": "3.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक मच्छर के पंख 4 सेकंड में 2000 कंपन करते हैं। पंखों के कंपन की आवृत्ति (Frequency) कितनी होगी?",
+      "questionEn": "A mosquito’s wings vibrate 2000 times in 4 seconds. Calculate the frequency of vibration.",
+      "options": [
+        "8000 Hz",
+        "200 Hz",
+        "250 Hz",
+        "500 Hz"
+      ],
+      "optionsEn": [
+        "8000 Hz",
+        "200 Hz",
+        "250 Hz",
+        "500 Hz"
+      ],
+      "correctIndex": 3,
+      "explanation": "आवृत्ति = प्रति सेकंड कंपनों की संख्या = 2000 / 4 = 500 Hz।",
+      "explanationEn": "Frequency = vibrations per second = 2000 / 4 = 500 Hz.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics8-pb30",
+      "chapterId": 3,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics8-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "ध्वनि की प्रबलता (Loudness) मुख्य रूप से कंपन के किस गुण पर निर्भर करती है?",
+      "questionEn": "On which property of vibration does the loudness of sound primarily depend?",
+      "options": [
+        "आयाम (Amplitude)",
+        "केवल तरंग का रंग",
+        "दिशा",
+        "वायु का दाब"
+      ],
+      "optionsEn": [
+        "Amplitude",
+        "Wave colour",
+        "Direction",
+        "Air pressure"
+      ],
+      "correctIndex": 0,
+      "explanation": "ध्वनि की प्रबलता कंपन के आयाम के वर्ग के समानुपाती होती है — बड़ा आयाम अधिक प्रबल (ऊँची) ध्वनि देता है। इसे डेसिबल (dB) में मापते हैं।",
+      "explanationEn": "Loudness is proportional to the square of the amplitude of vibration—larger amplitude gives a louder sound (measured in dB).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb31",
+      "chapterId": 3,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics8-3-t2",
+      "topicCode": "3.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सीटी की तीखी आवाज और ढोल की भारी (मोटी) आवाज में अंतर किस गुण के कारण होता है?",
+      "questionEn": "Which property distinguishes the shrill sound of a whistle from the deep sound of a drum?",
+      "options": [
+        "केवल आयाम",
+        "आवृत्ति और तारत्व (Frequency and Pitch)",
+        "माध्यम का ताप",
+        "ध्वनि का रंग"
+      ],
+      "optionsEn": [
+        "Only amplitude",
+        "Frequency and pitch",
+        "Temperature of medium",
+        "Colour of sound"
+      ],
+      "correctIndex": 1,
+      "explanation": "अधिक आवृत्ति से अधिक तारत्व (तीखी आवाज, जैसे सीटी/पक्षी) और कम आवृत्ति से कम तारत्व (भारी आवाज, जैसे ढोल/शेर) उत्पन्न होता है।",
+      "explanationEn": "Higher frequency produces higher pitch (shrill sound like a whistle), while lower frequency produces lower pitch (deep sound like a drum).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb32",
+      "chapterId": 3,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics8-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: दो अंतरिक्ष यात्री चंद्रमा की सतह पर एक दूसरे के बहुत पास खड़े होकर भी बिना रेडियो के आपस में बातचीत नहीं सुन सकते। इसका क्या कारण है?",
+      "questionEn": "Case: Two astronauts standing close to each other on the Moon cannot hear each other talk without radio sets. What is the reason?",
+      "options": [
+        "चंद्रमा पर गुरुत्व बहुत अधिक है",
+        "अंतरिक्ष यात्री कम आवाज में बोलते हैं",
+        "चंद्रमा पर वायुमंडल (माध्यम) नहीं है और ध्वनि निर्वात में नहीं चल सकती",
+        "चंद्रमा पर धूप तेज होती है"
+      ],
+      "optionsEn": [
+        "Moon has too much gravity",
+        "Astronauts speak very softly",
+        "The Moon has no atmosphere (medium) and sound cannot travel through a vacuum",
+        "Sunlight is too bright on the Moon"
+      ],
+      "correctIndex": 2,
+      "explanation": "ध्वनि को संचरण के लिए ठोस, द्रव या गैस जैसे किसी माध्यम की आवश्यकता होती है। चंद्रमा पर निर्वात होने से ध्वनि तरंगें आगे नहीं बढ़ सकतीं।",
+      "explanationEn": "Sound requires a material medium (solid, liquid, or gas) to travel and cannot propagate through a vacuum.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics8-pb33",
+      "chapterId": 3,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics8-3-t1",
+      "topicCode": "3.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "एक लोलक 4 सेकंड में 40 बार दोलन करता है। इसका आवर्तकाल (Time period) और आवृत्ति ज्ञात कीजिए।",
+      "questionEn": "A pendulum oscillates 40 times in 4 seconds. Find its time period and frequency.",
+      "options": [
+        "T = 10 s, f = 0.1 Hz",
+        "T = 4 s, f = 40 Hz",
+        "T = 0.4 s, f = 2.5 Hz",
+        "T = 0.1 s, f = 10 Hz"
+      ],
+      "optionsEn": [
+        "T = 10 s, f = 0.1 Hz",
+        "T = 4 s, f = 40 Hz",
+        "T = 0.4 s, f = 2.5 Hz",
+        "T = 0.1 s, f = 10 Hz"
+      ],
+      "correctIndex": 3,
+      "explanation": "आवृत्ति f = 40 / 4 = 10 Hz। आवर्तकाल T = 1 / f = 1 / 10 = 0.1 s।",
+      "explanationEn": "Frequency f = 40 / 4 = 10 Hz. Time period T = 1 / f = 1 / 10 = 0.1 s.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics8-pb34",
+      "chapterId": 3,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics8-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "ध्वनि प्रदूषण और मानव अंगों के बारे में कथनों पर विचार कीजिए:\nकथन I: मानवों में ध्वनि वाक्-यंत्र (Larynx / कंठ) में वाक्-तंतुओं के कंपन से उत्पन्न होती है।\nकथन II: 80 dB से अधिक प्रबल शोर स्वास्थ्य के लिए हानिकारक होता है।\nकथन III: सड़क किनारे पेड़ लगाने से ध्वनि प्रदूषण कम करने में मदद मिलती है।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the statements on human sound and noise pollution:\nStatement I: In humans, sound is produced by vibration of vocal cords in the larynx.\nStatement II: Noise above 80 dB becomes physically painful and harmful.\nStatement III: Planting trees along roadsides helps reduce noise pollution.\nWhich statements are correct?",
+      "options": [
+        "I, II और III सभी",
+        "केवल I और II",
+        "केवल II और III",
+        "केवल I"
+      ],
+      "optionsEn": [
+        "All I, II and III",
+        "Only I and II",
+        "Only II and III",
+        "Only I"
+      ],
+      "correctIndex": 0,
+      "explanation": "कंठ (larynx) से ध्वनि निकलती है, 80 dB से ऊपर शोर हानिकारक है, और पेड़ ध्वनि का कुछ भाग अवशोषित कर शोर घटाते हैं। तीनों सही हैं।",
+      "explanationEn": "Sound originates in the larynx, noise >80 dB is harmful, and trees absorb sound to reduce noise pollution. All three are true.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics8-pb35",
+      "chapterId": 3,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics8-3-t1",
+      "topicCode": "3.1.4",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "यदि किसी कंपन करती हुई वस्तु का आयाम दोगुना (2 गुना) कर दिया जाए, तो उससे निकलने वाली ध्वनि की प्रबलता कितने गुना बढ़ जाएगी?",
+      "questionEn": "If the amplitude of vibration of a sounding body is doubled (2×), by what factor does its loudness increase?",
+      "options": [
+        "2 गुना",
+        "4 गुना",
+        "8 गुना",
+        "आधी हो जाएगी"
+      ],
+      "optionsEn": [
+        "2 times",
+        "4 times",
+        "8 times",
+        "Becomes half"
+      ],
+      "correctIndex": 1,
+      "explanation": "ध्वनि की प्रबलता आयाम के वर्ग के समानुपाती होती है (L ∝ A²)। आयाम 2 गुना करने पर प्रबलता 2² = 4 गुना हो जाती है।",
+      "explanationEn": "Loudness is proportional to the square of amplitude (L ∝ A²). Doubling amplitude increases loudness by 2² = 4 times.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics8-pb36",
+      "chapterId": 3,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics8-3-t2",
+      "topicCode": "3.2.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "अभिकथन (A): पुरुषों की अपेक्षा महिलाओं की आवाज सामान्यतः अधिक तीखी (ऊँचे तारत्व की) होती है।\nकारण (R): महिलाओं के वाक्-तंतु छोटे होते हैं और उच्च आवृत्ति पर कंपन करते हैं।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Women usually have a shriller (higher-pitched) voice than men.\nReason (R): Women have shorter vocal cords that vibrate at a higher frequency.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "महिलाओं के वाक्-तंतु लगभग 15 mm (पुरुषों के ~20 mm से छोटे) होने से उच्च आवृत्ति पर कंपन करते हैं, जिससे तारत्व अधिक होता है।",
+      "explanationEn": "Shorter vocal cords (~15 mm in women vs ~20 mm in men) vibrate faster at higher frequency, giving higher pitch.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics8-pb37",
+      "chapterId": 3,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics8-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से किस माध्यम में ध्वनि की चाल सबसे अधिक होती है?",
+      "questionEn": "In which of the following media does sound travel fastest?",
+      "options": [
+        "निर्वात में",
+        "वायु (गैस) में",
+        "जल (द्रव) में",
+        "इस्पात (ठोस) में"
+      ],
+      "optionsEn": [
+        "Vacuum",
+        "Air (gas)",
+        "Water (liquid)",
+        "Steel (solid)"
+      ],
+      "correctIndex": 3,
+      "explanation": "ठोस पदार्थों में कण अत्यंत सटे होने के कारण ध्वनि सबसे तेज गति से चलती है, फिर द्रव में और सबसे धीमी गैस में (निर्वात में 0)।",
+      "explanationEn": "Because particles in solids are closely packed, sound travels fastest in solids, slower in liquids, and slowest in gases (and not at all in vacuum).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb38",
+      "chapterId": 3,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics8-3-t2",
+      "topicCode": "3.2.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): कुत्ते उच्च आवृत्ति वाली पराश्रव्य (20,000 Hz से अधिक) ध्वनि को भी सुन सकते हैं।\nकारण (R): 20 Hz से कम आवृत्ति वाली ध्वनि को पराश्रव्य ध्वनि कहते हैं।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Dogs can hear ultrasonic sounds of frequency above 20,000 Hz.\nReason (R): Sounds of frequency below 20 Hz are called ultrasonic sounds.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "A सही है कि कुत्ते 20,000 Hz से ऊँची ध्वनि सुन सकते हैं, परंतु R गलत है क्योंकि 20 Hz से कम ध्वनि को अवश्रव्य (infrasonic) कहते हैं, पराश्रव्य नहीं।",
+      "explanationEn": "A is true, but R is false because sounds below 20 Hz are called infrasonic, whereas ultrasonic means above 20,000 Hz.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics8-pb39",
+      "chapterId": 3,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics8-3-t1",
+      "topicCode": "3.1.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "मनुष्य के कान में कौन-सी पतली झिल्ली ध्वनि के कंपन को ग्रहण कर कंपित होती है और संकेतों को मस्तिष्क तक भेजने में सहायक होती है?",
+      "questionEn": "Which thin stretched membrane in the human ear vibrates when sound waves strike it?",
+      "options": [
+        "कर्णपटह (Eardrum)",
+        "पुतली",
+        "रेटिना",
+        "वाक्-तंतु"
+      ],
+      "optionsEn": [
+        "Eardrum",
+        "Pupil",
+        "Retina",
+        "Vocal cord"
+      ],
+      "correctIndex": 0,
+      "explanation": "कर्णपटह (eardrum) एक तनी हुई रबड़ की चादर की तरह होता है जो ध्वनि से कंपित होकर कंपनों को भीतरी कान व मस्तिष्क तक पहुँचाता है।",
+      "explanationEn": "The eardrum is like a stretched membrane that vibrates when sound strikes it and transmits vibrations to the inner ear.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb40",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics8-4-t1",
+      "topicCode": "4.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "परावर्तन के नियम के अनुसार आपतन कोण (∠i) और परावर्तन कोण (∠r) के बीच क्या संबंध होता है?",
+      "questionEn": "According to the law of reflection, what is the relation between the angle of incidence (∠i) and the angle of reflection (∠r)?",
+      "options": [
+        "∠i सदैव ∠r से बड़ा होता है",
+        "∠i = ∠r (दोनों सदैव बराबर होते हैं)",
+        "∠i + ∠r = 90°",
+        "∠r = 2∠i"
+      ],
+      "optionsEn": [
+        "∠i is always greater than ∠r",
+        "∠i = ∠r (always equal)",
+        "∠i + ∠r = 90°",
+        "∠r = 2∠i"
+      ],
+      "correctIndex": 1,
+      "explanation": "परावर्तन के प्रथम नियम के अनुसार आपतन कोण सदैव परावर्तन कोण के बराबर होता है (∠i = ∠r)।",
+      "explanationEn": "According to the law of reflection, the angle of incidence is always equal to the angle of reflection (∠i = ∠r).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb41",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics8-4-t1",
+      "topicCode": "4.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "यदि किसी समतल दर्पण पर आपतित किरण और दर्पण की सतह के बीच का कोण 35° है, तो परावर्तन कोण (∠r) कितना होगा?",
+      "questionEn": "If the angle between an incident ray and the surface of a plane mirror is 35°, what is the angle of reflection (∠r)?",
+      "options": [
+        "35°",
+        "70°",
+        "55°",
+        "90°"
+      ],
+      "optionsEn": [
+        "35°",
+        "70°",
+        "55°",
+        "90°"
+      ],
+      "correctIndex": 2,
+      "explanation": "अभिलंब सतह से 90° पर होता है। अतः आपतन कोण ∠i = 90° - 35° = 55°, इसलिए परावर्तन कोण ∠r = 55° होगा।",
+      "explanationEn": "The normal is at 90° to the mirror surface. So angle of incidence ∠i = 90° - 35° = 55°, hence ∠r = 55°.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics8-pb42",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics8-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "जब प्रकाश की समानांतर किरणें किसी खुरदरी या असमतल सतह (जैसे कार्डबोर्ड) से टकराकर विभिन्न दिशाओं में फैल जाती हैं, तो इसे क्या कहते हैं?",
+      "questionEn": "When parallel rays of light strike a rough or uneven surface (like cardboard) and reflect in different directions, what is it called?",
+      "options": [
+        "नियमित परावर्तन",
+        "पूर्ण आंतरिक परावर्तन",
+        "वर्ण विक्षेपण",
+        "विसरित (अनियमित) परावर्तन"
+      ],
+      "optionsEn": [
+        "Regular reflection",
+        "Total internal reflection",
+        "Dispersion",
+        "Diffused (irregular) reflection"
+      ],
+      "correctIndex": 3,
+      "explanation": "खुरदरी सतह से किरणें असमान दिशाओं में परावर्तित होती हैं जिसे विसरित परावर्तन कहते हैं; इसके कारण ही कमरे में हर वस्तु दिखाई देती है।",
+      "explanationEn": "Uneven surfaces scatter reflected rays in different directions—called diffused reflection—allowing us to see everyday objects from all angles.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb43",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics8-4-t1",
+      "topicCode": "4.1.4",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "दो समतल दर्पणों को एक दूसरे से 90° के कोण पर रखा गया है। उनके बीच रखी एक मोमबत्ती के कितने प्रतिबिंब बनेंगे?",
+      "questionEn": "Two plane mirrors are placed at an angle of 90° to each other. How many images of a candle placed between them will be formed?",
+      "options": [
+        "3 प्रतिबिंब",
+        "2 प्रतिबिंब",
+        "4 प्रतिबिंब",
+        "अनंत प्रतिबिंब"
+      ],
+      "optionsEn": [
+        "3 images",
+        "2 images",
+        "4 images",
+        "Infinite images"
+      ],
+      "correctIndex": 0,
+      "explanation": "दो दर्पणों के बीच कोण θ हो तो प्रतिबिंबों की संख्या n = (360° / θ) - 1 होती है। यहाँ (360/90) - 1 = 4 - 1 = 3 प्रतिबिंब बनेंगे।",
+      "explanationEn": "Number of images n = (360° / θ) - 1 = (360 / 90) - 1 = 3 images.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics8-pb44",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics8-4-t1",
+      "topicCode": "4.1.4",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केलाइडोस्कोप (बहुमूर्तिदर्शी) सुंदर बदलते पैटर्न बनाने के लिए किस सिद्धांत पर कार्य करता है?",
+      "questionEn": "On which principle does a kaleidoscope work to produce beautiful changing patterns?",
+      "options": [
+        "प्रकाश का अवशोषण",
+        "तीन झुके हुए समतल दर्पणों द्वारा बहु-परावर्तन (Multiple reflections)",
+        "केवल प्रकाश का अपवर्तन",
+        "स्थिरवैद्युत आकर्षण"
+      ],
+      "optionsEn": [
+        "Absorption of light",
+        "Multiple reflections by three inclined plane mirrors",
+        "Only refraction of light",
+        "Electrostatic attraction"
+      ],
+      "correctIndex": 1,
+      "explanation": "केलाइडोस्कोप में 60° पर झुकी तीन समतल दर्पण पट्टियाँ होती हैं जो रंगीन काँच के टुकड़ों के बहु-परावर्तन से सममित पैटर्न बनाती हैं।",
+      "explanationEn": "A kaleidoscope uses three plane mirror strips inclined at 60° to create symmetric patterns by multiple reflections.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb45",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics8-4-t2",
+      "topicCode": "4.2.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सूर्य के श्वेत प्रकाश का प्रिज्म या जल की बूंदों द्वारा अपने सात अवयवी रंगों में विभाजित होना क्या कहलाता है?",
+      "questionEn": "What is the splitting of white sunlight into its seven constituent colours by a prism or water droplets called?",
+      "options": [
+        "परावर्तन",
+        "प्रकीर्णन",
+        "प्रकाश का वर्ण विक्षेपण (Dispersion)",
+        "ध्रुवण"
+      ],
+      "optionsEn": [
+        "Reflection",
+        "Scattering",
+        "Dispersion of light",
+        "Polarisation"
+      ],
+      "correctIndex": 2,
+      "explanation": "सफेद प्रकाश का सात रंगों में विभाजित होना वर्ण विक्षेपण (dispersion) कहलाता है; आकाश में इंद्रधनुष इसी का प्राकृतिक उदाहरण है।",
+      "explanationEn": "Splitting of white light into seven colours is called dispersion; a rainbow is a natural example.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb46",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics8-4-t1",
+      "topicCode": "4.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "केस: एक प्रकाश किरण समतल दर्पण के ठीक लंबवत (अभिलंब के अनुदिश) आपतित होती है। इस स्थिति में आपतन कोण और परावर्तन कोण कितने होंगे?",
+      "questionEn": "Case: A ray of light strikes a plane mirror normally (along the normal to the mirror). What are the angle of incidence and angle of reflection?",
+      "options": [
+        "90° और 90°",
+        "45° और 45°",
+        "90° और 0°",
+        "0° और 0°"
+      ],
+      "optionsEn": [
+        "90° and 90°",
+        "45° and 45°",
+        "90° and 0°",
+        "0° and 0°"
+      ],
+      "correctIndex": 3,
+      "explanation": "आपतन कोण अभिलंब से मापा जाता है। किरण अभिलंब के अनुदिश है, अतः ∠i = 0° और परावर्तन के नियम से ∠r = 0° (किरण उसी पथ पर लौट जाती है)।",
+      "explanationEn": "Angles are measured from the normal. Since the ray is along the normal, ∠i = 0° and ∠r = 0° (the ray retraces its path).",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics8-pb47",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics8-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "परावर्तन के प्रकारों पर विचार कीजिए:\nकथन I: समतल दर्पण से नियमित परावर्तन होता है और स्पष्ट प्रतिबिंब बनता है।\nकथन II: विसरित परावर्तन में परावर्तन के नियमों का पालन नहीं होता।\nकथन III: विसरित परावर्तन सतह की अनियमितताओं के कारण होता है।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the statements on reflection:\nStatement I: A plane mirror gives regular reflection and forms a clear image.\nStatement II: The laws of reflection fail during diffused reflection.\nStatement III: Diffused reflection occurs due to irregularities on the reflecting surface.\nWhich statements are correct?",
+      "options": [
+        "केवल I और III",
+        "केवल I और II",
+        "केवल II और III",
+        "I, II और III सभी"
+      ],
+      "optionsEn": [
+        "Only I and III",
+        "Only I and II",
+        "Only II and III",
+        "All I, II and III"
+      ],
+      "correctIndex": 0,
+      "explanation": "विसरित परावर्तन में भी हर बिंदु पर परावर्तन के दोनों नियमों (∠i = ∠r) का पूर्ण पालन होता है; बस सतह खुरदरी होने से अभिलंब अलग दिशाओं में होते हैं।",
+      "explanationEn": "The laws of reflection hold at every point even in diffused reflection; rays scatter because surface normals point in different directions.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics8-pb48",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics8-4-t1",
+      "topicCode": "4.1.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): मानव नेत्र की परितारिका (Iris) पुतली के आकार को नियंत्रित करती है।\nकारण (R): पुतली आँख में प्रवेश करने वाले प्रकाश की मात्रा को कम या ज्यादा करने का काम करती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): The iris of the human eye controls the size of the pupil.\nReason (R): The pupil regulates the amount of light entering the eye.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 1,
+      "explanation": "A और R दोनों सत्य हैं, किंतु R यह बताता है कि पुतली क्या करती है, न कि परितारिका पुतली को कैसे नियंत्रित करती है (मांसपेशियों द्वारा)।",
+      "explanationEn": "Both A and R are true, but R describes the function of the pupil rather than explaining how the iris adjusts it.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics8-pb49",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics8-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "मानव नेत्र में प्रकाश संवेदनशील परत कौन-सी है जहाँ प्रतिबिंब बनता है और जहाँ शलाका व शंकु कोशिकाएँ होती हैं?",
+      "questionEn": "Which light-sensitive layer in the human eye contains rods and cones where the image is formed?",
+      "options": [
+        "कॉर्निया",
+        "रेटिना (दृष्टिपटल)",
+        "परितारिका",
+        "दिक्-तंत्रिका"
+      ],
+      "optionsEn": [
+        "Cornea",
+        "Retina",
+        "Iris",
+        "Optic nerve"
+      ],
+      "correctIndex": 1,
+      "explanation": "रेटिना (दृष्टिपटल) पर प्रतिबिंब बनता है। इसकी शंकु कोशिकाएँ रंग और तीव्र प्रकाश तथा शलाका कोशिकाएँ मंद प्रकाश के प्रति संवेदनशील होती हैं।",
+      "explanationEn": "Images form on the retina, whose cones sense colour/bright light and rods sense dim light.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb50",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics8-4-t1",
+      "topicCode": "4.1.4",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "यदि दो समतल दर्पण 60° के कोण पर झुके हों, तो उनके बीच रखी वस्तु के कितने प्रतिबिंब दिखाई देंगे?",
+      "questionEn": "If two plane mirrors are inclined at an angle of 60°, how many images of an object placed between them will be seen?",
+      "options": [
+        "6 प्रतिबिंब",
+        "4 प्रतिबिंब",
+        "5 प्रतिबिंब",
+        "3 प्रतिबिंब"
+      ],
+      "optionsEn": [
+        "6 images",
+        "4 images",
+        "5 images",
+        "3 images"
+      ],
+      "correctIndex": 2,
+      "explanation": "n = (360° / 60°) - 1 = 6 - 1 = 5 प्रतिबिंब।",
+      "explanationEn": "n = (360° / 60°) - 1 = 6 - 1 = 5 images.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics8-pb51",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics8-4-t2",
+      "topicCode": "4.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "रेटिना के जिस बिंदु पर दिक्-तंत्रिका (Optic nerve) नेत्र से बाहर निकलती है, वहाँ कोई संवेदी कोशिका न होने के कारण दिखाई नहीं देता। इसे क्या कहते हैं?",
+      "questionEn": "At the junction of the optic nerve and the retina there are no sensory cells, so no vision is possible there. What is this spot called?",
+      "options": [
+        "पुतली",
+        "पीत बिंदु",
+        "नेत्र लेंस",
+        "अंध बिंदु (Blind spot)"
+      ],
+      "optionsEn": [
+        "Pupil",
+        "Yellow spot",
+        "Eye lens",
+        "Blind spot"
+      ],
+      "correctIndex": 3,
+      "explanation": "दिक्-तंत्रिका और रेटिना की संधि पर कोई शलाका या शंकु कोशिका नहीं होती, अतः यहाँ बनने वाला प्रतिबिंब नहीं दिखता; इसे अंध बिंदु कहते हैं।",
+      "explanationEn": "Because there are no rods or cones at the optic nerve junction, it is insensitive to light and is called the blind spot.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb52",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics8-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): मानव नेत्र के कॉर्निया के ठीक पीछे स्थित लेंस एक अवतल लेंस होता है।\nकारण (R): रेटिना पर प्रतिबिंब बनाने के लिए नेत्र लेंस प्रकाश को रेटिना पर फोकसित करता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): The lens behind the cornea in the human eye is a concave lens.\nReason (R): To form an image on the retina, the eye lens focuses light onto the retina.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "A गलत है क्योंकि मानव नेत्र का लेंस एक पारदर्शी उत्तल (अभिसारी) लेंस होता है; R सही है कि यह प्रकाश को रेटिना पर केंद्रित करता है।",
+      "explanationEn": "A is false because the human eye lens is convex (converging); R is true that it focuses light onto the retina.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics8-pb53",
+      "chapterId": 5,
+      "chapterTitle": "तारे एवं सौरमंडल",
+      "chapterTitleEn": "Stars and the Solar System",
+      "topicId": "physics8-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "तारे (Stars) और ग्रह (Planets) के बीच मुख्य अंतर क्या है?",
+      "questionEn": "What is the main difference between a star and a planet?",
+      "options": [
+        "तारे अपना स्वयं का प्रकाश उत्सर्जित करते हैं और टिमटिमाते प्रतीत होते हैं, जबकि ग्रह सूर्य के प्रकाश को परावर्तित करते हैं",
+        "ग्रह अपना प्रकाश उत्पन्न करते हैं",
+        "तारे पृथ्वी की परिक्रमा करते हैं",
+        "ग्रहों का आकार तारों से बड़ा होता है"
+      ],
+      "optionsEn": [
+        "Stars emit their own light and appear to twinkle, whereas planets reflect sunlight",
+        "Planets emit their own light",
+        "Stars revolve around the Earth",
+        "Planets are larger than stars"
+      ],
+      "correctIndex": 0,
+      "explanation": "तारे स्वयं प्रकाश व ऊष्मा उत्पन्न करने वाले विशाल गैसीय पिंड हैं, जबकि ग्रह अप्रदीप्त पिंड हैं जो अपने तारे (सूर्य) का प्रकाश परावर्तित करते हैं।",
+      "explanationEn": "Stars generate their own light and heat, whereas planets are non-luminous bodies shining by reflected sunlight.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb54",
+      "chapterId": 5,
+      "chapterTitle": "तारे एवं सौरमंडल",
+      "chapterTitleEn": "Stars and the Solar System",
+      "topicId": "physics8-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "तारों की विशाल दूरियाँ मापने के लिए किस खगोलीय मात्रक का उपयोग किया जाता है?",
+      "questionEn": "Which unit is used to express vast distances between stars and galaxies?",
+      "options": [
+        "किलोमीटर",
+        "प्रकाश वर्ष (Light year)",
+        "नैनोमीटर",
+        "मील"
+      ],
+      "optionsEn": [
+        "Kilometre",
+        "Light year",
+        "Nanometre",
+        "Mile"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रकाश द्वारा एक वर्ष में तय की गई दूरी को एक प्रकाश वर्ष कहते हैं (लगभग 9.46 × 10¹² km)। ध्यान रहे यह समय नहीं, दूरी का मात्रक है।",
+      "explanationEn": "One light year is the distance travelled by light in one year (~9.46 × 10¹² km). It is a unit of distance, not time.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb55",
+      "chapterId": 5,
+      "chapterTitle": "तारे एवं सौरमंडल",
+      "chapterTitleEn": "Stars and the Solar System",
+      "topicId": "physics8-5-t1",
+      "topicCode": "5.1.4",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सूर्य के बाद पृथ्वी के सबसे निकटतम तारा कौन-सा है?",
+      "questionEn": "Which is the nearest star to the Earth after the Sun?",
+      "options": [
+        "ध्रुव तारा",
+        "सीरियस (लुब्धक)",
+        "प्रॉक्सिमा सेंटॉरी (अल्फा सेंटॉरी)",
+        "शनि"
+      ],
+      "optionsEn": [
+        "Pole Star",
+        "Sirius",
+        "Proxima Centauri (Alpha Centauri)",
+        "Saturn"
+      ],
+      "correctIndex": 2,
+      "explanation": "सूर्य पृथ्वी से लगभग 15 करोड़ km दूर है, और उसके बाद निकटतम तारा प्रॉक्सिमा/अल्फा सेंटॉरी है जो लगभग 4.3 प्रकाश वर्ष दूर है।",
+      "explanationEn": "After the Sun, the closest star to Earth is Proxima/Alpha Centauri, about 4.3 light years away.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb56",
+      "chapterId": 5,
+      "chapterTitle": "तारे एवं सौरमंडल",
+      "chapterTitleEn": "Stars and the Solar System",
+      "topicId": "physics8-5-t1",
+      "topicCode": "5.1.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सौरमंडल में सूर्य के सबसे निकट और सबसे चमकदार (भोर व साँझ का तारा कहलाने वाला) ग्रह क्रमशः कौन-से हैं?",
+      "questionEn": "Which planets in the Solar System are respectively closest to the Sun and the brightest (called Morning/Evening star)?",
+      "options": [
+        "बृहस्पति और शनि",
+        "मंगल और पृथ्वी",
+        "अरुण और वरुण",
+        "बुध (Mercury) और शुक्र (Venus)"
+      ],
+      "optionsEn": [
+        "Jupiter and Saturn",
+        "Mars and Earth",
+        "Uranus and Neptune",
+        "Mercury and Venus"
+      ],
+      "correctIndex": 3,
+      "explanation": "बुध सूर्य के सबसे नजदीक है; शुक्र रात्रि आकाश में सबसे चमकीला ग्रह है और इसे भोर या साँझ का तारा कहा जाता है (यद्यपि यह तारा नहीं है)।",
+      "explanationEn": "Mercury is closest to the Sun; Venus is the brightest planet in the night sky and is popularly called the morning or evening star.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb57",
+      "chapterId": 5,
+      "chapterTitle": "तारे एवं सौरमंडल",
+      "chapterTitleEn": "Stars and the Solar System",
+      "topicId": "physics8-5-t2",
+      "topicCode": "5.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "क्षुद्रग्रहों (Asteroids) की पट्टी किन दो ग्रहों की कक्षाओं के बीच पाई जाती है?",
+      "questionEn": "Between the orbits of which two planets is the asteroid belt located?",
+      "options": [
+        "मंगल और बृहस्पति",
+        "पृथ्वी और मंगल",
+        "बुध और शुक्र",
+        "शनि और अरुण"
+      ],
+      "optionsEn": [
+        "Mars and Jupiter",
+        "Earth and Mars",
+        "Mercury and Venus",
+        "Saturn and Uranus"
+      ],
+      "correctIndex": 0,
+      "explanation": "मंगल (Mars) और बृहस्पति (Jupiter) की कक्षाओं के बीच बहुत बड़े अंतराल में असंख्य छोटे चट्टानी पिंड (क्षुद्रग्रह) सूर्य की परिक्रमा करते हैं।",
+      "explanationEn": "Countless small rocky bodies called asteroids revolve around the Sun in a wide belt between the orbits of Mars and Jupiter.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb58",
+      "chapterId": 5,
+      "chapterTitle": "तारे एवं सौरमंडल",
+      "chapterTitleEn": "Stars and the Solar System",
+      "topicId": "physics8-5-t2",
+      "topicCode": "5.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "केस: एक चमकीला खगोलीय पिंड लंबी चमकदार पूँछ के साथ कई दशकों बाद आकाश में दिखाई देता है। सूर्य के पास आने पर इसकी पूँछ लंबी होती जाती है। इसकी पूँछ की दिशा सदैव किस ओर होती है?",
+      "questionEn": "Case: A bright celestial body with a glowing tail appears in the sky after decades. Its tail grows longer as it approaches the Sun. Which way does a comet’s tail always point?",
+      "options": [
+        "सदैव सूर्य की ओर",
+        "सदैव सूर्य से दूर विपरीत दिशा में",
+        "सदैव पृथ्वी की ओर",
+        "सदैव उत्तर दिशा में"
+      ],
+      "optionsEn": [
+        "Always towards the Sun",
+        "Always away from the Sun",
+        "Always towards the Earth",
+        "Always towards the North"
+      ],
+      "correctIndex": 1,
+      "explanation": "धूमकेतु (पुच्छल तारे) की पूँछ सौर पवन और विकिरण दाब के कारण सदैव सूर्य से दूर विपरीत दिशा में रहती है। हैली धूमकेतु हर 76 वर्ष बाद दिखता है।",
+      "explanationEn": "Due to solar wind and radiation pressure, a comet’s tail always points away from the Sun. Halley’s comet appears every 76 years.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics8-pb59",
+      "chapterId": 5,
+      "chapterTitle": "तारे एवं सौरमंडल",
+      "chapterTitleEn": "Stars and the Solar System",
+      "topicId": "physics8-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "ध्रुव तारा (Pole Star) आकाश में स्थिर क्यों प्रतीत होता है?",
+      "questionEn": "Why does the Pole Star appear stationary in the sky?",
+      "options": [
+        "क्योंकि वह पृथ्वी के सबसे करीब है",
+        "क्योंकि वह बहुत भारी है",
+        "क्योंकि वह पृथ्वी के घूर्णन अक्ष की सीध में (उत्तर दिशा में) स्थित है",
+        "क्योंकि वह चंद्रमा की परिक्रमा करता है"
+      ],
+      "optionsEn": [
+        "Because it is closest to Earth",
+        "Because it is very heavy",
+        "Because it lies along the direction of Earth’s axis of rotation",
+        "Because it orbits the Moon"
+      ],
+      "correctIndex": 2,
+      "explanation": "पृथ्वी अपने अक्ष पर पश्चिम से पूर्व घूमती है; ध्रुव तारा उत्तरी घूर्णन अक्ष के ठीक ऊपर होने से अपनी जगह से हिलता हुआ प्रतीत नहीं होता।",
+      "explanationEn": "Earth rotates around its axis from west to east; since the Pole Star lies directly above the North rotation axis, it appears fixed.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb60",
+      "chapterId": 5,
+      "chapterTitle": "तारे एवं सौरमंडल",
+      "chapterTitleEn": "Stars and the Solar System",
+      "topicId": "physics8-5-t1",
+      "topicCode": "5.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "सौरमंडल के ग्रहों के बारे में कथनों पर विचार कीजिए:\nकथन I: बृहस्पति सौरमंडल का सबसे बड़ा ग्रह है।\nकथन II: शुक्र और अरुण (Uranus) पूर्व से पश्चिम दिशा में घूर्णन करते हैं।\nकथन III: बुध के पास 2 प्राकृतिक उपग्रह (चंद्रमा) हैं।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the statements on planets of the Solar System:\nStatement I: Jupiter is the largest planet in the Solar System.\nStatement II: Venus and Uranus rotate from east to west.\nStatement III: Mercury has 2 natural satellites (moons).\nWhich statements are correct?",
+      "options": [
+        "केवल II और III",
+        "केवल I और III",
+        "I, II और III सभी",
+        "केवल I और II"
+      ],
+      "optionsEn": [
+        "Only II and III",
+        "Only I and III",
+        "All I, II and III",
+        "Only I and II"
+      ],
+      "correctIndex": 3,
+      "explanation": "बुध और शुक्र का कोई प्राकृतिक उपग्रह नहीं है, अतः कथन III गलत है। बृहस्पति सबसे बड़ा ग्रह है और शुक्र-अरुण पूर्व से पश्चिम घूमते हैं।",
+      "explanationEn": "Mercury and Venus have zero natural satellites, so Statement III is false. Jupiter is the largest planet and Venus and Uranus rotate east to west.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics8-pb61",
+      "chapterId": 5,
+      "chapterTitle": "तारे एवं सौरमंडल",
+      "chapterTitleEn": "Stars and the Solar System",
+      "topicId": "physics8-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "पृथ्वी पर एक वर्ष में लगभग 365 दिन होते हैं, जबकि बुध सूर्य की परिक्रमा लगभग 88 दिनों में पूरी करता है। पृथ्वी के 704 दिनों में बुध सूर्य के कितने चक्कर पूरे करेगा?",
+      "questionEn": "Mercury takes about 88 Earth days to complete one revolution around the Sun. How many revolutions will Mercury complete in 704 Earth days?",
+      "options": [
+        "8 चक्कर",
+        "4 चक्कर",
+        "6 चक्कर",
+        "10 चक्कर"
+      ],
+      "optionsEn": [
+        "8 revolutions",
+        "4 revolutions",
+        "6 revolutions",
+        "10 revolutions"
+      ],
+      "correctIndex": 0,
+      "explanation": "चक्करों की संख्या = 704 / 88 = 8 चक्कर।",
+      "explanationEn": "Number of revolutions = 704 / 88 = 8 revolutions.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics8-pb62",
+      "chapterId": 5,
+      "chapterTitle": "तारे एवं सौरमंडल",
+      "chapterTitleEn": "Stars and the Solar System",
+      "topicId": "physics8-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "अभिकथन (A): सप्तर्षि (Ursa Major) तारामंडल के दो संकेतक तारों को मिलाने वाली रेखा उत्तर में ध्रुव तारे की ओर संकेत करती है।\nकारण (R): तारामंडल विशेष आकृति बनाते हुए प्रतीत होने वाले तारों के समूह हैं।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Joining the two pointer stars of Ursa Major (Saptarishi) and extending northward points towards the Pole Star.\nReason (R): A constellation is a group of stars appearing to form a recognisable pattern.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 1,
+      "explanation": "A और R दोनों सत्य हैं, किंतु R केवल तारामंडल की परिभाषा देता है, संकेतक तारों की ज्यामितीय स्थिति की व्याख्या नहीं करता।",
+      "explanationEn": "Both A and R are true, but R only defines a constellation and does not explain why the pointer stars align with the Pole Star.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics8-pb63",
+      "chapterId": 5,
+      "chapterTitle": "तारे एवं सौरमंडल",
+      "chapterTitleEn": "Stars and the Solar System",
+      "topicId": "physics8-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "भारत द्वारा प्रक्षेपित पहला कृत्रिम उपग्रह (Artificial satellite) कौन-सा था?",
+      "questionEn": "Which was the first artificial satellite launched by India?",
+      "options": [
+        "रोहिणी",
+        "आर्यभट्ट",
+        "एडूसैट",
+        "कल्पना-1"
+      ],
+      "optionsEn": [
+        "Rohini",
+        "Aryabhata",
+        "EDUSAT",
+        "Kalpana-1"
+      ],
+      "correctIndex": 1,
+      "explanation": "आर्यभट्ट भारत का प्रथम कृत्रिम उपग्रह था (1975)। कृत्रिम उपग्रहों का उपयोग मौसम पूर्वानुमान, दूरसंचार और सुदूर संवेदन में होता है।",
+      "explanationEn": "Aryabhata was India’s first artificial satellite (1975). Artificial satellites aid weather forecasting, telecommunication, and remote sensing.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb64",
+      "chapterId": 5,
+      "chapterTitle": "तारे एवं सौरमंडल",
+      "chapterTitleEn": "Stars and the Solar System",
+      "topicId": "physics8-5-t1",
+      "topicCode": "5.1.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "शनि (Saturn) ग्रह को अन्य ग्रहों से सबसे अलग और अनोखा कौन-सी विशेषता बनाती है?",
+      "questionEn": "Which feature makes the planet Saturn look unique among all planets of the Solar System?",
+      "options": [
+        "यह सूर्य के सबसे निकट है",
+        "इसकी मिट्टी लाल रंग की है",
+        "इसके चारों ओर सुंदर चमकीले वलय (Rings) हैं और इसका घनत्व जल से भी कम है",
+        "इसका कोई उपग्रह नहीं है"
+      ],
+      "optionsEn": [
+        "It is closest to the Sun",
+        "Its soil is red",
+        "It has beautiful bright rings around it and its density is less than that of water",
+        "It has no satellites"
+      ],
+      "correctIndex": 2,
+      "explanation": "शनि के चारों ओर बर्फ व धूल के सुंदर वलय हैं; इसका औसत घनत्व जल से भी कम (~0.7 g/cm³) है।",
+      "explanationEn": "Saturn has prominent bright rings of ice and dust, and its average density is less than water.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics8-pb65",
+      "chapterId": 5,
+      "chapterTitle": "तारे एवं सौरमंडल",
+      "chapterTitleEn": "Stars and the Solar System",
+      "topicId": "physics8-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): चंद्रमा की कलाएँ (Phases) घटती-बढ़ती रहती हैं।\nकारण (R): चंद्रमा अपना स्वयं का प्रकाश उत्पन्न करता है जो महीने में घटता-बढ़ता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): We see different phases of the Moon during a month.\nReason (R): The Moon generates its own light whose brightness fluctuates over a month.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "A सही है कि चंद्रमा की कलाएँ बदलती दिखती हैं (पृथ्वी की परिक्रमा के कारण प्रकाशित भाग अलग कोण से दिखने से), परंतु R गलत है क्योंकि चंद्रमा सूर्य का प्रकाश परावर्तित करता है।",
+      "explanationEn": "A is true (phases result from changing viewing angles as the Moon orbits Earth), but R is false because the Moon only reflects sunlight.",
+      "questionType": "assertion-reason"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "physics8-pb-s1",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "topicCode": "1.1.2",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "स्कूल के बैग की पट्टियाँ चौड़ी क्यों बनाई जाती हैं और चाकू की धार तेज (पतली) क्यों रखी जाती है?",
+      "questionEn": "Why are school bags provided with wide straps, whereas a knife has a very sharp (thin) edge?",
+      "answer": "दाब P = बल / क्षेत्रफल, अर्थात दाब संपर्क क्षेत्रफल के व्युत्क्रमानुपाती होता है। चौड़ी पट्टियों से कंधे पर संपर्क क्षेत्रफल बढ़ता है, जिससे दाब कम होता है और कंधों में दर्द नहीं होता। तेज चाकू की धार का क्षेत्रफल अत्यंत कम होता है, जिससे थोड़ा बल लगाने पर भी बहुत अधिक दाब बनता है और सब्जी आसानी से कट जाती है।",
+      "answerEn": "Pressure P = Force / Area, so pressure is inversely proportional to contact area. Wide straps spread the bag’s weight over a larger shoulder area, reducing pressure and discomfort. A sharp knife edge has a tiny area, so small force produces high pressure for easy cutting.",
+      "answerPoints": [
+        "दाब P = बल / क्षेत्रफल, अर्थात दाब संपर्क क्षेत्रफल के व्युत्क्रमानुपाती होता है।",
+        "चौड़ी पट्टियों से कंधे पर संपर्क क्षेत्रफल बढ़ता है, जिससे दाब कम होता है और कंधों में दर्द नहीं होता।",
+        "तेज चाकू की धार का क्षेत्रफल अत्यंत कम होता है, जिससे थोड़ा बल लगाने पर भी बहुत अधिक दाब बनता है और सब्जी आसानी से कट जाती है।"
+      ],
+      "answerPointsEn": [
+        "Pressure P = Force / Area, so pressure is inversely proportional to contact area.",
+        "Wide straps spread the bag’s weight over a larger shoulder area, reducing pressure and discomfort.",
+        "A sharp knife edge has a tiny area, so small force produces high pressure for easy cutting."
+      ]
+    },
+    {
+      "id": "physics8-pb-s2",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "topicCode": "1.1.3",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "marks": 2,
+      "question": "रबड़ का चूषक (Rubber sucker) किसी चिकनी समतल सतह से मजबूती से कैसे चिपक जाता है?",
+      "questionEn": "How does a rubber sucker stick tightly to a smooth flat surface?",
+      "answer": "जब रबड़ के चूषक को सतह पर दबाया जाता है, तो उसके प्याले और सतह के बीच की अधिकांश वायु बाहर निकल जाती है। अंदर हवा का दाब बहुत कम हो जाता है जबकि बाहर से वायुमंडलीय दाब चूषक को सतह पर कसकर दबाए रखता है।",
+      "answerEn": "Pressing a rubber sucker against a smooth surface pushes out most of the air between the cup and the surface. The external atmospheric pressure acting on the outside is much greater than the low pressure inside, holding it firmly in place.",
+      "answerPoints": [
+        "जब रबड़ के चूषक को सतह पर दबाया जाता है, तो उसके प्याले और सतह के बीच की अधिकांश वायु बाहर निकल जाती है।",
+        "अंदर हवा का दाब बहुत कम हो जाता है जबकि बाहर से वायुमंडलीय दाब चूषक को सतह पर कसकर दबाए रखता है।"
+      ],
+      "answerPointsEn": [
+        "Pressing a rubber sucker against a smooth surface pushes out most of the air between the cup and the surface.",
+        "The external atmospheric pressure acting on the outside is much greater than the low pressure inside, holding it firmly in place."
+      ]
+    },
+    {
+      "id": "physics8-pb-s3",
+      "chapterId": 2,
+      "chapterTitle": "घर्षण",
+      "chapterTitleEn": "Friction",
+      "topicId": "physics8-2-t1",
+      "topicCode": "2.1.4",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "सर्पी घर्षण (Sliding friction) स्थैतिक घर्षण से कम क्यों होता है? स्पष्ट कीजिए।",
+      "questionEn": "Why is sliding friction slightly less than static friction? Explain.",
+      "answer": "रुकी हुई अवस्था में दोनों सतहों के सूक्ष्म उभार और गड्ढे आपस में अच्छी तरह फँस (interlock) जाते हैं। जब वस्तु फिसलना शुरू कर देती है, तो सतहों के बिंदुओं को एक दूसरे के गड्ढों में पूरी तरह फँसने का पर्याप्त समय नहीं मिल पाता। इसलिए गति आरंभ करने के बाद गति बनाए रखने के लिए कम बल चाहिए होता है।",
+      "answerEn": "At rest, microscopic irregularities of two surfaces in contact interlock deeply with each other. Once sliding begins, contact points do not get enough time to lock firmly into opposite depressions. Hence, less force is required to keep the object moving than to start it from rest.",
+      "answerPoints": [
+        "रुकी हुई अवस्था में दोनों सतहों के सूक्ष्म उभार और गड्ढे आपस में अच्छी तरह फँस (interlock) जाते हैं।",
+        "जब वस्तु फिसलना शुरू कर देती है, तो सतहों के बिंदुओं को एक दूसरे के गड्ढों में पूरी तरह फँसने का पर्याप्त समय नहीं मिल पाता।",
+        "इसलिए गति आरंभ करने के बाद गति बनाए रखने के लिए कम बल चाहिए होता है।"
+      ],
+      "answerPointsEn": [
+        "At rest, microscopic irregularities of two surfaces in contact interlock deeply with each other.",
+        "Once sliding begins, contact points do not get enough time to lock firmly into opposite depressions.",
+        "Hence, less force is required to keep the object moving than to start it from rest."
+      ]
+    },
+    {
+      "id": "physics8-pb-s4",
+      "chapterId": 2,
+      "chapterTitle": "घर्षण",
+      "chapterTitleEn": "Friction",
+      "topicId": "physics8-2-t2",
+      "topicCode": "2.2.1",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "दैनिक जीवन के दो उदाहरण दीजिए जहाँ घर्षण को बढ़ाया जाता है और दो उदाहरण जहाँ घर्षण को घटाया जाता है।",
+      "questionEn": "Give two examples from daily life where friction is intentionally increased and two where it is reduced.",
+      "answer": "घर्षण बढ़ाना: (1) जूतों व टायरों में खाँचे बनाना ताकि फिसलें नहीं, (2) साइकिल में ब्रेक पैड तथा खिलाड़ियों का हाथों पर मिट्टी मलना। घर्षण घटाना: (1) कैरम बोर्ड पर पाउडर व मशीनों में तेल/ग्रीस लगाना, (2) बॉल बेयरिंग तथा सूटकेसों में पहिये लगाना।",
+      "answerEn": "Increasing friction: (1) treading shoes and tyres to prevent slipping, (2) bicycle brake pads and rubbing soil on hands in kabaddi. Reducing friction: (1) sprinkling powder on carrom boards and oiling machines, (2) using ball bearings and wheels on suitcases.",
+      "answerPoints": [
+        "घर्षण बढ़ाना: (1) जूतों व टायरों में खाँचे बनाना ताकि फिसलें नहीं, (2) साइकिल में ब्रेक पैड तथा खिलाड़ियों का हाथों पर मिट्टी मलना।",
+        "घर्षण घटाना: (1) कैरम बोर्ड पर पाउडर व मशीनों में तेल/ग्रीस लगाना, (2) बॉल बेयरिंग तथा सूटकेसों में पहिये लगाना।"
+      ],
+      "answerPointsEn": [
+        "Increasing friction: (1) treading shoes and tyres to prevent slipping, (2) bicycle brake pads and rubbing soil on hands in kabaddi.",
+        "Reducing friction: (1) sprinkling powder on carrom boards and oiling machines, (2) using ball bearings and wheels on suitcases."
+      ]
+    },
+    {
+      "id": "physics8-pb-s5",
+      "chapterId": 3,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics8-3-t2",
+      "topicCode": "3.2.1",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "ध्वनि की प्रबलता (Loudness) और तारत्व (Pitch) में अंतर उदाहरण सहित लिखिए।",
+      "questionEn": "Distinguish between loudness and pitch of sound with examples.",
+      "answer": "प्रबलता: यह कंपन के आयाम पर निर्भर करती है; अधिक आयाम से तेज ध्वनि (शेर की दहाड़) और कम आयाम से मंद ध्वनि मिलती है। मात्रक डेसिबल (dB) है। तारत्व: यह कंपन की आवृत्ति पर निर्भर करता है; उच्च आवृत्ति से तीखी आवाज (पक्षी/सीटी) और निम्न आवृत्ति से भारी आवाज (ढोल) उत्पन्न होती है।",
+      "answerEn": "Loudness: depends on amplitude of vibration; larger amplitude yields louder sound (lion’s roar), measured in decibels (dB). Pitch: depends on frequency of vibration; higher frequency yields shrill sound (whistle/bird), lower frequency yields deep sound (drum).",
+      "answerPoints": [
+        "प्रबलता: यह कंपन के आयाम पर निर्भर करती है; अधिक आयाम से तेज ध्वनि (शेर की दहाड़) और कम आयाम से मंद ध्वनि मिलती है। मात्रक डेसिबल (dB) है।",
+        "तारत्व: यह कंपन की आवृत्ति पर निर्भर करता है; उच्च आवृत्ति से तीखी आवाज (पक्षी/सीटी) और निम्न आवृत्ति से भारी आवाज (ढोल) उत्पन्न होती है।"
+      ],
+      "answerPointsEn": [
+        "Loudness: depends on amplitude of vibration; larger amplitude yields louder sound (lion’s roar), measured in decibels (dB).",
+        "Pitch: depends on frequency of vibration; higher frequency yields shrill sound (whistle/bird), lower frequency yields deep sound (drum)."
+      ]
+    },
+    {
+      "id": "physics8-pb-s6",
+      "chapterId": 3,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics8-3-t1",
+      "topicCode": "3.1.1",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "marks": 2,
+      "question": "शोर (Noise) और संगीत (Music) में क्या अंतर है? ध्वनि प्रदूषण कम करने के तीन उपाय लिखिए।",
+      "questionEn": "What is the difference between noise and music? Write three measures to control noise pollution.",
+      "answer": "अप्रिय और कर्कश ध्वनि को शोर कहते हैं, जबकि कानों को सुखद लगने वाली सुसंगत ध्वनि संगीत कहलाती है। उपाय 1: वाहनों और मशीनों में साइलेंसर लगाना। उपाय 2: आवासीय क्षेत्रों से दूर कारखाने लगाना तथा लाउडस्पीकर व हॉर्न का सीमित उपयोग करना। उपाय 3: सड़कों के किनारे और घरों के आसपास पेड़ लगाना।",
+      "answerEn": "Unpleasant, irregular sound is noise, whereas pleasing, harmonious sound is music. Measure 1: Installing silencers in vehicles and industrial machines. Measure 2: Locating noisy factories away from residential areas and minimising horn/loudspeaker use. Measure 3: Planting trees along roadsides and around buildings to absorb sound.",
+      "answerPoints": [
+        "अप्रिय और कर्कश ध्वनि को शोर कहते हैं, जबकि कानों को सुखद लगने वाली सुसंगत ध्वनि संगीत कहलाती है।",
+        "उपाय 1: वाहनों और मशीनों में साइलेंसर लगाना।",
+        "उपाय 2: आवासीय क्षेत्रों से दूर कारखाने लगाना तथा लाउडस्पीकर व हॉर्न का सीमित उपयोग करना।",
+        "उपाय 3: सड़कों के किनारे और घरों के आसपास पेड़ लगाना।"
+      ],
+      "answerPointsEn": [
+        "Unpleasant, irregular sound is noise, whereas pleasing, harmonious sound is music.",
+        "Measure 1: Installing silencers in vehicles and industrial machines.",
+        "Measure 2: Locating noisy factories away from residential areas and minimising horn/loudspeaker use.",
+        "Measure 3: Planting trees along roadsides and around buildings to absorb sound."
+      ]
+    },
+    {
+      "id": "physics8-pb-s7",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics8-4-t1",
+      "topicCode": "4.1.3",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "प्रकाश के परावर्तन के दोनों नियम लिखिए।",
+      "questionEn": "State the two laws of reflection of light.",
+      "answer": "प्रथम नियम: आपतन कोण (∠i) सदैव परावर्तन कोण (∠r) के बराबर होता है। द्वितीय नियम: आपतित किरण, आपतन बिंदु पर अभिलंब तथा परावर्तित किरण — तीनों एक ही तल (plane) में होते हैं।",
+      "answerEn": "First law: The angle of incidence (∠i) is always equal to the angle of reflection (∠r). Second law: The incident ray, the normal at the point of incidence, and the reflected ray all lie in the same plane.",
+      "answerPoints": [
+        "प्रथम नियम: आपतन कोण (∠i) सदैव परावर्तन कोण (∠r) के बराबर होता है।",
+        "द्वितीय नियम: आपतित किरण, आपतन बिंदु पर अभिलंब तथा परावर्तित किरण — तीनों एक ही तल (plane) में होते हैं।"
+      ],
+      "answerPointsEn": [
+        "First law: The angle of incidence (∠i) is always equal to the angle of reflection (∠r).",
+        "Second law: The incident ray, the normal at the point of incidence, and the reflected ray all lie in the same plane."
+      ]
+    },
+    {
+      "id": "physics8-pb-s8",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics8-4-t1",
+      "topicCode": "4.1.1",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "अपने नेत्रों की देखभाल करने के चार मुख्य नियम लिखिए।",
+      "questionEn": "Write four important rules for taking care of our eyes.",
+      "answer": "बहुत कम या बहुत तेज प्रकाश में न पढ़ें और सूर्य या लेजर किरणों को सीधे कभी न देखें। पढ़ते समय पुस्तक को आँख से सामान्य स्पष्ट दूरी (लगभग 25 cm) पर रखें। आँखों में धूल जाने पर मलने के बजाय स्वच्छ पानी से धोएँ। विटामिन A से भरपूर आहार (गाजर, पालक, पपीता, आम, दूध) का सेवन करें।",
+      "answerEn": "Avoid reading in too dim or too bright light, and never look directly at the Sun or lasers. Hold books at the normal reading distance (~25 cm) from the eyes. Never rub eyes if dust enters; wash gently with clean water. Include Vitamin A-rich foods (carrots, spinach, papaya, mango, milk) in the diet.",
+      "answerPoints": [
+        "बहुत कम या बहुत तेज प्रकाश में न पढ़ें और सूर्य या लेजर किरणों को सीधे कभी न देखें।",
+        "पढ़ते समय पुस्तक को आँख से सामान्य स्पष्ट दूरी (लगभग 25 cm) पर रखें।",
+        "आँखों में धूल जाने पर मलने के बजाय स्वच्छ पानी से धोएँ।",
+        "विटामिन A से भरपूर आहार (गाजर, पालक, पपीता, आम, दूध) का सेवन करें।"
+      ],
+      "answerPointsEn": [
+        "Avoid reading in too dim or too bright light, and never look directly at the Sun or lasers.",
+        "Hold books at the normal reading distance (~25 cm) from the eyes.",
+        "Never rub eyes if dust enters; wash gently with clean water.",
+        "Include Vitamin A-rich foods (carrots, spinach, papaya, mango, milk) in the diet."
+      ]
+    },
+    {
+      "id": "physics8-pb-s9",
+      "chapterId": 5,
+      "chapterTitle": "तारे एवं सौरमंडल",
+      "chapterTitleEn": "Stars and the Solar System",
+      "topicId": "physics8-5-t1",
+      "topicCode": "5.1.1",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "सप्तर्षि (Ursa Major) तारामंडल की सहायता से ध्रुव तारे की पहचान कैसे की जाती है?",
+      "questionEn": "How can you locate the Pole Star using the Ursa Major (Saptarishi) constellation?",
+      "answer": "सप्तर्षि मंडल में 7 प्रमुख तारे करछुल या प्रश्नचिह्न के आकार में दिखते हैं (चार कटोरे में और तीन हत्थे में)। कटोरे के अंतिम दो तारों (संकेतक तारों) से गुजरती हुई एक काल्पनिक सीधी रेखा उत्तर दिशा में आगे बढ़ाएँ। यह रेखा उनके बीच की दूरी के लगभग 5 गुना आगे एक चमकीले स्थिर तारे तक जाती है — यही ध्रुव तारा है।",
+      "answerEn": "Ursa Major consists of 7 bright stars arranged like a ladle (four in the bowl, three in the handle). Look at the two end stars of the bowl and imagine a straight line passing through them towards the north. Extending this line about five times the distance between those two stars leads directly to the steady Pole Star.",
+      "answerPoints": [
+        "सप्तर्षि मंडल में 7 प्रमुख तारे करछुल या प्रश्नचिह्न के आकार में दिखते हैं (चार कटोरे में और तीन हत्थे में)।",
+        "कटोरे के अंतिम दो तारों (संकेतक तारों) से गुजरती हुई एक काल्पनिक सीधी रेखा उत्तर दिशा में आगे बढ़ाएँ।",
+        "यह रेखा उनके बीच की दूरी के लगभग 5 गुना आगे एक चमकीले स्थिर तारे तक जाती है — यही ध्रुव तारा है।"
+      ],
+      "answerPointsEn": [
+        "Ursa Major consists of 7 bright stars arranged like a ladle (four in the bowl, three in the handle).",
+        "Look at the two end stars of the bowl and imagine a straight line passing through them towards the north.",
+        "Extending this line about five times the distance between those two stars leads directly to the steady Pole Star."
+      ]
+    },
+    {
+      "id": "physics8-pb-s10",
+      "chapterId": 5,
+      "chapterTitle": "तारे एवं सौरमंडल",
+      "chapterTitleEn": "Stars and the Solar System",
+      "topicId": "physics8-5-t2",
+      "topicCode": "5.2.2",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "marks": 2,
+      "question": "उल्का (Meteor) और उल्कापिंड (Meteorite) में क्या अंतर है?",
+      "questionEn": "What is the difference between a meteor and a meteorite?",
+      "answer": "उल्का (टूटता तारा): छोटे आकाशीय पिंड जो पृथ्वी के वायुमंडल में तेज गति से प्रवेश करते समय वायु घर्षण से जल उठते हैं और चमकती लकीर बनाते हैं। उल्कापिंड: जो बड़े उल्का वायुमंडल में पूरी तरह न जलकर बच जाते हैं और पृथ्वी की सतह पर आ गिरते हैं, उन्हें उल्कापिंड कहते हैं।",
+      "answerEn": "Meteor (shooting star): a small celestial fragment that burns up due to air friction on entering Earth’s atmosphere, leaving a bright streak. Meteorite: a larger fragment that survives burning in the atmosphere and reaches Earth’s surface.",
+      "answerPoints": [
+        "उल्का (टूटता तारा): छोटे आकाशीय पिंड जो पृथ्वी के वायुमंडल में तेज गति से प्रवेश करते समय वायु घर्षण से जल उठते हैं और चमकती लकीर बनाते हैं।",
+        "उल्कापिंड: जो बड़े उल्का वायुमंडल में पूरी तरह न जलकर बच जाते हैं और पृथ्वी की सतह पर आ गिरते हैं, उन्हें उल्कापिंड कहते हैं।"
+      ],
+      "answerPointsEn": [
+        "Meteor (shooting star): a small celestial fragment that burns up due to air friction on entering Earth’s atmosphere, leaving a bright streak.",
+        "Meteorite: a larger fragment that survives burning in the atmosphere and reaches Earth’s surface."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "physics8-pb-l1",
+      "chapterId": 1,
+      "chapterTitle": "बल एवं दाब",
+      "chapterTitleEn": "Force and Pressure",
+      "topicId": "physics8-1-t1",
+      "topicCode": "1.1.2",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "संपर्क और असंपर्क बलों का उदाहरण सहित वर्णन कीजिए। साथ ही सिद्ध कीजिए कि द्रव गहराई बढ़ने पर अधिक दाब डालते हैं और सभी दिशाओं में दाब लगाते हैं।",
+      "questionEn": "Describe contact and non-contact forces with examples. Also explain how liquids exert pressure on container walls and how pressure varies with depth.",
+      "answer": "संपर्क बल: जब दो वस्तुएँ भौतिक रूप से छू रही हों — पेशीय बल (बाल्टी उठाना) और घर्षण बल (लुढ़कती गेंद का रुकना)। असंपर्क बल: बिना स्पर्श के लगने वाले बल — चुम्बकीय बल (लोहे की कील खींचना), स्थिरवैद्युत बल (आवेशित कंघी), गुरुत्वाकर्षण बल (फल का गिरना)। द्रव का दाब: प्लास्टिक की बोतल की तली के पास एक छेद करके गुब्बारा बाँधने पर पानी भरने से गुब्बारा फूलता है — अर्थात द्रव बर्तन की दीवारों पर पार्श्व दाब डालता है। समान ऊँचाई पर चारों ओर छेद करने पर पानी बराबर दूरी पर गिरता है — अर्थात समान गहराई पर द्रव सभी दिशाओं में समान दाब डालता है। अलग-अलग ऊँचाई पर छेद करने से सबसे निचले छेद से पानी सबसे दूर गिरता है — अर्थात गहराई बढ़ने पर द्रव का दाब बढ़ता है।",
+      "answerEn": "Contact forces: act only when objects touch — muscular force (lifting a bucket) and friction (slowing a rolling ball). Non-contact forces: act at a distance without touching — magnetic force, electrostatic force, and gravitational force. Sideways liquid pressure: fixing a balloon to a side tube near a bottle’s base makes it bulge as water fills — showing liquids press on walls. Equal depth rule: holes drilled at the same height send water jets to equal distances, showing equal pressure in all directions at a given depth. Depth rule: the lowest hole shoots water the farthest, proving liquid pressure increases with depth.",
+      "answerPoints": [
+        "संपर्क बल: जब दो वस्तुएँ भौतिक रूप से छू रही हों — पेशीय बल (बाल्टी उठाना) और घर्षण बल (लुढ़कती गेंद का रुकना)।",
+        "असंपर्क बल: बिना स्पर्श के लगने वाले बल — चुम्बकीय बल (लोहे की कील खींचना), स्थिरवैद्युत बल (आवेशित कंघी), गुरुत्वाकर्षण बल (फल का गिरना)।",
+        "द्रव का दाब: प्लास्टिक की बोतल की तली के पास एक छेद करके गुब्बारा बाँधने पर पानी भरने से गुब्बारा फूलता है — अर्थात द्रव बर्तन की दीवारों पर पार्श्व दाब डालता है।",
+        "समान ऊँचाई पर चारों ओर छेद करने पर पानी बराबर दूरी पर गिरता है — अर्थात समान गहराई पर द्रव सभी दिशाओं में समान दाब डालता है।",
+        "अलग-अलग ऊँचाई पर छेद करने से सबसे निचले छेद से पानी सबसे दूर गिरता है — अर्थात गहराई बढ़ने पर द्रव का दाब बढ़ता है।"
+      ],
+      "answerPointsEn": [
+        "Contact forces: act only when objects touch — muscular force (lifting a bucket) and friction (slowing a rolling ball).",
+        "Non-contact forces: act at a distance without touching — magnetic force, electrostatic force, and gravitational force.",
+        "Sideways liquid pressure: fixing a balloon to a side tube near a bottle’s base makes it bulge as water fills — showing liquids press on walls.",
+        "Equal depth rule: holes drilled at the same height send water jets to equal distances, showing equal pressure in all directions at a given depth.",
+        "Depth rule: the lowest hole shoots water the farthest, proving liquid pressure increases with depth."
+      ]
+    },
+    {
+      "id": "physics8-pb-l2",
+      "chapterId": 2,
+      "chapterTitle": "घर्षण",
+      "chapterTitleEn": "Friction",
+      "topicId": "physics8-2-t1",
+      "topicCode": "2.1.1",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "“घर्षण एक अनिवार्य बुराई (Necessary Evil) है” — इस कथन को दैनिक जीवन के उदाहरणों द्वारा स्पष्ट कीजिए। स्थैतिक, सर्पी व लोटनिक घर्षण की तुलना भी कीजिए।",
+      "questionEn": "Explain the statement “Friction is a necessary evil” with daily-life examples. Also compare static, sliding, and rolling friction.",
+      "answer": "घर्षण के लाभ (मित्र): घर्षण के बिना पैर फिसल जाएँगे और हम चल नहीं पाएँगे; चॉक से बोर्ड पर व पेन से कागज पर लिखना भी घर्षण से ही संभव है। वाहनों में ब्रेक लगाना, कील का दीवार में रुकना और माचिस का जलना भी घर्षण के कारण होता है। घर्षण की हानियाँ (शत्रु): मशीनों के पुर्जे व जूते-टायर घिस जाते हैं; अधिक ऊष्मा उत्पन्न होने से ऊर्जा नष्ट होती है और मशीनें गरम हो जाती हैं। स्थैतिक घर्षण: विराम में रखी वस्तु को गति शुरू करने से रोकने वाला बल (सबसे अधिक)। सर्पी घर्षण: एक सतह पर फिसलती वस्तु पर लगने वाला बल (स्थैतिक से थोड़ा कम)। लोटनिक घर्षण: पहियों/रोलरों पर लुढ़कती वस्तु पर लगने वाला बल (सबसे कम — बॉल बेयरिंग इसी सिद्धांत पर काम करते हैं)।",
+      "answerEn": "Advantages of friction: enables walking without slipping and writing with chalk or pen. Further advantages: enables braking vehicles, holding nails in walls, and lighting matchsticks. Disadvantages of friction: wears out machine parts, shoe soles, and tyres; wastes mechanical energy as unwanted heat. Static friction: opposes the start of motion of a stationary body (greatest magnitude). Sliding friction: opposes an object already sliding over another surface (smaller than static friction). Rolling friction: acts when one body rolls over another (smallest — basis of ball bearings and wheels).",
+      "answerPoints": [
+        "घर्षण के लाभ (मित्र): घर्षण के बिना पैर फिसल जाएँगे और हम चल नहीं पाएँगे; चॉक से बोर्ड पर व पेन से कागज पर लिखना भी घर्षण से ही संभव है।",
+        "वाहनों में ब्रेक लगाना, कील का दीवार में रुकना और माचिस का जलना भी घर्षण के कारण होता है।",
+        "घर्षण की हानियाँ (शत्रु): मशीनों के पुर्जे व जूते-टायर घिस जाते हैं; अधिक ऊष्मा उत्पन्न होने से ऊर्जा नष्ट होती है और मशीनें गरम हो जाती हैं।",
+        "स्थैतिक घर्षण: विराम में रखी वस्तु को गति शुरू करने से रोकने वाला बल (सबसे अधिक)।",
+        "सर्पी घर्षण: एक सतह पर फिसलती वस्तु पर लगने वाला बल (स्थैतिक से थोड़ा कम)।",
+        "लोटनिक घर्षण: पहियों/रोलरों पर लुढ़कती वस्तु पर लगने वाला बल (सबसे कम — बॉल बेयरिंग इसी सिद्धांत पर काम करते हैं)।"
+      ],
+      "answerPointsEn": [
+        "Advantages of friction: enables walking without slipping and writing with chalk or pen.",
+        "Further advantages: enables braking vehicles, holding nails in walls, and lighting matchsticks.",
+        "Disadvantages of friction: wears out machine parts, shoe soles, and tyres; wastes mechanical energy as unwanted heat.",
+        "Static friction: opposes the start of motion of a stationary body (greatest magnitude).",
+        "Sliding friction: opposes an object already sliding over another surface (smaller than static friction).",
+        "Rolling friction: acts when one body rolls over another (smallest — basis of ball bearings and wheels)."
+      ]
+    },
+    {
+      "id": "physics8-pb-l3",
+      "chapterId": 3,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics8-3-t1",
+      "topicCode": "3.1.1",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "मानव वाक्-यंत्र (कंठ) और मानव कान की कार्यप्रणाली का वर्णन कीजिए। साथ ही श्रव्य, अवश्रव्य और पराश्रव्य ध्वनि को परिभाषित कीजिए।",
+      "questionEn": "Describe how the human voice box (larynx) produces sound and how the human ear hears it. Also define audible, infrasonic, and ultrasonic sounds.",
+      "answer": "वाक्-यंत्र (Larynx): श्वास नली के ऊपरी सिरे पर स्थित होता है, जिसमें दो तने हुए वाक्-तंतु (vocal cords) बीच में एक संकीर्ण झिरी छोड़कर खिंचे होते हैं। फेफड़ों से हवा झिरी से निकलने पर वाक्-तंतु कंपित होते हैं और ध्वनि उत्पन्न होती है; पेशियाँ तंतुओं को तना या ढीला करके आवृत्ति बदलती हैं। मानव कान: बाहरी पिनना ध्वनि तरंगें एकत्र कर नलिका से कर्णपटह (eardrum) तक भेजता है, जिससे कर्णपटह कंपित होता है। मध्य कान की तीन छोटी हड्डियाँ कंपन को भीतरी कान (कर्णावर्त) तक पहुँचाती हैं, जहाँ से संकेत दिक्-तंत्रिका द्वारा मस्तिष्क में जाते हैं। श्रव्य परास: 20 Hz – 20,000 Hz। अवश्रव्य: 20 Hz से कम। पराश्रव्य: 20,000 Hz से अधिक (चमगादड़ व कुत्ते सुन सकते हैं)।",
+      "answerEn": "Larynx (voice box): located at the top of the windpipe, with two vocal cords stretched across a narrow slit. Air forced from the lungs makes the vocal cords vibrate to produce sound; muscles vary tension to alter pitch. Human ear: outer pinna funnels sound waves down the ear canal to vibrate the stretched eardrum. Three tiny bones in the middle ear amplify and pass vibrations to the inner ear, which sends signals to the brain. Audible range: 20 Hz – 20,000 Hz; infrasonic: below 20 Hz; ultrasonic: above 20,000 Hz.",
+      "answerPoints": [
+        "वाक्-यंत्र (Larynx): श्वास नली के ऊपरी सिरे पर स्थित होता है, जिसमें दो तने हुए वाक्-तंतु (vocal cords) बीच में एक संकीर्ण झिरी छोड़कर खिंचे होते हैं।",
+        "फेफड़ों से हवा झिरी से निकलने पर वाक्-तंतु कंपित होते हैं और ध्वनि उत्पन्न होती है; पेशियाँ तंतुओं को तना या ढीला करके आवृत्ति बदलती हैं।",
+        "मानव कान: बाहरी पिनना ध्वनि तरंगें एकत्र कर नलिका से कर्णपटह (eardrum) तक भेजता है, जिससे कर्णपटह कंपित होता है।",
+        "मध्य कान की तीन छोटी हड्डियाँ कंपन को भीतरी कान (कर्णावर्त) तक पहुँचाती हैं, जहाँ से संकेत दिक्-तंत्रिका द्वारा मस्तिष्क में जाते हैं।",
+        "श्रव्य परास: 20 Hz – 20,000 Hz। अवश्रव्य: 20 Hz से कम। पराश्रव्य: 20,000 Hz से अधिक (चमगादड़ व कुत्ते सुन सकते हैं)।"
+      ],
+      "answerPointsEn": [
+        "Larynx (voice box): located at the top of the windpipe, with two vocal cords stretched across a narrow slit.",
+        "Air forced from the lungs makes the vocal cords vibrate to produce sound; muscles vary tension to alter pitch.",
+        "Human ear: outer pinna funnels sound waves down the ear canal to vibrate the stretched eardrum.",
+        "Three tiny bones in the middle ear amplify and pass vibrations to the inner ear, which sends signals to the brain.",
+        "Audible range: 20 Hz – 20,000 Hz; infrasonic: below 20 Hz; ultrasonic: above 20,000 Hz."
+      ]
+    },
+    {
+      "id": "physics8-pb-l4",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics8-4-t1",
+      "topicCode": "4.1.1",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "मानव नेत्र के प्रमुख भागों (कॉर्निया, परितारिका, पुतली, नेत्र लेंस, रेटिना, दिक्-तंत्रिका) के कार्य लिखिए। साथ ही नियमित और विसरित परावर्तन में अंतर स्पष्ट कीजिए।",
+      "questionEn": "Write the functions of the main parts of the human eye (cornea, iris, pupil, eye lens, retina, optic nerve). Also distinguish between regular and diffused reflection.",
+      "answer": "कॉर्निया: नेत्र का पारदर्शी अग्र भाग जो सुरक्षा देता है और प्रकाश का अधिकांश अपवर्तन करता है। परितारिका (Iris) व पुतली (Pupil): परितारिका आँख को रंग देती है और पुतली का आकार घटा-बढ़ाकर नेत्र में जाने वाले प्रकाश की मात्रा नियंत्रित करती है। नेत्र लेंस: लचीला उत्तल लेंस जो प्रकाश को रेटिना पर फोकसित करता है। रेटिना: प्रकाश संवेदनशील पर्दा जिसमें शलाका (मंद प्रकाश) और शंकु (रंग व तेज प्रकाश) कोशिकाएँ होती हैं; दिक्-तंत्रिका संकेत मस्तिष्क तक ले जाती है। नियमित परावर्तन: चिकनी सतह (दर्पण) से समानांतर किरणें समानांतर ही परावर्तित होती हैं और स्पष्ट प्रतिबिंब बनता है। विसरित परावर्तन: खुरदरी सतह से किरणें विभिन्न दिशाओं में परावर्तित होती हैं (परावर्तन के नियमों का पालन करते हुए), जिससे हमें बिना चमक वाली वस्तुएँ दिखती हैं।",
+      "answerEn": "Cornea: transparent front bulge protecting the eye and doing most refraction. Iris & Pupil: the iris gives eye colour and adjusts pupil size to regulate incoming light. Eye lens: flexible convex lens focusing light sharply onto the retina. Retina & Optic nerve: retina has rods (dim light) and cones (colour/bright light); optic nerve sends signals to the brain. Regular reflection: smooth surfaces reflect parallel rays uniformly to form clear images. Diffused reflection: rough surfaces scatter reflected rays in many directions (while still obeying reflection laws), making everyday objects visible.",
+      "answerPoints": [
+        "कॉर्निया: नेत्र का पारदर्शी अग्र भाग जो सुरक्षा देता है और प्रकाश का अधिकांश अपवर्तन करता है।",
+        "परितारिका (Iris) व पुतली (Pupil): परितारिका आँख को रंग देती है और पुतली का आकार घटा-बढ़ाकर नेत्र में जाने वाले प्रकाश की मात्रा नियंत्रित करती है।",
+        "नेत्र लेंस: लचीला उत्तल लेंस जो प्रकाश को रेटिना पर फोकसित करता है।",
+        "रेटिना: प्रकाश संवेदनशील पर्दा जिसमें शलाका (मंद प्रकाश) और शंकु (रंग व तेज प्रकाश) कोशिकाएँ होती हैं; दिक्-तंत्रिका संकेत मस्तिष्क तक ले जाती है।",
+        "नियमित परावर्तन: चिकनी सतह (दर्पण) से समानांतर किरणें समानांतर ही परावर्तित होती हैं और स्पष्ट प्रतिबिंब बनता है।",
+        "विसरित परावर्तन: खुरदरी सतह से किरणें विभिन्न दिशाओं में परावर्तित होती हैं (परावर्तन के नियमों का पालन करते हुए), जिससे हमें बिना चमक वाली वस्तुएँ दिखती हैं।"
+      ],
+      "answerPointsEn": [
+        "Cornea: transparent front bulge protecting the eye and doing most refraction.",
+        "Iris & Pupil: the iris gives eye colour and adjusts pupil size to regulate incoming light.",
+        "Eye lens: flexible convex lens focusing light sharply onto the retina.",
+        "Retina & Optic nerve: retina has rods (dim light) and cones (colour/bright light); optic nerve sends signals to the brain.",
+        "Regular reflection: smooth surfaces reflect parallel rays uniformly to form clear images.",
+        "Diffused reflection: rough surfaces scatter reflected rays in many directions (while still obeying reflection laws), making everyday objects visible."
+      ]
+    },
+    {
+      "id": "physics8-pb-l5",
+      "chapterId": 5,
+      "chapterTitle": "तारे एवं सौरमंडल",
+      "chapterTitleEn": "Stars and the Solar System",
+      "topicId": "physics8-5-t1",
+      "topicCode": "5.1.3",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "सौरमंडल के आठों ग्रहों का सूर्य से बढ़ती दूरी के क्रम में वर्णन कीजिए। साथ ही क्षुद्रग्रह, धूमकेतु और कृत्रिम उपग्रहों के उपयोग लिखिए।",
+      "questionEn": "Describe the eight planets of the Solar System in increasing order of distance from the Sun. Also write about asteroids, comets, and uses of artificial satellites.",
+      "answer": "आंतरिक (चट्टानी) ग्रह: 1. बुध (सबसे निकट, सबसे छोटा), 2. शुक्र (सबसे गर्म व चमकीला, पूर्व-पश्चिम घूर्णन), 3. पृथ्वी (जीवन वाला नीला ग्रह, 1 चंद्रमा), 4. मंगल (लाल ग्रह, 2 छोटे उपग्रह)। बाह्य (गैसीय/बर्फीले) ग्रह: 5. बृहस्पति (सबसे बड़ा ग्रह), 6. शनि (चमकीले वलय, जल से कम घनत्व), 7. अरुण (अत्यधिक झुका अक्ष, पूर्व-पश्चिम घूर्णन), 8. वरुण (सबसे दूर)। क्षुद्रग्रह: मंगल और बृहस्पति की कक्षाओं के बीच स्थित असंख्य छोटे चट्टानी पिंड। धूमकेतु: बर्फ व धूल के बने पिंड जो सूर्य के पास आने पर लंबी चमकदार पूँछ (हमेशा सूर्य से विपरीत दिशा में) बनाते हैं। कृत्रिम उपग्रहों के उपयोग: मौसम की भविष्यवाणी, टीवी व मोबाइल संचार, मानचित्रण और सुदूर संवेदन।",
+      "answerEn": "Inner rocky planets: 1. Mercury (closest, smallest), 2. Venus (brightest/hottest, rotates E→W), 3. Earth (supports life, 1 moon), 4. Mars (red planet). Outer giant planets: 5. Jupiter (largest planet), 6. Saturn (prominent rings, density less than water), 7. Uranus (highly tilted axis, rotates E→W), 8. Neptune (farthest). Asteroids: small rocky objects orbiting in a belt between Mars and Jupiter. Comets: icy-dusty bodies developing a glowing tail pointing away from the Sun when near it. Artificial satellites: used for weather forecasting, telecommunications, navigation, and remote sensing.",
+      "answerPoints": [
+        "आंतरिक (चट्टानी) ग्रह: 1. बुध (सबसे निकट, सबसे छोटा), 2. शुक्र (सबसे गर्म व चमकीला, पूर्व-पश्चिम घूर्णन), 3. पृथ्वी (जीवन वाला नीला ग्रह, 1 चंद्रमा), 4. मंगल (लाल ग्रह, 2 छोटे उपग्रह)।",
+        "बाह्य (गैसीय/बर्फीले) ग्रह: 5. बृहस्पति (सबसे बड़ा ग्रह), 6. शनि (चमकीले वलय, जल से कम घनत्व), 7. अरुण (अत्यधिक झुका अक्ष, पूर्व-पश्चिम घूर्णन), 8. वरुण (सबसे दूर)।",
+        "क्षुद्रग्रह: मंगल और बृहस्पति की कक्षाओं के बीच स्थित असंख्य छोटे चट्टानी पिंड।",
+        "धूमकेतु: बर्फ व धूल के बने पिंड जो सूर्य के पास आने पर लंबी चमकदार पूँछ (हमेशा सूर्य से विपरीत दिशा में) बनाते हैं।",
+        "कृत्रिम उपग्रहों के उपयोग: मौसम की भविष्यवाणी, टीवी व मोबाइल संचार, मानचित्रण और सुदूर संवेदन।"
+      ],
+      "answerPointsEn": [
+        "Inner rocky planets: 1. Mercury (closest, smallest), 2. Venus (brightest/hottest, rotates E→W), 3. Earth (supports life, 1 moon), 4. Mars (red planet).",
+        "Outer giant planets: 5. Jupiter (largest planet), 6. Saturn (prominent rings, density less than water), 7. Uranus (highly tilted axis, rotates E→W), 8. Neptune (farthest).",
+        "Asteroids: small rocky objects orbiting in a belt between Mars and Jupiter.",
+        "Comets: icy-dusty bodies developing a glowing tail pointing away from the Sun when near it.",
+        "Artificial satellites: used for weather forecasting, telecommunications, navigation, and remote sensing."
+      ]
+    }
+  ]
+}

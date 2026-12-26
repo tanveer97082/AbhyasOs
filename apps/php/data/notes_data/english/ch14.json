@@ -1,0 +1,512 @@
+{
+  "id": 14,
+  "unitId": "eng-u2",
+  "unitLabel": "Poetry (Rainbow Part II)",
+  "titleHindi": "14. Now the Leaves Are Falling Fast (अब पत्ते तेज़ी से झड़ रहे हैं) — W. H. Auden",
+  "titleEnglish": "Now the Leaves Are Falling Fast — W. H. Auden",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "W. H. Auden’s poem portrays the frustration, decay, and loneliness of modern human life, using autumn’s falling leaves as a metaphor for approaching old age and death.",
+  "keyPointGroups": [
+    {
+      "heading": "Poet & Imagery",
+      "points": [
+        "Poet: W. H. Auden (1907–1973), Pulitzer Prize winner (1948 for The Age of Anxiety).",
+        "Whispering neighbours: Messengers of death.",
+        "Nightingale is dumb: Even beauty and poetry fall silent in a cold, cruel world."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Whispering Neighbours",
+      "def": "Metaphor for the agents or messengers of death."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Symbol",
+      "Meaning"
+    ],
+    "rows": [
+      [
+        "Falling Leaves",
+        "Passing youth and approaching death"
+      ],
+      [
+        "Prams go rolling on",
+        "Cycle of life continues despite individual death"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "W. H. Auden won the Pulitzer Prize in 1948.",
+    "Prams go rolling on symbolizes continuity of life."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch14-mcq-1",
+      "q": "\"Now the Leaves Are Falling Fast\" is written by:",
+      "options": [
+        "W. H. Auden",
+        "John Keats",
+        "Rupert Brooke",
+        "Walter de la Mare"
+      ],
+      "ans": 0,
+      "exp": "W. H. Auden wrote this poem.",
+      "explanation": "W. H. Auden wrote this poem.",
+      "question": "\"Now the Leaves Are Falling Fast\" is written by:",
+      "correctIndex": 0,
+      "questionEn": "\"Now the Leaves Are Falling Fast\" is written by:",
+      "optionsEn": [
+        "W. H. Auden",
+        "John Keats",
+        "Rupert Brooke",
+        "Walter de la Mare"
+      ],
+      "explanationEn": "W. H. Auden wrote this poem.",
+      "questionType": "mcq",
+      "topicId": "eng-14-t1",
+      "topicCode": "14.1",
+      "subTopicId": "eng-14-t1-s2"
+    },
+    {
+      "id": "eng-ch14-mcq-2",
+      "q": "In the poem, \"whispering neighbours\" stand for:",
+      "options": [
+        "friends",
+        "agents of death",
+        "relatives",
+        "birds"
+      ],
+      "ans": 1,
+      "exp": "They symbolize the messengers of death.",
+      "explanation": "They symbolize the messengers of death.",
+      "question": "In the poem, \"whispering neighbours\" stand for:",
+      "correctIndex": 1,
+      "questionEn": "In the poem, \"whispering neighbours\" stand for:",
+      "optionsEn": [
+        "friends",
+        "agents of death",
+        "relatives",
+        "birds"
+      ],
+      "explanationEn": "They symbolize the messengers of death.",
+      "questionType": "mcq",
+      "topicId": "eng-14-t1",
+      "topicCode": "14.1",
+      "subTopicId": "eng-14-t1-s3"
+    },
+    {
+      "id": "eng-ch14-mcq-3",
+      "q": "W. H. Auden (1907-1973) won the Pulitzer Prize in 1948 for:",
+      "question": "W. H. Auden (1907-1973) won the Pulitzer Prize in 1948 for:",
+      "options": [
+        "Leaves of Grass",
+        "Ode to Autumn",
+        "The Age of Anxiety",
+        "The Soldier"
+      ],
+      "optionsEn": [
+        "Leaves of Grass",
+        "Ode to Autumn",
+        "The Age of Anxiety",
+        "The Soldier"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Auden won the Pulitzer Prize in 1948 for The Age of Anxiety.",
+      "explanation": "Auden won the Pulitzer Prize in 1948 for The Age of Anxiety.",
+      "explanationEn": "Auden won the Pulitzer Prize in 1948 for The Age of Anxiety.",
+      "questionEn": "W. H. Auden (1907-1973) won the Pulitzer Prize in 1948 for:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-14-t1",
+      "topicCode": "14.1",
+      "subTopicId": "eng-14-t1-s1"
+    },
+    {
+      "id": "eng-ch14-mcq-4",
+      "q": "Falling leaves in the poem symbolize:",
+      "question": "Falling leaves in the poem symbolize:",
+      "options": [
+        "new spring growth only",
+        "harvest wealth",
+        "children's play",
+        "passing youth and approaching death"
+      ],
+      "optionsEn": [
+        "new spring growth only",
+        "harvest wealth",
+        "children's play",
+        "passing youth and approaching death"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Falling leaves symbolize passing youth and approaching death.",
+      "explanation": "Falling leaves symbolize passing youth and approaching death.",
+      "explanationEn": "Falling leaves symbolize passing youth and approaching death.",
+      "questionEn": "Falling leaves in the poem symbolize:",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-14-t1",
+      "topicCode": "14.1",
+      "subTopicId": "eng-14-t1-s2"
+    },
+    {
+      "id": "eng-ch14-mcq-5",
+      "q": "The dumb nightingale suggests that even beauty and poetry ___ in a cold, cruel world.",
+      "question": "The dumb nightingale suggests that even beauty and poetry ___ in a cold, cruel world.",
+      "options": [
+        "fall silent",
+        "sing louder",
+        "sell prams",
+        "stop autumn"
+      ],
+      "optionsEn": [
+        "fall silent",
+        "sing louder",
+        "sell prams",
+        "stop autumn"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Nightingale is dumb: even beauty and poetry fall silent in a cold, cruel world.",
+      "explanation": "Nightingale is dumb: even beauty and poetry fall silent in a cold, cruel world.",
+      "explanationEn": "Nightingale is dumb: even beauty and poetry fall silent in a cold, cruel world.",
+      "questionEn": "The dumb nightingale suggests that even beauty and poetry ___ in a cold, cruel world.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-14-t1",
+      "topicCode": "14.1",
+      "subTopicId": "eng-14-t1-s4"
+    },
+    {
+      "id": "eng-ch14-mcq-6",
+      "q": "\"Prams go rolling on\" symbolizes:",
+      "question": "\"Prams go rolling on\" symbolizes:",
+      "options": [
+        "the end of all life",
+        "continuity of life and the cycle of new life",
+        "solitude only",
+        "old age only"
+      ],
+      "optionsEn": [
+        "the end of all life",
+        "continuity of life and the cycle of new life",
+        "solitude only",
+        "old age only"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Prams go rolling on symbolizes continuity of life despite individual death.",
+      "explanation": "Prams go rolling on symbolizes continuity of life despite individual death.",
+      "explanationEn": "Prams go rolling on symbolizes continuity of life despite individual death.",
+      "questionEn": "\"Prams go rolling on\" symbolizes:",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-14-t2",
+      "topicCode": "14.2",
+      "subTopicId": "eng-14-t2-s1"
+    },
+    {
+      "id": "eng-ch14-mcq-7",
+      "q": "Auden's poem portrays the frustration, decay and ___ of modern human life.",
+      "question": "Auden's poem portrays the frustration, decay and ___ of modern human life.",
+      "options": [
+        "wealth",
+        "romance",
+        "loneliness",
+        "adventure"
+      ],
+      "optionsEn": [
+        "wealth",
+        "romance",
+        "loneliness",
+        "adventure"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "The poem portrays frustration, decay and loneliness of modern human life.",
+      "explanation": "The poem portrays frustration, decay and loneliness of modern human life.",
+      "explanationEn": "The poem portrays frustration, decay and loneliness of modern human life.",
+      "questionEn": "Auden's poem portrays the frustration, decay and ___ of modern human life.",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch14-mcq-8",
+      "q": "Autumn's falling leaves are used as a metaphor for approaching ___ and death.",
+      "question": "Autumn's falling leaves are used as a metaphor for approaching ___ and death.",
+      "options": [
+        "evening music",
+        "harvest",
+        "childbirth",
+        "old age"
+      ],
+      "optionsEn": [
+        "evening music",
+        "harvest",
+        "childbirth",
+        "old age"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Falling leaves are a metaphor for approaching old age and death.",
+      "explanation": "Falling leaves are a metaphor for approaching old age and death.",
+      "explanationEn": "Falling leaves are a metaphor for approaching old age and death.",
+      "questionEn": "Autumn's falling leaves are used as a metaphor for approaching ___ and death.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-14-t1",
+      "topicCode": "14.1",
+      "subTopicId": "eng-14-t1-s2"
+    },
+    {
+      "id": "eng-ch14-mcq-9",
+      "q": "The LQ summary presents human life's ___ and modern alienation.",
+      "question": "The LQ summary presents human life's ___ and modern alienation.",
+      "options": [
+        "brevity",
+        "prosperity",
+        "permanence",
+        "celebration"
+      ],
+      "optionsEn": [
+        "brevity",
+        "prosperity",
+        "permanence",
+        "celebration"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Auden depicts human life's brevity and modern alienation.",
+      "explanation": "Auden depicts human life's brevity and modern alienation.",
+      "explanationEn": "Auden depicts human life's brevity and modern alienation.",
+      "questionEn": "The LQ summary presents human life's ___ and modern alienation.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-14-t2",
+      "topicCode": "14.2",
+      "subTopicId": "eng-14-t2-s2"
+    },
+    {
+      "id": "eng-ch14-mcq-10",
+      "q": "Despite individual death, the poem offers a subtle hope of:",
+      "question": "Despite individual death, the poem offers a subtle hope of:",
+      "options": [
+        "forgetting children",
+        "renewal, as life continues",
+        "stopping prams",
+        "silencing nightingales"
+      ],
+      "optionsEn": [
+        "forgetting children",
+        "renewal, as life continues",
+        "stopping prams",
+        "silencing nightingales"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Life continues (prams go rolling on), offering a subtle hope of renewal.",
+      "explanation": "Life continues (prams go rolling on), offering a subtle hope of renewal.",
+      "explanationEn": "Life continues (prams go rolling on), offering a subtle hope of renewal.",
+      "questionEn": "Despite individual death, the poem offers a subtle hope of:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-14-t2",
+      "topicCode": "14.2",
+      "subTopicId": "eng-14-t2-s4"
+    },
+    {
+      "id": "eng-ch14-mcq-11",
+      "q": "'Whispering neighbours' are defined as:",
+      "question": "'Whispering neighbours' are defined as:",
+      "options": [
+        "friendly visitors",
+        "birds in the garden",
+        "agents or messengers of death",
+        "children with prams"
+      ],
+      "optionsEn": [
+        "friendly visitors",
+        "birds in the garden",
+        "agents or messengers of death",
+        "children with prams"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Whispering neighbours are a metaphor for the agents or messengers of death.",
+      "explanation": "Whispering neighbours are a metaphor for the agents or messengers of death.",
+      "explanationEn": "Whispering neighbours are a metaphor for the agents or messengers of death.",
+      "questionEn": "'Whispering neighbours' are defined as:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-14-t1",
+      "topicCode": "14.1",
+      "subTopicId": "eng-14-t1-s3"
+    },
+    {
+      "id": "eng-ch14-mcq-12",
+      "q": "Which statement about the cycle in the poem is correct?",
+      "question": "Which statement about the cycle in the poem is correct?",
+      "options": [
+        "Death ends the cycle of life",
+        "Prams replace leaves",
+        "Nightingales rule the world",
+        "The cycle of life continues despite individual death"
+      ],
+      "optionsEn": [
+        "Death ends the cycle of life",
+        "Prams replace leaves",
+        "Nightingales rule the world",
+        "The cycle of life continues despite individual death"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "The cycle continues despite individual death, as prams go rolling on.",
+      "explanation": "The cycle continues despite individual death, as prams go rolling on.",
+      "explanationEn": "The cycle continues despite individual death, as prams go rolling on.",
+      "questionEn": "Which statement about the cycle in the poem is correct?",
+      "difficulty": "vvi",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch14-mcq-13",
+      "q": "The overall mood created by falling leaves, whispering neighbours and a dumb nightingale is:",
+      "question": "The overall mood created by falling leaves, whispering neighbours and a dumb nightingale is:",
+      "options": [
+        "bleak and melancholic",
+        "joyful and comic",
+        "heroic and patriotic",
+        "playful and light"
+      ],
+      "optionsEn": [
+        "bleak and melancholic",
+        "joyful and comic",
+        "heroic and patriotic",
+        "playful and light"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Falling leaves, death's messengers and silenced beauty create a bleak, melancholic mood.",
+      "explanation": "Falling leaves, death's messengers and silenced beauty create a bleak, melancholic mood.",
+      "explanationEn": "Falling leaves, death's messengers and silenced beauty create a bleak, melancholic mood.",
+      "questionEn": "The overall mood created by falling leaves, whispering neighbours and a dumb nightingale is:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-14-t1",
+      "topicCode": "14.1",
+      "subTopicId": "eng-14-t1-s3"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch14-sq-1",
+      "q": "What do \"falling leaves\" and \"prams rolling on\" symbolize?",
+      "a": "Falling leaves symbolize human mortality and old age, while prams rolling on symbolize the continuous cycle of new life.",
+      "marks": 2,
+      "answerPoints": [
+        "Falling leaves symbolize human mortality and old age, while prams rolling on symbolize the continuous cycle of new life."
+      ],
+      "questionEn": "What do \"falling leaves\" and \"prams rolling on\" symbolize?",
+      "answerPointsEn": [
+        "Falling leaves symbolize human mortality and old age, while prams rolling on symbolize the continuous cycle of new life."
+      ],
+      "topicId": "eng-14-t1",
+      "topicCode": "14.1",
+      "subTopicId": "eng-14-t1-s2"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch14-lq-1",
+      "q": "Summarize \"Now the Leaves Are Falling Fast\".",
+      "a": "W. H. Auden depicts human life’s brevity and modern alienation. Just as leaves fall in autumn, humans move toward death, yet life continues (\"prams go rolling on\"), offering a subtle hope of renewal.",
+      "marks": 5,
+      "answerPoints": [
+        "W. H. Auden depicts human life’s brevity and modern alienation. Just as leaves fall in autumn, humans move toward death, yet life continues (\"prams go rolling on\"), offering a subtle hope of renewal."
+      ],
+      "questionEn": "Summarize \"Now the Leaves Are Falling Fast\".",
+      "answerPointsEn": [
+        "W. H. Auden depicts human life’s brevity and modern alienation. Just as leaves fall in autumn, humans move toward death, yet life continues (\"prams go rolling on\"), offering a subtle hope of renewal."
+      ],
+      "topicId": "eng-14-t1",
+      "topicCode": "14.1",
+      "subTopicId": "eng-14-t1-s2"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Symbolism in Now the Leaves Are Falling Fast"
+  ],
+  "fullNotesHtml": "<h2>14. Now the Leaves Are Falling Fast (अब पत्ते तेज़ी से झड़ रहे हैं) — W. H. Auden</h2><p>“Now the Leaves Are Falling Fast” W. H. Auden की वह कविता है जिसमें पतझड़ के गिरते पत्तों के माध्यम से आधुनिक मानव-जीवन की क्षणभंगुरता, क्षय और अकेलापन चित्रित होता है। पत्ते युवावस्था के पतन और मृत्यु की निकटता का रूपक हैं।</p><h3>कवि परिचय</h3><p>W. H. Auden (1907–1973) ने 1948 में The Age of Anxiety पर Pulitzer Prize जीता। इस कविता में Auden आधुनिक जीवन की निराशा को ऋतु-चित्रों में बाँधते हैं: whispering neighbours मृत्यु के संदेशवाहक हैं, और nightingale का चुप होना उस ठंडी, क्रूर दुनिया में सौंदर्य और कविता के मौन का चित्र है।</p><h3>केंद्रीय भाव</h3><p>केंद्रीय भाव यह है कि मानव-जीवन संक्षिप्त है और आधुनिकता ने उसे alienation से भर दिया है। जैसे शरद में पत्ते गिरते हैं, वैसे मनुष्य वृद्धावस्था और मृत्यु की ओर बढ़ता है। फिर भी जीवन-चक्र रुकता नहीं: “prams go rolling on” — बच्चे (prams) आगे बढ़ते हैं, जीवन व्यक्ति की मृत्यु के बावजूद जारी रहता है। यह निष्कर्ष निराशा में एक सूक्ष्म आशा (subtle hope of renewal) रखता है — नवीनीकरण की आशा, विजय-घोष नहीं। स्वर गंभीर और अवसादग्रस्त है; पत्तों, फुसफुसाहट और मौन का चित्र-समूह इसी स्वर को वहन करता है।</p><h3>कविता का सारांश — चरणबद्ध ढंग से</h3><p>आरंभिक चित्र पतझड़ का है: पत्ते तेज़ी से गिर रहे हैं। यह केवल मौसम नहीं है — गिरते पत्ते युवावस्था के बीतने और मृत्यु के निकट आने का रूपक हैं। मनुष्य की brevity (संक्षिप्तता) को ऋतु की गति से मापा गया है, इसलिए पहला चरण रूपक-पहचान का है: पत्ता = मानव-आयु।</p><p>मध्य चरण में आधुनिक अकेलापन गहराता है। Whispering neighbours मृत्यु के दूत (agents/messengers of death) हैं — पड़ोसियों की फुसफुसाहट सामाजिक निकटता नहीं, मृत्यु की उपस्थिति है। Nightingale का dumb (मौन) होना बताता है कि ठंडी, क्रूर दुनिया में सौंदर्य और कविता भी चुप हो जाती हैं। इन तीनों चित्रों — पत्ते, फुसफुसाहट, मौन — को क्रम से लिखिए।</p><p>अंतिम चरण में “prams go rolling on” जीवन-चक्र को आगे बढ़ाता दिखाता है: व्यक्ति मरता है, परंतु नई पीढ़ी का जीवन चलता रहता है। LQ-सारांश का क्रम यही है — संक्षिप्तता और alienation → पत्तों जैसा मृत्यु की ओर बढ़ना → फिर भी जीवन का जारी रहना → नवीनीकरण की सूक्ष्म आशा। यह आशा निराशा को समाप्त नहीं करती, संतुलित करती है।</p><h3>मुख्य बिंदु</h3><h3>Poet &amp; Imagery</h3><ul><li>Poet: W. H. Auden (1907–1973), Pulitzer Prize winner (1948 for The Age of Anxiety).</li><li>Whispering neighbours: Messengers of death.</li><li>Nightingale is dumb: Even beauty and poetry fall silent in a cold, cruel world.</li></ul><h3>कठिन शब्द और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>Whispering Neighbours</strong></td><td>Metaphor for the agents or messengers of death.</td></tr></table><h3>साहित्यिक उपकरण</h3><table><tr><th>उपकरण / Device</th><th>प्रमाण / Evidence</th></tr><tr><td><strong>रूपक (Metaphor) — गिरते पत्ते</strong></td><td>पतझड़ के पत्ते = युवावस्था का पतन और मृत्यु की निकटता; वृद्धावस्था का रूपक।</td></tr><tr><td><strong>प्रतीक (Symbol) — prams</strong></td><td>बच्चों की गाड़ियों का आगे बढ़ना = व्यक्ति की मृत्यु के बावजूद जीवन-चक्र की निरंतरता।</td></tr><tr><td><strong>रूपक-चित्र — whispering neighbours</strong></td><td>मृत्यु के दूतों/संवाहकों के लिए metaphor — परिभाषा में स्पष्ट ‘agents or messengers of death’।</td></tr><tr><td><strong>स्वर (Tone)</strong></td><td>निराशा, क्षय और अकेलापन — परंतु अंत में नवीनीकरण की सूक्ष्म आशा के साथ संतुलित।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Symbol</th><th>Meaning</th></tr><tr><td>Falling Leaves</td><td>Passing youth and approaching death</td></tr><tr><td>Prams go rolling on</td><td>Cycle of life continues despite individual death</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>W. H. Auden won the Pulitzer Prize in 1948.</li><li>Prams go rolling on symbolizes continuity of life.</li><li>ट्रैप: Auden वर्ष 1948 में Pulitzer (The Age of Anxiety के लिए) जीते — कवि-वर्ष और पुरस्कार-वर्ष अलग रखिए।</li><li>ट्रैप: whispering neighbours मित्र या रिश्तेदार नहीं, मृत्यु के दूत/वाहक हैं।</li><li>ट्रैप: dumb nightingale का अर्थ है सौंदर्य-कविता का मौन; ठंडी क्रूर दुनिया ही संदर्भ है।</li><li>ट्रैप: prams का अर्थ जीवन की निरंतरता है, बच्चों का खेल नहीं; ‘cycle’ शब्द अवश्य जोड़िए।</li><li>ट्रैप: अंतिम आशा ‘subtle hope of renewal’ है — पूर्ण विजय या उत्सव नहीं।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>प्रश्न-लेखन विस्तार: “falling leaves” और “prams rolling on” (SQ, 2 अंक) का उत्तर दो-प्रतीक तालिका में लिखिए — पहला स्तंभ मृत्यु की ओर बढ़ता मानव (पत्ते), दूसरा स्तंभ जारी जीवन-चक्र (prams)। केवल एक प्रतीक लिखना उत्तर को आधा कर देगा। LQ में alienation और brevity दोनों शब्द रखिए, क्योंकि यही Auden का आधुनिक-निदान है।</p><p>संदर्भ-उत्तर में whispering neighbours को परिभाषा से जोड़िए: metaphor for agents of death। Nightingale के लिए ‘cold, cruel world’ संदर्भ-पंक्ति अवश्य लिखिए। MCQ में जहाँ peaceful English heaven जैसा विकल्प आए, वह इस कविता का नहीं है — यहाँ अंत prams और subtle renewal है।</p><p>त्वरित स्मरण: Auden 1907–1973, Pulitzer 1948 (The Age of Anxiety), पत्ते = युवावस्था-मृत्यु, whispering neighbours = मृत्यु-दूत, nightingale मौन = सौंदर्य का मौन, prams = जीवन-चक्र, subtle hope of renewal।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Symbolism in Now the Leaves Are Falling Fast</li></ul><p>संभाव्य प्रश्न-2027: सारांश (LQ), प्रतीकों का अर्थ (SQ), whispering neighbours की परिभाषा, nightingale का मौन। तैयारी क्रम: रूपक-पहचान → तीन चित्र क्रम से → prams-निष्कर्ष।</p>",
+  "fullNotesHtmlEn": "<h2>Now the Leaves Are Falling Fast — W. H. Auden</h2><p>&quot;Now the Leaves Are Falling Fast&quot; is W. H. Auden's poem in which autumn's falling leaves portray the brevity, decay and loneliness of modern human life. The leaves are a metaphor for passing youth and approaching death.</p><h3>Poet Introduction</h3><p>W. H. Auden (1907-1973) won the Pulitzer Prize in 1948 for The Age of Anxiety. Here Auden binds modern frustration into seasonal images: whispering neighbours are messengers of death, and the dumb nightingale pictures beauty and poetry falling silent in a cold, cruel world.</p><h3>Central Idea</h3><p>The central feeling is that human life is brief and modernity has filled it with alienation. Just as leaves fall in autumn, humans move toward old age and death. Yet the cycle of life does not stop: &quot;prams go rolling on&quot; — new life continues despite individual death. This conclusion keeps a subtle hope of renewal within despair — hope of renewal, not a victory cry. The tone is grave and melancholic; the image-group of leaves, whispers and silence carries it.</p><h3>Summary of the Poem — Movement by Movement</h3><p>The opening picture is autumn: leaves are falling fast. This is not mere weather — falling leaves are a metaphor for passing youth and approaching death. Human brevity is measured by the season's speed, so the first movement is identification of the metaphor: leaf equals human life.</p><p>The middle movement deepens modern loneliness. Whispering neighbours are messengers of death — the neighbours' whisper is not social closeness but death's presence. The dumb nightingale shows that even beauty and poetry fall silent in a cold, cruel world. Write these three images in order: leaves, whispers, silence.</p><p>The closing movement shows &quot;prams go rolling on&quot; carrying the cycle of life forward: the individual dies, yet new life continues. The long summary runs in this order — brevity and alienation, moving toward death like leaves, yet life continuing, subtle hope of renewal. This hope does not end despair; it balances it.</p><h3>Key Points</h3><h3>Poet &amp; Imagery</h3><ul><li>Poet: W. H. Auden (1907–1973), Pulitzer Prize winner (1948 for The Age of Anxiety).</li><li>Whispering neighbours: Messengers of death.</li><li>Nightingale is dumb: Even beauty and poetry fall silent in a cold, cruel world.</li></ul><h3>Difficult Words and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>Whispering Neighbours</strong></td><td>Metaphor for the agents or messengers of death.</td></tr></table><h3>Literary Devices</h3><table><tr><th>उपकरण / Device</th><th>प्रमाण / Evidence</th></tr><tr><td><strong>Metaphor — falling leaves</strong></td><td>Autumn leaves equal passing youth and approaching death, old age approaching.</td></tr><tr><td><strong>Symbol — prams</strong></td><td>Rolling prams symbolize continuity of life despite individual death.</td></tr><tr><td><strong>Metaphor-image — whispering neighbours</strong></td><td>A metaphor for death's agents or messengers, as defined.</td></tr><tr><td><strong>Tone</strong></td><td>Frustration, decay and loneliness — balanced at the end by a subtle hope of renewal.</td></tr></table><h3>Fact Table</h3><table><tr><th>Symbol</th><th>Meaning</th></tr><tr><td>Falling Leaves</td><td>Passing youth and approaching death</td></tr><tr><td>Prams go rolling on</td><td>Cycle of life continues despite individual death</td></tr></table><h3>Important Facts and Examination Traps</h3><ul><li>W. H. Auden won the Pulitzer Prize in 1948.</li><li>Prams go rolling on symbolizes continuity of life.</li><li>Trap: Auden won the Pulitzer in 1948 for The Age of Anxiety — keep poet-years and prize-year distinct.</li><li>Trap: whispering neighbours are not friends or relatives but messengers of death.</li><li>Trap: the dumb nightingale means beauty and poetry fall silent; the cold, cruel world is the context.</li><li>Trap: prams mean continuity of life, not children's play; always add the word cycle.</li><li>Trap: the closing hope is a subtle hope of renewal — not total victory or celebration.</li></ul><h3>Answer-Writing Expansion</h3><p>Answer-writing expansion: for &quot;falling leaves&quot; and &quot;prams rolling on&quot; (SQ, 2 marks) write a two-symbol table — first column man moving to death (leaves), second column the continuing cycle (prams). Writing only one symbol halves the answer. In the long answer include both alienation and brevity, for that is Auden's modern diagnosis.</p><p>In reference answers join whispering neighbours to the definition: a metaphor for agents of death. For the nightingale always add the context phrase cold, cruel world. In MCQs, an option like a peaceful English heaven does not belong to this poem — here the end is prams and subtle renewal.</p><p>Quick recall: Auden 1907-1973, Pulitzer 1948 (The Age of Anxiety), leaves equals youth and death, whispering neighbours equals death's messengers, dumb nightingale equals silenced beauty, prams equals the life-cycle, subtle hope of renewal.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Symbolism in Now the Leaves Are Falling Fast</li></ul><p>Probable 2027 questions: the summary (LQ), meaning of the symbols (SQ), definition of whispering neighbours, the nightingale's silence. Prepare in order: metaphor identification, the three images in sequence, prams conclusion.</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-14-t1",
+      "code": "14.1",
+      "titleHi": "अब पत्ते तेज़ी से गिर रहे हैं — मुख्य अवधारणाएँ",
+      "titleEn": "Now the Leaves Are Falling Fast — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-14-t1-s1",
+          "code": "14.1.1",
+          "titleHi": "कवि W. H. Auden परिचय",
+          "titleEn": "W. H. Auden"
+        },
+        {
+          "id": "eng-14-t1-s2",
+          "code": "14.1.2",
+          "titleHi": "गिरते पत्ते: रूपक",
+          "titleEn": "Falling Leaves as Metaphor"
+        },
+        {
+          "id": "eng-14-t1-s3",
+          "code": "14.1.3",
+          "titleHi": "Whispering Neighbours",
+          "titleEn": "Whispering Neighbours"
+        },
+        {
+          "id": "eng-14-t1-s4",
+          "code": "14.1.4",
+          "titleHi": "Nightingale का मौन",
+          "titleEn": "Dumb Nightingale"
+        }
+      ]
+    },
+    {
+      "id": "eng-14-t2",
+      "code": "14.2",
+      "titleHi": "अब पत्ते तेज़ी से गिर रहे हैं — प्रमुख तथ्य",
+      "titleEn": "Now the Leaves Are Falling Fast — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-14-t2-s1",
+          "code": "14.2.1",
+          "titleHi": "Prams Go Rolling On",
+          "titleEn": "Prams Go Rolling On"
+        },
+        {
+          "id": "eng-14-t2-s2",
+          "code": "14.2.2",
+          "titleHi": "आधुनिक Alienation",
+          "titleEn": "Modern Alienation"
+        },
+        {
+          "id": "eng-14-t2-s3",
+          "code": "14.2.3",
+          "titleHi": "जीवन की संक्षिप्तता",
+          "titleEn": "Brevity of Life"
+        },
+        {
+          "id": "eng-14-t2-s4",
+          "code": "14.2.4",
+          "titleHi": "Subtle Hope of Renewal",
+          "titleEn": "Subtle Hope of Renewal"
+        }
+      ]
+    }
+  ]
+}

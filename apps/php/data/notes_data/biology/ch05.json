@@ -1,0 +1,1022 @@
+{
+  "id": 5,
+  "unitId": "unit-7",
+  "unitLabel": "इकाई VII · आनुवंशिकी तथा विकास",
+  "titleHindi": "वंशागति तथा विविधता के सिद्धांत",
+  "titleEnglish": "Principles of Inheritance and Variation",
+  "bsebMarksRange": "6–9 अंक",
+  "overview": "आनुवंशिकी के जनक ग्रेगर जॉन मेंडल ने बगीचे की मटर (Pisum sativum) पर लगातार 7 साल (1856–1863) प्रयोग करके समझाया कि माता-पिता के गुण बच्चों में कैसे जाते हैं। इस अध्याय में हम मेंडल के तीनों नियम, उनके अपवाद (अपूर्ण प्रभाविता व सहप्रभाविता), लिंग निर्धारण और प्रमुख आनुवंशिक बीमारियों को आसान क्लास-नोट्स भाषा में याद करेंगे।",
+  "keyPointGroups": [
+    {
+      "heading": "1. मेंडल के वंशागति के तीन नियम (Mendel’s Laws)",
+      "points": [
+        "प्रभाविता का नियम (Law of Dominance): जब दो उलटे गुण वाले पौधों (जैसे लंबा TT × बौना tt) का क्रॉस कराते हैं, तो पहली पीढ़ी (F₁) में केवल ताकतवर (प्रभावी) गुण ही दिखता है — यानी सारे पौधे लंबे (Tt) होते हैं।",
+        "पृथक्करण / विसंयोजन का नियम (युग्मकों की शुद्धता का नियम): युग्मक बनते समय दोनों एलील बिना मिले एक-दूसरे से साफ अलग हो जाते हैं। एकसंकर क्रॉस (Monohybrid) में F₂ का बाहरी अनुपात (Phenotype) 3:1 और अंदरूनी जीन अनुपात (Genotype) 1:2:1 आता है।",
+        "स्वतंत्र अपव्यूहन का नियम (Law of Independent Assortment): द्विसंकर क्रॉस (Dihybrid — दो गुण एक साथ) में एक गुण दूसरे से आजाद होकर अगली पीढ़ी में जाता है; इसका F₂ लक्षणप्ररूप अनुपात 9:3:3:1 होता है (VVI Objective!)।",
+        "परीक्षार्थ संकरण (Test Cross): किसी लंबे पौधे का जीन TT है या Tt — यह पता करने के लिए उसका क्रॉस कमजोर बौने जनक (tt) से कराते हैं। अगर वह संकर (Tt) हुआ तो अनुपात 1:1 आता है।"
+      ]
+    },
+    {
+      "heading": "2. मेंडल के नियमों के अपवाद, सहलग्नता और लिंग निर्धारण",
+      "points": [
+        "अपूर्ण प्रभाविता (Incomplete Dominance): स्नैपड्रैगन (Antirrhinum / श्वानपुष्प) व मिराबिलिस जलापा में लाल × सफेद फूल मिलाने पर F₁ में बीच का रंग (गुलाबी) आता है! यहाँ F₂ का Phenotype और Genotype दोनों अनुपात एक जैसे 1:2:1 होते हैं।",
+        "सहप्रभाविता (Codominance) व बहु-एलीलता: इंसान का ABO ब्लड ग्रुप (जीन I के तीन रूप: Iᴬ, Iᴮ, i)। जब Iᴬ और Iᴮ साथ आते हैं तो दोनों बराबर असर दिखाते हैं और AB ब्लड ग्रुप बनता है।",
+        "गुणसूत्रीय सिद्धांत सटन व बोवेरी ने दिया, लेकिन लैब में पक्का सबूत टी. एच. मॉर्गन ने फलमक्खी (Drosophila melanogaster) पर दिया और सहलग्नता (Linkage) व पुनर्योजन खोजा।",
+        "लिंग निर्धारण (बेटा या बेटी कैसे तय होता है?): मनुष्य व ड्रोसोफिला में XY (पिता तय करता है), टिड्डा में XO, पक्षियों में ZW (मादा तय करती है), और मधुमक्खी में अगुणित-द्विगुणित (नर ड्रोन बिना निषेचन n=16, मादा रानी/श्रमिक 2n=32)।"
+      ]
+    },
+    {
+      "heading": "3. आनुवंशिक बीमारियाँ (Genetic Disorders — VVI)",
+      "points": [
+        "मेंडेलियन विकार (केवल 1 जीन की गड़बड़ी से): हीमोफीलिया (रक्त न जमना) और वर्णांधता (लाल-हरा रंग न पहचानना) — दोनों X-गुणसूत्र पर अप्रभावी रोग हैं। सिकल सेल एनीमिया, फेनिलकीटोन्यूरिया व थैलेसीमिया अलिंगसूत्री (Autosomal) अप्रभावी रोग हैं।",
+        "सिकल सेल एनीमिया (Point Mutation — VVI): हीमोग्लोबिन की β-शृंखला में 6वें नंबर पर ग्लूटामिक अम्ल (GAG) की जगह वैलीन (GUG) आ जाता है, जिससे गोल RBC हँसिया (दराँती) जैसी मुड़ जाती है।",
+        "गुणसूत्रीय विकार (गुणसूत्र की गिनती बिगड़ने से): डाउन सिंड्रोम (21वें नंबर पर 1 एक्स्ट्रा = कुल 47), क्लाइनफेल्टर सिंड्रोम (44+XXY = 47, नर में स्तन विकास), टर्नर सिंड्रोम (44+XO = 45, बंध्य मादा)।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "सहप्रभाविता",
+      "englishTerm": "Codominance",
+      "definition": "जब F₁ पीढ़ी में माता और पिता दोनों के गुण आपस में घुले बिना एक साथ बराबर दिखें — जैसे इंसान का AB ब्लड ग्रुप (IᴬIᴮ)।"
+    },
+    {
+      "term": "बहुप्रभाविता",
+      "englishTerm": "Pleiotropy",
+      "definition": "जब अकेला एक जीन शरीर के एक से ज्यादा लक्षणों को एक साथ कंट्रोल करे — जैसे फेनिलकीटोन्यूरिया रोग और मटर के बीज का आकार व स्टार्च बनना।"
+    },
+    {
+      "term": "सहलग्नता एवं पुनर्योजन",
+      "englishTerm": "Linkage & Recombination",
+      "definition": "एक ही गुणसूत्र पर पास-पास बैठे जीनों का साथ-साथ अगली पीढ़ी में जाना सहलग्नता है, और नए मिश्रित गुण बनना पुनर्योजन (Crossing over) कहलाता है।"
+    },
+    {
+      "term": "असुगुणिता",
+      "englishTerm": "Aneuploidy",
+      "definition": "कोशिका विभाजन के समय गुणसूत्र ठीक से अलग न होने (Non-disjunction) के कारण कुल गुणसूत्रों की संख्या 1–2 बढ़ या घट जाना।"
+    }
+  ],
+  "table": {
+    "title": "मानव की प्रमुख आनुवंशिक बीमारियाँ — कारण और पहचान (BSEB VVI)",
+    "headers": [
+      "बीमारी का नाम",
+      "प्रकार",
+      "असली कारण",
+      "सीधे लक्षण"
+    ],
+    "rows": [
+      [
+        "हीमोफीलिया",
+        "X-सहलग्न अप्रभावी",
+        "खून जमाने वाले प्रोटीन का जीन खराब",
+        "छोटी सी चोट पर भी खून बहना बंद नहीं होता"
+      ],
+      [
+        "सिकल सेल एनीमिया",
+        "अलिंगसूत्री अप्रभावी",
+        "β-ग्लोबिन के 6वें स्थान पर Glu → Val",
+        "RBC हँसियाकार हो जाती है, ऑक्सीजन कम पहुँचती है"
+      ],
+      [
+        "थैलेसीमिया",
+        "अलिंगसूत्री अप्रभावी",
+        "α (Chr 16) या β (Chr 11) शृंखला कम बनना",
+        "खून की भारी कमी (मात्रात्मक / Quantitative रोग)"
+      ],
+      [
+        "डाउन सिंड्रोम",
+        "गुणसूत्रीय (47)",
+        "21वें गुणसूत्र की 3 कॉपी (Trisomy 21)",
+        "छोटा कद, गोल सिर, थोड़ी खुली जीभ, मानसिक विकास कम"
+      ],
+      [
+        "क्लाइनफेल्टर सिंड्रोम",
+        "गुणसूत्रीय (47, XXY)",
+        "लड़के में एक अतिरिक्त X गुणसूत्र",
+        "लंबा बंध्य नर, महिलाओं जैसे स्तन विकास (Gynaecomastia)"
+      ],
+      [
+        "टर्नर सिंड्रोम",
+        "गुणसूत्रीय (45, XO)",
+        "लड़की में एक X गुणसूत्र कम होना",
+        "बंध्य मादा, अंडाशय का विकास नहीं हो पाता"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "मेंडल ने मटर के 7 जोड़ी उलटे गुण चुने थे; उनकी मृत्यु के बाद 1900 में ह्यूगो डी व्रीस, कार्ल कोरेंस और एरिक वॉन शेरमाक ने उनके नियमों की दोबारा खोज की।",
+    "याद रखने की ट्रिक (VVI अंतर): थैलेसीमिया \"मात्रात्मक\" (Quantitative — ग्लोबिन कम बनना) रोग है, जबकि सिकल सेल एनीमिया \"गुणात्मक\" (Qualitative — ग्लोबिन की बनावट बिगड़ना) रोग है।",
+    "अल्फ्रेड स्टर्टेवेंट (मॉर्गन के शिष्य) ने जीनों के बीच की दूरी नापकर दुनिया का पहला गुणसूत्र मानचित्र (Genetic Map) बनाया।",
+    "मनुष्य की त्वचा का रंग बहुजीनी वंशागति (Polygenic Inheritance) का सबसे अच्छा उदाहरण है जिसे 3 जीन (A, B, C) मिलकर तय करते हैं।"
+  ],
+  "diagram": {
+    "title": "मेंडल का एकसंकर क्रॉस एवं पुनेट वर्ग (Punnett Square)",
+    "subtitle": "शुद्ध लंबे (TT) × शुद्ध बौने (tt) मटर का क्रॉस — F₁ और F₂ पीढ़ी",
+    "caption": "चित्र 5.1: एकसंकर संकरण का आसान पुनेट वर्ग (F₂ अनुपात — 3:1 और 1:2:1)",
+    "labels": [
+      {
+        "id": "parent",
+        "label": "जनक पीढ़ी (TT × tt)",
+        "detail": "शुद्ध लंबे (TT) और शुद्ध बौने (tt) पौधों के बीच क्रॉस।"
+      },
+      {
+        "id": "f1",
+        "label": "F₁ पीढ़ी (सभी Tt लंबे)",
+        "detail": "प्रभाविता के नियम के कारण पहली पीढ़ी के सभी पौधे लंबे दिखते हैं।"
+      },
+      {
+        "id": "punnett",
+        "label": "पुनेट वर्ग (चेकरबोर्ड)",
+        "detail": "रेजिनॉल्ड पुनेट का बॉक्स तरीका जिससे F₂ के सभी 4 नतीजे आसानी से निकलते हैं।"
+      },
+      {
+        "id": "ratio",
+        "label": "F₂ अनुपात (3:1 व 1:2:1)",
+        "detail": "बाहर से: 3 लंबे : 1 बौना; जीन के हिसाब से: 1 TT : 2 Tt : 1 tt।"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "ch5-m1",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "biology-5-t1",
+      "subTopicId": "biology-5-t1-s1",
+      "topicCode": "5.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2011, 2015, 2019, 2022, 2025",
+      "question": "मेंडल के एकसंकर तथा द्विसंकर संकरण में F₂ पीढ़ी का लक्षणप्ररूप (Phenotypic) अनुपात क्रमशः क्या होता है?",
+      "questionEn": "What are the F₂ phenotypic ratios of Mendel's monohybrid and dihybrid crosses respectively?",
+      "options": [
+        "1:2:1 तथा 3:1",
+        "3:1 तथा 9:3:3:1",
+        "1:1 तथा 1:2:1",
+        "9:3:3:1 तथा 3:1"
+      ],
+      "optionsEn": [
+        "1:2:1 and 3:1",
+        "3:1 and 9:3:3:1",
+        "1:1 and 1:2:1",
+        "9:3:3:1 and 3:1"
+      ],
+      "correctIndex": 1,
+      "explanation": "एकसंकर का लक्षणप्ररूप 3:1 (जीनप्ररूप 1:2:1) तथा द्विसंकर का लक्षणप्ररूप अनुपात 9:3:3:1 होता है।",
+      "explanationEn": "Monohybrid F₂ phenotypic ratio is 3:1 (genotypic 1:2:1) and dihybrid F₂ phenotypic ratio is 9:3:3:1.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch5-m2",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "biology-5-t2",
+      "subTopicId": "biology-5-t2-s1",
+      "topicCode": "5.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "question": "अपूर्ण प्रभाविता (Incomplete Dominance) का प्रसिद्ध उदाहरण किस पौधे में देखा जाता है?",
+      "questionEn": "The famous example of Incomplete Dominance is observed in which plant?",
+      "options": [
+        "मटर (Pisum sativum)",
+        "श्वान पुष्प (Antirrhinum / मिराबिलिस जलापा)",
+        "मक्का",
+        "सरसों"
+      ],
+      "optionsEn": [
+        "Pea (Pisum sativum)",
+        "Snapdragon / Dog flower (Antirrhinum / Mirabilis jalapa)",
+        "Maize",
+        "Mustard"
+      ],
+      "correctIndex": 1,
+      "explanation": "श्वान पुष्प (स्नैपड्रैगन) में लाल × सफेद से F₁ गुलाबी तथा F₂ में लक्षणप्ररूप व जीनप्ररूप दोनों 1:2:1 होते हैं।",
+      "explanationEn": "In Snapdragon (Antirrhinum), Red × White gives pink F₁, and F₂ shows both phenotypic and genotypic ratios of 1:2:1.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch5-m3",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "biology-5-t2",
+      "subTopicId": "biology-5-t2-s1",
+      "topicCode": "5.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2017, 2021, 2024, 2026",
+      "question": "मानव का ABO रक्त समूह किसका उत्कृष्ट उदाहरण है?",
+      "questionEn": "Human ABO blood group is an excellent example of:",
+      "options": [
+        "केवल अपूर्ण प्रभाविता",
+        "सहप्रभाविता (Codominance) तथा बहु-एलीलता",
+        "सहलग्नता",
+        "असुगुणिता"
+      ],
+      "optionsEn": [
+        "Incomplete dominance only",
+        "Co-dominance and Multiple Allelism",
+        "Linkage",
+        "Aneuploidy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Iᴬ व Iᴮ दोनों साथ अभिव्यक्त होकर AB रक्त समूह (सहप्रभाविता) बनाते हैं तथा 3 एलील (Iᴬ, Iᴮ, i) बहु-एलीलता दर्शाते हैं।",
+      "explanationEn": "Both Iᴬ and Iᴮ express together in AB blood group (co-dominance), and 3 alleles (Iᴬ, Iᴮ, i) demonstrate multiple allelism.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch5-m4",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "biology-5-t8",
+      "subTopicId": "biology-5-t8-s2",
+      "topicCode": "5.8.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2011, 2016, 2020, 2023, 2025",
+      "question": "डाउन सिंड्रोम (Down Syndrome) किस गुणसूत्र की त्रिसूत्रता (Trisomy) के कारण होता है?",
+      "questionEn": "Down's Syndrome is caused by the trisomy of which chromosome?",
+      "options": [
+        "21वें गुणसूत्र की त्रिसूत्रता (47 गुणसूत्र)",
+        "18वें गुणसूत्र की त्रिसूत्रता",
+        "X गुणसूत्र की कमी (45, XO)",
+        "XXY (47)"
+      ],
+      "optionsEn": [
+        "Trisomy of 21st chromosome (47 chromosomes)",
+        "Trisomy of 18th chromosome",
+        "Absence of X chromosome (45, XO)",
+        "XXY (47)"
+      ],
+      "correctIndex": 0,
+      "explanation": "21वें अलिंग गुणसूत्र की एक अतिरिक्त प्रति (2n+1 = 47) से डाउन सिंड्रोम (लैंगडन डाउन, 1866) होता है।",
+      "explanationEn": "An extra copy of chromosome 21 (2n+1 = 47) causes Down's syndrome (described by Langdon Down in 1866).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch5-m5",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "biology-5-t6",
+      "subTopicId": "biology-5-t6-s1",
+      "topicCode": "5.6",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2017, 2021, 2024",
+      "question": "क्लाइनफेल्टर सिंड्रोम तथा टर्नर सिंड्रोम का गुणसूत्र विन्यास क्रमशः क्या होता है?",
+      "questionEn": "What are the chromosomal karyotypes of Klinefelter's syndrome and Turner's syndrome respectively?",
+      "options": [
+        "45, XO तथा 47, XXY",
+        "47, XXY तथा 45, XO",
+        "47, +21 तथा 46, XY",
+        "46, XX तथा 45, YO"
+      ],
+      "optionsEn": [
+        "45, XO and 47, XXY",
+        "47, XXY and 45, XO",
+        "47, +21 and 46, XY",
+        "46, XX and 45, YO"
+      ],
+      "correctIndex": 1,
+      "explanation": "क्लाइनफेल्टर सिंड्रोम (47, XXY — बंध्य नर व गाइनेकोमैस्टिया) तथा टर्नर सिंड्रोम (45, XO — बंध्य मादा)।",
+      "explanationEn": "Klinefelter's syndrome is 47, XXY (sterile male with gynaecomastia) and Turner's syndrome is 45, XO (sterile female).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch5-m6",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "biology-5-t7",
+      "subTopicId": "biology-5-t7-s1",
+      "topicCode": "5.7.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2018, 2022, 2025",
+      "question": "सिकल सेल एनीमिया (दात्र कोशिका अरक्तता) में β-ग्लोबिन शृंखला के 6वें स्थान पर ग्लूटामिक अम्ल किससे प्रतिस्थापित होता है?",
+      "questionEn": "In Sickle-Cell Anaemia, glutamic acid at the 6th position of the β-globin chain is substituted by:",
+      "options": [
+        "लाइसिन",
+        "वैलीन (Valine — GAG → GUG)",
+        "ऐलेनीन",
+        "मीथियोनीन"
+      ],
+      "optionsEn": [
+        "Lysine",
+        "Valine (GAG → GUG)",
+        "Alanine",
+        "Methionine"
+      ],
+      "correctIndex": 1,
+      "explanation": "बिंदु उत्परिवर्तन से GAG बदलकर GUG हो जाता है जिससे 6वें स्थान पर ग्लूटामिक अम्ल के स्थान पर वैलीन जुड़ जाता है।",
+      "explanationEn": "A point mutation changes GAG to GUG, substituting glutamic acid with valine at the 6th position of β-globin.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch5-m7",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "biology-5-t6",
+      "subTopicId": "biology-5-t6-s1",
+      "topicCode": "5.6",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2014, 2018, 2021, 2023",
+      "question": "हीमोफीलिया एवं लाल-हरी वर्णांधता किस प्रकार के आनुवंशिक विकार हैं?",
+      "questionEn": "Haemophilia and red-green colour blindness are which type of genetic disorders?",
+      "options": [
+        "अलिंगसूत्री प्रभावी",
+        "लिंग-सहलग्न (X-सहलग्न) अप्रभावी",
+        "Y-सहलग्न",
+        "गुणसूत्रीय विकार"
+      ],
+      "optionsEn": [
+        "Autosomal dominant",
+        "Sex-linked (X-linked) recessive",
+        "Y-linked",
+        "Chromosomal disorders"
+      ],
+      "correctIndex": 1,
+      "explanation": "हीमोफीलिया व वर्णांधता दोनों X-सहलग्न अप्रभावी मेंडेलियन विकार हैं जो वाहक माता से पुत्र में जाते हैं।",
+      "explanationEn": "Both haemophilia and colour blindness are X-linked recessive Mendelian disorders transmitted from carrier mothers to sons.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch5-m8",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "biology-5-t5",
+      "subTopicId": "biology-5-t5-s1",
+      "topicCode": "5.5",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2019, 2023, 2026",
+      "question": "पक्षियों (Birds) में लिंग निर्धारण का प्रकार होता है:",
+      "questionEn": "The type of sex determination in birds is:",
+      "options": [
+        "XX – XY",
+        "XX – XO",
+        "ZZ (नर) – ZW (मादा)",
+        "अगुणित-द्विगुणित"
+      ],
+      "optionsEn": [
+        "XX – XY",
+        "XX – XO",
+        "ZZ (Male) – ZW (Female)",
+        "Haplo-diploid"
+      ],
+      "correctIndex": 2,
+      "explanation": "पक्षियों में मादा विषमयुग्मकी (ZW) तथा नर समयुग्मकी (ZZ) होता है।",
+      "explanationEn": "In birds, females are heterogametic (ZW) and males are homogametic (ZZ).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch5-m9",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "biology-5-t6",
+      "subTopicId": "biology-5-t6-s1",
+      "topicCode": "5.6.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2014, 2019, 2022, 2025",
+      "question": "मधुमक्खी में नर (ड्रोन) तथा मादा (रानी/श्रमिक) में गुणसूत्रों की संख्या क्रमशः कितनी होती है?",
+      "questionEn": "What is the number of chromosomes in male (drone) and female (queen/worker) honeybees respectively?",
+      "options": [
+        "16 (अनिषेकजनन) तथा 32 (निषेचन)",
+        "32 तथा 16",
+        "23 तथा 46",
+        "8 तथा 16"
+      ],
+      "optionsEn": [
+        "16 (parthenogenesis) and 32 (fertilisation)",
+        "32 and 16",
+        "23 and 46",
+        "8 and 16"
+      ],
+      "correctIndex": 0,
+      "explanation": "मधुमक्खी में नर अगुणित (n=16, अनिषेकजनन से) तथा मादा द्विगुणित (2n=32, निषेचन से) होती है।",
+      "explanationEn": "Male honeybees are haploid (n=16, via parthenogenesis) while females are diploid (2n=32, via fertilisation).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch5-m10",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "biology-5-t1",
+      "subTopicId": "biology-5-t1-s1",
+      "topicCode": "5.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2018, 2023, 2026",
+      "question": "फेनिलकीटोन्यूरिया (PKU) किस प्रकार की वंशागति का प्रमुख उदाहरण है?",
+      "questionEn": "Phenylketonuria (PKU) is a classic example of which type of inheritance?",
+      "options": [
+        "अपूर्ण प्रभाविता",
+        "बहुप्रभाविता (Pleiotropy — एकल जीन के अनेक प्रभाव)",
+        "सहप्रभाविता",
+        "गुणसूत्रीय विकार"
+      ],
+      "optionsEn": [
+        "Incomplete dominance",
+        "Pleiotropy (multiple effects of a single gene)",
+        "Co-dominance",
+        "Chromosomal disorder"
+      ],
+      "correctIndex": 1,
+      "explanation": "PKU में एक ही जीन में उत्परिवर्तन से मानसिक मंदता, बालों का कम होना व त्वचीय वर्णकता में कमी एक साथ दिखती है।",
+      "explanationEn": "In PKU, mutation of a single gene simultaneously causes mental retardation, reduced hair, and reduced skin pigmentation.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch5-m11",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "biology-5-t1",
+      "subTopicId": "biology-5-t1-s1",
+      "topicCode": "5.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2021",
+      "question": "वंशागति का क्रोमोसोम सिद्धांत (1902) किन वैज्ञानिकों ने प्रस्तुत किया तथा 'जीन' शब्द किसने दिया?",
+      "questionEn": "Which scientists proposed the Chromosomal Theory of Inheritance (1902), and who coined the term 'Gene'?",
+      "options": [
+        "सटन व बोवेरी — जोहान्सन (1909)",
+        "वाटसन व क्रिक — डार्विन",
+        "मॉर्गन — लैमार्क",
+        "ग्रिफिथ — बेटसन"
+      ],
+      "optionsEn": [
+        "Sutton & Boveri — Johannsen (1909)",
+        "Watson & Crick — Darwin",
+        "Morgan — Lamarck",
+        "Griffith — Bateson"
+      ],
+      "correctIndex": 0,
+      "explanation": "सटन व बोवेरी (1902) ने क्रोमोसोम सिद्धांत दिया तथा जोहान्सन (1909) ने 'जीन' शब्द दिया।",
+      "explanationEn": "Sutton and Boveri (1902) proposed the chromosomal theory of inheritance, and Johannsen (1909) coined the term 'gene'.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch5-m12",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "biology-5-t3",
+      "subTopicId": "biology-5-t3-s1",
+      "topicCode": "5.3.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2023",
+      "question": "द्विसंकर परीक्षार्थ संकरण (Dihybrid Test Cross) का लक्षणप्ररूप अनुपात क्या होता है?",
+      "questionEn": "What is the phenotypic ratio of a Dihybrid Test Cross?",
+      "options": [
+        "9 : 3 : 3 : 1",
+        "1 : 1 : 1 : 1",
+        "3 : 1",
+        "1 : 2 : 1"
+      ],
+      "optionsEn": [
+        "9 : 3 : 3 : 1",
+        "1 : 1 : 1 : 1",
+        "3 : 1",
+        "1 : 2 : 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "RrYy × rryy से 4 प्रकार के युग्मक बराबर अनुपात में बनते हैं जिससे 1 : 1 : 1 : 1 अनुपात मिलता है।",
+      "explanationEn": "RrYy × rryy produces 4 gamete types in equal proportions, yielding a 1 : 1 : 1 : 1 ratio.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch5-m13",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "biology-5-t2",
+      "subTopicId": "biology-5-t2-s2",
+      "topicCode": "5.2.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2025",
+      "question": "मानव के ABO रक्त समूह तंत्र में कुल कितने जीनोटाइप तथा फीनोटाइप संभव होते हैं?",
+      "questionEn": "How many total genotypes and phenotypes are possible in the human ABO blood group system?",
+      "options": [
+        "4 जीनोटाइप, 4 फीनोटाइप",
+        "6 जीनोटाइप, 4 फीनोटाइप",
+        "3 जीनोटाइप, 6 फीनोटाइप",
+        "8 जीनोटाइप, 4 फीनोटाइप"
+      ],
+      "optionsEn": [
+        "4 genotypes, 4 phenotypes",
+        "6 genotypes, 4 phenotypes",
+        "3 genotypes, 6 phenotypes",
+        "8 genotypes, 4 phenotypes"
+      ],
+      "correctIndex": 1,
+      "explanation": "तीन एलील (Iᴬ, Iᴮ, i) मिलकर 6 जीनोटाइप (IᴬIᴬ, Iᴬi, IᴮIᴮ, Iᴮi, IᴬIᴮ, ii) व 4 रक्त समूह (A, B, AB, O) बनाते हैं।",
+      "explanationEn": "Three alleles (Iᴬ, Iᴮ, i) combine to form 6 genotypes and 4 phenotypes (A, B, AB, O).",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "ch5-s1",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "marks": 2,
+      "question": "परीक्षार्थ संकरण (Test Cross) एवं प्रतीप संकरण (Back Cross) में अंतर स्पष्ट करें।",
+      "answerPoints": [
+        "प्रतीप संकरण: F₁ संकर (Tt) का संकरण उसके किसी भी जनक (TT या tt) से कराना।",
+        "परीक्षार्थ संकरण: F₁ संकर (Tt) का संकरण केवल समयुग्मजी अप्रभावी जनक (tt) से कराना; एकसंकर अनुपात 1:1 व द्विसंकर 1:1:1:1 होता है।"
+      ],
+      "questionEn": "Differentiate between Test Cross and Back Cross.",
+      "answerPointsEn": [
+        "Back Cross: Crossing an F₁ hybrid (Tt) with either of its parents (TT or tt).",
+        "Test Cross: Crossing an F₁ hybrid (Tt) only with the homozygous recessive parent (tt); monohybrid ratio is 1:1 and dihybrid ratio is 1:1:1:1."
+      ],
+      "variants": []
+    },
+    {
+      "id": "ch5-s2",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "marks": 2,
+      "question": "सहप्रभाविता (Codominance) एवं अपूर्ण प्रभाविता में उदाहरण सहित अंतर लिखें।",
+      "answerPoints": [
+        "अपूर्ण प्रभाविता: F₁ पीढ़ी दोनों जनकों का मध्यवर्ती लक्षण दर्शाती है (श्वान पुष्प में गुलाबी रंग; F₂ = 1:2:1)।",
+        "सहप्रभाविता: F₁ में दोनों जनकों के एलील समान रूप से साथ अभिव्यक्त होते हैं (मानव AB रक्त समूह IᴬIᴮ व मवेशियों का रोआन रंग)।"
+      ],
+      "questionEn": "Differentiate between Co-dominance and Incomplete Dominance with examples.",
+      "answerPointsEn": [
+        "Incomplete Dominance: F₁ generation exhibits an intermediate phenotype between both parents (pink flowers in Snapdragon; F₂ = 1:2:1).",
+        "Co-dominance: Both parental alleles express equally together in F₁ (human AB blood group IᴬIᴮ and roan coat colour in cattle)."
+      ],
+      "variants": [],
+      "topicId": "biology-5-t2",
+      "topicCode": "5.2",
+      "subTopicId": "biology-5-t2-s1"
+    },
+    {
+      "id": "ch5-s3",
+      "year": "BSEB 2014, 2018, 2022, 2026",
+      "marks": 2,
+      "question": "सहलग्नता (Linkage) तथा जीन विनिमय (Crossing over) को परिभाषित करें।",
+      "answerPoints": [
+        "सहलग्नता (टी. एच. मॉर्गन): एक ही गुणसूत्र पर स्थित जीनों के बिना अलग हुए साथ-साथ वंशागत होने की प्रवृत्ति।",
+        "जीन विनिमय: समजात गुणसूत्रों के नॉन-सिस्टर क्रोमैटिड के बीच खंडों का आदान-प्रदान जिससे नई विभिन्नताएँ आती हैं।"
+      ],
+      "questionEn": "Define Linkage and Crossing Over.",
+      "answerPointsEn": [
+        "Linkage (T. H. Morgan): The tendency of genes located on the same chromosome to be inherited together without separation.",
+        "Crossing Over: Exchange of segments between non-sister chromatids of homologous chromosomes, generating new variations."
+      ],
+      "variants": [],
+      "topicId": "biology-5-t4",
+      "topicCode": "5.4",
+      "subTopicId": "biology-5-t4-s1"
+    },
+    {
+      "id": "ch5-s4",
+      "year": "BSEB 2015, 2019, 2023",
+      "marks": 2,
+      "question": "बिंदु उत्परिवर्तन (Point Mutation) एवं बहुप्रभाविता (Pleiotropy) को उदाहरण सहित समझाएँ।",
+      "answerPoints": [
+        "बिंदु उत्परिवर्तन: DNA के एकल क्षार युग्म में बदलाव — उदा. सिकल सेल एनीमिया (GAG ➔ GUG, Glu ➔ Val)।",
+        "बहुप्रभाविता: एक अकेले जीन द्वारा अनेक लक्षणों का नियंत्रण — उदा. फेनिलकीटोन्यूरिया (PKU)।"
+      ],
+      "questionEn": "Explain Point Mutation and Pleiotropy with examples.",
+      "answerPointsEn": [
+        "Point Mutation: Change in a single base pair of DNA — e.g., Sickle-cell anaemia (GAG ➔ GUG, Glu ➔ Val).",
+        "Pleiotropy: Control of multiple phenotypic characters by a single gene — e.g., Phenylketonuria (PKU)."
+      ],
+      "variants": [],
+      "topicId": "biology-5-t6",
+      "topicCode": "5.6",
+      "subTopicId": "biology-5-t6-s1"
+    },
+    {
+      "id": "ch5-s5",
+      "year": "BSEB 2011, 2017, 2022, 2025",
+      "marks": 2,
+      "question": "डाउन सिंड्रोम, क्लाइनफेल्टर सिंड्रोम एवं टर्नर सिंड्रोम में गुणसूत्रों की संख्या व मुख्य लक्षण लिखें।",
+      "answerPoints": [
+        "डाउन सिंड्रोम (47, +21): छोटा कद, गोल सिर, आंशिक खुला मुख, जीभ में खाँच, मंदबुद्धि।",
+        "क्लाइनफेल्टर (47, XXY): बंध्य नर, गाइनेकोमैस्टिया; टर्नर (45, XO): बंध्य मादा, अल्पविकसित अण्डाशय।"
+      ],
+      "questionEn": "Write the chromosome number and main symptoms of Down's, Klinefelter's, and Turner's syndromes.",
+      "answerPointsEn": [
+        "Down's syndrome (47, +21): Short stature, round head, partially open mouth, furrowed tongue, mental retardation.",
+        "Klinefelter's (47, XXY): Sterile male, gynaecomastia; Turner's (45, XO): Sterile female, rudimentary ovaries."
+      ],
+      "variants": []
+    },
+    {
+      "id": "ch5-s6",
+      "year": "BSEB 2014, 2018, 2021, 2024",
+      "marks": 2,
+      "question": "मॉर्गन ने अपने प्रयोग के लिए ड्रोसोफिला (फल मक्खी) को ही क्यों चुना? चार कारण लिखें।",
+      "answerPoints": [
+        "1. सरल कृत्रिम माध्यम पर आसानी से उगाना संभव तथा जीवन चक्र मात्र 2 सप्ताह का।",
+        "2. एकल मैथुन से सैकड़ों संततियाँ, नर-मादा में स्पष्ट लिंग भेद व सूक्ष्मदर्शी से दिखने वाली अनेक विविधताएँ।"
+      ],
+      "questionEn": "Why did Morgan choose Drosophila (fruit fly) for his experiments? Write four reasons.",
+      "answerPointsEn": [
+        "1. Easily grown on simple synthetic medium with a very short life cycle of only 2 weeks.",
+        "2. Hundreds of offspring from a single mating, clear sexual dimorphism, and many variations visible under low-power microscopy."
+      ],
+      "variants": [],
+      "topicId": "biology-5-t4",
+      "topicCode": "5.4",
+      "subTopicId": "biology-5-t4-s1"
+    },
+    {
+      "id": "ch5-s7",
+      "question": "हीमोफीलिया को 'शाही रोग' क्यों कहते हैं? यह वाहक माता से पुत्र में कैसे वंशागत होता है?",
+      "questionEn": "Why is haemophilia called the 'Royal Disease'? How is it inherited from a carrier mother to her son?",
+      "answerPoints": [
+        "महारानी विक्टोरिया इसके जीन की वाहक थीं जिससे यह यूरोपीय राजपरिवारों में फैला, अतः इसे शाही रोग कहते हैं।",
+        "यह X-सहलग्न अप्रभावी रोग है; वाहक माता (XʰX) व सामान्य पिता (XY) से 50% पुत्रों (XʰY) में रोग आ जाता है।"
+      ],
+      "answerPointsEn": [
+        "Queen Victoria was a carrier of the haemophilia gene, spreading it across European royal families, hence called the Royal Disease.",
+        "It is an X-linked recessive disorder; a carrier mother (XʰX) and normal father (XY) pass the disorder to 50% of their sons (XʰY)."
+      ],
+      "year": "BSEB 2022",
+      "variants": []
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "ch5-l1",
+      "year": "BSEB 2011, 2015, 2018, 2021, 2024",
+      "marks": 5,
+      "question": "मेंडल के स्वतंत्र अपव्यूहन के नियम (Law of Independent Assortment) को द्विसंकर संकरण एवं पुनेट वर्ग द्वारा समझाएँ।",
+      "variants": [
+        {
+          "question": "मेंडल के तीनों वंशागति नियमों (प्रभाविता, पृथक्करण एवं स्वतंत्र अपव्यूहन) का वर्णन करें।",
+          "year": "BSEB 2013, 2019, 2025"
+        }
+      ],
+      "answerPoints": [
+        "जनक: गोल पीले बीज (RRYY) × झुर्रीदार हरे बीज (rryy) ➔ F₁ पीढ़ी: सभी गोल पीले (RrYy)।",
+        "F₁ के स्वपरागण से 4 प्रकार के युग्मक (RY, Ry, rY, ry) स्वतंत्र रूप से संयोजित होकर 16 वर्ग का पुनेट चार्ट बनाते हैं।",
+        "F₂ लक्षणप्ररूप अनुपात = 9 (गोल पीले) : 3 (गोल हरे) : 3 (झुर्रीदार पीले) : 1 (झुर्रीदार हरे)।",
+        "निष्कर्ष: दो जोड़ी लक्षणों के जीन युग्मक निर्माण के समय एक-दूसरे से स्वतंत्र होकर अपव्यूहित होते हैं।"
+      ],
+      "questionEn": "Explain Mendel's Law of Independent Assortment using a dihybrid cross and Punnett square.",
+      "answerPointsEn": [
+        "Parents: Round Yellow seeds (RRYY) × Wrinkled Green seeds (rryy) ➔ F₁ generation: All Round Yellow (RrYy).",
+        "Selfing F₁ produces 4 gamete types (RY, Ry, rY, ry) combining independently in a 16-square Punnett checkerboard.",
+        "F₂ Phenotypic ratio = 9 (Round Yellow) : 3 (Round Green) : 3 (Wrinkled Yellow) : 1 (Wrinkled Green).",
+        "Conclusion: Genes of two pairs of traits assort independently of each other during gamete formation."
+      ],
+      "topicId": "biology-5-t3",
+      "topicCode": "5.3",
+      "subTopicId": "biology-5-t3-s1"
+    },
+    {
+      "id": "ch5-l2",
+      "year": "BSEB 2012, 2016, 2020, 2023, 2026",
+      "marks": 5,
+      "question": "मानव में आनुवंशिक विकार कितने प्रकार के होते हैं? किन्हीं दो मेंडेलियन एवं दो गुणसूत्रीय विकारों का वर्णन करें।",
+      "answerPoints": [
+        "1. मेंडेलियन विकार (एकल जीन उत्परिवर्तन): हीमोफीलिया (X-सहलग्न अप्रभावी, रक्त का थक्का न जमना), वर्णांधता (लाल-हरा भेद नहीं), सिकल सेल एनीमिया (GAG→GUG, हँसियाकार RBC)।",
+        "2. गुणसूत्रीय विकार (असुगुणिता): डाउन सिंड्रोम (21वीं त्रिसूत्रता, 47), क्लाइनफेल्टर सिंड्रोम (47, XXY), टर्नर सिंड्रोम (45, XO)।",
+        "अंतर: मेंडेलियन विकार वंशावली विश्लेषण से पहचाने जाते हैं जबकि गुणसूत्रीय विकार गुणसूत्र संख्या/संरचना में दोष से होते हैं।"
+      ],
+      "questionEn": "How many types of genetic disorders occur in humans? Describe any two Mendelian and two Chromosomal disorders.",
+      "answerPointsEn": [
+        "1. Mendelian Disorders (single gene mutation): Haemophilia (X-linked recessive, defective clotting), Colour blindness (red-green confusion), Sickle-cell anaemia (GAG→GUG, sickle-shaped RBC).",
+        "2. Chromosomal Disorders (aneuploidy): Down's syndrome (trisomy 21, 47), Klinefelter's syndrome (47, XXY), Turner's syndrome (45, XO).",
+        "Difference: Mendelian disorders are traced via pedigree analysis whereas chromosomal disorders result from numerical/structural chromosome defects."
+      ],
+      "variants": [],
+      "topicId": "biology-5-t6",
+      "topicCode": "5.6",
+      "subTopicId": "biology-5-t6-s1"
+    },
+    {
+      "id": "ch5-l3",
+      "year": "BSEB 2013, 2017, 2022, 2025",
+      "marks": 5,
+      "question": "मानव तथा मधुमक्खी में लिंग निर्धारण (Sex Determination) की क्रियाविधि का सचित्र वर्णन करें।",
+      "answerPoints": [
+        "मानव (XX–XY): 22 जोड़ी अलिंग + 1 जोड़ी लिंग गुणसूत्र; नर विषमयुग्मकी (44+XY) दो प्रकार के शुक्राणु (22+X, 22+Y) बनाता है।",
+        "अतः संतान का लिंग पिता के शुक्राणु से तय होता है (50% पुत्री 44+XX व 50% पुत्र 44+XY)।",
+        "मधुमक्खी (अगुणित-द्विगुणित): निषेचित अंडे से मादा रानी/श्रमिक (2n=32) तथा अनिषेचित अंडे से अनिषेकजनन द्वारा नर/ड्रोन (n=16) बनता है।"
+      ],
+      "questionEn": "Describe the mechanism of Sex Determination in humans and honeybees with diagrams.",
+      "answerPointsEn": [
+        "Humans (XX–XY): 22 pairs autosomes + 1 pair sex chromosomes; heterogametic male (44+XY) produces two sperm types (22+X, 22+Y).",
+        "Hence the father's sperm determines the child's sex (50% daughter 44+XX and 50% son 44+XY).",
+        "Honeybee (Haplo-diploid): Fertilised eggs develop into diploid females—queen/workers (2n=32)—while unfertilised eggs develop into haploid males/drones (n=16) via parthenogenesis."
+      ],
+      "variants": [],
+      "topicId": "biology-5-t5",
+      "topicCode": "5.5",
+      "subTopicId": "biology-5-t5-s1"
+    }
+  ],
+  "extras": {
+    "flowchartTitle": "मेंडल के संकरण और वंशागति का आसान क्रम",
+    "flowchartSteps": "शुद्ध जनक (TT × tt) ➔ युग्मक अलग होना (T, t) ➔ F₁ संकर (सभी Tt लंबे) ➔ स्व-परागण ➔ F₂ पीढ़ी (बाहरी रूप 3:1 | जीन रूप 1:2:1)",
+    "ncertHighlight": "NCERT पक्का तथ्य: सिकल सेल एनीमिया में प्रोटीन की क्वालिटी बदलती है (GAG → GUG, 6वें नंबर पर Glu की जगह Val), जबकि थैलेसीमिया में प्रोटीन की मात्रा (Quantity) कम बनती है।",
+    "comparisonPair": {
+      "sectionTitle": "मेंडेलियन विकार बनाम गुणसूत्रीय विकार (VVI अंतर)",
+      "leftTitle": "(A) मेंडेलियन विकार (एक जीन की गड़बड़ी)",
+      "leftPoints": [
+        "किसी एक जीन में अचानक बदलाव (उत्परिवर्तन) आने से होते हैं।",
+        "इनकी जाँच परिवार के वंशावली चार्ट (Pedigree Analysis) से की जाती है।",
+        "उदाहरण: हीमोफीलिया, वर्णांधता, सिकल सेल एनीमिया, थैलेसीमिया, फेनिलकीटोन्यूरिया।"
+      ],
+      "rightTitle": "(B) गुणसूत्रीय विकार (गुणसूत्र कम या ज्यादा होना)",
+      "rightPoints": [
+        "एक या ज्यादा गुणसूत्र घटने, बढ़ने या टूटने-जुड़ने से होते हैं।",
+        "कोशिका विभाजन के समय गुणसूत्र सही से अलग न होने (Non-disjunction) के कारण होते हैं।",
+        "उदाहरण: डाउन सिंड्रोम (47, +21), क्लाइनफेल्टर (47, XXY), टर्नर सिंड्रोम (45, XO)।"
+      ]
+    }
+  },
+  "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"5.1\" data-section=\"theory\"><h2>5.1 मेंडल के वंशागति नियम (Mendel's Laws of Inheritance)</h2>\n<p class=\"ncert-overview-lead\"><strong>अध्याय परिचय:</strong> आनुवंशिकी के जनक ग्रेगर जॉन मेंडल ने बगीचे की मटर (Pisum sativum) पर लगातार 7 साल (1856–1863) प्रयोग करके समझाया कि माता-पिता के गुण बच्चों में कैसे जाते हैं। इस अध्याय में हम मेंडल के तीनों नियम, उनके अपवाद (अपूर्ण प्रभाविता व सहप्रभाविता), लिंग निर्धारण और प्रमुख आनुवंशिक बीमारियों को आसान क्लास-नोट्स भाषा में याद करेंगे।</p>\n<p class=\"ncert-concept-lead\">Pisum sativum (7 contrasting traits); Monohybrid (3:1 / 1:2:1); Law of Dominance & Law of Segregation.</p>\n<div data-pdf-block=\"true\" data-pdf-gap=\"2\" class=\"box-ncert print-avoid-break\"><span class=\"box-title\">⭐ परिचय एवं जनक</span><b>आनुवंशिकी (Genetics):</b> जीव विज्ञान की वह शाखा जिसमें <b>वंशागति (Heredity)</b> और <b>विविधता (Variation)</b> दोनों का अध्ययन किया जाता है। वंशागति आनुवंशिकी का आधार है।<br/><b>वंशागति (Inheritance):</b> जनकों (माता-पिता / नर व मादा) से लक्षणों का उनकी संतानों में पीढ़ी-दर-पीढ़ी स्थानांतरित होना।<br/>• <b>‘Genetics’ शब्द:</b> सर्वप्रथम <b>डब्ल्यू. बेटसन (W. Bateson)</b> ने दिया।<br/>• <b>आनुवंशिकी के जनक (Father of Genetics):</b> <b>ग्रेगर जॉन मेंडल (Gregor Johann Mendel)</b> — ऑस्ट्रिया के पादरी, जिन्होंने उद्यान मटर (<i>Pisum sativum</i>) पर <b>1856 से 1863 (7 वर्षों)</b> तक प्रयोग किए।</div>\n<ul class=\"pl-5 list-disc space-y-1 marker:text-[#14532d]\"><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>1. जीन (Gene):</b> वह इकाई जो आनुवंशिक लक्षणों को एक पीढ़ी से दूसरी पीढ़ी में पहुँचाती है। मेंडल ने इसे <b>कारक (Factor)</b> कहा था, जबकि <b>जीन शब्द जोहान्सन (Johannsen, 1909)</b> ने दिया।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>2. युग्मविकल्पी / एलील (Allele):</b> एक ही जीन के विभिन्न (विपरीत) रूपों को एलील कहते हैं। उदा. पौधे की लंबाई के लिए <b>TT, Tt, tt</b>।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>3. संकर (Hybrid) व संकरण (Hybridization):</b> विपरीत लक्षण वाले नर और मादा जनकों के बीच निषेचन की क्रिया को <b>संकरण</b> तथा उससे बनी संतान को <b>संकर (Hybrid)</b> कहते हैं।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>4. प्रभावी (Dominant) व अप्रभावी (Recessive) लक्षण:</b> संकरण के बाद प्रथम पीढ़ी (F<sub>1</sub>) में जो लक्षण दिखाई देता है वह <b>प्रभावी</b> (जैसे लंबापन ‘T’), और जो छिपा रह जाता है वह <b>अप्रभावी</b> (जैसे बौनापन ‘t’) कहलाता है।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>5. समयुग्मजी (Homozygous):</b> जब किसी एक लक्षण को नियंत्रित करने वाले दोनों जीन (एलील) बिल्कुल समान हों — जैसे शुद्ध लंबा (<b>TT</b>) या शुद्ध बौना (<b>tt</b>)। ये एक ही प्रकार के युग्मक बनाते हैं।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>6. विषमयुग्मजी (Heterozygous):</b> जब किसी लक्षण के दोनों एलील अलग-अलग हों — जैसे संकर लंबा (<b>Tt</b>)। यह दो प्रकार के युग्मक (T व t) बनाता है।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>7. फीनोटाइप (Phenotype / लक्षणप्ररूप):</b> किसी जीव का बाहर से दिखाई देने वाला लक्षण — जैसे पौधे का लंबा या बौना दिखना।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>8. जीनोटाइप (Genotype / जीनप्ररूप):</b> किसी जीव की आंतरिक जीनी संरचना — जैसे <b>TT, Tt, tt</b>।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>9. जीन बिंदु (Gene Locus):</b> गुणसूत्र (Chromosome) पर वह निश्चित स्थान जहाँ कोई विशेष जीन स्थित होता है।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>10. एकसंकर संकरण (Monohybrid Cross):</b> जब केवल <b>एक जोड़ी</b> विपरीत लक्षणों को ध्यान में रखकर संकरण कराया जाए — जैसे लंबा (TT) × बौना (tt)।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>11. द्विसंकर संकरण (Dihybrid Cross):</b> जब <b>दो जोड़ी</b> विपरीत लक्षणों को एक साथ लेकर संकरण कराया जाए — जैसे गोल-पीला बीज (RRYY) × झुर्रीदार-हरा बीज (rryy)।</li></ul><div class=\"table-scroll-wrap\" data-section=\"tables\"><table class=\"bio-table\" data-pdf-table=\"true\"><thead><tr><th class=\"w-[14%]\">रुधिर वर्ग</th><th class=\"w-[18%]\">RBC एंटीजन</th><th class=\"w-[18%]\">प्लाज्मा एंटीबॉडी</th><th class=\"w-[24%]\">जीनोटाइप (6 प्रकार)</th><th class=\"w-[26%]\">विशेष बोर्ड तथ्य</th></tr></thead><tbody><tr><td><b>A</b></td><td>एंटीजन A</td><td>एंटीबॉडी b</td><td>I<sup>A</sup>I<sup>A</sup> या I<sup>A</sup>i</td><td>A व O से ले सकता है</td></tr><tr><td><b>B</b></td><td>एंटीजन B</td><td>एंटीबॉडी a</td><td>I<sup>B</sup>I<sup>B</sup> या I<sup>B</sup>i</td><td>B व O से ले सकता है</td></tr><tr><td><b>AB</b></td><td>A व B दोनों</td><td>अनुपस्थित (कोई नहीं)</td><td><b>I<sup>A</sup>I<sup>B</sup></b></td><td><b>सर्वग्राही (Universal Receiver)</b>; सहप्रभाविता</td></tr><tr><td><b>O</b></td><td>अनुपस्थित (कोई नहीं)</td><td>a व b दोनों</td><td><b>ii (I<sup>O</sup>I<sup>O</sup>)</b></td><td><b>सर्वदाता (Universal Donor)</b></td></tr></tbody></table></div></section><section>\n<div data-pdf-block=\"true\" data-pdf-gap=\"2\" class=\"box-flow print-avoid-break\"><span class=\"box-title\">🌱 मेंडल ने उद्यान मटर (Garden Pea) को ही क्यों चुना? (5 मुख्य कारण)</span>(1) मटर एक <b>एकवर्षीय (Annual)</b> पौधा है (जीवनकाल छोटा, एक साल में कई पीढ़ियाँ संभव)। (2) इसे बगीचे में आसानी से उगाया जा सकता है और इसमें फूल, फल व बीज अधिक बनते हैं। (3) इसके पुष्प <b>द्विलिंगी (Bisexual)</b> होते हैं, जिससे प्राकृतिक <b>स्वपरागण</b> आसानी से होता है। (4) आवश्यकता पड़ने पर विपुंसन (Emasculation) द्वारा <b>कृत्रिम पर-परागण</b> भी सरलता से किया जा सकता है। (5) इसमें <b>7 जोड़ी स्पष्ट विपरीत लक्षण</b> पाए जाते हैं।</div>\n<p data-pdf-block=\"true\" data-pdf-gap=\"1.1\">शुद्ध लंबे (<b>TT</b>) व शुद्ध बौने (<b>tt</b>) पौधों के संकरण से <b>F<sub>1</sub> पीढ़ी</b> में 100% संकर लंबे (<b>Tt</b>) पौधे मिले। F<sub>1</sub> के स्वपरागण (Tt × Tt) से <b>F<sub>2</sub> पीढ़ी</b> में कुल 4 में से 3 लंबे व 1 बौना पौधा मिला:<br/>• <b>F<sub>2</sub> फीनोटाइप अनुपात = 3 : 1</b> (3 लंबे : 1 बौना) | <b>F<sub>2</sub> जीनोटाइप अनुपात = 1 : 2 : 1</b> (1 TT : 2 Tt : 1 tt)।</p><ul class=\"pl-5 list-disc space-y-1 marker:text-[#14532d]\"><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>नियम 1 — प्रभाविता का नियम (Law of Dominance):</b> जब दो विपरीत लक्षणों वाले शुद्ध जनकों में संकरण कराया जाता है, तो F<sub>1</sub> पीढ़ी में केवल एक ही लक्षण (प्रभावी) प्रकट होता है और दूसरा (अप्रभावी) छिपा रहता है।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>नियम 2 — पृथक्करण / विसंयोजन / युग्मकों की शुद्धता का नियम (Law of Segregation):</b> युग्मक निर्माण के समय किसी लक्षण के दोनों एलील (T व t) आपस में मिश्रित हुए बिना अलग-अलग युग्मकों में चले जाते हैं। इसी कारण F<sub>1</sub> में छिपा बौना लक्षण F<sub>2</sub> में <b>3:1</b> के अनुपात में फिर प्रकट हो जाता है। <i>यह मेंडल का सार्वत्रिक नियम है (कोई अपवाद नहीं)।</i></li></ul>\n<ul><li>पृथक्करण / विसंयोजन का नियम (युग्मकों की शुद्धता का नियम): युग्मक बनते समय दोनों एलील बिना मिले एक-दूसरे से साफ अलग हो जाते हैं। एकसंकर क्रॉस (Monohybrid) में F₂ का बाहरी अनुपात (Phenotype) 3:1 और अंदरूनी जीन अनुपात (Genotype) 1:2:1 आता है।</li><li>परीक्षार्थ संकरण (Test Cross): किसी लंबे पौधे का जीन TT है या Tt — यह पता करने के लिए उसका क्रॉस कमजोर बौने जनक (tt) से कराते हैं। अगर वह संकर (Tt) हुआ तो अनुपात 1:1 आता है।</li></ul>\n<ul><li><strong>सहप्रभाविता (Codominance):</strong> जब F₁ पीढ़ी में माता और पिता दोनों के गुण आपस में घुले बिना एक साथ बराबर दिखें — जैसे इंसान का AB ब्लड ग्रुप (IᴬIᴮ)।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.2\" data-section=\"theory\"><h2>5.2 अपूर्ण प्रभाविता, सह-प्रभाविता एवं बहु-ऐलील (Incomplete Dominance, Co-Dominance &amp; Multiple Alleles)</h2>\n<p class=\"ncert-concept-lead\">Snapdragon/Mirabilis (1:2:1); ABO blood groups (Iᴬ, Iᴮ, i); Test cross (1:1).</p>\n<ul class=\"pl-5 list-disc space-y-1 marker:text-[#14532d]\"><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>अपूर्ण प्रभाविता (Incomplete Dominance — खोज: कार्ल कॉरेन्स / Carl Correns, 1903):</b> जब F<sub>1</sub> पीढ़ी में प्रभावी एलील अपना पूरा प्रभाव नहीं दिखा पाता और दोनों जनकों के बीच का मध्यवर्ती लक्षण प्रकट होता है।<br/><b>उदाहरण:</b> <b>स्नैपड्रैगन / श्वान पुष्प (<i>Antirrhinum majus</i>)</b> तथा <b>गुल-ए-अब्बास / 4 O&#x27;clock plant (<i>Mirabilis jalapa</i>)</b> में लाल फूल (RR) × सफेद फूल (rr) → <b>F<sub>1</sub> पीढ़ी में सभी गुलाबी फूल (Rr)</b>। F<sub>1</sub> में स्वपरागण (Rr × Rr) कराने पर F<sub>2</sub> में <b>फीनोटाइप व जीनोटाइप दोनों समान = 1 : 2 : 1</b> (1 लाल RR : 2 गुलाबी Rr : 1 सफेद rr)।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>सहप्रभाविता (Co-dominance):</b> जब F<sub>1</sub> पीढ़ी में दोनों जनकों के एलील बिना मिश्रित हुए <b>साथ-साथ बराबर रूप से</b> प्रकट होते हैं।<br/><b>उदाहरण 1 (मवेशियों की त्वचा का रंग):</b> लाल रंग (RR) × सफेद रंग (rr) → F<sub>1</sub> पीढ़ी में चितकबरा/रोआन (<b>Roan, Rr</b> — लाल व सफेद दोनों बाल साथ-साथ) → F<sub>2</sub> अनुपात <b>1 : 2 : 1</b> (1 लाल : 2 चितकबरा : 1 सफेद)।<br/><b>उदाहरण 2:</b> मानव का <b>AB रक्त समूह (I<sup>A</sup>I<sup>B</sup>)</b>।</li></ul><img alt=\"चित्र 5.1: मेंडल का एकसंकर संकरण (3:1), अपूर्ण प्रभाविता (स्नैपड्रैगन 1:2:1) एवं परीक्षार्थ संकरण (Test Cross 1:1)\" class=\"ncert-custom-img\" style=\"display:none\"/><img alt=\"चित्र 5.2: मानव में XX-XY लिंग निर्धारण तथा मधुमक्खी में अगुणित-द्विगुणित (2n=32 / n=16) लिंग निर्धारण\" class=\"ncert-custom-img\" style=\"display:none\"/><img alt=\"चित्र 5.3: दात्र कोशिका अरक्तता (Sickle Cell Anemia) — बिंदु उत्परिवर्तन (GAG → GUG : Glu → Val)\" class=\"ncert-custom-img\" style=\"display:none\"/><div class=\"diagram-caption flex flex-wrap items-center justify-between gap-2\"><span class=\"flex-1 text-center\">चित्र 5.3: दात्र कोशिका अरक्तता (Sickle Cell Anemia) — बिंदु उत्परिवर्तन (GAG → GUG : Glu → Val)</span></div>\n<ul><li>सहप्रभाविता (Codominance) व बहु-एलीलता: इंसान का ABO ब्लड ग्रुप (जीन I के तीन रूप: Iᴬ, Iᴮ, i)। जब Iᴬ और Iᴮ साथ आते हैं तो दोनों बराबर असर दिखाते हैं और AB ब्लड ग्रुप बनता है।</li></ul>\n<ul><li><strong>बहुप्रभाविता (Pleiotropy):</strong> जब अकेला एक जीन शरीर के एक से ज्यादा लक्षणों को एक साथ कंट्रोल करे — जैसे फेनिलकीटोन्यूरिया रोग और मटर के बीज का आकार व स्टार्च बनना।</li></ul>\n<div id=\"chapter-5-diagram-1\" data-pdf-block=\"true\" data-pdf-gap=\"2.2\" class=\"diagram-slot print-avoid-break\"><div class=\"diagram-slot-body\"><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg viewBox=\"0 0 680 235\" class=\"w-full h-auto\" role=\"img\" aria-label=\"Monohybrid, Incomplete Dominance and Test Cross\"><rect x=\"6\" y=\"6\" width=\"668\" height=\"223\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"></rect><rect x=\"16\" y=\"16\" width=\"206\" height=\"202\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"></rect><text x=\"119\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">एकसंकर संकरण (TT × tt)</text><text x=\"119\" y=\"50\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">F₁: सभी संकर लंबे (Tt) → स्वपरागण</text><rect x=\"59\" y=\"64\" width=\"120\" height=\"84\" fill=\"#ffffff\" stroke=\"#15803d\" stroke-width=\"1.3\"></rect><line x1=\"119\" y1=\"64\" x2=\"119\" y2=\"148\" stroke=\"#15803d\" stroke-width=\"1.2\"></line><line x1=\"59\" y1=\"106\" x2=\"179\" y2=\"106\" stroke=\"#15803d\" stroke-width=\"1.2\"></line><text x=\"89\" y=\"60\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14532d\">T</text><text x=\"149\" y=\"60\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14532d\">t</text><text x=\"48\" y=\"88\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14532d\">T</text><text x=\"48\" y=\"130\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14532d\">t</text><text x=\"89\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#166534\">TT (लंबा)</text><text x=\"149\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#166534\">Tt (लंबा)</text><text x=\"89\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#166534\">Tt (लंबा)</text><text x=\"149\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#b91c1c\">tt (बौना)</text><text x=\"119\" y=\"170\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14532d\">फीनोटाइप: 3 : 1</text><text x=\"119\" y=\"186\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">जीनोटाइप: 1 : 2 : 1</text><text x=\"119\" y=\"204\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">द्विसंकर F₂ = 9 : 3 : 3 : 1</text><rect x=\"236\" y=\"16\" width=\"212\" height=\"202\" rx=\"8\" fill=\"#fdf2f8\" stroke=\"#db2777\" stroke-width=\"1.5\"></rect><text x=\"342\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#9d174d\">अपूर्ण प्रभाविता (स्नैपड्रैगन)</text><text x=\"342\" y=\"50\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">लाल (RR) × सफेद (rr) → F₁ गुलाबी (Rr)</text><rect x=\"282\" y=\"64\" width=\"120\" height=\"84\" fill=\"#ffffff\" stroke=\"#be185d\" stroke-width=\"1.3\"></rect><line x1=\"342\" y1=\"64\" x2=\"342\" y2=\"148\" stroke=\"#be185d\" stroke-width=\"1.2\"></line><line x1=\"282\" y1=\"106\" x2=\"402\" y2=\"106\" stroke=\"#be185d\" stroke-width=\"1.2\"></line><text x=\"312\" y=\"60\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#9d174d\">R</text><text x=\"372\" y=\"60\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#9d174d\">r</text><text x=\"271\" y=\"88\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#9d174d\">R</text><text x=\"271\" y=\"130\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#9d174d\">r</text><rect x=\"283\" y=\"65\" width=\"58\" height=\"40\" fill=\"#fecaca\"></rect><rect x=\"343\" y=\"65\" width=\"58\" height=\"40\" fill=\"#fbcfe8\"></rect><rect x=\"283\" y=\"107\" width=\"58\" height=\"40\" fill=\"#fbcfe8\"></rect><rect x=\"343\" y=\"107\" width=\"58\" height=\"40\" fill=\"#f8fafc\"></rect><text x=\"312\" y=\"89\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#991b1b\">RR लाल</text><text x=\"372\" y=\"89\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#9d174d\">Rr गुलाबी</text><text x=\"312\" y=\"131\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#9d174d\">Rr गुलाबी</text><text x=\"372\" y=\"131\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\">rr सफेद</text><text x=\"342\" y=\"170\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#9d174d\">फीनोटाइप = जीनोटाइप</text><text x=\"342\" y=\"186\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111827\">1 लाल : 2 गुलाबी : 1 सफेद</text><text x=\"342\" y=\"204\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">खोज: कार्ल कॉरेन्स (1903)</text><rect x=\"462\" y=\"16\" width=\"202\" height=\"202\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"></rect><text x=\"563\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">परीक्षार्थ संकरण (Test Cross)</text><text x=\"563\" y=\"50\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">F₁ संकर (Tt) × अप्रभावी (tt)</text><rect x=\"503\" y=\"64\" width=\"120\" height=\"84\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"></rect><line x1=\"563\" y1=\"64\" x2=\"563\" y2=\"148\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"></line><line x1=\"503\" y1=\"106\" x2=\"623\" y2=\"106\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"></line><text x=\"533\" y=\"60\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1e3a8a\">T</text><text x=\"593\" y=\"60\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1e3a8a\">t</text><text x=\"492\" y=\"88\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1e3a8a\">t</text><text x=\"492\" y=\"130\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1e3a8a\">t</text><text x=\"533\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">Tt (लंबा)</text><text x=\"593\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#b91c1c\">tt (बौना)</text><text x=\"533\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">Tt (लंबा)</text><text x=\"593\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#b91c1c\">tt (बौना)</text><text x=\"563\" y=\"170\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">एकसंकर अनुपात = 1 : 1</text><text x=\"563\" y=\"186\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">(50% विषमयुग्मजी : 50% अप्रभावी)</text><text x=\"563\" y=\"204\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">द्विसंकर टेस्ट क्रॉस = 1:1:1:1</text></svg></div>\n<div class=\"diagram-caption flex flex-wrap items-center justify-between gap-2\"><span class=\"flex-1 text-center\">चित्र 5.1: मेंडल का एकसंकर संकरण (3:1), अपूर्ण प्रभाविता (स्नैपड्रैगन 1:2:1) एवं परीक्षार्थ संकरण (Test Cross 1:1)</span></div></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.3\" data-section=\"theory\"><h2>5.3 द्विसंकर क्रॉस एवं स्वतंत्र अपव्यूहन का नियम (Inheritance of Two Genes (Law of Independent Assortment))</h2>\n<p class=\"ncert-concept-lead\">Dihybrid phenotypic ratio 9:3:3:1; Chromosomal Theory of Inheritance (Sutton & Boveri).</p>\n<p data-pdf-block=\"true\" data-pdf-gap=\"1.1\">गोल-पीले बीज (<b>RRYY</b>) × झुर्रीदार-हरे बीज (<b>rryy</b>) → F<sub>1</sub> पीढ़ी में सभी <b>गोल-पीले (RrYy)</b>। स्वपरागण (RrYy × RrYy) से F<sub>2</sub> पीढ़ी में 16 संतानों में <b>फीनोटाइप अनुपात = 9 : 3 : 3 : 1</b> (9 गोल-पीले, 3 गोल-हरे, 3 झुर्रीदार-पीले, 1 झुर्रीदार-हरा) तथा <b>जीनोटाइप अनुपात = 1:2:1:2:4:2:1:2:1</b>।</p><div data-pdf-block=\"true\" data-pdf-gap=\"2\" class=\"box-vvi print-avoid-break\"><span class=\"box-title\">🔥 नियम 3 — स्वतंत्र अपव्यूहन का नियम (Law of Independent Assortment) + बैक व टेस्ट क्रॉस</span>• <b>स्वतंत्र अपव्यूहन का नियम:</b> जब दो जोड़ी विपरीत लक्षणों के बीच संकरण कराया जाता है, तो एक लक्षण की वंशागति दूसरे लक्षण की वंशागति से प्रभावित नहीं होती; दोनों स्वतंत्र रूप से अगली पीढ़ी में जाते हैं। (अपवाद: <b>सहलग्नता / Linkage</b>)।<br/>• <b>प्रतीप संकरण (Back Cross):</b> F<sub>1</sub> संकर (Tt) का संकरण उसके <b>किसी भी जनक (TT या tt)</b> से कराना।<br/>• <b>परीक्षार्थ संकरण (Test Cross):</b> अज्ञात प्रभावी जीनोटाइप जानने हेतु F<sub>1</sub> संकर (Tt) का संकरण सदैव <b>समयुग्मजी अप्रभावी जनक (tt)</b> से कराना। इसका अनुपात एकसंकर में <b>1 : 1</b> (50% Tt : 50% tt) तथा द्विसंकर में <b>1 : 1 : 1 : 1</b> होता है।</div><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg viewBox=\"0 0 680 220\" class=\"w-full h-auto\" role=\"img\" aria-label=\"Human and Honeybee Sex Determination\"><rect x=\"6\" y=\"6\" width=\"668\" height=\"208\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"></rect><rect x=\"16\" y=\"16\" width=\"316\" height=\"188\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"></rect><text x=\"174\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e3a8a\">मानव में लिंग निर्धारण (XX–XY)</text><rect x=\"44\" y=\"46\" width=\"94\" height=\"28\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"></rect><text x=\"91\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">नर (44 + XY)</text><rect x=\"206\" y=\"46\" width=\"96\" height=\"28\" rx=\"6\" fill=\"#fce7f3\" stroke=\"#be185d\"></rect><text x=\"254\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#9d174d\">मादा (44 + XX)</text><text x=\"174\" y=\"65\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">×</text><circle cx=\"66\" cy=\"108\" r=\"18\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"></circle><text x=\"66\" y=\"111\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e3a8a\">22+X</text><circle cx=\"118\" cy=\"108\" r=\"18\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"></circle><text x=\"118\" y=\"111\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b91c1c\">22+Y</text><circle cx=\"254\" cy=\"108\" r=\"18\" fill=\"#ffffff\" stroke=\"#be185d\" stroke-width=\"1.3\"></circle><text x=\"254\" y=\"111\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#9d174d\">22+X</text><line x1=\"80\" y1=\"74\" x2=\"66\" y2=\"90\" stroke=\"#475569\" stroke-width=\"1.2\"></line><line x1=\"102\" y1=\"74\" x2=\"118\" y2=\"90\" stroke=\"#475569\" stroke-width=\"1.2\"></line><line x1=\"254\" y1=\"74\" x2=\"254\" y2=\"90\" stroke=\"#475569\" stroke-width=\"1.2\"></line><line x1=\"66\" y1=\"126\" x2=\"96\" y2=\"150\" stroke=\"#be185d\" stroke-width=\"1.3\"></line><line x1=\"242\" y1=\"122\" x2=\"116\" y2=\"150\" stroke=\"#be185d\" stroke-width=\"1.3\"></line><line x1=\"118\" y1=\"126\" x2=\"224\" y2=\"150\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"></line><line x1=\"254\" y1=\"126\" x2=\"242\" y2=\"150\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"></line><rect x=\"34\" y=\"152\" width=\"128\" height=\"36\" rx=\"6\" fill=\"#fbcfe8\" stroke=\"#be185d\"></rect><text x=\"98\" y=\"168\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#9d174d\">44 + XX (पुत्री 50%)</text><text x=\"98\" y=\"182\" text-anchor=\"middle\" font-size=\"9\" fill=\"#831843\">समयुग्मकी मादा</text><rect x=\"180\" y=\"152\" width=\"134\" height=\"36\" rx=\"6\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\"></rect><text x=\"247\" y=\"168\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">44 + XY (पुत्र 50%)</text><text x=\"247\" y=\"182\" text-anchor=\"middle\" font-size=\"9\" fill=\"#1e40af\">पिता के शुक्राणु से तय</text><rect x=\"348\" y=\"16\" width=\"316\" height=\"188\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.5\"></rect><text x=\"506\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#854d0e\">मधुमक्खी में अगुणित-द्विगुणित प्रणाली</text><rect x=\"372\" y=\"46\" width=\"114\" height=\"28\" rx=\"6\" fill=\"#fef08a\" stroke=\"#a16207\"></rect><text x=\"429\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#713f12\">रानी मादा (2n = 32)</text><rect x=\"530\" y=\"46\" width=\"112\" height=\"28\" rx=\"6\" fill=\"#fed7aa\" stroke=\"#c2410c\"></rect><text x=\"586\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#9a3412\">नर / ड्रोन (n = 16)</text><text x=\"429\" y=\"88\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#713f12\">अर्धसूत्री (Meiosis)</text><text x=\"586\" y=\"88\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#9a3412\">समसूत्री (Mitosis)</text><circle cx=\"398\" cy=\"112\" r=\"16\" fill=\"#ffffff\" stroke=\"#a16207\"></circle><text x=\"398\" y=\"116\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#713f12\">n=16</text><circle cx=\"462\" cy=\"112\" r=\"16\" fill=\"#ffffff\" stroke=\"#a16207\"></circle><text x=\"462\" y=\"116\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#713f12\">n=16</text><circle cx=\"586\" cy=\"112\" r=\"16\" fill=\"#ffffff\" stroke=\"#c2410c\"></circle><text x=\"586\" y=\"116\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#9a3412\">n=16</text><line x1=\"398\" y1=\"128\" x2=\"412\" y2=\"152\" stroke=\"#c2410c\" stroke-width=\"1.4\"></line><line x1=\"462\" y1=\"128\" x2=\"545\" y2=\"152\" stroke=\"#15803d\" stroke-width=\"1.4\"></line><line x1=\"586\" y1=\"128\" x2=\"565\" y2=\"152\" stroke=\"#15803d\" stroke-width=\"1.4\"></line><rect x=\"362\" y=\"152\" width=\"132\" height=\"38\" rx=\"6\" fill=\"#ffedd5\" stroke=\"#c2410c\"></rect><text x=\"428\" y=\"168\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#9a3412\">नर / ड्रोन (n = 16)</text><text x=\"428\" y=\"182\" text-anchor=\"middle\" font-size=\"8.8\" fill=\"#7c2d12\">अनिषेकजनन (बिना निषेचन)</text><rect x=\"506\" y=\"152\" width=\"144\" height=\"38\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#15803d\"></rect><text x=\"578\" y=\"168\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14532d\">मादा: रानी/श्रमिक (2n=32)</text><text x=\"578\" y=\"182\" text-anchor=\"middle\" font-size=\"8.8\" fill=\"#166534\">निषेचन (Fertilisation) द्वारा</text></svg></div></section><section></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.4\" data-section=\"theory\"><h2>5.4 सहलग्नता एवं पुनर्योजन (T.H. Morgan — Drosophila) (Linkage and Recombination)</h2>\n<div class=\"math-eq-callout\">Tightly linked genes show low recombination; Alfred Sturtevant gene mapping (1% = 1 cM).</div>\n<ul><li>गुणसूत्रीय सिद्धांत सटन व बोवेरी ने दिया, लेकिन लैब में पक्का सबूत टी. एच. मॉर्गन ने फलमक्खी (Drosophila melanogaster) पर दिया और सहलग्नता (Linkage) व पुनर्योजन खोजा।</li></ul>\n<ul><li><strong>सहलग्नता एवं पुनर्योजन (Linkage & Recombination):</strong> एक ही गुणसूत्र पर पास-पास बैठे जीनों का साथ-साथ अगली पीढ़ी में जाना सहलग्नता है, और नए मिश्रित गुण बनना पुनर्योजन (Crossing over) कहलाता है।</li><li><strong>असुगुणिता (Aneuploidy):</strong> कोशिका विभाजन के समय गुणसूत्र ठीक से अलग न होने (Non-disjunction) के कारण कुल गुणसूत्रों की संख्या 1–2 बढ़ या घट जाना।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 5.4)</div>\n    <div class=\"ncert-intext-q\">सहलग्नता (Linkage) तथा जीन विनिमय (Crossing over) को परिभाषित करें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">सहलग्नता (टी. एच. मॉर्गन): एक ही गुणसूत्र पर स्थित जीनों के बिना अलग हुए साथ-साथ वंशागत होने की प्रवृत्ति। जीन विनिमय: समजात गुणसूत्रों के नॉन-सिस्टर क्रोमैटिड के बीच खंडों का आदान-प्रदान जिससे नई विभिन्नताएँ आती हैं।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.5\" data-section=\"theory\"><h2>5.5 लिंग निर्धारण की क्रियाविधियाँ (Sex Determination Mechanisms)</h2>\n<p class=\"ncert-concept-lead\">XX-XY (Humans/Drosophila), XX-XO (Grasshopper), ZZ-ZW (Birds), Haplodiploidy (Honeybee).</p>\n<ul><li>लिंग निर्धारण (बेटा या बेटी कैसे तय होता है?): मनुष्य व ड्रोसोफिला में XY (पिता तय करता है), टिड्डा में XO, पक्षियों में ZW (मादा तय करती है), और मधुमक्खी में अगुणित-द्विगुणित (नर ड्रोन बिना निषेचन n=16, मादा रानी/श्रमिक 2n=32)।</li></ul><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg viewBox=\"0 0 680 185\" class=\"w-full h-auto\" role=\"img\" aria-label=\"Sickle Cell Anemia Point Mutation\"><rect x=\"6\" y=\"6\" width=\"668\" height=\"173\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"></rect><rect x=\"18\" y=\"18\" width=\"298\" height=\"148\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"></rect><text x=\"167\" y=\"36\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">सामान्य हीमोग्लोबिन (Hbᴬ जीन)</text><text x=\"167\" y=\"56\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">DNA: CTC / GAG → mRNA: <tspan font-weight=\"700\" fill=\"#15803d\">GAG</tspan></text><rect x=\"34\" y=\"68\" width=\"266\" height=\"30\" rx=\"5\" fill=\"#dcfce7\" stroke=\"#15803d\"></rect><text x=\"167\" y=\"87\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14532d\">Val — His — Leu — Thr — Pro — [6: Glu] — Glu</text><circle cx=\"95\" cy=\"132\" r=\"22\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.5\"></circle><circle cx=\"95\" cy=\"132\" r=\"10\" fill=\"#fca5a5\"></circle><text x=\"208\" y=\"128\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14532d\">सामान्य उभयावतल RBC</text><text x=\"208\" y=\"144\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#334155\">O₂ परिवहन सामान्य</text><text x=\"340\" y=\"88\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#dc2626\">➔</text><text x=\"340\" y=\"106\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#b91c1c\">A → U</text><text x=\"340\" y=\"118\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#b91c1c\">बिंदु उत्परिवर्तन</text><rect x=\"364\" y=\"18\" width=\"298\" height=\"148\" rx=\"8\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.5\"></rect><text x=\"513\" y=\"36\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#991b1b\">दात्र कोशिका हीमोग्लोबिन (Hbˢ जीन)</text><text x=\"513\" y=\"56\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">DNA: CAC / GTG → mRNA: <tspan font-weight=\"700\" fill=\"#dc2626\">GUG</tspan></text><rect x=\"380\" y=\"68\" width=\"266\" height=\"30\" rx=\"5\" fill=\"#fee2e2\" stroke=\"#dc2626\"></rect><text x=\"513\" y=\"87\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#991b1b\">Val — His — Leu — Thr — Pro — [6: Val] — Glu</text><path d=\"M 418 112 C 392 118, 392 150, 424 154 C 408 144, 408 124, 418 112 Z\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1.5\"></path><text x=\"540\" y=\"128\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#991b1b\">हँसियाकार (Sickle) RBC</text><text x=\"540\" y=\"144\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#334155\">कम O₂ में आकार बदलता है</text></svg></div><div class=\"table-scroll-wrap\" data-section=\"tables\"><table class=\"bio-table\" data-pdf-table=\"true\"><thead><tr><th class=\"w-[10%]\">क्र.</th><th class=\"w-[34%]\">मटर के 7 लक्षण</th><th class=\"w-[28%]\">प्रभावी लक्षण (Dominant)</th><th class=\"w-[28%]\">अप्रभावी लक्षण (Recessive)</th></tr></thead><tbody><tr><td><b>1.</b></td><td>तने की ऊँचाई (Stem height)</td><td>लंबा (Tall)</td><td>बौना (Dwarf)</td></tr><tr><td><b>2.</b></td><td>पुष्प का रंग (Flower colour)</td><td>बैंगनी (Violet)</td><td>सफेद (White)</td></tr><tr><td><b>3.</b></td><td>पुष्प की स्थिति (Flower position)</td><td>अक्षीय / कक्षस्थ (Axial)</td><td>अंत्य / शीर्षस्थ (Terminal)</td></tr><tr><td><b>4.</b></td><td>फली का आकार (Pod shape)</td><td>फूली हुई (Inflated)</td><td>सिकुड़ी हुई (Constricted)</td></tr><tr><td><b>5.</b></td><td>फली का रंग (Pod colour)</td><td>हरा (Green)</td><td>पीला (Yellow)</td></tr><tr><td><b>6.</b></td><td>बीज का आकार (Seed shape)</td><td>गोल (Round)</td><td>झुर्रीदार (Wrinkled)</td></tr><tr><td><b>7.</b></td><td>बीज का रंग (Seed colour)</td><td>पीला (Yellow)</td><td>हरा (Green)</td></tr></tbody></table></div><div class=\"table-scroll-wrap\" data-section=\"tables\"><table class=\"bio-table\" data-pdf-table=\"true\"><thead><tr><th class=\"w-[22%]\">सिंड्रोम व खोज</th><th class=\"w-[20%]\">गुणसूत्र स्थिति</th><th class=\"w-[58%]\">प्रमुख लक्षण (BSEB VVI)</th></tr></thead><tbody><tr><td><b>डाउन सिंड्रोम (मंगोली जड़ता)</b><br/>लैंगडन डाउन (1866)</td><td><b>47 (+21)</b><br/>21वें गुणसूत्र की त्रिसूत्रता</td><td>छोटा कद, छोटा व गोल सिर, जीभ में खाँच, आंशिक खुला मुख, चौड़ी हथेली, शारीरिक व मानसिक विकास अवरुद्ध।</td></tr><tr><td><b>क्लाइनफेल्टर सिंड्रोम</b><br/>(Klinefelter&#x27;s)</td><td><b>47 (44 + XXY)</b><br/>1 अतिरिक्त X गुणसूत्र</td><td>शुक्राणु नहीं बनते — <b>बंध्य नर (Sterile male)</b>, स्त्रियों जैसे लक्षण अर्थात् स्तन विकास (<b>गाइनेकोमैस्टिया</b>)।</td></tr><tr><td><b>टर्नर सिंड्रोम</b><br/>(Turner&#x27;s)</td><td><b>45 (44 + XO)</b><br/>1 X गुणसूत्र की कमी</td><td><b>बंध्य मादा (Sterile female)</b>, अल्पविकसित अंडाशय, द्वितीयक लैंगिक लक्षणों का अभाव।</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.6\" data-section=\"theory\"><h2>5.6 उत्परिवर्तन एवं आनुवंशिक विकार (Mutation &amp; Genetic Disorders (Mendelian &amp; Chromosomal))</h2>\n<p class=\"ncert-concept-lead\">Pedigree analysis; Haemophilia, Colour blindness, Sickle-cell anaemia (GAG→GUG), PKU, Thalassemia; Down (47,+21), Klinefelter (XXY), Turner (XO).</p>\n<div data-pdf-block=\"true\" data-pdf-gap=\"2\" class=\"box-flow print-avoid-break\"><span class=\"box-title\">🧬 असुगुणिता (Aneuploidy) बनाम बहुगुणिता (Polyploidy)</span>• <b>असुगुणिता (Aneuploidy):</b> कोशिका विभाजन के समय क्रोमैटिड अलग न हो पाने (Non-disjunction) से 1 या 2 गुणसूत्र की कमी या अधिकता:<br/>  — <b>मोनोसोमी (2n − 1 = 45)</b> | <b>नलीसोमी (2n − 2 = 44)</b> | <b>ट्राइसोमी / त्रिसूत्रता (2n + 1 = 47)</b> | <b>टेट्रासोमी (2n + 2 = 48)</b>।<br/>• <b>बहुगुणिता (Polyploidy) / सगुणिता:</b> कोशिकाद्रव्य विभाजन न होने से गुणसूत्र का पूरा समुच्चय बढ़ जाना (n, 2n, 3n, 4n) — प्रायः <b>पौधों में</b>।</div></section>\n<ul><li>मेंडेलियन विकार (केवल 1 जीन की गड़बड़ी से): हीमोफीलिया (रक्त न जमना) और वर्णांधता (लाल-हरा रंग न पहचानना) — दोनों X-गुणसूत्र पर अप्रभावी रोग हैं। सिकल सेल एनीमिया, फेनिलकीटोन्यूरिया व थैलेसीमिया अलिंगसूत्री (Autosomal) अप्रभावी रोग हैं।</li><li>सिकल सेल एनीमिया (Point Mutation — VVI): हीमोग्लोबिन की β-शृंखला में 6वें नंबर पर ग्लूटामिक अम्ल (GAG) की जगह वैलीन (GUG) आ जाता है, जिससे गोल RBC हँसिया (दराँती) जैसी मुड़ जाती है।</li><li>गुणसूत्रीय विकार (गुणसूत्र की गिनती बिगड़ने से): डाउन सिंड्रोम (21वें नंबर पर 1 एक्स्ट्रा = कुल 47), क्लाइनफेल्टर सिंड्रोम (44+XXY = 47, नर में स्तन विकास), टर्नर सिंड्रोम (44+XO = 45, बंध्य मादा)।</li></ul>\n<div class=\"diagram-caption flex flex-wrap items-center justify-between gap-2\"><span class=\"flex-1 text-center\">चित्र 5.2: मानव में XX-XY लिंग निर्धारण तथा मधुमक्खी में अगुणित-द्विगुणित (2n=32 / n=16) लिंग निर्धारण</span></div></div>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"5.EX\" data-section=\"theory\">\n    <h2>📘 NCERT हल किए गए उदाहरण (Solved Examples — अध्याय 5)</h2>\n    <p class=\"ncert-sec-intro\">बोर्ड परीक्षा में पूरे अंक पाने हेतु चरण-दर-चरण हल, सूत्र एवं व्यंजक:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 5.1</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">मेंडल के स्वतंत्र अपव्यूहन के नियम (Law of Independent Assortment) को द्विसंकर संकरण एवं पुनेट वर्ग द्वारा समझाएँ।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>जनक: गोल पीले बीज (RRYY) × झुर्रीदार हरे बीज (rryy) ➔ F₁ पीढ़ी: सभी गोल पीले (RrYy)।</li><li>F₁ के स्वपरागण से 4 प्रकार के युग्मक (RY, Ry, rY, ry) स्वतंत्र रूप से संयोजित होकर 16 वर्ग का पुनेट चार्ट बनाते हैं।</li><li>F₂ लक्षणप्ररूप अनुपात = 9 (गोल पीले) : 3 (गोल हरे) : 3 (झुर्रीदार पीले) : 1 (झुर्रीदार हरे)।</li><li>निष्कर्ष: दो जोड़ी लक्षणों के जीन युग्मक निर्माण के समय एक-दूसरे से स्वतंत्र होकर अपव्यूहित होते हैं।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 5.2</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">मानव में आनुवंशिक विकार कितने प्रकार के होते हैं? किन्हीं दो मेंडेलियन एवं दो गुणसूत्रीय विकारों का वर्णन करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>1. मेंडेलियन विकार (एकल जीन उत्परिवर्तन): हीमोफीलिया (X-सहलग्न अप्रभावी, रक्त का थक्का न जमना), वर्णांधता (लाल-हरा भेद नहीं), सिकल सेल एनीमिया (GAG→GUG, हँसियाकार RBC)।</li><li>2. गुणसूत्रीय विकार (असुगुणिता): डाउन सिंड्रोम (21वीं त्रिसूत्रता, 47), क्लाइनफेल्टर सिंड्रोम (47, XXY), टर्नर सिंड्रोम (45, XO)।</li><li>अंतर: मेंडेलियन विकार वंशावली विश्लेषण से पहचाने जाते हैं जबकि गुणसूत्रीय विकार गुणसूत्र संख्या/संरचना में दोष से होते हैं।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 5.3</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">परीक्षार्थ संकरण (Test Cross) एवं प्रतीप संकरण (Back Cross) में अंतर स्पष्ट करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>प्रतीप संकरण: F₁ संकर (Tt) का संकरण उसके किसी भी जनक (TT या tt) से कराना।</li><li>परीक्षार्थ संकरण: F₁ संकर (Tt) का संकरण केवल समयुग्मजी अप्रभावी जनक (tt) से कराना; एकसंकर अनुपात 1:1 व द्विसंकर 1:1:1:1 होता है।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 5.4</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">सहप्रभाविता (Codominance) एवं अपूर्ण प्रभाविता में उदाहरण सहित अंतर लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>अपूर्ण प्रभाविता: F₁ पीढ़ी दोनों जनकों का मध्यवर्ती लक्षण दर्शाती है (श्वान पुष्प में गुलाबी रंग; F₂ = 1:2:1)।</li><li>सहप्रभाविता: F₁ में दोनों जनकों के एलील समान रूप से साथ अभिव्यक्त होते हैं (मानव AB रक्त समूह IᴬIᴮ व मवेशियों का रोआन रंग)।</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"5.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT अंतिम अभ्यास प्रश्नोत्तर (Final Chapter-End Exercise — अध्याय 5)</h2>\n    <p class=\"ncert-sec-intro\">संपूर्ण बोर्ड-स्तरीय उत्तर देखने के लिए किसी भी NCERT अभ्यास प्रश्न पर टैप करें:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.1</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">परीक्षार्थ संकरण (Test Cross) एवं प्रतीप संकरण (Back Cross) में अंतर स्पष्ट करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>प्रतीप संकरण: F₁ संकर (Tt) का संकरण उसके किसी भी जनक (TT या tt) से कराना।</li><li>परीक्षार्थ संकरण: F₁ संकर (Tt) का संकरण केवल समयुग्मजी अप्रभावी जनक (tt) से कराना; एकसंकर अनुपात 1:1 व द्विसंकर 1:1:1:1 होता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.2</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">सहप्रभाविता (Codominance) एवं अपूर्ण प्रभाविता में उदाहरण सहित अंतर लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>अपूर्ण प्रभाविता: F₁ पीढ़ी दोनों जनकों का मध्यवर्ती लक्षण दर्शाती है (श्वान पुष्प में गुलाबी रंग; F₂ = 1:2:1)।</li><li>सहप्रभाविता: F₁ में दोनों जनकों के एलील समान रूप से साथ अभिव्यक्त होते हैं (मानव AB रक्त समूह IᴬIᴮ व मवेशियों का रोआन रंग)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.3</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">सहलग्नता (Linkage) तथा जीन विनिमय (Crossing over) को परिभाषित करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>सहलग्नता (टी. एच. मॉर्गन): एक ही गुणसूत्र पर स्थित जीनों के बिना अलग हुए साथ-साथ वंशागत होने की प्रवृत्ति।</li><li>जीन विनिमय: समजात गुणसूत्रों के नॉन-सिस्टर क्रोमैटिड के बीच खंडों का आदान-प्रदान जिससे नई विभिन्नताएँ आती हैं।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.4</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">बिंदु उत्परिवर्तन (Point Mutation) एवं बहुप्रभाविता (Pleiotropy) को उदाहरण सहित समझाएँ।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>बिंदु उत्परिवर्तन: DNA के एकल क्षार युग्म में बदलाव — उदा. सिकल सेल एनीमिया (GAG ➔ GUG, Glu ➔ Val)।</li><li>बहुप्रभाविता: एक अकेले जीन द्वारा अनेक लक्षणों का नियंत्रण — उदा. फेनिलकीटोन्यूरिया (PKU)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.5</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">डाउन सिंड्रोम, क्लाइनफेल्टर सिंड्रोम एवं टर्नर सिंड्रोम में गुणसूत्रों की संख्या व मुख्य लक्षण लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>डाउन सिंड्रोम (47, +21): छोटा कद, गोल सिर, आंशिक खुला मुख, जीभ में खाँच, मंदबुद्धि।</li><li>क्लाइनफेल्टर (47, XXY): बंध्य नर, गाइनेकोमैस्टिया; टर्नर (45, XO): बंध्य मादा, अल्पविकसित अण्डाशय।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.6</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">मॉर्गन ने अपने प्रयोग के लिए ड्रोसोफिला (फल मक्खी) को ही क्यों चुना? चार कारण लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. सरल कृत्रिम माध्यम पर आसानी से उगाना संभव तथा जीवन चक्र मात्र 2 सप्ताह का।</li><li>2. एकल मैथुन से सैकड़ों संततियाँ, नर-मादा में स्पष्ट लिंग भेद व सूक्ष्मदर्शी से दिखने वाली अनेक विविधताएँ।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.7</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">हीमोफीलिया को 'शाही रोग' क्यों कहते हैं? यह वाहक माता से पुत्र में कैसे वंशागत होता है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>महारानी विक्टोरिया इसके जीन की वाहक थीं जिससे यह यूरोपीय राजपरिवारों में फैला, अतः इसे शाही रोग कहते हैं।</li><li>यह X-सहलग्न अप्रभावी रोग है; वाहक माता (XʰX) व सामान्य पिता (XY) से 50% पुत्रों (XʰY) में रोग आ जाता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.8</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">मेंडल के स्वतंत्र अपव्यूहन के नियम (Law of Independent Assortment) को द्विसंकर संकरण एवं पुनेट वर्ग द्वारा समझाएँ।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>जनक: गोल पीले बीज (RRYY) × झुर्रीदार हरे बीज (rryy) ➔ F₁ पीढ़ी: सभी गोल पीले (RrYy)।</li><li>F₁ के स्वपरागण से 4 प्रकार के युग्मक (RY, Ry, rY, ry) स्वतंत्र रूप से संयोजित होकर 16 वर्ग का पुनेट चार्ट बनाते हैं।</li><li>F₂ लक्षणप्ररूप अनुपात = 9 (गोल पीले) : 3 (गोल हरे) : 3 (झुर्रीदार पीले) : 1 (झुर्रीदार हरे)।</li><li>निष्कर्ष: दो जोड़ी लक्षणों के जीन युग्मक निर्माण के समय एक-दूसरे से स्वतंत्र होकर अपव्यूहित होते हैं।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.9</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">मानव में आनुवंशिक विकार कितने प्रकार के होते हैं? किन्हीं दो मेंडेलियन एवं दो गुणसूत्रीय विकारों का वर्णन करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. मेंडेलियन विकार (एकल जीन उत्परिवर्तन): हीमोफीलिया (X-सहलग्न अप्रभावी, रक्त का थक्का न जमना), वर्णांधता (लाल-हरा भेद नहीं), सिकल सेल एनीमिया (GAG→GUG, हँसियाकार RBC)।</li><li>2. गुणसूत्रीय विकार (असुगुणिता): डाउन सिंड्रोम (21वीं त्रिसूत्रता, 47), क्लाइनफेल्टर सिंड्रोम (47, XXY), टर्नर सिंड्रोम (45, XO)।</li><li>अंतर: मेंडेलियन विकार वंशावली विश्लेषण से पहचाने जाते हैं जबकि गुणसूत्रीय विकार गुणसूत्र संख्या/संरचना में दोष से होते हैं।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.10</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">मानव तथा मधुमक्खी में लिंग निर्धारण (Sex Determination) की क्रियाविधि का सचित्र वर्णन करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>मानव (XX–XY): 22 जोड़ी अलिंग + 1 जोड़ी लिंग गुणसूत्र; नर विषमयुग्मकी (44+XY) दो प्रकार के शुक्राणु (22+X, 22+Y) बनाता है।</li><li>अतः संतान का लिंग पिता के शुक्राणु से तय होता है (50% पुत्री 44+XX व 50% पुत्र 44+XY)।</li><li>मधुमक्खी (अगुणित-द्विगुणित): निषेचित अंडे से मादा रानी/श्रमिक (2n=32) तथा अनिषेचित अंडे से अनिषेकजनन द्वारा नर/ड्रोन (n=16) बनता है।</li></ul>\n        </details>\n      </div>\n  </section>",
+  "unitLabelEn": "Unit VII · Genetics and Evolution",
+  "overviewEn": "Mendel's laws of inheritance, incomplete dominance, co-dominance (ABO blood groups), chromosomal theory, linkage & recombination, sex determination, and Mendelian & chromosomal genetic disorders.",
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Mendelian Laws & Deviations",
+      "points": [
+        "Mendel studied 7 contrasting traits in Pisum sativum (Garden Pea). Monohybrid F₂ ratio = 3:1 (genotypic 1:2:1); Dihybrid F₂ ratio = 9:3:3:1; Test cross ratio = 1:1 / 1:1:1:1.",
+        "Incomplete dominance (Snapdragon / Antirrhinum majus): Phenotypic & genotypic F₂ ratio both 1:2:1 (Red:Pink:White).",
+        "Co-dominance & Multiple alleles: Human ABO blood group controlled by gene I (Iᴬ, Iᴮ, i; 6 genotypes, 4 phenotypes)."
+      ]
+    },
+    {
+      "heading": "2. Linkage, Sex Determination & Genetic Disorders",
+      "points": [
+        "T.H. Morgan worked on Drosophila melanogaster demonstrating linkage and recombination; Sutton & Boveri gave Chromosomal Theory.",
+        "Sex determination: XX-XY (Humans, Drosophila), XX-XO (Grasshopper), ZZ-ZW (Birds — female heterogamety), Haplodiploidy (Honeybee).",
+        "Mendelian disorders: Haemophilia & Colour blindness (X-linked recessive), Sickle-cell anaemia (autosomal recessive, Glu→Val at 6th position of β-globin), Phenylketonuria, Thalassemia.",
+        "Chromosomal disorders: Down's syndrome (Trisomy 21, 47), Klinefelter's syndrome (47, XXY — sterile male), Turner's syndrome (45, XO — sterile female)."
+      ]
+    }
+  ],
+  "tableEn": {
+    "title": "Chromosomal Disorders Summary (BSEB VVI)",
+    "headers": [
+      "Syndrome",
+      "Karyotype",
+      "Key Symptoms"
+    ],
+    "rows": [
+      [
+        "Down's Syndrome",
+        "47 (Trisomy of 21)",
+        "Short stature, furrowed tongue, palm crease, mental retardation"
+      ],
+      [
+        "Klinefelter's Syndrome",
+        "47, XXY",
+        "Tall sterile male with gynaecomastia"
+      ],
+      [
+        "Turner's Syndrome",
+        "45, XO",
+        "Sterile female with rudimentary ovaries"
+      ]
+    ]
+  },
+  "importantFactsEn": [
+    "In Sickle-cell anaemia, GAG mutates to GUG substituting Glutamic acid with Valine at the 6th codon of β-globin chain.",
+    "In birds (ZZ-ZW), females are heterogametic (ZW) and determine the sex of offspring.",
+    "Test cross crosses F₁ hybrid with the homozygous recessive parent."
+  ],
+  "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"5.1\" data-section=\"theory\"><h2>5.1 Mendel's Laws of Inheritance</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Mendel's laws of inheritance, incomplete dominance, co-dominance (ABO blood groups), chromosomal theory, linkage & recombination, sex determination, and Mendelian & chromosomal genetic disorders.</p>\n<p class=\"ncert-concept-lead\">Pisum sativum (7 contrasting traits); Monohybrid (3:1 / 1:2:1); Law of Dominance & Law of Segregation.</p>\n<div class=\"callout callout-amber\">\n  <div class=\"callout-title\">⭐ Introduction &amp; Pioneers</div>\n  <p><strong>Genetics:</strong> The branch of biology that deals with the study of both <strong>Heredity (Inheritance)</strong> and <strong>Variation</strong>. Inheritance is the basis of heredity.<br/>\n  <strong>Inheritance:</strong> The process by which characters are passed on from parents (male and female) to progeny from generation to generation.<br/>\n  • The term <strong>‘Genetics’</strong> was coined by <strong>W. Bateson</strong>.<br/>\n  • <strong>Father of Genetics:</strong> <strong>Gregor Johann Mendel</strong> — an Austrian monk who conducted hybridisation experiments on garden pea (<em>Pisum sativum</em>) for 7 years from <strong>1856 to 1863</strong>.</p>\n</div>\n<ul>\n  <li><strong>1. Gene:</strong> The unit of inheritance that transfers hereditary characters from one generation to the next. Mendel called it <strong>Factor</strong>, whereas the term 'Gene' was coined by <strong>Johannsen (1909)</strong>.</li>\n  <li><strong>2. Allele (Allelomorph):</strong> Slightly different (contrasting) forms of the same gene. E.g., for stem height: <strong>TT, Tt, tt</strong>.</li>\n  <li><strong>3. Hybrid &amp; Hybridisation:</strong> The process of fertilisation/crossing between male and female parents with contrasting characters is <strong>hybridisation</strong>, and the resulting offspring is a <strong>hybrid</strong>.</li>\n  <li><strong>4. Dominant &amp; Recessive Characters:</strong> After a cross, the character that expresses itself in the first filial generation (F<sub>1</sub>) is <strong>dominant</strong> (e.g., tallness ‘T’), while the one that remains hidden is <strong>recessive</strong> (e.g., dwarfness ‘t’).</li>\n  <li><strong>5. Homozygous:</strong> When both alleles controlling a character are identical — e.g., pure tall (<strong>TT</strong>) or pure dwarf (<strong>tt</strong>). They produce only one type of gamete.</li>\n  <li><strong>6. Heterozygous:</strong> When the two alleles of a character are different — e.g., hybrid tall (<strong>Tt</strong>). It produces two types of gametes (T and t).</li>\n  <li><strong>7. Phenotype:</strong> The externally visible physical character of an organism — e.g., tall or dwarf appearance of a plant.</li>\n  <li><strong>8. Genotype:</strong> The internal genetic constitution of an organism — e.g., TT, Tt, tt.</li>\n  <li><strong>9. Gene Locus:</strong> The specific fixed position on a chromosome where a particular gene is located.</li>\n  <li><strong>10. Monohybrid Cross:</strong> A cross made considering only one pair of contrasting characters — e.g., Tall (TT) × Dwarf (tt).</li>\n  <li><strong>11. Dihybrid Cross:</strong> A cross made considering two pairs of contrasting characters simultaneously — e.g., Round-Yellow seed (RRYY) × Wrinkled-Green seed (rryy).</li>\n</ul>\n<div class=\"callout callout-emerald\">\n  <div class=\"callout-title\">🌱 Why Did Mendel Choose Garden Pea? (5 Key Reasons)</div>\n  <p>(1) Pea is an <strong>annual plant</strong> (short life span, allowing many generations in a short time). (2) It is easy to cultivate in a garden and produces numerous flowers, pods, and seeds. (3) Its flowers are <strong>bisexual</strong>, enabling natural self-pollination easily. (4) Artificial cross-pollination can also be easily performed via <strong>emasculation</strong> when required. (5) It exhibits <strong>7 pairs of distinct contrasting traits</strong>.</p>\n</div>\n<p>Crossing pure tall (TT) and pure dwarf (tt) plants yielded 100% hybrid tall (Tt) plants in the F<sub>1</sub> generation. Self-pollination of F<sub>1</sub> (Tt × Tt) produced 3 tall and 1 dwarf plant out of 4 in the F<sub>2</sub> generation:<br/>\n• <strong>F<sub>2</sub> Phenotypic Ratio = 3 : 1</strong> (3 Tall : 1 Dwarf) | <strong>F<sub>2</sub> Genotypic Ratio = 1 : 2 : 1</strong> (1 TT : 2 Tt : 1 tt).</p>\n<ul>\n  <li><strong>Law 1 — Law of Dominance:</strong> When two pure parents with contrasting traits are crossed, only one trait (<strong>dominant</strong>) expresses itself in the F<sub>1</sub> generation while the other (<strong>recessive</strong>) remains hidden.</li>\n  <li><strong>Law 2 — Law of Segregation (Law of Purity of Gametes):</strong> During gamete formation, the two alleles (T and t) of a character segregate without blending and pass into different gametes. Therefore, the hidden dwarf trait of F<sub>1</sub> reappears in F<sub>2</sub> in a 3:1 ratio. This is Mendel's <strong>universal law</strong> (no exceptions).</li>\n</ul>\n<ul><li>Mendel studied 7 contrasting traits in Pisum sativum (Garden Pea). Monohybrid F₂ ratio = 3:1 (genotypic 1:2:1); Dihybrid F₂ ratio = 9:3:3:1; Test cross ratio = 1:1 / 1:1:1:1.</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"notes-table\">\n  <thead><tr><th>S.No.</th><th>7 Contrasting Traits of Pea</th><th>Dominant Trait</th><th>Recessive Trait</th></tr></thead>\n  <tbody>\n    <tr><td>1.</td><td>Stem height</td><td>Tall</td><td>Dwarf</td></tr>\n    <tr><td>2.</td><td>Flower colour</td><td>Violet</td><td>White</td></tr>\n    <tr><td>3.</td><td>Flower position</td><td>Axial</td><td>Terminal</td></tr>\n    <tr><td>4.</td><td>Pod shape</td><td>Inflated</td><td>Constricted</td></tr>\n    <tr><td>5.</td><td>Pod colour</td><td>Green</td><td>Yellow</td></tr>\n    <tr><td>6.</td><td>Seed shape</td><td>Round</td><td>Wrinkled</td></tr>\n    <tr><td>7.</td><td>Seed colour</td><td>Yellow</td><td>Green</td></tr>\n  </tbody>\n</table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.2\" data-section=\"theory\"><h2>5.2 Incomplete Dominance, Co-Dominance &amp; Multiple Alleles</h2>\n<p class=\"ncert-concept-lead\">Snapdragon/Mirabilis (1:2:1); ABO blood groups (Iᴬ, Iᴮ, i); Test cross (1:1).</p>\n<ul>\n  <li><strong>Incomplete Dominance (Discovery: Carl Correns, 1903):</strong> When the dominant allele fails to express completely in F<sub>1</sub> and an intermediate phenotype between both parents appears.<br/>\n  <strong>Example:</strong> In <strong>Snapdragon / Dog flower (<em>Antirrhinum majus</em>)</strong> and <strong>4 O'clock plant (<em>Mirabilis jalapa</em>)</strong>, Red flower (RR) × White flower (rr) → all <strong>Pink flowers (Rr)</strong> in F<sub>1</sub>. Selfing F<sub>1</sub> (Rr × Rr) yields identical phenotypic and genotypic ratios in F<sub>2</sub> = <strong>1 : 2 : 1</strong> (1 Red RR : 2 Pink Rr : 1 White rr).</li>\n  <li><strong>Co-dominance:</strong> When both parental alleles express themselves equally and simultaneously without blending in the F<sub>1</sub> generation.<br/>\n  <strong>Example 1 (Coat colour in cattle):</strong> Red (RR) × White (rr) → <strong>Roan (Rr</strong> — both red and white hairs together) in F<sub>1</sub> → F<sub>2</sub> ratio <strong>1 : 2 : 1</strong> (1 Red : 2 Roan : 1 White).<br/>\n  <strong>Example 2:</strong> Human <strong>AB blood group (I<sup>A</sup>I<sup>B</sup>)</strong>.</li>\n</ul>\n\n\n  \n\n<p>Blood consists of plasma + blood corpuscles (RBC, WBC, Platelets). Antigens (A, B) are present on RBC plasma membranes and antibodies (a, b) in blood plasma. Human ABO blood grouping is controlled by <strong>3 alleles (I<sup>A</sup>, I<sup>B</sup>, i / I<sup>O</sup>)</strong> of gene ‘I’ — hence it is an excellent example of <strong>Multiple Allelism</strong> (4 blood groups, <strong>6 genotypes</strong>).</p>\n\n<div class=\"callout callout-blue\">\n  <div class=\"callout-title\">🩸 Rh Factor (Rhesus Factor)</div>\n  <p>A special protein (antigen) discovered on the RBCs of the <strong>Rhesus monkey</strong>. Humans having this antigen on their RBCs are <strong>Rh positive (Rh<sup>+</sup>)</strong> and those lacking it are <strong>Rh negative (Rh<sup>−</sup>)</strong>.</p>\n</div>\n<ul><li>Incomplete dominance (Snapdragon / Antirrhinum majus): Phenotypic & genotypic F₂ ratio both 1:2:1 (Red:Pink:White).</li><li>Co-dominance & Multiple alleles: Human ABO blood group controlled by gene I (Iᴬ, Iᴮ, i; 6 genotypes, 4 phenotypes).</li></ul>\n<div class=\"diagram-card\">\n  <svg viewBox=\"0 0 680 235\" class=\"w-full h-auto\" role=\"img\" aria-label=\"Monohybrid, Incomplete Dominance and Test Cross\"><rect x=\"6\" y=\"6\" width=\"668\" height=\"223\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"></rect><rect x=\"16\" y=\"16\" width=\"206\" height=\"202\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"></rect><text x=\"119\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">Monohybrid Cross (TT × tt)</text><text x=\"119\" y=\"50\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">F₁: All Hybrid Tall (Tt) → Selfing</text><rect x=\"59\" y=\"64\" width=\"120\" height=\"84\" fill=\"#ffffff\" stroke=\"#15803d\" stroke-width=\"1.3\"></rect><line x1=\"119\" y1=\"64\" x2=\"119\" y2=\"148\" stroke=\"#15803d\" stroke-width=\"1.2\"></line><line x1=\"59\" y1=\"106\" x2=\"179\" y2=\"106\" stroke=\"#15803d\" stroke-width=\"1.2\"></line><text x=\"89\" y=\"60\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14532d\">T</text><text x=\"149\" y=\"60\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14532d\">t</text><text x=\"48\" y=\"88\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14532d\">T</text><text x=\"48\" y=\"130\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14532d\">t</text><text x=\"89\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#166534\">TT (Tall)</text><text x=\"149\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#166534\">Tt (Tall)</text><text x=\"89\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#166534\">Tt (Tall)</text><text x=\"149\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#b91c1c\">tt (Dwarf)</text><text x=\"119\" y=\"170\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14532d\">Phenotype: 3 : 1</text><text x=\"119\" y=\"186\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">Genotype: 1 : 2 : 1</text><text x=\"119\" y=\"204\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">Dihybrid F₂ = 9 : 3 : 3 : 1</text><rect x=\"236\" y=\"16\" width=\"212\" height=\"202\" rx=\"8\" fill=\"#fdf2f8\" stroke=\"#db2777\" stroke-width=\"1.5\"></rect><text x=\"342\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#9d174d\">Incomplete Dominance (Snapdragon)</text><text x=\"342\" y=\"50\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">Red (RR) × White (rr) → F₁ Pink (Rr)</text><rect x=\"282\" y=\"64\" width=\"120\" height=\"84\" fill=\"#ffffff\" stroke=\"#be185d\" stroke-width=\"1.3\"></rect><line x1=\"342\" y1=\"64\" x2=\"342\" y2=\"148\" stroke=\"#be185d\" stroke-width=\"1.2\"></line><line x1=\"282\" y1=\"106\" x2=\"402\" y2=\"106\" stroke=\"#be185d\" stroke-width=\"1.2\"></line><text x=\"312\" y=\"60\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#9d174d\">R</text><text x=\"372\" y=\"60\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#9d174d\">r</text><text x=\"271\" y=\"88\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#9d174d\">R</text><text x=\"271\" y=\"130\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#9d174d\">r</text><rect x=\"283\" y=\"65\" width=\"58\" height=\"40\" fill=\"#fecaca\"></rect><rect x=\"343\" y=\"65\" width=\"58\" height=\"40\" fill=\"#fbcfe8\"></rect><rect x=\"283\" y=\"107\" width=\"58\" height=\"40\" fill=\"#fbcfe8\"></rect><rect x=\"343\" y=\"107\" width=\"58\" height=\"40\" fill=\"#f8fafc\"></rect><text x=\"312\" y=\"89\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#991b1b\">RR Red</text><text x=\"372\" y=\"89\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#9d174d\">Rr Pink</text><text x=\"312\" y=\"131\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#9d174d\">Rr Pink</text><text x=\"372\" y=\"131\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\">rr White</text><text x=\"342\" y=\"170\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#9d174d\">Phenotype = Genotype</text><text x=\"342\" y=\"186\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#111827\">1 Red : 2 Pink : 1 White</text><text x=\"342\" y=\"204\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">Discovery: Carl Correns (1903)</text><rect x=\"462\" y=\"16\" width=\"202\" height=\"202\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"></rect><text x=\"563\" y=\"34\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">Test Cross</text><text x=\"563\" y=\"50\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">F₁ Hybrid (Tt) × Recessive (tt)</text><rect x=\"503\" y=\"64\" width=\"120\" height=\"84\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"></rect><line x1=\"563\" y1=\"64\" x2=\"563\" y2=\"148\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"></line><line x1=\"503\" y1=\"106\" x2=\"623\" y2=\"106\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"></line><text x=\"533\" y=\"60\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1e3a8a\">T</text><text x=\"593\" y=\"60\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1e3a8a\">t</text><text x=\"492\" y=\"88\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1e3a8a\">t</text><text x=\"492\" y=\"130\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1e3a8a\">t</text><text x=\"533\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">Tt (Tall)</text><text x=\"593\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#b91c1c\">tt (Dwarf)</text><text x=\"533\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">Tt (Tall)</text><text x=\"593\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#b91c1c\">tt (Dwarf)</text><text x=\"563\" y=\"170\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">Monohybrid Ratio = 1 : 1</text><text x=\"563\" y=\"186\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">(50% Heterozygous : 50% Recessive)</text><text x=\"563\" y=\"204\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">Dihybrid Test Cross = 1:1:1:1</text></svg>\n  \n  <div class=\"diagram-caption\">Figure 5.1: Mendel's Monohybrid Cross (3:1), Incomplete Dominance (Snapdragon 1:2:1) and Test Cross (1:1)</div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"notes-table\">\n  <thead><tr><th>Blood Group</th><th>RBC Antigen</th><th>Plasma Antibody</th><th>Genotype (6 Types)</th><th>Key Board Fact</th></tr></thead>\n  <tbody>\n    <tr><td><strong>A</strong></td><td>Antigen A</td><td>Antibody b</td><td>I<sup>A</sup>I<sup>A</sup> or I<sup>A</sup>i</td><td>Can receive from A &amp; O</td></tr>\n    <tr><td><strong>B</strong></td><td>Antigen B</td><td>Antibody a</td><td>I<sup>B</sup>I<sup>B</sup> or I<sup>B</sup>i</td><td>Can receive from B &amp; O</td></tr>\n    <tr><td><strong>AB</strong></td><td>Both A &amp; B</td><td>Absent (None)</td><td>I<sup>A</sup>I<sup>B</sup></td><td><strong>Universal Receiver</strong>; Co-dominance</td></tr>\n    <tr><td><strong>O</strong></td><td>Absent (None)</td><td>Both a &amp; b</td><td>ii (I<sup>O</sup>I<sup>O</sup>)</td><td><strong>Universal Donor</strong></td></tr>\n  </tbody>\n</table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (5.2)</div>\n    <div class=\"ncert-intext-q\">Differentiate between Test Cross and Back Cross.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Back Cross: Crossing an F₁ hybrid (Tt) with either of its parents (TT or tt). Test Cross: Crossing an F₁ hybrid (Tt) only with the homozygous recessive parent (tt); monohybrid ratio is 1:1 and dihybrid ratio is 1:1:1:1.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.3\" data-section=\"theory\"><h2>5.3 Inheritance of Two Genes (Law of Independent Assortment)</h2>\n<p class=\"ncert-concept-lead\">Dihybrid phenotypic ratio 9:3:3:1; Chromosomal Theory of Inheritance (Sutton & Boveri).</p>\n<p>Round-Yellow seeds (RRYY) × Wrinkled-Green seeds (rryy) → all Round-Yellow (RrYy) in F<sub>1</sub>. Upon selfing (RrYy × RrYy), the F<sub>2</sub> generation of 16 offspring shows <strong>Phenotypic Ratio = 9 : 3 : 3 : 1</strong> (9 Round-Yellow, 3 Round-Green, 3 Wrinkled-Yellow, 1 Wrinkled-Green) and <strong>Genotypic Ratio = 1:2:1:2:4:2:1:2:1</strong>.</p>\n<div class=\"callout callout-rose\">\n  <div class=\"callout-title\">🔥 Law 3 — Law of Independent Assortment + Back Cross &amp; Test Cross</div>\n  <p>• <strong>Law of Independent Assortment:</strong> When two pairs of contrasting traits are combined in a hybrid, segregation of one pair of characters is independent of the other pair of characters; both assort independently into the next generation. (<strong>Exception: Linkage</strong>).<br/>\n  • <strong>Back Cross:</strong> Crossing an F<sub>1</sub> hybrid (Tt) with either of its parents (TT or tt).<br/>\n  • <strong>Test Cross:</strong> Crossing an F<sub>1</sub> hybrid (Tt) exclusively with the <strong>homozygous recessive parent (tt)</strong> to determine an unknown dominant genotype. Its ratio is <strong>1 : 1</strong> (50% Tt : 50% tt) in monohybrid and <strong>1 : 1 : 1 : 1</strong> in dihybrid cross.</p>\n</div>\n<p><strong>Chromosome:</strong> Thread-like structures inside the cell nucleus, named 'Chromosome' by <strong>Waldeyer (1888)</strong>. In <strong>1902, Walter Sutton and Theodor Boveri</strong> proposed the <strong>Chromosomal Theory of Inheritance</strong> — stating that the behaviour of chromosomes is completely parallel to the behaviour of Mendel's genes (factors):</p>\n<ul>\n  <li><strong>Parallelism between Genes &amp; Chromosomes:</strong> (1) Both occur in pairs. (2) Both segregate at the time of gamete formation (meiosis) such that only one of each pair is transmitted to a gamete. (3) Independent pairs segregate independently of each other.</li>\n  <li><strong>Experimental Verification by Thomas Hunt Morgan (T. H. Morgan):</strong> Morgan worked on fruit flies <strong><em>Drosophila melanogaster</em></strong> to prove the chromosomal theory. <strong>4 Reasons for choosing Drosophila:</strong> (1) Easily grown on simple synthetic medium in the laboratory. (2) Short life cycle of only <strong>2 weeks</strong>, and a single mating produces hundreds of progeny. (3) Clear sexual dimorphism between male (smaller) and female (larger). (4) Many hereditary variations easily visible under low-power microscopes.</li>\n</ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.4\" data-section=\"theory\"><h2>5.4 Linkage and Recombination</h2>\n<div class=\"math-eq-callout\">Tightly linked genes show low recombination; Alfred Sturtevant gene mapping (1% = 1 cM).</div>\n<ul>\n  <li><strong>Linkage:</strong> Physical association of two or more genes located on the same chromosome causing them to be inherited together without separation. In 1906, <strong>Bateson &amp; Punnett</strong> observed in sweet pea (<em>Lathyrus odoratus</em>) that the dihybrid ratio deviated from 9:3:3:1 to <strong>7:1:1:7</strong>.</li>\n  <li><strong>Morgan's Conclusions (Eye colour genes on X-chromosome of Drosophila):</strong> (1) Genes show coupling and repulsion tendencies. (2) Genes are arranged in a <strong>linear order</strong> on chromosomes. (3) Tightly linked (closely spaced) genes show very low recombination, whereas loosely linked (distant) genes show higher recombination.</li>\n  <li><strong>Crossing Over (Morgan &amp; Castle, 1912):</strong> Exchange of genetic segments between non-sister chromatids of homologous chromosomes during meiosis. Significance: Generates new variations, beneficial recombinations, and aids evolution of new species.</li>\n  <li><strong>Pleiotropy:</strong> When a single gene exhibits multiple phenotypic expressions simultaneously. <strong>Classic Example: Phenylketonuria (PKU)</strong> — mutation in the gene coding for <em>Phenylalanine hydroxylase</em> enzyme causes accumulation of phenylalanine, resulting simultaneously in <strong>mental retardation, reduction in hair, and reduced skin pigmentation</strong> (autosomal recessive disorder).</li>\n</ul>\n<ul><li>T.H. Morgan worked on Drosophila melanogaster demonstrating linkage and recombination; Sutton & Boveri gave Chromosomal Theory.</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (5.4)</div>\n    <div class=\"ncert-intext-q\">Define Linkage and Crossing Over.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Linkage (T. H. Morgan): The tendency of genes located on the same chromosome to be inherited together without separation. Crossing Over: Exchange of segments between non-sister chromatids of homologous chromosomes, generating new variations.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.5\" data-section=\"theory\"><h2>5.5 Sex Determination Mechanisms</h2>\n<p class=\"ncert-concept-lead\">XX-XY (Humans/Drosophila), XX-XO (Grasshopper), ZZ-ZW (Birds), Haplodiploidy (Honeybee).</p>\n<p><strong>Henking (1891)</strong> traced a specific nuclear structure through spermatogenesis in insects that passed to 50% of sperms and named it the <strong>X-body</strong> (later identified as the <strong>X-chromosome</strong>).</p>\n<ul>\n  <li><strong>1. XX–XO Type (Grasshopper, bugs):</strong> Female is homogametic (XX); male is heterogametic (XO — lacks one X chromosome).</li>\n  <li><strong>2. ZZ–ZW Type (Birds, fowls, butterflies):</strong> Male is homogametic (ZZ); female is heterogametic (ZW — egg determines sex).</li>\n  <li><strong>3. XX–XY Type in Humans:</strong> Total 23 pairs of chromosomes = 22 pairs of autosomes + 1 pair of sex chromosomes. Female = <strong>44+XX</strong> (all eggs 22+X); Male = <strong>44+XY</strong> (50% sperms 22+X and 50% 22+Y). Thus the sex of the baby is determined by the <strong>father's sperm</strong> (50% son XY, 50% daughter XX).</li>\n  <li><strong>4. Haplo-diploid System in Honeybee:</strong> Females (Queen &amp; Worker) = diploid <strong>2n = 32</strong> (from fertilised egg; queen is fertile while workers are sterile). Males (Drones) = haploid <strong>n = 16</strong> (from unfertilised egg via <strong>Parthenogenesis</strong>). Drones produce sperms by <strong>mitosis</strong> — they do not have fathers and cannot have sons, but have a grandfather and can have grandsons.</li>\n</ul>\n\n\n  \n</div>\n<ul><li>Sex determination: XX-XY (Humans, Drosophila), XX-XO (Grasshopper), ZZ-ZW (Birds — female heterogamety), Haplodiploidy (Honeybee).</li></ul>\n<div class=\"diagram-card\">\n  <svg viewBox=\"0 0 680 220\" class=\"w-full h-auto\" role=\"img\" aria-label=\"Human and Honeybee Sex Determination\"><rect x=\"6\" y=\"6\" width=\"668\" height=\"208\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"></rect><rect x=\"16\" y=\"16\" width=\"316\" height=\"188\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"></rect><text x=\"174\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e3a8a\">Sex Determination in Humans (XX–XY)</text><rect x=\"44\" y=\"46\" width=\"94\" height=\"28\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"></rect><text x=\"91\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">Male (44 + XY)</text><rect x=\"206\" y=\"46\" width=\"96\" height=\"28\" rx=\"6\" fill=\"#fce7f3\" stroke=\"#be185d\"></rect><text x=\"254\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#9d174d\">Female (44 + XX)</text><text x=\"174\" y=\"65\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">×</text><circle cx=\"66\" cy=\"108\" r=\"18\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"></circle><text x=\"66\" y=\"111\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e3a8a\">22+X</text><circle cx=\"118\" cy=\"108\" r=\"18\" fill=\"#ffffff\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"></circle><text x=\"118\" y=\"111\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b91c1c\">22+Y</text><circle cx=\"254\" cy=\"108\" r=\"18\" fill=\"#ffffff\" stroke=\"#be185d\" stroke-width=\"1.3\"></circle><text x=\"254\" y=\"111\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#9d174d\">22+X</text><line x1=\"80\" y1=\"74\" x2=\"66\" y2=\"90\" stroke=\"#475569\" stroke-width=\"1.2\"></line><line x1=\"102\" y1=\"74\" x2=\"118\" y2=\"90\" stroke=\"#475569\" stroke-width=\"1.2\"></line><line x1=\"254\" y1=\"74\" x2=\"254\" y2=\"90\" stroke=\"#475569\" stroke-width=\"1.2\"></line><line x1=\"66\" y1=\"126\" x2=\"96\" y2=\"150\" stroke=\"#be185d\" stroke-width=\"1.3\"></line><line x1=\"242\" y1=\"122\" x2=\"116\" y2=\"150\" stroke=\"#be185d\" stroke-width=\"1.3\"></line><line x1=\"118\" y1=\"126\" x2=\"224\" y2=\"150\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"></line><line x1=\"254\" y1=\"126\" x2=\"242\" y2=\"150\" stroke=\"#1d4ed8\" stroke-width=\"1.3\"></line><rect x=\"34\" y=\"152\" width=\"128\" height=\"36\" rx=\"6\" fill=\"#fbcfe8\" stroke=\"#be185d\"></rect><text x=\"98\" y=\"168\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#9d174d\">44 + XX (Daughter 50%)</text><text x=\"98\" y=\"182\" text-anchor=\"middle\" font-size=\"9\" fill=\"#831843\">Homogametic Female</text><rect x=\"180\" y=\"152\" width=\"134\" height=\"36\" rx=\"6\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\"></rect><text x=\"247\" y=\"168\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">44 + XY (Son 50%)</text><text x=\"247\" y=\"182\" text-anchor=\"middle\" font-size=\"9\" fill=\"#1e40af\">Determined by Father's Sperm</text><rect x=\"348\" y=\"16\" width=\"316\" height=\"188\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.5\"></rect><text x=\"506\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#854d0e\">Haplo-diploid System in Honeybee</text><rect x=\"372\" y=\"46\" width=\"114\" height=\"28\" rx=\"6\" fill=\"#fef08a\" stroke=\"#a16207\"></rect><text x=\"429\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#713f12\">Queen Female (2n = 32)</text><rect x=\"530\" y=\"46\" width=\"112\" height=\"28\" rx=\"6\" fill=\"#fed7aa\" stroke=\"#c2410c\"></rect><text x=\"586\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#9a3412\">Male / Drone (n = 16)</text><text x=\"429\" y=\"88\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#713f12\">Meiosis</text><text x=\"586\" y=\"88\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#9a3412\">Mitosis</text><circle cx=\"398\" cy=\"112\" r=\"16\" fill=\"#ffffff\" stroke=\"#a16207\"></circle><text x=\"398\" y=\"116\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#713f12\">n=16</text><circle cx=\"462\" cy=\"112\" r=\"16\" fill=\"#ffffff\" stroke=\"#a16207\"></circle><text x=\"462\" y=\"116\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#713f12\">n=16</text><circle cx=\"586\" cy=\"112\" r=\"16\" fill=\"#ffffff\" stroke=\"#c2410c\"></circle><text x=\"586\" y=\"116\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#9a3412\">n=16</text><line x1=\"398\" y1=\"128\" x2=\"412\" y2=\"152\" stroke=\"#c2410c\" stroke-width=\"1.4\"></line><line x1=\"462\" y1=\"128\" x2=\"545\" y2=\"152\" stroke=\"#15803d\" stroke-width=\"1.4\"></line><line x1=\"586\" y1=\"128\" x2=\"565\" y2=\"152\" stroke=\"#15803d\" stroke-width=\"1.4\"></line><rect x=\"362\" y=\"152\" width=\"132\" height=\"38\" rx=\"6\" fill=\"#ffedd5\" stroke=\"#c2410c\"></rect><text x=\"428\" y=\"168\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#9a3412\">Male / Drone (n = 16)</text><text x=\"428\" y=\"182\" text-anchor=\"middle\" font-size=\"8.8\" fill=\"#7c2d12\">Parthenogenesis (Unfertilised)</text><rect x=\"506\" y=\"152\" width=\"144\" height=\"38\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#15803d\"></rect><text x=\"578\" y=\"168\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14532d\">Female: Queen/Worker (2n=32)</text><text x=\"578\" y=\"182\" text-anchor=\"middle\" font-size=\"8.8\" fill=\"#166534\">By Fertilisation</text></svg>\n  \n  <div class=\"diagram-caption\">Figure 5.2: XX-XY Sex Determination in Humans and Haplo-diploid (2n=32 / n=16) Sex Determination in Honeybee</div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.6\" data-section=\"theory\"><h2>5.6 Mutation &amp; Genetic Disorders (Mendelian &amp; Chromosomal)</h2>\n<p class=\"ncert-concept-lead\">Pedigree analysis; Haemophilia, Colour blindness, Sickle-cell anaemia (GAG→GUG), PKU, Thalassemia; Down (47,+21), Klinefelter (XXY), Turner (XO).</p>\n<ul>\n  <li><strong>Mutation:</strong> Sudden alteration in DNA sequence resulting in changes in genotype and phenotype. Agents inducing mutation are called <strong>Mutagens</strong> (Physical: UV rays, X-rays; Chemical mutagens). Types: (1) Chromosomal mutation, (2) Gene mutation, (3) <strong>Point Mutation</strong> — change in a single base pair of DNA (e.g., Sickle-cell anaemia).</li>\n  <li><strong>Pedigree Analysis:</strong> Analysis of inheritance of a particular trait or disorder across several generations of a family using standard family-tree symbols.</li>\n</ul>\n<ul>\n  <li><strong>1. Haemophilia (Royal Disease / Bleeder's Disease):</strong> <strong>X-linked recessive</strong> disorder. A single protein in the blood-clotting cascade is affected, so even a simple cut leads to non-stop bleeding. Transmitted from carrier mother (X<sup>h</sup>X) to sons (X<sup>h</sup>Y); affected female (X<sup>h</sup>X<sup>h</sup>) is extremely rare.</li>\n  <li><strong>2. Colour Blindness (Daltonism — Discovery: Horner):</strong> Also an <strong>X-linked recessive</strong> disorder. Affected person cannot discriminate between <strong>red and green</strong> colours (unfit for driving/railway signalling jobs). Genotypes: X<sup>c</sup>X carrier female, X<sup>c</sup>Y affected male, X<sup>c</sup>X<sup>c</sup> affected female.</li>\n  <li><strong>3. Sickle-Cell Anaemia:</strong> <strong>Autosomal recessive</strong> and <strong>point mutation</strong> disorder. At the <strong>6th position of the β-globin chain</strong> of haemoglobin (2α + 2β chains, iron-containing), <strong>GAG (Glutamic acid / Glu)</strong> is substituted by <strong>GUG (Valine / Val)</strong>. Under low oxygen tension, biconcave RBCs change into elongated <strong>sickle-shaped</strong> structures impairing O<sub>2</sub> transport. Genotypes: Hb<sup>A</sup>Hb<sup>A</sup> normal, Hb<sup>A</sup>Hb<sup>S</sup> carrier (unaffected), Hb<sup>S</sup>Hb<sup>S</sup> diseased.</li>\n</ul>\n\n\n  \n</div>\n<div class=\"callout callout-indigo\">\n  <div class=\"callout-title\">🧬 Aneuploidy vs Polyploidy</div>\n  <p>• <strong>Aneuploidy:</strong> Gain or loss of 1 or 2 chromosomes due to failure of segregation of chromatids (<strong>Non-disjunction</strong>) during cell division:<br/>\n  — Monosomy (2n − 1 = 45) | Nullisomy (2n − 2 = 44) | Trisomy (2n + 1 = 47) | Tetrasomy (2n + 2 = 48).<br/>\n  • <strong>Polyploidy (Euploidy):</strong> Increase in a whole set of chromosomes (n, 2n, 3n, 4n) due to failure of cytokinesis — common in plants.</p>\n</div>\n\n\n<ul><li>Mendelian disorders: Haemophilia & Colour blindness (X-linked recessive), Sickle-cell anaemia (autosomal recessive, Glu→Val at 6th position of β-globin), Phenylketonuria, Thalassemia.</li><li>Chromosomal disorders: Down's syndrome (Trisomy 21, 47), Klinefelter's syndrome (47, XXY — sterile male), Turner's syndrome (45, XO — sterile female).</li></ul>\n<div class=\"diagram-card\">\n  <svg viewBox=\"0 0 680 185\" class=\"w-full h-auto\" role=\"img\" aria-label=\"Sickle Cell Anemia Point Mutation\"><rect x=\"6\" y=\"6\" width=\"668\" height=\"173\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"></rect><rect x=\"18\" y=\"18\" width=\"298\" height=\"148\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\"></rect><text x=\"167\" y=\"36\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">Normal Haemoglobin (Hbᴬ gene)</text><text x=\"167\" y=\"56\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">DNA: CTC / GAG → mRNA: <tspan font-weight=\"700\" fill=\"#15803d\">GAG</tspan></text><rect x=\"34\" y=\"68\" width=\"266\" height=\"30\" rx=\"5\" fill=\"#dcfce7\" stroke=\"#15803d\"></rect><text x=\"167\" y=\"87\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#14532d\">Val — His — Leu — Thr — Pro — [6: Glu] — Glu</text><circle cx=\"95\" cy=\"132\" r=\"22\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.5\"></circle><circle cx=\"95\" cy=\"132\" r=\"10\" fill=\"#fca5a5\"></circle><text x=\"208\" y=\"128\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14532d\">Normal Biconcave RBC</text><text x=\"208\" y=\"144\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#334155\">Normal O₂ Transport</text><text x=\"340\" y=\"88\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#dc2626\">➔</text><text x=\"340\" y=\"106\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#b91c1c\">A → U</text><text x=\"340\" y=\"118\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#b91c1c\">Point Mutation</text><rect x=\"364\" y=\"18\" width=\"298\" height=\"148\" rx=\"8\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.5\"></rect><text x=\"513\" y=\"36\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#991b1b\">Sickle-Cell Haemoglobin (Hbˢ gene)</text><text x=\"513\" y=\"56\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#1e293b\">DNA: CAC / GTG → mRNA: <tspan font-weight=\"700\" fill=\"#dc2626\">GUG</tspan></text><rect x=\"380\" y=\"68\" width=\"266\" height=\"30\" rx=\"5\" fill=\"#fee2e2\" stroke=\"#dc2626\"></rect><text x=\"513\" y=\"87\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#991b1b\">Val — His — Leu — Thr — Pro — [6: Val] — Glu</text><path d=\"M 418 112 C 392 118, 392 150, 424 154 C 408 144, 408 124, 418 112 Z\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1.5\"></path><text x=\"540\" y=\"128\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#991b1b\">Sickle-Shaped RBC</text><text x=\"540\" y=\"144\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#334155\">Shape changes at low O₂</text></svg>\n  \n  <div class=\"diagram-caption\">Figure 5.3: Sickle-Cell Anaemia — Point Mutation (GAG → GUG : Glu → Val)</div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"notes-table\">\n  <thead><tr><th>Syndrome &amp; Discoverer</th><th>Chromosomal Condition</th><th>Key Symptoms (BSEB VVI)</th></tr></thead>\n  <tbody>\n    <tr><td><strong>Down's Syndrome</strong><br/>Langdon Down (1866)</td><td><strong>47 (+21)</strong><br/>Trisomy of chromosome 21</td><td>Short stature, small round head, furrowed tongue, partially open mouth, broad palm with palm crease, retarded physical &amp; mental development.</td></tr>\n    <tr><td><strong>Klinefelter's Syndrome</strong></td><td><strong>47 (44 + XXY)</strong><br/>1 extra X chromosome</td><td>No sperm production — <strong>sterile male</strong>, feminine development including breast enlargement (<strong>Gynaecomastia</strong>).</td></tr>\n    <tr><td><strong>Turner's Syndrome</strong></td><td><strong>45 (44 + XO)</strong><br/>Absence of one X chromosome</td><td><strong>Sterile female</strong>, rudimentary ovaries, lack of secondary sexual characters.</td></tr>\n  </tbody>\n</table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (5.6)</div>\n    <div class=\"ncert-intext-q\">Explain Point Mutation and Pleiotropy with examples.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Point Mutation: Change in a single base pair of DNA — e.g., Sickle-cell anaemia (GAG ➔ GUG, Glu ➔ Val). Pleiotropy: Control of multiple phenotypic characters by a single gene — e.g., Phenylketonuria (PKU).</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3><ul><li>In Sickle-cell anaemia, GAG mutates to GUG substituting Glutamic acid with Valine at the 6th codon of β-globin chain.</li><li>In birds (ZZ-ZW), females are heterogametic (ZW) and determine the sex of offspring.</li><li>Test cross crosses F₁ hybrid with the homozygous recessive parent.</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"5.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 5)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Explain Mendel's Law of Independent Assortment using a dihybrid cross and Punnett square.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Parents: Round Yellow seeds (RRYY) × Wrinkled Green seeds (rryy) ➔ F₁ generation: All Round Yellow (RrYy).</li><li>Selfing F₁ produces 4 gamete types (RY, Ry, rY, ry) combining independently in a 16-square Punnett checkerboard.</li><li>F₂ Phenotypic ratio = 9 (Round Yellow) : 3 (Round Green) : 3 (Wrinkled Yellow) : 1 (Wrinkled Green).</li><li>Conclusion: Genes of two pairs of traits assort independently of each other during gamete formation.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">How many types of genetic disorders occur in humans? Describe any two Mendelian and two Chromosomal disorders.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>1. Mendelian Disorders (single gene mutation): Haemophilia (X-linked recessive, defective clotting), Colour blindness (red-green confusion), Sickle-cell anaemia (GAG→GUG, sickle-shaped RBC).</li><li>2. Chromosomal Disorders (aneuploidy): Down's syndrome (trisomy 21, 47), Klinefelter's syndrome (47, XXY), Turner's syndrome (45, XO).</li><li>Difference: Mendelian disorders are traced via pedigree analysis whereas chromosomal disorders result from numerical/structural chromosome defects.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Differentiate between Test Cross and Back Cross.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Back Cross: Crossing an F₁ hybrid (Tt) with either of its parents (TT or tt).</li><li>Test Cross: Crossing an F₁ hybrid (Tt) only with the homozygous recessive parent (tt); monohybrid ratio is 1:1 and dihybrid ratio is 1:1:1:1.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Differentiate between Co-dominance and Incomplete Dominance with examples.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Incomplete Dominance: F₁ generation exhibits an intermediate phenotype between both parents (pink flowers in Snapdragon; F₂ = 1:2:1).</li><li>Co-dominance: Both parental alleles express equally together in F₁ (human AB blood group IᴬIᴮ and roan coat colour in cattle).</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"5.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 5)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Differentiate between Test Cross and Back Cross.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Back Cross: Crossing an F₁ hybrid (Tt) with either of its parents (TT or tt).</li><li>Test Cross: Crossing an F₁ hybrid (Tt) only with the homozygous recessive parent (tt); monohybrid ratio is 1:1 and dihybrid ratio is 1:1:1:1.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Differentiate between Co-dominance and Incomplete Dominance with examples.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Incomplete Dominance: F₁ generation exhibits an intermediate phenotype between both parents (pink flowers in Snapdragon; F₂ = 1:2:1).</li><li>Co-dominance: Both parental alleles express equally together in F₁ (human AB blood group IᴬIᴮ and roan coat colour in cattle).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Define Linkage and Crossing Over.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Linkage (T. H. Morgan): The tendency of genes located on the same chromosome to be inherited together without separation.</li><li>Crossing Over: Exchange of segments between non-sister chromatids of homologous chromosomes, generating new variations.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Explain Point Mutation and Pleiotropy with examples.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Point Mutation: Change in a single base pair of DNA — e.g., Sickle-cell anaemia (GAG ➔ GUG, Glu ➔ Val).</li><li>Pleiotropy: Control of multiple phenotypic characters by a single gene — e.g., Phenylketonuria (PKU).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write the chromosome number and main symptoms of Down's, Klinefelter's, and Turner's syndromes.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Down's syndrome (47, +21): Short stature, round head, partially open mouth, furrowed tongue, mental retardation.</li><li>Klinefelter's (47, XXY): Sterile male, gynaecomastia; Turner's (45, XO): Sterile female, rudimentary ovaries.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why did Morgan choose Drosophila (fruit fly) for his experiments? Write four reasons.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Easily grown on simple synthetic medium with a very short life cycle of only 2 weeks.</li><li>2. Hundreds of offspring from a single mating, clear sexual dimorphism, and many variations visible under low-power microscopy.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why is haemophilia called the 'Royal Disease'? How is it inherited from a carrier mother to her son?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Queen Victoria was a carrier of the haemophilia gene, spreading it across European royal families, hence called the Royal Disease.</li><li>It is an X-linked recessive disorder; a carrier mother (XʰX) and normal father (XY) pass the disorder to 50% of their sons (XʰY).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Explain Mendel's Law of Independent Assortment using a dihybrid cross and Punnett square.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Parents: Round Yellow seeds (RRYY) × Wrinkled Green seeds (rryy) ➔ F₁ generation: All Round Yellow (RrYy).</li><li>Selfing F₁ produces 4 gamete types (RY, Ry, rY, ry) combining independently in a 16-square Punnett checkerboard.</li><li>F₂ Phenotypic ratio = 9 (Round Yellow) : 3 (Round Green) : 3 (Wrinkled Yellow) : 1 (Wrinkled Green).</li><li>Conclusion: Genes of two pairs of traits assort independently of each other during gamete formation.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">How many types of genetic disorders occur in humans? Describe any two Mendelian and two Chromosomal disorders.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Mendelian Disorders (single gene mutation): Haemophilia (X-linked recessive, defective clotting), Colour blindness (red-green confusion), Sickle-cell anaemia (GAG→GUG, sickle-shaped RBC).</li><li>2. Chromosomal Disorders (aneuploidy): Down's syndrome (trisomy 21, 47), Klinefelter's syndrome (47, XXY), Turner's syndrome (45, XO).</li><li>Difference: Mendelian disorders are traced via pedigree analysis whereas chromosomal disorders result from numerical/structural chromosome defects.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.10</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Describe the mechanism of Sex Determination in humans and honeybees with diagrams.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Humans (XX–XY): 22 pairs autosomes + 1 pair sex chromosomes; heterogametic male (44+XY) produces two sperm types (22+X, 22+Y).</li><li>Hence the father's sperm determines the child's sex (50% daughter 44+XX and 50% son 44+XY).</li><li>Honeybee (Haplo-diploid): Fertilised eggs develop into diploid females—queen/workers (2n=32)—while unfertilised eggs develop into haploid males/drones (n=16) via parthenogenesis.</li></ul>\n        </details>\n      </div>\n  </section></div>",
+  "unitEn": "Unit VII · Genetics and Evolution",
+  "boardWeightageEn": "6–9 Marks",
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "ch5-e1",
+        "chapterId": 5,
+        "chapterTitle": "अध्याय 5",
+        "chapterTitleEn": "Chapter 5",
+        "topicId": "biology-5-t2",
+        "subTopicId": "biology-5-t2-s2",
+        "topicCode": "5.2.2",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "यदि पिता का रक्त वर्ग A (Iᴬi) तथा माता का रक्त वर्ग B (Iᴮi) है, तो उनकी संतान में कितने रक्त वर्ग संभव हैं?",
+        "questionEn": "If the father has blood group A (Iᴬi) and mother has blood group B (Iᴮi), how many blood groups are possible in their children?",
+        "options": [
+          "केवल A व B",
+          "केवल AB",
+          "चारों (A, B, AB तथा O)",
+          "केवल O"
+        ],
+        "optionsEn": [
+          "Only A and B",
+          "Only AB",
+          "All four (A, B, AB, and O)",
+          "Only O"
+        ],
+        "correctIndex": 2,
+        "explanation": "Iᴬi × Iᴮi से IᴬIᴮ (AB), Iᴬi (A), Iᴮi (B) व ii (O) — चारों रक्त वर्ग 25%-25% संभव हैं।",
+        "explanationEn": "Iᴬi × Iᴮi produces IᴬIᴮ (AB), Iᴬi (A), Iᴮi (B), and ii (O) — all four blood groups at 25% each.",
+        "questionType": "mcq"
+      },
+      {
+        "id": "ch5-e2",
+        "chapterId": 5,
+        "chapterTitle": "अध्याय 5",
+        "chapterTitleEn": "Chapter 5",
+        "topicId": "biology-5-t3",
+        "subTopicId": "biology-5-t3-s1",
+        "topicCode": "5.3",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "मेंडल के किस नियम का कोई अपवाद नहीं है (सार्वत्रिक नियम)?",
+        "questionEn": "Which law of Mendel has no exception (Universal Law)?",
+        "options": [
+          "प्रभाविता का नियम",
+          "पृथक्करण (युग्मकों की शुद्धता) का नियम",
+          "स्वतंत्र अपव्यूहन का नियम",
+          "सहप्रभाविता"
+        ],
+        "optionsEn": [
+          "Law of Dominance",
+          "Law of Segregation (Purity of Gametes)",
+          "Law of Independent Assortment",
+          "Co-dominance"
+        ],
+        "correctIndex": 1,
+        "explanation": "पृथक्करण का नियम सार्वत्रिक है, जबकि प्रभाविता (अपूर्ण प्रभाविता) व स्वतंत्र अपव्यूहन (सहलग्नता) के अपवाद हैं।",
+        "explanationEn": "The Law of Segregation is universal, whereas Dominance (incomplete dominance) and Independent Assortment (linkage) have exceptions.",
+        "questionType": "mcq"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "ch5-es1",
+        "question": "वंशावली विश्लेषण (Pedigree Analysis) क्या है? इसके दो मुख्य उपयोग लिखें।",
+        "questionEn": "What is Pedigree Analysis? Write two of its main uses.",
+        "answerPoints": [
+          "मानक प्रतीकों द्वारा किसी परिवार की कई पीढ़ियों में आनुवंशिक लक्षण या रोग की वंशागति का अध्ययन वंशावली विश्लेषण कहलाता है।",
+          "उपयोग: (1) प्रभावी/अप्रभावी व लिंग-सहलग्न रोग की पहचान, (2) विवाह पूर्व आनुवंशिक परामर्श देना।"
+        ],
+        "answerPointsEn": [
+          "Study of the inheritance pattern of a genetic trait or disorder across several generations of a family using standard symbols is pedigree analysis.",
+          "Uses: (1) Identifying dominant/recessive or sex-linked disorders, (2) Providing genetic counselling before marriage."
+        ],
+        "year": "Expected 2027",
+        "variants": []
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "ch5-el1",
+        "question": "अपूर्ण प्रभाविता तथा सहप्रभाविता की तुलना करें तथा मानव ABO रुधिर वर्ग की आनुवंशिकी का विस्तार से वर्णन करें।",
+        "questionEn": "Compare Incomplete Dominance and Co-dominance and describe the genetics of human ABO blood groups in detail.",
+        "answerPoints": [
+          "अपूर्ण प्रभाविता (श्वान पुष्प में गुलाबी F₁, 1:2:1) बनाम सहप्रभाविता (दोनों एलील साथ अभिव्यक्त, AB रक्त वर्ग व रोआन मवेशी)।",
+          "ABO तंत्र में 'I' जीन के 3 एलील (Iᴬ, Iᴮ, i) बहु-एलीलता दर्शाते हैं; 6 जीनोटाइप व 4 फीनोटाइप की सारणी।",
+          "Rh कारक की संक्षिप्त भूमिका एवं रक्ताधान (सर्वदाता O, सर्वग्राही AB) का महत्व।"
+        ],
+        "answerPointsEn": [
+          "Incomplete dominance (pink F₁ in Snapdragon, 1:2:1) vs Co-dominance (both alleles expressed equally, AB blood group and roan cattle).",
+          "In the ABO system, 3 alleles (Iᴬ, Iᴮ, i) of gene 'I' show multiple allelism; table of 6 genotypes and 4 phenotypes.",
+          "Brief role of Rh factor and significance in blood transfusion (Universal donor O, Universal receiver AB)."
+        ],
+        "year": "Expected 2027",
+        "variants": [],
+        "topicId": "biology-5-t2",
+        "topicCode": "5.2",
+        "subTopicId": "biology-5-t2-s1"
+      }
+    ]
+  },
+  "ncertTopics": [
+    {
+      "id": "biology-5-t1",
+      "code": "5.1",
+      "titleEn": "Mendel's Laws of Inheritance",
+      "titleHi": "मेंडल के वंशागति नियम",
+      "subTopics": [
+        {
+          "id": "biology-5-t1-s1",
+          "code": "5.1.1",
+          "titleEn": "Mendel's Laws of Inheritance",
+          "titleHi": "मेंडल के वंशागति नियम"
+        }
+      ]
+    },
+    {
+      "id": "biology-5-t2",
+      "code": "5.2",
+      "titleEn": "Incomplete Dominance, Co-Dominance & Multiple Alleles",
+      "titleHi": "अपूर्ण प्रभाविता, सह-प्रभाविता एवं बहु-ऐलील",
+      "subTopics": [
+        {
+          "id": "biology-5-t2-s1",
+          "code": "5.2.1",
+          "titleEn": "Incomplete Dominance, Co-Dominance & Multiple Alleles",
+          "titleHi": "अपूर्ण प्रभाविता, सह-प्रभाविता एवं बहु-ऐलील"
+        }
+      ]
+    },
+    {
+      "id": "biology-5-t3",
+      "code": "5.3",
+      "titleEn": "Inheritance of Two Genes (Law of Independent Assortment)",
+      "titleHi": "द्विसंकर क्रॉस एवं स्वतंत्र अपव्यूहन का नियम",
+      "subTopics": [
+        {
+          "id": "biology-5-t3-s1",
+          "code": "5.3.1",
+          "titleEn": "Inheritance of Two Genes (Law of Independent Assortment)",
+          "titleHi": "द्विसंकर क्रॉस एवं स्वतंत्र अपव्यूहन का नियम"
+        }
+      ]
+    },
+    {
+      "id": "biology-5-t4",
+      "code": "5.4",
+      "titleEn": "Linkage and Recombination",
+      "titleHi": "सहलग्नता एवं पुनर्योजन (T.H. Morgan — Drosophila)",
+      "subTopics": [
+        {
+          "id": "biology-5-t4-s1",
+          "code": "5.4.1",
+          "titleEn": "Linkage and Recombination",
+          "titleHi": "सहलग्नता एवं पुनर्योजन (T.H. Morgan — Drosophila)"
+        }
+      ]
+    },
+    {
+      "id": "biology-5-t5",
+      "code": "5.5",
+      "titleEn": "Sex Determination Mechanisms",
+      "titleHi": "लिंग निर्धारण की क्रियाविधियाँ",
+      "subTopics": [
+        {
+          "id": "biology-5-t5-s1",
+          "code": "5.5.1",
+          "titleEn": "Sex Determination Mechanisms",
+          "titleHi": "लिंग निर्धारण की क्रियाविधियाँ"
+        }
+      ]
+    },
+    {
+      "id": "biology-5-t6",
+      "code": "5.6",
+      "titleEn": "Mutation & Genetic Disorders (Mendelian & Chromosomal)",
+      "titleHi": "उत्परिवर्तन एवं आनुवंशिक विकार",
+      "subTopics": [
+        {
+          "id": "biology-5-t6-s1",
+          "code": "5.6.1",
+          "titleEn": "Mutation & Genetic Disorders (Mendelian & Chromosomal)",
+          "titleHi": "उत्परिवर्तन एवं आनुवंशिक विकार"
+        }
+      ]
+    }
+  ]
+}

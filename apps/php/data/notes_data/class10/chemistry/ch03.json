@@ -1,0 +1,1164 @@
+{
+  "id": 3,
+  "unitId": "chem10-u2",
+  "unitLabel": "इकाई II · धातु एवं कार्बन यौगिक",
+  "titleHindi": "धातुएँ एवं अधातुएँ",
+  "titleEnglish": "Metals and Non-Metals",
+  "bsebMarksRange": "5 अंक",
+  "overview": "इस अध्याय में धातुओं और अधातुओं के भौतिक व रासायनिक गुणों तथा आयनिक यौगिकों के निर्माण का वर्णन है। संक्षारण, मिश्रधातुएँ और अभिक्रियाशीलता श्रेणी भी शामिल हैं।",
+  "overviewEn": "This chapter describes the physical and chemical properties of metals and non-metals and the formation of ionic compounds. Corrosion, alloys and the reactivity series are also included.",
+  "keyPointGroups": [
+    {
+      "heading": "1. धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+      "points": [
+        "धातु: वह तत्व जो सामान्यतः चमकीला, आघातवर्धनीय और तन्य होता है, ऊष्मा व विद्युत का सुचालक होता है और इलेक्ट्रॉन त्यागकर धनायन बनाता है।",
+        "अधातु: वह तत्व जो सामान्यतः भंगुर और ऊष्मा व विद्युत का कुचालक होता है तथा इलेक्ट्रॉन ग्रहणकर ऋणायन बनाने की प्रवृत्ति रखता है।",
+        "आघातवर्धनीयता: धातु का वह गुण जिससे उसे पीटकर पतले पत्तरों में बदला जा सकता है, जैसे सोने और चाँदी के पत्तर बनाना।",
+        "तन्यता: धातु का वह गुण जिससे उसे खींचकर पतले तार बनाए जा सकते हैं, जैसे ताँबे के तारों का निर्माण।"
+      ]
+    },
+    {
+      "heading": "2. धातुएँ एवं अधातुएँ — प्रमुख तथ्य",
+      "points": [
+        "संक्षारण: वायु और आर्द्रता के प्रभाव से धातु की सतह का धीरे-धीरे खाया जाना, जैसे लोहे पर जंग और ताँबे पर हरी परत लगना।",
+        "आयनिक यौगिक: धनायनों और ऋणायनों के बीच स्थिर विद्युत आकर्षण से बना यौगिक, जिसका गलनांक उच्च होता है और जो गलित या जलीय अवस्था में विद्युत चलाता है।",
+        "अभिक्रियाशीलता श्रेणी: धातुओं की अभिक्रियाशीलता के घटते क्रम में उनकी व्यवस्था, जिसमें पोटैशियम सबसे अधिक क्रियाशील और सोना सबसे कम क्रियाशील होता है।"
+      ]
+    },
+    {
+      "heading": "3. अभिक्रियाशीलता श्रेणी एवं महत्वपूर्ण अभिक्रियाएँ",
+      "points": [
+        "श्रेणी में ऊपर की धातु नीचे की धातु को उसके लवण से विस्थापित कर देती है: Zn + CuSO₄ → ZnSO₄ + Cu।",
+        "हाइड्रोजन से ऊपर की धातुएँ तनु अम्लों से H₂ निकालती हैं; Cu, Ag, Au नहीं निकालतीं।",
+        "थर्मिट: Fe₂O₃ + 2Al → 2Fe + Al₂O₃ + ऊष्मा, जिसका उपयोग रेल पटरी जोड़ने में होता है।",
+        "उभयधर्मी ऑक्साइड Al₂O₃ अम्ल और क्षार दोनों से क्रिया करता है।",
+        "आयनिक यौगिक गलित/जलीय अवस्था में विद्युत के सुचालक होते हैं।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Metals and Non-Metals — Key Concepts",
+      "points": [
+        "Metal: An element which is generally lustrous, malleable and ductile, is a good conductor of heat and electricity and forms cations by losing electrons.",
+        "Non-metal: An element which is generally brittle and a poor conductor of heat and electricity and tends to form anions by gaining electrons.",
+        "Malleability: The property of a metal by which it can be beaten into thin sheets, such as gold and silver foils.",
+        "Ductility: The property of a metal by which it can be drawn into thin wires, such as copper wires."
+      ]
+    },
+    {
+      "heading": "2. Metals and Non-Metals — Important Facts",
+      "points": [
+        "Corrosion: The slow eating away of the surface of a metal by air and moisture, such as rust on iron and the green coating on copper.",
+        "Ionic compound: A compound formed by electrostatic attraction between cations and anions, having a high melting point and conducting electricity in molten or aqueous state.",
+        "Reactivity series: The arrangement of metals in decreasing order of reactivity, in which potassium is the most reactive and gold is the least reactive."
+      ]
+    },
+    {
+      "heading": "3. Reactivity Series and Key Reactions",
+      "points": [
+        "A metal higher in the series displaces one lower down from its salt: Zn + CuSO₄ → ZnSO₄ + Cu.",
+        "Metals above hydrogen liberate H₂ from dilute acids; Cu, Ag and Au do not.",
+        "Thermite: Fe₂O₃ + 2Al → 2Fe + Al₂O₃ + heat, used to weld railway tracks.",
+        "The amphoteric oxide Al₂O₃ reacts with both acids and bases.",
+        "Ionic compounds conduct electricity well when molten or in aqueous solution."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "धातु",
+      "englishTerm": "Metal",
+      "definition": "वह तत्व जो सामान्यतः चमकीला, आघातवर्धनीय और तन्य होता है, ऊष्मा व विद्युत का सुचालक होता है और इलेक्ट्रॉन त्यागकर धनायन बनाता है।"
+    },
+    {
+      "term": "अधातु",
+      "englishTerm": "Non-metal",
+      "definition": "वह तत्व जो सामान्यतः भंगुर और ऊष्मा व विद्युत का कुचालक होता है तथा इलेक्ट्रॉन ग्रहणकर ऋणायन बनाने की प्रवृत्ति रखता है।"
+    },
+    {
+      "term": "आघातवर्धनीयता",
+      "englishTerm": "Malleability",
+      "definition": "धातु का वह गुण जिससे उसे पीटकर पतले पत्तरों में बदला जा सकता है, जैसे सोने और चाँदी के पत्तर बनाना।"
+    },
+    {
+      "term": "तन्यता",
+      "englishTerm": "Ductility",
+      "definition": "धातु का वह गुण जिससे उसे खींचकर पतले तार बनाए जा सकते हैं, जैसे ताँबे के तारों का निर्माण।"
+    }
+  ],
+  "table": {
+    "title": "धातुएँ एवं अधातुएँ — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "धातु",
+        "वह तत्व जो सामान्यतः चमकीला, आघातवर्धनीय और तन्य होता है, ऊष्मा व विद्युत का सुचालक होता है और इलेक्ट्रॉन त्यागकर धनायन बनाता है।"
+      ],
+      [
+        "अधातु",
+        "वह तत्व जो सामान्यतः भंगुर और ऊष्मा व विद्युत का कुचालक होता है तथा इलेक्ट्रॉन ग्रहणकर ऋणायन बनाने की प्रवृत्ति रखता है।"
+      ],
+      [
+        "आघातवर्धनीयता",
+        "धातु का वह गुण जिससे उसे पीटकर पतले पत्तरों में बदला जा सकता है, जैसे सोने और चाँदी के पत्तर बनाना।"
+      ],
+      [
+        "तन्यता",
+        "धातु का वह गुण जिससे उसे खींचकर पतले तार बनाए जा सकते हैं, जैसे ताँबे के तारों का निर्माण।"
+      ],
+      [
+        "संक्षारण",
+        "वायु और आर्द्रता के प्रभाव से धातु की सतह का धीरे-धीरे खाया जाना, जैसे लोहे पर जंग और ताँबे पर हरी परत लगना।"
+      ],
+      [
+        "आयनिक यौगिक",
+        "धनायनों और ऋणायनों के बीच स्थिर विद्युत आकर्षण से बना यौगिक, जिसका गलनांक उच्च होता है और जो गलित या जलीय अवस्था में विद्युत चलाता है।"
+      ],
+      [
+        "अभिक्रियाशीलता श्रेणी",
+        "धातुओं की अभिक्रियाशीलता के घटते क्रम में उनकी व्यवस्था, जिसमें पोटैशियम सबसे अधिक क्रियाशील और सोना सबसे कम क्रियाशील होता है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Metals and Non-Metals — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Metal",
+        "An element which is generally lustrous, malleable and ductile, is a good conductor of heat and electricity and forms cations by losing electrons."
+      ],
+      [
+        "Non-metal",
+        "An element which is generally brittle and a poor conductor of heat and electricity and tends to form anions by gaining electrons."
+      ],
+      [
+        "Malleability",
+        "The property of a metal by which it can be beaten into thin sheets, such as gold and silver foils."
+      ],
+      [
+        "Ductility",
+        "The property of a metal by which it can be drawn into thin wires, such as copper wires."
+      ],
+      [
+        "Corrosion",
+        "The slow eating away of the surface of a metal by air and moisture, such as rust on iron and the green coating on copper."
+      ],
+      [
+        "Ionic compound",
+        "A compound formed by electrostatic attraction between cations and anions, having a high melting point and conducting electricity in molten or aqueous state."
+      ],
+      [
+        "Reactivity series",
+        "The arrangement of metals in decreasing order of reactivity, in which potassium is the most reactive and gold is the least reactive."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "वह तत्व जो सामान्यतः चमकीला, आघातवर्धनीय और तन्य होता है, ऊष्मा व विद्युत का सुचालक होता है और इलेक्ट्रॉन त्यागकर धनायन बनाता है।",
+    "वह तत्व जो सामान्यतः भंगुर और ऊष्मा व विद्युत का कुचालक होता है तथा इलेक्ट्रॉन ग्रहणकर ऋणायन बनाने की प्रवृत्ति रखता है।",
+    "धातु का वह गुण जिससे उसे पीटकर पतले पत्तरों में बदला जा सकता है, जैसे सोने और चाँदी के पत्तर बनाना।",
+    "धातु का वह गुण जिससे उसे खींचकर पतले तार बनाए जा सकते हैं, जैसे ताँबे के तारों का निर्माण।",
+    "वायु और आर्द्रता के प्रभाव से धातु की सतह का धीरे-धीरे खाया जाना, जैसे लोहे पर जंग और ताँबे पर हरी परत लगना।",
+    "धनायनों और ऋणायनों के बीच स्थिर विद्युत आकर्षण से बना यौगिक, जिसका गलनांक उच्च होता है और जो गलित या जलीय अवस्था में विद्युत चलाता है।",
+    "धातुओं की अभिक्रियाशीलता के घटते क्रम में उनकी व्यवस्था, जिसमें पोटैशियम सबसे अधिक क्रियाशील और सोना सबसे कम क्रियाशील होता है।",
+    "अभिक्रियाशीलता श्रेणी का उपयोग विस्थापन अभिक्रियाओं की दिशा बताने में होता है।",
+    "सोना, चाँदी और प्लेटिनम सबसे कम क्रियाशील हैं, इसलिए आभूषणों में प्रयुक्त होते हैं।",
+    "धातुओं को गलाने पर ऑक्साइड बनता है; अधिकांश धातु ऑक्साइड क्षारीय होते हैं।"
+  ],
+  "importantFactsEn": [
+    "An element which is generally lustrous, malleable and ductile, is a good conductor of heat and electricity and forms cations by losing electrons.",
+    "An element which is generally brittle and a poor conductor of heat and electricity and tends to form anions by gaining electrons.",
+    "The property of a metal by which it can be beaten into thin sheets, such as gold and silver foils.",
+    "The property of a metal by which it can be drawn into thin wires, such as copper wires.",
+    "The slow eating away of the surface of a metal by air and moisture, such as rust on iron and the green coating on copper.",
+    "A compound formed by electrostatic attraction between cations and anions, having a high melting point and conducting electricity in molten or aqueous state.",
+    "The arrangement of metals in decreasing order of reactivity, in which potassium is the most reactive and gold is the least reactive.",
+    "The reactivity series predicts the direction of displacement reactions.",
+    "Gold, silver and platinum are least reactive, hence used in jewellery.",
+    "Most metal oxides are basic; heating metals in air forms oxides."
+  ],
+  "mcqs": [
+    {
+      "id": "chemistry10-ch3-m1",
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s1",
+      "topicCode": "3.1.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कमरे के तापमान पर द्रव अवस्था में पाई जाने वाली एकमात्र धातु कौन-सी है?",
+      "questionEn": "Which is the only metal found in the liquid state at room temperature?",
+      "options": [
+        "पारा (Hg)",
+        "ब्रोमीन (Br)",
+        "सोडियम (Na)",
+        "गैलियम (Ga)"
+      ],
+      "optionsEn": [
+        "Mercury (Hg)",
+        "Bromine (Br)",
+        "Sodium (Na)",
+        "Gallium (Ga)"
+      ],
+      "correctIndex": 0,
+      "explanation": "पारा (Hg) कमरे के ताप पर द्रव धातु है जबकि ब्रोमीन (Br) द्रव अधातु है।",
+      "explanationEn": "Mercury (Hg) is a liquid metal at room temperature, whereas bromine (Br) is a liquid non-metal.",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "layer": 2,
+      "q": "कमरे के तापमान पर द्रव अवस्था में पाई जाने वाली एकमात्र धातु कौन-सी है?",
+      "ans": 0,
+      "exp": "पारा (Hg) कमरे के ताप पर द्रव धातु है जबकि ब्रोमीन (Br) द्रव अधातु है।"
+    },
+    {
+      "id": "chemistry10-ch3-m2",
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s2",
+      "topicCode": "3.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्न में से कौन-सा अधातु विद्युत का सुचालक होता है?",
+      "questionEn": "Which of the following non-metals is a good conductor of electricity?",
+      "options": [
+        "हीरा",
+        "ग्रेफाइट",
+        "सल्फर",
+        "फॉस्फोरस"
+      ],
+      "optionsEn": [
+        "Diamond",
+        "Graphite",
+        "Sulphur",
+        "Phosphorus"
+      ],
+      "correctIndex": 1,
+      "explanation": "ग्रेफाइट (कार्बन का अपररूप) में मुक्त इलेक्ट्रॉन होने के कारण यह विद्युत का सुचालक होता है।",
+      "explanationEn": "Graphite contains delocalised free electrons between its layers, making it electrically conductive.",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "layer": 2,
+      "q": "निम्न में से कौन-सा अधातु विद्युत का सुचालक होता है?",
+      "ans": 1,
+      "exp": "ग्रेफाइट (कार्बन का अपररूप) में मुक्त इलेक्ट्रॉन होने के कारण यह विद्युत का सुचालक होता है।"
+    },
+    {
+      "id": "chemistry10-ch3-m3",
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s3",
+      "topicCode": "3.1.3",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा उभयधर्मी ऑक्साइड (Amphoteric Oxide) है?",
+      "questionEn": "Which of the following is an amphoteric oxide?",
+      "options": [
+        "Na₂O",
+        "MgO",
+        "Al₂O₃",
+        "CaO"
+      ],
+      "optionsEn": [
+        "Na₂O",
+        "MgO",
+        "Al₂O₃",
+        "CaO"
+      ],
+      "correctIndex": 2,
+      "explanation": "Al₂O₃ और ZnO दोनों अम्ल एवं क्षारक दोनों से अभिक्रिया कर लवण व जल बनाते हैं।",
+      "explanationEn": "Aluminium oxide (Al₂O₃) and zinc oxide (ZnO) react with both acids and bases, so they are amphoteric.",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "layer": 2,
+      "q": "निम्नलिखित में से कौन-सा उभयधर्मी ऑक्साइड (Amphoteric Oxide) है?",
+      "ans": 2,
+      "exp": "Al₂O₃ और ZnO दोनों अम्ल एवं क्षारक दोनों से अभिक्रिया कर लवण व जल बनाते हैं।"
+    },
+    {
+      "id": "chemistry10-ch3-m4",
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s3",
+      "topicCode": "3.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सोडियम और पोटैशियम धातुओं को सुरक्षित रखने के लिए किस द्रव में डुबोकर रखा जाता है?",
+      "questionEn": "In which liquid are sodium and potassium metals stored to prevent accidental fires?",
+      "options": [
+        "शुद्ध जल",
+        "अल्कोहल",
+        "अम्ल",
+        "केरोसिन तेल"
+      ],
+      "optionsEn": [
+        "Pure water",
+        "Alcohol",
+        "Acid",
+        "Kerosene oil"
+      ],
+      "correctIndex": 3,
+      "explanation": "Na व K अत्यंत क्रियाशील हैं जो हवा/नमी से तुरंत आग पकड़ लेते हैं, अतः इन्हें केरोसिन में डुबोते हैं।",
+      "explanationEn": "Na and K react vigorously with oxygen and moisture in air, so they are immersed in kerosene oil.",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "layer": 2,
+      "q": "सोडियम और पोटैशियम धातुओं को सुरक्षित रखने के लिए किस द्रव में डुबोकर रखा जाता है?",
+      "ans": 3,
+      "exp": "Na व K अत्यंत क्रियाशील हैं जो हवा/नमी से तुरंत आग पकड़ लेते हैं, अतः इन्हें केरोसिन में डुबोते हैं।"
+    },
+    {
+      "id": "chemistry10-ch3-m5",
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s1",
+      "topicCode": "3.1.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सबसे अधिक तन्य (Ductile) धातु कौन-सी है?",
+      "questionEn": "Which metal is the most ductile?",
+      "options": [
+        "सोना (Au)",
+        "लोहा (Fe)",
+        "एल्युमिनियम (Al)",
+        "ताँबा (Cu)"
+      ],
+      "optionsEn": [
+        "Gold (Au)",
+        "Iron (Fe)",
+        "Aluminium (Al)",
+        "Copper (Cu)"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 ग्राम सोने से लगभग 2 किलोमीटर लंबा तार खींचा जा सकता है।",
+      "explanationEn": "Gold is the most ductile metal; a wire about 2 km long can be drawn from just 1 gram of gold.",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "layer": 2,
+      "q": "सबसे अधिक तन्य (Ductile) धातु कौन-सी है?",
+      "ans": 0,
+      "exp": "1 ग्राम सोने से लगभग 2 किलोमीटर लंबा तार खींचा जा सकता है।"
+    },
+    {
+      "id": "chemistry10-ch3-m6",
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s3",
+      "topicCode": "3.1.3",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अम्लराज (Aqua Regia) में सांद्र HCl और सांद्र HNO₃ का अनुपात क्या होता है?",
+      "questionEn": "What is the ratio of concentrated HCl to concentrated HNO₃ in freshly prepared aqua regia?",
+      "options": [
+        "1 : 3",
+        "3 : 1",
+        "2 : 1",
+        "1 : 2"
+      ],
+      "optionsEn": [
+        "1 : 3",
+        "3 : 1",
+        "2 : 1",
+        "1 : 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "ताजा अम्लराज 3 भाग सांद्र HCl और 1 भाग सांद्र HNO₃ का मिश्रण होता है जो सोने को भी घोल देता है।",
+      "explanationEn": "Aqua regia is a freshly prepared 3:1 mixture of conc. HCl and conc. HNO₃ that dissolves gold and platinum.",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "layer": 2,
+      "q": "अम्लराज (Aqua Regia) में सांद्र HCl और सांद्र HNO₃ का अनुपात क्या होता है?",
+      "ans": 1,
+      "exp": "ताजा अम्लराज 3 भाग सांद्र HCl और 1 भाग सांद्र HNO₃ का मिश्रण होता है जो सोने को भी घोल देता है।"
+    },
+    {
+      "id": "chemistry10-ch3-m7",
+      "topicId": "chemistry10-3-t2",
+      "subTopicId": "chemistry10-3-t2-s3",
+      "topicCode": "3.2",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सक्रियता श्रेणी में निम्न में से कौन-सी धातु सबसे अधिक क्रियाशील है?",
+      "questionEn": "Which of the following metals is the most reactive in the reactivity series?",
+      "options": [
+        "Ca",
+        "Fe",
+        "K",
+        "Cu"
+      ],
+      "optionsEn": [
+        "Ca",
+        "Fe",
+        "K",
+        "Cu"
+      ],
+      "correctIndex": 2,
+      "explanation": "सक्रियता श्रेणी क्रम: K > Na > Ca > Mg > Al > Zn > Fe > Pb > H > Cu > Hg > Ag > Au।",
+      "explanationEn": "Potassium (K) sits at the very top of the standard reactivity series.",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "layer": 2,
+      "q": "सक्रियता श्रेणी में निम्न में से कौन-सी धातु सबसे अधिक क्रियाशील है?",
+      "ans": 2,
+      "exp": "सक्रियता श्रेणी क्रम: K > Na > Ca > Mg > Al > Zn > Fe > Pb > H > Cu > Hg > Ag > Au।"
+    },
+    {
+      "id": "chemistry10-ch3-m8",
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t2-s2",
+      "topicCode": "3.1",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "question": "पीतल (Brass) किन दो धातुओं की मिश्रधातु है?",
+      "questionEn": "Brass is an alloy of which two metals?",
+      "options": [
+        "Cu और Sn",
+        "Fe और C",
+        "Pb और Sn",
+        "Cu और Zn"
+      ],
+      "optionsEn": [
+        "Cu and Sn",
+        "Fe and C",
+        "Pb and Sn",
+        "Cu and Zn"
+      ],
+      "correctIndex": 3,
+      "explanation": "पीतल = ताँबा (Cu) + जस्ता (Zn); जबकि काँसा = ताँबा (Cu) + टिन (Sn)।",
+      "explanationEn": "Brass consists of copper and zinc (Cu + Zn), whereas bronze consists of copper and tin (Cu + Sn).",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "layer": 2,
+      "q": "पीतल (Brass) किन दो धातुओं की मिश्रधातु है?",
+      "ans": 3,
+      "exp": "पीतल = ताँबा (Cu) + जस्ता (Zn); जबकि काँसा = ताँबा (Cu) + टिन (Sn)।"
+    },
+    {
+      "id": "chemistry10-ch3-m9",
+      "topicId": "chemistry10-3-t2",
+      "subTopicId": "chemistry10-3-t2-s2",
+      "topicCode": "3.2.2",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "लोहे एवं इस्पात को जंग से बचाने के लिए उन पर किस धातु की पतली परत चढ़ाई जाती है?",
+      "questionEn": "Which metal coating is applied on iron and steel to prevent rusting (galvanisation)?",
+      "options": [
+        "जस्ता (Zn)",
+        "ताँबा (Cu)",
+        "सोना (Au)",
+        "पारा (Hg)"
+      ],
+      "optionsEn": [
+        "Zinc (Zn)",
+        "Copper (Cu)",
+        "Gold (Au)",
+        "Mercury (Hg)"
+      ],
+      "correctIndex": 0,
+      "explanation": "लोहे पर जस्ते (Zn) की परत चढ़ाने की प्रक्रिया को यशदलेपन (Galvanization) कहते हैं।",
+      "explanationEn": "Galvanisation coats iron/steel with a thin protective layer of zinc.",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "layer": 2,
+      "q": "लोहे एवं इस्पात को जंग से बचाने के लिए उन पर किस धातु की पतली परत चढ़ाई जाती है?",
+      "ans": 0,
+      "exp": "लोहे पर जस्ते (Zn) की परत चढ़ाने की प्रक्रिया को यशदलेपन (Galvanization) कहते हैं।"
+    },
+    {
+      "id": "chemistry10-ch3-m10",
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s2",
+      "topicCode": "3.1",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अधातुओं के ऑक्साइड सामान्यतः किस प्रकृति के होते हैं?",
+      "questionEn": "Non-metallic oxides are generally of which chemical nature?",
+      "options": [
+        "क्षारीय",
+        "अम्लीय (या उदासीन)",
+        "लवणीय",
+        "उभयधर्मी"
+      ],
+      "optionsEn": [
+        "Basic",
+        "Acidic (or neutral)",
+        "Salty",
+        "Amphoteric"
+      ],
+      "correctIndex": 1,
+      "explanation": "CO₂, SO₂, NO₂ जैसे अधात्विक ऑक्साइड जल में घुलकर अम्ल बनाते हैं।",
+      "explanationEn": "Non-metal oxides like CO₂ and SO₂ dissolve in water to form acids (a few like CO, H₂O are neutral).",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "layer": 2,
+      "q": "अधातुओं के ऑक्साइड सामान्यतः किस प्रकृति के होते हैं?",
+      "ans": 1,
+      "exp": "CO₂, SO₂, NO₂ जैसे अधात्विक ऑक्साइड जल में घुलकर अम्ल बनाते हैं।"
+    },
+    {
+      "id": "chemistry10-ch3-m11",
+      "topicId": "chemistry10-3-t2",
+      "subTopicId": "chemistry10-3-t2-s2",
+      "topicCode": "3.2.2",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सल्फाइड अयस्क को वायु की अधिकता में गर्म कर ऑक्साइड में बदलने की प्रक्रिया कहलाती है:",
+      "questionEn": "Heating a sulphide ore strongly in excess air to convert it into its oxide is called:",
+      "options": [
+        "निस्तापन",
+        "गालन",
+        "भर्जन (Roasting)",
+        "अमलगमीकरण"
+      ],
+      "optionsEn": [
+        "Calcination",
+        "Smelting",
+        "Roasting",
+        "Amalgamation"
+      ],
+      "correctIndex": 2,
+      "explanation": "भर्जन (Roasting) सल्फाइड अयस्क के लिए (2ZnS + 3O₂ → 2ZnO + 2SO₂) प्रयुक्त होता है।",
+      "explanationEn": "Roasting converts sulphide ores into oxides by heating strongly in excess oxygen.",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "layer": 2,
+      "q": "सल्फाइड अयस्क को वायु की अधिकता में गर्म कर ऑक्साइड में बदलने की प्रक्रिया कहलाती है:",
+      "ans": 2,
+      "exp": "भर्जन (Roasting) सल्फाइड अयस्क के लिए (2ZnS + 3O₂ → 2ZnO + 2SO₂) प्रयुक्त होता है।"
+    },
+    {
+      "id": "chemistry10-ch3-m12",
+      "topicId": "chemistry10-3-t2",
+      "subTopicId": "chemistry10-3-t2-s2",
+      "topicCode": "3.2.2",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सिनेबार (HgS) किस धातु का प्रमुख अयस्क है?",
+      "questionEn": "Cinnabar (HgS) is the chief ore of which metal?",
+      "options": [
+        "ताँबा (Cu)",
+        "जस्ता (Zn)",
+        "सीसा (Pb)",
+        "पारा (Hg)"
+      ],
+      "optionsEn": [
+        "Copper (Cu)",
+        "Zinc (Zn)",
+        "Lead (Pb)",
+        "Mercury (Hg)"
+      ],
+      "correctIndex": 3,
+      "explanation": "सिनेबार (HgS) पारे (मर्करी) का अयस्क है; गर्म करने पर यह HgO व फिर Hg में अपचयित होता है।",
+      "explanationEn": "Cinnabar (HgS) is the chief ore of mercury (Hg).",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "layer": 2,
+      "q": "सिनेबार (HgS) किस धातु का प्रमुख अयस्क है?",
+      "ans": 3,
+      "exp": "सिनेबार (HgS) पारे (मर्करी) का अयस्क है; गर्म करने पर यह HgO व फिर Hg में अपचयित होता है।"
+    },
+    {
+      "id": "chemistry10-ch3-m13",
+      "topicId": "chemistry10-3-t2",
+      "subTopicId": "chemistry10-3-t2-s2",
+      "topicCode": "3.2",
+      "questionType": "assertion-reason",
+      "difficulty": "hard",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): आयनिक यौगिकों के गलनांक उच्च होते हैं। कारण (R): विपरीत आवेशित आयनों के बीच प्रबल स्थिरवैद्युत आकर्षण बल होता है।",
+      "questionEn": "Assertion (A): Ionic compounds have high melting points. Reason (R): There is a strong electrostatic force of attraction between oppositely charged ions.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं पर R, A की व्याख्या नहीं है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रबल आयनिक आकर्षण को तोड़ने के लिए अधिक ऊष्मा ऊर्जा चाहिए, इसलिए गलनांक उच्च होते हैं।",
+      "explanationEn": "A large amount of energy is needed to overcome strong inter-ionic electrostatic forces.",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "layer": 2,
+      "q": "अभिकथन (A): आयनिक यौगिकों के गलनांक उच्च होते हैं। कारण (R): विपरीत आवेशित आयनों के बीच प्रबल स्थिरवैद्युत आकर्षण बल होता है।",
+      "ans": 0,
+      "exp": "प्रबल आयनिक आकर्षण को तोड़ने के लिए अधिक ऊष्मा ऊर्जा चाहिए, इसलिए गलनांक उच्च होते हैं।"
+    },
+    {
+      "id": "chemistry10-ch3-m14",
+      "topicId": "chemistry10-3-t2",
+      "subTopicId": "chemistry10-3-t2-s2",
+      "topicCode": "3.2.2",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "विद्युत तारों की परस्पर वेल्डिंग (टांका लगाने) हेतु प्रयुक्त 'सोल्डर' किसकी मिश्रधातु है?",
+      "questionEn": "'Solder', used for welding electrical wires together, is an alloy of:",
+      "options": [
+        "Cu और Zn",
+        "Pb और Sn",
+        "Cu और Sn",
+        "Al और Mg"
+      ],
+      "optionsEn": [
+        "Cu and Zn",
+        "Pb and Sn",
+        "Cu and Sn",
+        "Al and Mg"
+      ],
+      "correctIndex": 1,
+      "explanation": "सोल्डर सीसा (Pb) व टिन (Sn) की मिश्रधातु है जिसका गलनांक कम होता है।",
+      "explanationEn": "Solder is an alloy of lead (Pb) and tin (Sn) with a low melting point.",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "layer": 2,
+      "q": "विद्युत तारों की परस्पर वेल्डिंग (टांका लगाने) हेतु प्रयुक्त 'सोल्डर' किसकी मिश्रधातु है?",
+      "ans": 1,
+      "exp": "सोल्डर सीसा (Pb) व टिन (Sn) की मिश्रधातु है जिसका गलनांक कम होता है।"
+    },
+    {
+      "id": "chemistry10-ch3-m15",
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t1-s2",
+      "topicCode": "3.1",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कौन-सी अधातु चमकदार (Lustrous) होती है?",
+      "questionEn": "Which non-metal is lustrous (shiny)?",
+      "options": [
+        "सल्फर",
+        "कार्बन (कोयला)",
+        "आयोडीन",
+        "क्लोरीन"
+      ],
+      "optionsEn": [
+        "Sulphur",
+        "Carbon (coal)",
+        "Iodine",
+        "Chlorine"
+      ],
+      "correctIndex": 2,
+      "explanation": "आयोडीन एक अधातु होने के बावजूद धात्विक चमक रखती है।",
+      "explanationEn": "Iodine is an exception among non-metals because it has a shiny, lustrous appearance.",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "layer": 2,
+      "q": "कौन-सी अधातु चमकदार (Lustrous) होती है?",
+      "ans": 2,
+      "exp": "आयोडीन एक अधातु होने के बावजूद धात्विक चमक रखती है।"
+    },
+    {
+      "id": "chemistry10-ch3-m16",
+      "topicId": "chemistry10-3-t2",
+      "subTopicId": "chemistry10-3-t2-s1",
+      "topicCode": "3.2.1",
+      "questionType": "mcq",
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "निम्न में से कौन-सा युग्म विस्थापन अभिक्रिया देगा?",
+      "questionEn": "Which of the following pairs will give a displacement reaction?",
+      "options": [
+        "NaCl विलयन एवं Cu धातु",
+        "MgCl₂ विलयन एवं Al धातु",
+        "FeSO₄ विलयन एवं Ag धातु",
+        "AgNO₃ विलयन एवं Cu धातु"
+      ],
+      "optionsEn": [
+        "NaCl solution and copper metal",
+        "MgCl₂ solution and aluminium metal",
+        "FeSO₄ solution and silver metal",
+        "AgNO₃ solution and copper metal"
+      ],
+      "correctIndex": 3,
+      "explanation": "ताँबा (Cu) चाँदी (Ag) से अधिक क्रियाशील है, अतः Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag होगा।",
+      "explanationEn": "Copper is more reactive than silver, so it displaces Ag from AgNO₃ solution.",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "layer": 2,
+      "q": "निम्न में से कौन-सा युग्म विस्थापन अभिक्रिया देगा?",
+      "ans": 3,
+      "exp": "ताँबा (Cu) चाँदी (Ag) से अधिक क्रियाशील है, अतः Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag होगा।"
+    },
+    {
+      "id": "chemistry10-ch3-m17",
+      "topicId": "chemistry10-3-t2",
+      "subTopicId": "chemistry10-3-t2-s2",
+      "topicCode": "3.2.2",
+      "questionType": "case-based",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: एक धातु X ऊष्माक्षेपी अभिक्रिया में Fe₂O₃ के साथ क्रिया कर गलित लोहा बनाती है जिससे रेल की पटरी जोड़ी जाती है। धातु X है:",
+      "questionEn": "Case: Metal X reacts exothermically with Fe₂O₃ to produce molten iron for welding railway tracks. Metal X is:",
+      "options": [
+        "एल्युमिनियम (Al)",
+        "जिंक (Zn)",
+        "ताँबा (Cu)",
+        "पारा (Hg)"
+      ],
+      "optionsEn": [
+        "Aluminium (Al)",
+        "Zinc (Zn)",
+        "Copper (Cu)",
+        "Mercury (Hg)"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह थर्मिट अभिक्रिया है: Fe₂O₃ + 2Al → 2Fe(l) + Al₂O₃ + ऊष्मा।",
+      "explanationEn": "This is the thermite reaction using aluminium (Al) to reduce iron(III) oxide.",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "layer": 2,
+      "q": "केस: एक धातु X ऊष्माक्षेपी अभिक्रिया में Fe₂O₃ के साथ क्रिया कर गलित लोहा बनाती है जिससे रेल की पटरी जोड़ी जाती है। धातु X है:",
+      "ans": 0,
+      "exp": "यह थर्मिट अभिक्रिया है: Fe₂O₃ + 2Al → 2Fe(l) + Al₂O₃ + ऊष्मा।"
+    },
+    {
+      "id": "chemistry10-ch3-m18",
+      "topicId": "chemistry10-3-t1",
+      "subTopicId": "chemistry10-3-t2-s2",
+      "topicCode": "3.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अति क्रियाशील धातुओं (जैसे Na, K, Al) का निष्कर्षण उनके गलित अयस्कों से किस विधि द्वारा किया जाता है?",
+      "questionEn": "Highly reactive metals like Na, K, and Al are extracted from their molten ores by:",
+      "options": [
+        "कार्बन अपचयन",
+        "विद्युत अपघटनी अपचयन",
+        "भर्जन",
+        "निस्तापन"
+      ],
+      "optionsEn": [
+        "Reduction with carbon",
+        "Electrolytic reduction",
+        "Roasting",
+        "Calcination"
+      ],
+      "correctIndex": 1,
+      "explanation": "उच्च क्रियाशील धातुओं की ऑक्सीजन से प्रबल बंधुता होती है, अतः कार्बन से अपचयन नहीं हो सकता — विद्युत अपघटन आवश्यक है।",
+      "explanationEn": "Because these metals have high affinity for oxygen, carbon cannot reduce them; electrolysis of molten salts is used.",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "layer": 2,
+      "q": "अति क्रियाशील धातुओं (जैसे Na, K, Al) का निष्कर्षण उनके गलित अयस्कों से किस विधि द्वारा किया जाता है?",
+      "ans": 1,
+      "exp": "उच्च क्रियाशील धातुओं की ऑक्सीजन से प्रबल बंधुता होती है, अतः कार्बन से अपचयन नहीं हो सकता — विद्युत अपघटन आवश्यक है।"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "chemistry10-ch3-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-3-t1",
+      "difficulty": "vvi",
+      "source": "vvi",
+      "question": "उभयधर्मी ऑक्साइड क्या होते हैं? दो उदाहरण एवं Al₂O₃ की अम्ल तथा क्षारक के साथ अभिक्रिया लिखिए।",
+      "questionEn": "What are amphoteric oxides? Give two examples and write equations showing Al₂O₃ reacting with an acid and a base.",
+      "answerPoints": [
+        "वे धात्विक ऑक्साइड जो अम्ल और क्षारक दोनों से अभिक्रिया कर लवण तथा जल बनाते हैं, उभयधर्मी ऑक्साइड कहलाते हैं। उदाहरण: Al₂O₃, ZnO।",
+        "अम्ल से: Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O।",
+        "क्षारक से: Al₂O₃ + 2NaOH → 2NaAlO₂ (सोडियम एल्युमिनेट) + H₂O।"
+      ],
+      "answerPointsEn": [
+        "Metal oxides that react with both acids and bases to produce salt and water are amphoteric oxides. Examples: Al₂O₃, ZnO.",
+        "With acid: Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O.",
+        "With base: Al₂O₃ + 2NaOH → 2NaAlO₂ (sodium aluminate) + H₂O."
+      ],
+      "chapterId": 3
+    },
+    {
+      "id": "chemistry10-ch3-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-3-t2",
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "भर्जन (Roasting) और निस्तापन (Calcination) में दो प्रमुख अंतर समीकरण सहित लिखिए।",
+      "questionEn": "Write two main differences between roasting and calcination with balanced equations.",
+      "answerPoints": [
+        "भर्जन: सल्फाइड अयस्क को वायु की अधिकता में गर्म किया जाता है — 2ZnS + 3O₂ —[Δ]→ 2ZnO + 2SO₂↑।",
+        "निस्तापन: कार्बोनेट अयस्क को सीमित वायु/वायु की अनुपस्थिति में गर्म किया जाता है — ZnCO₃ —[Δ]→ ZnO + CO₂↑।"
+      ],
+      "answerPointsEn": [
+        "Roasting: Sulphide ores are heated strongly in excess air — 2ZnS + 3O₂ —[Δ]→ 2ZnO + 2SO₂↑.",
+        "Calcination: Carbonate ores are heated strongly in limited/no air — ZnCO₃ —[Δ]→ ZnO + CO₂↑."
+      ],
+      "chapterId": 3
+    },
+    {
+      "id": "chemistry10-ch3-s3",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-3-t1",
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "सोडियम को केरोसिन में डुबोकर क्यों रखा जाता है?",
+      "questionEn": "Why is sodium kept immersed in kerosene oil?",
+      "answerPoints": [
+        "सोडियम अत्यंत अभिक्रियाशील धातु है जो खुले में रखने पर वायु की ऑक्सीजन व नमी से तुरंत अभिक्रिया कर आग पकड़ लेती है।",
+        "केरोसिन तेल इसे हवा और पानी के संपर्क से दूर रखता है, जिससे दुर्घटना नहीं होती।"
+      ],
+      "answerPointsEn": [
+        "Sodium is extremely reactive and catches fire spontaneously on exposure to air and moisture.",
+        "Kerosene oil cuts off contact with air and water, keeping it safe."
+      ],
+      "chapterId": 3
+    },
+    {
+      "id": "chemistry10-ch3-s4",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-3-t2",
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "आयनिक यौगिकों के गलनांक एवं क्वथनांक उच्च क्यों होते हैं?",
+      "questionEn": "Why do ionic compounds have high melting and boiling points?",
+      "answerPoints": [
+        "आयनिक यौगिक धनायनों और ऋणायनों से मिलकर बने होते हैं जिनके मध्य प्रबल स्थिरवैद्युत आकर्षण बल कार्य करता है।",
+        "इस प्रबल अंतर-आयनिक आकर्षण को तोड़ने के लिए बहुत अधिक ऊष्मा ऊर्जा की आवश्यकता होती है, अतः उनके गलनांक उच्च होते हैं।"
+      ],
+      "answerPointsEn": [
+        "Ionic compounds consist of oppositely charged ions held by strong electrostatic forces of attraction.",
+        "Considerable thermal energy is required to break these strong bonds, resulting in high melting and boiling points."
+      ],
+      "chapterId": 3,
+      "topicCode": "3.2",
+      "subTopicId": "chemistry10-3-t2-s2"
+    },
+    {
+      "id": "chemistry10-ch3-s5",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-3-t2",
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "मिश्रधातु (Alloy) क्या है? इसके दो उदाहरण और लाभ लिखिए।",
+      "questionEn": "What is an alloy? Give two examples and mention its advantages.",
+      "answerPoints": [
+        "दो या अधिक धातुओं (या धातु व अधातु) के समांगी मिश्रण को मिश्रधातु कहते हैं। उदाहरण: पीतल (Cu+Zn), काँसा (Cu+Sn)।",
+        "लाभ: संक्षारण से बचाव (जंग-रोधी) तथा कठोरता व वांछित विद्युत गुण प्राप्त करना।"
+      ],
+      "answerPointsEn": [
+        "An alloy is a homogeneous mixture of two or more metals (or a metal and a non-metal). Examples: Brass (Cu+Zn), Bronze (Cu+Sn).",
+        "Advantages: Improved corrosion resistance, hardness, and tailored electrical/melting properties."
+      ],
+      "chapterId": 3
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "chemistry10-ch3-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry10-3-t2",
+      "difficulty": "vvi",
+      "source": "vvi",
+      "question": "सक्रियता श्रेणी के आधार पर (क) निम्न, (ख) मध्यम, और (ग) उच्च अभिक्रियाशील धातुओं के निष्कर्षण की विधियों को प्रत्येक के समीकरण सहित समझाइए।",
+      "questionEn": "Based on the reactivity series, explain the extraction methods for (a) low, (b) medium, and (c) high reactivity metals with one equation each.",
+      "answerPoints": [
+        "[1.5 अंक] निम्न क्रियाशील (जैसे Hg, Cu): केवल भर्जन/गर्म करने से धातु मिल जाती है। 2HgS + 3O₂ → 2HgO + 2SO₂; 2HgO —[Δ]→ 2Hg + O₂।",
+        "[2 अंक] मध्यम क्रियाशील (जैसे Zn, Fe): सल्फाइड को भर्जन और कार्बोनेट को निस्तापन से ऑक्साइड में बदलते हैं (ZnCO₃ → ZnO + CO₂), फिर कार्बन द्वारा अपचयन (ZnO + C → Zn + CO)।",
+        "[1.5 अंक] उच्च क्रियाशील (जैसे Na, Al): कार्बन से अपचयन असंभव; गलित क्लोराइड/ऑक्साइड का विद्युत अपघटन किया जाता है। कैथोड: Na⁺ + e⁻ → Na।"
+      ],
+      "answerPointsEn": [
+        "[1.5 marks] Low reactivity (Hg, Cu): Extracted by heating alone. 2HgS + 3O₂ → 2HgO + 2SO₂; 2HgO —[Δ]→ 2Hg + O₂.",
+        "[2 marks] Medium reactivity (Zn, Fe): Converted to oxide via roasting/calcination (ZnCO₃ → ZnO + CO₂), then reduced with carbon (ZnO + C → Zn + CO).",
+        "[1.5 marks] High reactivity (Na, Al): Cannot be reduced by carbon; extracted via electrolytic reduction of molten ore. Cathode: Na⁺ + e⁻ → Na."
+      ],
+      "chapterId": 3,
+      "topicCode": "3.2",
+      "subTopicId": "chemistry10-3-t2-s3"
+    },
+    {
+      "id": "chemistry10-ch3-l2",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry10-3-t1",
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "भौतिक एवं रासायनिक गुणधर्मों के आधार पर धातुओं और अधातुओं में पाँच प्रमुख अंतर लिखिए।",
+      "questionEn": "State five major differences between metals and non-metals based on physical and chemical properties.",
+      "answerPoints": [
+        "[1 अंक] आघातवर्धनीयता व तन्यता: धातुएँ आघातवर्धनीय एवं तन्य होती हैं; अधातुएँ भंगुर होती हैं।",
+        "[1 अंक] चालकता: धातुएँ ऊष्मा व विद्युत की सुचालक हैं; अधातुएँ कुचालक (अपवाद: ग्रेफाइट)।",
+        "[1 अंक] ऑक्साइड प्रकृति: धातुएँ क्षारीय (कुछ उभयधर्मी) ऑक्साइड बनाती हैं; अधातुएँ अम्लीय/उदासीन ऑक्साइड।",
+        "[1 अंक] अम्ल से क्रिया: हाइड्रोजन से ऊपर की धातुएँ तनु अम्ल से H₂ देती हैं; अधातुएँ नहीं।",
+        "[1 अंक] इलेक्ट्रॉन प्रवृत्ति: धातुएँ इलेक्ट्रॉन त्याग कर धनायन बनाती हैं; अधातुएँ इलेक्ट्रॉन ग्रहण कर ऋणायन बनाती हैं।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Malleability & ductility: Metals are malleable and ductile; non-metals are brittle.",
+        "[1 mark] Conductivity: Metals conduct heat/electricity well; non-metals are insulators (except graphite).",
+        "[1 mark] Oxide nature: Metals form basic (some amphoteric) oxides; non-metals form acidic or neutral oxides.",
+        "[1 mark] With dilute acids: Metals above H evolve H₂ gas; non-metals do not.",
+        "[1 mark] Electron tendency: Metals lose e⁻ to form cations; non-metals gain e⁻ to form anions."
+      ],
+      "chapterId": 3,
+      "topicCode": "3.1",
+      "subTopicId": "chemistry10-3-t1-s2"
+    },
+    {
+      "id": "chemistry10-ch3-l3",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry10-3-t1",
+      "difficulty": "medium",
+      "source": "vvi",
+      "question": "धातुओं के विद्युत-अपघटनी परिष्करण (Electrolytic Refining) का सिद्धांत लिखिए। अशुद्ध ताँबे के परिष्करण में एनोड, कैथोड, विद्युत अपघट्य तथा एनोड पंक को स्पष्ट कीजिए।",
+      "questionEn": "Explain the principle of electrolytic refining of metals. Identify the anode, cathode, electrolyte, and anode mud in the refining of impure copper.",
+      "answerPoints": [
+        "[1 अंक] सिद्धांत: अशुद्ध धातु को शुद्ध करने हेतु विद्युत धारा प्रवाहित कर धातु को एनोड से कैथोड पर स्थानांतरित किया जाता है।",
+        "[1 अंक] एनोड (+): अशुद्ध ताँबे की मोटी छड़ (Cu → Cu²⁺ + 2e⁻)।",
+        "[1 अंक] कैथोड (−): शुद्ध ताँबे की पतली पट्टी (Cu²⁺ + 2e⁻ → Cu)।",
+        "[1 अंक] विद्युत अपघट्य: अम्लीकृत कॉपर सल्फेट (CuSO₄) का जलीय विलयन।",
+        "[1 अंक] एनोड पंक: अघुलनशील अशुद्धियाँ (जैसे Au, Ag) एनोड के नीचे कीचड़ के रूप में एकत्र हो जाती हैं।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Principle: Passing electricity dissolves impure metal from the anode and deposits pure metal on the cathode.",
+        "[1 mark] Anode (+): Thick block of impure copper (Cu → Cu²⁺ + 2e⁻).",
+        "[1 mark] Cathode (−): Thin strip of pure copper (Cu²⁺ + 2e⁻ → Cu).",
+        "[1 mark] Electrolyte: Acidified aqueous copper sulphate (CuSO₄) solution.",
+        "[1 mark] Anode mud: Insoluble impurities (such as Au, Ag) settle beneath the anode as anode mud."
+      ],
+      "chapterId": 3,
+      "topicCode": "3.1"
+    }
+  ],
+  "fullNotesHtml": "<section class=\"chapter-notes\">\n  <h2>अध्याय 3: धातुएँ एवं अधातुएँ (Metals and Non-Metals)</h2>\n  <p>तत्वों को उनके भौतिक एवं रासायनिक गुणों के आधार पर <strong>धातु (Metals)</strong> और <strong>अधातु (Non-metals)</strong> में बाँटा जाता है। धातुएँ प्रायः कठोर, चमकदार, आघातवर्धनीय (पीटने पर पतली चादर), तन्य (खींचकर तार बनाने योग्य — सोना सबसे अधिक तन्य), तथा ऊष्मा एवं विद्युत की सुचालक होती हैं (चाँदी सर्वश्रेष्ठ सुचालक है)।</p>\n\n  <div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\">\n    <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\" role=\"img\" aria-label=\"Reactivity Series of Metals\">\n  <rect x=\"4\" y=\"4\" width=\"712\" height=\"332\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">Reactivity Series of Metals &amp; Extraction Methods</text>\n  <!-- Bracket Group Headers -->\n  <rect x=\"520\" y=\"48\" width=\"176\" height=\"84\" rx=\"6\" fill=\"#dc2626\" fill-opacity=\"0.1\" stroke=\"#dc2626\"/>\n  <text x=\"608\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">High Reactivity</text>\n  <text x=\"608\" y=\"99\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Electrolysis of molten ore</text>\n  <rect x=\"520\" y=\"142\" width=\"176\" height=\"92\" rx=\"6\" fill=\"#d97706\" fill-opacity=\"0.1\" stroke=\"#d97706\"/>\n  <text x=\"608\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#d97706\">Medium Reactivity</text>\n  <text x=\"608\" y=\"197\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Reduction with Carbon (C)</text>\n  <text x=\"608\" y=\"211\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"currentColor\">(Roasting / Calcination)</text>\n  <rect x=\"520\" y=\"244\" width=\"176\" height=\"68\" rx=\"6\" fill=\"#059669\" fill-opacity=\"0.1\" stroke=\"#059669\"/>\n  <text x=\"608\" y=\"274\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#059669\">Low Reactivity</text>\n  <text x=\"608\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Found free / Roasting only</text>\n  <!-- Reactivity Bars -->\n  <g font-family=\"sans-serif\" font-size=\"11\" font-weight=\"600\">\n    <text x=\"112\" y=\"64\" text-anchor=\"end\" fill=\"currentColor\">Potassium (K)</text>\n    <rect x=\"122\" y=\"51\" width=\"380\" height=\"16\" rx=\"4\" fill=\"#b91c1c\"/>\n    <text x=\"112\" y=\"84\" text-anchor=\"end\" fill=\"currentColor\">Sodium (Na)</text>\n    <rect x=\"122\" y=\"71\" width=\"348\" height=\"16\" rx=\"4\" fill=\"#dc2626\"/>\n    <text x=\"112\" y=\"104\" text-anchor=\"end\" fill=\"currentColor\">Calcium (Ca)</text>\n    <rect x=\"122\" y=\"91\" width=\"318\" height=\"16\" rx=\"4\" fill=\"#ea580c\"/>\n    <text x=\"112\" y=\"124\" text-anchor=\"end\" fill=\"currentColor\">Magnesium (Mg)</text>\n    <rect x=\"122\" y=\"111\" width=\"288\" height=\"16\" rx=\"4\" fill=\"#f97316\"/>\n    <text x=\"112\" y=\"144\" text-anchor=\"end\" fill=\"currentColor\">Aluminium (Al)</text>\n    <rect x=\"122\" y=\"131\" width=\"260\" height=\"16\" rx=\"4\" fill=\"#f59e0b\"/>\n    <text x=\"112\" y=\"168\" text-anchor=\"end\" fill=\"currentColor\">Zinc (Zn)</text>\n    <rect x=\"122\" y=\"155\" width=\"225\" height=\"16\" rx=\"4\" fill=\"#eab308\"/>\n    <text x=\"112\" y=\"188\" text-anchor=\"end\" fill=\"currentColor\">Iron (Fe)</text>\n    <rect x=\"122\" y=\"175\" width=\"195\" height=\"16\" rx=\"4\" fill=\"#ca8a04\"/>\n    <text x=\"112\" y=\"208\" text-anchor=\"end\" fill=\"currentColor\">Lead (Pb)</text>\n    <rect x=\"122\" y=\"195\" width=\"168\" height=\"16\" rx=\"4\" fill=\"#84cc16\"/>\n    <text x=\"112\" y=\"228\" text-anchor=\"end\" fill=\"#2563eb\">[Hydrogen H]</text>\n    <rect x=\"122\" y=\"215\" width=\"142\" height=\"16\" rx=\"4\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-dasharray=\"4 2\"/>\n    <text x=\"112\" y=\"256\" text-anchor=\"end\" fill=\"currentColor\">Copper (Cu)</text>\n    <rect x=\"122\" y=\"243\" width=\"112\" height=\"16\" rx=\"4\" fill=\"#14b8a6\"/>\n    <text x=\"112\" y=\"276\" text-anchor=\"end\" fill=\"currentColor\">Mercury (Hg)</text>\n    <rect x=\"122\" y=\"263\" width=\"84\" height=\"16\" rx=\"4\" fill=\"#0d9488\"/>\n    <text x=\"112\" y=\"296\" text-anchor=\"end\" fill=\"currentColor\">Silver (Ag)</text>\n    <rect x=\"122\" y=\"283\" width=\"56\" height=\"16\" rx=\"4\" fill=\"#059669\"/>\n    <text x=\"112\" y=\"316\" text-anchor=\"end\" fill=\"currentColor\">Gold (Au)</text>\n    <rect x=\"122\" y=\"303\" width=\"30\" height=\"16\" rx=\"4\" fill=\"#047857\"/>\n  </g>\n  <text x=\"360\" y=\"328\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Metals above [H] displace H₂ gas from dilute acids; metals below [H] do not.</text>\n</svg>\n    <p style=\"font-size:12px;opacity:0.8;\">चित्र 3.1: धातुओं की सक्रियता श्रेणी (Reactivity Series) तथा निष्कर्षण की विधियाँ।</p>\n  </div>\n\n  <h3>1. भौतिक गुणधर्म तुलना एवं प्रमुख अपवाद (Board High-Yield)</h3>\n  <table>\n    <thead>\n      <tr><th>गुणधर्म</th><th>धातु (Metals)</th><th>अधातु (Non-metals)</th><th>प्रमुख अपवाद</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>अवस्था (कमरे के ताप पर)</td><td>ठोस</td><td>ठोस या गैस</td><td><strong>पारा (Hg)</strong> द्रव धातु; <strong>ब्रोमीन (Br)</strong> द्रव अधातु</td></tr>\n      <tr><td>चमक (Lustre)</td><td>चमकीली</td><td>चमकहीन</td><td><strong>आयोडीन (I)</strong> चमकदार अधातु</td></tr>\n      <tr><td>कठोरता</td><td>कठोर</td><td>भंगुर/मुलायम</td><td><strong>Na, K, Li</strong> चाकू से काटी जा सकती हैं; <strong>हीरा</strong> सबसे कठोर</td></tr>\n      <tr><td>विद्युत चालकता</td><td>सुचालक</td><td>कुचालक</td><td><strong>ग्रेफाइट</strong> (कार्बन अपररूप) विद्युत का सुचालक अधातु</td></tr>\n      <tr><td>गलनांक / क्वथनांक</td><td>उच्च</td><td>निम्न</td><td><strong>गैलियम (Ga), सीज़ियम (Cs)</strong> हथेली पर पिघल जाती हैं</td></tr>\n    </tbody>\n  </table>\n\n  <h3>2. धातुओं के रासायनिक गुणधर्म एवं उभयधर्मी ऑक्साइड</h3>\n  <ul>\n    <li><strong>ऑक्सीजन के साथ:</strong> धातुएँ क्षारीय ऑक्साइड बनाती हैं (<code>2Cu + O₂ —[Δ]→ 2CuO [काला]</code>)। <strong>उभयधर्मी ऑक्साइड (Amphoteric Oxides):</strong> वे ऑक्साइड जो अम्ल और क्षारक दोनों से क्रिया कर लवण व जल बनाते हैं — <strong>Al₂O₃</strong> और <strong>ZnO</strong>।\n      <ul>\n        <li><code>Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O</code></li>\n        <li><code>Al₂O₃ + 2NaOH → 2NaAlO₂ (सोडियम एल्युमिनेट) + H₂O</code></li>\n      </ul>\n    </li>\n    <li><strong>जल के साथ:</strong> K, Na ठंडे जल से प्रचंड अभिक्रिया कर आग पकड़ लेती हैं (<code>2Na + 2H₂O → 2NaOH + H₂↑ + ऊष्मा</code> — इसलिए <strong>केरोसिन तेल</strong> में रखते हैं)। Ca व Mg जल पर तैरने लगती हैं। Al, Fe, Zn केवल भाप से क्रिया करती हैं: <code>3Fe + 4H₂O(g) → Fe₃O₄ + 4H₂↑</code>। Pb, Cu, Ag, Au जल से क्रिया नहीं करतीं।</li>\n    <li><strong>तनु अम्ल के साथ:</strong> हाइड्रोजन से ऊपर की धातुएँ H₂ विस्थापित करती हैं। <em>अपवाद:</em> <code>HNO₃</code> प्रबल ऑक्सीकारक है जो H₂ को H₂O में ऑक्सीकृत कर देता है (केवल <strong>Mg</strong> और <strong>Mn</strong> अति तनु HNO₃ से H₂ देती हैं)।</li>\n    <li><strong>अम्लराज (Aqua Regia):</strong> ताजे सांद्र <strong>HCl और सांद्र HNO₃ का 3:1</strong> मिश्रण जो सोने (Au) और प्लैटिनम (Pt) को भी घोल देता है।</li>\n  </ul>\n\n  <h3>3. आयनिक यौगिक (विद्युत संयोजक यौगिक) एवं गुणधर्म</h3>\n  <p>धातु से अधातु में इलेक्ट्रॉन के पूर्ण स्थानांतरण से बनने वाले यौगिकों को <strong>आयनिक यौगिक</strong> कहते हैं (जैसे NaCl, MgCl₂)।</p>\n  <div class=\"worked-example\">\n    <h4>उदाहरण 1: NaCl एवं MgCl₂ का निर्माण (इलेक्ट्रॉन बिंदु संरचना)</h4>\n    <ul>\n      <li><code>Na (2,8,1) → Na⁺ (2,8) + e⁻</code> और <code>Cl (2,8,7) + e⁻ → Cl⁻ (2,8,8)</code> → स्थिरवैद्युत आकर्षण से <strong>Na⁺Cl⁻</strong>।</li>\n      <li><code>Mg (2,8,2) → Mg²⁺ + 2e⁻</code> तथा <code>2Cl + 2e⁻ → 2Cl⁻</code> → <strong>MgCl₂</strong>।</li>\n    </ul>\n    <p><strong>मुख्य गुण:</strong> ठोस व भंगुर, <strong>उच्च गलनांक व क्वथनांक</strong> (प्रबल स्थिरवैद्युत बल के कारण), जल में घुलनशील पर केरोसिन/पेट्रोल में अघुलनशील, ठोस में कुचालक पर <strong>गलित या जलीय अवस्था में सुचालक</strong> (मुक्त आयनों के कारण)।</p>\n  </div>\n\n  <h3>4. धातु निष्कर्षण (धातुकर्म / Metallurgy) — हल किए गए उदाहरण</h3>\n  <p>पृथ्वी की भूपर्पटी में प्राकृतिक रूप से पाए जाने वाले तत्वों/यौगिकों को <strong>खनिज (Minerals)</strong> कहते हैं। जिन खनिजों से लाभप्रद रूप से धातु निकाली जा सके उन्हें <strong>अयस्क (Ores)</strong> कहते हैं। अशुद्धियों (मिट्टी, रेत) को <strong>गैंग (Gangue)</strong> कहते हैं।</p>\n\n  <div class=\"worked-example\">\n    <h4>उदाहरण 2: भर्जन (Roasting) बनाम निस्तापन (Calcination)</h4>\n    <table>\n      <thead><tr><th>आधार</th><th>भर्जन (Roasting)</th><th>निस्तापन (Calcination)</th></tr></thead>\n      <tbody>\n        <tr><td>अयस्क प्रकार</td><td>सल्फाइड अयस्क (जैसे ZnS, HgS)</td><td>कार्बोनेट अयस्क (जैसे ZnCO₃)</td></tr>\n        <tr><td>वायु की स्थिति</td><td>वायु की <strong>अधिकता</strong> में गर्म करना</td><td>वायु की <strong>सीमित/अनुपस्थिति</strong> में गर्म करना</td></tr>\n        <tr><td>समीकरण</td><td><code>2ZnS + 3O₂ —[Δ]→ 2ZnO + 2SO₂↑</code></td><td><code>ZnCO₃ —[Δ]→ ZnO + CO₂↑</code></td></tr>\n      </tbody>\n    </table>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>उदाहरण 3: थर्मिट अभिक्रिया (रेल की पटरी जोड़ना)</h4>\n    <p><code>Fe₂O₃(s) + 2Al(s) → 2Fe(l) [गलित लोहा] + Al₂O₃(s) + ऊष्मा</code> — अत्यंत ऊष्माक्षेपी विस्थापन अभिक्रिया; दरार पड़ी रेल पटरियों व मशीन के पुर्जों को जोड़ने में प्रयुक्त।</p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>उदाहरण 4: ताँबे का विद्युत-अपघटनी परिष्करण (Electrolytic Refining)</h4>\n    <p><strong>एनोड (+):</strong> अशुद्ध मोटी ताँबे की छड़। <strong>कैथोड (−):</strong> शुद्ध पतली ताँबे की पट्टी। <strong>विद्युत अपघट्य:</strong> अम्लीकृत <code>CuSO₄</code> विलयन। अघुलनशील अशुद्धियाँ एनोड के नीचे <strong>एनोड पंक (Anode Mud)</strong> के रूप में जमा होती हैं।</p>\n  </div>\n\n  <h3>5. प्रमुख अयस्क एवं धातुकर्म सारांश तालिका (High-Yield Ores)</h3>\n  <table>\n    <thead>\n      <tr><th>धातु</th><th>प्रमुख अयस्क का नाम</th><th>रासायनिक सूत्र</th><th>अयस्क प्रकार</th><th>निष्कर्षण विधि</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>एल्युमिनियम (Al)</td><td>बॉक्साइट (Bauxite)</td><td><code>Al₂O₃·2H₂O</code></td><td>ऑक्साइड</td><td>गलित अयस्क का विद्युत अपघटन</td></tr>\n      <tr><td>लोहा (Fe)</td><td>हेमाटाइट (Haematite)</td><td><code>Fe₂O₃</code></td><td>ऑक्साइड</td><td>कार्बन/CO द्वारा अपचयन</td></tr>\n      <tr><td>जस्ता (Zn)</td><td>ज़िंक ब्लेंड / कैलामाइन</td><td><code>ZnS / ZnCO₃</code></td><td>सल्फाइड / कार्बोनेट</td><td>भर्जन/निस्तापन → C अपचयन</td></tr>\n      <tr><td>पारा (Hg)</td><td>सिनेबार (Cinnabar)</td><td><code>HgS</code></td><td>सल्फाइड</td><td>केवल भर्जन (वायु में गर्म)</td></tr>\n      <tr><td>ताँबा (Cu)</td><td>कॉपर ग्लान्स / कॉपर पाइराइट</td><td><code>Cu₂S / CuFeS₂</code></td><td>सल्फाइड</td><td>आंशिक भर्जन व स्व-अपचयन</td></tr>\n      <tr><td>सीसा (Pb)</td><td>गैलेना (Galena)</td><td><code>PbS</code></td><td>सल्फाइड</td><td>भर्जन → कार्बन अपचयन</td></tr>\n    </tbody>\n  </table>\n\n  <h3>6. प्रमुख मिश्रधातुएँ (Alloys) एवं संक्षारण सुरक्षा</h3>\n  <ul>\n    <li><strong>पीतल (Brass):</strong> ताँबा (Cu) + जस्ता (Zn)</li>\n    <li><strong>काँसा (Bronze):</strong> ताँबा (Cu) + टिन (Sn)</li>\n    <li><strong>सोल्डर (Solder):</strong> सीसा (Pb) + टिन (Sn) — निम्न गलनांक, विद्युत तार वेल्डिंग हेतु।</li>\n    <li><strong>अमलगम (Amalgam):</strong> पारे (Hg) के साथ किसी अन्य धातु की मिश्रधातु।</li>\n    <li><strong>स्टेनलेस स्टील:</strong> लोहा + निकेल (Ni) + क्रोमियम (Cr) + अल्प कार्बन (जंग-रोधी)।</li>\n    <li><strong>यशदलेपन (Galvanization):</strong> लोहे व इस्पात को जंग से बचाने के लिए उन पर <strong>जस्ते (Zn)</strong> की पतली परत चढ़ाना।</li>\n  </ul>\n\n  <h3>7. सामान्य गलतियाँ एवं Expected 2027 बोर्ड भार</h3>\n  <div class=\"mistakes-box\">\n    <ul>\n      <li><strong>गलती 1:</strong> भर्जन (सल्फाइड + अधिक वायु) और निस्तापन (कार्बोनेट + सीमित वायु) के समीकरण आपस में उलट देना।</li>\n      <li><strong>गलती 2:</strong> पीतल (<code>Cu+Zn</code>) और काँसा (<code>Cu+Sn</code>) के घटकों को भ्रमित करना। ट्रिक: <em>\"पिताजी\"</em> = पीतल = ताँबा + ज़िंक।</li>\n      <li><strong>गलती 3:</strong> आयनिक ठोस को विद्युत का सुचालक लिख देना — वे केवल <strong>गलित या जलीय</strong> अवस्था में सुचालक होते हैं।</li>\n      <li><strong>गलती 4:</strong> गैंग (अयस्क में मिट्टी/रेत अशुद्धि) और एनोड पंक (विद्युत परिष्करण में एनोड के नीचे जमा अघुलनशील अशुद्धियाँ) को एक समझ लेना।</li>\n    </ul>\n  </div>\n  <div class=\"expected-box\">\n    <p><strong>BSEB अनुमानित भार:</strong> 5 अंक (2–3 MCQ + 1 लघु उत्तरीय भर्जन/निस्तापन या उभयधर्मी ऑक्साइड + कभी-कभी 1 दीर्घ उत्तरीय धातु निष्कर्षण)।</p>\n    <ul>\n      <li><strong>उच्च प्राथमिकता विषय:</strong> सक्रियता श्रेणी क्रम, उभयधर्मी ऑक्साइड (<code>Al₂O₃, ZnO</code>), भर्जन बनाम निस्तापन, थर्मिट अभिक्रिया, प्रमुख अयस्क (सिनेबार, बॉक्साइट), तथा मिश्रधातुएँ (पीतल, काँसा, सोल्डर)।</li>\n    </ul>\n  </div>\n</section>",
+  "fullNotesHtmlEn": "<section class=\"chapter-notes\">\n  <h2>Chapter 3: Metals and Non-Metals</h2>\n  <p>Elements are broadly classified into <strong>metals</strong> and <strong>non-metals</strong> based on their physical and chemical properties. Metals are typically hard, lustrous, malleable (beaten into thin sheets), ductile (drawn into wires — gold is the most ductile), and good conductors of heat and electricity (silver is the best conductor).</p>\n\n  <div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\">\n    <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\" role=\"img\" aria-label=\"Reactivity Series of Metals\">\n  <rect x=\"4\" y=\"4\" width=\"712\" height=\"332\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">Reactivity Series of Metals &amp; Extraction Methods</text>\n  <!-- Bracket Group Headers -->\n  <rect x=\"520\" y=\"48\" width=\"176\" height=\"84\" rx=\"6\" fill=\"#dc2626\" fill-opacity=\"0.1\" stroke=\"#dc2626\"/>\n  <text x=\"608\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">High Reactivity</text>\n  <text x=\"608\" y=\"99\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Electrolysis of molten ore</text>\n  <rect x=\"520\" y=\"142\" width=\"176\" height=\"92\" rx=\"6\" fill=\"#d97706\" fill-opacity=\"0.1\" stroke=\"#d97706\"/>\n  <text x=\"608\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#d97706\">Medium Reactivity</text>\n  <text x=\"608\" y=\"197\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Reduction with Carbon (C)</text>\n  <text x=\"608\" y=\"211\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"currentColor\">(Roasting / Calcination)</text>\n  <rect x=\"520\" y=\"244\" width=\"176\" height=\"68\" rx=\"6\" fill=\"#059669\" fill-opacity=\"0.1\" stroke=\"#059669\"/>\n  <text x=\"608\" y=\"274\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#059669\">Low Reactivity</text>\n  <text x=\"608\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Found free / Roasting only</text>\n  <!-- Reactivity Bars -->\n  <g font-family=\"sans-serif\" font-size=\"11\" font-weight=\"600\">\n    <text x=\"112\" y=\"64\" text-anchor=\"end\" fill=\"currentColor\">Potassium (K)</text>\n    <rect x=\"122\" y=\"51\" width=\"380\" height=\"16\" rx=\"4\" fill=\"#b91c1c\"/>\n    <text x=\"112\" y=\"84\" text-anchor=\"end\" fill=\"currentColor\">Sodium (Na)</text>\n    <rect x=\"122\" y=\"71\" width=\"348\" height=\"16\" rx=\"4\" fill=\"#dc2626\"/>\n    <text x=\"112\" y=\"104\" text-anchor=\"end\" fill=\"currentColor\">Calcium (Ca)</text>\n    <rect x=\"122\" y=\"91\" width=\"318\" height=\"16\" rx=\"4\" fill=\"#ea580c\"/>\n    <text x=\"112\" y=\"124\" text-anchor=\"end\" fill=\"currentColor\">Magnesium (Mg)</text>\n    <rect x=\"122\" y=\"111\" width=\"288\" height=\"16\" rx=\"4\" fill=\"#f97316\"/>\n    <text x=\"112\" y=\"144\" text-anchor=\"end\" fill=\"currentColor\">Aluminium (Al)</text>\n    <rect x=\"122\" y=\"131\" width=\"260\" height=\"16\" rx=\"4\" fill=\"#f59e0b\"/>\n    <text x=\"112\" y=\"168\" text-anchor=\"end\" fill=\"currentColor\">Zinc (Zn)</text>\n    <rect x=\"122\" y=\"155\" width=\"225\" height=\"16\" rx=\"4\" fill=\"#eab308\"/>\n    <text x=\"112\" y=\"188\" text-anchor=\"end\" fill=\"currentColor\">Iron (Fe)</text>\n    <rect x=\"122\" y=\"175\" width=\"195\" height=\"16\" rx=\"4\" fill=\"#ca8a04\"/>\n    <text x=\"112\" y=\"208\" text-anchor=\"end\" fill=\"currentColor\">Lead (Pb)</text>\n    <rect x=\"122\" y=\"195\" width=\"168\" height=\"16\" rx=\"4\" fill=\"#84cc16\"/>\n    <text x=\"112\" y=\"228\" text-anchor=\"end\" fill=\"#2563eb\">[Hydrogen H]</text>\n    <rect x=\"122\" y=\"215\" width=\"142\" height=\"16\" rx=\"4\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"#2563eb\" stroke-dasharray=\"4 2\"/>\n    <text x=\"112\" y=\"256\" text-anchor=\"end\" fill=\"currentColor\">Copper (Cu)</text>\n    <rect x=\"122\" y=\"243\" width=\"112\" height=\"16\" rx=\"4\" fill=\"#14b8a6\"/>\n    <text x=\"112\" y=\"276\" text-anchor=\"end\" fill=\"currentColor\">Mercury (Hg)</text>\n    <rect x=\"122\" y=\"263\" width=\"84\" height=\"16\" rx=\"4\" fill=\"#0d9488\"/>\n    <text x=\"112\" y=\"296\" text-anchor=\"end\" fill=\"currentColor\">Silver (Ag)</text>\n    <rect x=\"122\" y=\"283\" width=\"56\" height=\"16\" rx=\"4\" fill=\"#059669\"/>\n    <text x=\"112\" y=\"316\" text-anchor=\"end\" fill=\"currentColor\">Gold (Au)</text>\n    <rect x=\"122\" y=\"303\" width=\"30\" height=\"16\" rx=\"4\" fill=\"#047857\"/>\n  </g>\n  <text x=\"360\" y=\"328\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Metals above [H] displace H₂ gas from dilute acids; metals below [H] do not.</text>\n</svg>\n    <p style=\"font-size:12px;opacity:0.8;\">Figure 3.1: The reactivity series of metals mapped to their industrial extraction methods.</p>\n  </div>\n\n  <h3>1. Physical Properties Comparison &amp; Key Exceptions</h3>\n  <table>\n    <thead>\n      <tr><th>Property</th><th>Metals</th><th>Non-Metals</th><th>Key Exceptions (Board Favourite)</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>State (room temp.)</td><td>Solid</td><td>Solid or gas</td><td><strong>Mercury (Hg)</strong> is liquid metal; <strong>Bromine (Br)</strong> is liquid non-metal</td></tr>\n      <tr><td>Lustre</td><td>Shiny / lustrous</td><td>Dull</td><td><strong>Iodine (I)</strong> is a lustrous non-metal</td></tr>\n      <tr><td>Hardness</td><td>Hard</td><td>Brittle / soft</td><td><strong>Na, K, Li</strong> cut with a knife; <strong>Diamond</strong> is hardest known</td></tr>\n      <tr><td>Conductivity</td><td>Good conductor</td><td>Poor conductor</td><td><strong>Graphite</strong> (carbon allotrope) conducts electricity</td></tr>\n      <tr><td>Melting point</td><td>High</td><td>Low</td><td><strong>Gallium (Ga) &amp; Caesium (Cs)</strong> melt on the palm</td></tr>\n    </tbody>\n  </table>\n\n  <h3>2. Chemical Properties of Metals &amp; Amphoteric Oxides</h3>\n  <ul>\n    <li><strong>Reaction with Oxygen:</strong> Metals form basic oxides (<code>2Cu + O₂ —[Δ]→ 2CuO [black]</code>). <strong>Amphoteric Oxides:</strong> Oxides that react with BOTH acids and bases to produce salt and water — <strong>Al₂O₃</strong> and <strong>ZnO</strong>.\n      <ul>\n        <li><code>Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O</code></li>\n        <li><code>Al₂O₃ + 2NaOH → 2NaAlO₂ (sodium aluminate) + H₂O</code></li>\n      </ul>\n    </li>\n    <li><strong>Reaction with Water:</strong> K and Na react violently with cold water and catch fire (<code>2Na + 2H₂O → 2NaOH + H₂↑ + Heat</code> — hence stored under <strong>kerosene oil</strong>). Ca and Mg float on water due to H₂ bubbles. Al, Fe, and Zn react only with steam: <code>3Fe + 4H₂O(g) → Fe₃O₄ + 4H₂↑</code>. Pb, Cu, Ag, Au do not react with water.</li>\n    <li><strong>Reaction with Dilute Acids:</strong> Metals above H displace H₂. <em>Exception:</em> <code>HNO₃</code> is a strong oxidising agent that oxidises H₂ to water (only <strong>Mg</strong> and <strong>Mn</strong> evolve H₂ with very dilute HNO₃).</li>\n    <li><strong>Aqua Regia:</strong> Freshly prepared <strong>3:1 mixture of conc. HCl and conc. HNO₃</strong> capable of dissolving noble metals like gold (Au) and platinum (Pt).</li>\n  </ul>\n\n  <h3>3. Ionic Compounds &amp; Their Properties</h3>\n  <p>Compounds formed by the complete transfer of electrons from a metal to a non-metal are called <strong>ionic (electrovalent) compounds</strong> (e.g., NaCl, MgCl₂).</p>\n  <div class=\"worked-example\">\n    <h4>Example 1: Electron-Transfer Formation of NaCl and MgCl₂</h4>\n    <ul>\n      <li><code>Na (2,8,1) → Na⁺ (2,8) + e⁻</code> and <code>Cl (2,8,7) + e⁻ → Cl⁻ (2,8,8)</code> → held by strong electrostatic attraction as <strong>Na⁺Cl⁻</strong>.</li>\n      <li><code>Mg (2,8,2) → Mg²⁺ + 2e⁻</code> and <code>2Cl + 2e⁻ → 2Cl⁻</code> → <strong>MgCl₂</strong>.</li>\n    </ul>\n    <p><strong>Properties:</strong> Hard brittle solids, <strong>high melting/boiling points</strong>, soluble in water but insoluble in kerosene/petrol, insulate in solid state but <strong>conduct electricity when molten or dissolved in water</strong> due to mobile ions.</p>\n  </div>\n\n  <h3>4. Metallurgy — Worked Examples &amp; Key Distinctions</h3>\n  <p>Naturally occurring elements/compounds in the Earth's crust are <strong>minerals</strong>. Minerals from which metals can be extracted profitably are <strong>ores</strong>. Earthy impurities (sand, soil) are called <strong>gangue</strong>.</p>\n\n  <div class=\"worked-example\">\n    <h4>Example 2: Roasting vs Calcination</h4>\n    <table>\n      <thead><tr><th>Basis</th><th>Roasting</th><th>Calcination</th></tr></thead>\n      <tbody>\n        <tr><td>Ore type</td><td>Sulphide ores (e.g., ZnS, HgS)</td><td>Carbonate ores (e.g., ZnCO₃)</td></tr>\n        <tr><td>Air supply</td><td>Heated strongly in <strong>excess air</strong></td><td>Heated strongly in <strong>limited/no air</strong></td></tr>\n        <tr><td>Equation</td><td><code>2ZnS + 3O₂ —[Δ]→ 2ZnO + 2SO₂↑</code></td><td><code>ZnCO₃ —[Δ]→ ZnO + CO₂↑</code></td></tr>\n      </tbody>\n    </table>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>Example 3: Thermite Reaction (Joining Railway Tracks)</h4>\n    <p><code>Fe₂O₃(s) + 2Al(s) → 2Fe(l) [molten iron] + Al₂O₃(s) + Heat</code> — highly exothermic displacement reaction used to weld cracked railway tracks and heavy machine parts.</p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>Example 4: Electrolytic Refining of Copper</h4>\n    <p><strong>Anode (+):</strong> Thick block of impure copper. <strong>Cathode (−):</strong> Thin strip of pure copper. <strong>Electrolyte:</strong> Acidified <code>CuSO₄</code> solution. Insoluble impurities settle below the anode as <strong>anode mud</strong>.</p>\n  </div>\n\n  <h3>5. Important Ores &amp; Metallurgy Summary Table</h3>\n  <table>\n    <thead>\n      <tr><th>Metal</th><th>Chief Ore Name</th><th>Formula</th><th>Ore Type</th><th>Extraction Method</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>Aluminium (Al)</td><td>Bauxite</td><td><code>Al₂O₃·2H₂O</code></td><td>Oxide</td><td>Electrolysis of molten ore</td></tr>\n      <tr><td>Iron (Fe)</td><td>Haematite</td><td><code>Fe₂O₃</code></td><td>Oxide</td><td>Reduction with carbon/CO</td></tr>\n      <tr><td>Zinc (Zn)</td><td>Zinc blende / Calamine</td><td><code>ZnS / ZnCO₃</code></td><td>Sulphide / Carbonate</td><td>Roasting/Calcination → C reduction</td></tr>\n      <tr><td>Mercury (Hg)</td><td>Cinnabar</td><td><code>HgS</code></td><td>Sulphide</td><td>Roasting (heating in air) only</td></tr>\n      <tr><td>Copper (Cu)</td><td>Copper glance / pyrites</td><td><code>Cu₂S / CuFeS₂</code></td><td>Sulphide</td><td>Partial roasting &amp; self-reduction</td></tr>\n      <tr><td>Lead (Pb)</td><td>Galena</td><td><code>PbS</code></td><td>Sulphide</td><td>Roasting → C reduction</td></tr>\n    </tbody>\n  </table>\n\n  <h3>6. Important Alloys &amp; Corrosion Prevention</h3>\n  <ul>\n    <li><strong>Brass:</strong> Copper (Cu) + Zinc (Zn)</li>\n    <li><strong>Bronze:</strong> Copper (Cu) + Tin (Sn)</li>\n    <li><strong>Solder:</strong> Lead (Pb) + Tin (Sn) — low melting point, used for welding electrical wires.</li>\n    <li><strong>Amalgam:</strong> Any alloy containing mercury (Hg).</li>\n    <li><strong>Stainless Steel:</strong> Iron + Nickel (Ni) + Chromium (Cr) + trace carbon (rust-resistant).</li>\n    <li><strong>Galvanisation:</strong> Coating iron/steel with a thin layer of <strong>zinc (Zn)</strong> to prevent rusting.</li>\n  </ul>\n\n  <h3>7. Common Mistakes &amp; Expected 2027 Board Weightage</h3>\n  <div class=\"mistakes-box\">\n    <ul>\n      <li><strong>Mistake 1:</strong> Mixing up roasting (sulphide + excess O₂) and calcination (carbonate + limited air).</li>\n      <li><strong>Mistake 2:</strong> Confusing Brass (<code>Cu + Zn</code>) with Bronze (<code>Cu + Sn</code>). Remember: Brass has <strong>Z</strong>inc; Bronze has ti<strong>n</strong> (Sn).</li>\n      <li><strong>Mistake 3:</strong> Claiming solid ionic compounds conduct electricity — they conduct ONLY in <strong>molten or aqueous</strong> states.</li>\n      <li><strong>Mistake 4:</strong> Confusing <em>gangue</em> (earthy impurities in raw ore) with <em>anode mud</em> (insoluble impurities settling under the anode during electrolytic refining).</li>\n    </ul>\n  </div>\n  <div class=\"expected-box\">\n    <p><strong>BSEB Expected Weightage:</strong> 5 Marks (2–3 MCQs + 1 Short Question on roasting/calcination or amphoteric oxides + occasional Long Question on extraction of metals).</p>\n    <ul>\n      <li><strong>Top Focus Topics:</strong> Reactivity series order, amphoteric oxides (<code>Al₂O₃, ZnO</code>), roasting vs calcination, thermite reaction, key ores (cinnabar, bauxite), and alloys (brass, bronze, solder).</li>\n    </ul>\n  </div>\n</section>",
+  "unitLabelEn": "Unit II · Metals & Carbon Compounds",
+  "ncertTopics": [
+    {
+      "id": "chemistry10-3-t1",
+      "code": "3.1",
+      "titleHi": "धातुएँ एवं अधातुएँ — मुख्य अवधारणाएँ",
+      "titleEn": "Metals and Non-Metals — Key Concepts",
+      "subTopics": [
+        {
+          "id": "chemistry10-3-t1-s1",
+          "code": "3.1.1",
+          "titleHi": "धातु",
+          "titleEn": "Metal"
+        },
+        {
+          "id": "chemistry10-3-t1-s2",
+          "code": "3.1.2",
+          "titleHi": "अधातु",
+          "titleEn": "Non-metal"
+        },
+        {
+          "id": "chemistry10-3-t1-s3",
+          "code": "3.1.3",
+          "titleHi": "आघातवर्धनीयता",
+          "titleEn": "Malleability"
+        },
+        {
+          "id": "chemistry10-3-t1-s4",
+          "code": "3.1.4",
+          "titleHi": "तन्यता",
+          "titleEn": "Ductility"
+        }
+      ]
+    },
+    {
+      "id": "chemistry10-3-t2",
+      "code": "3.2",
+      "titleHi": "धातुएँ एवं अधातुएँ — प्रमुख तथ्य",
+      "titleEn": "Metals and Non-Metals — Important Facts",
+      "subTopics": [
+        {
+          "id": "chemistry10-3-t2-s1",
+          "code": "3.2.1",
+          "titleHi": "संक्षारण",
+          "titleEn": "Corrosion"
+        },
+        {
+          "id": "chemistry10-3-t2-s2",
+          "code": "3.2.2",
+          "titleHi": "आयनिक यौगिक",
+          "titleEn": "Ionic compound"
+        },
+        {
+          "id": "chemistry10-3-t2-s3",
+          "code": "3.2.3",
+          "titleHi": "अभिक्रियाशीलता श्रेणी",
+          "titleEn": "Reactivity series"
+        }
+      ]
+    }
+  ],
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "chemistry10-ch3-m8",
+        "topicId": "chemistry10-3-t1",
+        "subTopicId": "chemistry10-3-t2-s2",
+        "topicCode": "3.1",
+        "questionType": "mcq",
+        "difficulty": "vvi",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "question": "पीतल (Brass) किन दो धातुओं की मिश्रधातु है?",
+        "questionEn": "Brass is an alloy of which two metals?",
+        "options": [
+          "Cu और Sn",
+          "Fe और C",
+          "Pb और Sn",
+          "Cu और Zn"
+        ],
+        "optionsEn": [
+          "Cu and Sn",
+          "Fe and C",
+          "Pb and Sn",
+          "Cu and Zn"
+        ],
+        "correctIndex": 3,
+        "explanation": "पीतल = ताँबा (Cu) + जस्ता (Zn); जबकि काँसा = ताँबा (Cu) + टिन (Sn)।",
+        "explanationEn": "Brass consists of copper and zinc (Cu + Zn), whereas bronze consists of copper and tin (Cu + Sn).",
+        "chapterId": 3,
+        "chapterTitle": "अध्याय 3",
+        "chapterTitleEn": "Chapter 3",
+        "layer": 2,
+        "q": "पीतल (Brass) किन दो धातुओं की मिश्रधातु है?",
+        "ans": 3,
+        "exp": "पीतल = ताँबा (Cu) + जस्ता (Zn); जबकि काँसा = ताँबा (Cu) + टिन (Sn)।"
+      },
+      {
+        "id": "chemistry10-ch3-m13",
+        "topicId": "chemistry10-3-t2",
+        "subTopicId": "chemistry10-3-t2-s2",
+        "topicCode": "3.2",
+        "questionType": "assertion-reason",
+        "difficulty": "hard",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "question": "अभिकथन (A): आयनिक यौगिकों के गलनांक उच्च होते हैं। कारण (R): विपरीत आवेशित आयनों के बीच प्रबल स्थिरवैद्युत आकर्षण बल होता है।",
+        "questionEn": "Assertion (A): Ionic compounds have high melting points. Reason (R): There is a strong electrostatic force of attraction between oppositely charged ions.",
+        "options": [
+          "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+          "A और R दोनों सत्य हैं पर R, A की व्याख्या नहीं है",
+          "A सत्य है पर R असत्य है",
+          "A असत्य है पर R सत्य है"
+        ],
+        "optionsEn": [
+          "Both A and R are true and R is the correct explanation of A",
+          "Both A and R are true but R is not the correct explanation of A",
+          "A is true but R is false",
+          "A is false but R is true"
+        ],
+        "correctIndex": 0,
+        "explanation": "प्रबल आयनिक आकर्षण को तोड़ने के लिए अधिक ऊष्मा ऊर्जा चाहिए, इसलिए गलनांक उच्च होते हैं।",
+        "explanationEn": "A large amount of energy is needed to overcome strong inter-ionic electrostatic forces.",
+        "chapterId": 3,
+        "chapterTitle": "अध्याय 3",
+        "chapterTitleEn": "Chapter 3",
+        "layer": 2,
+        "q": "अभिकथन (A): आयनिक यौगिकों के गलनांक उच्च होते हैं। कारण (R): विपरीत आवेशित आयनों के बीच प्रबल स्थिरवैद्युत आकर्षण बल होता है।",
+        "ans": 0,
+        "exp": "प्रबल आयनिक आकर्षण को तोड़ने के लिए अधिक ऊष्मा ऊर्जा चाहिए, इसलिए गलनांक उच्च होते हैं।"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "chemistry10-ch3-s1",
+        "year": "NCERT",
+        "marks": 2,
+        "topicId": "chemistry10-3-t1",
+        "difficulty": "vvi",
+        "source": "vvi",
+        "question": "उभयधर्मी ऑक्साइड क्या होते हैं? दो उदाहरण एवं Al₂O₃ की अम्ल तथा क्षारक के साथ अभिक्रिया लिखिए।",
+        "questionEn": "What are amphoteric oxides? Give two examples and write equations showing Al₂O₃ reacting with an acid and a base.",
+        "answerPoints": [
+          "वे धात्विक ऑक्साइड जो अम्ल और क्षारक दोनों से अभिक्रिया कर लवण तथा जल बनाते हैं, उभयधर्मी ऑक्साइड कहलाते हैं। उदाहरण: Al₂O₃, ZnO।",
+          "अम्ल से: Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O।",
+          "क्षारक से: Al₂O₃ + 2NaOH → 2NaAlO₂ (सोडियम एल्युमिनेट) + H₂O।"
+        ],
+        "answerPointsEn": [
+          "Metal oxides that react with both acids and bases to produce salt and water are amphoteric oxides. Examples: Al₂O₃, ZnO.",
+          "With acid: Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O.",
+          "With base: Al₂O₃ + 2NaOH → 2NaAlO₂ (sodium aluminate) + H₂O."
+        ],
+        "chapterId": 3
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "chemistry10-ch3-l1",
+        "year": "NCERT",
+        "marks": 5,
+        "topicId": "chemistry10-3-t2",
+        "difficulty": "vvi",
+        "source": "vvi",
+        "question": "सक्रियता श्रेणी के आधार पर (क) निम्न, (ख) मध्यम, और (ग) उच्च अभिक्रियाशील धातुओं के निष्कर्षण की विधियों को प्रत्येक के समीकरण सहित समझाइए।",
+        "questionEn": "Based on the reactivity series, explain the extraction methods for (a) low, (b) medium, and (c) high reactivity metals with one equation each.",
+        "answerPoints": [
+          "[1.5 अंक] निम्न क्रियाशील (जैसे Hg, Cu): केवल भर्जन/गर्म करने से धातु मिल जाती है। 2HgS + 3O₂ → 2HgO + 2SO₂; 2HgO —[Δ]→ 2Hg + O₂।",
+          "[2 अंक] मध्यम क्रियाशील (जैसे Zn, Fe): सल्फाइड को भर्जन और कार्बोनेट को निस्तापन से ऑक्साइड में बदलते हैं (ZnCO₃ → ZnO + CO₂), फिर कार्बन द्वारा अपचयन (ZnO + C → Zn + CO)।",
+          "[1.5 अंक] उच्च क्रियाशील (जैसे Na, Al): कार्बन से अपचयन असंभव; गलित क्लोराइड/ऑक्साइड का विद्युत अपघटन किया जाता है। कैथोड: Na⁺ + e⁻ → Na।"
+        ],
+        "answerPointsEn": [
+          "[1.5 marks] Low reactivity (Hg, Cu): Extracted by heating alone. 2HgS + 3O₂ → 2HgO + 2SO₂; 2HgO —[Δ]→ 2Hg + O₂.",
+          "[2 marks] Medium reactivity (Zn, Fe): Converted to oxide via roasting/calcination (ZnCO₃ → ZnO + CO₂), then reduced with carbon (ZnO + C → Zn + CO).",
+          "[1.5 marks] High reactivity (Na, Al): Cannot be reduced by carbon; extracted via electrolytic reduction of molten ore. Cathode: Na⁺ + e⁻ → Na."
+        ],
+        "chapterId": 3,
+        "topicCode": "3.2",
+        "subTopicId": "chemistry10-3-t2-s3"
+      }
+    ]
+  }
+}

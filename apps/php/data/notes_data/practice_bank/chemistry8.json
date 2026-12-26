@@ -1,0 +1,2199 @@
+{
+  "subjectId": "chemistry8",
+  "totalMcqs": 65,
+  "mcqs": [
+    {
+      "id": "chemistry8-pb1",
+      "chapterId": 1,
+      "chapterTitle": "संश्लेषण रेशे एवं प्लास्टिक",
+      "chapterTitleEn": "Synthetic Fibres and Plastics",
+      "topicId": "chemistry8-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "मानव द्वारा रसायनों से बनाए गए रेशों को क्या कहते हैं?",
+      "questionEn": "Man-made fibres from chemicals are called —",
+      "options": [
+        "संश्लेषण रेशे",
+        "प्राकृतिक रेशे",
+        "पौधा रेशे",
+        "जन्तु रेशे"
+      ],
+      "optionsEn": [
+        "संश्लेषण रेशे",
+        "प्राकृतिक रेशे",
+        "पौधा रेशे",
+        "जन्तु रेशे"
+      ],
+      "correctIndex": 0,
+      "explanation": "नाइलॉन, पॉलिएस्टर जैसे मानव निर्मित रेशे संश्लेषण रेशे हैं।",
+      "explanationEn": "Man-made fibres like nylon and polyester are synthetic fibres.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb2",
+      "chapterId": 1,
+      "chapterTitle": "संश्लेषण रेशे एवं प्लास्टिक",
+      "chapterTitleEn": "Synthetic Fibres and Plastics",
+      "topicId": "chemistry8-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कृत्रिम रेशम किसे कहा जाता है?",
+      "questionEn": "Which fibre is called artificial silk?",
+      "options": [
+        "रेयान",
+        "नाइलॉन",
+        "पॉलिएस्टर",
+        "एक्रिलिक"
+      ],
+      "optionsEn": [
+        "रेयान",
+        "नाइलॉन",
+        "पॉलिएस्टर",
+        "एक्रिलिक"
+      ],
+      "correctIndex": 0,
+      "explanation": "रेयान सेल्यूलोज से बनता है और रेशम जैसा दिखता है।",
+      "explanationEn": "Rayon is made from cellulose and resembles silk.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb3",
+      "chapterId": 1,
+      "chapterTitle": "संश्लेषण रेशे एवं प्लास्टिक",
+      "chapterTitleEn": "Synthetic Fibres and Plastics",
+      "topicId": "chemistry8-1-t3",
+      "topicCode": "1.3.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "नाइलॉन के बारे में सही कथन है —",
+      "questionEn": "Which statement about nylon is correct?",
+      "options": [
+        "यह पहला पूर्णतः संश्लेषित रेशा है",
+        "यह पौधे से मिलता है",
+        "यह केवल रेशम का कीड़ा देता है",
+        "यह जैव-विघटनीय है"
+      ],
+      "optionsEn": [
+        "यह पहला पूर्णतः संश्लेषित रेशा है",
+        "यह पौधे से मिलता है",
+        "यह केवल रेशम का कीड़ा देता है",
+        "यह जैव-विघटनीय है"
+      ],
+      "correctIndex": 0,
+      "explanation": "नाइलॉन कोयला, जल और वायु से बना पहला पूर्ण संश्लेषण रेशा है।",
+      "explanationEn": "Nylon was the first fully synthetic fibre made from coal, water and air.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry8-pb4",
+      "chapterId": 1,
+      "chapterTitle": "संश्लेषण रेशे एवं प्लास्टिक",
+      "chapterTitleEn": "Synthetic Fibres and Plastics",
+      "topicId": "chemistry8-1-t4",
+      "topicCode": "1.4.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "पॉलिएस्टर का सामान्य उपयोग है —",
+      "questionEn": "A common use of polyester is —",
+      "options": [
+        "कपड़े और बोतलें",
+        "केवल रस्सी",
+        "केवल कागज़",
+        "केवल ईंधन"
+      ],
+      "optionsEn": [
+        "कपड़े और बोतलें",
+        "केवल रस्सी",
+        "केवल कागज़",
+        "केवल ईंधन"
+      ],
+      "correctIndex": 0,
+      "explanation": "पॉलिएस्टर कपड़ों और PET बोतलों में प्रयुक्त होता है।",
+      "explanationEn": "Polyester is used in clothes and PET bottles.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb5",
+      "chapterId": 1,
+      "chapterTitle": "संश्लेषण रेशे एवं प्लास्टिक",
+      "chapterTitleEn": "Synthetic Fibres and Plastics",
+      "topicId": "chemistry8-1-t5",
+      "topicCode": "1.5.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अग्निशामक के दस्ताने गर्मी सहने वाले पदार्थ से बनते हैं। किस रेशे/प्लास्टिक की विशेषता है?",
+      "questionEn": "A firefighter's gloves resist heat. Which fibre/plastic property is this?",
+      "options": [
+        "मैलेमाइन/ताप-सह पदार्थ",
+        "पॉलिथीन",
+        "रेयान",
+        "कपास"
+      ],
+      "optionsEn": [
+        "मैलेमाइन/ताप-सह पदार्थ",
+        "पॉलिथीन",
+        "रेयान",
+        "कपास"
+      ],
+      "correctIndex": 0,
+      "explanation": "मैलेमाइन ताप सहता है इसलिए अग्नि-सुरक्षा वस्त्रों में उपयुक्त है।",
+      "explanationEn": "Melamine resists heat, so it suits fire-safety materials.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry8-pb6",
+      "chapterId": 1,
+      "chapterTitle": "संश्लेषण रेशे एवं प्लास्टिक",
+      "chapterTitleEn": "Synthetic Fibres and Plastics",
+      "topicId": "chemistry8-1-t6",
+      "topicCode": "1.6.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "थर्मोप्लास्टिक और थर्मोसेटिंग के बारे में सही कथन है —",
+      "questionEn": "Which statement about thermoplastics and thermosetting plastics is correct?",
+      "options": [
+        "थर्मोप्लास्टिक पिघलकर फिर ढल सकता है; थर्मोसेटिंग कठोर होकर नहीं पिघलता",
+        "दोनों हमेशा पिघलते हैं",
+        "दोनों हमेशा कठोर रहते हैं",
+        "थर्मोसेटिंग फिर पिघलता है"
+      ],
+      "optionsEn": [
+        "थर्मोप्लास्टिक पिघलकर फिर ढल सकता है; थर्मोसेटिंग कठोर होकर नहीं पिघलता",
+        "दोनों हमेशा पिघलते हैं",
+        "दोनों हमेशा कठोर रहते हैं",
+        "थर्मोसेटिंग फिर पिघलता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "पॉलिथीन थर्मोप्लास्टिक है; बैकेलाइट थर्मोसेटिंग है।",
+      "explanationEn": "Polythene is thermoplastic; bakelite is thermosetting.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry8-pb7",
+      "chapterId": 1,
+      "chapterTitle": "संश्लेषण रेशे एवं प्लास्टिक",
+      "chapterTitleEn": "Synthetic Fibres and Plastics",
+      "topicId": "chemistry8-1-t7",
+      "topicCode": "1.7.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "बैकेलाइट किस प्रकार का प्लास्टिक है?",
+      "questionEn": "Bakelite is which type of plastic?",
+      "options": [
+        "थर्मोसेटिंग",
+        "थर्मोप्लास्टिक",
+        "प्राकृतिक रेशा",
+        "संश्लेषण रेशा नहीं"
+      ],
+      "optionsEn": [
+        "थर्मोसेटिंग",
+        "थर्मोप्लास्टिक",
+        "प्राकृतिक रेशा",
+        "संश्लेषण रेशा नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "बैकेलाइट कठोर होकर फिर नहीं पिघलता — थर्मोसेटिंग।",
+      "explanationEn": "Bakelite hardens and does not melt again — thermosetting.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb8",
+      "chapterId": 1,
+      "chapterTitle": "संश्लेषण रेशे एवं प्लास्टिक",
+      "chapterTitleEn": "Synthetic Fibres and Plastics",
+      "topicId": "chemistry8-1-t8",
+      "topicCode": "1.8.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "स्पैन्डेक्स (लाइक्रा) की विशेषता है —",
+      "questionEn": "Spandex (lycra) is characterised by —",
+      "options": [
+        "अत्यधिक खिंचाव (लचीलापन)",
+        "कठोरता",
+        "अघुलनशीलता",
+        "रंग"
+      ],
+      "optionsEn": [
+        "अत्यधिक खिंचाव (लचीलापन)",
+        "कठोरता",
+        "अघुलनशीलता",
+        "रंग"
+      ],
+      "correctIndex": 0,
+      "explanation": "स्पैन्डेक्स अत्यधिक खिंच सकता है।",
+      "explanationEn": "Spandex can stretch greatly.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb9",
+      "chapterId": 1,
+      "chapterTitle": "संश्लेषण रेशे एवं प्लास्टिक",
+      "chapterTitleEn": "Synthetic Fibres and Plastics",
+      "topicId": "chemistry8-1-t9",
+      "topicCode": "1.9.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): संश्लेषण रेशे मजबूत और टिकाऊ होते हैं। कारण (R): ये रासायनिक पदार्थों से लंबे मजबूत रेशे बनाकर बनाए जाते हैं।",
+      "questionEn": "Assertion (A): Synthetic fibres are strong and durable. Reason (R): They are made as long strong strands from chemicals.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "रासायनिक निर्माण से लंबे मजबूत तंतु मिलते हैं।",
+      "explanationEn": "Chemical manufacture gives long strong fibres.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry8-pb10",
+      "chapterId": 1,
+      "chapterTitle": "संश्लेषण रेशे एवं प्लास्टिक",
+      "chapterTitleEn": "Synthetic Fibres and Plastics",
+      "topicId": "chemistry8-1-t10",
+      "topicCode": "1.10.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "प्लास्टिक शीघ्र जैव-विघटित हो जाता है",
+        "प्लास्टिक हल्का और सस्ता है",
+        "PET बोतलें पुनर्चक्रित हो सकती हैं",
+        "थर्मोसेटिंग फिर से नहीं पिघलता"
+      ],
+      "optionsEn": [
+        "प्लास्टिक शीघ्र जैव-विघटित हो जाता है",
+        "प्लास्टिक हल्का और सस्ता है",
+        "PET बोतलें पुनर्चक्रित हो सकती हैं",
+        "थर्मोसेटिंग फिर से नहीं पिघलता"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्लास्टिक प्रकृति में शीघ्र सड़ता नहीं; कथन गलत है।",
+      "explanationEn": "Plastic does not biodegrade quickly; the statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb11",
+      "chapterId": 1,
+      "chapterTitle": "संश्लेषण रेशे एवं प्लास्टिक",
+      "chapterTitleEn": "Synthetic Fibres and Plastics",
+      "topicId": "chemistry8-1-t11",
+      "topicCode": "1.11.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "प्लास्टिक की थैलियों का ढेर नदियों में जाकर जीवों को नुकसान पहुँचाता है। मुख्य कारण है —",
+      "questionEn": "Plastic bags in rivers harm organisms mainly because —",
+      "options": [
+        "प्लास्टिक जैव-अविघटनीय है और लंबे समय तक रहता है",
+        "प्लास्टिक घुलनशील है",
+        "प्लास्टिक हल्का है",
+        "प्लास्टिक रंगीन है"
+      ],
+      "optionsEn": [
+        "प्लास्टिक जैव-अविघटनीय है और लंबे समय तक रहता है",
+        "प्लास्टिक घुलनशील है",
+        "प्लास्टिक हल्का है",
+        "प्लास्टिक रंगीन है"
+      ],
+      "correctIndex": 0,
+      "explanation": "अपघटित न होने से प्लास्टिक लंबे समय तक पर्यावरण में रहता है।",
+      "explanationEn": "Non-biodegradable plastic persists long in the environment.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry8-pb12",
+      "chapterId": 1,
+      "chapterTitle": "संश्लेषण रेशे एवं प्लास्टिक",
+      "chapterTitleEn": "Synthetic Fibres and Plastics",
+      "topicId": "chemistry8-1-t12",
+      "topicCode": "1.12.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "रेयान के बारे में सही कथन है —",
+      "questionEn": "Which statement about rayon is correct?",
+      "options": [
+        "यह लकड़ी के गूदे/सेल्यूलोज से पुनर्जीवित किया जाता है",
+        "यह पेट्रोल से सीधे बनता है",
+        "यह ऊन है",
+        "यह पौधा रेशा नहीं है"
+      ],
+      "optionsEn": [
+        "यह लकड़ी के गूदे/सेल्यूलोज से पुनर्जीवित किया जाता है",
+        "यह पेट्रोल से सीधे बनता है",
+        "यह ऊन है",
+        "यह पौधा रेशा नहीं है"
+      ],
+      "correctIndex": 0,
+      "explanation": "रेयान सेल्यूलोज को पुनर्जीवित करके बनाया जाता है।",
+      "explanationEn": "Rayon is made by regenerating cellulose.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry8-pb13",
+      "chapterId": 1,
+      "chapterTitle": "संश्लेषण रेशे एवं प्लास्टिक",
+      "chapterTitleEn": "Synthetic Fibres and Plastics",
+      "topicId": "chemistry8-1-t13",
+      "topicCode": "1.13.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक्रिलिक का उपयोग सामान्यतः किसमें होता है?",
+      "questionEn": "Acrylic is commonly used in —",
+      "options": [
+        "कृत्रिम ऊन/स्वेटर",
+        "केवल रस्सी",
+        "केवल बोतल",
+        "केवल टायर"
+      ],
+      "optionsEn": [
+        "कृत्रिम ऊन/स्वेटर",
+        "केवल रस्सी",
+        "केवल बोतल",
+        "केवल टायर"
+      ],
+      "correctIndex": 0,
+      "explanation": "एक्रिलिक ऊन जैसे स्वेटरों में प्रयुक्त होता है।",
+      "explanationEn": "Acrylic is used in wool-like sweaters.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb14",
+      "chapterId": 2,
+      "chapterTitle": "धातु एवं अधातु",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry8-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "धातुओं की पहचान किस गुण से होती है?",
+      "questionEn": "Metals are identified mainly by —",
+      "options": [
+        "चमक, आघातवर्धनीयता और तन्यता",
+        "केवल रंग",
+        "केवल गंध",
+        "केवल स्वाद"
+      ],
+      "optionsEn": [
+        "चमक, आघातवर्धनीयता और तन्यता",
+        "केवल रंग",
+        "केवल गंध",
+        "केवल स्वाद"
+      ],
+      "correctIndex": 0,
+      "explanation": "चमक, पीटकर चादर बनाना और तार बनाना धातुओं के गुण हैं।",
+      "explanationEn": "Lustre, malleability and ductility are metallic properties.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb15",
+      "chapterId": 2,
+      "chapterTitle": "धातु एवं अधातु",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry8-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अधातुओं के बारे में सही कथन है —",
+      "questionEn": "Which statement about non-metals is correct?",
+      "options": [
+        "चमक रहित, सामान्यतः भंगुर और कुचालक",
+        "चमकदार और सुचालक",
+        "आघातवर्धनीय",
+        "तन्य"
+      ],
+      "optionsEn": [
+        "चमक रहित, सामान्यतः भंगुर और कुचालक",
+        "चमकदार और सुचालक",
+        "आघातवर्धनीय",
+        "तन्य"
+      ],
+      "correctIndex": 0,
+      "explanation": "सल्फर, फॉस्फोरस जैसे अधातु भंगुर और विद्युत कुचालक हैं।",
+      "explanationEn": "Non-metals like sulphur and phosphorus are dull, brittle and poor conductors.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry8-pb16",
+      "chapterId": 2,
+      "chapterTitle": "धातु एवं अधातु",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry8-2-t3",
+      "topicCode": "2.3.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सोने को पीटकर महीन पत्तर बन सकता है। यह गुण है —",
+      "questionEn": "Gold can be beaten into thin sheets. This property is —",
+      "options": [
+        "आघातवर्धनीयता",
+        "तन्यता",
+        "चुंबकत्व",
+        "घुलनशीलता"
+      ],
+      "optionsEn": [
+        "आघातवर्धनीयता",
+        "तन्यता",
+        "चुंबकत्व",
+        "घुलनशीलता"
+      ],
+      "correctIndex": 0,
+      "explanation": "बिना टूटे पीटकर चादर बनना आघातवर्धनीयता है।",
+      "explanationEn": "Beating into sheets without breaking is malleability.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb17",
+      "chapterId": 2,
+      "chapterTitle": "धातु एवं अधातु",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry8-2-t4",
+      "topicCode": "2.4.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "ताँबे से विद्युत तार बनना किस गुण के कारण है?",
+      "questionEn": "Copper wires are made because of its —",
+      "options": [
+        "तन्यता",
+        "भंगुरता",
+        "अचालकता",
+        "अघुलनशीलता"
+      ],
+      "optionsEn": [
+        "तन्यता",
+        "भंगुरता",
+        "अचालकता",
+        "अघुलनशीलता"
+      ],
+      "correctIndex": 0,
+      "explanation": "खींचकर तार बनना तन्यता कहलाता है।",
+      "explanationEn": "Drawing into wires is ductility.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb18",
+      "chapterId": 2,
+      "chapterTitle": "धातु एवं अधातु",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry8-2-t5",
+      "topicCode": "2.5.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "घंटी धातु की बनती है क्योंकि धातुएँ सामान्यतः —",
+      "questionEn": "Bells are made of metal because metals are generally —",
+      "options": [
+        "ध्वनिक (सोनोरस)",
+        "अधातु",
+        "भंगुर",
+        "रंगहीन"
+      ],
+      "optionsEn": [
+        "ध्वनिक (सोनोरस)",
+        "अधातु",
+        "भंगुर",
+        "रंगहीन"
+      ],
+      "correctIndex": 0,
+      "explanation": "धातु टकराने पर ध्वनि देते हैं — सोनोरस गुण।",
+      "explanationEn": "Metals give sound on striking — the sonorous property.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry8-pb19",
+      "chapterId": 2,
+      "chapterTitle": "धातु एवं अधातु",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry8-2-t6",
+      "topicCode": "2.6.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "लोहे पर जंग लगने से बचाव के बारे में सही कथन है —",
+      "questionEn": "Which statement about preventing rust is correct?",
+      "options": [
+        "रंग, ग्रीस या गैल्वनीकरण से सुरक्षा मिलती है",
+        "पानी में छोड़ने से जंग नहीं लगता",
+        "नमक छिड़कने से सुरक्षा होती है",
+        "जंग स्वतः बंद हो जाता है"
+      ],
+      "optionsEn": [
+        "रंग, ग्रीस या गैल्वनीकरण से सुरक्षा मिलती है",
+        "पानी में छोड़ने से जंग नहीं लगता",
+        "नमक छिड़कने से सुरक्षा होती है",
+        "जंग स्वतः बंद हो जाता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "पेंट, ग्रीस और जिंक परत लोहे को वायु-जल से बचाते हैं।",
+      "explanationEn": "Paint, grease and zinc coating protect iron from air and water.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry8-pb20",
+      "chapterId": 2,
+      "chapterTitle": "धातु एवं अधातु",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry8-2-t7",
+      "topicCode": "2.7.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "पीतल किन धातुओं का मिश्रधातु है?",
+      "questionEn": "Brass is an alloy of —",
+      "options": [
+        "ताँबा और जस्ता",
+        "लोहा और क्रोमियम",
+        "ताँबा और टिन",
+        "सीसा और टिन"
+      ],
+      "optionsEn": [
+        "ताँबा और जस्ता",
+        "लोहा और क्रोमियम",
+        "ताँबा और टिन",
+        "सीसा और टिन"
+      ],
+      "correctIndex": 0,
+      "explanation": "पीतल Cu + Zn का मिश्रधातु है।",
+      "explanationEn": "Brass is an alloy of Cu and Zn.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb21",
+      "chapterId": 2,
+      "chapterTitle": "धातु एवं अधातु",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry8-2-t8",
+      "topicCode": "2.8.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): ताँबा विद्युत तारों में प्रयुक्त होता है। कारण (R): ताँबा विद्युत का सुचालक और तन्य है।",
+      "questionEn": "Assertion (A): Copper is used in electric wires. Reason (R): Copper conducts electricity well and is ductile.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "सुचालकता और तन्यता दोनों तार के लिए आवश्यक हैं।",
+      "explanationEn": "Conductivity and ductility are both needed for wires.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry8-pb22",
+      "chapterId": 2,
+      "chapterTitle": "धातु एवं अधातु",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry8-2-t9",
+      "topicCode": "2.9.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "सभी अधातुएँ घुलनशील होती हैं",
+        "धातुएँ सामान्यतः ठोस हैं",
+        "पारा द्रव धातु है",
+        "ग्रेफाइट अधातु पर विद्युत सुचालक है"
+      ],
+      "optionsEn": [
+        "सभी अधातुएँ घुलनशील होती हैं",
+        "धातुएँ सामान्यतः ठोस हैं",
+        "पारा द्रव धातु है",
+        "ग्रेफाइट अधातु पर विद्युत सुचालक है"
+      ],
+      "correctIndex": 0,
+      "explanation": "अनेक अधातु जल में अघुलनशील हैं (जैसे सल्फर); कथन गलत है।",
+      "explanationEn": "Many non-metals are insoluble in water (e.g. sulphur); the statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb23",
+      "chapterId": 2,
+      "chapterTitle": "धातु एवं अधातु",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry8-2-t10",
+      "topicCode": "2.10.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "छत पर लगी लोहे की चादर में जंग लगती है पर एल्यूमीनियम की चादर अपेक्षाकृत सुरक्षित रहती है क्योंकि —",
+      "questionEn": "An iron sheet rusts but an aluminium sheet stays safer because —",
+      "options": [
+        "एल्यूमीनियम पर ऑक्साइड परत सुरक्षा देती है",
+        "एल्यूमीनियम नहीं जलती",
+        "लोहा हल्का है",
+        "एल्यूमीनियम रंगीन है"
+      ],
+      "optionsEn": [
+        "एल्यूमीनियम पर ऑक्साइड परत सुरक्षा देती है",
+        "एल्यूमीनियम नहीं जलती",
+        "लोहा हल्का है",
+        "एल्यूमीनियम रंगीन है"
+      ],
+      "correctIndex": 0,
+      "explanation": "Al की सतह पर बनी Al2O3 परत अंदर की धातु को बचाती है।",
+      "explanationEn": "The Al2O3 layer on aluminium protects the metal beneath.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry8-pb24",
+      "chapterId": 2,
+      "chapterTitle": "धातु एवं अधातु",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry8-2-t11",
+      "topicCode": "2.11.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "धातुओं का अम्लों से व्यवहार —",
+      "questionEn": "Behaviour of metals with acids —",
+      "options": [
+        "अनेक धातुएँ अम्ल से अभिक्रिया कर हाइड्रोजन गैस देती हैं",
+        "सभी धातुएँ कुछ नहीं करतीं",
+        "धातुएँ ऑक्सीजन देती हैं",
+        "कोई गैस नहीं बनती"
+      ],
+      "optionsEn": [
+        "अनेक धातुएँ अम्ल से अभिक्रिया कर हाइड्रोजन गैस देती हैं",
+        "सभी धातुएँ कुछ नहीं करतीं",
+        "धातुएँ ऑक्सीजन देती हैं",
+        "कोई गैस नहीं बनती"
+      ],
+      "correctIndex": 0,
+      "explanation": "जैसे Zn + HCl से H2 गैस निकलती है।",
+      "explanationEn": "For example Zn + HCl releases H2 gas.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry8-pb25",
+      "chapterId": 2,
+      "chapterTitle": "धातु एवं अधातु",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry8-2-t12",
+      "topicCode": "2.12.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "स्टेनलेस स्टील में मुख्यतः होता है —",
+      "questionEn": "Stainless steel mainly contains —",
+      "options": [
+        "लोहा, क्रोमियम और निकेल",
+        "केवल ताँबा",
+        "केवल जस्ता",
+        "केवल सीसा"
+      ],
+      "optionsEn": [
+        "लोहा, क्रोमियम और निकेल",
+        "केवल ताँबा",
+        "केवल जस्ता",
+        "केवल सीसा"
+      ],
+      "correctIndex": 0,
+      "explanation": "स्टेनलेस स्टील Fe + Cr + Ni का मिश्रधातु है।",
+      "explanationEn": "Stainless steel is an alloy of Fe, Cr and Ni.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb26",
+      "chapterId": 2,
+      "chapterTitle": "धातु एवं अधातु",
+      "chapterTitleEn": "Metals and Non-Metals",
+      "topicId": "chemistry8-2-t13",
+      "topicCode": "2.13.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "सोल्डर (टाँका) किनका मिश्रधातु है और क्यों उपयोगी है?",
+      "questionEn": "Solder is an alloy of which metals and why is it useful?",
+      "options": [
+        "सीसा और टिन; निम्न गलनांक के कारण",
+        "ताँबा और जस्ता; कठोरता",
+        "लोहा और क्रोमियम; चमक",
+        "सोना-चाँदी; मूल्य"
+      ],
+      "optionsEn": [
+        "सीसा और टिन; निम्न गलनांक के कारण",
+        "ताँबा और जस्ता; कठोरता",
+        "लोहा और क्रोमियम; चमक",
+        "सोना-चाँदी; मूल्य"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pb-Sn का गलनांक कम होता है इसलिए जोड़ने में उपयोगी है।",
+      "explanationEn": "Pb-Sn has a low melting point, useful for joining.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb27",
+      "chapterId": 3,
+      "chapterTitle": "दहन एवं ज्वाला",
+      "chapterTitleEn": "Combustion and Flame",
+      "topicId": "chemistry8-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "दहन किसे कहते हैं?",
+      "questionEn": "What is combustion?",
+      "options": [
+        "वायु की ऑक्सीजन में जलना जिसमें ऊष्मा-प्रकाश निकले",
+        "केवल पिघलना",
+        "केवल उबलना",
+        "केवल घुलना"
+      ],
+      "optionsEn": [
+        "वायु की ऑक्सीजन में जलना जिसमें ऊष्मा-प्रकाश निकले",
+        "केवल पिघलना",
+        "केवल उबलना",
+        "केवल घुलना"
+      ],
+      "correctIndex": 0,
+      "explanation": "ऑक्सीजन में जलकर ऊष्मा और प्रकाश उत्पन्न होना दहन है।",
+      "explanationEn": "Burning in oxygen producing heat and light is combustion.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb28",
+      "chapterId": 3,
+      "chapterTitle": "दहन एवं ज्वाला",
+      "chapterTitleEn": "Combustion and Flame",
+      "topicId": "chemistry8-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "दहन के लिए आवश्यक शर्तों के बारे में सही कथन है —",
+      "questionEn": "Which statement about conditions for combustion is correct?",
+      "options": [
+        "ईंधन, वायु (ऑक्सीजन) और ज्वलन-ताप तक गर्मी आवश्यक है",
+        "केवल ईंधन आवश्यक है",
+        "केवल पानी आवश्यक है",
+        "ज्वलन ताप की आवश्यकता नहीं"
+      ],
+      "optionsEn": [
+        "ईंधन, वायु (ऑक्सीजन) और ज्वलन-ताप तक गर्मी आवश्यक है",
+        "केवल ईंधन आवश्यक है",
+        "केवल पानी आवश्यक है",
+        "ज्वलन ताप की आवश्यकता नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "आग के लिए ईंधन, ऑक्सीजन और ऊष्मा तीनों चाहिए।",
+      "explanationEn": "Fire needs fuel, oxygen and heat together.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry8-pb29",
+      "chapterId": 3,
+      "chapterTitle": "दहन एवं ज्वाला",
+      "chapterTitleEn": "Combustion and Flame",
+      "topicId": "chemistry8-3-t3",
+      "topicCode": "3.3.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "ज्वलन ताप किसे कहते हैं?",
+      "questionEn": "What is ignition temperature?",
+      "options": [
+        "वह न्यूनतम ताप जिस पर पदार्थ आग पकड़ता है",
+        "पिघलने का ताप",
+        "उबलने का ताप",
+        "जमने का ताप"
+      ],
+      "optionsEn": [
+        "वह न्यूनतम ताप जिस पर पदार्थ आग पकड़ता है",
+        "पिघलने का ताप",
+        "उबलने का ताप",
+        "जमने का ताप"
+      ],
+      "correctIndex": 0,
+      "explanation": "पदार्थ जिस ताप पर जलना शुरू करता है वही ज्वलन ताप है।",
+      "explanationEn": "The minimum temperature at which a substance catches fire is its ignition temperature.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb30",
+      "chapterId": 3,
+      "chapterTitle": "दहन एवं ज्वाला",
+      "chapterTitleEn": "Combustion and Flame",
+      "topicId": "chemistry8-3-t4",
+      "topicCode": "3.4.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "पेट्रोल और अल्कोहल किन पदार्थों में आते हैं?",
+      "questionEn": "Petrol and alcohol belong to which class?",
+      "options": [
+        "ज्वलनशील पदार्थ",
+        "अज्वलनशील पदार्थ",
+        "अम्ल",
+        "क्षारक"
+      ],
+      "optionsEn": [
+        "ज्वलनशील पदार्थ",
+        "अज्वलनशील पदार्थ",
+        "अम्ल",
+        "क्षारक"
+      ],
+      "correctIndex": 0,
+      "explanation": "कम ज्वलन ताप पर आग पकड़ने वाले ज्वलनशील कहलाते हैं।",
+      "explanationEn": "Substances catching fire at low ignition temperature are combustible.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb31",
+      "chapterId": 3,
+      "chapterTitle": "दहन एवं ज्वाला",
+      "chapterTitleEn": "Combustion and Flame",
+      "topicId": "chemistry8-3-t5",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "आग लगने पर पानी डालने से आग बुझती है क्योंकि पानी —",
+      "questionEn": "Water extinguishes fire because water —",
+      "options": [
+        "ज्वलन ताप तक ठंडा कर देता है और वायु रोकता है",
+        "आग बढ़ाता है",
+        "ईंधन बनता है",
+        "रंग बदलता है"
+      ],
+      "optionsEn": [
+        "ज्वलन ताप तक ठंडा कर देता है और वायु रोकता है",
+        "आग बढ़ाता है",
+        "ईंधन बनता है",
+        "रंग बदलता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "पानी गर्मी सोखकर ताप घटाता है और वाष्प से वायु रोकता है।",
+      "explanationEn": "Water cools the fuel and steam blocks air supply.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry8-pb32",
+      "chapterId": 3,
+      "chapterTitle": "दहन एवं ज्वाला",
+      "chapterTitleEn": "Combustion and Flame",
+      "topicId": "chemistry8-3-t6",
+      "topicCode": "3.6.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "ईंधन किसे कहते हैं?",
+      "questionEn": "What is a fuel?",
+      "options": [
+        "जलने पर ऊष्मा देने वाला पदार्थ",
+        "केवल ठंडा पदार्थ",
+        "केवल रंगीन पदार्थ",
+        "केवल भारी पदार्थ"
+      ],
+      "optionsEn": [
+        "जलने पर ऊष्मा देने वाला पदार्थ",
+        "केवल ठंडा पदार्थ",
+        "केवल रंगीन पदार्थ",
+        "केवल भारी पदार्थ"
+      ],
+      "correctIndex": 0,
+      "explanation": "जलकर ऊष्मा/ऊर्जा देने वाला पदार्थ ईंधन है।",
+      "explanationEn": "A substance burning to give heat/energy is a fuel.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb33",
+      "chapterId": 3,
+      "chapterTitle": "दहन एवं ज्वाला",
+      "chapterTitleEn": "Combustion and Flame",
+      "topicId": "chemistry8-3-t7",
+      "topicCode": "3.7.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "ज्वाला के भागों के बारे में सही कथन है —",
+      "questionEn": "Which statement about flame zones is correct?",
+      "options": [
+        "मोमबत्ती की ज्वाला में सबसे गर्म भाग बाहरी क्षेत्र है",
+        "सबसे गर्म भाग सबसे अंदर का काला भाग है",
+        "सभी भाग समान ताप",
+        "ज्वाला में कोई भाग नहीं"
+      ],
+      "optionsEn": [
+        "मोमबत्ती की ज्वाला में सबसे गर्म भाग बाहरी क्षेत्र है",
+        "सबसे गर्म भाग सबसे अंदर का काला भाग है",
+        "सभी भाग समान ताप",
+        "ज्वाला में कोई भाग नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "बाहरी क्षेत्र सबसे गर्म नीला होता है; भीतरी काला क्षेत्र कम गर्म है।",
+      "explanationEn": "The outer zone is hottest; the innermost dark zone is least hot.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry8-pb34",
+      "chapterId": 3,
+      "chapterTitle": "दहन एवं ज्वाला",
+      "chapterTitleEn": "Combustion and Flame",
+      "topicId": "chemistry8-3-t8",
+      "topicCode": "3.8.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अभिकथन (A): कागज़ जल्दी आग पकड़ता है पर लोहा नहीं। कारण (R): कागज़ का ज्वलन ताप लोहे से कम है।",
+      "questionEn": "Assertion (A): Paper catches fire quickly but iron does not. Reason (R): Paper has lower ignition temperature than iron.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "ज्वलन ताप का अंतर ही कारण है।",
+      "explanationEn": "Difference in ignition temperature is the reason.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry8-pb35",
+      "chapterId": 3,
+      "chapterTitle": "दहन एवं ज्वाला",
+      "chapterTitleEn": "Combustion and Flame",
+      "topicId": "chemistry8-3-t9",
+      "topicCode": "3.9.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "पेट्रोल की आग पर पानी डालना सबसे सुरक्षित तरीका है",
+        "CO2 अग्निशामक तेल की आग के लिए उपयोगी है",
+        "रेत से छोटी आग दबाई जा सकती है",
+        "कंबल लपेटकर वायु रोकी जा सकती है"
+      ],
+      "optionsEn": [
+        "पेट्रोल की आग पर पानी डालना सबसे सुरक्षित तरीका है",
+        "CO2 अग्निशामक तेल की आग के लिए उपयोगी है",
+        "रेत से छोटी आग दबाई जा सकती है",
+        "कंबल लपेटकर वायु रोकी जा सकती है"
+      ],
+      "correctIndex": 0,
+      "explanation": "पेट्रोल जल पर तैरता है; पानी डालने से आग फैल सकती है — कथन गलत।",
+      "explanationEn": "Petrol floats on water; pouring water can spread fire — the statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb36",
+      "chapterId": 3,
+      "chapterTitle": "दहन एवं ज्वाला",
+      "chapterTitleEn": "Combustion and Flame",
+      "topicId": "chemistry8-3-t10",
+      "topicCode": "3.10.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "मोमबत्ती को काँच से ढकने पर वह बुझती है पर खुली हवा में जलती रहती है। सिद्ध होता है —",
+      "questionEn": "A candle under a jar goes out but burns in open air. This proves —",
+      "options": [
+        "जलने के लिए ऑक्सीजन आवश्यक है",
+        "मोम पिघलता है",
+        "बाती छोटी है",
+        "काँच रंगीन है"
+      ],
+      "optionsEn": [
+        "जलने के लिए ऑक्सीजन आवश्यक है",
+        "मोम पिघलता है",
+        "बाती छोटी है",
+        "काँच रंगीन है"
+      ],
+      "correctIndex": 0,
+      "explanation": "बंद जार में ऑक्सीजन समाप्त होते ही ज्वाला बुझती है।",
+      "explanationEn": "Flame goes out when oxygen in the jar is exhausted.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry8-pb37",
+      "chapterId": 3,
+      "chapterTitle": "दहन एवं ज्वाला",
+      "chapterTitleEn": "Combustion and Flame",
+      "topicId": "chemistry8-3-t11",
+      "topicCode": "3.11.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "ऊष्मीय मान (कैलोरी मान) के बारे में सही कथन है —",
+      "questionEn": "Which statement about calorific value is correct?",
+      "options": [
+        "1 किग्रा ईंधन के पूर्ण दहन से प्राप्त ऊष्मा",
+        "ईंधन का रंग",
+        "ईंधन की गंध",
+        "ईंधन का भार"
+      ],
+      "optionsEn": [
+        "1 किग्रा ईंधन के पूर्ण दहन से प्राप्त ऊष्मा",
+        "ईंधन का रंग",
+        "ईंधन की गंध",
+        "ईंधन का भार"
+      ],
+      "correctIndex": 0,
+      "explanation": "कैलोरी मान kJ/kg में मापा जाता है; हाइड्रोजन का सबसे अधिक होता है।",
+      "explanationEn": "Calorific value is measured in kJ/kg; hydrogen has the highest.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry8-pb38",
+      "chapterId": 3,
+      "chapterTitle": "दहन एवं ज्वाला",
+      "chapterTitleEn": "Combustion and Flame",
+      "topicId": "chemistry8-3-t12",
+      "topicCode": "3.12.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "CNG का पूरा नाम और विशेषता है —",
+      "questionEn": "CNG stands for and is characterised by —",
+      "options": [
+        "संपीडित प्राकृतिक गैस; स्वच्छ ईंधन",
+        "द्रवित पेट्रोलियम गैस; गंदा",
+        "कोयला गैस; ठोस",
+        "केवल हवा"
+      ],
+      "optionsEn": [
+        "संपीडित प्राकृतिक गैस; स्वच्छ ईंधन",
+        "द्रवित पेट्रोलियम गैस; गंदा",
+        "कोयला गैस; ठोस",
+        "केवल हवा"
+      ],
+      "correctIndex": 0,
+      "explanation": "CNG संपीडित प्राकृतिक गैस है और अपेक्षाकृत स्वच्छ जलती है।",
+      "explanationEn": "CNG is compressed natural gas and burns relatively cleanly.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb39",
+      "chapterId": 3,
+      "chapterTitle": "दहन एवं ज्वाला",
+      "chapterTitleEn": "Combustion and Flame",
+      "topicId": "chemistry8-3-t13",
+      "topicCode": "3.13.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "question": "सबसे अधिक कैलोरी मान वाला ईंधन कौन-सा है?",
+      "questionEn": "Which fuel has the highest calorific value?",
+      "options": [
+        "हाइड्रोजन",
+        "लकड़ी",
+        "कोयला",
+        "पेट्रोल"
+      ],
+      "optionsEn": [
+        "हाइड्रोजन",
+        "लकड़ी",
+        "कोयला",
+        "पेट्रोल"
+      ],
+      "correctIndex": 0,
+      "explanation": "हाइड्रोजन का कैलोरी मान अन्य ईंधनों से अधिक है।",
+      "explanationEn": "Hydrogen has a higher calorific value than other fuels.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb40",
+      "chapterId": 4,
+      "chapterTitle": "कोयला और पेट्रोलियम",
+      "chapterTitleEn": "Coal and Petroleum",
+      "topicId": "chemistry8-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "जीवाश्म ईंधन किनसे बनते हैं?",
+      "questionEn": "Fossil fuels are formed from —",
+      "options": [
+        "लाखों वर्ष पहले दबे जीवों के अवशेषों से",
+        "केवल आज के पौधों से",
+        "केवल चट्टानों से",
+        "केवल हवा से"
+      ],
+      "optionsEn": [
+        "लाखों वर्ष पहले दबे जीवों के अवशेषों से",
+        "केवल आज के पौधों से",
+        "केवल चट्टानों से",
+        "केवल हवा से"
+      ],
+      "correctIndex": 0,
+      "explanation": "दबे समुद्री/स्थलीय जीवों के अवशेष धीरे-धीरे ईंधन बनते हैं।",
+      "explanationEn": "Buried remains of organisms slowly form fossil fuels.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb41",
+      "chapterId": 4,
+      "chapterTitle": "कोयला और पेट्रोलियम",
+      "chapterTitleEn": "Coal and Petroleum",
+      "topicId": "chemistry8-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कोयले के प्रकारों के बारे में सही कथन है —",
+      "questionEn": "Which statement about types of coal is correct?",
+      "options": [
+        "एंथ्रासाइट में कार्बन सर्वाधिक और गुणवत्ता सर्वाधिक है",
+        "पीट सबसे उत्तम कोयला है",
+        "सभी कोयले समान हैं",
+        "कोयला नवीकरणीय है"
+      ],
+      "optionsEn": [
+        "एंथ्रासाइट में कार्बन सर्वाधिक और गुणवत्ता सर्वाधिक है",
+        "पीट सबसे उत्तम कोयला है",
+        "सभी कोयले समान हैं",
+        "कोयला नवीकरणीय है"
+      ],
+      "correctIndex": 0,
+      "explanation": "पीट → लिग्नाइट → बिटुमिनस → एंथ्रासाइट क्रम में कार्बन बढ़ता है।",
+      "explanationEn": "Carbon content increases from peat to anthracite.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry8-pb42",
+      "chapterId": 4,
+      "chapterTitle": "कोयला और पेट्रोलियम",
+      "chapterTitleEn": "Coal and Petroleum",
+      "topicId": "chemistry8-4-t3",
+      "topicCode": "4.3.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कोयले के विनाशकारी आसवन से क्या-क्या मिलता है?",
+      "questionEn": "Destructive distillation of coal yields —",
+      "options": [
+        "कोक, कोलतार और कोयला गैस",
+        "केवल राख",
+        "केवल पेट्रोल",
+        "केवल लकड़ी का कोयला"
+      ],
+      "optionsEn": [
+        "कोक, कोलतार और कोयला गैस",
+        "केवल राख",
+        "केवल पेट्रोल",
+        "केवल लकड़ी का कोयला"
+      ],
+      "correctIndex": 0,
+      "explanation": "वायु की अनुपस्थिति में गर्म करने पर तीन उत्पाद मिलते हैं।",
+      "explanationEn": "Heating in absence of air gives coke, coal tar and coal gas.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb43",
+      "chapterId": 4,
+      "chapterTitle": "कोयला और पेट्रोलियम",
+      "chapterTitleEn": "Coal and Petroleum",
+      "topicId": "chemistry8-4-t4",
+      "topicCode": "4.4.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कोक की विशेषता है —",
+      "questionEn": "Coke is characterised by —",
+      "options": [
+        "लगभग शुद्ध कार्बन, धुआँरहित ठोस ईंधन",
+        "द्रव ईंधन",
+        "गैसीय ईंधन",
+        "केवल रंग"
+      ],
+      "optionsEn": [
+        "लगभग शुद्ध कार्बन, धुआँरहित ठोस ईंधन",
+        "द्रव ईंधन",
+        "गैसीय ईंधन",
+        "केवल रंग"
+      ],
+      "correctIndex": 0,
+      "explanation": "कोक लगभग शुद्ध कार्बन है और धातु निष्कर्षण में प्रयुक्त होता है।",
+      "explanationEn": "Coke is almost pure carbon used in metal extraction.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb44",
+      "chapterId": 4,
+      "chapterTitle": "कोयला और पेट्रोलियम",
+      "chapterTitleEn": "Coal and Petroleum",
+      "topicId": "chemistry8-4-t5",
+      "topicCode": "4.5.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "नैप्थलीन गोलियाँ और कृत्रिम रंग कोलतार से बनते हैं। कोलतार है —",
+      "questionEn": "Naphthalene balls and dyes are made from coal tar. Coal tar is —",
+      "options": [
+        "कोयले से प्राप्त गाढ़ा काला द्रव",
+        "शुद्ध पेट्रोल",
+        "केवल गैस",
+        "केवल राख"
+      ],
+      "optionsEn": [
+        "कोयले से प्राप्त गाढ़ा काला द्रव",
+        "शुद्ध पेट्रोल",
+        "केवल गैस",
+        "केवल राख"
+      ],
+      "correctIndex": 0,
+      "explanation": "कोलतार कोयला आसवन का उप-उत्पाद है जिससे अनेक रसायन बनते हैं।",
+      "explanationEn": "Coal tar is a by-product of coal distillation giving many chemicals.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry8-pb45",
+      "chapterId": 4,
+      "chapterTitle": "कोयला और पेट्रोलियम",
+      "chapterTitleEn": "Coal and Petroleum",
+      "topicId": "chemistry8-4-t6",
+      "topicCode": "4.6.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "पेट्रोलियम का शोधन किस विधि से होता है?",
+      "questionEn": "Petroleum is refined by —",
+      "options": [
+        "प्रभाजी आसवन",
+        "केवल छानना",
+        "केवल उबालना",
+        "केवल जमाना"
+      ],
+      "optionsEn": [
+        "प्रभाजी आसवन",
+        "केवल छानना",
+        "केवल उबालना",
+        "केवल जमाना"
+      ],
+      "correctIndex": 0,
+      "explanation": "क्वथनांकों के अंतर से प्रभाजी आसवन द्वारा पेट्रोल, डीज़ल आदि अलग होते हैं।",
+      "explanationEn": "Fractional distillation separates petrol, diesel etc. by boiling-point differences.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb46",
+      "chapterId": 4,
+      "chapterTitle": "कोयला और पेट्रोलियम",
+      "chapterTitleEn": "Coal and Petroleum",
+      "topicId": "chemistry8-4-t7",
+      "topicCode": "4.7.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "पेट्रोलियम उत्पादों के बारे में सही कथन है —",
+      "questionEn": "Which statement about petroleum products is correct?",
+      "options": [
+        "पेट्रोल सबसे हल्का प्रभाज है",
+        "डीज़ल सबसे हल्का है",
+        "मिट्टी का तेल सबसे भारी है",
+        "LPG पेट्रोलियम गैस है"
+      ],
+      "optionsEn": [
+        "पेट्रोल सबसे हल्का प्रभाज है",
+        "डीज़ल सबसे हल्का है",
+        "मिट्टी का तेल सबसे भारी है",
+        "LPG पेट्रोलियम गैस है"
+      ],
+      "correctIndex": 0,
+      "explanation": "हल्के से भारी क्रम: गैसें, पेट्रोल, मिट्टी का तेल, डीज़ल आदि।",
+      "explanationEn": "Light to heavy order: gases, petrol, kerosene, diesel etc.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry8-pb47",
+      "chapterId": 4,
+      "chapterTitle": "कोयला और पेट्रोलियम",
+      "chapterTitleEn": "Coal and Petroleum",
+      "topicId": "chemistry8-4-t8",
+      "topicCode": "4.8.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): कोक धातुओं के निष्कर्षण में उपयोगी है। कारण (R): कोक लगभग शुद्ध कार्बन है और उच्च ताप देता है।",
+      "questionEn": "Assertion (A): Coke is useful in metal extraction. Reason (R): Coke is almost pure carbon and gives high temperature.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "उच्च ताप और कार्बन धातु ऑक्साइड को अपचयित करता है।",
+      "explanationEn": "High temperature and carbon reduce metal oxides.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry8-pb48",
+      "chapterId": 4,
+      "chapterTitle": "कोयला और पेट्रोलियम",
+      "chapterTitleEn": "Coal and Petroleum",
+      "topicId": "chemistry8-4-t9",
+      "topicCode": "4.9.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "कोयला अक्षय स्रोत है",
+        "पेट्रोलियम जीवाश्म ईंधन है",
+        "प्राकृतिक गैस स्वच्छ ईंधन है",
+        "कोयला गैस घरेलू ईंधन के रूप में उपयोगी है"
+      ],
+      "optionsEn": [
+        "कोयला अक्षय स्रोत है",
+        "पेट्रोलियम जीवाश्म ईंधन है",
+        "प्राकृतिक गैस स्वच्छ ईंधन है",
+        "कोयला गैस घरेलू ईंधन के रूप में उपयोगी है"
+      ],
+      "correctIndex": 0,
+      "explanation": "कोयला सीमित जीवाश्म ईंधन है, अक्षय नहीं; कथन गलत है।",
+      "explanationEn": "Coal is a limited fossil fuel, not inexhaustible; the statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb49",
+      "chapterId": 4,
+      "chapterTitle": "कोयला और पेट्रोलियम",
+      "chapterTitleEn": "Coal and Petroleum",
+      "topicId": "chemistry8-4-t10",
+      "topicCode": "4.10.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "वाहन में CNG भरवाने से धुआँ कम होता है क्योंकि —",
+      "questionEn": "Filling CNG in a vehicle reduces smoke because —",
+      "options": [
+        "CNG स्वच्छता से जलती है और कम कण छोड़ती है",
+        "CNG रंगीन है",
+        "CNG महंगी है",
+        "CNG भारी है"
+      ],
+      "optionsEn": [
+        "CNG स्वच्छता से जलती है और कम कण छोड़ती है",
+        "CNG रंगीन है",
+        "CNG महंगी है",
+        "CNG भारी है"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्राकृतिक गैस पूर्ण दहन से कम धुआँ देती है।",
+      "explanationEn": "Natural gas burns completely giving less smoke.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry8-pb50",
+      "chapterId": 4,
+      "chapterTitle": "कोयला और पेट्रोलियम",
+      "chapterTitleEn": "Coal and Petroleum",
+      "topicId": "chemistry8-4-t11",
+      "topicCode": "4.11.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "प्राकृतिक गैस के बारे में सही कथन है —",
+      "questionEn": "Which statement about natural gas is correct?",
+      "options": [
+        "यह सबसे स्वच्छ जीवाश्म ईंधन माना जाता है",
+        "यह धुआँ सबसे अधिक देती है",
+        "यह ठोस है",
+        "यह अज्वलनशील है"
+      ],
+      "optionsEn": [
+        "यह सबसे स्वच्छ जीवाश्म ईंधन माना जाता है",
+        "यह धुआँ सबसे अधिक देती है",
+        "यह ठोस है",
+        "यह अज्वलनशील है"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्राकृतिक गैस अन्य जीवाश्म ईंधनों की अपेक्षा स्वच्छ जलती है।",
+      "explanationEn": "Natural gas burns cleaner than other fossil fuels.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry8-pb51",
+      "chapterId": 4,
+      "chapterTitle": "कोयला और पेट्रोलियम",
+      "chapterTitleEn": "Coal and Petroleum",
+      "topicId": "chemistry8-4-t12",
+      "topicCode": "4.12.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कोयला गैस का मुख्य घटक है —",
+      "questionEn": "The main component of coal gas is —",
+      "options": [
+        "हाइड्रोजन और मेथेन आदि गैसों का मिश्रण",
+        "केवल ऑक्सीजन",
+        "केवल नाइट्रोजन",
+        "केवल CO2"
+      ],
+      "optionsEn": [
+        "हाइड्रोजन और मेथेन आदि गैसों का मिश्रण",
+        "केवल ऑक्सीजन",
+        "केवल नाइट्रोजन",
+        "केवल CO2"
+      ],
+      "correctIndex": 0,
+      "explanation": "कोयला गैस H2, CH4, CO आदि का मिश्रण है।",
+      "explanationEn": "Coal gas is a mixture of H2, CH4, CO etc.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb52",
+      "chapterId": 4,
+      "chapterTitle": "कोयला और पेट्रोलियम",
+      "chapterTitleEn": "Coal and Petroleum",
+      "topicId": "chemistry8-4-t13",
+      "topicCode": "4.13.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किस कोयले में कार्बन की मात्रा सबसे अधिक होती है?",
+      "questionEn": "Which coal has the maximum carbon content?",
+      "options": [
+        "एंथ्रासाइट",
+        "पीट",
+        "लिग्नाइट",
+        "बिटुमिनस"
+      ],
+      "optionsEn": [
+        "एंथ्रासाइट",
+        "पीट",
+        "लिग्नाइट",
+        "बिटुमिनस"
+      ],
+      "correctIndex": 0,
+      "explanation": "एंथ्रासाइट सबसे कठोर और उच्च कार्बन वाला कोयला है।",
+      "explanationEn": "Anthracite is the hardest coal with highest carbon.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb53",
+      "chapterId": 5,
+      "chapterTitle": "विद्युत धारा का रासायनिक प्रभाव",
+      "chapterTitleEn": "Chemical Effects of Electric Current",
+      "topicId": "chemistry8-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "विद्युत धारा प्रवाहित करने पर यौगिक का विघटन कहलाता है —",
+      "questionEn": "Decomposition of a compound by electric current is called —",
+      "options": [
+        "विद्युत-अपघटन",
+        "दहन",
+        "वाष्पीकरण",
+        "छनाई"
+      ],
+      "optionsEn": [
+        "विद्युत-अपघटन",
+        "दहन",
+        "वाष्पीकरण",
+        "छनाई"
+      ],
+      "correctIndex": 0,
+      "explanation": "द्रवित यौगिक से विद्युत गुजारने पर घटक अलग होते हैं।",
+      "explanationEn": "Passing current through a liquid compound separates its components.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb54",
+      "chapterId": 5,
+      "chapterTitle": "विद्युत धारा का रासायनिक प्रभाव",
+      "chapterTitleEn": "Chemical Effects of Electric Current",
+      "topicId": "chemistry8-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "विद्युत-अपघट्य के बारे में सही कथन है —",
+      "questionEn": "Which statement about an electrolyte is correct?",
+      "options": [
+        "यह द्रवित अवस्था में विद्युत चालक है",
+        "यह ठोस अवस्था में सर्वदा चालक है",
+        "यह कभी चालक नहीं",
+        "यह केवल धातु है"
+      ],
+      "optionsEn": [
+        "यह द्रवित अवस्था में विद्युत चालक है",
+        "यह ठोस अवस्था में सर्वदा चालक है",
+        "यह कभी चालक नहीं",
+        "यह केवल धातु है"
+      ],
+      "correctIndex": 0,
+      "explanation": "अम्ल, क्षार और लवण घोल विद्युत-अपघट्य हैं।",
+      "explanationEn": "Acid, base and salt solutions are electrolytes.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry8-pb55",
+      "chapterId": 5,
+      "chapterTitle": "विद्युत धारा का रासायनिक प्रभाव",
+      "chapterTitleEn": "Chemical Effects of Electric Current",
+      "topicId": "chemistry8-5-t3",
+      "topicCode": "5.3.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "धनात्मक इलेक्ट्रोड को क्या कहते हैं?",
+      "questionEn": "The positive electrode is called —",
+      "options": [
+        "एनोड",
+        "कैथोड",
+        "एलईडी",
+        "सर्किट"
+      ],
+      "optionsEn": [
+        "एनोड",
+        "कैथोड",
+        "एलईडी",
+        "सर्किट"
+      ],
+      "correctIndex": 0,
+      "explanation": "बैटरी से जुड़ा धनावेशित इलेक्ट्रोड एनोड है।",
+      "explanationEn": "The positively charged electrode connected to the battery is the anode.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb56",
+      "chapterId": 5,
+      "chapterTitle": "विद्युत धारा का रासायनिक प्रभाव",
+      "chapterTitleEn": "Chemical Effects of Electric Current",
+      "topicId": "chemistry8-5-t4",
+      "topicCode": "5.4.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "ऋणात्मक इलेक्ट्रोड को क्या कहते हैं?",
+      "questionEn": "The negative electrode is called —",
+      "options": [
+        "कैथोड",
+        "एनोड",
+        "DHT",
+        "टेस्टर"
+      ],
+      "optionsEn": [
+        "कैथोड",
+        "एनोड",
+        "DHT",
+        "टेस्टर"
+      ],
+      "correctIndex": 0,
+      "explanation": "ऋणात्मक इलेक्ट्रोड कैथोड है, जहाँ धनायन जाते हैं।",
+      "explanationEn": "The negative electrode is the cathode, where cations go.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb57",
+      "chapterId": 5,
+      "chapterTitle": "विद्युत धारा का रासायनिक प्रभाव",
+      "chapterTitleEn": "Chemical Effects of Electric Current",
+      "topicId": "chemistry8-5-t5",
+      "topicCode": "5.5.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "LED टेस्टर में बल्ब की अपेक्षा कम धारा पर भी चमकता है क्योंकि —",
+      "questionEn": "An LED tester glows at low current unlike a bulb because —",
+      "options": [
+        "LED कम धारा को भी प्रकाश में बदलता है",
+        "LED रंगीन है",
+        "LED भारी है",
+        "LED प्लास्टिक है"
+      ],
+      "optionsEn": [
+        "LED कम धारा को भी प्रकाश में बदलता है",
+        "LED रंगीन है",
+        "LED भारी है",
+        "LED प्लास्टिक है"
+      ],
+      "correctIndex": 0,
+      "explanation": "LED कम विद्युत से जलकर सुचालक का संकेत देता है।",
+      "explanationEn": "An LED lights up with little current indicating a conductor.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry8-pb58",
+      "chapterId": 5,
+      "chapterTitle": "विद्युत धारा का रासायनिक प्रभाव",
+      "chapterTitleEn": "Chemical Effects of Electric Current",
+      "topicId": "chemistry8-5-t6",
+      "topicCode": "5.6.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "पानी के विद्युत-अपघटन के बारे में सही कथन है —",
+      "questionEn": "Which statement about electrolysis of water is correct?",
+      "options": [
+        "कैथोड पर हाइड्रोजन और एनोड पर ऑक्सीजन मिलती है",
+        "कैथोड पर ऑक्सीजन मिलती है",
+        "दोनों पर हाइड्रोजन मिलती है",
+        "कोई गैस नहीं बनती"
+      ],
+      "optionsEn": [
+        "कैथोड पर हाइड्रोजन और एनोड पर ऑक्सीजन मिलती है",
+        "कैथोड पर ऑक्सीजन मिलती है",
+        "दोनों पर हाइड्रोजन मिलती है",
+        "कोई गैस नहीं बनती"
+      ],
+      "correctIndex": 0,
+      "explanation": "2H2O से H2 (कैथोड) और O2 (एनोड) का अनुपात 2:1 होता है।",
+      "explanationEn": "From 2H2O, H2 at cathode and O2 at anode form in 2:1 ratio.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry8-pb59",
+      "chapterId": 5,
+      "chapterTitle": "विद्युत धारा का रासायनिक प्रभाव",
+      "chapterTitleEn": "Chemical Effects of Electric Current",
+      "topicId": "chemistry8-5-t7",
+      "topicCode": "5.7.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "विद्युत लेपन (इलेक्ट्रोप्लेटिंग) का उद्देश्य है —",
+      "questionEn": "The purpose of electroplating is —",
+      "options": [
+        "चमक और संक्षारण से सुरक्षा",
+        "केवल रंग बदलना",
+        "केवल भार बढ़ाना",
+        "कुछ नहीं"
+      ],
+      "optionsEn": [
+        "चमक और संक्षारण से सुरक्षा",
+        "केवल रंग बदलना",
+        "केवल भार बढ़ाना",
+        "कुछ नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "क्रोमियम चढ़ाने से वस्तु चमकदार और जंगरोधी बनती है।",
+      "explanationEn": "Plating with chromium makes the object shiny and rust-resistant.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb60",
+      "chapterId": 5,
+      "chapterTitle": "विद्युत धारा का रासायनिक प्रभाव",
+      "chapterTitleEn": "Chemical Effects of Electric Current",
+      "topicId": "chemistry8-5-t8",
+      "topicCode": "5.8.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): नीले कॉपर सल्फेट घोल में लोहे की कील डालने पर कील पर ताँबा जमा होता है। कारण (R): लोहा ताँबे से अधिक क्रियाशील है और कॉपर को विस्थापित करता है।",
+      "questionEn": "Assertion (A): An iron nail in blue copper sulphate solution gets copper deposited. Reason (R): Iron is more reactive than copper and displaces it.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "विस्थापन अभिक्रिया से नीला रंग धीरे-धीरे फीका पड़ता है।",
+      "explanationEn": "Displacement reaction causes the blue colour to fade gradually.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry8-pb61",
+      "chapterId": 5,
+      "chapterTitle": "विद्युत धारा का रासायनिक प्रभाव",
+      "chapterTitleEn": "Chemical Effects of Electric Current",
+      "topicId": "chemistry8-5-t9",
+      "topicCode": "5.9.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "शुद्ध आसुत जल विद्युत का सुचालक है",
+        "नमक का घोल संवाहक है",
+        "सूखी लकड़ी कुचालक है",
+        "ग्लूकोज़ घोल कुचालक के समान व्यवहार करता है"
+      ],
+      "optionsEn": [
+        "शुद्ध आसुत जल विद्युत का सुचालक है",
+        "नमक का घोल संवाहक है",
+        "सूखी लकड़ी कुचालक है",
+        "ग्लूकोज़ घोल कुचालक के समान व्यवहार करता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "आसुत जल में आयन न होने से वह कुचालक है; कथन गलत है।",
+      "explanationEn": "Distilled water has no ions and is a poor conductor; the statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb62",
+      "chapterId": 5,
+      "chapterTitle": "विद्युत धारा का रासायनिक प्रभाव",
+      "chapterTitleEn": "Chemical Effects of Electric Current",
+      "topicId": "chemistry8-5-t10",
+      "topicCode": "5.10.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "रिपोर्ट में एलईडी नहीं जली पर बल्ब भी नहीं जला। निष्कर्ष है —",
+      "questionEn": "Both LED and bulb do not glow in a test. The conclusion is —",
+      "options": [
+        "द्रव विद्युत का कुचालक है",
+        "द्रव सुचालक है",
+        "बैटरी खराब नहीं है",
+        "कोई निष्कर्ष नहीं"
+      ],
+      "optionsEn": [
+        "द्रव विद्युत का कुचालक है",
+        "द्रव सुचालक है",
+        "बैटरी खराब नहीं है",
+        "कोई निष्कर्ष नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "दोनों परीक्षण यंत्र न जलने से द्रव कुचालक सिद्ध होता है।",
+      "explanationEn": "Neither tester glowing shows the liquid is an insulator.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry8-pb63",
+      "chapterId": 5,
+      "chapterTitle": "विद्युत धारा का रासायनिक प्रभाव",
+      "chapterTitleEn": "Chemical Effects of Electric Current",
+      "topicId": "chemistry8-5-t11",
+      "topicCode": "5.11.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कॉपर सल्फेट के विद्युत-अपघटन में एनोड पर क्या होता है?",
+      "questionEn": "In electrolysis of copper sulphate, what happens at the anode?",
+      "options": [
+        "कॉपर एनोड से घुलकर घोल में आता है (ऑक्सीकरण)",
+        "कॉपर जमा होता है",
+        "ऑक्सीजन जमा होती है",
+        "रंग गहरा होता है"
+      ],
+      "optionsEn": [
+        "कॉपर एनोड से घुलकर घोल में आता है (ऑक्सीकरण)",
+        "कॉपर जमा होता है",
+        "ऑक्सीजन जमा होती है",
+        "रंग गहरा होता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "कॉपर एनोड घुलता है इसलिए नीला रंग बना रहता है।",
+      "explanationEn": "The copper anode dissolves, so the blue colour persists.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry8-pb64",
+      "chapterId": 5,
+      "chapterTitle": "विद्युत धारा का रासायनिक प्रभाव",
+      "chapterTitleEn": "Chemical Effects of Electric Current",
+      "topicId": "chemistry8-5-t12",
+      "topicCode": "5.12.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "विद्युत-अपघटन में ऋणायन किस इलेक्ट्रोड की ओर बढ़ते हैं?",
+      "questionEn": "In electrolysis, anions move towards which electrode?",
+      "options": [
+        "धनात्मक एनोड की ओर",
+        "ऋणात्मक कैथोड की ओर",
+        "दोनों ओर समान",
+        "कहीं नहीं"
+      ],
+      "optionsEn": [
+        "धनात्मक एनोड की ओर",
+        "ऋणात्मक कैथोड की ओर",
+        "दोनों ओर समान",
+        "कहीं नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "ऋणावेशित आयन धनावेशित एनोड की ओर आकर्षित होते हैं।",
+      "explanationEn": "Negatively charged ions are attracted towards the positive anode.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry8-pb65",
+      "chapterId": 5,
+      "chapterTitle": "विद्युत धारा का रासायनिक प्रभाव",
+      "chapterTitleEn": "Chemical Effects of Electric Current",
+      "topicId": "chemistry8-5-t13",
+      "topicCode": "5.13.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "आसुत जल में विद्युत चालकता बढ़ाने के लिए मिलाया जाता है —",
+      "questionEn": "To increase conductivity of distilled water, mixed is —",
+      "options": [
+        "थोड़ा नमक या अम्ल",
+        "केवल चीनी",
+        "केवल तेल",
+        "केवल मिट्टी"
+      ],
+      "optionsEn": [
+        "थोड़ा नमक या अम्ल",
+        "केवल चीनी",
+        "केवल तेल",
+        "केवल मिट्टी"
+      ],
+      "correctIndex": 0,
+      "explanation": "आयन देने वाला पदार्थ घोल को चालक बनाता है।",
+      "explanationEn": "An ion-giving substance makes the solution conducting.",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "chemistry8-pb-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "रेयान, नाइलॉन और पॉलिएस्टर में अंतर उदाहरण सहित लिखिए।",
+      "questionEn": "Distinguish rayon, nylon and polyester with examples.",
+      "answerPoints": [
+        "रेयान सेल्यूलोज पुनर्जीवित — कृत्रिम रेशम।",
+        "नाइलॉन पहला पूर्ण संश्लेषित रेशा — मजबूत, हल्का।",
+        "पॉलिएस्टर कपड़ों और बोतलों में प्रयुक्त संश्लेषण रेशा।"
+      ],
+      "answerPointsEn": [
+        "Rayon is regenerated cellulose — artificial silk.",
+        "Nylon is the first fully synthetic fibre — strong and light.",
+        "Polyester is a synthetic fibre used in clothes and bottles."
+      ]
+    },
+    {
+      "id": "chemistry8-pb-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "धातु और अधातु के चार-चार गुण उदाहरण सहित लिखिए।",
+      "questionEn": "Write four properties each of metals and non-metals with examples.",
+      "answerPoints": [
+        "धातु: चमक, आघातवर्धनीय, तन्य, सुचालक — सोना, ताँबा।",
+        "अधातु: चमकरहित, भंगुर, कुचालक — सल्फर, फॉस्फोरस।",
+        "अपवाद: पारा द्रव धातु, ग्रेफाइट सुचालक अधातु।"
+      ],
+      "answerPointsEn": [
+        "Metals: lustrous, malleable, ductile, conducting — gold, copper.",
+        "Non-metals: dull, brittle, insulating — sulphur, phosphorus.",
+        "Exceptions: mercury liquid metal, graphite conducting non-metal."
+      ]
+    },
+    {
+      "id": "chemistry8-pb-s3",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "दहन के लिए आवश्यक परिस्थितियों को प्रयोग सहित समझाइए।",
+      "questionEn": "Explain conditions necessary for combustion with an experiment.",
+      "answerPoints": [
+        "ईंधन, वायु (ऑक्सीजन) और ज्वलन ताप तक गर्मी चाहिए।",
+        "ढकी मोमबत्ती बुझ जाती है — ऑक्सीजन आवश्यक।",
+        "पानी आग बुझाता है — ताप घटता है और वायु रुकती है।"
+      ],
+      "answerPointsEn": [
+        "Fuel, air (oxygen) and heat to ignition temperature are needed.",
+        "Covered candle goes out — oxygen is necessary.",
+        "Water extinguishes fire — lowers temperature and blocks air."
+      ]
+    },
+    {
+      "id": "chemistry8-pb-s4",
+      "year": "Practice",
+      "marks": 2,
+      "question": "कोयले के प्रकार कार्बन प्रतिशत के बढ़ते क्रम में लिखिए।",
+      "questionEn": "Write types of coal in increasing carbon percentage order.",
+      "answerPoints": [
+        "पीट सबसे कम कार्बन, फिर लिग्नाइट।",
+        "फिर बिटुमिनस, अंत में एंथ्रासाइट सर्वाधिक कार्बन।",
+        "एंथ्रासाइट कठोर और धुआँरहित ईंधन है।"
+      ],
+      "answerPointsEn": [
+        "Peat has least carbon, then lignite.",
+        "Then bituminous, finally anthracite with most carbon.",
+        "Anthracite is hard smokeless fuel."
+      ]
+    },
+    {
+      "id": "chemistry8-pb-s5",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "कोयले के विनाशकारी आसवन से प्राप्त उत्पादों और उपयोगों का वर्णन कीजिए।",
+      "questionEn": "Describe products and uses from destructive distillation of coal.",
+      "answerPoints": [
+        "कोक: लगभग शुद्ध कार्बन, धातु निष्कर्षण में।",
+        "कोलतार: गाढ़ा द्रव, नैप्थलीन, रंग, इत्र में।",
+        "कोयला गैस: H2-CH4 मिश्रण, ईंधन के रूप में।"
+      ],
+      "answerPointsEn": [
+        "Coke: almost pure carbon, in metal extraction.",
+        "Coal tar: thick liquid, in naphthalene, dyes, perfumes.",
+        "Coal gas: H2-CH4 mixture, as fuel."
+      ]
+    },
+    {
+      "id": "chemistry8-pb-s6",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "पेट्रोलियम शोधन (प्रभाजी आसवन) किस सिद्धांत पर आधारित है? मुख्य प्रभाज लिखिए।",
+      "questionEn": "On what principle is petroleum refining (fractional distillation) based? Write main fractions.",
+      "answerPoints": [
+        "क्वथनांकों के अंतर पर आधारित है।",
+        "हल्के प्रभाज: पेट्रोलियम गैस, पेट्रोल।",
+        "भारी प्रभाज: मिट्टी का तेल, डीज़ल, स्नेहक तेल, बिटुमेन।"
+      ],
+      "answerPointsEn": [
+        "It is based on boiling-point differences.",
+        "Lighter fractions: petroleum gas, petrol.",
+        "Heavier fractions: kerosene, diesel, lubricating oil, bitumen."
+      ]
+    },
+    {
+      "id": "chemistry8-pb-s7",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "विद्युत लेपन क्यों किया जाता है? एक उदाहरण दीजिए।",
+      "questionEn": "Why is electroplating done? Give an example.",
+      "answerPoints": [
+        "वस्तु को चमकदार और संक्षारण-रोधी बनाने के लिए।",
+        "लोहे पर क्रोमियम चढ़ाना उदाहरण है।",
+        "कॉपर सल्फेट घोल में कील पर ताँबा चढ़ना भी उदाहरण है।"
+      ],
+      "answerPointsEn": [
+        "To make objects shiny and corrosion-resistant.",
+        "Chromium plating on iron is an example.",
+        "Copper deposition on a nail in copper sulphate is also an example."
+      ]
+    },
+    {
+      "id": "chemistry8-pb-s8",
+      "year": "Practice",
+      "marks": 2,
+      "question": "थर्मोप्लास्टिक और थर्मोसेटिंग प्लास्टिक में उदाहरण सहित अंतर कीजिए।",
+      "questionEn": "Distinguish thermoplastics and thermosetting plastics with examples.",
+      "answerPoints": [
+        "थर्मोप्लास्टिक गर्म करने पर पिघलकर फिर ढल सकता है — पॉलिथीन।",
+        "थर्मोसेटिंग कठोर होकर फिर नहीं पिघलता — बैकेलाइट, मैलेमाइन।",
+        "थर्मोसेटिंग ताप-सह होता है इसलिए स्विच-बर्तन पसंद किए जाते हैं।"
+      ],
+      "answerPointsEn": [
+        "Thermoplastics melt and remould on heating — polythene.",
+        "Thermosetting hardens and does not remelt — bakelite, melamine.",
+        "Thermosetting resists heat, so used for switches and utensils."
+      ]
+    },
+    {
+      "id": "chemistry8-pb-s9",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "ज्वाला के तीन क्षेत्रों को मोमबत्ती के उदाहरण से समझाइए।",
+      "questionEn": "Explain three zones of a flame with a candle example.",
+      "answerPoints": [
+        "सबसे भीतरी काला क्षेत्र — कम गर्म, मोम वाष्प।",
+        "मध्य चमकीला क्षेत्र — आंशिक दहन।",
+        "बाहरी नीला क्षेत्र — सबसे गर्म, पूर्ण दहन।"
+      ],
+      "answerPointsEn": [
+        "Innermost dark zone — least hot, wax vapour.",
+        "Middle luminous zone — partial burning.",
+        "Outer blue zone — hottest, complete burning."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "chemistry8-pb-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "संश्लेषण रेशों और प्लास्टिकों के प्रकार, गुण और पर्यावरण पर प्रभाव उदाहरण सहित समझाइए।",
+      "questionEn": "Explain types, properties and environmental impact of synthetic fibres and plastics with examples.",
+      "answerPoints": [
+        "रेयान कृत्रिम रेशम, नाइलॉन पहला पूर्ण संश्लेषित रेशा।",
+        "पॉलिएस्टर, एक्रिलिक, स्पैन्डेक्स के विशिष्ट उपयोग।",
+        "थर्मोप्लास्टिक पुनः ढलता है; थर्मोसेटिंग नहीं।",
+        "गुण: मजबूत, हल्के, सस्ते — परंतु जैव-अविघटनीय।",
+        "पर्यावरण हानि: नदी-मिट्टी में जमा, जीवों को नुकसान।",
+        "समाधान: पुनर्चक्रण (PET), थैली कम उपयोग।"
+      ],
+      "answerPointsEn": [
+        "Rayon artificial silk, nylon first fully synthetic fibre.",
+        "Specific uses of polyester, acrylic, spandex.",
+        "Thermoplastic remoulds; thermosetting does not.",
+        "Properties: strong, light, cheap — but non-biodegradable.",
+        "Environmental harm: accumulates in rivers/soil, harms organisms.",
+        "Solution: recycling (PET), reduce bags."
+      ]
+    },
+    {
+      "id": "chemistry8-pb-l2",
+      "year": "Exemplar",
+      "marks": 5,
+      "question": "धातुओं और अधातुओं के गुणों, संक्षारण और मिश्रधातुओं को उदाहरण सहित विस्तार से समझाइए।",
+      "questionEn": "Explain properties, corrosion and alloys of metals and non-metals in detail with examples.",
+      "answerPoints": [
+        "धातु: चमक, आघातवर्धनीय, तन्य, सुचालक, सोनोरस — सोना, ताँबा।",
+        "अधातु: भंगुर, कुचालक — सल्फर; अपवाद ग्रेफाइट।",
+        "संक्षारण: लोहे पर जंग; बचाव पेंट, ग्रीस, गैल्वनीकरण।",
+        "मिश्रधातु: पीतल Cu-Zn, काँसा Cu-Sn, स्टेनलेस Fe-Cr-Ni।",
+        "धातुएँ अम्लों से H2 देती हैं; Al पर ऑक्साइड परत सुरक्षा।"
+      ],
+      "answerPointsEn": [
+        "Metals: lustrous, malleable, ductile, conducting, sonorous — gold, copper.",
+        "Non-metals: brittle, insulating — sulphur; exception graphite.",
+        "Corrosion: rust on iron; prevention paint, grease, galvanisation.",
+        "Alloys: brass Cu-Zn, bronze Cu-Sn, stainless Fe-Cr-Ni.",
+        "Metals give H2 with acids; oxide layer protects Al."
+      ]
+    },
+    {
+      "id": "chemistry8-pb-l3",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "दहन की शर्तों, ज्वलन ताप और अग्निशमन विधियों को प्रयोग सहित समझाइए।",
+      "questionEn": "Explain conditions of combustion, ignition temperature and fire-extinguishing methods with experiments.",
+      "answerPoints": [
+        "आवश्यक: ईंधन, ऑक्सीजन, ज्वलन ताप तक ऊष्मा।",
+        "ढकी मोमबत्ती बुझना ऑक्सीजन आवश्यकता सिद्ध करता है।",
+        "ज्वलनशील पदार्थ कम ताप पर आग पकड़ते हैं — पेट्रोल।",
+        "बुझाना: पानी (ताप घटाना), CO2/रेत/कंबल (वायु रोकना)।",
+        "पेट्रोल आग पर पानी हानिकारक — CO2 अग्निशामक बेहतर।"
+      ],
+      "answerPointsEn": [
+        "Needed: fuel, oxygen, heat to ignition temperature.",
+        "Covered candle extinguishing proves oxygen need.",
+        "Inflammable substances catch fire at low temperature — petrol.",
+        "Extinguishing: water (cooling), CO2/sand/blanket (blocking air).",
+        "Water on petrol fire is harmful — CO2 extinguisher is better."
+      ]
+    },
+    {
+      "id": "chemistry8-pb-l4",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "कोयला और पेट्रोलियम के बनने, प्रकारों और उपयोगों को तुलना सहित समझाइए।",
+      "questionEn": "Explain formation, types and uses of coal and petroleum comparatively.",
+      "answerPoints": [
+        "दोनों जीवाश्म ईंधन — लाखों वर्ष दबे जीव अवशेष।",
+        "कोयला प्रकार: पीट से एंथ्रासाइट तक कार्बन बढ़ता है।",
+        "कोयला आसवन: कोक, कोलतार, कोयला गैस।",
+        "पेट्रोलियम प्रभाजी आसवन: गैस, पेट्रोल, डीज़ल, बिटुमेन।",
+        "प्राकृतिक गैस स्वच्छतम जीवाश्म ईंधन; दोनों सीमित संसाधन।"
+      ],
+      "answerPointsEn": [
+        "Both are fossil fuels — buried organism remains over ages.",
+        "Coal types: carbon rises from peat to anthracite.",
+        "Coal distillation: coke, coal tar, coal gas.",
+        "Petroleum fractional distillation: gas, petrol, diesel, bitumen.",
+        "Natural gas is cleanest fossil fuel; both are limited resources."
+      ]
+    }
+  ]
+}

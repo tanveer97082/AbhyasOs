@@ -1,0 +1,433 @@
+{
+  "id": 18,
+  "unitId": "urd-u2",
+  "unitLabel": "حصہ نظم و غزل (کہکشاں حصہ دوم)",
+  "titleHindi": "18. غزل — خلیل الرحمٰن اعظمی و عطا کاکوی",
+  "titleEnglish": "Ghazal (Khalil-ur-Rahman Azmi & Ata Kakvi)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "جدید غزل گو شعراء خلیل الرحمٰن اعظمی اور بہار کے معروف شاعر عطا کاکوی کی غزلیات کی تشریح۔",
+  "keyPointGroups": [
+    {
+      "heading": "مصنف / شاعر کا تعارف اور اہم نکات",
+      "points": [
+        "جدید غزل گو شعراء خلیل الرحمٰن اعظمی اور بہار کے معروف شاعر عطا کاکوی کی غزلیات کی تشریح۔"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "مرکزی خیال",
+      "def": "جدید غزل گو شعراء خلیل الرحمٰن اعظمی اور بہار کے معروف شاعر عطا کاکوی کی غزلیات کی تشریح۔"
+    }
+  ],
+  "table": {
+    "headers": [
+      "عنوان",
+      "تفصیل"
+    ],
+    "rows": [
+      [
+        "سبق / باب",
+        "18. غزل — خلیل الرحمٰن اعظمی و عطا کاکوی"
+      ],
+      [
+        "حصہ",
+        "حصہ نظم و غزل (کہکشاں حصہ دوم)"
+      ],
+      [
+        "بورڈ نمبر",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "جدید غزل گو شعراء خلیل الرحمٰن اعظمی اور بہار کے معروف شاعر عطا کاکوی کی غزلیات کی تشریح۔"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "urd-ch18-mcq-1",
+      "q": "عطا کاکوی کا تعلق کس ریاست سے تھا؟",
+      "options": [
+        "یوپی",
+        "بہار",
+        "پنجاب",
+        "بنگال"
+      ],
+      "ans": 1,
+      "exp": "وہ بہار (کاکو) کے معروف شاعر تھے۔",
+      "explanation": "وہ بہار (کاکو) کے معروف شاعر تھے۔",
+      "question": "عطا کاکوی کا تعلق کس ریاست سے تھا؟",
+      "correctIndex": 1,
+      "questionEn": "Which state did Ata Kakvi belong to?",
+      "optionsEn": [
+        "Uttar Pradesh",
+        "Bihar",
+        "Punjab",
+        "Bengal"
+      ],
+      "explanationEn": "Ata Kakvi (Syed Shah Ata-ur-Rahman) was a celebrated poet and scholar from Kako in Bihar.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch18-mcq-2",
+      "q": "خلیل الرحمٰن اعظمی کی پیدائش کس ضلع میں ہوئی تھی؟",
+      "question": "خلیل الرحمٰن اعظمی کی پیدائش کس ضلع میں ہوئی تھی؟",
+      "questionEn": "In which district was Khalil-ur-Rahman Azmi born?",
+      "options": [
+        "اعظم گڑھ",
+        "پٹنہ",
+        "آگرہ",
+        "جے پور"
+      ],
+      "optionsEn": [
+        "Azamgarh",
+        "Patna",
+        "Agra",
+        "Jaipur"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "خلیل الرحمٰن اعظمی 1927 میں اعظم گڑھ (یوپی) کے گاؤں سدھاری پور میں پیدا ہوئے۔",
+      "explanation": "خلیل الرحمٰن اعظمی 1927 میں اعظم گڑھ (یوپی) کے گاؤں سدھاری پور میں پیدا ہوئے۔",
+      "explanationEn": "Khalil-ur-Rahman Azmi was born in 1927 in Azamgarh district (Uttar Pradesh).",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch18-mcq-3",
+      "q": "عطا کاکوی کا تعلق بہار کے کس مقام سے تھا؟",
+      "question": "عطا کاکوی کا تعلق بہار کے کس مقام سے تھا؟",
+      "questionEn": "Which place in Bihar was Ata Kakvi associated with?",
+      "options": [
+        "بھاگلپور",
+        "مظفر پور",
+        "کاکو (جہان آباد)",
+        "سہسرام"
+      ],
+      "optionsEn": [
+        "Bhagalpur",
+        "Muzaffarpur",
+        "Kako (Jehanabad)",
+        "Sasaram"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "عطا کاکوی بہار کے تاریخی قصبے کاکو (ضلع جہان آباد) سے تعلق رکھتے تھے۔",
+      "explanation": "عطا کاکوی بہار کے تاریخی قصبے کاکو (ضلع جہان آباد) سے تعلق رکھتے تھے۔",
+      "explanationEn": "Ata Kakvi hailed from the historic town of Kako in Jehanabad district, Bihar.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch18-mcq-4",
+      "q": "خلیل الرحمٰن اعظمی کس مشہور یونیورسٹی میں اردو کے استاد تھے؟",
+      "question": "خلیل الرحمٰن اعظمی کس مشہور یونیورسٹی میں اردو کے استاد تھے؟",
+      "questionEn": "At which famous university did Khalil-ur-Rahman Azmi teach Urdu?",
+      "options": [
+        "بھارتیا یونیورسٹی",
+        "دہلی یونیورسٹی",
+        "کلکتہ یونیورسٹی",
+        "علی گڑھ مسلم یونیورسٹی"
+      ],
+      "optionsEn": [
+        "Bharatiya University",
+        "Delhi University",
+        "Calcutta University",
+        "Aligarh Muslim University"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "خلیل الرحمٰن اعظمی علی گڑھ مسلم یونیورسٹی کے شعبہ اردو سے وابستہ رہے۔",
+      "explanation": "خلیل الرحمٰن اعظمی علی گڑھ مسلم یونیورسٹی کے شعبہ اردو سے وابستہ رہے۔",
+      "explanationEn": "He served in the Department of Urdu at Aligarh Muslim University.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch18-mcq-5",
+      "q": "مندرجہ ذیل میں سے کون سا شعری مجموعہ خلیل الرحمٰن اعظمی کا ہے؟",
+      "question": "مندرجہ ذیل میں سے کون سا شعری مجموعہ خلیل الرحمٰن اعظمی کا ہے؟",
+      "questionEn": "Which of the following poetry collections belongs to Khalil-ur-Rahman Azmi?",
+      "options": [
+        "زندگی اے زندگی",
+        "آیاتِ وجدانی",
+        "عودِ ہندی",
+        "ذکرِ میر"
+      ],
+      "optionsEn": [
+        "Zindagi Aye Zindagi",
+        "Aayat-e-Wajdani",
+        "Ood-e-Hindi",
+        "Zikr-e-Mir"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "\"زندگی اے زندگی\" اور \"نیا عہد نامہ\" خلیل الرحمٰن اعظمی کے اہم شعری مجموعے ہیں۔",
+      "explanation": "\"زندگی اے زندگی\" اور \"نیا عہد نامہ\" خلیل الرحمٰن اعظمی کے اہم شعری مجموعے ہیں۔",
+      "explanationEn": "\"Zindagi Aye Zindagi\" (and \"Naya Ahdnama\") is a prominent collection by Khalil-ur-Rahman Azmi.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch18-mcq-6",
+      "q": "عطا کاکوی کا پورا نام کیا تھا؟",
+      "question": "عطا کاکوی کا پورا نام کیا تھا؟",
+      "questionEn": "What was the full name of Ata Kakvi?",
+      "options": [
+        "سید اکبر حسین",
+        "سید شاہ عطاء الرحمٰن",
+        "مرزا واجد حسین",
+        "عبدالعزیز حنفی"
+      ],
+      "optionsEn": [
+        "Syed Akbar Husain",
+        "Syed Shah Ata-ur-Rahman",
+        "Mirza Wajid Husain",
+        "Abdul Aziz Hanafi"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "عطا کاکوی کا پورا نام سید شاہ عطاء الرحمٰن تھا۔",
+      "explanation": "عطا کاکوی کا پورا نام سید شاہ عطاء الرحمٰن تھا۔",
+      "explanationEn": "Ata Kakvi's full name was Syed Shah Ata-ur-Rahman.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch18-mcq-7",
+      "q": "عطا کاکوی کی شاعری کے ساتھ ساتھ ان کی اور کون سی اہم علمی حیثیت تھی؟",
+      "question": "عطا کاکوی کی شاعری کے ساتھ ساتھ ان کی اور کون سی اہم علمی حیثیت تھی؟",
+      "questionEn": "Besides poetry, what other scholarly distinction did Ata Kakvi hold?",
+      "options": [
+        "تاجر",
+        "سیاست دان",
+        "محقق، نقاد اور پروفیسر",
+        "کھلاڑی"
+      ],
+      "optionsEn": [
+        "Merchant",
+        "Politician",
+        "Researcher, critic, and professor",
+        "Athlete"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "وہ پٹنہ یونیورسٹی سے وابستہ ممتاز محقق، فارسی و اردو عالم اور نقاد بھی تھے۔",
+      "explanation": "وہ پٹنہ یونیورسٹی سے وابستہ ممتاز محقق، فارسی و اردو عالم اور نقاد بھی تھے۔",
+      "explanationEn": "He was a distinguished researcher, scholar of Urdu and Persian, and critic associated with Patna University.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch18-mcq-8",
+      "q": "جدید یا \"نئی غزل\" کی بنیادی پہچان کیا ہے؟",
+      "question": "جدید یا \"نئی غزل\" کی بنیادی پہچان کیا ہے؟",
+      "questionEn": "What is the primary hallmark of the modern ('Nayi') ghazal?",
+      "options": [
+        "دیومالائی کہانیاں",
+        "صرف بادشاہوں کی تعریف",
+        "قدیم قصیدہ گوئی",
+        "جدید انسان کے مسائل اور نئے استعارے"
+      ],
+      "optionsEn": [
+        "Mythological tales",
+        "Only praising kings",
+        "Classical qasida",
+        "Struggles of modern life and fresh metaphors"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "نئی غزل جدید دور کی تنہائی، کرب، سچائی اور بدلتے رشتوں کو تازہ علامتوں میں بیان کرتی ہے۔",
+      "explanation": "نئی غزل جدید دور کی تنہائی، کرب، سچائی اور بدلتے رشتوں کو تازہ علامتوں میں بیان کرتی ہے۔",
+      "explanationEn": "Modern ghazal expresses contemporary loneliness, inner tension, and truth through fresh imagery.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch18-mcq-9",
+      "q": "خلیل الرحمٰن اعظمی کی مشہور تنقیدی کتاب کون سی ہے؟",
+      "question": "خلیل الرحمٰن اعظمی کی مشہور تنقیدی کتاب کون سی ہے؟",
+      "questionEn": "Which famous critical book was authored by Khalil-ur-Rahman Azmi?",
+      "options": [
+        "اردو میں ترقی پسند ادبی تحریک",
+        "نکات الشعراء",
+        "آبِ حیات",
+        "شعر العجم"
+      ],
+      "optionsEn": [
+        "Urdu Mein Taraqqi Pasand Adabi Tehreek",
+        "Nikat-ush-Shuara",
+        "Aab-e-Hayat",
+        "Sher-ul-Ajam"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "\"اردو میں ترقی پسند ادبی تحریک\" ان کا اہم تحقیقی و تنقیدی کارنامہ ہے۔",
+      "explanation": "\"اردو میں ترقی پسند ادبی تحریک\" ان کا اہم تحقیقی و تنقیدی کارنامہ ہے۔",
+      "explanationEn": "\"Urdu Mein Taraqqi Pasand Adabi Tehreek\" is his landmark critical study.",
+      "questionType": "mcq",
+      "difficulty": "hard",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch18-mcq-10",
+      "q": "درج ذیل میں سے کون سا شاعر بہار کی ادبی شناخت کا حصہ ہے؟",
+      "question": "درج ذیل میں سے کون سا شاعر بہار کی ادبی شناخت کا حصہ ہے؟",
+      "questionEn": "Which of the following poets represents Bihar's literary heritage in this chapter?",
+      "options": [
+        "مرزا غالب",
+        "عطا کاکوی",
+        "ولی دکنی",
+        "اکبر الہ آبادی"
+      ],
+      "optionsEn": [
+        "Mirza Ghalib",
+        "Ata Kakvi",
+        "Wali Dakani",
+        "Akbar Allahabadi"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "عطا کاکوی کا تعلق کاکو (بہار) سے تھا اور انہوں نے بہار کے علمی و ادبی وقار کو بلند کیا۔",
+      "explanation": "عطا کاکوی کا تعلق کاکو (بہار) سے تھا اور انہوں نے بہار کے علمی و ادبی وقار کو بلند کیا۔",
+      "explanationEn": "Ata Kakvi hailed from Kako in Bihar and significantly enriched the state's literary heritage.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch18-mcq-11",
+      "q": "درج ذیل بیانات پر غور کریں: (A) خلیل الرحمٰن اعظمی جدید غزل کے اہم شاعر ہیں۔ (B) عطا کاکوی کا تعلق پنجاب سے تھا۔",
+      "question": "درج ذیل بیانات پر غور کریں: (A) خلیل الرحمٰن اعظمی جدید غزل کے اہم شاعر ہیں۔ (B) عطا کاکوی کا تعلق پنجاب سے تھا۔",
+      "questionEn": "Consider: (A) Khalil-ur-Rahman Azmi is an important modern ghazal poet. (B) Ata Kakvi belonged to Punjab.",
+      "options": [
+        "دونوں درست ہیں",
+        "A غلط ہے لیکن B درست ہے",
+        "A درست ہے لیکن B غلط ہے",
+        "دونوں غلط ہیں"
+      ],
+      "optionsEn": [
+        "Both are correct",
+        "A is incorrect but B is correct",
+        "A is correct but B is incorrect",
+        "Both are incorrect"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "خلیل الرحمٰن اعظمی واقعی جدید غزل کے اہم شاعر ہیں، لیکن عطا کاکوی بہار (کاکو) سے تھے۔",
+      "explanation": "خلیل الرحمٰن اعظمی واقعی جدید غزل کے اہم شاعر ہیں، لیکن عطا کاکوی بہار (کاکو) سے تھے۔",
+      "explanationEn": "Azmi is indeed a major modern ghazal poet, while Ata Kakvi hailed from Kako, Bihar.",
+      "questionType": "statement",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch18-mcq-12",
+      "q": "خلیل الرحمٰن اعظمی کے شعری لب و لہجے کی خوبی کیا ہے؟",
+      "question": "خلیل الرحمٰن اعظمی کے شعری لب و لہجے کی خوبی کیا ہے؟",
+      "questionEn": "What characterizes the poetic tone of Khalil-ur-Rahman Azmi?",
+      "options": [
+        "صرف طنز",
+        "بلند بانگ نعرہ بازی",
+        "بے ربط الفاظ",
+        "اعتدال، سچائی اور دھیما درد"
+      ],
+      "optionsEn": [
+        "Only satire",
+        "Loud sloganeering",
+        "Disjointed words",
+        "Restraint, sincerity, and quiet emotional depth"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "ان کے یہاں شور شرابے کے بجائے اندرونی کرب، تہذیب اور سچی انسان دوستی کا دھیمہ اثر ملتا ہے۔",
+      "explanation": "ان کے یہاں شور شرابے کے بجائے اندرونی کرب، تہذیب اور سچی انسان دوستی کا دھیمہ اثر ملتا ہے۔",
+      "explanationEn": "Instead of loud rhetoric, his verse conveys inner sincerity, restraint, and humanism.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch18-mcq-13",
+      "q": "نئی غزل میں کلاسیکی غزل سے کیا چیز برقرار رہتی ہے؟",
+      "question": "نئی غزل میں کلاسیکی غزل سے کیا چیز برقرار رہتی ہے؟",
+      "questionEn": "What element of the classical ghazal is preserved in the modern ghazal?",
+      "options": [
+        "وزن، قافیہ، ردیف اور شعری ہیئت",
+        "صرف قدیمی داستانیں",
+        "مغربی الفاظ کی پابندی",
+        "مصنوعی رومانویت"
+      ],
+      "optionsEn": [
+        "Meter, qafiya, radif, and poetic form",
+        "Only ancient legends",
+        "Strict Western vocabulary",
+        "Artificial romanticism"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "موضوعات اور استعارے جدید ہو جاتے ہیں، مگر غزل کی بنیادی فنی ہیئت قائم رہتی ہے۔",
+      "explanation": "موضوعات اور استعارے جدید ہو جاتے ہیں، مگر غزل کی بنیادی فنی ہیئت قائم رہتی ہے۔",
+      "explanationEn": "Themes and imagery modernize, while the ghazal's core structural grammar remains intact.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "urd-ch18-sq-1",
+      "q": "نئی غزل کی اہم شناخت کیا ہے؟",
+      "a": "جدید زندگی کے مسائل، تنہائی اور نئے استعاروں کا استعمال۔",
+      "marks": 2,
+      "answerPoints": [
+        "جدید زندگی کے مسائل، تنہائی اور نئے استعاروں کا استعمال۔"
+      ],
+      "questionEn": "What is the key identity of the 'Nayi Ghazal' (modern ghazal)?",
+      "answerPointsEn": [
+        "It portrays the struggles, loneliness, and psychological tensions of modern life.",
+        "It blends fresh metaphors and everyday imagery with the classical structure of the ghazal."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "urd-ch18-lq-1",
+      "q": "خلیل الرحمٰن اعظمی کی شاعری کا جائزہ لیں۔",
+      "a": "ان کی غزلوں میں جدید انسان کی کربناکی، سچائی اور کلاسیکی رچاؤ کا حسین امتزاج ملتا ہے۔",
+      "marks": 5,
+      "answerPoints": [
+        "ان کی غزلوں میں جدید انسان کی کربناکی، سچائی اور کلاسیکی رچاؤ کا حسین امتزاج ملتا ہے۔"
+      ],
+      "questionEn": "Review the poetry of Khalil-ur-Rahman Azmi.",
+      "answerPointsEn": [
+        "Khalil-ur-Rahman Azmi creates a harmonious blend of modern human anguish, sincerity, and classical polish.",
+        "He was deeply associated with the Progressive Writers' Movement and later contributed prominently to modern Urdu ghazal.",
+        "His diction is restrained, musical, and emotionally truthful rather than loud or theatrical.",
+        "He gave the ghazal fresh relevance by addressing contemporary existential realities while honoring traditional craft."
+      ]
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Ghazal (Khalil-ur-Rahman Azmi & Ata Kakvi) کا خلاصہ اور اہم سوالات"
+  ],
+  "fullNotesHtml": "<h2>18. غزل — خلیل الرحمٰن اعظمی اور عطا کاکوی (کہکشاں حصہ دوم)</h2>\n<p>یہ باب اردو غزل کے جدید اور معاصر سفر کی عکاسی کرتا ہے، جس میں <strong>خلیل الرحمٰن اعظمی</strong> کی فکری نئی غزل اور بہار کے نامور شاعر و محقق <strong>عطا کاکوی</strong> کی کلاسیکی و شائستہ غزل گوئی کا مطالعہ کیا جاتا ہے۔</p>\n\n<h3>خلیل الرحمٰن اعظمی (1927&ndash;1978)</h3>\n<p>خلیل الرحمٰن اعظمی 1927 میں <strong>اعظم گڑھ (اتر پردیش)</strong> میں پیدا ہوئے۔ وہ <strong>علی گڑھ مسلم یونیورسٹی</strong> کے شعبہ اردو سے وابستہ رہے اور 1978 میں انتقال کیا۔ ابتدا میں وہ ترقی پسند تحریک سے متاثر تھے اور بعد میں جدید غزل کے سب سے باوقار معماروں میں شمار ہوئے۔ ان کے مشہور شعری مجموعوں میں <strong>&laquo;زندگی اے زندگی&raquo;</strong>، <strong>&laquo;کاغذی پیرہن&raquo;</strong> اور <strong>&laquo;نیا عہد نامہ&raquo;</strong> شامل ہیں۔ ان کی مشہور تنقیدی کتاب <em>اردو میں ترقی پسند ادبی تحریک</em> ہے۔</p>\n<p><strong>شاعری کی خصوصیات:</strong></p>\n<ul>\n  <li>جدید انسان کی تنہائی، کربناکی اور وجودی سچائیوں کی عکاسی۔</li>\n  <li>نعرہ بازی کے بجائے دھیمے لہجے، اعتدال اور داخلی صداقت۔</li>\n  <li>کلاسیکی غزل کے رچاؤ اور نئے استعاروں کا حسین امتزاج۔</li>\n</ul>\n\n<h3>عطا کاکوی (سید شاہ عطاء الرحمٰن)</h3>\n<p><strong>عطا کاکوی</strong> کا پورا نام <strong>سید شاہ عطاء الرحمٰن</strong> تھا۔ ان کا تعلق بہار کے تاریخی قصبے <strong>کاکو (ضلع جہان آباد)</strong> سے تھا۔ وہ ایک بلند پایہ شاعر ہونے کے ساتھ ساتھ اردو و فارسی کے نامور محقق، نقاد اور پروفیسر بھی تھے اور پٹنہ یونیورسٹی سے وابستہ رہے۔ ان کی شاعری میں تہذیبی وقار، زبان کی صفائی اور گہری فکر نمایاں ہے۔</p>\n\n<h3>نئی غزل کی خصوصیات</h3>\n<ul>\n  <li><strong>موضوعات کی وسعت:</strong> روایتی عشق کے ساتھ شہری زندگی، تنہائی اور عصری مسائل کا بیان۔</li>\n  <li><strong>تازہ استعارے:</strong> روزمرہ زندگی کی علامتوں کو شعری حسن دینا۔</li>\n  <li><strong>فنی تسلسل:</strong> مطلع، مقطع، قافیہ، ردیف اور بحر کی بنیادی ہیئت کا احترام۔</li>\n</ul>\n\n<h3>تقابلی خلاصہ جدول</h3>\n<table>\n  <thead>\n    <tr><th>پہلو</th><th>خلیل الرحمٰن اعظمی</th><th>عطا کاکوی</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>علاقہ</td><td>اعظم گڑھ / علی گڑھ</td><td>کاکو (جہان آباد)، بہار</td></tr>\n    <tr><td>ادارہ</td><td>علی گڑھ مسلم یونیورسٹی</td><td>پٹنہ یونیورسٹی</td></tr>\n    <tr><td>ادبی شناخت</td><td>نئی غزل اور ترقی پسند/جدید فکر</td><td>بہار کی کلاسیکی شائستگی و تحقیق</td></tr>\n    <tr><td>اہم تصانیف</td><td>زندگی اے زندگی، نیا عہد نامہ</td><td>تحقیقی مقالات و شعری مجموعے</td></tr>\n  </tbody>\n</table>\n\n<h3>اہم امتحانی نکات (BSEB Exam Pointers)</h3>\n<ul>\n  <li><strong>عطا کاکوی کا تعلق:</strong> بہار (کاکو) &mdash; بار بار پوچھا جانے والا سوال۔</li>\n  <li><strong>خلیل الرحمٰن اعظمی کا مجموعہ:</strong> <em>زندگی اے زندگی</em>۔</li>\n  <li><strong>نئی غزل کی پہچان:</strong> جدید زندگی کے مسائل، تنہائی اور نئے استعارے۔</li>\n</ul>\n<h3>اہم اصطلاحات اور فرق: کلاسیکی غزل بمقابلہ نئی غزل</h3>\n<table>\n  <thead>\n    <tr><th>پہلو</th><th>کلاسیکی غزل</th><th>نئی (جدید) غزل</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>بنیادی موضوع</td><td>حسن و عشق، ہجر و وصال، تصوف</td><td>جدید انسان کی تنہائی، کرب، سماجی سچائی</td></tr>\n    <tr><td>استعارے و علامات</td><td>شمع، پروانہ، گل، بلبل، میخانہ</td><td>شہر، دیوار، خاموشی، روزمرہ زندگی کی تصویریں</td></tr>\n    <tr><td>لب و لہجہ</td><td>روایتی شائستگی اور ترنم</td><td>ذاتی صداقت، فکری اعتدال اور حقیقت پسندی</td></tr>\n    <tr><td>ہیت</td><td>مطلع، مقطع، قافیہ، ردیف اور بحر</td><td>وہی کلاسیکی ہیئت برقرار رہتی ہے</td></tr>\n  </tbody>\n</table>\n<h3>امتحانی دہرائی کے اہم نکات</h3>\n<ul>\n  <li><strong>خلیل الرحمٰن اعظمی</strong> کا تعلق <strong>اعظم گڑھ</strong> اور تدریسی زندگی کا تعلق <strong>علی گڑھ مسلم یونیورسٹی</strong> سے رہا۔</li>\n  <li><strong>عطا کاکوی</strong> کا تعلق بہار کے قصبے <strong>کاکو (جہان آباد)</strong> سے تھا اور پٹنہ یونیورسٹی ان کا علمی مرکز رہا۔</li>\n  <li>نئی غزل پر مختصر جواب لکھتے وقت <em>&laquo;جدید مسائل + نئے استعارے + کلاسیکی ہیئت&raquo;</em> کا فارمولا ضرور ذکر کریں۔</li>\n</ul>\n<h3>معروضی سوالات کے لیے فوری نکات</h3>\n<p>یاد رکھیں: خلیل الرحمٰن اعظمی کی تنقیدی کتاب <em>&laquo;اردو میں ترقی پسند ادبی تحریک&raquo;</em> اور شعری مجموعہ <em>&laquo;زندگی اے زندگی&raquo;</em> امتحان میں بار بار پوچھے جاتے ہیں۔ عطا کاکوی کا اصل نام <strong>سید شاہ عطاء الرحمٰن</strong> تھا اور انہوں نے بہار میں اردو تحقیق و شاعری دونوں کو فروغ دیا۔</p>",
+  "fullNotesHtmlEn": "<h2>18. Ghazal — Khalil-ur-Rahman Azmi &amp; Ata Kakvi</h2>\n<p>This chapter highlights the modern evolution of the Urdu ghazal through two distinguished figures: <strong>Khalil-ur-Rahman Azmi</strong>, a leading voice of the modern (<em>nayi</em>) ghazal, and <strong>Ata Kakvi</strong>, a respected poet and scholar representing Bihar&rsquo;s rich literary heritage.</p>\n\n<h3>Khalil-ur-Rahman Azmi (1927&ndash;1978)</h3>\n<p>Born in 1927 in <strong>Azamgarh (Uttar Pradesh)</strong>, Khalil-ur-Rahman Azmi taught Urdu at <strong>Aligarh Muslim University</strong> until his passing in 1978. Initially shaped by the Progressive Writers&rsquo; Movement, he later became a cornerstone of modern Urdu ghazal. His notable collections include <em>Zindagi Aye Zindagi</em>, <em>Kaghazi Pairahan</em>, and <em>Naya Ahdnama</em>, alongside his landmark critical study <em>Urdu Mein Taraqqi Pasand Adabi Tehreek</em>.</p>\n<ul>\n  <li>Captures modern loneliness, inner anguish, and human honesty.</li>\n  <li>Prefers quiet restraint and lyrical sincerity over loud rhetoric.</li>\n  <li>Blends classical polish with fresh contemporary metaphors.</li>\n</ul>\n\n<h3>Ata Kakvi (Syed Shah Ata-ur-Rahman)</h3>\n<p><strong>Ata Kakvi</strong> belonged to the historic town of <strong>Kako in Jehanabad district, Bihar</strong>. Beyond poetry, he was a noted researcher, critic, and professor of Urdu and Persian associated with Patna University. His verses reflect cultural dignity, linguistic clarity, and thoughtful poise.</p>\n\n<h3>Hallmarks of the Modern (Nayi) Ghazal</h3>\n<ul>\n  <li>Expands themes beyond conventional romance to address contemporary existence and solitude.</li>\n  <li>Introduces crisp, everyday imagery as fresh poetic symbols.</li>\n  <li>Preserves the classical structural discipline of meter, <em>qafiya</em>, and <em>radif</em>.</li>\n</ul>\n\n<h3>Comparison Table</h3>\n<table>\n  <thead>\n    <tr><th>Dimension</th><th>Khalil-ur-Rahman Azmi</th><th>Ata Kakvi</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Region</td><td>Azamgarh / Aligarh</td><td>Kako (Jehanabad), Bihar</td></tr>\n    <tr><td>Institution</td><td>Aligarh Muslim University</td><td>Patna University</td></tr>\n    <tr><td>Literary Role</td><td>Modern ghazal &amp; progressive criticism</td><td>Scholarly elegance &amp; Bihar&rsquo;s poetic heritage</td></tr>\n    <tr><td>Notable Works</td><td>Zindagi Aye Zindagi, Naya Ahdnama</td><td>Poetry collections &amp; critical research</td></tr>\n  </tbody>\n</table>\n\n<h3>High-Yield BSEB Exam Pointers</h3>\n<ul>\n  <li><strong>Ata Kakvi&rsquo;s state:</strong> Bihar (Kako).</li>\n  <li><strong>Azmi&rsquo;s major collection:</strong> <em>Zindagi Aye Zindagi</em>.</li>\n  <li><strong>Identity of Nayi Ghazal:</strong> Modern life&rsquo;s tensions, loneliness, and fresh metaphors.</li>\n</ul>\n<h3>Classical Ghazal vs. Modern (Nayi) Ghazal</h3>\n<table>\n  <thead>\n    <tr><th>Aspect</th><th>Classical Ghazal</th><th>Modern (Nayi) Ghazal</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Core Themes</td><td>Love, separation, mysticism, beauty</td><td>Urban solitude, inner tension, contemporary truth</td></tr>\n    <tr><td>Imagery / Symbols</td><td>Candle, moth, rose, nightingale, tavern</td><td>Cityscapes, walls, silence, everyday life scenes</td></tr>\n    <tr><td>Tone</td><td>Traditional elegance and lyricism</td><td>Restraint, personal honesty, quiet realism</td></tr>\n    <tr><td>Form</td><td>Matla, maqta, qafiya, radif, meter</td><td>Same classical structure preserved</td></tr>\n  </tbody>\n</table>\n<h3>Quick Revision Pointers</h3>\n<ul>\n  <li><strong>Khalil-ur-Rahman Azmi:</strong> Born in <strong>Azamgarh</strong>; taught at <strong>Aligarh Muslim University</strong>.</li>\n  <li><strong>Ata Kakvi:</strong> Born in <strong>Kako (Jehanabad), Bihar</strong>; affiliated with <strong>Patna University</strong>.</li>\n  <li>For short answers on <em>Nayi Ghazal</em>, remember the three-word formula: <strong>modern themes + fresh metaphors + classical form</strong>.</li>\n</ul>\n<h3>Rapid Objective Revision</h3>\n<p>Key matches to memorize: Khalil-ur-Rahman Azmi &rarr; <em>Zindagi Aye Zindagi</em> &amp; <em>Urdu Mein Taraqqi Pasand Adabi Tehreek</em>. Ata Kakvi &rarr; Syed Shah Ata-ur-Rahman, renowned poet and scholar from Kako, Bihar.</p>",
+  "ncertTopics": [
+    "خلیل الرحمٰن اعظمی کی نئی غزل / Khalil-ur-Rahman Azmi and modern ghazal",
+    "عطا کاکوی اور بہار کی ادبی روایت / Ata Kakvi and Bihar's literary tradition",
+    "جدید زندگی کی تنہائی اور نئے استعارے / Modern loneliness and fresh metaphors",
+    "کلاسیکی رچاؤ اور جدیدیت کا امتزاج / Blend of classical craft and modernity"
+  ]
+}

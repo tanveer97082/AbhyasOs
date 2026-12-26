@@ -1,0 +1,458 @@
+{
+  "id": 20,
+  "unitId": "urd-u3",
+  "unitLabel": "اردو قواعد و انشاء (Grammar)",
+  "titleHindi": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+  "titleEnglish": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "بہار بورڈ امتحان میں کثرت سے پوچھے جانے والے مترادف الفاظ، ضد (متضاد)، واحد جمع اور مذکر مؤنث کی فہرست۔",
+  "keyPointGroups": [
+    {
+      "heading": "مصنف / شاعر کا تعارف اور اہم نکات",
+      "points": [
+        "بہار بورڈ امتحان میں کثرت سے پوچھے جانے والے مترادف الفاظ، ضد (متضاد)، واحد جمع اور مذکر مؤنث کی فہرست۔"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "مرکزی خیال",
+      "def": "بہار بورڈ امتحان میں کثرت سے پوچھے جانے والے مترادف الفاظ، ضد (متضاد)، واحد جمع اور مذکر مؤنث کی فہرست۔"
+    }
+  ],
+  "table": {
+    "headers": [
+      "عنوان",
+      "تفصیل"
+    ],
+    "rows": [
+      [
+        "سبق / باب",
+        "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث"
+      ],
+      [
+        "حصہ",
+        "اردو قواعد و انشاء (Grammar)"
+      ],
+      [
+        "بورڈ نمبر",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "بہار بورڈ امتحان میں کثرت سے پوچھے جانے والے مترادف الفاظ، ضد (متضاد)، واحد جمع اور مذکر مؤنث کی فہرست۔"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "urd-ch20-mcq-1",
+      "q": "\"علم\" کی جمع کیا ہے؟",
+      "options": [
+        "علوم",
+        "عالم",
+        "معلم",
+        "تعلیم"
+      ],
+      "ans": 0,
+      "exp": "علم کی جمع علوم ہے۔",
+      "explanation": "علم کی جمع علوم ہے۔",
+      "question": "\"علم\" کی جمع کیا ہے؟",
+      "correctIndex": 0,
+      "questionEn": "What is the plural (Jama) of \"Ilm\" (knowledge)?",
+      "optionsEn": [
+        "Uloom",
+        "Aalim",
+        "Muallim",
+        "Ta'leem"
+      ],
+      "explanationEn": "The correct Arabic plural of 'ilm' (knowledge) is 'uloom'.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch20-mcq-2",
+      "q": "\"آسمان\" کا متضاد (ضد) کیا ہے؟",
+      "options": [
+        "زمین",
+        "چاند",
+        "سورج",
+        "تارا"
+      ],
+      "ans": 0,
+      "exp": "زمین۔",
+      "explanation": "زمین۔",
+      "question": "\"آسمان\" کا متضاد (ضد) کیا ہے؟",
+      "correctIndex": 0,
+      "questionEn": "What is the antonym (Mutazad) of \"Aasman\" (sky)?",
+      "optionsEn": [
+        "Zameen (Earth)",
+        "Chand (Moon)",
+        "Sooraj (Sun)",
+        "Tara (Star)"
+      ],
+      "explanationEn": "The opposite of 'aasman' (sky) is 'zameen' (earth).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch20-mcq-3",
+      "q": "\"خبر\" کی جمع کیا ہے؟",
+      "question": "\"خبر\" کی جمع کیا ہے؟",
+      "questionEn": "What is the plural of \"Khabar\" (news)?",
+      "options": [
+        "مخبر",
+        "اخبار",
+        "خبیریں",
+        "اخباری"
+      ],
+      "optionsEn": [
+        "Mukhbir",
+        "Akhbar",
+        "Khabiren",
+        "Akhbari"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "عربی قاعدے سے \"خبر\" کی جمع \"اخبار\" ہے۔",
+      "explanation": "عربی قاعدے سے \"خبر\" کی جمع \"اخبار\" ہے۔",
+      "explanationEn": "The Arabic plural of 'khabar' is 'akhbar'.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch20-mcq-4",
+      "q": "\"وقت\" کی صحیح جمع کیا ہے؟",
+      "question": "\"وقت\" کی صحیح جمع کیا ہے؟",
+      "questionEn": "What is the correct plural of \"Waqt\" (time)?",
+      "options": [
+        "وقتوں",
+        "میقات",
+        "اوقات",
+        "مؤقت"
+      ],
+      "optionsEn": [
+        "Waqtun",
+        "Miqaat",
+        "Auqaat",
+        "Muwaqqat"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "\"وقت\" کی صحیح جمع \"اوقات\" ہے۔",
+      "explanation": "\"وقت\" کی صحیح جمع \"اوقات\" ہے۔",
+      "explanationEn": "The standard plural of 'waqt' is 'auqaat'.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch20-mcq-5",
+      "q": "\"شاعر\" کی جمع کیا ہوگی؟",
+      "question": "\"شاعر\" کی جمع کیا ہوگی؟",
+      "questionEn": "What is the plural of \"Shair\" (poet)?",
+      "options": [
+        "اشعار",
+        "مشاعرہ",
+        "شاعری",
+        "شعراء"
+      ],
+      "optionsEn": [
+        "Ash'aar",
+        "Mushaira",
+        "Sha'iri",
+        "Shu'ara"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "\"شاعر\" کی جمع \"شعراء\" ہے، جبکہ \"شعر\" کی جمع \"اشعار\" ہے۔",
+      "explanation": "\"شاعر\" کی جمع \"شعراء\" ہے، جبکہ \"شعر\" کی جمع \"اشعار\" ہے۔",
+      "explanationEn": "The plural of 'shair' (poet) is 'shu'ara', while 'ash'aar' is the plural of 'sher' (couplet).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch20-mcq-6",
+      "q": "\"نور\" کا مترادف (ہم معنی) لفظ کون سا ہے؟",
+      "question": "\"نور\" کا مترادف (ہم معنی) لفظ کون سا ہے؟",
+      "questionEn": "Which word is a synonym (Mutaradif) of \"Noor\" (light)?",
+      "options": [
+        "اندھیرا",
+        "روشنی",
+        "سایہ",
+        "رات"
+      ],
+      "optionsEn": [
+        "Darkness",
+        "Roshni (Light)",
+        "Shadow",
+        "Night"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "\"نور\" اور \"روشنی\" ایک دوسرے کے مترادف الفاظ ہیں۔",
+      "explanation": "\"نور\" اور \"روشنی\" ایک دوسرے کے مترادف الفاظ ہیں۔",
+      "explanationEn": "'Noor' and 'roshni' both mean light and are synonyms.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch20-mcq-7",
+      "q": "\"آغاز\" کا متضاد (ضد) کیا ہے؟",
+      "question": "\"آغاز\" کا متضاد (ضد) کیا ہے؟",
+      "questionEn": "What is the antonym of \"Aaghaz\" (beginning)?",
+      "options": [
+        "ابتدا",
+        "شروعات",
+        "انجام",
+        "اگلا"
+      ],
+      "optionsEn": [
+        "Ibtida",
+        "Shuru'at",
+        "Anjaam (End)",
+        "Agla"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "\"آغاز\" (شروع) کی ضد \"انجام\" (اختتام) ہے۔",
+      "explanation": "\"آغاز\" (شروع) کی ضد \"انجام\" (اختتام) ہے۔",
+      "explanationEn": "The opposite of 'aaghaz' (start) is 'anjaam' (end).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch20-mcq-8",
+      "q": "\"حق\" کا متضاد کیا ہوگا؟",
+      "question": "\"حق\" کا متضاد کیا ہوگا؟",
+      "questionEn": "What is the antonym of \"Haq\" (truth)?",
+      "options": [
+        "عدل",
+        "سچ",
+        "نیکی",
+        "باطل"
+      ],
+      "optionsEn": [
+        "Adl",
+        "Sach",
+        "Neki",
+        "Batil (Falsehood)"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "\"حق\" (سچائی) کی ضد \"باطل\" (جھوٹ/ناحق) ہے۔",
+      "explanation": "\"حق\" (سچائی) کی ضد \"باطل\" (جھوٹ/ناحق) ہے۔",
+      "explanationEn": "The antonym of 'haq' (truth/right) is 'batil' (falsehood).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch20-mcq-9",
+      "q": "تذکیر و تانیث کے لحاظ سے \"پانی\" کیا ہے؟",
+      "question": "تذکیر و تانیث کے لحاظ سے \"پانی\" کیا ہے؟",
+      "questionEn": "In terms of grammatical gender, what is \"pani\" (water)?",
+      "options": [
+        "مذکر",
+        "مؤنث",
+        "دونوں غلط",
+        "صرف جمع"
+      ],
+      "optionsEn": [
+        "Masculine (Muzakkar)",
+        "Feminine (Mu'annas)",
+        "Neither",
+        "Plural only"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "اردو میں \"پانی\" مذکر بولا جاتا ہے: \"پانی ٹھنڈا ہے\"۔",
+      "explanation": "اردو میں \"پانی\" مذکر بولا جاتا ہے: \"پانی ٹھنڈا ہے\"۔",
+      "explanationEn": "In Urdu, 'pani' is masculine (e.g., 'pani thanda hai').",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch20-mcq-10",
+      "q": "تذکیر و تانیث کے لحاظ سے \"ہوا\" کیا ہے؟",
+      "question": "تذکیر و تانیث کے لحاظ سے \"ہوا\" کیا ہے؟",
+      "questionEn": "What is the grammatical gender of \"hawa\" (wind/air)?",
+      "options": [
+        "مذکر",
+        "مؤنث",
+        "فعل",
+        "ضمیر"
+      ],
+      "optionsEn": [
+        "Masculine",
+        "Feminine (Mu'annas)",
+        "Verb",
+        "Pronoun"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "\"ہوا\" مؤنث ہے: \"ٹھنڈی ہوا چل رہی ہے\"۔",
+      "explanation": "\"ہوا\" مؤنث ہے: \"ٹھنڈی ہوا چل رہی ہے\"۔",
+      "explanationEn": "'Hawa' is feminine in Urdu (e.g., 'thandi hawa chal rahi hai').",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch20-mcq-11",
+      "q": "\"عالم\" (جاننے والا) کا متضاد کیا ہے؟",
+      "question": "\"عالم\" (جاننے والا) کا متضاد کیا ہے؟",
+      "questionEn": "What is the antonym of \"Aalim\" (learned person)?",
+      "options": [
+        "ادیب",
+        "فقیہ",
+        "جاہل",
+        "استاد"
+      ],
+      "optionsEn": [
+        "Adeeb",
+        "Faqeeh",
+        "Jahil (Ignorant)",
+        "Ustad"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "\"عالم\" کی ضد \"جاہل\" ہے۔",
+      "explanation": "\"عالم\" کی ضد \"جاہل\" ہے۔",
+      "explanationEn": "The opposite of 'aalim' (scholar) is 'jahil' (ignorant).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch20-mcq-12",
+      "q": "\"کتاب\" کی جمع کیا ہے؟",
+      "question": "\"کتاب\" کی جمع کیا ہے؟",
+      "questionEn": "What is the plural of \"Kitab\" (book)?",
+      "options": [
+        "کتابت",
+        "مکتوب",
+        "کاتب",
+        "کتب"
+      ],
+      "optionsEn": [
+        "Kitabat",
+        "Maktoob",
+        "Katib",
+        "Kutub"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "\"کتاب\" کی عربی جمع \"کتب\" ہے اور اردو جمع \"کتابیں\" ہے۔",
+      "explanation": "\"کتاب\" کی عربی جمع \"کتب\" ہے اور اردو جمع \"کتابیں\" ہے۔",
+      "explanationEn": "The Arabic plural of 'kitab' is 'kutub' (Urdu plural: 'kitabein').",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch20-mcq-13",
+      "q": "مندرجہ ذیل میں سے کون سا لفظ \"مذکر\" ہے؟",
+      "question": "مندرجہ ذیل میں سے کون سا لفظ \"مذکر\" ہے؟",
+      "questionEn": "Which of the following words is masculine (Muzakkar)?",
+      "options": [
+        "قلم",
+        "کرسی",
+        "کتاب",
+        "رات"
+      ],
+      "optionsEn": [
+        "Qalam (pen)",
+        "Kursi (chair)",
+        "Kitab (book)",
+        "Raat (night)"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "معیاری اردو میں \"قلم\" مذکر ہے (\"میرا قلم کھو گیا\")، جبکہ کرسی، کتاب اور رات مؤنث ہیں۔",
+      "explanation": "معیاری اردو میں \"قلم\" مذکر ہے (\"میرا قلم کھو گیا\")، جبکہ کرسی، کتاب اور رات مؤنث ہیں۔",
+      "explanationEn": "In standard Urdu, 'qalam' is masculine, whereas 'kursi', 'kitab', and 'raat' are feminine.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch20-mcq-14",
+      "q": "\"شعر\" کی جمع کیا ہوتی ہے؟",
+      "question": "\"شعر\" کی جمع کیا ہوتی ہے؟",
+      "questionEn": "What is the plural of \"Sher\" (couplet)?",
+      "options": [
+        "شعراء",
+        "اشعار",
+        "شاعری",
+        "مشاعرہ"
+      ],
+      "optionsEn": [
+        "Shu'ara",
+        "Ash'aar",
+        "Sha'iri",
+        "Mushaira"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "توجہ رکھیں: \"شعر\" کی جمع \"اشعار\" اور \"شاعر\" کی جمع \"شعراء\" ہے۔",
+      "explanation": "توجہ رکھیں: \"شعر\" کی جمع \"اشعار\" اور \"شاعر\" کی جمع \"شعراء\" ہے۔",
+      "explanationEn": "Watch the common trap: 'sher' → 'ash'aar', while 'shair' (poet) → 'shu'ara'.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "urd-ch20-sq-1",
+      "q": "مندرجہ ذیل کی جمع لکھیں: کتاب، خبر، وقت۔",
+      "a": "کتب، اخبار، اوقات۔",
+      "marks": 2,
+      "answerPoints": [
+        "کتب، اخبار، اوقات۔"
+      ],
+      "questionEn": "Write the plurals of the following: Kitab, Khabar, Waqt.",
+      "answerPointsEn": [
+        "Kitab (book) → Kutub",
+        "Khabar (news) → Akhbar",
+        "Waqt (time) → Auqaat"
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "urd-ch20-lq-1",
+      "q": "10 اہم متضاد الفاظ لکھیں۔",
+      "a": "آغاز-انجام، آسمان-زمین، امیر-غریب، دن-رات، حق-باطل، خوشی-غم، سچ-جھوٹ، نیکی-بدی، عزت-ذلت، علم-جہالت۔",
+      "marks": 5,
+      "answerPoints": [
+        "آغاز-انجام، آسمان-زمین، امیر-غریب، دن-رات، حق-باطل، خوشی-غم، سچ-جھوٹ، نیکی-بدی، عزت-ذلت، علم-جہالت۔"
+      ],
+      "questionEn": "Write 10 important pairs of antonyms (Mutazad words).",
+      "answerPointsEn": [
+        "Aaghaz–Anjaam, Aasman–Zameen, Ameer–Ghareeb, Din–Raat, Haq–Batil",
+        "Khushi–Gham, Sach–Jhooth, Neki–Badi, Izzat–Zillat, Ilm–Jihalat"
+      ]
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees کا خلاصہ اور اہم سوالات"
+  ],
+  "fullNotesHtml": "<h2>20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث</h2>\n<p>بہار بورڈ کے معروضی (Objective) پرچے میں ہر سال <strong>الفاظ کے معنی، مترادف، متضاد، واحد جمع اور تذکیر و تانیث</strong> سے کم از کم 8 سے 12 سوالات پوچھے جاتے ہیں۔ ذیل میں سب سے زیادہ اہم اور بار بار دہرائی جانے والی فہرستیں دی گئی ہیں۔</p>\n\n<h3>1. مترادف الفاظ (Synonyms)</h3>\n<p>ایسے الفاظ جن کے معنی ایک جیسے ہوں، <strong>مترادف</strong> کہلاتے ہیں۔</p>\n<table>\n  <thead>\n    <tr><th>لفظ</th><th>مترادف</th><th>لفظ</th><th>مترادف</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>نور</td><td>روشنی</td><td>دل</td><td>قلب</td></tr>\n    <tr><td>عشق</td><td>محبت</td><td>غصہ</td><td>خشم</td></tr>\n    <tr><td>آفتاب</td><td>سورج</td><td>مہتاب</td><td>چاند</td></tr>\n    <tr><td>شجر</td><td>درخت</td><td>مسرت</td><td>خوشی</td></tr>\n  </tbody>\n</table>\n\n<h3>2. متضاد / ضد الفاظ (Antonyms)</h3>\n<table>\n  <thead>\n    <tr><th>لفظ</th><th>ضد</th><th>لفظ</th><th>ضد</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>آغاز</td><td>انجام</td><td>آسمان</td><td>زمین</td></tr>\n    <tr><td>امیر</td><td>غریب</td><td>حق</td><td>باطل</td></tr>\n    <tr><td>خوشی</td><td>غم</td><td>سچ</td><td>جھوٹ</td></tr>\n    <tr><td>نیکی</td><td>بدی</td><td>عزت</td><td>ذلت</td></tr>\n    <tr><td>علم</td><td>جہالت</td><td>عالم</td><td>جاہل</td></tr>\n  </tbody>\n</table>\n\n<h3>3. واحد اور جمع (Singular &amp; Plural)</h3>\n<table>\n  <thead>\n    <tr><th>واحد</th><th>جمع</th><th>واحد</th><th>جمع</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>علم</td><td>علوم</td><td>کتاب</td><td>کتب</td></tr>\n    <tr><td>خبر</td><td>اخبار</td><td>وقت</td><td>اوقات</td></tr>\n    <tr><td>شاعر</td><td>شعراء</td><td>شعر</td><td>اشعار</td></tr>\n    <tr><td>حکم</td><td>احکام</td><td>مسئلہ</td><td>مسائل</td></tr>\n    <tr><td>ادب</td><td>آداب</td><td>ملک</td><td>ممالک</td></tr>\n  </tbody>\n</table>\n\n<h3>4. تذکیر و تانیث (Gender — مذکر و مؤنث)</h3>\n<ul>\n  <li><strong>اہم مذکر الفاظ:</strong> پانی، دودھ، دہی، قلم، کاغذ، سورج، چاند، دل، شہر، بازار۔</li>\n  <li><strong>اہم مؤنث الفاظ:</strong> ہوا، کتاب، کرسی، رات، صبح، شام، زمین، دعا، نماز، بارش۔</li>\n  <li><strong>پہچاننے کا آسان طریقہ:</strong> لفظ کو ایک چھوٹے جملے میں استعمال کریں؛ جیسے <em>&laquo;پانی ٹھنڈا ہے&raquo;</em> (مذکر)، <em>&laquo;ٹھنڈی ہوا چلی&raquo;</em> (مؤنث)۔</li>\n</ul>\n\n<h3>امتحانی احتیاط (Common Traps)</h3>\n<ul>\n  <li><strong>شاعر کی جمع:</strong> شعراء &mdash; جبکہ <strong>شعر کی جمع:</strong> اشعار۔ انہیں آپس میں مت الجھائیں۔</li>\n  <li><strong>دہی اور پانی:</strong> روزمرہ کی بعض بولیوں میں مؤنث سننے کو ملتے ہیں، مگر معیاری اردو قواعد میں دونوں <strong>مذکر</strong> ہیں۔</li>\n</ul>\n<h3>اضافی اہم واحد جمع (بہار بورڈ کے لیے خصوصی فہرست)</h3>\n<table>\n  <thead>\n    <tr><th>واحد</th><th>جمع</th><th>واحد</th><th>جمع</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>قانون</td><td>قوانین</td><td>مقصد</td><td>مقاصد</td></tr>\n    <tr><td>فقیر</td><td>فقراء</td><td>امیر</td><td>امراء</td></tr>\n    <tr><td>تحفہ</td><td>تحائف</td><td>خطرہ</td><td>خطرات</td></tr>\n    <tr><td>سبق</td><td>اسباق</td><td>نتیجہ</td><td>نتائج</td></tr>\n    <tr><td>فرد</td><td>افراد</td><td>حالت</td><td>حالات</td></tr>\n  </tbody>\n</table>\n<h3>تذکیر و تانیث میں مشق کے چند درست جملے</h3>\n<ul>\n  <li>میرا <strong>قلم</strong> بہت خوبصورت ہے۔ (قلم = مذکر)</li>\n  <li>آج <strong>بارش</strong> بہت تیز ہوئی۔ (بارش = مؤنث)</li>\n  <li>صبح کا <strong>سورج</strong> نکل آیا۔ (سورج = مذکر)</li>\n  <li>مجھے آپ کی <strong>دعا</strong> چاہیے۔ (دعا = مؤنث)</li>\n  <li>ٹھنڈا <strong>پانی</strong> صحت کے لیے مفید ہے۔ (پانی = مذکر)</li>\n</ul>\n<h3>یاد رکھنے کا سنہری اصول</h3>\n<p>اردو میں عام طور پر <strong>شہروں، ملکوں، دنوں اور مہینوں</strong> کے نام مذکر بولے جاتے ہیں (جیسے: پٹنہ، ہندوستان، پیر، رمضان)، جبکہ <strong>زبانوں اور دریاؤں</strong> کے بیشتر نام مؤنث ہوتے ہیں (جیسے: اردو، عربی، گنگا)۔</p>\n<h3>فوری مشق (خود جانچیں)</h3>\n<ul>\n  <li><strong>خبر</strong> کی جمع: اخبار &nbsp;|&nbsp; <strong>کتاب</strong> کی جمع: کتب &nbsp;|&nbsp; <strong>علم</strong> کی جمع: علوم</li>\n  <li><strong>حق</strong> کی ضد: باطل &nbsp;|&nbsp; <strong>آغاز</strong> کی ضد: انجام &nbsp;|&nbsp; <strong>عالم</strong> کی ضد: جاہل</li>\n  <li><strong>نور</strong> کا مترادف: روشنی &nbsp;|&nbsp; <strong>آفتاب</strong> کا مترادف: سورج &nbsp;|&nbsp; <strong>مہتاب</strong> کا مترادف: چاند</li>\n</ul>",
+  "fullNotesHtmlEn": "<h2>20. Mutaradif, Mutazad, Wahid-Jama &amp; Tazkeer-o-Tanees</h2>\n<p>Every year in the BSEB Class 12 Urdu exam, <strong>synonyms, antonyms, singular-plural forms, and grammatical gender</strong> make up a high-scoring cluster of objective questions. Reviewing the core lists below prevents careless mistakes.</p>\n\n<h3>1. Mutaradif (Synonyms)</h3>\n<table>\n  <thead>\n    <tr><th>Word</th><th>Synonym</th><th>Word</th><th>Synonym</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Noor</td><td>Roshni (Light)</td><td>Dil</td><td>Qalb (Heart)</td></tr>\n    <tr><td>Ishq</td><td>Mohabbat (Love)</td><td>Gussa</td><td>Khashm (Anger)</td></tr>\n    <tr><td>Aftab</td><td>Sooraj (Sun)</td><td>Mahtab</td><td>Chand (Moon)</td></tr>\n    <tr><td>Shajar</td><td>Darakht (Tree)</td><td>Musarrat</td><td>Khushi (Joy)</td></tr>\n  </tbody>\n</table>\n\n<h3>2. Mutazad (Antonyms)</h3>\n<table>\n  <thead>\n    <tr><th>Word</th><th>Opposite</th><th>Word</th><th>Opposite</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Aaghaz</td><td>Anjaam</td><td>Aasman</td><td>Zameen</td></tr>\n    <tr><td>Ameer</td><td>Ghareeb</td><td>Haq</td><td>Batil</td></tr>\n    <tr><td>Khushi</td><td>Gham</td><td>Sach</td><td>Jhooth</td></tr>\n    <tr><td>Neki</td><td>Badi</td><td>Izzat</td><td>Zillat</td></tr>\n    <tr><td>Ilm</td><td>Jihalat</td><td>Aalim</td><td>Jahil</td></tr>\n  </tbody>\n</table>\n\n<h3>3. Wahid &amp; Jama (Singular &amp; Plural)</h3>\n<table>\n  <thead>\n    <tr><th>Singular</th><th>Plural</th><th>Singular</th><th>Plural</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Ilm</td><td>Uloom</td><td>Kitab</td><td>Kutub</td></tr>\n    <tr><td>Khabar</td><td>Akhbar</td><td>Waqt</td><td>Auqaat</td></tr>\n    <tr><td>Shair</td><td>Shu&rsquo;ara</td><td>Sher</td><td>Ash&rsquo;aar</td></tr>\n    <tr><td>Hukm</td><td>Ahkam</td><td>Mas&rsquo;ala</td><td>Masa&rsquo;il</td></tr>\n    <tr><td>Adab</td><td>Aadab</td><td>Mulk</td><td>Mamalik</td></tr>\n  </tbody>\n</table>\n\n<h3>4. Tazkeer-o-Tanees (Grammatical Gender)</h3>\n<ul>\n  <li><strong>Masculine (Muzakkar):</strong> pani (water), doodh (milk), dahi (curd), qalam (pen), sooraj (sun), chand (moon).</li>\n  <li><strong>Feminine (Mu&rsquo;annas):</strong> hawa (wind), kitab (book), kursi (chair), raat (night), subah (morning), barish (rain).</li>\n  <li><strong>Quick Test:</strong> Place the word in a short sentence: <em>&ldquo;Pani thanda hai&rdquo;</em> (masculine), <em>&ldquo;Thandi hawa chali&rdquo;</em> (feminine).</li>\n</ul>\n\n<h3>Common Exam Traps</h3>\n<ul>\n  <li>Do not swap <strong>shair &rarr; shu&rsquo;ara</strong> (poets) with <strong>sher &rarr; ash&rsquo;aar</strong> (couplets).</li>\n  <li>In standard Urdu grammar, both <em>pani</em> and <em>dahi</em> are strictly <strong>masculine</strong>.</li>\n</ul>\n<h3>Extra High-Yield Singular-Plural Pairs for BSEB</h3>\n<table>\n  <thead>\n    <tr><th>Singular</th><th>Plural</th><th>Singular</th><th>Plural</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Qanoon</td><td>Qawaneen</td><td>Maqsad</td><td>Maqasid</td></tr>\n    <tr><td>Faqeer</td><td>Fuqara</td><td>Ameer</td><td>Umara</td></tr>\n    <tr><td>Tohfa</td><td>Taha&rsquo;if</td><td>Khatra</td><td>Khatraat</td></tr>\n    <tr><td>Sabaq</td><td>Asbaq</td><td>Nateeja</td><td>Nata&rsquo;ij</td></tr>\n    <tr><td>Fard</td><td>Afraad</td><td>Haalat</td><td>Haalaat</td></tr>\n  </tbody>\n</table>\n<h3>Correct Gender Usage in Sentences</h3>\n<ul>\n  <li>Mera <strong>qalam</strong> bahut khoobsurat hai. (<em>qalam</em> = masculine)</li>\n  <li>Aaj <strong>barish</strong> bahut tez hui. (<em>barish</em> = feminine)</li>\n  <li>Subah ka <strong>sooraj</strong> nikal aaya. (<em>sooraj</em> = masculine)</li>\n  <li>Mujhe aap ki <strong>dua</strong> chahiye. (<em>dua</em> = feminine)</li>\n  <li>Thanda <strong>pani</strong> sehat ke liye mufeed hai. (<em>pani</em> = masculine)</li>\n</ul>\n<h3>Helpful Rule of Thumb</h3>\n<p>Names of <strong>cities, countries, days, and months</strong> are generally masculine in Urdu (e.g., Patna, Hindustan, Peer, Ramzan), while names of <strong>languages</strong> are usually feminine (e.g., Urdu, Hindi, English).</p>",
+  "ncertTopics": [
+    "مترادف الفاظ / Synonyms (Mutaradif)",
+    "متضاد / ضد الفاظ / Antonyms (Mutazad)",
+    "واحد جمع کے اہم اصول / Singular-Plural rules (Wahid-Jama)",
+    "تذکیر و تانیث (مذکر و مؤنث) / Gender rules (Tazkeer-o-Tanees)"
+  ]
+}

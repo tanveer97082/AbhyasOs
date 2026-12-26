@@ -1,0 +1,511 @@
+{
+  "id": 8,
+  "unitId": "eng-u1",
+  "unitLabel": "Prose (Rainbow Part II)",
+  "titleHindi": "8. How Free is the Press (प्रेस कितना स्वतंत्र है) — Dorothy L. Sayers",
+  "titleEnglish": "How Free is the Press — Dorothy L. Sayers",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "Dorothy L. Sayers examines the true meaning of press freedom. She argues that a free press is essential for democracy, but warns that even without government censorship, newspapers are controlled by two hidden masters: rich advertisers and wealthy proprietors.",
+  "keyPointGroups": [
+    {
+      "heading": "Author & Core Argument",
+      "points": [
+        "Author: Dorothy L. Sayers (1893–1957), one of the first women to graduate from Oxford University.",
+        "Without a free press, there can be no free people.",
+        "Two real controllers of the press: (1) Advertisers (विज्ञापनदाता), (2) Proprietors (मालिक)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Censorship",
+      "def": "Official suppression of news or ideas; in peacetime, commercial pressure replaces state censorship."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Controller",
+      "How they limit Press Freedom"
+    ],
+    "rows": [
+      [
+        "Advertisers",
+        "Newspapers avoid offending big companies that pay for ads"
+      ],
+      [
+        "Proprietors",
+        "Owners push their own political or business agendas"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Dorothy L. Sayers was a British crime writer and essayist.",
+    "The editorial policy of a popular daily is controlled by two chief factors: advertisers and the proprietor."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch8-mcq-1",
+      "q": "\"How Free is the Press\" is written by:",
+      "options": [
+        "Dorothy L. Sayers",
+        "Germaine Greer",
+        "Pearl S. Buck",
+        "Kamala Das"
+      ],
+      "ans": 0,
+      "exp": "Dorothy L. Sayers wrote this essay.",
+      "explanation": "Dorothy L. Sayers wrote this essay.",
+      "question": "\"How Free is the Press\" is written by:",
+      "correctIndex": 0,
+      "questionEn": "\"How Free is the Press\" is written by:",
+      "optionsEn": [
+        "Dorothy L. Sayers",
+        "Germaine Greer",
+        "Pearl S. Buck",
+        "Kamala Das"
+      ],
+      "explanationEn": "Dorothy L. Sayers wrote this essay.",
+      "questionType": "mcq",
+      "topicId": "eng-8-t1",
+      "topicCode": "8.1",
+      "subTopicId": "eng-8-t1-s1"
+    },
+    {
+      "id": "eng-ch8-mcq-2",
+      "q": "The editorial policy of a popular daily is controlled by ___ chief factors:",
+      "options": [
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "ans": 0,
+      "exp": "Two chief factors: advertisers and proprietors.",
+      "explanation": "Two chief factors: advertisers and proprietors.",
+      "question": "The editorial policy of a popular daily is controlled by ___ chief factors:",
+      "correctIndex": 0,
+      "questionEn": "The editorial policy of a popular daily is controlled by ___ chief factors:",
+      "optionsEn": [
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "explanationEn": "Two chief factors: advertisers and proprietors.",
+      "questionType": "mcq",
+      "topicId": "eng-8-t2",
+      "topicCode": "8.2",
+      "subTopicId": "eng-8-t2-s2"
+    },
+    {
+      "id": "eng-ch8-mcq-3",
+      "q": "Without a free press, there can be no:",
+      "options": [
+        "free people",
+        "rich people",
+        "kings",
+        "wars"
+      ],
+      "ans": 0,
+      "exp": "A free press is the bedrock of a free people.",
+      "explanation": "A free press is the bedrock of a free people.",
+      "question": "Without a free press, there can be no:",
+      "correctIndex": 0,
+      "questionEn": "Without a free press, there can be no:",
+      "optionsEn": [
+        "free people",
+        "rich people",
+        "kings",
+        "wars"
+      ],
+      "explanationEn": "A free press is the bedrock of a free people.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch8-mcq-4",
+      "q": "Dorothy L. Sayers (1893-1957) was a British:",
+      "question": "Dorothy L. Sayers (1893-1957) was a British:",
+      "options": [
+        "Crime writer and essayist",
+        "Newspaper proprietor",
+        "Prime Minister",
+        "Poet laureate"
+      ],
+      "optionsEn": [
+        "Crime writer and essayist",
+        "Newspaper proprietor",
+        "Prime Minister",
+        "Poet laureate"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Dorothy L. Sayers was a British crime writer and essayist.",
+      "explanation": "Dorothy L. Sayers was a British crime writer and essayist.",
+      "explanationEn": "Dorothy L. Sayers was a British crime writer and essayist.",
+      "questionEn": "Dorothy L. Sayers (1893-1957) was a British:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-8-t1",
+      "topicCode": "8.1",
+      "subTopicId": "eng-8-t1-s1"
+    },
+    {
+      "id": "eng-ch8-mcq-5",
+      "q": "Sayers is noted as one of the first women to:",
+      "question": "Sayers is noted as one of the first women to:",
+      "options": [
+        "Vote in Britain",
+        "Graduate from Oxford University",
+        "Own a newspaper",
+        "Edit a daily"
+      ],
+      "optionsEn": [
+        "Vote in Britain",
+        "Graduate from Oxford University",
+        "Own a newspaper",
+        "Edit a daily"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Dorothy L. Sayers was one of the first women to graduate from Oxford University.",
+      "explanation": "Dorothy L. Sayers was one of the first women to graduate from Oxford University.",
+      "explanationEn": "Dorothy L. Sayers was one of the first women to graduate from Oxford University.",
+      "questionEn": "Sayers is noted as one of the first women to:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-8-t1",
+      "topicCode": "8.1",
+      "subTopicId": "eng-8-t1-s1"
+    },
+    {
+      "id": "eng-ch8-mcq-6",
+      "q": "Advertisers limit press freedom because newspapers:",
+      "question": "Advertisers limit press freedom because newspapers:",
+      "options": [
+        "Must follow government orders",
+        "Cannot print news at all",
+        "Avoid offending big companies that pay for advertisements",
+        "Are owned by the state"
+      ],
+      "optionsEn": [
+        "Must follow government orders",
+        "Cannot print news at all",
+        "Avoid offending big companies that pay for advertisements",
+        "Are owned by the state"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Advertisers limit freedom because newspapers avoid offending big companies that pay for ads.",
+      "explanation": "Advertisers limit freedom because newspapers avoid offending big companies that pay for ads.",
+      "explanationEn": "Advertisers limit freedom because newspapers avoid offending big companies that pay for ads.",
+      "questionEn": "Advertisers limit press freedom because newspapers:",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-8-t1",
+      "topicCode": "8.1",
+      "subTopicId": "eng-8-t1-s3"
+    },
+    {
+      "id": "eng-ch8-mcq-7",
+      "q": "Proprietors limit press freedom by:",
+      "question": "Proprietors limit press freedom by:",
+      "options": [
+        "Refusing all advertisements",
+        "Printing only official news",
+        "Closing newspapers in peacetime",
+        "Pushing their own political or business agendas"
+      ],
+      "optionsEn": [
+        "Refusing all advertisements",
+        "Printing only official news",
+        "Closing newspapers in peacetime",
+        "Pushing their own political or business agendas"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Proprietors push their own political or business agendas.",
+      "explanation": "Proprietors push their own political or business agendas.",
+      "explanationEn": "Proprietors push their own political or business agendas.",
+      "questionEn": "Proprietors limit press freedom by:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-8-t1",
+      "topicCode": "8.1",
+      "subTopicId": "eng-8-t1-s4"
+    },
+    {
+      "id": "eng-ch8-mcq-8",
+      "q": "In peacetime, according to the definition given, state censorship is replaced by:",
+      "question": "In peacetime, according to the definition given, state censorship is replaced by:",
+      "options": [
+        "Commercial pressure",
+        "Military rule",
+        "Public voting",
+        "University control"
+      ],
+      "optionsEn": [
+        "Commercial pressure",
+        "Military rule",
+        "Public voting",
+        "University control"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "In peacetime commercial pressure replaces state censorship.",
+      "explanation": "In peacetime commercial pressure replaces state censorship.",
+      "explanationEn": "In peacetime commercial pressure replaces state censorship.",
+      "questionEn": "In peacetime, according to the definition given, state censorship is replaced by:",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-8-t2",
+      "topicCode": "8.2",
+      "subTopicId": "eng-8-t2-s3"
+    },
+    {
+      "id": "eng-ch8-mcq-9",
+      "q": "The pair of chief controllers of a popular daily's editorial policy is:",
+      "question": "The pair of chief controllers of a popular daily's editorial policy is:",
+      "options": [
+        "The government and the army",
+        "Advertisers and the proprietor",
+        "Parliament and courts",
+        "Readers and reporters"
+      ],
+      "optionsEn": [
+        "The government and the army",
+        "Advertisers and the proprietor",
+        "Parliament and courts",
+        "Readers and reporters"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "The editorial policy of a popular daily is controlled by two chief factors: advertisers and the proprietor.",
+      "explanation": "The editorial policy of a popular daily is controlled by two chief factors: advertisers and the proprietor.",
+      "explanationEn": "The editorial policy of a popular daily is controlled by two chief factors: advertisers and the proprietor.",
+      "questionEn": "The pair of chief controllers of a popular daily's editorial policy is:",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-8-t2",
+      "topicCode": "8.2",
+      "subTopicId": "eng-8-t2-s2"
+    },
+    {
+      "id": "eng-ch8-mcq-10",
+      "q": "'Censorship' in this essay means:",
+      "question": "'Censorship' in this essay means:",
+      "options": [
+        "Payment for advertisements",
+        "Editing spelling mistakes",
+        "Official suppression of news or ideas",
+        "Printing market rates"
+      ],
+      "optionsEn": [
+        "Payment for advertisements",
+        "Editing spelling mistakes",
+        "Official suppression of news or ideas",
+        "Printing market rates"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Censorship is official suppression of news or ideas; in peacetime commercial pressure replaces it.",
+      "explanation": "Censorship is official suppression of news or ideas; in peacetime commercial pressure replaces it.",
+      "explanationEn": "Censorship is official suppression of news or ideas; in peacetime commercial pressure replaces it.",
+      "questionEn": "'Censorship' in this essay means:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch8-mcq-11",
+      "q": "Even without government censorship, Sayers argues a newspaper may still not be free because it is controlled by:",
+      "question": "Even without government censorship, Sayers argues a newspaper may still not be free because it is controlled by:",
+      "options": [
+        "Foreign governments",
+        "School teachers",
+        "Small readers",
+        "Two hidden masters"
+      ],
+      "optionsEn": [
+        "Foreign governments",
+        "School teachers",
+        "Small readers",
+        "Two hidden masters"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Even without government censorship, newspapers are controlled by two hidden masters: rich advertisers and wealthy proprietors.",
+      "explanation": "Even without government censorship, newspapers are controlled by two hidden masters: rich advertisers and wealthy proprietors.",
+      "explanationEn": "Even without government censorship, newspapers are controlled by two hidden masters: rich advertisers and wealthy proprietors.",
+      "questionEn": "Even without government censorship, Sayers argues a newspaper may still not be free because it is controlled by:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-8-t1",
+      "topicCode": "8.1",
+      "subTopicId": "eng-8-t1-s1"
+    },
+    {
+      "id": "eng-ch8-mcq-12",
+      "q": "For Sayers, a free press is essential because:",
+      "question": "For Sayers, a free press is essential because:",
+      "options": [
+        "Without a free press there can be no free people",
+        "It sells more copies",
+        "It supports advertisers",
+        "It entertains readers"
+      ],
+      "optionsEn": [
+        "Without a free press there can be no free people",
+        "It sells more copies",
+        "It supports advertisers",
+        "It entertains readers"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Without a free press, there can be no free people; a free press is essential for democracy.",
+      "explanation": "Without a free press, there can be no free people; a free press is essential for democracy.",
+      "explanationEn": "Without a free press, there can be no free people; a free press is essential for democracy.",
+      "questionEn": "For Sayers, a free press is essential because:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-8-t1",
+      "topicCode": "8.1",
+      "subTopicId": "eng-8-t1-s1"
+    },
+    {
+      "id": "eng-ch8-mcq-13",
+      "q": "Which is NOT listed as a controller of editorial policy in this essay?",
+      "question": "Which is NOT listed as a controller of editorial policy in this essay?",
+      "options": [
+        "Advertisers",
+        "The government censor in peacetime",
+        "The proprietor",
+        "Wealthy owners' agendas"
+      ],
+      "optionsEn": [
+        "Advertisers",
+        "The government censor in peacetime",
+        "The proprietor",
+        "Wealthy owners' agendas"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Sayers stresses advertisers and proprietors; in peacetime commercial pressure replaces state censorship.",
+      "explanation": "Sayers stresses advertisers and proprietors; in peacetime commercial pressure replaces state censorship.",
+      "explanationEn": "Sayers stresses advertisers and proprietors; in peacetime commercial pressure replaces state censorship.",
+      "questionEn": "Which is NOT listed as a controller of editorial policy in this essay?",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-8-t2",
+      "topicCode": "8.2",
+      "subTopicId": "eng-8-t2-s2"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch8-sq-1",
+      "q": "What are the two chief factors that control the editorial policy of a newspaper?",
+      "a": "The interest of the advertisers and the wealth/personal agenda of the proprietor (owner).",
+      "marks": 2,
+      "answerPoints": [
+        "The interest of the advertisers and the wealth/personal agenda of the proprietor (owner)."
+      ],
+      "questionEn": "What are the two chief factors that control the editorial policy of a newspaper?",
+      "answerPointsEn": [
+        "The interest of the advertisers and the wealth/personal agenda of the proprietor (owner)."
+      ],
+      "topicId": "eng-8-t2",
+      "topicCode": "8.2",
+      "subTopicId": "eng-8-t2-s2"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch8-lq-1",
+      "q": "Summarize \"How Free is the Press\" by Dorothy L. Sayers.",
+      "a": "Dorothy L. Sayers argues that press freedom is vital for democracy, yet in peacetime newspapers are not truly free because they depend on revenue from advertisers and the whims of wealthy proprietors. Thus, commercial interests often censor truth more effectively than governments.",
+      "marks": 5,
+      "answerPoints": [
+        "Dorothy L. Sayers argues that press freedom is vital for democracy, yet in peacetime newspapers are not truly free because they depend on revenue from advertisers and the whims of wealthy proprietors. Thus, commercial interests often censor truth more effectively than governments."
+      ],
+      "questionEn": "Summarize \"How Free is the Press\" by Dorothy L. Sayers.",
+      "answerPointsEn": [
+        "Dorothy L. Sayers argues that press freedom is vital for democracy, yet in peacetime newspapers are not truly free because they depend on revenue from advertisers and the whims of wealthy proprietors. Thus, commercial interests often censor truth more effectively than governments."
+      ],
+      "topicId": "eng-8-t1",
+      "topicCode": "8.1",
+      "subTopicId": "eng-8-t1-s1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Two factors controlling editorial policy"
+  ],
+  "fullNotesHtml": "<h2>8. How Free is the Press (प्रेस कितना स्वतंत्र है) — Dorothy L. Sayers</h2><p>Dorothy L. Sayers का निबंध “How Free is the Press” पूछता है कि सरकार सेंसर न करे तो क्या अख़बार सचमुच स्वतंत्र है? उत्तर में दो छिपे स्वामी — विज्ञापनदाता और मालिक — सामने आते हैं।</p><h3>लेखक परिचय</h3><p>Dorothy L. Sayers (1893–1957) ब्रिटिश अपराध-कथा लेखिका और निबंधकार थीं; उन्हें Oxford University से स्नातक होने वाली प्रारंभिक महिलाओं में गिना जाता है। इस निबंध में वे लोकतंत्र की नींव के रूप में स्वतंत्र प्रेस का पक्ष लेती हैं, परंतु स्वतंत्रता की आर्थिक शर्तें भी खोलकर रखती हैं।</p><h3>केंद्रीय विषय</h3><p>केंद्रीय विचार है: स्वतंत्र प्रेस के बिना स्वतंत्र लोग नहीं हो सकते, परंतु शांतिकाल में अख़बार दो स्वामियों से बँधा है — विज्ञापनदाता और proprietor। विज्ञापनदाता बड़ी कंपनियाँ हैं; उन्हें नाराज़ किए बिना अख़बार चलता नहीं, इसलिए उनकी रुचि संपादकीय नीति तय करती है। मालिक अपने राजनीतिक-व्यावसायिक एजेंडे को आगे बढ़ाता है। शासकीय सेंसरशिप की अनुपस्थिति स्वतंत्रता की गारंटी नहीं है।</p><h3>पाठ का सारांश</h3><p>Sayers का आरंभ लोकतांत्रिक सिद्धांत से है: स्वतंत्र प्रेस स्वतंत्र नागरिकों की पूर्व-शर्त है। परंतु वे तुरंत प्रश्न उठाती हैं — क्या केवल सरकारी सेंसर हटने से प्रेस स्वतंत्र हो जाता है? उत्तर है: नहीं।</p><p>लोकप्रिय दैनिक की संपादकीय नीति दो मुख्य कारकों से नियंत्रित होती है: विज्ञापनदाताओं का हित और proprietor का धन/एजेंडा। विज्ञापनदाता नाराज़ न हों, इसलिए अख़बार बड़ी कंपनियों के विरुद्ध सावधान रहता है; मालिक अपनी राजनीति और व्यवसाय आगे बढ़ाता है।</p><p>शांतिकाल में औपचारिक सेंसरशिप का स्थान व्यावसायिक दबाव ले लेता है। सारांश का क्रम: स्वतंत्र प्रेस क्यों आवश्यक → दो छिपे स्वामी कौन → प्रत्येक संपादकीय नीति को कैसे मोड़ता है → निष्कर्ष: आर्थिक निर्भरता स्वतंत्रता को खोखला कर सकती है।</p><h3>मुख्य बिंदु</h3><h3>Author &amp; Core Argument</h3><ul><li>Author: Dorothy L. Sayers (1893–1957), one of the first women to graduate from Oxford University.</li><li>Without a free press, there can be no free people.</li><li>Two real controllers of the press: (1) Advertisers (विज्ञापनदाता), (2) Proprietors (मालिक).</li></ul><h3>शब्दार्थ — मुख्य पद और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>Censorship</strong></td><td>Official suppression of news or ideas; in peacetime, commercial pressure replaces state censorship.</td></tr></table><h3>तुलना / तथ्य-तालिका</h3><table><tr><th>Controller</th><th>How they limit Press Freedom</th></tr><tr><td>Advertisers</td><td>Newspapers avoid offending big companies that pay for ads</td></tr><tr><td>Proprietors</td><td>Owners push their own political or business agendas</td></tr></table><h3>शैली और साहित्यिक विशेषताएँ</h3><ul><li>शीर्षक-प्रश्न: “How Free is the Press?” — प्रश्न स्वयं निबंध का तर्क है।</li><li>छिपे स्वामियों का रूपक: विज्ञापनदाता और proprietor “दो मालिक”।</li><li>तर्क-क्रम: सिद्धांत (लोकतंत्र) → आर्थिक वास्तविकता (दो कारक) → निष्कर्ष।</li><li>परिभाषा-स्पष्टीकरण: censorship का अर्थ और शांतिकाल में उसका वाणिज्यिक रूप।</li><li>तालिका-योग्य द्वंद्व: Advertisers बनाम Proprietors — संपादकीय नीति को कैसे नियंत्रित करते हैं।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Dorothy L. Sayers was a British crime writer and essayist.</li><li>The editorial policy of a popular daily is controlled by two chief factors: advertisers and the proprietor.</li><li>ट्रैप: दो मुख्य कारक विज्ञापनदाता और proprietor हैं — सरकार या पाठक नहीं।</li><li>ट्रैप: “Without a free press, there can be no free people” — कथन का क्रम न बदलें।</li><li>ट्रैप: शांतिकाल में सेंसरशिप का स्थान व्यावसायिक दबाव लेता है; सरकारी सेंसर हटना ही स्वतंत्रता नहीं।</li><li>ट्रैप: विज्ञापनदाता बड़ी कंपनियाँ हैं जिनसे अख़बार नाराज़गी टालता है; proprietor अपना एजेंडा चलाता है — दोनों भूमिकाएँ न मिलाएँ।</li><li>ट्रैप: Sayers British crime writer/essayist थीं और Oxford की प्रारंभिक महिला स्नातकों में थीं।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>उत्तर की शुरुआत सिद्धांत-वाक्य से कीजिए: “Without a free press, there can be no free people.” फिर प्रश्न उठाइए कि सरकारी सेंसर के बिना भी दो छिपे स्वामी कैसे कार्य करते हैं, और प्रत्येक को अलग उपशीर्षक दीजिए।</p><p>विज्ञापनदाता-पक्ष में लिखिए कि अख़बार बड़ी कंपनियों को नाराज़ किए बिना नहीं चल सकता; proprietor-पक्ष में उसके राजनीतिक-व्यावसायिक एजेंडे को रखिए। अंत में शांतिकालीन निष्कर्ष: औपचारिक सेंसरशिप का स्थान व्यावसायिक दबाव ले लेता है — स्वतंत्रता की आर्थिक शर्त ही निबंध का सार है।</p><p>आम भूलों से बचिए: दो कारकों की पहचान (विज्ञापनदाता और proprietor) और उनकी भूमिकाओं का अंतर — विज्ञापनदाता से नाराज़गी टालना, proprietor से अपना एजेंडा चलाना। कथन “Without a free press, there can be no free people” को शब्दशः याद रखिए; यही वाक्य लंबे उत्तर की प्रस्तावना और निष्कर्ष दोनों में उपयोगी है।</p><p>त्वरित स्मरण: “Without a free press, there can be no free people” — फिर दो छिपे स्वामी: विज्ञापनदाता (नाराज़गी टालना) और proprietor (अपना एजेंडा)। यही दो वाक्य पूरे निबंध का सार हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Two factors controlling editorial policy</li></ul><p>“Two factors” प्रश्न (4–6 अंक): प्रारंभ में वाक्य “Without a free press, there can be no free people,” फिर दो उपशीर्षक — Advertisers (कैसे रोकते हैं) और Proprietors (कैसे मोड़ते हैं) — अंत में शांतिकालीन व्यावसायिक सेंसरशिप की पंक्ति।</p>",
+  "fullNotesHtmlEn": "<h2>How Free is the Press — Dorothy L. Sayers</h2><p>Dorothy L. Sayers's essay &quot;How Free is the Press&quot; asks whether a newspaper is truly free when the government does not censor it. The answer reveals two hidden masters — advertisers and proprietors.</p><h3>Author Introduction</h3><p>Dorothy L. Sayers (1893-1957) was a British crime writer and essayist, among the first women to graduate from Oxford University. Here she defends a free press as a foundation of democracy, yet lays bare the economic conditions of freedom.</p><h3>Central Theme</h3><p>The central idea is: without a free press there can be no free people, yet in peacetime a newspaper is bound by two masters — advertisers and the proprietor. Advertisers are big companies; a paper cannot run by offending them, so their interest shapes editorial policy. The proprietor pushes his own political or business agenda. Absence of state censorship is no guarantee of freedom.</p><h3>Summary of the Chapter</h3><p>Sayers begins from a democratic principle: a free press is the precondition of a free people. But she immediately asks — does the press become free merely when government censorship is removed? The answer is no.</p><p>The editorial policy of a popular daily is controlled by two chief factors: the interest of advertisers and the proprietor's wealth/agenda. Lest advertisers be offended, a newspaper stays cautious towards big companies, while the owner advances his politics and business.</p><p>In peacetime commercial pressure replaces formal censorship. A summary should run: why a free press is necessary, who the two hidden masters are, how each bends editorial policy, and the conclusion that economic dependence can hollow out freedom.</p><h3>Key Points</h3><h3>Author &amp; Core Argument</h3><ul><li>Author: Dorothy L. Sayers (1893–1957), one of the first women to graduate from Oxford University.</li><li>Without a free press, there can be no free people.</li><li>Two real controllers of the press: (1) Advertisers (विज्ञापनदाता), (2) Proprietors (मालिक).</li></ul><h3>Vocabulary — Key Terms and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>Censorship</strong></td><td>Official suppression of news or ideas; in peacetime, commercial pressure replaces state censorship.</td></tr></table><h3>Comparison / Fact Table</h3><table><tr><th>Controller</th><th>How they limit Press Freedom</th></tr><tr><td>Advertisers</td><td>Newspapers avoid offending big companies that pay for ads</td></tr><tr><td>Proprietors</td><td>Owners push their own political or business agendas</td></tr></table><h3>Style and Literary Features</h3><ul><li>Titular question: &quot;How Free is the Press?&quot; — the question itself is the argument.</li><li>Hidden-masters metaphor: advertisers and the proprietor as &quot;two masters&quot;.</li><li>Argument order: principle (democracy), then economic reality (two factors), then conclusion.</li><li>Definitional clarity: censorship defined, and its commercial form in peacetime.</li><li>Table-ready contrast: Advertisers versus Proprietors — how each controls.</li></ul><h3>Important Facts and Examination Traps</h3><ul><li>Dorothy L. Sayers was a British crime writer and essayist.</li><li>The editorial policy of a popular daily is controlled by two chief factors: advertisers and the proprietor.</li><li>Trap: the two chief factors are advertisers and the proprietor — not the government or readers.</li><li>Trap: &quot;Without a free press, there can be no free people&quot; — do not alter the order.</li><li>Trap: in peacetime commercial pressure replaces censorship; removal of the state censor is not freedom itself.</li><li>Trap: advertisers are the big companies a paper fears to offend; the proprietor pushes his own agenda — keep the roles distinct.</li><li>Trap: Sayers was a British crime writer/essayist and among Oxford's first women graduates.</li></ul><h3>Answer-Writing Expansion</h3><p>Begin an answer with the principle: &quot;Without a free press, there can be no free people.&quot; Then raise how two hidden masters work even without a government censor, giving each its own sub-heading.</p><p>Under advertisers write that a newspaper cannot run without offending big companies; under the proprietor place his political-business agenda. Conclude for peacetime: commercial pressure replaces formal censorship — the economic condition of freedom is the essay's essence.</p><p>Avoid the common errors: identifying the two factors (advertisers and the proprietor) and the difference between their roles — avoiding advertisers' displeasure, and the proprietor advancing his own agenda. Memorise the sentence &quot;Without a free press, there can be no free people&quot; word for word; it serves in both the introduction and conclusion of a long answer.</p><p>Quick recall: &quot;Without a free press, there can be no free people&quot; — then the two hidden masters: advertisers (avoiding displeasure) and the proprietor (his own agenda). These two sentences are the whole essay in miniature.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Two factors controlling editorial policy</li></ul><p>For the &quot;two factors&quot; question (4-6 marks): begin with &quot;Without a free press, there can be no free people&quot;, then two sub-headings — Advertisers (how they restrain) and Proprietors (how they bend) — and end with peacetime commercial censorship.</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-8-t1",
+      "code": "8.1",
+      "titleHi": "प्रेस कितना स्वतंत्र है — मुख्य अवधारणाएँ",
+      "titleEn": "How Free is the Press — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-8-t1-s1",
+          "code": "8.1.1",
+          "titleHi": "Dorothy L. Sayers परिचय",
+          "titleEn": "Dorothy L. Sayers"
+        },
+        {
+          "id": "eng-8-t1-s2",
+          "code": "8.1.2",
+          "titleHi": "स्वतंत्र प्रेस और लोकतंत्र",
+          "titleEn": "Free Press and Democracy"
+        },
+        {
+          "id": "eng-8-t1-s3",
+          "code": "8.1.3",
+          "titleHi": "विज्ञापनदाता नियंत्रण",
+          "titleEn": "Advertiser Control"
+        },
+        {
+          "id": "eng-8-t1-s4",
+          "code": "8.1.4",
+          "titleHi": "Proprietor नियंत्रण",
+          "titleEn": "Proprietor Control"
+        }
+      ]
+    },
+    {
+      "id": "eng-8-t2",
+      "code": "8.2",
+      "titleHi": "प्रेस कितना स्वतंत्र है — प्रमुख तथ्य",
+      "titleEn": "How Free is the Press — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-8-t2-s1",
+          "code": "8.2.1",
+          "titleHi": "सेंसरशिप परिभाषा",
+          "titleEn": "Censorship Defined"
+        },
+        {
+          "id": "eng-8-t2-s2",
+          "code": "8.2.2",
+          "titleHi": "संपादकीय नीति के दो कारक",
+          "titleEn": "Two Factors of Editorial Policy"
+        },
+        {
+          "id": "eng-8-t2-s3",
+          "code": "8.2.3",
+          "titleHi": "शांतिकालीन व्यावसायिक दबाव",
+          "titleEn": "Peacetime Commercial Pressure"
+        },
+        {
+          "id": "eng-8-t2-s4",
+          "code": "8.2.4",
+          "titleHi": "छिपे स्वामी रूपक",
+          "titleEn": "Hidden Masters Metaphor"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "id": 21,
+  "unitId": "urd-u3",
+  "unitLabel": "اردو قواعد و انشاء (Grammar)",
+  "titleHindi": "21. محاورات، ضرب الامثال اور سابقہ و لاحقہ",
+  "titleEnglish": "Muhavarat, Zarb-ul-Amsal, Sabiqa & Lahiqa",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "مشہور اردو محاورات، کہاوتیں، اور الفاظ کے شروع میں لگنے والے سابقے و آخر میں لگنے والے لاحقے۔",
+  "keyPointGroups": [
+    {
+      "heading": "مصنف / شاعر کا تعارف اور اہم نکات",
+      "points": [
+        "مشہور اردو محاورات، کہاوتیں، اور الفاظ کے شروع میں لگنے والے سابقے و آخر میں لگنے والے لاحقے۔"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "مرکزی خیال",
+      "def": "مشہور اردو محاورات، کہاوتیں، اور الفاظ کے شروع میں لگنے والے سابقے و آخر میں لگنے والے لاحقے۔"
+    }
+  ],
+  "table": {
+    "headers": [
+      "عنوان",
+      "تفصیل"
+    ],
+    "rows": [
+      [
+        "سبق / باب",
+        "21. محاورات، ضرب الامثال اور سابقہ و لاحقہ"
+      ],
+      [
+        "حصہ",
+        "اردو قواعد و انشاء (Grammar)"
+      ],
+      [
+        "بورڈ نمبر",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "مشہور اردو محاورات، کہاوتیں، اور الفاظ کے شروع میں لگنے والے سابقے و آخر میں لگنے والے لاحقے۔"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "urd-ch21-mcq-1",
+      "q": "\"باغ باغ ہونا\" محاورے کا کیا مطلب ہے؟",
+      "options": [
+        "بہت خوش ہونا",
+        "ناراض ہونا",
+        "ڈر جانا",
+        "بھاگ جانا"
+      ],
+      "ans": 0,
+      "exp": "بہت خوش ہونا۔",
+      "explanation": "بہت خوش ہونا۔",
+      "question": "\"باغ باغ ہونا\" محاورے کا کیا مطلب ہے؟",
+      "correctIndex": 0,
+      "questionEn": "What is the meaning of the idiom \"Bagh bagh hona\"?",
+      "optionsEn": [
+        "To become extremely happy",
+        "To get angry",
+        "To get scared",
+        "To run away"
+      ],
+      "explanationEn": "The idiom 'bagh bagh hona' means to feel overjoyed or extremely happy.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch21-mcq-2",
+      "q": "محاورہ \"نو دو گیارہ ہونا\" کا کیا مطلب ہے؟",
+      "question": "محاورہ \"نو دو گیارہ ہونا\" کا کیا مطلب ہے؟",
+      "questionEn": "What does the idiom \"Nau do gyarah hona\" mean?",
+      "options": [
+        "حساب لگانا",
+        "بھاگ جانا",
+        "خوش ہونا",
+        "مدد کرنا"
+      ],
+      "optionsEn": [
+        "To calculate",
+        "To run away / flee",
+        "To be happy",
+        "To help"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "\"نو دو گیارہ ہونا\" کا مطلب موقع سے فوراً بھاگ جانا ہے۔",
+      "explanation": "\"نو دو گیارہ ہونا\" کا مطلب موقع سے فوراً بھاگ جانا ہے۔",
+      "explanationEn": "It means to flee or disappear quickly from the scene.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch21-mcq-3",
+      "q": "\"عید کا چاند ہونا\" محاورے کا صحیح مفہوم کیا ہے؟",
+      "question": "\"عید کا چاند ہونا\" محاورے کا صحیح مفہوم کیا ہے؟",
+      "questionEn": "What is the correct meaning of \"Eid ka chand hona\"?",
+      "options": [
+        "ناراض ہونا",
+        "خوبصورت ہونا",
+        "بہت دنوں بعد نظر آنا",
+        "جلدی واپس آنا"
+      ],
+      "optionsEn": [
+        "To be angry",
+        "To be beautiful",
+        "To be seen after a very long time",
+        "To return quickly"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "جو شخص طویل مدت بعد دکھائی دے، اس کے لیے یہ محاورہ بولا جاتا ہے۔",
+      "explanation": "جو شخص طویل مدت بعد دکھائی دے، اس کے لیے یہ محاورہ بولا جاتا ہے۔",
+      "explanationEn": "Used for someone who appears only rarely or after a very long gap.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch21-mcq-4",
+      "q": "لفظ \"بے ادب\" میں \"بے\" کیا ہے؟",
+      "question": "لفظ \"بے ادب\" میں \"بے\" کیا ہے؟",
+      "questionEn": "In the word \"be-adab\" (disrespectful), what is \"be-\"?",
+      "options": [
+        "لاحقہ",
+        "ضمیر",
+        "محاورہ",
+        "سابقہ"
+      ],
+      "optionsEn": [
+        "Lahiqa (Suffix)",
+        "Pronoun",
+        "Idiom",
+        "Sabiqa (Prefix)"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "جو لفظ یا حصہ کسی بامعنی لفظ کے شروع میں لگ کر نیا لفظ بنائے، اسے \"سابقہ\" کہتے ہیں۔",
+      "explanation": "جو لفظ یا حصہ کسی بامعنی لفظ کے شروع میں لگ کر نیا لفظ بنائے، اسے \"سابقہ\" کہتے ہیں۔",
+      "explanationEn": "A morpheme added before a root word to form a new word is called a Sabiqa (Prefix).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch21-mcq-5",
+      "q": "لفظ \"ایماندار\" میں \"دار\" کیا ہے؟",
+      "question": "لفظ \"ایماندار\" میں \"دار\" کیا ہے؟",
+      "questionEn": "In the word \"imandar\" (honest), what is \"-dar\"?",
+      "options": [
+        "لاحقہ",
+        "سابقہ",
+        "صفت",
+        "فعل"
+      ],
+      "optionsEn": [
+        "Lahiqa (Suffix)",
+        "Sabiqa (Prefix)",
+        "Adjective",
+        "Verb"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "جو حصہ کسی بامعنی لفظ کے آخر میں لگ کر نیا لفظ بنائے، اسے \"لاحقہ\" کہتے ہیں۔",
+      "explanation": "جو حصہ کسی بامعنی لفظ کے آخر میں لگ کر نیا لفظ بنائے، اسے \"لاحقہ\" کہتے ہیں۔",
+      "explanationEn": "A morpheme attached at the end of a root word is called a Lahiqa (Suffix).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch21-mcq-6",
+      "q": "\"لوہے کے چنے چبانا\" محاورے کا کیا مطلب ہے؟",
+      "question": "\"لوہے کے چنے چبانا\" محاورے کا کیا مطلب ہے؟",
+      "questionEn": "What does \"Lohe ke chane chabana\" mean?",
+      "options": [
+        "کھانا کھانا",
+        "نہایت مشکل کام کرنا",
+        "لڑائی کرنا",
+        "شور مچانا"
+      ],
+      "optionsEn": [
+        "To eat food",
+        "To do an extremely difficult task",
+        "To fight",
+        "To make noise"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "بہت کٹھن اور مشقت والا کام انجام دینا \"لوہے کے چنے چبانا\" کہلاتا ہے۔",
+      "explanation": "بہت کٹھن اور مشقت والا کام انجام دینا \"لوہے کے چنے چبانا\" کہلاتا ہے۔",
+      "explanationEn": "It means facing or completing an exceptionally tough task.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch21-mcq-7",
+      "q": "\"آنکھوں کا تارا ہونا\" سے کیا مراد ہے؟",
+      "question": "\"آنکھوں کا تارا ہونا\" سے کیا مراد ہے؟",
+      "questionEn": "What does \"Aankhon ka tara hona\" mean?",
+      "options": [
+        "غصہ آنا",
+        "دشمن ہونا",
+        "بہت پیارا ہونا",
+        "اندھا ہونا"
+      ],
+      "optionsEn": [
+        "To get angry",
+        "To be an enemy",
+        "To be very dear/beloved",
+        "To lose sight"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "ہر بچہ اپنے والدین کی آنکھوں کا تارا یعنی بے حد عزیز ہوتا ہے۔",
+      "explanation": "ہر بچہ اپنے والدین کی آنکھوں کا تارا یعنی بے حد عزیز ہوتا ہے۔",
+      "explanationEn": "It means to be cherished and extremely dear to someone.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch21-mcq-8",
+      "q": "\"آبِ حیات\" یا \"آسمان سر پر اٹھانا\" — محاورہ کی پہچان عموماً کس لفظ پر ختم ہونے سے ہوتی ہے؟",
+      "question": "\"آبِ حیات\" یا \"آسمان سر پر اٹھانا\" — محاورہ کی پہچان عموماً کس لفظ پر ختم ہونے سے ہوتی ہے؟",
+      "questionEn": "With what infinitive ending do most Urdu idioms (Muhavarat) conclude?",
+      "options": [
+        "\"ہے\"",
+        "\"گا\"",
+        "\"تھا\"",
+        "\"نا\" (مصدر کی علامت)"
+      ],
+      "optionsEn": [
+        "'-hai'",
+        "'-ga'",
+        "'-tha'",
+        "'-na' (infinitive verb marker)"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "محاورے عموماً مصدر (جیسے ہونا، کرنا، جانا، اٹھانا) پر ختم ہوتے ہیں۔",
+      "explanation": "محاورے عموماً مصدر (جیسے ہونا، کرنا، جانا، اٹھانا) پر ختم ہوتے ہیں۔",
+      "explanationEn": "Most Urdu idioms end with the infinitive suffix '-na' (e.g., hona, karna, uthana).",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch21-mcq-9",
+      "q": "ضرب المثل \"ناچ نہ جانے آنگن ٹیڑھا\" کب بولا جاتا ہے؟",
+      "question": "ضرب المثل \"ناچ نہ جانے آنگن ٹیڑھا\" کب بولا جاتا ہے؟",
+      "questionEn": "When is the proverb \"Nach na jaane aangan tedha\" used?",
+      "options": [
+        "جب کوئی اپنی نااہلی کا الزام حالات یا چیزوں پر لگائے",
+        "جب بارش ہو",
+        "جب شادی ہو",
+        "جب کوئی جیت جائے"
+      ],
+      "optionsEn": [
+        "When someone blames tools/circumstances for their own incompetence",
+        "When it rains",
+        "At a wedding",
+        "When someone wins"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "جب انسان خود کسی کام کے قابل نہ ہو مگر بہانے بنا کر عیب دوسروں یا حالات پر ڈالے۔",
+      "explanation": "جب انسان خود کسی کام کے قابل نہ ہو مگر بہانے بنا کر عیب دوسروں یا حالات پر ڈالے۔",
+      "explanationEn": "Used when a poor worker blames his tools or surroundings instead of admitting lack of skill.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch21-mcq-10",
+      "q": "درج ذیل میں سے کس لفظ میں سابقہ \"لا\" استعمال ہوا ہے؟",
+      "question": "درج ذیل میں سے کس لفظ میں سابقہ \"لا\" استعمال ہوا ہے؟",
+      "questionEn": "In which of the following words is the prefix \"la-\" used?",
+      "options": [
+        "ایماندار",
+        "لاجواب",
+        "گلستان",
+        "خوشبو"
+      ],
+      "optionsEn": [
+        "Imandar",
+        "Lajawab (matchless)",
+        "Gulistan",
+        "Khushboo"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "\"لا\" شروع میں لگ کر \"نہیں/بغیر\" کا مفہوم دیتا ہے، جیسے: لاجواب، لاوارث، لاعلاج۔",
+      "explanation": "\"لا\" شروع میں لگ کر \"نہیں/بغیر\" کا مفہوم دیتا ہے، جیسے: لاجواب، لاوارث، لاعلاج۔",
+      "explanationEn": "The prefix 'la-' means 'without', forming words like lajawab, lawaris, la-ilaj.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch21-mcq-11",
+      "q": "درج ذیل میں سے لاحقہ \"گار\" سے بنا لفظ کون سا ہے؟",
+      "question": "درج ذیل میں سے لاحقہ \"گار\" سے بنا لفظ کون سا ہے؟",
+      "questionEn": "Which word is formed using the suffix \"-gar\"?",
+      "options": [
+        "ناسمجھ",
+        "بے وقوف",
+        "خدمتگار",
+        "لاعلم"
+      ],
+      "optionsEn": [
+        "Na-samajh",
+        "Be-wuqoof",
+        "Khidmatgar (servant/helper)",
+        "La-ilm"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "\"خدمت\" کے آخر میں لاحقہ \"گار\" لگ کر \"خدمتگار\" بنا ہے، باقی میں سابقے ہیں۔",
+      "explanation": "\"خدمت\" کے آخر میں لاحقہ \"گار\" لگ کر \"خدمتگار\" بنا ہے، باقی میں سابقے ہیں۔",
+      "explanationEn": "'Khidmatgar' attaches the suffix '-gar' at the end; the others use prefixes.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch21-mcq-12",
+      "q": "\"آسمان سر پر اٹھانا\" کا درست معنی کیا ہے؟",
+      "question": "\"آسمان سر پر اٹھانا\" کا درست معنی کیا ہے؟",
+      "questionEn": "What is the correct meaning of \"Aasman sar par uthana\"?",
+      "options": [
+        "خاموش رہنا",
+        "سفر پر جانا",
+        "دعا مانگنا",
+        "بہت زیادہ شور و غل مچانا"
+      ],
+      "optionsEn": [
+        "To remain silent",
+        "To go on a journey",
+        "To pray",
+        "To create a huge uproar or noise"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "بے تحاشا شور مچانے یا ہنگامہ برپا کرنے کو \"آسمان سر پر اٹھانا\" کہتے ہیں۔",
+      "explanation": "بے تحاشا شور مچانے یا ہنگامہ برپا کرنے کو \"آسمان سر پر اٹھانا\" کہتے ہیں۔",
+      "explanationEn": "It means making an extraordinary amount of noise or commotion.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch21-mcq-13",
+      "q": "محاورے اور ضرب المثل (کہاوت) میں بنیادی فرق کیا ہے؟",
+      "question": "محاورے اور ضرب المثل (کہاوت) میں بنیادی فرق کیا ہے؟",
+      "questionEn": "What is the key difference between an idiom (Muhavra) and a proverb (Zarb-ul-Masal)?",
+      "options": [
+        "محاورہ جملے کا حصہ بنتا ہے، کہاوت مکمل جملہ ہوتی ہے",
+        "دونوں بالکل ایک ہیں",
+        "کہاوت ہمیشہ دو حرفی ہوتی ہے",
+        "محاورہ صرف انگریزی میں ہوتا ہے"
+      ],
+      "optionsEn": [
+        "An idiom acts inside a sentence; a proverb is a complete statement",
+        "They are completely identical",
+        "A proverb is always two letters",
+        "Idioms exist only in English"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "محاورہ مستقل جملہ نہیں بلکہ جملے کے اندر استعمال ہوتا ہے، جبکہ ضرب المثل ایک مکمل تجرباتی جملہ ہوتی ہے۔",
+      "explanation": "محاورہ مستقل جملہ نہیں بلکہ جملے کے اندر استعمال ہوتا ہے، جبکہ ضرب المثل ایک مکمل تجرباتی جملہ ہوتی ہے۔",
+      "explanationEn": "An idiom conjugates within a sentence, whereas a proverb stands alone as a complete saying.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "urd-ch21-sq-1",
+      "q": "سابقہ اور لاحقہ کی ایک ایک مثال دیں۔",
+      "a": "سابقہ: بے (بے ادب)، لاحقہ: دار (ایماندار)۔",
+      "marks": 2,
+      "answerPoints": [
+        "سابقہ: بے (بے ادب)، لاحقہ: دار (ایماندار)۔"
+      ],
+      "questionEn": "Give one example each of a prefix (Sabiqa) and a suffix (Lahiqa).",
+      "answerPointsEn": [
+        "Sabiqa (Prefix): 'be-' (e.g., be-adab, be-kar) placed before a base word.",
+        "Lahiqa (Suffix): '-dar' (e.g., imandar, wafadar) placed after a base word."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "urd-ch21-lq-1",
+      "q": "5 مشہور محاورات کے معنی اور جملے لکھیں۔",
+      "a": "1. آنکھوں کا تارا ہونا (بہت پیارا ہونا)، 2. نو دو گیارہ ہونا (بھاگ جانا)، 3. عید کا چاند ہونا (بہت دنوں بعد نظر آنا)، 4. لوہے کے چنے چبانا (مشکل کام کرنا)، 5. آسمان سر پر اٹھانا (بہت شور مچانا)۔",
+      "marks": 5,
+      "answerPoints": [
+        "1. آنکھوں کا تارا ہونا (بہت پیارا ہونا)، 2. نو دو گیارہ ہونا (بھاگ جانا)، 3. عید کا چاند ہونا (بہت دنوں بعد نظر آنا)، 4. لوہے کے چنے چبانا (مشکل کام کرنا)، 5. آسمان سر پر اٹھانا (بہت شور مچانا)۔"
+      ],
+      "questionEn": "Write the meanings of 5 famous Urdu idioms (and use them in sentences).",
+      "answerPointsEn": [
+        "1. Aankhon ka tara hona — to be extremely dear.",
+        "2. Nau do gyarah hona — to flee / run away.",
+        "3. Eid ka chand hona — to appear rarely / after a long time.",
+        "4. Lohe ke chane chabana — to accomplish a very difficult task.",
+        "5. Aasman sar par uthana — to create a huge uproar or noise."
+      ]
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Muhavarat, Zarb-ul-Amsal, Sabiqa & Lahiqa کا خلاصہ اور اہم سوالات"
+  ],
+  "fullNotesHtml": "<h2>21. محاورات، ضرب الامثال اور سابقہ و لاحقہ</h2>\n<p>زبان کو مؤثر، دلکش اور باوقار بنانے میں <strong>محاورات، کہاوتوں (ضرب الامثال) اور سابقہ و لاحقہ</strong> کا کلیدی کردار ہے۔ بہار بورڈ کے معروضی اور مختصر سوالات میں ان کی شناخت اور درست معنی باقاعدگی سے پوچھے جاتے ہیں۔</p>\n\n<h3>1. مشہور محاورات اور ان کے معنی</h3>\n<p>محاورہ وہ الفاظ کا مجموعہ ہے جو اپنے لغوی معنی کے بجائے <strong>مجازی اور مخصوص معنی</strong> میں استعمال ہو۔ محاورے عموماً مصدر (<strong>نا</strong>) پر ختم ہوتے ہیں۔</p>\n<table>\n  <thead>\n    <tr><th>محاورہ</th><th>معنی</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>باغ باغ ہونا</td><td>بہت خوش ہونا</td></tr>\n    <tr><td>آنکھوں کا تارا ہونا</td><td>بہت پیارا اور عزیز ہونا</td></tr>\n    <tr><td>نو دو گیارہ ہونا</td><td>فوراً بھاگ جانا</td></tr>\n    <tr><td>عید کا چاند ہونا</td><td>بہت دنوں بعد نظر آنا</td></tr>\n    <tr><td>لوہے کے چنے چبانا</td><td>نہایت مشکل کام انجام دینا</td></tr>\n    <tr><td>آسمان سر پر اٹھانا</td><td>بہت زیادہ شور و غل مچانا</td></tr>\n  </tbody>\n</table>\n\n<h3>2. اہم ضرب الامثال (کہاوتیں)</h3>\n<ul>\n  <li><strong>ناچ نہ جانے آنگن ٹیڑھا:</strong> اپنی نااہلی چھپانے کے لیے حالات یا وسائل پر الزام لگانا۔</li>\n  <li><strong>جیسی کرنی ویسی بھرنی:</strong> ہر انسان کو اپنے اعمال کا ویسا ہی بدلہ ملتا ہے۔</li>\n  <li><strong>ایک ہاتھ سے تالی نہیں بجتی:</strong> جھگڑے یا کسی بڑے معاملے میں دونوں طرف کا ہاتھ ہوتا ہے۔</li>\n</ul>\n\n<h3>3. سابقہ (Prefix) اور لاحقہ (Suffix)</h3>\n<ul>\n  <li><strong>سابقہ:</strong> وہ لفظ یا حرف جو کسی بامعنی لفظ کے <strong>شروع</strong> میں لگ کر نیا لفظ بنائے۔<br/>\n  مثالیں: <em>بے</em> (بے ادب، بے کار)، <em>نا</em> (ناسمجھ، نااہل)، <em>لا</em> (لاجواب، لاوارث)، <em>بد</em> (بدنام، بدقسمت)۔</li>\n  <li><strong>لاحقہ:</strong> وہ لفظ یا حرف جو کسی بامعنی لفظ کے <strong>آخر</strong> میں لگ کر نیا لفظ بنائے۔<br/>\n  مثالیں: <em>دار</em> (ایماندار، وفادار)، <em>گار</em> (خدمتگار، مددگار)، <em>ستان</em> (گلستان، پاکستان)، <em>مند</em> (عقل مند، ضرورت مند)۔</li>\n</ul>\n\n<h3>امتحانی نکات</h3>\n<ul>\n  <li><strong>محاورہ بمقابلہ کہاوت:</strong> محاورہ جملے کے اندر استعمال ہوتا ہے اور مصدر پر ختم ہوتا ہے، جبکہ ضرب المثل ایک مکمل بامعنی جملہ ہوتی ہے۔</li>\n  <li><strong>یاد رکھنے کا آسان طریقہ:</strong> <em>&laquo;سابقہ&raquo;</em> کا مطلب پہلے (سابق) آنے والا، اور <em>&laquo;لاحقہ&raquo;</em> کا مطلب بعد میں لگنے والا۔</li>\n</ul>\n<h3>مزید اہم محاورات اور جملوں میں استعمال</h3>\n<table>\n  <thead>\n    <tr><th>محاورہ</th><th>معنی</th><th>جملہ</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>منہ کی کھانا</td><td>شکست کھانا / ذلت اٹھانا</td><td>دشمن نے جنگ میں منہ کی کھائی۔</td></tr>\n    <tr><td>تاروں بھری رات</td><td>بہت خوبصورت رات (ترکیب)</td><td>تاروں بھری رات دل کو سکون دیتی ہے۔</td></tr>\n    <tr><td>ہاتھ بٹانا</td><td>کام میں مدد کرنا</td><td>ہمیں والدین کے کام میں ہاتھ بٹانا چاہیے۔</td></tr>\n    <tr><td>دم توڑ دینا</td><td>مر جانا / ختم ہونا</td><td>زخمی مسافر نے راستے میں دم توڑ دیا۔</td></tr>\n    <tr><td>کان پر جوں نہ رینگنا</td><td>ذرا بھی اثر نہ ہونا</td><td>سمجھانے پر بھی اس کے کان پر جوں نہ رینگی۔</td></tr>\n  </tbody>\n</table>\n<h3>سابقہ اور لاحقہ کی مزید مشقی جدول</h3>\n<table>\n  <thead>\n    <tr><th>سابقہ</th><th>بنے ہوئے الفاظ</th><th>لاحقہ</th><th>بنے ہوئے الفاظ</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>بے</td><td>بے ادب، بے خبر، بے حساب</td><td>دار</td><td>ایماندار، وفادار، چوکیدار</td></tr>\n    <tr><td>نا</td><td>ناسمجھ، نااہل، ناممکن</td><td>گار</td><td>خدمتگار، مددگار، یادگار</td></tr>\n    <tr><td>خوش</td><td>خوشبو، خوش قسمت، خوش اخلاق</td><td>مند</td><td>عقلمند، ضرورت مند، دولتمند</td></tr>\n    <tr><td>ہم</td><td>ہم سفر، ہم جماعت، ہم وطن</td><td>ستان</td><td>گلستان، پاکستان، قبرستان</td></tr>\n  </tbody>\n</table>\n<h3>امتحان کے لیے فوری نکات (2 و 5 نمبر)</h3>\n<ul>\n  <li>اگر سوال آئے کہ <strong>سابقہ اور لاحقہ</strong> کی تعریف اور مثالیں دیں، تو ہمیشہ یہ واضح کریں کہ سابقہ <em>شروع</em> میں لگتا ہے اور لاحقہ <em>آخر</em> میں۔</li>\n  <li>محاورات کے جملے بناتے وقت سادہ، بامعنی اور درست املا والے جملے لکھیں تاکہ ممتحن کو مفہوم فوراً سمجھ آ جائے۔</li>\n  <li>مثال کے طور پر: <em>&laquo;امتحان میں اول آ کر احمد کی والدہ <strong>باغ باغ ہو گئیں</strong>۔&raquo;</em></li>\n</ul>",
+  "fullNotesHtmlEn": "<h2>21. Muhavarat, Zarb-ul-Amsal, Sabiqa &amp; Lahiqa</h2>\n<p><strong>Idioms (<em>muhavarat</em>), proverbs (<em>zarb-ul-amsal</em>), prefixes (<em>sabiqa</em>), and suffixes (<em>lahiqa</em>)</strong> enrich Urdu expression and appear regularly in BSEB Class 12 objective and short-answer sections.</p>\n\n<h3>1. Famous Urdu Idioms (Muhavarat)</h3>\n<p>An idiom carries a figurative meaning beyond the literal sense of its words and usually ends with the infinitive marker <strong>-na</strong>.</p>\n<table>\n  <thead>\n    <tr><th>Idiom</th><th>Meaning</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Bagh bagh hona</td><td>To become extremely happy</td></tr>\n    <tr><td>Aankhon ka tara hona</td><td>To be deeply beloved</td></tr>\n    <tr><td>Nau do gyarah hona</td><td>To run away / flee quickly</td></tr>\n    <tr><td>Eid ka chand hona</td><td>To appear after a very long time</td></tr>\n    <tr><td>Lohe ke chane chabana</td><td>To accomplish a very difficult task</td></tr>\n    <tr><td>Aasman sar par uthana</td><td>To create a huge uproar or noise</td></tr>\n  </tbody>\n</table>\n\n<h3>2. Common Proverbs (Zarb-ul-Amsal)</h3>\n<ul>\n  <li><strong>Nach na jaane aangan tedha:</strong> Blaming circumstances or tools to hide one&rsquo;s own lack of skill.</li>\n  <li><strong>Jaisi karni waisi bharni:</strong> As you sow, so shall you reap.</li>\n  <li><strong>Ek hath se taali nahi bajti:</strong> It takes two to start a quarrel or make something happen.</li>\n</ul>\n\n<h3>3. Sabiqa (Prefix) &amp; Lahiqa (Suffix)</h3>\n<ul>\n  <li><strong>Sabiqa (Prefix):</strong> Placed <em>before</em> a root word &mdash; e.g., <em>be-</em> (be-adab), <em>na-</em> (na-samajh), <em>la-</em> (lajawab), <em>bad-</em> (badnam).</li>\n  <li><strong>Lahiqa (Suffix):</strong> Placed <em>after</em> a root word &mdash; e.g., <em>-dar</em> (imandar), <em>-gar</em> (khidmatgar), <em>-stan</em> (gulistan), <em>-mand</em> (aqlmand).</li>\n</ul>\n\n<h3>Quick Exam Tip</h3>\n<p>Remember: <strong>Sabiqa = precedes</strong> (from <em>sabiq</em>, previous), and <strong>Lahiqa = follows</strong>. Idioms conjugate inside sentences, while proverbs stand alone as complete statements.</p>\n<h3>Additional Important Idioms with Example Sentences</h3>\n<table>\n  <thead>\n    <tr><th>Idiom</th><th>Meaning</th><th>Example Usage</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Munh ki khana</td><td>To suffer defeat / humiliation</td><td>Dushman ne jang mein munh ki khai.</td></tr>\n    <tr><td>Hath batana</td><td>To lend a helping hand</td><td>Humein walidain ke kaam mein hath batana chahiye.</td></tr>\n    <tr><td>Dam tor dena</td><td>To pass away / give out</td><td>Zakhmi musafir ne raaste mein dam tor diya.</td></tr>\n    <tr><td>Kaan par joon na rengna</td><td>To remain completely unaffected</td><td>Samjhane par bhi uske kaan par joon na rengi.</td></tr>\n  </tbody>\n</table>\n<h3>Extended Sabiqa &amp; Lahiqa Practice Table</h3>\n<table>\n  <thead>\n    <tr><th>Sabiqa (Prefix)</th><th>Examples</th><th>Lahiqa (Suffix)</th><th>Examples</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>be-</td><td>be-adab, be-khabar, be-hisab</td><td>-dar</td><td>imandar, wafadar, chaukidar</td></tr>\n    <tr><td>na-</td><td>na-samajh, na-ahl, na-mumkin</td><td>-gar</td><td>khidmatgar, madadgar, yadgar</td></tr>\n    <tr><td>khush-</td><td>khushboo, khush-qismat</td><td>-mand</td><td>aqlmand, zarooratmand</td></tr>\n    <tr><td>hum-</td><td>hum-safar, hum-jama&rsquo;at</td><td>-stan</td><td>gulistan, Pakistan, qabristan</td></tr>\n  </tbody>\n</table>\n<h3>Exam Strategy: Idioms, Proverbs &amp; Affixes</h3>\n<ul>\n  <li>When asked to define <strong>Sabiqa and Lahiqa</strong>, clearly state the position (<em>before</em> vs. <em>after</em> the root word) and supply two clean examples each.</li>\n  <li>While using idioms in sentences, keep sentences crisp, natural, and unambiguous so the figurative meaning stands out immediately.</li>\n  <li>Sample sentence: <em>&ldquo;Imtihan mein awwal aa kar Ahmad ki walida <strong>bagh bagh ho gayin</strong>.&rdquo;</em> (Hearing he topped the exam, Ahmad&rsquo;s mother was overjoyed.)</li>\n  <li>Remember: proverbs (<em>zarb-ul-amsal</em>) are complete sayings conveying folk wisdom, whereas idioms function as verb phrases inside sentences.</li>\n</ul>",
+  "ncertTopics": [
+    "مشہور اردو محاورات اور معنی / Famous Urdu idioms and meanings",
+    "ضرب الامثال (کہاوتیں) / Proverbs (Zarb-ul-Amsal)",
+    "سابقہ (Prefix) کی تعریف اور مثالیں / Prefixes",
+    "لاحقہ (Suffix) کی تعریف اور مثالیں / Suffixes"
+  ]
+}

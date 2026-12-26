@@ -1,0 +1,1222 @@
+{
+  "id": 1,
+  "unitId": "bio10-u1",
+  "unitLabel": "इकाई I · जैव प्रक्रम एवं नियंत्रण",
+  "titleHindi": "जैव प्रक्रम",
+  "titleEnglish": "Life Processes",
+  "bsebMarksRange": "7–8 अंक",
+  "overview": "इस अध्याय में पोषण, श्वसन, परिवहन और उत्सर्जन जैसे मूल जैव प्रक्रमों का वर्णन किया गया है। हरे पादपों में प्रकाश-संश्लेषण, मानव हृदय की संरचना तथा वृक्क की कार्यविधि पर विशेष ध्यान दिया गया है।",
+  "overviewEn": "This chapter describes the basic life processes of nutrition, respiration, transportation and excretion. Special attention is given to photosynthesis in green plants, the structure of the human heart and the working of the kidney.",
+  "keyPointGroups": [
+    {
+      "heading": "1. जैव प्रक्रम — मुख्य अवधारणाएँ",
+      "points": [
+        "प्रकाश-संश्लेषण: क्लोरोफिल युक्त कोशिकाओं द्वारा सूर्य के प्रकाश की ऊर्जा से कार्बन डाइऑक्साइड और जल से ग्लूकोज बनाने की प्रक्रिया जिसमें ऑक्सीजन मुक्त होती है।",
+        "क्लोरोफिल: हरितलवक में पाया जाने वाला हरा वर्णक जो सूर्य के प्रकाश को अवशोषित करके भोजन निर्माण प्रारंभ करता है।",
+        "रंध्र: पत्ती की सतह पर पाए जाने वाले छोटे छिद्र जिनसे गैसों का विनिमय और वाष्पोत्सर्जन द्वारा जल की हानि होती है।",
+        "परपोषी पोषण: वह पोषण विधि जिसमें जीव अपना भोजन स्वयं नहीं बनाता बल्कि दूसरों द्वारा बनाए गए भोजन पर निर्भर रहता है।",
+        "वायुवीय श्वसन: ऑक्सीजन की उपस्थिति में ग्लूकोज के पूर्ण विघटन से कार्बन डाइऑक्साइड, जल और अधिक ऊर्जा बनने की प्रक्रिया।",
+        "अवायुवीय श्वसन: ऑक्सीजन की अनुपस्थिति में ग्लूकोज के अपूर्ण विघटन से इथेनॉल या लैक्टिक अम्ल और कम ऊर्जा बनने की प्रक्रिया।",
+        "मानव हृदय: मानव की छाती में स्थित चार कक्षों वाला पेशीय अंग जो रक्त को पूरे शरीर में पंप करता है।"
+      ]
+    },
+    {
+      "heading": "2. जैव प्रक्रम — प्रमुख तथ्य",
+      "points": [
+        "धमनी: हृदय से रक्त को शरीर के विभिन्न अंगों तक ले जाने वाली मोटी भित्ति वाली रक्त वाहिनी।",
+        "शिरा: शरीर के विभिन्न अंगों से रक्त को हृदय की ओर वापस लाने वाली पतली भित्ति वाली रक्त वाहिनी जिसमें कपाट पाए जाते हैं।",
+        "जाइलम: पादपों में जड़ों से जल और खनिज लवणों को पत्तियों तक संवहन करने वाला ऊतक।",
+        "फ्लोएम: पादपों में पत्तियों में बना भोजन तने और अन्य भागों तक पहुँचाने वाला ऊतक।",
+        "नेफ्रॉन: वृक्क की संरचनात्मक और कार्यात्मक इकाई जो रक्त को छानकर मूत्र बनाती है।",
+        "उत्सर्जन: शरीर से हानिकारक अपशिष्ट पदार्थों को बाहर निकालने की प्रक्रिया जैसे मूत्र द्वारा यूरिया का निष्कासन।"
+      ]
+    },
+    {
+      "heading": "3. प्रकाश-संश्लेषण, श्वसन एवं परिवहन",
+      "points": [
+        "प्रकाश-संश्लेषण का समीकरण: 6CO₂ + 6H₂O → (क्लोरोफिल, प्रकाश) C₆H₁₂O₆ + 6O₂।",
+        "वायुवीय श्वसन में अधिक ऊर्जा मिलती है; अवायुवीय में कम ऊर्जा और इथेनॉल या लैक्टिक अम्ल बनता है।",
+        "जाइलम जल-खनिज ऊपर ले जाता है और फ्लोएम भोजन दोनों दिशाओं में।",
+        "हृदय के चार कक्ष: दो अलिंद और दो निलय; धमनी रक्त ले जाती है, शिरा लाती है।",
+        "नेफ्रॉन वृक्क की कार्यात्मक इकाई है; मूत्र में यूरिया व अतिरिक्त लवण निकलते हैं।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Life Processes — Key Concepts",
+      "points": [
+        "Photosynthesis: The process by which chlorophyll containing cells make glucose from carbon dioxide and water using sunlight energy and oxygen is released.",
+        "Chlorophyll: The green pigment found in chloroplasts that absorbs sunlight and initiates food formation.",
+        "Stomata: The small pores on the leaf surface through which gas exchange occurs and water is lost by transpiration.",
+        "Heterotrophic Nutrition: The mode of nutrition in which an organism does not make its own food but depends on food made by others.",
+        "Aerobic Respiration: The process of complete breakdown of glucose in the presence of oxygen forming carbon dioxide, water and more energy.",
+        "Anaerobic Respiration: The process of incomplete breakdown of glucose in the absence of oxygen forming ethanol or lactic acid and less energy.",
+        "Human Heart: A four chambered muscular organ in the human chest that pumps blood throughout the body."
+      ]
+    },
+    {
+      "heading": "2. Life Processes — Important Facts",
+      "points": [
+        "Artery: A thick walled blood vessel that carries blood from the heart to various parts of the body.",
+        "Vein: A thin walled blood vessel that brings blood back from body parts towards the heart and has valves.",
+        "Xylem: The tissue in plants that transports water and mineral salts from roots to leaves.",
+        "Phloem: The tissue in plants that transports food made in leaves to the stem and other parts.",
+        "Nephron: The structural and functional unit of the kidney that filters blood and forms urine.",
+        "Excretion: The process of removing harmful waste substances from the body such as removal of urea through urine."
+      ]
+    },
+    {
+      "heading": "3. Photosynthesis, Respiration and Transport",
+      "points": [
+        "Photosynthesis: 6CO₂ + 6H₂O → (chlorophyll, light) C₆H₁₂O₆ + 6O₂.",
+        "Aerobic respiration releases more energy; anaerobic gives less and forms ethanol or lactic acid.",
+        "Xylem carries water and minerals upward, phloem carries food both ways.",
+        "The heart has four chambers: two atria and two ventricles; arteries take blood away, veins bring it back.",
+        "The nephron is the functional unit of the kidney; urea and excess salts leave in urine."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "प्रकाश-संश्लेषण",
+      "englishTerm": "Photosynthesis",
+      "definition": "क्लोरोफिल युक्त कोशिकाओं द्वारा सूर्य के प्रकाश की ऊर्जा से कार्बन डाइऑक्साइड और जल से ग्लूकोज बनाने की प्रक्रिया जिसमें ऑक्सीजन मुक्त होती है।"
+    },
+    {
+      "term": "क्लोरोफिल",
+      "englishTerm": "Chlorophyll",
+      "definition": "हरितलवक में पाया जाने वाला हरा वर्णक जो सूर्य के प्रकाश को अवशोषित करके भोजन निर्माण प्रारंभ करता है।"
+    },
+    {
+      "term": "रंध्र",
+      "englishTerm": "Stomata",
+      "definition": "पत्ती की सतह पर पाए जाने वाले छोटे छिद्र जिनसे गैसों का विनिमय और वाष्पोत्सर्जन द्वारा जल की हानि होती है।"
+    },
+    {
+      "term": "परपोषी पोषण",
+      "englishTerm": "Heterotrophic Nutrition",
+      "definition": "वह पोषण विधि जिसमें जीव अपना भोजन स्वयं नहीं बनाता बल्कि दूसरों द्वारा बनाए गए भोजन पर निर्भर रहता है।"
+    }
+  ],
+  "table": {
+    "title": "जैव प्रक्रम — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "प्रकाश-संश्लेषण",
+        "क्लोरोफिल युक्त कोशिकाओं द्वारा सूर्य के प्रकाश की ऊर्जा से कार्बन डाइऑक्साइड और जल से ग्लूकोज बनाने की प्रक्रिया जिसमें ऑक्सीजन मुक्त होती है।"
+      ],
+      [
+        "क्लोरोफिल",
+        "हरितलवक में पाया जाने वाला हरा वर्णक जो सूर्य के प्रकाश को अवशोषित करके भोजन निर्माण प्रारंभ करता है।"
+      ],
+      [
+        "रंध्र",
+        "पत्ती की सतह पर पाए जाने वाले छोटे छिद्र जिनसे गैसों का विनिमय और वाष्पोत्सर्जन द्वारा जल की हानि होती है।"
+      ],
+      [
+        "परपोषी पोषण",
+        "वह पोषण विधि जिसमें जीव अपना भोजन स्वयं नहीं बनाता बल्कि दूसरों द्वारा बनाए गए भोजन पर निर्भर रहता है।"
+      ],
+      [
+        "वायुवीय श्वसन",
+        "ऑक्सीजन की उपस्थिति में ग्लूकोज के पूर्ण विघटन से कार्बन डाइऑक्साइड, जल और अधिक ऊर्जा बनने की प्रक्रिया।"
+      ],
+      [
+        "अवायुवीय श्वसन",
+        "ऑक्सीजन की अनुपस्थिति में ग्लूकोज के अपूर्ण विघटन से इथेनॉल या लैक्टिक अम्ल और कम ऊर्जा बनने की प्रक्रिया।"
+      ],
+      [
+        "मानव हृदय",
+        "मानव की छाती में स्थित चार कक्षों वाला पेशीय अंग जो रक्त को पूरे शरीर में पंप करता है।"
+      ],
+      [
+        "धमनी",
+        "हृदय से रक्त को शरीर के विभिन्न अंगों तक ले जाने वाली मोटी भित्ति वाली रक्त वाहिनी।"
+      ],
+      [
+        "शिरा",
+        "शरीर के विभिन्न अंगों से रक्त को हृदय की ओर वापस लाने वाली पतली भित्ति वाली रक्त वाहिनी जिसमें कपाट पाए जाते हैं।"
+      ],
+      [
+        "जाइलम",
+        "पादपों में जड़ों से जल और खनिज लवणों को पत्तियों तक संवहन करने वाला ऊतक।"
+      ],
+      [
+        "फ्लोएम",
+        "पादपों में पत्तियों में बना भोजन तने और अन्य भागों तक पहुँचाने वाला ऊतक।"
+      ],
+      [
+        "नेफ्रॉन",
+        "वृक्क की संरचनात्मक और कार्यात्मक इकाई जो रक्त को छानकर मूत्र बनाती है।"
+      ],
+      [
+        "उत्सर्जन",
+        "शरीर से हानिकारक अपशिष्ट पदार्थों को बाहर निकालने की प्रक्रिया जैसे मूत्र द्वारा यूरिया का निष्कासन।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Life Processes — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Photosynthesis",
+        "The process by which chlorophyll containing cells make glucose from carbon dioxide and water using sunlight energy and oxygen is released."
+      ],
+      [
+        "Chlorophyll",
+        "The green pigment found in chloroplasts that absorbs sunlight and initiates food formation."
+      ],
+      [
+        "Stomata",
+        "The small pores on the leaf surface through which gas exchange occurs and water is lost by transpiration."
+      ],
+      [
+        "Heterotrophic Nutrition",
+        "The mode of nutrition in which an organism does not make its own food but depends on food made by others."
+      ],
+      [
+        "Aerobic Respiration",
+        "The process of complete breakdown of glucose in the presence of oxygen forming carbon dioxide, water and more energy."
+      ],
+      [
+        "Anaerobic Respiration",
+        "The process of incomplete breakdown of glucose in the absence of oxygen forming ethanol or lactic acid and less energy."
+      ],
+      [
+        "Human Heart",
+        "A four chambered muscular organ in the human chest that pumps blood throughout the body."
+      ],
+      [
+        "Artery",
+        "A thick walled blood vessel that carries blood from the heart to various parts of the body."
+      ],
+      [
+        "Vein",
+        "A thin walled blood vessel that brings blood back from body parts towards the heart and has valves."
+      ],
+      [
+        "Xylem",
+        "The tissue in plants that transports water and mineral salts from roots to leaves."
+      ],
+      [
+        "Phloem",
+        "The tissue in plants that transports food made in leaves to the stem and other parts."
+      ],
+      [
+        "Nephron",
+        "The structural and functional unit of the kidney that filters blood and forms urine."
+      ],
+      [
+        "Excretion",
+        "The process of removing harmful waste substances from the body such as removal of urea through urine."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "क्लोरोफिल युक्त कोशिकाओं द्वारा सूर्य के प्रकाश की ऊर्जा से कार्बन डाइऑक्साइड और जल से ग्लूकोज बनाने की प्रक्रिया जिसमें ऑक्सीजन मुक्त होती है।",
+    "हरितलवक में पाया जाने वाला हरा वर्णक जो सूर्य के प्रकाश को अवशोषित करके भोजन निर्माण प्रारंभ करता है।",
+    "पत्ती की सतह पर पाए जाने वाले छोटे छिद्र जिनसे गैसों का विनिमय और वाष्पोत्सर्जन द्वारा जल की हानि होती है।",
+    "वह पोषण विधि जिसमें जीव अपना भोजन स्वयं नहीं बनाता बल्कि दूसरों द्वारा बनाए गए भोजन पर निर्भर रहता है।",
+    "ऑक्सीजन की उपस्थिति में ग्लूकोज के पूर्ण विघटन से कार्बन डाइऑक्साइड, जल और अधिक ऊर्जा बनने की प्रक्रिया।",
+    "ऑक्सीजन की अनुपस्थिति में ग्लूकोज के अपूर्ण विघटन से इथेनॉल या लैक्टिक अम्ल और कम ऊर्जा बनने की प्रक्रिया।",
+    "मानव की छाती में स्थित चार कक्षों वाला पेशीय अंग जो रक्त को पूरे शरीर में पंप करता है।",
+    "हृदय से रक्त को शरीर के विभिन्न अंगों तक ले जाने वाली मोटी भित्ति वाली रक्त वाहिनी।",
+    "शरीर के विभिन्न अंगों से रक्त को हृदय की ओर वापस लाने वाली पतली भित्ति वाली रक्त वाहिनी जिसमें कपाट पाए जाते हैं।",
+    "पादपों में जड़ों से जल और खनिज लवणों को पत्तियों तक संवहन करने वाला ऊतक।",
+    "पादपों में पत्तियों में बना भोजन तने और अन्य भागों तक पहुँचाने वाला ऊतक।",
+    "वृक्क की संरचनात्मक और कार्यात्मक इकाई जो रक्त को छानकर मूत्र बनाती है।",
+    "शरीर से हानिकारक अपशिष्ट पदार्थों को बाहर निकालने की प्रक्रिया जैसे मूत्र द्वारा यूरिया का निष्कासन।",
+    "क्लोरोफिल सूर्य के प्रकाश को अवशोषित करता है और हरितलवक में उपस्थित रहता है।",
+    "मानव हृदय एक मिनट में लगभग 5 लीटर रक्त पंप करता है।",
+    "वृक्क की नेफ्रॉन इकाई रक्त को छानकर मूत्र बनाती है; रंध्र गैस विनिमय एवं वाष्पोत्सर्जन करते हैं।"
+  ],
+  "importantFactsEn": [
+    "The process by which chlorophyll containing cells make glucose from carbon dioxide and water using sunlight energy and oxygen is released.",
+    "The green pigment found in chloroplasts that absorbs sunlight and initiates food formation.",
+    "The small pores on the leaf surface through which gas exchange occurs and water is lost by transpiration.",
+    "The mode of nutrition in which an organism does not make its own food but depends on food made by others.",
+    "The process of complete breakdown of glucose in the presence of oxygen forming carbon dioxide, water and more energy.",
+    "The process of incomplete breakdown of glucose in the absence of oxygen forming ethanol or lactic acid and less energy.",
+    "A four chambered muscular organ in the human chest that pumps blood throughout the body.",
+    "A thick walled blood vessel that carries blood from the heart to various parts of the body.",
+    "A thin walled blood vessel that brings blood back from body parts towards the heart and has valves.",
+    "The tissue in plants that transports water and mineral salts from roots to leaves.",
+    "The tissue in plants that transports food made in leaves to the stem and other parts.",
+    "The structural and functional unit of the kidney that filters blood and forms urine.",
+    "The process of removing harmful waste substances from the body such as removal of urea through urine.",
+    "Chlorophyll absorbs sunlight and is present in chloroplasts.",
+    "A human heart pumps about 5 litres of blood per minute.",
+    "The nephron filters blood to form urine; stomata exchange gases and transpire water."
+  ],
+  "mcqs": [
+    {
+      "id": "biology10-ch1-m1",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology10-1-t1",
+      "subTopicId": "biology10-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 2,
+      "q": "प्रकाश-संश्लेषण में निकलने वाली ऑक्सीजन (O₂) किस अणु से प्राप्त होती है?",
+      "question": "प्रकाश-संश्लेषण में निकलने वाली ऑक्सीजन (O₂) किस अणु से प्राप्त होती है?",
+      "questionEn": "Oxygen (O₂) released during photosynthesis comes from which molecule?",
+      "options": [
+        "कार्बन डाइऑक्साइड (CO₂)",
+        "ग्लूकोज़ (C₆H₁₂O₆)",
+        "जल (H₂O)",
+        "क्लोरोफिल"
+      ],
+      "optionsEn": [
+        "Carbon dioxide (CO₂)",
+        "Glucose (C₆H₁₂O₆)",
+        "Water (H₂O)",
+        "Chlorophyll"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "प्रकाश-अपघटन के दौरान जल (H₂O) के टूटने से ऑक्सीजन (O₂) मुक्त होती है, CO₂ से नहीं।",
+      "explanation": "प्रकाश-अपघटन के दौरान जल (H₂O) के टूटने से ऑक्सीजन (O₂) मुक्त होती है, CO₂ से नहीं।",
+      "explanationEn": "During photolysis, splitting of water (H₂O) releases O₂, not CO₂.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch1-m2",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology10-1-t1",
+      "subTopicId": "biology10-1-t1-s2",
+      "topicCode": "1.1.2",
+      "layer": 2,
+      "q": "निम्नलिखित में से कौन-सा एंजाइम नहीं है, फिर भी वसा के पाचन में अनिवार्य भूमिका निभाता है?",
+      "question": "निम्नलिखित में से कौन-सा एंजाइम नहीं है, फिर भी वसा के पाचन में अनिवार्य भूमिका निभाता है?",
+      "questionEn": "Which of the following is NOT an enzyme, yet plays an essential role in fat digestion?",
+      "options": [
+        "पेप्सिन",
+        "ट्रिप्सिन",
+        "पित्त रस (Bile juice)",
+        "लाइपेज"
+      ],
+      "optionsEn": [
+        "Pepsin",
+        "Trypsin",
+        "Bile juice",
+        "Lipase"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "पित्त रस में कोई एंजाइम नहीं होता; यह वसा का इमल्सीकरण कर लाइपेज की क्रिया को आसान बनाता है।",
+      "explanation": "पित्त रस में कोई एंजाइम नहीं होता; यह वसा का इमल्सीकरण कर लाइपेज की क्रिया को आसान बनाता है।",
+      "explanationEn": "Bile juice contains no enzymes; it emulsifies large fat globules so lipase can act efficiently.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch1-m3",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology10-1-t2",
+      "subTopicId": "biology10-1-t2-s1",
+      "topicCode": "1.2.1",
+      "layer": 2,
+      "q": "मानव हृदय के किस कक्ष की पेशीय भित्ति सबसे मोटी होती है?",
+      "question": "मानव हृदय के किस कक्ष की पेशीय भित्ति सबसे मोटी होती है?",
+      "questionEn": "Which chamber of the human heart has the thickest muscular wall?",
+      "options": [
+        "दायाँ अलिंद",
+        "बायाँ अलिंद",
+        "दायाँ निलय",
+        "बायाँ निलय"
+      ],
+      "optionsEn": [
+        "Right atrium",
+        "Left atrium",
+        "Right ventricle",
+        "Left ventricle"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "बाएँ निलय को शुद्ध रक्त उच्च दाब पर महाधमनी द्वारा पूरे शरीर में पंप करना पड़ता है, इसलिए इसकी भित्ति सबसे मोटी होती है।",
+      "explanation": "बाएँ निलय को शुद्ध रक्त उच्च दाब पर महाधमनी द्वारा पूरे शरीर में पंप करना पड़ता है, इसलिए इसकी भित्ति सबसे मोटी होती है।",
+      "explanationEn": "The left ventricle pumps oxygenated blood at high pressure to the entire body via the aorta, so its wall is thickest.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch1-m4",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology10-1-t1",
+      "subTopicId": "biology10-1-t1-s3",
+      "topicCode": "1.1.3",
+      "layer": 2,
+      "q": "अभिकथन (A): जलीय जीवों की श्वसन दर स्थलीय जीवों की तुलना में बहुत तेज़ होती है।\nकारण (R): जल में घुलित ऑक्सीजन की मात्रा वायु में उपस्थित ऑक्सीजन की तुलना में बहुत कम होती है।",
+      "question": "अभिकथन (A): जलीय जीवों की श्वसन दर स्थलीय जीवों की तुलना में बहुत तेज़ होती है।\nकारण (R): जल में घुलित ऑक्सीजन की मात्रा वायु में उपस्थित ऑक्सीजन की तुलना में बहुत कम होती है।",
+      "questionEn": "Assertion (A): Aquatic organisms breathe much faster than terrestrial organisms.\nReason (R): The amount of dissolved oxygen in water is much lower than oxygen present in air.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है",
+        "A सत्य है परंतु R असत्य है",
+        "A असत्य है परंतु R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "जल में कम O₂ घुली होने के कारण जलीय जीवों को पर्याप्त ऑक्सीजन लेने के लिए तेज़ी से जल निगलना पड़ता है।",
+      "explanation": "जल में कम O₂ घुली होने के कारण जलीय जीवों को पर्याप्त ऑक्सीजन लेने के लिए तेज़ी से जल निगलना पड़ता है।",
+      "explanationEn": "Because water holds far less dissolved O₂ than air, aquatic organisms must breathe faster to meet demand.",
+      "questionType": "assertion-reason",
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar"
+    },
+    {
+      "id": "biology10-ch1-m5",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology10-1-t1",
+      "subTopicId": "biology10-1-t1-s3",
+      "topicCode": "1.1.3",
+      "layer": 2,
+      "q": "कोशिका के किस भाग में ग्लूकोज़ का पायरुवेट में विखंडन होता है?",
+      "question": "कोशिका के किस भाग में ग्लूकोज़ का पायरुवेट में विखंडन होता है?",
+      "questionEn": "In which part of the cell does the breakdown of glucose into pyruvate occur?",
+      "options": [
+        "माइटोकॉन्ड्रिया",
+        "क्लोरोप्लास्ट",
+        "केंद्रक (Nucleus)",
+        "कोशिकाद्रव्य (Cytoplasm)"
+      ],
+      "optionsEn": [
+        "Mitochondria",
+        "Chloroplast",
+        "Nucleus",
+        "Cytoplasm"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "ग्लाइकोलिसिस (ग्लूकोज़ → पायरुवेट) सभी जीवों में कोशिकाद्रव्य में होता है।",
+      "explanation": "ग्लाइकोलिसिस (ग्लूकोज़ → पायरुवेट) सभी जीवों में कोशिकाद्रव्य में होता है।",
+      "explanationEn": "Glycolysis (glucose → pyruvate) takes place in the cytoplasm of all living cells.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch1-m6",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology10-1-t1",
+      "subTopicId": "biology10-1-t1-s3",
+      "topicCode": "1.1.3",
+      "layer": 2,
+      "q": "तीव्र दौड़ के बाद मानव मांसपेशियों में ऐंठन किस पदार्थ के जमा होने से होती है?",
+      "question": "तीव्र दौड़ के बाद मानव मांसपेशियों में ऐंठन किस पदार्थ के जमा होने से होती है?",
+      "questionEn": "Muscle cramps after vigorous running are caused by the accumulation of which substance?",
+      "options": [
+        "लैक्टिक अम्ल",
+        "एथेनॉल",
+        "कार्बन डाइऑक्साइड",
+        "यूरिया"
+      ],
+      "optionsEn": [
+        "Lactic acid",
+        "Ethanol",
+        "Carbon dioxide",
+        "Urea"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "ऑक्सीजन के अभाव में पेशी कोशिकाओं में पायरुवेट लैक्टिक अम्ल में बदल जाता है, जिससे ऐंठन होती है।",
+      "explanation": "ऑक्सीजन के अभाव में पेशी कोशिकाओं में पायरुवेट लैक्टिक अम्ल में बदल जाता है, जिससे ऐंठन होती है।",
+      "explanationEn": "Under lack of O₂, pyruvate converts into lactic acid in muscle cells, causing cramps.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch1-m7",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology10-1-t2",
+      "subTopicId": "biology10-1-t2-s1",
+      "topicCode": "1.2.1",
+      "layer": 2,
+      "q": "निम्नलिखित में से कौन-सी रक्त वाहिका अशुद्ध (CO₂-युक्त) रक्त को हृदय से फेफड़ों तक ले जाती है?",
+      "question": "निम्नलिखित में से कौन-सी रक्त वाहिका अशुद्ध (CO₂-युक्त) रक्त को हृदय से फेफड़ों तक ले जाती है?",
+      "questionEn": "Which blood vessel carries deoxygenated blood from the heart to the lungs?",
+      "options": [
+        "महाधमनी (Aorta)",
+        "फुफ्फुस शिरा",
+        "फुफ्फुस धमनी",
+        "महाशिरा"
+      ],
+      "optionsEn": [
+        "Aorta",
+        "Pulmonary vein",
+        "Pulmonary artery",
+        "Vena cava"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "फुफ्फुस धमनी एकमात्र धमनी है जो अशुद्ध रक्त को दाएँ निलय से फेफड़ों तक ले जाती है।",
+      "explanation": "फुफ्फुस धमनी एकमात्र धमनी है जो अशुद्ध रक्त को दाएँ निलय से फेफड़ों तक ले जाती है।",
+      "explanationEn": "The pulmonary artery is the only artery that carries deoxygenated blood from the right ventricle to the lungs.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch1-m8",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology10-1-t2",
+      "subTopicId": "biology10-1-t2-s1",
+      "topicCode": "1.2.1",
+      "layer": 2,
+      "q": "आरेख आधारित: मानव हृदय आरेख में बाएँ अलिंद में शुद्ध रक्त किस वाहिका से प्रवेश करता है?",
+      "question": "आरेख आधारित: मानव हृदय आरेख में बाएँ अलिंद में शुद्ध रक्त किस वाहिका से प्रवेश करता है?",
+      "questionEn": "Diagram-based: In the human heart diagram, oxygenated blood enters the left atrium through which vessel?",
+      "options": [
+        "फुफ्फुस धमनी",
+        "महाशिरा",
+        "महाधमनी",
+        "फुफ्फुस शिरा"
+      ],
+      "optionsEn": [
+        "Pulmonary artery",
+        "Vena cava",
+        "Aorta",
+        "Pulmonary vein"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "फेफड़ों से ऑक्सीजन-युक्त रक्त फुफ्फुस शिरा द्वारा सीधे बाएँ अलिंद में आता है।",
+      "explanation": "फेफड़ों से ऑक्सीजन-युक्त रक्त फुफ्फुस शिरा द्वारा सीधे बाएँ अलिंद में आता है।",
+      "explanationEn": "Oxygenated blood from the lungs returns directly to the left atrium via the pulmonary vein.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027"
+    },
+    {
+      "id": "biology10-ch1-m9",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology10-1-t2",
+      "subTopicId": "biology10-1-t2-s2",
+      "topicCode": "1.2.2",
+      "layer": 2,
+      "q": "पादपों में फ्लोएम द्वारा भोजन के स्थानांतरण के लिए किसकी आवश्यकता होती है?",
+      "question": "पादपों में फ्लोएम द्वारा भोजन के स्थानांतरण के लिए किसकी आवश्यकता होती है?",
+      "questionEn": "Translocation of food in phloem requires which of the following?",
+      "options": [
+        "केवल वाष्पोत्सर्जन खिंचाव",
+        "ATP ऊर्जा",
+        "केवल मूल दाब",
+        "गुरुत्वाकर्षण"
+      ],
+      "optionsEn": [
+        "Only transpirational pull",
+        "ATP energy",
+        "Only root pressure",
+        "Gravity"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "फ्लोएम में सुक्रोज़ का स्थानांतरण एक सक्रिय प्रक्रिया है जिसके लिए ATP ऊर्जा आवश्यक है।",
+      "explanation": "फ्लोएम में सुक्रोज़ का स्थानांतरण एक सक्रिय प्रक्रिया है जिसके लिए ATP ऊर्जा आवश्यक है।",
+      "explanationEn": "Translocation of sucrose in phloem is an active process requiring energy from ATP.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch1-m10",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology10-1-t1",
+      "subTopicId": "biology10-1-t1-s2",
+      "topicCode": "1.1.2",
+      "layer": 2,
+      "q": "आमाशय में HCl का मुख्य कार्य क्या नहीं है?",
+      "question": "आमाशय में HCl का मुख्य कार्य क्या नहीं है?",
+      "questionEn": "Which of the following is NOT a function of HCl in the stomach?",
+      "options": [
+        "भोजन के माध्यम को अम्लीय बनाना",
+        "पेप्सिन को सक्रिय करना",
+        "जीवाणुओं को नष्ट करना",
+        "वसा का इमल्सीकरण करना"
+      ],
+      "optionsEn": [
+        "Making food medium acidic",
+        "Activating pepsin",
+        "Killing microbes",
+        "Emulsifying fats"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "वसा का इमल्सीकरण पित्त रस (यकृत) द्वारा क्षुद्रांत्र में होता है, आमाशय में HCl द्वारा नहीं।",
+      "explanation": "वसा का इमल्सीकरण पित्त रस (यकृत) द्वारा क्षुद्रांत्र में होता है, आमाशय में HCl द्वारा नहीं।",
+      "explanationEn": "Fat emulsification is performed by bile juice in the small intestine, not by HCl.",
+      "questionType": "mcq",
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar"
+    },
+    {
+      "id": "biology10-ch1-m11",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology10-1-t2",
+      "subTopicId": "biology10-1-t2-s3",
+      "topicCode": "1.2.3",
+      "layer": 2,
+      "q": "नेफ्रॉन के किस भाग में ग्लूकोज़ और अमीनो अम्ल का चयनात्मक पुनरावशोषण होता है?",
+      "question": "नेफ्रॉन के किस भाग में ग्लूकोज़ और अमीनो अम्ल का चयनात्मक पुनरावशोषण होता है?",
+      "questionEn": "In which part of the nephron does selective reabsorption of glucose and amino acids take place?",
+      "options": [
+        "केशिका गुच्छ (Glomerulus)",
+        "नलिकाकार भाग (Tubule)",
+        "मूत्राशय",
+        "मूत्रवाहिनी"
+      ],
+      "optionsEn": [
+        "Glomerulus",
+        "Tubular part",
+        "Urinary bladder",
+        "Ureter"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "आरंभिक निस्पंद से ग्लूकोज़, अमीनो अम्ल, लवण व जल का पुनरावशोषण नेफ्रॉन की नलिका में होता है।",
+      "explanation": "आरंभिक निस्पंद से ग्लूकोज़, अमीनो अम्ल, लवण व जल का पुनरावशोषण नेफ्रॉन की नलिका में होता है।",
+      "explanationEn": "Useful substances like glucose, amino acids, salts, and water are reabsorbed along the tubular part of the nephron.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch1-m12",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology10-1-t1",
+      "subTopicId": "biology10-1-t1-s2",
+      "topicCode": "1.1.2",
+      "layer": 2,
+      "q": "केस आधारित: एक छात्र ने आयोडीन विलयन की कुछ बूँदें चबे हुए चावल (लार मिश्रित) व बिना चबे चावल पर डालीं। बिना चबे चावल का रंग नीला-काला हो गया, जबकि चबे हुए चावल में कोई रंग परिवर्तन नहीं हुआ। ऐसा क्यों?",
+      "question": "केस आधारित: एक छात्र ने आयोडीन विलयन की कुछ बूँदें चबे हुए चावल (लार मिश्रित) व बिना चबे चावल पर डालीं। बिना चबे चावल का रंग नीला-काला हो गया, जबकि चबे हुए चावल में कोई रंग परिवर्तन नहीं हुआ। ऐसा क्यों?",
+      "questionEn": "Case-based: A student added iodine solution to chewed rice (mixed with saliva) and unchewed rice. Unchewed rice turned blue-black, whereas chewed rice showed no colour change. Why?",
+      "options": [
+        "लार में पेप्सिन ने प्रोटीन को तोड़ा",
+        "लार एमाइलेज ने मंड को सरल शर्करा में बदल दिया",
+        "लार में HCl था",
+        "चावल में मंड नहीं था"
+      ],
+      "optionsEn": [
+        "Pepsin in saliva broke down protein",
+        "Salivary amylase converted starch into simple sugar",
+        "Saliva contained HCl",
+        "Rice lacked starch"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "लार एमाइलेज मंड को शर्करा में तोड़ देता है, इसलिए आयोडीन के साथ नीला-काला रंग नहीं बनता।",
+      "explanation": "लार एमाइलेज मंड को शर्करा में तोड़ देता है, इसलिए आयोडीन के साथ नीला-काला रंग नहीं बनता।",
+      "explanationEn": "Salivary amylase hydrolyses starch into sugar, preventing the blue-black starch-iodine test.",
+      "questionType": "case-based",
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice"
+    },
+    {
+      "id": "biology10-ch1-m13",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology10-1-t2",
+      "subTopicId": "biology10-1-t2-s1",
+      "topicCode": "1.2.1",
+      "layer": 2,
+      "q": "स्वस्थ वयस्क मनुष्य का सामान्य रक्तदाब (सिस्टोलिक/डायस्टोलिक) कितना होता है?",
+      "question": "स्वस्थ वयस्क मनुष्य का सामान्य रक्तदाब (सिस्टोलिक/डायस्टोलिक) कितना होता है?",
+      "questionEn": "What is the normal blood pressure (systolic/diastolic) of a healthy adult human?",
+      "options": [
+        "120 / 80 mmHg",
+        "80 / 120 mmHg",
+        "140 / 90 mmHg",
+        "100 / 60 mmHg"
+      ],
+      "optionsEn": [
+        "120 / 80 mmHg",
+        "80 / 120 mmHg",
+        "140 / 90 mmHg",
+        "100 / 60 mmHg"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "संकुचन (सिस्टोलिक) दाब लगभग 120 mmHg और अनुशिथिलन (डायस्टोलिक) दाब लगभग 80 mmHg होता है।",
+      "explanation": "संकुचन (सिस्टोलिक) दाब लगभग 120 mmHg और अनुशिथिलन (डायस्टोलिक) दाब लगभग 80 mmHg होता है।",
+      "explanationEn": "Normal ventricular systolic pressure is ~120 mmHg and diastolic pressure is ~80 mmHg.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch1-m14",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology10-1-t2",
+      "subTopicId": "biology10-1-t2-s1",
+      "topicCode": "1.2.1",
+      "layer": 2,
+      "q": "मछली के हृदय में कितने कक्ष होते हैं?",
+      "question": "मछली के हृदय में कितने कक्ष होते हैं?",
+      "questionEn": "How many chambers are present in the heart of a fish?",
+      "options": [
+        "2 कक्ष",
+        "3 कक्ष",
+        "4 कक्ष",
+        "1 कक्ष"
+      ],
+      "optionsEn": [
+        "2 chambers",
+        "3 chambers",
+        "4 chambers",
+        "1 chamber"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "मछली में 2-कक्षीय हृदय (एक अलिंद, एक निलय) होता है और उसमें एकल परिसंचरण पाया जाता है।",
+      "explanation": "मछली में 2-कक्षीय हृदय (एक अलिंद, एक निलय) होता है और उसमें एकल परिसंचरण पाया जाता है।",
+      "explanationEn": "Fishes possess a 2-chambered heart (one atrium, one ventricle) with single circulation.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch1-m15",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology10-1-t2",
+      "subTopicId": "biology10-1-t2-s3",
+      "topicCode": "1.2.3",
+      "layer": 2,
+      "q": "पौधों में रेजिन और गोंद जैसे अपशिष्ट पदार्थ मुख्यतः कहाँ संचित होते हैं?",
+      "question": "पौधों में रेजिन और गोंद जैसे अपशिष्ट पदार्थ मुख्यतः कहाँ संचित होते हैं?",
+      "questionEn": "Waste products like resins and gums are mainly stored in which part of plants?",
+      "options": [
+        "हरितलवक में",
+        "पुराने जाइलम में",
+        "पत्तियों के रंध्रों में",
+        "पुष्प के परागकोष में"
+      ],
+      "optionsEn": [
+        "Chloroplasts",
+        "Old xylem",
+        "Leaf stomata",
+        "Anther of flower"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "अनेक पादप अपशिष्ट पदार्थ रेजिन व गोंद के रूप में विशेषकर पुराने जाइलम ऊतक में संचित रहते हैं।",
+      "explanation": "अनेक पादप अपशिष्ट पदार्थ रेजिन व गोंद के रूप में विशेषकर पुराने जाइलम ऊतक में संचित रहते हैं।",
+      "explanationEn": "Plants store waste materials such as resins and gums mainly in old, non-functional xylem.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch1-m16",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology10-1-t1",
+      "subTopicId": "biology10-1-t1-s2",
+      "topicCode": "1.1.2",
+      "layer": 2,
+      "q": "अभिकथन (A): शाकाहारी जंतुओं की क्षुद्रांत्र मांसाहारियों की तुलना में अधिक लंबी होती है।\nकारण (R): सेल्युलोज़ के पाचन में अधिक समय लगता है।",
+      "question": "अभिकथन (A): शाकाहारी जंतुओं की क्षुद्रांत्र मांसाहारियों की तुलना में अधिक लंबी होती है।\nकारण (R): सेल्युलोज़ के पाचन में अधिक समय लगता है।",
+      "questionEn": "Assertion (A): Herbivores have a longer small intestine than carnivores.\nReason (R): Cellulose takes longer to digest.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है",
+        "A सत्य है परंतु R असत्य है",
+        "A असत्य है परंतु R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "घास खाने वाले जंतुओं को सेल्युलोज़ पचाने के लिए लंबी क्षुद्रांत्र चाहिए; मांस पचाना अपेक्षाकृत सरल है।",
+      "explanation": "घास खाने वाले जंतुओं को सेल्युलोज़ पचाने के लिए लंबी क्षुद्रांत्र चाहिए; मांस पचाना अपेक्षाकृत सरल है।",
+      "explanationEn": "Digesting cellulose in plant matter requires a longer small intestine; meat is easier to digest.",
+      "questionType": "assertion-reason",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch1-m17",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology10-1-t1",
+      "subTopicId": "biology10-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 2,
+      "q": "निम्नलिखित में से किसमें पत्तियों की सतह के रंध्रों के खुलने व बंद होने का कार्य नियंत्रित होता है?",
+      "question": "निम्नलिखित में से किसमें पत्तियों की सतह के रंध्रों के खुलने व बंद होने का कार्य नियंत्रित होता है?",
+      "questionEn": "Opening and closing of stomatal pores in leaves is controlled by:",
+      "options": [
+        "कूटपाद (Pseudopodia)",
+        "सहचर कोशिकाएँ",
+        "द्वार कोशिकाएँ (Guard cells)",
+        "जाइलम वाहिकाएँ"
+      ],
+      "optionsEn": [
+        "Pseudopodia",
+        "Companion cells",
+        "Guard cells",
+        "Xylem vessels"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "द्वार कोशिकाओं में जल प्रवेश से वे फूलकर रंध्र खोलती हैं और जल निकलने पर सिकुड़कर बंद कर देती हैं।",
+      "explanation": "द्वार कोशिकाओं में जल प्रवेश से वे फूलकर रंध्र खोलती हैं और जल निकलने पर सिकुड़कर बंद कर देती हैं।",
+      "explanationEn": "Water entering guard cells makes them turgid to open the pore; losing water closes it.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch1-m18",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology10-1-t2",
+      "subTopicId": "biology10-1-t2-s3",
+      "topicCode": "1.2.3",
+      "layer": 2,
+      "q": "हेमोडायलिसिस (कृत्रिम वृक्क) और प्राकृतिक वृक्क में सबसे बड़ा अंतर क्या है?",
+      "question": "हेमोडायलिसिस (कृत्रिम वृक्क) और प्राकृतिक वृक्क में सबसे बड़ा अंतर क्या है?",
+      "questionEn": "What is the major difference between haemodialysis (artificial kidney) and a natural kidney?",
+      "options": [
+        "कृत्रिम वृक्क में निस्पंदन नहीं होता",
+        "कृत्रिम वृक्क में चयनात्मक पुनरावशोषण नहीं होता",
+        "कृत्रिम वृक्क में यूरिया नहीं निकलता",
+        "दोनों पूर्णतः समान हैं"
+      ],
+      "optionsEn": [
+        "No filtration occurs in artificial kidney",
+        "No selective reabsorption occurs in artificial kidney",
+        "No urea is removed",
+        "Both are completely identical"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "प्राकृतिक नेफ्रॉन की तरह कृत्रिम वृक्क उपयोगी पदार्थों का चयनात्मक पुनरावशोषण नहीं कर सकता।",
+      "explanation": "प्राकृतिक नेफ्रॉन की तरह कृत्रिम वृक्क उपयोगी पदार्थों का चयनात्मक पुनरावशोषण नहीं कर सकता।",
+      "explanationEn": "Unlike natural nephrons, an artificial kidney does not perform selective reabsorption.",
+      "questionType": "mcq",
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Expected 2027"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "biology10-ch1-sq1",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "वायवीय और अवायवीय श्वसन में दो प्रमुख अंतर लिखिए।",
+      "questionEn": "Write two major differences between aerobic and anaerobic respiration.",
+      "answerPoints": [
+        "वायवीय श्वसन O₂ की उपस्थिति में कोशिकाद्रव्य व माइटोकॉन्ड्रिया में होता है; अवायवीय O₂ की अनुपस्थिति/अभाव में केवल कोशिकाद्रव्य में होता है।",
+        "वायवीय श्वसन में CO₂ व H₂O तथा अधिक ऊर्जा (~38 ATP) बनती है; अवायवीय में एथेनॉल/लैक्टिक अम्ल व केवल 2 ATP बनते हैं।"
+      ],
+      "answerPointsEn": [
+        "Aerobic occurs with O₂ in cytoplasm and mitochondria; anaerobic occurs without O₂ only in cytoplasm.",
+        "Aerobic produces CO₂ + H₂O and ~38 ATP; anaerobic yields ethanol/lactic acid and only 2 ATP."
+      ],
+      "topicId": "biology10-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "biology10-1-t1-s5"
+    },
+    {
+      "id": "biology10-ch1-sq2",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "मानव आमाशय में हाइड्रोक्लोरिक अम्ल (HCl) तथा श्लेष्मा (Mucus) की क्या भूमिका है?",
+      "questionEn": "What are the roles of hydrochloric acid (HCl) and mucus in the human stomach?",
+      "answerPoints": [
+        "HCl माध्यम को अम्लीय बनाकर पेप्सिन एंजाइम को सक्रिय करता है और भोजन के साथ आए जीवाणुओं को नष्ट करता है।",
+        "श्लेष्मा आमाशय की आंतरिक भित्ति पर सुरक्षात्मक परत बनाकर उसे HCl के क्षरण से बचाती है।"
+      ],
+      "answerPointsEn": [
+        "HCl creates an acidic medium to activate pepsin and kills harmful microbes entering with food.",
+        "Mucus coats and protects the inner stomach lining from damage by HCl."
+      ]
+    },
+    {
+      "id": "biology10-ch1-sq3",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "धमनी और शिरा में दो संरचनात्मक व कार्यात्मक अंतर स्पष्ट कीजिए।",
+      "questionEn": "State two structural and functional differences between arteries and veins.",
+      "answerPoints": [
+        "धमनियाँ हृदय से रक्त अंगों तक उच्च दाब में ले जाती हैं (दीवार मोटी व लचीली, वाल्व अनुपस्थित)।",
+        "शिराएँ विभिन्न अंगों से रक्त हृदय की ओर कम दाब में लाती हैं (दीवार पतली, विपरीत प्रवाह रोकने हेतु वाल्व उपस्थित)।"
+      ],
+      "answerPointsEn": [
+        "Arteries carry blood away from the heart under high pressure (thick elastic walls, no valves).",
+        "Veins bring blood back to the heart under low pressure (thinner walls, valves present to prevent backflow)."
+      ]
+    },
+    {
+      "id": "biology10-ch1-sq4",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "पक्षियों और स्तनधारियों में शुद्ध व अशुद्ध रक्त को अलग रखना क्यों आवश्यक है?",
+      "questionEn": "Why is it necessary to separate oxygenated and deoxygenated blood in birds and mammals?",
+      "answerPoints": [
+        "पक्षी व स्तनधारी समतापी (warm-blooded) जीव हैं जिन्हें शरीर का तापमान स्थिर रखने हेतु निरंतर अधिक ऊर्जा चाहिए।",
+        "शुद्ध और अशुद्ध रक्त के पृथक्करण से ऊतकों को अत्यंत दक्ष ऑक्सीजन आपूर्ति सुनिश्चित होती है।"
+      ],
+      "answerPointsEn": [
+        "Birds and mammals are warm-blooded and need continuous high energy to maintain constant body temperature.",
+        "Separating oxygenated and deoxygenated blood ensures highly efficient oxygen delivery to tissues."
+      ]
+    },
+    {
+      "id": "biology10-ch1-sq5",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "पादपों में जाइलम एवं फ्लोएम के कार्यों की तुलना कीजिए।",
+      "questionEn": "Compare the functions of xylem and phloem in plants.",
+      "answerPoints": [
+        "जाइलम जड़ों से पत्तियों तक एकदिशीय रूप से जल व खनिजों का वहन करता है (बिना ATP, वाष्पोत्सर्जन खिंचाव द्वारा)।",
+        "फ्लोएम पत्तियों में बने भोजन (सुक्रोज़) का दोनों दिशाओं में स्थानांतरण करता है (ATP ऊर्जा की सहायता से)।"
+      ],
+      "answerPointsEn": [
+        "Xylem conducts water and minerals unidirectionally from roots to leaves (passive, via transpirational pull).",
+        "Phloem translocates prepared food (sucrose) bidirectionally (active process requiring ATP)."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "biology10-ch1-lq1",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "मानव में दोहरे परिसंचरण तंत्र का स्वच्छ वर्णन कीजिए तथा बताइए कि यह क्यों आवश्यक है।",
+      "questionEn": "Describe double circulation in humans cleanly and explain why it is necessary.",
+      "answerPoints": [
+        "परिभाषा (1 अंक): एक पूर्ण चक्र में रक्त का हृदय से दो बार गुजरना दोहरा परिसंचरण कहलाता है (फुफ्फुसीय + दैहिक पथ)।",
+        "फुफ्फुसीय पथ (1.5 अंक): दायाँ निलय → फुफ्फुस धमनी → फेफड़े (O₂ ग्रहण) → फुफ्फुस शिरा → बायाँ अलिंद।",
+        "दैहिक पथ (1.5 अंक): बायाँ निलय → महाधमनी → शरीर के ऊतक (O₂ उपयोग) → महाशिरा → दायाँ अलिंद।",
+        "आवश्यकता (1 अंक): यह शुद्ध और अशुद्ध रक्त को मिलने से रोकता है, जिससे उच्च ऊर्जा वाले स्तनधारियों/पक्षियों का तापमान स्थिर रहता है।"
+      ],
+      "answerPointsEn": [
+        "Definition (1 mark): Blood passes through the heart twice in one complete cycle (pulmonary + systemic circuits).",
+        "Pulmonary circuit (1.5 marks): Right ventricle → pulmonary artery → lungs → pulmonary vein → left atrium.",
+        "Systemic circuit (1.5 marks): Left ventricle → aorta → body tissues → vena cava → right atrium.",
+        "Significance (1 mark): Prevents mixing of oxygenated and deoxygenated blood, supporting high metabolic needs of warm-blooded animals."
+      ]
+    },
+    {
+      "id": "biology10-ch1-lq2",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "नेफ्रॉन (वृक्काणु) की संरचना तथा मूत्र निर्माण के तीनों चरणों की व्याख्या कीजिए।",
+      "questionEn": "Explain the structure of a nephron and the three steps of urine formation.",
+      "answerPoints": [
+        "संरचना (1.5 अंक): कप-आकार का बोमन संपुट, केशिका गुच्छ (Glomerulus), नलिकाकार भाग तथा संग्राहक वाहिनी।",
+        "परा-निस्पंदन (1 अंक): केशिका गुच्छ उच्च दाब में रक्त छानकर जल, ग्लूकोज़, अमीनो अम्ल व यूरिया को बोमन संपुट में भेजता है।",
+        "चयनात्मक पुनरावशोषण (1.5 अंक): नलिका में ग्लूकोज़, अमीनो अम्ल, आवश्यक लवण व आवश्यकतानुसार जल पुनः रक्त में अवशोषित होते हैं।",
+        "स्रावण एवं निष्कासन (1 अंक): शेष तरल (मूत्र) संग्राहक वाहिनी → मूत्रवाहिनी → मूत्राशय से होते हुए बाहर निकलता है।"
+      ],
+      "answerPointsEn": [
+        "Structure (1.5 marks): Cup-shaped Bowman's capsule, glomerulus capillary tuft, tubular segment, and collecting duct.",
+        "Ultrafiltration (1 mark): Glomerulus filters blood under high pressure into Bowman's capsule.",
+        "Selective reabsorption (1.5 marks): Glucose, amino acids, salts, and water are selectively reabsorbed along the tubule.",
+        "Secretion & excretion (1 mark): Concentrated waste (urine) travels via collecting duct → ureter → bladder → urethra."
+      ]
+    },
+    {
+      "id": "biology10-ch1-lq3",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "मानव पाचन तंत्र में मुखगुहा से क्षुद्रांत्र तक भोजन के पाचन की क्रियाविधि का चरणबद्ध वर्णन कीजिए।",
+      "questionEn": "Describe step by step the digestion of food from the buccal cavity to the small intestine in humans.",
+      "answerPoints": [
+        "मुखगुहा (1 अंक): दाँत भोजन चबाते हैं; लार एमाइलेज मंड (Starch) को सरल शर्करा में बदलता है।",
+        "आमाशय (1.5 अंक): HCl (अम्लीय माध्यम + जीवाणु नाश), पेप्सिन (प्रोटीन पाचन) और श्लेष्मा (भित्ति रक्षा)।",
+        "यकृत व अग्न्याशय (1.5 अंक): पित्त रस भोजन को क्षारीय कर वसा का इमल्सीकरण करता है; ट्रिप्सिन (प्रोटीन) व लाइपेज (वसा) पचाते हैं।",
+        "क्षुद्रांत्र अवशोषण (1 अंक): आंत्र रस अंतिम पाचन पूर्ण करता है और दीर्घरोम (Villi) पोषक तत्वों का रक्त में अवशोषण करते हैं।"
+      ],
+      "answerPointsEn": [
+        "Buccal cavity (1 mark): Chewing plus salivary amylase converting starch to simple sugars.",
+        "Stomach (1.5 marks): HCl (acidic pH, kills germs), pepsin (digests protein), mucus (protects wall).",
+        "Liver & pancreas (1.5 marks): Bile alkalises chyme & emulsifies fats; pancreatic trypsin and lipase digest proteins & fats.",
+        "Small intestine absorption (1 mark): Intestinal enzymes finish digestion and villi absorb nutrients into blood."
+      ]
+    }
+  ],
+  "fullNotesHtml": "<article class=\"enriched-notes\" data-chapter=\"bio10-ch01\" data-lang=\"hi\"><section class=\"expected-2027-box\" style=\"padding:1rem 1.2rem;border-left:4px solid #10b981;background:rgba(16,185,129,0.08);border-radius:8px;margin-bottom:1.25rem;\"><h2 style=\"margin-top:0;\">अध्याय 1: जैव प्रक्रम — Expected 2027 बोर्ड वेटेज</h2><p><strong>कुल संभावित अंक:</strong> 7–8 अंक (Class 10 जीवविज्ञान का सबसे अधिक वेटेज वाला अध्याय)</p><ul><li><strong>वस्तुनिष्ठ (1 अंक):</strong> 3–4 प्रश्न (प्रकाश-संश्लेषण, एंजाइम, पाचन स्थल, हृदय कक्ष, नेफ्रॉन, जाइलम-फ्लोएम)</li><li><strong>लघु उत्तरीय (2 अंक):</strong> 1–2 प्रश्न (वायवीय बनाम अवायवीय श्वसन, धमनी बनाम शिरा, रंध्रों का खुलना-बंद होना)</li><li><strong>दीर्घ उत्तरीय (5 अंक):</strong> 1 संभावित प्रश्न (मानव पाचन तंत्र / मानव हृदय / नेफ्रॉन की संरचना व मूत्र निर्माण)</li></ul></section><section><h2>1.1 जैव प्रक्रम क्या हैं एवं पोषण (Nutrition)</h2><p>वे सभी अनुरक्षण प्रक्रियाएँ जो किसी जीव को जीवित रखने के लिए अनिवार्य हैं, <strong>जैव प्रक्रम (Life Processes)</strong> कहलाती हैं—जैसे <strong>पोषण, श्वसन, वहन (परिसंचरण)</strong> तथा <strong>उत्सर्जन</strong>। सजीवों को शरीर की वृद्धि, मरम्मत और ऊर्जा प्राप्ति हेतु बाहरी स्रोतों से कार्बन-आधारित खाद्य पदार्थों की आवश्यकता होती है।</p><h3>(क) स्वपोषी पोषण एवं प्रकाश-संश्लेषण (Photosynthesis)</h3><p>हरे पौधे, नीले-हरे शैवाल (सायनोबैक्टीरिया) और कुछ जीवाणु सूर्य के प्रकाश और क्लोरोफिल की उपस्थिति में CO₂ तथा H₂O से ग्लूकोज़ का निर्माण करते हैं। अतिरिक्त ग्लूकोज़ पौधों में <strong>मंड (Starch)</strong> के रूप में तथा मानव/जंतुओं में <strong>ग्लाइकोजन (Glycogen)</strong> के रूप में संचित होता है।</p><div class=\"equation-box\" style=\"padding:0.85rem 1rem;border:1px solid rgba(56,189,248,0.4);background:rgba(56,189,248,0.08);border-radius:8px;margin:0.8rem 0;font-family:ui-monospace,monospace;\"><strong>प्रकाश-संश्लेषण का संतुलित समीकरण:</strong><br/>\n    6CO₂ + 12H₂O &nbsp;—[सूर्य का प्रकाश / क्लोरोफिल]→&nbsp; C₆H₁₂O₆ (ग्लूकोज़) + 6O₂ + 6H₂O\n  </div><ol><li><strong>प्रकाश ऊर्जा का अवशोषण:</strong> क्लोरोफिल (पर्णहरित) द्वारा सूर्य के प्रकाश का अवशोषण (थाइलाकॉइड में)।</li><li><strong>जल का प्रकाश-अपघटन:</strong> प्रकाश ऊर्जा का रासायनिक ऊर्जा में रूपांतरण तथा जल अणु (H₂O) का H₂ व O₂ में टूटना।</li><li><strong>CO₂ का अपचयन:</strong> कार्बन डाइऑक्साइड का कार्बोहाइड्रेट (ग्लूकोज़) में अपचयन। (मरुद्भिद पौधों जैसे कैक्टस में CO₂ रात में अवशोषित कर दिन में अपचयित होती है।)</li></ol><p><strong>रंध्र (Stomata):</strong> पत्तियों की सतह पर पाए जाने वाले सूक्ष्म छिद्र जो गैसों का विनिमय और वाष्पोत्सर्जन करते हैं। इनके खुलने व बंद होने का नियंत्रण <strong>द्वार कोशिकाओं (Guard Cells)</strong> में जल के प्रवेश (स्फीति) व निकास (श्लथन) से होता है।</p><h3>(ख) विषमपोषी पोषण एवं मानव पाचन तंत्र</h3><ul><li><strong>मृतपोषी (Saprotrophic):</strong> कवक (फफूँदी, यीस्ट, मशरूम) भोजन को शरीर के बाहर विघटित कर अवशोषित करते हैं।</li><li><strong>परजीवी (Parasitic):</strong> अमरबेल (कस्कुटा), जूँ, फीताकृमि जीवित पोषी को मारे बिना पोषण प्राप्त करते हैं।</li><li><strong>प्राणिसम (Holozoic):</strong> अमीबा (कूटपाद/Pseudopodia से खाद्य धानी बनाता है) तथा मनुष्य।</li></ul><p><strong>मानव आहारनाल के प्रमुख चरण व एंजाइम:</strong></p><ol><li><strong>मुखगुहा (Buccal Cavity):</strong> लार में <strong>लार एमाइलेज (टायलिन)</strong> होता है जो मंड (Starch) को माल्टोज़ (सरल शर्करा) में तोड़ता है।</li><li><strong>आमाशय (Stomach):</strong> जठर ग्रंथियाँ तीन पदार्थ स्रावित करती हैं—<strong>HCl</strong> (अम्लीय माध्यम बनाना व जीवाणु मारना), <strong>पेप्सिन</strong> (प्रोटीन को पेप्टोन में तोड़ना), तथा <strong>श्लेष्मा (Mucus)</strong> (आमाशय की आंतरिक भित्ति को HCl से बचाना)।</li><li><strong>क्षुद्रांत्र (Small Intestine):</strong> पूर्ण पाचन व अवशोषण का प्रमुख स्थल। शाकाहारियों की क्षुद्रांत्र लंबी होती है (सेल्युलोज़ पाचन हेतु) जबकि मांसाहारियों की छोटी।\n      <ul><li><strong>यकृत (Liver) से पित्त रस:</strong> अम्लीय भोजन को क्षारीय बनाता है तथा वसा का <strong>इमल्सीकरण (Emulsification)</strong> करता है (बड़ी गोलिकाओं को छोटी गोलिकाओं में तोड़ता है)। पित्त में कोई पाचक एंजाइम नहीं होता!</li><li><strong>अग्न्याशय (Pancreas) से अग्न्याशयी रस:</strong><strong>ट्रिप्सिन</strong> (प्रोटीन पाचन), <strong>लाइपेज</strong> (इमल्सीकृत वसा का पाचन) और <strong>एमाइलेज</strong> (कार्बोहाइड्रेट पाचन)।</li><li><strong>दीर्घरोम (Villi):</strong> अंगुली जैसी संरचनाएँ जो अवशोषण का सतही क्षेत्रफल अत्यधिक बढ़ा देती हैं।</li></ul></li><li><strong>बृहदांत्र (Large Intestine):</strong> अनपचे भोजन से जल का पुनरावशोषण; शेष अपशिष्ट गुदाद्वार से बाहर निकलता है।</li></ol></section><section><h2>1.2 श्वसन (Respiration) — ग्लूकोज़ का विखंडन</h2><p>कोशिका के भीतर भोजन (ग्लूकोज़) के ऑक्सीकरण से ऊर्जा (<strong>ATP — एडिनोसिन ट्राइफॉस्फेट</strong>, कोशिका की ऊर्जा मुद्रा) मुक्त होने की प्रक्रिया <strong>श्वसन</strong> है। सभी जीवों में प्रथम चरण—<strong>ग्लूकोज़ (6-C) → पायरुवेट (3-C)</strong>—<strong>कोशिकाद्रव्य (Cytoplasm)</strong> में संपन्न होता है और इसमें ऑक्सीजन की आवश्यकता नहीं होती।</p><div class=\"equation-box\" style=\"padding:0.85rem 1rem;border:1px solid rgba(16,185,129,0.4);background:rgba(16,185,129,0.08);border-radius:8px;margin:0.8rem 0;font-family:ui-monospace,monospace;\"><strong>पायरुवेट के तीन पथ:</strong><br/>\n    1. <strong>O₂ की अनुपस्थिति (यीस्ट में किण्वन):</strong> पायरुवेट → एथेनॉल (2-C) + CO₂ + ऊर्जा (2 ATP)<br/>\n    2. <strong>O₂ का अभाव (मांसपेशी कोशिकाओं में):</strong> पायरुवेट → लैक्टिक अम्ल (3-C) + ऊर्जा (ऐंठन का कारण)<br/>\n    3. <strong>O₂ की उपस्थिति (माइटोकॉन्ड्रिया में):</strong> पायरुवेट → CO₂ + H₂O + ऊर्जा (38 ATP कुल)\n  </div><table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\"><thead><tr style=\"background:rgba(148,163,184,0.18);\"><th style=\"border:1px solid #64748b66;padding:6px;text-align:left;\">लक्षण</th><th style=\"border:1px solid #64748b66;padding:6px;text-align:left;\">वायवीय श्वसन (Aerobic)</th><th style=\"border:1px solid #64748b66;padding:6px;text-align:left;\">अवायवीय श्वसन (Anaerobic)</th></tr></thead><tbody><tr><td style=\"border:1px solid #64748b44;padding:6px;\"><strong>ऑक्सीजन</strong></td><td style=\"border:1px solid #64748b44;padding:6px;\">उपस्थित (आवश्यक)</td><td style=\"border:1px solid #64748b44;padding:6px;\">अनुपस्थित या अभाव</td></tr><tr><td style=\"border:1px solid #64748b44;padding:6px;\"><strong>स्थल</strong></td><td style=\"border:1px solid #64748b44;padding:6px;\">कोशिकाद्रव्य व माइटोकॉन्ड्रिया</td><td style=\"border:1px solid #64748b44;padding:6px;\">केवल कोशिकाद्रव्य</td></tr><tr><td style=\"border:1px solid #64748b44;padding:6px;\"><strong>अंतिम उत्पाद</strong></td><td style=\"border:1px solid #64748b44;padding:6px;\">CO₂ + H₂O</td><td style=\"border:1px solid #64748b44;padding:6px;\">एथेनॉल + CO₂ (यीस्ट) या लैक्टिक अम्ल (पेशी)</td></tr><tr><td style=\"border:1px solid #64748b44;padding:6px;\"><strong>ऊर्जा (ATP)</strong></td><td style=\"border:1px solid #64748b44;padding:6px;\">अधिक (लगभग 38 ATP)</td><td style=\"border:1px solid #64748b44;padding:6px;\">बहुत कम (2 ATP)</td></tr></tbody></table><p><strong>मानव श्वसन तंत्र:</strong> नासाद्वार → ग्रसनी → कंठ (Larynx) → श्वास नली (Trachea, जिसमें उपास्थि वलय होते हैं ताकि नली चिपके नहीं) → श्वसनी → श्वसनिकाएँ → <strong>कूपिकाएँ (Alveoli)</strong>। कूपिकाएँ गुब्बारे जैसी संरचनाएँ हैं जहाँ रक्त केशिकाओं के साथ O₂ और CO₂ का विसरण होता है। रक्त में <strong>हीमोग्लोबिन</strong> O₂ का परिवहन करता है (जलीय जीवों की श्वास दर स्थलीय जीवों से अधिक होती है क्योंकि जल में घुलित O₂ की मात्रा कम होती है)।</p></section><section><h2>1.3 वहन (परिसंचरण) — मानव हृदय एवं पादप परिवहन</h2><p>मानव हृदय एक पेशीय पंप है जिसमें <strong>4 कक्ष</strong> (2 अलिंद व 2 निलय) होते हैं। विभाजक पट्ट (Septum) शुद्ध और अशुद्ध रक्त को आपस में मिलने से रोकता है, जिससे पक्षियों व स्तनधारियों में उच्च ऊर्जा आपूर्ति और स्थिर शरीर तापमान बना रहता है। <strong>मछली</strong> में केवल 2 कक्षीय हृदय (एकल परिसंचरण) तथा <strong>उभयचर/सरीसृप</strong> (मगरमच्छ को छोड़कर) में 3 कक्षीय हृदय होता है।</p><figure class=\"bio-diagram\" style=\"margin:1.25rem 0;padding:1rem;border:1px solid rgba(148,163,184,0.35);border-radius:12px;background:rgba(148,163,184,0.06);\"><svg viewBox=\"0 0 680 340\" width=\"100%\" role=\"img\" aria-labelledby=\"svg-c10b1-title-hi svg-c10b1-desc-hi\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:680px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;\"><title id=\"svg-c10b1-title-hi\">मानव में दोहरा परिसंचरण तंत्र</title><desc id=\"svg-c10b1-desc-hi\">फुफ्फुसीय एवं दैहिक परिसंचरण मार्ग दिखाता चार-कक्षीय मानव हृदय का सरल आरेख।</desc><defs><marker id=\"arrBlue1h\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#38bdf8\"/></marker><marker id=\"arrRed1h\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#f87171\"/></marker></defs><!-- Lungs --><rect x=\"240\" y=\"18\" width=\"200\" height=\"52\" rx=\"22\" fill=\"rgba(56,189,248,0.14)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><text x=\"340\" y=\"42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">फेफड़े (Lungs)</text><text x=\"340\" y=\"59\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.8\">गैसीय विनिमय (O₂ ग्रहण, CO₂ त्याग)</text><!-- Heart container --><rect x=\"215\" y=\"122\" width=\"250\" height=\"118\" rx=\"16\" fill=\"rgba(148,163,184,0.10)\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"340\" y1=\"122\" x2=\"340\" y2=\"240\" stroke=\"#64748b\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><line x1=\"215\" y1=\"181\" x2=\"465\" y2=\"181\" stroke=\"#64748b\" stroke-width=\"1.5\"/><!-- Right side of heart (deoxygenated, viewer's left) --><rect x=\"225\" y=\"130\" width=\"106\" height=\"44\" rx=\"8\" fill=\"rgba(56,189,248,0.20)\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/><text x=\"278\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">दायाँ अलिंद</text><text x=\"278\" y=\"165\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">अशुद्ध रक्त (CO₂)</text><rect x=\"225\" y=\"188\" width=\"106\" height=\"44\" rx=\"8\" fill=\"rgba(56,189,248,0.28)\" stroke=\"#0284c7\" stroke-width=\"1.5\"/><text x=\"278\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">दायाँ निलय</text><text x=\"278\" y=\"223\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">फेफड़ों को पंप</text><!-- Left side of heart (oxygenated, viewer's right) --><rect x=\"349\" y=\"130\" width=\"106\" height=\"44\" rx=\"8\" fill=\"rgba(248,113,113,0.20)\" stroke=\"#f87171\" stroke-width=\"1.5\"/><text x=\"402\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">बायाँ अलिंद</text><text x=\"402\" y=\"165\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">शुद्ध रक्त (O₂)</text><rect x=\"349\" y=\"188\" width=\"106\" height=\"44\" rx=\"8\" fill=\"rgba(248,113,113,0.28)\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><text x=\"402\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">बायाँ निलय</text><text x=\"402\" y=\"223\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">मोटी भित्ति</text><!-- Body tissues --><rect x=\"215\" y=\"274\" width=\"250\" height=\"48\" rx=\"18\" fill=\"rgba(248,113,113,0.12)\" stroke=\"#f87171\" stroke-width=\"2\"/><text x=\"340\" y=\"296\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">शरीर के ऊतक एवं अंग</text><text x=\"340\" y=\"313\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.8\">O₂ उपयोग एवं CO₂ निर्माण (कोशिकीय श्वसन)</text><!-- Arrows --><path d=\"M225,210 L135,210 L135,44 L236,44\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.6\" marker-end=\"url(#arrBlue1h)\"/><text x=\"128\" y=\"128\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0284c7\">फुफ्फुस धमनी</text><text x=\"128\" y=\"143\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">(अशुद्ध रक्त)</text><path d=\"M440,44 L545,44 L545,152 L459,152\" fill=\"none\" stroke=\"#f87171\" stroke-width=\"2.6\" marker-end=\"url(#arrRed1h)\"/><text x=\"553\" y=\"96\" text-anchor=\"start\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\">फुफ्फुस शिरा</text><text x=\"553\" y=\"111\" text-anchor=\"start\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">(शुद्ध रक्त)</text><path d=\"M455,210 L545,210 L545,298 L469,298\" fill=\"none\" stroke=\"#f87171\" stroke-width=\"2.6\" marker-end=\"url(#arrRed1h)\"/><text x=\"553\" y=\"255\" text-anchor=\"start\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\">महाधमनी (Aorta)</text><text x=\"553\" y=\"270\" text-anchor=\"start\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">(शुद्ध रक्त)</text><path d=\"M215,298 L135,298 L135,152 L221,152\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.6\" marker-end=\"url(#arrBlue1h)\"/><text x=\"128\" y=\"255\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0284c7\">महाशिरा (Vena cava)</text><text x=\"128\" y=\"270\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">(अशुद्ध रक्त)</text><!-- Valves --><line x1=\"278\" y1=\"174\" x2=\"278\" y2=\"186\" stroke=\"#0284c7\" stroke-width=\"2\" marker-end=\"url(#arrBlue1h)\"/><line x1=\"402\" y1=\"174\" x2=\"402\" y2=\"186\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrRed1h)\"/><!-- Legend --><text x=\"340\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">फुफ्फुसीय परिसंचरण (हृदय ⇄ फेफड़े) | नीचे: दैहिक परिसंचरण (हृदय ⇄ शरीर)</text></svg><figcaption style=\"text-align:center;font-size:0.88rem;margin-top:0.5rem;opacity:0.85;\"><strong>आरेख 1.1:</strong> मानव में दोहरा परिसंचरण (Double Circulation) — एक पूर्ण चक्र में रक्त हृदय से दो बार गुजरता है।</figcaption></figure><table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\"><thead><tr style=\"background:rgba(148,163,184,0.18);\"><th style=\"border:1px solid #64748b66;padding:6px;text-align:left;\">लक्षण</th><th style=\"border:1px solid #64748b66;padding:6px;text-align:left;\">जाइलम (Xylem)</th><th style=\"border:1px solid #64748b66;padding:6px;text-align:left;\">फ्लोएम (Phloem)</th></tr></thead><tbody><tr><td style=\"border:1px solid #64748b44;padding:6px;\"><strong>वहन सामग्री</strong></td><td style=\"border:1px solid #64748b44;padding:6px;\">जल व घुले खनिज लवण</td><td style=\"border:1px solid #64748b44;padding:6px;\">भोजन (सुक्रोज़), हार्मोन व अमीनो अम्ल</td></tr><tr><td style=\"border:1px solid #64748b44;padding:6px;\"><strong>प्रवाह की दिशा</strong></td><td style=\"border:1px solid #64748b44;padding:6px;\">केवल एकदिशीय (जड़ → पत्ती)</td><td style=\"border:1px solid #64748b44;padding:6px;\">द्विदिशीय (ऊपर व नीचे दोनों ओर)</td></tr><tr><td style=\"border:1px solid #64748b44;padding:6px;\"><strong>ऊर्जा (ATP)</strong></td><td style=\"border:1px solid #64748b44;padding:6px;\">नहीं (वाष्पोत्सर्जन खिंचाव व मूल दाब)</td><td style=\"border:1px solid #64748b44;padding:6px;\">हाँ, ATP आवश्यक (सक्रिय स्थानांतरण)</td></tr><tr><td style=\"border:1px solid #64748b44;padding:6px;\"><strong>मुख्य कोशिकाएँ</strong></td><td style=\"border:1px solid #64748b44;padding:6px;\">वाहिकाएँ व वाहिनिकाएँ (मृत)</td><td style=\"border:1px solid #64748b44;padding:6px;\">चालनी नलिकाएँ व सहचर कोशिकाएँ (जीवित)</td></tr></tbody></table><p><strong>रक्तदाब एवं लसीका:</strong> सामान्य सिस्टोलिक/डायस्टोलिक रक्तदाब <strong>120/80 mmHg</strong> होता है जिसे <em>स्फिग्मोमैनोमीटर</em> से मापते हैं। <strong>प्लेटलेट्स</strong> चोट लगने पर रक्त का थक्का जमाते हैं। <strong>धमनियों</strong> की दीवार मोटी व लचीली होती है (वाल्व नहीं), जबकि <strong>शिराओं</strong> की दीवार पतली होती है और रक्त को विपरीत दिशा में बहने से रोकने हेतु <strong>वाल्व (कपाट)</strong> पाए जाते हैं।</p></section><section><h2>1.4 उत्सर्जन (Excretion) — नेफ्रॉन एवं मूत्र निर्माण</h2><p>शरीर से नाइट्रोजनी अपशिष्ट (मुख्यतः <strong>यूरिया</strong> व यूरिक अम्ल) को बाहर निकालना उत्सर्जन कहलाता है। मानव के प्रत्येक वृक्क (Kidney) में लगभग 10 लाख निस्पंदन इकाइयाँ—<strong>नेफ्रॉन (वृक्काणु)</strong>—पाई जाती हैं।</p><ol><li><strong>परा-निस्पंदन (Ultrafiltration):</strong> बोमन संपुट के भीतर स्थित केशिका गुच्छ (Glomerulus) उच्च दाब पर रक्त को छानता है।</li><li><strong>चयनात्मक पुनरावशोषण (Selective Reabsorption):</strong> नलिकाकार भाग में ग्लूकोज़, अमीनो अम्ल, उपयोगी लवण तथा शरीर की आवश्यकतानुसार जल पुनः रक्त में अवशोषित कर लिए जाते हैं।</li><li><strong>स्रावण एवं संग्रहण:</strong> शेष जल व यूरिया संग्राहक वाहिनी से मूत्रवाहिनी द्वारा मूत्राशय में जमा होकर मूत्रमार्ग से बाहर निकलते हैं।</li></ol><p>वृक्क खराब होने पर कृत्रिम वृक्क द्वारा रक्त साफ करने की प्रक्रिया को <strong>हेमोडायलिसिस (अपोहन)</strong> कहते हैं (इसमें पुनरावशोषण नहीं होता)। पौधे अपशिष्टों को वाष्पोत्सर्जन (O₂, जल), गिरती पत्तियों, <strong>रेजिन एवं गोंद</strong> (पुराने जाइलम में) तथा जड़ों से मृदा में उत्सर्जित कर देते हैं।</p></section><section class=\"exam-traps\" style=\"padding:1rem 1.2rem;border-left:4px solid #f59e0b;background:rgba(245,158,11,0.08);border-radius:8px;margin-top:1.25rem;\"><h2 style=\"margin-top:0;\">आम बोर्ड परीक्षा जाल (Common Exam Traps)</h2><ul><li><strong>जाल 1 (धमनी/शिरा अपवाद):</strong> ❌ \"सभी धमनियाँ शुद्ध रक्त ले जाती हैं।\" → ✅ <strong>फुफ्फुस धमनी</strong> अशुद्ध रक्त हृदय से फेफड़ों तक तथा <strong>फुफ्फुस शिरा</strong> शुद्ध रक्त फेफड़ों से हृदय तक लाती है।</li><li><strong>जाल 2 (पित्त रस):</strong> ❌ \"पित्त में वसा पाचक एंजाइम होता है।\" → ✅ पित्त रस में <em>कोई एंजाइम नहीं</em> होता; यह केवल वसा का इमल्सीकरण व माध्यम क्षारीय करता है।</li><li><strong>जाल 3 (पायरुवेट का पहला चरण):</strong> ❌ \"वायवीय श्वसन केवल माइटोकॉन्ड्रिया में होता है।\" → ✅ ग्लूकोज़ → पायरुवेट हमेशा <strong>कोशिकाद्रव्य</strong> में होता है; केवल अगला चरण O₂ की उपस्थिति में माइटोकॉन्ड्रिया में होता है।</li><li><strong>जाल 4 (रक्त कक्ष):</strong> ❌ \"सभी जंतुओं में दोहरा परिसंचरण होता है।\" → ✅ मछली में 2-कक्षीय हृदय (एकल परिसंचरण) होता है; मगरमच्छ अपवादस्वरूप 4-कक्षीय सरीसृप है।</li></ul></section></article>",
+  "fullNotesHtmlEn": "<article class=\"enriched-notes\" data-chapter=\"bio10-ch01\" data-lang=\"en\"><section class=\"expected-2027-box\" style=\"padding:1rem 1.2rem;border-left:4px solid #10b981;background:rgba(16,185,129,0.08);border-radius:8px;margin-bottom:1.25rem;\"><h2 style=\"margin-top:0;\">Chapter 1: Life Processes — Expected 2027 Board Weightage</h2><p><strong>Total Expected Marks:</strong> 7–8 marks (highest-weightage Class 10 Biology chapter)</p><ul><li><strong>Objective (1 mark):</strong> 3–4 MCQs (photosynthesis, digestive enzymes, heart chambers, nephron, xylem vs phloem)</li><li><strong>Short Answer (2 marks):</strong> 1–2 questions (aerobic vs anaerobic respiration, artery vs vein, stomatal regulation)</li><li><strong>Long Answer (5 marks):</strong> 1 high-probability question (human digestive system / heart double circulation / nephron structure &amp; urine formation)</li></ul></section><section><h2>1.1 Life Processes &amp; Nutrition</h2><p>The essential maintenance functions that keep an organism alive are called <strong>Life Processes</strong>: <strong>Nutrition, Respiration, Transportation,</strong> and <strong>Excretion</strong>. Living organisms require carbon-based food from external sources for energy, growth, and cellular repair.</p><h3>(a) Autotrophic Nutrition &amp; Photosynthesis</h3><p>Green plants, cyanobacteria, and some algae synthesise glucose from CO₂ and H₂O using sunlight and chlorophyll. Excess glucose is stored as <strong>Starch</strong> in plants and as <strong>Glycogen</strong> in animals/humans.</p><div class=\"equation-box\" style=\"padding:0.85rem 1rem;border:1px solid rgba(56,189,248,0.4);background:rgba(56,189,248,0.08);border-radius:8px;margin:0.8rem 0;font-family:ui-monospace,monospace;\"><strong>Balanced Equation of Photosynthesis:</strong><br/>\n    6CO₂ + 12H₂O &nbsp;—[Sunlight / Chlorophyll]→&nbsp; C₆H₁₂O₆ (Glucose) + 6O₂ + 6H₂O\n  </div><ol><li><strong>Absorption of light energy:</strong> Performed by chlorophyll inside chloroplasts (thylakoid membranes).</li><li><strong>Photolysis of water:</strong> Conversion of light energy to chemical energy and splitting of H₂O into hydrogen and O₂.</li><li><strong>Reduction of CO₂:</strong> Carbon dioxide is reduced to carbohydrates (glucose). Desert plants (CAM plants like cactus) absorb CO₂ at night, form an intermediate, and act on it during the day.</li></ol><p><strong>Stomata:</strong> Microscopic pores on leaf epidermis responsible for gas exchange and transpiration. Opening and closing are controlled by turgor changes in bean-shaped <strong>Guard Cells</strong> (water enters → swell &amp; open; water leaves → shrink &amp; close).</p><h3>(b) Heterotrophic Nutrition &amp; Human Digestive System</h3><ul><li><strong>Saprotrophic:</strong> Fungi (bread mould, yeast, mushroom) break down food outside the body and absorb it.</li><li><strong>Parasitic:</strong><em>Cuscuta</em> (amar-bel), lice, and tapeworms derive nutrition without killing the living host.</li><li><strong>Holozoic:</strong><em>Amoeba</em> (uses pseudopodia to engulf food into a food vacuole) and humans.</li></ul><p><strong>Key Stages &amp; Enzymes of the Human Alimentary Canal:</strong></p><ol><li><strong>Mouth (Buccal Cavity):</strong> Saliva contains <strong>Salivary Amylase (Ptyalin)</strong>, breaking starch into maltose (simple sugar).</li><li><strong>Stomach:</strong> Gastric glands secrete three substances: <strong>HCl</strong> (creates acidic pH &amp; kills microbes), <strong>Pepsin</strong> (digests proteins into peptones), and <strong>Mucus</strong> (protects stomach lining from HCl corrosion).</li><li><strong>Small Intestine:</strong> Site of complete digestion and absorption. Herbivores have a longer small intestine (to digest cellulose), while carnivores have a shorter one.\n      <ul><li><strong>Bile juice (from Liver, stored in gall bladder):</strong> Makes acidic chyme alkaline and performs <strong>emulsification of fats</strong> (breaks large fat globules into small ones). Bile contains <em>NO digestive enzymes</em>!</li><li><strong>Pancreatic juice (from Pancreas):</strong> Contains <strong>Trypsin</strong> (proteins), <strong>Lipase</strong> (emulsified fats), and <strong>Amylase</strong> (carbohydrates).</li><li><strong>Villi:</strong> Finger-like projections richly supplied with blood vessels that greatly increase the surface area for absorption.</li></ul></li><li><strong>Large Intestine:</strong> Absorbs excess water from unabsorbed food; solid waste is eliminated through the anus.</li></ol></section><section><h2>1.2 Respiration — Breakdown of Glucose</h2><p>Cellular oxidation of glucose to release usable energy stored as <strong>ATP (Adenosine Triphosphate — energy currency of the cell)</strong> is respiration. In all organisms, the first step — <strong>Glucose (6-C) → Pyruvate (3-C)</strong> — occurs in the <strong>Cytoplasm</strong> without needing oxygen.</p><div class=\"equation-box\" style=\"padding:0.85rem 1rem;border:1px solid rgba(16,185,129,0.4);background:rgba(16,185,129,0.08);border-radius:8px;margin:0.8rem 0;font-family:ui-monospace,monospace;\"><strong>Three Pathways of Pyruvate Breakdown:</strong><br/>\n    1. <strong>Absence of O₂ (Yeast fermentation):</strong> Pyruvate → Ethanol (2-C) + CO₂ + Energy (2 ATP)<br/>\n    2. <strong>Lack of O₂ (Human muscle cells):</strong> Pyruvate → Lactic acid (3-C) + Energy (causes cramps)<br/>\n    3. <strong>Presence of O₂ (Mitochondria):</strong> Pyruvate → CO₂ + H₂O + Energy (38 ATP total)\n  </div><table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\"><thead><tr style=\"background:rgba(148,163,184,0.18);\"><th style=\"border:1px solid #64748b66;padding:6px;text-align:left;\">Feature</th><th style=\"border:1px solid #64748b66;padding:6px;text-align:left;\">Aerobic Respiration</th><th style=\"border:1px solid #64748b66;padding:6px;text-align:left;\">Anaerobic Respiration</th></tr></thead><tbody><tr><td style=\"border:1px solid #64748b44;padding:6px;\"><strong>Oxygen</strong></td><td style=\"border:1px solid #64748b44;padding:6px;\">Required</td><td style=\"border:1px solid #64748b44;padding:6px;\">Absent or scarce</td></tr><tr><td style=\"border:1px solid #64748b44;padding:6px;\"><strong>Site</strong></td><td style=\"border:1px solid #64748b44;padding:6px;\">Cytoplasm &amp; Mitochondria</td><td style=\"border:1px solid #64748b44;padding:6px;\">Cytoplasm only</td></tr><tr><td style=\"border:1px solid #64748b44;padding:6px;\"><strong>End Products</strong></td><td style=\"border:1px solid #64748b44;padding:6px;\">CO₂ + H₂O</td><td style=\"border:1px solid #64748b44;padding:6px;\">Ethanol + CO₂ (yeast) or Lactic acid (muscle)</td></tr><tr><td style=\"border:1px solid #64748b44;padding:6px;\"><strong>Energy Yield</strong></td><td style=\"border:1px solid #64748b44;padding:6px;\">High (~38 ATP)</td><td style=\"border:1px solid #64748b44;padding:6px;\">Very low (2 ATP)</td></tr></tbody></table><p><strong>Human Respiratory Tract:</strong> Nostrils → Pharynx → Larynx → Trachea (supported by C-shaped cartilage rings to prevent collapse) → Bronchi → Bronchioles → <strong>Alveoli</strong>. Alveoli provide a vast moist surface for diffusion of O₂ and CO₂. <strong>Haemoglobin</strong> carries oxygen efficiently in RBCs. Aquatic organisms breathe much faster than terrestrial ones because dissolved oxygen in water is far lower than atmospheric O₂.</p></section><section><h2>1.3 Transportation — Human Heart &amp; Plant Vascular Tissues</h2><p>The human heart is a muscular pump with <strong>4 chambers</strong> (2 atria, 2 ventricles). A muscular septum prevents mixing of oxygenated and deoxygenated blood, ensuring efficient energy supply for warm-blooded birds and mammals. <strong>Fish</strong> have 2-chambered hearts (single circulation); most <strong>amphibians and reptiles</strong> (except crocodiles) have 3-chambered hearts.</p><figure class=\"bio-diagram\" style=\"margin:1.25rem 0;padding:1rem;border:1px solid rgba(148,163,184,0.35);border-radius:12px;background:rgba(148,163,184,0.06);\"><svg viewBox=\"0 0 680 340\" width=\"100%\" role=\"img\" aria-labelledby=\"svg-c10b1-title-en svg-c10b1-desc-en\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:680px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;\"><title id=\"svg-c10b1-title-en\">Double Circulation in Humans</title><desc id=\"svg-c10b1-desc-en\">Diagram of the four-chambered human heart showing pulmonary and systemic circulation pathways.</desc><defs><marker id=\"arrBlue1e\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#38bdf8\"/></marker><marker id=\"arrRed1e\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#f87171\"/></marker></defs><rect x=\"240\" y=\"18\" width=\"200\" height=\"52\" rx=\"22\" fill=\"rgba(56,189,248,0.14)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><text x=\"340\" y=\"42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">Lungs</text><text x=\"340\" y=\"59\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.8\">Gas exchange (O₂ in, CO₂ out)</text><rect x=\"215\" y=\"122\" width=\"250\" height=\"118\" rx=\"16\" fill=\"rgba(148,163,184,0.10)\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"340\" y1=\"122\" x2=\"340\" y2=\"240\" stroke=\"#64748b\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><line x1=\"215\" y1=\"181\" x2=\"465\" y2=\"181\" stroke=\"#64748b\" stroke-width=\"1.5\"/><rect x=\"225\" y=\"130\" width=\"106\" height=\"44\" rx=\"8\" fill=\"rgba(56,189,248,0.20)\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/><text x=\"278\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Right Atrium</text><text x=\"278\" y=\"165\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">Deoxygenated</text><rect x=\"225\" y=\"188\" width=\"106\" height=\"44\" rx=\"8\" fill=\"rgba(56,189,248,0.28)\" stroke=\"#0284c7\" stroke-width=\"1.5\"/><text x=\"278\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Right Ventricle</text><text x=\"278\" y=\"223\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">Pumps to lungs</text><rect x=\"349\" y=\"130\" width=\"106\" height=\"44\" rx=\"8\" fill=\"rgba(248,113,113,0.20)\" stroke=\"#f87171\" stroke-width=\"1.5\"/><text x=\"402\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Left Atrium</text><text x=\"402\" y=\"165\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">Oxygenated</text><rect x=\"349\" y=\"188\" width=\"106\" height=\"44\" rx=\"8\" fill=\"rgba(248,113,113,0.28)\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><text x=\"402\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Left Ventricle</text><text x=\"402\" y=\"223\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">Thickest wall</text><rect x=\"215\" y=\"274\" width=\"250\" height=\"48\" rx=\"18\" fill=\"rgba(248,113,113,0.12)\" stroke=\"#f87171\" stroke-width=\"2\"/><text x=\"340\" y=\"296\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">Body Tissues &amp; Organs</text><text x=\"340\" y=\"313\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.8\">O₂ consumed, CO₂ released (respiration)</text><path d=\"M225,210 L135,210 L135,44 L236,44\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.6\" marker-end=\"url(#arrBlue1e)\"/><text x=\"128\" y=\"128\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0284c7\">Pulmonary Artery</text><text x=\"128\" y=\"143\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">(Deoxygenated)</text><path d=\"M440,44 L545,44 L545,152 L459,152\" fill=\"none\" stroke=\"#f87171\" stroke-width=\"2.6\" marker-end=\"url(#arrRed1e)\"/><text x=\"553\" y=\"96\" text-anchor=\"start\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\">Pulmonary Vein</text><text x=\"553\" y=\"111\" text-anchor=\"start\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">(Oxygenated)</text><path d=\"M455,210 L545,210 L545,298 L469,298\" fill=\"none\" stroke=\"#f87171\" stroke-width=\"2.6\" marker-end=\"url(#arrRed1e)\"/><text x=\"553\" y=\"255\" text-anchor=\"start\" font-size=\"11\" font-weight=\"600\" fill=\"#dc2626\">Aorta</text><text x=\"553\" y=\"270\" text-anchor=\"start\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">(Oxygenated)</text><path d=\"M215,298 L135,298 L135,152 L221,152\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.6\" marker-end=\"url(#arrBlue1e)\"/><text x=\"128\" y=\"255\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0284c7\">Vena Cava</text><text x=\"128\" y=\"270\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">(Deoxygenated)</text><line x1=\"278\" y1=\"174\" x2=\"278\" y2=\"186\" stroke=\"#0284c7\" stroke-width=\"2\" marker-end=\"url(#arrBlue1e)\"/><line x1=\"402\" y1=\"174\" x2=\"402\" y2=\"186\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrRed1e)\"/><text x=\"340\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">Pulmonary circuit (Heart ⇄ Lungs) | Below: Systemic circuit (Heart ⇄ Body)</text></svg><figcaption style=\"text-align:center;font-size:0.88rem;margin-top:0.5rem;opacity:0.85;\"><strong>Fig. 1.1:</strong> Double Circulation in humans — blood passes through the heart twice in one complete cardiac cycle.</figcaption></figure><table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\"><thead><tr style=\"background:rgba(148,163,184,0.18);\"><th style=\"border:1px solid #64748b66;padding:6px;text-align:left;\">Feature</th><th style=\"border:1px solid #64748b66;padding:6px;text-align:left;\">Xylem</th><th style=\"border:1px solid #64748b66;padding:6px;text-align:left;\">Phloem</th></tr></thead><tbody><tr><td style=\"border:1px solid #64748b44;padding:6px;\"><strong>Material</strong></td><td style=\"border:1px solid #64748b44;padding:6px;\">Water &amp; dissolved minerals</td><td style=\"border:1px solid #64748b44;padding:6px;\">Food (sucrose), hormones, amino acids</td></tr><tr><td style=\"border:1px solid #64748b44;padding:6px;\"><strong>Direction</strong></td><td style=\"border:1px solid #64748b44;padding:6px;\">Unidirectional (root → leaf)</td><td style=\"border:1px solid #64748b44;padding:6px;\">Bidirectional (up &amp; down)</td></tr><tr><td style=\"border:1px solid #64748b44;padding:6px;\"><strong>Energy (ATP)</strong></td><td style=\"border:1px solid #64748b44;padding:6px;\">No (transpirational pull &amp; root pressure)</td><td style=\"border:1px solid #64748b44;padding:6px;\">Yes, ATP required (active translocation)</td></tr><tr><td style=\"border:1px solid #64748b44;padding:6px;\"><strong>Key Elements</strong></td><td style=\"border:1px solid #64748b44;padding:6px;\">Vessels &amp; tracheids (dead)</td><td style=\"border:1px solid #64748b44;padding:6px;\">Sieve tubes &amp; companion cells (living)</td></tr></tbody></table><p><strong>Blood Pressure &amp; Vessels:</strong> Normal BP is <strong>120/80 mmHg</strong> (systolic/diastolic), measured with a <em>sphygmomanometer</em>. <strong>Platelets</strong> clot blood at injury sites. <strong>Arteries</strong> have thick elastic walls without valves (high pressure), whereas <strong>veins</strong> have thinner walls with <strong>valves</strong> to prevent backflow.</p></section><section><h2>1.4 Excretion — Nephron &amp; Urine Formation</h2><p>Removal of harmful nitrogenous wastes (chiefly <strong>urea</strong> and uric acid) from the body is excretion. Each human kidney contains ~1 million filtration units called <strong>nephrons</strong>.</p><ol><li><strong>Ultrafiltration:</strong> Inside Bowman's capsule, the glomerulus filters blood under high pressure.</li><li><strong>Selective Reabsorption:</strong> Along the tubule, glucose, amino acids, useful salts, and water (regulated by body need) are reabsorbed into surrounding capillaries.</li><li><strong>Secretion &amp; Collection:</strong> Remaining fluid (urea + excess water/salts) passes into the collecting duct → ureter → urinary bladder → urethra.</li></ol><p>In kidney failure, an artificial kidney removes waste via <strong>haemodialysis</strong> (no selective reabsorption takes place). Plants excrete wastes through transpiration (O₂, water), shedding leaves, storing <strong>resins and gums</strong> in old xylem, and secreting wastes into surrounding soil.</p></section><section class=\"exam-traps\" style=\"padding:1rem 1.2rem;border-left:4px solid #f59e0b;background:rgba(245,158,11,0.08);border-radius:8px;margin-top:1.25rem;\"><h2 style=\"margin-top:0;\">Common Board Exam Traps</h2><ul><li><strong>Trap 1 (Artery/Vein exception):</strong> ❌ \"All arteries carry oxygenated blood.\" → ✅ <strong>Pulmonary artery</strong> carries deoxygenated blood to lungs; <strong>pulmonary vein</strong> brings oxygenated blood back to the heart.</li><li><strong>Trap 2 (Bile juice):</strong> ❌ \"Bile contains a fat-digesting enzyme.\" → ✅ Bile has <em>no enzymes</em>; it only emulsifies fats and neutralises stomach acid.</li><li><strong>Trap 3 (First step of respiration):</strong> ❌ \"Aerobic respiration occurs entirely in mitochondria.\" → ✅ Glucose → pyruvate always takes place in the <strong>cytoplasm</strong>; only pyruvate oxidation needs mitochondria.</li><li><strong>Trap 4 (Heart chambers):</strong> ❌ \"All vertebrates show double circulation.\" → ✅ Fish have 2-chambered hearts (single circulation); crocodile is the 4-chambered reptile exception.</li></ul></section></article>",
+  "unitLabelEn": "Unit I · Life Processes and Control and Coordination",
+  "ncertTopics": [
+    {
+      "id": "biology10-1-t1",
+      "code": "1.1",
+      "titleHi": "जैव प्रक्रम — मुख्य अवधारणाएँ",
+      "titleEn": "Life Processes — Key Concepts",
+      "subTopics": [
+        {
+          "id": "biology10-1-t1-s1",
+          "code": "1.1.1",
+          "titleHi": "प्रकाश-संश्लेषण",
+          "titleEn": "Photosynthesis"
+        },
+        {
+          "id": "biology10-1-t1-s2",
+          "code": "1.1.2",
+          "titleHi": "क्लोरोफिल",
+          "titleEn": "Chlorophyll"
+        },
+        {
+          "id": "biology10-1-t1-s3",
+          "code": "1.1.3",
+          "titleHi": "रंध्र",
+          "titleEn": "Stomata"
+        },
+        {
+          "id": "biology10-1-t1-s4",
+          "code": "1.1.4",
+          "titleHi": "परपोषी पोषण",
+          "titleEn": "Heterotrophic Nutrition"
+        },
+        {
+          "id": "biology10-1-t1-s5",
+          "code": "1.1.5",
+          "titleHi": "वायुवीय श्वसन",
+          "titleEn": "Aerobic Respiration"
+        },
+        {
+          "id": "biology10-1-t1-s6",
+          "code": "1.1.6",
+          "titleHi": "अवायुवीय श्वसन",
+          "titleEn": "Anaerobic Respiration"
+        },
+        {
+          "id": "biology10-1-t1-s7",
+          "code": "1.1.7",
+          "titleHi": "मानव हृदय",
+          "titleEn": "Human Heart"
+        }
+      ]
+    },
+    {
+      "id": "biology10-1-t2",
+      "code": "1.2",
+      "titleHi": "जैव प्रक्रम — प्रमुख तथ्य",
+      "titleEn": "Life Processes — Important Facts",
+      "subTopics": [
+        {
+          "id": "biology10-1-t2-s1",
+          "code": "1.2.1",
+          "titleHi": "धमनी",
+          "titleEn": "Artery"
+        },
+        {
+          "id": "biology10-1-t2-s2",
+          "code": "1.2.2",
+          "titleHi": "शिरा",
+          "titleEn": "Vein"
+        },
+        {
+          "id": "biology10-1-t2-s3",
+          "code": "1.2.3",
+          "titleHi": "जाइलम",
+          "titleEn": "Xylem"
+        },
+        {
+          "id": "biology10-1-t2-s4",
+          "code": "1.2.4",
+          "titleHi": "फ्लोएम",
+          "titleEn": "Phloem"
+        },
+        {
+          "id": "biology10-1-t2-s5",
+          "code": "1.2.5",
+          "titleHi": "नेफ्रॉन",
+          "titleEn": "Nephron"
+        },
+        {
+          "id": "biology10-1-t2-s6",
+          "code": "1.2.6",
+          "titleHi": "उत्सर्जन",
+          "titleEn": "Excretion"
+        }
+      ]
+    }
+  ],
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "biology10-ch1-e27-m1",
+        "chapterId": 1,
+        "chapterTitle": "अध्याय 1",
+        "chapterTitleEn": "Chapter 1",
+        "topicId": "biology10-1-t1",
+        "subTopicId": "biology10-1-t1-s1",
+        "topicCode": "1.1.1",
+        "layer": 2,
+        "q": "निम्नलिखित में से किसमें पत्तियों की सतह के रंध्रों के खुलने व बंद होने का कार्य नियंत्रित होता है?",
+        "question": "निम्नलिखित में से किसमें पत्तियों की सतह के रंध्रों के खुलने व बंद होने का कार्य नियंत्रित होता है?",
+        "questionEn": "Opening and closing of stomatal pores in leaves is controlled by:",
+        "options": [
+          "कूटपाद (Pseudopodia)",
+          "सहचर कोशिकाएँ",
+          "द्वार कोशिकाएँ (Guard cells)",
+          "जाइलम वाहिकाएँ"
+        ],
+        "optionsEn": [
+          "Pseudopodia",
+          "Companion cells",
+          "Guard cells",
+          "Xylem vessels"
+        ],
+        "ans": 2,
+        "correctIndex": 2,
+        "exp": "द्वार कोशिकाओं में जल प्रवेश से वे फूलकर रंध्र खोलती हैं और जल निकलने पर सिकुड़कर बंद कर देती हैं।",
+        "explanation": "द्वार कोशिकाओं में जल प्रवेश से वे फूलकर रंध्र खोलती हैं और जल निकलने पर सिकुड़कर बंद कर देती हैं।",
+        "explanationEn": "Water entering guard cells makes them turgid to open the pore; losing water closes it.",
+        "questionType": "mcq",
+        "difficulty": "easy",
+        "source": "ncert",
+        "year": "Expected 2027"
+      },
+      {
+        "id": "biology10-ch1-e27-m2",
+        "chapterId": 1,
+        "chapterTitle": "अध्याय 1",
+        "chapterTitleEn": "Chapter 1",
+        "topicId": "biology10-1-t2",
+        "subTopicId": "biology10-1-t2-s3",
+        "topicCode": "1.2.3",
+        "layer": 2,
+        "q": "हेमोडायलिसिस (कृत्रिम वृक्क) और प्राकृतिक वृक्क में सबसे बड़ा अंतर क्या है?",
+        "question": "हेमोडायलिसिस (कृत्रिम वृक्क) और प्राकृतिक वृक्क में सबसे बड़ा अंतर क्या है?",
+        "questionEn": "What is the major difference between haemodialysis (artificial kidney) and a natural kidney?",
+        "options": [
+          "कृत्रिम वृक्क में निस्पंदन नहीं होता",
+          "कृत्रिम वृक्क में चयनात्मक पुनरावशोषण नहीं होता",
+          "कृत्रिम वृक्क में यूरिया नहीं निकलता",
+          "दोनों पूर्णतः समान हैं"
+        ],
+        "optionsEn": [
+          "No filtration occurs in artificial kidney",
+          "No selective reabsorption occurs in artificial kidney",
+          "No urea is removed",
+          "Both are completely identical"
+        ],
+        "ans": 1,
+        "correctIndex": 1,
+        "exp": "प्राकृतिक नेफ्रॉन की तरह कृत्रिम वृक्क उपयोगी पदार्थों का चयनात्मक पुनरावशोषण नहीं कर सकता।",
+        "explanation": "प्राकृतिक नेफ्रॉन की तरह कृत्रिम वृक्क उपयोगी पदार्थों का चयनात्मक पुनरावशोषण नहीं कर सकता।",
+        "explanationEn": "Unlike natural nephrons, an artificial kidney does not perform selective reabsorption.",
+        "questionType": "mcq",
+        "difficulty": "hard",
+        "source": "ncert-exemplar",
+        "year": "Expected 2027"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "biology10-ch1-e27-s1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "question": "पादपों में जाइलम एवं फ्लोएम के कार्यों की तुलना कीजिए।",
+        "questionEn": "Compare the functions of xylem and phloem in plants.",
+        "answerPoints": [
+          "जाइलम जड़ों से पत्तियों तक एकदिशीय रूप से जल व खनिजों का वहन करता है (बिना ATP, वाष्पोत्सर्जन खिंचाव द्वारा)।",
+          "फ्लोएम पत्तियों में बने भोजन (सुक्रोज़) का दोनों दिशाओं में स्थानांतरण करता है (ATP ऊर्जा की सहायता से)।"
+        ],
+        "answerPointsEn": [
+          "Xylem conducts water and minerals unidirectionally from roots to leaves (passive, via transpirational pull).",
+          "Phloem translocates prepared food (sucrose) bidirectionally (active process requiring ATP)."
+        ]
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "biology10-ch1-e27-l1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "question": "मानव में दोहरे परिसंचरण तंत्र का स्वच्छ वर्णन कीजिए तथा बताइए कि यह क्यों आवश्यक है।",
+        "questionEn": "Describe double circulation in humans cleanly and explain why it is necessary.",
+        "answerPoints": [
+          "परिभाषा (1 अंक): एक पूर्ण चक्र में रक्त का हृदय से दो बार गुजरना दोहरा परिसंचरण कहलाता है (फुफ्फुसीय + दैहिक पथ)।",
+          "फुफ्फुसीय पथ (1.5 अंक): दायाँ निलय → फुफ्फुस धमनी → फेफड़े (O₂ ग्रहण) → फुफ्फुस शिरा → बायाँ अलिंद।",
+          "दैहिक पथ (1.5 अंक): बायाँ निलय → महाधमनी → शरीर के ऊतक (O₂ उपयोग) → महाशिरा → दायाँ अलिंद।",
+          "आवश्यकता (1 अंक): यह शुद्ध और अशुद्ध रक्त को मिलने से रोकता है, जिससे उच्च ऊर्जा वाले स्तनधारियों/पक्षियों का तापमान स्थिर रहता है।"
+        ],
+        "answerPointsEn": [
+          "Definition (1 mark): Blood passes through the heart twice in one complete cycle (pulmonary + systemic circuits).",
+          "Pulmonary circuit (1.5 marks): Right ventricle → pulmonary artery → lungs → pulmonary vein → left atrium.",
+          "Systemic circuit (1.5 marks): Left ventricle → aorta → body tissues → vena cava → right atrium.",
+          "Significance (1 mark): Prevents mixing of oxygenated and deoxygenated blood, supporting high metabolic needs of warm-blooded animals."
+        ]
+      }
+    ]
+  }
+}

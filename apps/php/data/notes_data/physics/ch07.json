@@ -1,0 +1,2186 @@
+{
+  "id": 7,
+  "unitId": "phy-u4",
+  "unitLabel": "इकाई IV: वैद्युत चुम्बकीय प्रेरण एवं प्रत्यावर्ती धाराएँ",
+  "titleHindi": "प्रत्यावर्ती धारा",
+  "titleEnglish": "Alternating Current",
+  "bsebMarksRange": "4 अंक",
+  "overview": "प्रत्यावर्ती धारा (AC) एवं विभवांतर: ऐसी विद्युत धारा जिसका परिमाण व दिशा समय के साथ आवर्ती रूप से परिवर्तित होते हैं: I = I₀ sin(ωt) तथा V = V₀ sin(ωt), जहाँ ω = 2πf = 2π / T कोणीय आवृत्ति है (भारत में घरेलू AC आवृत्ति f = 50 Hz)। शुद्ध प्रतिरोध (R) परिपथ: V = V₀ sin(ωt) तथा I = I₀ sin(ωt) समान कला में होते हैं (कलान्तर φ = 0°)।",
+  "keyPointGroups": [
+    {
+      "heading": "प्रत्यावर्ती धारा, जनरेटर, औसत मान एवं RMS मान",
+      "points": [
+        "चुम्बकीय क्षेत्र $B$ में $\\omega$ कोणीय वेग से घूमती कुण्डली में प्रेरित वि०वा० बल: $e = NBA\\omega\\sin\\omega t = e_0\\sin\\omega t$ ($V = V_0\\sin\\omega t$, $i = i_0\\sin\\omega t$)।",
+        "आवर्तकाल $T = \\frac{2\\pi}{\\omega}$, आवृत्ति $f = \\frac{1}{T} = \\frac{\\omega}{2\\pi}$।",
+        "AC जनरेटर यान्त्रिक ऊर्जा को वैद्युत ऊर्जा में बदलता है (चार भाग: क्षेत्र चुम्बक, आर्मेचर, सर्पी वलय, ब्रुश)।",
+        "पूर्ण चक्र में औसत धारा $= 0$, आधे चक्र में औसत धारा $= \\frac{2i_0}{\\pi} = 0.637 i_0$।",
+        "वर्ग माध्य मूल मान: $i_{\\text{rms}} = \\sqrt{(i^2)_{\\text{avg}}} = \\frac{i_0}{\\sqrt{2}} = 0.707 i_0$ तथा $V_{\\text{rms}} = \\frac{V_0}{\\sqrt{2}} = 0.707 V_0$।"
+      ]
+    },
+    {
+      "heading": "शुद्ध R, L, C एवं संयुक्त L-C-R परिपथ तथा अनुनाद",
+      "points": [
+        "शुद्ध $R$ परिपथ: कलान्तर $\\phi = 0$, $V_R = iR$। शुद्ध $L$ परिपथ: धारा $90^\\circ$ पश्चगामी, प्रेरण प्रतिघात $X_L = \\omega L = 2\\pi f L$ ($X_L \\propto f$)।",
+        "शुद्ध $C$ परिपथ: धारा $90^\\circ$ अग्रगामी, धारितीय प्रतिघात $X_C = \\frac{1}{\\omega C} = \\frac{1}{2\\pi f C}$ ($X_C \\propto 1/f$, समकोणीय अतिपरवलय ग्राफ)।",
+        "$L$-$R$ परिपथ: $Z = \\sqrt{R^2 + X_L^2}$, $\\tan\\phi = \\frac{X_L}{R}$। $C$-$R$ परिपथ: $Z = \\sqrt{R^2 + X_C^2}$, $\\tan\\phi = \\frac{X_C}{R}$। $L$-$C$ परिपथ: $Z = X_L - X_C$।",
+        "$L$-$C$-$R$ श्रेणी परिपथ: $V = \\sqrt{V_R^2 + (V_L - V_C)^2}$, प्रतिबाधा $Z = \\sqrt{R^2 + (X_L - X_C)^2}$, कलान्तर $\\tan\\phi = \\frac{X_L - X_C}{R}$।",
+        "अनुनादी परिपथ ($X_L = X_C$): अनुनादी आवृत्ति $f = \\frac{1}{2\\pi\\sqrt{LC}}$, $V_L = V_C ⟹ V = V_R$, तथा न्यूनतम प्रतिबाधा $Z_{min} = R$।"
+      ]
+    },
+    {
+      "heading": "शक्ति गुणांक, वाटहीन परिपथ एवं चोक कुण्डली",
+      "points": [
+        "AC परिपथ में औसत शक्ति क्षय: $\\bar{P} = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi$, जहाँ शक्ति गुणांक $\\cos\\phi = \\frac{V_R}{V} = \\frac{R}{Z}$।",
+        "वाटहीन परिपथ: शक्ति क्षय शून्य ($\\bar{P} = 0$), अर्थात् $\\cos\\phi = 0$ ($\\phi = 90^\\circ$ या $R = 0$)।",
+        "चोक कुण्डली: स्वप्रेरण पर आधारित उच्च $L$ व नगण्य $R$ की कुण्डली (मोटे ताँबे के तार व पटलित लौह क्रोड) जो बिना ऊर्जा ह्रास के AC धारा नियंत्रित करती है। DC में $\\omega = 0 ⟹ X_L = 0$ होने से उपयोगी नहीं।"
+      ]
+    },
+    {
+      "heading": "साइक्लोट्रॉन, ट्रांसफार्मर एवं L-C दोलन",
+      "points": [
+        "साइक्लोट्रॉन (1934, लॉरेंस व लिविंग्स्टन): लम्बवत् $E$ व $B$ द्वारा धनायनों को त्वरित करता है। $r = \\frac{mv}{qB}$, आधे चक्कर का समय $T = \\frac{\\pi m}{qB}$ (वेग व त्रिज्या से स्वतन्त्र), $n$ चक्करों में ऊर्जा $K = 2nqV$।",
+        "ट्रांसफार्मर (अन्योन्य प्रेरण): उच्चायी (Step-up: $N_s > N_p$) व अपचायी (Step-down: $N_s < N_p$)। सूत्र: $\\frac{e_s}{e_p} = \\frac{V_s}{V_p} = \\frac{i_p}{i_s} = \\frac{N_s}{N_p} = r$, दक्षता $\\eta = \\frac{P_{\\text{out}}}{P_{\\text{in}}}\\times 100\\%$।",
+        "ट्रांसफार्मर ऊर्जा हानियाँ: फ्लक्स हानि (नर्म लोहे का क्रोड), भँवर धारा हानि (पटलित क्रोड), प्रतिरोध हानि (मोटे ताँबे के तार)।",
+        "$L$-$C$ दोलन: आवेशित संधारित्र को नगण्य प्रतिरोध वाले प्रेरक में विसर्जित करने पर वैद्युत ऊर्जा और चुम्बकीय ऊर्जा के मध्य आवर्ती रूपांतरण से वैद्युत दोलन होते हैं।"
+      ]
+    },
+    {
+      "heading": "1. प्रत्यावर्ती धारा एवं वोल्टता, औसत मान, वर्ग माध्य मूल (RMS) मान एवं AC जनित्र",
+      "points": [
+        "प्रत्यावर्ती धारा (AC) एवं विभवांतर: ऐसी विद्युत धारा जिसका परिमाण व दिशा समय के साथ आवर्ती रूप से परिवर्तित होते हैं: I = I₀ sin(ωt) तथा V = V₀ sin(ωt), जहाँ ω = 2πf = 2π / T कोणीय आवृत्ति है (भारत में घरेलू AC आवृत्ति f = 50 Hz)।",
+        "औसत मान (Mean / Average Value): एक पूर्ण चक्र (0 से T) के लिए प्रत्यावर्ती धारा का औसत मान शून्य (Iₐᵥg = 0) होता है। अर्द्ध-चक्र (0 से T/2) के लिए औसत मान: Iₐᵥg = 2I₀ / π = 0.637 I₀ तथा Vₐᵥg = 2V₀ / π = 0.637 V₀।",
+        "वर्ग माध्य मूल मान (RMS Value - 5-अंक VVI व्यंजक): एक पूर्ण चक्र के लिए धारा के वर्ग के औसत मान के वर्गमूल को RMS मान कहते हैं: Iᵣₘₛ = √[(I²)_avg] = I₀ / √2 = 0.707 I₀ तथा Vᵣₘₛ = V₀ / √2 = 0.707 V₀ (शिखर मान I₀ = √2 · Iᵣₘₛ)।",
+        "प्रत्यावर्ती धारा जनित्र (AC Generator / Dynamo): यांत्रिक ऊर्जा को विद्युत ऊर्जा में परिवर्तित करने वाली मशीन जो फैराडे के वैद्युत चुम्बकीय प्रेरण के सिद्धांत पर कार्य करती है। मुख्य भाग: (1) क्षेत्र चुम्बक (N-S), (2) आर्मेचर कुंडली (abcd), (3) सर्पी वलय (Slip Rings S₁, S₂), (4) कार्बन ब्रुश (B₁, B₂)। प्रेरित EMF: e = NBAω sin(ωt) = e₀ sin(ωt)।",
+        "AC अमीटर और वोल्टमीटर प्रत्यावर्ती धारा के ऊष्मीय प्रभाव (I²Rt) पर कार्य करते हैं तथा ये सदैव धारा और वोल्टता के वर्ग माध्य मूल (RMS) मान को मापते हैं।"
+      ]
+    },
+    {
+      "heading": "2. शुद्ध R, L, C तथा श्रेणी L-C-R परिपथ, प्रतिबाधा, अनुनाद एवं शक्ति गुणांक",
+      "points": [
+        "शुद्ध प्रतिरोध (R) परिपथ: V = V₀ sin(ωt) तथा I = I₀ sin(ωt) समान कला में होते हैं (कलान्तर φ = 0°)।",
+        "शुद्ध प्रेरक (L) परिपथ: प्रत्यावर्ती वोल्टेज (VL) धारा (I) से कला में 90° (π/2) अग्रगामी होता है (या धारा वोल्टेज से 90° पश्चगामी)। प्रेरण प्रतिघात: XL = ωL = 2πfL (मात्रक: ओम Ω; DC के लिए f = 0 ⇒ XL = 0)।",
+        "शुद्ध संधारित्र (C) परिपथ: प्रत्यावर्ती धारा (I) वोल्टेज (VC) से कला में 90° (π/2) अग्रगामी होती है। धारितीय प्रतिघात: XC = 1 / (ωC) = 1 / (2πfC) (मात्रक: ओम Ω; DC के लिए f = 0 ⇒ XC = ∞, अर्थात् संधारित्र DC को रोकता है)।",
+        "श्रेणी L-C-R परिपथ (5-अंक VVI): परिणामी वोल्टेज V = √[VR² + (VL - VC)²]। प्रतिबाधा (Impedance): Z = √[R² + (XL - XC)²] = √[R² + (ωL - 1/ωC)²] (मात्रक: ओम Ω)। कलान्तर: tanφ = (XL - XC) / R।",
+        "श्रेणी अनुनादी परिपथ (Series Resonance): जब XL = XC हो, तो प्रतिबाधा न्यूनतम (Zₘᵢₙ = R) तथा धारा अधिकतम (Iₘₐₓ = V / R) होती है। अनुनादी आवृत्ति: fᵣ = 1 / [2π√(LC)]।",
+        "औसत शक्ति, शक्ति गुणांक एवं वाटहीन धारा: Pₐᵥg = Vᵣₘₛ · Iᵣₘₛ · cosφ, जहाँ शक्ति गुणांक (Power Factor) cosφ = R / Z = R / √[R² + (XL - XC)²]। शुद्ध L या शुद्ध C परिपथ में φ = 90° होने से cosφ = 0 ⇒ Pₐᵥg = 0 (वाटहीन धारा / Wattless Current)।",
+        "चोक कुंडली (Choke Coil): स्वप्रेरण के सिद्धांत पर कार्य करने वाली उच्च प्रेरकत्व (L) व नगण्य प्रतिरोध (R ≈ 0) की कुंडली जो बिना ऊर्जा ह्रास के AC धारा को नियंत्रित करती है (cosφ = R/Z ≈ 0)।",
+        "श्रेणी L-C-R अनुनाद की स्थिति (XL = XC) में परिपथ पूर्णतः शुद्ध प्रतिरोधक (Z = R) की भाँति व्यवहार करता है और शक्ति गुणांक cosφ = 1 (अधिकतम) होता है।"
+      ]
+    },
+    {
+      "heading": "3. ट्रांसफॉर्मर (Transformer) एवं L-C परिपथ के वैद्युत दोलन (LC Oscillations)",
+      "points": [
+        "ट्रांसफॉर्मर (Transformer - 5-अंक VVI): यह अन्योन्य प्रेरण (Mutual Induction) के सिद्धांत पर कार्य करने वाली ऐसी युक्ति है जो प्रत्यावर्ती वोल्टता को परिवर्तित (कम या अधिक) करती है। ध्यान दें: ट्रांसफॉर्मर केवल AC पर कार्य करता है, DC पर नहीं।",
+        "ट्रांसफॉर्मर के 2 प्रकार एवं परिणमन अनुपात (Transformation Ratio, r): eₛ / eₚ = Vₛ / Vₚ = Nₛ / Nₚ = Iₚ / Iₛ = r। (1) उच्चायी ट्रांसफॉर्मर (Step-up): निम्न विभव व प्रबल AC धारा को उच्च विभव व निर्बल AC धारा में बदलता है (Nₛ > Nₚ, Vₛ > Vₚ, r > 1)। (2) अपचायी ट्रांसफॉर्मर (Step-down): उच्च विभव को निम्न विभव में बदलता है (Nₛ < Nₚ, Vₛ < Vₚ, r < 1)। दक्षता η = (Pₒᵤₜ / Pᵢₙ) × 100%।",
+        "ट्रांसफॉर्मर में ऊर्जा हानियाँ एवं निवारण: (1) ताम्र हानि (I²R ऊष्मा) — मोटे ताँबे के तार का उपयोग कर; (2) भँवर धारा हानि — पटलित नर्म लोहे का क्रोड (Laminated Soft Iron Core) बनाकर; (3) शैथिल्य हानि (Hysteresis Loss) — नर्म लोहे (Soft Iron) का क्रोड उपयोग कर; (4) चुम्बकीय फ्लक्स क्षरण — दोनों कुंडलियों को एक ही क्रोड पर एक-दूसरे के ऊपर लपेटकर।",
+        "L-C दोलन (LC Oscillations): जब किसी पूर्णतः आवेशित संधारित्र (ऊर्जा q₀² / 2C) को प्रतिरोधहीन प्रेरक कुंडली (L) से जोड़ा जाता है, तो संधारित्र की वैद्युत ऊर्जा तथा प्रेरक की चुम्बकीय ऊर्जा (½LI₀²) के बीच आवर्ती रूपांतरण होता है जिसे L-C दोलन कहते हैं (आवृत्ति f = 1 / [2π√(LC)])।",
+        "ट्रांसफॉर्मर में भँवर धाराओं के कारण होने वाली ऊर्जा हानि को कम करने के लिए नर्म लोहे की पतली वार्निश-लेपित पत्तियों को जोड़कर पटलित क्रोड (Laminated Core) बनाया जाता है।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "प्रत्यावर्ती धारा (Alternating Current)",
+      "definition": "ऐसी धारा जिसका मान व दिशा समय के साथ परिवर्तित हो तथा निश्चित समय के पश्चात् अपने पहले वाले मार्ग की पुनरावृत्ति करे, प्रत्यावर्ती धारा ($i = i_0\\sin\\omega t$) कहलाती है।",
+      "definitionEn": "Electric current whose magnitude and direction vary periodically with time and repeat its cycle after a fixed interval ($i = i_0\\sin\\omega t$)."
+    },
+    {
+      "term": "वर्ग माध्य मूल मान (Root Mean Square Value, i_rms)",
+      "definition": "प्रत्यावर्ती धारा की एक पूरी साइकिल के लिए धारा के वर्ग के औसत मान के वर्गमूल को वर्ग माध्य मूल मान ($i_{\\text{rms}} = \\frac{i_0}{\\sqrt{2}} = 0.707 i_0$) कहते हैं।",
+      "definitionEn": "The square root of the mean of the square of alternating current over one complete cycle ($i_{\\text{rms}} = \\frac{i_0}{\\sqrt{2}} = 0.707 i_0$)."
+    },
+    {
+      "term": "प्रेरण प्रतिघात व धारितीय प्रतिघात (Inductive & Capacitive Reactance)",
+      "definition": "कुण्डली द्वारा AC धारा के मार्ग में डाला गया अवरोध प्रेरण प्रतिघात ($X_L = \\omega L$) तथा संधारित्र द्वारा डाला गया अवरोध धारितीय प्रतिघात ($X_C = \\frac{1}{\\omega C}$) कहलाता है। दोनों का मात्रक ओम ($\\Omega$) है।",
+      "definitionEn": "Opposition offered to AC by an inductor is inductive reactance ($X_L = \\omega L$) and by a capacitor is capacitive reactance ($X_C = \\frac{1}{\\omega C}$); both have SI unit Ohm ($\\Omega$)."
+    },
+    {
+      "term": "श्रेणी अनुनादी परिपथ (Series Resonant Circuit)",
+      "definition": "ऐसा $L$-$C$-$R$ परिपथ जिसमें आरोपित वोल्टेज की आवृत्ति परिपथ की स्वाभाविक आवृत्ति के बराबर हो ($X_L = X_C$), जिससे प्रतिबाधा न्यूनतम ($Z = R$) हो जाती है।",
+      "definitionEn": "An $L$-$C$-$R$ circuit in which the applied voltage frequency equals the natural frequency ($X_L = X_C$), making impedance minimum ($Z = R$)."
+    },
+    {
+      "term": "वाटहीन परिपथ (Wattless Circuit)",
+      "definition": "ऐसा AC परिपथ जिसमें धारा प्रवाहित होने पर भी औसत शक्ति क्षय शून्य ($\\bar{P} = 0$, $\\cos\\phi = 0$, $\\phi = 90^\\circ$) होता है।",
+      "definitionEn": "An AC circuit in which average power dissipation is zero despite current flowing through it ($\\bar{P} = 0$, $\\cos\\phi = 0$, $\\phi = 90^\\circ$)."
+    },
+    {
+      "term": "चोक कुण्डली (Choke Coil)",
+      "definition": "स्वप्रेरण के सिद्धान्त पर कार्य करने वाली उच्च प्रेरकत्व व नगण्य प्रतिरोध की कुण्डली जो AC परिपथ में बिना वैद्युत ऊर्जा ह्रास के धारा की प्रबलता कम करती है।",
+      "definitionEn": "A high-inductance, negligible-resistance coil working on self-induction that reduces AC current with almost zero electrical energy loss."
+    },
+    {
+      "term": "ट्रांसफार्मर (Transformer)",
+      "definition": "अन्योन्य प्रेरण के सिद्धान्त पर कार्य करने वाली युक्ति जो प्रत्यावर्ती धारा के विभव को परिवर्तित (उच्चायी या अपचायी) करने के लिए प्रयुक्त होती है।",
+      "definitionEn": "A device working on mutual induction used to step up or step down alternating voltage."
+    },
+    {
+      "term": "भँवर धाराएँ (Eddy Currents)",
+      "definition": "परिवर्ती चुम्बकीय क्षेत्र में रखे धात्विक क्रोड के सम्पूर्ण आयतन में चुम्बकीय फ्लक्स परिवर्तन के कारण उत्पन्न जल की भाँति चक्करदार प्रेरित धाराओं को भँवर धाराएँ कहते हैं।",
+      "definitionEn": "Swirling induced currents set up throughout the volume of a metallic core placed in a changing magnetic field due to changing magnetic flux."
+    },
+    {
+      "term": "साइक्लोट्रॉन (Cyclotron)",
+      "definition": "लॉरेंस व लिविंग्स्टन (1934) द्वारा निर्मित उपकरण जो परस्पर लम्बवत् वैद्युत व चुम्बकीय क्षेत्रों के उपयोग से धनावेशित कणों को उच्च ऊर्जा तक त्वरित करता है।",
+      "definitionEn": "An accelerator invented by Lawrence and Livingston (1934) that accelerates positively charged particles to high energies using crossed electric and magnetic fields."
+    }
+  ],
+  "table": {
+    "title": "विभिन्न AC परिपथों के सूत्र, कलान्तर एवं शक्ति गुणांक (VVI Objective)",
+    "headers": [
+      "परिपथ प्रकार",
+      "प्रतिघात / प्रतिबाधा (Z)",
+      "कलान्तर (φ)",
+      "शक्ति गुणांक (cosφ)"
+    ],
+    "rows": [
+      [
+        "केवल प्रतिरोध (R)",
+        "Z = R",
+        "0° (समान कला)",
+        "1 (अधिकतम)"
+      ],
+      [
+        "केवल प्रेरक (L)",
+        "XL = ωL = 2πfL",
+        "V, I से 90° अग्रगामी",
+        "0 (वाटहीन)"
+      ],
+      [
+        "केवल संधारित्र (C)",
+        "XC = 1/(ωC) = 1/(2πfC)",
+        "I, V से 90° अग्रगामी",
+        "0 (वाटहीन)"
+      ],
+      [
+        "श्रेणी L-R परिपथ",
+        "Z = √(R² + XL²)",
+        "tanφ = XL / R",
+        "R / √(R² + XL²)"
+      ],
+      [
+        "श्रेणी C-R परिपथ",
+        "Z = √(R² + XC²)",
+        "tanφ = XC / R",
+        "R / √(R² + XC²)"
+      ],
+      [
+        "श्रेणी L-C-R परिपथ",
+        "Z = √[R² + (XL - XC)²]",
+        "tanφ = (XL - XC)/R",
+        "R / Z (अनुनाद पर 1)"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "प्रत्यावर्ती धारा का वर्ग माध्य मूल मान $i_{\\text{rms}} = \\frac{i_0}{\\sqrt{2}} = 0.707 i_0$ तथा आधे चक्र का औसत मान $\\frac{2i_0}{\\pi} = 0.637 i_0$ होता है।",
+    "पूर्ण साइकिल के लिए प्रत्यावर्ती धारा का औसत मान शून्य ($0$) होता है।",
+    "दिष्ट धारा (DC) के लिए $f = 0$ होता है, अतः $X_L = 0$ तथा $X_C = \\infty$ होता है।",
+    "साइक्लोट्रॉन में आयन द्वारा आधा चक्कर लगाने का समय $T = \\frac{\\pi m}{qB}$ आयन के वेग और पथ की त्रिज्या पर निर्भर नहीं करता।",
+    "श्रेणी अनुनादी परिपथ में $X_L = X_C$ होता है तथा अनुनादी आवृत्ति $f = \\frac{1}{2\\pi\\sqrt{LC}}$ होती है।",
+    "चोक कुण्डली का उपयोग घरों में मर्करी ट्यूब के साथ AC धारा को नियंत्रित करने के लिए किया जाता है।",
+    "ट्रांसफार्मर में भँवर धारा हानि कम करने के लिए पटलित (laminated) नर्म लोहे की क्रोड का प्रयोग किया जाता है।",
+    "AC अमीटर और वोल्टमीटर प्रत्यावर्ती धारा के ऊष्मीय प्रभाव (I²Rt) पर कार्य करते हैं तथा ये सदैव धारा और वोल्टता के वर्ग माध्य मूल (RMS) मान को मापते हैं।",
+    "श्रेणी L-C-R अनुनाद की स्थिति (XL = XC) में परिपथ पूर्णतः शुद्ध प्रतिरोधक (Z = R) की भाँति व्यवहार करता है और शक्ति गुणांक cosφ = 1 (अधिकतम) होता है।",
+    "ट्रांसफॉर्मर में भँवर धाराओं के कारण होने वाली ऊर्जा हानि को कम करने के लिए नर्म लोहे की पतली वार्निश-लेपित पत्तियों को जोड़कर पटलित क्रोड (Laminated Core) बनाया जाता है।"
+  ],
+  "diagram": {
+    "title": "प्रत्यावर्ती धारा — NCERT SVG आरेख",
+    "caption": "चित्र 7.1: प्रत्यावर्ती धारा",
+    "svgMarkup": "<svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"arrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"arrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"arrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">श्रेणी LCR परिपथ फेजर आरेख एवं अनुनाद वक्र (Resonance Curve)</text><line x1=\"95\" y1=\"130\" x2=\"245\" y2=\"130\" stroke=\"#059669\" stroke-width=\"2.2\" marker-end=\"url(#arrG)\"/><text x=\"248\" y=\"134\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">VR, I</text><line x1=\"95\" y1=\"130\" x2=\"95\" y2=\"55\" stroke=\"#dc2626\" stroke-width=\"2.2\" marker-end=\"url(#arrR)\"/><text x=\"102\" y=\"64\" font-size=\"11\" font-weight=\"700\" fill=\"#991b1b\">VL - VC</text><line x1=\"95\" y1=\"130\" x2=\"215\" y2=\"68\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" marker-end=\"url(#arrB)\"/><text x=\"165\" y=\"72\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">V, Z</text><text x=\"165\" y=\"190\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\">Z = √[R² + (XL - XC)²], cosφ = R/Z</text><line x1=\"340\" y1=\"172\" x2=\"595\" y2=\"172\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#arrK)\"/><line x1=\"355\" y1=\"180\" x2=\"355\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#arrK)\"/><path d=\"M365,168 C420,165 445,58 468,58 C491,58 516,165 578,168\" fill=\"#dbeafe\" fill-opacity=\"0.45\" stroke=\"#1d4ed8\" stroke-width=\"2.3\"/><line x1=\"468\" y1=\"58\" x2=\"468\" y2=\"172\" stroke=\"#dc2626\" stroke-dasharray=\"4,3\"/><text x=\"468\" y=\"190\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"#dc2626\">ω₀ = 1/√(LC) | Q = (1/R)√(L/C)</text></svg>"
+  },
+  "mcqs": [
+    {
+      "id": "phy7-m1",
+      "chapterId": 7,
+      "chapterTitle": "अध्याय 7",
+      "chapterTitleEn": "Chapter 7",
+      "topicId": "physics-7-t2",
+      "subTopicId": "physics-7-t2-s2",
+      "topicCode": "7.2.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2011, 2015, 2019, 2023, 2026",
+      "question": "प्रत्यावर्ती धारा के वर्ग माध्य मूल मान (Iᵣₘₛ) तथा शिखर मान (I₀) के बीच सही संबंध है:",
+      "questionEn": "The correct relation between RMS value (Iᵣₘₛ) and peak value (I₀) of alternating current is:",
+      "options": [
+        "Iᵣₘₛ = I₀ / √2 = 0.707 I₀",
+        "Iᵣₘₛ = √2 · I₀",
+        "Iᵣₘₛ = 2I₀ / π",
+        "Iᵣₘₛ = I₀ / 2"
+      ],
+      "optionsEn": [
+        "Iᵣₘₛ = I₀ / √2 = 0.707 I₀",
+        "Iᵣₘₛ = √2 · I₀",
+        "Iᵣₘₛ = 2I₀ / π",
+        "Iᵣₘₛ = I₀ / 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Iᵣₘₛ = √[(I²)_avg] = I₀ / √2 = 0.707 I₀, जबकि अर्द्ध-चक्र का औसत मान 2I₀/π = 0.637 I₀ होता है।",
+      "explanationEn": "Iᵣₘₛ = I₀/√2 = 0.707 I₀, while half-cycle average is 2I₀/π = 0.637 I₀.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy7-m2",
+      "chapterId": 7,
+      "chapterTitle": "अध्याय 7",
+      "chapterTitleEn": "Chapter 7",
+      "topicId": "physics-7-t6",
+      "subTopicId": "physics-7-t6-s1",
+      "topicCode": "7.6",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "question": "श्रेणी L-C-R परिपथ की प्रतिबाधा (Impedance, Z) होती है:",
+      "questionEn": "The impedance (Z) of a series L-C-R circuit is:",
+      "options": [
+        "√[R² + (ωL - 1/ωC)²]",
+        "R + ωL + 1/ωC",
+        "√(R² + ω²L²)",
+        "R² + (XL - XC)²"
+      ],
+      "optionsEn": [
+        "√[R² + (ωL - 1/ωC)²]",
+        "R + ωL + 1/ωC",
+        "√(R² + ω²L²)",
+        "R² + (XL - XC)²"
+      ],
+      "correctIndex": 0,
+      "explanation": "श्रेणी L-C-R परिपथ में कुल प्रतिबाधा Z = √[R² + (XL - XC)²] = √[R² + (ωL - 1/ωC)²] होती है।",
+      "explanationEn": "Total impedance of series LCR circuit is Z = √[R² + (XL - XC)²] = √[R² + (ωL - 1/ωC)²].",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy7-m3",
+      "chapterId": 7,
+      "chapterTitle": "अध्याय 7",
+      "chapterTitleEn": "Chapter 7",
+      "topicId": "physics-7-t6",
+      "subTopicId": "physics-7-t6-s1",
+      "topicCode": "7.6",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "question": "L-C-R परिपथ में विद्युत अनुनाद (Resonance) होने के लिए आवश्यक शर्त है:",
+      "questionEn": "The necessary condition for electrical resonance in a series L-C-R circuit is:",
+      "options": [
+        "ωL = 1 / (ωC)",
+        "ωL = ωC",
+        "L = C",
+        "R = 0"
+      ],
+      "optionsEn": [
+        "ωL = 1 / (ωC)",
+        "ωL = ωC",
+        "L = C",
+        "R = 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "अनुनाद की स्थिति में XL = XC ⇒ ωL = 1/(ωC) ⇒ अनुनादी आवृत्ति fᵣ = 1/[2π√(LC)]।",
+      "explanationEn": "At resonance XL = XC ⇒ ωL = 1/(ωC) ⇒ fᵣ = 1/[2π√(LC)].",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy7-m4",
+      "chapterId": 7,
+      "chapterTitle": "अध्याय 7",
+      "chapterTitleEn": "Chapter 7",
+      "topicId": "physics-7-t1",
+      "subTopicId": "physics-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2014, 2018, 2022, 2025",
+      "question": "एक उच्चायी ट्रांसफॉर्मर (Step-up Transformer) में प्राथमिक एवं द्वितीयक कुंडलियों में फेरों की संख्या क्रमशः N₁ तथा N₂ हो, तो:",
+      "questionEn": "In a step-up transformer with N₁ primary turns and N₂ secondary turns:",
+      "options": [
+        "N₂ > N₁",
+        "N₁ > N₂",
+        "N₁ = N₂",
+        "N₂ = 0"
+      ],
+      "optionsEn": [
+        "N₂ > N₁",
+        "N₁ > N₂",
+        "N₁ = N₂",
+        "N₂ = 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "उच्चायी ट्रांसफॉर्मर वोल्टता बढ़ाता है (V₂ > V₁), अतः द्वितीयक कुंडली में फेरों की संख्या अधिक (N₂ > N₁) होती है।",
+      "explanationEn": "Step-up transformer increases voltage (V₂ > V₁), so secondary turns exceed primary turns (N₂ > N₁).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy7-m5",
+      "chapterId": 7,
+      "chapterTitle": "अध्याय 7",
+      "chapterTitleEn": "Chapter 7",
+      "topicId": "physics-7-t2",
+      "subTopicId": "physics-7-t2-s2",
+      "topicCode": "7.2.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2017, 2021, 2024",
+      "question": "धारितीय प्रतिघात (Capacitive Reactance, XC) तथा प्रेरण प्रतिघात (Inductive Reactance, XL) का SI मात्रक है:",
+      "questionEn": "The SI unit of capacitive reactance (XC) and inductive reactance (XL) is:",
+      "options": [
+        "ओम (Ohm, Ω)",
+        "हेनरी (H)",
+        "फैरड (F)",
+        "म्हो (mho)"
+      ],
+      "optionsEn": [
+        "Ohm (Ω)",
+        "Henry (H)",
+        "Farad (F)",
+        "mho"
+      ],
+      "correctIndex": 0,
+      "explanation": "XL = ωL तथा XC = 1/(ωC) दोनों धारा प्रवाह में अवरोध उत्पन्न करते हैं, अतः इनका SI मात्रक ओम (Ω) है।",
+      "explanationEn": "Both XL = ωL and XC = 1/(ωC) oppose AC flow, so their SI unit is Ohm (Ω).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy7-m6",
+      "chapterId": 7,
+      "chapterTitle": "अध्याय 7",
+      "chapterTitleEn": "Chapter 7",
+      "topicId": "physics-7-t7",
+      "subTopicId": "physics-7-t7-s1",
+      "topicCode": "7.7",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2019, 2023, 2026",
+      "question": "शुद्ध प्रेरकत्व (L) या शुद्ध धारिता (C) वाले AC परिपथ का शक्ति गुणांक (Power Factor) होता है:",
+      "questionEn": "The power factor of an AC circuit containing pure inductance (L) or pure capacitance (C) is:",
+      "options": [
+        "शून्य (0)",
+        "1",
+        "0.5",
+        "अनंत"
+      ],
+      "optionsEn": [
+        "Zero (0)",
+        "1",
+        "0.5",
+        "Infinity"
+      ],
+      "correctIndex": 0,
+      "explanation": "शुद्ध L या C परिपथ में वोल्टता और धारा के बीच कलान्तर φ = 90° होता है, अतः cosφ = cos90° = 0।",
+      "explanationEn": "Phase angle φ = 90° for pure L or C, so power factor cosφ = cos90° = 0.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy7-u1",
+      "chapterId": 7,
+      "chapterTitle": "अध्याय 7",
+      "chapterTitleEn": "Chapter 7",
+      "topicId": "physics-7-t2",
+      "subTopicId": "physics-7-t2-s2",
+      "topicCode": "7.2.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2021",
+      "question": "भारत में घरेलू प्रत्यावर्ती धारा (AC) की आवृत्ति होती है:",
+      "questionEn": "The frequency of domestic alternating current (AC) in India is:",
+      "options": [
+        "50 Hz",
+        "60 Hz",
+        "100 Hz",
+        "220 Hz"
+      ],
+      "optionsEn": [
+        "50 Hz",
+        "60 Hz",
+        "100 Hz",
+        "220 Hz"
+      ],
+      "correctIndex": 0,
+      "explanation": "भारत में मानक AC आवृत्ति 50 Hz (1 सेकंड में 100 बार दिशा परिवर्तन) होती है।",
+      "explanationEn": "Standard domestic AC frequency in India is 50 Hz.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy7-u2",
+      "chapterId": 7,
+      "chapterTitle": "अध्याय 7",
+      "chapterTitleEn": "Chapter 7",
+      "topicId": "physics-7-t1",
+      "subTopicId": "physics-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2023",
+      "question": "तप्त-तार अमीटर (Hot-wire Ammeter) प्रत्यावर्ती धारा का कौन-सा मान मापता है?",
+      "questionEn": "Which value of alternating current is measured by a hot-wire ammeter?",
+      "options": [
+        "वर्ग माध्य मूल मान (RMS Value)",
+        "शिखर मान",
+        "औसत मान",
+        "तात्क्षणिक मान"
+      ],
+      "optionsEn": [
+        "Root Mean Square (RMS) value",
+        "Peak value",
+        "Average value",
+        "Instantaneous value"
+      ],
+      "correctIndex": 0,
+      "explanation": "तप्त-तार अमीटर धारा के ऊष्मीय प्रभाव (H ∝ I²) पर कार्य करता है, अतः यह RMS मान मापता है।",
+      "explanationEn": "Hot-wire ammeter works on heating effect (H ∝ I²), hence it measures RMS value.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy7-u3",
+      "chapterId": 7,
+      "chapterTitle": "अध्याय 7",
+      "chapterTitleEn": "Chapter 7",
+      "topicId": "physics-7-t2",
+      "subTopicId": "physics-7-t2-s2",
+      "topicCode": "7.2.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2025",
+      "question": "प्रत्यावर्ती धारा समीकरण I = 60 sin(100πt) में धारा की आवृत्ति होगी:",
+      "questionEn": "In the AC equation I = 60 sin(100πt), the frequency of current is:",
+      "options": [
+        "50 Hz",
+        "100 Hz",
+        "60 Hz",
+        "25 Hz"
+      ],
+      "optionsEn": [
+        "50 Hz",
+        "100 Hz",
+        "60 Hz",
+        "25 Hz"
+      ],
+      "correctIndex": 0,
+      "explanation": "ω = 2πf = 100π ⇒ f = 100π / 2π = 50 Hz।",
+      "explanationEn": "ω = 2πf = 100π ⇒ f = 50 Hz.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy7-m10",
+      "chapterId": 7,
+      "chapterTitle": "अध्याय 7",
+      "chapterTitleEn": "Chapter 7",
+      "topicId": "physics-7-t2",
+      "subTopicId": "physics-7-t2-s1",
+      "topicCode": "7.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2020, 2024",
+      "question": "भारत में घरेलू प्रत्यावर्ती धारा की आवृत्ति तथा RMS वोल्टता क्रमशः होती है:",
+      "questionEn": "Frequency and RMS voltage of domestic AC supply in India are respectively:",
+      "options": [
+        "60 Hz, 110 V",
+        "50 Hz, 220 V",
+        "50 Hz, 311 V",
+        "100 Hz, 220 V"
+      ],
+      "optionsEn": [
+        "60 Hz, 110 V",
+        "50 Hz, 220 V",
+        "50 Hz, 311 V",
+        "100 Hz, 220 V"
+      ],
+      "correctIndex": 1,
+      "explanation": "भारत में मानक AC सप्लाई 50 Hz तथा 220 V (RMS) है।",
+      "explanationEn": "Standard Indian domestic supply is 50 Hz, 220 V RMS.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy7-m11",
+      "chapterId": 7,
+      "chapterTitle": "अध्याय 7",
+      "chapterTitleEn": "Chapter 7",
+      "topicId": "physics-7-t7",
+      "subTopicId": "physics-7-t7-s1",
+      "topicCode": "7.7",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2017, 2022",
+      "question": "शुद्ध प्रेरक (Pure Inductor) या शुद्ध संधारित्र का शक्ति गुणांक (Power Factor) होता है:",
+      "questionEn": "Power factor of a pure inductor or pure capacitor is:",
+      "options": [
+        "1",
+        "0",
+        "0.5",
+        "∞"
+      ],
+      "optionsEn": [
+        "1",
+        "0",
+        "0.5",
+        "∞"
+      ],
+      "correctIndex": 1,
+      "explanation": "कलांतर φ = 90° ⇒ cos 90° = 0।",
+      "explanationEn": "Phase difference φ = 90° ⇒ cos 90° = 0.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw_ch07_mcq_01",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "7.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "प्रत्यावर्ती धारा के वर्ग माध्य मूल मान ($i_{\\text{rms}}$) तथा शिखर मान ($i_0$) के बीच सही सम्बन्ध है:",
+      "questionEn": "The correct relation between RMS value ($i_{\\text{rms}}$) and peak value ($i_0$) of alternating current is:",
+      "options": [
+        "$i_{\\text{rms}} = \\sqrt{2}\\,i_0$",
+        "$i_{\\text{rms}} = \\frac{i_0}{\\sqrt{2}}$",
+        "$i_{\\text{rms}} = \\frac{2i_0}{\\pi}$",
+        "$i_{\\text{rms}} = 2i_0$"
+      ],
+      "optionsEn": [
+        "$i_{\\text{rms}} = \\sqrt{2}\\,i_0$",
+        "$i_{\\text{rms}} = \\frac{i_0}{\\sqrt{2}}$",
+        "$i_{\\text{rms}} = \\frac{2i_0}{\\pi}$",
+        "$i_{\\text{rms}} = 2i_0$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$i_{\\text{rms}} = \\sqrt{(i^2)_{\\text{avg}}} = \\frac{i_0}{\\sqrt{2}} = 0.707 i_0$ होता है।",
+      "explanationEn": "$i_{\\text{rms}} = \\sqrt{(i^2)_{\\text{avg}}} = \\frac{i_0}{\\sqrt{2}} = 0.707 i_0$.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw_ch07_mcq_02",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "7.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "एक पूर्ण साइकिल के लिए प्रत्यावर्ती धारा का औसत मान कितना होता है?",
+      "questionEn": "What is the average value of alternating current over one complete cycle?",
+      "options": [
+        "$0.637 i_0$",
+        "$0.707 i_0$",
+        "शून्य ($0$)",
+        "$i_0$"
+      ],
+      "optionsEn": [
+        "$0.637 i_0$",
+        "$0.707 i_0$",
+        "Zero ($0$)",
+        "$i_0$"
+      ],
+      "correctIndex": 2,
+      "explanation": "पूर्ण साइकिल में धनात्मक व ऋणात्मक अर्द्धचक्र बराबर व विपरीत होते हैं, अतः औसत मान शून्य होता है।",
+      "explanationEn": "Over a full cycle, the positive and negative half-cycles cancel out, giving an average value of zero.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw_ch07_mcq_03",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t6",
+      "subTopicId": "physics-7-t6-s1",
+      "topicCode": "7.6",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "शुद्ध प्रेरकीय ($L$) परिपथ में प्रत्यावर्ती धारा तथा वोल्टेज के बीच कलान्तर होता है:",
+      "questionEn": "In a pure inductive ($L$) AC circuit, the phase relation between current and voltage is:",
+      "options": [
+        "धारा $90^\\circ$ अग्रगामी",
+        "धारा $90^\\circ$ पश्चगामी",
+        "कलान्तर $0^\\circ$",
+        "कलान्तर $180^\\circ$"
+      ],
+      "optionsEn": [
+        "Current leads by $90^\\circ$",
+        "Current lags by $90^\\circ$",
+        "Phase difference $0^\\circ$",
+        "Phase difference $180^\\circ$"
+      ],
+      "correctIndex": 1,
+      "explanation": "शुद्ध $L$-परिपथ में $i = i_0\\sin(\\omega t - 90^\\circ)$, अतः धारा वोल्टेज से $90^\\circ$ पश्चगामी होती है।",
+      "explanationEn": "In a pure $L$-circuit, $i = i_0\\sin(\\omega t - 90^\\circ)$, so current lags voltage by $90^\\circ$.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw_ch07_mcq_04",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "7.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "धारितीय प्रतिघात ($X_C$) का सूत्र क्या है?",
+      "questionEn": "What is the formula for capacitive reactance ($X_C$)?",
+      "options": [
+        "$\\omega C$",
+        "$\\frac{1}{\\omega C}$",
+        "$\\omega L$",
+        "$\\frac{1}{\\omega L}$"
+      ],
+      "optionsEn": [
+        "$\\omega C$",
+        "$\\frac{1}{\\omega C}$",
+        "$\\omega L$",
+        "$\\frac{1}{\\omega L}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "धारितीय प्रतिघात $X_C = \\frac{1}{\\omega C} = \\frac{1}{2\\pi f C}$ होता है।",
+      "explanationEn": "Capacitive reactance is $X_C = \\frac{1}{\\omega C} = \\frac{1}{2\\pi f C}$.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw_ch07_mcq_05",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t6",
+      "subTopicId": "physics-7-t6-s1",
+      "topicCode": "7.6",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "श्रेणी $L$-$C$-$R$ परिपथ की प्रतिबाधा ($Z$) का सूत्र है:",
+      "questionEn": "The formula for impedance ($Z$) of a series $L$-$C$-$R$ circuit is:",
+      "options": [
+        "$\\sqrt{R^2 + X_L^2 + X_C^2}$",
+        "$\\sqrt{R^2 + (X_L - X_C)^2}$",
+        "$R + X_L - X_C$",
+        "$\\sqrt{R^2 - (X_L - X_C)^2}$"
+      ],
+      "optionsEn": [
+        "$\\sqrt{R^2 + X_L^2 + X_C^2}$",
+        "$\\sqrt{R^2 + (X_L - X_C)^2}$",
+        "$R + X_L - X_C$",
+        "$\\sqrt{R^2 - (X_L - X_C)^2}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$V = \\sqrt{V_R^2 + (V_L - V_C)^2}$ से प्रतिबाधा $Z = \\frac{V}{i} = \\sqrt{R^2 + (X_L - X_C)^2}$ होती है।",
+      "explanationEn": "From $V = \\sqrt{V_R^2 + (V_L - V_C)^2}$, impedance $Z = \\frac{V}{i} = \\sqrt{R^2 + (X_L - X_C)^2}$.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw_ch07_mcq_06",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t6",
+      "subTopicId": "physics-7-t6-s1",
+      "topicCode": "7.6",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "अनुनादी $L$-$C$-$R$ परिपथ की अनुनादी आवृत्ति ($f$) होती है:",
+      "questionEn": "The resonant frequency ($f$) of a series $L$-$C$-$R$ circuit is:",
+      "options": [
+        "$2\\pi\\sqrt{LC}$",
+        "$\\frac{1}{2\\pi\\sqrt{LC}}$",
+        "$\\frac{1}{\\sqrt{LC}}$",
+        "$\\frac{1}{2\\pi LC}$"
+      ],
+      "optionsEn": [
+        "$2\\pi\\sqrt{LC}$",
+        "$\\frac{1}{2\\pi\\sqrt{LC}}$",
+        "$\\frac{1}{\\sqrt{LC}}$",
+        "$\\frac{1}{2\\pi LC}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "अनुनाद पर $X_L = X_C ⟹ 2\\pi f L = \\frac{1}{2\\pi f C} ⟹ f = \\frac{1}{2\\pi\\sqrt{LC}}$।",
+      "explanationEn": "At resonance, $X_L = X_C ⟹ 2\\pi f L = \\frac{1}{2\\pi f C} ⟹ f = \\frac{1}{2\\pi\\sqrt{LC}}$.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw_ch07_mcq_07",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t7",
+      "subTopicId": "physics-7-t7-s1",
+      "topicCode": "7.7",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "$L$-$R$ परिपथ का शक्ति गुणांक ($\\cos\\phi$) होता है:",
+      "questionEn": "The power factor ($\\cos\\phi$) of an $L$-$R$ circuit is:",
+      "options": [
+        "$\\frac{R}{\\omega L}$",
+        "$\\frac{R}{\\sqrt{R^2 + \\omega^2 L^2}}$",
+        "$\\frac{\\omega L}{R}$",
+        "$\\frac{\\sqrt{R^2 + \\omega^2 L^2}}{R}$"
+      ],
+      "optionsEn": [
+        "$\\frac{R}{\\omega L}$",
+        "$\\frac{R}{\\sqrt{R^2 + \\omega^2 L^2}}$",
+        "$\\frac{\\omega L}{R}$",
+        "$\\frac{\\sqrt{R^2 + \\omega^2 L^2}}{R}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "शक्ति गुणांक $\\cos\\phi = \\frac{R}{Z} = \\frac{R}{\\sqrt{R^2 + \\omega^2 L^2}}$ होता है।",
+      "explanationEn": "Power factor is $\\cos\\phi = \\frac{R}{Z} = \\frac{R}{\\sqrt{R^2 + \\omega^2 L^2}}$.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw_ch07_mcq_08",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t7",
+      "subTopicId": "physics-7-t7-s1",
+      "topicCode": "7.7",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "वाटहीन परिपथ के लिए शक्ति गुणांक ($\\cos\\phi$) का मान होता है:",
+      "questionEn": "The value of power factor ($\\cos\\phi$) for a wattless circuit is:",
+      "options": [
+        "$1$",
+        "$0$",
+        "$0.5$",
+        "$\\infty$"
+      ],
+      "optionsEn": [
+        "$1$",
+        "$0$",
+        "$0.5$",
+        "$\\infty$"
+      ],
+      "correctIndex": 1,
+      "explanation": "वाटहीन परिपथ में $\\bar{P} = 0$, जिसके लिए $\\cos\\phi = 0$ ($\\phi = 90^\\circ$) होता है।",
+      "explanationEn": "In a wattless circuit, $\\bar{P} = 0$, which requires $\\cos\\phi = 0$ ($\\phi = 90^\\circ$).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw_ch07_mcq_09",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "7.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "उच्चायी (Step-up) ट्रांसफार्मर में प्राथमिक ($N_p$) व द्वितीयक ($N_s$) कुण्डली के फेरों की संख्या में सम्बन्ध होता है:",
+      "questionEn": "In a step-up transformer, the relation between primary turns ($N_p$) and secondary turns ($N_s$) is:",
+      "options": [
+        "$N_s > N_p$",
+        "$N_s < N_p$",
+        "$N_s = N_p$",
+        "$N_s = 0$"
+      ],
+      "optionsEn": [
+        "$N_s > N_p$",
+        "$N_s < N_p$",
+        "$N_s = N_p$",
+        "$N_s = 0$"
+      ],
+      "correctIndex": 0,
+      "explanation": "उच्चायी ट्रांसफार्मर विभव बढ़ाता है ($V_s > V_p$), अतः द्वितीयक कुण्डली में फेरे अधिक ($N_s > N_p$) होते हैं।",
+      "explanationEn": "A step-up transformer increases voltage ($V_s > V_p$), so it has more turns in the secondary coil ($N_s > N_p$).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw_ch07_mcq_10",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "7.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "ट्रांसफार्मर के क्रोड को पटलित (Laminated) क्यों बनाया जाता है?",
+      "questionEn": "Why is the core of a transformer laminated?",
+      "options": [
+        "ताम्र हानि कम करने के लिए",
+        "भँवर धारा हानि कम करने के लिए",
+        "प्रतिरोध बढ़ाने के लिए",
+        "विभव घटाने के लिए"
+      ],
+      "optionsEn": [
+        "To reduce copper loss",
+        "To reduce eddy current loss",
+        "To increase resistance",
+        "To decrease voltage"
+      ],
+      "correctIndex": 1,
+      "explanation": "नर्म लोहे की पृथक्कृत पत्तियों से पटलित क्रोड बनाने पर भँवर धाराएँ कम उत्पन्न होती हैं जिससे ऊर्जा ह्रास घटता है।",
+      "explanationEn": "Laminating the soft iron core reduces eddy currents and thereby minimizes electrical energy loss.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch7-pb44",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t1",
+      "subTopicId": "physics-7-t1-s2",
+      "topicCode": "7.1.2",
+      "layer": 1,
+      "level": "L1",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": 2024,
+      "question": "प्रेरणिक / धारितीय प्रतिघात (X<sub>L</sub>, X<sub>C</sub>) का SI मात्रक क्या होता है?",
+      "questionEn": "What is the SI unit of Inductive / Capacitive reactance (X<sub>L</sub>, X<sub>C</sub>)?",
+      "options": [
+        "हेनरी (H)",
+        "सीमेंस (S)",
+        "फैराड (F)",
+        "ओम (Ω)"
+      ],
+      "optionsEn": [
+        "Henry (H)",
+        "Siemens (S)",
+        "Farad (F)",
+        "Ohm (Ω)"
+      ],
+      "correctIndex": 3,
+      "explanation": "प्रेरणिक / धारितीय प्रतिघात (X<sub>L</sub>, X<sub>C</sub>) का मानक SI मात्रक ओम (Ω) होता है।",
+      "explanationEn": "The standard SI unit of Inductive / Capacitive reactance (X<sub>L</sub>, X<sub>C</sub>) is Ohm (Ω).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch7-pb45",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t1",
+      "subTopicId": "physics-7-t1-s2",
+      "topicCode": "7.1.2",
+      "layer": 3,
+      "level": "L3",
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": 2024,
+      "question": "प्रेरणिक / धारितीय प्रतिघात (X<sub>L</sub>, X<sub>C</sub>) का विमीय सूत्र (Dimensional formula) क्या है?",
+      "questionEn": "What is the dimensional formula of Inductive / Capacitive reactance (X<sub>L</sub>, X<sub>C</sub>)?",
+      "options": [
+        "[ML<sup>2</sup>T<sup>−3</sup>A<sup>−2</sup>]",
+        "[ML<sup>2</sup>T<sup>−2</sup>A<sup>−2</sup>]",
+        "[M<sup>−1</sup>L<sup>−2</sup>T<sup>4</sup>A<sup>2</sup>]",
+        "[ML<sup>3</sup>T<sup>−3</sup>A<sup>−2</sup>]"
+      ],
+      "optionsEn": [
+        "[ML<sup>2</sup>T<sup>−3</sup>A<sup>−2</sup>]",
+        "[ML<sup>2</sup>T<sup>−2</sup>A<sup>−2</sup>]",
+        "[M<sup>−1</sup>L<sup>−2</sup>T<sup>4</sup>A<sup>2</sup>]",
+        "[ML<sup>3</sup>T<sup>−3</sup>A<sup>−2</sup>]"
+      ],
+      "correctIndex": 0,
+      "explanation": "SI मात्रक Ohm (Ω) से प्रेरणिक / धारितीय प्रतिघात (X<sub>L</sub>, X<sub>C</sub>) का विमीय सूत्र [ML<sup>2</sup>T<sup>−3</sup>A<sup>−2</sup>] प्राप्त होता है।",
+      "explanationEn": "From its SI unit Ohm (Ω), the dimensional formula of Inductive / Capacitive reactance (X<sub>L</sub>, X<sub>C</sub>) is [ML<sup>2</sup>T<sup>−3</sup>A<sup>−2</sup>].",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch7-pb96",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t1",
+      "subTopicId": "physics-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": 2024,
+      "question": "प्रत्यावर्ती धारा (AC) के शिखर मान I<sub>0</sub> तथा वर्ग-माध्य-मूल मान I<sub>rms</sub> में संबंध है:",
+      "questionEn": "The relation between peak current I<sub>0</sub> and rms current I<sub>rms</sub> of sinusoidal AC is:",
+      "options": [
+        "I<sub>rms</sub> = √2 I<sub>0</sub>",
+        "I<sub>rms</sub> = 2I<sub>0</sub> / π",
+        "I<sub>rms</sub> = I<sub>0</sub> / 2",
+        "I<sub>rms</sub> = I<sub>0</sub> / √2 = 0.707 I<sub>0</sub>"
+      ],
+      "optionsEn": [
+        "I<sub>rms</sub> = √2 I<sub>0</sub>",
+        "I<sub>rms</sub> = 2I<sub>0</sub> / π",
+        "I<sub>rms</sub> = I<sub>0</sub> / 2",
+        "I<sub>rms</sub> = I<sub>0</sub> / √2 = 0.707 I<sub>0</sub>"
+      ],
+      "correctIndex": 3,
+      "explanation": "पूर्ण चक्र में I<sub>rms</sub> = I<sub>0</sub>/√2 ≈ 0.707 I<sub>0</sub> होता है।",
+      "explanationEn": "Over a full cycle, I<sub>rms</sub> = I<sub>0</sub>/√2 ≈ 0.707 I<sub>0</sub>.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch7-pb97",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t4",
+      "subTopicId": "physics-7-t4-s1",
+      "topicCode": "7.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": 2024,
+      "question": "शुद्ध प्रेरक (Pure Inductor) तथा शुद्ध संधारित्र (Pure Capacitor) परिपथ में धारा और वोल्टता के बीच कलांतर होता है:",
+      "questionEn": "In pure inductive and pure capacitive AC circuits, the phase difference between voltage and current is:",
+      "options": [
+        "π/2 (90°)",
+        "0°",
+        "π (180°)",
+        "π/4 (45°)"
+      ],
+      "optionsEn": [
+        "π/2 (90°)",
+        "0°",
+        "π (180°)",
+        "π/4 (45°)"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रेरक में धारा π/2 पीछे रहती है तथा संधारित्र में धारा π/2 आगे रहती है।",
+      "explanationEn": "Current lags voltage by π/2 in an inductor and leads by π/2 in a capacitor.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch7-pb98",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t6",
+      "subTopicId": "physics-7-t6-s1",
+      "topicCode": "7.6",
+      "layer": 3,
+      "level": "L3",
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": 2024,
+      "question": "श्रेणी LCR परिपथ की अनुनादी आवृत्ति (Resonant frequency f<sub>r</sub>) का सूत्र है:",
+      "questionEn": "The resonant frequency (f<sub>r</sub>) of a series LCR circuit is:",
+      "options": [
+        "f<sub>r</sub> = 2π√(LC)",
+        "f<sub>r</sub> = 1 / √(LC)",
+        "f<sub>r</sub> = √(L/C) / 2π",
+        "f<sub>r</sub> = 1 / (2π√(LC))"
+      ],
+      "optionsEn": [
+        "f<sub>r</sub> = 2π√(LC)",
+        "f<sub>r</sub> = 1 / √(LC)",
+        "f<sub>r</sub> = √(L/C) / 2π",
+        "f<sub>r</sub> = 1 / (2π√(LC))"
+      ],
+      "correctIndex": 3,
+      "explanation": "अनुनाद पर X<sub>L</sub> = X<sub>C</sub> ⇒ ω<sub>r</sub> = 1/√(LC) तथा f<sub>r</sub> = 1/(2π√(LC))।",
+      "explanationEn": "At resonance X<sub>L</sub> = X<sub>C</sub>, giving ω<sub>r</sub> = 1/√(LC) and f<sub>r</sub> = 1/(2π√(LC)).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch7-pb99",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t6",
+      "subTopicId": "physics-7-t6-s1",
+      "topicCode": "7.6",
+      "layer": 3,
+      "level": "L3",
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": 2024,
+      "question": "श्रेणी LCR परिपथ में अनुनाद पर शक्ति गुणांक (Power factor cosφ) का मान होता है:",
+      "questionEn": "At resonance in a series LCR circuit, the power factor (cosφ) is:",
+      "options": [
+        "0",
+        "1/√2",
+        "1 (अधिकतम)",
+        "0.5"
+      ],
+      "optionsEn": [
+        "0",
+        "1/√2",
+        "1 (Maximum)",
+        "0.5"
+      ],
+      "correctIndex": 2,
+      "explanation": "अनुनाद पर Z = R तथा φ = 0°, अतः cosφ = R/Z = 1।",
+      "explanationEn": "At resonance Z = R and φ = 0°, so power factor cosφ = R/Z = 1.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch7-pb100",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t6",
+      "subTopicId": "physics-7-t6-s1",
+      "topicCode": "7.6",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": 2024,
+      "question": "वाटहीन धारा (Wattless current) किस परिपथ में प्रवाहित होती है?",
+      "questionEn": "Wattless current flows in an AC circuit containing:",
+      "options": [
+        "शुद्ध प्रेरक या शुद्ध संधारित्र (φ = 90°)",
+        "अनुनादी LCR परिपथ",
+        "दिष्ट धारा परिपथ",
+        "शुद्ध प्रतिरोधक (φ = 0°)"
+      ],
+      "optionsEn": [
+        "Pure inductor or pure capacitor (φ = 90°)",
+        "Resonant LCR circuit",
+        "DC circuit",
+        "Pure resistor (φ = 0°)"
+      ],
+      "correctIndex": 0,
+      "explanation": "P<sub>avg</sub> = V<sub>rms</sub>I<sub>rms</sub>cos 90° = 0 होने के कारण इसे वाटहीन धारा कहते हैं।",
+      "explanationEn": "Because cos 90° = 0, average power consumed is zero (wattless current).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch7-pb101",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t2",
+      "subTopicId": "physics-7-t2-s3",
+      "topicCode": "7.2.3",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": 2024,
+      "question": "ऊँचाई ट्रांसफॉर्मर (Step-up transformer) में कौन-सी राशि बढ़ती है?",
+      "questionEn": "Which quantity increases in an ideal step-up transformer?",
+      "options": [
+        "धारा (Current)",
+        "आवृत्ति (Frequency)",
+        "शक्ति (Power)",
+        "वोल्टता (Voltage)"
+      ],
+      "optionsEn": [
+        "Current",
+        "Frequency",
+        "Power",
+        "Voltage"
+      ],
+      "correctIndex": 3,
+      "explanation": "ऊँचाई ट्रांसफॉर्मर वोल्टता बढ़ाता है और धारा घटाता है; आवृत्ति व शक्ति अपरिवर्तित रहती हैं।",
+      "explanationEn": "Step-up transformer raises voltage and lowers current while keeping frequency & power constant.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch7-pb145",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t2",
+      "subTopicId": "physics-7-t2-s3",
+      "topicCode": "7.2.3",
+      "layer": 4,
+      "level": "L4",
+      "difficulty": "hard",
+      "source": "board",
+      "year": 2024,
+      "question": "कथन (A): ट्रांसफॉर्मर दिष्ट धारा (DC) पर कार्य नहीं कर सकता। | कारण (R): नियत DC से चुंबकीय फ्लक्स में कोई परिवर्तन (dΦ/dt = 0) नहीं होता, अतः द्वितीयक कुंडली में वि.वा.ब. प्रेरित नहीं होता।",
+      "questionEn": "Assertion (A): A transformer cannot work on steady DC. | Reason (R): Steady DC produces constant flux (dΦ/dt = 0), so no emf is induced in the secondary coil.",
+      "options": [
+        "कथन (A) और कारण (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है",
+        "कथन (A) और कारण (R) दोनों सत्य हैं, पर (R), (A) की सही व्याख्या नहीं है",
+        "कथन (A) सत्य है, लेकिन कारण (R) असत्य है",
+        "कथन (A) असत्य है, लेकिन कारण (R) सत्य है"
+      ],
+      "optionsEn": [
+        "Both Assertion (A) and Reason (R) are true, and (R) is the correct explanation of (A)",
+        "Both Assertion (A) and Reason (R) are true, but (R) is NOT the correct explanation of (A)",
+        "Assertion (A) is true, but Reason (R) is false",
+        "Assertion (A) is false, but Reason (R) is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "ट्रांसफॉर्मर अन्योन्य प्रेरण पर कार्य करता है जिसके लिए परिवर्ती फ्लक्स आवश्यक है।",
+      "explanationEn": "Transformers rely on mutual induction which requires time-varying flux.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics-ch7-pb546",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t2",
+      "subTopicId": "physics-7-t2-s1",
+      "topicCode": "7.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": 2024,
+      "question": "किसी प्रत्यावर्ती वोल्टता का शिखर मान V<sub>0</sub> = 100 V है। इसका वर्ग-माध्य-मूल मान (V<sub>rms</sub>) लगभग होगा:",
+      "questionEn": "The peak value of an AC voltage is V<sub>0</sub> = 100 V. Find its rms value (V<sub>rms</sub>):",
+      "options": [
+        "70.7 V",
+        "141.4 V",
+        "100 V",
+        "35.4 V"
+      ],
+      "optionsEn": [
+        "70.7 V",
+        "141.4 V",
+        "100 V",
+        "35.4 V"
+      ],
+      "correctIndex": 0,
+      "explanation": "V<sub>rms</sub> = V<sub>0</sub> / √2 = 100 / 1.414 ≈ 70.7 V।",
+      "explanationEn": "V<sub>rms</sub> = V<sub>0</sub> / √2 ≈ 70.7 V.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch7-pb547",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t2",
+      "subTopicId": "physics-7-t2-s1",
+      "topicCode": "7.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": 2024,
+      "question": "किसी प्रत्यावर्ती वोल्टता का शिखर मान V<sub>0</sub> = 141.4 V है। इसका वर्ग-माध्य-मूल मान (V<sub>rms</sub>) लगभग होगा:",
+      "questionEn": "The peak value of an AC voltage is V<sub>0</sub> = 141.4 V. Find its rms value (V<sub>rms</sub>):",
+      "options": [
+        "50 V",
+        "200 V",
+        "141.4 V",
+        "100 V"
+      ],
+      "optionsEn": [
+        "50 V",
+        "200 V",
+        "141.4 V",
+        "100 V"
+      ],
+      "correctIndex": 3,
+      "explanation": "V<sub>rms</sub> = V<sub>0</sub> / √2 = 141.4 / 1.414 ≈ 100 V।",
+      "explanationEn": "V<sub>rms</sub> = V<sub>0</sub> / √2 ≈ 100 V.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch7-pb548",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t2",
+      "subTopicId": "physics-7-t2-s1",
+      "topicCode": "7.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": 2024,
+      "question": "किसी प्रत्यावर्ती वोल्टता का शिखर मान V<sub>0</sub> = 200 V है। इसका वर्ग-माध्य-मूल मान (V<sub>rms</sub>) लगभग होगा:",
+      "questionEn": "The peak value of an AC voltage is V<sub>0</sub> = 200 V. Find its rms value (V<sub>rms</sub>):",
+      "options": [
+        "70.7 V",
+        "200 V",
+        "282.8 V",
+        "141.4 V"
+      ],
+      "optionsEn": [
+        "70.7 V",
+        "200 V",
+        "282.8 V",
+        "141.4 V"
+      ],
+      "correctIndex": 3,
+      "explanation": "V<sub>rms</sub> = V<sub>0</sub> / √2 = 200 / 1.414 ≈ 141.4 V।",
+      "explanationEn": "V<sub>rms</sub> = V<sub>0</sub> / √2 ≈ 141.4 V.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch7-pb549",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t2",
+      "subTopicId": "physics-7-t2-s1",
+      "topicCode": "7.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": 2024,
+      "question": "किसी प्रत्यावर्ती वोल्टता का शिखर मान V<sub>0</sub> = 220 V है। इसका वर्ग-माध्य-मूल मान (V<sub>rms</sub>) लगभग होगा:",
+      "questionEn": "The peak value of an AC voltage is V<sub>0</sub> = 220 V. Find its rms value (V<sub>rms</sub>):",
+      "options": [
+        "311.1 V",
+        "155.6 V",
+        "77.8 V",
+        "220 V"
+      ],
+      "optionsEn": [
+        "311.1 V",
+        "155.6 V",
+        "77.8 V",
+        "220 V"
+      ],
+      "correctIndex": 1,
+      "explanation": "V<sub>rms</sub> = V<sub>0</sub> / √2 = 220 / 1.414 ≈ 155.6 V।",
+      "explanationEn": "V<sub>rms</sub> = V<sub>0</sub> / √2 ≈ 155.6 V.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch7-pb550",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t2",
+      "subTopicId": "physics-7-t2-s1",
+      "topicCode": "7.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": 2024,
+      "question": "किसी प्रत्यावर्ती वोल्टता का शिखर मान V<sub>0</sub> = 282.8 V है। इसका वर्ग-माध्य-मूल मान (V<sub>rms</sub>) लगभग होगा:",
+      "questionEn": "The peak value of an AC voltage is V<sub>0</sub> = 282.8 V. Find its rms value (V<sub>rms</sub>):",
+      "options": [
+        "282.8 V",
+        "399.9 V",
+        "100 V",
+        "200 V"
+      ],
+      "optionsEn": [
+        "282.8 V",
+        "399.9 V",
+        "100 V",
+        "200 V"
+      ],
+      "correctIndex": 3,
+      "explanation": "V<sub>rms</sub> = V<sub>0</sub> / √2 = 282.8 / 1.414 ≈ 200 V।",
+      "explanationEn": "V<sub>rms</sub> = V<sub>0</sub> / √2 ≈ 200 V.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch7-pb551",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t2",
+      "subTopicId": "physics-7-t2-s1",
+      "topicCode": "7.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": 2024,
+      "question": "किसी प्रत्यावर्ती वोल्टता का शिखर मान V<sub>0</sub> = 311 V है। इसका वर्ग-माध्य-मूल मान (V<sub>rms</sub>) लगभग होगा:",
+      "questionEn": "The peak value of an AC voltage is V<sub>0</sub> = 311 V. Find its rms value (V<sub>rms</sub>):",
+      "options": [
+        "219.9 V",
+        "311 V",
+        "439.8 V",
+        "110 V"
+      ],
+      "optionsEn": [
+        "219.9 V",
+        "311 V",
+        "439.8 V",
+        "110 V"
+      ],
+      "correctIndex": 0,
+      "explanation": "V<sub>rms</sub> = V<sub>0</sub> / √2 = 311 / 1.414 ≈ 219.9 V।",
+      "explanationEn": "V<sub>rms</sub> = V<sub>0</sub> / √2 ≈ 219.9 V.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch7-pb552",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t2",
+      "subTopicId": "physics-7-t2-s1",
+      "topicCode": "7.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": 2024,
+      "question": "किसी प्रत्यावर्ती वोल्टता का शिखर मान V<sub>0</sub> = 400 V है। इसका वर्ग-माध्य-मूल मान (V<sub>rms</sub>) लगभग होगा:",
+      "questionEn": "The peak value of an AC voltage is V<sub>0</sub> = 400 V. Find its rms value (V<sub>rms</sub>):",
+      "options": [
+        "141.4 V",
+        "282.8 V",
+        "565.7 V",
+        "399.9 V"
+      ],
+      "optionsEn": [
+        "141.4 V",
+        "282.8 V",
+        "565.7 V",
+        "399.9 V"
+      ],
+      "correctIndex": 1,
+      "explanation": "V<sub>rms</sub> = V<sub>0</sub> / √2 = 400 / 1.414 ≈ 282.8 V।",
+      "explanationEn": "V<sub>rms</sub> = V<sub>0</sub> / √2 ≈ 282.8 V.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch7-pb553",
+      "chapterId": 7,
+      "chapterTitle": "प्रत्यावर्ती धारा",
+      "chapterTitleEn": "Alternating Current",
+      "topicId": "physics-7-t2",
+      "subTopicId": "physics-7-t2-s1",
+      "topicCode": "7.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": 2024,
+      "question": "किसी प्रत्यावर्ती वोल्टता का शिखर मान V<sub>0</sub> = 424.2 V है। इसका वर्ग-माध्य-मूल मान (V<sub>rms</sub>) लगभग होगा:",
+      "questionEn": "The peak value of an AC voltage is V<sub>0</sub> = 424.2 V. Find its rms value (V<sub>rms</sub>):",
+      "options": [
+        "150 V",
+        "424.1 V",
+        "599.9 V",
+        "300 V"
+      ],
+      "optionsEn": [
+        "150 V",
+        "424.1 V",
+        "599.9 V",
+        "300 V"
+      ],
+      "correctIndex": 3,
+      "explanation": "V<sub>rms</sub> = V<sub>0</sub> / √2 = 424.2 / 1.414 ≈ 300 V।",
+      "explanationEn": "V<sub>rms</sub> = V<sub>0</sub> / √2 ≈ 300 V.",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "phy7-s1",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "marks": 2,
+      "question": "प्रत्यावर्ती धारा के वर्ग माध्य मूल (RMS) मान से आप क्या समझते हैं? इसका शिखर मान से संबंध लिखें।",
+      "answerPoints": [
+        "प्रत्यावर्ती धारा के एक पूर्ण चक्र के लिए धारा के वर्ग (I²) के औसत मान के वर्गमूल को वर्ग माध्य मूल मान कहते हैं। संबंध: Iᵣₘₛ = I₀ / √2 = 0.707 I₀।"
+      ],
+      "questionEn": "What do you mean by RMS value of AC? Write its relation with peak value.",
+      "answerPointsEn": [
+        "Square root of mean of squares of instantaneous AC over one complete cycle is RMS value. Relation: Iᵣₘₛ = I₀/√2 = 0.707 I₀."
+      ],
+      "variants": []
+    },
+    {
+      "id": "phy7-s2",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "marks": 2,
+      "question": "चोक कुंडली (Choke Coil) क्या है? इसका उपयोग दिष्ट धारा (DC) परिपथ में क्यों नहीं किया जाता?",
+      "answerPoints": [
+        "चोक कुंडली उच्च प्रेरकत्व (L) व नगण्य प्रतिरोध (R) की कुंडली है जो बिना ऊर्जा व्यय के AC धारा को नियंत्रित करती है। DC के लिए आवृत्ति f = 0 होने से प्रेरण प्रतिघात XL = 2πfL = 0 हो जाता है और कुंडली का प्रतिरोध शून्य होने के कारण यह DC को नियंत्रित नहीं कर पाती।"
+      ],
+      "questionEn": "What is a choke coil? Why cannot it be used in a DC circuit?",
+      "answerPointsEn": [
+        "A choke coil has high inductance (L) and negligible resistance (R) to control AC without energy loss. For DC, f = 0 so XL = 2πfL = 0, hence it cannot limit DC."
+      ],
+      "variants": [],
+      "topicId": "physics-7-t6",
+      "topicCode": "7.6",
+      "subTopicId": "physics-7-t6-s1"
+    },
+    {
+      "id": "phy7-s3",
+      "year": "BSEB 2014, 2018, 2022, 2026",
+      "marks": 2,
+      "question": "वाटहीन धारा (Wattless Current) तथा शक्ति गुणांक (Power Factor) को परिभाषित करें।",
+      "answerPoints": [
+        "शक्ति गुणांक: AC परिपथ के वास्तविक प्रतिरोध (R) तथा कुल प्रतिबाधा (Z) के अनुपात (cosφ = R / Z) को शक्ति गुणांक कहते हैं।",
+        "वाटहीन धारा: यदि किसी AC परिपथ में प्रतिरोध शून्य (R = 0, φ = 90°) हो, तो परिपथ में धारा प्रवाहित होने पर भी औसत शक्ति क्षय (P = Vᵣₘₛ Iᵣₘₛ cos90° = 0) शून्य रहता है, ऐसी धारा को वाटहीन धारा कहते हैं।"
+      ],
+      "questionEn": "Define wattless current and power factor.",
+      "answerPointsEn": [
+        "Power factor: Ratio of resistance R to total impedance Z in an AC circuit (cosφ = R/Z).",
+        "Wattless current: Current flowing in an AC circuit with zero average power consumption (when R = 0, φ = 90°, cos90° = 0)."
+      ],
+      "variants": [],
+      "topicId": "physics-7-t7",
+      "topicCode": "7.7",
+      "subTopicId": "physics-7-t7-s1"
+    },
+    {
+      "id": "phy7-su1",
+      "year": "BSEB 2022",
+      "variants": [],
+      "question": "ट्रांसफॉर्मर का उपयोग दिष्ट धारा (DC) के साथ क्यों नहीं किया जा सकता?",
+      "questionEn": "Why cannot a transformer be used with Direct Current (DC)?",
+      "answerPoints": [
+        "DC का मान व दिशा नियत रहने से चुंबकीय फ्लक्स में कोई परिवर्तन (dΦ/dt = 0) नहीं होता, अतः द्वितीयक कुंडली में कोई प्रेरित EMF उत्पन्न नहीं होता और प्राथमिक कुंडली जल सकती है।"
+      ],
+      "answerPointsEn": [
+        "DC produces constant magnetic flux (dΦ/dt = 0), so no EMF is induced in the secondary coil and primary winding may burn due to low resistance."
+      ]
+    },
+    {
+      "id": "phy7-s5",
+      "year": "BSEB 2016, 2021",
+      "marks": 2,
+      "question": "वाटहीन धारा (Wattless Current) क्या है?",
+      "questionEn": "What is wattless current?",
+      "answerPoints": [
+        "जब AC परिपथ में वोल्टता और धारा के बीच कलांतर 90° हो (शुद्ध प्रेरक या संधारित्र), तो औसत शक्ति क्षय P = Vᵣₘₛ Iᵣₘₛ cos90° = 0 होता है। ऐसी धारा को वाटहीन धारा कहते हैं।"
+      ],
+      "answerPointsEn": [
+        "When phase angle between AC voltage and current is 90° (pure L or C), average power consumed is zero (P = VI cos90° = 0). This current is called wattless current."
+      ],
+      "variants": []
+    },
+    {
+      "id": "phy7-s6",
+      "year": "BSEB 2019, 2024",
+      "marks": 2,
+      "question": "चोक कुंडली (Choke Coil) का सिद्धांत एवं उपयोग लिखें।",
+      "questionEn": "State the principle and use of a choke coil.",
+      "answerPoints": [
+        "चोक कुंडली उच्च प्रेरकत्व L तथा अत्यंत कम प्रतिरोध R वाली कुंडली है जो लगभग शून्य ऊर्जा क्षय (वाटहीन धारा) के साथ AC धारा को नियंत्रित करती है। उपयोग: ट्यूबलाइट में।"
+      ],
+      "answerPointsEn": [
+        "A choke coil has high inductance L and very low resistance R to control AC current with negligible power loss. Used in fluorescent tubes."
+      ],
+      "variants": []
+    },
+    {
+      "id": "phy_hw_ch07_sq_01",
+      "year": 2025,
+      "marks": 2,
+      "question": "प्रत्यावर्ती धारा के वर्ग माध्य मूल मान ($i_{\\text{rms}}$) की परिभाषा लिखिए तथा सिद्ध कीजिए कि $i_{\\text{rms}} = \\frac{i_0}{\\sqrt{2}}$।",
+      "answerPoints": [
+        "एक पूर्ण साइकिल के लिए प्रत्यावर्ती धारा के वर्ग के औसत मान के वर्गमूल को $i_{\\text{rms}}$ कहते हैं: $i_{\\text{rms}} = \\sqrt{(i^2)_{\\text{avg}}}$।",
+        "$(i^2)_{\\text{avg}} = \\frac{i_0^2}{T}\\int_0^T \\sin^2\\omega t\\,dt = \\frac{i_0^2}{T}\\int_0^T \\frac{1 - \\cos 2\\omega t}{2}\\,dt = \\frac{i_0^2}{2} ⟹ i_{\\text{rms}} = \\frac{i_0}{\\sqrt{2}} = 0.707 i_0$।"
+      ],
+      "questionEn": "Define RMS value of alternating current ($i_{\\text{rms}}$) and prove that $i_{\\text{rms}} = \\frac{i_0}{\\sqrt{2}}$.",
+      "answerPointsEn": [
+        "The square root of the average of the square of AC over one complete cycle is $i_{\\text{rms}} = \\sqrt{(i^2)_{\\text{avg}}}$.",
+        "$(i^2)_{\\text{avg}} = \\frac{i_0^2}{T}\\int_0^T \\sin^2\\omega t\\,dt = \\frac{i_0^2}{T}\\int_0^T \\frac{1 - \\cos 2\\omega t}{2}\\,dt = \\frac{i_0^2}{2} ⟹ i_{\\text{rms}} = \\frac{i_0}{\\sqrt{2}} = 0.707 i_0$."
+      ],
+      "variants": []
+    },
+    {
+      "id": "phy_hw_ch07_sq_02",
+      "year": 2025,
+      "marks": 2,
+      "question": "चोक कुण्डली क्या है? इसका उपयोग दिष्ट धारा (DC) परिपथ में क्यों नहीं किया जाता?",
+      "answerPoints": [
+        "चोक कुण्डली स्वप्रेरण पर आधारित उच्च प्रेरकत्व ($L$) व नगण्य प्रतिरोध ($R$) की कुण्डली है जो AC परिपथ में लगभग शून्य ऊर्जा ह्रास ($\\cos\\phi = R/Z \\approx 0$) के साथ धारा नियंत्रित करती है।",
+        "दिष्ट धारा (DC) के लिए आवृत्ति $f = 0$ ($\\omega = 0$) होती है, जिससे प्रेरण प्रतिघात $X_L = \\omega L = 0$ हो जाता है और केवल नगण्य ओमीय प्रतिरोध रह जाता है; अतः यह DC धारा नियंत्रित नहीं कर सकती।"
+      ],
+      "questionEn": "What is a choke coil? Why is it not used in a direct current (DC) circuit?",
+      "answerPointsEn": [
+        "A choke coil is a high-inductance ($L$), negligible-resistance ($R$) coil working on self-induction that limits AC current with nearly zero power loss ($\\cos\\phi = R/Z \\approx 0$).",
+        "For DC, frequency $f = 0$ ($\\omega = 0$), so inductive reactance $X_L = \\omega L = 0$, leaving only negligible ohmic resistance; hence it cannot control DC."
+      ],
+      "variants": [],
+      "topicId": "physics-7-t7",
+      "topicCode": "7.7",
+      "subTopicId": "physics-7-t7-s1"
+    },
+    {
+      "id": "phy_hw_ch07_sq_03",
+      "year": 2025,
+      "marks": 2,
+      "question": "वाटहीन धारा/परिपथ तथा शक्ति गुणांक को परिभाषित कीजिए।",
+      "answerPoints": [
+        "शक्ति गुणांक: किसी AC परिपथ में औसत शक्ति $\\bar{P} = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi$ होती है, जहाँ $\\cos\\phi = \\frac{R}{Z}$ को शक्ति गुणांक कहते हैं।",
+        "वाटहीन परिपथ: ऐसा परिपथ जिसमें धारा प्रवाहित होने पर भी औसत शक्ति क्षय शून्य हो ($\\bar{P} = 0$, अर्थात् $\\cos\\phi = 0$ या $\\phi = 90^\\circ$)।"
+      ],
+      "questionEn": "Define wattless circuit and power factor.",
+      "answerPointsEn": [
+        "Power factor: In an AC circuit, average power is $\\bar{P} = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi$, where $\\cos\\phi = \\frac{R}{Z}$ is called the power factor.",
+        "Wattless circuit: An AC circuit in which average power dissipation is zero even though current flows ($\\bar{P} = 0$, i.e., $\\cos\\phi = 0$ or $\\phi = 90^\\circ$)."
+      ],
+      "variants": [],
+      "topicId": "physics-7-t7",
+      "topicCode": "7.7",
+      "subTopicId": "physics-7-t7-s1"
+    },
+    {
+      "id": "phy_hw_ch07_sq_04",
+      "year": 2025,
+      "marks": 2,
+      "question": "भँवर धाराएँ क्या हैं? ट्रांसफार्मर में होने वाली प्रमुख ऊर्जा हानियों को कम करने के उपाय लिखिए।",
+      "answerPoints": [
+        "भँवर धाराएँ: परिवर्ती चुम्बकीय क्षेत्र में रखे धात्विक क्रोड के सम्पूर्ण आयतन में फ्लक्स परिवर्तन से उत्पन्न चक्करदार प्रेरित धाराएँ भँवर धाराएँ कहलाती हैं।",
+        "उपाय: भँवर धारा हानि कम करने हेतु पटलित क्रोड, फ्लक्स व शैथिल्य हानि कम करने हेतु नर्म लोहे का क्रोड, तथा ताम्र/प्रतिरोध हानि कम करने हेतु मोटे ताँबे के तार का प्रयोग करते हैं।"
+      ],
+      "questionEn": "What are eddy currents? State methods to minimize energy losses in a transformer.",
+      "answerPointsEn": [
+        "Eddy currents: Swirling induced currents produced throughout the volume of a metallic core placed in a changing magnetic field.",
+        "Remedies: Laminated core to reduce eddy current loss, soft iron core to reduce flux and hysteresis losses, and thick copper wires to reduce copper/resistance loss."
+      ],
+      "variants": []
+    },
+    {
+      "year": 2024,
+      "marks": 2,
+      "question": "प्रत्यावर्ती धारा के वर्ग-माध्य-मूल (RMS) मान तथा शिखर मान में संबंध लिखिए।",
+      "answerPoints": [
+        "I_rms = I₀ / √2 ≈ 0.707 I₀।",
+        "V_rms = V₀ / √2 ≈ 0.707 V₀ (घरेलू AC 220 V का शिखर मान ≈ 311 V होता है)।"
+      ],
+      "questionEn": "Write the relation between RMS value and peak value of alternating current.",
+      "answerPointsEn": [
+        "I_rms = I₀ / √2 ≈ 0.707 I₀.",
+        "V_rms = V₀ / √2 ≈ 0.707 V₀ (for 220 V domestic AC, peak voltage V₀ ≈ 311 V)."
+      ],
+      "id": "phy_ext_ch07_sq_01",
+      "variants": []
+    },
+    {
+      "year": 2023,
+      "marks": 2,
+      "question": "प्रेरणिक प्रतिघात (X_L) और धारितीय प्रतिघात (X_C) की आवृत्ति पर निर्भरता लिखिए।",
+      "answerPoints": [
+        "X_L = ωL = 2πfL (आवृत्ति f के समानुपाती; DC के लिए X_L = 0)।",
+        "X_C = 1/(ωC) = 1/(2πfC) (आवृत्ति f के व्युत्क्रमानुपाती; DC के लिए X_C = ∞)।"
+      ],
+      "questionEn": "State how inductive reactance (X_L) and capacitive reactance (X_C) depend on frequency.",
+      "answerPointsEn": [
+        "X_L = ωL = 2πfL (directly proportional to f; for DC, X_L = 0).",
+        "X_C = 1/(ωC) = 1/(2πfC) (inversely proportional to f; for DC, X_C = ∞)."
+      ],
+      "id": "phy_ext_ch07_sq_02",
+      "variants": []
+    },
+    {
+      "year": 2022,
+      "marks": 2,
+      "question": "वाटहीन धारा (Wattless Current) क्या है? यह किस परिपथ में प्राप्त होती है?",
+      "answerPoints": [
+        "वह AC धारा जिसके प्रवाहित होने पर परिपथ में औसत शक्ति क्षय शून्य हो, वाटहीन धारा कहलाती है।",
+        "यह शुद्ध प्रेरक (L) या शुद्ध संधारित्र (C) परिपथ में प्राप्त होती है (जहाँ φ = 90°, cosφ = 0)।"
+      ],
+      "questionEn": "What is wattless current? In which circuit does it flow?",
+      "answerPointsEn": [
+        "AC current that flows with zero average power consumption is called wattless current.",
+        "It occurs in a purely inductive (L) or purely capacitive (C) circuit (phase φ = 90°, cosφ = 0)."
+      ],
+      "id": "phy_ext_ch07_sq_03",
+      "variants": [],
+      "topicId": "physics-7-t7",
+      "topicCode": "7.7",
+      "subTopicId": "physics-7-t7-s1"
+    },
+    {
+      "year": 2021,
+      "marks": 2,
+      "question": "श्रेणी L-C-R परिपथ में अनुनाद (Resonance) की शर्त तथा अनुनादी आवृत्ति का सूत्र लिखिए।",
+      "answerPoints": [
+        "अनुनाद पर X_L = X_C तथा प्रतिबाधा न्यूनतम (Z = R) होती है।",
+        "अनुनादी आवृत्ति f₀ = 1 / (2π √(LC))।"
+      ],
+      "questionEn": "Write the condition for resonance and formula for resonant frequency in a series LCR circuit.",
+      "answerPointsEn": [
+        "At resonance, X_L = X_C and impedance is minimum (Z = R).",
+        "Resonant frequency f₀ = 1 / (2π √(LC))."
+      ],
+      "id": "phy_ext_ch07_sq_04",
+      "variants": [],
+      "topicId": "physics-7-t6",
+      "topicCode": "7.6",
+      "subTopicId": "physics-7-t6-s1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "phy7-l1",
+      "year": "BSEB 2011, 2015, 2019, 2023, 2026",
+      "marks": 5,
+      "question": "श्रेणी L-C-R प्रत्यावर्ती धारा परिपथ में परिणामी वोल्टता, प्रतिबाधा (Z), कलान्तर तथा अनुनादी आवृत्ति के लिए व्यंजक प्राप्त करें।",
+      "answerPoints": [
+        "श्रेणीक्रम में जुड़े R, L, C में समान धारा I बहने पर VR = IR (I के साथ), VL = IX_L (I से 90° आगे) तथा VC = IX_C (I से 90° पीछे) हैं।",
+        "1. परिणामी वोल्टेज: V = √[VR² + (VL - VC)²] = I√[R² + (XL - XC)²]।",
+        "2. प्रतिबाधा: Z = V / I = √[R² + (XL - XC)²] = √[R² + (ωL - 1/ωC)²]।",
+        "3. कलान्तर: tanφ = (XL - XC) / R।",
+        "4. अनुनादी आवृत्ति: अनुनाद पर XL = XC ⇒ ωL = 1/(ωC) ⇒ fᵣ = 1 / [2π√(LC)]।"
+      ],
+      "questionEn": "Derive resultant voltage, impedance (Z), phase angle, and resonant frequency for a series L-C-R AC circuit.",
+      "answerPointsEn": [
+        "For same current I through series R, L, C: VR = IR (in phase), VL = IX_L (leads by 90°), VC = IX_C (lags by 90°).",
+        "1. Resultant voltage: V = √[VR² + (VL - VC)²] = I√[R² + (XL - XC)²].",
+        "2. Impedance: Z = V/I = √[R² + (ωL - 1/ωC)²].",
+        "3. Phase angle: tanφ = (XL - XC)/R.",
+        "4. Resonant frequency: At XL = XC, fᵣ = 1/[2π√(LC)]."
+      ],
+      "variants": [],
+      "topicId": "physics-7-t6",
+      "topicCode": "7.6",
+      "subTopicId": "physics-7-t6-s1"
+    },
+    {
+      "id": "phy7-l2",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "marks": 5,
+      "question": "ट्रांसफॉर्मर (Transformer) की रचना, सिद्धांत एवं कार्यविधि का वर्णन करें तथा इसमें होने वाली ऊर्जा हानियों को लिखें।",
+      "answerPoints": [
+        "सिद्धांत: ट्रांसफॉर्मर अन्योन्य प्रेरण के सिद्धांत पर कार्य करता है। पटलित नर्म लोहे के क्रोड पर प्राथमिक (Nₚ फेरे) व द्वितीयक (Nₛ फेरे) कुंडलियाँ लिपटी होती हैं। फैराडे नियम से eₛ / eₚ = Vₛ / Vₚ = Nₛ / Nₚ = Iₚ / Iₛ।",
+        "ऊर्जा हानियाँ: (1) ताम्र हानि (I²R), (2) भँवर धारा हानि (पटलित क्रोड से कम होती है), (3) शैथिल्य हानि (नर्म लोहे से कम होती है), (4) चुम्बकीय फ्लक्स क्षरण।"
+      ],
+      "questionEn": "Describe the construction, principle, working, and energy losses of a transformer.",
+      "answerPointsEn": [
+        "Principle: Mutual induction between primary (Nₚ) and secondary (Nₛ) coils wound on a laminated soft iron core. Relation: Vₛ/Vₚ = Nₛ/Nₚ = Iₚ/Iₛ.",
+        "Energy losses: (1) Copper loss (I²R), (2) Eddy current loss (minimized by lamination), (3) Hysteresis loss (minimized by soft iron), (4) Magnetic flux leakage."
+      ],
+      "variants": []
+    },
+    {
+      "id": "phy7-l3",
+      "year": "BSEB 2015, 2020, 2025",
+      "marks": 5,
+      "question": "प्रत्यावर्ती धारा के वर्ग माध्य मूल (RMS) मान की परिभाषा दें तथा सिद्ध करें कि Iᵣₘₛ = I₀/√2 होता है।",
+      "questionEn": "Define RMS value of alternating current and prove that Iᵣₘₛ = I₀/√2.",
+      "answerPoints": [
+        "1. परिभाषा: वह स्थायी दिष्ट धारा जो किसी प्रतिरोधक में एक पूर्ण चक्र में उतनी ही ऊष्मा उत्पन्न करे जितनी दी गई AC करती है।",
+        "2. व्युत्पत्ति: I = I₀ sin(ωt)। ऊष्मा H = ∫₀ᵀ I²R dt = I₀²R ∫₀ᵀ sin²(ωt) dt = I₀²R ∫₀ᵀ (1 - cos2ωt)/2 dt = I₀²R (T/2)।",
+        "3. तुलना: परिभाषा से H = I²_rms R T ⇒ I²_rms = I₀²/2 ⇒ Iᵣₘₛ = I₀/√2 = 0.707 I₀।"
+      ],
+      "answerPointsEn": [
+        "1. Definition: Equivalent steady DC that produces the same heat in a resistor over one full cycle as the AC.",
+        "2. Derivation: H = ∫₀ᵀ I₀² sin²(ωt) R dt = I₀² R T / 2.",
+        "3. Equating to I²_rms R T gives Iᵣₘₛ = I₀/√2 = 0.707 I₀."
+      ],
+      "variants": []
+    },
+    {
+      "id": "phy_hw_ch07_lq_01",
+      "year": 2025,
+      "marks": 5,
+      "question": "श्रेणी $L$-$C$-$R$ प्रत्यावर्ती धारा परिपथ के लिए परिणामी वोल्टेज, प्रतिबाधा ($Z$), कलान्तर ($\\phi$) तथा अनुनादी आवृत्ति ($f$) का व्यंजक निगमित कीजिए।",
+      "answerPoints": [
+        "माना प्रेरकत्व $L$, धारिता $C$ तथा प्रतिरोध $R$ श्रेणी क्रम में प्रत्यावर्ती स्रोत $V = V_0\\sin\\omega t$ से जुड़े हैं। इनमें समान धारा $i$ बहने पर सिरों के विभवान्तर क्रमशः $V_L = iX_L$, $V_C = iX_C$ तथा $V_R = iR$ हैं।",
+        "फेज़र आरेख से $V_R$ धारा $i$ की कला में, $V_L$ धारा से $90^\\circ$ अग्रगामी तथा $V_C$ धारा से $90^\\circ$ पश्चगामी होता है। अतः $V_L$ व $V_C$ का परिणामी $(V_L - V_C)$ है जो $V_R$ के लम्बवत् है।",
+        "परिणामी वोल्टेज: $V = \\sqrt{V_R^2 + (V_L - V_C)^2} = i\\sqrt{R^2 + (X_L - X_C)^2}$। अतः परिपथ की प्रतिबाधा $Z = \\frac{V}{i} = \\sqrt{R^2 + (X_L - X_C)^2}$।",
+        "कलान्तर: $\\tan\\phi = \\frac{V_L - V_C}{V_R} = \\frac{X_L - X_C}{R}$ तथा शक्ति गुणांक $\\cos\\phi = \\frac{R}{Z}$।",
+        "अनुनाद की स्थिति: जब $X_L = X_C ⟹ \\omega L = \\frac{1}{\\omega C} ⟹ \\omega = \\frac{1}{\\sqrt{LC}} ⟹ f = \\frac{1}{2\\pi\\sqrt{LC}}$। इस अवस्था में $V_L = V_C$, $V = V_R$ तथा प्रतिबाधा न्यूनतम ($Z_{min} = R$) होती है।"
+      ],
+      "questionEn": "Derive expressions for resultant voltage, impedance ($Z$), phase difference ($\\phi$), and resonant frequency ($f$) of a series $L$-$C$-$R$ AC circuit.",
+      "answerPointsEn": [
+        "Consider $L$, $C$, and $R$ connected in series across $V = V_0\\sin\\omega t$. With common current $i$, voltages across them are $V_L = iX_L$, $V_C = iX_C$, and $V_R = iR$.",
+        "From the phasor diagram, $V_R$ is in phase with $i$, $V_L$ leads $i$ by $90^\\circ$, and $V_C$ lags $i$ by $90^\\circ$. Thus net reactive voltage $(V_L - V_C)$ is perpendicular to $V_R$.",
+        "Resultant voltage: $V = \\sqrt{V_R^2 + (V_L - V_C)^2} = i\\sqrt{R^2 + (X_L - X_C)^2}$. Hence impedance $Z = \\frac{V}{i} = \\sqrt{R^2 + (X_L - X_C)^2}$.",
+        "Phase angle: $\\tan\\phi = \\frac{V_L - V_C}{V_R} = \\frac{X_L - X_C}{R}$ and power factor $\\cos\\phi = \\frac{R}{Z}$.",
+        "Resonance condition: $X_L = X_C ⟹ \\omega L = \\frac{1}{\\omega C} ⟹ f = \\frac{1}{2\\pi\\sqrt{LC}}$. At resonance, $V_L = V_C$, $V = V_R$, and impedance is minimum ($Z_{min} = R$)."
+      ],
+      "variants": [],
+      "topicId": "physics-7-t6",
+      "topicCode": "7.6",
+      "subTopicId": "physics-7-t6-s1"
+    },
+    {
+      "id": "phy_hw_ch07_lq_02",
+      "year": 2025,
+      "marks": 5,
+      "question": "ट्रांसफार्मर का सिद्धान्त, रचना, प्रकार एवं कार्यविधि समझाइए तथा परिणमन अनुपात व दक्षता का सूत्र निगमित कीजिए।",
+      "answerPoints": [
+        "सिद्धान्त: ट्रांसफार्मर अन्योन्य प्रेरण (Mutual Induction) के सिद्धान्त पर कार्य करता है और प्रत्यावर्ती वोल्टेज को बढ़ाने (उच्चायी) या घटाने (अपचायी) के काम आता है।",
+        "रचना: इसमें नर्म लोहे की पृथक्कृत पत्तियों से बना पटलित क्रोड होता है जिस पर ताँबे के विद्युतरोधी तार की दो अलग-अलग कुण्डलियाँ (प्राथमिक $N_p$ फेरे व द्वितीयक $N_s$ फेरे) लिपटी होती हैं। उच्चायी में $N_s > N_p$ तथा अपचायी में $N_s < N_p$।",
+        "कार्यविधि: प्राथमिक कुण्डली में AC प्रवाहित करने पर क्रोड बार-बार चुम्बकित व विचुम्बकित होता है, जिससे द्वितीयक कुण्डली से बद्ध चुम्बकीय फ्लक्स परिवर्तित होता है और उसी आवृत्ति का प्रेरित वि०वा० बल उत्पन्न होता है।",
+        "सूत्र: फैराडे के नियम से $e_p = -N_p\\frac{\\Delta\\phi}{\\Delta t}$ तथा $e_s = -N_s\\frac{\\Delta\\phi}{\\Delta t} ⟹ \\frac{e_s}{e_p} = \\frac{V_s}{V_p} = \\frac{N_s}{N_p} = r$ (परिणमन अनुपात)।",
+        "आदर्श ट्रांसफार्मर में $P_{\\text{in}} = P_{\\text{out}} ⟹ V_p i_p = V_s i_s ⟹ \\frac{V_s}{V_p} = \\frac{i_p}{i_s} = \\frac{N_s}{N_p} = r$। दक्षता $\\eta = \\frac{P_{\\text{out}}}{P_{\\text{in}}} \\times 100\\%$।"
+      ],
+      "questionEn": "Explain the principle, construction, types, and working of a transformer, and derive the expressions for transformation ratio and efficiency.",
+      "answerPointsEn": [
+        "Principle: A transformer works on the principle of Mutual Induction to step up or step down alternating voltage.",
+        "Construction: It consists of a laminated soft iron core wound with two insulated copper coils: primary ($N_p$ turns) and secondary ($N_s$ turns). Step-up has $N_s > N_p$; step-down has $N_s < N_p$.",
+        "Working: Passing AC through the primary coil causes alternating magnetisation of the core, continuously changing magnetic flux linked with the secondary coil and inducing an alternating EMF of the same frequency.",
+        "Formula: By Faraday's law, $e_p = -N_p\\frac{\\Delta\\phi}{\\Delta t}$ and $e_s = -N_s\\frac{\\Delta\\phi}{\\Delta t} ⟹ \\frac{e_s}{e_p} = \\frac{V_s}{V_p} = \\frac{N_s}{N_p} = r$ (transformation ratio).",
+        "For an ideal transformer, $P_{\\text{in}} = P_{\\text{out}} ⟹ V_p i_p = V_s i_s ⟹ \\frac{V_s}{V_p} = \\frac{i_p}{i_s} = \\frac{N_s}{N_p} = r$. Efficiency $\\eta = \\frac{P_{\\text{out}}}{P_{\\text{in}}} \\times 100\\%$."
+      ],
+      "variants": []
+    },
+    {
+      "year": 2024,
+      "marks": 5,
+      "question": "श्रेणी L-C-R प्रत्यावर्ती धारा परिपथ की प्रतिबाधा (Z), कलांतर (φ), तथा अनुनादी आवृत्ति का व्यंजक फेजर आरेख द्वारा ज्ञात कीजिए।",
+      "answerPoints": [
+        "परिणामी वोल्टेज V = √[V_R² + (V_L - V_C)²]।",
+        "प्रतिबाधा Z = √[R² + (X_L - X_C)²], तथा tanφ = (X_L - X_C)/R।",
+        "अनुनाद पर X_L = X_C ⇒ Z_min = R और f₀ = 1 / (2π√(LC))।"
+      ],
+      "questionEn": "Using phasor diagram, derive expressions for impedance (Z), phase angle (φ), and resonant frequency of a series LCR AC circuit.",
+      "answerPointsEn": [
+        "Resultant voltage V = √[V_R² + (V_L - V_C)²].",
+        "Impedance Z = √[R² + (X_L - X_C)²], and tanφ = (X_L - X_C)/R.",
+        "At resonance X_L = X_C ⇒ Z_min = R and f₀ = 1 / (2π√(LC))."
+      ],
+      "id": "phy_ext_ch07_lq_01",
+      "variants": [],
+      "topicId": "physics-7-t6",
+      "topicCode": "7.6",
+      "subTopicId": "physics-7-t6-s1"
+    },
+    {
+      "year": 2022,
+      "marks": 5,
+      "question": "ट्रांसफार्मर का सिद्धांत, संरचना, परिणमन अनुपात तथा ऊर्जा क्षय के चार कारण लिखिए।",
+      "answerPoints": [
+        "सिद्धांत: अन्योन्य प्रेरण (Mutual Induction); यह केवल AC पर कार्य करता है।",
+        "परिणमन अनुपात: V_s / V_p = N_s / N_p = I_p / I_s (आदर्श ट्रांसफार्मर)।",
+        "ऊर्जा क्षय: ताम्र क्षय, लौह/भँवर धारा क्षय, शैथिल्य क्षय, तथा फ्लक्स क्षरण।"
+      ],
+      "questionEn": "Explain the principle, construction, transformation ratio, and four sources of energy loss in a transformer.",
+      "answerPointsEn": [
+        "Principle: Mutual induction; works only on AC.",
+        "Transformation ratio: V_s / V_p = N_s / N_p = I_p / I_s (ideal).",
+        "Energy losses: Copper loss, eddy current loss, hysteresis loss, and flux leakage."
+      ],
+      "id": "phy_ext_ch07_lq_02",
+      "variants": []
+    }
+  ],
+  "fullNotesHtml": "<section class=\"hw-notes-block\" data-hw=\"hw7\"><h3>✍️ हस्तलिखित नोट्स + NCERT इन्फोग्राफिक्स</h3><h3>1. प्रत्यावर्ती धारा, जनरेटर तथा RMS मान</h3><p>चुम्बकीय क्षेत्र $B$ में $N$ फेरों व $A$ क्षेत्रफल की कुण्डली को $\\omega$ कोणीय वेग से घुमाने पर फ्लक्स $\\phi = BA\\cos\\omega t$ तथा प्रेरित विद्युत वाहक बल $e = -N\\frac{d\\phi}{dt} = NBA\\omega\\sin\\omega t = e_0\\sin\\omega t$ उत्पन्न होता है। <b>प्रत्यावर्ती धारा जनरेटर (AC Dynamo)</b> यान्त्रिक ऊर्जा को वैद्युत ऊर्जा में बदलता है (चार भाग: क्षेत्र चुम्बक, आर्मेचर, सर्पी वलय, ब्रुश; फ्लेमिंग के दाएँ हाथ के नियम से कार्य)।</p><p>आवर्तकाल $T = \\frac{2\\pi}{\\omega}$, आवृत्ति $f = \\frac{1}{T} = \\frac{\\omega}{2\\pi}$। पूर्ण चक्र में औसत मान $0$, आधे चक्र में $\\frac{2i_0}{\\pi} = 0.637 i_0$, तथा वर्ग माध्य मूल मान $i_{\\text{rms}} = \\frac{i_0}{\\sqrt{2}} = 0.707 i_0$ व $V_{\\text{rms}} = \\frac{V_0}{\\sqrt{2}} = 0.707 V_0$ होता है।</p><h3>2. विभिन्न AC परिपथ (R, L, C, LR, CR, LC, LCR) एवं अनुनाद</h3><div style=\"background:#f1f5f9;border-left:4px solid #2563eb;padding:10px 14px;margin:10px 0;border-radius:6px;\"><b>त्वरित सूत्र सारणी (Quick Formula Card):</b><br/>• शुद्ध $R$ परिपथ: $\\phi = 0$, $V_R = iR$ | शुद्ध $L$ परिपथ: धारा $90^\\circ$ पश्चगामी, $X_L = \\omega L = 2\\pi f L$<br/>• शुद्ध $C$ परिपथ: धारा $90^\\circ$ अग्रगामी, $X_C = \\frac{1}{\\omega C} = \\frac{1}{2\\pi f C}$<br/>• $L$-$R$ परिपथ: $Z = \\sqrt{R^2 + X_L^2}$, $\\tan\\phi = \\frac{X_L}{R}$ | $C$-$R$ परिपथ: $Z = \\sqrt{R^2 + X_C^2}$, $\\tan\\phi = \\frac{X_C}{R}$<br/>• $L$-$C$-$R$ परिपथ: $Z = \\sqrt{R^2 + (X_L - X_C)^2}$, $\\tan\\phi = \\frac{X_L - X_C}{R}$<br/>• श्रेणी अनुनाद ($X_L = X_C$): $f = \\frac{1}{2\\pi\\sqrt{LC}}$, $Z_{min} = R$, $V = V_R$<br/>• औसत शक्ति: $\\bar{P} = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi$ ($\\cos\\phi = \\frac{R}{Z}$); वाटहीन परिपथ में $\\cos\\phi = 0$ ($\\phi = 90^\\circ$)</div><h3>3. साइक्लोट्रॉन (Cyclotron - 1934, लॉरेंस व लिविंग्स्टन)</h3><p>परस्पर लम्बवत् वैद्युत व चुम्बकीय क्षेत्रों द्वारा धनावेशित कणों को उच्च ऊर्जा तक त्वरित करने की युक्ति (कृत्रिम नाभिकीय विखण्डन में उपयोगी)। डीज ($D_1, D_2$) के भीतर $10^{-6}\\text{ mm}$ पारे का निर्वात होता है। वृत्तीय पथ की त्रिज्या $r = \\frac{mv}{qB}$, आधे चक्कर का समय $T_{\\text{half}} = \\frac{\\pi m}{qB}$ (वेग व त्रिज्या से स्वतन्त्र) तथा $n$ चक्करों में ऊर्जा $K = n \\times 2qV$ होती है।</p><h3>4. चोक कुण्डली, ट्रांसफार्मर एवं L-C दोलन</h3><p><b>चोक कुण्डली:</b> स्वप्रेरण पर आधारित उच्च $L$ व नगण्य $R$ की कुण्डली जो बिना ऊर्जा ह्रास ($\\cos\\phi \\approx 0$) AC धारा नियंत्रित करती है (मर्करी ट्यूब में प्रयुक्त; DC में $X_L = 0$ होने से अनुपयोगी)।</p><p><b>ट्रांसफार्मर:</b> अन्योन्य प्रेरण पर आधारित AC विभव परिवर्तक (उच्चायी व अपचायी)। सूत्र: $\\frac{e_s}{e_p} = \\frac{V_s}{V_p} = \\frac{i_p}{i_s} = \\frac{N_s}{N_p} = r$, दक्षता $\\eta = \\frac{P_{\\text{out}}}{P_{\\text{in}}}\\times 100\\%$। ऊर्जा हानियाँ: फ्लक्स हानि (नर्म लोहे का क्रोड), भँवर धारा हानि (पटलित क्रोड), ताम्र/प्रतिरोध हानि (मोटे ताँबे के तार), शैथिल्य हानि।</p><p><b>L-C दोलन:</b> आवेशित संधारित्र को प्रतिरोधहीन प्रेरक से जोड़ने पर संधारित्र की वैद्युत ऊर्जा तथा प्रेरक की चुम्बकीय ऊर्जा के बीच निरन्तर आदान-प्रदान से वैद्युत दोलन उत्पन्न होते हैं।</p><div class=\"diagram-card\"><h4>📐 श्रेणी L-C-R प्रत्यावर्ती धारा परिपथ एवं फेज़र आरेख (Series L-C-R AC Circuit & Phasor Diagram)</h4><svg viewBox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"320\" fill=\"#f8fafc\" rx=\"10\"/><text x=\"300\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">Series L-C-R AC Circuit &amp; Phasor Diagram (श्रेणी L-C-R परिपथ एवं फेज़र आरेख)</text><defs><marker id=\"arrBlue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#2563eb\"/></marker><marker id=\"arrRed\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#dc2626\"/></marker><marker id=\"arrGreen\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#16a34a\"/></marker></defs><rect x=\"18\" y=\"42\" width=\"272\" height=\"262\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\" rx=\"8\"/><text x=\"154\" y=\"64\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\">1. Series L-C-R Circuit (श्रेणी परिपथ)</text><line x1=\"42\" y1=\"115\" x2=\"62\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 62 115 Q 70 95 78 115 Q 86 95 94 115 Q 102 95 110 115 Q 118 95 126 115\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"94\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e40af\">L (V_L)</text><line x1=\"126\" y1=\"115\" x2=\"152\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"152\" y1=\"98\" x2=\"152\" y2=\"132\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"162\" y1=\"98\" x2=\"162\" y2=\"132\" stroke=\"#16a34a\" stroke-width=\"3\"/><text x=\"157\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#15803d\">C (V_C)</text><line x1=\"162\" y1=\"115\" x2=\"188\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"2\"/><polyline points=\"188,115 195,103 205,127 215,103 225,127 235,103 242,115\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.3\"/><text x=\"215\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#b91c1c\">R (V_R)</text><line x1=\"242\" y1=\"115\" x2=\"264\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"2\"/><polyline points=\"42,115 42,195 134,195\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><polyline points=\"264,115 264,195 174,195\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"154\" cy=\"195\" r=\"20\" fill=\"#eff6ff\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 142 195 Q 148 183 154 195 T 166 195\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/><text x=\"154\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">V = V₀ sin ωt</text><rect x=\"30\" y=\"242\" width=\"248\" height=\"50\" fill=\"#eff6ff\" stroke=\"#93c5fd\" rx=\"6\"/><text x=\"154\" y=\"261\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e3a8a\">Z = √[ R² + (X_L − X_C)² ]</text><text x=\"154\" y=\"280\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" fill=\"#334155\">Resonance (X_L = X_C): f = 1 / (2π√LC)</text><rect x=\"310\" y=\"42\" width=\"272\" height=\"262\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\" rx=\"8\"/><text x=\"446\" y=\"64\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#7c3aed\">2. Phasor Diagram (फेज़र आरेख)</text><line x1=\"385\" y1=\"165\" x2=\"385\" y2=\"85\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#arrBlue)\"/><text x=\"372\" y=\"92\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e40af\">V_L</text><line x1=\"385\" y1=\"165\" x2=\"385\" y2=\"225\" stroke=\"#16a34a\" stroke-width=\"2.2\" marker-end=\"url(#arrGreen)\"/><text x=\"372\" y=\"222\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#15803d\">V_C</text><line x1=\"385\" y1=\"165\" x2=\"535\" y2=\"165\" stroke=\"#dc2626\" stroke-width=\"2.2\" marker-end=\"url(#arrRed)\"/><text x=\"530\" y=\"182\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#b91c1c\">V_R (i)</text><line x1=\"385\" y1=\"112\" x2=\"510\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"510\" y1=\"165\" x2=\"510\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><text x=\"378\" y=\"122\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">V_L−V_C</text><line x1=\"385\" y1=\"165\" x2=\"508\" y2=\"113\" stroke=\"#7c3aed\" stroke-width=\"2.6\" marker-end=\"url(#arrBlue)\"/><text x=\"520\" y=\"110\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#5b21b6\">V</text><path d=\"M 425 165 A 40 40 0 0 0 421 150\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"435\" y=\"158\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">φ</text><rect x=\"326\" y=\"242\" width=\"240\" height=\"50\" fill=\"#f5f3ff\" stroke=\"#c4b5fd\" rx=\"6\"/><text x=\"446\" y=\"261\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#5b21b6\">tan φ = (X_L − X_C) / R</text><text x=\"446\" y=\"280\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" fill=\"#334155\">cos φ = R / Z   |   P = V_rms I_rms cos φ</text></svg><p>L-C-R श्रेणी परिपथ में V_L धारा से 90° अग्रगामी, V_C 90° पश्चगामी तथा V_R समान कला में होता है। प्रतिबाधा Z = √[R² + (X_L − X_C)²]।</p></div></section><section class=\"ncert-subtopic\" data-topic-code=\"7.1\" data-section=\"theory\"><h2>7.1 भूमिका (प्रत्यावर्ती धारा) (Introduction)</h2>\n<p class=\"ncert-overview-lead\"><strong>अध्याय परिचय:</strong> प्रत्यावर्ती धारा (AC) एवं विभवांतर: ऐसी विद्युत धारा जिसका परिमाण व दिशा समय के साथ आवर्ती रूप से परिवर्तित होते हैं: I = I₀ sin(ωt) तथा V = V₀ sin(ωt), जहाँ ω = 2πf = 2π / T कोणीय आवृत्ति है (भारत में घरेलू AC आवृत्ति f = 50 Hz)। शुद्ध प्रतिरोध (R) परिपथ: V = V₀ sin(ωt) तथा I = I₀ sin(ωt) समान कला में होते हैं (कलान्तर φ = 0°)।</p>\n<div class=\"math-eq-callout\">Alternating voltage v = v_m sin(ωt); I_rms = I_m / √2 = 0.707 I_m</div>\n<ul><li>प्रत्यावर्ती धारा (AC) एवं विभवांतर: ऐसी विद्युत धारा जिसका परिमाण व दिशा समय के साथ आवर्ती रूप से परिवर्तित होते हैं: I = I₀ sin(ωt) तथा V = V₀ sin(ωt), जहाँ ω = 2πf = 2π / T कोणीय आवृत्ति है (भारत में घरेलू AC आवृत्ति f = 50 Hz)।</li><li>औसत मान (Mean / Average Value): एक पूर्ण चक्र (0 से T) के लिए प्रत्यावर्ती धारा का औसत मान शून्य (Iₐᵥg = 0) होता है। अर्द्ध-चक्र (0 से T/2) के लिए औसत मान: Iₐᵥg = 2I₀ / π = 0.637 I₀ तथा Vₐᵥg = 2V₀ / π = 0.637 V₀।</li><li>वर्ग माध्य मूल मान (RMS Value - 5-अंक VVI व्यंजक): एक पूर्ण चक्र के लिए धारा के वर्ग के औसत मान के वर्गमूल को RMS मान कहते हैं: Iᵣₘₛ = √[(I²)_avg] = I₀ / √2 = 0.707 I₀ तथा Vᵣₘₛ = V₀ / √2 = 0.707 V₀ (शिखर मान I₀ = √2 · Iᵣₘₛ)।</li><li>प्रत्यावर्ती धारा जनित्र (AC Generator / Dynamo): यांत्रिक ऊर्जा को विद्युत ऊर्जा में परिवर्तित करने वाली मशीन जो फैराडे के वैद्युत चुम्बकीय प्रेरण के सिद्धांत पर कार्य करती है। मुख्य भाग: (1) क्षेत्र चुम्बक (N-S), (2) आर्मेचर कुंडली (abcd), (3) सर्पी वलय (Slip Rings S₁, S₂), (4) कार्बन ब्रुश (B₁, B₂)। प्रेरित EMF: e = NBAω sin(ωt) = e₀ sin(ωt)।</li><li>AC अमीटर और वोल्टमीटर प्रत्यावर्ती धारा के ऊष्मीय प्रभाव (I²Rt) पर कार्य करते हैं तथा ये सदैव धारा और वोल्टता के वर्ग माध्य मूल (RMS) मान को मापते हैं।</li></ul>\n<div class=\"diagram-card\" data-section=\"diagrams\"><div class=\"svg-box\"><svg viewBox='0 0 360 120' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='360' height='120' fill='#ffffff'/><line x1='25' y1='60' x2='205' y2='60' stroke='#0f172a' stroke-width='1.5'/><line x1='35' y1='15' x2='35' y2='105' stroke='#0f172a' stroke-width='1.5'/><path d='M 35 60 Q 75 5 115 60 T 195 60' fill='none' stroke='#dc2626' stroke-width='2.2'/><line x1='35' y1='32' x2='115' y2='32' stroke='#0284c7' stroke-width='1.2' stroke-dasharray='3,2'/><text x='42' y='28' font-size='9' font-weight='bold' fill='#0369a1'>I₀ (शिखर मान)</text><text x='110' y='73' font-size='9'>T/2</text><text x='188' y='73' font-size='9'>T</text><text x='215' y='32' font-size='10' font-weight='bold'>Iᵣₘₛ = I₀ / √2 = 0.707 I₀</text><text x='215' y='52' font-size='10'>Iₐᵥg (T/2) = 2I₀ / π = 0.637 I₀</text><text x='215' y='72' font-size='10'>Iₐᵥg (पूर्ण चक्र T) = 0</text><text x='215' y='92' font-size='10' font-weight='bold' fill='#15803d'>AC जनित्र: e = NBAω sin(ωt)</text></svg></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"7.2\" data-section=\"theory\"><h2>7.2 प्रतिरोधक पर प्रयुक्त AC वोल्टता (AC Voltage Applied to a Resistor)</h2>\n<div class=\"math-eq-callout\">Current and voltage are in same phase (φ = 0); P_avg = V_rms I_rms</div>\n<ul><li>श्रेणी L-C-R अनुनाद की स्थिति (XL = XC) में परिपथ पूर्णतः शुद्ध प्रतिरोधक (Z = R) की भाँति व्यवहार करता है और शक्ति गुणांक cosφ = 1 (अधिकतम) होता है।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 7.2)</div>\n    <div class=\"ncert-intext-q\">वाटहीन धारा (Wattless Current) तथा शक्ति गुणांक (Power Factor) को परिभाषित करें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">शक्ति गुणांक: AC परिपथ के वास्तविक प्रतिरोध (R) तथा कुल प्रतिबाधा (Z) के अनुपात (cosφ = R / Z) को शक्ति गुणांक कहते हैं। वाटहीन धारा: यदि किसी AC परिपथ में प्रतिरोध शून्य (R = 0, φ = 90°) हो, तो परिपथ में धारा प्रवाहित होने पर भी औसत शक्ति क्षय (P = Vᵣₘₛ Iᵣₘₛ cos90° = 0) शून्य रहता है, ऐसी धारा को वाटहीन धारा कहते हैं।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"7.3\" data-section=\"theory\"><h2>7.3 घूर्णी सदिश (फ़ेज़र) निरूपण (Representation by Rotating Vectors — Phasors)</h2>\n<p class=\"ncert-concept-lead\">Phasors rotate anticlockwise at angular frequency ω representing amplitude & phase.</p>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> घूर्णी सदिश (फ़ेज़र) निरूपण अध्याय 7 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Phasors rotate anticlockwise at angular frequency ω representing amplitude & phase.</li>\n            <li><strong>बोर्ड परीक्षा फोकस:</strong> इस NCERT उप-टॉपिक की परिभाषा, SI मात्रक, शर्तें एवं व्यंजक 1-अंक, 2-अंक तथा 5-अंक के प्रश्नों के लिए अत्यंत उपयोगी हैं।</li>\n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"7.4\" data-section=\"theory\"><h2>7.4 प्रेरक पर प्रयुक्त AC वोल्टता (AC Voltage Applied to an Inductor)</h2>\n<div class=\"math-eq-callout\">Current lags voltage by π/2; X_L = ωL = 2πνL; P_avg = 0 (wattless current)</div>\n\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 7.4)</div>\n    <div class=\"ncert-intext-q\">वाटहीन धारा (Wattless Current) तथा शक्ति गुणांक (Power Factor) को परिभाषित करें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">शक्ति गुणांक: AC परिपथ के वास्तविक प्रतिरोध (R) तथा कुल प्रतिबाधा (Z) के अनुपात (cosφ = R / Z) को शक्ति गुणांक कहते हैं। वाटहीन धारा: यदि किसी AC परिपथ में प्रतिरोध शून्य (R = 0, φ = 90°) हो, तो परिपथ में धारा प्रवाहित होने पर भी औसत शक्ति क्षय (P = Vᵣₘₛ Iᵣₘₛ cos90° = 0) शून्य रहता है, ऐसी धारा को वाटहीन धारा कहते हैं।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"7.5\" data-section=\"theory\"><h2>7.5 संधारित्र पर प्रयुक्त AC वोल्टता (AC Voltage Applied to a Capacitor)</h2>\n<div class=\"math-eq-callout\">Current leads voltage by π/2; X_C = 1/(ωC) = 1/(2πνC); P_avg = 0</div>\n</section>\n<section class=\"ncert-subtopic\" data-topic-code=\"7.6\" data-section=\"theory\"><h2>7.6 श्रेणीबद्ध LCR परिपथ एवं अनुनाद (Resonance) (AC Voltage Applied to a Series LCR Circuit)</h2>\n<div class=\"math-eq-callout\">Z = √[R² + (X_L - X_C)²]; tanφ = (X_L - X_C)/R; Resonance ω₀ = 1/√(LC); Q = (1/R)√(L/C)</div>\n<ul><li>श्रेणी अनुनादी परिपथ (Series Resonance): जब XL = XC हो, तो प्रतिबाधा न्यूनतम (Zₘᵢₙ = R) तथा धारा अधिकतम (Iₘₐₓ = V / R) होती है। अनुनादी आवृत्ति: fᵣ = 1 / [2π√(LC)]।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 7.6)</div>\n    <div class=\"ncert-intext-q\">चोक कुंडली (Choke Coil) क्या है? इसका उपयोग दिष्ट धारा (DC) परिपथ में क्यों नहीं किया जाता?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">चोक कुंडली उच्च प्रेरकत्व (L) व नगण्य प्रतिरोध (R) की कुंडली है जो बिना ऊर्जा व्यय के AC धारा को नियंत्रित करती है। DC के लिए आवृत्ति f = 0 होने से प्रेरण प्रतिघात XL = 2πfL = 0 हो जाता है और कुंडली का प्रतिरोध शून्य होने के कारण यह DC को नियंत्रित नहीं कर पाती।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"7.7\" data-section=\"theory\"><h2>7.7 AC परिपथ में शक्ति एवं शक्ति गुणांक (cosφ) (Power in AC Circuit: The Power Factor)</h2>\n<div class=\"math-eq-callout\">P = V_rms I_rms cosφ, where cosφ = R / Z</div>\n\n\n</div>\n<div class=\"diagram-caption\">चित्र 7.3: ट्रांसफॉर्मर (पटलित नर्म लोहे का क्रोड) एवं परिणमन अनुपात: Vₛ / Vₚ = Nₛ / Nₚ = Iₚ / Iₛ</div>\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 टीचर का गोल्डन ट्रिक (Ch-07):</b> <b>Iᵣₘₛ = 0.707 I₀</b>, <b>I<sub>avg</sub>(अर्द्धचक्र) = 0.637 I₀</b>, <b>अनुनाद पर X<sub>L</sub> = X<sub>C</sub> ⇒ Z = R (न्यूनतम) और cosφ = 1</b>! भारत में घरेलू AC की आवृत्ति <b>50 Hz</b> तथा वोल्टेज <b>220 V (RMS)</b> है।</div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT मानक नियतांक, सूत्र एवं व्युत्पत्ति</span><p><b>प्रमुख मान व सूत्र:</b> भारत में घरेलू AC आवृत्ति f = 50 Hz, Vᵣₘₛ = 220 V (शिखर V₀ = 220√2 ≈ 311 V) | Iᵣₘₛ = I₀/√2 = 0.707 I₀ | I<sub>avg</sub>(अर्धचक्र) = 2I₀/π = 0.637 I₀ | औसत शक्ति P = Vᵣₘₛ Iᵣₘₛ cosφ</p><p><b>बोर्ड व्युत्पत्ति:</b> LCR अनुनाद: प्रतिबाधा Z = √[R² + (X<sub>L</sub> - X<sub>C</sub>)²]। न्यूनतम Z (= R) पर X<sub>L</sub> = X<sub>C</sub> ⇒ ω₀L = 1/(ω₀C) ⇒ f₀ = 1/(2π√(LC))। इस अवस्था में शक्ति गुणांक cosφ = 1 (अधिकतम शक्ति)।</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB बोर्ड परीक्षा लेखन टिप एवं अपवाद</span><p>वाटहीन धारा (Wattless Current): शुद्ध प्रेरक (L) या शुद्ध संधारित्र (C) में कलांतर φ = 90° ⇒ cos90° = 0 ⇒ औसत शक्ति क्षय P = 0। चोक कुंडली इसी सिद्धांत पर कार्य करती है।</p></div></div><div class=\"notes-section\" data-section=\"theory\"><h4>शिक्षक शैली NCERT व्याख्या: प्रत्यावर्ती धारा, LCR अनुनाद एवं ट्रांसफार्मर</h4><p><b>RMS एवं औसत मान:</b> शुद्ध ज्यावक्रीय AC का पूर्ण चक्र पर औसत मान शून्य होता है, अर्द्ध चक्र पर I<sub>avg</sub> = 2I₀/π = 0.637 I₀ तथा वर्ग माध्य मूल मान Iᵣₘₛ = I₀/√2 = 0.707 I₀ होता है। भारत में घरेलू AC 220 V, 50 Hz का अर्थ Vᵣₘₛ = 220 V तथा शिखर वोल्टता V₀ = 220√2 ≈ 311 V है।</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">📐 5M बोर्ड व्युत्पत्ति सूत्र (LCR परिपथ, शक्ति गुणांक व ट्रांसफार्मर)</span><ul><li><b>प्रतिघात:</b> प्रेरणिक X<sub>L</sub> = ω L = 2π f L (DC के लिए 0); धारितीय X<sub>C</sub> = 1/(ω C) (DC के लिए ∞)।</li><li><b>LCR प्रतिबाधा व कलांतर:</b> Z = √(R² + (X<sub>L</sub> - X<sub>C</sub>)²), tanφ = (X<sub>L</sub> - X<sub>C</sub>)/R।</li><li><b>औसत शक्ति एवं शक्ति गुणांक:</b> P<sub>avg</sub> = Vᵣₘₛ Iᵣₘₛ cosφ, जहाँ cosφ = R/Z। शुद्ध L या C में φ = 90° ⇒ P<sub>avg</sub> = 0 (<b>वाटहीन धारा</b>)।</li><li><b>ट्रांसफार्मर अनुपात:</b> Vₛ/Vₚ = Nₛ/Nₚ = Iₚ/Iₛ = k (उच्चायी में k>1, अपचायी में k&lt;1)।</li></ul></div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB टॉपर NCERT अपवाद एवं स्कोरिंग मंत्र</span><p>ध्यान दें: ट्रांसफार्मर केवल AC पर कार्य करता है (DC पर नहीं, क्योंकि DC में फ्लक्स परिवर्तन शून्य होता है और प्राथमिक कुंडली जल सकती है)। तप्त तार ऐमीटर सदैव AC का <strong>RMS मान</strong> मापता है!</p></div>\n<ul><li>शुद्ध प्रतिरोध (R) परिपथ: V = V₀ sin(ωt) तथा I = I₀ sin(ωt) समान कला में होते हैं (कलान्तर φ = 0°)।</li><li>शुद्ध प्रेरक (L) परिपथ: प्रत्यावर्ती वोल्टेज (VL) धारा (I) से कला में 90° (π/2) अग्रगामी होता है (या धारा वोल्टेज से 90° पश्चगामी)। प्रेरण प्रतिघात: XL = ωL = 2πfL (मात्रक: ओम Ω; DC के लिए f = 0 ⇒ XL = 0)।</li><li>शुद्ध संधारित्र (C) परिपथ: प्रत्यावर्ती धारा (I) वोल्टेज (VC) से कला में 90° (π/2) अग्रगामी होती है। धारितीय प्रतिघात: XC = 1 / (ωC) = 1 / (2πfC) (मात्रक: ओम Ω; DC के लिए f = 0 ⇒ XC = ∞, अर्थात् संधारित्र DC को रोकता है)।</li><li>श्रेणी L-C-R परिपथ (5-अंक VVI): परिणामी वोल्टेज V = √[VR² + (VL - VC)²]। प्रतिबाधा (Impedance): Z = √[R² + (XL - XC)²] = √[R² + (ωL - 1/ωC)²] (मात्रक: ओम Ω)। कलान्तर: tanφ = (XL - XC) / R।</li><li>औसत शक्ति, शक्ति गुणांक एवं वाटहीन धारा: Pₐᵥg = Vᵣₘₛ · Iᵣₘₛ · cosφ, जहाँ शक्ति गुणांक (Power Factor) cosφ = R / Z = R / √[R² + (XL - XC)²]। शुद्ध L या शुद्ध C परिपथ में φ = 90° होने से cosφ = 0 ⇒ Pₐᵥg = 0 (वाटहीन धारा / Wattless Current)।</li><li>चोक कुंडली (Choke Coil): स्वप्रेरण के सिद्धांत पर कार्य करने वाली उच्च प्रेरकत्व (L) व नगण्य प्रतिरोध (R ≈ 0) की कुंडली जो बिना ऊर्जा ह्रास के AC धारा को नियंत्रित करती है (cosφ = R/Z ≈ 0)।</li><li>ट्रांसफॉर्मर के 2 प्रकार एवं परिणमन अनुपात (Transformation Ratio, r): eₛ / eₚ = Vₛ / Vₚ = Nₛ / Nₚ = Iₚ / Iₛ = r। (1) उच्चायी ट्रांसफॉर्मर (Step-up): निम्न विभव व प्रबल AC धारा को उच्च विभव व निर्बल AC धारा में बदलता है (Nₛ > Nₚ, Vₛ > Vₚ, r > 1)। (2) अपचायी ट्रांसफॉर्मर (Step-down): उच्च विभव को निम्न विभव में बदलता है (Nₛ < Nₚ, Vₛ < Vₚ, r < 1)। दक्षता η = (Pₒᵤₜ / Pᵢₙ) × 100%।</li><li>ट्रांसफॉर्मर में ऊर्जा हानियाँ एवं निवारण: (1) ताम्र हानि (I²R ऊष्मा) — मोटे ताँबे के तार का उपयोग कर; (2) भँवर धारा हानि — पटलित नर्म लोहे का क्रोड (Laminated Soft Iron Core) बनाकर; (3) शैथिल्य हानि (Hysteresis Loss) — नर्म लोहे (Soft Iron) का क्रोड उपयोग कर; (4) चुम्बकीय फ्लक्स क्षरण — दोनों कुंडलियों को एक ही क्रोड पर एक-दूसरे के ऊपर लपेटकर।</li><li>ट्रांसफॉर्मर में भँवर धाराओं के कारण होने वाली ऊर्जा हानि को कम करने के लिए नर्म लोहे की पतली वार्निश-लेपित पत्तियों को जोड़कर पटलित क्रोड (Laminated Core) बनाया जाता है।</li></ul>\n<div class=\"diagram-caption\">चित्र 7.1: प्रत्यावर्ती धारा तरंग रूप (I₀, Iᵣₘₛ = 0.707 I₀, Iavg(T/2) = 0.637 I₀) एवं AC जनित्र सिद्धांत</div>\n\n<div class=\"table-wrap\" data-section=\"tables\">\n<div class=\"table-title\">विभिन्न AC परिपथों के सूत्र, कलान्तर एवं शक्ति गुणांक (VVI Objective)</div>\n<table><thead><tr><th>परिपथ प्रकार</th><th>प्रतिघात / प्रतिबाधा (Z)</th><th>कलान्तर (φ)</th><th>शक्ति गुणांक (cosφ)</th></tr></thead><tbody>\n<tr><td>केवल प्रतिरोध (R)</td><td>Z = R</td><td>0° (समान कला)</td><td>1 (अधिकतम)</td></tr>\n<tr><td>केवल प्रेरक (L)</td><td>X<sub>L</sub> = ωL = 2πfL</td><td>V, I से 90° अग्रगामी</td><td>0 (वाटहीन)</td></tr>\n<tr><td>केवल संधारित्र (C)</td><td>X<sub>C</sub> = 1/(ωC) = 1/(2πfC)</td><td>I, V से 90° अग्रगामी</td><td>0 (वाटहीन)</td></tr>\n<tr><td>श्रेणी L-R परिपथ</td><td>Z = √(R² + X<sub>L</sub>²)</td><td>tanφ = X<sub>L</sub> / R</td><td>R / √(R² + X<sub>L</sub>²)</td></tr>\n<tr><td>श्रेणी C-R परिपथ</td><td>Z = √(R² + X<sub>C</sub>²)</td><td>tanφ = X<sub>C</sub> / R</td><td>R / √(R² + X<sub>C</sub>²)</td></tr>\n<tr><td>श्रेणी L-C-R परिपथ</td><td>Z = √[R² + (X<sub>L</sub> - X<sub>C</sub>)²]</td><td>tanφ = (X<sub>L</sub> - X<sub>C</sub>)/R</td><td>R / Z (अनुनाद पर 1)</td></tr>\n</tbody></table></div>\n<div class=\"diagram-card\" data-section=\"diagrams\"><div class=\"svg-box\"><svg viewBox='0 0 360 125' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='360' height='125' fill='#ffffff'/><line x1='55' y1='75' x2='155' y2='75' stroke='#0f172a' stroke-width='1.8'/><polygon points='155,75 147,71 147,79' fill='#0f172a'/><text x='135' y='88' font-size='10' font-weight='bold'>VR (I)</text><line x1='55' y1='75' x2='55' y2='18' stroke='#0f172a' stroke-width='1.8'/><polygon points='55,18 51,26 59,26' fill='#0f172a'/><text x='15' y='26' font-size='10' font-weight='bold'>VL</text><line x1='55' y1='75' x2='55' y2='112' stroke='#0f172a' stroke-width='1.5'/><polygon points='55,112 51,105 59,105' fill='#0f172a'/><text x='25' y='110' font-size='10' font-weight='bold'>VC</text><line x1='55' y1='75' x2='142' y2='32' stroke='#dc2626' stroke-width='2'/><polygon points='142,32 133,32 137,39' fill='#dc2626'/><text x='145' y='34' font-size='10' font-weight='bold' fill='#dc2626'>V</text><text x='85' y='68' font-size='10' font-weight='bold'>φ</text><text x='178' y='32' font-size='10.5' font-weight='bold'>Z = √[R² + (XL - XC)²]</text><text x='178' y='52' font-size='10.5' font-weight='bold'>cosφ = R / Z</text><text x='178' y='72' font-size='10.5' font-weight='bold' fill='#0369a1'>अनुनाद (XL = XC):</text><text x='178' y='90' font-size='10.5' font-weight='bold' fill='#0369a1'>fᵣ = 1 / [2π√(LC)]</text></svg></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>परिपथ</th><th>प्रतिघात/प्रतिबाधा</th><th>कलांतर φ</th><th>शक्ति गुणांक cosφ</th></tr></thead><tbody><tr><td>शुद्ध प्रतिरोध (R)</td><td>R</td><td>0° (समान कला)</td><td>1</td></tr><tr><td>शुद्ध प्रेरक (L)</td><td>X<sub>L</sub> = ωL (DC हेतु 0)</td><td>V आगे 90°</td><td>0 (वाटहीन)</td></tr><tr><td>शुद्ध संधारित्र (C)</td><td>X<sub>C</sub> = 1/(ωC) (DC हेतु ∞)</td><td>I आगे 90°</td><td>0 (वाटहीन)</td></tr><tr><td>अनुनादी LCR</td><td>Z = R (न्यूनतम)</td><td>0°</td><td>1 (अधिकतम)</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"7.8\" data-section=\"theory\"><h2>7.8 LC दोलन (LC Oscillations)</h2>\n<div class=\"math-eq-callout\">Undamped oscillations between electric energy (½q²/C) and magnetic energy (½LI²); ω = 1/√(LC)</div>\n<ul><li>ट्रांसफॉर्मर (Transformer - 5-अंक VVI): यह अन्योन्य प्रेरण (Mutual Induction) के सिद्धांत पर कार्य करने वाली ऐसी युक्ति है जो प्रत्यावर्ती वोल्टता को परिवर्तित (कम या अधिक) करती है। ध्यान दें: ट्रांसफॉर्मर केवल AC पर कार्य करता है, DC पर नहीं।</li><li>L-C दोलन (LC Oscillations): जब किसी पूर्णतः आवेशित संधारित्र (ऊर्जा q₀² / 2C) को प्रतिरोधहीन प्रेरक कुंडली (L) से जोड़ा जाता है, तो संधारित्र की वैद्युत ऊर्जा तथा प्रेरक की चुम्बकीय ऊर्जा (½LI₀²) के बीच आवर्ती रूपांतरण होता है जिसे L-C दोलन कहते हैं (आवृत्ति f = 1 / [2π√(LC)])।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 7.8)</div>\n    <div class=\"ncert-intext-q\">तप्त-तार अमीटर (Hot-wire Ammeter) प्रत्यावर्ती धारा का कौन-सा मान मापता है?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">वर्ग माध्य मूल मान (RMS Value) — तप्त-तार अमीटर धारा के ऊष्मीय प्रभाव (H ∝ I²) पर कार्य करता है, अतः यह RMS मान मापता है।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"7.9\" data-section=\"theory\"><h2>7.9 ट्रांसफॉर्मर (उच्चायी व अपचायी) (Transformers)</h2>\n<div class=\"math-eq-callout\">V_s / V_p = N_s / N_p = I_p / I_s; Losses: flux leakage, copper, eddy currents, hysteresis</div>\n\n<div class=\"diagram-caption\">चित्र 7.2: श्रेणी L-C-R परिपथ का फेजर आरेख (V = √[VR² + (VL - VC)²], tanφ = (XL - XC)/R)</div></div>\n\n<div class=\"diagram-card\" data-section=\"diagrams\"><div class=\"svg-box\"><svg viewBox='0 0 360 120' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='360' height='120' fill='#ffffff'/><rect x='45' y='20' width='115' height='80' fill='none' stroke='#0f172a' stroke-width='3'/><rect x='65' y='38' width='75' height='44' fill='#f8fafc' stroke='#475569' stroke-width='1.5'/><path d='M 32 35 Q 50 35 50 42 Q 32 42 32 49 Q 50 49 50 56 Q 32 56 32 63 Q 50 63 50 70' fill='none' stroke='#dc2626' stroke-width='1.8'/><text x='18' y='28' font-size='9.5' font-weight='bold'>Nₚ</text><path d='M 155 32 Q 175 32 175 37 Q 155 37 155 42 Q 175 42 175 47 Q 155 47 155 52 Q 175 52 175 57 Q 155 57 155 62 Q 175 62 175 67 Q 155 67 155 72' fill='none' stroke='#0284c7' stroke-width='1.8'/><text x='168' y='28' font-size='9.5' font-weight='bold'>Nₛ</text><text x='195' y='34' font-size='10' font-weight='bold'>Vₛ / Vₚ = Nₛ / Nₚ = Iₚ / Iₛ</text><text x='195' y='54' font-size='9.5'>उच्चायी (Step-up): Nₛ &gt; Nₚ</text><text x='195' y='72' font-size='9.5'>अपचायी (Step-down): Nₛ &lt; Nₚ</text><text x='195' y='92' font-size='9.5' font-weight='bold' fill='#15803d'>सिद्धांत: अन्योन्य प्रेरण (केवल AC)</text></svg></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>ऊर्जा हानि</th><th>कारण</th><th>कम करने का उपाय</th></tr></thead><tbody><tr><td>ताम्र हानि (Copper Loss)</td><td>कुंडलियों के प्रतिरोध से जूल ऊष्मा (I² R)</td><td>मोटे ताँबे के तार का प्रयोग</td></tr><tr><td>भँवर धारा हानि (Eddy Loss)</td><td>क्रोड में प्रेरित भँवर धाराएँ</td><td>पटलित (Laminated) क्रोड</td></tr><tr><td>शैथिल्य हानि (Hysteresis Loss)</td><td>बार-बार चुंबकन व विचुंबकन</td><td>नरम लोहे (Soft Iron) का क्रोड</td></tr><tr><td>फ्लक्स क्षरण (Flux Leakage)</td><td>द्वितीयक से पूर्ण फ्लक्स न जुड़ना</td><td>प्राथमिक के ऊपर द्वितीयक लपेटना</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 7.9)</div>\n    <div class=\"ncert-intext-q\">प्रत्यावर्ती धारा समीकरण I = 60 sin(100πt) में धारा की आवृत्ति होगी:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">50 Hz — ω = 2πf = 100π ⇒ f = 100π / 2π = 50 Hz।</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>परीक्षा-उपयोगी मुख्य तथ्य (Board VVI One-Liners)</h3></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"7.EX\" data-section=\"theory\">\n    <h2>📘 NCERT हल किए गए उदाहरण (Solved Examples — अध्याय 7)</h2>\n    <p class=\"ncert-sec-intro\">बोर्ड परीक्षा में पूरे अंक पाने हेतु चरण-दर-चरण हल, सूत्र एवं व्यंजक:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 7.1</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">श्रेणी L-C-R प्रत्यावर्ती धारा परिपथ में परिणामी वोल्टता, प्रतिबाधा (Z), कलान्तर तथा अनुनादी आवृत्ति के लिए व्यंजक प्राप्त करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>श्रेणीक्रम में जुड़े R, L, C में समान धारा I बहने पर VR = IR (I के साथ), VL = IX_L (I से 90° आगे) तथा VC = IX_C (I से 90° पीछे) हैं।</li><li>1. परिणामी वोल्टेज: V = √[VR² + (VL - VC)²] = I√[R² + (XL - XC)²]।</li><li>2. प्रतिबाधा: Z = V / I = √[R² + (XL - XC)²] = √[R² + (ωL - 1/ωC)²]।</li><li>3. कलान्तर: tanφ = (XL - XC) / R।</li><li>4. अनुनादी आवृत्ति: अनुनाद पर XL = XC ⇒ ωL = 1/(ωC) ⇒ fᵣ = 1 / [2π√(LC)]।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 7.2</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">ट्रांसफॉर्मर (Transformer) की रचना, सिद्धांत एवं कार्यविधि का वर्णन करें तथा इसमें होने वाली ऊर्जा हानियों को लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>सिद्धांत: ट्रांसफॉर्मर अन्योन्य प्रेरण के सिद्धांत पर कार्य करता है। पटलित नर्म लोहे के क्रोड पर प्राथमिक (Nₚ फेरे) व द्वितीयक (Nₛ फेरे) कुंडलियाँ लिपटी होती हैं। फैराडे नियम से eₛ / eₚ = Vₛ / Vₚ = Nₛ / Nₚ = Iₚ / Iₛ।</li><li>ऊर्जा हानियाँ: (1) ताम्र हानि (I²R), (2) भँवर धारा हानि (पटलित क्रोड से कम होती है), (3) शैथिल्य हानि (नर्म लोहे से कम होती है), (4) चुम्बकीय फ्लक्स क्षरण।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 7.3</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">प्रत्यावर्ती धारा के वर्ग माध्य मूल (RMS) मान से आप क्या समझते हैं? इसका शिखर मान से संबंध लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>प्रत्यावर्ती धारा के एक पूर्ण चक्र के लिए धारा के वर्ग (I²) के औसत मान के वर्गमूल को वर्ग माध्य मूल मान कहते हैं। संबंध: Iᵣₘₛ = I₀ / √2 = 0.707 I₀।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 7.4</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">चोक कुंडली (Choke Coil) क्या है? इसका उपयोग दिष्ट धारा (DC) परिपथ में क्यों नहीं किया जाता?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>चोक कुंडली उच्च प्रेरकत्व (L) व नगण्य प्रतिरोध (R) की कुंडली है जो बिना ऊर्जा व्यय के AC धारा को नियंत्रित करती है। DC के लिए आवृत्ति f = 0 होने से प्रेरण प्रतिघात XL = 2πfL = 0 हो जाता है और कुंडली का प्रतिरोध शून्य होने के कारण यह DC को नियंत्रित नहीं कर पाती।</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"7.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT अंतिम अभ्यास प्रश्नोत्तर (Final Chapter-End Exercise — अध्याय 7)</h2>\n    <p class=\"ncert-sec-intro\">संपूर्ण बोर्ड-स्तरीय उत्तर देखने के लिए किसी भी NCERT अभ्यास प्रश्न पर टैप करें:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 7.1</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">प्रत्यावर्ती धारा के वर्ग माध्य मूल (RMS) मान से आप क्या समझते हैं? इसका शिखर मान से संबंध लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>प्रत्यावर्ती धारा के एक पूर्ण चक्र के लिए धारा के वर्ग (I²) के औसत मान के वर्गमूल को वर्ग माध्य मूल मान कहते हैं। संबंध: Iᵣₘₛ = I₀ / √2 = 0.707 I₀।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 7.2</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">चोक कुंडली (Choke Coil) क्या है? इसका उपयोग दिष्ट धारा (DC) परिपथ में क्यों नहीं किया जाता?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>चोक कुंडली उच्च प्रेरकत्व (L) व नगण्य प्रतिरोध (R) की कुंडली है जो बिना ऊर्जा व्यय के AC धारा को नियंत्रित करती है। DC के लिए आवृत्ति f = 0 होने से प्रेरण प्रतिघात XL = 2πfL = 0 हो जाता है और कुंडली का प्रतिरोध शून्य होने के कारण यह DC को नियंत्रित नहीं कर पाती।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 7.3</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">वाटहीन धारा (Wattless Current) तथा शक्ति गुणांक (Power Factor) को परिभाषित करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>शक्ति गुणांक: AC परिपथ के वास्तविक प्रतिरोध (R) तथा कुल प्रतिबाधा (Z) के अनुपात (cosφ = R / Z) को शक्ति गुणांक कहते हैं।</li><li>वाटहीन धारा: यदि किसी AC परिपथ में प्रतिरोध शून्य (R = 0, φ = 90°) हो, तो परिपथ में धारा प्रवाहित होने पर भी औसत शक्ति क्षय (P = Vᵣₘₛ Iᵣₘₛ cos90° = 0) शून्य रहता है, ऐसी धारा को वाटहीन धारा कहते हैं।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 7.4</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">ट्रांसफॉर्मर का उपयोग दिष्ट धारा (DC) के साथ क्यों नहीं किया जा सकता?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>DC का मान व दिशा नियत रहने से चुंबकीय फ्लक्स में कोई परिवर्तन (dΦ/dt = 0) नहीं होता, अतः द्वितीयक कुंडली में कोई प्रेरित EMF उत्पन्न नहीं होता और प्राथमिक कुंडली जल सकती है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 7.5</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">वाटहीन धारा (Wattless Current) क्या है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>जब AC परिपथ में वोल्टता और धारा के बीच कलांतर 90° हो (शुद्ध प्रेरक या संधारित्र), तो औसत शक्ति क्षय P = Vᵣₘₛ Iᵣₘₛ cos90° = 0 होता है। ऐसी धारा को वाटहीन धारा कहते हैं।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 7.6</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">चोक कुंडली (Choke Coil) का सिद्धांत एवं उपयोग लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>चोक कुंडली उच्च प्रेरकत्व L तथा अत्यंत कम प्रतिरोध R वाली कुंडली है जो लगभग शून्य ऊर्जा क्षय (वाटहीन धारा) के साथ AC धारा को नियंत्रित करती है। उपयोग: ट्यूबलाइट में।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 7.7</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">श्रेणी L-C-R प्रत्यावर्ती धारा परिपथ में परिणामी वोल्टता, प्रतिबाधा (Z), कलान्तर तथा अनुनादी आवृत्ति के लिए व्यंजक प्राप्त करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>श्रेणीक्रम में जुड़े R, L, C में समान धारा I बहने पर VR = IR (I के साथ), VL = IX_L (I से 90° आगे) तथा VC = IX_C (I से 90° पीछे) हैं।</li><li>1. परिणामी वोल्टेज: V = √[VR² + (VL - VC)²] = I√[R² + (XL - XC)²]।</li><li>2. प्रतिबाधा: Z = V / I = √[R² + (XL - XC)²] = √[R² + (ωL - 1/ωC)²]।</li><li>3. कलान्तर: tanφ = (XL - XC) / R।</li><li>4. अनुनादी आवृत्ति: अनुनाद पर XL = XC ⇒ ωL = 1/(ωC) ⇒ fᵣ = 1 / [2π√(LC)]।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 7.8</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">ट्रांसफॉर्मर (Transformer) की रचना, सिद्धांत एवं कार्यविधि का वर्णन करें तथा इसमें होने वाली ऊर्जा हानियों को लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>सिद्धांत: ट्रांसफॉर्मर अन्योन्य प्रेरण के सिद्धांत पर कार्य करता है। पटलित नर्म लोहे के क्रोड पर प्राथमिक (Nₚ फेरे) व द्वितीयक (Nₛ फेरे) कुंडलियाँ लिपटी होती हैं। फैराडे नियम से eₛ / eₚ = Vₛ / Vₚ = Nₛ / Nₚ = Iₚ / Iₛ।</li><li>ऊर्जा हानियाँ: (1) ताम्र हानि (I²R), (2) भँवर धारा हानि (पटलित क्रोड से कम होती है), (3) शैथिल्य हानि (नर्म लोहे से कम होती है), (4) चुम्बकीय फ्लक्स क्षरण।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 7.9</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">प्रत्यावर्ती धारा के वर्ग माध्य मूल (RMS) मान की परिभाषा दें तथा सिद्ध करें कि Iᵣₘₛ = I₀/√2 होता है।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. परिभाषा: वह स्थायी दिष्ट धारा जो किसी प्रतिरोधक में एक पूर्ण चक्र में उतनी ही ऊष्मा उत्पन्न करे जितनी दी गई AC करती है।</li><li>2. व्युत्पत्ति: I = I₀ sin(ωt)। ऊष्मा H = ∫₀ᵀ I²R dt = I₀²R ∫₀ᵀ sin²(ωt) dt = I₀²R ∫₀ᵀ (1 - cos2ωt)/2 dt = I₀²R (T/2)।</li><li>3. तुलना: परिभाषा से H = I²_rms R T ⇒ I²_rms = I₀²/2 ⇒ Iᵣₘₛ = I₀/√2 = 0.707 I₀।</li></ul>\n        </details>\n      </div>\n  </section></div>",
+  "unitLabelEn": "Unit IV: Electromagnetic Induction & Alternating Current",
+  "overviewEn": "Alternating current & voltage, RMS & average values, pure R/L/C circuits, series LCR circuit, impedance, resonance, power factor, wattless current, choke coil, transformer, and LC oscillations.",
+  "keyPointGroupsEn": [
+    {
+      "heading": "Alternating Current, AC Generator, Average & RMS Values",
+      "points": [
+        "Rotating a coil of $N$ turns and area $A$ at angular speed $\\omega$ in field $B$ induces EMF $e = NBA\\omega\\sin\\omega t = e_0\\sin\\omega t$ ($V = V_0\\sin\\omega t$, $i = i_0\\sin\\omega t$).",
+        "Time period $T = \\frac{2\\pi}{\\omega}$, frequency $f = \\frac{1}{T} = \\frac{\\omega}{2\\pi}$.",
+        "AC Generator converts mechanical energy into electrical energy (4 parts: field magnet, armature, slip rings, brushes).",
+        "Average current over full cycle $= 0$; over half cycle $= \\frac{2i_0}{\\pi} = 0.637 i_0$.",
+        "RMS values: $i_{\\text{rms}} = \\sqrt{(i^2)_{\\text{avg}}} = \\frac{i_0}{\\sqrt{2}} = 0.707 i_0$ and $V_{\\text{rms}} = \\frac{V_0}{\\sqrt{2}} = 0.707 V_0$."
+      ]
+    },
+    {
+      "heading": "Pure R, L, C & Combined L-C-R Circuits and Resonance",
+      "points": [
+        "Pure $R$: phase $\\phi = 0$, $V_R = iR$. Pure $L$: current lags voltage by $90^\\circ$, inductive reactance $X_L = \\omega L = 2\\pi f L$ ($X_L \\propto f$).",
+        "Pure $C$: current leads voltage by $90^\\circ$, capacitive reactance $X_C = \\frac{1}{\\omega C} = \\frac{1}{2\\pi f C}$ ($X_C \\propto 1/f$, rectangular hyperbola graph).",
+        "$L$-$R$ circuit: $Z = \\sqrt{R^2 + X_L^2}$, $\\tan\\phi = \\frac{X_L}{R}$. $C$-$R$ circuit: $Z = \\sqrt{R^2 + X_C^2}$, $\\tan\\phi = \\frac{X_C}{R}$. $L$-$C$ circuit: $Z = X_L - X_C$.",
+        "Series $L$-$C$-$R$ circuit: $V = \\sqrt{V_R^2 + (V_L - V_C)^2}$, impedance $Z = \\sqrt{R^2 + (X_L - X_C)^2}$, phase $\\tan\\phi = \\frac{X_L - X_C}{R}$.",
+        "Resonant circuit ($X_L = X_C$): resonant frequency $f = \\frac{1}{2\\pi\\sqrt{LC}}$, $V_L = V_C ⟹ V = V_R$, minimum impedance $Z_{min} = R$."
+      ]
+    },
+    {
+      "heading": "Power Factor, Wattless Circuit & Choke Coil",
+      "points": [
+        "Average power in AC circuit: $\\bar{P} = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi$, where power factor $\\cos\\phi = \\frac{V_R}{V} = \\frac{R}{Z}$.",
+        "Wattless circuit: zero power dissipation ($\\bar{P} = 0$), i.e., $\\cos\\phi = 0$ ($\\phi = 90^\\circ$ or $R = 0$).",
+        "Choke coil: High-$L$, negligible-$R$ coil (thick copper wire on laminated iron core) working on self-induction to limit AC with minimal power loss; unusable for DC since $\\omega = 0 ⟹ X_L = 0$."
+      ]
+    },
+    {
+      "heading": "Cyclotron, Transformer & L-C Oscillations",
+      "points": [
+        "Cyclotron (1934, Lawrence & Livingston): Accelerates positive ions using crossed $E$ and $B$ fields. $r = \\frac{mv}{qB}$, half-period $T = \\frac{\\pi m}{qB}$ (independent of $v$ and $r$), energy after $n$ turns $K = 2nqV$.",
+        "Transformer (mutual induction): Step-up ($N_s > N_p$) and Step-down ($N_s < N_p$). Formula: $\\frac{e_s}{e_p} = \\frac{V_s}{V_p} = \\frac{i_p}{i_s} = \\frac{N_s}{N_p} = r$, efficiency $\\eta = \\frac{P_{\\text{out}}}{P_{\\text{in}}}\\times 100\\%$.",
+        "Transformer energy losses: flux leakage (soft iron core), eddy currents (laminated core), resistance/copper loss (thick copper wire).",
+        "$L$-$C$ oscillations: Discharging a charged capacitor through a resistanceless inductor produces electrical oscillations via periodic interchange of electric and magnetic energies."
+      ]
+    },
+    {
+      "heading": "1. RMS Values & Series LCR Circuit",
+      "points": [
+        "Iᵣₘₛ = I₀ / √2 ≈ 0.707 I₀; Vᵣₘₛ = V₀ / √2; Average over half cycle = 2I₀/π ≈ 0.637 I₀ (full cycle average = 0).",
+        "Inductive reactance XL = ωL = 2πfL; Capacitive reactance XC = 1/(ωC) = 1/(2πfC). Impedance Z = √[R² + (XL - XC)²].",
+        "Resonance occurs when XL = XC ⇒ fᵣ = 1 / (2π√(LC)); Z = R (minimum), current is maximum, power factor cosφ = 1."
+      ]
+    },
+    {
+      "heading": "2. Power in AC & Transformer",
+      "points": [
+        "Average power Pₐᵥg = Vᵣₘₛ Iᵣₘₛ cosφ, where Power Factor cosφ = R/Z. Pure L or C has cosφ = 0 (wattless current).",
+        "Transformer (works ONLY on AC, based on mutual induction): Vₛ/Vₚ = Nₛ/Nₚ = Iₚ/Iₛ = k (transformation ratio). Step-up: Nₛ > Nₚ; Step-down: Nₛ < Nₚ."
+      ]
+    }
+  ],
+  "tableEn": {
+    "title": "AC Circuit Elements Comparison (BSEB VVI)",
+    "headers": [
+      "Circuit",
+      "Phase Angle (φ)",
+      "Power Factor (cosφ)"
+    ],
+    "rows": [
+      [
+        "Pure Resistor (R)",
+        "0° (In phase)",
+        "1 (Maximum power)"
+      ],
+      [
+        "Pure Inductor (L)",
+        "V leads I by 90°",
+        "0 (Wattless)"
+      ],
+      [
+        "Pure Capacitor (C)",
+        "I leads V by 90°",
+        "0 (Wattless)"
+      ],
+      [
+        "Series LCR at Resonance",
+        "0° (XL = XC)",
+        "1 (Z = R)"
+      ]
+    ]
+  },
+  "importantFactsEn": [
+    "RMS value of AC is $i_{\\text{rms}} = \\frac{i_0}{\\sqrt{2}} = 0.707 i_0$ and half-cycle average value is $\\frac{2i_0}{\\pi} = 0.637 i_0$.",
+    "The average value of alternating current over one complete cycle is zero ($0$).",
+    "For direct current (DC), $f = 0$, so $X_L = 0$ and $X_C = \\infty$.",
+    "In a cyclotron, the half-period $T = \\frac{\\pi m}{qB}$ is independent of the ion's speed and orbital radius.",
+    "In a series resonant circuit, $X_L = X_C$ and resonant frequency is $f = \\frac{1}{2\\pi\\sqrt{LC}}$.",
+    "A choke coil is used with mercury tube lights in homes to control AC current with minimal energy loss.",
+    "A laminated soft iron core is used in transformers to minimize eddy current losses.",
+    "Transformer works ONLY on Alternating Current (AC) using mutual induction.",
+    "Power factor of a series LCR circuit is cosφ = R / √[R² + (ωL - 1/ωC)²].",
+    "Hot-wire ammeter measures the RMS (virtual) value of AC."
+  ],
+  "fullNotesHtmlEn": "<section class=\"hw-notes-block\" data-hw=\"hw7\"><h3>✍️ Handwritten Notes + NCERT Infographics</h3><h3>1. Alternating Current, AC Generator &amp; RMS Value</h3><p>Rotating a coil of $N$ turns and area $A$ with angular velocity $\\omega$ in a magnetic field $B$ yields flux $\\phi = BA\\cos\\omega t$ and induced EMF $e = -N\\frac{d\\phi}{dt} = NBA\\omega\\sin\\omega t = e_0\\sin\\omega t$. An <b>AC Generator (Dynamo)</b> converts mechanical energy into electrical energy using Faraday's law (4 parts: field magnet, armature, slip rings, brushes; Fleming's right-hand rule).</p><p>Time period $T = \\frac{2\\pi}{\\omega}$, frequency $f = \\frac{1}{T} = \\frac{\\omega}{2\\pi}$. Full-cycle average is $0$, half-cycle average is $\\frac{2i_0}{\\pi} = 0.637 i_0$, and RMS values are $i_{\\text{rms}} = \\frac{i_0}{\\sqrt{2}} = 0.707 i_0$ and $V_{\\text{rms}} = \\frac{V_0}{\\sqrt{2}} = 0.707 V_0$.</p><h3>2. AC Circuits (R, L, C, LR, CR, LC, LCR) &amp; Resonance</h3><div style=\"background:#f1f5f9;border-left:4px solid #2563eb;padding:10px 14px;margin:10px 0;border-radius:6px;\"><b>Quick Formula Card:</b><br/>• Pure $R$: $\\phi = 0$, $V_R = iR$ | Pure $L$: current lags by $90^\\circ$, $X_L = \\omega L = 2\\pi f L$<br/>• Pure $C$: current leads by $90^\\circ$, $X_C = \\frac{1}{\\omega C} = \\frac{1}{2\\pi f C}$<br/>• $L$-$R$ Circuit: $Z = \\sqrt{R^2 + X_L^2}$, $\\tan\\phi = \\frac{X_L}{R}$ | $C$-$R$ Circuit: $Z = \\sqrt{R^2 + X_C^2}$, $\\tan\\phi = \\frac{X_C}{R}$<br/>• $L$-$C$-$R$ Circuit: $Z = \\sqrt{R^2 + (X_L - X_C)^2}$, $\\tan\\phi = \\frac{X_L - X_C}{R}$<br/>• Series Resonance ($X_L = X_C$): $f = \\frac{1}{2\\pi\\sqrt{LC}}$, $Z_{min} = R$, $V = V_R$<br/>• Average Power: $\\bar{P} = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi$ ($\\cos\\phi = \\frac{R}{Z}$); Wattless circuit: $\\cos\\phi = 0$ ($\\phi = 90^\\circ$)</div><h3>3. Cyclotron (1934, Lawrence &amp; Livingston)</h3><p>Accelerates positively charged particles to high energy using mutually perpendicular electric and magnetic fields (used in artificial nuclear fission). Vacuum inside Dees ($D_1, D_2$) is $\\approx 10^{-6}\\text{ mm}$ Hg. Radius $r = \\frac{mv}{qB}$, half-cycle time $T_{\\text{half}} = \\frac{\\pi m}{qB}$ (independent of $v$ and $r$), and energy after $n$ revolutions $K = n \\times 2qV$.</p><h3>4. Choke Coil, Transformer &amp; L-C Oscillations</h3><p><b>Choke Coil:</b> High-$L$, negligible-$R$ coil working on self-induction to control AC current with almost zero power loss ($\\cos\\phi \\approx 0$); used with mercury tubes, ineffective for DC ($\\omega = 0 ⟹ X_L = 0$).</p><p><b>Transformer:</b> Works on mutual induction to step up or step down AC voltage. Ratio: $\\frac{e_s}{e_p} = \\frac{V_s}{V_p} = \\frac{i_p}{i_s} = \\frac{N_s}{N_p} = r$, efficiency $\\eta = \\frac{P_{\\text{out}}}{P_{\\text{in}}}\\times 100\\%$. Energy losses: flux leakage (soft iron core), eddy currents (laminated core), copper/resistance loss (thick copper wire), hysteresis loss.</p><p><b>L-C Oscillations:</b> Discharging a charged capacitor through a resistanceless inductor causes continuous periodic energy exchange between the electric field of $C$ and magnetic field of $L$.</p><div class=\"diagram-card\"><h4>📐 श्रेणी L-C-R प्रत्यावर्ती धारा परिपथ एवं फेज़र आरेख (Series L-C-R AC Circuit & Phasor Diagram)</h4><svg viewBox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"320\" fill=\"#f8fafc\" rx=\"10\"/><text x=\"300\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">Series L-C-R AC Circuit &amp; Phasor Diagram (श्रेणी L-C-R परिपथ एवं फेज़र आरेख)</text><defs><marker id=\"arrBlue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#2563eb\"/></marker><marker id=\"arrRed\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#dc2626\"/></marker><marker id=\"arrGreen\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#16a34a\"/></marker></defs><rect x=\"18\" y=\"42\" width=\"272\" height=\"262\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\" rx=\"8\"/><text x=\"154\" y=\"64\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\">1. Series L-C-R Circuit (श्रेणी परिपथ)</text><line x1=\"42\" y1=\"115\" x2=\"62\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 62 115 Q 70 95 78 115 Q 86 95 94 115 Q 102 95 110 115 Q 118 95 126 115\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"94\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e40af\">L (V_L)</text><line x1=\"126\" y1=\"115\" x2=\"152\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"152\" y1=\"98\" x2=\"152\" y2=\"132\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"162\" y1=\"98\" x2=\"162\" y2=\"132\" stroke=\"#16a34a\" stroke-width=\"3\"/><text x=\"157\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#15803d\">C (V_C)</text><line x1=\"162\" y1=\"115\" x2=\"188\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"2\"/><polyline points=\"188,115 195,103 205,127 215,103 225,127 235,103 242,115\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.3\"/><text x=\"215\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#b91c1c\">R (V_R)</text><line x1=\"242\" y1=\"115\" x2=\"264\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"2\"/><polyline points=\"42,115 42,195 134,195\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><polyline points=\"264,115 264,195 174,195\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"154\" cy=\"195\" r=\"20\" fill=\"#eff6ff\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 142 195 Q 148 183 154 195 T 166 195\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/><text x=\"154\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">V = V₀ sin ωt</text><rect x=\"30\" y=\"242\" width=\"248\" height=\"50\" fill=\"#eff6ff\" stroke=\"#93c5fd\" rx=\"6\"/><text x=\"154\" y=\"261\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e3a8a\">Z = √[ R² + (X_L − X_C)² ]</text><text x=\"154\" y=\"280\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" fill=\"#334155\">Resonance (X_L = X_C): f = 1 / (2π√LC)</text><rect x=\"310\" y=\"42\" width=\"272\" height=\"262\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\" rx=\"8\"/><text x=\"446\" y=\"64\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#7c3aed\">2. Phasor Diagram (फेज़र आरेख)</text><line x1=\"385\" y1=\"165\" x2=\"385\" y2=\"85\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#arrBlue)\"/><text x=\"372\" y=\"92\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e40af\">V_L</text><line x1=\"385\" y1=\"165\" x2=\"385\" y2=\"225\" stroke=\"#16a34a\" stroke-width=\"2.2\" marker-end=\"url(#arrGreen)\"/><text x=\"372\" y=\"222\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#15803d\">V_C</text><line x1=\"385\" y1=\"165\" x2=\"535\" y2=\"165\" stroke=\"#dc2626\" stroke-width=\"2.2\" marker-end=\"url(#arrRed)\"/><text x=\"530\" y=\"182\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#b91c1c\">V_R (i)</text><line x1=\"385\" y1=\"112\" x2=\"510\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"510\" y1=\"165\" x2=\"510\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><text x=\"378\" y=\"122\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">V_L−V_C</text><line x1=\"385\" y1=\"165\" x2=\"508\" y2=\"113\" stroke=\"#7c3aed\" stroke-width=\"2.6\" marker-end=\"url(#arrBlue)\"/><text x=\"520\" y=\"110\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#5b21b6\">V</text><path d=\"M 425 165 A 40 40 0 0 0 421 150\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"435\" y=\"158\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">φ</text><rect x=\"326\" y=\"242\" width=\"240\" height=\"50\" fill=\"#f5f3ff\" stroke=\"#c4b5fd\" rx=\"6\"/><text x=\"446\" y=\"261\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#5b21b6\">tan φ = (X_L − X_C) / R</text><text x=\"446\" y=\"280\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" fill=\"#334155\">cos φ = R / Z   |   P = V_rms I_rms cos φ</text></svg><p>L-C-R श्रेणी परिपथ में V_L धारा से 90° अग्रगामी, V_C 90° पश्चगामी तथा V_R समान कला में होता है। प्रतिबाधा Z = √[R² + (X_L − X_C)²]।</p></div></section><section class=\"ncert-subtopic\" data-topic-code=\"7.1\" data-section=\"theory\"><h2>7.1 Introduction</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Alternating current & voltage, RMS & average values, pure R/L/C circuits, series LCR circuit, impedance, resonance, power factor, wattless current, choke coil, transformer, and LC oscillations.</p>\n<div class=\"math-eq-callout\">Alternating voltage v = v_m sin(ωt); I_rms = I_m / √2 = 0.707 I_m</div>\n<ul>\n<li><b>Instantaneous AC:</b> I = I₀ sin(ωt), V = V₀ sin(ωt). Domestic AC in India: frequency <b>f = 50 Hz</b>, Vᵣₘₛ = <b>220 V</b> (Peak V₀ = 220√2 ≈ 311 V).</li>\n<li><b>RMS Value:</b> <b>Iᵣₘₛ = I₀ / √2 = 0.707 I₀</b>; Vᵣₘₛ = V₀ / √2.</li>\n<li><b>Average Value:</b> Over full cycle = <b>0</b>; Over half cycle: <b>I<sub>avg</sub> = 2I₀ / π = 0.637 I₀</b>.</li>\n<li><b>AC Generator:</b> Converts mechanical energy to AC: <b>e = NBAω sin(ωt) = e₀ sin(ωt)</b>.</li>\n</ul>\n<div class=\"notes-section\" data-section=\"theory\">\n<div class=\"diagram-card\" data-section=\"diagrams\"><div class=\"svg-box\"><svg viewBox='0 0 360 120' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='360' height='120' fill='#ffffff'/><line x1='25' y1='60' x2='205' y2='60' stroke='#0f172a' stroke-width='1.5'/><line x1='35' y1='15' x2='35' y2='105' stroke='#0f172a' stroke-width='1.5'/><path d='M 35 60 Q 75 5 115 60 T 195 60' fill='none' stroke='#dc2626' stroke-width='2.2'/><line x1='35' y1='32' x2='115' y2='32' stroke='#0284c7' stroke-width='1.2' stroke-dasharray='3,2'/><text x='42' y='28' font-size='9' font-weight='bold' fill='#0369a1'>I₀ (Peak Value)</text><text x='110' y='73' font-size='9'>T/2</text><text x='188' y='73' font-size='9'>T</text><text x='215' y='32' font-size='10' font-weight='bold'>Iᵣₘₛ = I₀ / √2 = 0.707 I₀</text><text x='215' y='52' font-size='10'>Iₐᵥg (T/2) = 2I₀ / π = 0.637 I₀</text><text x='215' y='72' font-size='10'>Iₐᵥg (Full Cycle T) = 0</text><text x='215' y='92' font-size='10' font-weight='bold' fill='#15803d'>AC Generator: e = NBAω sin(ωt)</text></svg></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"7.2\" data-section=\"theory\"><h2>7.2 AC Voltage Applied to a Resistor</h2>\n<div class=\"math-eq-callout\">Current and voltage are in same phase (φ = 0); P_avg = V_rms I_rms</div>\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB Board Exam Writing Tip & Key Exceptions</span><p>Wattless Current: In pure L or pure C circuits, phase difference φ = 90° ⇒ cos90° = 0 ⇒ zero average power loss. Choke coils regulate AC with negligible heat loss.</p></div></div><div class=\"notes-section\" data-section=\"theory\"><h4>Teacher-Style NCERT Analysis: AC Circuits, LCR Resonance &amp; Transformer</h4><p><b>RMS &amp; Average Values:</b> Over a full cycle, mean AC is zero; over half cycle I<sub>avg</sub> = 2I₀/π = 0.637 I₀; RMS value Iᵣₘₛ = I₀/√2 = 0.707 I₀. Indian domestic supply 220 V, 50 Hz means Vᵣₘₛ=220 V and peak voltage V₀ = 220√2 ≈ 311 V.</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">📐 5M Board Derivation Formulas (LCR, Power Factor &amp; Transformer)</span><ul><li><b>Reactances:</b> Inductive X<sub>L</sub> = 2π f L (0 for DC); Capacitive X<sub>C</sub> = 1/(2π f C) (∞ for DC).</li><li><b>Impedance &amp; Phase:</b> Z = √(R² + (X<sub>L</sub> - X<sub>C</sub>)²), tanφ = (X<sub>L</sub> - X<sub>C</sub>)/R.</li><li><b>Average Power &amp; Power Factor:</b> P<sub>avg</sub> = VᵣₘₛIᵣₘₛcosφ, cosφ = R/Z. For pure L or C, φ=90° ⇒ P<sub>avg</sub>=0 (<b>Wattless Current</b>).</li><li><b>Transformer Ratio:</b> Vₛ/Vₚ = Nₛ/Nₚ = Iₚ/Iₛ = k (Step-up k>1, Step-down k&lt;1).</li></ul></div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB Topper NCERT Exception &amp; Scoring Tip</span><p>Remember: A transformer works ONLY on AC (never DC, since DC gives zero flux change and may burn the primary coil). Hot-wire ammeters always measure the <strong>RMS value</strong> of AC!</p></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (7.2)</div>\n    <div class=\"ncert-intext-q\">Define wattless current and power factor.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Power factor: Ratio of resistance R to total impedance Z in an AC circuit (cosφ = R/Z). Wattless current: Current flowing in an AC circuit with zero average power consumption (when R = 0, φ = 90°, cos90° = 0).</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"7.3\" data-section=\"theory\"><h2>7.3 Representation by Rotating Vectors — Phasors</h2>\n<p class=\"ncert-concept-lead\">Phasors rotate anticlockwise at angular frequency ω representing amplitude & phase.</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Representation by Rotating Vectors — Phasors forms a foundational board topic under Chapter 7. Key relation: Phasors rotate anticlockwise at angular frequency ω representing amplitude & phase.</li>\n            <li><strong>Board Exam Focus:</strong> Memorize the exact definitions, SI units, boundary conditions, and formula derivations from this NCERT section for 1M, 2M, and 5M BSEB questions.</li>\n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"7.4\" data-section=\"theory\"><h2>7.4 AC Voltage Applied to an Inductor</h2>\n<div class=\"math-eq-callout\">Current lags voltage by π/2; X_L = ωL = 2πνL; P_avg = 0 (wattless current)</div>\n<ul><li>Transformer works ONLY on Alternating Current (AC) using mutual induction.</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (7.4)</div>\n    <div class=\"ncert-intext-q\">Define wattless current and power factor.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Power factor: Ratio of resistance R to total impedance Z in an AC circuit (cosφ = R/Z). Wattless current: Current flowing in an AC circuit with zero average power consumption (when R = 0, φ = 90°, cos90° = 0).</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"7.5\" data-section=\"theory\"><h2>7.5 AC Voltage Applied to a Capacitor</h2>\n<div class=\"math-eq-callout\">Current leads voltage by π/2; X_C = 1/(ωC) = 1/(2πνC); P_avg = 0</div>\n</section>\n<section class=\"ncert-subtopic\" data-topic-code=\"7.6\" data-section=\"theory\"><h2>7.6 AC Voltage Applied to a Series LCR Circuit</h2>\n<div class=\"math-eq-callout\">Z = √[R² + (X_L - X_C)²]; tanφ = (X_L - X_C)/R; Resonance ω₀ = 1/√(LC); Q = (1/R)√(L/C)</div>\n<ul>\n<li><b>Reactances (SI Unit: Ohm Ω):</b> Inductive <b>X<sub>L</sub> = ωL = 2πfL</b> (0 for DC); Capacitive <b>X<sub>C</sub> = 1/(ωC) = 1/(2πfC)</b> (∞ for DC).</li>\n<li><b>Phase Differences:</b> Pure R: φ = 0° (cosφ = 1); Pure L: V leads I by 90° (cosφ = 0); Pure C: I leads V by 90° (cosφ = 0).</li>\n<li><b>Series LCR Circuit:</b> Impedance <b>Z = √[R² + (ωL - 1/ωC)²]</b>; Phase angle <b>tanφ = (X<sub>L</sub> - X<sub>C</sub>)/R</b>; Power factor <b>cosφ = R/Z</b>; Average power <b>P = Vᵣₘₛ Iᵣₘₛ cosφ</b>.</li>\n<li><b>Resonance Condition:</b> <b>X<sub>L</sub> = X<sub>C</sub> ⇒ ωL = 1/(ωC)</b> ⇒ Resonant frequency <b>fᵣ = 1 / [2π√(LC)]</b>. At resonance, Z = R (min), current is max, cosφ = 1.</li>\n<li><b>Choke Coil & Wattless Current:</b> High L, negligible R coil controlling AC without power loss (cos90° = 0 ⇒ wattless current).</li>\n</ul>\n<div class=\"notes-section\" data-section=\"theory\">\n<ul><li>Iᵣₘₛ = I₀ / √2 ≈ 0.707 I₀; Vᵣₘₛ = V₀ / √2; Average over half cycle = 2I₀/π ≈ 0.637 I₀ (full cycle average = 0).</li><li>Inductive reactance XL = ωL = 2πfL; Capacitive reactance XC = 1/(ωC) = 1/(2πfC). Impedance Z = √[R² + (XL - XC)²].</li></ul>\n<div class=\"diagram-caption\">Figure 7.2: Series LCR Circuit Phasor Diagram (V = √[Vᵣ² + (Vₗ − Vᶜ)²], tan φ = (Xₗ − Xᶜ)/R)</div></div><div class=\"diagram-card\" data-section=\"diagrams\"><div class=\"svg-box\"><svg viewBox='0 0 360 120' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='360' height='120' fill='#ffffff'/><rect x='45' y='20' width='115' height='80' fill='none' stroke='#0f172a' stroke-width='3'/><rect x='65' y='38' width='75' height='44' fill='#f8fafc' stroke='#475569' stroke-width='1.5'/><path d='M 32 35 Q 50 35 50 42 Q 32 42 32 49 Q 50 49 50 56 Q 32 56 32 63 Q 50 63 50 70' fill='none' stroke='#dc2626' stroke-width='1.8'/><text x='18' y='28' font-size='9.5' font-weight='bold'>Nₚ</text><path d='M 155 32 Q 175 32 175 37 Q 155 37 155 42 Q 175 42 175 47 Q 155 47 155 52 Q 175 52 175 57 Q 155 57 155 62 Q 175 62 175 67 Q 155 67 155 72' fill='none' stroke='#0284c7' stroke-width='1.8'/><text x='168' y='28' font-size='9.5' font-weight='bold'>Nₛ</text><text x='195' y='34' font-size='10' font-weight='bold'>Vₛ / Vₚ = Nₛ / Nₚ = Iₚ / Iₛ</text><text x='195' y='54' font-size='9.5'>Step-up (Step-up): Nₛ &gt; Nₚ</text><text x='195' y='72' font-size='9.5'>Step-down (Step-down): Nₛ &lt; Nₚ</text><text x='195' y='92' font-size='9.5' font-weight='bold' fill='#15803d'>Principle: Mutual Induction (AC only)</text></svg></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (7.6)</div>\n    <div class=\"ncert-intext-q\">What is a choke coil? Why cannot it be used in a DC circuit?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">A choke coil has high inductance (L) and negligible resistance (R) to control AC without energy loss. For DC, f = 0 so XL = 2πfL = 0, hence it cannot limit DC.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"7.7\" data-section=\"theory\"><h2>7.7 Power in AC Circuit: The Power Factor</h2>\n<div class=\"math-eq-callout\">P = V_rms I_rms cosφ, where cosφ = R / Z</div>\n<ul>\n<li><b>Transformer:</b> Works ONLY on AC via <b>Mutual Induction</b>. Transformation ratio: <b>Vₛ/Vₚ = Nₛ/Nₚ = Iₚ/Iₛ = k</b>.</li>\n<li><b>Step-Up:</b> Nₛ &gt; Nₚ (increases voltage, decreases current). <b>Step-Down:</b> Nₛ &lt; Nₚ (decreases voltage, increases current).</li>\n<li><b>Four Losses:</b> (1) Copper loss (I²R), (2) Eddy current loss (reduced by laminated core), (3) Hysteresis loss (reduced by soft iron core), (4) Flux leakage.</li>\n</ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 Teacher's Golden Board Trick (Ch-07):</b> <b>Iᵣₘₛ = I₀/√2 = 0.707 I₀</b>, SI unit of X<sub>L</sub> &amp; X<sub>C</sub> is <b>Ohm (Ω)</b>, resonance condition <b>ωL = 1/(ωC)</b>, and power factor of pure L or C is <b>0</b>!</div>\n<div class=\"diagram-caption\">Figure 7.3: Transformer (Laminated Soft Iron Core) & Transformation Ratio: Vₛ/Vₚ = Nₛ/Nₚ = Iₚ/Iₛ</div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT Exact Constants, Formulas & Step-by-Step Derivation</span><p><b>Key Constants & Formulas:</b> Domestic AC in India: f = 50 Hz, Vᵣₘₛ = 220 V (Peak V₀ = 220√2 ≈ 311 V) | Iᵣₘₛ = I₀/√2 = 0.707 I₀ | I<sub>avg</sub>(half-cycle) = 2I₀/π = 0.637 I₀ | Average Power P = Vᵣₘₛ Iᵣₘₛ cosφ</p><p><b>Board Derivation Steps:</b> LCR Resonance: Impedance Z = √[R² + (X<sub>L</sub> - X<sub>C</sub>)²]. At minimum Z (= R), X<sub>L</sub> = X<sub>C</sub> ⇒ ω₀L = 1/(ω₀C) ⇒ f₀ = 1/(2π√(LC)). Power factor cosφ = 1 (maximum power transfer).</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n<ul><li>Resonance occurs when XL = XC ⇒ fᵣ = 1 / (2π√(LC)); Z = R (minimum), current is maximum, power factor cosφ = 1.</li><li>Average power Pₐᵥg = Vᵣₘₛ Iᵣₘₛ cosφ, where Power Factor cosφ = R/Z. Pure L or C has cosφ = 0 (wattless current).</li><li>Transformer (works ONLY on AC, based on mutual induction): Vₛ/Vₚ = Nₛ/Nₚ = Iₚ/Iₛ = k (transformation ratio). Step-up: Nₛ > Nₚ; Step-down: Nₛ < Nₚ.</li></ul>\n<div class=\"diagram-caption\">Figure 7.1: Alternating Current Waveform (I₀, Iᵣₘₛ = 0.707 I₀, Iₐᵥ₉ = 0.637 I₀) & AC Generator Principle</div></div><div class=\"diagram-card\" data-section=\"diagrams\"><div class=\"svg-box\"><svg viewBox='0 0 360 125' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='360' height='125' fill='#ffffff'/><line x1='55' y1='75' x2='155' y2='75' stroke='#0f172a' stroke-width='1.8'/><polygon points='155,75 147,71 147,79' fill='#0f172a'/><text x='135' y='88' font-size='10' font-weight='bold'>VR (I)</text><line x1='55' y1='75' x2='55' y2='18' stroke='#0f172a' stroke-width='1.8'/><polygon points='55,18 51,26 59,26' fill='#0f172a'/><text x='15' y='26' font-size='10' font-weight='bold'>VL</text><line x1='55' y1='75' x2='55' y2='112' stroke='#0f172a' stroke-width='1.5'/><polygon points='55,112 51,105 59,105' fill='#0f172a'/><text x='25' y='110' font-size='10' font-weight='bold'>VC</text><line x1='55' y1='75' x2='142' y2='32' stroke='#dc2626' stroke-width='2'/><polygon points='142,32 133,32 137,39' fill='#dc2626'/><text x='145' y='34' font-size='10' font-weight='bold' fill='#dc2626'>V</text><text x='85' y='68' font-size='10' font-weight='bold'>φ</text><text x='178' y='32' font-size='10.5' font-weight='bold'>Z = √[R² + (XL - XC)²]</text><text x='178' y='52' font-size='10.5' font-weight='bold'>cosφ = R / Z</text><text x='178' y='72' font-size='10.5' font-weight='bold' fill='#0369a1'>Resonance (XL = XC):</text><text x='178' y='90' font-size='10.5' font-weight='bold' fill='#0369a1'>fᵣ = 1 / [2π√(LC)]</text></svg></div>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">Quick Comparison: AC Circuits (R, L, C, LCR)</div>\n<table class=\"bio-table\"><thead><tr><th>Circuit</th><th>Opposition</th><th>Phase (φ)</th><th>Power Factor (cosφ)</th></tr></thead><tbody>\n<tr><td>Pure Resistor (R)</td><td>R</td><td>0° (In phase)</td><td>1 (Max power)</td></tr>\n<tr><td>Pure Inductor (L)</td><td>X<sub>L</sub> = ωL</td><td>V leads I by 90°</td><td>0 (Wattless)</td></tr>\n<tr><td>Pure Capacitor (C)</td><td>X<sub>C</sub> = 1/ωC</td><td>I leads V by 90°</td><td>0 (Wattless)</td></tr>\n<tr><td>Series LCR (Resonance)</td><td>Z = R (min)</td><td>0°</td><td>1 (Unity)</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Circuit</th><th>Reactance / Impedance</th><th>Phase Angle φ</th><th>Power Factor cosφ</th></tr></thead><tbody><tr><td>Pure Resistor (R)</td><td>R</td><td>0° (In phase)</td><td>1</td></tr><tr><td>Pure Inductor (L)</td><td>X<sub>L</sub> = ωL (0 for DC)</td><td>V leads I by 90°</td><td>0 (Wattless)</td></tr><tr><td>Pure Capacitor (C)</td><td>X<sub>C</sub> = 1/(ωC) (∞ for DC)</td><td>I leads V by 90°</td><td>0 (Wattless)</td></tr><tr><td>Resonant LCR</td><td>Z = R (Minimum)</td><td>0°</td><td>1 (Maximum)</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"7.8\" data-section=\"theory\"><h2>7.8 LC Oscillations</h2>\n<div class=\"math-eq-callout\">Undamped oscillations between electric energy (½q²/C) and magnetic energy (½LI²); ω = 1/√(LC)</div>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> LC Oscillations forms a foundational board topic under Chapter 7. Key relation: Undamped oscillations between electric energy (½q²/C) and magnetic energy (½LI²); ω = 1/√(LC)</li>\n            \n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (7.8)</div>\n    <div class=\"ncert-intext-q\">Which value of alternating current is measured by a hot-wire ammeter?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Root Mean Square (RMS) value — Hot-wire ammeter works on heating effect (H ∝ I²), hence it measures RMS value.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"7.9\" data-section=\"theory\"><h2>7.9 Transformers</h2>\n<div class=\"math-eq-callout\">V_s / V_p = N_s / N_p = I_p / I_s; Losses: flux leakage, copper, eddy currents, hysteresis</div>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Transformers forms a foundational board topic under Chapter 7. Key relation: V_s / V_p = N_s / N_p = I_p / I_s; Losses: flux leakage, copper, eddy currents, hysteresis</li>\n            \n          </ul>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Energy Loss</th><th>Cause</th><th>Remedy</th></tr></thead><tbody><tr><td>Copper Loss</td><td>Joule heating (I²R) in coil windings</td><td>Use thick copper wire</td></tr><tr><td>Eddy Current Loss</td><td>Circulating currents induced in core</td><td>Use laminated iron core</td></tr><tr><td>Hysteresis Loss</td><td>Repeated magnetization-demagnetization</td><td>Use soft iron core (narrow B-H loop)</td></tr><tr><td>Flux Leakage</td><td>Incomplete flux linkage with secondary</td><td>Wind secondary directly over primary</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (7.9)</div>\n    <div class=\"ncert-intext-q\">In the AC equation I = 60 sin(100πt), the frequency of current is:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">50 Hz — ω = 2πf = 100π ⇒ f = 50 Hz.</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3><ul><li>Power factor of a series LCR circuit is cosφ = R / √[R² + (ωL - 1/ωC)²].</li><li>Hot-wire ammeter measures the RMS (virtual) value of AC.</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"7.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 7)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 7.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Derive resultant voltage, impedance (Z), phase angle, and resonant frequency for a series L-C-R AC circuit.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>For same current I through series R, L, C: VR = IR (in phase), VL = IX_L (leads by 90°), VC = IX_C (lags by 90°).</li><li>1. Resultant voltage: V = √[VR² + (VL - VC)²] = I√[R² + (XL - XC)²].</li><li>2. Impedance: Z = V/I = √[R² + (ωL - 1/ωC)²].</li><li>3. Phase angle: tanφ = (XL - XC)/R.</li><li>4. Resonant frequency: At XL = XC, fᵣ = 1/[2π√(LC)].</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 7.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Describe the construction, principle, working, and energy losses of a transformer.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Principle: Mutual induction between primary (Nₚ) and secondary (Nₛ) coils wound on a laminated soft iron core. Relation: Vₛ/Vₚ = Nₛ/Nₚ = Iₚ/Iₛ.</li><li>Energy losses: (1) Copper loss (I²R), (2) Eddy current loss (minimized by lamination), (3) Hysteresis loss (minimized by soft iron), (4) Magnetic flux leakage.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 7.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">What do you mean by RMS value of AC? Write its relation with peak value.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Square root of mean of squares of instantaneous AC over one complete cycle is RMS value. Relation: Iᵣₘₛ = I₀/√2 = 0.707 I₀.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 7.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">What is a choke coil? Why cannot it be used in a DC circuit?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>A choke coil has high inductance (L) and negligible resistance (R) to control AC without energy loss. For DC, f = 0 so XL = 2πfL = 0, hence it cannot limit DC.</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"7.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 7)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 7.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What do you mean by RMS value of AC? Write its relation with peak value.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Square root of mean of squares of instantaneous AC over one complete cycle is RMS value. Relation: Iᵣₘₛ = I₀/√2 = 0.707 I₀.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 7.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is a choke coil? Why cannot it be used in a DC circuit?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>A choke coil has high inductance (L) and negligible resistance (R) to control AC without energy loss. For DC, f = 0 so XL = 2πfL = 0, hence it cannot limit DC.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 7.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Define wattless current and power factor.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Power factor: Ratio of resistance R to total impedance Z in an AC circuit (cosφ = R/Z).</li><li>Wattless current: Current flowing in an AC circuit with zero average power consumption (when R = 0, φ = 90°, cos90° = 0).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 7.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why cannot a transformer be used with Direct Current (DC)?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>DC produces constant magnetic flux (dΦ/dt = 0), so no EMF is induced in the secondary coil and primary winding may burn due to low resistance.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 7.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is wattless current?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>When phase angle between AC voltage and current is 90° (pure L or C), average power consumed is zero (P = VI cos90° = 0). This current is called wattless current.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 7.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">State the principle and use of a choke coil.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>A choke coil has high inductance L and very low resistance R to control AC current with negligible power loss. Used in fluorescent tubes.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 7.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Derive resultant voltage, impedance (Z), phase angle, and resonant frequency for a series L-C-R AC circuit.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>For same current I through series R, L, C: VR = IR (in phase), VL = IX_L (leads by 90°), VC = IX_C (lags by 90°).</li><li>1. Resultant voltage: V = √[VR² + (VL - VC)²] = I√[R² + (XL - XC)²].</li><li>2. Impedance: Z = V/I = √[R² + (ωL - 1/ωC)²].</li><li>3. Phase angle: tanφ = (XL - XC)/R.</li><li>4. Resonant frequency: At XL = XC, fᵣ = 1/[2π√(LC)].</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 7.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Describe the construction, principle, working, and energy losses of a transformer.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Principle: Mutual induction between primary (Nₚ) and secondary (Nₛ) coils wound on a laminated soft iron core. Relation: Vₛ/Vₚ = Nₛ/Nₚ = Iₚ/Iₛ.</li><li>Energy losses: (1) Copper loss (I²R), (2) Eddy current loss (minimized by lamination), (3) Hysteresis loss (minimized by soft iron), (4) Magnetic flux leakage.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 7.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Define RMS value of alternating current and prove that Iᵣₘₛ = I₀/√2.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Definition: Equivalent steady DC that produces the same heat in a resistor over one full cycle as the AC.</li><li>2. Derivation: H = ∫₀ᵀ I₀² sin²(ωt) R dt = I₀² R T / 2.</li><li>3. Equating to I²_rms R T gives Iᵣₘₛ = I₀/√2 = 0.707 I₀.</li></ul>\n        </details>\n      </div>\n  </section></div></div>",
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "phy7-27m1",
+        "chapterId": 7,
+        "chapterTitle": "अध्याय 7",
+        "chapterTitleEn": "Chapter 7",
+        "topicId": "physics-7-t7",
+        "subTopicId": "physics-7-t7-s1",
+        "topicCode": "7.7",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "L-R परिपथ का शक्ति गुणांक (Power Factor) होता है:",
+        "questionEn": "The power factor of an L-R AC circuit is:",
+        "options": [
+          "R / √(R² + ω²L²)",
+          "R + ωL",
+          "ωL / R",
+          "√(R² + ω²L²) / R"
+        ],
+        "optionsEn": [
+          "R / √(R² + ω²L²)",
+          "R + ωL",
+          "ωL / R",
+          "√(R² + ω²L²) / R"
+        ],
+        "correctIndex": 0,
+        "explanation": "cosφ = R / Z = R / √(R² + ω²L²)।",
+        "explanationEn": "cosφ = R/Z = R / √(R² + ω²L²).",
+        "questionType": "mcq"
+      },
+      {
+        "id": "phy7-27m2",
+        "chapterId": 7,
+        "chapterTitle": "अध्याय 7",
+        "chapterTitleEn": "Chapter 7",
+        "topicId": "physics-7-t2",
+        "subTopicId": "physics-7-t2-s1",
+        "topicCode": "7.2",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "यदि AC का शिखर वोल्टेज 220√2 V हो, तो इसका वर्ग माध्य मूल (RMS) मान होगा:",
+        "questionEn": "If peak AC voltage is 220√2 V, its RMS value is:",
+        "options": [
+          "220 V",
+          "440 V",
+          "110 V",
+          "311 V"
+        ],
+        "optionsEn": [
+          "220 V",
+          "440 V",
+          "110 V",
+          "311 V"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vᵣₘₛ = V₀ / √2 = (220√2) / √2 = 220 V।",
+        "explanationEn": "Vᵣₘₛ = V₀/√2 = 220√2 / √2 = 220 V.",
+        "questionType": "mcq"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "phy7-27s1",
+        "year": "Expected 2027",
+        "variants": [],
+        "question": "ट्रांसफॉर्मर की दक्षता (Efficiency) क्या है? इसकी ऊर्जा हानियों को कम करने के दो उपाय लिखें।",
+        "questionEn": "What is transformer efficiency? Write two ways to reduce its energy losses.",
+        "answerPoints": [
+          "दक्षता η = (निर्गत शक्ति / निवेशी शक्ति) × 100%। उपाय: (1) भँवर धारा हानि कम करने हेतु पटलित क्रोड, (2) शैथिल्य हानि कम करने हेतु नर्म लोहे का क्रोड।"
+        ],
+        "answerPointsEn": [
+          "Efficiency η = (Output Power / Input Power) × 100%. Reduction: (1) Laminated core for eddy current loss, (2) Soft iron core for hysteresis loss."
+        ]
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "phy7-27l1",
+        "year": "Expected 2027",
+        "variants": [],
+        "question": "प्रत्यावर्ती धारा जनित्र (AC Generator) का सिद्धांत, रचना एवं कार्यविधि का सचित्र वर्णन करें तथा प्रेरित EMF (e = NBAω sinωt) प्राप्त करें।",
+        "questionEn": "Describe the principle, construction, and working of an AC Generator and derive e = NBAω sinωt.",
+        "answerPoints": [
+          "सिद्धांत: विद्युतचुंबकीय प्रेरण। जब N फेरों व A क्षेत्रफल की कुंडली चुंबकीय क्षेत्र B में ω वेग से घूमती है, तो Φ = NBA cos(ωt) ⇒ प्रेरित EMF e = -dΦ/dt = NBAω sin(ωt) = e₀ sin(ωt)।"
+        ],
+        "answerPointsEn": [
+          "Principle: Electromagnetic induction. Rotating a coil (N turns, area A) at angular speed ω in field B gives Φ = NBA cos(ωt) ⇒ e = -dΦ/dt = NBAω sin(ωt) = e₀ sin(ωt)."
+        ]
+      }
+    ]
+  },
+  "secondaryTable": {
+    "title": "AC परिपथों का तुलनात्मक चार्ट (R, L, C, LCR)",
+    "headers": [
+      "परिपथ",
+      "प्रतिघात/प्रतिबाधा",
+      "कलांतर φ",
+      "शक्ति गुणांक cosφ"
+    ],
+    "rows": [
+      [
+        "शुद्ध प्रतिरोध (R)",
+        "R",
+        "0° (समान कला)",
+        "1"
+      ],
+      [
+        "शुद्ध प्रेरक (L)",
+        "XL = ωL (DC हेतु 0)",
+        "V आगे 90°",
+        "0 (वाटहीन)"
+      ],
+      [
+        "शुद्ध संधारित्र (C)",
+        "XC = 1/(ωC) (DC हेतु ∞)",
+        "I आगे 90°",
+        "0 (वाटहीन)"
+      ],
+      [
+        "अनुनादी LCR",
+        "Z = R (न्यूनतम)",
+        "0°",
+        "1 (अधिकतम)"
+      ]
+    ]
+  },
+  "secondaryTableEn": {
+    "title": "AC Circuits Comparison (R, L, C, Resonant LCR)",
+    "headers": [
+      "Circuit",
+      "Reactance / Impedance",
+      "Phase Angle φ",
+      "Power Factor cosφ"
+    ],
+    "rows": [
+      [
+        "Pure Resistor (R)",
+        "R",
+        "0° (In phase)",
+        "1"
+      ],
+      [
+        "Pure Inductor (L)",
+        "XL = ωL (0 for DC)",
+        "V leads I by 90°",
+        "0 (Wattless)"
+      ],
+      [
+        "Pure Capacitor (C)",
+        "XC = 1/(ωC) (∞ for DC)",
+        "I leads V by 90°",
+        "0 (Wattless)"
+      ],
+      [
+        "Resonant LCR",
+        "Z = R (Minimum)",
+        "0°",
+        "1 (Maximum)"
+      ]
+    ]
+  },
+  "ncertTopics": [
+    {
+      "id": "physics-7-t1",
+      "code": "7.1",
+      "titleEn": "Introduction",
+      "titleHi": "भूमिका (प्रत्यावर्ती धारा)",
+      "subTopics": [
+        {
+          "id": "physics-7-t1-s1",
+          "code": "7.1.1",
+          "titleEn": "Introduction",
+          "titleHi": "भूमिका (प्रत्यावर्ती धारा)"
+        }
+      ]
+    },
+    {
+      "id": "physics-7-t2",
+      "code": "7.2",
+      "titleEn": "AC Voltage Applied to a Resistor",
+      "titleHi": "प्रतिरोधक पर प्रयुक्त AC वोल्टता",
+      "subTopics": [
+        {
+          "id": "physics-7-t2-s1",
+          "code": "7.2.1",
+          "titleEn": "AC Voltage Applied to a Resistor",
+          "titleHi": "प्रतिरोधक पर प्रयुक्त AC वोल्टता"
+        }
+      ]
+    },
+    {
+      "id": "physics-7-t3",
+      "code": "7.3",
+      "titleEn": "Representation by Rotating Vectors — Phasors",
+      "titleHi": "घूर्णी सदिश (फ़ेज़र) निरूपण",
+      "subTopics": [
+        {
+          "id": "physics-7-t3-s1",
+          "code": "7.3.1",
+          "titleEn": "Representation by Rotating Vectors — Phasors",
+          "titleHi": "घूर्णी सदिश (फ़ेज़र) निरूपण"
+        }
+      ]
+    },
+    {
+      "id": "physics-7-t4",
+      "code": "7.4",
+      "titleEn": "AC Voltage Applied to an Inductor",
+      "titleHi": "प्रेरक पर प्रयुक्त AC वोल्टता",
+      "subTopics": [
+        {
+          "id": "physics-7-t4-s1",
+          "code": "7.4.1",
+          "titleEn": "AC Voltage Applied to an Inductor",
+          "titleHi": "प्रेरक पर प्रयुक्त AC वोल्टता"
+        }
+      ]
+    },
+    {
+      "id": "physics-7-t5",
+      "code": "7.5",
+      "titleEn": "AC Voltage Applied to a Capacitor",
+      "titleHi": "संधारित्र पर प्रयुक्त AC वोल्टता",
+      "subTopics": [
+        {
+          "id": "physics-7-t5-s1",
+          "code": "7.5.1",
+          "titleEn": "AC Voltage Applied to a Capacitor",
+          "titleHi": "संधारित्र पर प्रयुक्त AC वोल्टता"
+        }
+      ]
+    },
+    {
+      "id": "physics-7-t6",
+      "code": "7.6",
+      "titleEn": "AC Voltage Applied to a Series LCR Circuit",
+      "titleHi": "श्रेणीबद्ध LCR परिपथ एवं अनुनाद (Resonance)",
+      "subTopics": [
+        {
+          "id": "physics-7-t6-s1",
+          "code": "7.6.1",
+          "titleEn": "AC Voltage Applied to a Series LCR Circuit",
+          "titleHi": "श्रेणीबद्ध LCR परिपथ एवं अनुनाद (Resonance)"
+        }
+      ]
+    },
+    {
+      "id": "physics-7-t7",
+      "code": "7.7",
+      "titleEn": "Power in AC Circuit: The Power Factor",
+      "titleHi": "AC परिपथ में शक्ति एवं शक्ति गुणांक (cosφ)",
+      "subTopics": [
+        {
+          "id": "physics-7-t7-s1",
+          "code": "7.7.1",
+          "titleEn": "Power in AC Circuit: The Power Factor",
+          "titleHi": "AC परिपथ में शक्ति एवं शक्ति गुणांक (cosφ)"
+        }
+      ]
+    },
+    {
+      "id": "physics-7-t8",
+      "code": "7.8",
+      "titleEn": "LC Oscillations",
+      "titleHi": "LC दोलन",
+      "subTopics": [
+        {
+          "id": "physics-7-t8-s1",
+          "code": "7.8.1",
+          "titleEn": "LC Oscillations",
+          "titleHi": "LC दोलन"
+        }
+      ]
+    },
+    {
+      "id": "physics-7-t9",
+      "code": "7.9",
+      "titleEn": "Transformers",
+      "titleHi": "ट्रांसफॉर्मर (उच्चायी व अपचायी)",
+      "subTopics": [
+        {
+          "id": "physics-7-t9-s1",
+          "code": "7.9.1",
+          "titleEn": "Transformers",
+          "titleHi": "ट्रांसफॉर्मर (उच्चायी व अपचायी)"
+        }
+      ]
+    }
+  ]
+}

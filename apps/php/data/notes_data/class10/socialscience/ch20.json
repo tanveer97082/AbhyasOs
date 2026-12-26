@@ -1,0 +1,1025 @@
+{
+  "id": 20,
+  "unitId": "sst10-u4",
+  "unitLabel": "इकाई IV · अर्थशास्त्र: आर्थिक विकास की समझ",
+  "titleHindi": "मुद्रा और साख",
+  "titleEnglish": "Money and Credit",
+  "bsebMarksRange": "4 अंक",
+  "overview": "इस अध्याय में मुद्रा का विकास, विनिमय का दोहरा संयोग, बैंकों की भूमिका और साख (ऋण) की व्यवस्था समझाई गई है। स्व-सहायता समूहों का भी वर्णन है।",
+  "overviewEn": "This chapter explains evolution of money, double coincidence of wants, role of banks and the credit system. Self-help groups are also described.",
+  "keyPointGroups": [
+    {
+      "heading": "1. मुद्रा और साख — मुख्य अवधारणाएँ",
+      "points": [
+        "मुद्रा: विनिमय का सार्वभौमिक माध्यम जो वस्तुओं और सेवाओं के मूल्य का माप है; आज काग़ज़ी मुद्रा और डिजिटल भुगतान प्रचलित हैं।",
+        "विनिमय का दोहरा संयोग: वस्तु विनिमय प्रणाली की वह समस्या जिसमें दोनों पक्षों की आवश्यकताएँ एक-दूसरे से मेल खाना आवश्यक था।",
+        "भारतीय रिज़र्व बैंक: भारत का केंद्रीय बैंक जो मुद्रा जारी करता है और बैंकों पर नियंत्रण रखता है; इसकी स्थापना 1935 में हुई।",
+        "बैंक जमा: लोगों द्वारा बैंकों में जमा धन जो बैंक ऋण देने के लिए प्रयोग करते हैं; बैंकों की मुख्य आय ब्याज अंतर से होती है।"
+      ]
+    },
+    {
+      "heading": "2. मुद्रा और साख — प्रमुख तथ्य",
+      "points": [
+        "साख (ऋण): भविष्य में भुगतान के वादे पर प्राप्त धन-सहायता जिसे ब्याज सहित लौटाना होता है।",
+        "औपचारिक साख: बैंकों और सहकारी समितियों द्वारा दिया जाने वाला ऋण जो रिज़र्व बैंक द्वारा नियंत्रित होता है।",
+        "अनौपचारिक साख: साहूकारों और रिश्तेदारों द्वारा दिया जाने वाला अनियंत्रित ऋण जिसमें ब्याज दर अधिक होती है।",
+        "स्वयं सहायता समूह: ग़रीबों विशेषकर महिलाओं के समूह जो बचत करके सदस्यों को ऋण देते हैं।"
+      ]
+    },
+    {
+      "heading": "3. मुद्रा, बैंक एवं साख के नियम",
+      "points": [
+        "RBI नोट जारी करता है; सिक्के और ₹1 का नोट भारत सरकार जारी करती है।",
+        "मुद्रा के कार्य: विनिमय माध्यम, मूल्य मापक, मूल्य संचय, साख का आधार।",
+        "साधारण ब्याज = P × R × T ÷ 100; मुद्रा गुणक = 1 ÷ आरक्षित अनुपात।",
+        "आरक्षित अनुपात 10% होने पर ₹1,000 की जमा से ₹10,000 तक साख बन सकती है।",
+        "औपचारिक साख बैंक-सहकारी समितियों से और अनौपचारिक साहूकार-व्यापारी से मिलती है।",
+        "स्वयं सहायता समूह में 15-20 महिलाएँ बचत करके सदस्यों को ऋण देती हैं।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Money and Credit — Key Concepts",
+      "points": [
+        "Money: The universal medium of exchange measuring value of goods and services; today paper currency and digital payments prevail.",
+        "Double Coincidence of Wants: The problem of barter system requiring both parties wants to match each other.",
+        "Reserve Bank of India (RBI): The central bank of India issuing currency and controlling banks; established in 1935.",
+        "Bank Deposits: Money deposited by people in banks which banks use for lending; banks main income is interest spread."
+      ]
+    },
+    {
+      "heading": "2. Money and Credit — Important Facts",
+      "points": [
+        "Credit (Loan): Financial help received on promise of future payment to be repaid with interest.",
+        "Formal Credit: Loans given by banks and cooperatives regulated by the Reserve Bank.",
+        "Informal Credit: Unregulated loans given by moneylenders and relatives charging high interest.",
+        "Self-Help Groups (SHGs): Groups of the poor especially women saving to lend to members."
+      ]
+    },
+    {
+      "heading": "3. Rules of Money, Banks and Credit",
+      "points": [
+        "RBI issues notes; coins and the ₹1 note are issued by the Government of India.",
+        "Functions of money: medium of exchange, measure of value, store of value, basis of credit.",
+        "Simple interest = P × R × T ÷ 100; money multiplier = 1 ÷ reserve ratio.",
+        "With a 10% reserve ratio, ₹1,000 of deposits can create credit up to ₹10,000.",
+        "Formal credit comes from banks and cooperatives; informal credit from moneylenders and traders.",
+        "Self-help groups of 15-20 women save and lend to their members."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुद्रा",
+      "englishTerm": "Money",
+      "definition": "विनिमय का सार्वभौमिक माध्यम जो वस्तुओं और सेवाओं के मूल्य का माप है; आज काग़ज़ी मुद्रा और डिजिटल भुगतान प्रचलित हैं।"
+    },
+    {
+      "term": "विनिमय का दोहरा संयोग",
+      "englishTerm": "Double Coincidence of Wants",
+      "definition": "वस्तु विनिमय प्रणाली की वह समस्या जिसमें दोनों पक्षों की आवश्यकताएँ एक-दूसरे से मेल खाना आवश्यक था।"
+    },
+    {
+      "term": "भारतीय रिज़र्व बैंक",
+      "englishTerm": "Reserve Bank of India (RBI)",
+      "definition": "भारत का केंद्रीय बैंक जो मुद्रा जारी करता है और बैंकों पर नियंत्रण रखता है; इसकी स्थापना 1935 में हुई।"
+    },
+    {
+      "term": "बैंक जमा",
+      "englishTerm": "Bank Deposits",
+      "definition": "लोगों द्वारा बैंकों में जमा धन जो बैंक ऋण देने के लिए प्रयोग करते हैं; बैंकों की मुख्य आय ब्याज अंतर से होती है।"
+    }
+  ],
+  "table": {
+    "title": "मुद्रा और साख — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "मुद्रा",
+        "विनिमय का सार्वभौमिक माध्यम जो वस्तुओं और सेवाओं के मूल्य का माप है; आज काग़ज़ी मुद्रा और डिजिटल भुगतान प्रचलित हैं।"
+      ],
+      [
+        "विनिमय का दोहरा संयोग",
+        "वस्तु विनिमय प्रणाली की वह समस्या जिसमें दोनों पक्षों की आवश्यकताएँ एक-दूसरे से मेल खाना आवश्यक था।"
+      ],
+      [
+        "भारतीय रिज़र्व बैंक",
+        "भारत का केंद्रीय बैंक जो मुद्रा जारी करता है और बैंकों पर नियंत्रण रखता है; इसकी स्थापना 1935 में हुई।"
+      ],
+      [
+        "बैंक जमा",
+        "लोगों द्वारा बैंकों में जमा धन जो बैंक ऋण देने के लिए प्रयोग करते हैं; बैंकों की मुख्य आय ब्याज अंतर से होती है।"
+      ],
+      [
+        "साख (ऋण)",
+        "भविष्य में भुगतान के वादे पर प्राप्त धन-सहायता जिसे ब्याज सहित लौटाना होता है।"
+      ],
+      [
+        "औपचारिक साख",
+        "बैंकों और सहकारी समितियों द्वारा दिया जाने वाला ऋण जो रिज़र्व बैंक द्वारा नियंत्रित होता है।"
+      ],
+      [
+        "अनौपचारिक साख",
+        "साहूकारों और रिश्तेदारों द्वारा दिया जाने वाला अनियंत्रित ऋण जिसमें ब्याज दर अधिक होती है।"
+      ],
+      [
+        "स्वयं सहायता समूह",
+        "ग़रीबों विशेषकर महिलाओं के समूह जो बचत करके सदस्यों को ऋण देते हैं।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Money and Credit — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Money",
+        "The universal medium of exchange measuring value of goods and services; today paper currency and digital payments prevail."
+      ],
+      [
+        "Double Coincidence of Wants",
+        "The problem of barter system requiring both parties wants to match each other."
+      ],
+      [
+        "Reserve Bank of India (RBI)",
+        "The central bank of India issuing currency and controlling banks; established in 1935."
+      ],
+      [
+        "Bank Deposits",
+        "Money deposited by people in banks which banks use for lending; banks main income is interest spread."
+      ],
+      [
+        "Credit (Loan)",
+        "Financial help received on promise of future payment to be repaid with interest."
+      ],
+      [
+        "Formal Credit",
+        "Loans given by banks and cooperatives regulated by the Reserve Bank."
+      ],
+      [
+        "Informal Credit",
+        "Unregulated loans given by moneylenders and relatives charging high interest."
+      ],
+      [
+        "Self-Help Groups (SHGs)",
+        "Groups of the poor especially women saving to lend to members."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "विनिमय का सार्वभौमिक माध्यम जो वस्तुओं और सेवाओं के मूल्य का माप है; आज काग़ज़ी मुद्रा और डिजिटल भुगतान प्रचलित हैं।",
+    "वस्तु विनिमय प्रणाली की वह समस्या जिसमें दोनों पक्षों की आवश्यकताएँ एक-दूसरे से मेल खाना आवश्यक था।",
+    "भारत का केंद्रीय बैंक जो मुद्रा जारी करता है और बैंकों पर नियंत्रण रखता है; इसकी स्थापना 1935 में हुई।",
+    "लोगों द्वारा बैंकों में जमा धन जो बैंक ऋण देने के लिए प्रयोग करते हैं; बैंकों की मुख्य आय ब्याज अंतर से होती है।",
+    "भविष्य में भुगतान के वादे पर प्राप्त धन-सहायता जिसे ब्याज सहित लौटाना होता है।",
+    "बैंकों और सहकारी समितियों द्वारा दिया जाने वाला ऋण जो रिज़र्व बैंक द्वारा नियंत्रित होता है।",
+    "साहूकारों और रिश्तेदारों द्वारा दिया जाने वाला अनियंत्रित ऋण जिसमें ब्याज दर अधिक होती है।",
+    "ग़रीबों विशेषकर महिलाओं के समूह जो बचत करके सदस्यों को ऋण देते हैं।",
+    "भारतीय रिज़र्व बैंक की स्थापना 1935 में हुई और 1949 में इसका राष्ट्रीयकरण हुआ।",
+    "बैंक जमा भी मुद्रा का कार्य करती है क्योंकि भुगतान चेक अथवा डिजिटल हस्तांतरण से किया जा सकता है।",
+    "अनौपचारिक साख में ब्याज दर अधिक होती है क्योंकि इस पर किसी बैंक या सरकार का पर्यवेक्षण नहीं होता।"
+  ],
+  "importantFactsEn": [
+    "The universal medium of exchange measuring value of goods and services; today paper currency and digital payments prevail.",
+    "The problem of barter system requiring both parties wants to match each other.",
+    "The central bank of India issuing currency and controlling banks; established in 1935.",
+    "Money deposited by people in banks which banks use for lending; banks main income is interest spread.",
+    "Financial help received on promise of future payment to be repaid with interest.",
+    "Loans given by banks and cooperatives regulated by the Reserve Bank.",
+    "Unregulated loans given by moneylenders and relatives charging high interest.",
+    "Groups of the poor especially women saving to lend to members.",
+    "The Reserve Bank of India was set up in 1935 and nationalised in 1949.",
+    "Bank deposits also act as money because payments can be made by cheque or digital transfer.",
+    "Interest in informal credit is higher because no bank or government supervises it."
+  ],
+  "mcqs": [
+    {
+      "id": "socialscience10-ch20-m1",
+      "chapterId": 20,
+      "chapterTitle": "अध्याय 20",
+      "chapterTitleEn": "Chapter 20",
+      "topicId": "socialscience10-20-t1",
+      "subTopicId": "socialscience10-20-t1-s3",
+      "topicCode": "20.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "भारत में केंद्र सरकार की तरफ से करेंसी नोट कौन जारी करता है?",
+      "questionEn": "Who issues currency notes on behalf of the Central Government in India?",
+      "options": [
+        "भारतीय स्टेट बैंक",
+        "भारतीय रिज़र्व बैंक (RBI)",
+        "वित्त मंत्रालय के सभी बैंक",
+        "सहकारी समितियाँ"
+      ],
+      "optionsEn": [
+        "State Bank of India",
+        "Reserve Bank of India (RBI)",
+        "All commercial banks",
+        "Cooperative societies"
+      ],
+      "correctIndex": 1,
+      "explanation": "भारत में भारतीय रिज़र्व बैंक (RBI) केंद्रीय सरकार की तरफ से करेंसी नोट जारी करता है और किसी भी व्यक्ति को रुपये में भुगतान स्वीकार करना होता है।",
+      "explanationEn": "In India, the Reserve Bank of India (RBI) issues currency notes on behalf of the Central Government."
+    },
+    {
+      "id": "socialscience10-ch20-m2",
+      "chapterId": 20,
+      "chapterTitle": "अध्याय 20",
+      "chapterTitleEn": "Chapter 20",
+      "topicId": "socialscience10-20-t1",
+      "subTopicId": "socialscience10-20-t1-s2",
+      "topicCode": "20.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "वस्तु विनिमय प्रणाली में बिना मुद्रा के प्रत्यक्ष लेन-देन के लिए किसका होना अनिवार्य शर्त होती है?",
+      "questionEn": "What is the essential feature of the barter system where goods are directly exchanged without the use of money?",
+      "options": [
+        "समर्थक ऋणाधार",
+        "चेक सुविधा",
+        "आवश्यकताओं का दोहरा संयोग (Double coincidence of wants)",
+        "ब्याज दर"
+      ],
+      "optionsEn": [
+        "Collateral",
+        "Cheque facility",
+        "Double coincidence of wants",
+        "Interest rate"
+      ],
+      "correctIndex": 2,
+      "explanation": "वस्तु विनिमय प्रणाली में दोनों पक्षों का एक-दूसरे की वस्तुएँ खरीदने और बेचने पर सहमत होना आवश्यक है—इसे आवश्यकताओं का दोहरा संयोग कहते हैं।",
+      "explanationEn": "Double coincidence of wants—where both parties agree to sell and buy each other's commodities—is essential in a barter system."
+    },
+    {
+      "id": "socialscience10-ch20-m3",
+      "chapterId": 20,
+      "chapterTitle": "अध्याय 20",
+      "chapterTitleEn": "Chapter 20",
+      "topicId": "socialscience10-20-t2",
+      "subTopicId": "socialscience10-20-t2-s4",
+      "topicCode": "20.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "स्वयं सहायता समूह (SHG) में बचत और ऋण गतिविधियों से संबंधित अधिकतर निर्णय किसके द्वारा लिए जाते हैं?",
+      "questionEn": "In a Self-Help Group (SHG), most of the important decisions regarding savings and loan activities are taken by:",
+      "options": [
+        "बैंक प्रबंधक द्वारा",
+        "समूह के सदस्यों द्वारा (Group members)",
+        "गैर-सरकारी संस्था (NGO) द्वारा",
+        "साहूकार द्वारा"
+      ],
+      "optionsEn": [
+        "Bank manager",
+        "Group members",
+        "Non-government organisation (NGO)",
+        "Moneylender"
+      ],
+      "correctIndex": 1,
+      "explanation": "एक SHG में बचत व ऋण गतिविधियों (किसको, कितना व किस ब्याज पर ऋण दिया जाए) के अधिकांश निर्णय स्वयं समूह के सदस्य लेते हैं।",
+      "explanationEn": "Most of the important decisions regarding the savings and loan activities in an SHG are taken by the group members themselves."
+    },
+    {
+      "id": "socialscience10-ch20-m4",
+      "chapterId": 20,
+      "chapterTitle": "अध्याय 20",
+      "chapterTitleEn": "Chapter 20",
+      "topicId": "socialscience10-20-t2",
+      "subTopicId": "socialscience10-20-t2-s2",
+      "topicCode": "20.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "ऋण के औपचारिक स्रोतों में निम्नलिखित में से कौन शामिल नहीं है?",
+      "questionEn": "Formal sources of credit do NOT include:",
+      "options": [
+        "वाणिज्यिक बैंक",
+        "सहकारी समितियाँ",
+        "नियोक्ता / मालिक (Employers)",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "Commercial banks",
+        "Cooperatives",
+        "Employers",
+        "None of the above"
+      ],
+      "correctIndex": 2,
+      "explanation": "औपचारिक स्रोतों में बैंक और सहकारी समितियाँ आती हैं, जबकि साहूकार, व्यापारी, मालिक (नियोक्ता), रिश्तेदार और दोस्त अनौपचारिक स्रोत हैं।",
+      "explanationEn": "Formal credit includes banks and cooperatives, whereas moneylenders, traders, employers, relatives and friends are informal sources."
+    },
+    {
+      "id": "socialscience10-ch20-m5",
+      "chapterId": 20,
+      "chapterTitle": "अध्याय 20",
+      "chapterTitleEn": "Chapter 20",
+      "topicId": "socialscience10-20-t1",
+      "subTopicId": "socialscience10-20-t1-s4",
+      "topicCode": "20.1",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": "Board Practice",
+      "questionType": "mcq",
+      "question": "भारत में बैंक अपनी कुल जमा राशि का लगभग कितना प्रतिशत हिस्सा नकद के रूप में अपने पास रखते हैं?",
+      "questionEn": "Banks in India hold about what percentage of their deposits as cash with themselves?",
+      "options": [
+        "15 प्रतिशत",
+        "50 प्रतिशत",
+        "5 प्रतिशत",
+        "85 प्रतिशत"
+      ],
+      "optionsEn": [
+        "15 per cent",
+        "50 per cent",
+        "5 per cent",
+        "85 per cent"
+      ],
+      "correctIndex": 0,
+      "explanation": "आजकल भारत में बैंक जमा का केवल एक छोटा हिस्सा (लगभग 15%) नकद के रूप में अपने पास रखते हैं और शेष बड़े हिस्से को ऋण देने में लगाते हैं।",
+      "explanationEn": "Banks in India hold about 15 per cent of their deposits as cash to meet daily withdrawals and use the major portion to extend loans."
+    },
+    {
+      "id": "socialscience10-ch20-m6",
+      "chapterId": 20,
+      "chapterTitle": "अध्याय 20",
+      "chapterTitleEn": "Chapter 20",
+      "topicId": "socialscience10-20-t2",
+      "subTopicId": "socialscience10-20-t2-s1",
+      "topicCode": "20.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT Exemplar",
+      "questionType": "mcq",
+      "question": "कर्जदार के स्वामित्व वाली ऐसी संपत्ति (जैसे जमीन, मकान, वाहन या बैंक जमा) जिसका इस्तेमाल वह ऋण वापसी की गारंटी के रूप में करता है, क्या कहलाती है?",
+      "questionEn": "What is an asset owned by the borrower (land, building, vehicle, deposits) used as a guarantee to a lender until the loan is repaid called?",
+      "options": [
+        "माँग जमा",
+        "समर्थक ऋणाधार (Collateral)",
+        "चेक",
+        "मुद्रा विनिमय"
+      ],
+      "optionsEn": [
+        "Demand deposit",
+        "Collateral",
+        "Cheque",
+        "Currency exchange"
+      ],
+      "correctIndex": 1,
+      "explanation": "समर्थक ऋणाधार ऐसी संपत्ति है जिसका मालिक कर्जदार होता है और ऋण न चुकाने पर उधारदाता को इसे बेचकर रकम वसूलने का अधिकार होता है।",
+      "explanationEn": "Collateral is an asset owned by the borrower pledged as a guarantee to the lender until the loan is repaid."
+    },
+    {
+      "id": "socialscience10-ch20-m7",
+      "chapterId": 20,
+      "chapterTitle": "अध्याय 20",
+      "chapterTitleEn": "Chapter 20",
+      "topicId": "socialscience10-20-t1",
+      "subTopicId": "socialscience10-20-t1-s4",
+      "topicCode": "20.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "mcq",
+      "question": "बैंकों में जमा वह धन जिसे खाताधारक आवश्यकता पड़ने पर कभी भी निकाल सकता है, किस नाम से जाना जाता है?",
+      "questionEn": "By what name are deposits in bank accounts that can be withdrawn on demand known?",
+      "options": [
+        "ऋण पत्र",
+        "स्थायी अचल संपत्ति",
+        "माँग जमा (Demand Deposits)",
+        "व्यापारिक शुल्क"
+      ],
+      "optionsEn": [
+        "Debt bonds",
+        "Fixed assets",
+        "Demand Deposits",
+        "Trade tariffs"
+      ],
+      "correctIndex": 2,
+      "explanation": "चूँकि बैंक खातों में जमा धन को माँग के जरिए निकाला जा सकता है, इसलिए इस जमा को \"माँग जमा\" (Demand Deposits) कहते हैं।",
+      "explanationEn": "Since deposits in bank accounts can be withdrawn on demand, these deposits are called Demand Deposits."
+    },
+    {
+      "id": "socialscience10-ch20-m8",
+      "chapterId": 20,
+      "chapterTitle": "अध्याय 20",
+      "chapterTitleEn": "Chapter 20",
+      "topicId": "socialscience10-20-t2",
+      "subTopicId": "socialscience10-20-t2-s4",
+      "topicCode": "20.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "mcq",
+      "question": "1970 के दशक में बांग्लादेश के प्रसिद्ध \"ग्रामीण बैंक\" की शुरुआत किसने की थी, जिसने बिना ऋणाधार गरीब महिलाओं को छोटे ऋण दिए?",
+      "questionEn": "Who founded the famous \"Grameen Bank of Bangladesh\" in the 1970s to provide small loans without collateral to poor women?",
+      "options": [
+        "अमर्त्य सेन",
+        "महबूब-उल-हक",
+        "एडम स्मिथ",
+        "प्रोफेसर मोहम्मद यूनुस"
+      ],
+      "optionsEn": [
+        "Amartya Sen",
+        "Mahbub ul Haq",
+        "Adam Smith",
+        "Prof. Muhammad Yunus"
+      ],
+      "correctIndex": 3,
+      "explanation": "बांग्लादेश के ग्रामीण बैंक की शुरुआत 1970 में एक छोटे प्रोजेक्ट के रूप में प्रोफेसर मोहम्मद यूनुस ने की थी (2006 में शांति नोबेल पुरस्कार)।",
+      "explanationEn": "Grameen Bank of Bangladesh was started as a small project in the 1970s by Prof. Muhammad Yunus (Nobel Peace Prize, 2006)."
+    },
+    {
+      "id": "socialscience10-ch20-m9",
+      "chapterId": 20,
+      "chapterTitle": "अध्याय 20",
+      "chapterTitleEn": "Chapter 20",
+      "topicId": "socialscience10-20-t1",
+      "subTopicId": "socialscience10-20-t1-s4",
+      "topicCode": "20.1",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": "Board Practice",
+      "questionType": "mcq",
+      "question": "बैंकों की आय का प्रमुख स्रोत क्या होता है?",
+      "questionEn": "What is the main source of income for commercial banks?",
+      "options": [
+        "कर्जदारों से लिए गए ब्याज और जमाकर्ताओं को दिए गए ब्याज के बीच का अंतर",
+        "केवल करेंसी नोट छापना",
+        "केवल सरकार से मिलने वाला दान",
+        "केवल चेकबुक की छपाई"
+      ],
+      "optionsEn": [
+        "The difference between interest charged from borrowers and interest paid to depositors",
+        "Printing currency notes",
+        "Government donations alone",
+        "Printing chequebooks alone"
+      ],
+      "correctIndex": 0,
+      "explanation": "बैंक कर्जदारों से अधिक ब्याज दर वसूलते हैं और जमाकर्ताओं को कम ब्याज दर देते हैं—इन दोनों के बीच का अंतर बैंकों की प्रमुख आय है।",
+      "explanationEn": "Banks charge a higher interest rate on loans than what they offer on deposits; this difference is their main source of income."
+    },
+    {
+      "id": "socialscience10-ch20-m10",
+      "chapterId": 20,
+      "chapterTitle": "अध्याय 20",
+      "chapterTitleEn": "Chapter 20",
+      "topicId": "socialscience10-20-t1",
+      "subTopicId": "socialscience10-20-t1-s3",
+      "topicCode": "20.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "statement",
+      "question": "भारतीय रिज़र्व बैंक (RBI) की भूमिका के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. RBI इस बात पर नजर रखता है कि बैंक वास्तव में न्यूनतम नकद शेष बनाए हुए हैं या नहीं।\n2. RBI सुनिश्चित करता है कि बैंक केवल अमीर व्यापारियों को ही नहीं, बल्कि छोटे किसानों व छोटे कर्जदारों को भी ऋण दें।\nसही कथन चुनिए:",
+      "questionEn": "Consider the following statements regarding the Reserve Bank of India (RBI):\n1. RBI monitors banks in actually maintaining minimum cash balances.\n2. RBI ensures banks give loans not just to profit-making businesses and traders, but also to small cultivators and small borrowers.\nChoose the correct option:",
+      "options": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "optionsEn": [
+        "Only 1",
+        "Only 2",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "RBI न केवल नकद शेष पर निगरानी रखता है बल्कि यह भी देखता है कि छोटे किसानों, लघु उद्योगों व छोटे कर्जदारों को भी बैंक ऋण मिले। दोनों कथन सत्य हैं।",
+      "explanationEn": "RBI monitors both cash balances and equitable lending to small cultivators, small-scale industries and small borrowers. Both are true."
+    },
+    {
+      "id": "socialscience10-ch20-m11",
+      "chapterId": 20,
+      "chapterTitle": "अध्याय 20",
+      "chapterTitleEn": "Chapter 20",
+      "topicId": "socialscience10-20-t2",
+      "subTopicId": "socialscience10-20-t2-s3",
+      "topicCode": "20.2",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "statement",
+      "question": "अनौपचारिक ऋण स्रोतों (साहूकार, व्यापारी आदि) के बारे में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+      "questionEn": "Which of the following statements about informal sources of credit is INCORRECT?",
+      "options": [
+        "इनकी ऋण गतिविधियों की देखरेख करने वाली कोई संस्था नहीं होती",
+        "भारतीय रिज़र्व बैंक इन साहूकारों की ब्याज दरों को सख्ती से नियंत्रित करता है",
+        "ये औपचारिक ऋणदाताओं की तुलना में बहुत अधिक ब्याज दर वसूलते हैं",
+        "अधिक ब्याज के कारण गरीब कर्जदार अक्सर कर्ज-जाल में फँस जाते हैं"
+      ],
+      "optionsEn": [
+        "There is no organisation which supervises their credit activities",
+        "The Reserve Bank of India strictly regulates the interest rates of village moneylenders",
+        "They charge much higher interest rates on loans compared to formal lenders",
+        "High borrowing costs often push poor borrowers into a debt-trap"
+      ],
+      "correctIndex": 1,
+      "explanation": "अनौपचारिक क्षेत्रक में साहूकारों व व्यापारियों की गतिविधियों की देखरेख करने वाली कोई संस्था नहीं होती—RBI केवल औपचारिक स्रोतों (बैंक/सहकारी) की निगरानी करता है।",
+      "explanationEn": "No organisation supervises informal lenders; RBI supervises only formal credit sources (banks and cooperatives). Statement (B) is false."
+    },
+    {
+      "id": "socialscience10-ch20-m12",
+      "chapterId": 20,
+      "chapterTitle": "अध्याय 20",
+      "chapterTitleEn": "Chapter 20",
+      "topicId": "socialscience10-20-t1",
+      "subTopicId": "socialscience10-20-t1-s4",
+      "topicCode": "20.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "statement",
+      "question": "चेक और माँग जमा के संबंध में कथनों की जाँच कीजिए:\n1. चेक एक ऐसा कागज है जो बैंक को किसी व्यक्ति के खाते से दूसरे व्यक्ति के नाम लिखी राशि देने का आदेश देता है।\n2. चेक के माध्यम से भुगतान बिना नकदी का प्रयोग किए सीधे एक खाते से दूसरे खाते में हो जाता है।\nसही विकल्प चुनिए:",
+      "questionEn": "Examine the statements on cheques and demand deposits:\n1. A cheque is a paper instructing the bank to pay a specific amount from the person's account to the named recipient.\n2. Payments via cheque are settled directly without the use of cash.\nSelect the correct option:",
+      "options": [
+        "केवल 1 सही है",
+        "1 और 2 दोनों सही हैं",
+        "केवल 2 सही है",
+        "दोनों गलत हैं"
+      ],
+      "optionsEn": [
+        "Only 1 is correct",
+        "Both 1 and 2 are correct",
+        "Only 2 is correct",
+        "Both are wrong"
+      ],
+      "correctIndex": 1,
+      "explanation": "चेक द्वारा एक खाते से दूसरे खाते में बिना नकदी के भुगतान संभव होता है, जिससे माँग जमा मुद्रा के रूप में कार्य करती है। दोनों कथन सत्य हैं।",
+      "explanationEn": "Cheques transfer funds directly from one bank account to another without cash, giving demand deposits essential features of money. Both are true."
+    },
+    {
+      "id": "socialscience10-ch20-m13",
+      "chapterId": 20,
+      "chapterTitle": "अध्याय 20",
+      "chapterTitleEn": "Chapter 20",
+      "topicId": "socialscience10-20-t2",
+      "subTopicId": "socialscience10-20-t2-s2",
+      "topicCode": "20.2",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "vvi",
+      "year": "Board Practice",
+      "questionType": "assertion-reason",
+      "question": "अभिकथन (A): भारत में गरीब परिवारों के लिए सस्ते और सामर्थ्य के अनुकूल औपचारिक कर्ज का विस्तार बहुत आवश्यक है।\nकारण (R): सस्ते कर्ज से लोग खेती, छोटे व्यापार व लघु उद्योग लगाकर अपनी आय बढ़ा सकते हैं और साहूकारों की ऊँची ब्याज दर व कर्ज-जाल से बच सकते हैं।\nसही विकल्प चुनिए:",
+      "questionEn": "Assertion (A): Cheap and affordable formal credit is crucial for India's development and poor households.\nReason (R): Affordable credit enables people to grow crops, do business and set up small industries while avoiding high-cost informal loans and debt-traps.\nChoose the correct option:",
+      "options": [
+        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+        "A सत्य है किंतु R असत्य है",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A असत्य है किंतु R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true but R is not the explanation of A",
+        "A is true but R is false",
+        "Both A and R are true and R is the correct explanation of A",
+        "A is false but R is true"
+      ],
+      "correctIndex": 2,
+      "explanation": "कम ब्याज पर औपचारिक ऋण मिलने से अधिक आय बचेगी और निवेश बढ़ेगा, जिससे देश के विकास को गति मिलेगी—R, A की सही व्याख्या करता है।",
+      "explanationEn": "Affordable formal credit leaves higher income with borrowers to invest in farming/business and avoids debt-traps, directly explaining A."
+    },
+    {
+      "id": "socialscience10-ch20-m14",
+      "chapterId": 20,
+      "chapterTitle": "अध्याय 20",
+      "chapterTitleEn": "Chapter 20",
+      "topicId": "socialscience10-20-t2",
+      "subTopicId": "socialscience10-20-t2-s4",
+      "topicCode": "20.2",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "assertion-reason",
+      "question": "अभिकथन (A): स्वयं सहायता समूह (SHGs) ग्रामीण गरीबों के लिए बैंक से कर्ज लेने की एक बड़ी बाधा को दूर करते हैं।\nकारण (R): एक-दो वर्ष की नियमित बचत के बाद बैंक समूह के नाम पर बिना समर्थक ऋणाधार (Collateral) के भी ऋण दे देते हैं।\nसही विकल्प चुनिए:",
+      "questionEn": "Assertion (A): Self-Help Groups (SHGs) help rural poor borrowers overcome a major barrier to obtaining bank loans.\nReason (R): After a year or two of regular savings, banks agree to lend in the group's name even when borrowers lack physical collateral.\nChoose the correct option:",
+      "options": [
+        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+        "A सत्य है किंतु R असत्य है",
+        "A असत्य है किंतु R सत्य है",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है"
+      ],
+      "optionsEn": [
+        "Both A and R are true but R is not the explanation of A",
+        "A is true but R is false",
+        "A is false but R is true",
+        "Both A and R are true and R is the correct explanation of A"
+      ],
+      "correctIndex": 3,
+      "explanation": "गरीबों के पास समर्थक ऋणाधार न होना बैंक ऋण में सबसे बड़ी बाधा थी, जिसे SHG समूह के नाम पर सामूहिक जिम्मेदारी द्वारा दूर करते हैं।",
+      "explanationEn": "Lack of collateral prevented the poor from accessing bank loans; SHGs overcome this barrier via group accountability."
+    },
+    {
+      "id": "socialscience10-ch20-m15",
+      "chapterId": 20,
+      "chapterTitle": "अध्याय 20",
+      "chapterTitleEn": "Chapter 20",
+      "topicId": "socialscience10-20-t2",
+      "subTopicId": "socialscience10-20-t2-s1",
+      "topicCode": "20.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "case-based",
+      "question": "केस-आधारित प्रश्न: \"मेघा ने घर खरीदने के लिए बैंक से 12% वार्षिक ब्याज दर पर ₹5 लाख का आवास ऋण 10 वर्षों के लिए लिया। बैंक ने उससे रोजगार व वेतन के कागजात लिए और ऋण चुकता न होने तक नए घर के कागजात अपने पास रखे।\" बैंक द्वारा रखे गए घर के कागजात क्या कहलाते हैं?",
+      "questionEn": "Case-based Question: \"Megha took a ₹5 lakh housing loan from a bank at 12% annual interest for 10 years, submitting salary records and handing over the papers of the new house until full repayment.\" What do the house papers retained by the bank represent?",
+      "options": [
+        "समर्थक ऋणाधार (Collateral)",
+        "माँग जमा",
+        "वस्तु विनिमय",
+        "बेरोजगारी भत्ता"
+      ],
+      "optionsEn": [
+        "Collateral",
+        "Demand deposit",
+        "Barter exchange",
+        "Unemployment allowance"
+      ],
+      "correctIndex": 0,
+      "explanation": "मेघा के आवास ऋण की शर्तों में घर के कागजात बैंक के पास गारंटी के रूप में रखे जाते हैं, जिसे \"समर्थक ऋणाधार\" (Collateral) कहते हैं।",
+      "explanationEn": "In Megha's housing loan, the house papers held by the bank as security until repayment constitute Collateral."
+    },
+    {
+      "id": "socialscience10-ch20-m16",
+      "chapterId": 20,
+      "chapterTitle": "अध्याय 20",
+      "chapterTitleEn": "Chapter 20",
+      "topicId": "socialscience10-20-t2",
+      "subTopicId": "socialscience10-20-t2-s3",
+      "topicCode": "20.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "case-based",
+      "question": "केस-आधारित प्रश्न: \"एक छोटी किसान ने फसल बोने के लिए स्थानीय साहूकार से ऊँचे ब्याज पर कर्ज लिया। कीटों के हमले से फसल बर्बाद हो गई। कर्ज चुकाने के लिए उसे अगले साल फिर कर्ज लेना पड़ा और अंततः अपनी जमीन का एक हिस्सा बेचना पड़ा।\" यह किस स्थिति को दर्शाता है?",
+      "questionEn": "Case-based Question: \"A small farmer took a high-interest loan from a moneylender for sowing crops, lost the harvest to pests, borrowed again the next year and eventually had to sell part of her land.\" What situation does this depict?",
+      "options": [
+        "सफल औपचारिक निवेश",
+        "कर्ज-जाल (Debt-trap)",
+        "माँग जमा वृद्धि",
+        "सहकारी मुनाफा"
+      ],
+      "optionsEn": [
+        "Successful formal investment",
+        "Debt-trap",
+        "Demand deposit growth",
+        "Cooperative profit"
+      ],
+      "correctIndex": 1,
+      "explanation": "जब फसल खराब होने और ऊँची ब्याज दर के कारण ऋण चुकाना असंभव हो जाए व जमीन बेचनी पड़े (स्वप्ना का उदाहरण), तो उसे \"कर्ज-जाल\" (Debt-trap) कहते हैं।",
+      "explanationEn": "When crop failure and high interest make repayment impossible without selling assets (Swapna's case), it is called a Debt-trap."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "socialscience10-ch20-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-20-t2",
+      "topicCode": "20.2",
+      "subTopicId": "socialscience10-20-t2-s1",
+      "question": "जोखिम वाली परिस्थितियों में ऋण कर्जदार के लिए और समस्याएँ कैसे खड़ी कर सकता है? उदाहरण से स्पष्ट कीजिए।",
+      "questionEn": "In situations with high risks, how might credit create further problems for the borrower? Explain with an example.",
+      "answer": "यदि फसल खराब हो जाए या व्यापार में घाटा हो जाए, तो कर्जदार आमदनी न होने के कारण कर्ज वापस नहीं कर पाता और ब्याज बढ़ता जाता है; स्वप्ना को कीटों से फसल नष्ट होने पर कर्ज चुकाने हेतु अपनी जमीन का एक हिस्सा बेचना पड़ा—इसे कर्ज-जाल कहते हैं।",
+      "answerEn": "In high-risk farming without crop insurance, crop failure prevents repayment while interest mounts; Swapna had to borrow again and eventually sell part of her land, falling into a debt-trap.",
+      "answerPoints": [
+        "आय न होने पर भी मूलधन व ऊँचा ब्याज लगातार बढ़ता रहता है और नया कर्ज लेना पड़ता है।",
+        "स्वप्ना का उदाहरण: मूँगफली की फसल नष्ट होने पर कर्ज चुकाने हेतु उसे अपनी जमीन का एक हिस्सा बेचना पड़ा (कर्ज-जाल)।"
+      ],
+      "answerPointsEn": [
+        "When crop or business income fails, principal and high interest accumulate, forcing fresh borrowing.",
+        "Swapna's case: After pests destroyed her groundnuts, she fell into a debt-trap and had to sell part of her land."
+      ]
+    },
+    {
+      "id": "socialscience10-ch20-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-20-t1",
+      "topicCode": "20.1",
+      "subTopicId": "socialscience10-20-t1-s2",
+      "question": "मुद्रा आवश्यकताओं के दोहरे संयोग की समस्या को किस तरह सुलझाती है? अपनी ओर से उदाहरण देकर समझाइए।",
+      "questionEn": "How does money solve the problem of double coincidence of wants? Explain with an example of your own.",
+      "answer": "वस्तु विनिमय में जूता निर्माता को ठीक ऐसा गेहूँ उत्पादक ढूँढना पड़ता जो जूते खरीदना चाहे और बदले में गेहूँ बेचे। मुद्रा बीच में आने से जूता निर्माता किसी को भी जूते बेचकर मुद्रा ले सकता है और उससे बाजार से गेहूँ खरीद सकता है।",
+      "answerEn": "In barter, a shoe manufacturer had to find a wheat farmer who specifically wanted shoes and was willing to sell wheat. With money as medium of exchange, he can sell shoes to anyone for money and then buy wheat from anyone.",
+      "answerPoints": [
+        "वस्तु विनिमय में दोनों पक्षों की आवश्यकता का ठीक एक समय पर मेल (दोहरा संयोग) होना जरूरी था।",
+        "मुद्रा विनिमय का मध्यवर्ती माध्यम बनकर खरीद व बिक्री को अलग-अलग कर देती है (जैसे जूते बेचकर मुद्रा पाना व उससे गेहूँ खरीदना)।"
+      ],
+      "answerPointsEn": [
+        "Barter required simultaneous mutual desire for each other's specific goods.",
+        "Money separates buying and selling by acting as a universal medium of exchange."
+      ]
+    },
+    {
+      "id": "socialscience10-ch20-s3",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-20-t1",
+      "topicCode": "20.1",
+      "subTopicId": "socialscience10-20-t1-s3",
+      "question": "अतिरिक्त मुद्रा वाले लोगों और जरूरतमंद लोगों के बीच बैंक किस तरह मध्यस्थता करते हैं?",
+      "questionEn": "How do banks mediate between those who have surplus money and those who need money?",
+      "answer": "बैंक अतिरिक्त मुद्रा वाले जमाकर्ताओं का धन जमा कर उन्हें ब्याज देते हैं, जमा का ~15% नकद रखकर शेष धन जरूरतमंद कर्जदारों को अधिक ब्याज दर पर उधार देते हैं; दोनों ब्याज दरों का अंतर बैंक की आय होती है।",
+      "answerEn": "Banks accept deposits from people with surplus funds (paying lower interest), keep ~15% as cash reserve and lend the rest to borrowers (charging higher interest); the difference is the bank's income.",
+      "answerPoints": [
+        "जमाकर्ताओं से अतिरिक्त धन स्वीकार कर सुरक्षित रखना व ब्याज देना (~15% नकद रिजर्व)।",
+        "शेष बड़ी राशि जरूरतमंद किसानों, व्यापारियों व उद्योगों को अधिक ब्याज पर ऋण के रूप में देना।"
+      ],
+      "answerPointsEn": [
+        "Accept deposits from surplus savers and pay them interest, keeping ~15% as cash reserve.",
+        "Extend the remaining funds as loans to needy borrowers at a higher interest rate."
+      ]
+    },
+    {
+      "id": "socialscience10-ch20-s4",
+      "year": "NCERT Exemplar",
+      "marks": 2,
+      "topicId": "socialscience10-20-t2",
+      "topicCode": "20.2",
+      "subTopicId": "socialscience10-20-t2-s1",
+      "question": "‘ऋण की शर्तें’ (Terms of Credit) के अंतर्गत कौन-से चार मुख्य घटक आते हैं?",
+      "questionEn": "What are the four main components included under \"Terms of Credit\"?",
+      "answer": "ऋण की शर्तों के अंतर्गत चार मुख्य घटक आते हैं: (1) ब्याज दर, (2) समर्थक ऋणाधार (Collateral), (3) आवश्यक कागजात (Documentation), और (4) भुगतान के तरीके (Mode of repayment)।",
+      "answerEn": "Terms of Credit comprise four main components: (1) Interest rate, (2) Collateral (security), (3) Documentation requirement, and (4) Mode of repayment.",
+      "answerPoints": [
+        "ब्याज दर और समर्थक ऋणाधार (जैसे भूमि, मकान, वाहन या बैंक जमा)।",
+        "आवश्यक कागजात (आय/रोजगार प्रमाण) तथा भुगतान की अवधि व किश्तों का तरीका।"
+      ],
+      "answerPointsEn": [
+        "Interest rate and Collateral (land, building, vehicle or deposits).",
+        "Documentation requirement and Mode of repayment."
+      ]
+    },
+    {
+      "id": "socialscience10-ch20-s5",
+      "year": "Board Practice",
+      "marks": 2,
+      "topicId": "socialscience10-20-t1",
+      "topicCode": "20.1",
+      "subTopicId": "socialscience10-20-t1-s4",
+      "question": "‘माँग जमा’ (Demand Deposits) को मुद्रा क्यों समझा जाता है?",
+      "questionEn": "Why are \"demand deposits\" considered as money?",
+      "answer": "माँग जमा को खाताधारक आवश्यकता पड़ने पर कभी भी बैंक से निकाल सकता है, तथा चेक की सुविधा द्वारा माँग जमा से बिना नकद का उपयोग किए सीधे वस्तुओं व सेवाओं का भुगतान किया जा सकता है।",
+      "answerEn": "Demand deposits can be withdrawn by the account holder anytime on demand, and the cheque facility allows direct settlement of payments without using cash—giving them the essential features of money.",
+      "answerPoints": [
+        "माँग पर नकद निकासी की सुविधा और सुरक्षा।",
+        "चेक (Cheque) द्वारा बिना नकदी के सीधे एक खाते से दूसरे खाते में भुगतान संभव होना।"
+      ],
+      "answerPointsEn": [
+        "Withdrawable on demand at any time while remaining safe in a bank.",
+        "Cheques allow direct cashless settlement from one bank account to another."
+      ]
+    },
+    {
+      "id": "socialscience10-ch20-s6",
+      "year": "Board Practice",
+      "marks": 2,
+      "topicId": "socialscience10-20-t2",
+      "topicCode": "20.2",
+      "subTopicId": "socialscience10-20-t2-s2",
+      "question": "हमें भारत में ऋण के औपचारिक स्रोतों को बढ़ाने की क्यों जरूरत है? दो कारण लिखिए।",
+      "questionEn": "Why do we need to expand formal sources of credit in India? Give two reasons.",
+      "answer": "औपचारिक स्रोत (बैंक/सहकारी) कम ब्याज पर ऋण देते हैं जिससे कर्जदार की आय बढ़ती है, तथा इनके विस्तार से ग्रामीण व गरीब परिवार साहूकारों के ऊँचे ब्याज और कर्ज-जाल के शोषण से बच सकते हैं।",
+      "answerEn": "Formal sources (banks/cooperatives) lend at low interest rates boosting borrowers' net income, and expanding them frees rural and poor households from exploitative moneylenders and debt-traps.",
+      "answerPoints": [
+        "अनौपचारिक स्रोतों (साहूकार) की अत्यधिक ब्याज दर व कर्ज-जाल से गरीबों की रक्षा करना।",
+        "सस्ते और सामर्थ्य के अनुकूल ऋण से कृषि, लघु उद्योग व स्वरोजगार को बढ़ावा देकर देश का विकास करना।"
+      ],
+      "answerPointsEn": [
+        "To protect poor households from exploitative informal interest rates and debt-traps.",
+        "Cheap formal credit spurs agriculture, small businesses and self-employment for broader economic growth."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "socialscience10-ch20-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "socialscience10-20-t1",
+      "topicCode": "20.1",
+      "subTopicId": "socialscience10-20-t1-s3",
+      "question": "भारत में ऋण के औपचारिक और अनौपचारिक स्रोतों में अंतर स्पष्ट कीजिए तथा भारतीय रिज़र्व बैंक (RBI) अन्य बैंकों की गतिविधियों पर किस तरह नजर रखता है?",
+      "questionEn": "Distinguish between formal and informal sources of credit in India, and explain in what ways the Reserve Bank of India (RBI) supervises the functioning of banks.",
+      "answer": "औपचारिक स्रोतों (बैंक, सहकारी) पर RBI की निगरानी व कम ब्याज होता है, जबकि अनौपचारिक स्रोतों (साहूकार, व्यापारी) पर कोई नियंत्रण नहीं व ऊँचा ब्याज होता है। RBI नकद शेष, ब्याज दरों और छोटे किसानों को ऋण वितरण की निगरानी करता है।",
+      "answerEn": "Formal sources (banks, cooperatives) are supervised by RBI with lower interest rates, whereas informal sources (moneylenders, traders) lack supervision and charge high interest. RBI monitors cash balances, interest rates and lending to small borrowers.",
+      "answerPoints": [
+        "औपचारिक क्षेत्रक: बैंक और सहकारी समितियाँ शामिल; कम व निश्चित ब्याज दर; कागजात व समर्थक ऋणाधार आवश्यक।",
+        "अनौपचारिक क्षेत्रक: साहूकार, व्यापारी, मालिक, रिश्तेदार व दोस्त; कोई नियामक संस्था नहीं; अत्यधिक ब्याज व शोषण से कर्ज-जाल का खतरा।",
+        "RBI कार्य 1 (नकद शेष निगरानी): RBI देखता है कि बैंक वास्तव में न्यूनतम नकद शेष (~15%) बनाए हुए हैं या नहीं।",
+        "RBI कार्य 2 (न्यायसंगत ऋण वितरण): RBI सुनिश्चित करता है कि बैंक केवल अमीर व्यापारियों को ही नहीं, बल्कि छोटे किसानों, लघु उद्योगों व छोटे कर्जदारों को भी ऋण दें।",
+        "RBI कार्य 3 (नियमित रिपोर्टिंग): बैंकों को RBI को समय-समय पर यह जानकारी देनी होती है कि वे कितना, किनको और किस ब्याज दर पर ऋण दे रहे हैं।"
+      ],
+      "answerPointsEn": [
+        "Formal sector: Commercial banks and cooperatives; affordable fixed interest; requires collateral and documentation.",
+        "Informal sector: Moneylenders, traders, employers, relatives; unsupervised; high arbitrary interest risking debt-traps.",
+        "RBI supervision 1 (Cash reserve): Monitors banks in actually maintaining the minimum cash balance (~15%).",
+        "RBI supervision 2 (Inclusive lending): Ensures banks lend not just to profit-making businesses but also to small cultivators, small-scale industries and small borrowers.",
+        "RBI supervision 3 (Periodic reporting): Banks must regularly report to RBI on how much they are lending, to whom and at what interest rate."
+      ]
+    },
+    {
+      "id": "socialscience10-ch20-l2",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "socialscience10-20-t2",
+      "topicCode": "20.2",
+      "subTopicId": "socialscience10-20-t2-s4",
+      "question": "निर्धनों के लिए स्वयं सहायता समूहों (Self-Help Groups) के गठन के पीछे क्या मूल विचार है? इसकी कार्यप्रणाली व पाँच प्रमुख लाभ लिखिए।",
+      "questionEn": "What is the basic idea behind the Self-Help Groups (SHGs) for the poor? Describe their functioning and five major benefits.",
+      "answer": "गरीबों के पास समर्थक ऋणाधार न होने से वे बैंक ऋण नहीं ले पाते और साहूकारों के चंगुल में फँसते हैं। एक पड़ोस के 15–20 सदस्यों (खासकर महिलाओं) के SHG नियमित बचत कर बिना ऋणाधार बैंक ऋण दिलाते हैं और महिला सशक्तीकरण करते हैं।",
+      "answerEn": "Because the poor lack collateral for bank loans and rely on moneylenders, SHGs pool 15–20 neighbourhood members (mostly women) for regular savings, low-cost internal loans and collateral-free bank loans, empowering women.",
+      "answerPoints": [
+        "मूल विचार: ग्रामीण गरीबों व महिलाओं को संगठित कर बिना समर्थक ऋणाधार के सस्ता औपचारिक ऋण उपलब्ध कराना।",
+        "कार्यप्रणाली: एक पड़ोस के 15–20 सदस्य नियमित मिलकर ₹25–₹100 या अधिक बचत करते हैं और सदस्यों को कम ब्याज पर छोटे कर्ज देते हैं।",
+        "बैंक से जुड़ाव: 1–2 वर्ष की नियमित बचत के बाद समूह के नाम पर बैंक से ऋण मिलता है (स्वरोजगार जैसे सिलाई मशीन, पशु, बीज-खाद हेतु)।",
+        "ऋणाधार समस्या का समाधान: समूह की सामूहिक वापसी जिम्मेदारी के कारण बैंक बिना भौतिक ऋणाधार के भी गरीब महिलाओं को कर्ज दे देते हैं।",
+        "सामाजिक सशक्तीकरण: इससे महिलाएँ स्वावलंबी बनती हैं और समूह की बैठकें स्वास्थ्य, पोषण व घरेलू हिंसा जैसे सामाजिक मुद्दों पर चर्चा का मंच बनती हैं।"
+      ],
+      "answerPointsEn": [
+        "Core idea: Organising rural poor (especially women) to overcome lack of collateral and escape moneylenders.",
+        "Functioning: 15–20 neighbourhood members save ₹25–₹100+ regularly and grant small internal loans at low interest.",
+        "Bank linkage: After 1–2 years of disciplined savings, the group qualifies for a bank loan in the group's name for self-employment.",
+        "Solving collateral barrier: Peer accountability ensures timely repayment, so banks lend to poor women without physical collateral.",
+        "Women's empowerment: Builds financial self-reliance and creates a platform to discuss health, nutrition and domestic violence."
+      ]
+    },
+    {
+      "id": "socialscience10-ch20-l3",
+      "year": "NCERT Exemplar",
+      "marks": 5,
+      "topicId": "socialscience10-20-t1",
+      "topicCode": "20.1",
+      "subTopicId": "socialscience10-20-t1-s1",
+      "question": "मुद्रा के विकास एवं आधुनिक रूपों की व्याख्या कीजिए तथा बताइए कि आधुनिक मुद्रा को बिना किसी आंतरिक मूल्य के भी विनिमय के माध्यम के रूप में क्यों स्वीकार किया जाता है?",
+      "questionEn": "Explain the evolution and modern forms of money, and why modern currency is accepted as a medium of exchange even though it has no intrinsic value.",
+      "answer": "मुद्रा वस्तु विनिमय, अनाज-पशु व सोने-चाँदी के सिक्कों से विकसित होकर आज कागज के नोट, सिक्कों व बैंक माँग जमा (चेक) तक पहुँची है। आधुनिक करेंसी का अपना उपयोग न होने पर भी इसे सरकार द्वारा प्राधिकृत (Legal Tender) होने के कारण स्वीकार किया जाता है।",
+      "answerEn": "Money evolved from barter, grain/cattle and gold/silver coins to paper notes, coins and bank demand deposits (cheques). Though lacking intrinsic value, modern currency is universally accepted because it is authorised by the government.",
+      "answerPoints": [
+        "वस्तु विनिमय से मुद्रा: आवश्यकताओं के दोहरे संयोग की कठिनाई दूर करने हेतु मुद्रा का उद्भव हुआ।",
+        "ऐतिहासिक विकास: पहले अनाज व पशु, फिर सोना, चाँदी व ताँबे के सिक्के, और अब कागज के नोट व सिक्के।",
+        "आधुनिक करेंसी की स्वीकार्यता: इसे देश की सरकार प्राधिकृत करती है; भारत में RBI केंद्र सरकार की ओर से नोट जारी करता है और रुपये में भुगतान कोई अस्वीकार नहीं कर सकता।",
+        "माँग जमा (Demand Deposits): बैंक खातों में जमा धन जिसे कभी भी निकाला जा सके, आधुनिक मुद्रा का रूप है।",
+        "चेक सुविधा: चेक द्वारा बिना नकद के एक खाते से दूसरे खाते में सीधा भुगतान संभव होने से व्यापार व लेन-देन सुगम हुए हैं।"
+      ],
+      "answerPointsEn": [
+        "From barter to money: Money emerged to solve the double coincidence of wants in direct barter.",
+        "Historical evolution: Grains and cattle → gold, silver and copper coins → modern paper currency and coins.",
+        "Why modern currency is accepted: Authorised by the government; RBI issues notes for the Central Government and rupee payments cannot be legally refused.",
+        "Demand deposits: Money deposited in banks withdrawable on demand acts as modern money.",
+        "Cheque facility: Enables cashless direct settlement across bank accounts, widening modern economic exchange."
+      ]
+    },
+    {
+      "id": "socialscience10-ch20-l4",
+      "year": "Board Practice",
+      "marks": 5,
+      "topicId": "socialscience10-20-t2",
+      "topicCode": "20.2",
+      "subTopicId": "socialscience10-20-t2-s2",
+      "question": "भारत में अमीर और गरीब परिवारों के बीच औपचारिक व अनौपचारिक ऋणों के असमान वितरण की समीक्षा कीजिए तथा ग्रामीण विकास में सहकारी समितियों की भूमिका बताइए।",
+      "questionEn": "Examine the unequal distribution of formal vs informal credit between rich and poor households in India, and explain the role of Cooperatives in rural credit.",
+      "answer": "भारत में अमीर परिवार ~90% कर्ज सस्ते औपचारिक स्रोतों से लेते हैं जबकि गरीब परिवार ~85% कर्ज महंगे अनौपचारिक स्रोतों से लेने को मजबूर हैं। सहकारी समितियाँ किसानों के संसाधन जोड़कर बैंक से सस्ता कर्ज दिलाकर इस खाई को पाटती हैं।",
+      "answerEn": "While rich households get ~90% of their credit from cheap formal sources, poor households rely on expensive informal sources for ~85% of loans. Cooperatives pool members' resources as collateral to secure affordable bank loans for rural farmers.",
+      "answerPoints": [
+        "ऋण असमानता आँकड़े: शहरी गरीब परिवारों की ~85% ऋण जरूरतें अनौपचारिक स्रोतों से पूरी होती हैं, जबकि अमीर परिवारों के ~90% ऋण औपचारिक स्रोतों से आते हैं।",
+        "असमानता का कारण: गरीबों के पास समर्थक ऋणाधार व कागजात का अभाव तथा ग्रामीण क्षेत्रों में बैंकों की सीमित पहुँच।",
+        "दुष्परिणाम: गरीब अनौपचारिक स्रोतों से महंगे ब्याज पर कर्ज लेकर शोषण व कर्ज-जाल में फँसते हैं, जबकि अमीर सस्ते बैंक ऋण से और समृद्ध होते हैं।",
+        "सहकारी समितियों की भूमिका: कृषक सहकारी समिति (जैसे सोनपुर के पास 2,300 सदस्य) सदस्यों के जमा को ऋणाधार बनाकर बैंक से बड़ा ऋण लेती है।",
+        "सस्ते कर्ज का वितरण: सहकारी समितियाँ कृषि उपकरण, खेती, मत्स्य पालन, घर निर्माण व अन्य खर्चों के लिए सदस्यों को सस्ता औपचारिक ऋण देती हैं।"
+      ],
+      "answerPointsEn": [
+        "Credit disparity: Poor urban households take ~85% of loans from informal sources, while rich households receive ~90% from formal banks/cooperatives.",
+        "Reasons for gap: Lack of collateral and documentation among the poor, and inadequate rural bank reach.",
+        "Consequence: Poor pay exorbitant informal interest while the wealthy enjoy cheap formal credit.",
+        "Role of Cooperatives: Rural cooperatives (e.g., Krishak Cooperative with 2,300 farmer members) pool member deposits as collateral to borrow from banks.",
+        "Affordable rural lending: Cooperatives extend low-interest formal loans for farm implements, cultivation, fisheries and housing."
+      ]
+    }
+  ],
+  "fullNotesHtml": "<h2>मुद्रा और साख (Money and Credit)</h2><p>आधुनिक जीवन में लगभग सभी लेन-देन मुद्रा (Money) के माध्यम से होते हैं। मुद्रा के आविष्कार से पहले वस्तुओं का प्रत्यक्ष आदान-प्रदान होता था (वस्तु विनिमय प्रणाली), जिसके लिए &quot;आवश्यकताओं का दोहरा संयोग&quot; (Double coincidence of wants) होना जरूरी था—अर्थात जो एक व्यक्ति बेचना चाहता हो वही दूसरा व्यक्ति खरीदने का इच्छुक हो और उसका उल्टा भी। मुद्रा ने मध्यवर्ती भूमिका निभाकर इस कठिनाई को समाप्त कर दिया, इसलिए इसे &quot;विनिमय का माध्यम&quot; कहा जाता है।</p><p>आज कागज के नोटों व सिक्कों के साथ बैंकों में रखी &quot;माँग जमा&quot; (Demand Deposits) और चेक भी आधुनिक मुद्रा के रूप हैं। भारत में केंद्रीय सरकार की तरफ से भारतीय रिज़र्व बैंक (RBI) करेंसी नोट जारी करता है और औपचारिक ऋण स्रोतों (बैंकों व सहकारी समितियों) की कार्यप्रणाली पर नजर रखता है। बोर्ड परीक्षा में आवश्यकताओं का दोहरा संयोग, सलीम बनाम स्वप्ना (कर्ज-जाल), समर्थक ऋणाधार (Collateral), औपचारिक बनाम अनौपचारिक साख, RBI के कार्य तथा स्वयं सहायता समूहों (SHGs) की भूमिका पर हर वर्ष प्रश्न आते हैं।</p><h3>1. मुद्रा विनिमय के माध्यम के रूप में एवं इसके आधुनिक रूप</h3><p>प्रारंभिक काल में भारतीय अनाज और पशु का मुद्रा के रूप में प्रयोग करते थे; इसके बाद सोना, चाँदी और ताँबे के सिक्के चले। आधुनिक मुद्रा (कागज के नोट और सिक्के) इन कीमती धातुओं से नहीं बनी होती और न ही अनाज या पशु की तरह इनका रोजमर्रा में कोई अन्य उपयोग है—फिर भी यह विनिमय के माध्यम के रूप में स्वीकार की जाती है क्योंकि इसे किसी देश की सरकार प्राधिकृत (Authorised) करती है। भारत में कानून के अनुसार भारतीय रिज़र्व बैंक (RBI) केंद्र सरकार की तरफ से करेंसी नोट जारी करता है और कोई भी व्यक्ति या संस्था कानूनन रुपये में किए गए भुगतान को अस्वीकार नहीं कर सकती।</p><p>लोग अपनी अतिरिक्त नकदी बैंकों में खाता खोलकर जमा करते हैं। बैंक जमा राशि पर ब्याज देते हैं और चूँकि खाताधारक आवश्यकता पड़ने पर यह धन कभी भी निकाल सकते हैं, इसलिए इन जमाओं को &quot;माँग जमा&quot; (Demand Deposits) कहा जाता है। माँग जमा में एक और दिलचस्प सुविधा &quot;चेक&quot; (Cheque) की मिलती है—चेक एक ऐसा कागज है जो बैंक को किसी व्यक्ति के खाते से दूसरे व्यक्ति के नाम लिखी राशि भुगतान करने का आदेश देता है। इससे बिना नकदी के भी सीधे भुगतान हो जाते हैं, इसलिए माँग जमा आधुनिक अर्थव्यवस्था में मुद्रा के आवश्यक लक्षण रखती हैं।</p><ul><li>आवश्यकताओं का दोहरा संयोग: वस्तु विनिमय में दोनों पक्षों को एक-दूसरे की वस्तु खरीदने-बेचने के लिए सहमत होना जरूरी था; मुद्रा इस समस्या को समाप्त करती है।</li><li>वैध मुद्रा (Legal Tender): भारत में RBI केंद्र सरकार की तरफ से नोट जारी करता है; रुपये में भुगतान को कानूनन अस्वीकार नहीं किया जा सकता।</li><li>माँग जमा व चेक: बैंकों में जमा धन जिसे माँग पर निकाला जा सके (Demand Deposit) और चेक द्वारा बिना नकद भुगतान संभव होता है—ये दोनों आधुनिक मुद्रा के रूप हैं।</li></ul><h3>2. बैंकों की ऋण संबंधी गतिविधियाँ और साख की दो स्थितियाँ</h3><p>बैंक लोगों से प्राप्त जमा राशि का क्या करते हैं? भारत में बैंक जमा का केवल एक छोटा हिस्सा (लगभग 15 प्रतिशत) नकद के रूप में अपने पास रखते हैं ताकि किसी एक दिन जमाकर्ताओं द्वारा पैसे निकालने पर भुगतान किया जा सके। शेष बड़े हिस्से को बैंक कर्जदारों को ऋण (Loan) देने के लिए इस्तेमाल करते हैं। इस प्रकार बैंक उन लोगों (जमाकर्ताओं) जिनके पास अतिरिक्त राशि है और उन लोगों (कर्जदारों) जिन्हें राशि की जरूरत है, के बीच मध्यस्थता करते हैं। बैंक कर्जदारों से लिया जाने वाला ब्याज दर जमाकर्ताओं को दिए जाने वाले ब्याज दर से अधिक रखते हैं—यही अंतर बैंकों की आय का प्रमुख स्रोत है।</p><p>साख (Credit/ऋण) से तात्पर्य एक सहमति से है जहाँ ऋणदाता कर्जदार को धन, वस्तुएँ या सेवाएँ इस वादे पर उपलब्ध कराता है कि वह भविष्य में भुगतान करेगा। साख की दो विपरीत स्थितियाँ संभव हैं: (1) सकारात्मक भूमिका (सलीम का उदाहरण)—त्योहार के मौसम में जूता निर्माता सलीम चमड़ा खरीदने व मजदूरों को वेतन देने हेतु ऋण लेता है, ऑर्डर समय पर पूरा कर मुनाफा कमाता है और ऋण चुका देता है; यहाँ साख ने उसकी कमाई बढ़ाई। (2) नकारात्मक भूमिका / कर्ज-जाल (स्वप्ना का उदाहरण)—छोटी किसान स्वप्ना मूँगफली की खेती हेतु साहूकार से ऊँचे ब्याज पर कर्ज लेती है, कीड़ों के कारण फसल बर्बाद हो जाती है, वह कर्ज नहीं चुका पाती और अगले साल नया कर्ज लेकर अपनी जमीन का एक हिस्सा बेचने को मजबूर हो जाती है। इसे &quot;कर्ज-जाल&quot; (Debt-trap) कहते हैं जहाँ कर्ज व्यक्ति को पहले से भी बदतर स्थिति में धकेल देता है।</p><ul><li>बैंक की आय = कर्जदारों से वसूला गया अधिक ब्याज − जमाकर्ताओं को दिया गया कम ब्याज (~15% नकद रिजर्व रखने के बाद शेष ऋण)।</li><li>सलीम (सकारात्मक साख): कार्यशील पूँजी की पूर्ति कर उत्पादन व आय बढ़ाने में सहायक।</li><li>स्वप्ना (कर्ज-जाल / Debt-trap): फसल विफलता व ऊँची ब्याज दर के कारण कर्ज न चुका पाने पर जमीन बेचने की नौबत।</li></ul><h3>3. ऋण की शर्तें (Terms of Credit) और औपचारिक बनाम अनौपचारिक क्षेत्रक</h3><p>प्रत्येक ऋण समझौते में ब्याज दर, समर्थक ऋणाधार (Collateral), आवश्यक कागजात और भुगतान के तरीके निर्धारित होते हैं—इन्हें सम्मिलित रूप से &quot;ऋण की शर्तें&quot; (Terms of Credit) कहते हैं। &quot;समर्थक ऋणाधार&quot; ऐसी संपत्ति है जिसका मालिक कर्जदार होता है (जैसे भूमि, इमारत, गाड़ी, पशु, बैंकों में पूँजी) और इसका इस्तेमाल वह उधारदाता को गारंटी देने के रूप में करता है जब तक ऋण चुका न दिया जाए; यदि कर्जदार ऋण वापस नहीं कर पाता तो उधारदाता को संपत्ति बेचकर रकम वसूलने का अधिकार होता है।</p><p>भारत में ऋण के दो स्रोत हैं: (1) &quot;औपचारिक क्षेत्रक&quot; (बैंक और सहकारी समितियाँ)—इनकी कार्यप्रणाली पर भारतीय रिज़र्व बैंक (RBI) नजर रखता है। RBI देखता है कि बैंक वास्तव में न्यूनतम नकद शेष (जैसे ~15%) बनाए हुए हैं या नहीं, और बैंक केवल लाभ कमाने वाले बड़े व्यापारियों व उद्योगपतियों को ही नहीं बल्कि छोटे किसानों, छोटे उद्योगों और छोटे कर्जदारों को भी ऋण दे रहे हैं। बैंक सस्ते व कम ब्याज पर ऋण देते हैं, लेकिन कागजात और समर्थक ऋणाधार की माँग करते हैं। (2) &quot;अनौपचारिक क्षेत्रक&quot; (साहूकार, व्यापारी, मालिक, रिश्तेदार व दोस्त)—इनकी ऋण गतिविधियों की देखरेख करने वाली कोई संस्था नहीं है। ये मनमानी और बहुत ऊँची ब्याज दर वसूलते हैं और नाजायज तरीके से रकम वापस लेते हैं। इसलिए गरीब परिवारों को सस्ते और सामर्थ्य के अनुकूल औपचारिक कर्ज उपलब्ध कराना देश के विकास के लिए अति आवश्यक है (शहरी अमीर परिवार ~90% कर्ज औपचारिक स्रोतों से जबकि गरीब परिवार ~85% कर्ज अनौपचारिक स्रोतों से लेते रहे हैं)।</p><ul><li>ऋण की 4 शर्तें: (1) ब्याज दर, (2) समर्थक ऋणाधार (Collateral), (3) आवश्यक कागजात, (4) भुगतान के तरीके।</li><li>RBI के 3 मुख्य कार्य: (1) केंद्र सरकार की ओर से नोट जारी करना, (2) बैंकों के नकद शेष पर निगरानी, (3) यह सुनिश्चित करना कि बैंक छोटे किसानों व छोटे उद्योगों को भी ऋण दें तथा ब्याज दरों की जानकारी लें।</li><li>अनौपचारिक ऋण का खतरा: बहुत ऊँची ब्याज दर से कर्जदार की आय का बड़ा हिस्सा ब्याज में चला जाता है और वह कर्ज-जाल में फँस जाता है।</li></ul><h3>4. निर्धनों के लिए स्वयं सहायता समूह (Self-Help Groups — SHGs) और ग्रामीण बैंक</h3><p>भारत के सभी ग्रामीण क्षेत्रों में बैंक मौजूद नहीं हैं, और जहाँ हैं भी वहाँ बैंक से कर्ज लेने के लिए समर्थक ऋणाधार (Collateral) व विशेष कागजात की जरूरत पड़ती है जो गरीबों के पास नहीं होते—इसी कारण गरीब साहूकारों से महंगे कर्ज लेने को मजबूर होते हैं। हाल के वर्षों में गरीबों को उधार देने का एक नया व अत्यंत सफल तरीका &quot;स्वयं सहायता समूह&quot; (SHG) बना है। एक विशिष्ट SHG में एक ही पड़ोस के 15–20 सदस्य (खासकर महिलाएँ) होते हैं जो नियमित रूप से मिलते हैं और अपनी क्षमता के अनुसार ₹25 से ₹100 या अधिक की बचत करते हैं।</p><p>सदस्य अपनी जरूरतों (जैसे जमीन छुड़ाने, बीज-खाद खरीदने, सिलाई मशीन या पशु खरीदने) को पूरा करने के लिए समूह से ही बहुत कम ब्याज दर पर छोटे कर्ज ले सकते हैं। यदि समूह एक या दो वर्ष तक नियमित रूप से बचत करता है, तो वह बैंक से ऋण लेने के योग्य हो जाता है—और ऋण &quot;समूह के नाम&quot; पर दिया जाता है जिससे रोजगार के अवसर बनते हैं। सबसे महत्वपूर्ण बात यह है कि SHG कर्जदारों को &quot;ऋणाधार की कमी की समस्या&quot; से उबारने में मदद करते हैं (बैंक बिना ऋणाधार के भी महिलाओं को समय पर सस्ता कर्ज देते हैं क्योंकि समूह के अन्य सदस्य वापसी के प्रति गंभीर होते हैं) और महिलाएँ आर्थिक रूप से स्वावलंबी होकर स्वास्थ्य, पोषण व घरेलू हिंसा जैसे सामाजिक मुद्दों पर चर्चा करती हैं। इसी माइक्रो-क्रेडिट मॉडल का विश्व प्रसिद्ध उदाहरण प्रोफेसर मोहम्मद यूनुस द्वारा 1970 के दशक में शुरू किया गया &quot;बांग्लादेश का ग्रामीण बैंक&quot; है।</p><ul><li>SHG संरचना: एक पड़ोस के 15–20 सदस्य (मुख्यतः महिलाएँ); नियमित छोटी बचत और कम ब्याज पर आपसी ऋण।</li><li>SHG के लाभ: (1) बिना समर्थक ऋणाधार (Collateral) के सस्ता बैंक ऋण, (2) साहूकारों के शोषण से मुक्ति, (3) महिलाओं की आर्थिक आत्मनिर्भरता व सामाजिक मुद्दों पर चर्चा का मंच।</li><li>बांग्लादेश ग्रामीण बैंक: प्रो. मोहम्मद यूनुस द्वारा स्थापित; गरीब महिलाओं को बिना ऋणाधार छोटे ऋण देने का सफल वैश्विक मॉडल।</li></ul><h3>औपचारिक साख बनाम अनौपचारिक साख की तुलना</h3><table><thead><tr><th>आधार</th><th>औपचारिक साख क्षेत्रक</th><th>अनौपचारिक साख क्षेत्रक</th></tr></thead><tbody><tr><td>प्रमुख स्रोत</td><td>वाणिज्यिक बैंक एवं सहकारी समितियाँ</td><td>साहूकार, व्यापारी, जमींदार, मालिक, रिश्तेदार व दोस्त</td></tr><tr><td>निगरानी संस्था</td><td>भारतीय रिज़र्व बैंक (RBI) द्वारा कड़ी निगरानी</td><td>कोई सरकारी या नियामक निगरानी संस्था नहीं</td></tr><tr><td>ब्याज दर व प्रभाव</td><td>कम और निश्चित ब्याज दर; कर्जदार की आय बढ़ाने में सहायक</td><td>अत्यधिक व मनमानी ब्याज दर; अक्सर &quot;कर्ज-जाल&quot; का कारण</td></tr><tr><td>आवश्यकता व पहुँच</td><td>कागजात व समर्थक ऋणाधार (Collateral) आवश्यक; गरीबों तक सीमित पहुँच</td><td>बिना कागजात व बिना ऋणाधार के तुरंत उपलब्ध, पर शोषणकारी शर्तें</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: सलीम (लाभदायक साख) बनाम स्वप्ना (कर्ज-जाल / Debt-Trap)</h4><p>त्योहार पर 3,000 जोड़ी जूतों का ऑर्डर मिलने पर सलीम चमड़ा और श्रमिकों का खर्च पूरा करने के लिए कर्ज लेता है; ऑर्डर पूरा कर वह अच्छा मुनाफा कमाता है और ऋण चुका देता है—यहाँ कर्ज ने उसकी आय बढ़ाई। वहीं स्वप्ना मूँगफली की खेती के लिए साहूकार से महंगे ब्याज पर कर्ज लेती है; कीटों से फसल बर्बाद होने पर वह कर्ज नहीं चुका पाती और अगले साल नया कर्ज लेकर अंततः अपनी जमीन का एक टुकड़ा बेचने को विवश होती है। यही अंतर दर्शाता है कि साख लाभदायक होगी या खतरनाक, यह जोखिम और शर्तों पर निर्भर करता है।</p><h4>केस-2: कृषक सहकारी समितियाँ और स्वयं सहायता समूह (SHGs)</h4><p>बैंकों के अलावा ग्रामीण क्षेत्रों में सस्ते ऋण का एक अन्य प्रमुख औपचारिक स्रोत &quot;सहकारी समितियाँ&quot; (Cooperatives) हैं। सोनपुर की कृषक सहकारी समिति में 2,300 किसान सदस्य हैं जो अपने संसाधन जमा कर इसे समर्थक ऋणाधार के रूप में इस्तेमाल करते हैं और बैंक से बड़ा ऋण लेकर सदस्यों को कृषि उपकरण, खेती, मत्स्य पालन व घर बनाने हेतु सस्ता कर्ज देते हैं। इसी प्रकार महिलाओं के SHGs बिना किसी निजी ऋणाधार के गरीबों को बैंक से जोड़ते हैं।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): ‘आवश्यकताओं के दोहरे संयोग’ से क्या तात्पर्य है? मुद्रा ने इस समस्या को कैसे दूर किया?</h4><p>वस्तु विनिमय प्रणाली की सबसे बड़ी कठिनाई को &quot;आवश्यकताओं का दोहरा संयोग&quot; कहते हैं:</p><ul><li>इसका अर्थ है कि एक व्यक्ति जो वस्तु बेचना चाहता है, दूसरा व्यक्ति ठीक वही वस्तु खरीदने का इच्छुक हो और बदले में अपनी वह वस्तु बेचे जिसे पहला व्यक्ति चाहता हो।</li><li>मुद्रा ने विनिमय के मध्यवर्ती माध्यम का काम करके इस संयोग की आवश्यकता समाप्त कर दी—अब कोई भी अपनी वस्तु मुद्रा के बदले बेचकर मनचाही वस्तु खरीद सकता है।</li></ul><h4>प्रश्न 2 (2 अंक): ‘समर्थक ऋणाधार’ (Collateral) क्या है? बैंक ऋण देते समय इसकी माँग क्यों करते हैं?</h4><p>समर्थक ऋणाधार ऋण की शर्तों का एक महत्वपूर्ण सुरक्षा कवच है:</p><ul><li>परिभाषा: ऐसी संपत्ति जिसका मालिक कर्जदार होता है (जैसे भूमि, मकान, वाहन, पशु, बैंक जमा) और जिसका उपयोग वह उधारदाता को गारंटी देने में करता है।</li><li>माँग का कारण: यदि कर्जदार ऋण वापस करने में असमर्थ रहता है, तो बैंक या उधारदाता को वह संपत्ति बेचकर अपनी रकम वसूलने का कानूनी अधिकार होता है।</li></ul><h4>प्रश्न 3 (5 अंक): गरीब परिवारों के लिए &quot;स्वयं सहायता समूह&quot; (SHGs) किस प्रकार उपयोगी सिद्ध हुए हैं? पांच बिंदुओं में स्पष्ट कीजिए।</h4><p>ग्रामीण गरीबों—विशेषकर महिलाओं—को साहूकारों के शोषण से बचाने में स्वयं सहायता समूहों की भूमिका क्रांतिकारी रही है:</p><ul><li>संगठित बचत: एक ही पड़ोस के 15–20 सदस्य (प्रायः महिलाएँ) नियमित मिलकर ₹25 से ₹100 या अधिक की छोटी बचत एकत्र करते हैं।</li><li>कम ब्याज पर तुरंत ऋण: सदस्य अपनी तात्कालिक जरूरतों (बीज, खाद, सिलाई मशीन, पशु) के लिए समूह से ही कम ब्याज पर छोटे कर्ज ले सकते हैं।</li><li>बिना ऋणाधार बैंक ऋण: एक-दो वर्ष की नियमित बचत के बाद बैंक समूह के नाम पर बिना समर्थक ऋणाधार के सस्ता ऋण देते हैं (समूह की सामूहिक जिम्मेदारी के कारण)।</li><li>साहूकारों से मुक्ति: सस्ते औपचारिक ऋण से गरीब परिवार ऊँची ब्याज दर और कर्ज-जाल से बच जाते हैं।</li><li>महिला सशक्तीकरण व सामाजिक मंच: महिलाएँ न केवल आर्थिक रूप से स्वावलंबी बनती हैं बल्कि नियमित बैठकों में स्वास्थ्य, पोषण व घरेलू हिंसा जैसे सामाजिक मुद्दों पर भी चर्चा करती हैं।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>आवश्यकताओं का दोहरा संयोग:</strong> वस्तु विनिमय की वह शर्त जिसमें एक व्यक्ति जो बेचना चाहता हो वही दूसरा खरीदने को तैयार हो।</li><li><strong>माँग जमा (Demand Deposits):</strong> बैंक खातों में जमा वह धन जिसे खाताधारक अपनी माँग पर कभी भी निकाल या चेक से भुगतान कर सकता है।</li><li><strong>चेक (Cheque):</strong> ऐसा कागज जो बैंक को किसी व्यक्ति के खाते से दूसरे व्यक्ति के नाम लिखी रकम देने का आदेश देता है।</li><li><strong>समर्थक ऋणाधार (Collateral):</strong> कर्जदार के स्वामित्व वाली संपत्ति (भूमि, मकान, वाहन, जमा) जिसे ऋण वापसी तक गारंटी के रूप में रखा जाता है।</li><li><strong>कर्ज-जाल (Debt-Trap):</strong> ऐसी स्थिति जहाँ कर्जदार आय कम होने या फसल खराब होने से ऋण न चुका पाए और पहले से भी अधिक कर्ज में फँस जाए।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>भारत में करेंसी नोट &quot;भारतीय रिज़र्व बैंक (RBI)&quot; केंद्र सरकार की ओर से जारी करता है (न कि राज्य सरकारें या वाणिज्यिक बैंक)।</li><li>बैंक अपनी संपूर्ण जमा राशि को नकद नहीं रखते और न ही पूरा उधार देते हैं—वे जमा का एक छोटा हिस्सा (लगभग 15%) नकद शेष के रूप में रखते हैं।</li><li>SHG में सामान्यतः 15–20 सदस्य होते हैं और इसका सबसे बड़ा लाभ &quot;बिना समर्थक ऋणाधार (Collateral) के सस्ता बैंक कर्ज&quot; मिलना है।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>मुद्रा की परिभाषा (विनिमय का माध्यम), माँग जमा व चेक तथा बैंक की आय (ब्याज का अंतर) को संक्षेप में याद रखें।</li><li>ऋण की 4 शर्तें (ब्याज दर, समर्थक ऋणाधार, आवश्यक कागजात, भुगतान के तरीके) और RBI के 3 कार्य (नोट जारी करना, नकद शेष जाँच, छोटे कर्जदारों को ऋण सुनिश्चित करना) 5-अंक के लिए पक्के करें।</li><li>बांग्लादेश के ग्रामीण बैंक के संस्थापक प्रो. मोहम्मद यूनुस का नाम और SHG (15–20 महिला सदस्य) तथ्य MCQ के लिए याद रखें।</li></ul></div>",
+  "fullNotesHtmlEn": "<h2>Money and Credit</h2><p>In modern life, virtually all transactions rely on Money. Before money, direct exchange of goods (barter system) required a &quot;double coincidence of wants&quot;—both parties had to agree to sell and buy each other's commodities. Money eliminates this need by acting as an intermediate in the exchange process, and is therefore called a &quot;medium of exchange&quot;.</p><p>Today, modern forms of money include paper notes, coins and &quot;demand deposits&quot; in banks accessible through cheques. In India, the Reserve Bank of India (RBI) issues currency notes on behalf of the Central Government and supervises formal credit institutions (banks and cooperatives). Board exams regularly ask about double coincidence of wants, Salim vs Swapna (debt-trap), collateral and terms of credit, formal vs informal credit, RBI's supervisory role and Self-Help Groups (SHGs).</p><h3>1. Money as a Medium of Exchange &amp; Modern Forms of Money</h3><p>In early times, Indians used grains and cattle as money, followed by metallic coins of gold, silver and copper. Modern forms of money—paper notes and coins—are not made of precious metals and have no everyday use of their own, yet they are accepted as a medium of exchange because the currency is authorised by the government of the country. In India, the Reserve Bank of India (RBI) issues currency notes on behalf of the Central Government, and by law no individual or organisation can refuse a payment made in rupees.</p><p>People deposit extra cash in banks where it earns interest and remains safe. Since deposits in bank accounts can be withdrawn on demand, they are called &quot;Demand Deposits&quot;. Demand deposits offer another key facility—the &quot;Cheque&quot;, a paper instructing the bank to pay a specific amount from the person's account to the person in whose name the cheque has been issued. Thus, demand deposits share the essential features of money by enabling direct settlement without cash.</p><ul><li>Double coincidence of wants: Barter required both parties to agree to sell and buy each other's goods; money eliminates this need.</li><li>Legal tender: RBI issues currency notes on behalf of the Central Government; payments in rupees cannot be legally refused in India.</li><li>Demand deposits &amp; Cheques: Bank deposits withdrawable on demand and payable via cheques function as modern money.</li></ul><h3>2. Loan Activities of Banks &amp; Two Contrasting Credit Situations</h3><p>What do banks do with public deposits? Banks in India hold only about 15 per cent of their deposits as cash to pay depositors who might withdraw money on any given day, and use the major portion to extend loans. Banks thus mediate between those with surplus funds (depositors) and those needing funds (borrowers). Banks charge a higher interest rate on loans than what they offer on deposits; the difference between the two is their main source of income.</p><p>Credit (loan) refers to an agreement in which the lender supplies the borrower with money, goods or services in return for the promise of future payment. Credit plays two contrasting roles: (1) Vital positive role (Salim's case)—shoe manufacturer Salim takes working-capital credit before a festival, delivers 3,000 pairs on time, earns good profit and repays the loan; here credit increases earnings. (2) Debt-trap (Swapna's case)—small farmer Swapna borrows from a moneylender at high interest for groundnut cultivation, pests ruin her crop, she takes a fresh loan next year, fails to clear the debt and is forced to sell part of her land. Here credit pushes the borrower into a painful &quot;debt-trap&quot;.</p><ul><li>Bank income = Higher interest charged from borrowers − Lower interest paid to depositors (holding ~15% cash reserve).</li><li>Salim (Positive credit): Working capital met production costs and raised earnings.</li><li>Swapna (Debt-trap): Crop failure plus high interest forced sale of land to repay debt.</li></ul><h3>3. Terms of Credit &amp; Formal vs Informal Sector Credit</h3><p>Every loan agreement specifies an interest rate, collateral, documentation requirement and mode of repayment—together comprising the &quot;Terms of Credit&quot;. &quot;Collateral&quot; is an asset owned by the borrower (land, building, vehicle, livestock, bank deposits) used as a guarantee to a lender until the loan is repaid; if the borrower defaults, the lender has the right to sell the asset or collateral to recover payment.</p><p>Credit sources divide into: (1) &quot;Formal Sector&quot; (banks and cooperatives)—supervised by the Reserve Bank of India (RBI), which checks that banks maintain minimum cash balances (~15%) and ensures banks give loans not just to profit-making businesses and traders but also to small cultivators, small-scale industries and small borrowers, requiring periodic submission of lending details. (2) &quot;Informal Sector&quot; (moneylenders, traders, employers, relatives and friends)—no organisation supervises them; they charge arbitrarily high interest rates and use unfair means to recover money, leaving borrowers with very little income and trapping them in debt. Hence, cheap and affordable formal credit is crucial for national development (historically ~85% of poor urban households' loans came from informal sources vs ~90% formal loans for rich households).</p><ul><li>4 Terms of Credit: Interest rate + Collateral (security) + Documentation + Mode of repayment.</li><li>RBI supervisory roles: (1) Issues currency notes, (2) Monitors bank cash reserves, (3) Ensures loans reach small farmers/small borrowers and reviews interest rates.</li><li>Informal credit hazard: High interest rates consume borrowers' income and trigger debt-traps.</li></ul><h3>4. Self-Help Groups (SHGs) for the Poor &amp; Grameen Bank</h3><p>Banks are not present everywhere in rural India, and getting a bank loan requires proper documents and collateral—which poor households usually lack—forcing them to borrow from moneylenders at exorbitant rates. To overcome this, poor rural citizens (especially women) have organised into &quot;Self-Help Groups&quot; (SHGs). A typical SHG has 15–20 members from one neighbourhood who meet regularly and pool small savings (₹25 to ₹100 or more per member).</p><p>Members can take small loans from the group at low interest rates to meet urgent needs (releasing mortgaged land, buying seeds, fertilisers, sewing machines or cattle). After a year or two of regular savings, the group becomes eligible for a bank loan sanctioned in the group's name to create self-employment. Crucially, SHGs help borrowers overcome the &quot;lack of collateral&quot; because banks willingly lend to poor women organised in SHGs given the group's collective repayment accountability, while also turning SHGs into platforms where women become financially self-reliant and discuss health, nutrition and domestic violence. Similarly, Prof. Muhammad Yunus founded the Grameen Bank of Bangladesh in the 1970s, lending to millions of poor women without collateral.</p><ul><li>SHG structure: 15–20 neighbourhood members (mostly women) pooling regular savings and giving low-interest internal loans.</li><li>SHG benefits: (1) Bank loans without collateral, (2) Protection from moneylenders' high interest, (3) Financial self-reliance and social empowerment of women.</li><li>Grameen Bank of Bangladesh: Started by Prof. Muhammad Yunus in the 1970s, proving the poor are reliable borrowers.</li></ul><h3>Comparison: Formal Sector Credit vs Informal Sector Credit</h3><table><thead><tr><th>Criterion</th><th>Formal Sector Credit</th><th>Informal Sector Credit</th></tr></thead><tbody><tr><td>Sources</td><td>Commercial Banks and Cooperative Societies</td><td>Moneylenders, traders, employers, relatives and friends</td></tr><tr><td>Supervision</td><td>Strictly supervised by the Reserve Bank of India (RBI)</td><td>No supervising authority</td></tr><tr><td>Interest &amp; Impact</td><td>Lower, fixed interest rates; supports income growth</td><td>Very high, arbitrary interest rates; often leads to debt-trap</td></tr><tr><td>Requirements &amp; Reach</td><td>Requires collateral and proper documentation; limited reach for the poor</td><td>Quickly given without collateral, but often exploitative</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Salim (Vital Positive Credit) vs Swapna (Debt-Trap)</h4><p>When shoe manufacturer Salim receives a festival order for 3,000 pairs, he borrows working capital to buy leather and pay workers, delivers on time, makes a good profit and repays the loan—credit plays a positive role. Conversely, small farmer Swapna borrows from a moneylender at high interest for groundnuts, suffers crop failure due to pests, borrows again the next year and ends up selling part of her land. Credit thus helps or traps borrowers depending on risk and interest terms.</p><h4>Case 2: Cooperatives &amp; Self-Help Groups (SHGs) Expanding Formal Access</h4><p>Besides commercial banks, Cooperative Societies are a vital formal credit source in rural areas: Krishak Cooperative near Sonpur pools deposits from 2,300 farmer members as collateral to obtain a large bank loan and re-lend cheaply for cultivation, implements and housing. Similarly, women's SHGs (15–20 members) eliminate the collateral barrier so poor households get affordable bank loans.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): What is meant by &quot;double coincidence of wants&quot;? How does money solve this problem?</h4><p>Double coincidence of wants was the core difficulty of the barter system:</p><ul><li>It means what a person desires to sell must be exactly what the other person wishes to buy, and vice versa simultaneously.</li><li>Money solves this by acting as an intermediate medium of exchange: anyone can sell goods for money and use that money to buy whatever they need.</li></ul><h4>Q2 (2 Marks): What is &quot;collateral&quot;? Why do lenders ask for collateral while lending?</h4><p>Collateral is a vital part of the terms of credit protecting the lender:</p><ul><li>Definition: An asset that the borrower owns (such as land, building, vehicle, livestock, bank deposits) and pledges as a guarantee to a lender until the loan is repaid.</li><li>Reason: If the borrower fails to repay the loan, the lender has the legal right to sell the asset or collateral to obtain payment.</li></ul><h4>Q3 (5 Marks): How do Self-Help Groups (SHGs) help poor rural borrowers, especially women? Explain in five points.</h4><p>SHGs have emerged as a powerful alternative to exploitative informal moneylenders in rural India:</p><ul><li>Pooled savings: 15–20 neighbourhood members (usually women) meet regularly to save small amounts (₹25–₹100 or more).</li><li>Affordable internal loans: Members can borrow small sums from the group at interest rates far below moneylenders.</li><li>Overcoming collateral barrier: After a year or two of regular savings, banks lend directly in the group's name without requiring physical collateral.</li><li>Protection from debt-traps: Affordable formal credit builds self-employment (seeds, sewing machines, cattle) and frees families from moneylenders.</li><li>Social empowerment: SHGs make women financially self-reliant and provide a platform to discuss health, nutrition and domestic violence.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Double Coincidence of Wants:</strong> Barter requirement where both parties must agree to sell and buy each other's commodities simultaneously.</li><li><strong>Demand Deposits:</strong> Deposits in bank accounts that can be withdrawn on demand by the depositor or transferred via cheque.</li><li><strong>Cheque:</strong> A paper instructing the bank to pay a specific amount from the person's account to the person in whose name it is issued.</li><li><strong>Collateral:</strong> Asset owned by the borrower (land, building, vehicle, livestock, deposits) pledged as guarantee until loan repayment.</li><li><strong>Debt-Trap:</strong> Situation where a borrower fails to repay and is pushed into a worse financial state by borrowing further or selling assets.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>In India, currency notes are issued by the Reserve Bank of India (RBI) on behalf of the Central Government (NOT commercial banks).</li><li>Banks keep about 15% of their deposits as cash reserve to meet daily withdrawals and lend out the rest.</li><li>Typical SHGs have 15–20 members and solve the critical problem of lack of collateral for poor rural borrowers.</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Keep crisp definitions of money (medium of exchange), demand deposits, cheques and how banks earn income.</li><li>Prepare the 4 Terms of Credit and RBI's 3 supervisory functions for 5-mark answers.</li><li>Remember Prof. Muhammad Yunus (Grameen Bank of Bangladesh) and SHG size (15–20 members) for MCQs.</li></ul></div>",
+  "unitLabelEn": "Unit IV · Economics: Understanding Economic Development",
+  "ncertTopics": [
+    {
+      "id": "socialscience10-20-t1",
+      "code": "20.1",
+      "titleHi": "मुद्रा और साख — मुख्य अवधारणाएँ",
+      "titleEn": "Money and Credit — Key Concepts",
+      "subTopics": [
+        {
+          "id": "socialscience10-20-t1-s1",
+          "code": "20.1.1",
+          "titleHi": "मुद्रा",
+          "titleEn": "Money"
+        },
+        {
+          "id": "socialscience10-20-t1-s2",
+          "code": "20.1.2",
+          "titleHi": "विनिमय का दोहरा संयोग",
+          "titleEn": "Double Coincidence of Wants"
+        },
+        {
+          "id": "socialscience10-20-t1-s3",
+          "code": "20.1.3",
+          "titleHi": "भारतीय रिज़र्व बैंक",
+          "titleEn": "Reserve Bank of India (RBI)"
+        },
+        {
+          "id": "socialscience10-20-t1-s4",
+          "code": "20.1.4",
+          "titleHi": "बैंक जमा",
+          "titleEn": "Bank Deposits"
+        }
+      ]
+    },
+    {
+      "id": "socialscience10-20-t2",
+      "code": "20.2",
+      "titleHi": "मुद्रा और साख — प्रमुख तथ्य",
+      "titleEn": "Money and Credit — Important Facts",
+      "subTopics": [
+        {
+          "id": "socialscience10-20-t2-s1",
+          "code": "20.2.1",
+          "titleHi": "साख (ऋण)",
+          "titleEn": "Credit (Loan)"
+        },
+        {
+          "id": "socialscience10-20-t2-s2",
+          "code": "20.2.2",
+          "titleHi": "औपचारिक साख",
+          "titleEn": "Formal Credit"
+        },
+        {
+          "id": "socialscience10-20-t2-s3",
+          "code": "20.2.3",
+          "titleHi": "अनौपचारिक साख",
+          "titleEn": "Informal Credit"
+        },
+        {
+          "id": "socialscience10-20-t2-s4",
+          "code": "20.2.4",
+          "titleHi": "स्वयं सहायता समूह",
+          "titleEn": "Self-Help Groups (SHGs)"
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "title": "मुद्रा, बैंकिंग प्रणाली, भारतीय रिज़र्व बैंक (RBI) एवं औपचारिक-अनौपचारिक साख",
+    "titleEn": "Money, Banking, Reserve Bank of India (RBI) & Formal vs Informal Credit",
+    "caption": "आवश्यकताओं के दोहरे संयोग से आधुनिक मुद्रा व माँग जमा, साख की शर्तें और SHG द्वारा महिला सशक्तीकरण।",
+    "captionEn": "From barter to modern money & demand deposits, terms of credit, RBI supervision and SHGs.",
+    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">मुद्रा और साख प्रणाली (Money &amp; Credit System)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">मुद्रा विनिमय का माध्यम है · भारत में RBI केंद्र सरकार की तरफ से करेंसी नोट जारी करता है</text><line x1=\"230\" y1=\"110\" x2=\"258\" y2=\"110\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"462\" y1=\"110\" x2=\"490\" y2=\"110\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"26\" y=\"68\" width=\"204\" height=\"86\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"128\" y=\"89\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">आधुनिक मुद्रा के रूप</text><text x=\"128\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">कागज के नोट व सिक्के (RBI)</text><text x=\"128\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">बैंकों में &quot;माँग जमा&quot; (Demand</text><text x=\"128\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">Deposits) व चेक भुगतान सुविधा</text><rect x=\"258\" y=\"68\" width=\"204\" height=\"86\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"360\" y=\"89\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">बैंक ऋण की मध्यस्थता</text><text x=\"360\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">जमाकर्ताओं को कम ब्याज देना</text><text x=\"360\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">कर्जदारों से अधिक ब्याज लेना</text><text x=\"360\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">अंतर = बैंक की आय (15% नकद)</text><rect x=\"490\" y=\"68\" width=\"204\" height=\"86\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"592\" y=\"89\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">साख की शर्तें (Terms)</text><text x=\"592\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">ब्याज दर + समर्थक ऋणाधार</text><text x=\"592\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">(Collateral) + आवश्यक कागजात</text><text x=\"592\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">+ भुगतान के तरीके</text><rect x=\"26\" y=\"180\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#0891b2\" stroke-width=\"1.8\"/><text x=\"131\" y=\"201\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#155e75\">औपचारिक साख (RBI निगरानी)</text><text x=\"131\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">बैंक व सहकारी समितियाँ</text><text x=\"131\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">कम ब्याज दर, निष्पक्ष नियम</text><text x=\"131\" y=\"252\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">RBI नकद शेष व छोटे किसानों</text><text x=\"131\" y=\"268\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">को ऋण वितरण की निगरानी करता है</text><rect x=\"255\" y=\"180\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"360\" y=\"201\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">अनौपचारिक साख (बिना रोक)</text><text x=\"360\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">साहूकार, व्यापारी, मालिक, रिश्तेदार</text><text x=\"360\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">अत्यधिक ब्याज दर व शोषण</text><text x=\"360\" y=\"252\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">गरीबों में &quot;कर्ज-जाल&quot; (Debt Trap)</text><text x=\"360\" y=\"268\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">का प्रमुख कारण</text><rect x=\"484\" y=\"180\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"589\" y=\"201\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">स्वयं सहायता समूह (SHG)</text><text x=\"589\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">15–20 पड़ोसी (विशेषकर महिलाएँ)</text><text x=\"589\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">नियमित बचत → बिना ऋणाधार</text><text x=\"589\" y=\"252\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">(Collateral) बैंक से सस्ता ऋण</text><text x=\"589\" y=\"268\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">बांग्लादेश ग्रामीण बैंक (यूनुस)</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">सस्ता और सामर्थ्य के अनुकूल औपचारिक कर्ज देश के विकास के लिए अति आवश्यक है</text></svg>"
+  },
+  "expected2027": {
+    "weightage": "4 अंक",
+    "weightageEn": "4 Marks",
+    "mcqs": 2,
+    "shortQuestions": 2,
+    "longQuestions": 1,
+    "priorityTopics": [
+      "वस्तु विनिमय प्रणाली की समस्या (\"आवश्यकताओं का दोहरा संयोग\") और विनिमय के माध्यम के रूप में मुद्रा",
+      "आधुनिक मुद्रा (करेंसी नोट, सिक्के, माँग जमा व चेक) तथा बैंकों की ऋण गतिविधियाँ",
+      "साख (ऋण) के दो अलग प्रभाव: सलीम (सकारात्मक विकास) बनाम स्वप्ना (कर्ज-जाल / Debt Trap)",
+      "ऋण की शर्तें (ब्याज दर, समर्थक ऋणाधार/Collateral, कागजात, भुगतान विधि)",
+      "औपचारिक बनाम अनौपचारिक साख, भारतीय रिज़र्व बैंक (RBI) के कार्य और स्वयं सहायता समूह (SHGs)"
+    ],
+    "priorityTopicsEn": [
+      "Barter system limitation (\"double coincidence of wants\") and money as medium of exchange",
+      "Modern forms of money (currency, demand deposits, cheque) and loan activities of banks",
+      "Two different credit situations: Salim (positive gain) vs Swapna (debt-trap)",
+      "Terms of credit (interest rate, collateral, documentation, mode of repayment)",
+      "Formal vs Informal credit, RBI supervisory functions and Self-Help Groups (SHGs)"
+    ]
+  }
+}

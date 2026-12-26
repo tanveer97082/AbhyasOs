@@ -1,0 +1,1018 @@
+{
+  "id": 2,
+  "unitId": "phy10-u1",
+  "unitLabel": "इकाई I · प्रकाश",
+  "titleHindi": "मानव नेत्र तथा रंगबिरंगा संसार",
+  "titleEnglish": "Human Eye and the Colourful World",
+  "bsebMarksRange": "4 अंक",
+  "overview": "इस अध्याय में मानव नेत्र की संरचना और कार्य, दृष्टि दोष तथा उनके सुधार का वर्णन है। प्रिज्म द्वारा वर्ण विक्षेपण, टिण्डल प्रभाव और इंद्रधनुष के निर्माण की भी व्याख्या है।",
+  "overviewEn": "This chapter describes the structure and working of the human eye, vision defects and their correction. Dispersion by a prism, the Tyndall effect and formation of a rainbow are also explained.",
+  "keyPointGroups": [
+    {
+      "heading": "1. मानव नेत्र तथा रंगबिरंगा संसार — मुख्य अवधारणाएँ",
+      "points": [
+        "मानव नेत्र: वह प्रकाश-संवेदी अंग जिसमें कार्निया और लेंस से प्रकाश केंद्रित होकर रेटिना पर प्रतिबिंब बनाता है, जिसे मस्तिष्क दृष्टि के रूप में अनुभव करता है।",
+        "रेटिना: नेत्र के पिछले भाग की प्रकाश-संवेदी परत जिसमें शलाका और शंकु कोशिकाएँ प्रकाश को विद्युत संकेतों में बदलती हैं।",
+        "समायोजन क्षमता: पक्ष्माभी पेशियों द्वारा नेत्र लेंस की फोकस दूरी बदलकर निकट और दूर वस्तुओं को स्पष्ट देखने की नेत्र की क्षमता।",
+        "निकट दृष्टि दोष: दृष्टि दोष जिसमें दूर की वस्तुएँ धुंधली दिखती हैं क्योंकि प्रतिबिंब रेटिना से पहले बनता है, और सुधार अवतल लेंस से होता है।"
+      ]
+    },
+    {
+      "heading": "2. मानव नेत्र तथा रंगबिरंगा संसार — प्रमुख तथ्य",
+      "points": [
+        "दूर दृष्टि दोष: दृष्टि दोष जिसमें निकट की वस्तुएँ धुंधली दिखती हैं क्योंकि प्रतिबिंब रेटिना के पीछे बनता है, और सुधार उत्तल लेंस से होता है।",
+        "वर्ण विक्षेपण: प्रिज्म से गुजरने पर श्वेत प्रकाश का अपने सात घटक वर्णों में विभाजन, क्योंकि प्रत्येक वर्ण की अपवर्तन कोण भिन्न होता है।",
+        "टिण्डल प्रभाव: सूक्ष्म निलंबित कणों द्वारा प्रकाश के प्रकीर्णन से गहरे कमरे में प्रवेश करती प्रकाश पुंज का पार्श्व से दिखाई देना।"
+      ]
+    },
+    {
+      "heading": "3. नेत्र, दृष्टि दोष एवं प्रकाश का विक्षेपण",
+      "points": [
+        "स्वस्थ नेत्र की निकट बिंदु लगभग 25 cm तथा दूर बिंदु अनंत होता है।",
+        "मायोपिया का सुधार अवतल लेंस से और हाइपरमेट्रोपिया का उत्तल लेंस से होता है।",
+        "लेंस की क्षमता P = 1/f डायोप्टर में; 50 cm फोकस दूरी का लेंस +2 D का होता है।",
+        "प्रिज्म श्वेत प्रकाश को सात वर्णों में बाँटता है; बैंगनी सबसे अधिक और लाल सबसे कम मुड़ता है।",
+        "छोटी तरंगदैर्घ्य अधिक प्रकीर्ण होती है (रेली), इसलिए आकाश नीला और सूर्यास्त लाल दिखता है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Human Eye and the Colourful World — Key Concepts",
+      "points": [
+        "Human eye: A light-sensitive organ in which light is focused by the cornea and lens to form an image on the retina, which the brain experiences as vision.",
+        "Retina: The light-sensitive layer at the back of the eye in which rod and cone cells convert light into electrical signals.",
+        "Power of accommodation: The ability of the eye to adjust the focal length of its lens by ciliary muscles so that near and distant objects are seen clearly.",
+        "Myopia: A defect of vision in which distant objects appear blurred because the image forms in front of the retina, corrected by a concave lens."
+      ]
+    },
+    {
+      "heading": "2. Human Eye and the Colourful World — Important Facts",
+      "points": [
+        "Hypermetropia: A defect of vision in which near objects appear blurred because the image forms behind the retina, corrected by a convex lens.",
+        "Dispersion: The splitting of white light into its seven component colours on passing through a prism, because each colour has a different angle of deviation.",
+        "Tyndall effect: The visibility of a beam of light entering a dark room from the side due to scattering of light by tiny suspended particles."
+      ]
+    },
+    {
+      "heading": "3. The Eye, Vision Defects and Dispersion",
+      "points": [
+        "A normal eye has a near point of about 25 cm and far point at infinity.",
+        "Myopia is corrected by a concave lens, hypermetropia by a convex lens.",
+        "Power P = 1/f in dioptres; a 50 cm focal length lens has P = +2 D.",
+        "A prism splits white light into seven colours; violet bends most, red least.",
+        "Shorter wavelengths scatter more (Rayleigh), so the sky looks blue and sunsets red."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मानव नेत्र",
+      "englishTerm": "Human eye",
+      "definition": "वह प्रकाश-संवेदी अंग जिसमें कार्निया और लेंस से प्रकाश केंद्रित होकर रेटिना पर प्रतिबिंब बनाता है, जिसे मस्तिष्क दृष्टि के रूप में अनुभव करता है।"
+    },
+    {
+      "term": "रेटिना",
+      "englishTerm": "Retina",
+      "definition": "नेत्र के पिछले भाग की प्रकाश-संवेदी परत जिसमें शलाका और शंकु कोशिकाएँ प्रकाश को विद्युत संकेतों में बदलती हैं।"
+    },
+    {
+      "term": "समायोजन क्षमता",
+      "englishTerm": "Power of accommodation",
+      "definition": "पक्ष्माभी पेशियों द्वारा नेत्र लेंस की फोकस दूरी बदलकर निकट और दूर वस्तुओं को स्पष्ट देखने की नेत्र की क्षमता।"
+    },
+    {
+      "term": "निकट दृष्टि दोष",
+      "englishTerm": "Myopia",
+      "definition": "दृष्टि दोष जिसमें दूर की वस्तुएँ धुंधली दिखती हैं क्योंकि प्रतिबिंब रेटिना से पहले बनता है, और सुधार अवतल लेंस से होता है।"
+    }
+  ],
+  "table": {
+    "title": "मानव नेत्र तथा रंगबिरंगा संसार — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "मानव नेत्र",
+        "वह प्रकाश-संवेदी अंग जिसमें कार्निया और लेंस से प्रकाश केंद्रित होकर रेटिना पर प्रतिबिंब बनाता है, जिसे मस्तिष्क दृष्टि के रूप में अनुभव करता है।"
+      ],
+      [
+        "रेटिना",
+        "नेत्र के पिछले भाग की प्रकाश-संवेदी परत जिसमें शलाका और शंकु कोशिकाएँ प्रकाश को विद्युत संकेतों में बदलती हैं।"
+      ],
+      [
+        "समायोजन क्षमता",
+        "पक्ष्माभी पेशियों द्वारा नेत्र लेंस की फोकस दूरी बदलकर निकट और दूर वस्तुओं को स्पष्ट देखने की नेत्र की क्षमता।"
+      ],
+      [
+        "निकट दृष्टि दोष",
+        "दृष्टि दोष जिसमें दूर की वस्तुएँ धुंधली दिखती हैं क्योंकि प्रतिबिंब रेटिना से पहले बनता है, और सुधार अवतल लेंस से होता है।"
+      ],
+      [
+        "दूर दृष्टि दोष",
+        "दृष्टि दोष जिसमें निकट की वस्तुएँ धुंधली दिखती हैं क्योंकि प्रतिबिंब रेटिना के पीछे बनता है, और सुधार उत्तल लेंस से होता है।"
+      ],
+      [
+        "वर्ण विक्षेपण",
+        "प्रिज्म से गुजरने पर श्वेत प्रकाश का अपने सात घटक वर्णों में विभाजन, क्योंकि प्रत्येक वर्ण की अपवर्तन कोण भिन्न होता है।"
+      ],
+      [
+        "टिण्डल प्रभाव",
+        "सूक्ष्म निलंबित कणों द्वारा प्रकाश के प्रकीर्णन से गहरे कमरे में प्रवेश करती प्रकाश पुंज का पार्श्व से दिखाई देना।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Human Eye and the Colourful World — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Human eye",
+        "A light-sensitive organ in which light is focused by the cornea and lens to form an image on the retina, which the brain experiences as vision."
+      ],
+      [
+        "Retina",
+        "The light-sensitive layer at the back of the eye in which rod and cone cells convert light into electrical signals."
+      ],
+      [
+        "Power of accommodation",
+        "The ability of the eye to adjust the focal length of its lens by ciliary muscles so that near and distant objects are seen clearly."
+      ],
+      [
+        "Myopia",
+        "A defect of vision in which distant objects appear blurred because the image forms in front of the retina, corrected by a concave lens."
+      ],
+      [
+        "Hypermetropia",
+        "A defect of vision in which near objects appear blurred because the image forms behind the retina, corrected by a convex lens."
+      ],
+      [
+        "Dispersion",
+        "The splitting of white light into its seven component colours on passing through a prism, because each colour has a different angle of deviation."
+      ],
+      [
+        "Tyndall effect",
+        "The visibility of a beam of light entering a dark room from the side due to scattering of light by tiny suspended particles."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "वह प्रकाश-संवेदी अंग जिसमें कार्निया और लेंस से प्रकाश केंद्रित होकर रेटिना पर प्रतिबिंब बनाता है, जिसे मस्तिष्क दृष्टि के रूप में अनुभव करता है।",
+    "नेत्र के पिछले भाग की प्रकाश-संवेदी परत जिसमें शलाका और शंकु कोशिकाएँ प्रकाश को विद्युत संकेतों में बदलती हैं।",
+    "पक्ष्माभी पेशियों द्वारा नेत्र लेंस की फोकस दूरी बदलकर निकट और दूर वस्तुओं को स्पष्ट देखने की नेत्र की क्षमता।",
+    "दृष्टि दोष जिसमें दूर की वस्तुएँ धुंधली दिखती हैं क्योंकि प्रतिबिंब रेटिना से पहले बनता है, और सुधार अवतल लेंस से होता है।",
+    "दृष्टि दोष जिसमें निकट की वस्तुएँ धुंधली दिखती हैं क्योंकि प्रतिबिंब रेटिना के पीछे बनता है, और सुधार उत्तल लेंस से होता है।",
+    "प्रिज्म से गुजरने पर श्वेत प्रकाश का अपने सात घटक वर्णों में विभाजन, क्योंकि प्रत्येक वर्ण की अपवर्तन कोण भिन्न होता है।",
+    "सूक्ष्म निलंबित कणों द्वारा प्रकाश के प्रकीर्णन से गहरे कमरे में प्रवेश करती प्रकाश पुंज का पार्श्व से दिखाई देना।",
+    "स्वस्थ नेत्र की निकट बिंदु 25 cm है और दूर बिंदु अनंत।",
+    "मायोपिया अवतल लेंस से तथा हाइपरमेट्रोपिया उत्तल लेंस से ठीक होता है।",
+    "आकाश का नीला रंग छोटी तरंगदैर्घ्य के प्रकाश के अधिक प्रकीर्णन (रेली प्रकीर्णन) के कारण है।"
+  ],
+  "importantFactsEn": [
+    "A light-sensitive organ in which light is focused by the cornea and lens to form an image on the retina, which the brain experiences as vision.",
+    "The light-sensitive layer at the back of the eye in which rod and cone cells convert light into electrical signals.",
+    "The ability of the eye to adjust the focal length of its lens by ciliary muscles so that near and distant objects are seen clearly.",
+    "A defect of vision in which distant objects appear blurred because the image forms in front of the retina, corrected by a concave lens.",
+    "A defect of vision in which near objects appear blurred because the image forms behind the retina, corrected by a convex lens.",
+    "The splitting of white light into its seven component colours on passing through a prism, because each colour has a different angle of deviation.",
+    "The visibility of a beam of light entering a dark room from the side due to scattering of light by tiny suspended particles.",
+    "A normal eye has a near point of 25 cm and a far point at infinity.",
+    "Myopia is corrected with a concave lens and hypermetropia with a convex lens.",
+    "The blue colour of the sky is due to stronger Rayleigh scattering of shorter wavelengths."
+  ],
+  "mcqs": [
+    {
+      "id": "physics10-ch2-m1",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "subTopicId": "physics10-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "सामान्य दृष्टि के वयस्क के लिए सुस्पष्ट दर्शन की अल्पतम दूरी लगभग कितनी होती है?",
+      "question": "सामान्य दृष्टि के वयस्क के लिए सुस्पष्ट दर्शन की अल्पतम दूरी लगभग कितनी होती है?",
+      "questionEn": "What is the least distance of distinct vision for a young adult with normal vision?",
+      "options": [
+        "25 cm",
+        "2.5 cm",
+        "25 m",
+        "2.5 m"
+      ],
+      "optionsEn": [
+        "25 cm",
+        "2.5 cm",
+        "25 m",
+        "2.5 m"
+      ],
+      "ans": "25 cm",
+      "correctIndex": 0,
+      "exp": "सामान्य आँख के लिए निकट बिंदु 25 cm तथा दूर बिंदु अनंत (∞) होता है।",
+      "explanation": "सामान्य आँख के लिए निकट बिंदु 25 cm तथा दूर बिंदु अनंत (∞) होता है।",
+      "explanationEn": "For a normal eye, the near point is 25 cm and the far point is infinity (∞)."
+    },
+    {
+      "id": "physics10-ch2-m2",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "subTopicId": "physics10-2-t1-s1",
+      "topicCode": "2.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "मानव नेत्र जिस भाग पर किसी वस्तु का प्रतिबिम्ब बनाता है, वह है:",
+      "question": "मानव नेत्र जिस भाग पर किसी वस्तु का प्रतिबिम्ब बनाता है, वह है:",
+      "questionEn": "The human eye forms the image of an object at its:",
+      "options": [
+        "कॉर्निया",
+        "दृष्टिपटल (रेटिना)",
+        "पुतली",
+        "परितारिका"
+      ],
+      "optionsEn": [
+        "Cornea",
+        "Retina",
+        "Pupil",
+        "Iris"
+      ],
+      "ans": "दृष्टिपटल (रेटिना)",
+      "correctIndex": 1,
+      "exp": "नेत्र लेंस किसी वस्तु का वास्तविक और उल्टा प्रतिबिम्ब रेटिना (दृष्टिपटल) पर बनाता है।",
+      "explanation": "नेत्र लेंस किसी वस्तु का वास्तविक और उल्टा प्रतिबिम्ब रेटिना (दृष्टिपटल) पर बनाता है।",
+      "explanationEn": "The eye lens forms a real and inverted image of an object on the retina."
+    },
+    {
+      "id": "physics10-ch2-m3",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "subTopicId": "physics10-2-t1-s4",
+      "topicCode": "2.1.4",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "mcq",
+      "q": "निकट दृष्टि दोष (मायोपिया) का निवारण किस लेंस के उपयोग से किया जाता है?",
+      "question": "निकट दृष्टि दोष (मायोपिया) का निवारण किस लेंस के उपयोग से किया जाता है?",
+      "questionEn": "Myopia (near-sightedness) is corrected by using a:",
+      "options": [
+        "उत्तल लेंस",
+        "समतल काँच",
+        "अवतल लेंस",
+        "बेलनाकार लेंस"
+      ],
+      "optionsEn": [
+        "Convex lens",
+        "Plane glass",
+        "Concave lens",
+        "Cylindrical lens"
+      ],
+      "ans": "अवतल लेंस",
+      "correctIndex": 2,
+      "exp": "अवतल लेंस (अपसारी लेंस) प्रकाश किरणों को थोड़ा अपसरित कर देता है जिससे प्रतिबिम्ब रेटिना पर बनता है।",
+      "explanation": "अवतल लेंस (अपसारी लेंस) प्रकाश किरणों को थोड़ा अपसरित कर देता है जिससे प्रतिबिम्ब रेटिना पर बनता है।",
+      "explanationEn": "A concave (diverging) lens diverges incoming rays so that the eye lens focuses them onto the retina."
+    },
+    {
+      "id": "physics10-ch2-m4",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t2",
+      "subTopicId": "physics10-2-t2-s1",
+      "topicCode": "2.2.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "दूर दृष्टि दोष (हाइपरमेट्रोपिया) में वस्तु का प्रतिबिम्ब कहाँ बनता है?",
+      "question": "दूर दृष्टि दोष (हाइपरमेट्रोपिया) में वस्तु का प्रतिबिम्ब कहाँ बनता है?",
+      "questionEn": "In hypermetropia (far-sightedness), the image of a nearby object is formed:",
+      "options": [
+        "रेटिना पर",
+        "रेटिना से पहले",
+        "कॉर्निया पर",
+        "रेटिना के पीछे"
+      ],
+      "optionsEn": [
+        "On the retina",
+        "In front of the retina",
+        "On the cornea",
+        "Behind the retina"
+      ],
+      "ans": "रेटिना के पीछे",
+      "correctIndex": 3,
+      "exp": "दूर दृष्टि दोष में पास की वस्तु का प्रतिबिम्ब रेटिना के पीछे बनता है जिसे उत्तल लेंस से ठीक किया जाता है।",
+      "explanation": "दूर दृष्टि दोष में पास की वस्तु का प्रतिबिम्ब रेटिना के पीछे बनता है जिसे उत्तल लेंस से ठीक किया जाता है।",
+      "explanationEn": "In hypermetropia, the image of a nearby object focuses behind the retina and is corrected with a convex lens."
+    },
+    {
+      "id": "physics10-ch2-m5",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t2",
+      "subTopicId": "physics10-2-t2-s2",
+      "topicCode": "2.2.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "प्रिज्म से गुजरने पर श्वेत प्रकाश के किस रंग का विचलन सबसे अधिक होता है?",
+      "question": "प्रिज्म से गुजरने पर श्वेत प्रकाश के किस रंग का विचलन सबसे अधिक होता है?",
+      "questionEn": "Which colour of white light deviates the most when passing through a glass prism?",
+      "options": [
+        "बैंगनी (Violet)",
+        "लाल (Red)",
+        "पीला (Yellow)",
+        "हरा (Green)"
+      ],
+      "optionsEn": [
+        "Violet",
+        "Red",
+        "Yellow",
+        "Green"
+      ],
+      "ans": "बैंगनी (Violet)",
+      "correctIndex": 0,
+      "exp": "बैंगनी रंग की तरंगदैर्ध्य सबसे कम होने के कारण काँच में इसकी चाल सबसे कम और विचलन सर्वाधिक होता है।",
+      "explanation": "बैंगनी रंग की तरंगदैर्ध्य सबसे कम होने के कारण काँच में इसकी चाल सबसे कम और विचलन सर्वाधिक होता है।",
+      "explanationEn": "Violet light has the shortest wavelength, travels slowest in glass, and therefore bends the most."
+    },
+    {
+      "id": "physics10-ch2-m6",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "subTopicId": "physics10-2-t1-s4",
+      "topicCode": "2.1.4",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "questionType": "numerical",
+      "q": "एक व्यक्ति का दूर बिंदु 50 cm है। अनंत की वस्तु देखने के लिए उसे किस क्षमता का लेंस चाहिए?",
+      "question": "एक व्यक्ति का दूर बिंदु 50 cm है। अनंत की वस्तु देखने के लिए उसे किस क्षमता का लेंस चाहिए?",
+      "questionEn": "A person's far point is 50 cm. What lens power is required to view distant objects clearly?",
+      "options": [
+        "+2.0 D",
+        "−2.0 D",
+        "−0.5 D",
+        "+0.5 D"
+      ],
+      "optionsEn": [
+        "+2.0 D",
+        "−2.0 D",
+        "−0.5 D",
+        "+0.5 D"
+      ],
+      "ans": "−2.0 D",
+      "correctIndex": 1,
+      "exp": "d = 50 cm = 0.5 m ⇒ f = −0.5 m ⇒ P = 1/(−0.5) = −2.0 D (अवतल लेंस)।",
+      "explanation": "d = 50 cm = 0.5 m ⇒ f = −0.5 m ⇒ P = 1/(−0.5) = −2.0 D (अवतल लेंस)।",
+      "explanationEn": "d = 50 cm = 0.5 m ⇒ f = −0.5 m ⇒ P = 1/(−0.5) = −2.0 D (concave lens)."
+    },
+    {
+      "id": "physics10-ch2-m7",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t2",
+      "subTopicId": "physics10-2-t2-s3",
+      "topicCode": "2.2.3",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "स्वच्छ आकाश का नीला रंग किस प्रकाशीय घटना के कारण दिखाई देता है?",
+      "question": "स्वच्छ आकाश का नीला रंग किस प्रकाशीय घटना के कारण दिखाई देता है?",
+      "questionEn": "The blue colour of the clear sky is due to:",
+      "options": [
+        "परावर्तन",
+        "अपवर्तन",
+        "प्रकाश का प्रकीर्णन",
+        "व्यतिकरण"
+      ],
+      "optionsEn": [
+        "Reflection",
+        "Refraction",
+        "Scattering of light",
+        "Interference"
+      ],
+      "ans": "प्रकाश का प्रकीर्णन",
+      "correctIndex": 2,
+      "exp": "वायुमंडल के सूक्ष्म अणु कम तरंगदैर्ध्य वाले नीले प्रकाश का सर्वाधिक प्रकीर्णन करते हैं।",
+      "explanation": "वायुमंडल के सूक्ष्म अणु कम तरंगदैर्ध्य वाले नीले प्रकाश का सर्वाधिक प्रकीर्णन करते हैं।",
+      "explanationEn": "Fine atmospheric molecules scatter shorter-wavelength blue light much more effectively than longer wavelengths."
+    },
+    {
+      "id": "physics10-ch2-m8",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "subTopicId": "physics10-2-t1-s3",
+      "topicCode": "2.1.3",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "अभिनेत्र लेंस की फोकस दूरी में परिवर्तन किसके द्वारा किया जाता है?",
+      "question": "अभिनेत्र लेंस की फोकस दूरी में परिवर्तन किसके द्वारा किया जाता है?",
+      "questionEn": "The change in focal length of the eye lens is caused by the action of:",
+      "options": [
+        "पुतली",
+        "दृष्टिपटल",
+        "परितारिका",
+        "पक्ष्माभी पेशियाँ (Ciliary muscles)"
+      ],
+      "optionsEn": [
+        "Pupil",
+        "Retina",
+        "Iris",
+        "Ciliary muscles"
+      ],
+      "ans": "पक्ष्माभी पेशियाँ (Ciliary muscles)",
+      "correctIndex": 3,
+      "exp": "पक्ष्माभी पेशियाँ सिकुड़ या शिथिल होकर नेत्र लेंस की वक्रता व फोकस दूरी को बदलती हैं।",
+      "explanation": "पक्ष्माभी पेशियाँ सिकुड़ या शिथिल होकर नेत्र लेंस की वक्रता व फोकस दूरी को बदलती हैं।",
+      "explanationEn": "Ciliary muscles contract or relax to change the curvature and focal length of the eye lens."
+    },
+    {
+      "id": "physics10-ch2-m9",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t2",
+      "subTopicId": "physics10-2-t2-s3",
+      "topicCode": "2.2.3",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "questionType": "assertion-reason",
+      "q": "कथन (A): अंतरिक्ष यात्री को आकाश काला दिखाई देता है। कारण (R): अंतरिक्ष में प्रकाश के प्रकीर्णन के लिए वायुमंडल नहीं होता।",
+      "question": "कथन (A): अंतरिक्ष यात्री को आकाश काला दिखाई देता है। कारण (R): अंतरिक्ष में प्रकाश के प्रकीर्णन के लिए वायुमंडल नहीं होता।",
+      "questionEn": "Assertion (A): The sky appears dark to an astronaut in space. Reason (R): There is no atmosphere in space to scatter sunlight.",
+      "options": [
+        "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं पर R, A की सही व्याख्या नहीं है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, and R correctly explains A",
+        "Both A and R are true, but R does not explain A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "ans": "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+      "correctIndex": 0,
+      "exp": "वायुमंडल की अनुपस्थिति में सूर्य के प्रकाश का प्रकीर्णन नहीं होता, इसलिए आकाश काला दिखाई देता है।",
+      "explanation": "वायुमंडल की अनुपस्थिति में सूर्य के प्रकाश का प्रकीर्णन नहीं होता, इसलिए आकाश काला दिखाई देता है।",
+      "explanationEn": "Without an atmosphere, sunlight is not scattered in space, so the sky appears dark."
+    },
+    {
+      "id": "physics10-ch2-m10",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t2",
+      "subTopicId": "physics10-2-t2-s2",
+      "topicCode": "2.2.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "mcq",
+      "q": "खतरे के संकेत का रंग लाल क्यों रखा जाता है?",
+      "question": "खतरे के संकेत का रंग लाल क्यों रखा जाता है?",
+      "questionEn": "Why are danger signal lights red in colour?",
+      "options": [
+        "लाल रंग आँखों को ठंडा लगता है",
+        "लाल रंग का प्रकीर्णन सबसे कम होता है",
+        "लाल रंग का विचलन सर्वाधिक होता है",
+        "लाल प्रकाश की ऊर्जा सबसे अधिक होती है"
+      ],
+      "optionsEn": [
+        "Red is soothing to the eyes",
+        "Red light is scattered the least",
+        "Red light deviates the most",
+        "Red light has the highest energy"
+      ],
+      "ans": "लाल रंग का प्रकीर्णन सबसे कम होता है",
+      "correctIndex": 1,
+      "exp": "लाल प्रकाश की तरंगदैर्ध्य अधिकतम होती है, अतः कोहरे व धुएँ में इसका प्रकीर्णन न्यूनतम होता है।",
+      "explanation": "लाल प्रकाश की तरंगदैर्ध्य अधिकतम होती है, अतः कोहरे व धुएँ में इसका प्रकीर्णन न्यूनतम होता है।",
+      "explanationEn": "Red light has the longest visible wavelength, so it is scattered the least by fog and smoke."
+    },
+    {
+      "id": "physics10-ch2-m11",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "subTopicId": "physics10-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "तारों का टिमटिमाना किस घटना का परिणाम है?",
+      "question": "तारों का टिमटिमाना किस घटना का परिणाम है?",
+      "questionEn": "Twinkling of stars is caused by:",
+      "options": [
+        "प्रकाश का प्रकीर्णन",
+        "वर्ण विक्षेपण",
+        "वायुमंडलीय अपवर्तन",
+        "विवर्तन"
+      ],
+      "optionsEn": [
+        "Scattering of light",
+        "Dispersion",
+        "Atmospheric refraction",
+        "Diffraction"
+      ],
+      "ans": "वायुमंडलीय अपवर्तन",
+      "correctIndex": 2,
+      "exp": "पृथ्वी के वायुमंडल की बदलती परतों के कारण तारों से आने वाली किरणें लगातार अपवर्तित होती हैं।",
+      "explanation": "पृथ्वी के वायुमंडल की बदलती परतों के कारण तारों से आने वाली किरणें लगातार अपवर्तित होती हैं।",
+      "explanationEn": "Light from stars undergoes continuous refraction through atmospheric layers of varying density."
+    },
+    {
+      "id": "physics10-ch2-m12",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "subTopicId": "physics10-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "वायुमंडलीय अपवर्तन के कारण दिन की लंबाई वास्तविक से लगभग कितनी अधिक प्रतीत होती है?",
+      "question": "वायुमंडलीय अपवर्तन के कारण दिन की लंबाई वास्तविक से लगभग कितनी अधिक प्रतीत होती है?",
+      "questionEn": "Due to atmospheric refraction, the apparent length of a day increases by about:",
+      "options": [
+        "1 मिनट",
+        "2 मिनट",
+        "8 मिनट",
+        "4 मिनट"
+      ],
+      "optionsEn": [
+        "1 minute",
+        "2 minutes",
+        "8 minutes",
+        "4 minutes"
+      ],
+      "ans": "4 मिनट",
+      "correctIndex": 3,
+      "exp": "सूर्य वास्तविक सूर्योदय से 2 मिनट पहले और सूर्यास्त के 2 मिनट बाद तक दिखता है (2 + 2 = 4 मिनट)।",
+      "explanation": "सूर्य वास्तविक सूर्योदय से 2 मिनट पहले और सूर्यास्त के 2 मिनट बाद तक दिखता है (2 + 2 = 4 मिनट)।",
+      "explanationEn": "The Sun appears 2 minutes before actual sunrise and 2 minutes after sunset (total ~4 minutes)."
+    },
+    {
+      "id": "physics10-ch2-m13",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "subTopicId": "physics10-2-t1-s3",
+      "topicCode": "2.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "एक दूर दृष्टि दोष युक्त व्यक्ति का निकट बिंदु 1 m है। 25 cm पर रखी वस्तु पढ़ने के लिए आवश्यक लेंस की क्षमता होगी:",
+      "question": "एक दूर दृष्टि दोष युक्त व्यक्ति का निकट बिंदु 1 m है। 25 cm पर रखी वस्तु पढ़ने के लिए आवश्यक लेंस की क्षमता होगी:",
+      "questionEn": "The near point of a hypermetropic eye is 1 m. The lens power needed to read at 25 cm is:",
+      "options": [
+        "+3 D",
+        "−3 D",
+        "+4 D",
+        "−1 D"
+      ],
+      "optionsEn": [
+        "+3 D",
+        "−3 D",
+        "+4 D",
+        "−1 D"
+      ],
+      "ans": "+3 D",
+      "correctIndex": 0,
+      "exp": "u = −0.25 m, v = −1 m ⇒ P = 1/v − 1/u = −1 − (−4) = +3 D।",
+      "explanation": "u = −0.25 m, v = −1 m ⇒ P = 1/v − 1/u = −1 − (−4) = +3 D।",
+      "explanationEn": "u = −0.25 m, v = −1 m ⇒ P = 1/v − 1/u = −1 + 4 = +3 D."
+    },
+    {
+      "id": "physics10-ch2-m14",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t2",
+      "subTopicId": "physics10-2-t2-s2",
+      "topicCode": "2.2.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "questionType": "case-based",
+      "q": "आकाश में इंद्रधनुष सदैव किस दिशा में बनता है?",
+      "question": "आकाश में इंद्रधनुष सदैव किस दिशा में बनता है?",
+      "questionEn": "In which direction is a rainbow always formed in the sky?",
+      "options": [
+        "सूर्य की दिशा में",
+        "सूर्य की विपरीत दिशा में",
+        "केवल उत्तर दिशा में",
+        "केवल दोपहर को सिर के ऊपर"
+      ],
+      "optionsEn": [
+        "Towards the Sun",
+        "Opposite to the Sun",
+        "Only in the north",
+        "Only overhead at noon"
+      ],
+      "ans": "सूर्य की विपरीत दिशा में",
+      "correctIndex": 1,
+      "exp": "इंद्रधनुष जल-बूँदों द्वारा अपवर्तन, विक्षेपण व आंतरिक परावर्तन से सूर्य की विपरीत दिशा में बनता है।",
+      "explanation": "इंद्रधनुष जल-बूँदों द्वारा अपवर्तन, विक्षेपण व आंतरिक परावर्तन से सूर्य की विपरीत दिशा में बनता है।",
+      "explanationEn": "A rainbow is formed opposite to the Sun by refraction, dispersion, and internal reflection in raindrops."
+    },
+    {
+      "id": "physics10-ch2-m15",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "subTopicId": "physics10-2-t1-s3",
+      "topicCode": "2.1.3",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "statement",
+      "q": "जरा-दूरदर्शिता (Presbyopia) के निवारण हेतु किस प्रकार के लेंस का उपयोग किया जाता है?",
+      "question": "जरा-दूरदर्शिता (Presbyopia) के निवारण हेतु किस प्रकार के लेंस का उपयोग किया जाता है?",
+      "questionEn": "Which type of lens is used to correct presbyopia?",
+      "options": [
+        "केवल अवतल लेंस",
+        "केवल उत्तल लेंस",
+        "द्विफोकसी (Bifocal) लेंस",
+        "प्रिज्मीय लेंस"
+      ],
+      "optionsEn": [
+        "Concave lens only",
+        "Convex lens only",
+        "Bifocal lens",
+        "Prismatic lens"
+      ],
+      "ans": "द्विफोकसी (Bifocal) लेंस",
+      "correctIndex": 2,
+      "exp": "द्विफोकसी लेंस में ऊपरी भाग अवतल (दूर की दृष्टि हेतु) तथा निचला भाग उत्तल (निकट की दृष्टि हेतु) होता है।",
+      "explanation": "द्विफोकसी लेंस में ऊपरी भाग अवतल (दूर की दृष्टि हेतु) तथा निचला भाग उत्तल (निकट की दृष्टि हेतु) होता है।",
+      "explanationEn": "A bifocal lens has a concave upper part for distant vision and a convex lower part for near vision."
+    },
+    {
+      "id": "physics10-ch2-m16",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t2",
+      "subTopicId": "physics10-2-t2-s3",
+      "topicCode": "2.2.3",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "कोलाइडी कणों द्वारा प्रकाश के प्रकीर्णन की घटना कहलाती है:",
+      "question": "कोलाइडी कणों द्वारा प्रकाश के प्रकीर्णन की घटना कहलाती है:",
+      "questionEn": "The scattering of light by colloidal particles is known as:",
+      "options": [
+        "परावर्तन",
+        "विक्षेपण",
+        "व्यतिकरण",
+        "टिण्डल प्रभाव"
+      ],
+      "optionsEn": [
+        "Reflection",
+        "Dispersion",
+        "Interference",
+        "Tyndall effect"
+      ],
+      "ans": "टिण्डल प्रभाव",
+      "correctIndex": 3,
+      "exp": "धुएँ, कोहरे या कोलाइडी विलयन में प्रकाश के प्रकीर्णन से किरण पथ दिखाई देना टिण्डल प्रभाव कहलाता है।",
+      "explanation": "धुएँ, कोहरे या कोलाइडी विलयन में प्रकाश के प्रकीर्णन से किरण पथ दिखाई देना टिण्डल प्रभाव कहलाता है।",
+      "explanationEn": "The Tyndall effect makes the path of a light beam visible through scattering by colloidal particles."
+    },
+    {
+      "id": "physics10-ch2-m17",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "subTopicId": "physics10-2-t1-s1",
+      "topicCode": "2.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "आँख में प्रवेश करने वाले प्रकाश की मात्रा को कौन नियंत्रित करता है?",
+      "question": "आँख में प्रवेश करने वाले प्रकाश की मात्रा को कौन नियंत्रित करता है?",
+      "questionEn": "Which part of the human eye regulates the amount of light entering the eye?",
+      "options": [
+        "परितारिका / पुतली (Iris/Pupil)",
+        "रेटिना",
+        "श्वेतपटल",
+        "दृष्टितंत्रिका"
+      ],
+      "optionsEn": [
+        "Iris / Pupil",
+        "Retina",
+        "Sclera",
+        "Optic nerve"
+      ],
+      "ans": "परितारिका / पुतली (Iris/Pupil)",
+      "correctIndex": 0,
+      "exp": "परितारिका पुतली के आकार को घटा-बढ़ाकर आँख में प्रवेश करने वाले प्रकाश की मात्रा नियंत्रित करती है।",
+      "explanation": "परितारिका पुतली के आकार को घटा-बढ़ाकर आँख में प्रवेश करने वाले प्रकाश की मात्रा नियंत्रित करती है।",
+      "explanationEn": "The iris adjusts the size of the pupil to control the amount of light entering the eye."
+    },
+    {
+      "id": "physics10-ch2-m18",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "subTopicId": "physics10-2-t1-s4",
+      "topicCode": "2.1.4",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "चित्र 2.1 के अनुसार, निकट दृष्टि दोष से पीड़ित आँख में दूर से आती समानांतर किरणें कहाँ मिलती हैं?",
+      "question": "चित्र 2.1 के अनुसार, निकट दृष्टि दोष से पीड़ित आँख में दूर से आती समानांतर किरणें कहाँ मिलती हैं?",
+      "questionEn": "As shown in Fig. 2.1, in a myopic eye, parallel rays from a distant object converge:",
+      "options": [
+        "रेटिना के पीछे",
+        "रेटिना से पहले",
+        "कॉर्निया पर",
+        "पुतली के बाहर"
+      ],
+      "optionsEn": [
+        "Behind the retina",
+        "In front of the retina",
+        "On the cornea",
+        "Outside the pupil"
+      ],
+      "ans": "रेटिना से पहले",
+      "correctIndex": 1,
+      "exp": "नेत्र गोलक के लंबा होने या लेंस की वक्रता बढ़ने से किरणें रेटिना से पहले ही फोकस हो जाती हैं।",
+      "explanation": "नेत्र गोलक के लंबा होने या लेंस की वक्रता बढ़ने से किरणें रेटिना से पहले ही फोकस हो जाती हैं।",
+      "explanationEn": "Due to excessive curvature or elongated eyeball, rays focus in front of the retina."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "physics10-ch2-s1",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "तारे क्यों टिमटिमाते हैं, जबकि ग्रह नहीं टिमटिमाते?",
+      "questionEn": "Why do stars twinkle while planets do not?",
+      "answerPoints": [
+        "तारे बहुत दूर होने से बिंदु स्रोत की तरह कार्य करते हैं; वायुमंडलीय अपवर्तन के कारण उनकी आभासी स्थिति बदलती रहती है और वे टिमटिमाते हैं।",
+        "ग्रह पृथ्वी के अपेक्षाकृत निकट हैं और विस्तृत स्रोत हैं, अतः प्रकाश की तीव्रता में उतार-चढ़ाव का औसत शून्य हो जाता है।"
+      ],
+      "answerPointsEn": [
+        "Stars are very far away and act as point sources; changing atmospheric refraction makes their apparent brightness flicker.",
+        "Planets are much closer and act as extended sources, so refraction variations average out to zero."
+      ]
+    },
+    {
+      "id": "physics10-ch2-s2",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "आकाश का रंग नीला क्यों दिखाई देता है?",
+      "questionEn": "Why does the sky appear blue?",
+      "answerPoints": [
+        "सूर्य के प्रकाश का वायुमंडल के सूक्ष्म अणुओं द्वारा प्रकीर्णन होता है।",
+        "नीले प्रकाश की तरंगदैर्ध्य लाल से कम होने के कारण वह अधिक प्रकीर्णित होकर हमारी आँखों तक पहुँचता है (I ∝ 1/λ⁴)।"
+      ],
+      "answerPointsEn": [
+        "Sunlight is scattered by fine gas molecules in Earth's atmosphere.",
+        "Because blue light has a shorter wavelength than red, it scatters much more strongly towards our eyes (I ∝ 1/λ⁴)."
+      ]
+    },
+    {
+      "id": "physics10-ch2-s3",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "निकट दृष्टि दोष और दूर दृष्टि दोष में दो अंतर लिखिए।",
+      "questionEn": "Write two differences between myopia and hypermetropia.",
+      "answerPoints": [
+        "निकट दृष्टि दोष में पास की वस्तु स्पष्ट पर दूर की धुँधली दिखती है (प्रतिबिम्ब रेटिना के पहले), जबकि दूर दृष्टि दोष में दूर की वस्तु स्पष्ट पर पास की धुँधली दिखती है (प्रतिबिम्ब रेटिना के पीछे)।",
+        "निकट दृष्टि दोष को अवतल लेंस (−) से तथा दूर दृष्टि दोष को उत्तल लेंस (+) से ठीक किया जाता है।"
+      ],
+      "answerPointsEn": [
+        "In myopia, near objects are clear and distant ones blurred (image before retina); in hypermetropia, distant objects are clear and near ones blurred (image behind retina).",
+        "Myopia is corrected with a concave lens (−), whereas hypermetropia is corrected with a convex lens (+)."
+      ]
+    },
+    {
+      "id": "physics10-ch2-s4",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "एक छात्र अंतिम पंक्ति में बैठकर श्यामपट्ट नहीं पढ़ पाता। उसे कौन-सा दृष्टि दोष है और कैसे ठीक होगा?",
+      "questionEn": "A student sitting in the last row cannot read the blackboard clearly. What defect does he have and how is it corrected?",
+      "answerPoints": [
+        "उसे निकट दृष्टि दोष (Myopia) है क्योंकि वह दूर की वस्तु स्पष्ट नहीं देख पा रहा।",
+        "इसका निवारण उचित ऋणात्मक क्षमता के अवतल लेंस (अपसारी लेंस) के चश्मे से किया जाता है।"
+      ],
+      "answerPointsEn": [
+        "He suffers from myopia (near-sightedness) because he cannot see distant objects clearly.",
+        "It is corrected by wearing spectacles with a concave (diverging) lens of suitable negative power."
+      ]
+    },
+    {
+      "id": "physics10-ch2-s5",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "प्रिज्म द्वारा श्वेत प्रकाश का वर्ण विक्षेपण क्या है? सबसे कम व सर्वाधिक विचलित रंग बताइए।",
+      "questionEn": "What is dispersion of white light by a prism? Name the colours that deviate the least and the most.",
+      "answerPoints": [
+        "श्वेत प्रकाश का प्रिज्म से गुजरकर अपने सात अवयवी रंगों (VIBGYOR) के स्पेक्ट्रम में विभाजित होना वर्ण विक्षेपण कहलाता है।",
+        "सबसे कम विचलित रंग: लाल (Red); सर्वाधिक विचलित रंग: बैंगनी (Violet)।"
+      ],
+      "answerPointsEn": [
+        "Splitting of white light into its seven constituent colours (VIBGYOR) through a prism is called dispersion.",
+        "Least deviated: Red; Most deviated: Violet."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "physics10-ch2-l1",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "मानव नेत्र के प्रमुख दृष्टि दोषों (निकट दृष्टि दोष, दूर दृष्टि दोष एवं जरा-दूरदर्शिता) के कारण, लक्षण तथा उनके निवारण का सचित्र वर्णन कीजिए।",
+      "questionEn": "Describe the causes, symptoms, and correction of the main defects of vision: myopia, hypermetropia, and presbyopia.",
+      "answerPoints": [
+        "निकट दृष्टि दोष (2 अंक): दूर की वस्तु धुँधली; कारण — लेंस की वक्रता अधिक / नेत्र गोलक लंबा; प्रतिबिम्ब रेटिना के पहले; निवारण — अवतल लेंस (P = −1/d)।",
+        "दूर दृष्टि दोष (2 अंक): पास की वस्तु धुँधली; कारण — लेंस की फोकस दूरी अधिक / नेत्र गोलक छोटा; प्रतिबिम्ब रेटिना के पीछे; निवारण — उत्तल लेंस (+ve)।",
+        "जरा-दूरदर्शिता (1 अंक): वृद्धावस्था में पक्ष्माभी पेशियाँ कमजोर होने व लचीलापन घटने से समंजन क्षमता घटती है; निवारण — द्विफोकसी लेंस (ऊपर अवतल, नीचे उत्तल)।"
+      ],
+      "answerPointsEn": [
+        "Myopia (2 marks): Distant objects blurred; caused by excessive lens curvature or elongated eyeball; image before retina; corrected by concave lens (P = −1/d).",
+        "Hypermetropia (2 marks): Near objects blurred; caused by increased focal length or small eyeball; image behind retina; corrected by convex lens (+ve).",
+        "Presbyopia (1 mark): Age-related loss of accommodation due to weak ciliary muscles; corrected by bifocal lens (concave upper, convex lower)."
+      ]
+    },
+    {
+      "id": "physics10-ch2-l2",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "वायुमंडलीय अपवर्तन क्या है? इसके आधार पर (क) तारों का टिमटिमाना तथा (ख) अग्रिम सूर्योदय व विलंबित सूर्यास्त की व्याख्या कीजिए।",
+      "questionEn": "What is atmospheric refraction? Explain (a) twinkling of stars and (b) advance sunrise and delayed sunset using it.",
+      "answerPoints": [
+        "वायुमंडलीय अपवर्तन (1 अंक): पृथ्वी के वायुमंडल की विभिन्न घनत्व व ताप वाली परतों से गुजरते समय प्रकाश किरणों का मुड़ना।",
+        "(क) तारों का टिमटिमाना (2 अंक): तारे अत्यधिक दूर हैं (बिंदु स्रोत)। वायु की अस्थिरता से अपवर्तनांक लगातार बदलता है, जिससे तारों से आँख में आने वाली प्रकाश मात्रा घटती-बढ़ती रहती है।",
+        "(ख) अग्रिम सूर्योदय व विलंबित सूर्यास्त (2 अंक): क्षितिज से नीचे होने पर भी सूर्य की किरणें सघन होती परतों से मुड़कर आँख तक पहुँचती हैं, जिससे सूर्योदय 2 मिनट पहले व सूर्यास्त 2 मिनट बाद दिखता है।"
+      ],
+      "answerPointsEn": [
+        "Atmospheric refraction (1 mark): Bending of light passing through atmospheric layers of varying density and temperature.",
+        "(a) Twinkling of stars (2 marks): Stars act as distant point sources; fluctuating refraction varies their apparent brightness continuously.",
+        "(b) Advance sunrise & delayed sunset (2 marks): Rays from the Sun below the horizon bend downwards to reach our eyes, making the Sun visible 2 min early and 2 min late."
+      ]
+    },
+    {
+      "id": "physics10-ch2-l3",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "निकट दृष्टि दोष वाले व्यक्ति का दूर बिंदु 1.5 m है तथा एक अन्य दूर दृष्टि दोष वाले व्यक्ति का निकट बिंदु 50 cm है। दोनों के लिए आवश्यक संशोधक लेंस की प्रकृति, फोकस दूरी एवं क्षमता की गणना कीजिए।",
+      "questionEn": "A myopic person has a far point of 1.5 m, and a hypermetropic person has a near point of 50 cm. Calculate the nature, focal length, and power of the corrective lens for each.",
+      "answerPoints": [
+        "निकट दृष्टि दोष (2.5 अंक): u = −∞, v = −1.5 m ⇒ f = −1.5 m; P = 1/(−1.5) = −0.67 D (अवतल लेंस)।",
+        "दूर दृष्टि दोष (2.5 अंक): u = −25 cm = −0.25 m, v = −50 cm = −0.5 m ⇒ 1/f = 1/(−0.5) − 1/(−0.25) = −2 + 4 = +2 ⇒ f = +0.5 m = +50 cm; P = +2.0 D (उत्तल लेंस)।"
+      ],
+      "answerPointsEn": [
+        "Myopia (2.5 marks): u = −∞, v = −1.5 m ⇒ f = −1.5 m; P = 1/(−1.5) = −0.67 D (concave lens).",
+        "Hypermetropia (2.5 marks): u = −0.25 m, v = −0.5 m ⇒ 1/f = −2 + 4 = +2 ⇒ f = +0.5 m = +50 cm; P = +2.0 D (convex lens)."
+      ]
+    }
+  ],
+  "fullNotesHtml": "<section class=\"chapter-notes\" data-ch=\"2\">\n  <h3>1. मानव नेत्र की संरचना और कार्यप्रणाली (Human Eye)</h3>\n  <p>मानव नेत्र एक प्राकृतिक प्रकाशीय उपकरण है जो प्रकाश को रेटिना (दृष्टिपटल) पर केंद्रित कर मस्तिष्क को दृश्य संकेत भेजता है।</p>\n  <ul>\n    <li><strong>कॉर्निया (स्वच्छ मंडल):</strong> आँख की सबसे बाहरी पारदर्शी झिल्ली, जहाँ से अधिकांश प्रकाश अपवर्तन होता है।</li>\n    <li><strong>परितारिका (Iris) एवं पुतली (Pupil):</strong> परितारिका पुतली के आकार को नियंत्रित करके आँख में प्रवेश करने वाले प्रकाश की मात्रा का नियमन करती है।</li>\n    <li><strong>क्रिस्टलीय लेंस:</strong> प्रोटीन से बना लचीला उत्तल लेंस जो रेटिना पर वास्तविक और उल्टा प्रतिबिम्ब बनाता है।</li>\n    <li><strong>पक्ष्माभी पेशियाँ (Ciliary muscles):</strong> नेत्र लेंस की वक्रता व फोकस दूरी को समायोजित करती हैं।</li>\n    <li><strong>रेटिना (Retina):</strong> प्रकाश-संवेदी परत जिस पर शलाका (rods — मंद प्रकाश) और शंकु (cones — रंग पहचान) कोशिकाएँ होती हैं।</li>\n    <li><strong>समंजन क्षमता (Power of Accommodation):</strong> नेत्र लेंस की वह क्षमता जिसके द्वारा वह अपनी फोकस दूरी बदलकर पास व दूर की वस्तुओं को स्पष्ट रूप से रेटिना पर फोकस करता है।</li>\n    <li><strong>सामान्य दृष्टि परास:</strong> स्पष्ट दृष्टि की न्यूनतम दूरी (निकट बिंदु) = <strong><code>25 cm</code></strong> तथा दूर बिंदु = <strong>अनंत (<code>∞</code>)</strong>।</li>\n  </ul>\n\n  <h3>2. प्रमुख दृष्टि दोष एवं उनका निवारण (Defects of Vision)</h3>\n  <table>\n    <thead>\n      <tr><th>दृष्टि दोष</th><th>क्या दिखता है / क्या नहीं</th><th>मुख्य कारण</th><th>प्रतिबिम्ब कहाँ बनता है</th><th>निवारण (लेंस)</th></tr>\n    </thead>\n    <tbody>\n      <tr><td><strong>निकट दृष्टि दोष (Myopia)</strong></td><td>पास स्पष्ट, दूर धुँधला</td><td>अभिनेत्र लेंस की वक्रता बढ़ना या नेत्र गोलक लंबा होना</td><td>रेटिना से <em>पहले</em></td><td>उपयुक्त फोकस दूरी का <strong>अवतल लेंस (−ve)</strong></td></tr>\n      <tr><td><strong>दूर दृष्टि दोष (Hypermetropia)</strong></td><td>दूर स्पष्ट, पास धुँधला</td><td>फोकस दूरी का बढ़ना या नेत्र गोलक छोटा होना</td><td>रेटिना के <em>पीछे</em></td><td>उपयुक्त फोकस दूरी का <strong>उत्तल लेंस (+ve)</strong></td></tr>\n      <tr><td><strong>जरा-दूरदर्शिता (Presbyopia)</strong></td><td>आयु बढ़ने से पास (व कभी दूर भी) धुँधला</td><td>पक्ष्माभी पेशियों का कमजोर होना व लचीलापन घटना</td><td>रेटिना पर ठीक से फोकस नहीं</td><td><strong>द्विफोकसी लेंस (Bifocal)</strong> — ऊपर अवतल, नीचे उत्तल</td></tr>\n    </tbody>\n  </table>\n\n  <figure class=\"diagram-figure\" style=\"margin:1.25rem 0;padding:0.75rem;border:1px solid rgba(128,128,128,0.35);border-radius:10px;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\" role=\"img\" aria-label=\"Myopia eye defect and correction using concave lens\" style=\"max-width:100%;height:auto;color:currentColor;\"><rect x=\"6\" y=\"6\" width=\"628\" height=\"298\" rx=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1.5\"/><text x=\"320\" y=\"29\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Myopia (Near-sightedness) &amp; Concave Lens Correction</text><text x=\"165\" y=\"56\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">(a) Myopic Eye (Image before retina)</text><ellipse cx=\"195\" cy=\"145\" rx=\"70\" ry=\"56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"/><ellipse cx=\"137\" cy=\"145\" rx=\"9\" ry=\"26\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"50\" y1=\"125\" x2=\"137\" y2=\"125\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"50\" y1=\"165\" x2=\"137\" y2=\"165\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"137\" y1=\"125\" x2=\"228\" y2=\"145\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"137\" y1=\"165\" x2=\"228\" y2=\"145\" stroke=\"#dc2626\" stroke-width=\"2\"/><circle cx=\"228\" cy=\"145\" r=\"4\" fill=\"#dc2626\"/><text x=\"220\" y=\"131\" font-size=\"10.5\" fill=\"#dc2626\" font-weight=\"700\">I</text><text x=\"268\" y=\"149\" font-size=\"10.5\" fill=\"currentColor\">Retina</text><line x1=\"320\" y1=\"48\" x2=\"320\" y2=\"232\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.2\" stroke-dasharray=\"5,5\"/><text x=\"478\" y=\"56\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#059669\">(b) Corrected with Concave Lens</text><ellipse cx=\"508\" cy=\"145\" rx=\"70\" ry=\"56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"/><ellipse cx=\"450\" cy=\"145\" rx=\"9\" ry=\"26\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><path d=\"M 396 108 L 408 108 Q 403 145 408 182 L 396 182 Q 401 145 396 108 Z\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.2\"/><text x=\"380\" y=\"100\" font-size=\"10\" fill=\"#059669\" font-weight=\"700\">Concave</text><line x1=\"340\" y1=\"125\" x2=\"401\" y2=\"125\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"340\" y1=\"165\" x2=\"401\" y2=\"165\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"401\" y1=\"125\" x2=\"450\" y2=\"119\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"401\" y1=\"165\" x2=\"450\" y2=\"171\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"450\" y1=\"119\" x2=\"578\" y2=\"145\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"450\" y1=\"171\" x2=\"578\" y2=\"145\" stroke=\"#059669\" stroke-width=\"2\"/><circle cx=\"578\" cy=\"145\" r=\"4\" fill=\"#059669\"/><text x=\"583\" y=\"149\" font-size=\"10.5\" fill=\"currentColor\">Retina</text><rect x=\"28\" y=\"242\" width=\"584\" height=\"48\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1\"/><text x=\"44\" y=\"262\" font-size=\"11.5\" fill=\"currentColor\">Myopia: Sees near objects clearly; far point &lt; infinity  |  Correction: Concave lens (P = −1/d)</text><text x=\"44\" y=\"280\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.85\">Hypermetropia: Sees far objects clearly; near point &gt; 25 cm  |  Correction: Convex lens (+ve Power)</text></svg><figcaption style=\"margin-top:0.5rem;font-size:0.9rem;opacity:0.88;\">चित्र 2.1: (a) निकट दृष्टि दोष में दूर की वस्तु का प्रतिबिम्ब रेटिना के पहले बनता है, (b) उचित क्षमता के अवतल लेंस से किरणें अपसरित होकर रेटिना पर फोकस होती हैं।</figcaption></figure>\n\n  <h3>3. प्रिज्म से अपवर्तन एवं वर्ण विक्षेपण (Dispersion of Light)</h3>\n  <p>जब श्वेत प्रकाश काँच के प्रिज्म से गुजरता है, तो वह अपने सात अवयवी रंगों — <strong>VIBGYOR (बैंगनी, जामुनी, नीला, हरा, पीला, नारंगी, लाल)</strong> — में विभाजित हो जाता है। इसे <strong>वर्ण विक्षेपण (Dispersion)</strong> कहते हैं।</p>\n  <ul>\n    <li><strong>सबसे अधिक विचलन:</strong> <strong>बैंगनी (Violet)</strong> रंग का (सबसे छोटी तरंगदैर्ध्य, ≈ 400 nm)।</li>\n    <li><strong>सबसे कम विचलन:</strong> <strong>लाल (Red)</strong> रंग का (सबसे बड़ी तरंगदैर्ध्य, ≈ 700 nm)।</li>\n    <li><strong>इंद्रधनुष (Rainbow):</strong> वर्षा के बाद आकाश में सूर्य के विपरीत दिशा में जल की सूक्ष्म बूँदों द्वारा <em>अपवर्तन, वर्ण विक्षेपण तथा आंतरिक परावर्तन</em> से बनता है।</li>\n    <li><strong>प्रमुख सूत्र:</strong> मायोपिया सुधार हेतु <code>P = −1 / d</code> (जहाँ <code>d</code> दूर बिंदु की दूरी मीटर में है); प्रिज्म कोण <code>A</code>, विचलन कोण <code>δ</code>।</li>\n  </ul>\n\n  <h3>4. वायुमंडलीय अपवर्तन और प्रकाश का प्रकीर्णन (Atmospheric Optics)</h3>\n  <ul>\n    <li><strong>तारों का टिमटिमाना:</strong> वायुमंडल की बदलती परतों से होने वाले निरंतर वायुमंडलीय अपवर्तन के कारण। (ग्रह नहीं टिमटिमाते क्योंकि वे पृथ्वी के समीप और विस्तृत प्रकाश स्रोत हैं।)</li>\n    <li><strong>अग्रिम सूर्योदय एवं विलंबित सूर्यास्त:</strong> वायुमंडलीय अपवर्तन के कारण सूर्य वास्तविक सूर्योदय से <strong>2 मिनट पहले</strong> दिखता है और सूर्यास्त के <strong>2 मिनट बाद</strong> तक दिखता है (कुल दिन ≈ 4 मिनट लंबा)।</li>\n    <li><strong>टिण्डल प्रभाव (Tyndall Effect):</strong> कोलाइडी कणों द्वारा प्रकाश का प्रकीर्णन (जैसे धुएँ भरे कमरे में किरण पथ का दिखना या घने जंगल में प्रकाश की किरणें)।</li>\n    <li><strong>आकाश का नीला रंग:</strong> रेले प्रकीर्णन नियम (<code>I ∝ 1/λ⁴</code>) के अनुसार वायुमंडल के सूक्ष्म कण कम तरंगदैर्ध्य वाले नीले प्रकाश को अधिक प्रकीर्णित करते हैं।</li>\n    <li><strong>सूर्योदय/सूर्यास्त पर सूर्य का लाल दिखना:</strong> इस समय प्रकाश को अधिक दूरी तय करनी पड़ती है; नीला प्रकाश रास्ते में ही प्रकीर्णित हो जाता है और लाल रंग (बड़ी तरंगदैर्ध्य) आँख तक पहुँचता है।</li>\n    <li><strong>खतरे के संकेत लाल क्यों?</strong> लाल रंग का प्रकीर्णन न्यूनतम होता है, इसलिए वह कोहरे व धुएँ में भी दूर से स्पष्ट दिखाई देता है।</li>\n  </ul>\n\n  <h3>4.5. प्रिज्म से अपवर्तन एवं वायुमंडलीय घटनाओं का त्वरित पुनरावलोकन</h3>\n  <table>\n    <thead>\n      <tr><th>घटना</th><th>मुख्य भौतिक कारण</th><th>परीक्षा बिंदु</th></tr>\n    </thead>\n    <tbody>\n      <tr><td><strong>काँच के प्रिज्म में वर्ण विक्षेपण</strong></td><td>विभिन्न रंगों की चाल काँच में भिन्न होती है</td><td>लाल कम मुड़ता है; बैंगनी सर्वाधिक मुड़ता है</td></tr>\n      <tr><td><strong>इंद्रधनुष (Rainbow)</strong></td><td>अपवर्तन + विक्षेपण + आंतरिक परावर्तन</td><td>सदैव सूर्य की विपरीत दिशा में बनता है</td></tr>\n      <tr><td><strong>तारों का टिमटिमाना</strong></td><td>वायुमंडलीय अपवर्तन में निरंतर उतार-चढ़ाव</td><td>ग्रह विस्तृत स्रोत होने से नहीं टिमटिमाते</td></tr>\n      <tr><td><strong>अग्रिम सूर्योदय व विलंबित सूर्यास्त</strong></td><td>क्षितिज के पास वायुमंडलीय अपवर्तन</td><td>कुल दिन लगभग 4 मिनट लंबा दिखता है</td></tr>\n      <tr><td><strong>आकाश का नीला रंग</strong></td><td>रेले प्रकीर्णन (<code>I ∝ 1/λ⁴</code>)</td><td>नीला (कम λ) लाल से बहुत अधिक प्रकीर्णित</td></tr>\n      <tr><td><strong>अंतरिक्ष में आकाश काला</strong></td><td>वायुमंडल नहीं → प्रकीर्णन नहीं</td><td>अंतरिक्ष यात्री को सूर्य चमकीला व आकाश काला</td></tr>\n    </tbody>\n  </table>\n  <p><strong>द्वितीय प्रिज्म द्वारा पुनर्संयोजन (न्यूटन का प्रयोग):</strong> यदि एक प्रिज्म से प्राप्त सात रंगों के स्पेक्ट्रम को दूसरे उल्टे रखे समान प्रिज्म से गुजारा जाए, तो सातों रंग फिर से मिलकर <strong>श्वेत प्रकाश</strong> बना देते हैं। इससे सिद्ध होता है कि श्वेत प्रकाश सात रंगों से बना है।</p>\n  <p><strong>मोतियाबिंद (Cataract):</strong> वृद्धावस्था में कुछ व्यक्तियों का क्रिस्टलीय नेत्र लेंस दूधिया तथा धुँधला हो जाता है, जिससे दृष्टि कम या पूर्णतः नष्ट हो जाती है। इसका उपचार शल्य-चिकित्सा (सर्जरी) द्वारा कृत्रिम लेंस लगाकर किया जाता है।</p>\n\n  <h3>5. चरण-दर-चरण हल किए गए आंकिक प्रश्न (Worked Numericals)</h3>\n  <div class=\"worked-example\">\n    <p><strong>उदाहरण 1 (निकट दृष्टि दोष):</strong> एक निकट दृष्टि दोष वाले व्यक्ति का दूर बिंदु <code>80 cm</code> है। अनंत की वस्तु स्पष्ट देखने के लिए उसे किस क्षमता के लेंस की आवश्यकता होगी?</p>\n    <ul>\n      <li><strong>दिया है:</strong> <code>u = −∞</code>, <code>v = −80 cm = −0.8 m</code>।</li>\n      <li><strong>सूत्र:</strong> <code>1/f = 1/v − 1/u = 1/(−0.8) − 0 ⇒ f = −0.8 m = −80 cm</code>।</li>\n      <li><strong>क्षमता:</strong> <code>P = 1/f = 1/(−0.8) = <strong>−1.25 D</strong></code> (अवतल लेंस)।</li>\n    </ul>\n  </div>\n  <div class=\"worked-example\">\n    <p><strong>उदाहरण 2 (दूर दृष्टि दोष):</strong> एक दूर दृष्टि दोष युक्त व्यक्ति का निकट बिंदु <code>1 m (100 cm)</code> है। सामान्य निकट बिंदु <code>25 cm</code> की पुस्तक पढ़ने के लिए आवश्यक लेंस की क्षमता ज्ञात कीजिए।</p>\n    <ul>\n      <li><strong>दिया है:</strong> <code>u = −25 cm = −0.25 m</code>, <code>v = −100 cm = −1 m</code>।</li>\n      <li><strong>सूत्र:</strong> <code>1/f = 1/v − 1/u = 1/(−1) − 1/(−0.25) = −1 + 4 = +3</code>।</li>\n      <li><strong>क्षमता:</strong> <code>P = 1/f = <strong>+3 D</strong></code> तथा <code>f = +33.3 cm</code> (उत्तल लेंस)।</li>\n    </ul>\n  </div>\n  <div class=\"worked-example\">\n    <p><strong>उदाहरण 3 (मायोपिया लेंस से दूर बिंदु):</strong> यदि किसी छात्र को <code>−2.5 D</code> क्षमता का चश्मा दिया गया है, तो उसकी आँख का दूर बिंदु क्या है?</p>\n    <ul>\n      <li><strong>गणना:</strong> <code>f = 1/P = 1/(−2.5) = −0.4 m = −40 cm</code>। अतः छात्र का दूर बिंदु <strong><code>40 cm</code></strong> है।</li>\n    </ul>\n  </div>\n\n  <h3>6. परीक्षा में सामान्य गलतियाँ (Common Exam Mistakes)</h3>\n  <ul>\n    <li><strong>निकट बनाम दूर दृष्टि दोष का लेंस उल्टा करना:</strong> याद रखें — <em>निकट (Myopia) → अवतल (−)</em>, <em>दूर (Hypermetropia) → उत्तल (+)</em>।</li>\n    <li><strong>अपवर्तन और प्रकीर्णन में भ्रम:</strong> तारे टिमटिमाना व अग्रिम सूर्योदय <em>अपवर्तन</em> हैं, जबकि आकाश का नीला रंग व सूर्यास्त पर लालिमा <em>प्रकीर्णन</em> हैं।</li>\n    <li><strong>सामान्य दृष्टि के निकट बिंदु का मान:</strong> यह <code>25 cm</code> होता है, <code>25 m</code> नहीं!</li>\n  </ul>\n\n  <div class=\"expected-2027-box\" style=\"margin-top:1.25rem;padding:0.9rem 1rem;border-left:4px solid #059669;border-radius:6px;\">\n    <h4>🎯 Expected 2027 — BSEB Board Weightage (4 अंक)</h4>\n    <p>इस अध्याय से सामान्यतः <strong>4 अंक</strong> के प्रश्न पूछे जाते हैं: <strong>2 वस्तुनिष्ठ (MCQ)</strong> तथा <strong>1 लघु उत्तरीय (2 अंक)</strong> (अथवा दृष्टि दोष निवारण पर आधारित दीर्घ प्रश्न)।</p>\n    <p><strong>सर्वाधिक संभावित विषय:</strong> स्पष्ट दृष्टि की न्यूनतम दूरी, निकट/दूर दृष्टि दोष एवं लेंस क्षमता के आंकिक, प्रिज्म वर्ण विक्षेपण (VIBGYOR), आकाश का नीला रंग तथा तारों का टिमटिमाना।</p>\n  </div>\n</section>",
+  "fullNotesHtmlEn": "<section class=\"chapter-notes\" data-ch=\"2\">\n  <h3>1. Structure and Working of the Human Eye</h3>\n  <p>The human eye is a natural optical instrument that focuses light onto the retina to form a real, inverted image, which the brain interprets as upright.</p>\n  <ul>\n    <li><strong>Cornea:</strong> Transparent outer bulge where most of the refraction of light entering the eye occurs.</li>\n    <li><strong>Iris &amp; Pupil:</strong> The iris controls the size of the pupil to regulate the amount of light entering the eye.</li>\n    <li><strong>Crystalline Lens:</strong> Flexible convex lens that fine-tunes focal length to focus images sharply on the retina.</li>\n    <li><strong>Ciliary Muscles:</strong> Modify the curvature (and focal length) of the eye lens.</li>\n    <li><strong>Retina:</strong> Light-sensitive inner screen containing <em>rods</em> (dim light) and <em>cones</em> (colour vision).</li>\n    <li><strong>Power of Accommodation:</strong> The ability of the eye lens to adjust its focal length so that both near and distant objects focus clearly on the retina.</li>\n    <li><strong>Range of Normal Vision:</strong> Least distance of distinct vision (near point) = <strong><code>25 cm</code></strong>; far point = <strong>infinity (<code>∞</code>)</strong>.</li>\n  </ul>\n\n  <h3>2. Defects of Vision and Their Correction</h3>\n  <table>\n    <thead>\n      <tr><th>Defect</th><th>Symptom</th><th>Main Cause</th><th>Image Forms</th><th>Correction</th></tr>\n    </thead>\n    <tbody>\n      <tr><td><strong>Myopia (Near-sightedness)</strong></td><td>Near clear, distant blurred</td><td>Excessive lens curvature or elongation of eyeball</td><td><em>In front of</em> retina</td><td><strong>Concave lens (−ve power)</strong></td></tr>\n      <tr><td><strong>Hypermetropia (Far-sightedness)</strong></td><td>Distant clear, near blurred</td><td>Too long focal length or eyeball too small</td><td><em>Behind</em> retina</td><td><strong>Convex lens (+ve power)</strong></td></tr>\n      <tr><td><strong>Presbyopia</strong></td><td>Near (sometimes far) blurred with age</td><td>Weakening of ciliary muscles &amp; loss of lens flexibility</td><td>Not sharply on retina</td><td><strong>Bifocal lens</strong> (upper concave, lower convex)</td></tr>\n    </tbody>\n  </table>\n\n  <figure class=\"diagram-figure\" style=\"margin:1.25rem 0;padding:0.75rem;border:1px solid rgba(128,128,128,0.35);border-radius:10px;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\" role=\"img\" aria-label=\"Myopia eye defect and correction using concave lens\" style=\"max-width:100%;height:auto;color:currentColor;\"><rect x=\"6\" y=\"6\" width=\"628\" height=\"298\" rx=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1.5\"/><text x=\"320\" y=\"29\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Myopia (Near-sightedness) &amp; Concave Lens Correction</text><text x=\"165\" y=\"56\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">(a) Myopic Eye (Image before retina)</text><ellipse cx=\"195\" cy=\"145\" rx=\"70\" ry=\"56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"/><ellipse cx=\"137\" cy=\"145\" rx=\"9\" ry=\"26\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"50\" y1=\"125\" x2=\"137\" y2=\"125\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"50\" y1=\"165\" x2=\"137\" y2=\"165\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"137\" y1=\"125\" x2=\"228\" y2=\"145\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"137\" y1=\"165\" x2=\"228\" y2=\"145\" stroke=\"#dc2626\" stroke-width=\"2\"/><circle cx=\"228\" cy=\"145\" r=\"4\" fill=\"#dc2626\"/><text x=\"220\" y=\"131\" font-size=\"10.5\" fill=\"#dc2626\" font-weight=\"700\">I</text><text x=\"268\" y=\"149\" font-size=\"10.5\" fill=\"currentColor\">Retina</text><line x1=\"320\" y1=\"48\" x2=\"320\" y2=\"232\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.2\" stroke-dasharray=\"5,5\"/><text x=\"478\" y=\"56\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#059669\">(b) Corrected with Concave Lens</text><ellipse cx=\"508\" cy=\"145\" rx=\"70\" ry=\"56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"/><ellipse cx=\"450\" cy=\"145\" rx=\"9\" ry=\"26\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><path d=\"M 396 108 L 408 108 Q 403 145 408 182 L 396 182 Q 401 145 396 108 Z\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.2\"/><text x=\"380\" y=\"100\" font-size=\"10\" fill=\"#059669\" font-weight=\"700\">Concave</text><line x1=\"340\" y1=\"125\" x2=\"401\" y2=\"125\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"340\" y1=\"165\" x2=\"401\" y2=\"165\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"401\" y1=\"125\" x2=\"450\" y2=\"119\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"401\" y1=\"165\" x2=\"450\" y2=\"171\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"450\" y1=\"119\" x2=\"578\" y2=\"145\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"450\" y1=\"171\" x2=\"578\" y2=\"145\" stroke=\"#059669\" stroke-width=\"2\"/><circle cx=\"578\" cy=\"145\" r=\"4\" fill=\"#059669\"/><text x=\"583\" y=\"149\" font-size=\"10.5\" fill=\"currentColor\">Retina</text><rect x=\"28\" y=\"242\" width=\"584\" height=\"48\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1\"/><text x=\"44\" y=\"262\" font-size=\"11.5\" fill=\"currentColor\">Myopia: Sees near objects clearly; far point &lt; infinity  |  Correction: Concave lens (P = −1/d)</text><text x=\"44\" y=\"280\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.85\">Hypermetropia: Sees far objects clearly; near point &gt; 25 cm  |  Correction: Convex lens (+ve Power)</text></svg><figcaption style=\"margin-top:0.5rem;font-size:0.9rem;opacity:0.88;\">Fig. 2.1: (a) In myopia, distant parallel rays converge in front of the retina. (b) A concave lens diverges rays just enough so they focus on the retina.</figcaption></figure>\n\n  <h3>3. Refraction Through a Prism and Dispersion</h3>\n  <p>When white light passes through a glass prism, it splits into seven component colours — <strong>VIBGYOR (Violet, Indigo, Blue, Green, Yellow, Orange, Red)</strong>. This is called <strong>dispersion</strong>.</p>\n  <ul>\n    <li><strong>Maximum bending:</strong> <strong>Violet</strong> (shortest wavelength, ≈ 400 nm).</li>\n    <li><strong>Minimum bending:</strong> <strong>Red</strong> (longest wavelength, ≈ 700 nm).</li>\n    <li><strong>Rainbow:</strong> Natural spectrum seen opposite the Sun after rain, caused by <em>refraction, dispersion, and internal reflection</em> inside water droplets.</li>\n    <li><strong>Key formula:</strong> For correcting myopia with far point <code>d</code> (in metres), required power is <code>P = −1 / d</code>.</li>\n  </ul>\n\n  <h3>4. Atmospheric Refraction and Scattering of Light</h3>\n  <ul>\n    <li><strong>Twinkling of stars:</strong> Caused by continuously changing atmospheric refraction. Planets do not twinkle because they are closer and act as extended sources whose variations average out.</li>\n    <li><strong>Advance sunrise &amp; delayed sunset:</strong> Due to atmospheric refraction, the Sun appears <strong>2 minutes before</strong> actual sunrise and remains visible <strong>2 minutes after</strong> sunset (day appears ~4 min longer).</li>\n    <li><strong>Tyndall Effect:</strong> Scattering of a beam of light by colloidal particles (e.g., visible beam in a dusty room or sunlight through dense forest canopy).</li>\n    <li><strong>Why the sky is blue:</strong> By Rayleigh scattering (<code>I ∝ 1/λ⁴</code>), fine atmospheric molecules scatter shorter-wavelength blue light much more strongly than red light.</li>\n    <li><strong>Reddish Sun at sunrise/sunset:</strong> Light travels a longer atmospheric path; blue light is scattered away before reaching the observer, leaving longer-wavelength red light.</li>\n    <li><strong>Why danger signals are red:</strong> Red light is scattered the least by fog or smoke and stays visible from long distances.</li>\n  </ul>\n\n  <h3>4.5. Quick Revision Table: Optical Phenomena</h3>\n  <table>\n    <thead>\n      <tr><th>Phenomenon</th><th>Primary Physical Cause</th><th>Key Exam Takeaway</th></tr>\n    </thead>\n    <tbody>\n      <tr><td><strong>Prism Dispersion</strong></td><td>Different speeds of colours in glass</td><td>Red bends least; Violet bends most</td></tr>\n      <tr><td><strong>Rainbow Formation</strong></td><td>Refraction + Dispersion + Internal reflection</td><td>Always formed opposite to the Sun</td></tr>\n      <tr><td><strong>Twinkling of Stars</strong></td><td>Continuously varying atmospheric refraction</td><td>Planets do not twinkle (extended sources)</td></tr>\n      <tr><td><strong>Advance Sunrise / Delayed Sunset</strong></td><td>Atmospheric refraction near horizon</td><td>Apparent day lengthens by ~4 minutes</td></tr>\n      <tr><td><strong>Blue Colour of Sky</strong></td><td>Rayleigh scattering (<code>I ∝ 1/λ⁴</code>)</td><td>Blue (short λ) scatters far more than red</td></tr>\n      <tr><td><strong>Black Sky in Space</strong></td><td>No atmosphere → No scattering</td><td>Astronauts see a dark sky around the Sun</td></tr>\n    </tbody>\n  </table>\n  <p><strong>Recombination of Spectrum (Newton's Experiment):</strong> Placing a second identical prism inverted beside the first recombines the dispersed VIBGYOR band back into <strong>white light</strong>, proving white light consists of seven colours.</p>\n  <p><strong>Cataract:</strong> In old age, the crystalline eye lens sometimes becomes milky and cloudy, causing partial or complete vision loss. It is corrected surgically by replacing the cloudy lens with a clear artificial lens.</p>\n\n  <h3>5. Step-by-Step Worked Numericals</h3>\n  <div class=\"worked-example\">\n    <p><strong>Example 1 (Myopia):</strong> The far point of a myopic person is <code>80 cm</code>. Find the nature and power of the lens required to see distant objects clearly.</p>\n    <ul>\n      <li><strong>Given:</strong> <code>u = −∞</code>, <code>v = −80 cm = −0.8 m</code>.</li>\n      <li><strong>Formula:</strong> <code>1/f = 1/v − 1/u = 1/(−0.8) − 0 ⇒ f = −0.8 m = −80 cm</code>.</li>\n      <li><strong>Power:</strong> <code>P = 1/f = 1/(−0.8) = <strong>−1.25 D</strong></code> (concave lens).</li>\n    </ul>\n  </div>\n  <div class=\"worked-example\">\n    <p><strong>Example 2 (Hypermetropia):</strong> The near point of a hypermetropic eye is <code>1 m</code>. What lens power is needed to read a book at <code>25 cm</code>?</p>\n    <ul>\n      <li><strong>Given:</strong> <code>u = −25 cm = −0.25 m</code>, <code>v = −1 m</code>.</li>\n      <li><strong>Formula:</strong> <code>1/f = 1/(−1) − 1/(−0.25) = −1 + 4 = +3</code>.</li>\n      <li><strong>Power:</strong> <code>P = <strong>+3 D</strong></code>, <code>f = +33.3 cm</code> (convex lens).</li>\n    </ul>\n  </div>\n  <div class=\"worked-example\">\n    <p><strong>Example 3 (Finding Far Point):</strong> A student wears spectacles of power <code>−2.5 D</code>. What is her far point?</p>\n    <ul>\n      <li><strong>Calculation:</strong> <code>f = 1/P = 1/(−2.5) = −0.4 m = −40 cm</code>. Hence her far point is <strong><code>40 cm</code></strong>.</li>\n    </ul>\n  </div>\n\n  <h3>6. Common Exam Mistakes to Avoid</h3>\n  <ul>\n    <li><strong>Swapping corrective lenses:</strong> Remember — <em>Myopia → Concave (−)</em>, <em>Hypermetropia → Convex (+)</em>.</li>\n    <li><strong>Confusing refraction with scattering:</strong> Twinkling stars and early sunrise are <em>refraction</em>; blue sky and red sunset are <em>scattering</em>.</li>\n    <li><strong>Wrong near point unit:</strong> The normal near point is <code>25 cm</code>, not <code>25 m</code>.</li>\n  </ul>\n\n  <div class=\"expected-2027-box\" style=\"margin-top:1.25rem;padding:0.9rem 1rem;border-left:4px solid #059669;border-radius:6px;\">\n    <h4>🎯 Expected 2027 — BSEB Board Weightage (4 Marks)</h4>\n    <p>Expected board weightage is around <strong>4 marks</strong>: typically <strong>2 MCQs</strong> and <strong>1 short answer (2 marks)</strong> (or occasionally paired with a defect-correction diagram).</p>\n    <p><strong>High-yield topics:</strong> Least distance of distinct vision (25 cm), myopia/hypermetropia lens power numericals, dispersion (VIBGYOR), blue sky, and twinkling of stars.</p>\n  </div>\n</section>",
+  "unitLabelEn": "Unit I · Light",
+  "ncertTopics": [
+    {
+      "id": "physics10-2-t1",
+      "code": "2.1",
+      "titleHi": "मानव नेत्र तथा रंगबिरंगा संसार — मुख्य अवधारणाएँ",
+      "titleEn": "Human Eye and the Colourful World — Key Concepts",
+      "subTopics": [
+        {
+          "id": "physics10-2-t1-s1",
+          "code": "2.1.1",
+          "titleHi": "मानव नेत्र",
+          "titleEn": "Human eye"
+        },
+        {
+          "id": "physics10-2-t1-s2",
+          "code": "2.1.2",
+          "titleHi": "रेटिना",
+          "titleEn": "Retina"
+        },
+        {
+          "id": "physics10-2-t1-s3",
+          "code": "2.1.3",
+          "titleHi": "समायोजन क्षमता",
+          "titleEn": "Power of accommodation"
+        },
+        {
+          "id": "physics10-2-t1-s4",
+          "code": "2.1.4",
+          "titleHi": "निकट दृष्टि दोष",
+          "titleEn": "Myopia"
+        }
+      ]
+    },
+    {
+      "id": "physics10-2-t2",
+      "code": "2.2",
+      "titleHi": "मानव नेत्र तथा रंगबिरंगा संसार — प्रमुख तथ्य",
+      "titleEn": "Human Eye and the Colourful World — Important Facts",
+      "subTopics": [
+        {
+          "id": "physics10-2-t2-s1",
+          "code": "2.2.1",
+          "titleHi": "दूर दृष्टि दोष",
+          "titleEn": "Hypermetropia"
+        },
+        {
+          "id": "physics10-2-t2-s2",
+          "code": "2.2.2",
+          "titleHi": "वर्ण विक्षेपण",
+          "titleEn": "Dispersion"
+        },
+        {
+          "id": "physics10-2-t2-s3",
+          "code": "2.2.3",
+          "titleHi": "टिण्डल प्रभाव",
+          "titleEn": "Tyndall effect"
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "title": "Myopia and Concave Lens Correction",
+    "caption": "निकट दृष्टि दोष (Myopia) में प्रतिबिम्ब रेटिना के पहले बनता है और अवतल लेंस से ठीक होता है।",
+    "captionEn": "In myopia, rays focus before the retina and are corrected using a concave lens.",
+    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\" role=\"img\" aria-label=\"Myopia eye defect and correction using concave lens\" style=\"max-width:100%;height:auto;color:currentColor;\"><rect x=\"6\" y=\"6\" width=\"628\" height=\"298\" rx=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1.5\"/><text x=\"320\" y=\"29\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Myopia (Near-sightedness) &amp; Concave Lens Correction</text><text x=\"165\" y=\"56\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">(a) Myopic Eye (Image before retina)</text><ellipse cx=\"195\" cy=\"145\" rx=\"70\" ry=\"56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"/><ellipse cx=\"137\" cy=\"145\" rx=\"9\" ry=\"26\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"50\" y1=\"125\" x2=\"137\" y2=\"125\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"50\" y1=\"165\" x2=\"137\" y2=\"165\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"137\" y1=\"125\" x2=\"228\" y2=\"145\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"137\" y1=\"165\" x2=\"228\" y2=\"145\" stroke=\"#dc2626\" stroke-width=\"2\"/><circle cx=\"228\" cy=\"145\" r=\"4\" fill=\"#dc2626\"/><text x=\"220\" y=\"131\" font-size=\"10.5\" fill=\"#dc2626\" font-weight=\"700\">I</text><text x=\"268\" y=\"149\" font-size=\"10.5\" fill=\"currentColor\">Retina</text><line x1=\"320\" y1=\"48\" x2=\"320\" y2=\"232\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.2\" stroke-dasharray=\"5,5\"/><text x=\"478\" y=\"56\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#059669\">(b) Corrected with Concave Lens</text><ellipse cx=\"508\" cy=\"145\" rx=\"70\" ry=\"56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"/><ellipse cx=\"450\" cy=\"145\" rx=\"9\" ry=\"26\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><path d=\"M 396 108 L 408 108 Q 403 145 408 182 L 396 182 Q 401 145 396 108 Z\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.2\"/><text x=\"380\" y=\"100\" font-size=\"10\" fill=\"#059669\" font-weight=\"700\">Concave</text><line x1=\"340\" y1=\"125\" x2=\"401\" y2=\"125\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"340\" y1=\"165\" x2=\"401\" y2=\"165\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"401\" y1=\"125\" x2=\"450\" y2=\"119\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"401\" y1=\"165\" x2=\"450\" y2=\"171\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"450\" y1=\"119\" x2=\"578\" y2=\"145\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"450\" y1=\"171\" x2=\"578\" y2=\"145\" stroke=\"#059669\" stroke-width=\"2\"/><circle cx=\"578\" cy=\"145\" r=\"4\" fill=\"#059669\"/><text x=\"583\" y=\"149\" font-size=\"10.5\" fill=\"currentColor\">Retina</text><rect x=\"28\" y=\"242\" width=\"584\" height=\"48\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1\"/><text x=\"44\" y=\"262\" font-size=\"11.5\" fill=\"currentColor\">Myopia: Sees near objects clearly; far point &lt; infinity  |  Correction: Concave lens (P = −1/d)</text><text x=\"44\" y=\"280\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.85\">Hypermetropia: Sees far objects clearly; near point &gt; 25 cm  |  Correction: Convex lens (+ve Power)</text></svg>"
+  },
+  "expected2027": {
+    "weightage": "4 अंक",
+    "weightageEn": "4 Marks",
+    "mcqs": 2,
+    "shortQuestions": 1,
+    "longQuestions": 0,
+    "priorityTopics": [
+      "स्पष्ट दृष्टि की न्यूनतम दूरी (25 cm)",
+      "निकट/दूर दृष्टि दोष एवं लेंस क्षमता आंकिक",
+      "प्रिज्म वर्ण विक्षेपण (VIBGYOR)",
+      "प्रकाश का प्रकीर्णन व वायुमंडलीय अपवर्तन"
+    ],
+    "priorityTopicsEn": [
+      "Least distance of distinct vision (25 cm)",
+      "Myopia/hypermetropia lens power numericals",
+      "Dispersion through prism (VIBGYOR)",
+      "Scattering & atmospheric refraction"
+    ]
+  }
+}

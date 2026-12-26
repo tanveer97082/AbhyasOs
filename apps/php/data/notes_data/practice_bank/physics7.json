@@ -1,0 +1,2299 @@
+{
+  "subjectId": "physics7",
+  "totalMcqs": 65,
+  "mcqs": [
+    {
+      "id": "physics7-pb1",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t1",
+      "topicCode": "1.1.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसी वस्तु की गरमाहट या ठंडेपन की विश्वसनीय माप किस भौतिक राशि से की जाती है?",
+      "questionEn": "Which physical quantity gives a reliable measure of the hotness or coldness of an object?",
+      "options": [
+        "द्रव्यमान",
+        "ताप (Temperature)",
+        "घनत्व",
+        "दाब"
+      ],
+      "optionsEn": [
+        "Mass",
+        "Temperature",
+        "Density",
+        "Pressure"
+      ],
+      "correctIndex": 1,
+      "explanation": "किसी वस्तु के गरम या ठंडे होने की कोटि को ताप कहते हैं, जिसे तापमापी (थर्मामीटर) से मापा जाता है।",
+      "explanationEn": "The degree of hotness or coldness of an object is called temperature, measured reliably with a thermometer.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb2",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t1",
+      "topicCode": "1.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "मानव शरीर का सामान्य ताप सेल्सियस पैमाने पर कितना होता है?",
+      "questionEn": "What is the normal temperature of the human body on the Celsius scale?",
+      "options": [
+        "37 °C",
+        "35 °C",
+        "42 °C",
+        "98.6 °C"
+      ],
+      "optionsEn": [
+        "37 °C",
+        "35 °C",
+        "42 °C",
+        "98.6 °C"
+      ],
+      "correctIndex": 0,
+      "explanation": "स्वस्थ मानव शरीर का औसत ताप 37 °C (या 98.6 °F) होता है। डॉक्टरी थर्मामीटर का परिसर 35 °C से 42 °C तक होता है।",
+      "explanationEn": "The normal temperature of a healthy human body is 37 °C (98.6 °F). A clinical thermometer ranges from 35 °C to 42 °C.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb3",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t1",
+      "topicCode": "1.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "डॉक्टरी थर्मामीटर में बल्ब के पास एक छोटा-सा मोड़ (विभंग / Kink) क्यों होता है?",
+      "questionEn": "Why is there a kink near the bulb of a clinical mercury thermometer?",
+      "options": [
+        "ताकि थर्मामीटर देखने में सुंदर लगे",
+        "ताकि मुँह से बाहर निकालने पर पारे का तल अपने आप नीचे न गिरे",
+        "ताकि पारा तेजी से बाहर निकल जाए",
+        "ताकि यह उबलते पानी का ताप माप सके"
+      ],
+      "optionsEn": [
+        "To make the thermometer look attractive",
+        "To prevent the mercury level from falling on its own when removed from the mouth",
+        "To let mercury flow out quickly",
+        "To allow measuring boiling water temperature"
+      ],
+      "correctIndex": 1,
+      "explanation": "विभंग (kink) पारे को अपने आप वापस बल्ब में गिरने से रोकता है, जिससे मुँह से निकालने के बाद भी सही पाठ्यांक पढ़ा जा सके।",
+      "explanationEn": "The kink prevents mercury from falling back into the bulb automatically, allowing an accurate reading after removal from the mouth.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb4",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t1",
+      "topicCode": "1.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "प्रयोगशाला तापमापी (Laboratory thermometer) का सामान्य परिसर कितना होता है?",
+      "questionEn": "What is the usual temperature range of a laboratory thermometer?",
+      "options": [
+        "35 °C से 42 °C",
+        "0 °C से 50 °C",
+        "-10 °C से 110 °C",
+        "-100 °C से 50 °C"
+      ],
+      "optionsEn": [
+        "35 °C to 42 °C",
+        "0 °C to 50 °C",
+        "-10 °C to 110 °C",
+        "-100 °C to 50 °C"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्रयोगशाला तापमापी का परिसर सामान्यतः -10 °C से 110 °C तक होता है, जिससे बर्फ तथा उबलते पानी दोनों का ताप मापा जा सके।",
+      "explanationEn": "A laboratory thermometer typically ranges from -10 °C to 110 °C so both freezing and boiling water temperatures can be read.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb5",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "स्टील के चम्मच का एक सिरा गरम चाय में डुबोने पर दूसरा सिरा भी गरम हो जाता है। ऊष्मा के इस स्थानांतरण को क्या कहते हैं?",
+      "questionEn": "When one end of a steel spoon is dipped in hot tea, the other end also becomes hot. What is this mode of heat transfer called?",
+      "options": [
+        "संवहन (Convection)",
+        "विकिरण (Radiation)",
+        "वाष्पन (Evaporation)",
+        "चालन (Conduction)"
+      ],
+      "optionsEn": [
+        "Convection",
+        "Radiation",
+        "Evaporation",
+        "Conduction"
+      ],
+      "correctIndex": 3,
+      "explanation": "ठोस पदार्थों (विशेषकर धातुओं) में ऊष्मा गरम सिरे से ठंडे सिरे की ओर कणों के स्थान परिवर्तन के बिना चालन द्वारा स्थानांतरित होती है।",
+      "explanationEn": "In solids, especially metals, heat transfers from the hotter end to the colder end without movement of particles by conduction.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb6",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t2",
+      "topicCode": "1.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "तटीय क्षेत्रों में दिन के समय समुद्र समीर (Sea breeze) किस प्रक्रिया के कारण चलती है?",
+      "questionEn": "Due to which process does sea breeze blow during the day in coastal areas?",
+      "options": [
+        "संवहन (Convection)",
+        "चालन (Conduction)",
+        "परावर्तन (Reflection)",
+        "संघनन (Condensation)"
+      ],
+      "optionsEn": [
+        "Convection",
+        "Conduction",
+        "Reflection",
+        "Condensation"
+      ],
+      "correctIndex": 0,
+      "explanation": "दिन में धरती समुद्र से जल्दी गरम होती है; धरती के ऊपर की गरम हवा ऊपर उठती है और उसका स्थान लेने समुद्र से ठंडी हवा संवहन धाराओं के रूप में बहती है।",
+      "explanationEn": "During the day, land heats up faster than sea; warm air rises over land and cooler air from the sea flows in by convection.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb7",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t2",
+      "topicCode": "1.2.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सूर्य से पृथ्वी तक ऊष्मा किस विधि द्वारा पहुँचती है, जिसमें किसी माध्यम की आवश्यकता नहीं होती?",
+      "questionEn": "By which mode does heat reach Earth from the Sun without requiring any medium?",
+      "options": [
+        "चालन",
+        "विकिरण (Radiation)",
+        "संवहन",
+        "अवक्षेपण"
+      ],
+      "optionsEn": [
+        "Conduction",
+        "Radiation",
+        "Convection",
+        "Precipitation"
+      ],
+      "correctIndex": 1,
+      "explanation": "सूर्य और पृथ्वी के बीच अधिकांश स्थान निर्वात है। विकिरण (radiation) द्वारा ऊष्मा बिना किसी माध्यम के भी संचरित हो सकती है।",
+      "explanationEn": "Most space between the Sun and Earth is vacuum. Radiation transfers heat without needing any material medium.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb8",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t2",
+      "topicCode": "1.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "गर्मियों में हल्के (सफेद) रंग के और सर्दियों में गहरे (काले) रंग के कपड़े पहनना क्यों पसंद किया जाता है?",
+      "questionEn": "Why is it preferred to wear light-coloured clothes in summer and dark-coloured clothes in winter?",
+      "options": [
+        "गहरे रंग ऊष्मा को पूरी तरह परावर्तित कर देते हैं",
+        "हल्के रंग ऊष्मा के अच्छे अवशोषक होते हैं",
+        "हल्के रंग अधिकांश ऊष्मा परावर्तित करते हैं, जबकि गहरे रंग ऊष्मा के अच्छे अवशोषक हैं",
+        "कपड़ों के रंग का ऊष्मा से कोई संबंध नहीं है"
+      ],
+      "optionsEn": [
+        "Dark colours reflect all heat completely",
+        "Light colours are good absorbers of heat",
+        "Light colours reflect most heat, whereas dark colours absorb more heat",
+        "Colour of clothes has no relation to heat"
+      ],
+      "correctIndex": 2,
+      "explanation": "गहरे रंग की सतहें विकिरण ऊष्मा को अधिक अवशोषित करती हैं (सर्दियों में आरामदायक), जबकि हल्के रंग ऊष्मा को परावर्तित कर ठंडक देते हैं।",
+      "explanationEn": "Dark surfaces absorb more radiant heat (keeping warm in winter), while light colours reflect most heat (keeping cool in summer).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb9",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "सर्दियों में एक मोटे कंबल की अपेक्षा दो पतले कंबल एक साथ ओढ़ना अधिक गरम क्यों लगता है?",
+      "questionEn": "Why do two thin blankets joined together keep us warmer in winter than one thick blanket?",
+      "options": [
+        "दो कंबल अधिक भारी होते हैं",
+        "कंबल स्वयं ऊष्मा उत्पन्न करते हैं",
+        "बाहर की ठंड से कंबल सिकुड़ जाते हैं",
+        "दोनों कंबलों के बीच फंसी वायु ऊष्मारोधी परत बनाती है जो शरीर की ऊष्मा को बाहर जाने से रोकती है"
+      ],
+      "optionsEn": [
+        "Two blankets are heavier",
+        "Blankets generate heat on their own",
+        "Blankets shrink in the cold",
+        "The layer of air trapped between the two blankets acts as an insulator preventing body heat from escaping"
+      ],
+      "correctIndex": 3,
+      "explanation": "वायु ऊष्मा की कुचालक (ऊष्मारोधी) है। दो कंबलों के बीच फंसी हवा की परत शरीर की ऊष्मा को बाहर जाने से रोकती है।",
+      "explanationEn": "Air is a poor conductor of heat. Trapped air between the two blankets prevents body heat from escaping to the cold surroundings.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb10",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t1",
+      "topicCode": "1.1.4",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "केस: रेल की पटरियों को बिछाते समय दो पटरियों के जोड़ पर थोड़ा-सा खाली स्थान छोड़ा जाता है। गर्मियों में यह खाली स्थान लगभग भर जाता है। ऐसा किस कारण किया जाता है?",
+      "questionEn": "Case: Small gaps are left between two railway tracks when laid. In summer, these gaps nearly close up. Why is this gap left?",
+      "options": [
+        "गर्मियों में तापीय प्रसार के कारण लोहे की पटरियों के फैलने के लिए जगह देने हेतु",
+        "ट्रेन की गति कम करने के लिए",
+        "वर्षा का पानी निकालने के लिए",
+        "बिजली के तार बिछाने के लिए"
+      ],
+      "optionsEn": [
+        "To allow space for iron rails to expand in summer due to thermal expansion",
+        "To slow down the train",
+        "To drain rainwater",
+        "To lay electric cables"
+      ],
+      "correctIndex": 0,
+      "explanation": "गर्म होने पर धातुएँ फैलती हैं (तापीय प्रसार)। खाली स्थान न होने पर पटरियाँ टेढ़ी होकर दुर्घटना का कारण बन सकती हैं।",
+      "explanationEn": "Metals expand on heating (thermal expansion). Without expansion gaps, rails would buckle and bend in summer heat.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics7-pb11",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "ऊष्मा स्थानांतरण के बारे में कथनों पर विचार कीजिए:\nकथन I: ताँबा और एल्यूमीनियम ऊष्मा के अच्छे चालक हैं।\nकथन II: लकड़ी और प्लास्टिक ऊष्मा के कुचालक हैं।\nकथन III: जल और वायु ऊष्मा के बहुत अच्छे चालक हैं।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the statements on heat transfer:\nStatement I: Copper and aluminium are good conductors of heat.\nStatement II: Wood and plastic are poor conductors (insulators) of heat.\nStatement III: Water and air are very good conductors of heat.\nWhich statements are correct?",
+      "options": [
+        "केवल II और III",
+        "केवल I और II",
+        "केवल I और III",
+        "I, II और III सभी"
+      ],
+      "optionsEn": [
+        "Only II and III",
+        "Only I and II",
+        "Only I and III",
+        "All I, II and III"
+      ],
+      "correctIndex": 1,
+      "explanation": "धातुएँ ऊष्मा की चालक और लकड़ी/प्लास्टिक कुचालक हैं। जल और वायु ऊष्मा के कुचालक हैं (इनमें ऊष्मा मुख्यतः संवहन से जाती है)।",
+      "explanationEn": "Metals conduct heat while wood and plastic insulate. Water and air are poor conductors of heat (transferring heat mainly via convection).",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics7-pb12",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t1",
+      "topicCode": "1.1.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "अभिकथन (A): डॉक्टरी थर्मामीटर का उपयोग उबलते हुए पानी का ताप मापने के लिए नहीं करना चाहिए।\nकारण (R): उबलते पानी का ताप लगभग 100 °C होता है जबकि डॉक्टरी थर्मामीटर केवल 42 °C तक के लिए बना होता है, जिससे वह टूट सकता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): A clinical thermometer should not be used to measure the temperature of boiling water.\nReason (R): Boiling water is near 100 °C whereas a clinical thermometer is calibrated only up to 42 °C and may break.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "100 °C पर पारे का अत्यधिक प्रसार 42 °C सीमा वाले डॉक्टरी थर्मामीटर की काँच की नली को तोड़ सकता है, अतः R, A की सही व्याख्या है।",
+      "explanationEn": "Excessive expansion of mercury at 100 °C can burst the glass tube rated up to 42 °C, so R correctly explains A.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics7-pb13",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "30 °C के एक लीटर जल को 50 °C के एक लीटर जल के साथ मिलाया जाता है। मिश्रण का अंतिम ताप क्या होगा?",
+      "questionEn": "One litre of water at 30 °C is mixed with one litre of water at 50 °C. What will be the final temperature of the mixture?",
+      "options": [
+        "80 °C",
+        "20 °C",
+        "30 °C से 50 °C के बीच (लगभग 40 °C)",
+        "50 °C से अधिक"
+      ],
+      "optionsEn": [
+        "80 °C",
+        "20 °C",
+        "Between 30 °C and 50 °C (around 40 °C)",
+        "More than 50 °C"
+      ],
+      "correctIndex": 2,
+      "explanation": "गरम जल ऊष्मा खोएगा और ठंडा जल ऊष्मा लेगा; समान द्रव्यमान होने पर संतुलन ताप दोनों के बीच लगभग (30 + 50)/2 = 40 °C होगा।",
+      "explanationEn": "Warm water loses heat to cool water; for equal masses, the equilibrium temperature lies in between at roughly (30 + 50)/2 = 40 °C.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics7-pb14",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "एक स्टेनलेस स्टील के कटोरे का ताप 40 °C है और उसे 40 °C वाले एक लीटर पानी में रखा गया है। ऊष्मा किस दिशा में प्रवाहित होगी?",
+      "questionEn": "An iron ball at 40 °C is dropped into a mug containing water at 40 °C. In which direction will heat flow?",
+      "options": [
+        "गेंद से पानी की ओर",
+        "पानी से गेंद की ओर",
+        "दोनों का ताप 80 °C तक बढ़ेगा",
+        "ऊष्मा का कोई शुद्ध प्रवाह नहीं होगा"
+      ],
+      "optionsEn": [
+        "From the ball to water",
+        "From water to the ball",
+        "Both temperatures rise to 80 °C",
+        "No net heat will flow between them"
+      ],
+      "correctIndex": 3,
+      "explanation": "ऊष्मा सदैव उच्च ताप से निम्न ताप की ओर प्रवाहित होती है। दोनों का ताप 40 °C (समान) होने पर तापीय साम्य रहता है और ऊष्मा प्रवाहित नहीं होती।",
+      "explanationEn": "Heat flows only when there is a temperature difference. Since both are at 40 °C, they are in thermal equilibrium with no net heat flow.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics7-pb15",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t2",
+      "topicCode": "1.2.2",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "स्थलीय समीर (Land breeze) किस समय चलती है और इसकी दिशा क्या होती है?",
+      "questionEn": "When does a land breeze blow and in which direction?",
+      "options": [
+        "रात के समय, स्थल से समुद्र की ओर",
+        "दिन के समय, समुद्र से स्थल की ओर",
+        "दोपहर में, आकाश से धरती की ओर",
+        "केवल सर्दियों में, दक्षिण से उत्तर की ओर"
+      ],
+      "optionsEn": [
+        "At night, from land towards the sea",
+        "During day, from sea towards land",
+        "At noon, from sky towards earth",
+        "Only in winter, south to north"
+      ],
+      "correctIndex": 0,
+      "explanation": "रात में धरती समुद्र की अपेक्षा जल्दी ठंडी होती है। समुद्र का जल गरम रहने से उसके ऊपर की हवा उठती है और स्थल से ठंडी हवा समुद्र की ओर बहती है।",
+      "explanationEn": "At night, land cools faster than sea water; warm air over the sea rises and cool air from the land blows towards the sea.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb16",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t1",
+      "topicCode": "1.1.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): प्रयोगशाला तापमापी से किसी द्रव का ताप मापते समय उसे द्रव से बाहर निकालकर पढ़ना चाहिए।\nकारण (R): प्रयोगशाला तापमापी में विभंग (kink) नहीं होता, इसलिए बाहर निकालने पर पारा तुरंत नीचे गिरने लगता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): While measuring temperature with a laboratory thermometer, it should be taken out of the liquid before reading.\nReason (R): A laboratory thermometer has no kink, so its mercury level starts falling as soon as it is removed.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "A गलत है क्योंकि प्रयोगशाला तापमापी को द्रव में डूबे रहते हुए ही पढ़ना चाहिए; R सही है कि उसमें विभंग न होने से बाहर निकालते ही पारा गिरने लगता है।",
+      "explanationEn": "A is false because a laboratory thermometer must be read while still dipped in the liquid; R is true because it lacks a kink.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics7-pb17",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t1",
+      "topicCode": "1.1.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "किसी कमरे का ताप सुबह 18 °C था और दोपहर तक 11 °C बढ़ गया। दोपहर में कमरे का ताप कितना हो गया?",
+      "questionEn": "The temperature of a room in the morning was 18 °C and rose by 11 °C by noon. What is the noon temperature?",
+      "options": [
+        "7 °C",
+        "29 °C",
+        "28 °C",
+        "39 °C"
+      ],
+      "optionsEn": [
+        "7 °C",
+        "29 °C",
+        "28 °C",
+        "39 °C"
+      ],
+      "correctIndex": 1,
+      "explanation": "अंतिम ताप = 18 °C + 11 °C = 29 °C।",
+      "explanationEn": "Final temperature = 18 °C + 11 °C = 29 °C.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics7-pb18",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t1",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "चाल (Speed) का मूल SI मात्रक क्या है?",
+      "questionEn": "What is the basic SI unit of speed?",
+      "options": [
+        "km/min",
+        "m/min",
+        "m/s",
+        "km/h"
+      ],
+      "optionsEn": [
+        "km/min",
+        "m/min",
+        "m/s",
+        "km/h"
+      ],
+      "correctIndex": 2,
+      "explanation": "दूरी का मूल मात्रक मीटर (m) और समय का सेकंड (s) है, इसलिए चाल का मूल मात्रक मीटर प्रति सेकंड (m/s) होता है।",
+      "explanationEn": "The basic unit of distance is metre (m) and of time is second (s), so the basic unit of speed is m/s.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb19",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t1",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "वाहनों के डैशबोर्ड पर लगा वह यंत्र जो वाहन द्वारा चली गई कुल दूरी को रिकॉर्ड करता है, क्या कहलाता है?",
+      "questionEn": "Which instrument on a vehicle dashboard records the total distance travelled by the vehicle?",
+      "options": [
+        "स्पीडोमीटर (चालमापी)",
+        "बैरोमीटर",
+        "थर्मामीटर",
+        "ओडोमीटर (पथमापी)"
+      ],
+      "optionsEn": [
+        "Speedometer",
+        "Barometer",
+        "Thermometer",
+        "Odometer"
+      ],
+      "correctIndex": 3,
+      "explanation": "ओडोमीटर (पथमापी) वाहन द्वारा तय की गई कुल दूरी को किलोमीटर में दिखाता है, जबकि स्पीडोमीटर तात्क्षणिक चाल (km/h में) दिखाता है।",
+      "explanationEn": "An odometer records total distance covered in km, whereas a speedometer shows instantaneous speed in km/h.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb20",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t1",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "दो स्टेशनों के बीच की दूरी 240 km है। एक रेलगाड़ी इस दूरी को तय करने में 4 घंटे लेती है। रेलगाड़ी की चाल ज्ञात कीजिए।",
+      "questionEn": "The distance between two stations is 240 km. A train takes 4 hours to cover this distance. Calculate the speed of the train.",
+      "options": [
+        "60 km/h",
+        "40 km/h",
+        "80 km/h",
+        "960 km/h"
+      ],
+      "optionsEn": [
+        "60 km/h",
+        "40 km/h",
+        "80 km/h",
+        "960 km/h"
+      ],
+      "correctIndex": 0,
+      "explanation": "चाल = दूरी / समय = 240 km / 4 h = 60 km/h।",
+      "explanationEn": "Speed = Distance / Time = 240 km / 4 h = 60 km/h.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics7-pb21",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t2",
+      "topicCode": "2.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक सरल लोलक 20 दोलन पूरे करने में 32 सेकंड लेता है। लोलक का आवर्तकाल (Time period) ज्ञात कीजिए।",
+      "questionEn": "A simple pendulum takes 32 s to complete 20 oscillations. Find the time period of the pendulum.",
+      "options": [
+        "0.625 s",
+        "1.6 s",
+        "2.0 s",
+        "16 s"
+      ],
+      "optionsEn": [
+        "0.625 s",
+        "1.6 s",
+        "2.0 s",
+        "16 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "एक दोलन में लगा समय आवर्तकाल होता है: T = कुल समय / दोलनों की संख्या = 32 s / 20 = 1.6 s।",
+      "explanationEn": "Time period is the time for one oscillation: T = Total time / Number of oscillations = 32 s / 20 = 1.6 s.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics7-pb22",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t1",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सलमा अपने घर से साइकिल पर विद्यालय पहुंचने में 15 मिनट लेती है। यदि साइकिल की चाल 2 m/s है, तो घर से विद्यालय की दूरी ज्ञात कीजिए।",
+      "questionEn": "Salma takes 15 minutes from her house to reach school on a bicycle. If the bicycle has a speed of 2 m/s, calculate the distance between her house and school.",
+      "options": [
+        "30 m",
+        "900 m",
+        "1800 m",
+        "3600 m"
+      ],
+      "optionsEn": [
+        "30 m",
+        "900 m",
+        "1800 m",
+        "3600 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "समय = 15 मिनट = 15 × 60 = 900 s। दूरी = चाल × समय = 2 m/s × 900 s = 1800 m (या 1.8 km)।",
+      "explanationEn": "Time = 15 min = 15 × 60 = 900 s. Distance = Speed × Time = 2 m/s × 900 s = 1800 m (or 1.8 km).",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics7-pb23",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t1",
+      "topicCode": "2.1.4",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "जब कोई वस्तु नियत चाल से सीधी रेखा में चल रही हो, तो उसका दूरी-समय (Distance-Time) ग्राफ कैसा होता है?",
+      "questionEn": "What is the shape of the distance-time graph for an object moving with a constant speed along a straight line?",
+      "options": [
+        "एक वक्र रेखा",
+        "समय-अक्ष के समानांतर क्षैतिज रेखा",
+        "ऊपर-नीचे जिगजैग रेखा",
+        "मूल बिंदु से गुजरती हुई झुकी हुई सरल रेखा"
+      ],
+      "optionsEn": [
+        "A curved line",
+        "A horizontal line parallel to the time axis",
+        "A zigzag line",
+        "An inclined straight line passing through the origin"
+      ],
+      "correctIndex": 3,
+      "explanation": "नियत (एकसमान) चाल में समान समय में समान दूरी तय होती है, इसलिए दूरी-समय ग्राफ एक झुकी हुई सरल रेखा होती है।",
+      "explanationEn": "In uniform motion, equal distances are covered in equal intervals of time, yielding a straight inclined line on a distance-time graph.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb24",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t1",
+      "topicCode": "2.1.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "यदि किसी वाहन का दूरी-समय ग्राफ समय-अक्ष के समानांतर एक क्षैतिज सरल रेखा है, तो यह क्या दर्शाता है?",
+      "questionEn": "If the distance-time graph of a vehicle is a horizontal straight line parallel to the time axis, what does it indicate?",
+      "options": [
+        "वाहन विराम अवस्था में (रुका हुआ) है",
+        "वाहन बहुत तेज चल रहा है",
+        "वाहन की चाल लगातार बढ़ रही है",
+        "वाहन वृत्तीय गति कर रहा है"
+      ],
+      "optionsEn": [
+        "The vehicle is at rest",
+        "The vehicle is moving very fast",
+        "The speed is continuously increasing",
+        "The vehicle is in circular motion"
+      ],
+      "correctIndex": 0,
+      "explanation": "समय बढ़ने पर भी दूरी में कोई परिवर्तन नहीं हो रहा है, अर्थात वस्तु एक ही स्थान पर रुकी (विराम में) है।",
+      "explanationEn": "Distance remains unchanged as time passes, meaning the object is stationary (at rest).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb25",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t1",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "एक कार 40 km/h की चाल से 15 मिनट चलती है और इसके बाद 60 km/h की चाल से 15 मिनट चलती है। कार द्वारा तय की गई कुल दूरी ज्ञात कीजिए।",
+      "questionEn": "A car moves with a speed of 40 km/h for 15 minutes and then with a speed of 60 km/h for the next 15 minutes. Find the total distance covered by the car.",
+      "options": [
+        "100 km",
+        "25 km",
+        "15 km",
+        "10 km"
+      ],
+      "optionsEn": [
+        "100 km",
+        "25 km",
+        "15 km",
+        "10 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "15 मिनट = 0.25 घंटा। पहली दूरी = 40 × 0.25 = 10 km। दूसरी दूरी = 60 × 0.25 = 15 km। कुल दूरी = 10 + 15 = 25 km।",
+      "explanationEn": "15 min = 0.25 h. Distance 1 = 40 × 0.25 = 10 km. Distance 2 = 60 × 0.25 = 15 km. Total distance = 10 + 15 = 25 km.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics7-pb26",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t2",
+      "topicCode": "2.2.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: गैलीलियो ने देखा कि एक निश्चित लंबाई के सरल लोलक का आवर्तकाल हमेशा लगभग समान रहता है, चाहे उसे थोड़ा कम या अधिक विस्थापन से छोड़ा जाए। किसी लोलक का आवर्तकाल मुख्यतः किस पर निर्भर करता है?",
+      "questionEn": "Case: Galileo observed that a simple pendulum of a given length always takes the same time for one oscillation for small displacements. On what factor does the time period of a simple pendulum primarily depend?",
+      "options": [
+        "गोलक के रंग पर",
+        "गोलक के द्रव्यमान पर",
+        "लोलक की डोरी की लंबाई पर",
+        "दिन के समय पर"
+      ],
+      "optionsEn": [
+        "Colour of the bob",
+        "Mass of the bob",
+        "Length of the pendulum string",
+        "Time of the day"
+      ],
+      "correctIndex": 2,
+      "explanation": "लघु दोलनों के लिए सरल लोलक का आवर्तकाल गोलक के द्रव्यमान पर नहीं, बल्कि उसकी प्रभावी लंबाई (और गुरुत्व) पर निर्भर करता है।",
+      "explanationEn": "For small oscillations, a simple pendulum’s time period does not depend on the bob’s mass; it depends on the length of the pendulum.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics7-pb27",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "गति के बारे में कथनों पर विचार कीजिए:\nकथन I: भीड़-भाड़ वाली सड़क पर चलती बस असमान गति का उदाहरण है।\nकथन II: 72 km/h की चाल 20 m/s के बराबर होती है।\nकथन III: दूरी = चाल / समय।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the statements on motion:\nStatement I: A bus moving on a crowded road is an example of non-uniform motion.\nStatement II: A speed of 72 km/h is equal to 20 m/s.\nStatement III: Distance = Speed / Time.\nWhich statements are correct?",
+      "options": [
+        "केवल I और III",
+        "केवल II और III",
+        "I, II और III सभी",
+        "केवल I और II"
+      ],
+      "optionsEn": [
+        "Only I and III",
+        "Only II and III",
+        "All I, II and III",
+        "Only I and II"
+      ],
+      "correctIndex": 3,
+      "explanation": "72 × (5/18) = 20 m/s सही है तथा भीड़ में चाल बदलने से बस असमान गति में है। कथन III गलत है क्योंकि दूरी = चाल × समय होता है।",
+      "explanationEn": "72 × (5/18) = 20 m/s is true and changing speed on a busy road is non-uniform motion. Statement III is false because Distance = Speed × Time.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics7-pb28",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t1",
+      "topicCode": "2.1.4",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): एकसमान गति करती वस्तु का दूरी-समय ग्राफ एक सरल रेखा होती है।\nकारण (R): एकसमान गति में वस्तु समान समय अंतरालों में समान दूरियाँ तय करती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): The distance-time graph of an object in uniform motion is a straight line.\nReason (R): In uniform motion, the object covers equal distances in equal intervals of time.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "समान समय में समान दूरी तय होने के कारण दूरी और समय का अनुपात (ढाल) नियत रहता है, जिससे ग्राफ सरल रेखा बनता है।",
+      "explanationEn": "Because equal distances are covered in equal times, the slope remains constant, producing a straight-line graph.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics7-pb29",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "प्राचीन काल में समय मापने के लिए निम्नलिखित में से किस युक्ति का उपयोग किया जाता था?",
+      "questionEn": "Which of the following devices were used in ancient times to measure time?",
+      "options": [
+        "केवल डिजिटल घड़ी",
+        "धूप घड़ी, जल घड़ी और रेत घड़ी",
+        "क्वार्ट्ज क्रिस्टल घड़ी",
+        "परमाणु घड़ी"
+      ],
+      "optionsEn": [
+        "Only digital clock",
+        "Sundial, water clock and sand clock",
+        "Quartz crystal clock",
+        "Atomic clock"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्राचीन काल में लोग धूप घड़ी (जैसे जंतर मंतर), जल घड़ी और रेत घड़ी जैसी प्राकृतिक आवर्ती घटनाओं का उपयोग करते थे।",
+      "explanationEn": "In ancient times, sundials, water clocks, and sand clocks were used to measure time intervals.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb30",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t2",
+      "topicCode": "2.2.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक सरल लोलक के मध्य बिंदु (O) से एक चरम (A), फिर दूसरे चरम (B) तथा वापस मध्य बिंदु (O) तक आने को क्या कहते हैं?",
+      "questionEn": "The movement of a simple pendulum from its mean position O to one extreme A, then to the other extreme B, and back to O is called:",
+      "options": [
+        "आधा दोलन",
+        "दो दोलन",
+        "एक पूर्ण दोलन (One oscillation)",
+        "आवृत्ति"
+      ],
+      "optionsEn": [
+        "Half oscillation",
+        "Two oscillations",
+        "One complete oscillation",
+        "Frequency"
+      ],
+      "correctIndex": 2,
+      "explanation": "चरम A → B → A या मध्य O → A → B → O तक की पूरी आवर्त यात्रा को एक पूर्ण दोलन कहते हैं।",
+      "explanationEn": "One complete to-and-fro motion (O → A → B → O, or A → B → A) constitutes one complete oscillation.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb31",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t1",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "दो बसें A और B क्रमशः 36 km/h तथा 15 m/s की चाल से चल रही हैं। इनमें से कौन-सी बस अधिक तेज चल रही है?",
+      "questionEn": "Two buses A and B are moving at 36 km/h and 15 m/s respectively. Which bus is moving faster?",
+      "options": [
+        "बस A तेज है",
+        "दोनों की चाल बराबर है",
+        "तुलना नहीं हो सकती",
+        "बस B तेज है"
+      ],
+      "optionsEn": [
+        "Bus A is faster",
+        "Both have equal speed",
+        "Cannot be compared",
+        "Bus B is faster"
+      ],
+      "correctIndex": 3,
+      "explanation": "बस A की चाल = 36 × (5/18) = 10 m/s, जबकि बस B की चाल = 15 m/s है। अतः बस B अधिक तेज है।",
+      "explanationEn": "Speed of Bus A = 36 × (5/18) = 10 m/s, whereas Bus B moves at 15 m/s. Therefore, Bus B is faster.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics7-pb32",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t2",
+      "topicCode": "2.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "आधुनिक कलाई घड़ियों और दीवार घड़ियों में समय की सटीक माप के लिए किस कंपन का उपयोग होता है?",
+      "questionEn": "Which oscillating system is used in modern quartz wristwatches and wall clocks for accurate timekeeping?",
+      "options": [
+        "क्वार्ट्ज क्रिस्टल का कंपन",
+        "धातु की चेन",
+        "रबड़ का पट्टा",
+        "चुम्बकीय सुई"
+      ],
+      "optionsEn": [
+        "Vibration of a quartz crystal",
+        "Metal chain",
+        "Rubber band",
+        "Magnetic needle"
+      ],
+      "correctIndex": 0,
+      "explanation": "क्वार्ट्ज घड़ियों में विद्युत परिपथ से जुड़े क्वार्ट्ज क्रिस्टल अत्यंत नियमित और सटीक आवृत्ति पर दोलन करते हैं।",
+      "explanationEn": "Quartz clocks use a tiny quartz crystal oscillating at a highly uniform, accurate frequency driven by an electric circuit.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb33",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t1",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): कार में लगा स्पीडोमीटर वाहन द्वारा चली गई कुल दूरी बताता है।\nकारण (R): ओडोमीटर वाहन द्वारा तय की गई दूरी को किलोमीटर में मापता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): The speedometer in a car measures the total distance travelled by the vehicle.\nReason (R): The odometer measures the distance travelled by the vehicle in kilometres.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "A गलत है क्योंकि स्पीडोमीटर तात्क्षणिक चाल (km/h) मापता है, दूरी नहीं; R सही है कि ओडोमीटर कुल दूरी मापता है।",
+      "explanationEn": "A is false because a speedometer measures speed (km/h), not total distance; R is true that the odometer records distance.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics7-pb34",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t1",
+      "topicCode": "3.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "विद्युत परिपथ आरेख में विद्युत सेल के प्रतीक में लंबी और पतली रेखा किस टर्मिनल को दर्शाती है?",
+      "questionEn": "In the circuit symbol of an electric cell, what does the longer, thinner line represent?",
+      "options": [
+        "ऋणात्मक (-) टर्मिनल",
+        "उदासीन तार",
+        "धनात्मक (+) टर्मिनल",
+        "भू-संपर्कन (अर्थिंग)"
+      ],
+      "optionsEn": [
+        "Negative (-) terminal",
+        "Neutral wire",
+        "Positive (+) terminal",
+        "Earthing"
+      ],
+      "correctIndex": 2,
+      "explanation": "सेल के प्रतीक में लंबी पतली रेखा धनात्मक (+) टर्मिनल और छोटी मोटी रेखा ऋणात्मक (-) टर्मिनल दर्शाती है।",
+      "explanationEn": "In the symbol of a cell, the longer thin line represents the positive (+) terminal and the shorter thick line represents the negative (-) terminal.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb35",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t1",
+      "topicCode": "3.1.4",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "विद्युत इस्त्री (Iron), गीजर और रूम हीटर विद्युत धारा के किस प्रभाव पर कार्य करते हैं?",
+      "questionEn": "On which effect of electric current do an electric iron, geyser, and room heater work?",
+      "options": [
+        "चुम्बकीय प्रभाव",
+        "रासायनिक प्रभाव",
+        "प्रकाशीय दाब प्रभाव",
+        "विद्युत धारा का ऊष्मीय (तापीय) प्रभाव"
+      ],
+      "optionsEn": [
+        "Magnetic effect",
+        "Chemical effect",
+        "Radiation pressure effect",
+        "Heating effect of electric current"
+      ],
+      "correctIndex": 3,
+      "explanation": "जब किसी उच्च प्रतिरोध वाले तार (जैसे नाइक्रोम कुंडली) से विद्युत धारा गुजरती है तो वह गरम हो जाता है; इसे धारा का ऊष्मीय प्रभाव कहते हैं।",
+      "explanationEn": "When electric current passes through a high-resistance wire (like a nichrome coil), it becomes hot; this is the heating effect of current.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb36",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t2",
+      "topicCode": "3.2.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "विद्युत फ्यूज (Electric fuse) के तार में कौन-सा गुण होना आवश्यक है ताकि वह उपकरणों को सुरक्षित रख सके?",
+      "questionEn": "Which property must an electric fuse wire possess to protect electrical appliances?",
+      "options": [
+        "कम गलनांक (Low melting point) ताकि अधिक धारा आने पर तुरंत पिघलकर परिपथ तोड़ दे",
+        "बहुत अधिक गलनांक ताकि कभी न पिघले",
+        "शून्य प्रतिरोध और असीमित मोटाई",
+        "केवल प्लास्टिक का बना होना"
+      ],
+      "optionsEn": [
+        "Low melting point so it melts quickly and breaks the circuit on excess current",
+        "Very high melting point so it never melts",
+        "Zero resistance and infinite thickness",
+        "Made solely of plastic"
+      ],
+      "correctIndex": 0,
+      "explanation": "फ्यूज तार कम गलनांक वाली विशेष मिश्रधातु का बना होता है; अतिभारण या लघुपथन होने पर यह पिघलकर परिपथ तोड़ देता है।",
+      "explanationEn": "A fuse wire is made of a low-melting-point alloy; during overload or short circuit it melts rapidly to break the circuit.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb37",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t2",
+      "topicCode": "3.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "आजकल घरों में सुरक्षा के लिए फ्यूज के स्थान पर किस आधुनिक स्वचालित स्विच का उपयोग किया जाता है?",
+      "questionEn": "Which modern automatic switch is increasingly used in homes in place of traditional fuses?",
+      "options": [
+        "LED",
+        "MCB (लघु परिपथ विच्छेदक)",
+        "CFL",
+        "ट्रांसफार्मर"
+      ],
+      "optionsEn": [
+        "LED",
+        "MCB (Miniature Circuit Breaker)",
+        "CFL",
+        "Transformer"
+      ],
+      "correctIndex": 1,
+      "explanation": "MCB (Miniature Circuit Breaker) एक ऐसा स्विच है जो परिपथ में सुरक्षित सीमा से अधिक धारा प्रवाहित होते ही अपने आप गिरकर (OFF होकर) परिपथ काट देता है।",
+      "explanationEn": "An MCB (Miniature Circuit Breaker) automatically trips OFF when current exceeds the safe limit, and can simply be switched back ON.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb38",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किस वैज्ञानिक ने पहली बार यह खोज की कि किसी तार से विद्युत धारा प्रवाहित करने पर उसके पास रखी चुम्बकीय सुई विक्षेपित होती है?",
+      "questionEn": "Which scientist first discovered that a compass needle gets deflected whenever electric current flows through a nearby wire?",
+      "options": [
+        "आइजैक न्यूटन",
+        "थॉमस एडिसन",
+        "हैंस क्रिश्चियन ओर्स्टेड",
+        "माइकल फैराडे"
+      ],
+      "optionsEn": [
+        "Isaac Newton",
+        "Thomas Edison",
+        "Hans Christian Oersted",
+        "Michael Faraday"
+      ],
+      "correctIndex": 2,
+      "explanation": "1820 में हैंस क्रिश्चियन ओर्स्टेड ने देखा कि धारावाही तार के चारों ओर चुम्बकीय क्षेत्र उत्पन्न होता है, जिससे कंपास की सुई हिलती है।",
+      "explanationEn": "In 1820, Hans Christian Oersted discovered that a current-carrying wire produces a magnetic field that deflects a compass needle.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb39",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t2",
+      "topicCode": "3.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "विद्युत घंटी (Electric bell) विद्युत धारा के किस प्रभाव का उपयोग करती है?",
+      "questionEn": "Which effect of electric current does an electric bell make use of?",
+      "options": [
+        "केवल प्रकाशीय प्रभाव",
+        "केवल रासायनिक प्रभाव",
+        "केवल घर्षण प्रभाव",
+        "विद्युत धारा का चुम्बकीय प्रभाव (विद्युत चुम्बक)"
+      ],
+      "optionsEn": [
+        "Only light effect",
+        "Only chemical effect",
+        "Only frictional effect",
+        "Magnetic effect of electric current (electromagnet)"
+      ],
+      "correctIndex": 3,
+      "explanation": "विद्युत घंटी में एक विद्युत चुम्बक होता है जो धारा बहने पर लोहे की पट्टी (आर्मेचर) को खींचता है, जिससे हथौड़ा घंटी से टकराता है।",
+      "explanationEn": "An electric bell uses an electromagnet that attracts an iron armature when current flows, causing the hammer to strike the gong.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb40",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t2",
+      "topicCode": "3.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "केस: बूझो ने लोहे की एक कील पर विद्युतरोधी ताँबे के तार के 40 फेरे लपेटे और सेल से जोड़ा; कील ने 5 पिनें आकर्षित कीं। यदि वह फेरों की संख्या बढ़ाकर 80 कर दे, तो क्या होगा?",
+      "questionEn": "Case: Boojho winds 40 turns of insulated copper wire around an iron nail and connects it to a cell; the nail attracts 5 pins. What happens if he increases the number of turns to 80?",
+      "options": [
+        "विद्युत चुम्बक की शक्ति बढ़ेगी और वह अधिक पिनों को आकर्षित करेगा",
+        "विद्युत चुम्बक बिल्कुल काम करना बंद कर देगा",
+        "पिनें प्रतिकर्षित होकर दूर भागेंगी",
+        "कील तुरंत पिघल जाएगी"
+      ],
+      "optionsEn": [
+        "The electromagnet becomes stronger and attracts more pins",
+        "The electromagnet stops working completely",
+        "The pins will be repelled away",
+        "The nail will melt immediately"
+      ],
+      "correctIndex": 0,
+      "explanation": "विद्युत चुम्बक की प्रबलता कुंडली में फेरों की संख्या तथा धारा की मात्रा बढ़ाने पर बढ़ती है।",
+      "explanationEn": "The strength of an electromagnet increases when the number of turns in the coil or the electric current is increased.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics7-pb41",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t1",
+      "topicCode": "3.1.4",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "घरों में उपयोग होने वाले प्रकाश उपकरणों के बारे में कथनों पर विचार कीजिए:\nकथन I: तापदीप्त बल्ब (Incandescent bulb) में काफी विद्युत ऊर्जा ऊष्मा के रूप में व्यर्थ होती है।\nकथन II: LED बल्ब कम विद्युत ऊर्जा खर्च कर अधिक प्रकाश देते हैं और बहुत कम गरम होते हैं।\nकथन III: ISI चिह्न प्रमाणित विद्युत उपकरण उपयोग में सुरक्षित और ऊर्जा-दक्ष होते हैं।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the statements on household lighting devices:\nStatement I: An incandescent bulb wastes significant electrical energy as heat.\nStatement II: LED bulbs consume less electricity for the same light and produce very little heat.\nStatement III: ISI-marked electrical appliances ensure safety and energy efficiency.\nWhich statements are correct?",
+      "options": [
+        "केवल I और II",
+        "I, II और III सभी",
+        "केवल II और III",
+        "केवल I"
+      ],
+      "optionsEn": [
+        "Only I and II",
+        "All I, II and III",
+        "Only II and III",
+        "Only I"
+      ],
+      "correctIndex": 1,
+      "explanation": "तापदीप्त बल्ब ऊष्मा के रूप में ऊर्जा नष्ट करते हैं, जबकि ISI चिह्नित LED बल्ब कम ऊर्जा में अधिक प्रकाश व सुरक्षा देते हैं। तीनों कथन सही हैं।",
+      "explanationEn": "Incandescent bulbs waste energy as heat, while ISI-marked LEDs are energy-efficient and safe. All three statements are correct.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics7-pb42",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t1",
+      "topicCode": "3.1.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "बैटरी बनाने के लिए दो विद्युत सेलों को आपस में किस प्रकार जोड़ा जाता है?",
+      "questionEn": "How are two electric cells connected together to form a battery?",
+      "options": [
+        "दोनों के धनात्मक टर्मिनलों को एक साथ जोड़कर",
+        "दोनों के ऋणात्मक टर्मिनलों को एक साथ जोड़कर",
+        "एक सेल के धनात्मक (+) टर्मिनल को दूसरे सेल के ऋणात्मक (-) टर्मिनल से जोड़कर",
+        "बिना किसी तार के अलग-अलग रखकर"
+      ],
+      "optionsEn": [
+        "By joining both positive terminals together",
+        "By joining both negative terminals together",
+        "By connecting the positive (+) terminal of one cell to the negative (-) terminal of the next",
+        "By keeping them separate without contact"
+      ],
+      "correctIndex": 2,
+      "explanation": "दो या अधिक सेलों की बैटरी बनाने के लिए एक सेल का धन टर्मिनल अगले सेल के ऋण टर्मिनल से जोड़ा जाता है।",
+      "explanationEn": "To make a battery, the positive terminal of one cell is connected to the negative terminal of the next cell.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb43",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t2",
+      "topicCode": "3.2.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): घरेलू परिपथ में फ्यूज तार हमेशा बहुत ऊँचे गलनांक वाली मोटी ताँबे की छड़ से बनाया जाना चाहिए।\nकारण (R): अतिभारण (Overloading) या लघुपथन (Short circuit) होने पर फ्यूज तार को जल्दी पिघलकर परिपथ तोड़ देना चाहिए।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): A household fuse should always be made from a thick copper rod of very high melting point.\nReason (R): During overloading or short-circuiting, the fuse wire must melt quickly to break the circuit.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "A गलत है क्योंकि मोटी ताँबे की छड़ नहीं पिघलेगी जिससे घर में आग लग सकती है; R सही है कि फ्यूज तार का गलनांक कम होना चाहिए ताकि वह तुरंत पिघल जाए।",
+      "explanationEn": "A is false because a thick high-melting copper rod will not melt during a fault; R is true that a fuse must melt quickly to break the circuit.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics7-pb44",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t2",
+      "topicCode": "3.2.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "विद्युत चुम्बक का उपयोग निम्नलिखित में से किस कार्य में नहीं किया जाता?",
+      "questionEn": "In which of the following applications is an electromagnet NOT used?",
+      "options": [
+        "बैटरी के भीतर रासायनिक ऊर्जा उत्पन्न करने में",
+        "कबाड़ (स्क्रैप) से भारी लोहे के टुकड़े अलग करने वाली क्रेन में",
+        "विद्युत घंटी में",
+        "चिकित्सकों द्वारा आँख से छोटे लौह-कण निकालने में"
+      ],
+      "optionsEn": [
+        "Generating chemical energy inside a dry cell",
+        "Cranes separating heavy iron scrap from junk",
+        "An electric bell",
+        "Doctors removing tiny magnetic splinters from the eye"
+      ],
+      "correctIndex": 0,
+      "explanation": "विद्युत चुम्बक क्रेन, विद्युत घंटी और शल्य-उपकरणों में उपयोग होते हैं, जबकि विद्युत सेल रासायनिक अभिक्रिया से कार्य करता है।",
+      "explanationEn": "Electromagnets are used in scrap cranes, electric bells, and medical tools, whereas a dry cell generates electricity chemically.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb45",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t1",
+      "topicCode": "3.1.4",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "एक हीटर की कुंडली 1 मिनट में 6000 J ऊष्मा उत्पन्न करती है। यदि समान धारा को 3 मिनट तक प्रवाहित किया जाए (अन्य शर्तें समान रखते हुए), तो कितनी ऊष्मा उत्पन्न होगी?",
+      "questionEn": "A heater coil produces 6000 J of heat in 1 minute. Keeping everything else identical, how much heat will it produce if current flows for 3 minutes?",
+      "options": [
+        "2000 J",
+        "18000 J",
+        "12000 J",
+        "6000 J"
+      ],
+      "optionsEn": [
+        "2000 J",
+        "18000 J",
+        "12000 J",
+        "6000 J"
+      ],
+      "correctIndex": 1,
+      "explanation": "अन्य कारक समान रहने पर उत्पन्न ऊष्मा समय के अनुक्रमानुपाती होती है: 3 × 6000 J = 18000 J।",
+      "explanationEn": "With current and resistance constant, heat produced is directly proportional to time: 3 × 6000 J = 18000 J.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics7-pb46",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "लघुपथन (Short circuit) कब होता है?",
+      "questionEn": "When does a short circuit occur?",
+      "options": [
+        "जब स्विच को बंद (OFF) कर दिया जाए",
+        "जब सेल पूरी तरह समाप्त हो जाए",
+        "जब तारों का विद्युतरोधी आवरण फटने से विद्युन्मय और उदासीन तार सीधे आपस में जुड़ जाएँ",
+        "जब बल्ब का तंतु टूट जाए"
+      ],
+      "optionsEn": [
+        "When the switch is turned OFF",
+        "When the cell is completely discharged",
+        "When live and neutral wires come into direct contact due to damaged insulation",
+        "When the bulb filament breaks"
+      ],
+      "correctIndex": 2,
+      "explanation": "आवरण कटने या खराब होने पर जब तार आपस में सीधे टच हो जाते हैं, तो प्रतिरोध बहुत कम होने से अचानक अत्यधिक धारा बहती है जिसे लघुपथन कहते हैं।",
+      "explanationEn": "When damaged insulation lets bare wires touch directly, resistance drops sharply and dangerously large current flows—a short circuit.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb47",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): स्विच बंद (ON) होने पर धारावाही तार के पास रखी चुम्बकीय सुई अपनी उत्तर-दक्षिण स्थिति से विक्षेपित होती है।\nकारण (R): विद्युत धारा प्रवाहित होने वाला तार एक चुम्बक की तरह व्यवहार करता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): When the switch is ON, a magnetic compass needle near the wire deflects from its North-South orientation.\nReason (R): A wire carrying electric current behaves like a magnet.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "विद्युत धारा का चुम्बकीय प्रभाव होने से तार के चारों ओर चुम्बकीय क्षेत्र बनता है जो कंपास की सुई को घुमाता है।",
+      "explanationEn": "Because of the magnetic effect of electric current, the current-carrying wire produces a magnetic field that deflects the needle.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics7-pb48",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t1",
+      "topicCode": "3.1.4",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसी तार में उत्पन्न ऊष्मा की मात्रा किन कारकों पर निर्भर करती है?",
+      "questionEn": "On which factors does the amount of heat produced in a current-carrying wire depend?",
+      "options": [
+        "तार के पदार्थ, लंबाई और मोटाई तथा धारा की अवधि पर",
+        "केवल कमरे के रंग पर",
+        "केवल तार के बाहर लगे प्लास्टिक के रंग पर",
+        "केवल चुम्बकीय ध्रुवों के नाम पर"
+      ],
+      "optionsEn": [
+        "Material, length, and thickness of the wire, and duration of current",
+        "Only the colour of the room",
+        "Only the colour of the outer plastic",
+        "Only the names of magnetic poles"
+      ],
+      "correctIndex": 0,
+      "explanation": "तार में उत्पन्न ऊष्मा तार के पदार्थ, उसकी लंबाई, मोटाई (अर्थात प्रतिरोध), प्रवाहित धारा के मान तथा समय पर निर्भर करती है।",
+      "explanationEn": "Heat produced in a wire depends on its material, length, thickness (resistance), magnitude of current, and duration.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb49",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t1",
+      "topicCode": "3.1.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "एक खिलौना गाड़ी में 1.5 V के 4 सेल श्रेणीक्रम में लगे हैं। यदि एक सेल उल्टा लगा दिया जाए तो वह दूसरों का विरोध करेगा। जब चारों सही दिशा में हों तो कुल वोल्टता कितनी होगी?",
+      "questionEn": "A toy car uses four 1.5 V cells in series. When all four are connected properly in the same sense, what is the total voltage of the battery?",
+      "options": [
+        "3.0 V",
+        "4.5 V",
+        "1.5 V",
+        "6.0 V"
+      ],
+      "optionsEn": [
+        "3.0 V",
+        "4.5 V",
+        "1.5 V",
+        "6.0 V"
+      ],
+      "correctIndex": 3,
+      "explanation": "श्रेणीक्रम में 4 × 1.5 V = 6.0 V कुल विभवांतर प्राप्त होगा।",
+      "explanationEn": "In series, 4 × 1.5 V = 6.0 V total voltage is obtained.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics7-pb50",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किस दर्पण द्वारा बनने वाला प्रतिबिंब सदैव आभासी, सीधा और वस्तु से छोटा होता है, इसलिए इसका उपयोग वाहनों के पार्श्व दर्पण (Side mirror) में होता है?",
+      "questionEn": "Which mirror always forms a virtual, erect, and diminished image and is used as a rear-view side mirror in vehicles?",
+      "options": [
+        "समतल दर्पण",
+        "अवतल दर्पण",
+        "उत्तल दर्पण (Convex mirror)",
+        "अवतल लेंस"
+      ],
+      "optionsEn": [
+        "Plane mirror",
+        "Concave mirror",
+        "Convex mirror",
+        "Concave lens"
+      ],
+      "correctIndex": 2,
+      "explanation": "उत्तल दर्पण सदैव सीधा और छोटा प्रतिबिंब बनाता है जिससे चालक को पीछे के बहुत बड़े क्षेत्र का दृश्य दिखाई देता है।",
+      "explanationEn": "A convex mirror always forms an erect, smaller image, giving the driver a wide field of view of traffic behind.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb51",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "दंत चिकित्सक (Dentists) दाँतों का बड़ा प्रतिबिंब देखने के लिए किस दर्पण का उपयोग करते हैं?",
+      "questionEn": "Which mirror do dentists use to see an enlarged image of teeth?",
+      "options": [
+        "उत्तल दर्पण",
+        "समतल दर्पण",
+        "उत्तल लेंस",
+        "अवतल दर्पण (Concave mirror)"
+      ],
+      "optionsEn": [
+        "Convex mirror",
+        "Plane mirror",
+        "Convex lens",
+        "Concave mirror"
+      ],
+      "correctIndex": 3,
+      "explanation": "जब वस्तु अवतल दर्पण के बहुत पास रखी जाती है, तो वह उसका सीधा और बड़ा (आवर्धित) आभासी प्रतिबिंब बनाता है।",
+      "explanationEn": "When an object is placed very close to a concave mirror, it forms an erect and magnified virtual image.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb52",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t2",
+      "topicCode": "4.2.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एम्बुलेंस (AMBULANCE) वाहन के आगे शब्द उल्टे अक्षरों में क्यों लिखे जाते हैं?",
+      "questionEn": "Why is the word AMBULANCE written laterally reversed on the front of ambulance vans?",
+      "options": [
+        "समतल दर्पण में पार्श्व उत्क्रमण के कारण आगे चलने वाले चालक को दर्पण में यह सीधा पढ़ा जाए",
+        "केवल सुंदरता के लिए",
+        "क्योंकि आगे के अक्षर कम जगह घेरते हैं",
+        "रंग बचाने के लिए"
+      ],
+      "optionsEn": [
+        "So that due to lateral inversion in rear-view plane mirrors, drivers ahead read it correctly",
+        "Only for decoration",
+        "Because reversed letters take less space",
+        "To save paint"
+      ],
+      "correctIndex": 0,
+      "explanation": "समतल दर्पण में पार्श्व उलटना (lateral inversion) होता है, इसलिए आगे वाले वाहन का चालक अपने दर्पण में उल्टे लिखे शब्द को सीधा “AMBULANCE” पढ़ लेता है।",
+      "explanationEn": "Due to lateral inversion in a plane mirror, the reversed lettering appears upright and readable as “AMBULANCE” in the mirror of vehicles ahead.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb53",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "जो प्रतिबिंब पर्दे पर प्राप्त किया जा सकता है वह वास्तविक प्रतिबिंब कहलाता है। निम्नलिखित में से किसके द्वारा कभी भी वास्तविक प्रतिबिंब नहीं बनता?",
+      "questionEn": "An image that can be obtained on a screen is called a real image. Which of the following NEVER forms a real image?",
+      "options": [
+        "अवतल दर्पण",
+        "समतल दर्पण और उत्तल दर्पण",
+        "उत्तल लेंस",
+        "पिनहोल कैमरा"
+      ],
+      "optionsEn": [
+        "Concave mirror",
+        "Plane mirror and convex mirror",
+        "Convex lens",
+        "Pinhole camera"
+      ],
+      "correctIndex": 1,
+      "explanation": "समतल दर्पण और उत्तल दर्पण (तथा अवतल लेंस) किसी भी वास्तविक वस्तु का सदैव आभासी प्रतिबिंब ही बनाते हैं, जिसे पर्दे पर नहीं उतारा जा सकता।",
+      "explanationEn": "A plane mirror and a convex mirror (as well as a concave lens) always form virtual images for real objects that cannot be projected onto a screen.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb54",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "आवर्धक लेंस (Magnifying glass) के रूप में उपयोग किया जाने वाला लेंस कौन-सा होता है?",
+      "questionEn": "Which type of lens is used as a magnifying glass?",
+      "options": [
+        "अवतल लेंस",
+        "समतल काँच की पट्टी",
+        "उत्तल लेंस (Convex lens)",
+        "द्वि-अवतल दर्पण"
+      ],
+      "optionsEn": [
+        "Concave lens",
+        "Flat glass plate",
+        "Convex lens",
+        "Double-concave mirror"
+      ],
+      "correctIndex": 2,
+      "explanation": "उत्तल लेंस किनारों की अपेक्षा बीच से मोटा होता है और अभिसारी (converging) होने के कारण पास की छोटी वस्तुओं का बड़ा प्रतिबिंब दिखाता है।",
+      "explanationEn": "A convex lens is thicker at the middle than at the edges; being converging, it produces a magnified view of small nearby print.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb55",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सूर्य के सफेद प्रकाश में कितने रंग विद्यमान होते हैं, जिन्हें काँच के प्रिज्म से गुजरने पर देखा जा सकता है?",
+      "questionEn": "How many colours are present in white sunlight, as seen when passed through a glass prism?",
+      "options": [
+        "तीन रंग",
+        "पाँच रंग",
+        "नौ रंग",
+        "सात रंग (VIBGYOR)"
+      ],
+      "optionsEn": [
+        "Three colours",
+        "Five colours",
+        "Nine colours",
+        "Seven colours (VIBGYOR)"
+      ],
+      "correctIndex": 3,
+      "explanation": "काँच के प्रिज्म से गुजरने पर सूर्य का श्वेत प्रकाश सात रंगों (बैंगनी, जामुनी, नीला, हरा, पीला, नारंगी, लाल) के स्पेक्ट्रम में बँट जाता है।",
+      "explanationEn": "Passing through a glass prism splits white sunlight into seven colours (Violet, Indigo, Blue, Green, Yellow, Orange, Red).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb56",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: पहेली ने सात इंद्रधनुषी रंगों से रंगी एक वृत्ताकार चकती (न्यूटन की डिस्क) को बहुत तेजी से घुमाया। घुमाते समय डिस्क किस रंग की दिखाई देती है?",
+      "questionEn": "Case: Paheli paints a circular disc with the seven rainbow colours (Newton’s disc) and spins it very fast. What colour does the spinning disc appear to be?",
+      "options": [
+        "सफेद (श्वेत)",
+        "काली",
+        "नीली",
+        "लाल"
+      ],
+      "optionsEn": [
+        "White (whitish)",
+        "Black",
+        "Blue",
+        "Red"
+      ],
+      "correctIndex": 0,
+      "explanation": "तेजी से घूमने पर सातों रंग दृष्टि-सातत्य के कारण आपस में मिलकर श्वेत (सफेद) प्रकाश का आभास देते हैं; यही सिद्ध करता है कि सफेद प्रकाश सात रंगों का मिश्रण है।",
+      "explanationEn": "When spun rapidly, the seven colours blend in our vision to appear whitish, demonstrating that white light consists of seven colours.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics7-pb57",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "लेंसों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nकथन I: उत्तल लेंस को अभिसारी लेंस भी कहते हैं क्योंकि यह प्रकाश किरणों को एक बिंदु पर केंद्रित करता है।\nकथन II: अवतल लेंस बीच में पतला और किनारों पर मोटा होता है।\nकथन III: अवतल लेंस सदैव वस्तु से बड़ा वास्तविक प्रतिबिंब बनाता है।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the statements about lenses:\nStatement I: A convex lens is called a converging lens as it bends light rays inward.\nStatement II: A concave lens is thinner in the middle and thicker at the edges.\nStatement III: A concave lens always forms a magnified real image.\nWhich statements are correct?",
+      "options": [
+        "केवल II और III",
+        "केवल I और II",
+        "केवल I और III",
+        "I, II और III सभी"
+      ],
+      "optionsEn": [
+        "Only II and III",
+        "Only I and II",
+        "Only I and III",
+        "All I, II and III"
+      ],
+      "correctIndex": 1,
+      "explanation": "अवतल लेंस अपसारी होता है और सदैव सीधा, आभासी तथा वस्तु से छोटा प्रतिबिंब बनाता है; अतः कथन III गलत है और केवल I व II सही हैं।",
+      "explanationEn": "A concave lens is diverging and always forms a virtual, erect, diminished image, so Statement III is false and only I and II are true.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics7-pb58",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t2",
+      "topicCode": "4.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "डेविड एक समतल दर्पण में अपना प्रतिबिंब देख रहा है। दर्पण और उसके प्रतिबिंब के बीच की दूरी 4 m है। यदि वह दर्पण की ओर 1 m आगे बढ़ता है, तो अब डेविड और उसके प्रतिबिंब के बीच की दूरी कितनी होगी?",
+      "questionEn": "David is observing his image in a plane mirror. The distance between the mirror and his image is 4 m. If he moves 1 m towards the mirror, what is the distance between David and his image now?",
+      "options": [
+        "3 m",
+        "8 m",
+        "6 m",
+        "5 m"
+      ],
+      "optionsEn": [
+        "3 m",
+        "8 m",
+        "6 m",
+        "5 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "पहले दर्पण से दूरी 4 m थी। 1 m आगे बढ़ने पर डेविड दर्पण से 3 m दूर है और प्रतिबिंब भी 3 m पीछे है। कुल दूरी = 3 + 3 = 6 m।",
+      "explanationEn": "Initially he was 4 m from the mirror. Moving 1 m closer makes him 3 m away, and his image 3 m behind. Total distance = 3 + 3 = 6 m.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics7-pb59",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "एक कार का पश्च-दृश्य दर्पण समतल दर्पण है। चालक 2 m/s की चाल से कार पीछे (रिवर्स) कर रहा है। चालक को अपने दर्पण में पीछे खड़े ट्रक का प्रतिबिंब किस चाल से आता दिखाई देगा?",
+      "questionEn": "The rear-view mirror of a car is a plane mirror. A driver is reversing his car at a speed of 2 m/s. At what speed does the image of a stationary truck behind appear to approach the driver?",
+      "options": [
+        "1 m/s",
+        "2 m/s",
+        "8 m/s",
+        "4 m/s"
+      ],
+      "optionsEn": [
+        "1 m/s",
+        "2 m/s",
+        "8 m/s",
+        "4 m/s"
+      ],
+      "correctIndex": 3,
+      "explanation": "दर्पण के 2 m/s से ट्रक के पास जाने पर प्रतिबिंब की दूरी प्रति सेकंड 2 + 2 = 4 m घटती है, अतः प्रतिबिंब 4 m/s से आता दिखता है।",
+      "explanationEn": "As the mirror moves towards the truck at 2 m/s, both object and image distances shrink by 2 m/s each, so the image appears to approach at 4 m/s.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb60",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): कार की हेडलाइट के परावर्तक के रूप में अवतल दर्पण का उपयोग किया जाता है।\nकारण (R): जब बल्ब अवतल दर्पण के फोकस पर होता है, तो परावर्तित होकर प्रकाश किरणों का शक्तिशाली समानांतर पुंज आगे दूर तक जाता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): A concave mirror is used as the reflector in car headlights.\nReason (R): When the bulb is placed at the focus of a concave mirror, reflected rays form a strong parallel beam going far ahead.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "अवतल दर्पण फोकस से आने वाली किरणों को समानांतर पुंज में बदल देता है, जिससे रात में सड़क दूर तक रोशन होती है।",
+      "explanationEn": "A concave mirror reflects light from a bulb at its focus into a strong parallel beam illuminating the road far ahead.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics7-pb61",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t1",
+      "topicCode": "4.1.2",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "यदि आप स्टेनलेस स्टील के चमकीले चम्मच की भीतरी (अवतल) सतह से कुछ दूरी पर अपना चेहरा देखें, तो प्रतिबिंब कैसा दिखाई देगा?",
+      "questionEn": "If you look at your face from some distance in the inner curved (concave) side of a shiny stainless steel spoon, how does the image appear?",
+      "options": [
+        "उल्टा (Inverted)",
+        "सदैव सीधा और बड़ा",
+        "आधा गायब",
+        "सदैव धुंधला सफेद"
+      ],
+      "optionsEn": [
+        "Inverted",
+        "Always erect and magnified",
+        "Half missing",
+        "Always blurry white"
+      ],
+      "correctIndex": 0,
+      "explanation": "चम्मच का भीतरी हिस्सा अवतल दर्पण की तरह काम करता है; कुछ दूरी से देखने पर वास्तविक और उल्टा प्रतिबिंब बनता है।",
+      "explanationEn": "The inner side of a spoon acts like a concave mirror; when held at a distance, it forms a real, inverted image.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb62",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): उत्तल लेंस को कागज पर सूर्य का प्रकाश केंद्रित करके आग लगाने के लिए प्रयोग किया जा सकता है।\nकारण (R): उत्तल लेंस सूर्य की समानांतर किरणों को अपने फोकस बिंदु पर अपसारित (फैला) कर देता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): A convex lens can be used to focus sunlight onto paper to burn it.\nReason (R): A convex lens diverges parallel rays of sunlight away from its focus.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "A सही है कि उत्तल लेंस सूर्य के प्रकाश से कागज जला सकता है, परंतु R गलत है क्योंकि वह किरणों को अपसारित नहीं, बल्कि अभिसारित (केंद्रित) करता है।",
+      "explanationEn": "A is true, but R is false because a convex lens converges—not diverges—parallel sun rays to a sharp focus.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics7-pb63",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t2",
+      "topicCode": "4.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "पिनहोल कैमरे से पेड़ का प्रतिबिंब कैसा प्राप्त होता है और क्यों?",
+      "questionEn": "What kind of image of a tree is formed by a pinhole camera and why?",
+      "options": [
+        "सीधा और आभासी, प्रकाश के अपवर्तन से",
+        "उल्टा और वास्तविक, प्रकाश के सरल रेखीय गमन से",
+        "सदैव आवर्धित और सीधा, दर्पण से",
+        "काला-सफेद छाया जैसा, चुम्बकत्व से"
+      ],
+      "optionsEn": [
+        "Erect and virtual, due to refraction",
+        "Inverted and real, due to rectilinear propagation of light",
+        "Always magnified and erect, due to mirrors",
+        "Black shadow-like, due to magnetism"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रकाश के सीधी रेखा में चलने के कारण पेड़ के ऊपरी भाग से किरणें नीचे और निचले भाग से ऊपर जाती हैं, जिससे पर्दे पर वास्तविक व उल्टा प्रतिबिंब बनता है।",
+      "explanationEn": "Because light travels in straight lines, rays from the tree top reach the bottom of the screen and vice versa, forming a real, inverted image.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb64",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "आभासी (Virtual) और वास्तविक (Real) प्रतिबिंब के बीच सही अंतर कौन-सा है?",
+      "questionEn": "Which is the correct difference between a virtual image and a real image?",
+      "options": [
+        "वास्तविक प्रतिबिंब सदैव सीधा होता है",
+        "आभासी प्रतिबिंब को पर्दे पर प्राप्त किया जा सकता है",
+        "वास्तविक प्रतिबिंब पर्दे पर प्राप्त किया जा सकता है, जबकि आभासी प्रतिबिंब को पर्दे पर नहीं उतारा जा सकता",
+        "समतल दर्पण केवल वास्तविक प्रतिबिंब बनाता है"
+      ],
+      "optionsEn": [
+        "A real image is always erect",
+        "A virtual image can be caught on a screen",
+        "A real image can be obtained on a screen, whereas a virtual image cannot be obtained on a screen",
+        "A plane mirror forms only real images"
+      ],
+      "correctIndex": 2,
+      "explanation": "वास्तविक प्रतिबिंब किरणों के वास्तव में मिलने से बनता है (पर्दे पर आता है, सामान्यतः उल्टा), जबकि आभासी प्रतिबिंब पर्दे पर नहीं आता।",
+      "explanationEn": "Real images form where light rays actually meet and can be projected onto a screen, while virtual images cannot be caught on a screen.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics7-pb65",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t2",
+      "topicCode": "4.2.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "यदि आप समतल दर्पण के सामने खड़े होकर अपना बायाँ कान छूते हैं, तो दर्पण में आपका प्रतिबिंब किस ओर का कान छूता दिखेगा?",
+      "questionEn": "If you stand in front of a plane mirror and touch your left ear, which ear does your image appear to touch?",
+      "options": [
+        "बायाँ कान",
+        "दोनों कान",
+        "कोई कान नहीं",
+        "दायाँ कान"
+      ],
+      "optionsEn": [
+        "Left ear",
+        "Both ears",
+        "Neither ear",
+        "Right ear"
+      ],
+      "correctIndex": 3,
+      "explanation": "समतल दर्पण में पार्श्व परिवर्तन (lateral inversion) के कारण आपका बायाँ भाग प्रतिबिंब का दायाँ भाग प्रतीत होता है।",
+      "explanationEn": "Because of lateral inversion in a plane mirror, your left side appears as the image’s right side.",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "physics7-pb-s1",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t1",
+      "topicCode": "1.1.3",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "डॉक्टरी थर्मामीटर और प्रयोगशाला तापमापी के बीच दो समानताएँ तथा दो अंतर लिखिए।",
+      "questionEn": "Write two similarities and two differences between a clinical thermometer and a laboratory thermometer.",
+      "answer": "समानता 1: दोनों में काँच की लंबी, एकसमान पतली नली होती है जिसके एक सिरे पर बल्ब में पारा भरा रहता है। समानता 2: दोनों ताप मापने के लिए सेल्सियस पैमाने का उपयोग करते हैं। अंतर 1: डॉक्टरी थर्मामीटर का परिसर 35 °C से 42 °C होता है, जबकि प्रयोगशाला तापमापी का परिसर -10 °C से 110 °C होता है। अंतर 2: डॉक्टरी थर्मामीटर में विभंग (kink) होता है जो पारे को गिरने से रोकता है, जबकि प्रयोगशाला तापमापी में विभंग नहीं होता।",
+      "answerEn": "Similarity 1: Both consist of a long, narrow uniform glass tube with a mercury-filled bulb at one end. Similarity 2: Both use the Celsius scale for measuring temperature. Difference 1: Clinical thermometer ranges from 35 °C to 42 °C, whereas laboratory thermometer ranges from -10 °C to 110 °C. Difference 2: Clinical thermometer has a kink to hold the reading, whereas laboratory thermometer lacks a kink.",
+      "answerPoints": [
+        "समानता 1: दोनों में काँच की लंबी, एकसमान पतली नली होती है जिसके एक सिरे पर बल्ब में पारा भरा रहता है।",
+        "समानता 2: दोनों ताप मापने के लिए सेल्सियस पैमाने का उपयोग करते हैं।",
+        "अंतर 1: डॉक्टरी थर्मामीटर का परिसर 35 °C से 42 °C होता है, जबकि प्रयोगशाला तापमापी का परिसर -10 °C से 110 °C होता है।",
+        "अंतर 2: डॉक्टरी थर्मामीटर में विभंग (kink) होता है जो पारे को गिरने से रोकता है, जबकि प्रयोगशाला तापमापी में विभंग नहीं होता।"
+      ],
+      "answerPointsEn": [
+        "Similarity 1: Both consist of a long, narrow uniform glass tube with a mercury-filled bulb at one end.",
+        "Similarity 2: Both use the Celsius scale for measuring temperature.",
+        "Difference 1: Clinical thermometer ranges from 35 °C to 42 °C, whereas laboratory thermometer ranges from -10 °C to 110 °C.",
+        "Difference 2: Clinical thermometer has a kink to hold the reading, whereas laboratory thermometer lacks a kink."
+      ]
+    },
+    {
+      "id": "physics7-pb-s2",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t2",
+      "topicCode": "1.2.1",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "ऊष्मा स्थानांतरण की तीनों विधियों (चालन, संवहन और विकिरण) में एक-एक उदाहरण सहित अंतर स्पष्ट कीजिए।",
+      "questionEn": "Distinguish between the three modes of heat transfer (conduction, convection, and radiation) with one example each.",
+      "answer": "चालन (Conduction): ठोसों में कणों की गति के बिना ऊष्मा का प्रवाह — जैसे गैस पर रखे धातु के तवे के हत्थे का गरम होना। संवहन (Convection): द्रवों और गैसों में गरम कणों के स्वयं ऊपर उठने से ऊष्मा का प्रवाह — जैसे बर्तन में पानी का उबलना या समुद्र समीर। विकिरण (Radiation): बिना किसी माध्यम के ऊष्मा का संचरण — जैसे सूर्य से पृथ्वी तक ऊष्मा का पहुँचना।",
+      "answerEn": "Conduction: heat transfer in solids without movement of particles — e.g., handle of a metal pan heating up. Convection: heat transfer in fluids by actual circulation of heated particles — e.g., boiling water or sea breeze. Radiation: heat transfer requiring no medium — e.g., heat travelling from the Sun to Earth.",
+      "answerPoints": [
+        "चालन (Conduction): ठोसों में कणों की गति के बिना ऊष्मा का प्रवाह — जैसे गैस पर रखे धातु के तवे के हत्थे का गरम होना।",
+        "संवहन (Convection): द्रवों और गैसों में गरम कणों के स्वयं ऊपर उठने से ऊष्मा का प्रवाह — जैसे बर्तन में पानी का उबलना या समुद्र समीर।",
+        "विकिरण (Radiation): बिना किसी माध्यम के ऊष्मा का संचरण — जैसे सूर्य से पृथ्वी तक ऊष्मा का पहुँचना।"
+      ],
+      "answerPointsEn": [
+        "Conduction: heat transfer in solids without movement of particles — e.g., handle of a metal pan heating up.",
+        "Convection: heat transfer in fluids by actual circulation of heated particles — e.g., boiling water or sea breeze.",
+        "Radiation: heat transfer requiring no medium — e.g., heat travelling from the Sun to Earth."
+      ]
+    },
+    {
+      "id": "physics7-pb-s3",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t2",
+      "topicCode": "1.2.3",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "marks": 2,
+      "question": "अधिक गर्मी वाले स्थानों पर मकानों की बाहरी दीवारों को सफेद रंग से पोतने की सलाह क्यों दी जाती है?",
+      "questionEn": "In places of hot climate, why is it advised that the outer walls of houses be painted white?",
+      "answer": "सफेद या हल्का रंग आपतित सौर विकिरण के अधिकांश भाग को परावर्तित कर देता है और बहुत कम ऊष्मा अवशोषित करता है। इससे बाहरी दीवारें कम गरम होती हैं और मकान का भीतरी भाग गर्मियों में अपेक्षाकृत ठंडा रहता है।",
+      "answerEn": "White or light-coloured surfaces reflect most of the incident solar heat radiation and absorb very little. As a result, less heat enters through the walls and the interior of the house stays cooler in summer.",
+      "answerPoints": [
+        "सफेद या हल्का रंग आपतित सौर विकिरण के अधिकांश भाग को परावर्तित कर देता है और बहुत कम ऊष्मा अवशोषित करता है।",
+        "इससे बाहरी दीवारें कम गरम होती हैं और मकान का भीतरी भाग गर्मियों में अपेक्षाकृत ठंडा रहता है।"
+      ],
+      "answerPointsEn": [
+        "White or light-coloured surfaces reflect most of the incident solar heat radiation and absorb very little.",
+        "As a result, less heat enters through the walls and the interior of the house stays cooler in summer."
+      ]
+    },
+    {
+      "id": "physics7-pb-s4",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t1",
+      "topicCode": "2.1.4",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "एकसमान गति और असमान गति में अंतर स्पष्ट कीजिए। इनके दूरी-समय ग्राफ कैसे दिखते हैं?",
+      "questionEn": "Differentiate between uniform motion and non-uniform motion. How do their distance-time graphs look?",
+      "answer": "एकसमान गति: जब कोई वस्तु सीधी रेखा में नियत चाल से चलते हुए समान समय में समान दूरी तय करे; इसका दूरी-समय ग्राफ एक सरल रेखा होती है। असमान गति: जब सीधी रेखा में चलती वस्तु की चाल बदलती रहे (समान समय में असमान दूरी); इसका दूरी-समय ग्राफ एक वक्र रेखा होती है।",
+      "answerEn": "Uniform motion: an object moves along a straight line at constant speed covering equal distances in equal times; its distance-time graph is a straight line. Non-uniform motion: speed keeps changing along a straight line (unequal distances in equal times); its distance-time graph is a curved line.",
+      "answerPoints": [
+        "एकसमान गति: जब कोई वस्तु सीधी रेखा में नियत चाल से चलते हुए समान समय में समान दूरी तय करे; इसका दूरी-समय ग्राफ एक सरल रेखा होती है।",
+        "असमान गति: जब सीधी रेखा में चलती वस्तु की चाल बदलती रहे (समान समय में असमान दूरी); इसका दूरी-समय ग्राफ एक वक्र रेखा होती है।"
+      ],
+      "answerPointsEn": [
+        "Uniform motion: an object moves along a straight line at constant speed covering equal distances in equal times; its distance-time graph is a straight line.",
+        "Non-uniform motion: speed keeps changing along a straight line (unequal distances in equal times); its distance-time graph is a curved line."
+      ]
+    },
+    {
+      "id": "physics7-pb-s5",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t2",
+      "topicCode": "2.2.3",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "marks": 2,
+      "question": "सरल लोलक का आवर्तकाल क्या होता है? यदि कोई लोलक 40 दोलन 48 सेकंड में पूरा करता है, तो उसका आवर्तकाल ज्ञात कीजिए।",
+      "questionEn": "What is the time period of a simple pendulum? If a pendulum completes 40 oscillations in 48 seconds, find its time period.",
+      "answer": "सरल लोलक द्वारा एक पूर्ण दोलन पूरा करने में लिया गया समय उसका आवर्तकाल (T) कहलाता है। दोलनों की संख्या = 40, कुल समय = 48 s। आवर्तकाल T = 48 / 40 = 1.2 सेकंड।",
+      "answerEn": "The time taken by a simple pendulum to complete one full oscillation is called its time period (T). Number of oscillations = 40, total time = 48 s. Time period T = 48 / 40 = 1.2 seconds.",
+      "answerPoints": [
+        "सरल लोलक द्वारा एक पूर्ण दोलन पूरा करने में लिया गया समय उसका आवर्तकाल (T) कहलाता है।",
+        "दोलनों की संख्या = 40, कुल समय = 48 s।",
+        "आवर्तकाल T = 48 / 40 = 1.2 सेकंड।"
+      ],
+      "answerPointsEn": [
+        "The time taken by a simple pendulum to complete one full oscillation is called its time period (T).",
+        "Number of oscillations = 40, total time = 48 s.",
+        "Time period T = 48 / 40 = 1.2 seconds."
+      ]
+    },
+    {
+      "id": "physics7-pb-s6",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t2",
+      "topicCode": "3.2.2",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "विद्युत फ्यूज क्या है और यह घर के उपकरणों की रक्षा कैसे करता है?",
+      "questionEn": "What is an electric fuse and how does it protect household appliances?",
+      "answer": "विद्युत फ्यूज एक सुरक्षा युक्ति है जिसमें कम गलनांक वाली विशेष मिश्रधातु का पतला तार लगा होता है। अतिभारण या लघुपथन के कारण जब परिपथ में सुरक्षित सीमा से अधिक धारा बहती है, तो फ्यूज तार गरम होकर पिघल जाता है और परिपथ को तोड़ देता है। इससे बिजली के उपकरण जलने और आग लगने से बच जाते हैं।",
+      "answerEn": "An electric fuse is a safety device containing a thin wire made of a special low-melting-point alloy. When excess current flows due to overloading or a short circuit, the fuse wire heats up, melts, and breaks the circuit. This prevents damage to expensive appliances and avoids electrical fires.",
+      "answerPoints": [
+        "विद्युत फ्यूज एक सुरक्षा युक्ति है जिसमें कम गलनांक वाली विशेष मिश्रधातु का पतला तार लगा होता है।",
+        "अतिभारण या लघुपथन के कारण जब परिपथ में सुरक्षित सीमा से अधिक धारा बहती है, तो फ्यूज तार गरम होकर पिघल जाता है और परिपथ को तोड़ देता है।",
+        "इससे बिजली के उपकरण जलने और आग लगने से बच जाते हैं।"
+      ],
+      "answerPointsEn": [
+        "An electric fuse is a safety device containing a thin wire made of a special low-melting-point alloy.",
+        "When excess current flows due to overloading or a short circuit, the fuse wire heats up, melts, and breaks the circuit.",
+        "This prevents damage to expensive appliances and avoids electrical fires."
+      ]
+    },
+    {
+      "id": "physics7-pb-s7",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t2",
+      "topicCode": "3.2.3",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "marks": 2,
+      "question": "विद्युत चुम्बक किसे कहते हैं? इसकी शक्ति बढ़ाने के दो उपाय लिखिए।",
+      "questionEn": "What is an electromagnet? Write two ways to increase its strength.",
+      "answer": "जब किसी नरम लोहे की कील/क्रोड पर लिपटी विद्युतरोधी तार की कुंडली में विद्युत धारा प्रवाहित की जाती है तो वह अस्थायी चुम्बक बन जाती है, जिसे विद्युत चुम्बक कहते हैं। उपाय 1: कुंडली में तार के फेरों की संख्या बढ़ाकर। उपाय 2: परिपथ में प्रवाहित विद्युत धारा (सेल की संख्या) बढ़ाकर।",
+      "answerEn": "A coil of insulated wire wound around a soft-iron piece behaves like a temporary magnet when current flows through it; this is called an electromagnet. Method 1: Increasing the number of turns in the coil. Method 2: Increasing the electric current (using more cells).",
+      "answerPoints": [
+        "जब किसी नरम लोहे की कील/क्रोड पर लिपटी विद्युतरोधी तार की कुंडली में विद्युत धारा प्रवाहित की जाती है तो वह अस्थायी चुम्बक बन जाती है, जिसे विद्युत चुम्बक कहते हैं।",
+        "उपाय 1: कुंडली में तार के फेरों की संख्या बढ़ाकर।",
+        "उपाय 2: परिपथ में प्रवाहित विद्युत धारा (सेल की संख्या) बढ़ाकर।"
+      ],
+      "answerPointsEn": [
+        "A coil of insulated wire wound around a soft-iron piece behaves like a temporary magnet when current flows through it; this is called an electromagnet.",
+        "Method 1: Increasing the number of turns in the coil.",
+        "Method 2: Increasing the electric current (using more cells)."
+      ]
+    },
+    {
+      "id": "physics7-pb-s8",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t2",
+      "topicCode": "4.2.1",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "अवतल दर्पण और उत्तल दर्पण के एक-एक दैनिक उपयोग लिखिए और कारण बताइए।",
+      "questionEn": "Write one daily-life use each of a concave mirror and a convex mirror with reasons.",
+      "answer": "अवतल दर्पण: टॉर्च और वाहन हेडलाइट में परावर्तक के रूप में — यह फोकस पर रखे बल्ब से प्रकाश को समानांतर दूर तक भेजता है (या दंत चिकित्सक बड़ा प्रतिबिंब देखने में उपयोग करते हैं)। उत्तल दर्पण: वाहनों के पश्च-दृश्य दर्पण में — यह सदैव सीधा और छोटा प्रतिबिंब बनाकर पीछे के बड़े क्षेत्र को दिखाता है।",
+      "answerEn": "Concave mirror: used in torch/car headlights to send a strong parallel beam far ahead (and by dentists to see a magnified erect image of teeth). Convex mirror: used as rear-view mirrors in vehicles because it always forms an erect, diminished image covering a wide field of view.",
+      "answerPoints": [
+        "अवतल दर्पण: टॉर्च और वाहन हेडलाइट में परावर्तक के रूप में — यह फोकस पर रखे बल्ब से प्रकाश को समानांतर दूर तक भेजता है (या दंत चिकित्सक बड़ा प्रतिबिंब देखने में उपयोग करते हैं)।",
+        "उत्तल दर्पण: वाहनों के पश्च-दृश्य दर्पण में — यह सदैव सीधा और छोटा प्रतिबिंब बनाकर पीछे के बड़े क्षेत्र को दिखाता है।"
+      ],
+      "answerPointsEn": [
+        "Concave mirror: used in torch/car headlights to send a strong parallel beam far ahead (and by dentists to see a magnified erect image of teeth).",
+        "Convex mirror: used as rear-view mirrors in vehicles because it always forms an erect, diminished image covering a wide field of view."
+      ]
+    },
+    {
+      "id": "physics7-pb-s9",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t1",
+      "topicCode": "4.1.1",
+      "source": "practice",
+      "year": "Concept Practice",
+      "marks": 2,
+      "question": "उत्तल लेंस और अवतल लेंस के बीच बनावट और प्रतिबिंब निर्माण के आधार पर अंतर लिखिए।",
+      "questionEn": "Differentiate between a convex lens and a concave lens based on shape and image formation.",
+      "answer": "बनावट: उत्तल लेंस बीच में मोटा और किनारों पर पतला होता है, जबकि अवतल लेंस बीच में पतला और किनारों पर मोटा होता है। किरण प्रभाव: उत्तल लेंस अभिसारी है (किरणें केंद्रित करता है), जबकि अवतल लेंस अपसारी है (किरणें फैलाता है)। प्रतिबिंब: उत्तल लेंस वास्तविक व आभासी दोनों प्रतिबिंब बना सकता है, जबकि अवतल लेंस सदैव सीधा, आभासी और छोटा प्रतिबिंब बनाता है।",
+      "answerEn": "Shape: a convex lens is thicker in the middle and thinner at edges, whereas a concave lens is thinner in the middle and thicker at edges. Action on rays: a convex lens converges light rays, whereas a concave lens diverges them. Image: a convex lens can form both real and virtual images, whereas a concave lens always forms a virtual, erect, diminished image.",
+      "answerPoints": [
+        "बनावट: उत्तल लेंस बीच में मोटा और किनारों पर पतला होता है, जबकि अवतल लेंस बीच में पतला और किनारों पर मोटा होता है।",
+        "किरण प्रभाव: उत्तल लेंस अभिसारी है (किरणें केंद्रित करता है), जबकि अवतल लेंस अपसारी है (किरणें फैलाता है)।",
+        "प्रतिबिंब: उत्तल लेंस वास्तविक व आभासी दोनों प्रतिबिंब बना सकता है, जबकि अवतल लेंस सदैव सीधा, आभासी और छोटा प्रतिबिंब बनाता है।"
+      ],
+      "answerPointsEn": [
+        "Shape: a convex lens is thicker in the middle and thinner at edges, whereas a concave lens is thinner in the middle and thicker at edges.",
+        "Action on rays: a convex lens converges light rays, whereas a concave lens diverges them.",
+        "Image: a convex lens can form both real and virtual images, whereas a concave lens always forms a virtual, erect, diminished image."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "physics7-pb-l1",
+      "chapterId": 1,
+      "chapterTitle": "ऊष्मा",
+      "chapterTitleEn": "Heat",
+      "topicId": "physics7-1-t2",
+      "topicCode": "1.2.2",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "समुद्र समीर (Sea breeze) और थल समीर (Land breeze) संवहन द्वारा किस प्रकार उत्पन्न होती हैं? साथ ही ठंडे और गरम क्षेत्रों में कपड़ों के रंग के चुनाव का वैज्ञानिक कारण समझाइए।",
+      "questionEn": "Explain how sea breeze and land breeze are caused by convection. Also explain the scientific reason behind choosing light and dark clothes in different seasons.",
+      "answer": "समुद्र समीर (दिन में): स्थल जल की तुलना में जल्दी गरम होता है, जिससे स्थल के ऊपर की वायु गरम होकर हल्की हो जाती है और ऊपर उठती है। इसका स्थान लेने के लिए समुद्र की ओर से ठंडी हवा स्थल की ओर बहती है, जिसे समुद्र समीर कहते हैं। थल समीर (रात में): रात में स्थल जल की अपेक्षा जल्दी ठंडा होता है; समुद्र के ऊपर की गरम हवा उठती है और स्थल से ठंडी हवा समुद्र की ओर बहती है। कपड़ों का रंग (विकिरण): गहरे रंग की वस्तुएँ ऊष्मीय विकिरण की अच्छी अवशोषक होती हैं, इसलिए सर्दियों में गहरे ऊनी कपड़े शरीर को गरम रखते हैं। हल्के/सफेद रंग अधिकांश ऊष्मीय विकिरण परावर्तित करते हैं, इसलिए गर्मियों में हल्के सूती कपड़े ठंडक देते हैं।",
+      "answerEn": "Sea breeze (daytime): land heats up faster than water; warm air over land becomes lighter and rises. Cooler air from the sea rushes in to take its place, producing a sea breeze. Land breeze (night): land cools faster than sea water; warm air over the sea rises and cool air from the land flows towards the sea. Colour of clothes (radiation): dark colours absorb more radiant heat, keeping us warmer in winter. Light/white colours reflect most incident heat radiation, keeping us comfortable and cool in summer.",
+      "answerPoints": [
+        "समुद्र समीर (दिन में): स्थल जल की तुलना में जल्दी गरम होता है, जिससे स्थल के ऊपर की वायु गरम होकर हल्की हो जाती है और ऊपर उठती है।",
+        "इसका स्थान लेने के लिए समुद्र की ओर से ठंडी हवा स्थल की ओर बहती है, जिसे समुद्र समीर कहते हैं।",
+        "थल समीर (रात में): रात में स्थल जल की अपेक्षा जल्दी ठंडा होता है; समुद्र के ऊपर की गरम हवा उठती है और स्थल से ठंडी हवा समुद्र की ओर बहती है।",
+        "कपड़ों का रंग (विकिरण): गहरे रंग की वस्तुएँ ऊष्मीय विकिरण की अच्छी अवशोषक होती हैं, इसलिए सर्दियों में गहरे ऊनी कपड़े शरीर को गरम रखते हैं।",
+        "हल्के/सफेद रंग अधिकांश ऊष्मीय विकिरण परावर्तित करते हैं, इसलिए गर्मियों में हल्के सूती कपड़े ठंडक देते हैं।"
+      ],
+      "answerPointsEn": [
+        "Sea breeze (daytime): land heats up faster than water; warm air over land becomes lighter and rises.",
+        "Cooler air from the sea rushes in to take its place, producing a sea breeze.",
+        "Land breeze (night): land cools faster than sea water; warm air over the sea rises and cool air from the land flows towards the sea.",
+        "Colour of clothes (radiation): dark colours absorb more radiant heat, keeping us warmer in winter.",
+        "Light/white colours reflect most incident heat radiation, keeping us comfortable and cool in summer."
+      ]
+    },
+    {
+      "id": "physics7-pb-l2",
+      "chapterId": 2,
+      "chapterTitle": "गति एवं समय",
+      "chapterTitleEn": "Motion and Time",
+      "topicId": "physics7-2-t1",
+      "topicCode": "2.1.3",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "दूरी-समय ग्राफ बनाने के मुख्य चरण लिखिए। एक उदाहरण (जैसे 1 मिनट में 1 km तय करती कार) द्वारा दिखाइए कि ग्राफ से चाल कैसे ज्ञात की जाती है और विभिन्न आकार क्या दर्शाते हैं।",
+      "questionEn": "Write the main steps for plotting a distance-time graph. Using an example (e.g., a car moving 1 km every minute), show how speed is found from the graph and what different shapes mean.",
+      "answer": "चरण 1: दो लंबवत अक्ष खींचें — क्षैतिज X-अक्ष पर समय और ऊर्ध्वाधर Y-अक्ष पर दूरी दर्शाएँ। चरण 2: डेटा के अनुसार दोनों अक्षों पर उपयुक्त पैमाना (जैसे 1 cm = 1 min और 1 cm = 1 km) चुनें। चरण 3: प्रत्येक (समय, दूरी) युग्म को बिंदु के रूप में अंकित करें और उन्हें जोड़ें। सीधी झुकी रेखा = एकसमान चाल; उदाहरण में 5 min में 5 km तय होने पर चाल = 5 km / 5 min = 1 km/min (60 km/h)। क्षैतिज रेखा (समय अक्ष के समानांतर) = वस्तु विराम में है; वक्र रेखा = असमान (बदलती) चाल।",
+      "answerEn": "Step 1: Draw two perpendicular axes — plot time on the horizontal X-axis and distance on the vertical Y-axis. Step 2: Choose convenient scales for both axes (e.g., 1 cm = 1 min and 1 cm = 1 km). Step 3: Plot each (time, distance) pair as a point and join the points smoothly. Inclined straight line = uniform speed; e.g., 5 km in 5 min gives speed = 5 km / 5 min = 1 km/min (60 km/h). Horizontal line = object at rest; curved line = non-uniform (changing) speed.",
+      "answerPoints": [
+        "चरण 1: दो लंबवत अक्ष खींचें — क्षैतिज X-अक्ष पर समय और ऊर्ध्वाधर Y-अक्ष पर दूरी दर्शाएँ।",
+        "चरण 2: डेटा के अनुसार दोनों अक्षों पर उपयुक्त पैमाना (जैसे 1 cm = 1 min और 1 cm = 1 km) चुनें।",
+        "चरण 3: प्रत्येक (समय, दूरी) युग्म को बिंदु के रूप में अंकित करें और उन्हें जोड़ें।",
+        "सीधी झुकी रेखा = एकसमान चाल; उदाहरण में 5 min में 5 km तय होने पर चाल = 5 km / 5 min = 1 km/min (60 km/h)।",
+        "क्षैतिज रेखा (समय अक्ष के समानांतर) = वस्तु विराम में है; वक्र रेखा = असमान (बदलती) चाल।"
+      ],
+      "answerPointsEn": [
+        "Step 1: Draw two perpendicular axes — plot time on the horizontal X-axis and distance on the vertical Y-axis.",
+        "Step 2: Choose convenient scales for both axes (e.g., 1 cm = 1 min and 1 cm = 1 km).",
+        "Step 3: Plot each (time, distance) pair as a point and join the points smoothly.",
+        "Inclined straight line = uniform speed; e.g., 5 km in 5 min gives speed = 5 km / 5 min = 1 km/min (60 km/h).",
+        "Horizontal line = object at rest; curved line = non-uniform (changing) speed."
+      ]
+    },
+    {
+      "id": "physics7-pb-l3",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा के प्रभाव",
+      "chapterTitleEn": "Electric Current and Its Effects",
+      "topicId": "physics7-3-t2",
+      "topicCode": "3.2.3",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "विद्युत घंटी (Electric bell) की संरचना और कार्यविधि का चरणबद्ध वर्णन कीजिए। साथ ही विद्युत परिपथ में फ्यूज व MCB के महत्व पर प्रकाश डालिए।",
+      "questionEn": "Describe the construction and step-by-step working of an electric bell. Also highlight the importance of a fuse and MCB in an electric circuit.",
+      "answer": "संरचना: विद्युत घंटी में एक विद्युत चुम्बक, लोहे की पट्टी (आर्मेचर), संपर्क पेंच, एक छोटा हथौड़ा, धातु की घंटी (गॉन्ग) तथा स्विच व बैटरी होते हैं। चरण 1: स्विच दबाने पर परिपथ पूरा होता है और विद्युत चुम्बक की कुंडली में धारा बहने से वह चुम्बक बन जाती है। चरण 2: चुम्बक लोहे के आर्मेचर को खींचता है, जिससे उससे जुड़ा हथौड़ा गॉन्ग पर टकराकर ध्वनि उत्पन्न करता है। चरण 3: आर्मेचर आगे बढ़ने पर संपर्क पेंच से संपर्क टूटता है, धारा रुकती है, चुम्बकत्व खत्म होता है और स्प्रिंग आर्मेचर को वापस लाती है। यह चक्र तेजी से दोहराता है जिससे लगातार घंटी बजती है। सुरक्षा: फ्यूज और MCB अतिभारण/लघुपथन होने पर तुरंत परिपथ तोड़कर उपकरणों और भवन को आग से बचाते हैं।",
+      "answerEn": "Construction: an electric bell has an electromagnet, an iron strip (armature) with hammer, contact screw, metal gong, switch, and battery. Step 1: Pressing the switch completes the circuit, magnetising the electromagnet. Step 2: The electromagnet pulls the iron armature, causing the hammer to strike the gong and produce sound. Step 3: As the armature moves, contact at the screw breaks, cutting current and demagnetising the core so the armature springs back. This make-and-break cycle repeats rapidly, causing continuous ringing. Safety: fuses and MCBs automatically break the circuit during overloading or short circuits, preventing fires and damage.",
+      "answerPoints": [
+        "संरचना: विद्युत घंटी में एक विद्युत चुम्बक, लोहे की पट्टी (आर्मेचर), संपर्क पेंच, एक छोटा हथौड़ा, धातु की घंटी (गॉन्ग) तथा स्विच व बैटरी होते हैं।",
+        "चरण 1: स्विच दबाने पर परिपथ पूरा होता है और विद्युत चुम्बक की कुंडली में धारा बहने से वह चुम्बक बन जाती है।",
+        "चरण 2: चुम्बक लोहे के आर्मेचर को खींचता है, जिससे उससे जुड़ा हथौड़ा गॉन्ग पर टकराकर ध्वनि उत्पन्न करता है।",
+        "चरण 3: आर्मेचर आगे बढ़ने पर संपर्क पेंच से संपर्क टूटता है, धारा रुकती है, चुम्बकत्व खत्म होता है और स्प्रिंग आर्मेचर को वापस लाती है।",
+        "यह चक्र तेजी से दोहराता है जिससे लगातार घंटी बजती है।",
+        "सुरक्षा: फ्यूज और MCB अतिभारण/लघुपथन होने पर तुरंत परिपथ तोड़कर उपकरणों और भवन को आग से बचाते हैं।"
+      ],
+      "answerPointsEn": [
+        "Construction: an electric bell has an electromagnet, an iron strip (armature) with hammer, contact screw, metal gong, switch, and battery.",
+        "Step 1: Pressing the switch completes the circuit, magnetising the electromagnet.",
+        "Step 2: The electromagnet pulls the iron armature, causing the hammer to strike the gong and produce sound.",
+        "Step 3: As the armature moves, contact at the screw breaks, cutting current and demagnetising the core so the armature springs back.",
+        "This make-and-break cycle repeats rapidly, causing continuous ringing.",
+        "Safety: fuses and MCBs automatically break the circuit during overloading or short circuits, preventing fires and damage."
+      ]
+    },
+    {
+      "id": "physics7-pb-l4",
+      "chapterId": 4,
+      "chapterTitle": "प्रकाश",
+      "chapterTitleEn": "Light",
+      "topicId": "physics7-4-t1",
+      "topicCode": "4.1.1",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "marks": 5,
+      "question": "सूर्य के प्रकाश का प्रिज्म द्वारा सात रंगों में विक्षेपण (Dispersion) समझाइए। साथ ही समतल, अवतल और उत्तल दर्पणों से बने प्रतिबिंबों की तुलना कीजिए।",
+      "questionEn": "Explain the dispersion of white sunlight into seven colours by a prism. Also compare the images formed by plane, concave, and convex mirrors.",
+      "answer": "विक्षेपण: जब सूर्य के श्वेत प्रकाश की पतली किरण को काँच के प्रिज्म से गुजारा जाता है, तो वह सात रंगों (बैंगनी, जामुनी, नीला, हरा, पीला, नारंगी, लाल — VIBGYOR) की पट्टी में बँट जाती है। न्यूटन की डिस्क (सात रंगों की घूमती चकती) के सफेद दिखने से सिद्ध होता है कि सातों रंग मिलकर पुनः श्वेत प्रकाश बनाते हैं। समतल दर्पण: सदैव आभासी, सीधा, वस्तु के बराबर और पार्श्व उल्टा प्रतिबिंब बनाता है। अवतल दर्पण: वस्तु की दूरी के अनुसार वास्तविक व उल्टा (छोटा या बड़ा) तथा बहुत पास रखने पर आभासी, सीधा व बड़ा प्रतिबिंब बनाता है। उत्तल दर्पण: वस्तु की किसी भी स्थिति के लिए सदैव आभासी, सीधा और वस्तु से छोटा प्रतिबिंब बनाता है।",
+      "answerEn": "Dispersion: passing a narrow beam of white sunlight through a glass prism splits it into seven rainbow colours (VIBGYOR). Spinning a seven-coloured Newton’s disc makes it look white, proving that white light is a mixture of seven colours. Plane mirror: always forms a virtual, erect, same-sized, laterally inverted image. Concave mirror: forms real and inverted images (diminished or magnified) depending on distance, and a virtual, erect, magnified image when very close. Convex mirror: always forms a virtual, erect, and diminished image regardless of object distance.",
+      "answerPoints": [
+        "विक्षेपण: जब सूर्य के श्वेत प्रकाश की पतली किरण को काँच के प्रिज्म से गुजारा जाता है, तो वह सात रंगों (बैंगनी, जामुनी, नीला, हरा, पीला, नारंगी, लाल — VIBGYOR) की पट्टी में बँट जाती है।",
+        "न्यूटन की डिस्क (सात रंगों की घूमती चकती) के सफेद दिखने से सिद्ध होता है कि सातों रंग मिलकर पुनः श्वेत प्रकाश बनाते हैं।",
+        "समतल दर्पण: सदैव आभासी, सीधा, वस्तु के बराबर और पार्श्व उल्टा प्रतिबिंब बनाता है।",
+        "अवतल दर्पण: वस्तु की दूरी के अनुसार वास्तविक व उल्टा (छोटा या बड़ा) तथा बहुत पास रखने पर आभासी, सीधा व बड़ा प्रतिबिंब बनाता है।",
+        "उत्तल दर्पण: वस्तु की किसी भी स्थिति के लिए सदैव आभासी, सीधा और वस्तु से छोटा प्रतिबिंब बनाता है।"
+      ],
+      "answerPointsEn": [
+        "Dispersion: passing a narrow beam of white sunlight through a glass prism splits it into seven rainbow colours (VIBGYOR).",
+        "Spinning a seven-coloured Newton’s disc makes it look white, proving that white light is a mixture of seven colours.",
+        "Plane mirror: always forms a virtual, erect, same-sized, laterally inverted image.",
+        "Concave mirror: forms real and inverted images (diminished or magnified) depending on distance, and a virtual, erect, magnified image when very close.",
+        "Convex mirror: always forms a virtual, erect, and diminished image regardless of object distance."
+      ]
+    }
+  ]
+}

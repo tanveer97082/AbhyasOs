@@ -1,0 +1,1105 @@
+{
+  "id": 1,
+  "unitId": "skt10-u1",
+  "unitLabel": "इकाई I · शेमुषी पाठ",
+  "titleHindi": "मङ्गलम्",
+  "titleEnglish": "Mangalam (Auspicious Invocation)",
+  "bsebMarksRange": "3–4 अंक",
+  "overview": "इस पाठ में मङ्गलाचरण के श्लोकों का अर्थ और उनका महत्व बताया गया है। शुभ आरंभ के लिए ईश-प्रार्थना कल्याण का मार्ग बताती है।",
+  "overviewEn": "This lesson explains the meanings and significance of invocation verses. Prayer to God for an auspicious beginning shows the path of welfare.",
+  "keyPointGroups": [
+    {
+      "heading": "1. मङ्गलम् — मुख्य अवधारणाएँ",
+      "points": [
+        "मङ्गलम्: शुभ प्रारंभ के लिए की जाने वाली प्रार्थना जो विघ्नों को दूर करती है।",
+        "शुभम्: कल्याणकारी और मंगलमय — किसी भी कार्य का शुभ प्रारंभ आवश्यक है।",
+        "प्रार्थना: ईश्वर से कल्याण की याचना जो शांतचित्त से की जाती है।",
+        "विघ्नः: कार्य में आने वाली बाधा जिसे मङ्गलाचरण से दूर किया जाता है।"
+      ]
+    },
+    {
+      "heading": "2. मङ्गलम् — प्रमुख तथ्य",
+      "points": [
+        "कल्याणम्: सबका भला चाहने का भाव जो मङ्गल श्लोकों का उद्देश्य है।",
+        "आशीर्वादः: बड़ों द्वारा दी जाने वाली शुभ कामना जो सफलता का आशीर्वाद है।",
+        "शान्तिः: मङ्गल पाठ से प्राप्त मानसिक शांति जो कार्य में एकाग्रता देती है।",
+        "सुमङ्गलम्: अत्यंत शुभ — शुभेच्छा के साथ किया गया आरंभ।"
+      ]
+    },
+    {
+      "heading": "3. मङ्गलाचरण एवं प्रार्थना-परिभाषाएँ",
+      "points": [
+        "मङ्गलाचरण शुभ कार्य के आरम्भ में विघ्न-निवारण के लिए किया जाता है।",
+        "मङ्गल के पर्याय: मङ्गलम्, शुभम्, कल्याणम्, शिवम्, भद्रम्।",
+        "गणेश-वन्दना का प्रयोजन निर्विघ्न कार्य-सिद्धि है: निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा।",
+        "ॐ शान्तिः तीन बार त्रिविध दुःख की शान्ति के लिए कहा जाता है।",
+        "मङ्गलम् नपुंसकलिङ्ग अकारान्त है, इसलिए हे मङ्गल सम्बोधन सही है।",
+        "मङ्गलाचरण के बाद प्रायः गुरु-वन्दना की जाती है: गुरुर्ब्रह्मा गुरुर्विष्णुः गुरुर्देवो महेश्वरः।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Mangalam (Auspicious Invocation) — Key Concepts",
+      "points": [
+        "Mangalam (Auspicious Beginning): The prayer for an auspicious start that removes obstacles.",
+        "Shubham (Auspicious): Welfare-giving and auspicious — an auspicious start of any work is necessary.",
+        "Prarthana (Prayer): Beseeching welfare from God done with a calm mind.",
+        "Vighnah (Obstacle): The obstruction coming in work removed by invocation."
+      ]
+    },
+    {
+      "heading": "2. Mangalam (Auspicious Invocation) — Important Facts",
+      "points": [
+        "Kalyanam (Welfare): The feeling of wishing well to all, the aim of invocation verses.",
+        "Ashirvadah (Blessing): The good wish given by elders that is a blessing for success.",
+        "Shantih (Peace): Mental peace obtained from invocation giving concentration in work.",
+        "Sumangalam (Highly Auspicious): Highly auspicious — a beginning made with good wishes."
+      ]
+    },
+    {
+      "heading": "3. Invocation and Prayer Terms",
+      "points": [
+        "Mangalacharana is a prayer at the beginning of an auspicious work to remove obstacles.",
+        "Synonyms of auspicious: मङ्गलम्, शुभम्, कल्याणम्, शिवम्, भद्रम्.",
+        "The Ganesha invocation asks for obstacle-free success: निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा.",
+        "ॐ शान्तिः is repeated three times for peace from the three kinds of suffering.",
+        "मङ्गलम् is a neuter a-ending noun, so the vocative हे मङ्गल is correct.",
+        "After the invocation a Guru salutation is common: गुरुर्ब्रह्मा गुरुर्विष्णुः गुरुर्देवो महेश्वरः."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मङ्गलम्",
+      "englishTerm": "Mangalam (Auspicious Beginning)",
+      "definition": "शुभ प्रारंभ के लिए की जाने वाली प्रार्थना जो विघ्नों को दूर करती है।"
+    },
+    {
+      "term": "शुभम्",
+      "englishTerm": "Shubham (Auspicious)",
+      "definition": "कल्याणकारी और मंगलमय — किसी भी कार्य का शुभ प्रारंभ आवश्यक है।"
+    },
+    {
+      "term": "प्रार्थना",
+      "englishTerm": "Prarthana (Prayer)",
+      "definition": "ईश्वर से कल्याण की याचना जो शांतचित्त से की जाती है।"
+    },
+    {
+      "term": "विघ्नः",
+      "englishTerm": "Vighnah (Obstacle)",
+      "definition": "कार्य में आने वाली बाधा जिसे मङ्गलाचरण से दूर किया जाता है।"
+    }
+  ],
+  "table": {
+    "title": "मङ्गलम् — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "मङ्गलम्",
+        "शुभ प्रारंभ के लिए की जाने वाली प्रार्थना जो विघ्नों को दूर करती है।"
+      ],
+      [
+        "शुभम्",
+        "कल्याणकारी और मंगलमय — किसी भी कार्य का शुभ प्रारंभ आवश्यक है।"
+      ],
+      [
+        "प्रार्थना",
+        "ईश्वर से कल्याण की याचना जो शांतचित्त से की जाती है।"
+      ],
+      [
+        "विघ्नः",
+        "कार्य में आने वाली बाधा जिसे मङ्गलाचरण से दूर किया जाता है।"
+      ],
+      [
+        "कल्याणम्",
+        "सबका भला चाहने का भाव जो मङ्गल श्लोकों का उद्देश्य है।"
+      ],
+      [
+        "आशीर्वादः",
+        "बड़ों द्वारा दी जाने वाली शुभ कामना जो सफलता का आशीर्वाद है।"
+      ],
+      [
+        "शान्तिः",
+        "मङ्गल पाठ से प्राप्त मानसिक शांति जो कार्य में एकाग्रता देती है।"
+      ],
+      [
+        "सुमङ्गलम्",
+        "अत्यंत शुभ — शुभेच्छा के साथ किया गया आरंभ।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Mangalam (Auspicious Invocation) — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Mangalam (Auspicious Beginning)",
+        "The prayer for an auspicious start that removes obstacles."
+      ],
+      [
+        "Shubham (Auspicious)",
+        "Welfare-giving and auspicious — an auspicious start of any work is necessary."
+      ],
+      [
+        "Prarthana (Prayer)",
+        "Beseeching welfare from God done with a calm mind."
+      ],
+      [
+        "Vighnah (Obstacle)",
+        "The obstruction coming in work removed by invocation."
+      ],
+      [
+        "Kalyanam (Welfare)",
+        "The feeling of wishing well to all, the aim of invocation verses."
+      ],
+      [
+        "Ashirvadah (Blessing)",
+        "The good wish given by elders that is a blessing for success."
+      ],
+      [
+        "Shantih (Peace)",
+        "Mental peace obtained from invocation giving concentration in work."
+      ],
+      [
+        "Sumangalam (Highly Auspicious)",
+        "Highly auspicious — a beginning made with good wishes."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "शुभ प्रारंभ के लिए की जाने वाली प्रार्थना जो विघ्नों को दूर करती है।",
+    "कल्याणकारी और मंगलमय — किसी भी कार्य का शुभ प्रारंभ आवश्यक है।",
+    "ईश्वर से कल्याण की याचना जो शांतचित्त से की जाती है।",
+    "कार्य में आने वाली बाधा जिसे मङ्गलाचरण से दूर किया जाता है।",
+    "सबका भला चाहने का भाव जो मङ्गल श्लोकों का उद्देश्य है।",
+    "बड़ों द्वारा दी जाने वाली शुभ कामना जो सफलता का आशीर्वाद है।",
+    "मङ्गल पाठ से प्राप्त मानसिक शांति जो कार्य में एकाग्रता देती है।",
+    "अत्यंत शुभ — शुभेच्छा के साथ किया गया आरंभ।",
+    "मङ्गल शब्द का अर्थ कल्याण है; इससे मङ्गलम्, मङ्गल्य, सुमङ्गल जैसे शब्द बनते हैं।",
+    "गणेश-वन्दना में वक्रतुण्ड और महाकाय विशेषण गणेश के लिए हैं।",
+    "ॐ शान्तिः शान्तिः शान्तिः उपनिषदों के अन्त में कहा जाता है।"
+  ],
+  "importantFactsEn": [
+    "The prayer for an auspicious start that removes obstacles.",
+    "Welfare-giving and auspicious — an auspicious start of any work is necessary.",
+    "Beseeching welfare from God done with a calm mind.",
+    "The obstruction coming in work removed by invocation.",
+    "The feeling of wishing well to all, the aim of invocation verses.",
+    "The good wish given by elders that is a blessing for success.",
+    "Mental peace obtained from invocation giving concentration in work.",
+    "Highly auspicious — a beginning made with good wishes.",
+    "मङ्गल means welfare; words like मङ्गलम्, मङ्गल्य and सुमङ्गल are formed from it.",
+    "In the Ganesha invocation, वक्रतुण्ड (curved trunk) and महाकाय (huge body) describe Ganesha.",
+    "ॐ शान्तिः शान्तिः शान्तिः is chanted at the end of Upanishadic texts."
+  ],
+  "mcqs": [
+    {
+      "id": "sanskrit10-ch1-m1",
+      "topicId": "sanskrit10-1-t1",
+      "subTopicId": "sanskrit10-1-t1-s1",
+      "topicCode": "1.1.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "‘मङ्गलाचरणम्’ का सही सन्धि-विच्छेद कौन-सा है?",
+      "questionEn": "Which is the correct sandhi-split of 'Mangalacharanam'?",
+      "options": [
+        "मङ्गल + आचरणम्",
+        "मङ्गला + चरणम्",
+        "मङ् + गलाचरणम्",
+        "मङ्गल + चरणम्"
+      ],
+      "optionsEn": [
+        "Mangala + Acharanam",
+        "Mangala + Charanam",
+        "Mang + Galacharanam",
+        "Mangala + Charanam"
+      ],
+      "correctIndex": 0,
+      "explanation": "मङ्गल + आचरणम् का सन्धि-रूप मङ्गलाचरणम् है; अ + आ मिलकर दीर्घ आ बनता है।",
+      "explanationEn": "The sandhi-form of Mangala + Acharanam is Mangalacharanam; a + aa forms long aa.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "‘मङ्गलाचरणम्’ का सही सन्धि-विच्छेद कौन-सा है?",
+      "ans": 0,
+      "exp": "मङ्गल + आचरणम् का सन्धि-रूप मङ्गलाचरणम् है; अ + आ मिलकर दीर्घ आ बनता है।"
+    },
+    {
+      "id": "sanskrit10-ch1-m2",
+      "topicId": "sanskrit10-1-t1",
+      "subTopicId": "sanskrit10-1-t1-s4",
+      "topicCode": "1.1.4",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "पाठ के भाव के अनुसार ‘विघ्नः’ किसे कहते हैं?",
+      "questionEn": "According to the lesson, what is called 'Vighnah'?",
+      "options": [
+        "बड़ों की शुभ कामना",
+        "कार्य में आने वाली बाधा",
+        "मानसिक शान्ति",
+        "कल्याणकारी आरम्भ"
+      ],
+      "optionsEn": [
+        "The good wish of elders",
+        "The obstruction arising in work",
+        "Mental peace",
+        "A welfare-giving beginning"
+      ],
+      "correctIndex": 1,
+      "explanation": "विघ्नः कार्य की बाधा है, जिसे मङ्गलाचरण से दूर किया जाता है।",
+      "explanationEn": "Vighnah is the obstruction in work, which is removed by invocation.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "पाठ के भाव के अनुसार ‘विघ्नः’ किसे कहते हैं?",
+      "ans": 1,
+      "exp": "विघ्नः कार्य की बाधा है, जिसे मङ्गलाचरण से दूर किया जाता है।"
+    },
+    {
+      "id": "sanskrit10-ch1-m3",
+      "topicId": "sanskrit10-1-t2",
+      "subTopicId": "sanskrit10-1-t2-s3",
+      "topicCode": "1.2.3",
+      "questionType": "statement",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्न कथनों में कौन-सा कथन पाठानुसार सही है?",
+      "questionEn": "Which of the following statements is correct according to the lesson?",
+      "options": [
+        "ॐ शान्तिः केवल एक बार कहा जाता है।",
+        "शान्ति-पाठ से एकाग्रता घटती है।",
+        "ॐ शान्तिः शान्तिः शान्तिः त्रिविध दुःख की शान्ति हेतु उपनिषदों के अन्त में कहा जाता है।",
+        "शान्तिः पुल्लिङ्ग शब्द है।"
+      ],
+      "optionsEn": [
+        "Om Shantih is spoken only once.",
+        "The peace-recitation reduces concentration.",
+        "Om Shantih Shantih Shantih is spoken at the end of the Upanishads for peace from the three kinds of suffering.",
+        "Shantih is a masculine word."
+      ],
+      "correctIndex": 2,
+      "explanation": "पाठ के अनुसार ॐ शान्तिः तीन बार त्रिविध दुःख की शान्ति के लिए कहा जाता है।",
+      "explanationEn": "According to the lesson, Om Shantih is spoken thrice for peace from the three kinds of suffering.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "निम्न कथनों में कौन-सा कथन पाठानुसार सही है?",
+      "ans": 2,
+      "exp": "पाठ के अनुसार ॐ शान्तिः तीन बार त्रिविध दुःख की शान्ति के लिए कहा जाता है।"
+    },
+    {
+      "id": "sanskrit10-ch1-m4",
+      "topicId": "sanskrit10-1-t1",
+      "subTopicId": "sanskrit10-1-t1-s1",
+      "topicCode": "1.1",
+      "questionType": "assertion-reason",
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT",
+      "question": "अभिकथन (A): मङ्गलाचरण शुभ कार्य के आरम्भ में किया जाता है। कारण (R): इसका प्रयोजन कार्य के विघ्नों का निवारण है। सही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Mangalacharan is performed at the beginning of an auspicious work. Reason (R): Its purpose is the removal of obstacles to the work. Choose the correct option.",
+      "options": [
+        "A और R दोनों गलत हैं।",
+        "A सही है, R गलत है।",
+        "A गलत है, R सही है।",
+        "A और R दोनों सही हैं और R, A का सही कारण है।"
+      ],
+      "optionsEn": [
+        "Both A and R are wrong.",
+        "A is correct, R is wrong.",
+        "A is wrong, R is correct.",
+        "Both A and R are correct and R is the correct reason for A."
+      ],
+      "correctIndex": 3,
+      "explanation": "मङ्गलाचरण का प्रयोजन ही विघ्न-निवारण है, इसलिए R, A का सही कारण है।",
+      "explanationEn": "The very purpose of Mangalacharan is removal of obstacles, so R correctly explains A.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "अभिकथन (A): मङ्गलाचरण शुभ कार्य के आरम्भ में किया जाता है। कारण (R): इसका प्रयोजन कार्य के विघ्नों का निवारण है। सही विकल्प चुनिए।",
+      "ans": 3,
+      "exp": "मङ्गलाचरण का प्रयोजन ही विघ्न-निवारण है, इसलिए R, A का सही कारण है।"
+    },
+    {
+      "id": "sanskrit10-ch1-m5",
+      "topicId": "sanskrit10-1-t1",
+      "subTopicId": "sanskrit10-1-t1-s2",
+      "topicCode": "1.1.2",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "question": "‘गुरुर्ब्रह्मा’ में सन्धि-विच्छेद कौन-सा है?",
+      "questionEn": "What is the sandhi-split in 'Gururbrahma'?",
+      "options": [
+        "गुरुः + ब्रह्मा",
+        "गुरु + ब्रह्मा",
+        "गुरोः + ब्रह्मा",
+        "गुरुम् + ब्रह्मा"
+      ],
+      "optionsEn": [
+        "Guruh + Brahma",
+        "Guru + Brahma",
+        "Guroh + Brahma",
+        "Gurum + Brahma"
+      ],
+      "correctIndex": 0,
+      "explanation": "गुरुः के विसर्ग का घोष वर्ण से पहले र् होकर गुरुर्ब्रह्मा बनता है।",
+      "explanationEn": "The visarga of Guruh becomes r before a voiced sound, forming Gururbrahma.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "‘गुरुर्ब्रह्मा’ में सन्धि-विच्छेद कौन-सा है?",
+      "ans": 0,
+      "exp": "गुरुः के विसर्ग का घोष वर्ण से पहले र् होकर गुरुर्ब्रह्मा बनता है।"
+    },
+    {
+      "id": "sanskrit10-ch1-m6",
+      "topicId": "sanskrit10-1-t1",
+      "subTopicId": "sanskrit10-1-t1-s3",
+      "topicCode": "1.1.3",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "‘सर्वकार्येषु’ पद में कौन-सी विभक्ति है?",
+      "questionEn": "Which case is there in the word 'Sarvakaryeshu'?",
+      "options": [
+        "प्रथमा बहुवचन",
+        "सप्तमी बहुवचन",
+        "तृतीया एकवचन",
+        "षष्ठी एकवचन"
+      ],
+      "optionsEn": [
+        "Nominative plural",
+        "Locative plural",
+        "Instrumental singular",
+        "Genitive singular"
+      ],
+      "correctIndex": 1,
+      "explanation": "कार्येषु सप्तमी बहुवचन का रूप है — ‘समस्त कार्यों में’।",
+      "explanationEn": "Karyeshu is the locative plural form — 'in all works'.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "‘सर्वकार्येषु’ पद में कौन-सी विभक्ति है?",
+      "ans": 1,
+      "exp": "कार्येषु सप्तमी बहुवचन का रूप है — ‘समस्त कार्यों में’।"
+    },
+    {
+      "id": "sanskrit10-ch1-m7",
+      "topicId": "sanskrit10-1-t2",
+      "subTopicId": "sanskrit10-1-t2-s1",
+      "topicCode": "1.2.1",
+      "questionType": "case-based",
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "NCERT",
+      "question": "छात्र परीक्षा आरम्भ करने से पहले शान्तचित्त होकर प्रार्थना करता है। पाठ के अनुसार इस प्रार्थना का मुख्य भाव क्या है?",
+      "questionEn": "Before beginning the examination, a student prays calmly. According to the lesson, what is the main sense of this prayer?",
+      "options": [
+        "केवल औपचारिकता निभाना",
+        "प्रश्नपत्र की कठिनाई जानना",
+        "विघ्न-निवारण एवं एकाग्रता के साथ कल्याण की कामना",
+        "सहपाठियों से सहायता माँगना"
+      ],
+      "optionsEn": [
+        "Only fulfilling a formality",
+        "Knowing the difficulty of the paper",
+        "Removal of obstacles and wishing welfare with concentration",
+        "Seeking help from classmates"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्रार्थना का भाव विघ्न-निवारण, कल्याण-कामना और शान्तचित्तता से एकाग्रता है।",
+      "explanationEn": "The sense of prayer is removal of obstacles, wish for welfare and concentration through calmness.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "छात्र परीक्षा आरम्भ करने से पहले शान्तचित्त होकर प्रार्थना करता है। पाठ के अनुसार इस प्रार्थना का मुख्य भाव क्या है?",
+      "ans": 2,
+      "exp": "प्रार्थना का भाव विघ्न-निवारण, कल्याण-कामना और शान्तचित्तता से एकाग्रता है।"
+    },
+    {
+      "id": "sanskrit10-ch1-m8",
+      "topicId": "sanskrit10-1-t1",
+      "subTopicId": "sanskrit10-1-t1-s2",
+      "topicCode": "1.1.2",
+      "questionType": "mcq",
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT",
+      "question": "‘हे मङ्गल’ सम्बोधन के विषय में सही कथन कौन-सा है?",
+      "questionEn": "Which statement about the vocative 'He Mangala' is correct?",
+      "options": [
+        "मङ्गलम् पुल्लिङ्ग उकारान्त शब्द है।",
+        "हे मङ्गल में कर्म कारक है।",
+        "यह तृतीया एकवचन है।",
+        "मङ्गलम् नपुंसकलिङ्ग अकारान्त है, इसलिए सम्बोधन में हे मङ्गल रूप बनता है।"
+      ],
+      "optionsEn": [
+        "Mangalam is a masculine u-stem word.",
+        "He Mangala is the object case.",
+        "It is instrumental singular.",
+        "Mangalam is a neuter a-stem, so the vocative form is He Mangala."
+      ],
+      "correctIndex": 3,
+      "explanation": "मङ्गलम् नपुंसक अकारान्त शब्द है; अतः सम्बोधन में हे मङ्गल कहा जाता है।",
+      "explanationEn": "Mangalam is a neuter a-stem word; hence He Mangala is used in the vocative.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "‘हे मङ्गल’ सम्बोधन के विषय में सही कथन कौन-सा है?",
+      "ans": 3,
+      "exp": "मङ्गलम् नपुंसक अकारान्त शब्द है; अतः सम्बोधन में हे मङ्गल कहा जाता है।"
+    },
+    {
+      "id": "sanskrit10-ch1-m9",
+      "topicId": "sanskrit10-1-t2",
+      "subTopicId": "sanskrit10-1-t2-s1",
+      "topicCode": "1.2.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "‘कल्याणम्’ का पाठानुकूल अर्थ कौन-सा है?",
+      "questionEn": "What is the lesson-conformant meaning of 'Kalyanam'?",
+      "options": [
+        "सबका भला चाहने का भाव",
+        "केवल धन-संचय",
+        "कार्य में बाधा",
+        "मन की चंचलता"
+      ],
+      "optionsEn": [
+        "The feeling of wishing well to all",
+        "Merely accumulating wealth",
+        "Obstruction in work",
+        "Restlessness of mind"
+      ],
+      "correctIndex": 0,
+      "explanation": "कल्याणम् का अर्थ है सबका भला चाहने का भाव, जो मङ्गल-श्लोकों का उद्देश्य है।",
+      "explanationEn": "Kalyanam means the feeling of wishing well to all, which is the aim of invocation verses.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "‘कल्याणम्’ का पाठानुकूल अर्थ कौन-सा है?",
+      "ans": 0,
+      "exp": "कल्याणम् का अर्थ है सबका भला चाहने का भाव, जो मङ्गल-श्लोकों का उद्देश्य है।"
+    },
+    {
+      "id": "sanskrit10-ch1-m10",
+      "topicId": "sanskrit10-1-t2",
+      "subTopicId": "sanskrit10-1-t2-s4",
+      "topicCode": "1.2",
+      "questionType": "statement",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "‘सुमङ्गलम्’ के विषय में कौन-सा कथन सही है?",
+      "questionEn": "Which statement about 'Sumangalam' is correct?",
+      "options": [
+        "सुमङ्गलम् का अर्थ शुभम् से कम है।",
+        "सुमङ्गलम् में सु उपसर्ग ‘अत्यंत’ का भाव देता है — अर्थात् अत्यंत शुभ।",
+        "सुमङ्गलम् विघ्न का पर्याय है।",
+        "सुमङ्गलम् केवल धन से सम्बन्धित शब्द है।"
+      ],
+      "optionsEn": [
+        "Sumangalam means less than Shubham.",
+        "In Sumangalam the prefix su gives the sense of 'highly' — i.e. highly auspicious.",
+        "Sumangalam is a synonym of Vighna.",
+        "Sumangalam is a word related only to wealth."
+      ],
+      "correctIndex": 1,
+      "explanation": "सु उपसर्ग के कारण सुमङ्गलम् का अर्थ अत्यंत शुभ है।",
+      "explanationEn": "Due to the prefix su, Sumangalam means highly auspicious.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "‘सुमङ्गलम्’ के विषय में कौन-सा कथन सही है?",
+      "ans": 1,
+      "exp": "सु उपसर्ग के कारण सुमङ्गलम् का अर्थ अत्यंत शुभ है।"
+    },
+    {
+      "id": "sanskrit10-ch1-m11",
+      "topicId": "sanskrit10-1-t1",
+      "subTopicId": "sanskrit10-1-t1-s3",
+      "topicCode": "1.1.3",
+      "questionType": "mcq",
+      "difficulty": "hard",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "question": "‘निर्विघ्नम्’ पद का सही विग्रह कौन-सा है?",
+      "questionEn": "Which is the correct vigraha of the word 'Nirvighnam'?",
+      "options": [
+        "न + विघ्नम् (केवल निषेध)",
+        "निर्गतं धनं यस्मात्",
+        "विगतं विघ्नं यस्मात् — विघ्नरहित",
+        "वि + घ्नम्"
+      ],
+      "optionsEn": [
+        "Na + Vighnam (mere negation)",
+        "Nirgatam dhanam yasmat",
+        "Vigatam vighnam yasmat — free from obstacle",
+        "Vi + Ghnam"
+      ],
+      "correctIndex": 2,
+      "explanation": "निर्विघ्नम् बहुव्रीहि है — विगतं विघ्नं यस्मात्, अर्थात् विघ्नरहित कार्य।",
+      "explanationEn": "Nirvighnam is a bahuvrihi — vigatam vighnam yasmat, i.e. work free from obstacle.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "‘निर्विघ्नम्’ पद का सही विग्रह कौन-सा है?",
+      "ans": 2,
+      "exp": "निर्विघ्नम् बहुव्रीहि है — विगतं विघ्नं यस्मात्, अर्थात् विघ्नरहित कार्य।"
+    },
+    {
+      "id": "sanskrit10-ch1-m12",
+      "topicId": "sanskrit10-1-t2",
+      "subTopicId": "sanskrit10-1-t2-s2",
+      "topicCode": "1.2.2",
+      "questionType": "statement",
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT",
+      "question": "‘गुरुर्ब्रह्मा गुरुर्विष्णुः’ पंक्ति के भाव के विषय में सही कथन है:",
+      "questionEn": "The correct statement about the sense of the line 'Gururbrahma Gururvishnuh' is:",
+      "options": [
+        "गुरु को केवल मनुष्य बताया गया है।",
+        "यह पंक्ति गणेश के विशेषणों की है।",
+        "इसमें गुरु का कोई स्थान नहीं है।",
+        "गुरु को ब्रह्मा, विष्णु और महेश के समान पूज्य बताया गया है।"
+      ],
+      "optionsEn": [
+        "The guru is described merely as a human.",
+        "This line contains Ganesh's epithets.",
+        "The guru has no place in it.",
+        "The guru is shown venerable equal to Brahma, Vishnu and Mahesh."
+      ],
+      "correctIndex": 3,
+      "explanation": "गुरु-वन्दना में गुरु को ब्रह्मा, विष्णु और महेश्वर के समान बताया गया है।",
+      "explanationEn": "In Guru-Vandana the guru is presented as equal to Brahma, Vishnu and Mahesh.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "‘गुरुर्ब्रह्मा गुरुर्विष्णुः’ पंक्ति के भाव के विषय में सही कथन है:",
+      "ans": 3,
+      "exp": "गुरु-वन्दना में गुरु को ब्रह्मा, विष्णु और महेश्वर के समान बताया गया है।"
+    },
+    {
+      "id": "sanskrit10-ch1-m13",
+      "topicId": "sanskrit10-1-t1",
+      "subTopicId": "sanskrit10-1-t1-s1",
+      "topicCode": "1.1.1",
+      "questionType": "assertion-reason",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): प्रार्थना शान्तचित्त से की जाती है। कारण (R): शान्त मन से की गई प्रार्थना कार्य में एकाग्रता देती है। सही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Prayer is made with a calm mind. Reason (R): Prayer made with a calm mind gives concentration in work. Choose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं और R, A का सही कारण है।",
+        "A सही है, R गलत है।",
+        "A गलत है, R सही है।",
+        "A और R दोनों गलत हैं।"
+      ],
+      "optionsEn": [
+        "Both A and R are correct and R is the correct reason for A.",
+        "A is correct, R is wrong.",
+        "A is wrong, R is correct.",
+        "Both A and R are wrong."
+      ],
+      "correctIndex": 0,
+      "explanation": "पाठ के अनुसार प्रार्थना शान्तचित्त से होती है और उससे कार्य में एकाग्रता मिलती है।",
+      "explanationEn": "According to the lesson, prayer is made with a calm mind and it gives concentration in work.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "अभिकथन (A): प्रार्थना शान्तचित्त से की जाती है। कारण (R): शान्त मन से की गई प्रार्थना कार्य में एकाग्रता देती है। सही विकल्प चुनिए।",
+      "ans": 0,
+      "exp": "पाठ के अनुसार प्रार्थना शान्तचित्त से होती है और उससे कार्य में एकाग्रता मिलती है।"
+    },
+    {
+      "id": "sanskrit10-ch1-m14",
+      "topicId": "sanskrit10-1-t2",
+      "subTopicId": "sanskrit10-1-t2-s3",
+      "topicCode": "1.2.3",
+      "questionType": "case-based",
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "NCERT",
+      "question": "विद्यालय-सभा में ‘ॐ शान्तिः शान्तिः शान्तिः’ का उच्चारण हुआ। पाठानुसार इसका प्रयोजन क्या है?",
+      "questionEn": "In the school assembly 'Om Shantih Shantih Shantih' was recited. According to the lesson, what is its purpose?",
+      "options": [
+        "सभा आरम्भ होने की सूचना मात्र",
+        "त्रिविध दुःख की शान्ति की कामना",
+        "छात्रों को चुप कराना",
+        "अनुशासनहीनता बढ़ाना"
+      ],
+      "optionsEn": [
+        "Merely signalling the start of assembly",
+        "Wishing peace from the three kinds of suffering",
+        "Silencing the students",
+        "Increasing indiscipline"
+      ],
+      "correctIndex": 1,
+      "explanation": "ॐ शान्तिः त्रिविध दुःख की शान्ति के लिए कहा जाता है।",
+      "explanationEn": "Om Shantih is spoken for peace from the three kinds of suffering.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "विद्यालय-सभा में ‘ॐ शान्तिः शान्तिः शान्तिः’ का उच्चारण हुआ। पाठानुसार इसका प्रयोजन क्या है?",
+      "ans": 1,
+      "exp": "ॐ शान्तिः त्रिविध दुःख की शान्ति के लिए कहा जाता है।"
+    },
+    {
+      "id": "sanskrit10-ch1-m15",
+      "topicId": "sanskrit10-1-t2",
+      "subTopicId": "sanskrit10-1-t2-s2",
+      "topicCode": "1.2.2",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्न में कौन-सा पद ‘मङ्गल’ का पर्यायवाची भाव देता है?",
+      "questionEn": "Which of the following gives a synonym-sense of 'Mangala'?",
+      "options": [
+        "विघ्नः",
+        "मनोरथः",
+        "शिवम्",
+        "भाग्यम्"
+      ],
+      "optionsEn": [
+        "Vighnah",
+        "Manorathah",
+        "Shivam",
+        "Bhagyam"
+      ],
+      "correctIndex": 2,
+      "explanation": "मङ्गल के पर्याय शुभम्, कल्याणम्, शिवम् और भद्रम् बताए गए हैं।",
+      "explanationEn": "The synonyms of Mangala are stated as Shubham, Kalyanam, Shivam and Bhadram.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "निम्न में कौन-सा पद ‘मङ्गल’ का पर्यायवाची भाव देता है?",
+      "ans": 2,
+      "exp": "मङ्गल के पर्याय शुभम्, कल्याणम्, शिवम् और भद्रम् बताए गए हैं।"
+    },
+    {
+      "id": "sanskrit10-ch1-m16",
+      "topicId": "sanskrit10-1-t1",
+      "subTopicId": "sanskrit10-1-t1-s4",
+      "topicCode": "1.1.4",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT",
+      "question": "गणेश-वन्दना में ‘वक्रतुण्ड’ और ‘महाकाय’ विशेषण किसके लिए हैं?",
+      "questionEn": "In Ganesh-Vandana, the epithets 'Vakratunda' and 'Mahakaya' are for whom?",
+      "options": [
+        "गुरु के लिए",
+        "ब्रह्मा के लिए",
+        "शिव के लिए",
+        "गणेश के लिए"
+      ],
+      "optionsEn": [
+        "For the guru",
+        "For Brahma",
+        "For Shiva",
+        "For Ganesh"
+      ],
+      "correctIndex": 3,
+      "explanation": "पाठ-सन्दर्भ के अनुसार वक्रतुण्ड और महाकाय विशेषण गणेश के लिए हैं।",
+      "explanationEn": "According to the lesson-context, Vakratunda and Mahakaya are epithets of Ganesh.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "गणेश-वन्दना में ‘वक्रतुण्ड’ और ‘महाकाय’ विशेषण किसके लिए हैं?",
+      "ans": 3,
+      "exp": "पाठ-सन्दर्भ के अनुसार वक्रतुण्ड और महाकाय विशेषण गणेश के लिए हैं।"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "sanskrit10-ch1-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "sanskrit10-1-t1",
+      "difficulty": "vvi",
+      "source": "vvi",
+      "question": "कार्यारम्भ में मङ्गलाचरण किस प्रयोजन से किया जाता है? किन्हीं दो बिंदुओं में लिखिए।",
+      "questionEn": "For what purpose is Mangalacharan performed at the beginning of a work? Write in any two points.",
+      "answerPoints": [
+        "विघ्न-निवारण हेतु — कार्य की बाधाएँ दूर हों।",
+        "सबके कल्याण की कामना एवं शान्तचित्तता हेतु, जिससे कार्य एकाग्रता से पूर्ण हो।"
+      ],
+      "answerPointsEn": [
+        "For removal of obstacles — so that hindrances to work are removed.",
+        "For wishing welfare to all and for calmness of mind, so that work is completed with concentration."
+      ],
+      "chapterId": 1
+    },
+    {
+      "id": "sanskrit10-ch1-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "sanskrit10-1-t1",
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "‘मङ्गलाचरणम्’ का सन्धि-विच्छेद कीजिए और सन्धि का नाम लिखिए।",
+      "questionEn": "Split 'Mangalacharanam' and write the name of the sandhi.",
+      "answerPoints": [
+        "विच्छेद: मङ्गल + आचरणम्।",
+        "सन्धि: सवर्णदीर्घ — अ + आ = आ।"
+      ],
+      "answerPointsEn": [
+        "Split: Mangala + Acharanam.",
+        "Sandhi: Savarnadirgha — a + aa = aa."
+      ],
+      "chapterId": 1
+    },
+    {
+      "id": "sanskrit10-ch1-s3",
+      "year": "Expected 2027",
+      "marks": 2,
+      "topicId": "sanskrit10-1-t2",
+      "difficulty": "vvi",
+      "source": "vvi",
+      "question": "‘ॐ शान्तिः शान्तिः शान्तिः’ — यह पाठांश क्यों कहा जाता है? दो कारण (बिंदु) दीजिए।",
+      "questionEn": "'Om Shantih Shantih Shantih' — why is this passage spoken? Give two reasons (points).",
+      "answerPoints": [
+        "त्रिविध दुःख की शान्ति के लिए।",
+        "यह उपनिषदों के अन्त में कहा जाता है और मानसिक शान्ति से एकाग्रता मिलती है।"
+      ],
+      "answerPointsEn": [
+        "For peace from the three kinds of suffering.",
+        "It is spoken at the end of the Upanishads and mental peace brings concentration."
+      ],
+      "chapterId": 1
+    },
+    {
+      "id": "sanskrit10-ch1-s4",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "sanskrit10-1-t1",
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "‘हे मङ्गल’ में सम्बोधन-रूप क्यों है? पद का लिङ्ग और प्रकार बताइए।",
+      "questionEn": "Why is 'He Mangala' in the vocative form? State the gender and type of the word.",
+      "answerPoints": [
+        "मङ्गलम् नपुंसकलिङ्ग अकारान्त शब्द है।",
+        "अतः सम्बोधन में हे के साथ प्रथमा का सम्बोधन-रूप ‘हे मङ्गल’ बनता है।"
+      ],
+      "answerPointsEn": [
+        "Mangalam is a neuter a-stem word.",
+        "Hence in the vocative, with He, the vocative form 'He Mangala' is formed."
+      ],
+      "chapterId": 1
+    },
+    {
+      "id": "sanskrit10-ch1-s5",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "sanskrit10-1-t1",
+      "difficulty": "hard",
+      "source": "practice",
+      "question": "‘शुभम्’, ‘कल्याणम्’ और ‘सुमङ्गलम्’ — इन तीनों के अर्थ-भाव में अंतर स्पष्ट कीजिए।",
+      "questionEn": "'Shubham', 'Kalyanam' and 'Sumangalam' — clarify the difference in the sense of these three.",
+      "answerPoints": [
+        "शुभम् — कल्याणकारी एवं मंगलमय आरम्भ।",
+        "कल्याणम् — सबका भला चाहने का भाव।",
+        "सुमङ्गलम् — सु उपसर्ग से अत्यंत शुभ आरम्भ।"
+      ],
+      "answerPointsEn": [
+        "Shubham — a welfare-giving, auspicious beginning.",
+        "Kalyanam — the feeling of wishing well to all.",
+        "Sumangalam — with the prefix su, a highly auspicious beginning."
+      ],
+      "chapterId": 1,
+      "topicCode": "1.1",
+      "subTopicId": "sanskrit10-1-t1-s1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "sanskrit10-ch1-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "sanskrit10-1-t1",
+      "difficulty": "vvi",
+      "source": "vvi",
+      "question": "‘मङ्गलम्’ पाठ के भाव को पाँच बिंदुओं में स्पष्ट कीजिए — मङ्गलाचरण, प्रार्थना, कल्याण और शान्ति को जोड़कर लिखिए।",
+      "questionEn": "Explain the sense of the lesson 'Mangalam' in five points — linking Mangalacharan, prayer, welfare and peace.",
+      "answerPoints": [
+        "[1 अंक] मङ्गलाचरण शुभ कार्य के आरम्भ में विघ्न-निवारण हेतु किया जाता है।",
+        "[1 अंक] प्रार्थना शान्तचित्त से ईश्वर से कल्याण की याचना है।",
+        "[1 अंक] कल्याणम् सबका भला चाहने का भाव है — यही मङ्गल-श्लोकों का उद्देश्य है।",
+        "[1 अंक] बड़ों का आशीर्वाद शुभ कामना के रूप में सफलता का आशीर्वाद बनता है।",
+        "[1 अंक] मङ्गल-पाठ से मानसिक शान्ति और कार्य में एकाग्रता प्राप्त होती है।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Mangalacharan is performed at the beginning of an auspicious work for removal of obstacles.",
+        "[1 mark] Prayer is the appeal for welfare made to God with a calm mind.",
+        "[1 mark] Kalyanam is the feeling of wishing well to all — this itself is the aim of invocation verses.",
+        "[1 mark] The blessing of elders becomes, as a good wish, a blessing for success.",
+        "[1 mark] Mental peace and concentration in work are obtained from invocation."
+      ],
+      "chapterId": 1,
+      "topicCode": "1.1",
+      "subTopicId": "sanskrit10-1-t1-s1"
+    },
+    {
+      "id": "sanskrit10-ch1-l2",
+      "year": "Expected 2027",
+      "marks": 5,
+      "topicId": "sanskrit10-1-t1",
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "question": "निम्न पदों का विश्लेषण कीजिए — (क) मङ्गलाचरणम् (सन्धि) (ख) निर्विघ्नम् (विग्रह) (ग) सर्वकार्येषु (विभक्ति)। प्रत्येक के लिए नियम सहित उत्तर लिखिए।",
+      "questionEn": "Analyse the following words — (a) Mangalacharanam (sandhi) (b) Nirvighnam (vigraha) (c) Sarvakaryeshu (case). Write the answer with the rule for each.",
+      "answerPoints": [
+        "[2 अंक] मङ्गलाचरणम् = मङ्गल + आचरणम्; सवर्णदीर्घ सन्धि (अ + आ = आ)।",
+        "[2 अंक] निर्विघ्नम् का विग्रह — विगतं विघ्नं यस्मात्; यह बहुव्रीहि समास है, अर्थात् विघ्नरहित।",
+        "[1 अंक] सर्वकार्येषु सप्तमी बहुवचन है — ‘समस्त कार्यों में’।"
+      ],
+      "answerPointsEn": [
+        "[2 marks] Mangalacharanam = Mangala + Acharanam; savarnadirgha sandhi (a + aa = aa).",
+        "[2 marks] Vigraha of Nirvighnam — vigatam vighnam yasmat; it is a bahuvrihi compound, i.e. free from obstacle.",
+        "[1 mark] Sarvakaryeshu is locative plural — 'in all works'."
+      ],
+      "chapterId": 1
+    },
+    {
+      "id": "sanskrit10-ch1-l3",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "sanskrit10-1-t1",
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "गणेश-वन्दना और गुरु-वन्दना के प्रसंगों को पाठ-भाव सहित समझाइए।",
+      "questionEn": "Explain the contexts of Ganesh-Vandana and Guru-Vandana along with the lesson-sense.",
+      "answerPoints": [
+        "[2 अंक] गणेश-वन्दना में वक्रतुण्ड और महाकाय विशेषण गणेश के लिए हैं; प्रार्थना का भाव है — सर्वकार्येषु सदा निर्विघ्नता।",
+        "[2 अंक] मङ्गलाचरण के बाद प्रायः गुरु-वन्दना की जाती है — गुरुर्ब्रह्मा गुरुर्विष्णुः गुरुर्देवो महेश्वरः।",
+        "[1 अंक] दोनों वन्दनाएँ कार्य-सिद्धि और ज्ञान-प्राप्ति के शुभ आरम्भ का भाव देती हैं।"
+      ],
+      "answerPointsEn": [
+        "[2 marks] In Ganesh-Vandana, Vakratunda and Mahakaya are epithets of Ganesh; the sense of the prayer is — always obstacle-freedom in all works.",
+        "[2 marks] After Mangalacharan, Guru-Vandana is usually offered — Gururbrahma Gururvishnuh Gururdevo Maheshwarah.",
+        "[1 mark] Both vandanās convey the sense of an auspicious beginning for accomplishment of work and attainment of knowledge."
+      ],
+      "chapterId": 1
+    }
+  ],
+  "fullNotesHtml": "<section class=\"chapter-notes\"><h2>अध्याय 1: मङ्गलम्</h2><p>संस्कृत पाठ्यपुस्तक शेमुषी का प्रथम पाठ <strong>मङ्गलम्</strong> मङ्गलाचरण के श्लोकों का अर्थ और महत्व समझाता है। किसी भी शुभ कार्य का आरम्भ ईश-प्रार्थना के साथ किया जाता है, ताकि कार्य निर्विघ्न पूर्ण हो और मन शान्त एवं एकाग्र रहे। यह पाठ छोटा है, परंतु बोर्ड परीक्षा में अर्थ, शब्दार्थ, सन्धि-विच्छेद और विभक्ति-प्रयोग की दृष्टि से अत्यंत महत्वपूर्ण है।</p><p>पाठ का मूल भाव यही है कि शुभ आरम्भ ही कल्याण का मार्ग है। प्रार्थना केवल औपचारिक शब्द नहीं है; वह <strong>विघ्न-निवारण, कल्याण-कामना और मानसिक शान्ति</strong> का साधन है। इसलिए छात्र को प्रत्येक मङ्गल-पद का अर्थ ही नहीं, उसका प्रयोग-संदर्भ भी स्मरण रखना चाहिए।</p><div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 210\" width=\"100%\" role=\"img\" aria-label=\"grammar schematic\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"202\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">मङ्गलाचरण — सन्धि वृक्ष</text><rect x=\"24\" y=\"58\" width=\"150\" height=\"72\" rx=\"10\" fill=\"#2563eb\" fill-opacity=\"0.12\" stroke=\"#2563eb\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">मङ्गल</text><text x=\"186\" y=\"100\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text><rect x=\"192\" y=\"58\" width=\"150\" height=\"72\" rx=\"10\" fill=\"#059669\" fill-opacity=\"0.12\" stroke=\"#059669\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">+</text><text x=\"354\" y=\"100\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text><rect x=\"360\" y=\"58\" width=\"150\" height=\"72\" rx=\"10\" fill=\"#d97706\" fill-opacity=\"0.12\" stroke=\"#d97706\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">आचरणम्</text><text x=\"522\" y=\"100\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text><rect x=\"528\" y=\"58\" width=\"150\" height=\"72\" rx=\"10\" fill=\"#7c3aed\" fill-opacity=\"0.12\" stroke=\"#7c3aed\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">मङ्गलाचरणम्</text><text x=\"360\" y=\"172\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"currentColor\">अ + आ = आ · सवर्णदीर्घ सन्धि</text></svg></div><h3>1. पाठ परिचय एवं संदर्भ</h3><p>मङ्गलम् पाठ मङ्गलाचरण के श्लोकों पर आधारित है। भारतीय परम्परा में ग्रन्थ, अध्ययन, यज्ञ या किसी भी शुभ कार्य का आरम्भ मङ्गलाचरण से होता है। पाठ में बताया गया है कि ईश-प्रार्थना कार्य के विघ्नों को दूर करती है, सबके कल्याण की भावना उत्पन्न करती है और शान्ति प्रदान करती है। गणेश-वन्दना का प्रयोजन भी यही है — निर्विघ्न कार्य-सिद्धि। पाठ के अंत में ॐ शान्तिः शान्तिः शान्तिः का भाव भी समझाया गया है, जो त्रिविध दुःखों की शान्ति का सूचक है।</p><h3>2. श्लोक / गद्यांश अर्थ</h3><h4>मङ्गलाचरण का प्रयोजन</h4><p>मङ्गलाचरण शुभ कार्य के आरम्भ में विघ्न-निवारण के लिए किया जाता है। जब मन शान्तचित्त होता है तब वही कार्य एकाग्रता से पूर्ण होता है। बड़े-बुजुर्गों का आशीर्वाद भी इसी भाव का विस्तार है — शुभ कामना सफलता का आशीर्वाद बनती है। अतः परीक्षा में जब मङ्गलाचरण का उद्देश्य पूछा जाए तो केवल 'प्रार्थना' न लिखकर विघ्न-निवारण, कल्याण-कामना और शान्ति — ये तीनों बिंदु लिखने चाहिए।</p><h4>गणेश-वन्दना और गुरु-वन्दना</h4><p>पाठ-सन्दर्भ में गणेश-वन्दना में वक्रतुण्ड और महाकाय विशेषण गणेश के लिए प्रयुक्त बताए गए हैं, और प्रार्थना का भाव है — निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा, अर्थात् हे देव, मेरे समस्त कार्यों में सदा निर्विघ्नता करें। मङ्गलाचरण के बाद प्रायः गुरु-वन्दना की जाती है — गुरुर्ब्रह्मा गुरुर्विष्णुः गुरुर्देवो महेश्वरः — क्योंकि गुरु का स्थान ब्रह्मा, विष्णु और महेश के समान माना गया है। ये दोनों प्रसंग परीक्षा में अर्थ-प्रश्नों के रूप में आ सकते हैं।</p><h4>शान्ति-पाठ का भाव</h4><p>ॐ शान्तिः शान्तिः शान्तिः उपनिषदों के अन्त में कहा जाता है। एक ही शब्द की त्रिवार आवृत्ति इस बात का संकेत है कि शान्ति बाहरी पुस्तक-पाठ से नहीं, भीतर से प्राप्त होती है। पाठ के अनुसार मङ्गल-पाठ से प्राप्त मानसिक शान्ति कार्य में एकाग्रता देती है। छात्र को ध्यान रखना चाहिए कि शान्तिः स्त्रीलिङ्ग शब्द है और इसका प्रयोग यहाँ शान्ति की कामना के भाव में हुआ है, किसी घटना के वर्णन में नहीं।</p><h3>3. घटना / भाव सारांश</h3><ul><li>मङ्गलम् शुभ प्रारम्भ के लिए की जाने वाली प्रार्थना है, जो विघ्नों को दूर करती है।</li><li>शुभम् का भाव है कल्याणकारी और मंगलमय — किसी भी कार्य का शुभ प्रारम्भ आवश्यक है।</li><li>प्रार्थना शान्तचित्त से ईश्वर से कल्याण की याचना है।</li><li>कल्याणम् सबका भला चाहने का भाव है, जो मङ्गल-श्लोकों का उद्देश्य है।</li><li>गणेश-वन्दना का प्रयोजन निर्विघ्न कार्य-सिद्धि है; गुरु-वन्दना में गुरु को ब्रह्मा, विष्णु और महेश के समान बताया गया है।</li><li>ॐ शान्तिः शान्तिः शान्तिः त्रिविध दुःख की शान्ति के लिए उपनिषदों के अन्त में कहा जाता है।</li></ul><h3>4. प्रमुख शब्दार्थ</h3><table><thead><tr><th>पद</th><th>अर्थ एवं पाठ-प्रयोग</th></tr></thead><tbody><tr><td><strong>मङ्गलम्</strong></td><td>शुभ प्रारम्भ के लिए की जाने वाली प्रार्थना, जो विघ्नों को दूर करती है। यह नपुंसकलिङ्ग अकारान्त शब्द है।</td></tr><tr><td><strong>शुभम्</strong></td><td>कल्याणकारी और मंगलमय। किसी भी कार्य का शुभ प्रारम्भ आवश्यक माना गया है।</td></tr><tr><td><strong>प्रार्थना</strong></td><td>ईश्वर से कल्याण की याचना, जो शान्तचित्त से की जाती है।</td></tr><tr><td><strong>विघ्नः</strong></td><td>कार्य में आने वाली बाधा, जिसे मङ्गलाचरण से दूर किया जाता है।</td></tr><tr><td><strong>कल्याणम्</strong></td><td>सबका भला चाहने का भाव, जो मङ्गल-श्लोकों का उद्देश्य है।</td></tr><tr><td><strong>आशीर्वादः</strong></td><td>बड़ों द्वारा दी जाने वाली शुभ कामना, जो सफलता का आशीर्वाद है।</td></tr><tr><td><strong>शान्तिः</strong></td><td>मङ्गल-पाठ से प्राप्त मानसिक शान्ति, जो कार्य में एकाग्रता देती है।</td></tr><tr><td><strong>सुमङ्गलम्</strong></td><td>अत्यंत शुभ — शुभेच्छा के साथ किया गया आरम्भ।</td></tr></tbody></table><h4>मङ्गलम् (Mangalam (Auspicious Beginning))</h4><p>शुभ प्रारम्भ के लिए की जाने वाली प्रार्थना, जो विघ्नों को दूर करती है। यह नपुंसकलिङ्ग अकारान्त शब्द है। वाक्य-प्रयोग में मङ्गलम् का अर्थ केवल 'शुभ' नहीं, बल्कि शुभ आरम्भ की प्रार्थना भी है। परीक्षा में इस पद से अर्थ, पर्याय, सन्धि-विच्छेद या वाक्य-प्रयोग पूछा जा सकता है; अतः पद का रूप, लिङ्ग और पाठ-संदर्भ तीनों एक साथ स्मरण रखें।</p><h4>शुभम् (Shubham (Auspicious))</h4><p>कल्याणकारी और मंगलमय। किसी भी कार्य का शुभ प्रारम्भ आवश्यक माना गया है। शुभम् मङ्गल का पर्यायवाची भाव लिए है और परीक्षा में अर्थ-विकल्प में इसका भेद पकड़ना महत्वपूर्ण है। परीक्षा में इस पद से अर्थ, पर्याय, सन्धि-विच्छेद या वाक्य-प्रयोग पूछा जा सकता है; अतः पद का रूप, लिङ्ग और पाठ-संदर्भ तीनों एक साथ स्मरण रखें।</p><h4>प्रार्थना (Prarthana (Prayer))</h4><p>ईश्वर से कल्याण की याचना, जो शान्तचित्त से की जाती है। प्रार्थना को पाठ में मन की शान्ति और कल्याण-कामना से जोड़ा गया है। परीक्षा में इस पद से अर्थ, पर्याय, सन्धि-विच्छेद या वाक्य-प्रयोग पूछा जा सकता है; अतः पद का रूप, लिङ्ग और पाठ-संदर्भ तीनों एक साथ स्मरण रखें।</p><h4>विघ्नः (Vighnah (Obstacle))</h4><p>कार्य में आने वाली बाधा, जिसे मङ्गलाचरण से दूर किया जाता है। निर्विघ्नम् पद विघ्न से ही बना है — विघ्न-रहित अर्थात् बाधारहित। परीक्षा में इस पद से अर्थ, पर्याय, सन्धि-विच्छेद या वाक्य-प्रयोग पूछा जा सकता है; अतः पद का रूप, लिङ्ग और पाठ-संदर्भ तीनों एक साथ स्मरण रखें।</p><h4>कल्याणम् (Kalyanam (Welfare))</h4><p>सबका भला चाहने का भाव, जो मङ्गल-श्लोकों का उद्देश्य है। कल्याणम् को मङ्गल के पर्यायों में गिना गया है — मङ्गलम्, शुभम्, कल्याणम्, शिवम्, भद्रम्। परीक्षा में इस पद से अर्थ, पर्याय, सन्धि-विच्छेद या वाक्य-प्रयोग पूछा जा सकता है; अतः पद का रूप, लिङ्ग और पाठ-संदर्भ तीनों एक साथ स्मरण रखें।</p><h4>आशीर्वादः (Ashirvadah (Blessing))</h4><p>बड़ों द्वारा दी जाने वाली शुभ कामना, जो सफलता का आशीर्वाद है। आशीर्वाद के साथ मङ्गल-भाव जुड़ा है — शुभेच्छा ही सफलता का आशीर्वाद बनती है। परीक्षा में इस पद से अर्थ, पर्याय, सन्धि-विच्छेद या वाक्य-प्रयोग पूछा जा सकता है; अतः पद का रूप, लिङ्ग और पाठ-संदर्भ तीनों एक साथ स्मरण रखें।</p><h4>शान्तिः (Shantih (Peace))</h4><p>मङ्गल-पाठ से प्राप्त मानसिक शान्ति, जो कार्य में एकाग्रता देती है। ॐ शान्तिः शान्तिः शान्तिः में शान्ति शब्द तीन बार त्रिविध दुःख की शान्ति हेतु कहा गया है। परीक्षा में इस पद से अर्थ, पर्याय, सन्धि-विच्छेद या वाक्य-प्रयोग पूछा जा सकता है; अतः पद का रूप, लिङ्ग और पाठ-संदर्भ तीनों एक साथ स्मरण रखें।</p><h4>सुमङ्गलम् (Sumangalam (Highly Auspicious))</h4><p>अत्यंत शुभ — शुभेच्छा के साथ किया गया आरम्भ। सुमङ्गलम् में सु उपसर्ग 'अत्यंत' का भाव देता है, इसलिए इसका अर्थ शुभम् से अधिक है। परीक्षा में इस पद से अर्थ, पर्याय, सन्धि-विच्छेद या वाक्य-प्रयोग पूछा जा सकता है; अतः पद का रूप, लिङ्ग और पाठ-संदर्भ तीनों एक साथ स्मरण रखें।</p><h3>5. व्याकरण प्रयोगशाला</h3><h4>सन्धि — मङ्गल-पदों का विच्छेद</h4><p>मङ्गलाचरणम् में मङ्गल + आचरणम् का सन्धि-योग है: अकार के बाद आकार आने पर दोनों मिलकर दीर्घ आकार बनते हैं, इसलिए यह सवर्णदीर्घ सन्धि का उदाहरण है। गुरुर्ब्रह्मा में गुरुः के विसर्ग के बाद घोष वर्ण आने से विसर्ग का र् हो जाता है। निर्विघ्नम् में निर् उपसर्ग और विघ्न का योग है, जहाँ विसर्ग घोष वर्ण से पहले र् में बदलता है। परीक्षा में विच्छेद के साथ सन्धि का नाम भी पूछा जा सकता है, इसलिए दोनों बातें साथ याद रखें।</p><table><thead><tr><th>उदाहरण</th><th>विश्लेषण</th><th>टिप्पणी</th></tr></thead><tbody><tr><td><code>मङ्गलाचरणम्</code></td><td>मङ्गल + आचरणम्</td><td>सवर्णदीर्घ सन्धि (अ + आ = आ)</td></tr><tr><td><code>गुरुर्ब्रह्मा</code></td><td>गुरुः + ब्रह्मा</td><td>विसर्ग सन्धि — विसर्ग से पहले र्</td></tr><tr><td><code>निर्विघ्नम्</code></td><td>निर् + विघ्नम्</td><td>विसर्ग का र्-रूप</td></tr><tr><td><code>सर्वकार्येषु</code></td><td>सर्व + कार्येषु</td><td>यहाँ अकारान्त रूप में कोई स्वर-परिवर्तन नहीं</td></tr></tbody></table><h4>समास — मङ्गल-भाव के समस्त पद</h4><p>मङ्गलाचरणम् का विग्रह मङ्गलस्य आचरणम् अर्थात् मङ्गल हेतु आचरण — षष्ठी तत्पुरुष के रूप में समझाया जाता है। सुमङ्गलम् में सु उपसर्ग 'अत्यंत शुभ' का भाव देता है। निर्विघ्नम् बहुव्रीहि समास का उदाहरण है — विगतं विघ्नं यस्मात्, अर्थात् वह कार्य जिसमें विघ्न न हो। समास-प्रश्नों में पहले विग्रह लिखें, फिर समास का नाम लिखें; नाम के बिना विग्रह अधूरा माना जा सकता है।</p><table><thead><tr><th>उदाहरण</th><th>विश्लेषण</th><th>टिप्पणी</th></tr></thead><tbody><tr><td><code>मङ्गलाचरणम्</code></td><td>मङ्गलस्य आचरणम्</td><td>षष्ठी तत्पुरुष</td></tr><tr><td><code>सुमङ्गलम्</code></td><td>सु + मङ्गलम् (अत्यंत शुभम्)</td><td>उपसर्गपूर्व शब्द</td></tr><tr><td><code>निर्विघ्नम्</code></td><td>विगतं विघ्नं यस्मात्</td><td>बहुव्रीहि समास</td></tr></tbody></table><h4>विभक्ति — सम्बोधन और सप्तमी प्रयोग</h4><p>मङ्गलम् नपुंसकलिङ्ग अकारान्त शब्द है, इसलिए सम्बोधन में हे मङ्गल रूप बनता है — यहाँ हे के साथ प्रथमा विभक्ति का सम्बोधन-रूप प्रयुक्त हुआ है। सर्वकार्येषु पद में कार्य शब्द के सप्तमी बहुवचन का रूप प्रयुक्त है, जिसका अर्थ है 'समस्त कार्यों में'। निर्विघ्नं कुरु मे देव — इस प्रार्थना में कुरु क्रिया में लोट् लकार का रूप है, जो आज्ञा या निवेदन का भाव देता है। विभक्ति पहचानने के लिए छात्र को पद के अन्तिम स्वर और वचन पर ध्यान देना चाहिए।</p><table><thead><tr><th>उदाहरण</th><th>विश्लेषण</th><th>टिप्पणी</th></tr></thead><tbody><tr><td><code>हे मङ्गल</code></td><td>सम्बोधन (प्रथमा)</td><td>नपुंसक अकारान्त का सम्बोधन-रूप</td></tr><tr><td><code>सर्वकार्येषु</code></td><td>सप्तमी बहुवचन</td><td>समस्त कार्यों में</td></tr><tr><td><code>मे</code></td><td>षष्ठी / चतुर्थी</td><td>मेरा / मेरे लिए</td></tr></tbody></table><h4>शब्द-निर्माण — मङ्गल-परिवार और उपसर्ग</h4><p>पाठ के अनुसार मङ्गल शब्द का अर्थ कल्याण है; इससे मङ्गलम्, मङ्गल्य और सुमङ्गल जैसे शब्द बनते हैं। सुमङ्गलम् में सु उपसर्ग जोड़ने से अर्थ में वृद्धि होती है, जबकि निर्विघ्नम् में निर् उपसर्ग निषेध का भाव देता है। आशीर्वादः शब्द भी शुभ-कामना के क्षेत्र का ही पद है। परीक्षा में शब्द-परिवार से पर्याय या विलोम पूछे जा सकते हैं, इसलिए मङ्गल के पर्याय — शुभम्, कल्याणम्, शिवम्, भद्रम् — एक साथ स्मरण रखें।</p><table><thead><tr><th>उदाहरण</th><th>विश्लेषण</th><th>टिप्पणी</th></tr></thead><tbody><tr><td><code>मङ्गल्यम्</code></td><td>मङ्गल + य</td><td>मङ्गल-परिवार का शब्द</td></tr><tr><td><code>सुमङ्गलम्</code></td><td>सु + मङ्गलम्</td><td>सु उपसर्ग — 'अत्यंत शुभ'</td></tr><tr><td><code>निर्विघ्नम्</code></td><td>निर् + विघ्नम्</td><td>निर् उपसर्ग — निषेध-भाव</td></tr></tbody></table><h3>6. अनुवाद-दृष्टि बिंदु</h3><ul><li>अनुवाद से पहले प्रत्येक पद की विभक्ति देखें — सम्बोधन-पद (हे मङ्गल) को क्रिया के कर्ता से अलग रखें।</li><li>मङ्गलम्, शुभम्, कल्याणम्, शिवम्, भद्रम् — ये मङ्गल के पर्याय हैं; अनुवाद में प्रसंगानुसार एक ही हिंदी शब्द बार-बार न दोहराएँ।</li><li>निर्विघ्नं कुरु मे देव का अर्थ है 'हे देव, मेरे समस्त कार्यों में सदा निर्विघ्नता करें' — कुरु लोट् लकार का रूप है।</li><li>ॐ शान्तिः शान्तिः शान्तिः की त्रिवार आवृत्ति का भाव लिखें, केवल शब्दों का यांत्रिक अनुवाद न करें।</li><li>गणेश-वन्दना के वक्रतुण्ड, महाकाय विशेषणों को गणेश के विशेषण के रूप में ही लिखें, अन्य देवता पर न लगाएँ।</li></ul><h3>7. परीक्षा-दृष्टि एवं Expected 2027 भार</h3><p>इस अध्याय का बोर्ड-भार (BSEB) 3–4 अंक के आसपास रहता है। नीचे दिया गया भार-विवरण पाठ के प्रमुख तथ्यों पर आधारित है; Expected 2027 में वही बिंदु सबसे अधिक संभावित हैं जिनसे अर्थ के साथ व्याकरण का प्रयोग भी जाँचा जा सके।</p><table><thead><tr><th>विषय-क्षेत्र</th><th>2027 हेतु महत्व</th><th>तैयारी की दिशा</th></tr></thead><tbody><tr><td>मङ्गलाचरण का अर्थ एवं प्रयोजन</td><td>उच्च</td><td>अर्थ के साथ विघ्न-निवारण, कल्याण और शान्ति — तीनों भाव लिखने का अभ्यास करें।</td></tr><tr><td>सन्धि-विच्छेद (मङ्गलाचरणम्, गुरुर्ब्रह्मा)</td><td>उच्च</td><td>विच्छेद के साथ सन्धि का नाम लिखें।</td></tr><tr><td>विभक्ति-पहचान (सम्बोधन, सप्तमी)</td><td>मध्यम</td><td>पद के अन्तिम स्वर और वचन से विभक्ति पहचानें।</td></tr><tr><td>शान्ति-पाठ एवं पर्याय-सूची</td><td>मध्यम</td><td>त्रिवार शान्ति का कारण और पाँचों पर्याय याद करें।</td></tr></tbody></table><ul><li>सन्धि-विच्छेद: मङ्गलाचरणम्, गुरुर्ब्रह्मा, निर्विघ्नम् — तीनों उदाहरण VVI हैं।</li><li>विभक्ति-पहचान: हे मङ्गल (सम्बोधन) और सर्वकार्येषु (सप्तमी बहुवचन) अवश्य अभ्यास करें।</li><li>अर्थ-प्रश्न: ॐ शान्तिः त्रिवार क्यों कहा जाता है — यह Expected 2027 का संभावित बिंदु है।</li><li>पर्याय-सूची: मङ्गल के पर्याय शुभम्, कल्याणम्, शिवम्, भद्रम् एक साथ याद करें।</li><li>प्रसंग-प्रश्न: गणेश-वन्दना में वक्रतुण्ड और महाकाय किसके विशेषण हैं?</li></ul><h3>8. सामान्य भ्रम और सावधानियाँ</h3><ul><li>मङ्गलाचरणम् का विच्छेद मङ्गला + चरणम् लिखना गलत है — सही विच्छेद मङ्गल + आचरणम् है।</li><li>हे मङ्गल को कर्म या कर्ता समझने की भूल न करें; यह सम्बोधन है।</li><li>शान्तिः को पुल्लिङ्ग समझकर शान्तिः के स्थान पर रूप बदलना अशुद्ध है; यह स्त्रीलिङ्ग शब्द है।</li><li>वक्रतुण्ड और महाकाय विशेषण गणेश के हैं, किसी अन्य देवता के नहीं — प्रसंग-प्रश्न में यह जाल आता है।</li></ul><h3>9. पुनरावृत्ति-प्रश्नोत्तर सार</h3><p><strong>प्रश्न:</strong> मङ्गलाचरण का मुख्य प्रयोजन क्या है?<br/><strong>उत्तर:</strong> विघ्न-निवारण, सबके कल्याण की कामना और मानसिक शान्ति — ताकि कार्य निर्विघ्न एवं एकाग्रता से पूर्ण हो।</p><p><strong>प्रश्न:</strong> गुरुर्ब्रह्मा पंक्ति में सन्धि-विच्छेद क्या है?<br/><strong>उत्तर:</strong> गुरुः + ब्रह्मा — विसर्ग सन्धि, जहाँ विसर्ग घोष वर्ण से पहले र् में बदल जाता है।</p><p><strong>प्रश्न:</strong> ॐ शान्तिः शान्तिः शान्तिः तीन बार क्यों कहा जाता है?<br/><strong>उत्तर:</strong> त्रिविध दुःख की शान्ति के लिए; यह उपनिषदों के अन्त में कहा जाता है।</p></section>",
+  "fullNotesHtmlEn": "<section class=\"chapter-notes\"><h2>Chapter 1: Mangalam (Auspicious Invocation)</h2><p>The first lesson of the Sanskrit textbook Shemushi, <strong>Mangalam</strong>, explains the meaning and importance of invocation verses. Every auspicious work is begun with prayer to God so that it may be completed without obstacle and the mind may stay calm and concentrated. Though short, this lesson is highly important for the board examination from the viewpoint of meaning, word-meanings, sandhi-splitting and case-use.</p><p>The central idea of the lesson is that an auspicious beginning itself is the path of welfare. Prayer is not a mere formal utterance; it is a means of <strong>removing obstacles, wishing welfare and attaining mental peace</strong>. Therefore a student must remember not only the meaning of each auspicious word but also its context of use.</p><div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 210\" width=\"100%\" role=\"img\" aria-label=\"grammar schematic\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"202\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Mangalacharan — Sandhi Tree</text><rect x=\"24\" y=\"58\" width=\"150\" height=\"72\" rx=\"10\" fill=\"#2563eb\" fill-opacity=\"0.12\" stroke=\"#2563eb\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Mangala</text><text x=\"186\" y=\"100\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text><rect x=\"192\" y=\"58\" width=\"150\" height=\"72\" rx=\"10\" fill=\"#059669\" fill-opacity=\"0.12\" stroke=\"#059669\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">+</text><text x=\"354\" y=\"100\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text><rect x=\"360\" y=\"58\" width=\"150\" height=\"72\" rx=\"10\" fill=\"#d97706\" fill-opacity=\"0.12\" stroke=\"#d97706\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Acharanam</text><text x=\"522\" y=\"100\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text><rect x=\"528\" y=\"58\" width=\"150\" height=\"72\" rx=\"10\" fill=\"#7c3aed\" fill-opacity=\"0.12\" stroke=\"#7c3aed\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Mangalacharanam</text><text x=\"360\" y=\"172\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"currentColor\">a + aa = aa · Savarnadirgha Sandhi</text></svg></div><h3>1. Introduction and Context</h3><p>The lesson Mangalam is based on invocation verses. In the Indian tradition every sacred work — a text, study, sacrifice or any auspicious undertaking — begins with an invocation. The lesson explains that prayer to God removes obstacles to work, awakens the feeling of welfare for all and grants peace. The purpose of the Ganesh-invocation too is the same: accomplishment of work without obstacle. At the close, the sense of Om Shantih Shantih Shantih, indicative of peace from the three kinds of suffering, is also explained.</p><h3>2. Meaning of the Verse / Prose Passage</h3><h4>Purpose of Mangalacharan</h4><p>Mangalacharan is performed at the beginning of an auspicious work for the removal of obstacles. When the mind is calm, the same work is completed with concentration. The blessing of elders is an extension of this feeling — a good wish becomes a blessing for success. Hence, when the purpose of Mangalacharan is asked in the examination, do not write merely 'prayer'; write all three points: removal of obstacles, wish for welfare, and peace.</p><h4>Ganesh-Vandana and Guru-Vandana</h4><p>In the lesson-context, in the Ganesh-invocation the epithets Vakratunda and Mahakaya are stated to be for Ganesh, and the sense of the prayer is: nirvighnam kuru me deva sarvakaryeshu sarvada — O God, always make all my works obstacle-free. After Mangalacharan, Guru-Vandana is usually offered — Gururbrahma Gururvishnuh Gururdevo Maheshwarah — because the guru is honoured equal to Brahma, Vishnu and Mahesh. Both contexts may appear as meaning-questions in the examination.</p><h4>Sense of the Peace Recitation</h4><p>Om Shantih Shantih Shantih is spoken at the end of the Upanishads. The threefold repetition of a single word indicates that peace is not obtained from external recitation alone but arises from within. According to the lesson, the mental peace gained from invocation gives concentration in work. Students should note that Shantih is a feminine word and here it is used in the sense of a wish for peace, not in the description of an event.</p><h3>3. Event / Theme Summary</h3><ul><li>Mangalam is the prayer made for an auspicious beginning, which removes obstacles.</li><li>Shubham conveys being welfare-giving and auspicious — an auspicious start of any work is necessary.</li><li>Prarthana is the appeal for welfare made to God with a calm mind.</li><li>Kalyanam is the feeling of wishing well to all, which is the aim of invocation verses.</li><li>The purpose of Ganesh-Vandana is obstacle-free accomplishment of work; in Guru-Vandana the guru is placed equal to Brahma, Vishnu and Mahesh.</li><li>Om Shantih Shantih Shantih is spoken at the end of the Upanishads for peace from the three kinds of suffering.</li></ul><h3>4. Key Word-Meanings</h3><table><thead><tr><th>Term</th><th>Meaning and use in the lesson</th></tr></thead><tbody><tr><td><strong>मङ्गलम्</strong> (Mangalam (Auspicious Beginning))</td><td>The prayer made for an auspicious beginning, which removes obstacles. It is a neuter a-stem word.</td></tr><tr><td><strong>शुभम्</strong> (Shubham (Auspicious))</td><td>Welfare-giving and auspicious. An auspicious start of any work is considered necessary.</td></tr><tr><td><strong>प्रार्थना</strong> (Prarthana (Prayer))</td><td>The appeal for welfare made to God with a calm mind.</td></tr><tr><td><strong>विघ्नः</strong> (Vighnah (Obstacle))</td><td>The obstruction that arises in work, which is removed by invocation.</td></tr><tr><td><strong>कल्याणम्</strong> (Kalyanam (Welfare))</td><td>The feeling of wishing well to all, which is the aim of invocation verses.</td></tr><tr><td><strong>आशीर्वादः</strong> (Ashirvadah (Blessing))</td><td>The good wish given by elders, which is a blessing for success.</td></tr><tr><td><strong>शान्तिः</strong> (Shantih (Peace))</td><td>Mental peace obtained from invocation, which gives concentration in work.</td></tr><tr><td><strong>सुमङ्गलम्</strong> (Sumangalam (Highly Auspicious))</td><td>Highly auspicious — a beginning made with good wishes.</td></tr></tbody></table><h4>मङ्गलम् (Mangalam (Auspicious Beginning))</h4><p>The prayer made for an auspicious beginning, which removes obstacles. It is a neuter a-stem word. In usage Mangalam means not merely 'auspicious' but also the prayer for an auspicious beginning. In the board paper this word may be tested through meaning, synonym, sandhi-split or sentence use, so revise its form, gender and lesson-context together.</p><h4>शुभम् (Shubham (Auspicious))</h4><p>Welfare-giving and auspicious. An auspicious start of any work is considered necessary. Shubham carries a sense close to Mangalam, and distinguishing it among options is important in the exam. In the board paper this word may be tested through meaning, synonym, sandhi-split or sentence use, so revise its form, gender and lesson-context together.</p><h4>प्रार्थना (Prarthana (Prayer))</h4><p>The appeal for welfare made to God with a calm mind. In the lesson prayer is linked with calmness of mind and the wish for welfare. In the board paper this word may be tested through meaning, synonym, sandhi-split or sentence use, so revise its form, gender and lesson-context together.</p><h4>विघ्नः (Vighnah (Obstacle))</h4><p>The obstruction that arises in work, which is removed by invocation. The word Nirvighnam is itself formed from Vighna — free from obstacle. In the board paper this word may be tested through meaning, synonym, sandhi-split or sentence use, so revise its form, gender and lesson-context together.</p><h4>कल्याणम् (Kalyanam (Welfare))</h4><p>The feeling of wishing well to all, which is the aim of invocation verses. Kalyanam is counted among the synonyms of Mangala — Mangalam, Shubham, Kalyanam, Shivam, Bhadram. In the board paper this word may be tested through meaning, synonym, sandhi-split or sentence use, so revise its form, gender and lesson-context together.</p><h4>आशीर्वादः (Ashirvadah (Blessing))</h4><p>The good wish given by elders, which is a blessing for success. With Ashirvadah is joined the sense of Mangala — a good wish itself becomes a blessing for success. In the board paper this word may be tested through meaning, synonym, sandhi-split or sentence use, so revise its form, gender and lesson-context together.</p><h4>शान्तिः (Shantih (Peace))</h4><p>Mental peace obtained from invocation, which gives concentration in work. In Om Shantih Shantih Shantih the word peace is spoken thrice for peace from the three kinds of suffering. In the board paper this word may be tested through meaning, synonym, sandhi-split or sentence use, so revise its form, gender and lesson-context together.</p><h4>सुमङ्गलम् (Sumangalam (Highly Auspicious))</h4><p>Highly auspicious — a beginning made with good wishes. In Sumangalam the prefix su gives the sense of 'highly', so its meaning exceeds that of Shubham. In the board paper this word may be tested through meaning, synonym, sandhi-split or sentence use, so revise its form, gender and lesson-context together.</p><h3>5. Grammar Workshop</h3><h4>Sandhi — Splitting of Mangal Words</h4><p>In Mangalacharanam there is the sandhi-junction of Mangala + Acharanam: when a vowel a is followed by aa, the two together form a long aa, so this is an example of savarna-dirgha sandhi. In Gururbrahma the visarga of Guruh becomes r before a voiced sound. Nirvighnam is the junction of the prefix nir and vighna, where visarga changes to r before a voiced consonant. In the examination the name of the sandhi may be asked along with the split, so remember both together.</p><table><thead><tr><th>Example</th><th>Analysis</th><th>Note</th></tr></thead><tbody><tr><td><code>मङ्गलाचरणम्</code></td><td>मङ्गल + आचरणम्</td><td>Svarnadirgha sandhi (a + aa = aa)</td></tr><tr><td><code>गुरुर्ब्रह्मा</code></td><td>गुरुः + ब्रह्मा</td><td>Visarga sandhi — r before voiced sound</td></tr><tr><td><code>निर्विघ्नम्</code></td><td>निर् + विघ्नम्</td><td>R-form of visarga</td></tr><tr><td><code>सर्वकार्येषु</code></td><td>सर्व + कार्येषु</td><td>No vowel change in the a-stem form here</td></tr></tbody></table><h4>Samasa — Compound Mangal Words</h4><p>Mangalacharanam is explained as Mangalasya acharanam — conduct for Mangala — understood as a genitive tatpurusha. In Sumangalam the prefix su conveys 'highly auspicious'. Nirvighnam is an example of bahuvrihi compound — vigatam vighnam yasmat, i.e. that work in which there is no obstacle. In samasa questions first write the vigraha, then the name of the compound; a vigraha without the name may be treated as incomplete.</p><table><thead><tr><th>Example</th><th>Analysis</th><th>Note</th></tr></thead><tbody><tr><td><code>मङ्गलाचरणम्</code></td><td>मङ्गलस्य आचरणम्</td><td>Genitive tatpurusha</td></tr><tr><td><code>सुमङ्गलम्</code></td><td>सु + मङ्गलम् (अत्यंत शुभम्)</td><td>Prefixed word</td></tr><tr><td><code>निर्विघ्नम्</code></td><td>विगतं विघ्नं यस्मात्</td><td>Bahuvrihi compound</td></tr></tbody></table><h4>Vibhakti — Vocative and Locative Use</h4><p>Mangalam is a neuter a-stem word, so in the vocative the form is He Mangala — here with He the vocative form of the first case is used. In Sarvakaryeshu the locative plural form of Karya is used, meaning 'in all works'. Nirvighnam kuru me deva — in this prayer kuru is in the imperative mood, giving the sense of command or entreaty. To identify a case, students should attend to the final vowel of the word and its number.</p><table><thead><tr><th>Example</th><th>Analysis</th><th>Note</th></tr></thead><tbody><tr><td><code>हे मङ्गल</code></td><td>सम्बोधन (प्रथमा)</td><td>Vocative form of neuter a-stem</td></tr><tr><td><code>सर्वकार्येषु</code></td><td>सप्तमी बहुवचन</td><td>Locative plural — in all works</td></tr><tr><td><code>मे</code></td><td>षष्ठी / चतुर्थी</td><td>Genitive / dative — my / for me</td></tr></tbody></table><h4>Word-Formation — The Mangala Family and Prefixes</h4><p>According to the lesson, the word Mangala means welfare; from it words like Mangalam, Mangalya and Sumangala are formed. Adding the prefix su in Sumangalam intensifies the meaning, while the prefix nir in Nirvighnam gives the sense of negation. Ashirvadah too belongs to the field of good wishes. In the examination synonyms or antonyms may be asked from the word family, so remember the synonyms of Mangala together — Shubham, Kalyanam, Shivam, Bhadram.</p><table><thead><tr><th>Example</th><th>Analysis</th><th>Note</th></tr></thead><tbody><tr><td><code>मङ्गल्यम्</code></td><td>मङ्गल + य</td><td>Word from the Mangala family</td></tr><tr><td><code>सुमङ्गलम्</code></td><td>सु + मङ्गलम्</td><td>Prefix su — 'highly auspicious'</td></tr><tr><td><code>निर्विघ्नम्</code></td><td>निर् + विघ्नम्</td><td>Prefix nir — sense of negation</td></tr></tbody></table><h3>6. Translation Viewpoints</h3><ul><li>Before translating, examine the case of each word — keep the vocative word (He Mangala) separate from the subject of the verb.</li><li>Mangalam, Shubham, Kalyanam, Shivam, Bhadram are synonyms of Mangala; in translation do not mechanically repeat one Hindi/English word in every context.</li><li>Nirvighnam kuru me deva means 'O God, always make all my works obstacle-free' — kuru is in the imperative form.</li><li>Write the sense of the threefold repetition in Om Shantih Shantih Shantih, not a mechanical word-by-word translation.</li><li>Write the epithets Vakratunda and Mahakaya of Ganesh-Vandana as epithets of Ganesh alone, not of any other deity.</li></ul><h3>7. Exam View and Expected 2027 Weightage</h3><p>This chapter carries about 3–4 अंक marks in BSEB. The weightage below is based on the lesson's own key facts; for Expected 2027 the most likely points are those where meaning can be tested together with grammar use.</p><table><thead><tr><th>Area</th><th>Importance for 2027</th><th>Preparation direction</th></tr></thead><tbody><tr><td>Meaning and purpose of Mangalacharan</td><td>उच्च</td><td>Practise writing meaning together with removal of obstacles, welfare and peace.</td></tr><tr><td>Sandhi-split (Mangalacharanam, Gururbrahma)</td><td>उच्च</td><td>Write the name of the sandhi along with the split.</td></tr><tr><td>Case-identification (vocative, locative)</td><td>मध्यम</td><td>Identify the case from the final vowel and number of the word.</td></tr><tr><td>Peace-recitation and synonym list</td><td>मध्यम</td><td>Remember the reason for the threefold Shantih and all five synonyms.</td></tr></tbody></table><ul><li>Sandhi-splits: Mangalacharanam, Gururbrahma, Nirvighnam — all three examples are VVI.</li><li>Case-identification: He Mangala (vocative) and Sarvakaryeshu (locative plural) must be practised.</li><li>Meaning question: Why is Om Shantih spoken thrice — a likely Expected 2027 point.</li><li>Synonym list: remember Mangala's synonyms Shubham, Kalyanam, Shivam, Bhadram together.</li><li>Context question: In Ganesh-Vandana, Vakratunda and Mahakaya are epithets of whom?</li></ul><h3>8. Common Confusions and Cautions</h3><ul><li>Splitting Mangalacharanam as Mangala + Charanam is wrong — the correct split is Mangala + Acharanam.</li><li>Do not mistake He Mangala for object or subject; it is the vocative.</li><li>Changing the form of Shantih by treating it as masculine is incorrect; it is a feminine word.</li><li>Vakratunda and Mahakaya are epithets of Ganesh, not of any other deity — this trap appears in context questions.</li></ul><h3>9. Rapid Revision Q&A</h3><p><strong>Question:</strong> What is the main purpose of Mangalacharan?<br/><strong>Answer:</strong> Removal of obstacles, wishing welfare to all, and mental peace — so that work is completed without obstacle and with concentration.</p><p><strong>Question:</strong> What is the sandhi-split in the line Gururbrahma?<br/><strong>Answer:</strong> Guruh + Brahma — visarga sandhi, where visarga becomes r before a voiced sound.</p><p><strong>Question:</strong> Why is Om Shantih Shantih Shantih spoken thrice?<br/><strong>Answer:</strong> For peace from the three kinds of suffering; it is spoken at the end of the Upanishads.</p></section>",
+  "unitLabelEn": "Unit I · Shemushi Lessons",
+  "ncertTopics": [
+    {
+      "id": "sanskrit10-1-t1",
+      "code": "1.1",
+      "titleHi": "मङ्गलम् — मुख्य अवधारणाएँ",
+      "titleEn": "Mangalam (Auspicious Invocation) — Key Concepts",
+      "subTopics": [
+        {
+          "id": "sanskrit10-1-t1-s1",
+          "code": "1.1.1",
+          "titleHi": "मङ्गलम्",
+          "titleEn": "Mangalam (Auspicious Beginning)"
+        },
+        {
+          "id": "sanskrit10-1-t1-s2",
+          "code": "1.1.2",
+          "titleHi": "शुभम्",
+          "titleEn": "Shubham (Auspicious)"
+        },
+        {
+          "id": "sanskrit10-1-t1-s3",
+          "code": "1.1.3",
+          "titleHi": "प्रार्थना",
+          "titleEn": "Prarthana (Prayer)"
+        },
+        {
+          "id": "sanskrit10-1-t1-s4",
+          "code": "1.1.4",
+          "titleHi": "विघ्नः",
+          "titleEn": "Vighnah (Obstacle)"
+        }
+      ]
+    },
+    {
+      "id": "sanskrit10-1-t2",
+      "code": "1.2",
+      "titleHi": "मङ्गलम् — प्रमुख तथ्य",
+      "titleEn": "Mangalam (Auspicious Invocation) — Important Facts",
+      "subTopics": [
+        {
+          "id": "sanskrit10-1-t2-s1",
+          "code": "1.2.1",
+          "titleHi": "कल्याणम्",
+          "titleEn": "Kalyanam (Welfare)"
+        },
+        {
+          "id": "sanskrit10-1-t2-s2",
+          "code": "1.2.2",
+          "titleHi": "आशीर्वादः",
+          "titleEn": "Ashirvadah (Blessing)"
+        },
+        {
+          "id": "sanskrit10-1-t2-s3",
+          "code": "1.2.3",
+          "titleHi": "शान्तिः",
+          "titleEn": "Shantih (Peace)"
+        },
+        {
+          "id": "sanskrit10-1-t2-s4",
+          "code": "1.2.4",
+          "titleHi": "सुमङ्गलम्",
+          "titleEn": "Sumangalam (Highly Auspicious)"
+        }
+      ]
+    }
+  ],
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "sanskrit10-ch1-m5",
+        "topicId": "sanskrit10-1-t1",
+        "subTopicId": "sanskrit10-1-t1-s2",
+        "topicCode": "1.1.2",
+        "questionType": "mcq",
+        "difficulty": "medium",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "question": "‘गुरुर्ब्रह्मा’ में सन्धि-विच्छेद कौन-सा है?",
+        "questionEn": "What is the sandhi-split in 'Gururbrahma'?",
+        "options": [
+          "गुरुः + ब्रह्मा",
+          "गुरु + ब्रह्मा",
+          "गुरोः + ब्रह्मा",
+          "गुरुम् + ब्रह्मा"
+        ],
+        "optionsEn": [
+          "Guruh + Brahma",
+          "Guru + Brahma",
+          "Guroh + Brahma",
+          "Gurum + Brahma"
+        ],
+        "correctIndex": 0,
+        "explanation": "गुरुः के विसर्ग का घोष वर्ण से पहले र् होकर गुरुर्ब्रह्मा बनता है।",
+        "explanationEn": "The visarga of Guruh becomes r before a voiced sound, forming Gururbrahma.",
+        "chapterId": 1,
+        "chapterTitle": "अध्याय 1",
+        "chapterTitleEn": "Chapter 1",
+        "layer": 2,
+        "q": "‘गुरुर्ब्रह्मा’ में सन्धि-विच्छेद कौन-सा है?",
+        "ans": 0,
+        "exp": "गुरुः के विसर्ग का घोष वर्ण से पहले र् होकर गुरुर्ब्रह्मा बनता है।"
+      },
+      {
+        "id": "sanskrit10-ch1-m11",
+        "topicId": "sanskrit10-1-t1",
+        "subTopicId": "sanskrit10-1-t1-s3",
+        "topicCode": "1.1.3",
+        "questionType": "mcq",
+        "difficulty": "hard",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "question": "‘निर्विघ्नम्’ पद का सही विग्रह कौन-सा है?",
+        "questionEn": "Which is the correct vigraha of the word 'Nirvighnam'?",
+        "options": [
+          "न + विघ्नम् (केवल निषेध)",
+          "निर्गतं धनं यस्मात्",
+          "विगतं विघ्नं यस्मात् — विघ्नरहित",
+          "वि + घ्नम्"
+        ],
+        "optionsEn": [
+          "Na + Vighnam (mere negation)",
+          "Nirgatam dhanam yasmat",
+          "Vigatam vighnam yasmat — free from obstacle",
+          "Vi + Ghnam"
+        ],
+        "correctIndex": 2,
+        "explanation": "निर्विघ्नम् बहुव्रीहि है — विगतं विघ्नं यस्मात्, अर्थात् विघ्नरहित कार्य।",
+        "explanationEn": "Nirvighnam is a bahuvrihi — vigatam vighnam yasmat, i.e. work free from obstacle.",
+        "chapterId": 1,
+        "chapterTitle": "अध्याय 1",
+        "chapterTitleEn": "Chapter 1",
+        "layer": 2,
+        "q": "‘निर्विघ्नम्’ पद का सही विग्रह कौन-सा है?",
+        "ans": 2,
+        "exp": "निर्विघ्नम् बहुव्रीहि है — विगतं विघ्नं यस्मात्, अर्थात् विघ्नरहित कार्य।"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "sanskrit10-ch1-s3",
+        "year": "Expected 2027",
+        "marks": 2,
+        "topicId": "sanskrit10-1-t2",
+        "difficulty": "vvi",
+        "source": "vvi",
+        "question": "‘ॐ शान्तिः शान्तिः शान्तिः’ — यह पाठांश क्यों कहा जाता है? दो कारण (बिंदु) दीजिए।",
+        "questionEn": "'Om Shantih Shantih Shantih' — why is this passage spoken? Give two reasons (points).",
+        "answerPoints": [
+          "त्रिविध दुःख की शान्ति के लिए।",
+          "यह उपनिषदों के अन्त में कहा जाता है और मानसिक शान्ति से एकाग्रता मिलती है।"
+        ],
+        "answerPointsEn": [
+          "For peace from the three kinds of suffering.",
+          "It is spoken at the end of the Upanishads and mental peace brings concentration."
+        ],
+        "chapterId": 1
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "sanskrit10-ch1-l2",
+        "year": "Expected 2027",
+        "marks": 5,
+        "topicId": "sanskrit10-1-t1",
+        "difficulty": "hard",
+        "source": "ncert-exemplar",
+        "question": "निम्न पदों का विश्लेषण कीजिए — (क) मङ्गलाचरणम् (सन्धि) (ख) निर्विघ्नम् (विग्रह) (ग) सर्वकार्येषु (विभक्ति)। प्रत्येक के लिए नियम सहित उत्तर लिखिए।",
+        "questionEn": "Analyse the following words — (a) Mangalacharanam (sandhi) (b) Nirvighnam (vigraha) (c) Sarvakaryeshu (case). Write the answer with the rule for each.",
+        "answerPoints": [
+          "[2 अंक] मङ्गलाचरणम् = मङ्गल + आचरणम्; सवर्णदीर्घ सन्धि (अ + आ = आ)।",
+          "[2 अंक] निर्विघ्नम् का विग्रह — विगतं विघ्नं यस्मात्; यह बहुव्रीहि समास है, अर्थात् विघ्नरहित।",
+          "[1 अंक] सर्वकार्येषु सप्तमी बहुवचन है — ‘समस्त कार्यों में’।"
+        ],
+        "answerPointsEn": [
+          "[2 marks] Mangalacharanam = Mangala + Acharanam; savarnadirgha sandhi (a + aa = aa).",
+          "[2 marks] Vigraha of Nirvighnam — vigatam vighnam yasmat; it is a bahuvrihi compound, i.e. free from obstacle.",
+          "[1 mark] Sarvakaryeshu is locative plural — 'in all works'."
+        ],
+        "chapterId": 1
+      }
+    ]
+  }
+}

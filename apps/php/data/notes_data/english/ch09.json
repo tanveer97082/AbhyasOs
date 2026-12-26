@@ -1,0 +1,497 @@
+{
+  "id": 9,
+  "unitId": "eng-u1",
+  "unitLabel": "Prose (Rainbow Part II)",
+  "titleHindi": "9. The Earth (धरती) — H. E. Bates",
+  "titleEnglish": "The Earth — H. E. Bates",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "\"The Earth\" is a poignant short story by H. E. Bates about Johnson, a simple tenant farmer, and his simple-minded son Benjy. Encouraged to keep hens, Benjy becomes obsessed with money, buys the land his parents rented, marries Florence, and eventually drives his own aged parents out of their home.",
+  "keyPointGroups": [
+    {
+      "heading": "Characters & Plot",
+      "points": [
+        "Author: H. E. Bates (1905–1974), English writer.",
+        "Johnson: A poor, honest farmer who rented 4 acres of land from Sanders.",
+        "Benjy: Johnson’s simple-minded son who becomes shrewd about money.",
+        "Florence: The girl Benjy marries; she creates conflict with Benjy’s parents."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Simple-minded",
+      "def": "Appearing innocent or slow, though Benjy turns out to be ruthlessly materialistic."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Character",
+      "Trait"
+    ],
+    "rows": [
+      [
+        "Johnson",
+        "Hardworking, trusting father"
+      ],
+      [
+        "Benjy",
+        "Starts with hens, becomes rich and heartless"
+      ],
+      [
+        "Florence",
+        "Benjy’s wife who dislikes his parents"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "The doctor advised Johnson to give Benjy something to occupy his mind—keeping hens.",
+    "Benjy bought the 4 acres of land from Sanders without telling his parents."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch9-mcq-1",
+      "q": "\"The Earth\" is written by:",
+      "options": [
+        "H. E. Bates",
+        "Anton Chekhov",
+        "Shiga Naoya",
+        "Manohar Malgonkar"
+      ],
+      "ans": 0,
+      "exp": "H. E. Bates wrote The Earth.",
+      "explanation": "H. E. Bates wrote The Earth.",
+      "question": "\"The Earth\" is written by:",
+      "correctIndex": 0,
+      "questionEn": "\"The Earth\" is written by:",
+      "optionsEn": [
+        "H. E. Bates",
+        "Anton Chekhov",
+        "Shiga Naoya",
+        "Manohar Malgonkar"
+      ],
+      "explanationEn": "H. E. Bates wrote The Earth.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch9-mcq-2",
+      "q": "Benjy was the son of:",
+      "options": [
+        "Sanders",
+        "Johnson",
+        "Thompson",
+        "Smith"
+      ],
+      "ans": 1,
+      "exp": "Benjy was Johnson’s son.",
+      "explanation": "Benjy was Johnson’s son.",
+      "question": "Benjy was the son of:",
+      "correctIndex": 1,
+      "questionEn": "Benjy was the son of:",
+      "optionsEn": [
+        "Sanders",
+        "Johnson",
+        "Thompson",
+        "Smith"
+      ],
+      "explanationEn": "Benjy was Johnson’s son.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch9-mcq-3",
+      "q": "The doctor advised Johnson to let Benjy keep:",
+      "options": [
+        "cows",
+        "hens",
+        "dogs",
+        "sheep"
+      ],
+      "ans": 1,
+      "exp": "He suggested keeping hens.",
+      "explanation": "He suggested keeping hens.",
+      "question": "The doctor advised Johnson to let Benjy keep:",
+      "correctIndex": 1,
+      "questionEn": "The doctor advised Johnson to let Benjy keep:",
+      "optionsEn": [
+        "cows",
+        "hens",
+        "dogs",
+        "sheep"
+      ],
+      "explanationEn": "He suggested keeping hens.",
+      "questionType": "mcq",
+      "topicId": "eng-9-t1",
+      "topicCode": "9.1",
+      "subTopicId": "eng-9-t1-s2"
+    },
+    {
+      "id": "eng-ch9-mcq-4",
+      "q": "Benjy married:",
+      "options": [
+        "Natalia",
+        "Florence",
+        "Mary",
+        "Anne"
+      ],
+      "ans": 1,
+      "exp": "Benjy married Florence.",
+      "explanation": "Benjy married Florence.",
+      "question": "Benjy married:",
+      "correctIndex": 1,
+      "questionEn": "Benjy married:",
+      "optionsEn": [
+        "Natalia",
+        "Florence",
+        "Mary",
+        "Anne"
+      ],
+      "explanationEn": "Benjy married Florence.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch9-mcq-5",
+      "q": "Johnson rented his land from:",
+      "question": "Johnson rented his land from:",
+      "options": [
+        "Benjy",
+        "Sanders",
+        "Florence",
+        "The doctor"
+      ],
+      "optionsEn": [
+        "Benjy",
+        "Sanders",
+        "Florence",
+        "The doctor"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Johnson, a poor honest farmer, rented 4 acres of land from Sanders.",
+      "explanation": "Johnson, a poor honest farmer, rented 4 acres of land from Sanders.",
+      "explanationEn": "Johnson, a poor honest farmer, rented 4 acres of land from Sanders.",
+      "questionEn": "Johnson rented his land from:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-9-t1",
+      "topicCode": "9.1",
+      "subTopicId": "eng-9-t1-s2"
+    },
+    {
+      "id": "eng-ch9-mcq-6",
+      "q": "Benjy bought the 4 acres of land from Sanders:",
+      "question": "Benjy bought the 4 acres of land from Sanders:",
+      "options": [
+        "With his parents' full knowledge",
+        "From Florence",
+        "Without telling his parents",
+        "After becoming a minister"
+      ],
+      "optionsEn": [
+        "With his parents' full knowledge",
+        "From Florence",
+        "Without telling his parents",
+        "After becoming a minister"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Benjy bought the 4 acres of land from Sanders without telling his parents.",
+      "explanation": "Benjy bought the 4 acres of land from Sanders without telling his parents.",
+      "explanationEn": "Benjy bought the 4 acres of land from Sanders without telling his parents.",
+      "questionEn": "Benjy bought the 4 acres of land from Sanders:",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-9-t2",
+      "topicCode": "9.2",
+      "subTopicId": "eng-9-t2-s1"
+    },
+    {
+      "id": "eng-ch9-mcq-7",
+      "q": "In the character table, Johnson is shown as a:",
+      "question": "In the character table, Johnson is shown as a:",
+      "options": [
+        "Rich and heartless landlord",
+        "Shrewd money-lender",
+        "Doctor",
+        "Hardworking, trusting father"
+      ],
+      "optionsEn": [
+        "Rich and heartless landlord",
+        "Shrewd money-lender",
+        "Doctor",
+        "Hardworking, trusting father"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Johnson is a hardworking, trusting father.",
+      "explanation": "Johnson is a hardworking, trusting father.",
+      "explanationEn": "Johnson is a hardworking, trusting father.",
+      "questionEn": "In the character table, Johnson is shown as a:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-9-t1",
+      "topicCode": "9.1",
+      "subTopicId": "eng-9-t1-s2"
+    },
+    {
+      "id": "eng-ch9-mcq-8",
+      "q": "Florence's role in the story is that she:",
+      "question": "Florence's role in the story is that she:",
+      "options": [
+        "Creates conflict with Benjy's parents and dislikes them",
+        "Helps Johnson in fields",
+        "Advises Benjy to keep hens",
+        "Owns Sanders' land"
+      ],
+      "optionsEn": [
+        "Creates conflict with Benjy's parents and dislikes them",
+        "Helps Johnson in fields",
+        "Advises Benjy to keep hens",
+        "Owns Sanders' land"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Florence, whom Benjy marries, creates conflict with Benjy's parents; she dislikes his parents.",
+      "explanation": "Florence, whom Benjy marries, creates conflict with Benjy's parents; she dislikes his parents.",
+      "explanationEn": "Florence, whom Benjy marries, creates conflict with Benjy's parents; she dislikes his parents.",
+      "questionEn": "Florence's role in the story is that she:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-9-t1",
+      "topicCode": "9.1",
+      "subTopicId": "eng-9-t1-s4"
+    },
+    {
+      "id": "eng-ch9-mcq-9",
+      "q": "Benjy changes from a boy kept busy with hens into a man who is:",
+      "question": "Benjy changes from a boy kept busy with hens into a man who is:",
+      "options": [
+        "Kind to his parents",
+        "Rich and heartless",
+        "A tenant farmer like Johnson",
+        "A doctor"
+      ],
+      "optionsEn": [
+        "Kind to his parents",
+        "Rich and heartless",
+        "A tenant farmer like Johnson",
+        "A doctor"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Benjy starts with hens, becomes rich and heartless.",
+      "explanation": "Benjy starts with hens, becomes rich and heartless.",
+      "explanationEn": "Benjy starts with hens, becomes rich and heartless.",
+      "questionEn": "Benjy changes from a boy kept busy with hens into a man who is:",
+      "difficulty": "vvi",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch9-mcq-10",
+      "q": "'Simple-minded' here describes someone appearing:",
+      "question": "'Simple-minded' here describes someone appearing:",
+      "options": [
+        "Highly educated",
+        "Cruel from childhood",
+        "Innocent or slow, though Benjy turns out ruthlessly materialistic",
+        "Rich by birth"
+      ],
+      "optionsEn": [
+        "Highly educated",
+        "Cruel from childhood",
+        "Innocent or slow, though Benjy turns out ruthlessly materialistic",
+        "Rich by birth"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Simple-minded means appearing innocent or slow; Benjy turns out to be ruthlessly materialistic.",
+      "explanation": "Simple-minded means appearing innocent or slow; Benjy turns out to be ruthlessly materialistic.",
+      "explanationEn": "Simple-minded means appearing innocent or slow; Benjy turns out to be ruthlessly materialistic.",
+      "questionEn": "'Simple-minded' here describes someone appearing:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch9-mcq-11",
+      "q": "H. E. Bates (1905-1974) was an:",
+      "question": "H. E. Bates (1905-1974) was an:",
+      "options": [
+        "American novelist",
+        "Russian playwright",
+        "Japanese story-writer",
+        "English writer"
+      ],
+      "optionsEn": [
+        "American novelist",
+        "Russian playwright",
+        "Japanese story-writer",
+        "English writer"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "H. E. Bates (1905-1974) was an English writer.",
+      "explanation": "H. E. Bates (1905-1974) was an English writer.",
+      "explanationEn": "H. E. Bates (1905-1974) was an English writer.",
+      "questionEn": "H. E. Bates (1905-1974) was an:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch9-mcq-12",
+      "q": "At the end of the story Benjy:",
+      "question": "At the end of the story Benjy:",
+      "options": [
+        "Drives his aged parents out of their home",
+        "Returns the land to Johnson",
+        "Shares his poultry profits",
+        "Leaves the village"
+      ],
+      "optionsEn": [
+        "Drives his aged parents out of their home",
+        "Returns the land to Johnson",
+        "Shares his poultry profits",
+        "Leaves the village"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Benjy buys the land, marries Florence, and eventually drives his own aged parents out of their home.",
+      "explanation": "Benjy buys the land, marries Florence, and eventually drives his own aged parents out of their home.",
+      "explanationEn": "Benjy buys the land, marries Florence, and eventually drives his own aged parents out of their home.",
+      "questionEn": "At the end of the story Benjy:",
+      "difficulty": "vvi",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch9-mcq-13",
+      "q": "Johnson is introduced as a:",
+      "question": "Johnson is introduced as a:",
+      "options": [
+        "Rich landlord",
+        "Simple tenant farmer",
+        "Village doctor",
+        "Poultry dealer"
+      ],
+      "optionsEn": [
+        "Rich landlord",
+        "Simple tenant farmer",
+        "Village doctor",
+        "Poultry dealer"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Johnson is a simple tenant farmer.",
+      "explanation": "Johnson is a simple tenant farmer.",
+      "explanationEn": "Johnson is a simple tenant farmer.",
+      "questionEn": "Johnson is introduced as a:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-9-t1",
+      "topicCode": "9.1",
+      "subTopicId": "eng-9-t1-s2"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch9-sq-1",
+      "q": "How did Benjy become rich?",
+      "a": "Benjy started keeping hens, sold eggs, saved all his money in a passbook, and gradually expanded his poultry business.",
+      "marks": 2,
+      "answerPoints": [
+        "Benjy started keeping hens, sold eggs, saved all his money in a passbook, and gradually expanded his poultry business."
+      ],
+      "questionEn": "How did Benjy become rich?",
+      "answerPointsEn": [
+        "Benjy started keeping hens, sold eggs, saved all his money in a passbook, and gradually expanded his poultry business."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch9-lq-1",
+      "q": "Summarize \"The Earth\" by H. E. Bates.",
+      "a": "Johnson and his wife hope their simple-minded son Benjy will become responsible by keeping hens. Benjy becomes obsessed with money, buys his father’s rented land, marries Florence, and heartlessly evicts his own parents.",
+      "marks": 5,
+      "answerPoints": [
+        "Johnson and his wife hope their simple-minded son Benjy will become responsible by keeping hens. Benjy becomes obsessed with money, buys his father’s rented land, marries Florence, and heartlessly evicts his own parents."
+      ],
+      "questionEn": "Summarize \"The Earth\" by H. E. Bates.",
+      "answerPointsEn": [
+        "Johnson and his wife hope their simple-minded son Benjy will become responsible by keeping hens. Benjy becomes obsessed with money, buys his father’s rented land, marries Florence, and heartlessly evicts his own parents."
+      ],
+      "topicId": "eng-9-t1",
+      "topicCode": "9.1",
+      "subTopicId": "eng-9-t1-s1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Character of Benjy"
+  ],
+  "fullNotesHtml": "<h2>9. The Earth (धरती) — H. E. Bates</h2><p>H. E. Bates की कहानी “The Earth” एक भोले-भाले लगने वाले पुत्र Benjy के धन-लोभ में बदलने और अपने वृद्ध माता-पिता को घर से निकाल देने की दर्दनाक कथा है।</p><h3>लेखक परिचय</h3><p>H. E. Bates (1905–1974) अंग्रेज़ लेखक थे। इस कहानी में वे ग्रामीण जीवन की सादगी और धन की बढ़ती महत्त्वाकांक्षा का टकराव दिखाते हैं। शीर्षक “The Earth” स्वयं केंद्रीय वस्तु — ज़मीन — की ओर संकेत करता है, जिसे किराए पर लेकर अंततः पुत्र खरीद लेता है।</p><h3>केंद्रीय विषय</h3><p>केंद्रीय विषय है कि धन की तीव्र लालसा नैतिक बंधनों को तोड़ देती है। Johnson सादा, ईमानदार किराएदार किसान है (Sanders से 4 एकड़ किराए पर)। डॉक्टर की सलाह पर पुत्र Benjy को मुर्गीपालन में लगाया जाता है ताकि उसका मन लगा रहे, परंतु Benjy पैसों के पीछे पड़कर ज़मीन खरीदता है, Florence से विवाह करता है और माता-पिता को निकाल देता है। “सरल” लगने वाला पुत्र निर्मम भौतिकवादी निकलता है — यही विडंबना कथा की रीढ़ है।</p><h3>पाठ का सारांश</h3><p>Johnson और उसकी पत्नी Sanders से 4 एकड़ ज़मीन किराए पर लेकर खेती करते हैं। उनका पुत्र Benjy सरल-मन का लगता है। डॉक्टर Johnson को सलाह देता है कि Benjy को मन लगाने के लिए कुछ दिया जाए — मुर्गियाँ रखने को दी जाती हैं।</p><p>मुर्गियों से आरंभ होकर Benjy धन के पीछे पड़ जाता है; वह बिना बताए माता-पिता से वह 4 एकड़ ज़मीन Sanders से खरीद लेता है। Florence से विवाह के बाद टकराव बढ़ता है; Florence माता-पिता को पसंद नहीं करती और उनसे झगड़ा खड़ा करती है।</p><p>अंत में Benjy अपने वृद्ध माता-पिता को उनके ही घर से निकाल देता है। कहानी में भूमि का स्वामित्व नैतिक पतन का माप बन जाता है। चरित्र-लेखन के लिए तालिका-पंक्तियाँ प्रयोग कीजिए: Johnson (मेहनती, विश्वासी पिता), Benjy (मुर्गियों से आरंभ, धनी और हृदयहीन), Florence (माता-पिता से असहमत पत्नी)।</p><h3>मुख्य बिंदु</h3><h3>Characters &amp; Plot</h3><ul><li>Author: H. E. Bates (1905–1974), English writer.</li><li>Johnson: A poor, honest farmer who rented 4 acres of land from Sanders.</li><li>Benjy: Johnson’s simple-minded son who becomes shrewd about money.</li><li>Florence: The girl Benjy marries; she creates conflict with Benjy’s parents.</li></ul><h3>शब्दार्थ — मुख्य पद और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>Simple-minded</strong></td><td>Appearing innocent or slow, though Benjy turns out to be ruthlessly materialistic.</td></tr></table><h3>तुलना / तथ्य-तालिका</h3><table><tr><th>Character</th><th>Trait</th></tr><tr><td>Johnson</td><td>Hardworking, trusting father</td></tr><tr><td>Benjy</td><td>Starts with hens, becomes rich and heartless</td></tr><tr><td>Florence</td><td>Benjy’s wife who dislikes his parents</td></tr></table><h3>शैली और साहित्यिक विशेषताएँ</h3><ul><li>विडंबना-रूपांतरण: “सरल” Benjy ही सबसे निर्मम भौतिकवादी बनता है।</li><li>शीर्षक-प्रतीक: “The Earth” — ज़मीन स्वामित्व और पतन दोनों का केंद्र।</li><li>क्रमिक पतन: मुर्गियाँ → धन-जुनून → ज़मीन खरीद → विवाह → निष्कासन।</li><li>ग्रामीण सादगी बनाम धन-महत्त्वाकांक्षा का टकराव।</li><li>पात्र-तालिका शैली: प्रत्येक पात्र एक प्रधान गुण से परखा जाता है।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>The doctor advised Johnson to give Benjy something to occupy his mind—keeping hens.</li><li>Benjy bought the 4 acres of land from Sanders without telling his parents.</li><li>ट्रैप: ज़मीन पहले किराए पर थी (Sanders से 4 एकड़); Benjy ने बिना बताए खरीदी — क्रम न बदलें।</li><li>ट्रैप: मुर्गियाँ डॉक्टर की सलाह पर मन लगाने के लिए दी गईं, धन कमाने की योजना से नहीं।</li><li>ट्रैप: Florence Benjy की पत्नी है; वह माता-पिता से असहमत है — Johnson की पत्नी नहीं।</li><li>ट्रैप: अंत में Benjy धनी और हृदयहीन है, सरल नहीं रहता — रूपांतरण ही कथा है।</li><li>ट्रैप: Johnson मेहनती-विश्वासी पिता है; “सरल-मन” Benjy का वर्णन है, Johnson का नहीं।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>चरित्र-उत्तर का ढांचा क्रमिक रूपांतरण है: सरल-मन Benjy → डॉक्टर की सलाह पर मुर्गियाँ → धन-जुनून → बिना बताए 4 एकड़ ज़मीन Sanders से खरीदना → Florence से विवाह → वृद्ध माता-पिता का निष्कासन। प्रत्येक कड़ी को एक वाक्य दीजिए ताकि पतन की गति स्पष्ट हो।</p><p>Johnson (मेहनती, विश्वासी किराएदार पिता) और Florence (माता-पिता से असहमत पत्नी) को विरोध-रूप में रखिए। अंतिम पंक्ति शीर्षक पर लौटाइए: “The Earth” का स्वामित्व ही नैतिक पतन का माप बन जाता है — ज़मीन जीतकर Benjy मनुष्यता हार जाता है।</p><p>आम भूलों से बचिए: ज़मीन का क्रम (पहले Sanders से किराए पर, फिर Benjy द्वारा बिना बताए खरीद) और पात्रों के गुण (Johnson विश्वासी पिता, Florence असहमत पत्नी, Benjy रूपांतरित पुत्र)। MCQ में “सरल” शब्द देखकर Johnson चुनना सामान्य भूल है — सरल-मन का वर्णन Benjy के लिए है।</p><p>त्वरित स्मरण: Sanders से किराए की 4 एकड़ ज़मीन, डॉक्टर की सलाह पर मुर्गियाँ, बिना बताए खरीद, Florence से विवाह, और अंत में माता-पिता का निष्कासन — इस क्रम को उलटना ही सबसे आम भूल है, इसलिए प्रत्येक चरण को उसकी कड़ी के साथ याद रखिए। यही क्रम सारांश और चरित्र-प्रश्न दोनों की रीढ़ है।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Character of Benjy</li></ul><p>Benjy का चरित्र (4–6 अंक): क्रम लिखिए — सरल पुत्र → मुर्गियाँ (डॉक्टर की सलाह) → धन-जुनून → ज़मीन बिना बताए खरीदना → Florence से विवाह → माता-पिता का निष्कासन। अंत-पंक्ति: ज़मीन का स्वामित्व नैतिक पतन में बदल गया।</p>",
+  "fullNotesHtmlEn": "<h2>The Earth — H. E. Bates</h2><p>H. E. Bates's story &quot;The Earth&quot; is the poignant tale of Benjy, who seems simple-minded, becomes obsessed with money, and drives his aged parents out of their home.</p><h3>Author Introduction</h3><p>H. E. Bates (1905-1974) was an English writer. Here he shows the clash between rural simplicity and growing money-ambition. The title &quot;The Earth&quot; itself points to the central object — land — first rented, finally bought by the son.</p><h3>Central Theme</h3><p>The central subject is that intense greed for money breaks moral bonds. Johnson is a simple, honest tenant farmer (4 acres rented from Sanders). On the doctor's advice Benjy is set to keep hens so his mind stays occupied, but Benjy, obsessed with money, buys the land, marries Florence, and drives his parents out. The seemingly simple son turns ruthlessly materialistic — that irony is the story's spine.</p><h3>Summary of the Chapter</h3><p>Johnson and his wife farm 4 acres rented from Sanders. Their son Benjy appears simple-minded. The doctor advises Johnson to give Benjy something to occupy his mind — he is set to keep hens.</p><p>Starting with hens, Benjy becomes obsessed with money; without telling his parents he buys those 4 acres from Sanders. After marrying Florence the conflict deepens; Florence dislikes his parents and creates friction with them.</p><p>At the end Benjy drives his aged parents out of their own home. Ownership of the land becomes the measure of moral fall. For character writing use the table rows: Johnson (hardworking, trusting father), Benjy (starts with hens, becomes rich and heartless), Florence (wife who dislikes his parents).</p><h3>Key Points</h3><h3>Characters &amp; Plot</h3><ul><li>Author: H. E. Bates (1905–1974), English writer.</li><li>Johnson: A poor, honest farmer who rented 4 acres of land from Sanders.</li><li>Benjy: Johnson’s simple-minded son who becomes shrewd about money.</li><li>Florence: The girl Benjy marries; she creates conflict with Benjy’s parents.</li></ul><h3>Vocabulary — Key Terms and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>Simple-minded</strong></td><td>Appearing innocent or slow, though Benjy turns out to be ruthlessly materialistic.</td></tr></table><h3>Comparison / Fact Table</h3><table><tr><th>Character</th><th>Trait</th></tr><tr><td>Johnson</td><td>Hardworking, trusting father</td></tr><tr><td>Benjy</td><td>Starts with hens, becomes rich and heartless</td></tr><tr><td>Florence</td><td>Benjy’s wife who dislikes his parents</td></tr></table><h3>Style and Literary Features</h3><ul><li>Ironic transformation: the &quot;simple&quot; Benjy becomes the most ruthless materialist.</li><li>Title-symbol: &quot;The Earth&quot; — land at the centre of both ownership and fall.</li><li>Gradual fall: hens, then money-obsession, land purchase, marriage, eviction.</li><li>Clash of rural simplicity versus money-ambition.</li><li>Character-table style: each character is judged by one dominant trait.</li></ul><h3>Important Facts and Examination Traps</h3><ul><li>The doctor advised Johnson to give Benjy something to occupy his mind—keeping hens.</li><li>Benjy bought the 4 acres of land from Sanders without telling his parents.</li><li>Trap: the land was first rented (4 acres from Sanders); Benjy bought it without telling his parents — keep the order.</li><li>Trap: hens were given on the doctor's advice to occupy his mind, not as a money scheme.</li><li>Trap: Florence is Benjy's wife and dislikes his parents — she is not Johnson's wife.</li><li>Trap: by the end Benjy is rich and heartless, no longer simple — the transformation is the story.</li><li>Trap: Johnson is the hardworking, trusting father; &quot;simple-minded&quot; describes Benjy, not Johnson.</li></ul><h3>Answer-Writing Expansion</h3><p>Structure a character answer as gradual transformation: simple-minded Benjy, hens on the doctor's advice, money-obsession, secretly buying the 4 acres from Sanders, marrying Florence, evicting his aged parents. Give each link one sentence so the pace of fall is clear.</p><p>Set Johnson (hardworking, trusting tenant father) and Florence (wife who dislikes his parents) as foils. Return in the last line to the title: ownership of &quot;The Earth&quot; becomes the measure of moral fall — Benjy wins land and loses humanity.</p><p>Avoid the common errors: the land sequence (first rented from Sanders, then secretly bought by Benjy) and the characters' traits (Johnson the trusting father, Florence the unwilling wife, Benjy the transformed son). In MCQs, choosing Johnson on seeing &quot;simple&quot; is a common error — simple-minded describes Benjy.</p><p>Quick recall: 4 acres rented from Sanders, hens on the doctor's advice, secret purchase, marriage to Florence, and finally the parents' eviction — reversing this order is the commonest error, so remember each step with its link.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Character of Benjy</li></ul><p>For Benjy's character (4-6 marks) write the sequence: simple son, hens (doctor's advice), money-obsession, secret land purchase, marriage to Florence, eviction of parents. Close with: ownership of land turned into moral fall.</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-9-t1",
+      "code": "9.1",
+      "titleHi": "धरती — मुख्य अवधारणाएँ",
+      "titleEn": "The Earth — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-9-t1-s1",
+          "code": "9.1.1",
+          "titleHi": "H. E. Bates परिचय",
+          "titleEn": "H. E. Bates"
+        },
+        {
+          "id": "eng-9-t1-s2",
+          "code": "9.1.2",
+          "titleHi": "Johnson: किराएदार किसान",
+          "titleEn": "Johnson the Tenant Farmer"
+        },
+        {
+          "id": "eng-9-t1-s3",
+          "code": "9.1.3",
+          "titleHi": "Benjy का रूपांतरण",
+          "titleEn": "Benjy's Transformation"
+        },
+        {
+          "id": "eng-9-t1-s4",
+          "code": "9.1.4",
+          "titleHi": "Florence और संघर्ष",
+          "titleEn": "Florence and Conflict"
+        }
+      ]
+    },
+    {
+      "id": "eng-9-t2",
+      "code": "9.2",
+      "titleHi": "धरती — प्रमुख तथ्य",
+      "titleEn": "The Earth — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-9-t2-s1",
+          "code": "9.2.1",
+          "titleHi": "4 एकड़ ज़मीन और Sanders",
+          "titleEn": "4 Acres and Sanders"
+        },
+        {
+          "id": "eng-9-t2-s2",
+          "code": "9.2.2",
+          "titleHi": "मुर्गीपालन सलाह",
+          "titleEn": "Hens Advice"
+        },
+        {
+          "id": "eng-9-t2-s3",
+          "code": "9.2.3",
+          "titleHi": "ज़मीन खरीद ट्रैप",
+          "titleEn": "Secret Land Purchase"
+        },
+        {
+          "id": "eng-9-t2-s4",
+          "code": "9.2.4",
+          "titleHi": "माता-पिता निष्कासन",
+          "titleEn": "Parents' Eviction"
+        }
+      ]
+    }
+  ]
+}

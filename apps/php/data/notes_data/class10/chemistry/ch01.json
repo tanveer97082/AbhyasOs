@@ -1,0 +1,1175 @@
+{
+  "id": 1,
+  "unitId": "chem10-u1",
+  "unitLabel": "इकाई I · रासायनिक अभिक्रिया एवं अम्ल-क्षार",
+  "titleHindi": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+  "titleEnglish": "Chemical Reactions and Equations",
+  "bsebMarksRange": "4 अंक",
+  "overview": "इस अध्याय में रासायनिक अभिक्रियाओं के प्रकार, समीकरण लेखन तथा संतुलन की विधियाँ दी गई हैं। द्रव्यमान संरक्षण का नियम और ऑक्सीकरण-अपचयन की प्रारंभिक अवधारणाएँ भी शामिल हैं।",
+  "overviewEn": "This chapter covers types of chemical reactions, writing and balancing of equations. The law of conservation of mass and elementary ideas of oxidation and reduction are also included.",
+  "keyPointGroups": [
+    {
+      "heading": "1. रासायनिक अभिक्रियाएँ एवं समीकरण — मुख्य अवधारणाएँ",
+      "points": [
+        "रासायनिक अभिक्रिया: वह प्रक्रिया जिसमें पदार्थों के पुराने बंध टूटकर नए बंध बनते हैं और नए पदार्थ उत्पन्न होते हैं, जैसे लोहे पर जंग लगना।",
+        "संतुलित रासायनिक समीकरण: ऐसा समीकरण जिसमें दोनों पक्षों में प्रत्येक तत्व के परमाणुओं की संख्या समान होती है और द्रव्यमान संरक्षण का नियम लागू होता है।",
+        "संयोजन अभिक्रिया: वह अभिक्रिया जिसमें दो या अधिक अभिकारक जुड़कर केवल एक उत्पाद बनाते हैं, अर्थात् A + B → AB रूप की अभिक्रिया।",
+        "वियोजन अभिक्रिया: वह अभिक्रिया जिसमें एक अभिकारक टूटकर दो या अधिक उत्पाद बनाता है, अर्थात् AB → A + B रूप की अभिक्रिया।"
+      ]
+    },
+    {
+      "heading": "2. रासायनिक अभिक्रियाएँ एवं समीकरण — प्रमुख तथ्य",
+      "points": [
+        "विस्थापन अभिक्रिया: वह अभिक्रिया जिसमें अधिक क्रियाशील तत्व अपने से कम क्रियाशील तत्व को उसके यौगिक से हटा देता है, जैसे Zn + CuSO4 → ZnSO4 + Cu।",
+        "द्विविस्थापन अभिक्रिया: वह अभिक्रिया जिसमें दो यौगिकों के आयन परस्पर स्थान बदलकर नए यौगिक बनाते हैं, अर्थात् AB + CD → AD + CB रूप की अभिक्रिया।",
+        "ऑक्सीकरण: वह प्रक्रिया जिसमें पदार्थ ऑक्सीजन ग्रहण करता है या हाइड्रोजन का ह्रास करता है, जैसे वायु में मैग्नीशियम का जलना।"
+      ]
+    },
+    {
+      "heading": "3. महत्वपूर्ण समीकरण एवं रेडॉक्स अभिक्रिया",
+      "points": [
+        "संतुलन का नियम: किसी भी संतुलित समीकरण में प्रत्येक तत्व के परमाणुओं की संख्या दोनों पक्षों में समान होती है (द्रव्यमान संरक्षण का नियम)।",
+        "अवस्था संकेत: (s) ठोस, (l) द्रव, (g) गैस, (aq) जलीय विलयन; अवक्षेप को ↓ से दर्शाते हैं।",
+        "ऑक्सीकरण: ऑक्सीजन का योग या हाइड्रोजन का ह्रास; अपचयन: हाइड्रोजन का योग या ऑक्सीजन का ह्रास।",
+        "उपचयन (रेडॉक्स): Fe₂O₃ + 3CO → 2Fe + 3CO₂ में Fe₂O₃ का अपचयन तथा CO का ऑक्सीकरण एक साथ होता है।",
+        "ऊष्माक्षेपी अभिक्रिया में ऊष्मा निकलती है (ज्वलन, श्वसन); ऊष्माशोषी में ऊष्मा अवशोषित होती है (CaCO₃ का वियोजन)।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Chemical Reactions and Equations — Key Concepts",
+      "points": [
+        "Chemical reaction: A process in which old bonds of substances break and new bonds form to produce new substances, such as rusting of iron.",
+        "Balanced chemical equation: An equation in which the number of atoms of each element is equal on both sides and the law of conservation of mass applies.",
+        "Combination reaction: A reaction in which two or more reactants combine to form only one product, of the form A + B → AB.",
+        "Decomposition reaction: A reaction in which one reactant breaks down to give two or more products, of the form AB → A + B."
+      ]
+    },
+    {
+      "heading": "2. Chemical Reactions and Equations — Important Facts",
+      "points": [
+        "Displacement reaction: A reaction in which a more reactive element displaces a less reactive element from its compound, such as Zn + CuSO4 → ZnSO4 + Cu.",
+        "Double displacement reaction: A reaction in which ions of two compounds exchange places to form new compounds, of the form AB + CD → AD + CB.",
+        "Oxidation: A process in which a substance gains oxygen or loses hydrogen, such as burning of magnesium in air."
+      ]
+    },
+    {
+      "heading": "3. Key Equations and Redox Reactions",
+      "points": [
+        "Balancing rule: in a balanced equation the number of atoms of every element is equal on both sides (law of conservation of mass).",
+        "State symbols: (s) solid, (l) liquid, (g) gas, (aq) aqueous; a precipitate is shown with ↓.",
+        "Oxidation: gain of oxygen or loss of hydrogen; reduction: gain of hydrogen or loss of oxygen.",
+        "Redox: in Fe₂O₃ + 3CO → 2Fe + 3CO₂, Fe₂O₃ is reduced while CO is oxidised at the same time.",
+        "Exothermic reactions release heat (combustion, respiration); endothermic ones absorb it (decomposition of CaCO₃)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "रासायनिक अभिक्रिया",
+      "englishTerm": "Chemical reaction",
+      "definition": "वह प्रक्रिया जिसमें पदार्थों के पुराने बंध टूटकर नए बंध बनते हैं और नए पदार्थ उत्पन्न होते हैं, जैसे लोहे पर जंग लगना।"
+    },
+    {
+      "term": "संतुलित रासायनिक समीकरण",
+      "englishTerm": "Balanced chemical equation",
+      "definition": "ऐसा समीकरण जिसमें दोनों पक्षों में प्रत्येक तत्व के परमाणुओं की संख्या समान होती है और द्रव्यमान संरक्षण का नियम लागू होता है।"
+    },
+    {
+      "term": "संयोजन अभिक्रिया",
+      "englishTerm": "Combination reaction",
+      "definition": "वह अभिक्रिया जिसमें दो या अधिक अभिकारक जुड़कर केवल एक उत्पाद बनाते हैं, अर्थात् A + B → AB रूप की अभिक्रिया।"
+    },
+    {
+      "term": "वियोजन अभिक्रिया",
+      "englishTerm": "Decomposition reaction",
+      "definition": "वह अभिक्रिया जिसमें एक अभिकारक टूटकर दो या अधिक उत्पाद बनाता है, अर्थात् AB → A + B रूप की अभिक्रिया।"
+    }
+  ],
+  "table": {
+    "title": "रासायनिक अभिक्रियाएँ एवं समीकरण — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "रासायनिक अभिक्रिया",
+        "वह प्रक्रिया जिसमें पदार्थों के पुराने बंध टूटकर नए बंध बनते हैं और नए पदार्थ उत्पन्न होते हैं, जैसे लोहे पर जंग लगना।"
+      ],
+      [
+        "संतुलित रासायनिक समीकरण",
+        "ऐसा समीकरण जिसमें दोनों पक्षों में प्रत्येक तत्व के परमाणुओं की संख्या समान होती है और द्रव्यमान संरक्षण का नियम लागू होता है।"
+      ],
+      [
+        "संयोजन अभिक्रिया",
+        "वह अभिक्रिया जिसमें दो या अधिक अभिकारक जुड़कर केवल एक उत्पाद बनाते हैं, अर्थात् A + B → AB रूप की अभिक्रिया।"
+      ],
+      [
+        "वियोजन अभिक्रिया",
+        "वह अभिक्रिया जिसमें एक अभिकारक टूटकर दो या अधिक उत्पाद बनाता है, अर्थात् AB → A + B रूप की अभिक्रिया।"
+      ],
+      [
+        "विस्थापन अभिक्रिया",
+        "वह अभिक्रिया जिसमें अधिक क्रियाशील तत्व अपने से कम क्रियाशील तत्व को उसके यौगिक से हटा देता है, जैसे Zn + CuSO4 → ZnSO4 + Cu।"
+      ],
+      [
+        "द्विविस्थापन अभिक्रिया",
+        "वह अभिक्रिया जिसमें दो यौगिकों के आयन परस्पर स्थान बदलकर नए यौगिक बनाते हैं, अर्थात् AB + CD → AD + CB रूप की अभिक्रिया।"
+      ],
+      [
+        "ऑक्सीकरण",
+        "वह प्रक्रिया जिसमें पदार्थ ऑक्सीजन ग्रहण करता है या हाइड्रोजन का ह्रास करता है, जैसे वायु में मैग्नीशियम का जलना।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Chemical Reactions and Equations — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Chemical reaction",
+        "A process in which old bonds of substances break and new bonds form to produce new substances, such as rusting of iron."
+      ],
+      [
+        "Balanced chemical equation",
+        "An equation in which the number of atoms of each element is equal on both sides and the law of conservation of mass applies."
+      ],
+      [
+        "Combination reaction",
+        "A reaction in which two or more reactants combine to form only one product, of the form A + B → AB."
+      ],
+      [
+        "Decomposition reaction",
+        "A reaction in which one reactant breaks down to give two or more products, of the form AB → A + B."
+      ],
+      [
+        "Displacement reaction",
+        "A reaction in which a more reactive element displaces a less reactive element from its compound, such as Zn + CuSO4 → ZnSO4 + Cu."
+      ],
+      [
+        "Double displacement reaction",
+        "A reaction in which ions of two compounds exchange places to form new compounds, of the form AB + CD → AD + CB."
+      ],
+      [
+        "Oxidation",
+        "A process in which a substance gains oxygen or loses hydrogen, such as burning of magnesium in air."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "वह प्रक्रिया जिसमें पदार्थों के पुराने बंध टूटकर नए बंध बनते हैं और नए पदार्थ उत्पन्न होते हैं, जैसे लोहे पर जंग लगना।",
+    "ऐसा समीकरण जिसमें दोनों पक्षों में प्रत्येक तत्व के परमाणुओं की संख्या समान होती है और द्रव्यमान संरक्षण का नियम लागू होता है।",
+    "वह अभिक्रिया जिसमें दो या अधिक अभिकारक जुड़कर केवल एक उत्पाद बनाते हैं, अर्थात् A + B → AB रूप की अभिक्रिया।",
+    "वह अभिक्रिया जिसमें एक अभिकारक टूटकर दो या अधिक उत्पाद बनाता है, अर्थात् AB → A + B रूप की अभिक्रिया।",
+    "वह अभिक्रिया जिसमें अधिक क्रियाशील तत्व अपने से कम क्रियाशील तत्व को उसके यौगिक से हटा देता है, जैसे Zn + CuSO4 → ZnSO4 + Cu।",
+    "वह अभिक्रिया जिसमें दो यौगिकों के आयन परस्पर स्थान बदलकर नए यौगिक बनाते हैं, अर्थात् AB + CD → AD + CB रूप की अभिक्रिया।",
+    "वह प्रक्रिया जिसमें पदार्थ ऑक्सीजन ग्रहण करता है या हाइड्रोजन का ह्रास करता है, जैसे वायु में मैग्नीशियम का जलना।",
+    "विकृतगंधिता: वसा/तेल के ऑक्सीकरण से दुर्गंध और स्वाद में परिवर्तन; इसे एंटीऑक्सिडेंट, वायुरोधी पैकिंग या नाइट्रोजन से रोका जाता है।",
+    "संक्षारण: वायु और आर्द्रता की उपस्थिति में धातु का धीरे-धीरे क्षय, जैसे लोहे पर जंग लगना।",
+    "श्वसन एक ऊष्माक्षेपी अभिक्रिया है: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ऊर्जा।"
+  ],
+  "importantFactsEn": [
+    "A process in which old bonds of substances break and new bonds form to produce new substances, such as rusting of iron.",
+    "An equation in which the number of atoms of each element is equal on both sides and the law of conservation of mass applies.",
+    "A reaction in which two or more reactants combine to form only one product, of the form A + B → AB.",
+    "A reaction in which one reactant breaks down to give two or more products, of the form AB → A + B.",
+    "A reaction in which a more reactive element displaces a less reactive element from its compound, such as Zn + CuSO4 → ZnSO4 + Cu.",
+    "A reaction in which ions of two compounds exchange places to form new compounds, of the form AB + CD → AD + CB.",
+    "A process in which a substance gains oxygen or loses hydrogen, such as burning of magnesium in air.",
+    "Rancidity: change in smell and taste due to oxidation of fats/oils; prevented by antioxidants, airtight packing or nitrogen.",
+    "Corrosion: gradual decay of a metal in the presence of air and moisture, e.g. rusting of iron.",
+    "Respiration is an exothermic reaction: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy."
+  ],
+  "mcqs": [
+    {
+      "id": "chemistry10-ch1-m1",
+      "topicId": "chemistry10-1-t1",
+      "subTopicId": "chemistry10-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "numerical",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "संतुलित समीकरण aFe + bH₂O → cFe₃O₄ + dH₂ में (a, b, c, d) के सही मान क्या होंगे?",
+      "questionEn": "In the balanced equation aFe + bH₂O → cFe₃O₄ + dH₂, what are the correct values of (a, b, c, d)?",
+      "options": [
+        "(3, 4, 1, 4)",
+        "(2, 3, 1, 3)",
+        "(3, 2, 1, 2)",
+        "(1, 4, 1, 4)"
+      ],
+      "optionsEn": [
+        "(3, 4, 1, 4)",
+        "(2, 3, 1, 3)",
+        "(3, 2, 1, 2)",
+        "(1, 4, 1, 4)"
+      ],
+      "correctIndex": 0,
+      "explanation": "संतुलित समीकरण 3Fe + 4H₂O → Fe₃O₄ + 4H₂ है; दोनों पक्षों में 3 Fe, 8 H और 4 O परमाणु हैं।",
+      "explanationEn": "The balanced equation is 3Fe + 4H₂O → Fe₃O₄ + 4H₂, with 3 Fe, 8 H, and 4 O atoms on both sides.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "संतुलित समीकरण aFe + bH₂O → cFe₃O₄ + dH₂ में (a, b, c, d) के सही मान क्या होंगे?",
+      "ans": 0,
+      "exp": "संतुलित समीकरण 3Fe + 4H₂O → Fe₃O₄ + 4H₂ है; दोनों पक्षों में 3 Fe, 8 H और 4 O परमाणु हैं।"
+    },
+    {
+      "id": "chemistry10-ch1-m2",
+      "topicId": "chemistry10-1-t1",
+      "subTopicId": "chemistry10-1-t1-s1",
+      "topicCode": "1.1.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "मैग्नीशियम रिबन को हवा में जलाने से पहले रेगमाल (सैंडपेपर) से क्यों साफ किया जाता है?",
+      "questionEn": "Why should a magnesium ribbon be cleaned with sandpaper before burning in air?",
+      "options": [
+        "रिबन को चमकाने के लिए",
+        "ऊपरी मैग्नीशियम ऑक्साइड की परत हटाने के लिए",
+        "अभिक्रिया को धीमा करने के लिए",
+        "हाइड्रोजन गैस निकालने के लिए"
+      ],
+      "optionsEn": [
+        "To make the ribbon shiny",
+        "To remove the protective magnesium oxide layer",
+        "To slow down the reaction",
+        "To release hydrogen gas"
+      ],
+      "correctIndex": 1,
+      "explanation": "हवा में रखी मैग्नीशियम रिबन पर MgO की निष्क्रिय परत जम जाती है जो उसे जलने से रोकती है।",
+      "explanationEn": "Magnesium ribbon reacts with atmospheric oxygen to form an inert MgO layer that hinders burning.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "मैग्नीशियम रिबन को हवा में जलाने से पहले रेगमाल (सैंडपेपर) से क्यों साफ किया जाता है?",
+      "ans": 1,
+      "exp": "हवा में रखी मैग्नीशियम रिबन पर MgO की निष्क्रिय परत जम जाती है जो उसे जलने से रोकती है।"
+    },
+    {
+      "id": "chemistry10-ch1-m3",
+      "topicId": "chemistry10-1-t1",
+      "subTopicId": "chemistry10-1-t1-s3",
+      "topicCode": "1.1.3",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "दीवारों पर सफेदी करने के 2–3 दिन बाद किस पदार्थ के बनने से चमक आती है?",
+      "questionEn": "Which substance is responsible for the shiny finish on walls 2–3 days after whitewashing?",
+      "options": [
+        "CaO",
+        "Ca(OH)₂",
+        "CaCO₃",
+        "CaCl₂"
+      ],
+      "optionsEn": [
+        "CaO",
+        "Ca(OH)₂",
+        "CaCO₃",
+        "CaCl₂"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ca(OH)₂ वायुमंडल की CO₂ से धीरे-धीरे क्रिया कर CaCO₃ की पतली चमकदार परत बनाता है।",
+      "explanationEn": "Slaked lime Ca(OH)₂ slowly reacts with atmospheric CO₂ to form a shiny thin layer of CaCO₃.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "दीवारों पर सफेदी करने के 2–3 दिन बाद किस पदार्थ के बनने से चमक आती है?",
+      "ans": 2,
+      "exp": "Ca(OH)₂ वायुमंडल की CO₂ से धीरे-धीरे क्रिया कर CaCO₃ की पतली चमकदार परत बनाता है।"
+    },
+    {
+      "id": "chemistry10-ch1-m4",
+      "topicId": "chemistry10-1-t1",
+      "subTopicId": "chemistry10-1-t1-s4",
+      "topicCode": "1.1.4",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "फेरस सल्फेट क्रिस्टल (FeSO₄·7H₂O) को गर्म करने पर कौन-सी गैसें निकलती हैं?",
+      "questionEn": "Which gases are evolved when ferrous sulphate crystals are heated strongly?",
+      "options": [
+        "केवल O₂",
+        "केवल CO₂",
+        "H₂ और O₂",
+        "SO₂ और SO₃"
+      ],
+      "optionsEn": [
+        "Only O₂",
+        "Only CO₂",
+        "H₂ and O₂",
+        "SO₂ and SO₃"
+      ],
+      "correctIndex": 3,
+      "explanation": "2FeSO₄(s) → Fe₂O₃(s) + SO₂(g) + SO₃(g); जलते गंधक जैसी गंध वाली SO₂ और SO₃ गैसें निकलती हैं।",
+      "explanationEn": "Thermal decomposition gives reddish-brown Fe₂O₃ along with SO₂ and SO₃ gases (smell of burning sulphur).",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "फेरस सल्फेट क्रिस्टल (FeSO₄·7H₂O) को गर्म करने पर कौन-सी गैसें निकलती हैं?",
+      "ans": 3,
+      "exp": "2FeSO₄(s) → Fe₂O₃(s) + SO₂(g) + SO₃(g); जलते गंधक जैसी गंध वाली SO₂ और SO₃ गैसें निकलती हैं।"
+    },
+    {
+      "id": "chemistry10-ch1-m5",
+      "topicId": "chemistry10-1-t1",
+      "subTopicId": "chemistry10-1-t1-s4",
+      "topicCode": "1.1.4",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "question": "जल के विद्युत अपघटन में कैथोड और एनोड पर प्राप्त H₂ एवं O₂ गैसों का आयतन अनुपात क्या होता है?",
+      "questionEn": "In the electrolysis of water, what is the volume ratio of H₂ gas at the cathode to O₂ gas at the anode?",
+      "options": [
+        "2 : 1",
+        "1 : 2",
+        "1 : 1",
+        "4 : 1"
+      ],
+      "optionsEn": [
+        "2 : 1",
+        "1 : 2",
+        "1 : 1",
+        "4 : 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "2H₂O(l) → 2H₂(g) + O₂(g); इसलिए हाइड्रोजन (कैथोड) का आयतन ऑक्सीजन (एनोड) से दोगुना होता है।",
+      "explanationEn": "From 2H₂O → 2H₂ + O₂, two volumes of H₂ are produced at the cathode for every one volume of O₂ at the anode.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "जल के विद्युत अपघटन में कैथोड और एनोड पर प्राप्त H₂ एवं O₂ गैसों का आयतन अनुपात क्या होता है?",
+      "ans": 0,
+      "exp": "2H₂O(l) → 2H₂(g) + O₂(g); इसलिए हाइड्रोजन (कैथोड) का आयतन ऑक्सीजन (एनोड) से दोगुना होता है।"
+    },
+    {
+      "id": "chemistry10-ch1-m6",
+      "topicId": "chemistry10-1-t1",
+      "subTopicId": "chemistry10-1-t1-s4",
+      "topicCode": "1.1.4",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "श्याम-श्वेत फोटोग्राफी में किस यौगिक का प्रकाश अपघटन प्रयुक्त होता है?",
+      "questionEn": "Which compound undergoes photolytic decomposition in black-and-white photography?",
+      "options": [
+        "NaCl",
+        "AgBr (या AgCl)",
+        "CaCO₃",
+        "FeSO₄"
+      ],
+      "optionsEn": [
+        "NaCl",
+        "AgBr (or AgCl)",
+        "CaCO₃",
+        "FeSO₄"
+      ],
+      "correctIndex": 1,
+      "explanation": "सूर्यप्रकाश में 2AgBr → 2Ag + Br₂ (और 2AgCl → 2Ag + Cl₂) अभिक्रिया होती है।",
+      "explanationEn": "Silver bromide and silver chloride decompose in sunlight to grey metallic silver, used in B&W photography.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "श्याम-श्वेत फोटोग्राफी में किस यौगिक का प्रकाश अपघटन प्रयुक्त होता है?",
+      "ans": 1,
+      "exp": "सूर्यप्रकाश में 2AgBr → 2Ag + Br₂ (और 2AgCl → 2Ag + Cl₂) अभिक्रिया होती है।"
+    },
+    {
+      "id": "chemistry10-ch1-m7",
+      "topicId": "chemistry10-1-t2",
+      "subTopicId": "chemistry10-1-t2-s1",
+      "topicCode": "1.2.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "जब लोहे की कील को नीले CuSO₄ विलयन में डुबोया जाता है, तो विलयन का रंग कैसा हो जाता है?",
+      "questionEn": "When an iron nail is dipped in blue CuSO₄ solution, what colour does the solution turn?",
+      "options": [
+        "पीला",
+        "लाल",
+        "हल्का हरा",
+        "बैंगनी"
+      ],
+      "optionsEn": [
+        "Yellow",
+        "Red",
+        "Pale green",
+        "Violet"
+      ],
+      "correctIndex": 2,
+      "explanation": "लोहा ताँबे से अधिक क्रियाशील है, अतः FeSO₄ (हल्का हरा) बनता है और भूरा ताँबा कील पर जम जाता है।",
+      "explanationEn": "Iron displaces copper to form pale green FeSO₄ solution while brown copper deposits on the nail.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "जब लोहे की कील को नीले CuSO₄ विलयन में डुबोया जाता है, तो विलयन का रंग कैसा हो जाता है?",
+      "ans": 2,
+      "exp": "लोहा ताँबे से अधिक क्रियाशील है, अतः FeSO₄ (हल्का हरा) बनता है और भूरा ताँबा कील पर जम जाता है।"
+    },
+    {
+      "id": "chemistry10-ch1-m8",
+      "topicId": "chemistry10-1-t2",
+      "subTopicId": "chemistry10-1-t2-s2",
+      "topicCode": "1.2",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अभिक्रिया Fe₂O₃ + 2Al → Al₂O₃ + 2Fe किस प्रकार की अभिक्रिया का उदाहरण है?",
+      "questionEn": "The reaction Fe₂O₃ + 2Al → Al₂O₃ + 2Fe is an example of which type of reaction?",
+      "options": [
+        "संयोजन अभिक्रिया",
+        "द्विविस्थापन अभिक्रिया",
+        "वियोजन अभिक्रिया",
+        "विस्थापन अभिक्रिया"
+      ],
+      "optionsEn": [
+        "Combination reaction",
+        "Double displacement reaction",
+        "Decomposition reaction",
+        "Displacement reaction"
+      ],
+      "correctIndex": 3,
+      "explanation": "यहाँ अधिक क्रियाशील एल्युमिनियम (Al) कम क्रियाशील लोहे (Fe) को उसके ऑक्साइड से विस्थापित करता है।",
+      "explanationEn": "More reactive aluminium displaces less reactive iron from Fe₂O₃ (thermite displacement reaction).",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "अभिक्रिया Fe₂O₃ + 2Al → Al₂O₃ + 2Fe किस प्रकार की अभिक्रिया का उदाहरण है?",
+      "ans": 3,
+      "exp": "यहाँ अधिक क्रियाशील एल्युमिनियम (Al) कम क्रियाशील लोहे (Fe) को उसके ऑक्साइड से विस्थापित करता है।"
+    },
+    {
+      "id": "chemistry10-ch1-m9",
+      "topicId": "chemistry10-1-t2",
+      "subTopicId": "chemistry10-1-t2-s2",
+      "topicCode": "1.2.2",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s)↓ + 2NaCl(aq) में श्वेत अवक्षेप किस पदार्थ का होता है?",
+      "questionEn": "In Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s)↓ + 2NaCl(aq), which substance forms the white precipitate?",
+      "options": [
+        "BaSO₄",
+        "NaCl",
+        "Na₂SO₄",
+        "BaCl₂"
+      ],
+      "optionsEn": [
+        "BaSO₄",
+        "NaCl",
+        "Na₂SO₄",
+        "BaCl₂"
+      ],
+      "correctIndex": 0,
+      "explanation": "बेरियम सल्फेट (BaSO₄) जल में अघुलनशील श्वेत ठोस के रूप में अवक्षेपित होता है।",
+      "explanationEn": "Barium sulphate (BaSO₄) is insoluble in water and settles down as a white precipitate.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s)↓ + 2NaCl(aq) में श्वेत अवक्षेप किस पदार्थ का होता है?",
+      "ans": 0,
+      "exp": "बेरियम सल्फेट (BaSO₄) जल में अघुलनशील श्वेत ठोस के रूप में अवक्षेपित होता है।"
+    },
+    {
+      "id": "chemistry10-ch1-m10",
+      "topicId": "chemistry10-1-t2",
+      "subTopicId": "chemistry10-1-t2-s3",
+      "topicCode": "1.2.3",
+      "questionType": "mcq",
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अभिक्रिया CuO + H₂ —[Δ]→ Cu + H₂O में उपचायक (ऑक्सीकारक) कौन-सा पदार्थ है?",
+      "questionEn": "In the reaction CuO + H₂ —[Δ]→ Cu + H₂O, which substance acts as the oxidising agent?",
+      "options": [
+        "H₂",
+        "CuO",
+        "Cu",
+        "H₂O"
+      ],
+      "optionsEn": [
+        "H₂",
+        "CuO",
+        "Cu",
+        "H₂O"
+      ],
+      "correctIndex": 1,
+      "explanation": "CuO स्वयं अपचयित होकर H₂ को ऑक्सीजन देता है, इसलिए CuO उपचायक (Oxidising agent) है।",
+      "explanationEn": "CuO supplies oxygen to H₂ and gets reduced itself, so CuO is the oxidising agent.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "अभिक्रिया CuO + H₂ —[Δ]→ Cu + H₂O में उपचायक (ऑक्सीकारक) कौन-सा पदार्थ है?",
+      "ans": 1,
+      "exp": "CuO स्वयं अपचयित होकर H₂ को ऑक्सीजन देता है, इसलिए CuO उपचायक (Oxidising agent) है।"
+    },
+    {
+      "id": "chemistry10-ch1-m11",
+      "topicId": "chemistry10-1-t2",
+      "subTopicId": "chemistry10-1-t2-s3",
+      "topicCode": "1.2.3",
+      "questionType": "assertion-reason",
+      "difficulty": "hard",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): श्वसन एक ऊष्माक्षेपी अभिक्रिया है। कारण (R): श्वसन में ग्लूकोज़ का विघटन होकर ऊर्जा मुक्त होती है।",
+      "questionEn": "Assertion (A): Respiration is an exothermic process. Reason (R): In respiration, glucose breaks down to release energy.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं पर R, A की व्याख्या नहीं है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ऊर्जा; ऊर्जा मुक्त होने के कारण श्वसन ऊष्माक्षेपी है।",
+      "explanationEn": "Oxidation of glucose during respiration releases energy needed by cells, making it exothermic.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "अभिकथन (A): श्वसन एक ऊष्माक्षेपी अभिक्रिया है। कारण (R): श्वसन में ग्लूकोज़ का विघटन होकर ऊर्जा मुक्त होती है।",
+      "ans": 0,
+      "exp": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ऊर्जा; ऊर्जा मुक्त होने के कारण श्वसन ऊष्माक्षेपी है।"
+    },
+    {
+      "id": "chemistry10-ch1-m12",
+      "topicId": "chemistry10-1-t2",
+      "subTopicId": "chemistry10-1-t2-s2",
+      "topicCode": "1.2.2",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "लेड नाइट्रेट और पोटैशियम आयोडाइड विलयनों को मिलाने पर किस रंग का अवक्षेप बनता है?",
+      "questionEn": "What colour precipitate is formed when lead nitrate and potassium iodide solutions are mixed?",
+      "options": [
+        "श्वेत",
+        "हरा",
+        "नीला",
+        "पीला (PbI₂)"
+      ],
+      "optionsEn": [
+        "White",
+        "Green",
+        "Blue",
+        "Yellow (PbI₂)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pb(NO₃)₂ + 2KI → PbI₂↓ (पीला अवक्षेप) + 2KNO₃।",
+      "explanationEn": "A double displacement reaction occurs producing a bright yellow precipitate of lead iodide (PbI₂).",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "लेड नाइट्रेट और पोटैशियम आयोडाइड विलयनों को मिलाने पर किस रंग का अवक्षेप बनता है?",
+      "ans": 3,
+      "exp": "Pb(NO₃)₂ + 2KI → PbI₂↓ (पीला अवक्षेप) + 2KNO₃।"
+    },
+    {
+      "id": "chemistry10-ch1-m13",
+      "topicId": "chemistry10-1-t1",
+      "subTopicId": "chemistry10-1-t1-s4",
+      "topicCode": "1.1.4",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "लेड नाइट्रेट को गर्म करने पर निकलने वाला भूरा धुआँ किस गैस का होता है?",
+      "questionEn": "The brown fumes emitted when lead nitrate is heated belong to which gas?",
+      "options": [
+        "CO₂",
+        "O₂",
+        "NO₂",
+        "SO₂"
+      ],
+      "optionsEn": [
+        "CO₂",
+        "O₂",
+        "NO₂",
+        "SO₂"
+      ],
+      "correctIndex": 2,
+      "explanation": "2Pb(NO₃)₂ → 2PbO + 4NO₂↑ (भूरा धुआँ) + O₂↑।",
+      "explanationEn": "Thermal decomposition of lead nitrate yields pungent brown fumes of nitrogen dioxide (NO₂).",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "लेड नाइट्रेट को गर्म करने पर निकलने वाला भूरा धुआँ किस गैस का होता है?",
+      "ans": 2,
+      "exp": "2Pb(NO₃)₂ → 2PbO + 4NO₂↑ (भूरा धुआँ) + O₂↑।"
+    },
+    {
+      "id": "chemistry10-ch1-m14",
+      "topicId": "chemistry10-1-t2",
+      "subTopicId": "chemistry10-1-t2-s3",
+      "topicCode": "1.2.3",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "चिप्स की थैलियों को विकृतगंधिता से बचाने के लिए उनमें कौन-सी गैस भरी जाती है?",
+      "questionEn": "Which gas is flushed into bags of chips to prevent them from turning rancid?",
+      "options": [
+        "ऑक्सीजन (O₂)",
+        "नाइट्रोजन (N₂)",
+        "कार्बन डाइऑक्साइड (CO₂)",
+        "क्लोरीन (Cl₂)"
+      ],
+      "optionsEn": [
+        "Oxygen (O₂)",
+        "Nitrogen (N₂)",
+        "Carbon dioxide (CO₂)",
+        "Chlorine (Cl₂)"
+      ],
+      "correctIndex": 1,
+      "explanation": "नाइट्रोजन एक कम क्रियाशील (अक्रिय जैसी) गैस है जो तेल/वसा के उपचयन को रोकती है।",
+      "explanationEn": "Nitrogen is relatively unreactive and prevents oxidation (rancidity) of fats and oils.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "चिप्स की थैलियों को विकृतगंधिता से बचाने के लिए उनमें कौन-सी गैस भरी जाती है?",
+      "ans": 1,
+      "exp": "नाइट्रोजन एक कम क्रियाशील (अक्रिय जैसी) गैस है जो तेल/वसा के उपचयन को रोकती है।"
+    },
+    {
+      "id": "chemistry10-ch1-m15",
+      "topicId": "chemistry10-1-t2",
+      "subTopicId": "chemistry10-1-t2-s3",
+      "topicCode": "1.2.3",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "चाँदी की वस्तुओं को वायु में खुला छोड़ने पर उन पर किस यौगिक की काली परत जम जाती है?",
+      "questionEn": "Silver articles turn black when exposed to air due to the formation of which compound?",
+      "options": [
+        "Ag₂O",
+        "AgCl",
+        "Ag₂S",
+        "AgNO₃"
+      ],
+      "optionsEn": [
+        "Ag₂O",
+        "AgCl",
+        "Ag₂S",
+        "AgNO₃"
+      ],
+      "correctIndex": 2,
+      "explanation": "चाँदी वायु में मौजूद हाइड्रोजन सल्फाइड (H₂S) से क्रिया कर काले सिल्वर सल्फाइड (Ag₂S) की परत बनाती है।",
+      "explanationEn": "Silver reacts with traces of H₂S in air to form a black coating of silver sulphide (Ag₂S).",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "चाँदी की वस्तुओं को वायु में खुला छोड़ने पर उन पर किस यौगिक की काली परत जम जाती है?",
+      "ans": 2,
+      "exp": "चाँदी वायु में मौजूद हाइड्रोजन सल्फाइड (H₂S) से क्रिया कर काले सिल्वर सल्फाइड (Ag₂S) की परत बनाती है।"
+    },
+    {
+      "id": "chemistry10-ch1-m16",
+      "topicId": "chemistry10-1-t2",
+      "subTopicId": "chemistry10-1-t2-s3",
+      "topicCode": "1.2.3",
+      "questionType": "statement",
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अभिक्रिया 2PbO(s) + C(s) → 2Pb(s) + CO₂(g) के बारे में कौन-से कथन असत्य हैं? (i) सीसा अपचयित हो रहा है (ii) CO₂ उपचयित हो रहा है (iii) कार्बन उपचयित हो रहा है (iv) PbO अपचयित हो रहा है",
+      "questionEn": "Which statements about 2PbO(s) + C(s) → 2Pb(s) + CO₂(g) are INCORRECT? (i) Lead is getting reduced (ii) CO₂ is getting oxidised (iii) Carbon is getting oxidised (iv) PbO is getting reduced",
+      "options": [
+        "(i) और (ii)",
+        "(i) और (iii)",
+        "(i), (ii) और (iii)",
+        "सभी असत्य हैं"
+      ],
+      "optionsEn": [
+        "(i) and (ii)",
+        "(i) and (iii)",
+        "(i), (ii) and (iii)",
+        "All are incorrect"
+      ],
+      "correctIndex": 0,
+      "explanation": "PbO अपचयित हो रहा है (Pb नहीं) और C उपचयित हो रहा है (CO₂ नहीं); अतः (i) व (ii) असत्य हैं।",
+      "explanationEn": "PbO (not Pb) is reduced and C (not CO₂) is oxidised, so statements (i) and (ii) are incorrect.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "अभिक्रिया 2PbO(s) + C(s) → 2Pb(s) + CO₂(g) के बारे में कौन-से कथन असत्य हैं? (i) सीसा अपचयित हो रहा है (ii) CO₂ उपचयित हो रहा है (iii) कार्बन उपचयित हो रहा है (iv) PbO अपचयित हो रहा है",
+      "ans": 0,
+      "exp": "PbO अपचयित हो रहा है (Pb नहीं) और C उपचयित हो रहा है (CO₂ नहीं); अतः (i) व (ii) असत्य हैं।"
+    },
+    {
+      "id": "chemistry10-ch1-m17",
+      "topicId": "chemistry10-1-t2",
+      "subTopicId": "chemistry10-1-t2-s2",
+      "topicCode": "1.2",
+      "questionType": "case-based",
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "question": "केस: एक छात्र ने बीकर में थोड़ा बिना बुझा चूना (CaO) लेकर उसमें पानी डाला और बीकर को छूने पर वह गर्म महसूस हुआ। यह अभिक्रिया है:",
+      "questionEn": "Case: A student adds water to quicklime (CaO) in a beaker and feels the beaker become hot. This reaction is:",
+      "options": [
+        "वियोजन व ऊष्माशोषी",
+        "विस्थापन व ऊष्माक्षेपी",
+        "द्विविस्थापन व अवक्षेपण",
+        "संयोजन व ऊष्माक्षेपी"
+      ],
+      "optionsEn": [
+        "Decomposition & endothermic",
+        "Displacement & exothermic",
+        "Double displacement & precipitation",
+        "Combination & exothermic"
+      ],
+      "correctIndex": 3,
+      "explanation": "CaO + H₂O → Ca(OH)₂ + ऊष्मा; एकल उत्पाद बनने से संयोजन और ऊष्मा निकलने से ऊष्माक्षेपी।",
+      "explanationEn": "CaO + H₂O → Ca(OH)₂ + Heat produces a single product (combination) and releases heat (exothermic).",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "केस: एक छात्र ने बीकर में थोड़ा बिना बुझा चूना (CaO) लेकर उसमें पानी डाला और बीकर को छूने पर वह गर्म महसूस हुआ। यह अभिक्रिया है:",
+      "ans": 3,
+      "exp": "CaO + H₂O → Ca(OH)₂ + ऊष्मा; एकल उत्पाद बनने से संयोजन और ऊष्मा निकलने से ऊष्माक्षेपी।"
+    },
+    {
+      "id": "chemistry10-ch1-m18",
+      "topicId": "chemistry10-1-t1",
+      "subTopicId": "chemistry10-1-t1-s2",
+      "topicCode": "1.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "रासायनिक समीकरण को संतुलित करना किस नियम का पालन सुनिश्चित करता है?",
+      "questionEn": "Balancing a chemical equation ensures compliance with which fundamental law?",
+      "options": [
+        "ऊर्जा संरक्षण का नियम",
+        "ओम का नियम",
+        "द्रव्यमान संरक्षण का नियम",
+        "स्थिर अनुपात का नियम"
+      ],
+      "optionsEn": [
+        "Law of conservation of energy",
+        "Ohm's law",
+        "Law of conservation of mass",
+        "Law of constant proportions"
+      ],
+      "correctIndex": 2,
+      "explanation": "द्रव्यमान संरक्षण के नियम के अनुसार अभिक्रिया में कुल द्रव्यमान स्थिर रहता है, अतः दोनों ओर परमाणु बराबर होने चाहिए।",
+      "explanationEn": "According to the law of conservation of mass, total mass of reactants equals total mass of products.",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "layer": 2,
+      "q": "रासायनिक समीकरण को संतुलित करना किस नियम का पालन सुनिश्चित करता है?",
+      "ans": 2,
+      "exp": "द्रव्यमान संरक्षण के नियम के अनुसार अभिक्रिया में कुल द्रव्यमान स्थिर रहता है, अतः दोनों ओर परमाणु बराबर होने चाहिए।"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "chemistry10-ch1-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-1-t1",
+      "difficulty": "vvi",
+      "source": "vvi",
+      "question": "श्वसन को ऊष्माक्षेपी अभिक्रिया क्यों कहते हैं? संतुलित रासायनिक समीकरण सहित स्पष्ट करें।",
+      "questionEn": "Why is respiration considered an exothermic reaction? Explain with a balanced chemical equation.",
+      "answerPoints": [
+        "श्वसन के दौरान भोजन से प्राप्त ग्लूकोज़ कोशिकाओं में ऑक्सीजन से संयोग कर टूटता है और ऊर्जा मुक्त होती है।",
+        "समीकरण: C₆H₁₂O₆(aq) + 6O₂(aq) → 6CO₂(aq) + 6H₂O(l) + ऊर्जा।",
+        "चूँकि ऊर्जा (ऊष्मा) बाहर निकलती है, इसलिए श्वसन ऊष्माक्षेपी अभिक्रिया है।"
+      ],
+      "answerPointsEn": [
+        "During respiration, glucose derived from food breaks down inside cells in the presence of oxygen, releasing energy.",
+        "Equation: C₆H₁₂O₆(aq) + 6O₂(aq) → 6CO₂(aq) + 6H₂O(l) + Energy.",
+        "Because heat/energy is liberated, respiration is classified as an exothermic reaction."
+      ],
+      "chapterId": 1,
+      "topicCode": "1.1",
+      "subTopicId": "chemistry10-1-t1-s2"
+    },
+    {
+      "id": "chemistry10-ch1-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-1-t2",
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "जब लोहे की कील को कॉपर सल्फेट (CuSO₄) के विलयन में डुबोया जाता है तो विलयन का रंग क्यों बदल जाता है?",
+      "questionEn": "Why does the colour of copper sulphate solution change when an iron nail is dipped in it?",
+      "answerPoints": [
+        "लोहा (Fe), ताँबे (Cu) से अधिक क्रियाशील है, अतः वह CuSO₄ विलयन से ताँबे को विस्थापित कर देता है।",
+        "समीकरण: Fe(s) + CuSO₄(aq) [नीला] → FeSO₄(aq) [हल्का हरा] + Cu(s) [भूरा]।",
+        "FeSO₄ बनने से नीला रंग हल्के हरे में बदल जाता है और कील पर भूरा ताँबा जम जाता है।"
+      ],
+      "answerPointsEn": [
+        "Iron (Fe) is more reactive than copper (Cu), so it displaces Cu from CuSO₄ solution.",
+        "Equation: Fe(s) + CuSO₄(aq) [blue] → FeSO₄(aq) [pale green] + Cu(s) [brown].",
+        "Formation of FeSO₄ turns the solution pale green while brown copper deposits on the nail."
+      ],
+      "chapterId": 1
+    },
+    {
+      "id": "chemistry10-ch1-s3",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-1-t1",
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "संतुलित रासायनिक समीकरण क्या होता है? रासायनिक समीकरण को संतुलित करना क्यों आवश्यक है?",
+      "questionEn": "What is a balanced chemical equation? Why should chemical equations be balanced?",
+      "answerPoints": [
+        "जिस समीकरण में तीर के दोनों ओर प्रत्येक तत्व के परमाणुओं की संख्या समान होती है, उसे संतुलित रासायनिक समीकरण कहते हैं।",
+        "द्रव्यमान संरक्षण के नियम के अनुसार किसी अभिक्रिया में द्रव्यमान का न तो निर्माण होता है और न विनाश।",
+        "इसलिए अभिकारकों और उत्पादों के कुल द्रव्यमान को समान रखने के लिए समीकरण संतुलित करना आवश्यक है।"
+      ],
+      "answerPointsEn": [
+        "An equation having an equal number of atoms of each element on both sides of the arrow is called balanced.",
+        "According to the law of conservation of mass, mass can neither be created nor destroyed in a chemical reaction.",
+        "Hence equations must be balanced so that total reactant mass equals total product mass."
+      ],
+      "chapterId": 1,
+      "topicCode": "1.1",
+      "subTopicId": "chemistry10-1-t1-s2"
+    },
+    {
+      "id": "chemistry10-ch1-s4",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-1-t2",
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "तेल एवं वसा युक्त खाद्य पदार्थों को नाइट्रोजन से प्रभावित क्यों किया जाता है?",
+      "questionEn": "Why are oil and fat containing food items flushed with nitrogen?",
+      "answerPoints": [
+        "तेल और वसा हवा की ऑक्सीजन के संपर्क में उपचयित होकर विकृतगंधी हो जाते हैं (स्वाद व गंध बदल जाती है)।",
+        "नाइट्रोजन (N₂) एक कम क्रियाशील गैस है जो ऑक्सीजन को हटा देती है और उपचयन रोकती है।",
+        "इससे खाद्य पदार्थ लंबे समय तक ताज़े और सुरक्षित रहते हैं।"
+      ],
+      "answerPointsEn": [
+        "Oils and fats undergo oxidation in air, becoming rancid with unpleasant smell and taste.",
+        "Nitrogen (N₂) is a relatively unreactive gas that displaces oxygen and prevents oxidation.",
+        "This keeps food items fresh and edible for a much longer time."
+      ],
+      "chapterId": 1
+    },
+    {
+      "id": "chemistry10-ch1-s5",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-1-t1",
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "अवक्षेपण अभिक्रिया से आप क्या समझते हैं? एक उदाहरण समीकरण सहित दीजिए।",
+      "questionEn": "What do you mean by a precipitation reaction? Explain by giving one example with equation.",
+      "answerPoints": [
+        "वह रासायनिक अभिक्रिया जिसमें दो जलीय विलयनों को मिलाने पर जल में अघुलनशील ठोस (अवक्षेप) बनता है, अवक्षेपण अभिक्रिया कहलाती है।",
+        "उदाहरण: Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s)↓ [श्वेत अवक्षेप] + 2NaCl(aq)।",
+        "यहाँ Ba²⁺ और SO₄²⁻ आयन मिलकर श्वेत अघुलनशील BaSO₄ बनाते हैं।"
+      ],
+      "answerPointsEn": [
+        "A reaction in which mixing two aqueous solutions produces an insoluble solid (precipitate) is called a precipitation reaction.",
+        "Example: Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s)↓ [white ppt.] + 2NaCl(aq).",
+        "Here Ba²⁺ and SO₄²⁻ ions combine to form insoluble white barium sulphate."
+      ],
+      "chapterId": 1,
+      "topicCode": "1.1",
+      "subTopicId": "chemistry10-1-t1-s2"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "chemistry10-ch1-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry10-1-t1",
+      "difficulty": "vvi",
+      "source": "vvi",
+      "question": "वियोजन अभिक्रिया के तीन प्रकार (ऊष्मीय, विद्युत एवं प्रकाश अपघटन) को प्रत्येक के संतुलित समीकरण एवं एक-एक उपयोग सहित समझाइए।",
+      "questionEn": "Explain the three types of decomposition reactions (thermal, electrolytic, and photolytic) with a balanced equation and one application for each.",
+      "answerPoints": [
+        "[1 अंक] परिभाषा: वह अभिक्रिया जिसमें एकल अभिकारक ऊर्जा पाकर दो या अधिक सरल उत्पादों में टूटता है (AB → A + B)।",
+        "[1.5 अंक] ऊष्मीय वियोजन: CaCO₃(s) —[Δ]→ CaO(s) + CO₂(g); उपयोग — सीमेंट उद्योग में बिना बुझा चूना बनाने में।",
+        "[1.5 अंक] विद्युत अपघटन: 2H₂O(l) —[विद्युत]→ 2H₂(g) [कैथोड] + O₂(g) [एनोड]; H₂:O₂ आयतन = 2:1; उपयोग — धातु निष्कर्षण व हाइड्रोजन उत्पादन।",
+        "[1 अंक] प्रकाश अपघटन: 2AgCl(s) —[सूर्यप्रकाश]→ 2Ag(s) + Cl₂(g); उपयोग — श्याम-श्वेत फोटोग्राफी।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Definition: A reaction where a single reactant absorbs energy and breaks into two or more simpler products (AB → A + B).",
+        "[1.5 marks] Thermal decomposition: CaCO₃(s) —[Δ]→ CaO(s) + CO₂(g); used to manufacture quicklime for cement.",
+        "[1.5 marks] Electrolytic decomposition: 2H₂O(l) —[electricity]→ 2H₂(g) [cathode] + O₂(g) [anode] (2:1 volume ratio); used in metallurgy and hydrogen generation.",
+        "[1 mark] Photolytic decomposition: 2AgCl(s) —[sunlight]→ 2Ag(s) + Cl₂(g); used in black-and-white photography."
+      ],
+      "chapterId": 1,
+      "topicCode": "1.1",
+      "subTopicId": "chemistry10-1-t1-s2"
+    },
+    {
+      "id": "chemistry10-ch1-l2",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry10-1-t1",
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "उपचयन एवं अपचयन (रेडॉक्स अभिक्रिया) को परिभाषित कीजिए। दो समीकरणों में उपचयित पदार्थ, अपचयित पदार्थ, उपचायक तथा अपचायक की पहचान कीजिए।",
+      "questionEn": "Define oxidation and reduction (redox reaction). Identify the substance oxidised, reduced, oxidising agent, and reducing agent in two balanced equations.",
+      "answerPoints": [
+        "[1.5 अंक] उपचयन: O₂ का जुड़ना / H₂ का निकलना / इलेक्ट्रॉन त्याग। अपचयन: O₂ का निकलना / H₂ का जुड़ना / इलेक्ट्रॉन ग्रहण। दोनों साथ हों तो रेडॉक्स अभिक्रिया।",
+        "[1.75 अंक] समीकरण 1: CuO + H₂ —[Δ]→ Cu + H₂O; उपचयित = H₂, अपचयित = CuO, उपचायक = CuO, अपचायक = H₂।",
+        "[1.75 अंक] समीकरण 2: MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂; उपचयित = HCl, अपचयित = MnO₂, उपचायक = MnO₂, अपचायक = HCl।"
+      ],
+      "answerPointsEn": [
+        "[1.5 marks] Oxidation: gain of O₂ / loss of H₂ / loss of e⁻. Reduction: loss of O₂ / gain of H₂ / gain of e⁻. Simultaneous occurrence is a redox reaction.",
+        "[1.75 marks] Eq. 1: CuO + H₂ —[Δ]→ Cu + H₂O; Oxidised = H₂, Reduced = CuO, Oxidising agent = CuO, Reducing agent = H₂.",
+        "[1.75 marks] Eq. 2: MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂; Oxidised = HCl, Reduced = MnO₂, Oxidising agent = MnO₂, Reducing agent = HCl."
+      ],
+      "chapterId": 1,
+      "topicCode": "1.1",
+      "subTopicId": "chemistry10-1-t1-s2"
+    },
+    {
+      "id": "chemistry10-ch1-l3",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry10-1-t2",
+      "difficulty": "medium",
+      "source": "vvi",
+      "question": "संक्षारण एवं विकृतगंधिता क्या हैं? इनके दो-दो दैनिक उदाहरण तथा तीन-तीन बचाव के उपाय लिखिए।",
+      "questionEn": "What are corrosion and rancidity? Write two daily-life examples and three preventive measures for each.",
+      "answerPoints": [
+        "[1 अंक] संक्षारण: वायु, नमी या अम्ल से धातु की सतह का धीमा क्षरण।",
+        "[1.5 अंक] संक्षारण उदाहरण: लोहे पर जंग (Fe₂O₃·xH₂O), ताँबे पर हरी परत, चाँदी का काला पड़ना (Ag₂S)। बचाव: पेंट/तेल, यशदलेपन (Zn परत), मिश्रधातु बनाना।",
+        "[1 अंक] विकृतगंधिता: वसा व तेल युक्त भोजन का उपचयन होने से स्वाद व गंध खराब होना।",
+        "[1.5 अंक] बचाव: प्रतिऑक्सीकारक मिलाना, वायुरोधी डिब्बे, चिप्स थैलियों में नाइट्रोजन (N₂) गैस भरना।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Corrosion: Gradual deterioration of a metal surface by reaction with moisture, air, or acids.",
+        "[1.5 marks] Examples: Rusting of iron (Fe₂O₃·xH₂O), green coating on copper, black Ag₂S on silver. Prevention: painting/oiling, galvanisation (zinc coating), alloying.",
+        "[1 mark] Rancidity: Aerial oxidation of fats and oils in food causing foul smell and taste.",
+        "[1.5 marks] Prevention: adding antioxidants, storing in airtight containers, flushing packets with nitrogen (N₂) gas."
+      ],
+      "chapterId": 1
+    }
+  ],
+  "fullNotesHtml": "<section class=\"chapter-notes\">\n  <h2>अध्याय 1: रासायनिक अभिक्रियाएँ एवं समीकरण (Chemical Reactions and Equations)</h2>\n  <p>जब कोई पदार्थ अकेले या किसी अन्य पदार्थ के साथ क्रिया करके भिन्न गुणों वाले एक या अधिक नए पदार्थों का निर्माण करता है, तो इस प्रक्रिया को <strong>रासायनिक अभिक्रिया (Chemical Reaction)</strong> कहते हैं। रासायनिक अभिक्रिया के होने के चार मुख्य प्रेक्षण हैं: <strong>(1) अवस्था में परिवर्तन</strong>, <strong>(2) रंग में परिवर्तन</strong>, <strong>(3) गैस का निकास</strong>, तथा <strong>(4) तापमान में परिवर्तन</strong> (अवक्षेप का बनना भी एक प्रमुख संकेत है)।</p>\n\n  <div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\">\n    <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 300\" width=\"100%\" role=\"img\" aria-label=\"Reaction Types and Energy Profile\">\n  <rect x=\"4\" y=\"4\" width=\"712\" height=\"292\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">Types of Chemical Reactions &amp; Energy Profile</text>\n  <!-- Left: 5 Reaction Types Flowchart -->\n  <rect x=\"20\" y=\"48\" width=\"320\" height=\"228\" rx=\"10\" fill=\"#2563eb\" fill-opacity=\"0.06\" stroke=\"#2563eb\" stroke-opacity=\"0.35\"/>\n  <text x=\"180\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">5 Core Reaction Types</text>\n  <rect x=\"34\" y=\"80\" width=\"292\" height=\"32\" rx=\"6\" fill=\"#059669\" fill-opacity=\"0.14\" stroke=\"#059669\"/>\n  <text x=\"46\" y=\"100\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">1. Combination:</text>\n  <text x=\"205\" y=\"100\" font-family=\"monospace\" font-size=\"11\" fill=\"currentColor\">A + B → AB</text>\n  <rect x=\"34\" y=\"118\" width=\"292\" height=\"32\" rx=\"6\" fill=\"#d97706\" fill-opacity=\"0.14\" stroke=\"#d97706\"/>\n  <text x=\"46\" y=\"138\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">2. Decomposition:</text>\n  <text x=\"205\" y=\"138\" font-family=\"monospace\" font-size=\"11\" fill=\"currentColor\">AB → A + B</text>\n  <rect x=\"34\" y=\"156\" width=\"292\" height=\"32\" rx=\"6\" fill=\"#2563eb\" fill-opacity=\"0.14\" stroke=\"#2563eb\"/>\n  <text x=\"46\" y=\"176\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">3. Displacement:</text>\n  <text x=\"195\" y=\"176\" font-family=\"monospace\" font-size=\"11\" fill=\"currentColor\">A + BC → AC + B</text>\n  <rect x=\"34\" y=\"194\" width=\"292\" height=\"32\" rx=\"6\" fill=\"#7c3aed\" fill-opacity=\"0.14\" stroke=\"#7c3aed\"/>\n  <text x=\"46\" y=\"214\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">4. Double Disp.:</text>\n  <text x=\"180\" y=\"214\" font-family=\"monospace\" font-size=\"10.5\" fill=\"currentColor\">AB+CD → AD+CB</text>\n  <rect x=\"34\" y=\"232\" width=\"292\" height=\"32\" rx=\"6\" fill=\"#dc2626\" fill-opacity=\"0.14\" stroke=\"#dc2626\"/>\n  <text x=\"46\" y=\"252\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">5. Redox:</text>\n  <text x=\"135\" y=\"252\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">Oxidation (+O/−H) + Reduction</text>\n  <!-- Right: Exothermic vs Endothermic Graph -->\n  <rect x=\"360\" y=\"48\" width=\"340\" height=\"228\" rx=\"10\" fill=\"#059669\" fill-opacity=\"0.05\" stroke=\"#059669\" stroke-opacity=\"0.35\"/>\n  <text x=\"530\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#059669\">Exothermic vs Endothermic Energy</text>\n  <!-- Axes -->\n  <line x1=\"395\" y1=\"242\" x2=\"675\" y2=\"242\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <line x1=\"395\" y1=\"242\" x2=\"395\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <text x=\"386\" y=\"165\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"currentColor\" transform=\"rotate(-90 386 165)\">Energy (H)</text>\n  <text x=\"535\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"currentColor\">Reaction Progress →</text>\n  <!-- Exothermic Curve (red) -->\n  <path d=\"M405 142 L445 142 Q495 82 545 170 T600 205 L665 205\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n  <text x=\"408\" y=\"135\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#dc2626\">Reactants</text>\n  <text x=\"612\" y=\"198\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#dc2626\">Products (Exo)</text>\n  <line x1=\"650\" y1=\"142\" x2=\"650\" y2=\"205\" stroke=\"#dc2626\" stroke-dasharray=\"4 3\" stroke-width=\"1.3\"/>\n  <text x=\"644\" y=\"175\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#dc2626\">ΔH &lt; 0 (−Heat)</text>\n  <!-- Endothermic Curve (blue) -->\n  <path d=\"M405 215 L445 215 Q505 98 565 126 L665 126\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-dasharray=\"6 3\"/>\n  <text x=\"610\" y=\"118\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#2563eb\">Products (Endo)</text>\n  <line x1=\"425\" y1=\"215\" x2=\"425\" y2=\"126\" stroke=\"#2563eb\" stroke-dasharray=\"4 3\" stroke-width=\"1.3\"/>\n  <text x=\"430\" y=\"178\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#2563eb\">ΔH &gt; 0 (+Heat)</text>\n  <!-- Legend -->\n  <line x1=\"415\" y1=\"269\" x2=\"440\" y2=\"269\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n  <text x=\"445\" y=\"272\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Exothermic (Heat released)</text>\n  <line x1=\"572\" y1=\"269\" x2=\"597\" y2=\"269\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-dasharray=\"5 2\"/>\n  <text x=\"602\" y=\"272\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Endothermic</text>\n</svg>\n    <p style=\"font-size:12px;opacity:0.8;\">चित्र 1.1: पाँच प्रमुख रासायनिक अभिक्रिया प्रकार तथा ऊष्माक्षेपी बनाम ऊष्माशोषी ऊर्जा आरेख।</p>\n  </div>\n\n  <h3>1. रासायनिक समीकरण एवं संतुलन का नियम</h3>\n  <p>किसी रासायनिक अभिक्रिया को प्रतीकों और रासायनिक सूत्रों की सहायता से संक्षिप्त रूप में लिखना <strong>रासायनिक समीकरण</strong> कहलाता है। अभिक्रिया में भाग लेने वाले पदार्थ <strong>अभिकारक (Reactants)</strong> (तीर के बाईं ओर) तथा बनने वाले नए पदार्थ <strong>उत्पाद (Products)</strong> (तीर के दाईं ओर) कहलाते हैं।</p>\n  <p><strong>द्रव्यमान संरक्षण का नियम:</strong> किसी भी रासायनिक अभिक्रिया में द्रव्यमान का न तो निर्माण होता है और न ही विनाश। इसलिए तीर के दोनों ओर प्रत्येक तत्व के परमाणुओं की संख्या समान होनी चाहिए — इसे ही <strong>संतुलित रासायनिक समीकरण (Balanced Chemical Equation)</strong> कहते हैं। असंतुलित समीकरण को <strong>कंकाली समीकरण (Skeletal Equation)</strong> कहते हैं।</p>\n  <p><strong>भौतिक अवस्था संकेतक:</strong> ठोस <code>(s)</code>, द्रव <code>(l)</code>, गैस <code>(g)</code>, जलीय विलयन <code>(aq)</code>, अवक्षेप <code>(↓)</code>, गैस निकास <code>(↑)</code>, ऊष्मा <code>(Δ)</code>।</p>\n\n  <h3>2. रासायनिक समीकरण संतुलित करने के हल किए गए उदाहरण</h3>\n  <div class=\"worked-example\">\n    <h4>उदाहरण 1: लोहे की भाप के साथ अभिक्रिया</h4>\n    <p><strong>कंकाली समीकरण:</strong> <code>Fe + H₂O → Fe₃O₄ + H₂</code></p>\n    <ul>\n      <li><strong>चरण 1 (Fe संतुलित करें):</strong> दाईं ओर 3 Fe हैं, अतः बाईं ओर 3 गुणा करें → <code>3Fe + H₂O → Fe₃O₄ + H₂</code></li>\n      <li><strong>चरण 2 (O संतुलित करें):</strong> दाईं ओर 4 O हैं, अतः H₂O के आगे 4 लगाएँ → <code>3Fe + 4H₂O → Fe₃O₄ + H₂</code></li>\n      <li><strong>चरण 3 (H संतुलित करें):</strong> बाईं ओर 4×2 = 8 H हैं, अतः H₂ के आगे 4 लगाएँ।</li>\n    </ul>\n    <p><strong>संतुलित समीकरण:</strong> <code>3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g)</code></p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>उदाहरण 2: प्रकाश संश्लेषण अभिक्रिया</h4>\n    <p><strong>कंकाली समीकरण:</strong> <code>CO₂ + H₂O → C₆H₁₂O₆ + O₂</code></p>\n    <ul>\n      <li>कार्बन (6) के लिए 6 CO₂, हाइड्रोजन (12) के लिए 6 H₂O रखें → बाईं ओर कुल 12 + 6 = 18 O परमाणु।</li>\n      <li>ग्लूकोज़ (C₆H₁₂O₆) में 6 O हैं, शेष 12 O के लिए 6 O₂ रखें।</li>\n    </ul>\n    <p><strong>संतुलित समीकरण:</strong> <code>6CO₂(aq) + 12H₂O(l) —[सूर्यप्रकाश, क्लोरोफिल]→ C₆H₁₂O₆(aq) + 6O₂(aq) + 6H₂O(l)</code> (सरल रूप: <code>6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂</code>)</p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>उदाहरण 3: लेड नाइट्रेट का ऊष्मीय वियोजन</h4>\n    <p><strong>कंकाली समीकरण:</strong> <code>Pb(NO₃)₂(s) —[Δ]→ PbO(s) + NO₂(g) + O₂(g)</code></p>\n    <ul>\n      <li>विषम ऑक्सीजन (2 + 2 + 1 = 5) को सम बनाने के लिए Pb(NO₃)₂ के आगे 2 लगाएँ → <code>2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂</code></li>\n      <li>जाँच: Pb (2=2), N (4=4), O (12 = 2 + 8 + 2 = 12)।</li>\n    </ul>\n    <p><strong>संतुलित समीकरण:</strong> <code>2Pb(NO₃)₂(s) —[Δ]→ 2PbO(s) + 4NO₂(g)↑ [भूरा धुआँ] + O₂(g)↑</code></p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>उदाहरण 4: अमोनिया एवं ऑक्सीजन से नाइट्रिक ऑक्साइड निर्माण</h4>\n    <p><strong>कंकाली समीकरण:</strong> <code>NH₃ + O₂ → NO + H₂O</code></p>\n    <p>H (3 और 2 का LCM = 6) संतुलित करने पर 2NH₃ → 3H₂O और 2NO बनेगा। तब दाईं ओर 2+3 = 5 O हैं। पूर्णांक गुणांक हेतु पूरे समीकरण को 2 से गुणा करें:</p>\n    <p><strong>संतुलित समीकरण:</strong> <code>4NH₃(g) + 5O₂(g) → 4NO(g) + 6H₂O(g)</code></p>\n  </div>\n\n  <h3>3. रासायनिक अभिक्रियाओं के प्रमुख प्रकार (विस्तृत क्रियाविधि एवं समीकरण)</h3>\n  <h4>(क) संयोजन अभिक्रिया (Combination Reaction)</h4>\n  <p>दो या अधिक अभिकारक मिलकर <strong>एकल उत्पाद</strong> बनाते हैं (<code>A + B → AB</code>)।</p>\n  <ul>\n    <li>बिना बुझे चूने का जल से संयोजन: <code>CaO(s) + H₂O(l) → Ca(OH)₂(aq) + ऊष्मा</code> (बुझा चूना बनता है; यह <strong>ऊष्माक्षेपी</strong> अभिक्रिया है)।</li>\n    <li>दीवारों पर सफेदी के 2–3 दिन बाद चमक आना: <code>Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s)↓ + H₂O(l)</code> (कैल्शियम कार्बोनेट की पतली चमकदार परत)।</li>\n    <li>कोयले का दहन: <code>C(s) + O₂(g) → CO₂(g)</code>; जल का निर्माण: <code>2H₂(g) + O₂(g) → 2H₂O(l)</code></li>\n  </ul>\n\n  <h4>(ख) वियोजन / अपघटन अभिक्रिया (Decomposition Reaction)</h4>\n  <p>एक एकल अभिकारक टूटकर दो या अधिक सरल उत्पाद बनाता है (<code>AB → A + B</code>)। यह सामान्यतः <strong>ऊष्माशोषी</strong> होती है और तीन प्रकार की होती है:</p>\n  <ul>\n    <li><strong>ऊष्मीय वियोजन (Thermal):</strong>\n      <ul>\n        <li><code>CaCO₃(s) —[Δ]→ CaO(s) + CO₂(g)</code> (चूना पत्थर से कली चूना; सीमेंट उद्योग में प्रयुक्त)।</li>\n        <li><code>2FeSO₄(s) [हरा] —[Δ]→ Fe₂O₃(s) [लाल-भूरा] + SO₂(g) + SO₃(g)</code> (जलते गंधक जैसी गंध)।</li>\n        <li><code>2Pb(NO₃)₂(s) [श्वेत] —[Δ]→ 2PbO(s) [पीला] + 4NO₂(g) [भूरा] + O₂(g)</code></li>\n      </ul>\n    </li>\n    <li><strong>विद्युत अपघटन (Electrolytic):</strong> <code>2H₂O(l) —[विद्युत]→ 2H₂(g) [कैथोड] + O₂(g) [एनोड]</code> (यहाँ H₂ और O₂ का आयतन अनुपात <strong>2:1</strong> होता है)।</li>\n    <li><strong>प्रकाश अपघटन (Photolytic):</strong>\n      <ul>\n        <li><code>2AgCl(s) [श्वेत] —[सूर्यप्रकाश]→ 2Ag(s) [धूसर/ग्रे] + Cl₂(g)</code></li>\n        <li><code>2AgBr(s) [पीला] —[सूर्यप्रकाश]→ 2Ag(s) + Br₂(g)</code> (दोनों श्याम-श्वेत फोटोग्राफी में प्रयुक्त)।</li>\n      </ul>\n    </li>\n  </ul>\n\n  <h4>(ग) विस्थापन अभिक्रिया (Displacement Reaction)</h4>\n  <p>अधिक क्रियाशील तत्व, कम क्रियाशील तत्व को उसके यौगिक के विलयन से विस्थापित कर देता है (<code>A + BC → AC + B</code>)।</p>\n  <ul>\n    <li><code>Fe(s) + CuSO₄(aq) [नीला] → FeSO₄(aq) [हल्का हरा] + Cu(s) [भूरा जमाव]</code></li>\n    <li><code>Zn(s) + CuSO₄(aq) → ZnSO₄(aq) [रंगहीन] + Cu(s)</code></li>\n    <li><code>Pb(s) + CuCl₂(aq) → PbCl₂(aq) + Cu(s)</code></li>\n  </ul>\n\n  <h4>(घ) द्विविस्थापन अभिक्रिया (Double Displacement Reaction)</h4>\n  <p>दो यौगिकों के बीच आयनों का आदान-प्रदान होता है (<code>AB + CD → AD + CB</code>)। जब इस प्रक्रिया में अघुलनशील ठोस बनता है, तो उसे <strong>अवक्षेपण अभिक्रिया (Precipitation Reaction)</strong> कहते हैं।</p>\n  <ul>\n    <li><code>Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s)↓ [श्वेत अवक्षेप] + 2NaCl(aq)</code></li>\n    <li><code>Pb(NO₃)₂(aq) + 2KI(aq) → PbI₂(s)↓ [पीला अवक्षेप] + 2KNO₃(aq)</code></li>\n  </ul>\n\n  <h4>(ङ) उपचयन-अपचयन (रेडॉक्स अभिक्रिया / Redox Reaction)</h4>\n  <p><strong>उपचयन (Oxidation):</strong> ऑक्सीजन का जुड़ना, हाइड्रोजन का निकलना या इलेक्ट्रॉन का त्याग। <strong>अपचयन (Reduction):</strong> ऑक्सीजन का निकलना, हाइड्रोजन का जुड़ना या इलेक्ट्रॉन का ग्रहण।</p>\n  <ul>\n    <li><code>CuO(s) + H₂(g) —[Δ]→ Cu(s) + H₂O(l)</code> — यहाँ <strong>CuO का अपचयन</strong> (ऑक्सीकरण कर्मक = CuO) और <strong>H₂ का उपचयन</strong> (अपचायक कर्मक = H₂) हुआ है।</li>\n    <li><code>ZnO(s) + C(s) → Zn(s) + CO(g)</code> — ZnO अपचयित, C उपचयित।</li>\n    <li><code>MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂</code> — MnO₂ का अपचयन MnCl₂ में तथा HCl का उपचयन Cl₂ में।</li>\n  </ul>\n\n  <h3>4. ऊष्माक्षेपी बनाम ऊष्माशोषी तथा संक्षारण एवं विकृतगंधिता</h3>\n  <table>\n    <thead>\n      <tr><th>अंतर का आधार</th><th>ऊष्माक्षेपी अभिक्रिया (Exothermic)</th><th>ऊष्माशोषी अभिक्रिया (Endothermic)</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>ऊर्जा प्रवाह</td><td>उत्पाद बनने के साथ ऊष्मा <strong>मुक्त</strong> होती है (ΔH &lt; 0)</td><td>अभिक्रिया के लिए ऊष्मा <strong>अवशोषित</strong> होती है (ΔH &gt; 0)</td></tr>\n      <tr><td>तापमान प्रभाव</td><td>पात्र/परिवेश गर्म हो जाता है</td><td>पात्र/परिवेश ठंडा हो जाता है</td></tr>\n      <tr><td>प्रमुख उदाहरण</td><td>श्वसन (<code>C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ऊर्जा</code>), प्राकृतिक गैस दहन (<code>CH₄ + 2O₂ → CO₂ + 2H₂O</code>), वनस्पति का खाद बनना</td><td>प्रकाश संश्लेषण, <code>CaCO₃</code> का अपघटन, <code>AgCl</code> का प्रकाश अपघटन, बर्फ का पिघलना</td></tr>\n    </tbody>\n  </table>\n\n  <table>\n    <thead>\n      <tr><th>अभिक्रिया प्रकार</th><th>सामान्य रूप</th><th>पहचान संकेत</th><th>प्रमुख बोर्ड उदाहरण</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>संयोजन</td><td><code>A + B → AB</code></td><td>अनेक अभिकारक → 1 उत्पाद</td><td><code>CaO + H₂O → Ca(OH)₂</code></td></tr>\n      <tr><td>वियोजन</td><td><code>AB → A + B</code></td><td>1 अभिकारक → अनेक उत्पाद</td><td><code>2FeSO₄ → Fe₂O₃ + SO₂ + SO₃</code></td></tr>\n      <tr><td>विस्थापन</td><td><code>A + BC → AC + B</code></td><td>रंग परिवर्तन (नीला → हरा)</td><td><code>Fe + CuSO₄ → FeSO₄ + Cu</code></td></tr>\n      <tr><td>द्विविस्थापन</td><td><code>AB + CD → AD + CB</code></td><td>आयनों का विनिमय / अवक्षेप</td><td><code>Na₂SO₄ + BaCl₂ → BaSO₄↓ + 2NaCl</code></td></tr>\n    </tbody>\n  </table>\n\n  <ul>\n    <li><strong>संक्षारण (Corrosion):</strong> वायु, नमी और अम्ल के संपर्क में धातु की सतह का धीरे-धीरे क्षरण। जैसे: लोहे पर जंग लगना (<code>Fe₂O₃·xH₂O</code>, लाल-भूरा), ताँबे पर हरी परत (<code>CuCO₃·Cu(OH)₂</code>), चाँदी का काला पड़ना (<code>Ag₂S</code>)। <em>रोकथाम:</em> पेंट, तेल/ग्रीस, यशदलेपन (Galvanization — जस्ते की परत), मिश्रधातु बनाना।</li>\n    <li><strong>विकृतगंधिता (Rancidity):</strong> वसा और तेल युक्त खाद्य पदार्थों का उपचयन होने पर उनकी गंध और स्वाद खराब होना। <em>रोकथाम:</em> प्रतिऑक्सीकारक (Antioxidants) मिलाना, वायुरोधी डिब्बे, तथा चिप्स की थैलियों में <strong>नाइट्रोजन (N₂) गैस</strong> भरना।</li>\n  </ul>\n\n  <h3>5. सामान्य गलतियाँ एवं बोर्ड परीक्षा जाल (Common Mistakes)</h3>\n  <div class=\"mistakes-box\">\n    <ul>\n      <li><strong>गलती 1:</strong> समीकरण संतुलित करते समय यौगिक के <em>अधोलेख (Subscript)</em> बदल देना (जैसे <code>H₂O</code> को <code>H₂O₂</code> बना देना)। सही तरीका केवल आगे का <em>गुणांक (Coefficient)</em> बदलना है।</li>\n      <li><strong>गलती 2:</strong> <strong>श्वसन</strong> को ऊष्माशोषी मान लेना। वास्तव में श्वसन में ग्लूकोज़ का ऑक्सीकरण होकर ऊर्जा मुक्त होती है, अतः यह <strong>ऊष्माक्षेपी अभिक्रिया</strong> है।</li>\n      <li><strong>गलती 3:</strong> जल के विद्युत अपघटन में कैथोड और एनोड की गैसें उल्टी लिख देना। याद रखें: <strong>कैथोड (−)</strong> पर हाइड्रोजन (<code>H₂</code>, 2 आयतन) और <strong>एनोड (+)</strong> पर ऑक्सीजन (<code>O₂</code>, 1 आयतन) मिलती है।</li>\n      <li><strong>गलती 4:</strong> रेडॉक्स में उपचयन और उपचायक (ऑक्सीकारक) को भ्रमित कर देना। जिसका <em>अपचयन</em> होता है वही <strong>उपचायक (Oxidising Agent)</strong> होता है!</li>\n    </ul>\n  </div>\n\n  <h3>6. Expected 2027 बोर्ड भार (Weightage &amp; Focus)</h3>\n  <div class=\"expected-box\">\n    <p><strong>BSEB अनुमानित भार:</strong> 4–5 अंक (2–3 MCQ + 1 लघु उत्तरीय 2 अंक + कभी-कभी 1 दीर्घ उत्तरीय समीकरण संतुलन/रेडॉक्स पर)।</p>\n    <ul>\n      <li><strong>उच्च प्राथमिकता विषय:</strong> (1) समीकरण संतुलित करना (<code>Fe + H₂O</code>, <code>Pb(NO₃)₂</code>), (2) श्वसन = ऊष्माक्षेपी कारण, (3) <code>Fe + CuSO₄</code> रंग परिवर्तन, (4) <code>AgCl/AgBr</code> प्रकाश अपघटन, (5) रेडॉक्स में उपचायक/अपचायक पहचान, (6) संक्षारण व चिप्स में N₂ गैस।</li>\n    </ul>\n  </div>\n</section>",
+  "fullNotesHtmlEn": "<section class=\"chapter-notes\">\n  <h2>Chapter 1: Chemical Reactions and Equations</h2>\n  <p>A <strong>chemical reaction</strong> occurs when one or more substances (reactants) undergo bond breaking and bond formation to yield new substances (products) with entirely different properties. Four key laboratory indicators of a chemical reaction are: <strong>(1) change in state</strong>, <strong>(2) change in colour</strong>, <strong>(3) evolution of a gas</strong>, and <strong>(4) change in temperature</strong> (formation of an insoluble precipitate is another reliable sign).</p>\n\n  <div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\">\n    <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 300\" width=\"100%\" role=\"img\" aria-label=\"Reaction Types and Energy Profile\">\n  <rect x=\"4\" y=\"4\" width=\"712\" height=\"292\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">Types of Chemical Reactions &amp; Energy Profile</text>\n  <!-- Left: 5 Reaction Types Flowchart -->\n  <rect x=\"20\" y=\"48\" width=\"320\" height=\"228\" rx=\"10\" fill=\"#2563eb\" fill-opacity=\"0.06\" stroke=\"#2563eb\" stroke-opacity=\"0.35\"/>\n  <text x=\"180\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">5 Core Reaction Types</text>\n  <rect x=\"34\" y=\"80\" width=\"292\" height=\"32\" rx=\"6\" fill=\"#059669\" fill-opacity=\"0.14\" stroke=\"#059669\"/>\n  <text x=\"46\" y=\"100\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">1. Combination:</text>\n  <text x=\"205\" y=\"100\" font-family=\"monospace\" font-size=\"11\" fill=\"currentColor\">A + B → AB</text>\n  <rect x=\"34\" y=\"118\" width=\"292\" height=\"32\" rx=\"6\" fill=\"#d97706\" fill-opacity=\"0.14\" stroke=\"#d97706\"/>\n  <text x=\"46\" y=\"138\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">2. Decomposition:</text>\n  <text x=\"205\" y=\"138\" font-family=\"monospace\" font-size=\"11\" fill=\"currentColor\">AB → A + B</text>\n  <rect x=\"34\" y=\"156\" width=\"292\" height=\"32\" rx=\"6\" fill=\"#2563eb\" fill-opacity=\"0.14\" stroke=\"#2563eb\"/>\n  <text x=\"46\" y=\"176\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">3. Displacement:</text>\n  <text x=\"195\" y=\"176\" font-family=\"monospace\" font-size=\"11\" fill=\"currentColor\">A + BC → AC + B</text>\n  <rect x=\"34\" y=\"194\" width=\"292\" height=\"32\" rx=\"6\" fill=\"#7c3aed\" fill-opacity=\"0.14\" stroke=\"#7c3aed\"/>\n  <text x=\"46\" y=\"214\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">4. Double Disp.:</text>\n  <text x=\"180\" y=\"214\" font-family=\"monospace\" font-size=\"10.5\" fill=\"currentColor\">AB+CD → AD+CB</text>\n  <rect x=\"34\" y=\"232\" width=\"292\" height=\"32\" rx=\"6\" fill=\"#dc2626\" fill-opacity=\"0.14\" stroke=\"#dc2626\"/>\n  <text x=\"46\" y=\"252\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">5. Redox:</text>\n  <text x=\"135\" y=\"252\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">Oxidation (+O/−H) + Reduction</text>\n  <!-- Right: Exothermic vs Endothermic Graph -->\n  <rect x=\"360\" y=\"48\" width=\"340\" height=\"228\" rx=\"10\" fill=\"#059669\" fill-opacity=\"0.05\" stroke=\"#059669\" stroke-opacity=\"0.35\"/>\n  <text x=\"530\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#059669\">Exothermic vs Endothermic Energy</text>\n  <!-- Axes -->\n  <line x1=\"395\" y1=\"242\" x2=\"675\" y2=\"242\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <line x1=\"395\" y1=\"242\" x2=\"395\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n  <text x=\"386\" y=\"165\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"currentColor\" transform=\"rotate(-90 386 165)\">Energy (H)</text>\n  <text x=\"535\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"currentColor\">Reaction Progress →</text>\n  <!-- Exothermic Curve (red) -->\n  <path d=\"M405 142 L445 142 Q495 82 545 170 T600 205 L665 205\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n  <text x=\"408\" y=\"135\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#dc2626\">Reactants</text>\n  <text x=\"612\" y=\"198\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#dc2626\">Products (Exo)</text>\n  <line x1=\"650\" y1=\"142\" x2=\"650\" y2=\"205\" stroke=\"#dc2626\" stroke-dasharray=\"4 3\" stroke-width=\"1.3\"/>\n  <text x=\"644\" y=\"175\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#dc2626\">ΔH &lt; 0 (−Heat)</text>\n  <!-- Endothermic Curve (blue) -->\n  <path d=\"M405 215 L445 215 Q505 98 565 126 L665 126\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-dasharray=\"6 3\"/>\n  <text x=\"610\" y=\"118\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#2563eb\">Products (Endo)</text>\n  <line x1=\"425\" y1=\"215\" x2=\"425\" y2=\"126\" stroke=\"#2563eb\" stroke-dasharray=\"4 3\" stroke-width=\"1.3\"/>\n  <text x=\"430\" y=\"178\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#2563eb\">ΔH &gt; 0 (+Heat)</text>\n  <!-- Legend -->\n  <line x1=\"415\" y1=\"269\" x2=\"440\" y2=\"269\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n  <text x=\"445\" y=\"272\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Exothermic (Heat released)</text>\n  <line x1=\"572\" y1=\"269\" x2=\"597\" y2=\"269\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-dasharray=\"5 2\"/>\n  <text x=\"602\" y=\"272\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Endothermic</text>\n</svg>\n    <p style=\"font-size:12px;opacity:0.8;\">Figure 1.1: Five core types of chemical reactions and exothermic vs endothermic energy profiles.</p>\n  </div>\n\n  <h3>1. Chemical Equations &amp; Law of Conservation of Mass</h3>\n  <p>A <strong>chemical equation</strong> represents a chemical reaction concisely using element symbols and chemical formulae. Reactants are written on the left-hand side (LHS) and products on the right-hand side (RHS), separated by an arrow (<code>→</code>).</p>\n  <p><strong>Law of Conservation of Mass:</strong> Mass can neither be created nor destroyed in a chemical reaction. Therefore, the total number of atoms of each element must be identical on both sides of the equation — this is a <strong>balanced chemical equation</strong>. An unbalanced equation is called a <strong>skeletal equation</strong>.</p>\n  <p><strong>Physical State Symbols:</strong> solid <code>(s)</code>, liquid <code>(l)</code>, gas <code>(g)</code>, aqueous solution <code>(aq)</code>, precipitate <code>(↓)</code>, gas evolved <code>(↑)</code>, heat supplied <code>(Δ)</code>.</p>\n\n  <h3>2. Worked Examples: Balancing Chemical Equations (Hit-and-Trial Method)</h3>\n  <div class=\"worked-example\">\n    <h4>Example 1: Iron reacting with Steam</h4>\n    <p><strong>Skeletal equation:</strong> <code>Fe + H₂O → Fe₃O₄ + H₂</code></p>\n    <ul>\n      <li><strong>Step 1 (Balance Fe):</strong> There are 3 Fe atoms on RHS, so place coefficient 3 before Fe → <code>3Fe + H₂O → Fe₃O₄ + H₂</code></li>\n      <li><strong>Step 2 (Balance O):</strong> There are 4 O atoms on RHS, so place 4 before H₂O → <code>3Fe + 4H₂O → Fe₃O₄ + H₂</code></li>\n      <li><strong>Step 3 (Balance H):</strong> Now LHS has 4×2 = 8 H atoms, so place 4 before H₂.</li>\n    </ul>\n    <p><strong>Balanced Equation:</strong> <code>3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g)</code></p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>Example 2: Photosynthesis</h4>\n    <p><strong>Skeletal equation:</strong> <code>CO₂ + H₂O → C₆H₁₂O₆ + O₂</code></p>\n    <ul>\n      <li>Balance 6 C with 6 CO₂ and 12 H with 6 H₂O → LHS now has 12 + 6 = 18 oxygen atoms.</li>\n      <li>Glucose already contains 6 O atoms; place 6 before O₂ to account for the remaining 12 O atoms.</li>\n    </ul>\n    <p><strong>Balanced Equation:</strong> <code>6CO₂(aq) + 12H₂O(l) —[Sunlight, Chlorophyll]→ C₆H₁₂O₆(aq) + 6O₂(aq) + 6H₂O(l)</code> (simplified: <code>6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂</code>)</p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>Example 3: Thermal Decomposition of Lead Nitrate</h4>\n    <p><strong>Skeletal equation:</strong> <code>Pb(NO₃)₂(s) —[Δ]→ PbO(s) + NO₂(g) + O₂(g)</code></p>\n    <ul>\n      <li>RHS oxygen count is odd (1 + 2 + 2 = 5). Place coefficient 2 before Pb(NO₃)₂ and PbO, and 4 before NO₂.</li>\n      <li>Atom check: Pb (2=2), N (4=4), O (12 = 2 + 8 + 2 = 12).</li>\n    </ul>\n    <p><strong>Balanced Equation:</strong> <code>2Pb(NO₃)₂(s) —[Δ]→ 2PbO(s) + 4NO₂(g)↑ [brown fumes] + O₂(g)↑</code></p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>Example 4: Catalytic Oxidation of Ammonia</h4>\n    <p><strong>Skeletal equation:</strong> <code>NH₃ + O₂ → NO + H₂O</code></p>\n    <p>LCM of H atoms (3 and 2) is 6 → <code>2NH₃ + O₂ → 2NO + 3H₂O</code>. RHS has 5 O atoms, giving 5/2 O₂. Multiply the entire equation by 2 for whole-number coefficients:</p>\n    <p><strong>Balanced Equation:</strong> <code>4NH₃(g) + 5O₂(g) → 4NO(g) + 6H₂O(g)</code></p>\n  </div>\n\n  <h3>3. Types of Chemical Reactions (Mechanisms &amp; Equations)</h3>\n  <h4>(a) Combination Reaction</h4>\n  <p>Two or more reactants combine to form a <strong>single product</strong> (<code>A + B → AB</code>).</p>\n  <ul>\n    <li>Slaking of quicklime: <code>CaO(s) + H₂O(l) → Ca(OH)₂(aq) + Heat</code> (vigorous <strong>exothermic</strong> reaction).</li>\n    <li>Whitewashing shine after 2–3 days: <code>Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s)↓ + H₂O(l)</code> (forms a shiny thin layer of marble/calcium carbonate).</li>\n    <li>Burning of coal: <code>C(s) + O₂(g) → CO₂(g)</code>; Formation of water: <code>2H₂(g) + O₂(g) → 2H₂O(l)</code></li>\n  </ul>\n\n  <h4>(b) Decomposition Reaction</h4>\n  <p>A single reactant breaks down into two or more simpler products (<code>AB → A + B</code>). Usually <strong>endothermic</strong>, requiring heat, electricity, or sunlight:</p>\n  <ul>\n    <li><strong>Thermal Decomposition:</strong>\n      <ul>\n        <li><code>CaCO₃(s) —[Δ]→ CaO(s) + CO₂(g)</code> (limestone → quicklime, used in cement manufacturing).</li>\n        <li><code>2FeSO₄(s) [green] —[Δ]→ Fe₂O₃(s) [red-brown] + SO₂(g) + SO₃(g)</code> (smell of burning sulphur).</li>\n        <li><code>2Pb(NO₃)₂(s) [white] —[Δ]→ 2PbO(s) [yellow] + 4NO₂(g) [brown fumes] + O₂(g)</code></li>\n      </ul>\n    </li>\n    <li><strong>Electrolytic Decomposition:</strong> <code>2H₂O(l) —[Electricity]→ 2H₂(g) [cathode] + O₂(g) [anode]</code> (volume ratio H₂ : O₂ = <strong>2 : 1</strong>).</li>\n    <li><strong>Photolytic Decomposition:</strong>\n      <ul>\n        <li><code>2AgCl(s) [white] —[Sunlight]→ 2Ag(s) [grey] + Cl₂(g)</code></li>\n        <li><code>2AgBr(s) [yellow] —[Sunlight]→ 2Ag(s) + Br₂(g)</code> (used in black-and-white photography).</li>\n      </ul>\n    </li>\n  </ul>\n\n  <h4>(c) Displacement Reaction</h4>\n  <p>A more reactive element displaces a less reactive element from its salt solution (<code>A + BC → AC + B</code>).</p>\n  <ul>\n    <li><code>Fe(s) + CuSO₄(aq) [blue] → FeSO₄(aq) [pale green] + Cu(s) [brownish coating]</code></li>\n    <li><code>Zn(s) + CuSO₄(aq) → ZnSO₄(aq) [colourless] + Cu(s)</code></li>\n    <li><code>Pb(s) + CuCl₂(aq) → PbCl₂(aq) + Cu(s)</code></li>\n  </ul>\n\n  <h4>(d) Double Displacement Reaction</h4>\n  <p>Reactants exchange ions to form two new compounds (<code>AB + CD → AD + CB</code>). If an insoluble solid forms, it is called a <strong>precipitation reaction</strong>.</p>\n  <ul>\n    <li><code>Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s)↓ [white ppt.] + 2NaCl(aq)</code></li>\n    <li><code>Pb(NO₃)₂(aq) + 2KI(aq) → PbI₂(s)↓ [yellow ppt.] + 2KNO₃(aq)</code></li>\n  </ul>\n\n  <h4>(e) Oxidation and Reduction (Redox Reactions)</h4>\n  <p><strong>Oxidation:</strong> gain of oxygen, loss of hydrogen, or loss of electrons. <strong>Reduction:</strong> loss of oxygen, gain of hydrogen, or gain of electrons. Both always occur simultaneously.</p>\n  <ul>\n    <li><code>CuO(s) + H₂(g) —[Δ]→ Cu(s) + H₂O(l)</code> — <strong>CuO is reduced</strong> (oxidising agent) and <strong>H₂ is oxidised</strong> (reducing agent).</li>\n    <li><code>ZnO(s) + C(s) → Zn(s) + CO(g)</code> — ZnO is reduced; C is oxidised.</li>\n    <li><code>MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂</code> — MnO₂ is reduced to MnCl₂; HCl is oxidised to Cl₂.</li>\n  </ul>\n\n  <h3>4. Exothermic vs Endothermic &amp; Everyday Oxidation Effects</h3>\n  <table>\n    <thead>\n      <tr><th>Basis</th><th>Exothermic Reaction</th><th>Endothermic Reaction</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>Energy flow</td><td>Heat energy is <strong>released</strong> along with products (ΔH &lt; 0)</td><td>Heat/light energy is <strong>absorbed</strong> to drive the reaction (ΔH &gt; 0)</td></tr>\n      <tr><td>Temperature effect</td><td>Container/surroundings feel warm</td><td>Container/surroundings feel cool</td></tr>\n      <tr><td>Key examples</td><td>Respiration (<code>C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + Energy</code>), combustion of methane (<code>CH₄ + 2O₂ → CO₂ + 2H₂O</code>), decomposition of vegetable matter into compost</td><td>Photosynthesis, thermal decomposition of <code>CaCO₃</code>, photolysis of <code>AgCl</code>, melting of ice</td></tr>\n    </tbody>\n  </table>\n\n  <table>\n    <thead>\n      <tr><th>Reaction Type</th><th>General Form</th><th>Visual / Lab Clue</th><th>High-Yield Board Example</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>Combination</td><td><code>A + B → AB</code></td><td>Many reactants → 1 product</td><td><code>CaO + H₂O → Ca(OH)₂</code></td></tr>\n      <tr><td>Decomposition</td><td><code>AB → A + B</code></td><td>1 reactant → many products</td><td><code>2FeSO₄ → Fe₂O₃ + SO₂ + SO₃</code></td></tr>\n      <tr><td>Displacement</td><td><code>A + BC → AC + B</code></td><td>Blue → green colour shift</td><td><code>Fe + CuSO₄ → FeSO₄ + Cu</code></td></tr>\n      <tr><td>Double Displacement</td><td><code>AB + CD → AD + CB</code></td><td>Ion exchange / precipitate</td><td><code>Na₂SO₄ + BaCl₂ → BaSO₄↓ + 2NaCl</code></td></tr>\n    </tbody>\n  </table>\n\n  <ul>\n    <li><strong>Corrosion:</strong> Gradual eating up of metals by moisture, air, and acids. Rusting of iron (<code>Fe₂O₃·xH₂O</code>, reddish-brown), green patina on copper (<code>CuCO₃·Cu(OH)₂</code>), black tarnish on silver (<code>Ag₂S</code>). <em>Prevention:</em> Painting, oiling/greasing, galvanisation (zinc coating), alloying.</li>\n    <li><strong>Rancidity:</strong> Aerial oxidation of fats and oils in food, producing foul smell and bad taste. <em>Prevention:</em> Adding antioxidants, airtight containers, refrigeration, and flushing chips packets with unreactive <strong>nitrogen (N₂) gas</strong>.</li>\n  </ul>\n\n  <h3>5. Common Mistakes &amp; Board Exam Traps</h3>\n  <div class=\"mistakes-box\">\n    <ul>\n      <li><strong>Mistake 1:</strong> Changing <em>subscripts</em> while balancing equations (e.g., turning <code>H₂O</code> into <code>H₂O₂</code>). Only change stoichiometric <em>coefficients</em> placed before formulae.</li>\n      <li><strong>Mistake 2:</strong> Calling <strong>respiration</strong> endothermic. Glucose breaks down in cells releasing energy (ATP/heat), so respiration is strictly <strong>exothermic</strong>.</li>\n      <li><strong>Mistake 3:</strong> Swapping cathode and anode gases in electrolysis of water. Remember: <strong>Cathode (−)</strong> collects Hydrogen (<code>H₂</code>, 2 vols) and <strong>Anode (+)</strong> collects Oxygen (<code>O₂</code>, 1 vol).</li>\n      <li><strong>Mistake 4:</strong> Confusing the substance reduced with the reducing agent. The substance that gets <em>reduced</em> is the <strong>oxidising agent</strong>!</li>\n    </ul>\n  </div>\n\n  <h3>6. Expected 2027 Board Weightage &amp; Focus</h3>\n  <div class=\"expected-box\">\n    <p><strong>BSEB Expected Weightage:</strong> 4–5 Marks (2–3 MCQs + 1 Short Question of 2 marks + occasional 5-mark equation balancing / redox question).</p>\n    <ul>\n      <li><strong>Top Focus Topics:</strong> (1) Balancing equations (<code>Fe + H₂O</code>, <code>Pb(NO₃)₂</code>), (2) Why respiration is exothermic, (3) <code>Fe + CuSO₄</code> colour change, (4) Photolysis of <code>AgCl/AgBr</code>, (5) Identifying oxidising/reducing agents, (6) Corrosion &amp; N₂ flushing in chips packets.</li>\n    </ul>\n  </div>\n</section>",
+  "unitLabelEn": "Unit I · Chemical Reactions & Acids-Bases",
+  "ncertTopics": [
+    {
+      "id": "chemistry10-1-t1",
+      "code": "1.1",
+      "titleHi": "रासायनिक अभिक्रियाएँ एवं समीकरण — मुख्य अवधारणाएँ",
+      "titleEn": "Chemical Reactions and Equations — Key Concepts",
+      "subTopics": [
+        {
+          "id": "chemistry10-1-t1-s1",
+          "code": "1.1.1",
+          "titleHi": "रासायनिक अभिक्रिया",
+          "titleEn": "Chemical reaction"
+        },
+        {
+          "id": "chemistry10-1-t1-s2",
+          "code": "1.1.2",
+          "titleHi": "संतुलित रासायनिक समीकरण",
+          "titleEn": "Balanced chemical equation"
+        },
+        {
+          "id": "chemistry10-1-t1-s3",
+          "code": "1.1.3",
+          "titleHi": "संयोजन अभिक्रिया",
+          "titleEn": "Combination reaction"
+        },
+        {
+          "id": "chemistry10-1-t1-s4",
+          "code": "1.1.4",
+          "titleHi": "वियोजन अभिक्रिया",
+          "titleEn": "Decomposition reaction"
+        }
+      ]
+    },
+    {
+      "id": "chemistry10-1-t2",
+      "code": "1.2",
+      "titleHi": "रासायनिक अभिक्रियाएँ एवं समीकरण — प्रमुख तथ्य",
+      "titleEn": "Chemical Reactions and Equations — Important Facts",
+      "subTopics": [
+        {
+          "id": "chemistry10-1-t2-s1",
+          "code": "1.2.1",
+          "titleHi": "विस्थापन अभिक्रिया",
+          "titleEn": "Displacement reaction"
+        },
+        {
+          "id": "chemistry10-1-t2-s2",
+          "code": "1.2.2",
+          "titleHi": "द्विविस्थापन अभिक्रिया",
+          "titleEn": "Double displacement reaction"
+        },
+        {
+          "id": "chemistry10-1-t2-s3",
+          "code": "1.2.3",
+          "titleHi": "ऑक्सीकरण",
+          "titleEn": "Oxidation"
+        }
+      ]
+    }
+  ],
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "chemistry10-ch1-m5",
+        "topicId": "chemistry10-1-t1",
+        "subTopicId": "chemistry10-1-t1-s4",
+        "topicCode": "1.1.4",
+        "questionType": "mcq",
+        "difficulty": "vvi",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "question": "जल के विद्युत अपघटन में कैथोड और एनोड पर प्राप्त H₂ एवं O₂ गैसों का आयतन अनुपात क्या होता है?",
+        "questionEn": "In the electrolysis of water, what is the volume ratio of H₂ gas at the cathode to O₂ gas at the anode?",
+        "options": [
+          "2 : 1",
+          "1 : 2",
+          "1 : 1",
+          "4 : 1"
+        ],
+        "optionsEn": [
+          "2 : 1",
+          "1 : 2",
+          "1 : 1",
+          "4 : 1"
+        ],
+        "correctIndex": 0,
+        "explanation": "2H₂O(l) → 2H₂(g) + O₂(g); इसलिए हाइड्रोजन (कैथोड) का आयतन ऑक्सीजन (एनोड) से दोगुना होता है।",
+        "explanationEn": "From 2H₂O → 2H₂ + O₂, two volumes of H₂ are produced at the cathode for every one volume of O₂ at the anode.",
+        "chapterId": 1,
+        "chapterTitle": "अध्याय 1",
+        "chapterTitleEn": "Chapter 1",
+        "layer": 2,
+        "q": "जल के विद्युत अपघटन में कैथोड और एनोड पर प्राप्त H₂ एवं O₂ गैसों का आयतन अनुपात क्या होता है?",
+        "ans": 0,
+        "exp": "2H₂O(l) → 2H₂(g) + O₂(g); इसलिए हाइड्रोजन (कैथोड) का आयतन ऑक्सीजन (एनोड) से दोगुना होता है।"
+      },
+      {
+        "id": "chemistry10-ch1-m11",
+        "topicId": "chemistry10-1-t2",
+        "subTopicId": "chemistry10-1-t2-s3",
+        "topicCode": "1.2.3",
+        "questionType": "assertion-reason",
+        "difficulty": "hard",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "question": "अभिकथन (A): श्वसन एक ऊष्माक्षेपी अभिक्रिया है। कारण (R): श्वसन में ग्लूकोज़ का विघटन होकर ऊर्जा मुक्त होती है।",
+        "questionEn": "Assertion (A): Respiration is an exothermic process. Reason (R): In respiration, glucose breaks down to release energy.",
+        "options": [
+          "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+          "A और R दोनों सत्य हैं पर R, A की व्याख्या नहीं है",
+          "A सत्य है पर R असत्य है",
+          "A असत्य है पर R सत्य है"
+        ],
+        "optionsEn": [
+          "Both A and R are true and R is the correct explanation of A",
+          "Both A and R are true but R is not the correct explanation of A",
+          "A is true but R is false",
+          "A is false but R is true"
+        ],
+        "correctIndex": 0,
+        "explanation": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ऊर्जा; ऊर्जा मुक्त होने के कारण श्वसन ऊष्माक्षेपी है।",
+        "explanationEn": "Oxidation of glucose during respiration releases energy needed by cells, making it exothermic.",
+        "chapterId": 1,
+        "chapterTitle": "अध्याय 1",
+        "chapterTitleEn": "Chapter 1",
+        "layer": 2,
+        "q": "अभिकथन (A): श्वसन एक ऊष्माक्षेपी अभिक्रिया है। कारण (R): श्वसन में ग्लूकोज़ का विघटन होकर ऊर्जा मुक्त होती है।",
+        "ans": 0,
+        "exp": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ऊर्जा; ऊर्जा मुक्त होने के कारण श्वसन ऊष्माक्षेपी है।"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "chemistry10-ch1-s1",
+        "year": "NCERT",
+        "marks": 2,
+        "topicId": "chemistry10-1-t1",
+        "difficulty": "vvi",
+        "source": "vvi",
+        "question": "श्वसन को ऊष्माक्षेपी अभिक्रिया क्यों कहते हैं? संतुलित रासायनिक समीकरण सहित स्पष्ट करें।",
+        "questionEn": "Why is respiration considered an exothermic reaction? Explain with a balanced chemical equation.",
+        "answerPoints": [
+          "श्वसन के दौरान भोजन से प्राप्त ग्लूकोज़ कोशिकाओं में ऑक्सीजन से संयोग कर टूटता है और ऊर्जा मुक्त होती है।",
+          "समीकरण: C₆H₁₂O₆(aq) + 6O₂(aq) → 6CO₂(aq) + 6H₂O(l) + ऊर्जा।",
+          "चूँकि ऊर्जा (ऊष्मा) बाहर निकलती है, इसलिए श्वसन ऊष्माक्षेपी अभिक्रिया है।"
+        ],
+        "answerPointsEn": [
+          "During respiration, glucose derived from food breaks down inside cells in the presence of oxygen, releasing energy.",
+          "Equation: C₆H₁₂O₆(aq) + 6O₂(aq) → 6CO₂(aq) + 6H₂O(l) + Energy.",
+          "Because heat/energy is liberated, respiration is classified as an exothermic reaction."
+        ],
+        "chapterId": 1,
+        "topicCode": "1.1",
+        "subTopicId": "chemistry10-1-t1-s2"
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "chemistry10-ch1-l1",
+        "year": "NCERT",
+        "marks": 5,
+        "topicId": "chemistry10-1-t1",
+        "difficulty": "vvi",
+        "source": "vvi",
+        "question": "वियोजन अभिक्रिया के तीन प्रकार (ऊष्मीय, विद्युत एवं प्रकाश अपघटन) को प्रत्येक के संतुलित समीकरण एवं एक-एक उपयोग सहित समझाइए।",
+        "questionEn": "Explain the three types of decomposition reactions (thermal, electrolytic, and photolytic) with a balanced equation and one application for each.",
+        "answerPoints": [
+          "[1 अंक] परिभाषा: वह अभिक्रिया जिसमें एकल अभिकारक ऊर्जा पाकर दो या अधिक सरल उत्पादों में टूटता है (AB → A + B)।",
+          "[1.5 अंक] ऊष्मीय वियोजन: CaCO₃(s) —[Δ]→ CaO(s) + CO₂(g); उपयोग — सीमेंट उद्योग में बिना बुझा चूना बनाने में।",
+          "[1.5 अंक] विद्युत अपघटन: 2H₂O(l) —[विद्युत]→ 2H₂(g) [कैथोड] + O₂(g) [एनोड]; H₂:O₂ आयतन = 2:1; उपयोग — धातु निष्कर्षण व हाइड्रोजन उत्पादन।",
+          "[1 अंक] प्रकाश अपघटन: 2AgCl(s) —[सूर्यप्रकाश]→ 2Ag(s) + Cl₂(g); उपयोग — श्याम-श्वेत फोटोग्राफी।"
+        ],
+        "answerPointsEn": [
+          "[1 mark] Definition: A reaction where a single reactant absorbs energy and breaks into two or more simpler products (AB → A + B).",
+          "[1.5 marks] Thermal decomposition: CaCO₃(s) —[Δ]→ CaO(s) + CO₂(g); used to manufacture quicklime for cement.",
+          "[1.5 marks] Electrolytic decomposition: 2H₂O(l) —[electricity]→ 2H₂(g) [cathode] + O₂(g) [anode] (2:1 volume ratio); used in metallurgy and hydrogen generation.",
+          "[1 mark] Photolytic decomposition: 2AgCl(s) —[sunlight]→ 2Ag(s) + Cl₂(g); used in black-and-white photography."
+        ],
+        "chapterId": 1,
+        "topicCode": "1.1",
+        "subTopicId": "chemistry10-1-t1-s2"
+      }
+    ]
+  }
+}

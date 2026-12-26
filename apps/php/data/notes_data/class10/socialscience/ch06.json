@@ -1,0 +1,1039 @@
+{
+  "id": 6,
+  "unitId": "sst10-u2",
+  "unitLabel": "इकाई II · भूगोल: समकालीन भारत-II",
+  "titleHindi": "संसाधन एवं विकास",
+  "titleEnglish": "Resources and Development",
+  "bsebMarksRange": "3 अंक",
+  "overview": "इस अध्याय में संसाधनों के प्रकार, संसाधन नियोजन और सतत विकास की अवधारणा समझाई गई है। मृदा अपरदन और भूमि क्षरण के कारण भी बताए गए हैं।",
+  "overviewEn": "This chapter explains types of resources, resource planning and the concept of sustainable development. Causes of soil erosion and land degradation are also given.",
+  "keyPointGroups": [
+    {
+      "heading": "1. संसाधन एवं विकास — मुख्य अवधारणाएँ",
+      "points": [
+        "संसाधन: प्रकृति की वह वस्तु जिसका मनुष्य अपनी आवश्यकताओं की पूर्ति के लिए उपयोग करता है।",
+        "नवीकरणीय संसाधन: वे संसाधन जिनका नवीकरण शीघ्र हो सकता है जैसे सौर ऊर्जा और वायु।",
+        "गैर-नवीकरणीय संसाधन: वे संसाधन जिनके भंडार सीमित हैं जैसे कोयला और पेट्रोलियम।",
+        "संसाधन नियोजन: संसाधनों के विवेकपूर्ण सर्वेक्षण, मूल्यांकन और प्रयोग की सुनियोजित प्रक्रिया।"
+      ]
+    },
+    {
+      "heading": "2. संसाधन एवं विकास — प्रमुख तथ्य",
+      "points": [
+        "सतत विकास: वह विकास जो वर्तमान की आवश्यकताएँ पूरी करे किंतु भविष्य की पीढ़ियों के अवसर सुरक्षित रखे।",
+        "मृदा अपरदन: वर्षा और वायु द्वारा मृदा की ऊपरी उपजाऊ परत का हट जाना।",
+        "भूमि क्षरण: भूमि की उत्पादकता में गिरावट जो वन कटाई और अतिचारण से होती है।",
+        "एजेंडा 21: 1992 में रियो पृथ्वी सम्मेलन में सतत विकास के लिए अपनाया गया वैश्विक कार्यक्रम।"
+      ]
+    },
+    {
+      "heading": "3. संसाधन वर्गीकरण एवं मृदा संरक्षण",
+      "points": [
+        "संसाधनों को उत्पत्ति, नवीकरण, स्वामित्व और विकास की स्थिति के आधार पर वर्गीकृत किया जाता है।",
+        "नवीकरणीय संसाधन (सौर, पवन, जल) प्रकृति में पुनः बनते हैं; कोयला और पेट्रोलियम अनवीकरणीय हैं।",
+        "मृदा के प्रकार: जलोढ़, काली, लाल-पीली, लैटेराइट, शुष्क, वन-पर्वतीय और दलदली।",
+        "गिरि अपरदन से बीहड़ भूमि बनती है; वायु अपरदन राजस्थान के शुष्क भागों में होता है।",
+        "मृदा संरक्षण: समोच्च जुताई, सीढ़ीदार खेती, फसल चक्र, वृक्ष-कतारें और कंटूर बंधन।",
+        "राष्ट्रीय वन नीति का लक्ष्य 33% भौगोलिक क्षेत्र वनों के अंतर्गत रखना है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Resources and Development — Key Concepts",
+      "points": [
+        "Resource: Anything of nature used by humans to fulfil their needs.",
+        "Renewable Resources: Resources that can be replenished quickly such as solar energy and wind.",
+        "Non-renewable Resources: Resources with limited stocks such as coal and petroleum.",
+        "Resource Planning: The planned process of judicious survey, evaluation and use of resources."
+      ]
+    },
+    {
+      "heading": "2. Resources and Development — Important Facts",
+      "points": [
+        "Sustainable Development: Development meeting present needs while preserving opportunities for future generations.",
+        "Soil Erosion: Removal of fertile top soil by rain and wind.",
+        "Land Degradation: Decline in land productivity caused by deforestation and overgrazing.",
+        "Agenda 21: The global programme adopted at the 1992 Rio Earth Summit for sustainable development."
+      ]
+    },
+    {
+      "heading": "3. Resource Classification and Soil Conservation",
+      "points": [
+        "Resources are classified by origin, renewability, ownership and status of development.",
+        "Renewable resources (solar, wind, water) are regenerated in nature; coal and petroleum are non-renewable.",
+        "Soil types: alluvial, black, red and yellow, laterite, arid, forest and peaty.",
+        "Gully erosion creates badland; wind erosion occurs in arid Rajasthan.",
+        "Soil conservation: contour ploughing, terrace farming, crop rotation, shelter belts and contour bunding.",
+        "The National Forest Policy aims at 33% of the geographical area under forest."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "संसाधन",
+      "englishTerm": "Resource",
+      "definition": "प्रकृति की वह वस्तु जिसका मनुष्य अपनी आवश्यकताओं की पूर्ति के लिए उपयोग करता है।"
+    },
+    {
+      "term": "नवीकरणीय संसाधन",
+      "englishTerm": "Renewable Resources",
+      "definition": "वे संसाधन जिनका नवीकरण शीघ्र हो सकता है जैसे सौर ऊर्जा और वायु।"
+    },
+    {
+      "term": "गैर-नवीकरणीय संसाधन",
+      "englishTerm": "Non-renewable Resources",
+      "definition": "वे संसाधन जिनके भंडार सीमित हैं जैसे कोयला और पेट्रोलियम।"
+    },
+    {
+      "term": "संसाधन नियोजन",
+      "englishTerm": "Resource Planning",
+      "definition": "संसाधनों के विवेकपूर्ण सर्वेक्षण, मूल्यांकन और प्रयोग की सुनियोजित प्रक्रिया।"
+    }
+  ],
+  "table": {
+    "title": "संसाधन एवं विकास — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "संसाधन",
+        "प्रकृति की वह वस्तु जिसका मनुष्य अपनी आवश्यकताओं की पूर्ति के लिए उपयोग करता है।"
+      ],
+      [
+        "नवीकरणीय संसाधन",
+        "वे संसाधन जिनका नवीकरण शीघ्र हो सकता है जैसे सौर ऊर्जा और वायु।"
+      ],
+      [
+        "गैर-नवीकरणीय संसाधन",
+        "वे संसाधन जिनके भंडार सीमित हैं जैसे कोयला और पेट्रोलियम।"
+      ],
+      [
+        "संसाधन नियोजन",
+        "संसाधनों के विवेकपूर्ण सर्वेक्षण, मूल्यांकन और प्रयोग की सुनियोजित प्रक्रिया।"
+      ],
+      [
+        "सतत विकास",
+        "वह विकास जो वर्तमान की आवश्यकताएँ पूरी करे किंतु भविष्य की पीढ़ियों के अवसर सुरक्षित रखे।"
+      ],
+      [
+        "मृदा अपरदन",
+        "वर्षा और वायु द्वारा मृदा की ऊपरी उपजाऊ परत का हट जाना।"
+      ],
+      [
+        "भूमि क्षरण",
+        "भूमि की उत्पादकता में गिरावट जो वन कटाई और अतिचारण से होती है।"
+      ],
+      [
+        "एजेंडा 21",
+        "1992 में रियो पृथ्वी सम्मेलन में सतत विकास के लिए अपनाया गया वैश्विक कार्यक्रम।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Resources and Development — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Resource",
+        "Anything of nature used by humans to fulfil their needs."
+      ],
+      [
+        "Renewable Resources",
+        "Resources that can be replenished quickly such as solar energy and wind."
+      ],
+      [
+        "Non-renewable Resources",
+        "Resources with limited stocks such as coal and petroleum."
+      ],
+      [
+        "Resource Planning",
+        "The planned process of judicious survey, evaluation and use of resources."
+      ],
+      [
+        "Sustainable Development",
+        "Development meeting present needs while preserving opportunities for future generations."
+      ],
+      [
+        "Soil Erosion",
+        "Removal of fertile top soil by rain and wind."
+      ],
+      [
+        "Land Degradation",
+        "Decline in land productivity caused by deforestation and overgrazing."
+      ],
+      [
+        "Agenda 21",
+        "The global programme adopted at the 1992 Rio Earth Summit for sustainable development."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "प्रकृति की वह वस्तु जिसका मनुष्य अपनी आवश्यकताओं की पूर्ति के लिए उपयोग करता है।",
+    "वे संसाधन जिनका नवीकरण शीघ्र हो सकता है जैसे सौर ऊर्जा और वायु।",
+    "वे संसाधन जिनके भंडार सीमित हैं जैसे कोयला और पेट्रोलियम।",
+    "संसाधनों के विवेकपूर्ण सर्वेक्षण, मूल्यांकन और प्रयोग की सुनियोजित प्रक्रिया।",
+    "वह विकास जो वर्तमान की आवश्यकताएँ पूरी करे किंतु भविष्य की पीढ़ियों के अवसर सुरक्षित रखे।",
+    "वर्षा और वायु द्वारा मृदा की ऊपरी उपजाऊ परत का हट जाना।",
+    "भूमि की उत्पादकता में गिरावट जो वन कटाई और अतिचारण से होती है।",
+    "1992 में रियो पृथ्वी सम्मेलन में सतत विकास के लिए अपनाया गया वैश्विक कार्यक्रम।",
+    "जलोढ़ मृदा को खादर (नई, बाढ़ क्षेत्र) और बांगर (पुरानी, ऊँची) में बाँटा जाता है।",
+    "काली मृदा (रेगुर) दक्कन के लावा से बनी है और कपास के लिए उपयुक्त है।",
+    "चंबल बेसिन में गिरि अपरदन से बीहड़ भूमि बनी है, जहाँ खेती कठिन है।"
+  ],
+  "importantFactsEn": [
+    "Anything of nature used by humans to fulfil their needs.",
+    "Resources that can be replenished quickly such as solar energy and wind.",
+    "Resources with limited stocks such as coal and petroleum.",
+    "The planned process of judicious survey, evaluation and use of resources.",
+    "Development meeting present needs while preserving opportunities for future generations.",
+    "Removal of fertile top soil by rain and wind.",
+    "Decline in land productivity caused by deforestation and overgrazing.",
+    "The global programme adopted at the 1992 Rio Earth Summit for sustainable development.",
+    "Alluvial soil is divided into khadar (new, flood-prone) and bangar (old, higher) soils.",
+    "Black soil (regur) comes from Deccan lava and is suitable for cotton.",
+    "Gully erosion has created badland in the Chambal basin, where farming is difficult."
+  ],
+  "mcqs": [
+    {
+      "id": "socialscience10-ch6-m1",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "socialscience10-6-t1",
+      "subTopicId": "socialscience10-6-t1-s3",
+      "topicCode": "6.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "लौह अयस्क किस प्रकार का संसाधन है?",
+      "questionEn": "Which one of the following types of resource is iron ore?",
+      "options": [
+        "नवीकरण योग्य",
+        "प्रवाह",
+        "जैव",
+        "अनवीकरण योग्य"
+      ],
+      "optionsEn": [
+        "Renewable",
+        "Flow",
+        "Biotic",
+        "Non-renewable"
+      ],
+      "correctIndex": 3,
+      "explanation": "लौह अयस्क एक खनिज है जिसके निर्माण में लाखों वर्ष लगते हैं और इसका एक बार उपयोग के बाद शीघ्र पुनर्निर्माण संभव नहीं है, इसलिए यह अनवीकरण योग्य संसाधन है।",
+      "explanationEn": "Iron ore is a mineral resource formed over geological ages and cannot be replenished quickly after extraction, making it non-renewable."
+    },
+    {
+      "id": "socialscience10-ch6-m2",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "socialscience10-6-t1",
+      "subTopicId": "socialscience10-6-t1-s2",
+      "topicCode": "6.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "ज्वारीय ऊर्जा निम्नलिखित में से किस प्रकार का संसाधन है?",
+      "questionEn": "Under which of the following types of resource can tidal energy be put?",
+      "options": [
+        "पुनःपूर्ति योग्य",
+        "मानवकृत",
+        "अजैव",
+        "अचक्रीय"
+      ],
+      "optionsEn": [
+        "Replenishable",
+        "Human-made",
+        "Abiotic",
+        "Non-recyclable"
+      ],
+      "correctIndex": 0,
+      "explanation": "ज्वारीय ऊर्जा को भौतिक/यांत्रिक प्रक्रियाओं द्वारा निरंतर पुनः प्राप्त किया जा सकता है, इसलिए यह पुनःपूर्ति योग्य (नवीकरण योग्य) संसाधन है।",
+      "explanationEn": "Tidal energy can be continuously regenerated by natural tidal cycles, hence it is a replenishable (renewable) resource."
+    },
+    {
+      "id": "socialscience10-ch6-m3",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "socialscience10-6-t2",
+      "subTopicId": "socialscience10-6-t2-s3",
+      "topicCode": "6.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "पंजाब में भूमि निम्नीकरण का निम्नलिखित में से मुख्य कारण क्या है?",
+      "questionEn": "Which one of the following is the main cause of land degradation in Punjab?",
+      "options": [
+        "गहन खेती",
+        "अधिक सिंचाई",
+        "वनोन्मूलन",
+        "अति पशुचारण"
+      ],
+      "optionsEn": [
+        "Intensive cultivation",
+        "Over irrigation",
+        "Deforestation",
+        "Overgrazing"
+      ],
+      "correctIndex": 1,
+      "explanation": "पंजाब, हरियाणा और पश्चिमी उत्तर प्रदेश में अधिक सिंचाई से जलाक्रांतता पैदा होती है जिससे मिट्टी में लवणीयता और क्षारीयता बढ़कर भूमि निम्नीकरण करती है।",
+      "explanationEn": "In Punjab, Haryana and western Uttar Pradesh, over-irrigation causes waterlogging, increasing salinity and alkalinity in the soil."
+    },
+    {
+      "id": "socialscience10-ch6-m4",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "socialscience10-6-t2",
+      "subTopicId": "socialscience10-6-t2-s2",
+      "topicCode": "6.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "निम्नलिखित में से किस प्रांत में सीढ़ीदार (सोपानी) खेती की जाती है?",
+      "questionEn": "In which one of the following states is terrace cultivation practised?",
+      "options": [
+        "पंजाब",
+        "हरियाणा",
+        "उत्तर प्रदेश के मैदान",
+        "उत्तराखंड"
+      ],
+      "optionsEn": [
+        "Punjab",
+        "Haryana",
+        "Plains of Uttar Pradesh",
+        "Uttarakhand"
+      ],
+      "correctIndex": 3,
+      "explanation": "पहाड़ी ढलानों पर मृदा अपरदन रोकने के लिए सीढ़ीदार कृषि की जाती है; उत्तराखंड (पश्चिमी व मध्य हिमालय) इसका प्रमुख उदाहरण है।",
+      "explanationEn": "Terrace cultivation is practised on hill slopes to check soil erosion; Uttarakhand in the Western and Central Himalayas is a classic example."
+    },
+    {
+      "id": "socialscience10-ch6-m5",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "socialscience10-6-t2",
+      "subTopicId": "socialscience10-6-t2-s2",
+      "topicCode": "6.2",
+      "layer": 2,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "इनमें से किस राज्य में काली मृदा मुख्य रूप से पाई जाती है?",
+      "questionEn": "In which of the following states is black soil predominantly found?",
+      "options": [
+        "जम्मू और कश्मीर",
+        "महाराष्ट्र",
+        "राजस्थान",
+        "झारखंड"
+      ],
+      "optionsEn": [
+        "Jammu and Kashmir",
+        "Maharashtra",
+        "Rajasthan",
+        "Jharkhand"
+      ],
+      "correctIndex": 1,
+      "explanation": "काली मृदा (रेगुर) दक्कन ट्रैप क्षेत्र के लावा शैलों से बनी है और महाराष्ट्र, सौराष्ट्र, मालवा, मध्य प्रदेश तथा छत्तीसगढ़ में मुख्य रूप से पाई जाती है।",
+      "explanationEn": "Black (Regur) soil is derived from Deccan Trap basaltic lava and is predominantly found in Maharashtra, Saurashtra, Malwa, MP and Chhattisgarh."
+    },
+    {
+      "id": "socialscience10-ch6-m6",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "socialscience10-6-t2",
+      "subTopicId": "socialscience10-6-t2-s4",
+      "topicCode": "6.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT Exemplar",
+      "questionType": "mcq",
+      "question": "जून 1992 में प्रथम अंतर्राष्ट्रीय पृथ्वी सम्मेलन किस शहर में आयोजित हुआ था?",
+      "questionEn": "In which city was the first International Earth Summit held in June 1992?",
+      "options": [
+        "क्योतो",
+        "स्टॉकहोम",
+        "रियो डी जेनेरो",
+        "जोहान्सबर्ग"
+      ],
+      "optionsEn": [
+        "Kyoto",
+        "Stockholm",
+        "Rio de Janeiro",
+        "Johannesburg"
+      ],
+      "correctIndex": 2,
+      "explanation": "जून 1992 में ब्राज़ील के रियो डी जेनेरो में प्रथम अंतर्राष्ट्रीय पृथ्वी सम्मेलन आयोजित हुआ, जिसमें एजेंडा 21 को स्वीकृति मिली।",
+      "explanationEn": "The first International Earth Summit was convened in Rio de Janeiro, Brazil in June 1992, where Agenda 21 was adopted."
+    },
+    {
+      "id": "socialscience10-ch6-m7",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "socialscience10-6-t2",
+      "subTopicId": "socialscience10-6-t2-s2",
+      "topicCode": "6.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "mcq",
+      "question": "चंबल बेसिन में अवनालिका अपरदन से बनी उत्खात भूमि को स्थानीय रूप से क्या कहा जाता है?",
+      "questionEn": "What is the bad land formed by gully erosion in the Chambal basin locally called?",
+      "options": [
+        "बांगर",
+        "खड्ड (Ravines)",
+        "खादर",
+        "चोस"
+      ],
+      "optionsEn": [
+        "Bangar",
+        "Ravines",
+        "Khadar",
+        "Chos"
+      ],
+      "correctIndex": 1,
+      "explanation": "बहता जल गहरी वाहिकाएँ बनाकर भूमि को कृषि के अयोग्य बना देता है जिसे उत्खात भूमि कहते हैं; चंबल बेसिन में इसे खड्ड (Ravines) कहा जाता है।",
+      "explanationEn": "Running water cuts deep gullies rendering land unfit for cultivation (bad land); in the Chambal basin such lands are called ravines."
+    },
+    {
+      "id": "socialscience10-ch6-m8",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "socialscience10-6-t1",
+      "subTopicId": "socialscience10-6-t1-s1",
+      "topicCode": "6.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "mcq",
+      "question": "तटरेखा से कितने समुद्री मील तक के महासागरीय क्षेत्र में पाए जाने वाले संसाधन राष्ट्रीय संसाधन कहलाते हैं?",
+      "questionEn": "Oceanic resources up to how many nautical miles from the coast are classified as national resources?",
+      "options": [
+        "12 समुद्री मील",
+        "200 समुद्री मील",
+        "50 समुद्री मील",
+        "5 समुद्री मील"
+      ],
+      "optionsEn": [
+        "12 nautical miles",
+        "200 nautical miles",
+        "50 nautical miles",
+        "5 nautical miles"
+      ],
+      "correctIndex": 0,
+      "explanation": "तटरेखा से 12 समुद्री मील (22.2 किलोमीटर) तक का क्षेत्रीय जल और उसमें पाए जाने वाले संसाधन राष्ट्र की संपत्ति (राष्ट्रीय संसाधन) होते हैं।",
+      "explanationEn": "Territorial waters up to 12 nautical miles (22.2 km) from the coastline and resources within them belong to the nation."
+    },
+    {
+      "id": "socialscience10-ch6-m9",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "socialscience10-6-t2",
+      "subTopicId": "socialscience10-6-t2-s1",
+      "topicCode": "6.2",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": "Board Practice",
+      "questionType": "mcq",
+      "question": "राष्ट्रीय वन नीति (1952) के अनुसार भारत में कुल भौगोलिक क्षेत्र का कितना प्रतिशत भाग वनों के अंतर्गत होना चाहिए?",
+      "questionEn": "According to the National Forest Policy (1952), what percentage of geographical area in India should be under forest cover?",
+      "options": [
+        "21%",
+        "27%",
+        "33%",
+        "40%"
+      ],
+      "optionsEn": [
+        "21%",
+        "27%",
+        "33%",
+        "40%"
+      ],
+      "correctIndex": 2,
+      "explanation": "पारिस्थितिक संतुलन बनाए रखने के लिए राष्ट्रीय वन नीति (1952) ने देश के 33% भौगोलिक क्षेत्र पर वन आवरण का आदर्श निर्धारित किया है।",
+      "explanationEn": "The National Forest Policy (1952) recommends 33% of geographical area under forest cover for ecological balance."
+    },
+    {
+      "id": "socialscience10-ch6-m10",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "socialscience10-6-t2",
+      "subTopicId": "socialscience10-6-t2-s2",
+      "topicCode": "6.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "statement",
+      "question": "जलोढ़ मृदा के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. पुरानी जलोढ़ मृदा को बांगर कहते हैं जिसमें कंकड़ ग्रंथियाँ अधिक होती हैं।\n2. नई जलोढ़ मृदा को खादर कहते हैं जो बांगर की तुलना में अधिक उपजाऊ होती है।\nकौन-सा/से कथन सही है/हैं?",
+      "questionEn": "Consider the following statements regarding alluvial soil:\n1. Old alluvial soil is called Bangar and has a higher concentration of kankar nodules.\n2. New alluvial soil is called Khadar and is more fertile than Bangar.\nWhich of the statements given above is/are correct?",
+      "options": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "optionsEn": [
+        "Only 1",
+        "Only 2",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "आयु के आधार पर जलोढ़ मृदा दो प्रकार की होती है: पुरानी जलोढ़ (बांगर, कंकड़ अधिक) तथा नई जलोढ़ (खादर, महीन कण व अधिक उपजाऊ)। अतः दोनों कथन सत्य हैं।",
+      "explanationEn": "Based on age, alluvial soils are old (Bangar, more kankar nodules) and new (Khadar, finer particles and more fertile). Both statements are true."
+    },
+    {
+      "id": "socialscience10-ch6-m11",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "socialscience10-6-t1",
+      "subTopicId": "socialscience10-6-t1-s4",
+      "topicCode": "6.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "statement",
+      "question": "निम्नलिखित कथनों में से कौन-सा \"संसाधन नियोजन\" के तीन चरणों का सही हिस्सा नहीं है?",
+      "questionEn": "Which of the following statements is NOT a part of the three stages of resource planning in India?",
+      "options": [
+        "देश के विभिन्न प्रदेशों में संसाधनों की पहचान कर तालिका बनाना",
+        "संसाधन विकास योजनाएँ लागू करने के लिए उपयुक्त तकनीक व संस्थागत ढाँचा तैयार करना",
+        "संपूर्ण भूमि पर केवल एक ही प्रकार की नकदी फसल उगाना अनिवार्य करना",
+        "संसाधन विकास योजनाओं और राष्ट्रीय विकास योजनाओं में समन्वय स्थापित करना"
+      ],
+      "optionsEn": [
+        "Identification and inventory of resources across regions",
+        "Evolving a planning structure with appropriate technology and institutions",
+        "Mandating a single cash crop across all agricultural land",
+        "Matching resource development plans with national development plans"
+      ],
+      "correctIndex": 2,
+      "explanation": "संसाधन नियोजन में तालिका बनाना, तकनीक/संस्थागत ढाँचा बनाना और राष्ट्रीय योजना से समन्वय शामिल है; एकल फसल अनिवार्य करना इसका हिस्सा नहीं है।",
+      "explanationEn": "Resource planning involves inventory, institutional/technological setup and national plan alignment; mandating a single cash crop is incorrect."
+    },
+    {
+      "id": "socialscience10-ch6-m12",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "socialscience10-6-t2",
+      "subTopicId": "socialscience10-6-t2-s2",
+      "topicCode": "6.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "statement",
+      "question": "लैटेराइट मृदा के बारे में निम्नलिखित कथनों की जाँच कीजिए:\n1. यह उच्च तापमान और अत्यधिक वर्षा वाले क्षेत्रों में तीव्र निक्षालन से बनती है।\n2. यह केवल पश्चिमी राजस्थान के शुष्क भागों में पाई जाती है।\nसही विकल्प चुनिए:",
+      "questionEn": "Examine the following statements about laterite soil:\n1. It develops under high temperature and heavy rainfall due to intense leaching.\n2. It is found only in the arid parts of western Rajasthan.\nChoose the correct option:",
+      "options": [
+        "केवल 1 सही है",
+        "केवल 2 सही है",
+        "1 और 2 दोनों सही हैं",
+        "दोनों गलत हैं"
+      ],
+      "optionsEn": [
+        "Only 1 is correct",
+        "Only 2 is correct",
+        "Both 1 and 2 are correct",
+        "Both are wrong"
+      ],
+      "correctIndex": 0,
+      "explanation": "लैटेराइट मृदा भारी वर्षा व उच्च तापमान के क्षेत्रों (कर्नाटक, केरल, तमिलनाडु आदि) में निक्षालन से बनती है, न कि शुष्क पश्चिमी राजस्थान में। अतः केवल कथन 1 सही है।",
+      "explanationEn": "Laterite soil forms in high-temperature, heavy-rainfall areas (Karnataka, Kerala, Tamil Nadu) by intense leaching, not in arid Rajasthan. Only statement 1 is correct."
+    },
+    {
+      "id": "socialscience10-ch6-m13",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "socialscience10-6-t1",
+      "subTopicId": "socialscience10-6-t1-s1",
+      "topicCode": "6.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "vvi",
+      "year": "Board Practice",
+      "questionType": "assertion-reason",
+      "question": "अभिकथन (A): संसाधन प्रकृति के निःशुल्क उपहार नहीं हैं।\nकारण (R): संसाधन मानवीय क्रियाओं का परिणाम हैं क्योंकि मनुष्य पर्यावरण में उपलब्ध पदार्थों को उपयोगी रूप देते हैं।\nसही विकल्प चुनिए:",
+      "questionEn": "Assertion (A): Resources are not free gifts of nature.\nReason (R): Resources are a function of human activities because humans transform materials in our environment into usable resources.\nChoose the correct option:",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं किंतु R, A की सही व्याख्या नहीं है",
+        "A सत्य है किंतु R असत्य है",
+        "A असत्य है किंतु R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रकृति, प्रौद्योगिकी और संस्थाओं के मध्य मानवीय अंतर्संबंध से ही कोई वस्तु संसाधन बनती है, इसलिए संसाधन प्रकृति के निःशुल्क उपहार न होकर मानवीय क्रियाओं का परिणाम हैं।",
+      "explanationEn": "Materials become resources only through human interaction with nature, technology and institutions; hence both A and R are true and R explains A."
+    },
+    {
+      "id": "socialscience10-ch6-m14",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "socialscience10-6-t2",
+      "subTopicId": "socialscience10-6-t2-s1",
+      "topicCode": "6.2",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "assertion-reason",
+      "question": "अभिकथन (A): सतत पोषणीय विकास के लिए संसाधनों का अंधाधुंध दोहन रोकना आवश्यक है।\nकारण (R): कुछ ही व्यक्तियों के लालच से संसाधन समाप्त होकर पारिस्थितिक संकट और सामाजिक असमानता पैदा करते हैं।\nसही विकल्प चुनिए:",
+      "questionEn": "Assertion (A): Preventing indiscriminate exploitation of resources is essential for sustainable development.\nReason (R): Exploitation for the greed of a few depletes resources and causes ecological crises and social inequality.\nChoose the correct option:",
+      "options": [
+        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A सत्य है किंतु R असत्य है",
+        "A असत्य है किंतु R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true but R is not the explanation of A",
+        "Both A and R are true and R is the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "correctIndex": 1,
+      "explanation": "संसाधनों के अति-दोहन से पर्यावरण संकट व असमानता बढ़ती है, इसलिए भावी पीढ़ियों के लिए सतत विकास जरूरी है। A और R दोनों सत्य हैं तथा R सही व्याख्या है।",
+      "explanationEn": "Indiscriminate exploitation depletes resources and harms ecological stability; hence sustainable development requires checking greed. R correctly explains A."
+    },
+    {
+      "id": "socialscience10-ch6-m15",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "socialscience10-6-t1",
+      "subTopicId": "socialscience10-6-t1-s4",
+      "topicCode": "6.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "case-based",
+      "question": "केस-आधारित प्रश्न: \"राजस्थान में सौर और पवन ऊर्जा के अपार भंडार हैं, किंतु यहाँ जल संसाधनों की भारी कमी है। वहीं अरुणाचल प्रदेश में जल संसाधन प्रचुर हैं पर मूल विकास की कमी है।\" इस उदाहरण से क्या सिद्ध होता है?",
+      "questionEn": "Case-based Question: \"Rajasthan is endowed with abundant solar and wind energy but lacks water resources, whereas Arunachal Pradesh has abundant water but lacks infrastructural development.\" What does this illustrate?",
+      "options": [
+        "भारत के सभी राज्यों में संसाधन समान हैं",
+        "केवल खनिज संसाधन ही महत्वपूर्ण होते हैं",
+        "क्षेत्रीय संसाधन असमानता के कारण राष्ट्रीय व प्रांतीय संसाधन नियोजन आवश्यक है",
+        "जल संसाधनों का कोई आर्थिक महत्व नहीं है"
+      ],
+      "optionsEn": [
+        "Resources are evenly distributed across all Indian states",
+        "Only mineral resources matter for development",
+        "Regional resource disparities make balanced national and state resource planning essential",
+        "Water resources have no economic value"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्रत्येक प्रदेश में कुछ संसाधनों की प्रचुरता और कुछ का अभाव है, इसलिए संतुलित विकास हेतु राष्ट्रीय, प्रांतीय व स्थानीय स्तर पर संसाधन नियोजन आवश्यक है।",
+      "explanationEn": "Because regions have surpluses in some resources and deficits in others, balanced planning at national, state and local levels is essential."
+    },
+    {
+      "id": "socialscience10-ch6-m16",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "socialscience10-6-t2",
+      "subTopicId": "socialscience10-6-t2-s2",
+      "topicCode": "6.2",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": "Board Practice",
+      "questionType": "case-based",
+      "question": "केस-आधारित प्रश्न: \"एक किसान की भूमि दक्कन पठार के मालवा क्षेत्र में स्थित है। यह मिट्टी बहुत बारीक कणों से बनी है, गर्म मौसम में इसमें गहरी दरारें पड़ जाती हैं और गीली होने पर चिपचिपी हो जाती है।\" किसान किस मिट्टी पर और किस प्रमुख फसल की खेती कर रहा है?",
+      "questionEn": "Case-based Question: \"A farmer's field lies in the Malwa region of the Deccan plateau. The soil has fine clayey material, develops deep cracks in hot weather and becomes sticky when wet.\" Identify the soil and its best-suited crop.",
+      "options": [
+        "जलोढ़ मृदा — धान",
+        "लैटेराइट मृदा — जूट",
+        "मरुस्थलीय मृदा — कपास",
+        "काली (रेगुर) मृदा — कपास"
+      ],
+      "optionsEn": [
+        "Alluvial soil — Paddy",
+        "Laterite soil — Jute",
+        "Arid soil — Cotton",
+        "Black (Regur) soil — Cotton"
+      ],
+      "correctIndex": 3,
+      "explanation": "बारीक मृतिका कण, उच्च नमी धारण क्षमता, सूखने पर गहरी दरारें और गीली होने पर चिपचिपाहट काली (रेगुर) मृदा के लक्षण हैं, जो कपास की खेती के लिए सर्वोत्तम मानी जाती है।",
+      "explanationEn": "Fine clayey texture, high moisture retention, deep summer cracks and stickiness when wet characterise Black (Regur) soil, ideal for cotton."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "socialscience10-ch6-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-6-t2",
+      "topicCode": "6.2",
+      "subTopicId": "socialscience10-6-t2-s2",
+      "question": "तीन राज्यों के नाम बताएँ जहाँ काली मृदा पाई जाती है। इस पर मुख्य रूप से कौन-सी फसल उगाई जाती है?",
+      "questionEn": "Name three states having black soil and name the crop which is mainly grown in it.",
+      "answer": "काली मृदा मुख्य रूप से महाराष्ट्र, मध्य प्रदेश और गुजरात (सौराष्ट्र) में पाई जाती है। इसमें मुख्य रूप से कपास की फसल उगाई जाती है, इसलिए इसे काली कपास मृदा भी कहते हैं।",
+      "answerEn": "Black soil is mainly found in Maharashtra, Madhya Pradesh and Gujarat (Saurashtra). Cotton is the principal crop grown in this soil, hence it is also called black cotton soil.",
+      "answerPoints": [
+        "प्रमुख राज्य: महाराष्ट्र, मध्य प्रदेश, गुजरात (तथा छत्तीसगढ़ व मालवा पठार)।",
+        "इसे रेगुर मृदा या काली कपास मृदा भी कहा जाता है।",
+        "उच्च नमी धारण क्षमता के कारण यह कपास की खेती के लिए सर्वोत्तम है।"
+      ],
+      "answerPointsEn": [
+        "Major states: Maharashtra, Madhya Pradesh and Gujarat (along with Chhattisgarh and Malwa plateau).",
+        "It is also known as Regur soil or black cotton soil.",
+        "Its high moisture-holding capacity makes it ideal for cotton cultivation."
+      ]
+    },
+    {
+      "id": "socialscience10-ch6-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-6-t2",
+      "topicCode": "6.2",
+      "subTopicId": "socialscience10-6-t2-s2",
+      "question": "पूर्वी तट के नदी डेल्टाओं पर किस प्रकार की मृदा पाई जाती है? इस मृदा की दो मुख्य विशेषताएँ लिखिए।",
+      "questionEn": "What type of soil is found in the river deltas of the eastern coast? Give two main features of this type of soil.",
+      "answer": "पूर्वी तट के महानदी, गोदावरी, कृष्णा और कावेरी डेल्टाओं पर जलोढ़ मृदा पाई जाती है। यह अत्यंत उपजाऊ होती है तथा इसमें पोटाश, फॉस्फोरस और चूने की पर्याप्त मात्रा होती है।",
+      "answerEn": "Alluvial soil is found in the river deltas of the eastern coast (Mahanadi, Godavari, Krishna and Kaveri). It is extremely fertile and contains adequate proportions of potash, phosphoric acid and lime.",
+      "answerPoints": [
+        "महानदी, गोदावरी, कृष्णा और कावेरी के पूर्वी डेल्टाओं में जलोढ़ मृदा पाई जाती है।",
+        "यह मृदा रेत, सिल्ट और मृतिका के विभिन्न अनुपातों से बनी होने के कारण बहुत उपजाऊ होती है।",
+        "इसमें पोटाश, फॉस्फोरस और चूने की अधिकता गन्ना, धान व गेहूँ के लिए उपयुक्त होती है।"
+      ],
+      "answerPointsEn": [
+        "Alluvial soil is found in the eastern deltas of the Mahanadi, Godavari, Krishna and Kaveri rivers.",
+        "Consisting of sand, silt and clay, it is highly fertile.",
+        "Adequate potash, phosphoric acid and lime make it ideal for sugarcane, paddy and wheat."
+      ]
+    },
+    {
+      "id": "socialscience10-ch6-s3",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-6-t2",
+      "topicCode": "6.2",
+      "subTopicId": "socialscience10-6-t2-s2",
+      "question": "पहाड़ी क्षेत्रों में मृदा अपरदन की रोकथाम के लिए क्या कदम उठाए जाने चाहिए?",
+      "questionEn": "What steps can be taken to control soil erosion in the hilly areas?",
+      "answer": "पहाड़ी क्षेत्रों में मृदा अपरदन रोकने के लिए समोच्च जुताई, सीढ़ीदार (सोपानी) कृषि, पट्टी कृषि तथा व्यापक वनरोपण प्रमुख प्रभावी कदम हैं।",
+      "answerEn": "In hilly areas, soil erosion can be controlled through contour ploughing, terrace farming, strip cropping and large-scale afforestation.",
+      "answerPoints": [
+        "समोच्च जुताई (Contour Ploughing): ढाल के समानांतर जुताई से जल बहाव की गति कम होती है।",
+        "सीढ़ीदार खेती (Terrace Cultivation): पहाड़ी ढालों पर सोपान बनाकर अपरदन रोका जाता है।",
+        "वनरोपण व पट्टी कृषि: जड़ें मिट्टी को बाँधकर रखती हैं और बहते जल को धीमा करती हैं।"
+      ],
+      "answerPointsEn": [
+        "Contour ploughing: Ploughing along contour lines slows down water runoff down slopes.",
+        "Terrace cultivation: Cutting steps on slopes restricts erosion (e.g., Western & Central Himalayas).",
+        "Afforestation and strip cropping bind soil and reduce surface runoff."
+      ]
+    },
+    {
+      "id": "socialscience10-ch6-s4",
+      "year": "NCERT Exemplar",
+      "marks": 2,
+      "topicId": "socialscience10-6-t2",
+      "topicCode": "6.2",
+      "subTopicId": "socialscience10-6-t2-s4",
+      "question": "एजेंडा 21 क्या है? इसके दो मुख्य उद्देश्य लिखिए।",
+      "questionEn": "What is Agenda 21? Write two of its main objectives.",
+      "answer": "एजेंडा 21 एक घोषणा-पत्र है जिसे जून 1992 में रियो डी जेनेरो पृथ्वी सम्मेलन में 100 से अधिक राष्ट्राध्यक्षों ने स्वीकृत किया। इसका उद्देश्य वैश्विक सहयोग से 21वीं सदी में सतत पोषणीय विकास प्राप्त करना है।",
+      "answerEn": "Agenda 21 is a declaration signed by world leaders in June 1992 at the Rio Earth Summit aimed at achieving global sustainable development in the 21st century.",
+      "answerPoints": [
+        "समान हितों और सम्मिलित जिम्मेदारियों के अनुसार विश्व सहयोग से पर्यावरण क्षति, गरीबी और रोगों से निपटना।",
+        "प्रत्येक स्थानीय निकाय को अपना स्थानीय एजेंडा 21 तैयार करने के लिए प्रेरित करना।"
+      ],
+      "answerPointsEn": [
+        "Combatting environmental damage, poverty and disease through global co-operation on shared responsibilities.",
+        "Encouraging every local government to draw up its own local Agenda 21."
+      ]
+    },
+    {
+      "id": "socialscience10-ch6-s5",
+      "year": "Board Practice",
+      "marks": 2,
+      "topicId": "socialscience10-6-t2",
+      "topicCode": "6.2",
+      "subTopicId": "socialscience10-6-t2-s2",
+      "question": "‘बांगर’ और ‘खादर’ मृदा में दो अंतर स्पष्ट कीजिए।",
+      "questionEn": "Distinguish between Bangar and Khadar soils with two points.",
+      "answer": "बांगर पुरानी जलोढ़ मृदा है जिसमें कंकड़ ग्रंथियाँ अधिक होती हैं, जबकि खादर नई जलोढ़ मृदा है जिसके कण अधिक महीन होते हैं और यह अधिक उपजाऊ होती है।",
+      "answerEn": "Bangar is old alluvial soil containing more kankar nodules, while Khadar is new alluvial soil with finer particles and higher fertility.",
+      "answerPoints": [
+        "आयु व स्थिति: बांगर ऊँचे बाढ़-मुक्त क्षेत्रों की पुरानी जलोढ़ है; खादर निचले बाढ़ मैदानों की नई जलोढ़ है।",
+        "कण व उर्वरता: बांगर में कंकड़ अधिक होते हैं; खादर के कण अधिक महीन और उपजाऊ होते हैं।"
+      ],
+      "answerPointsEn": [
+        "Age & location: Bangar is old alluvium on higher terraces; Khadar is new alluvium on floodplains.",
+        "Texture & fertility: Bangar has more kankar nodules; Khadar has finer particles and greater fertility."
+      ]
+    },
+    {
+      "id": "socialscience10-ch6-s6",
+      "year": "Board Practice",
+      "marks": 2,
+      "topicId": "socialscience10-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "socialscience10-6-t1-s1",
+      "question": "जैव और अजैव संसाधन क्या होते हैं? प्रत्येक के दो उदाहरण दीजिए।",
+      "questionEn": "What are biotic and abiotic resources? Give two examples of each.",
+      "answer": "जीवमंडल से प्राप्त होने वाले संसाधन जिनमें जीवन व्याप्त होता है जैव संसाधन कहलाते हैं (जैसे मनुष्य, वनस्पति, पशुधन), जबकि निर्जीव वस्तुओं से बने संसाधन अजैव संसाधन कहलाते हैं (जैसे चट्टानें और धातुएँ)।",
+      "answerEn": "Biotic resources are obtained from the biosphere and have life (e.g., flora, fauna, livestock), whereas abiotic resources comprise non-living things (e.g., rocks and metals).",
+      "answerPoints": [
+        "जैव संसाधन: जीवमंडल से प्राप्त और सजीव—उदाहरण: वनस्पति, प्राणिजात, मत्स्य जीवन, पशुधन।",
+        "अजैव संसाधन: निर्जीव पदार्थों से निर्मित—उदाहरण: चट्टानें, धातुएँ, खनिज।"
+      ],
+      "answerPointsEn": [
+        "Biotic resources: Living resources from the biosphere—examples: flora, fauna, fisheries, livestock.",
+        "Abiotic resources: Non-living resources—examples: rocks, metals, minerals."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "socialscience10-ch6-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "socialscience10-6-t2",
+      "topicCode": "6.2",
+      "subTopicId": "socialscience10-6-t2-s3",
+      "question": "भारत में भू-उपयोग प्रारूप का वर्णन कीजिए तथा स्पष्ट कीजिए कि 1960-61 से वनों के अंतर्गत क्षेत्र में महत्वपूर्ण वृद्धि क्यों नहीं हुई है?",
+      "questionEn": "Explain land use pattern in India and why has the land under forest not increased much since 1960-61?",
+      "answer": "भारत का कुल भौगोलिक क्षेत्रफल 32.8 लाख वर्ग किमी है जिसे वन, कृषि के लिए अनुपलब्ध भूमि, परती भूमि, स्थायी चरागाह व शुद्ध बोए गए क्षेत्र में बाँटा जाता है। बढ़ती जनसंख्या के लिए कृषि विस्तार, शहरीकरण, औद्योगीकरण तथा बुनियादी ढाँचे के निर्माण के कारण 1960-61 के बाद वनों के अंतर्गत क्षेत्र 33% के राष्ट्रीय लक्ष्य तक नहीं पहुँच पाया है।",
+      "answerEn": "India's total area (3.28 million sq km) is divided among forests, barren/non-agricultural land, pastures, fallow land and net sown area. Due to rising population pressure for agriculture, urbanisation, industrialisation and infrastructure projects, forest cover has not increased significantly since 1960-61 to reach the 33% policy target.",
+      "answerPoints": [
+        "भारत के कुल 32.8 लाख वर्ग किमी क्षेत्र में से लगभग 93% के ही भू-उपयोग आँकड़े उपलब्ध हैं।",
+        "प्रमुख श्रेणियाँ: वन, बंजर व गैर-कृषि भूमि, चरागाह, परती भूमि और शुद्ध बोया गया क्षेत्र।",
+        "राष्ट्रीय वन नीति (1952) के तहत 33% वन क्षेत्र आवश्यक है, किंतु वास्तविक वन क्षेत्र लगभग 23-24% के आसपास सीमित रहा।",
+        "1960-61 के बाद कृषि भूमि के विस्तार, सड़क-रेल व बाँध निर्माण से वन भूमि का रूपांतरण हुआ।",
+        "तीव्र शहरीकरण, औद्योगीकरण और खनन गतिविधियों ने भी वनों के विस्तार को बाधित किया।",
+        "वन संरक्षण कानूनों के बावजूद अवैध कटाई व चराई का दबाव बना रहा।"
+      ],
+      "answerPointsEn": [
+        "Land use data is available for about 93% of India's 3.28 million sq km geographical area.",
+        "Major categories include forests, land not available for cultivation, pastures, fallow lands and Net Sown Area.",
+        "National Forest Policy (1952) targets 33% forest area for ecological balance, yet India remains far below it.",
+        "Since 1960-61, rising population increased demand for agricultural land, roads, railways and dams.",
+        "Rapid urbanisation, industrialisation and mining activities further encroached upon forest land.",
+        "Overgrazing and illegal felling slowed net expansion despite afforestation programmes."
+      ]
+    },
+    {
+      "id": "socialscience10-ch6-l2",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "socialscience10-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "socialscience10-6-t1-s4",
+      "question": "प्रौद्योगिकीय और आर्थिक विकास के कारण संसाधनों का अधिक उपभोग कैसे हुआ है? भारत में संसाधन नियोजन के तीन चरणों का वर्णन कीजिए।",
+      "questionEn": "How have technical and economic development led to more consumption of resources? Describe the three stages of resource planning in India.",
+      "answer": "आधुनिक प्रौद्योगिकी और आर्थिक विकास ने उत्खनन, उत्पादन व उपभोग की गति को कई गुना बढ़ा दिया, जिससे संसाधनों का तीव्र दोहन हुआ। इसे संतुलित करने के लिए भारत में तीन चरणों वाला संसाधन नियोजन अपनाया गया: पहचान व तालिका बनाना, तकनीक-संस्थागत ढाँचा बनाना और राष्ट्रीय योजनाओं से समन्वय।",
+      "answerEn": "Modern technology and economic growth accelerated extraction, manufacturing and consumption, driving rapid resource depletion. To balance this, India follows a three-stage resource planning process: inventory/mapping, institutional-technological framework, and alignment with national development plans.",
+      "answerPoints": [
+        "उन्नत मशीनों व प्रौद्योगिकी से खनिजों, वनों और भू-जल का तीव्र व बड़े पैमाने पर दोहन संभव हुआ।",
+        "औद्योगीकरण और शहरी जीवन-शैली ने ऊर्जा, जल व कच्चे माल की प्रति व्यक्ति खपत को बढ़ा दिया।",
+        "चरण 1 (पहचान): देश के विभिन्न प्रदेशों में संसाधनों का सर्वेक्षण, मानचित्रण व मात्रात्मक-गुणात्मक अनुमान।",
+        "चरण 2 (नियोजन ढाँचा): उपयुक्त प्रौद्योगिकी, कौशल और संस्थागत संरचना तैयार करना।",
+        "चरण 3 (समन्वय): संसाधन विकास योजनाओं और राष्ट्रीय विकास योजनाओं में तालमेल बिठाना।",
+        "गांधीजी के अनुसार मशीनों पर आधारित अंधाधुंध उत्पादन के बजाय जन-साधारण द्वारा उत्पादन और सतत उपयोग आवश्यक है।"
+      ],
+      "answerPointsEn": [
+        "Advanced machinery enabled rapid, large-scale extraction of minerals, forests and groundwater.",
+        "Industrialisation and consumer lifestyles sharply increased per-capita energy and raw-material demand.",
+        "Stage 1 (Inventory): Surveying, mapping and qualitative/quantitative estimation of resources across regions.",
+        "Stage 2 (Planning structure): Developing appropriate technology, skill and institutional setup.",
+        "Stage 3 (Integration): Matching resource development plans with national development goals.",
+        "Sustainable use ensures regional parity and preserves resources for future generations."
+      ]
+    },
+    {
+      "id": "socialscience10-ch6-l3",
+      "year": "NCERT Exemplar",
+      "marks": 5,
+      "topicId": "socialscience10-6-t2",
+      "topicCode": "6.2",
+      "subTopicId": "socialscience10-6-t2-s2",
+      "question": "जलोढ़ मृदा और काली मृदा के निर्माण, क्षेत्रीय वितरण, खनिज संरचना तथा उपयुक्त फसलों की तुलना कीजिए।",
+      "questionEn": "Compare alluvial soil and black soil on the basis of formation, regional distribution, mineral composition and suitable crops.",
+      "answer": "जलोढ़ मृदा हिमालयी व तटीय नदियों के निक्षेप से उत्तरी मैदान व पूर्वी डेल्टाओं में बनी है, जबकि काली (रेगुर) मृदा दक्कन ट्रैप के लावा शैलों से महाराष्ट्र व मालवा पठार में बनी है। जलोढ़ धान-गेहूँ-गन्ना के लिए और काली मृदा कपास के लिए सर्वोत्तम है।",
+      "answerEn": "Alluvial soil is deposited by Himalayan and coastal rivers across the northern plains and eastern deltas, whereas black (Regur) soil formed from Deccan Trap lava rocks in Maharashtra and Malwa. Alluvial suits paddy, wheat and sugarcane, while black soil is ideal for cotton.",
+      "answerPoints": [
+        "निर्माण: जलोढ़ नदी-निक्षेप (सिंधु, गंगा, ब्रह्मपुत्र) से बनती है; काली मृदा ज्वालामुखी के बेसाल्ट लावा के अपक्षय से बनती है।",
+        "वितरण: जलोढ़ उत्तरी मैदान (बिहार, यूपी, पंजाब) व पूर्वी तटीय डेल्टा में; काली महाराष्ट्र, सौराष्ट्र, मालवा, मध्य प्रदेश में।",
+        "खनिज संरचना: जलोढ़ में पोटाश, फॉस्फोरस, चूना पर्याप्त; काली में कैल्सियम कार्बोनेट, मैग्नीशियम, पोटाश अधिक व फॉस्फोरस कम।",
+        "भौतिक गुण: जलोढ़ (खादर-बांगर) भुरभुरी व दोमट; काली अत्यंत महीन कणों वाली व उच्च नमी धारण क्षमता युक्त।",
+        "उपयुक्त फसलें: जलोढ़ में गन्ना, धान, गेहूँ, दलहन; काली में कपास, सोयाबीन व मूँगफली।",
+        "मौसम प्रभाव: काली मृदा सूखने पर गहरी दरारें बनाती है जिससे वायु संचार होता है।"
+      ],
+      "answerPointsEn": [
+        "Formation: Alluvial is deposited by Indus, Ganga and Brahmaputra rivers; Black soil forms from weathering of Deccan basaltic lava.",
+        "Distribution: Alluvial covers northern plains (Bihar, UP, Punjab) and eastern deltas; Black covers Maharashtra, Saurashtra, Malwa and MP.",
+        "Minerals: Alluvial is rich in potash, phosphoric acid and lime; Black is rich in calcium carbonate, magnesium, potash but low in phosphorus.",
+        "Texture: Alluvial (Khadar/Bangar) ranges from sandy loam to clay; Black has very fine clay with high moisture retention.",
+        "Crops: Alluvial supports sugarcane, paddy, wheat and pulses; Black is best for cotton.",
+        "Behaviour: Black soil develops deep cracks in summer helping aeration and becomes sticky when wet."
+      ]
+    },
+    {
+      "id": "socialscience10-ch6-l4",
+      "year": "Board Practice",
+      "marks": 5,
+      "topicId": "socialscience10-6-t2",
+      "topicCode": "6.2",
+      "subTopicId": "socialscience10-6-t2-s2",
+      "question": "मृदा अपरदन को परिभाषित कीजिए। इसके प्रमुख प्रकारों तथा मृदा संरक्षण की पाँच विधियों का वर्णन कीजिए।",
+      "questionEn": "What is soil erosion? Describe its major types and five methods of soil conservation.",
+      "answer": "मृदा के कटाव और उसके बहाव की प्रक्रिया को मृदा अपरदन कहते हैं। इसके प्रमुख प्रकार अवनालिका अपरदन, चादर अपरदन और पवन अपरदन हैं। समोच्च जुताई, सीढ़ीदार कृषि, पट्टी कृषि, रक्षक मेखला और वनरोपण इसके प्रमुख संरक्षण उपाय हैं।",
+      "answerEn": "Denudation of the soil cover and its washing down is soil erosion. Its major types are gully erosion, sheet erosion and wind erosion. Contour ploughing, terrace farming, strip cropping, shelter belts and afforestation are key conservation methods.",
+      "answerPoints": [
+        "परिभाषा: प्राकृतिक कारकों (जल, पवन) व मानवीय क्रियाओं (वनोन्मूलन, अतिचारण) से उपजाऊ ऊपरी मिट्टी का कटाव व बहाव।",
+        "अवनालिका अपरदन (Gully Erosion): बहते जल द्वारा गहरी नालियाँ बनाना—चंबल बेसिन में उत्खात भूमि (खड्ड)।",
+        "चादर अपरदन (Sheet Erosion): ढाल पर विस्तृत क्षेत्र की ऊपरी परत का जल के साथ घुलकर बह जाना।",
+        "पवन अपरदन (Wind Erosion): शुष्क व अर्ध-शुष्क क्षेत्रों में तेज हवा द्वारा उपजाऊ मिट्टी उड़ा ले जाना।",
+        "संरक्षण विधि 1-2: ढालों पर समोच्च जुताई (Contour Ploughing) तथा पहाड़ों पर सीढ़ीदार कृषि (Terrace Farming)।",
+        "संरक्षण विधि 3-5: बड़े खेतों में पट्टी कृषि (घास की पट्टियाँ), रक्षक मेखला (पेड़ों की कतार) और व्यापक वनरोपण।"
+      ],
+      "answerPointsEn": [
+        "Definition: Removal and washing away of fertile topsoil by water, wind and human disturbances like deforestation.",
+        "Gully erosion: Running water cuts deep channels making land uncultivable (ravines in Chambal basin).",
+        "Sheet erosion: Water flowing as a sheet down a slope washes away the entire topsoil layer.",
+        "Wind erosion: Wind blows loose soil off flat or sloping land in arid regions.",
+        "Conservation 1-2: Contour ploughing along contour lines and terrace cultivation on Himalayan slopes.",
+        "Conservation 3-5: Strip cropping (grass strips between crops), shelter belts (rows of trees) and afforestation."
+      ]
+    }
+  ],
+  "fullNotesHtml": "<h2>संसाधन एवं विकास (Resources and Development)</h2><p>हमारे पर्यावरण में उपलब्ध प्रत्येक वस्तु जो हमारी आवश्यकताओं को पूरा करने में प्रयुक्त हो सकती है और जिसे बनाने के लिए प्रौद्योगिकी उपलब्ध है, आर्थिक रूप से संभाव्य है तथा सांस्कृतिक रूप से मान्य है, वह संसाधन कहलाती है। संसाधन प्रकृति का निःशुल्क उपहार नहीं हैं, बल्कि मानवीय क्रियाओं का परिणाम हैं क्योंकि मनुष्य स्वयं संसाधनों का महत्वपूर्ण हिस्सा है। प्रकृति, प्रौद्योगिकी और संस्थाओं के बीच परस्पर अंतर्संबंध से ही कोई प्राकृतिक पदार्थ उपयोगी संसाधन में बदलता है।</p><p>संसाधनों का अंधाधुंध दोहन समाज में आर्थिक असमानता, पारिस्थितिक संकट, भूमंडलीय तापन, ओजोन परत अवक्षय और भूमि निम्नीकरण जैसी गंभीर समस्याएँ पैदा करता है। इसलिए भारत जैसे विविधतापूर्ण देश में संसाधनों का न्यायसंगत वितरण, संसाधन नियोजन और सतत पोषणीय विकास अत्यंत आवश्यक है। बिहार बोर्ड की परीक्षा में इस अध्याय से मृदा के प्रकार, खादर-बांगर अंतर, एजेंडा 21 और भूमि संरक्षण से जुड़े वस्तुनिष्ठ व लघु-दीर्घ प्रश्न नियमित रूप से पूछे जाते हैं।</p><h3>1. संसाधनों का वर्गीकरण (चार प्रमुख आधार)</h3><p>एनसीईआरटी के अनुसार संसाधनों को चार प्रमुख आधारों पर वर्गीकृत किया जाता है: उत्पत्ति के आधार पर (जैव व अजैव), समाप्यता के आधार पर (नवीकरणीय व अनवीकरणीय), स्वामित्व के आधार पर (व्यक्तिगत, सामुदायिक, राष्ट्रीय व अंतर्राष्ट्रीय) तथा विकास के स्तर के आधार पर (संभावी, विकसित, भंडार व संचित कोष)। यह वर्गीकरण हमें यह समझने में मदद करता है कि किस संसाधन का उपयोग कितनी सावधानी से करना चाहिए।</p><p>उदाहरण के लिए कोयला और पेट्रोलियम अनवीकरणीय संसाधन हैं जिनके निर्माण में लाखों वर्ष लगते हैं, जबकि सौर और पवन ऊर्जा नवीकरणीय (सतत प्रवाह) संसाधन हैं। इसी प्रकार किसी देश की राजनीतिक सीमाओं के भीतर पाए जाने वाले खनिज, वन, जल और तटरेखा से 12 समुद्री मील (22.2 किमी) तक का महासागरीय क्षेत्र राष्ट्रीय संसाधन कहलाता है, जबकि अपवर्जक आर्थिक क्षेत्र (200 समुद्री मील) से परे खुले महासागर पर अंतर्राष्ट्रीय संस्थाओं की सहमति से ही उपयोग संभव है।</p><ul><li>उत्पत्ति के आधार पर: जैव संसाधन (मनुष्य, वनस्पति, प्राणिजात, पशुधन) तथा अजैव संसाधन (चट्टानें, धातुएँ, खनिज)।</li><li>समाप्यता के आधार पर: नवीकरण योग्य (सौर, पवन, जल, वन) तथा अनवीकरण योग्य (खनिज व जीवाश्म ईंधन जैसे कोयला-पेट्रोलियम)।</li><li>स्वामित्व के आधार पर: व्यक्तिगत (निजी खेत/बाग), सामुदायिक (चरागाह, तालाब, पार्क), राष्ट्रीय (रेल, खनिज, 12 नॉटिकल मील तक समुद्र) तथा अंतर्राष्ट्रीय (200 नॉटिकल मील से बाहर का खुला महासागर)।</li><li>विकास के स्तर के आधार पर: संभावी (राजस्थान-गुजरात में पवन व सौर ऊर्जा), विकसित (कोयला-पेट्रोलियम जिनकी गुणवत्ता व मात्रा ज्ञात है), भंडार (हाइड्रोजन ऊर्जा, तकनीक का अभाव) तथा संचित कोष (नदियों का जल विद्युत हेतु उपयोग)।</li></ul><h3>2. संसाधनों का विकास, सतत विकास और एजेंडा 21</h3><p>अतीत में यह मान लिया गया था कि संसाधन प्रकृति की देन हैं, जिससे मनुष्य ने इनका अंधाधुंध शोषण किया। इसके तीन प्रमुख दुष्परिणाम हुए: कुछ व्यक्तियों के लालच से संसाधनों का ह्रास हुआ, समाज अमीर और गरीब (संसाधन संपन्न व संसाधन हीन) दो वर्गों में बँट गया, तथा वैश्विक पारिस्थितिक संकट उत्पन्न हुआ। महात्मा गांधी ने स्पष्ट कहा था—&quot;हमारे पास हर व्यक्ति की आवश्यकता पूर्ति के लिए बहुत कुछ है, लेकिन किसी के लालच की संतुष्टि के लिए नहीं।&quot;</p><p>सतत पोषणीय आर्थिक विकास का अर्थ है कि विकास पर्यावरण को बिना नुकसान पहुँचाए हो और वर्तमान विकास की प्रक्रिया भविष्य की पीढ़ियों की आवश्यकताओं की अवहेलना न करे। इसी लक्ष्य के लिए जून 1992 में ब्राज़ील के रियो डी जेनेरो शहर में प्रथम अंतर्राष्ट्रीय पृथ्वी सम्मेलन आयोजित हुआ जिसमें 100 से अधिक राष्ट्राध्यक्षों ने भाग लिया और 21वीं सदी में सतत पोषणीय विकास प्राप्त करने के लिए &quot;एजेंडा 21&quot; स्वीकृत किया गया।</p><ul><li>रियो डी जेनेरो पृथ्वी सम्मेलन (जून 1992): भूमंडलीय जलवायु परिवर्तन व जैविक विविधता घोषणा-पत्र पर हस्ताक्षर।</li><li>एजेंडा 21 का मुख्य उद्देश्य: समान हितों, पारस्परिक आवश्यकताओं और सम्मिलित जिम्मेदारियों के अनुसार विश्व सहयोग से गरीबी, रोग और पर्यावरण क्षति से निपटना।</li><li>एजेंडा 21 की विशेषता: प्रत्येक स्थानीय निकाय को अपना &quot;स्थानीय एजेंडा 21&quot; तैयार करना चाहिए।</li><li>अवर कॉमन फ्यूचर (1987): ब्रुंटलैंड आयोग की रिपोर्ट में पहली बार &quot;सतत पोषणीय विकास&quot; की अवधारणा विश्व स्तर पर प्रस्तुत की गई।</li></ul><h3>3. भारत में संसाधन नियोजन और भू-उपयोग प्रारूप</h3><p>भारत में संसाधनों की उपलब्धता में अत्यधिक क्षेत्रीय असमानता है। झारखंड, छत्तीसगढ़ और मध्य प्रदेश खनिजों व कोयले में समृद्ध हैं; अरुणाचल प्रदेश में जल संसाधन प्रचुर हैं पर बुनियादी ढाँचे की कमी है; राजस्थान में सौर और पवन ऊर्जा की अपार संभावना है पर जल का अभाव है; जबकि लद्दाख का शीत मरुस्थल सांस्कृतिक विरासत में धनी होते हुए भी जल व खनिजों की कमी से जूझता है। इसलिए राष्ट्रीय, प्रांतीय व स्थानीय स्तर पर संतुलित संसाधन नियोजन अनिवार्य है।</p><p>भारत का कुल भौगोलिक क्षेत्रफल 32.8 लाख वर्ग किलोमीटर है, किंतु इसके लगभग 93 प्रतिशत भाग के ही भू-उपयोग आँकड़े उपलब्ध हैं। राष्ट्रीय वन नीति (1952) के अनुसार पारिस्थितिक संतुलन बनाए रखने के लिए देश के 33 प्रतिशत भौगोलिक क्षेत्र पर वन होना आवश्यक है, जबकि वर्तमान में भारत का वन क्षेत्र इस आदर्श लक्ष्य से काफी कम है। बिहार जैसे मैदानी राज्यों में शुद्ध बोया गया क्षेत्र (NSA) बहुत अधिक है, जबकि पूर्वोत्तर राज्यों में पर्वतीय ढाल के कारण कम है।</p><ul><li>संसाधन नियोजन के तीन चरण: (1) देश के विभिन्न प्रदेशों में संसाधनों की पहचान कर तालिका बनाना, (2) उपयुक्त कौशल, तकनीक व संस्थागत ढाँचा तैयार करना, (3) राष्ट्रीय विकास योजनाओं के साथ समन्वय स्थापित करना।</li><li>शुद्ध बोया गया क्षेत्र (Net Sown Area): पंजाब और हरियाणा में कुल क्षेत्रफल के 80% से अधिक भाग पर खेती होती है, जबकि अरुणाचल, मिज़ोरम, मणिपुर में यह 10% से कम है।</li><li>परती भूमि (Fallow Land): वर्तमान परती (1 कृषि वर्ष या कम से खेती न हुई हो) और पुरातन परती (1 से 5 कृषि वर्षों से खाली भूमि)।</li><li>सकल कृषित क्षेत्र (Gross Cropped Area): एक कृषि वर्ष में एक बार से अधिक बोया गया क्षेत्र तथा शुद्ध बोया गया क्षेत्र का योग।</li></ul><h3>4. भूमि निम्नीकरण और संरक्षण के उपाय</h3><p>भूमि निम्नीकरण का अर्थ मानवीय व प्राकृतिक कारणों से भूमि की उत्पादकता और गुणवत्ता में गिरावट आना है। भारत में विभिन्न राज्यों में इसके कारण अलग-अलग हैं। झारखंड, छत्तीसगढ़, मध्य प्रदेश और ओडिशा में खनन कार्य समाप्त होने के बाद खदानों को गहरे गड्ढों के रूप में खुला छोड़ देने और वनोन्मूलन से भूमि निम्नीकरण हुआ है। गुजरात, राजस्थान, मध्य प्रदेश और महाराष्ट्र में अति पशुचारण इसका प्रमुख कारण है।</p><p>पंजाब, हरियाणा और पश्चिमी उत्तर प्रदेश में अधिक सिंचाई से जलाक्रांतता (Waterlogging) बढ़ी है, जिससे मिट्टी में लवणीयता और क्षारीयता की मात्रा बढ़कर उसे अनुपजाऊ बना रही है। सीमेंट उद्योग में चूना पत्थर पीसने और मृदा बर्तन उद्योग से उड़ने वाली धूल भी भूमि पर परत जमाकर जल अंतःस्यंदन रोकती है। इसे रोकने के लिए वनरोपण, चरागाहों का उचित प्रबंधन, काँटेदार झाड़ियाँ लगाकर रेत के टीलों को स्थिर करना और औद्योगिक अपशिष्ट का शोधन आवश्यक है।</p><ul><li>खनन व वनोन्मूलन प्रभावित राज्य: झारखंड, छत्तीसगढ़, मध्य प्रदेश, ओडिशा।</li><li>अति पशुचारण प्रभावित राज्य: गुजरात, राजस्थान, मध्य प्रदेश, महाराष्ट्र।</li><li>अति सिंचाई से लवणीयता व क्षारीयता: पंजाब, हरियाणा, पश्चिमी उत्तर प्रदेश।</li><li>प्रमुख संरक्षण उपाय: वनरोपण, बंजर भूमि प्रबंधन, खनन गतिविधियों पर नियंत्रण तथा औद्योगिक जल का परिष्करण के बाद विसर्जन।</li></ul><h3>5. भारत में मृदा के प्रमुख प्रकार और विशेषताएँ</h3><p>मृदा सबसे महत्वपूर्ण नवीकरण योग्य प्राकृतिक संसाधन है जो पौधों के विकास का माध्यम और पृथ्वी पर विविध जीवों का पोषण करती है। उच्चावच, जनक शैल, जलवायु, वनस्पति और समय मृदा निर्माण के मुख्य कारक हैं। भारत में जलोढ़, काली, लाल व पीली, लैटेराइट, मरुस्थलीय तथा वन एवं पर्वतीय—ये छह प्रमुख मृदा प्रकार पाए जाते हैं। उत्तरी भारत और बिहार के मैदानी भाग में जलोढ़ मृदा सर्वाधिक महत्वपूर्ण है।</p><p>काली मृदा को &quot;रेगुर मृदा&quot; या कपास वाली काली मिट्टी भी कहा जाता है। यह दक्कन ट्रैप के बेसाल्ट लावा से बनी है और इसमें नमी धारण करने की अद्भुत क्षमता होती है। लैटेराइट शब्द ग्रीक भाषा के &quot;लेटर&quot; (ईंट) से बना है; यह उच्च तापमान और भारी वर्षा वाले क्षेत्रों में तीव्र निक्षालन (Leaching) से बनती है और उचित खाद-तकनीक से कर्नाटक, केरल व तमिलनाडु में चाय, कॉफी व काजू उत्पादन के लिए उपयोगी बनती है।</p><ul><li>जलोढ़ मृदा: सिंधु, गंगा, ब्रह्मपुत्र नदियों के निक्षेप से निर्मित; पोटाश, फॉस्फोरस व चूना युक्त; खादर (नई, अधिक उपजाऊ, बारीक कण) और बांगर (पुरानी, कंकड़ ग्रंथियाँ)।</li><li>काली मृदा (रेगुर): महाराष्ट्र, सौराष्ट्र, मालवा, मध्य प्रदेश, छत्तीसगढ़; कैल्सियम कार्बोनेट, मैग्नीशियम, पोटाश व चूने से परिपूर्ण पर फॉस्फोरस कम; सूखने पर गहरी दरारें।</li><li>लाल और पीली मृदा: दक्कन पठार के पूर्वी व दक्षिणी भाग, ओडिशा, छत्तीसगढ़ में रवेदार आग्नेय चट्टानों पर; लौह धातु के प्रसार से लाल, जलयोजन होने पर पीली।</li><li>मरुस्थलीय मृदा: पश्चिमी राजस्थान में लाल से भूरे रंग की रेतीली व लवणीय मिट्टी; शुष्क जलवायु व उच्च वाष्पीकरण के कारण ह्यूमस व नमी की कमी, नीचे कंकड़ परत।</li><li>वन एवं पर्वतीय मृदा: हिमालयी क्षेत्रों में ढलानों के अनुसार गठन बदलता है; नदी घाटियों में दोमट व सिल्टदार, ऊँचे ढलानों पर मोटे कण व अधिसिलिक।</li></ul><h3>6. मृदा अपरदन के प्रकार और मृदा संरक्षण विधियाँ</h3><p>मृदा के कटाव और उसके बहाव की प्रक्रिया को मृदा अपरदन कहा जाता है। मृदा निर्माण और अपरदन की क्रियाएँ प्रायः साथ-साथ चलती हैं, किंतु वनोन्मूलन, अति पशुचारण, निर्माण व खनन जैसे मानवीय हस्तक्षेपों से यह संतुलन बिगड़ जाता है। बहता हुआ जल मृत्तिका युक्त मृदा को काटते हुए गहरी वाहिकाएँ बनाता है, जिन्हें &quot;अवनालिका&quot; (Gullies) कहते हैं। ऐसी भूमि जोतने योग्य नहीं रहती और इसे &quot;उत्खात भूमि&quot; (Bad land) कहते हैं—चंबल बेसिन में इसे &quot;खड्ड&quot; (Ravines) कहा जाता है।</p><p>जब जल विस्तृत क्षेत्र को ढके हुए ढाल के साथ नीचे बहता है और ऊपरी मृदा घुलकर बह जाती है, तो इसे &quot;चादर अपरदन&quot; (Sheet Erosion) कहते हैं। शुष्क प्रदेशों में पवन द्वारा उपजाऊ मिट्टी उड़ा ले जाना &quot;पवन अपरदन&quot; है। ढाल वाली भूमि पर समोच्च रेखाओं के समानांतर हल चलाने (समोच्च जुताई), पहाड़ी ढालों पर सोपान या सीढ़ीदार खेत बनाने, खेतों के बीच घास की पट्टियाँ उगाने (पट्टी कृषि) और पेड़ों की कतार लगाकर &quot;रक्षक मेखला&quot; (Shelter Belts) बनाने से अपरदन प्रभावी रूप से रोका जा सकता है।</p><ul><li>अवनालिका अपरदन (Gully Erosion): चंबल बेसिन के खड्ड (Ravines) इसके प्रमुख उदाहरण हैं।</li><li>समोच्च जुताई (Contour Ploughing): ढाल के समानांतर जुताई से जल बहाव की गति घटती है।</li><li>सीढ़ीदार कृषि (Terrace Farming): पश्चिमी और मध्य हिमालय में अत्यंत प्रभावी तकनीक।</li><li>पट्टी कृषि (Strip Cropping) व रक्षक मेखला: बड़े खेतों को पट्टियों में बाँटकर घास उगाना व वृक्षों की कतारें लगाना पवन गति को कम करता है।</li></ul><h3>प्रमुख भारतीय मृदा वर्गों की तुलनात्मक सारणी</h3><table><thead><tr><th>मृदा प्रकार</th><th>प्रमुख क्षेत्र</th><th>मुख्य खनिज / गुण</th><th>उपयुक्त फसलें</th></tr></thead><tbody><tr><td>जलोढ़ (खादर/बांगर)</td><td>उत्तरी मैदान (बिहार, यूपी, पंजाब), पूर्वी तटीय डेल्टा</td><td>पोटाश, फॉस्फोरस, चूना; अत्यंत उपजाऊ</td><td>गन्ना, धान, गेहूँ, दलहन</td></tr><tr><td>काली (रेगुर)</td><td>महाराष्ट्र, मालवा, मध्य प्रदेश, सौराष्ट्र</td><td>कैल्सियम, मैग्नीशियम, पोटाश; नमी धारण उच्च</td><td>कपास, सोयाबीन, मूँगफली</td></tr><tr><td>लाल व पीली</td><td>दक्कन पूर्वी/दक्षिणी भाग, ओडिशा, छत्तीसगढ़</td><td>लौह ऑक्साइड से लाल; जलयोजित होने पर पीली</td><td>मोटे अनाज, दालें, तिलहन</td></tr><tr><td>लैटेराइट</td><td>कर्नाटक, केरल, तमिलनाडु, मध्य प्रदेश, असम पहाड़ी</td><td>तीव्र निक्षालन से अम्लीय; ह्यूमस कम</td><td>चाय, कॉफी, काजू (तमिलनाडु/केरल)</td></tr><tr><td>मरुस्थलीय</td><td>पश्चिमी राजस्थान</td><td>लवणीय व रेतीली; नीचे कंकड़ परत</td><td>सिंचाई से जौ, बाजरा, ज्वार</td></tr><tr><td>वन एवं पर्वतीय</td><td>जम्मू-कश्मीर, हिमाचल, उत्तराखंड, पूर्वोत्तर</td><td>घाटियों में दोमट-सिल्ट; ऊँचाई पर अम्लीय</td><td>सेब, चाय, मसाले, सीढ़ीदार फसलें</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: खादर और बांगर के बीच अंतर (बिहार के गंगा मैदान के संदर्भ में)</h4><p>बिहार के उत्तरी मैदान में हर वर्ष कोसी, गंडक और गंगा नदियों की बाढ़ से नई बारीक जलोढ़ मिट्टी बिछ जाती है, जिसे &quot;खादर&quot; कहते हैं। इसके विपरीत ऊँचे बाढ़-मुक्त भागों में पुरानी जलोढ़ मिट्टी मिलती है जिसे &quot;बांगर&quot; कहते हैं। बांगर में कंकड़ की ग्रंथियाँ अधिक होती हैं, जबकि खादर के कण अधिक महीन होते हैं और यह कृषि के लिए कहीं अधिक उपजाऊ होती है।</p><h4>केस-2: झरिया और सुखोमाजरी — सामुदायिक संसाधन संरक्षण</h4><p>हरियाणा के सुखोमाजरी गाँव और मध्य प्रदेश के झाबुआ जिले ने दिखाया है कि भू-निम्नीकरण की दिशा को स्थानीय भागीदारी से पलटा जा सकता है। सुखोमाजरी में 1976 में वृक्ष घनत्व मात्र 13 वृक्ष प्रति हेक्टेयर था जो जल-संभर प्रबंधन से 1992 में 1,272 वृक्ष प्रति हेक्टेयर हो गया, जिससे भूमि उत्पादकता और ग्राम आय में भारी वृद्धि हुई।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): संसाधन नियोजन क्या है? भारत में इसकी आवश्यकता के दो कारण लिखिए।</h4><p>संसाधनों के विवेकपूर्ण उपयोग के लिए सर्वमान्य रणनीति को संसाधन नियोजन कहते हैं।</p><ul><li>भारत में संसाधनों का वितरण अत्यंत असमान है (जैसे झारखंड में खनिज अधिक, राजस्थान में जल कम)।</li><li>अंधाधुंध दोहन से बचने और भावी पीढ़ियों के लिए सतत पोषणीय विकास सुनिश्चित करने हेतु नियोजन आवश्यक है।</li></ul><h4>प्रश्न 2 (2 अंक): जलोढ़ मृदा में ‘बांगर’ और ‘खादर’ में दो प्रमुख अंतर बताइए।</h4><p>आयु और कणों के आकार के आधार पर जलोढ़ मृदा के दो उप-प्रकार हैं:</p><ul><li>बांगर पुरानी जलोढ़ मृदा है जिसमें कंकड़ ग्रंथियाँ अधिक होती हैं; खादर नई जलोढ़ मृदा है।</li><li>खादर के कण अधिक महीन होते हैं और बाढ़ क्षेत्रों में प्रतिवर्ष नवीनीकृत होने से यह बांगर से अधिक उपजाऊ होती है।</li></ul><h4>प्रश्न 3 (5 अंक): भारत में भूमि निम्नीकरण के प्रमुख मानवीय कारणों और संरक्षण के उपायों की व्याख्या कीजिए।</h4><p>मानवीय गतिविधियों ने भारत में लगभग 13 करोड़ हेक्टेयर भूमि को निम्नीकृत किया है, जिसके क्षेत्रीय कारण व उपाय निम्नलिखित हैं:</p><ul><li>खनन व वनोन्मूलन: झारखंड, छत्तीसगढ़, मध्य प्रदेश और ओडिशा में खनन के बाद खदानें खुली छोड़ने से भूमि क्षरण।</li><li>अति पशुचारण: गुजरात, राजस्थान, मध्य प्रदेश व महाराष्ट्र में वनस्पति आवरण नष्ट होना।</li><li>अधिक सिंचाई: पंजाब, हरियाणा और पश्चिमी उत्तर प्रदेश में जलाक्रांतता से लवणीयता व क्षारीयता बढ़ना।</li><li>औद्योगिक धूल व अपशिष्ट: सीमेंट व सिरेमिक उद्योग की धूल जल अंतःस्यंदन रोकती है।</li><li>संरक्षण उपाय: वनरोपण, चरागाहों का उचित प्रबंधन, रक्षक मेखला लगाना, रेत के टीलों का स्थिरीकरण व औद्योगिक जल शोधन।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>संसाधन (Resource):</strong> पर्यावरण में उपलब्ध प्रत्येक वस्तु जो तकनीकी रूप से सुगम, आर्थिक रूप से संभाव्य और सांस्कृतिक रूप से मान्य हो।</li><li><strong>सतत पोषणीय विकास (Sustainable Development):</strong> पर्यावरण को बिना हानि पहुँचाए वर्तमान की आवश्यकताएँ पूरी करना ताकि भावी पीढ़ियों की ज़रूरतें प्रभावित न हों।</li><li><strong>एजेंडा 21 (Agenda 21):</strong> 1992 रियो पृथ्वी सम्मेलन में स्वीकृत 21वीं सदी का वैश्विक सतत विकास कार्य-योजना घोषणा-पत्र।</li><li><strong>रेगुर मृदा (Regur Soil):</strong> काली कपास मृदा जो दक्कन के लावा शैलों से बनी है और नमी लंबे समय तक संजोए रखती है।</li><li><strong>अवनालिका अपरदन (Gully Erosion):</strong> बहते जल द्वारा मिट्टी में गहरी नालियाँ/वाहिकाएँ बनना, जिससे चंबल बेसिन में उत्खात भूमि (खड्ड) बनती है।</li><li><strong>निक्षालन (Leaching):</strong> भारी वर्षा के कारण मृदा की ऊपरी परत से घुलनशील पोषक तत्वों का नीचे बह जाना (लैटेराइट मृदा निर्माण)।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>खादर और बांगर को उल्टा न लिखें: खादर = नई व अधिक उपजाऊ जलोढ़; बांगर = पुरानी व कंकड़ युक्त जलोढ़।</li><li>काली मृदा में फॉस्फोरस की प्रचुरता लिखना गलत है: इसमें कैल्सियम कार्बोनेट, मैग्नीशियम व पोटाश अधिक होते हैं पर फॉस्फोरस कम होता है।</li><li>एजेंडा 21 का संबंध 21 सूत्री कार्यक्रम से नहीं, बल्कि 21वीं सदी (1992 रियो सम्मेलन) में सतत विकास के लक्ष्य से है।</li><li>राष्ट्रीय वन नीति (1952) का लक्ष्य 33% वन क्षेत्र है—इसे 25% या 50% न लिखें।</li><li>पंजाब व हरियाणा में भूमि निम्नीकरण का कारण खनन नहीं, बल्कि &quot;अधिक सिंचाई&quot; (लवणीयता/क्षारीयता) है।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>जून 1992 रियो पृथ्वी सम्मेलन व एजेंडा 21 का वर्ष और स्थान अवश्य याद रखें।</li><li>चंबल बेसिन → अवनालिका अपरदन (उत्खात भूमि/खड्ड); हिमालय → सीढ़ीदार कृषि; पश्चिमी भारत → रक्षक मेखला।</li><li>लैटेराइट मृदा (निक्षालन) → चाय, कॉफी, काजू; काली मृदा (रेगुर) → कपास; जलोढ़ → गन्ना, गेहूँ, धान।</li><li>मनुष्य और प्रौद्योगिकी: संसाधन प्रकृति का निःशुल्क उपहार नहीं हैं, बल्कि मानवीय क्रियाओं का परिणाम हैं।</li><li>12 समुद्री मील (22.2 किमी) तक तटीय जल = राष्ट्रीय संसाधन।</li></ul></div>",
+  "fullNotesHtmlEn": "<h2>Resources and Development</h2><p>Everything available in our environment that can be used to satisfy our needs, provided it is technologically accessible, economically feasible and culturally acceptable, is termed a Resource. Resources are not free gifts of nature; they are a function of human activities because human beings themselves are essential components of resources. It is the interactive relationship among nature, technology and institutions that transforms physical materials into valuable resources.</p><p>Indiscriminate exploitation of resources creates severe socio-economic inequality and ecological crises such as global warming, ozone layer depletion, environmental pollution and land degradation. Therefore, equitable distribution, resource planning and sustainable development are vital for a diverse country like India. In board examinations, questions on soil types, Khadar vs Bangar, Agenda 21, Rio Earth Summit (1992) and soil conservation measures appear regularly.</p><h3>1. Classification of Resources (Four Major Criteria)</h3><p>According to NCERT, resources are classified on four principal bases: origin (biotic and abiotic), exhaustibility (renewable and non-renewable), ownership (individual, community, national and international), and status of development (potential, developed, stock and reserves). This classification helps planners determine how carefully a resource must be conserved and utilised.</p><p>For example, coal and petroleum are non-renewable resources formed over millions of years, whereas solar and wind energy are renewable flow resources. Similarly, all minerals, forests, water resources and oceanic areas up to 12 nautical miles (22.2 km) from the coast belong to the nation (national resources), whereas oceanic resources beyond 200 nautical miles of the Exclusive Economic Zone belong to open ocean and require concurrence of international institutions.</p><ul><li>On the basis of origin: Biotic resources (human beings, flora, fauna, fisheries, livestock) and Abiotic resources (rocks, metals, minerals).</li><li>On the basis of exhaustibility: Renewable resources (solar, wind, water, forests) and Non-renewable resources (minerals and fossil fuels like coal and petroleum).</li><li>On the basis of ownership: Individual (private farms/plots), Community (grazing grounds, village ponds, parks), National (railways, minerals, 12 nautical miles territorial waters), and International (open ocean beyond 200 nautical miles).</li><li>On the basis of status of development: Potential (wind and solar potential in Rajasthan and Gujarat), Developed (surveyed coal/petroleum), Stock (hydrogen from water lacking affordable technology), and Reserves (river water usable for hydroelectricity).</li></ul><h3>2. Development of Resources, Sustainable Development &amp; Agenda 21</h3><p>In the past, human beings assumed resources were free gifts of nature and used them indiscriminately. This led to three major crises: depletion of resources for satisfying the greed of a few individuals, accumulation of resources in few hands dividing society into haves and have-nots, and global ecological crises like global warming and ozone depletion. Mahatma Gandhi rightly warned: &quot;There is enough for everybody's need and not for any body's greed.&quot;</p><p>Sustainable economic development means development should take place without damaging the environment, and development in the present should not compromise with the needs of future generations. To achieve this globally, more than 100 heads of state met in Rio de Janeiro, Brazil in June 1992 for the first International Earth Summit and adopted &quot;Agenda 21&quot; for achieving sustainable development in the 21st century.</p><ul><li>Rio de Janeiro Earth Summit (June 1992): Signed Declaration on Global Climatic Change and Biological Diversity.</li><li>Core aim of Agenda 21: Combat environmental damage, poverty and disease through global co-operation on common interests, mutual needs and shared responsibilities.</li><li>Local governance feature: Agenda 21 urges every local government to draw up its own local Agenda 21.</li><li>Brundtland Commission Report (1987): Introduced the concept of Sustainable Development in its landmark report &quot;Our Common Future&quot;.</li></ul><h3>3. Resource Planning in India and Land Use Pattern</h3><p>India shows immense regional disparity in resource distribution. Jharkhand, Chhattisgarh and Madhya Pradesh are rich in minerals and coal deposits; Arunachal Pradesh has abundant water resources but lacks infrastructural development; Rajasthan is endowed with solar and wind energy yet lacks water; and the cold desert of Ladakh has rich cultural heritage but is deficient in water and vital minerals. Hence balanced resource planning at national, state and local levels is indispensable.</p><p>India's total geographical area is 3.28 million sq km, though land use data is available for only about 93 per cent of the area. According to the National Forest Policy (1952), 33 per cent of geographical area should be under forest cover for ecological balance, yet India remains well below this target. Plains like Punjab and Haryana have over 80% Net Sown Area, whereas northeastern hill states have under 10%.</p><ul><li>Three stages of resource planning: (1) Identification and inventory via surveying, mapping and estimation, (2) Evolving a planning structure endowed with appropriate technology, skill and institutional set-up, (3) Matching resource plans with overall national development plans.</li><li>Net Sown Area (NSA): Over 80% in Punjab and Haryana, compared to below 10% in Arunachal Pradesh, Mizoram, Manipur and Andaman &amp; Nicobar Islands.</li><li>Fallow land: Current fallow (left uncultivated for one or less than one agricultural year) and other than current fallow (left uncultivated for 1 to 5 agricultural years).</li><li>Gross Cropped Area: Area sown more than once in an agricultural year plus Net Sown Area.</li></ul><h3>4. Land Degradation and Conservation Measures</h3><p>Land degradation refers to decline in fertility and productive capacity of land due to natural and human factors. Causes vary sharply across Indian states: deforestation due to mining has caused severe degradation in Jharkhand, Chhattisgarh, Madhya Pradesh and Odisha where deep scars and overburden remain after excavation. Overgrazing is the primary cause in Gujarat, Rajasthan, Madhya Pradesh and Maharashtra.</p><p>In Punjab, Haryana and western Uttar Pradesh, over-irrigation causes waterlogging that increases salinity and alkalinity in the soil. Mineral processing like grinding of limestone for cement and calcite/soapstone for ceramics generates huge quantities of dust that retards water infiltration into the soil. Afforestation, proper grazing management, planting shelter belts, stabilising sand dunes with thorny bushes and treating industrial effluents are vital remedies.</p><ul><li>Mining and deforestation states: Jharkhand, Chhattisgarh, Madhya Pradesh, Odisha.</li><li>Overgrazing states: Gujarat, Rajasthan, Madhya Pradesh, Maharashtra.</li><li>Over-irrigation causing salinity/alkalinity: Punjab, Haryana, western Uttar Pradesh.</li><li>Conservation measures: Afforestation, proper management of wastelands, control of mining activities and proper discharge of treated industrial effluents.</li></ul><h3>5. Major Soil Types of India and Their Characteristics</h3><p>Soil is the most important renewable natural resource, serving as the medium of plant growth and supporting living organisms. Relief, parent rock, climate, vegetation and time are key factors of soil formation. India has six major soil groups: Alluvial, Black, Red and Yellow, Laterite, Arid, and Forest/Mountain soils. Alluvial soil dominates the northern plains including Bihar.</p><p>Black soil, also known as Regur soil or black cotton soil, is formed from Deccan trap basaltic lava and is renowned for its moisture-holding capacity. Laterite derives from the Latin word &quot;later&quot; (brick); it develops under high temperature and heavy rainfall due to intense leaching, and with proper conservation techniques supports tea, coffee and cashew nut in Karnataka, Kerala and Tamil Nadu.</p><ul><li>Alluvial soil: Deposited by Indus, Ganga and Brahmaputra; rich in potash, phosphoric acid and lime; divided into Khadar (new, fine, more fertile) and Bangar (old, higher kankar nodules).</li><li>Black soil (Regur): Deccan plateau (Maharashtra, Saurashtra, Malwa, MP, Chhattisgarh); rich in calcium carbonate, magnesium, potash and lime but poor in phosphoric content; develops deep cracks in hot weather.</li><li>Red and Yellow soil: Develops on crystalline igneous rocks in eastern/southern Deccan, Odisha and Chhattisgarh; reddish due to iron diffusion, looks yellow when hydrated.</li><li>Arid soil: Found in western Rajasthan; sandy, saline, low in humus and moisture due to dry climate and high evaporation, with Kankar layers below.</li><li>Forest soil: Found in hilly/mountainous areas; loamy and silty in valley sides, coarse-grained on upper slopes and acidic with low humus in snow-covered Himalayas.</li></ul><h3>6. Soil Erosion Types and Conservation Techniques</h3><p>Denudation of the soil cover and subsequent washing down is called soil erosion. Soil formation and erosion normally remain balanced, but human activities like deforestation, overgrazing, construction and mining disturb this balance. Running water cuts through clayey soils and makes deep channels called gullies, rendering land unfit for cultivation (&quot;bad land&quot;); in the Chambal basin such lands are called ravines.</p><p>When water flows as a sheet over large areas down a slope washing away topsoil, it is termed sheet erosion. Wind blowing loose soil off flat or sloping land is wind erosion. Effective soil conservation methods include contour ploughing (ploughing along contour lines to decelerate water flow), terrace cultivation (especially in Western and Central Himalayas), strip cropping (strips of grass left between crops) and shelter belts (rows of trees to check wind speed).</p><ul><li>Gully erosion: Deep channels cut by running water; creates bad land known as ravines in the Chambal basin.</li><li>Contour ploughing: Slows down water flow down slopes by ploughing parallel to contour lines.</li><li>Terrace farming: Steps cut out on hill slopes; widely practised in Western and Central Himalayas.</li><li>Strip cropping &amp; Shelter belts: Growing grass strips between crops and planting rows of trees stabilise sand dunes and check wind erosion in western India.</li></ul><h3>Comparative Table of Major Indian Soil Types</h3><table><thead><tr><th>Soil Type</th><th>Major Regions</th><th>Key Minerals / Traits</th><th>Suitable Crops</th></tr></thead><tbody><tr><td>Alluvial (Khadar/Bangar)</td><td>Northern Plains (Bihar, UP, Punjab), Eastern Deltas</td><td>Rich in potash, phosphoric acid, lime; highly fertile</td><td>Sugarcane, paddy, wheat, pulses</td></tr><tr><td>Black (Regur)</td><td>Maharashtra, Malwa, MP, Saurashtra</td><td>Rich in CaCO3, Mg, potash; high moisture retention</td><td>Cotton, soybean, groundnut</td></tr><tr><td>Red &amp; Yellow</td><td>Eastern/Southern Deccan, Odisha, Chhattisgarh</td><td>Red from iron diffusion; yellow when hydrated</td><td>Millets, pulses, oilseeds</td></tr><tr><td>Laterite</td><td>Karnataka, Kerala, Tamil Nadu, MP, Assam hills</td><td>Acidic due to heavy leaching; low humus</td><td>Tea, coffee, cashew nut</td></tr><tr><td>Arid</td><td>Western Rajasthan</td><td>Sandy, saline; Kankar layer restricts infiltration</td><td>Barley, bajra, jowar (with irrigation)</td></tr><tr><td>Forest &amp; Mountain</td><td>J&amp;K, Himachal, Uttarakhand, Northeast</td><td>Loamy/silty in valleys; acidic on snow slopes</td><td>Apples, tea, spices, terraced crops</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Khadar vs Bangar in the Gangetic Plains of Bihar</h4><p>In the plains of Bihar, annual floods of the Ganga, Kosi and Gandak deposit fresh, fine alluvium known as Khadar. In contrast, slightly elevated flood-free terraces contain older alluvium called Bangar. Bangar has a higher concentration of kankar nodules, whereas Khadar has finer particles and is significantly more fertile for intensive farming.</p><h4>Case 2: Sukhomajri and Jhabua — Community Land Restoration</h4><p>Sukhomajri village in Haryana and Jhabua district in Madhya Pradesh demonstrated that land degradation can be reversed through people's participation. Tree density in Sukhomajri rose from just 13 trees per hectare in 1976 to 1,272 trees per hectare in 1992 through watershed management, substantially boosting household incomes and soil quality.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): What is resource planning? State two reasons why it is essential in India.</h4><p>Resource planning is the widely accepted strategy for judicious use of resources.</p><ul><li>India has enormous regional diversity in resource availability (e.g. mineral-rich Jharkhand vs water-scarce Rajasthan).</li><li>Planning prevents indiscriminate exploitation and ensures sustainable development for future generations.</li></ul><h4>Q2 (2 Marks): State two main differences between Bangar and Khadar alluvial soils.</h4><p>According to age, alluvial soil is classified into old (Bangar) and new (Khadar):</p><ul><li>Bangar is old alluvial soil with higher concentration of kankar nodules, whereas Khadar is new alluvium.</li><li>Khadar has finer particles and is renewed annually by floods, making it more fertile than Bangar.</li></ul><h4>Q3 (5 Marks): Explain the major human causes of land degradation in India and suggest five conservation measures.</h4><p>Human activities have accelerated land degradation across India with distinct regional patterns:</p><ul><li>Mining and deforestation: Open scars and overburden in Jharkhand, Chhattisgarh, Madhya Pradesh and Odisha.</li><li>Overgrazing: Major cause of vegetation loss in Gujarat, Rajasthan, Madhya Pradesh and Maharashtra.</li><li>Over-irrigation: Causes waterlogging, salinity and alkalinity in Punjab, Haryana and western Uttar Pradesh.</li><li>Industrial dust &amp; effluents: Grinding of limestone/calcite retards water infiltration into soil.</li><li>Conservation measures: Afforestation, controlled grazing, planting shelter belts, stabilising sand dunes with thorny bushes and treating industrial effluents.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Resource:</strong> Anything in our environment usable to satisfy needs that is technologically accessible, economically feasible and culturally acceptable.</li><li><strong>Sustainable Development:</strong> Development without damaging the environment and without compromising the ability of future generations to meet their own needs.</li><li><strong>Agenda 21:</strong> Global action plan for sustainable development adopted at the 1992 Rio de Janeiro Earth Summit.</li><li><strong>Regur Soil:</strong> Black cotton soil formed from Deccan basaltic lava, famous for high moisture retention.</li><li><strong>Gully Erosion:</strong> Deep channels carved into clayey soil by running water, creating bad land known as ravines in the Chambal basin.</li><li><strong>Leaching:</strong> Washing down of soluble nutrients from topsoil under heavy rainfall and high temperature, forming laterite soil.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>Do not reverse Khadar and Bangar: Khadar = new, fine and more fertile; Bangar = old with kankar nodules.</li><li>Black soil is NOT rich in phosphorus: it is rich in calcium carbonate, magnesium and potash but generally poor in phosphoric contents.</li><li>Agenda 21 refers to the 21st century (adopted at Rio 1992), not 21 points.</li><li>National Forest Policy (1952) specifies 33% forest cover—do not confuse it with 25% or 50%.</li><li>Land degradation in Punjab and Haryana is caused by over-irrigation, NOT mining.</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Remember June 1992 Rio Earth Summit and Agenda 21 for 1-mark and 2-mark questions.</li><li>Chambal basin → Gully erosion (ravines/bad land); Himalayas → Terrace cultivation; Arid West → Shelter belts.</li><li>Laterite (leaching) → Tea, coffee, cashew nut; Black (Regur) → Cotton; Alluvial → Sugarcane, wheat, paddy.</li><li>Resources are a function of human activities, not free gifts of nature.</li><li>Territorial waters up to 12 nautical miles (22.2 km) from coast belong to national resources.</li></ul></div>",
+  "unitLabelEn": "Unit II · Geography: Contemporary India-II",
+  "ncertTopics": [
+    {
+      "id": "socialscience10-6-t1",
+      "code": "6.1",
+      "titleHi": "संसाधन एवं विकास — मुख्य अवधारणाएँ",
+      "titleEn": "Resources and Development — Key Concepts",
+      "subTopics": [
+        {
+          "id": "socialscience10-6-t1-s1",
+          "code": "6.1.1",
+          "titleHi": "संसाधन",
+          "titleEn": "Resource"
+        },
+        {
+          "id": "socialscience10-6-t1-s2",
+          "code": "6.1.2",
+          "titleHi": "नवीकरणीय संसाधन",
+          "titleEn": "Renewable Resources"
+        },
+        {
+          "id": "socialscience10-6-t1-s3",
+          "code": "6.1.3",
+          "titleHi": "गैर-नवीकरणीय संसाधन",
+          "titleEn": "Non-renewable Resources"
+        },
+        {
+          "id": "socialscience10-6-t1-s4",
+          "code": "6.1.4",
+          "titleHi": "संसाधन नियोजन",
+          "titleEn": "Resource Planning"
+        }
+      ]
+    },
+    {
+      "id": "socialscience10-6-t2",
+      "code": "6.2",
+      "titleHi": "संसाधन एवं विकास — प्रमुख तथ्य",
+      "titleEn": "Resources and Development — Important Facts",
+      "subTopics": [
+        {
+          "id": "socialscience10-6-t2-s1",
+          "code": "6.2.1",
+          "titleHi": "सतत विकास",
+          "titleEn": "Sustainable Development"
+        },
+        {
+          "id": "socialscience10-6-t2-s2",
+          "code": "6.2.2",
+          "titleHi": "मृदा अपरदन",
+          "titleEn": "Soil Erosion"
+        },
+        {
+          "id": "socialscience10-6-t2-s3",
+          "code": "6.2.3",
+          "titleHi": "भूमि क्षरण",
+          "titleEn": "Land Degradation"
+        },
+        {
+          "id": "socialscience10-6-t2-s4",
+          "code": "6.2.4",
+          "titleHi": "एजेंडा 21",
+          "titleEn": "Agenda 21"
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "title": "भारत में संसाधन नियोजन एवं प्रमुख मृदा वर्ग",
+    "titleEn": "Resource Planning Steps & Major Soil Types in India",
+    "caption": "संसाधन नियोजन के तीन चरण, सतत विकास (एजेंडा 21) और भारत के प्रमुख मृदा प्रकार।",
+    "captionEn": "Three stages of resource planning, sustainable development (Agenda 21) and major soil types of India.",
+    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">संसाधन नियोजन एवं मृदा वर्गीकरण (Resource Planning &amp; Soils)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">रियो पृथ्वी सम्मेलन (1992) · एजेंडा 21 · राष्ट्रीय वन नीति (33% लक्ष्य)</text><line x1=\"230\" y1=\"112\" x2=\"258\" y2=\"112\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"462\" y1=\"112\" x2=\"490\" y2=\"112\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"26\" y=\"72\" width=\"204\" height=\"82\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"128\" y=\"93\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">चरण 1: पहचान व तालिका</text><text x=\"128\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सर्वेक्षण, मानचित्रण,</text><text x=\"128\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">गुणात्मक व मात्रात्मक आकलन</text><rect x=\"258\" y=\"72\" width=\"204\" height=\"82\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"360\" y=\"93\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">चरण 2: नियोजन ढाँचा</text><text x=\"360\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">उपयुक्त प्रौद्योगिकी, कौशल</text><text x=\"360\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">और संस्थागत संरचना बनाना</text><rect x=\"490\" y=\"72\" width=\"204\" height=\"82\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"592\" y=\"93\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">चरण 3: राष्ट्रीय समन्वय</text><text x=\"592\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">संसाधन योजनाओं को</text><text x=\"592\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">राष्ट्रीय विकास योजना से जोड़ना</text><rect x=\"26\" y=\"184\" width=\"158\" height=\"116\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"105\" y=\"205\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">जलोढ़ मृदा</text><text x=\"105\" y=\"224\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">गंगा-ब्रह्मपुत्र मैदान</text><text x=\"105\" y=\"240\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">खादर (नई) / बांगर (पुरानी)</text><text x=\"105\" y=\"256\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">गेहूँ, धान, गन्ना हेतु उत्तम</text><rect x=\"196\" y=\"184\" width=\"158\" height=\"116\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"275\" y=\"205\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">काली (रेगुर) मृदा</text><text x=\"275\" y=\"224\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">दक्कन का लावा पठार</text><text x=\"275\" y=\"240\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">नमी धारण क्षमता अधिक</text><text x=\"275\" y=\"256\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">कपास खेती हेतु सर्वोत्तम</text><rect x=\"366\" y=\"184\" width=\"158\" height=\"116\" rx=\"8\" fill=\"#fff7ed\" stroke=\"#ea580c\" stroke-width=\"1.8\"/><text x=\"445\" y=\"205\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9a3412\">लाल व लैटेराइट</text><text x=\"445\" y=\"224\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">निक्षालन (Leaching) प्रक्रिया</text><text x=\"445\" y=\"240\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">चाय, कॉफी, काजू हेतु</text><text x=\"445\" y=\"256\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">दक्षिण व पूर्वोत्तर पठार</text><rect x=\"536\" y=\"184\" width=\"158\" height=\"116\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#0891b2\" stroke-width=\"1.8\"/><text x=\"615\" y=\"205\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#155e75\">मृदा संरक्षण उपाय</text><text x=\"615\" y=\"224\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">समोच्च जुताई, सीढ़ीदार कृषि</text><text x=\"615\" y=\"240\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">रक्षक मेखला (Shelter Belt)</text><text x=\"615\" y=\"256\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">पट्टी कृषि व वनरोपण</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">सतत विकास: पर्यावरण को बिना हानि पहुँचाए वर्तमान व भावी पीढ़ियों की आवश्यकताओं की पूर्ति</text></svg>"
+  },
+  "expected2027": {
+    "weightage": "3 अंक",
+    "weightageEn": "3 Marks",
+    "mcqs": 2,
+    "shortQuestions": 2,
+    "longQuestions": 1,
+    "priorityTopics": [
+      "संसाधनों का वर्गीकरण (उत्पत्ति, समाप्यता, स्वामित्व, विकास स्तर)",
+      "सतत पोषणीय विकास, रियो सम्मेलन (1992) और एजेंडा 21",
+      "भारत में संसाधन नियोजन के तीन चरण और भू-निम्नीकरण के कारण",
+      "जलोढ़ (खादर-बांगर) व काली (रेगुर) मृदा की विशेषताएँ और क्षेत्र",
+      "मृदा अपरदन (अवनालिका व चादर अपरदन) तथा संरक्षण के उपाय"
+    ],
+    "priorityTopicsEn": [
+      "Classification of resources (origin, exhaustibility, ownership, development status)",
+      "Sustainable development, Rio Earth Summit (1992) and Agenda 21",
+      "Three stages of resource planning in India and causes of land degradation",
+      "Characteristics and regions of Alluvial (Khadar-Bangar) and Black (Regur) soils",
+      "Soil erosion (gully and sheet erosion) and conservation methods"
+    ]
+  }
+}

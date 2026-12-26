@@ -1,0 +1,490 @@
+{
+  "id": 14,
+  "unitId": "hin-u2",
+  "unitLabel": "काव्य खंड (दिगंत भाग 2)",
+  "titleHindi": "14. कड़बक (मलिक मुहम्मद जायसी)",
+  "titleEnglish": "Kadbak (Malik Muhammad Jayasi)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "सूफी कवि जायसी ने पद्मावत के कड़बक में रूप से अधिक गुण के महत्व और प्रेम की अमरता का वर्णन किया है।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "सूफी कवि जायसी ने पद्मावत के कड़बक में रूप से अधिक गुण के महत्व और प्रेम की अमरता का वर्णन किया है।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "सूफी कवि जायसी ने पद्मावत के कड़बक में रूप से अधिक गुण के महत्व और प्रेम की अमरता का वर्णन किया है।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "14. कड़बक (मलिक मुहम्मद जायसी)"
+      ],
+      [
+        "खंड",
+        "काव्य खंड (दिगंत भाग 2)"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "सूफी कवि जायसी ने पद्मावत के कड़बक में रूप से अधिक गुण के महत्व और प्रेम की अमरता का वर्णन किया है।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch14-mcq-1",
+      "q": "\"कड़बक\" के रचयिता कौन हैं?",
+      "options": [
+        "कबीर",
+        "जायसी",
+        "सूरदास",
+        "तुलसीदास"
+      ],
+      "ans": 1,
+      "exp": "मलिक मुहम्मद जायसी।",
+      "explanation": "मलिक मुहम्मद जायसी।",
+      "question": "\"कड़बक\" के रचयिता कौन हैं?",
+      "correctIndex": 1,
+      "questionEn": "Who composed “Kadbak”?",
+      "optionsEn": [
+        "Kabir",
+        "Jayasi",
+        "Surdas",
+        "Tulsidas"
+      ],
+      "explanationEn": "Malik Muhammad Jayasi.",
+      "questionType": "mcq",
+      "topicId": "hin-14-t1",
+      "topicCode": "14.1"
+    },
+    {
+      "id": "hin-ch14-mcq-2",
+      "q": "मलिक मुहम्मद जायसी को किस रूप में जाना जाता है?",
+      "question": "मलिक मुहम्मद जायसी को किस रूप में जाना जाता है?",
+      "questionEn": "By what identity is Malik Muhammad Jayasi known?",
+      "options": [
+        "सूफी कवि",
+        "वीर रस के कवि",
+        "रीतिवादी कवि",
+        "प्रयोगवादी कवि"
+      ],
+      "optionsEn": [
+        "A Sufi poet",
+        "A poet of Veer ras",
+        "A Ritikal poet",
+        "A Prayogvadi poet"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "पाठ्य तथ्य के अनुसार जायसी सूफी कवि हैं।",
+      "explanation": "पाठ्य तथ्य के अनुसार जायसी सूफी कवि हैं।",
+      "explanationEn": "According to the lesson fact Jayasi is a Sufi poet.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-14-t1",
+      "topicCode": "14.1"
+    },
+    {
+      "id": "hin-ch14-mcq-3",
+      "q": "“कड़बक” किस रचना से जुड़ा है?",
+      "question": "“कड़बक” किस रचना से जुड़ा है?",
+      "questionEn": "With which work is “Kadbak” connected?",
+      "options": [
+        "रामचरितमानस",
+        "पद्मावत",
+        "कामायनी",
+        "भक्तमाल"
+      ],
+      "optionsEn": [
+        "Ramcharitmanas",
+        "Padmavat",
+        "Kamayani",
+        "Bhaktamal"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "कड़बक पद्मावत से जुड़ा प्रसंग है, जिसमें रूप से अधिक गुण और प्रेम की अमरता कही गई है।",
+      "explanation": "कड़बक पद्मावत से जुड़ा प्रसंग है, जिसमें रूप से अधिक गुण और प्रेम की अमरता कही गई है।",
+      "explanationEn": "Kadbak is connected with Padmavat, in which quality is placed above beauty and love is called immortal.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-14-t1",
+      "topicCode": "14.1"
+    },
+    {
+      "id": "hin-ch14-mcq-4",
+      "q": "जायसी के अनुसार रूप और गुण में किसे बड़ा बताया गया है?",
+      "question": "जायसी के अनुसार रूप और गुण में किसे बड़ा बताया गया है?",
+      "questionEn": "According to Jayasi, between beauty and quality, which is greater?",
+      "options": [
+        "रूप को",
+        "दोनों को समान",
+        "गुण को",
+        "सम्पत्ति को"
+      ],
+      "optionsEn": [
+        "Beauty",
+        "Both are equal",
+        "Quality",
+        "Wealth"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "जायसी कहते हैं कि गुण रूप से बड़ा होता है।",
+      "explanation": "जायसी कहते हैं कि गुण रूप से बड़ा होता है।",
+      "explanationEn": "Jayasi says quality is greater than beauty.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-14-t1",
+      "topicCode": "14.1"
+    },
+    {
+      "id": "hin-ch14-mcq-5",
+      "q": "कवि ने अपनी एक आँख की तुलना किससे की है?",
+      "question": "कवि ने अपनी एक आँख की तुलना किससे की है?",
+      "questionEn": "With what has the poet compared his one eye?",
+      "options": [
+        "सूर्य से",
+        "चंद्रमा से",
+        "दीपक से",
+        "दर्पण (शीशा) से"
+      ],
+      "optionsEn": [
+        "The sun",
+        "The moon",
+        "A lamp",
+        "A mirror (sheesha)"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "एक आँख की तुलना दर्पण से की गई है — Short प्रश्न का तथ्य।",
+      "explanation": "एक आँख की तुलना दर्पण से की गई है — Short प्रश्न का तथ्य।",
+      "explanationEn": "The one eye has been compared to a mirror - the fact of the short question.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch14-mcq-6",
+      "q": "दर्पण को कैसा बताया गया है?",
+      "question": "दर्पण को कैसा बताया गया है?",
+      "questionEn": "How is the mirror described?",
+      "options": [
+        "निर्मल और स्वच्छ",
+        "धुँधला और मैला",
+        "केवल चमकदार",
+        "केवल भारी"
+      ],
+      "optionsEn": [
+        "Spotless and clean",
+        "Dim and dirty",
+        "Only shining",
+        "Only heavy"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "दर्पण निर्मल और स्वच्छ बताया गया है।",
+      "explanation": "दर्पण निर्मल और स्वच्छ बताया गया है।",
+      "explanationEn": "The mirror is described as spotless and clean.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch14-mcq-7",
+      "q": "एक आँख के बिना भी जायसी ने क्या किया?",
+      "question": "एक आँख के बिना भी जायसी ने क्या किया?",
+      "questionEn": "Even without one eye, what did Jayasi do?",
+      "options": [
+        "उन्होंने काव्य छोड़ दिया",
+        "वे काव्य रचते रहे",
+        "उन्होंने यात्रा की",
+        "उन्होंने राज्य संभाला"
+      ],
+      "optionsEn": [
+        "He gave up poetry",
+        "He kept composing poetry",
+        "He went on a journey",
+        "He took charge of a kingdom"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "एक आँख के बिना भी वे काव्य-रचना करते रहे — यही गुणवत्ता का उदाहरण है।",
+      "explanation": "एक आँख के बिना भी वे काव्य-रचना करते रहे — यही गुणवत्ता का उदाहरण है।",
+      "explanationEn": "Even without one eye he kept composing poetry - this itself is an example of quality.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-14-t1",
+      "topicCode": "14.1"
+    },
+    {
+      "id": "hin-ch14-mcq-8",
+      "q": "रत्नसेन और पद्मावती की प्रेमकथा कैसी हो गई?",
+      "question": "रत्नसेन और पद्मावती की प्रेमकथा कैसी हो गई?",
+      "questionEn": "How did the love-story of Ratnasen and Padmavati become?",
+      "options": [
+        "विस्मृत",
+        "केवल लोककथा मात्र",
+        "अमर",
+        "अधूरी"
+      ],
+      "optionsEn": [
+        "Forgotten",
+        "Merely a folk tale",
+        "Immortal",
+        "Incomplete"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "रत्नसेन व पद्मावती की प्रेमकथा अमर हो गई।",
+      "explanation": "रत्नसेन व पद्मावती की प्रेमकथा अमर हो गई।",
+      "explanationEn": "The love-story of Ratnasen and Padmavati became immortal.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch14-mcq-9",
+      "q": "“कड़बक” का केंद्रीय भाव क्या है?",
+      "question": "“कड़बक” का केंद्रीय भाव क्या है?",
+      "questionEn": "What is the central feeling of “Kadbak”?",
+      "options": [
+        "रूप का महत्व और धन की प्राप्ति",
+        "युद्ध का वर्णन और विजय",
+        "प्रकृति-चित्रण और ऋतु-वर्णन",
+        "गुण का महत्व और प्रेम की अमरता"
+      ],
+      "optionsEn": [
+        "Importance of beauty and gain of wealth",
+        "Description of war and victory",
+        "Portrayal of nature and seasons",
+        "The importance of quality and the immortality of love"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "केंद्रीय भाव गुण की श्रेष्ठता और प्रेम की अमरता है।",
+      "explanation": "केंद्रीय भाव गुण की श्रेष्ठता और प्रेम की अमरता है।",
+      "explanationEn": "The central feeling is the superiority of quality and the immortality of love.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-14-t1",
+      "topicCode": "14.1",
+      "subTopicId": "hin-14-t1-s2"
+    },
+    {
+      "id": "hin-ch14-mcq-10",
+      "q": "‘दर्पण’ शब्द का अर्थ क्या है?",
+      "question": "‘दर्पण’ शब्द का अर्थ क्या है?",
+      "questionEn": "What is the meaning of the word ‘darpan’?",
+      "options": [
+        "शीशा",
+        "दीपक",
+        "दरवाज़ा",
+        "तलवार"
+      ],
+      "optionsEn": [
+        "Mirror",
+        "Lamp",
+        "Door",
+        "Sword"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "दर्पण का अर्थ शीशा है।",
+      "explanation": "दर्पण का अर्थ शीशा है।",
+      "explanationEn": "Darpan means mirror.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch14-mcq-11",
+      "q": "‘निर्मल’ का अर्थ क्या है?",
+      "question": "‘निर्मल’ का अर्थ क्या है?",
+      "questionEn": "What is the meaning of ‘nirmal’?",
+      "options": [
+        "केवल सुंदर",
+        "स्वच्छ और मैल-रहित",
+        "केवल तेज़",
+        "केवल भारी"
+      ],
+      "optionsEn": [
+        "Only beautiful",
+        "Clean and spotless",
+        "Only swift",
+        "Only heavy"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "निर्मल का अर्थ स्वच्छ, मैल-रहित।",
+      "explanation": "निर्मल का अर्थ स्वच्छ, मैल-रहित।",
+      "explanationEn": "Nirmal means clean and spotless.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch14-mcq-12",
+      "q": "निम्न में से कौन-सा कथन सही नहीं है?",
+      "question": "निम्न में से कौन-सा कथन सही नहीं है?",
+      "questionEn": "Which of the following statements is NOT correct?",
+      "options": [
+        "गुण रूप से बड़ा होता है",
+        "एक आँख की तुलना दर्पण से की गई है",
+        "रूप गुण से बड़ा होता है",
+        "रत्नसेन-पद्मावती की प्रेमकथा अमर है"
+      ],
+      "optionsEn": [
+        "Quality is greater than beauty",
+        "The one eye has been compared to a mirror",
+        "Beauty is greater than quality",
+        "The Ratnasen-Padmavati love-story is immortal"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "रूप वाला कथन पाठ-भाव के विरुद्ध है।",
+      "explanation": "रूप वाला कथन पाठ-भाव के विरुद्ध है।",
+      "explanationEn": "The beauty statement is against the feeling of the lesson.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch14-mcq-13",
+      "q": "कौन-सा युग्म सही है?",
+      "question": "कौन-सा युग्म सही है?",
+      "questionEn": "Which pair is correct?",
+      "options": [
+        "जायसी — रामचरितमानस",
+        "सूरदास — पद्मावत",
+        "तुलसीदास — भक्तमाल",
+        "जायसी — पद्मावत"
+      ],
+      "optionsEn": [
+        "Jayasi - Ramcharitmanas",
+        "Surdas - Padmavat",
+        "Tulsidas - Bhaktamal",
+        "Jayasi - Padmavat"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "जायसी का संबंध पद्मावत से है; अन्य युग्म असंगत हैं।",
+      "explanation": "जायसी का संबंध पद्मावत से है; अन्य युग्म असंगत हैं।",
+      "explanationEn": "Jayasi is connected with Padmavat; the other pairs do not match.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch14-sq-1",
+      "q": "कवि ने अपनी एक आँख की तुलना किससे की है?",
+      "a": "दर्पण (शीशा) से, जो निर्मल और स्वच्छ है।",
+      "marks": 2,
+      "answerPoints": [
+        "दर्पण (शीशा) से, जो निर्मल और स्वच्छ है।"
+      ],
+      "questionEn": "With what has the poet compared his one eye?",
+      "answerPointsEn": [
+        "With a mirror (sheesha), which is spotless and clean."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch14-lq-1",
+      "q": "जायसी के कड़बक का भावार्थ लिखें।",
+      "a": "जायसी कहते हैं कि गुण रूप से बड़ा होता है; जैसे एक आँख के बिना भी वे काव्य रचते हैं और रत्नसेन व पद्मावती की प्रेमकथा अमर हो गई।",
+      "marks": 5,
+      "answerPoints": [
+        "जायसी कहते हैं कि गुण रूप से बड़ा होता है; जैसे एक आँख के बिना भी वे काव्य रचते हैं और रत्नसेन व पद्मावती की प्रेमकथा अमर हो गई।"
+      ],
+      "questionEn": "Write the meaning of Jayasi's Kadbak.",
+      "answerPointsEn": [
+        "Jayasi says quality is greater than beauty; even without one eye he composes poetry, and the love-story of Ratnasen and Padmavati became immortal."
+      ],
+      "topicId": "hin-14-t1",
+      "topicCode": "14.1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Kadbak (Malik Muhammad Jayasi) का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>14. कड़बक (मलिक मुहम्मद जायसी)</h2><p>“कड़बक” मलिक मुहम्मद जायसी की रचना-परंपरा से जुड़ा प्रसंग है, जिसमें सूफी कवि ने रूप से अधिक गुण के महत्व और प्रेम की अमरता को केंद्र में रखा है। यहाँ बाहरी सुंदरता को नहीं, भीतर के गुण को बड़ा बताया गया है। कवि अपने एक आँख वाले अनुभव से दिखाता है कि रचना और प्रेम की अमरता दृष्टि के पूर्ण होने पर नहीं, गुण के बल पर टिकती है — रत्नसेन और पद्मावती की प्रेमकथा इसी अमरता का उदाहरण है।</p><h3>परिचय (Overview)</h3><p>सूफी कवि जायसी ने पद्मावत के कड़बक में रूप से अधिक गुण के महत्व और प्रेम की अमरता का वर्णन किया है।</p><h3>कवि-परिचय — सूफी कवि जायसी</h3><p>मलिक मुहम्मद जायसी सूफी कवि हैं और “कड़बक” उनके प्रसिद्ध प्रेम-काव्य पद्मावत से जुड़ा है। परीक्षा में कवि की दो पहचानें साथ याद करनी चाहिए — सूफी कवि होना और पद्मावत से संबंध। इसी युग्म से वस्तुनिष्ठ प्रश्न बनता है, इसलिए उत्तर-पहचान में दोनों तथ्य एक साथ लिखें।</p><p>पाठ्य तथ्यों में जायसी को एक आँख से वंचित बताया गया है, फिर भी वे काव्य-रचना करते रहे — यह प्रसंग गुण की महिमा को व्यक्तिगत उदाहरण से पुष्ट करता है।</p><h3>केंद्रीय भाव — गुण रूप से बड़ा</h3><p>कड़बक का पहला और मुख्य कथन है कि गुण रूप से बड़ा होता है। रूप केवल बाहरी दिखाई देने वाली सुंदरता है, जबकि गुण मनुष्य के भीतर का मूल्य है — इसलिए कवि उसी को श्रेष्ठ ठहराता है। Long उत्तर में इसी तुलना को पहले बिंदु के रूप में लिखना चाहिए, क्योंकि प्रश्न का मूल शब्द ‘भावार्थ’ इसी कथन पर टिका है।</p><ul><li>दूसरा कथन प्रेम की अमरता है — रत्नसेन और पद्मावती की प्रेमकथा अमर हो गई।</li></ul><h3>कविता का सारांश — दर्पण और अमर प्रेमकथा</h3><p>सारांश के रूप में तीन facts क्रम से आते हैं: (1) गुण रूप से बड़ा है; (2) कवि ने अपनी एक आँख की तुलना दर्पण (शीशे) से की है, जो निर्मल और स्वच्छ है; (3) एक आँख के बिना भी काव्य-रचना संभव रही और रत्नसेन-पद्मावती की प्रेमकथा अमर हो गई। परीक्षा में Short प्रश्न ठीक दर्पण-तुलना पर है, इसलिए ‘निर्मल और स्वच्छ’ विशेषण सहित उत्तर लिखें।</p><ul><li>तुलना का क्रम न भूलें: दर्पण प्रेम/दृष्टि का प्रतीक-सा उदाहरण नहीं, कवि की एक आँख की तुलना है — इसी रूप में लिखें।</li></ul><h3>परीक्षा-योग्य बिंदु</h3><ul><li>कवि-रचना युग्म: मलिक मुहम्मद जायसी (सूफी कवि) — पद्मावत का कड़बक।</li><li>भावार्थ का त्रिकोण: गुण बड़ा → एक आँख/दर्पण उदाहरण → प्रेमकथा अमर।</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>सूफी कवि जायसी ने पद्मावत के कड़बक में रूप से अधिक गुण के महत्व और प्रेम की अमरता का वर्णन किया है।</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>सूफी कवि जायसी ने पद्मावत के कड़बक में रूप से अधिक गुण के महत्व और प्रेम की अमरता का वर्णन किया है।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>14. कड़बक (मलिक मुहम्मद जायसी)</td></tr><tr><td>खंड</td><td>काव्य खंड (दिगंत भाग 2)</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>दर्पण (शीशा) से, जो निर्मल और स्वच्छ है।</li><li>जायसी कहते हैं कि गुण रूप से बड़ा होता है; जैसे एक आँख के बिना भी वे काव्य रचते हैं और रत्नसेन व पद्मावती की प्रेमकथा अमर हो गई।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>गुण — मनुष्य के भीतर का मूल्य/सद्गुण</li><li>रूप — बाहरी सुंदरता</li><li>दर्पण — शीशा</li><li>निर्मल — स्वच्छ और मैल-रहित</li><li>सूफी कवि — सूफी परंपरा का कवि</li><li>अमर — जो समय के साथ मिटे नहीं</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>तुलसीदास की तरह जायसी ने किसे बड़ा बताया है? — गुण को, रूप से बड़े वाला क्रम लिखें।</li><li>कवि ने अपनी एक आँख की तुलना किससे की है? — दर्पण (निर्मल-स्वच्छ) लिखें।</li><li>एक आँख के बिना भी जायसी ने क्या किया? — काव्य-रचना का कथन लिखें।</li><li>रत्नसेन-पद्मावती की प्रेमकथा कैसी हुई? — अमर लिखें।</li><li>कड़बक का भावार्थ लिखें — कवि, गुण-रूप तुलना, दर्पण, प्रेमकथा क्रम से लिखें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>रूप को बड़ा कभी न लिखें — कथन है ‘गुण रूप से बड़ा’।</li><li>दर्पण के विशेषण ‘निर्मल और स्वच्छ’ दोनों याद रखें।</li><li>प्रेमकथा रत्नसेन-पद्मावती की है — नाम-क्रम यही रखें।</li><li>सूफी कवि जायसी ने पद्मावत के कड़बक में रूप से अधिक गुण के महत्व और प्रेम की अमरता का वर्णन किया है।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>इस पाठ से भावार्थ (3–5 अंक) अपेक्षित है। उत्तर में सूफी कवि-परिचय, गुण-रूप तुलना, दर्पण-तुलना (निर्मल-स्वच्छ) और अमर प्रेमकथा — चारों बिंदु क्रम से लिखें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में कवि और काव्य-रूप/रस/विधा लिखें; (2) केंद्रीय भाव को क्रम से तीन-चार बिंदुओं में विकसित करें — तथ्य-तालिका और मुख्य बिंदुओं का क्रम ही उत्तर की रूपरेखा है; (3) अंत में एक निष्कर्षात्मक पंक्ति लिखें। लंबी भूमिका से बचें — इस खंड में अंक तथ्यों के क्रम से मिलते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Kadbak (Malik Muhammad Jayasi) का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Kadbak (Malik Muhammad Jayasi)</h2><p>“Kadbak” is an episode connected with the work-tradition of Malik Muhammad Jayasi, in which the Sufi poet has placed the importance of quality above beauty and the immortality of love at the centre. Here not outer beauty but inner quality is declared greater. Through his own one-eyed experience the poet shows that composition and the immortality of love rest not on perfect sight but on the strength of quality - the love-story of Ratnasen and Padmavati is the example of this immortality.</p><h3>Introduction (Overview)</h3><p>The Sufi poet Jayasi has described in the Kadbak of Padmavat the importance of quality over beauty and the immortality of love.</p><h3>Poet introduction — the Sufi poet Jayasi</h3><p>Malik Muhammad Jayasi is a Sufi poet and “Kadbak” is connected with his famous love-poem Padmavat. In the examination two identities of the poet must be remembered together - being a Sufi poet and the connection with Padmavat. Objective questions are formed from this very pair, so write both facts together in the answer-identity.</p><p>In the lesson facts Jayasi is described as deprived of one eye, yet he kept composing poetry - this episode confirms the glory of quality through a personal example.</p><h3>Central idea — quality greater than beauty</h3><p>The first and main statement of Kadbak is that quality is greater than beauty. Beauty is merely outwardly visible loveliness, whereas quality is man's inner worth - therefore the poet declares it superior. In the long answer this comparison should be written as the first point, because the very word ‘meaning’ of the question rests on this statement.</p><ul><li>The second statement is the immortality of love - the love-story of Ratnasen and Padmavati became immortal.</li></ul><h3>Summary of the poem — the mirror and the immortal love-story</h3><p>As a summary three facts come in order: (1) quality is greater than beauty; (2) the poet compared his one eye to a mirror (sheesha), which is spotless and clean; (3) even without one eye poetic composition remained possible and the Ratnasen-Padmavati love-story became immortal. In the examination the short question is precisely on the mirror comparison, so write the answer with the epithets ‘spotless and clean’.</p><ul><li>Do not forget the order of the comparison: the mirror is the comparison of the poet's one eye, not a symbol-game of love/sight in general - write it in this very form.</li></ul><h3>Examination-worthy points</h3><ul><li>Poet-work pair: Malik Muhammad Jayasi (Sufi poet) - the Kadbak of Padmavat.</li><li>Triangle of the meaning: quality is greater → one eye/mirror example → love-story immortal.</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Guna (quality) — man's inner worth/virtue</li><li>Roop (beauty) — outer loveliness</li><li>Darpan — mirror</li><li>Nirmal — clean and spotless</li><li>Sufi kavi — a poet of the Sufi tradition</li><li>Amar — that which does not fade with time</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>Whom has Jayasi, like the lesson, called greater? - write quality, greater than beauty.</li><li>With what has the poet compared his one eye? - write mirror (spotless-clean).</li><li>Even without one eye what did Jayasi do? - write the statement of poetic composition.</li><li>How did the Ratnasen-Padmavati love-story become? - write immortal.</li><li>Write the meaning of Kadbak - write poet, quality-beauty comparison, mirror, love-story in order.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>Never write beauty as greater - the statement is ‘quality is greater than beauty’.</li><li>Remember both epithets of the mirror - ‘spotless and clean’.</li><li>The love-story is of Ratnasen and Padmavati - keep this order of names.</li></ul><h3>Exam Writing Expansion</h3><p>The meaning (3-5 marks) is expected from this lesson. In the answer write in order the Sufi poet's introduction, the quality-beauty comparison, the mirror comparison (spotless-clean) and the immortal love-story.</p><p>Answer-writing method: (1) write the poet and the poetic form/ras/genre in the first line; (2) develop the central idea in three-four points in order - the order of the fact table and key points is itself the outline of the answer; (3) end with one concluding line. Avoid a long introduction - in this section marks come from the order of facts.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Kadbak (Malik Muhammad Jayasi) का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — The meaning (3-5 marks) is expected from this lesson. In the answer write in order the Sufi poet's introduction, the quality-beauty comparison, the mirror comparison (spotless-clean) and the immortal love-story.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-14-t1",
+      "code": "14.1",
+      "titleHi": "14. कड़बक (मलिक मुहम्मद जायसी) — मुख्य अवधारणाएँ",
+      "titleEn": "Kadbak (Malik Muhammad Jayasi) — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-14-t1-s1",
+          "code": "14.1.1",
+          "titleHi": "लेखक/कवि परिचय",
+          "titleEn": "Author introduction"
+        },
+        {
+          "id": "hin-14-t1-s2",
+          "code": "14.1.2",
+          "titleHi": "केंद्रीय भाव/विषय",
+          "titleEn": "Central idea"
+        },
+        {
+          "id": "hin-14-t1-s3",
+          "code": "14.1.3",
+          "titleHi": "पाठ का सारांश",
+          "titleEn": "Summary of the lesson"
+        },
+        {
+          "id": "hin-14-t1-s4",
+          "code": "14.1.4",
+          "titleHi": "शब्दावली और परिभाषाएँ",
+          "titleEn": "Vocabulary and definitions"
+        }
+      ]
+    },
+    {
+      "id": "hin-14-t2",
+      "code": "14.2",
+      "titleHi": "14. कड़बक (मलिक मुहम्मद जायसी) — प्रमुख तथ्य",
+      "titleEn": "Kadbak (Malik Muhammad Jayasi) — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-14-t2-s1",
+          "code": "14.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-14-t2-s2",
+          "code": "14.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-14-t2-s3",
+          "code": "14.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-14-t2-s4",
+          "code": "14.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

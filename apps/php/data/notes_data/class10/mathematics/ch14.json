@@ -1,0 +1,1053 @@
+{
+  "id": 14,
+  "unitId": "math10-u5",
+  "unitLabel": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+  "titleHindi": "सांख्यिकी",
+  "titleEnglish": "Statistics",
+  "bsebMarksRange": "4 अंक",
+  "overview": "इस अध्याय में आँकड़ों का संग्रह, बारंबारता और केंद्रीय प्रवृत्ति के मापों माध्य, माध्यिका व बहुलक का वर्णन है। वर्गीकृत आँकड़ों के लिए माध्य ज्ञात करने की विधियाँ भी शामिल हैं।",
+  "overviewEn": "This chapter describes collection of data, frequency and measures of central tendency mean, median and mode. Methods of finding the mean for grouped data are also included.",
+  "keyPointGroups": [
+    {
+      "heading": "1. सांख्यिकी — मुख्य अवधारणाएँ",
+      "points": [
+        "आँकड़े: किसी उद्देश्य के लिए एकत्र किए गए तथ्यों, अवलोकनों या संख्यात्मक सूचनाओं का संग्रह।",
+        "बारंबारता: किसी विशेष अवलोकन या वर्ग के आँकड़ों की वह संख्या जो कुल आँकड़ों में उतनी बार आता है।",
+        "वर्ग अंतराल: आँकड़ों को समूहों में बाँटने का अंतराल, जैसे 10–20, जिसकी चौड़ाई ऊपरी सीमा घटा निचली सीमा होती है।",
+        "संचयी बारंबारता: किसी वर्ग तक की बारंबारताओं का क्रमिक योग, जो उस वर्ग तक कुल बारंबारता बताता है।"
+      ]
+    },
+    {
+      "heading": "2. सांख्यिकी — प्रमुख तथ्य",
+      "points": [
+        "माध्य: सभी अवलोकनों के योग को अवलोकनों की संख्या से भाग देकर प्राप्त औसत मान।",
+        "माध्यिका: आँकड़ों को आरोही क्रम में रखने पर बीच वाला मान, जो सम संख्या में दो मध्य मानों का औसत होता है।",
+        "बहुलक: आँकड़ों में सबसे अधिक बार आने वाला अवलोकन या वर्ग।"
+      ]
+    },
+    {
+      "heading": "3. माध्य, माध्यिका एवं बहुलक के सूत्र",
+      "points": [
+        "माध्य (प्रत्यक्ष विधि): x̄ = Σfᵢxᵢ/Σfᵢ।",
+        "पद विचलन विधि: x̄ = a + h(Σfᵢuᵢ/Σfᵢ)।",
+        "माध्यिका = l + ((n/2 − cf)/f) × h।",
+        "बहुलक = l + ((f₁ − f₀)/(2f₁ − f₀ − f₂)) × h।",
+        "अनुभवजन्य संबंध: 3 माध्यिका = बहुलक + 2 माध्य।",
+        "माध्यिका वर्ग वहाँ होता है जहाँ संचयी बारंबारता n/2 से पहली बार बड़ी या बराबर हो।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Statistics — Key Concepts",
+      "points": [
+        "Data: A collection of facts, observations or numerical information gathered for a purpose.",
+        "Frequency: The number of times a particular observation or class occurs among the total data.",
+        "Class interval: An interval used to group data, such as 10–20, whose width is the upper limit minus the lower limit.",
+        "Cumulative frequency: The successive addition of frequencies upto a class, which gives the total frequency upto that class."
+      ]
+    },
+    {
+      "heading": "2. Statistics — Important Facts",
+      "points": [
+        "Mean: The average value obtained by dividing the sum of all observations by the number of observations.",
+        "Median: The middle value when data are arranged in ascending order, the average of two middle values when the count is even.",
+        "Mode: The observation or class which occurs most frequently in the data."
+      ]
+    },
+    {
+      "heading": "3. Formulae for Mean, Median and Mode",
+      "points": [
+        "Mean (direct method): x̄ = Σfᵢxᵢ/Σfᵢ.",
+        "Step deviation method: x̄ = a + h(Σfᵢuᵢ/Σfᵢ).",
+        "Median = l + ((n/2 − cf)/f) × h.",
+        "Mode = l + ((f₁ − f₀)/(2f₁ − f₀ − f₂)) × h.",
+        "Empirical relation: 3 median = mode + 2 mean.",
+        "The median class is where the cumulative frequency first reaches or exceeds n/2."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "आँकड़े",
+      "englishTerm": "Data",
+      "definition": "किसी उद्देश्य के लिए एकत्र किए गए तथ्यों, अवलोकनों या संख्यात्मक सूचनाओं का संग्रह।"
+    },
+    {
+      "term": "बारंबारता",
+      "englishTerm": "Frequency",
+      "definition": "किसी विशेष अवलोकन या वर्ग के आँकड़ों की वह संख्या जो कुल आँकड़ों में उतनी बार आता है।"
+    },
+    {
+      "term": "वर्ग अंतराल",
+      "englishTerm": "Class interval",
+      "definition": "आँकड़ों को समूहों में बाँटने का अंतराल, जैसे 10–20, जिसकी चौड़ाई ऊपरी सीमा घटा निचली सीमा होती है।"
+    },
+    {
+      "term": "संचयी बारंबारता",
+      "englishTerm": "Cumulative frequency",
+      "definition": "किसी वर्ग तक की बारंबारताओं का क्रमिक योग, जो उस वर्ग तक कुल बारंबारता बताता है।"
+    }
+  ],
+  "table": {
+    "title": "सांख्यिकी — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "आँकड़े",
+        "किसी उद्देश्य के लिए एकत्र किए गए तथ्यों, अवलोकनों या संख्यात्मक सूचनाओं का संग्रह।"
+      ],
+      [
+        "बारंबारता",
+        "किसी विशेष अवलोकन या वर्ग के आँकड़ों की वह संख्या जो कुल आँकड़ों में उतनी बार आता है।"
+      ],
+      [
+        "वर्ग अंतराल",
+        "आँकड़ों को समूहों में बाँटने का अंतराल, जैसे 10–20, जिसकी चौड़ाई ऊपरी सीमा घटा निचली सीमा होती है।"
+      ],
+      [
+        "संचयी बारंबारता",
+        "किसी वर्ग तक की बारंबारताओं का क्रमिक योग, जो उस वर्ग तक कुल बारंबारता बताता है।"
+      ],
+      [
+        "माध्य",
+        "सभी अवलोकनों के योग को अवलोकनों की संख्या से भाग देकर प्राप्त औसत मान।"
+      ],
+      [
+        "माध्यिका",
+        "आँकड़ों को आरोही क्रम में रखने पर बीच वाला मान, जो सम संख्या में दो मध्य मानों का औसत होता है।"
+      ],
+      [
+        "बहुलक",
+        "आँकड़ों में सबसे अधिक बार आने वाला अवलोकन या वर्ग।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Statistics — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Data",
+        "A collection of facts, observations or numerical information gathered for a purpose."
+      ],
+      [
+        "Frequency",
+        "The number of times a particular observation or class occurs among the total data."
+      ],
+      [
+        "Class interval",
+        "An interval used to group data, such as 10–20, whose width is the upper limit minus the lower limit."
+      ],
+      [
+        "Cumulative frequency",
+        "The successive addition of frequencies upto a class, which gives the total frequency upto that class."
+      ],
+      [
+        "Mean",
+        "The average value obtained by dividing the sum of all observations by the number of observations."
+      ],
+      [
+        "Median",
+        "The middle value when data are arranged in ascending order, the average of two middle values when the count is even."
+      ],
+      [
+        "Mode",
+        "The observation or class which occurs most frequently in the data."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "किसी उद्देश्य के लिए एकत्र किए गए तथ्यों, अवलोकनों या संख्यात्मक सूचनाओं का संग्रह।",
+    "किसी विशेष अवलोकन या वर्ग के आँकड़ों की वह संख्या जो कुल आँकड़ों में उतनी बार आता है।",
+    "आँकड़ों को समूहों में बाँटने का अंतराल, जैसे 10–20, जिसकी चौड़ाई ऊपरी सीमा घटा निचली सीमा होती है।",
+    "किसी वर्ग तक की बारंबारताओं का क्रमिक योग, जो उस वर्ग तक कुल बारंबारता बताता है।",
+    "सभी अवलोकनों के योग को अवलोकनों की संख्या से भाग देकर प्राप्त औसत मान।",
+    "आँकड़ों को आरोही क्रम में रखने पर बीच वाला मान, जो सम संख्या में दो मध्य मानों का औसत होता है।",
+    "आँकड़ों में सबसे अधिक बार आने वाला अवलोकन या वर्ग।",
+    "वर्गीकृत आँकड़ों का माध्य x̄ = Σfᵢxᵢ/Σfᵢ होता है, जहाँ xᵢ वर्ग-चिह्न है।",
+    "अनुभवजन्य संबंध 3 माध्यिका = बहुलक + 2 माध्य से दो माप ज्ञात होने पर तीसरा निकाला जाता है।",
+    "माध्यिका वर्ग वह वर्ग है जहाँ संचयी बारंबारता पहली बार n/2 के बराबर या उससे अधिक हो जाती है।"
+  ],
+  "importantFactsEn": [
+    "A collection of facts, observations or numerical information gathered for a purpose.",
+    "The number of times a particular observation or class occurs among the total data.",
+    "An interval used to group data, such as 10–20, whose width is the upper limit minus the lower limit.",
+    "The successive addition of frequencies upto a class, which gives the total frequency upto that class.",
+    "The average value obtained by dividing the sum of all observations by the number of observations.",
+    "The middle value when data are arranged in ascending order, the average of two middle values when the count is even.",
+    "The observation or class which occurs most frequently in the data.",
+    "The mean of grouped data is x̄ = Σfᵢxᵢ/Σfᵢ, where xᵢ is the class mark.",
+    "From the empirical relation 3 median = mode + 2 mean, the third measure can be found when two are known.",
+    "The median class is the class where the cumulative frequency first reaches or exceeds n/2."
+  ],
+  "mcqs": [
+    {
+      "id": "mathematics10-ch14-m1",
+      "chapterId": 14,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematics10-14-t1",
+      "subTopicId": "mathematics10-14-t1-s1",
+      "topicCode": "14.1.1",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "mcq",
+      "q": "माध्य, माध्यक और बहुलक के बीच सही आनुभविक संबंध कौन-सा है?",
+      "question": "माध्य, माध्यक और बहुलक के बीच सही आनुभविक संबंध कौन-सा है?",
+      "questionEn": "Which is the correct empirical relationship among mean, median and mode?",
+      "options": [
+        "बहुलक = 3 माध्यक − 2 माध्य",
+        "बहुलक = 2 माध्यक − 3 माध्य",
+        "3 माध्य = बहुलक + 2 माध्यक",
+        "माध्यक = 3 बहुलक − 2 माध्य"
+      ],
+      "optionsEn": [
+        "Mode = 3 Median − 2 Mean",
+        "Mode = 2 Median − 3 Mean",
+        "3 Mean = Mode + 2 Median",
+        "Median = 3 Mode − 2 Mean"
+      ],
+      "ans": "बहुलक = 3 माध्यक − 2 माध्य",
+      "correctIndex": 0,
+      "exp": "आनुभविक सूत्र: 3 माध्यक = बहुलक + 2 माध्य ⇒ बहुलक = 3 माध्यक − 2 माध्य।",
+      "explanation": "आनुभविक सूत्र: 3 माध्यक = बहुलक + 2 माध्य ⇒ बहुलक = 3 माध्यक − 2 माध्य।",
+      "explanationEn": "Empirical relation: 3 Median = Mode + 2 Mean ⇒ Mode = 3 Median − 2 Mean."
+    },
+    {
+      "id": "mathematics10-ch14-m2",
+      "chapterId": 14,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematics10-14-t1",
+      "subTopicId": "mathematics10-14-t1-s1",
+      "topicCode": "14.1.2",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "‘से कम प्रकार’ और ‘से अधिक प्रकार’ के तोरणों (Ogives) के प्रतिच्छेद बिंदु के भुज (x-निर्देशांक) से क्या प्राप्त होता है?",
+      "question": "‘से कम प्रकार’ और ‘से अधिक प्रकार’ के तोरणों (Ogives) के प्रतिच्छेद बिंदु के भुज (x-निर्देशांक) से क्या प्राप्त होता है?",
+      "questionEn": "The x-coordinate (abscissa) of the intersection of 'less than' and 'more than' ogives gives the:",
+      "options": [
+        "माध्य",
+        "माध्यक",
+        "बहुलक",
+        "परिसर"
+      ],
+      "optionsEn": [
+        "Mean",
+        "Median",
+        "Mode",
+        "Range"
+      ],
+      "ans": "माध्यक",
+      "correctIndex": 1,
+      "exp": "दोनों तोरणों के कटान बिंदु का x-निर्देशांक माध्यक (Median) दर्शाता है।",
+      "explanation": "दोनों तोरणों के कटान बिंदु का x-निर्देशांक माध्यक (Median) दर्शाता है।",
+      "explanationEn": "The intersection abscissa of the two ogives directly yields the median."
+    },
+    {
+      "id": "mathematics10-ch14-m3",
+      "chapterId": 14,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematics10-14-t1",
+      "subTopicId": "mathematics10-14-t1-s1",
+      "topicCode": "14.1.3",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "वर्ग अंतराल 10–25 का वर्ग चिह्न (class mark) क्या होगा?",
+      "question": "वर्ग अंतराल 10–25 का वर्ग चिह्न (class mark) क्या होगा?",
+      "questionEn": "What is the class mark of the class interval 10–25?",
+      "options": [
+        "15",
+        "12.5",
+        "17.5",
+        "20"
+      ],
+      "optionsEn": [
+        "15",
+        "12.5",
+        "17.5",
+        "20"
+      ],
+      "ans": "17.5",
+      "correctIndex": 2,
+      "exp": "वर्ग चिह्न = (10 + 25) / 2 = 35 / 2 = 17.5।",
+      "explanation": "वर्ग चिह्न = (10 + 25) / 2 = 35 / 2 = 17.5।",
+      "explanationEn": "Class mark = (10 + 25) / 2 = 17.5."
+    },
+    {
+      "id": "mathematics10-ch14-m4",
+      "chapterId": 14,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematics10-14-t1",
+      "subTopicId": "mathematics10-14-t1-s1",
+      "topicCode": "14.1.4",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "आँकड़ों 2, 3, 5, 3, 7, 3, 8 का बहुलक क्या है?",
+      "question": "आँकड़ों 2, 3, 5, 3, 7, 3, 8 का बहुलक क्या है?",
+      "questionEn": "What is the mode of the data 2, 3, 5, 3, 7, 3, 8?",
+      "options": [
+        "2",
+        "5",
+        "7",
+        "3"
+      ],
+      "optionsEn": [
+        "2",
+        "5",
+        "7",
+        "3"
+      ],
+      "ans": "3",
+      "correctIndex": 3,
+      "exp": "संख्या 3 सबसे अधिक (3 बार) आई है, अतः बहुलक = 3।",
+      "explanation": "संख्या 3 सबसे अधिक (3 बार) आई है, अतः बहुलक = 3।",
+      "explanationEn": "The number 3 appears most frequently (3 times), so mode = 3."
+    },
+    {
+      "id": "mathematics10-ch14-m5",
+      "chapterId": 14,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematics10-14-t1",
+      "subTopicId": "mathematics10-14-t1-s1",
+      "topicCode": "14.1.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "numerical",
+      "q": "यदि किसी बंटन का माध्य 20 और बहुलक 26 हो, तो उसका माध्यक क्या होगा?",
+      "question": "यदि किसी बंटन का माध्य 20 और बहुलक 26 हो, तो उसका माध्यक क्या होगा?",
+      "questionEn": "If the mean of a distribution is 20 and its mode is 26, find its median.",
+      "options": [
+        "22",
+        "23",
+        "21",
+        "24"
+      ],
+      "optionsEn": [
+        "22",
+        "23",
+        "21",
+        "24"
+      ],
+      "ans": "22",
+      "correctIndex": 0,
+      "exp": "3 माध्यक = 26 + 2(20) = 66 ⇒ माध्यक = 22।",
+      "explanation": "3 माध्यक = 26 + 2(20) = 66 ⇒ माध्यक = 22।",
+      "explanationEn": "3 Median = 26 + 2(20) = 66 ⇒ Median = 22."
+    },
+    {
+      "id": "mathematics10-ch14-m6",
+      "chapterId": 14,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematics10-14-t1",
+      "subTopicId": "mathematics10-14-t1-s1",
+      "topicCode": "14.1.2",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "प्रथम पाँच प्राकृतिक संख्याओं (1, 2, 3, 4, 5) का माध्य कितना होगा?",
+      "question": "प्रथम पाँच प्राकृतिक संख्याओं (1, 2, 3, 4, 5) का माध्य कितना होगा?",
+      "questionEn": "What is the mean of the first five natural numbers (1, 2, 3, 4, 5)?",
+      "options": [
+        "2",
+        "3",
+        "3.5",
+        "4"
+      ],
+      "optionsEn": [
+        "2",
+        "3",
+        "3.5",
+        "4"
+      ],
+      "ans": "3",
+      "correctIndex": 1,
+      "exp": "माध्य = (1+2+3+4+5) / 5 = 15 / 5 = 3।",
+      "explanation": "माध्य = (1+2+3+4+5) / 5 = 15 / 5 = 3।",
+      "explanationEn": "Mean = (1+2+3+4+5) / 5 = 15 / 5 = 3."
+    },
+    {
+      "id": "mathematics10-ch14-m7",
+      "chapterId": 14,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematics10-14-t1",
+      "subTopicId": "mathematics10-14-t1-s1",
+      "topicCode": "14.1.3",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "आँकड़ों 12, 8, 15, 10, 18, 6, 14 का माध्यक क्या है?",
+      "question": "आँकड़ों 12, 8, 15, 10, 18, 6, 14 का माध्यक क्या है?",
+      "questionEn": "What is the median of the observations 12, 8, 15, 10, 18, 6, 14?",
+      "options": [
+        "10",
+        "14",
+        "12",
+        "15"
+      ],
+      "optionsEn": [
+        "10",
+        "14",
+        "12",
+        "15"
+      ],
+      "ans": "12",
+      "correctIndex": 2,
+      "exp": "आरोही क्रम: 6, 8, 10, 12, 14, 15, 18। बीच का (4वाँ) पद = 12।",
+      "explanation": "आरोही क्रम: 6, 8, 10, 12, 14, 15, 18। बीच का (4वाँ) पद = 12।",
+      "explanationEn": "Sorted order: 6, 8, 10, 12, 14, 15, 18. Middle (4th) value = 12."
+    },
+    {
+      "id": "mathematics10-ch14-m8",
+      "chapterId": 14,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematics10-14-t1",
+      "subTopicId": "mathematics10-14-t1-s1",
+      "topicCode": "14.1.4",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "वर्गीकृत आँकड़ों का बहुलक आलेखीय रूप से किसकी सहायता से ज्ञात किया जाता है?",
+      "question": "वर्गीकृत आँकड़ों का बहुलक आलेखीय रूप से किसकी सहायता से ज्ञात किया जाता है?",
+      "questionEn": "The mode of grouped data can be estimated graphically using a:",
+      "options": [
+        "बारंबारता बहुभुज",
+        "तोरण (Ogive)",
+        "पाई चार्ट",
+        "आयतचित्र (Histogram)"
+      ],
+      "optionsEn": [
+        "Frequency polygon",
+        "Ogive",
+        "Pie chart",
+        "Histogram"
+      ],
+      "ans": "आयतचित्र (Histogram)",
+      "correctIndex": 3,
+      "exp": "आयतचित्र के सबसे ऊँचे स्तंभ (बहुलक वर्ग) द्वारा बहुलक प्राप्त होता है।",
+      "explanation": "आयतचित्र के सबसे ऊँचे स्तंभ (बहुलक वर्ग) द्वारा बहुलक प्राप्त होता है।",
+      "explanationEn": "A histogram is used to estimate the mode graphically from the tallest bar."
+    },
+    {
+      "id": "mathematics10-ch14-m9",
+      "chapterId": 14,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematics10-14-t2",
+      "subTopicId": "mathematics10-14-t2-s1",
+      "topicCode": "14.2.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "यदि 5, 7, x, 10, 12 का माध्य 9 हो, तो x का मान ज्ञात कीजिए।",
+      "question": "यदि 5, 7, x, 10, 12 का माध्य 9 हो, तो x का मान ज्ञात कीजिए।",
+      "questionEn": "If the mean of 5, 7, x, 10, 12 is 9, find the value of x.",
+      "options": [
+        "11",
+        "9",
+        "10",
+        "8"
+      ],
+      "optionsEn": [
+        "11",
+        "9",
+        "10",
+        "8"
+      ],
+      "ans": "11",
+      "correctIndex": 0,
+      "exp": "(5+7+x+10+12)/5 = 9 ⇒ 34 + x = 45 ⇒ x = 11।",
+      "explanation": "(5+7+x+10+12)/5 = 9 ⇒ 34 + x = 45 ⇒ x = 11।",
+      "explanationEn": "(34 + x)/5 = 9 ⇒ 34 + x = 45 ⇒ x = 11."
+    },
+    {
+      "id": "mathematics10-ch14-m10",
+      "chapterId": 14,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematics10-14-t2",
+      "subTopicId": "mathematics10-14-t2-s1",
+      "topicCode": "14.2.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): अवर्गीकृत आँकड़ों का माध्यक निकालने के लिए पहले उन्हें आरोही या अवरोही क्रम में व्यवस्थित करना आवश्यक है।\nकारण (R): माध्यक क्रमबद्ध आँकड़ों का केंद्रीय स्थान (पोजीशनल औसत) होता है।",
+      "question": "अभिकथन (A): अवर्गीकृत आँकड़ों का माध्यक निकालने के लिए पहले उन्हें आरोही या अवरोही क्रम में व्यवस्थित करना आवश्यक है।\nकारण (R): माध्यक क्रमबद्ध आँकड़ों का केंद्रीय स्थान (पोजीशनल औसत) होता है।",
+      "questionEn": "Assertion (A): Raw data must be sorted in ascending or descending order before finding the median.\nReason (R): Median is a positional average representing the middle position of ordered data.",
+      "options": [
+        "A और R दोनों सत्य हैं, पर R सही व्याख्या नहीं है",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, but R is not the correct explanation",
+        "Both A and R are true and R is the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "ans": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+      "correctIndex": 1,
+      "exp": "चूँकि माध्यक स्थान पर निर्भर करता है, क्रमबद्ध करना अनिवार्य है।",
+      "explanation": "चूँकि माध्यक स्थान पर निर्भर करता है, क्रमबद्ध करना अनिवार्य है।",
+      "explanationEn": "Because median depends on position within ordered values, sorting is mandatory."
+    },
+    {
+      "id": "mathematics10-ch14-m11",
+      "chapterId": 14,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematics10-14-t2",
+      "subTopicId": "mathematics10-14-t2-s1",
+      "topicCode": "14.2.3",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "आँकड़ों 12, 25, 18, 9, 32, 14 का परिसर (Range) क्या होगा?",
+      "question": "आँकड़ों 12, 25, 18, 9, 32, 14 का परिसर (Range) क्या होगा?",
+      "questionEn": "What is the range of the dataset 12, 25, 18, 9, 32, 14?",
+      "options": [
+        "20",
+        "18",
+        "23",
+        "32"
+      ],
+      "optionsEn": [
+        "20",
+        "18",
+        "23",
+        "32"
+      ],
+      "ans": "23",
+      "correctIndex": 2,
+      "exp": "परिसर = अधिकतम − न्यूनतम = 32 − 9 = 23।",
+      "explanation": "परिसर = अधिकतम − न्यूनतम = 32 − 9 = 23।",
+      "explanationEn": "Range = max − min = 32 − 9 = 23."
+    },
+    {
+      "id": "mathematics10-ch14-m12",
+      "chapterId": 14,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematics10-14-t2",
+      "subTopicId": "mathematics10-14-t2-s1",
+      "topicCode": "14.2.4",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "numerical",
+      "q": "यदि किसी बंटन का माध्य 15 और माध्यक 18 है, तो बहुलक कितना होगा?",
+      "question": "यदि किसी बंटन का माध्य 15 और माध्यक 18 है, तो बहुलक कितना होगा?",
+      "questionEn": "If the mean of a distribution is 15 and the median is 18, what is the mode?",
+      "options": [
+        "16",
+        "21",
+        "27",
+        "24"
+      ],
+      "optionsEn": [
+        "16",
+        "21",
+        "27",
+        "24"
+      ],
+      "ans": "24",
+      "correctIndex": 3,
+      "exp": "बहुलक = 3 माध्यक − 2 माध्य = 3(18) − 2(15) = 54 − 30 = 24।",
+      "explanation": "बहुलक = 3 माध्यक − 2 माध्य = 3(18) − 2(15) = 54 − 30 = 24।",
+      "explanationEn": "Mode = 3(18) − 2(15) = 54 − 30 = 24."
+    },
+    {
+      "id": "mathematics10-ch14-m13",
+      "chapterId": 14,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematics10-14-t2",
+      "subTopicId": "mathematics10-14-t2-s1",
+      "topicCode": "14.2.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "case-based",
+      "q": "केस आधारित: एक कक्षा में 3 छात्रों ने क्रमशः 40, 50 और 60 अंक प्राप्त किए। यदि चौथा छात्र भी आ जाए और औसत 50 ही रहे, तो चौथे छात्र के अंक कितने हैं?",
+      "question": "केस आधारित: एक कक्षा में 3 छात्रों ने क्रमशः 40, 50 और 60 अंक प्राप्त किए। यदि चौथा छात्र भी आ जाए और औसत 50 ही रहे, तो चौथे छात्र के अंक कितने हैं?",
+      "questionEn": "Case-based: Three students scored 40, 50 and 60 marks. If a fourth student joins and the average remains 50, what did the fourth student score?",
+      "options": [
+        "50",
+        "45",
+        "55",
+        "60"
+      ],
+      "optionsEn": [
+        "50",
+        "45",
+        "55",
+        "60"
+      ],
+      "ans": "50",
+      "correctIndex": 0,
+      "exp": "कुल अंक = 4 × 50 = 200। चौथे छात्र के अंक = 200 − (40+50+60) = 50।",
+      "explanation": "कुल अंक = 4 × 50 = 200। चौथे छात्र के अंक = 200 − (40+50+60) = 50।",
+      "explanationEn": "Total needed = 4 × 50 = 200. Fourth score = 200 − 150 = 50."
+    },
+    {
+      "id": "mathematics10-ch14-m14",
+      "chapterId": 14,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematics10-14-t2",
+      "subTopicId": "mathematics10-14-t2-s1",
+      "topicCode": "14.2.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "पग-विचलन विधि द्वारा माध्य ज्ञात करने के सूत्र x̄ = a + h(Σfᵢuᵢ/Σfᵢ) में uᵢ बराबर होता है:",
+      "question": "पग-विचलन विधि द्वारा माध्य ज्ञात करने के सूत्र x̄ = a + h(Σfᵢuᵢ/Σfᵢ) में uᵢ बराबर होता है:",
+      "questionEn": "In the step-deviation formula x̄ = a + h(Σfᵢuᵢ/Σfᵢ), uᵢ is defined as:",
+      "options": [
+        "(xᵢ + a)/h",
+        "(xᵢ − a)/h",
+        "(a − xᵢ)/h",
+        "xᵢ − a"
+      ],
+      "optionsEn": [
+        "(xᵢ + a)/h",
+        "(xᵢ − a)/h",
+        "(a − xᵢ)/h",
+        "xᵢ − a"
+      ],
+      "ans": "(xᵢ − a)/h",
+      "correctIndex": 1,
+      "exp": "पग-विचलन विधि में मानक रूपांतरण uᵢ = (xᵢ − a) / h होता है।",
+      "explanation": "पग-विचलन विधि में मानक रूपांतरण uᵢ = (xᵢ − a) / h होता है।",
+      "explanationEn": "Step-deviation transforms xᵢ using uᵢ = (xᵢ − a) / h."
+    },
+    {
+      "id": "mathematics10-ch14-m15",
+      "chapterId": 14,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematics10-14-t1",
+      "subTopicId": "mathematics10-14-t1-s4",
+      "topicCode": "14.1",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "संचयी बारंबारता सारणी का उपयोग मुख्यतः किसकी गणना के लिए किया जाता है?",
+      "question": "संचयी बारंबारता सारणी का उपयोग मुख्यतः किसकी गणना के लिए किया जाता है?",
+      "questionEn": "A cumulative frequency table is primarily constructed to calculate the:",
+      "options": [
+        "बहुलक",
+        "माध्य",
+        "माध्यक",
+        "परिसर"
+      ],
+      "optionsEn": [
+        "Mode",
+        "Mean",
+        "Median",
+        "Range"
+      ],
+      "ans": "माध्यक",
+      "correctIndex": 2,
+      "exp": "माध्यक (Median) वर्ग और cf की पहचान के लिए संचयी बारंबारता सारणी बनाई जाती है।",
+      "explanation": "माध्यक (Median) वर्ग और cf की पहचान के लिए संचयी बारंबारता सारणी बनाई जाती है।",
+      "explanationEn": "Cumulative frequency is specifically needed to locate the median class and compute median."
+    },
+    {
+      "id": "mathematics10-ch14-m16",
+      "chapterId": 14,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematics10-14-t2",
+      "subTopicId": "mathematics10-14-t2-s1",
+      "topicCode": "14.2.4",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "आँकड़ों 10, 12, 14, 16, 18, 20 का माध्यक कितना होगा?",
+      "question": "आँकड़ों 10, 12, 14, 16, 18, 20 का माध्यक कितना होगा?",
+      "questionEn": "What is the median of the sorted dataset 10, 12, 14, 16, 18, 20?",
+      "options": [
+        "14",
+        "16",
+        "14.5",
+        "15"
+      ],
+      "optionsEn": [
+        "14",
+        "16",
+        "14.5",
+        "15"
+      ],
+      "ans": "15",
+      "correctIndex": 3,
+      "exp": "n = 6 (सम) ⇒ मध्य के दो पदों (14 और 16) का औसत = (14 + 16)/2 = 15।",
+      "explanation": "n = 6 (सम) ⇒ मध्य के दो पदों (14 और 16) का औसत = (14 + 16)/2 = 15।",
+      "explanationEn": "Since n = 6 (even), median is average of 3rd and 4th terms: (14 + 16)/2 = 15."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "mathematics10-ch14-sq1",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "माध्य, माध्यक और बहुलक में आनुभविक संबंध लिखिए। यदि माध्य = 24 और बहुलक = 30 हो, तो माध्यक ज्ञात कीजिए।",
+      "questionEn": "State the empirical relationship between mean, median and mode. If mean = 24 and mode = 30, find the median.",
+      "answerPoints": [
+        "आनुभविक संबंध: 3 माध्यक = बहुलक + 2 माध्य।",
+        "3M = 30 + 2(24) = 30 + 48 = 78 ⇒ M = 78 / 3 = 26।"
+      ],
+      "answerPointsEn": [
+        "Empirical relation: 3 Median = Mode + 2 Mean.",
+        "3M = 30 + 2(24) = 78 ⇒ M = 26."
+      ]
+    },
+    {
+      "id": "mathematics10-ch14-sq2",
+      "year": "Practice",
+      "marks": 2,
+      "question": "प्रथम 5 विषम प्राकृतिक संख्याओं (1, 3, 5, 7, 9) का माध्य ज्ञात कीजिए।",
+      "questionEn": "Find the mean of the first 5 odd natural numbers (1, 3, 5, 7, 9).",
+      "answerPoints": [
+        "योग = 1 + 3 + 5 + 7 + 9 = 25।",
+        "माध्य = 25 / 5 = 5।"
+      ],
+      "answerPointsEn": [
+        "Sum = 1 + 3 + 5 + 7 + 9 = 25.",
+        "Mean = 25 / 5 = 5."
+      ]
+    },
+    {
+      "id": "mathematics10-ch14-sq3",
+      "year": "Practice",
+      "marks": 2,
+      "question": "यदि आँकड़ों 6, 8, x, 12, 14 का माध्य 10 हो, तो x का मान ज्ञात कीजिए।",
+      "questionEn": "If the mean of 6, 8, x, 12, 14 is 10, find x.",
+      "answerPoints": [
+        "(6 + 8 + x + 12 + 14) / 5 = 10 ⇒ 40 + x = 50।",
+        "अतः x = 10।"
+      ],
+      "answerPointsEn": [
+        "(40 + x) / 5 = 10 ⇒ 40 + x = 50.",
+        "Therefore x = 10."
+      ]
+    },
+    {
+      "id": "mathematics10-ch14-sq4",
+      "year": "Practice",
+      "marks": 2,
+      "question": "वर्ग चिह्न और वर्ग माप में अंतर उदाहरण सहित स्पष्ट कीजिए।",
+      "questionEn": "Differentiate between class mark and class width with an example.",
+      "answerPoints": [
+        "वर्ग चिह्न = (ऊपरी सीमा + निचली सीमा) / 2; जैसे 10–20 का वर्ग चिह्न 15।",
+        "वर्ग माप = ऊपरी सीमा − निचली सीमा; जैसे 10–20 का वर्ग माप 10।"
+      ],
+      "answerPointsEn": [
+        "Class mark = (upper + lower)/2; e.g., for 10–20 it is 15.",
+        "Class width = upper − lower; e.g., for 10–20 it is 10."
+      ]
+    },
+    {
+      "id": "mathematics10-ch14-sq5",
+      "year": "Practice",
+      "marks": 2,
+      "question": "बहुलक का मानक सूत्र लिखिए तथा f₁, f₀ और f₂ का अर्थ बताइए।",
+      "questionEn": "Write the formula for the mode of grouped data and define f₁, f₀ and f₂.",
+      "answerPoints": [
+        "बहुलक Z = l + [(f₁ − f₀) / (2f₁ − f₀ − f₂)] × h।",
+        "f₁ = बहुलक वर्ग की बारंबारता, f₀ = ठीक पहले वर्ग की बारंबारता, f₂ = ठीक बाद वर्ग की बारंबारता।"
+      ],
+      "answerPointsEn": [
+        "Mode Z = l + [(f₁ − f₀) / (2f₁ − f₀ − f₂)] × h.",
+        "f₁ = modal class frequency, f₀ = preceding class frequency, f₂ = succeeding class frequency."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "mathematics10-ch14-lq1",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "निम्नलिखित बारंबारता बंटन का माध्य प्रत्यक्ष विधि से ज्ञात कीजिए: वर्ग 0–10 (f=2), 10–20 (f=5), 20–30 (f=3)। (5 अंक)",
+      "questionEn": "Find the mean of the following grouped data by direct method: 0–10 (f=2), 10–20 (f=5), 20–30 (f=3). (5 marks)",
+      "answerPoints": [
+        "[1 अंक] वर्ग चिह्न xᵢ = (l + u)/2 ⇒ 0–10: 5, 10–20: 15, 20–30: 25।",
+        "[1 अंक] गुणनफल fᵢxᵢ: 2×5 = 10, 5×15 = 75, 3×25 = 75।",
+        "[1 अंक] कुल बारंबारता Σfᵢ = 2 + 5 + 3 = 10।",
+        "[1 अंक] कुल योग Σfᵢxᵢ = 10 + 75 + 75 = 160।",
+        "[1 अंक] सूत्र x̄ = Σfᵢxᵢ / Σfᵢ = 160 / 10 = 16।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Class marks xᵢ: 5, 15, 25.",
+        "[1 mark] Products fᵢxᵢ: 2×5 = 10, 5×15 = 75, 3×25 = 75.",
+        "[1 mark] Total frequency Σfᵢ = 2 + 5 + 3 = 10.",
+        "[1 mark] Total Σfᵢxᵢ = 10 + 75 + 75 = 160.",
+        "[1 mark] Mean x̄ = Σfᵢxᵢ / Σfᵢ = 160 / 10 = 16."
+      ]
+    },
+    {
+      "id": "mathematics10-ch14-lq2",
+      "year": "Practice",
+      "marks": 5,
+      "question": "निम्नलिखित बंटन का बहुलक ज्ञात कीजिए: वर्ग 0–10 (6), 10–20 (11), 20–30 (18), 30–40 (13), 40–50 (7)। (5 अंक)",
+      "questionEn": "Find the mode of the following frequency distribution: 0–10 (6), 10–20 (11), 20–30 (18), 30–40 (13), 40–50 (7). (5 marks)",
+      "answerPoints": [
+        "[1 अंक] अधिकतम बारंबारता = 18, अतः बहुलक वर्ग = 20–30।",
+        "[1 अंक] मान: l = 20, h = 10, f₁ = 18, f₀ = 11, f₂ = 13।",
+        "[1 अंक] सूत्र: Z = l + [(f₁ − f₀) / (2f₁ − f₀ − f₂)] × h।",
+        "[1 अंक] प्रतिस्थापन: Z = 20 + [(18 − 11) / (36 − 11 − 13)] × 10 = 20 + (7/12)×10।",
+        "[1 अंक] अंतिम उत्तर: Z = 20 + 5.83 = 25.83 (लगभग)।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Maximum frequency = 18, so modal class = 20–30.",
+        "[1 mark] Values: l = 20, h = 10, f₁ = 18, f₀ = 11, f₂ = 13.",
+        "[1 mark] Formula: Z = l + [(f₁ − f₀) / (2f₁ − f₀ − f₂)] × h.",
+        "[1 mark] Substitution: Z = 20 + [7 / (36 − 24)] × 10 = 20 + 70/12.",
+        "[1 mark] Final answer: Z ≈ 25.83."
+      ]
+    },
+    {
+      "id": "mathematics10-ch14-lq3",
+      "year": "Practice",
+      "marks": 5,
+      "question": "निम्नलिखित बंटन का माध्यक ज्ञात कीजिए: वर्ग 0–10 (5), 10–20 (8), 20–30 (12), 30–40 (10), 40–50 (5)। (5 अंक)",
+      "questionEn": "Find the median of the following frequency distribution: 0–10 (5), 10–20 (8), 20–30 (12), 30–40 (10), 40–50 (5). (5 marks)",
+      "answerPoints": [
+        "[1 अंक] संचयी बारंबारता (cf): 5, 13, 25, 35, 40। अतः n = 40 और n/2 = 20।",
+        "[1 अंक] 20 से ठीक बड़ी cf = 25 ⇒ माध्यक वर्ग = 20–30।",
+        "[1 अंक] मान: l = 20, h = 10, f = 12, cf = 13 (पिछले वर्ग की)।",
+        "[1 अंक] सूत्र: M = 20 + [(20 − 13) / 12] × 10 = 20 + 70/12।",
+        "[1 अंक] अंतिम उत्तर: M = 20 + 5.83 = 25.83 (लगभग)।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Cumulative frequencies (cf): 5, 13, 25, 35, 40. Here n = 40, n/2 = 20.",
+        "[1 mark] First cf ≥ 20 is 25 ⇒ median class = 20–30.",
+        "[1 mark] Parameters: l = 20, h = 10, f = 12, cf = 13.",
+        "[1 mark] Formula: M = 20 + [(20 − 13) / 12] × 10 = 20 + 70/12.",
+        "[1 mark] Final answer: M ≈ 25.83."
+      ]
+    }
+  ],
+  "fullNotesHtml": "<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>अध्याय 14: सांख्यिकी (Statistics — माध्य, माध्यक एवं बहुलक)</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB बोर्ड भार (Expected 2027):</strong> कुल <strong>4 अंक</strong> (2 वस्तुनिष्ठ MCQ + 1 लघु/दीर्घ सारणी-आधारित प्रश्न)। <strong>आनुभविक संबंध</strong> (<code>3 माध्यक = बहुलक + 2 माध्य</code>) और वर्गीकृत आँकड़ों के माध्य, माध्यक व बहुलक के सूत्र परीक्षा में सर्वाधिक स्कोरिंग होते हैं।\n</div>\n\n<h3>14.1 केंद्रीय प्रवृत्ति की तीनों मापों के मानक सूत्र</h3>\n<p>किसी भी वर्गीकृत बारंबारता बंटन (grouped frequency distribution) में केंद्रीय प्रवृत्ति को तीन मुख्य मापों — <strong>माध्य (Mean)</strong>, <strong>माध्यक (Median)</strong> और <strong>बहुलक (Mode)</strong> — द्वारा दर्शाया जाता है।</p>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(5,150,105,0.04);\">\n<svg viewBox=\"0 0 560 265\" role=\"img\" aria-label=\"बारंबारता आयतचित्र और संचयी बारंबारता वक्र\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <text x=\"26\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">वर्गीकृत आँकड़ों का आयतचित्र एवं बहुलक वर्ग की पहचान</text>\n  <line x1=\"60\" y1=\"210\" x2=\"500\" y2=\"210\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <line x1=\"60\" y1=\"45\" x2=\"60\" y2=\"210\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <!-- Bars -->\n  <rect x=\"85\" y=\"162\" width=\"68\" height=\"48\" fill=\"rgba(37,99,235,0.28)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <rect x=\"153\" y=\"122\" width=\"68\" height=\"88\" fill=\"rgba(37,99,235,0.28)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <rect x=\"221\" y=\"68\" width=\"68\" height=\"142\" fill=\"rgba(220,38,38,0.32)\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n  <rect x=\"289\" y=\"108\" width=\"68\" height=\"102\" fill=\"rgba(37,99,235,0.28)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <rect x=\"357\" y=\"152\" width=\"68\" height=\"58\" fill=\"rgba(37,99,235,0.28)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <!-- Mode cross lines -->\n  <line x1=\"221\" y1=\"68\" x2=\"289\" y2=\"108\" stroke=\"#059669\" stroke-width=\"1.8\" stroke-dasharray=\"5,3\"/>\n  <line x1=\"289\" y1=\"68\" x2=\"221\" y2=\"122\" stroke=\"#059669\" stroke-width=\"1.8\" stroke-dasharray=\"5,3\"/>\n  <line x1=\"252\" y1=\"90\" x2=\"252\" y2=\"210\" stroke=\"#059669\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/>\n  <text x=\"108\" y=\"155\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">f=6</text>\n  <text x=\"174\" y=\"114\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">f₀=11</text>\n  <text x=\"236\" y=\"60\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">f₁=18 (बहुलक)</text>\n  <text x=\"308\" y=\"100\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">f₂=13</text>\n  <text x=\"380\" y=\"144\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">f=7</text>\n  <text x=\"78\" y=\"228\" font-size=\"11\" fill=\"currentColor\">0</text>\n  <text x=\"145\" y=\"228\" font-size=\"11\" fill=\"currentColor\">10</text>\n  <text x=\"214\" y=\"228\" font-size=\"11\" fill=\"currentColor\">20</text>\n  <text x=\"282\" y=\"228\" font-size=\"11\" fill=\"currentColor\">30</text>\n  <text x=\"350\" y=\"228\" font-size=\"11\" fill=\"currentColor\">40</text>\n  <text x=\"418\" y=\"228\" font-size=\"11\" fill=\"currentColor\">50</text>\n  <text x=\"228\" y=\"246\" font-size=\"12\" font-weight=\"600\" fill=\"currentColor\">वर्ग अंतराल →</text>\n  <text x=\"232\" y=\"204\" font-size=\"10.5\" font-weight=\"700\" fill=\"#059669\">Z ≈ 25.8</text>\n  <text x=\"16\" y=\"135\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\" transform=\"rotate(-90 16 135)\">बारंबारता (f)</text>\n  <text x=\"348\" y=\"58\" font-size=\"11\" font-weight=\"600\" fill=\"#059669\">बहुलक = l + [(f₁−f₀)/(2f₁−f₀−f₂)]×h</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">चित्र 14.1: आयतचित्र द्वारा बहुलक वर्ग (20–30, सर्वाधिक बारंबारता f₁ = 18) एवं आलेखीय बहुलक अनुमान।</figcaption>\n</figure>\n\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">माप / विधि</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">सूत्र (Formula)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">प्रतीकों का अर्थ</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>माध्य (प्रत्यक्ष विधि)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>x̄ = Σfᵢxᵢ / Σfᵢ</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>xᵢ</code> = वर्ग चिह्न = <code>(ऊपरी + निचली सीमा)/2</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>माध्य (कल्पित माध्य)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>x̄ = a + (Σfᵢdᵢ / Σfᵢ)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>a</code> = कल्पित माध्य, <code>dᵢ = xᵢ − a</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>माध्य (पग-विचलन)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>x̄ = a + h × (Σfᵢuᵢ / Σfᵢ)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>uᵢ = (xᵢ − a)/h</code>, <code>h</code> = वर्ग माप</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>बहुलक (Mode, Z)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>Z = l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>f₁</code> = बहुलक वर्ग की बारंबारता; <code>f₀</code> पहले, <code>f₂</code> बाद की</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>माध्यक (Median, M)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>M = l + [(n/2 − cf)/f] × h</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>n = Σfᵢ</code>; <code>cf</code> = माध्यक वर्ग से ठीक पहले की संचयी बारंबारता</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>14.2 आनुभविक संबंध एवं तोरण (Ogive) के गुण</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #d97706;border-radius:8px;background:rgba(217,119,6,0.08);margin:12px 0;\">\n<p style=\"margin:0;\"><strong>सबसे महत्वपूर्ण बोर्ड सूत्र (Empirical Relation):</strong></p>\n<p style=\"font-size:17px;font-weight:700;margin:6px 0;\"><code>3 माध्यक = बहुलक + 2 माध्य</code> &nbsp;|&nbsp; अर्थात् &nbsp; <code>बहुलक = 3 माध्यक − 2 माध्य</code></p>\n</div>\n<ul>\n  <li><strong>तोरण (संचयी बारंबारता वक्र / Ogive):</strong> ‘से कम प्रकार’ के तोरण (बढ़ता वक्र) और ‘से अधिक प्रकार’ के तोरण (घटता वक्र) के <strong>प्रतिच्छेद बिंदु का x-निर्देशांक (भुज)</strong> सीधे <strong>माध्यक (Median)</strong> देता है।</li>\n  <li><strong>बहुलक की पहचान:</strong> आयतचित्र (Histogram) में सबसे ऊँचे आयत के अंदर विकर्ण रेखाओं के कटान बिंदु से x-अक्ष पर लंब गिराकर बहुलक अनुमानित किया जाता है।</li>\n  <li><strong>परिसर (Range):</strong> <code>अधिकतम मान − न्यूनतम मान</code>।</li>\n</ul>\n\n<h3>14.3 माध्य, माध्यक एवं बहुलक का तुलनात्मक चार्ट</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(5,150,105,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">विशेषता</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">माध्य (Mean)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">माध्यक (Median)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">बहुलक (Mode)</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">मूल अर्थ</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">सभी प्रेक्षणों का औसत</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">बढ़ते क्रम में मध्य मान</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">सर्वाधिक बार आने वाला मान</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">आलेखीय विधि</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">केवल गणना द्वारा</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">तोरण (Ogive) के कटान से</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">आयतचित्र (Histogram) से</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">चरम मानों का प्रभाव</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">अधिक प्रभावित</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">कम प्रभावित</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">अप्रभावित</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>14.4 चरणबद्ध हल किए गए संख्यात्मक उदाहरण (Worked Examples)</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 1 (आनुभविक सूत्र का अनुप्रयोग):</strong> यदि किसी बंटन का माध्य 20 और बहुलक 26 हो, तो उसका माध्यक ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> सूत्र: <code>3 माध्यक = बहुलक + 2 माध्य</code>।</p>\n<p>मान रखने पर: <code>3M = 26 + 2(20) = 26 + 40 = 66</code> ⇒ <code>M = 66 / 3 = 22</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 2 (अवर्गीकृत आँकड़ों का माध्यक):</strong> प्रेक्षणों 12, 8, 15, 10, 18, 6, 14 का माध्यक ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> पहले आरोही (बढ़ते) क्रम में लिखें: <code>6, 8, 10, 12, 14, 15, 18</code>।</p>\n<p>यहाँ कुल संख्या <code>n = 7</code> (विषम) है। मध्य पद = <code>(7 + 1)/2 = 4वाँ पद = 12</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 3 (वर्गीकृत आँकड़ों का बहुलक):</strong> किसी कक्षा में वर्ग अंतराल 20–30 की बारंबारता सर्वाधिक (<code>f₁ = 18</code>) है। इससे पहले के वर्ग (10–20) की बारंबारता <code>f₀ = 11</code> और बाद के वर्ग (30–40) की बारंबारता <code>f₂ = 13</code> है। बहुलक ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> यहाँ <code>l = 20</code>, <code>h = 10</code>, <code>f₁ = 18</code>, <code>f₀ = 11</code>, <code>f₂ = 13</code>।</p>\n<p><code>Z = 20 + [(18 − 11) / (2×18 − 11 − 13)] × 10 = 20 + [7 / (36 − 24)] × 10 = 20 + 70/12 = 20 + 5.83 = 25.83</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 4 (वर्गीकृत आँकड़ों का माध्य):</strong> वर्ग अंतराल 0–10, 10–20, 20–30 की बारंबारताएँ क्रमशः 2, 5, 3 हैं। प्रत्यक्ष विधि से माध्य ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> वर्ग चिह्न <code>xᵢ</code>: 5, 15, 25। गुणा <code>fᵢxᵢ</code>: <code>2×5=10</code>, <code>5×15=75</code>, <code>3×25=75</code>।</p>\n<p><code>Σfᵢxᵢ = 10 + 75 + 75 = 160</code> और <code>Σfᵢ = 2 + 5 + 3 = 10</code> ⇒ माध्य <code>x̄ = 160 / 10 = 16</code>।</p>\n</div>\n\n<h3>14.5 सामान्य गलतियाँ और परीक्षा सावधानियाँ (Common Traps)</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>अवर्गीकृत माध्यक में क्रम न बदलना:</strong> माध्यक निकालने से पहले आँकड़ों को हमेशा आरोही या अवरोही क्रम में अवश्य सजाएँ।</li>\n  <li><strong>cf गलत पंक्ति से लेना:</strong> माध्यक सूत्र में <code>cf</code> हमेशा माध्यक वर्ग से <strong>ठीक एक पंक्ति ऊपर</strong> की संचयी बारंबारता होती है।</li>\n  <li><strong>बहुलक सूत्र के हर में 2f₁ भूलना:</strong> हर में <code>2f₁ − f₀ − f₂</code> होता है, न कि <code>f₁ − f₀ − f₂</code>।</li>\n  <li><strong>वर्ग चिह्न (xᵢ) निकालने में त्रुटि:</strong> वर्ग चिह्न हमेशा दोनों सीमाओं का औसत <code>(l + u)/2</code> होता है, अंतर <code>(u − l)</code> नहीं।</li>\n  <li><strong>समावेशी वर्ग अंतराल:</strong> जैसे 1–10, 11–20 होने पर माध्यक/बहुलक लगाने से पहले 0.5 घटाएँ-जोड़ें (0.5–10.5, 10.5–20.5) ताकि अंतराल सतत हो जाएँ।</li>\n</ul>\n</div>\n\n<h3>14.6 Expected 2027 बोर्ड रणनीति</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>अपेक्षित प्रश्न पैटर्न (कुल ~4 अंक):</strong></p>\n<ul>\n  <li><strong>2 MCQ (1 अंक प्रत्येक):</strong> वर्ग चिह्न, <code>3 माध्यक = बहुलक + 2 माध्य</code>, तोरण से प्राप्त राशि (माध्यक), सरल अवर्गीकृत माध्य/माध्यक/बहुलक।</li>\n  <li><strong>1 लघु (2 अंक) या दीर्घ (5 अंक) सारणी प्रश्न:</strong> लुप्त बारंबारता (<code>x, y</code>) ज्ञात करना या वर्गीकृत आँकड़ों का माध्य/माध्यक/बहुलक निकालना।</li>\n</ul>\n</div>\n</section>",
+  "fullNotesHtmlEn": "<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>Chapter 14: Statistics (Mean, Median &amp; Mode)</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB Board Weightage (Expected 2027):</strong> Approximately <strong>4 Marks</strong> (2 objective MCQs plus a tabular short/long question). The <strong>empirical relation</strong> (<code>3 Median = Mode + 2 Mean</code>) and grouped-data formulas are among the highest-scoring topics in Class 10 Mathematics.\n</div>\n\n<h3>14.1 Standard Formulas for Measures of Central Tendency</h3>\n<p>For any grouped frequency distribution, central tendency is summarized using three measures: <strong>Mean</strong>, <strong>Median</strong>, and <strong>Mode</strong>.</p>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(5,150,105,0.04);\">\n<svg viewBox=\"0 0 560 265\" role=\"img\" aria-label=\"Histogram showing modal class and graphical mode estimation\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <text x=\"26\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Histogram of Grouped Data &amp; Modal Class Identification</text>\n  <line x1=\"60\" y1=\"210\" x2=\"500\" y2=\"210\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <line x1=\"60\" y1=\"45\" x2=\"60\" y2=\"210\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <rect x=\"85\" y=\"162\" width=\"68\" height=\"48\" fill=\"rgba(37,99,235,0.28)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <rect x=\"153\" y=\"122\" width=\"68\" height=\"88\" fill=\"rgba(37,99,235,0.28)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <rect x=\"221\" y=\"68\" width=\"68\" height=\"142\" fill=\"rgba(220,38,38,0.32)\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n  <rect x=\"289\" y=\"108\" width=\"68\" height=\"102\" fill=\"rgba(37,99,235,0.28)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <rect x=\"357\" y=\"152\" width=\"68\" height=\"58\" fill=\"rgba(37,99,235,0.28)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <line x1=\"221\" y1=\"68\" x2=\"289\" y2=\"108\" stroke=\"#059669\" stroke-width=\"1.8\" stroke-dasharray=\"5,3\"/>\n  <line x1=\"289\" y1=\"68\" x2=\"221\" y2=\"122\" stroke=\"#059669\" stroke-width=\"1.8\" stroke-dasharray=\"5,3\"/>\n  <line x1=\"252\" y1=\"90\" x2=\"252\" y2=\"210\" stroke=\"#059669\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/>\n  <text x=\"108\" y=\"155\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">f=6</text>\n  <text x=\"174\" y=\"114\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">f₀=11</text>\n  <text x=\"233\" y=\"60\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">f₁=18 (Modal)</text>\n  <text x=\"308\" y=\"100\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">f₂=13</text>\n  <text x=\"380\" y=\"144\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\">f=7</text>\n  <text x=\"78\" y=\"228\" font-size=\"11\" fill=\"currentColor\">0</text>\n  <text x=\"145\" y=\"228\" font-size=\"11\" fill=\"currentColor\">10</text>\n  <text x=\"214\" y=\"228\" font-size=\"11\" fill=\"currentColor\">20</text>\n  <text x=\"282\" y=\"228\" font-size=\"11\" fill=\"currentColor\">30</text>\n  <text x=\"350\" y=\"228\" font-size=\"11\" fill=\"currentColor\">40</text>\n  <text x=\"418\" y=\"228\" font-size=\"11\" fill=\"currentColor\">50</text>\n  <text x=\"220\" y=\"246\" font-size=\"12\" font-weight=\"600\" fill=\"currentColor\">Class Interval →</text>\n  <text x=\"232\" y=\"204\" font-size=\"10.5\" font-weight=\"700\" fill=\"#059669\">Z ≈ 25.8</text>\n  <text x=\"16\" y=\"135\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\" transform=\"rotate(-90 16 135)\">Frequency (f)</text>\n  <text x=\"342\" y=\"58\" font-size=\"11\" font-weight=\"600\" fill=\"#059669\">Mode = l + [(f₁−f₀)/(2f₁−f₀−f₂)]×h</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">Fig. 14.1: Histogram highlighting the modal class (20–30, max frequency f₁ = 18) and graphical mode estimate.</figcaption>\n</figure>\n\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Measure / Method</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Formula</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Symbol Meaning</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Mean (Direct Method)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>x̄ = Σfᵢxᵢ / Σfᵢ</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>xᵢ</code> = class mark = <code>(lower + upper)/2</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Mean (Assumed Mean)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>x̄ = a + (Σfᵢdᵢ / Σfᵢ)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>a</code> = assumed mean, <code>dᵢ = xᵢ − a</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Mean (Step-Deviation)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>x̄ = a + h × (Σfᵢuᵢ / Σfᵢ)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>uᵢ = (xᵢ − a)/h</code>, <code>h</code> = class width</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Mode (Z)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>Z = l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>f₁</code> = modal freq.; <code>f₀</code> preceding, <code>f₂</code> succeeding</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Median (M)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>M = l + [(n/2 − cf)/f] × h</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>n = Σfᵢ</code>; <code>cf</code> = cumulative freq. <em>before</em> median class</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>14.2 Empirical Relation &amp; Cumulative Frequency Curves (Ogives)</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #d97706;border-radius:8px;background:rgba(217,119,6,0.08);margin:12px 0;\">\n<p style=\"margin:0;\"><strong>Must-Memorize Board Identity (Empirical Relation):</strong></p>\n<p style=\"font-size:17px;font-weight:700;margin:6px 0;\"><code>3 Median = Mode + 2 Mean</code> &nbsp;|&nbsp; equivalently &nbsp; <code>Mode = 3 Median − 2 Mean</code></p>\n</div>\n<ul>\n  <li><strong>Ogives (Cumulative Frequency Curves):</strong> The <strong>x-coordinate (abscissa)</strong> of the intersection point of the 'less than' and 'more than' ogives gives the <strong>Median</strong>.</li>\n  <li><strong>Graphical Mode:</strong> In a histogram, crossing lines inside the tallest rectangle pinpoint the modal value on the x-axis.</li>\n  <li><strong>Range:</strong> <code>Maximum observation − Minimum observation</code>.</li>\n</ul>\n\n<h3>14.3 Comparison: Mean vs. Median vs. Mode</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(5,150,105,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Feature</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Mean</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Median</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Mode</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Meaning</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Arithmetic average</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Middle value when sorted</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Most frequent value</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Graphical tool</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Calculation only</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Ogive intersection</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Histogram</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Extreme values</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Highly sensitive</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Resistant</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Unaffected</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>14.4 Step-by-Step Worked Numericals</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 1 (Using Empirical Relation):</strong> If the mean of a distribution is 20 and the mode is 26, find its median.</p>\n<p><strong>Solution:</strong> <code>3 Median = Mode + 2 Mean</code> ⇒ <code>3M = 26 + 2(20) = 66</code> ⇒ <code>M = 22</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 2 (Median of Raw Data):</strong> Find the median of 12, 8, 15, 10, 18, 6, 14.</p>\n<p><strong>Solution:</strong> Arrange in ascending order: <code>6, 8, 10, 12, 14, 15, 18</code>.</p>\n<p>Here <code>n = 7</code> (odd). Median = <code>(7 + 1)/2 = 4th observation = 12</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 3 (Mode of Grouped Data):</strong> Modal class is 20–30 with frequency <code>f₁ = 18</code>. Preceding frequency <code>f₀ = 11</code> and succeeding frequency <code>f₂ = 13</code>. Calculate the mode.</p>\n<p><strong>Solution:</strong> Here <code>l = 20</code>, <code>h = 10</code>.</p>\n<p><code>Z = 20 + [(18 − 11)/(2×18 − 11 − 13)] × 10 = 20 + (7/12) × 10 = 20 + 5.83 = 25.83</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 4 (Direct Method Mean):</strong> Class intervals 0–10, 10–20, 20–30 have frequencies 2, 5, 3 respectively. Find the mean.</p>\n<p><strong>Solution:</strong> Class marks <code>xᵢ</code>: 5, 15, 25. Products <code>fᵢxᵢ</code>: <code>10, 75, 75</code>.</p>\n<p><code>Σfᵢxᵢ = 160</code> and <code>Σfᵢ = 10</code> ⇒ Mean <code>x̄ = 160 / 10 = 16</code>.</p>\n</div>\n\n<h3>14.5 Common Statistical Traps &amp; Errors</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>Forgetting to sort raw data for median:</strong> Always arrange values in ascending or descending order before selecting the middle term.</li>\n  <li><strong>Taking cf from the median class itself:</strong> Use the cumulative frequency of the class <strong>immediately preceding</strong> the median class.</li>\n  <li><strong>Denominator mistake in mode:</strong> It is <code>2f₁ − f₀ − f₂</code>, never <code>f₁ − f₀ − f₂</code>.</li>\n  <li><strong>Confusing class mark with class width:</strong> Class mark is <code>(lower + upper)/2</code>, while width is <code>upper − lower</code>.</li>\n  <li><strong>Inclusive intervals:</strong> Convert discontinuous classes (e.g., 1–10, 11–20) to continuous boundaries (0.5–10.5, 10.5–20.5) before computing median or mode.</li>\n</ul>\n</div>\n\n<h3>14.6 Expected 2027 Board Exam Strategy</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>Expected Paper Pattern (~4 Marks):</strong></p>\n<ul>\n  <li><strong>2 MCQs (1 mark each):</strong> Class mark, empirical formula <code>3 Median = Mode + 2 Mean</code>, ogive intersection (Median), quick raw-data mean/median/mode.</li>\n  <li><strong>1 Short (2 marks) or Long (5 marks) Table Question:</strong> Grouped mean/median/mode or finding missing frequency (<code>x</code>).</li>\n</ul>\n</div>\n</section>",
+  "unitLabelEn": "Unit V · Mensuration, Statistics & Probability",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-14-t1",
+      "code": "14.1",
+      "titleHi": "सांख्यिकी — मुख्य अवधारणाएँ",
+      "titleEn": "Statistics — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-14-t1-s1",
+          "code": "14.1.1",
+          "titleHi": "आँकड़े",
+          "titleEn": "Data"
+        },
+        {
+          "id": "mathematics10-14-t1-s2",
+          "code": "14.1.2",
+          "titleHi": "बारंबारता",
+          "titleEn": "Frequency"
+        },
+        {
+          "id": "mathematics10-14-t1-s3",
+          "code": "14.1.3",
+          "titleHi": "वर्ग अंतराल",
+          "titleEn": "Class interval"
+        },
+        {
+          "id": "mathematics10-14-t1-s4",
+          "code": "14.1.4",
+          "titleHi": "संचयी बारंबारता",
+          "titleEn": "Cumulative frequency"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-14-t2",
+      "code": "14.2",
+      "titleHi": "सांख्यिकी — प्रमुख तथ्य",
+      "titleEn": "Statistics — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-14-t2-s1",
+          "code": "14.2.1",
+          "titleHi": "माध्य",
+          "titleEn": "Mean"
+        },
+        {
+          "id": "mathematics10-14-t2-s2",
+          "code": "14.2.2",
+          "titleHi": "माध्यिका",
+          "titleEn": "Median"
+        },
+        {
+          "id": "mathematics10-14-t2-s3",
+          "code": "14.2.3",
+          "titleHi": "बहुलक",
+          "titleEn": "Mode"
+        }
+      ]
+    }
+  ],
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "mathematics10-14-27m1",
+        "chapterId": 14,
+        "chapterTitle": "सांख्यिकी",
+        "chapterTitleEn": "Statistics",
+        "topicId": "mathematics10-14-t1",
+        "subTopicId": "mathematics10-14-t1-s1",
+        "topicCode": "14.1.1",
+        "layer": 1,
+        "difficulty": "vvi",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "questionType": "mcq",
+        "q": "माध्य, माध्यक और बहुलक के बीच सही आनुभविक संबंध कौन-सा है?",
+        "question": "माध्य, माध्यक और बहुलक के बीच सही आनुभविक संबंध कौन-सा है?",
+        "questionEn": "Which is the correct empirical relationship among mean, median and mode?",
+        "options": [
+          "बहुलक = 3 माध्यक − 2 माध्य",
+          "बहुलक = 2 माध्यक − 3 माध्य",
+          "3 माध्य = बहुलक + 2 माध्यक",
+          "माध्यक = 3 बहुलक − 2 माध्य"
+        ],
+        "optionsEn": [
+          "Mode = 3 Median − 2 Mean",
+          "Mode = 2 Median − 3 Mean",
+          "3 Mean = Mode + 2 Median",
+          "Median = 3 Mode − 2 Mean"
+        ],
+        "ans": "बहुलक = 3 माध्यक − 2 माध्य",
+        "correctIndex": 0,
+        "exp": "आनुभविक सूत्र: 3 माध्यक = बहुलक + 2 माध्य ⇒ बहुलक = 3 माध्यक − 2 माध्य।",
+        "explanation": "आनुभविक सूत्र: 3 माध्यक = बहुलक + 2 माध्य ⇒ बहुलक = 3 माध्यक − 2 माध्य।",
+        "explanationEn": "Empirical relation: 3 Median = Mode + 2 Mean ⇒ Mode = 3 Median − 2 Mean."
+      },
+      {
+        "id": "mathematics10-14-27m2",
+        "chapterId": 14,
+        "chapterTitle": "सांख्यिकी",
+        "chapterTitleEn": "Statistics",
+        "topicId": "mathematics10-14-t1",
+        "subTopicId": "mathematics10-14-t1-s1",
+        "topicCode": "14.1.2",
+        "layer": 1,
+        "difficulty": "vvi",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "questionType": "mcq",
+        "q": "‘से कम प्रकार’ और ‘से अधिक प्रकार’ के तोरणों (Ogives) के प्रतिच्छेद बिंदु के भुज (x-निर्देशांक) से क्या प्राप्त होता है?",
+        "question": "‘से कम प्रकार’ और ‘से अधिक प्रकार’ के तोरणों (Ogives) के प्रतिच्छेद बिंदु के भुज (x-निर्देशांक) से क्या प्राप्त होता है?",
+        "questionEn": "The x-coordinate (abscissa) of the intersection of 'less than' and 'more than' ogives gives the:",
+        "options": [
+          "माध्य",
+          "माध्यक",
+          "बहुलक",
+          "परिसर"
+        ],
+        "optionsEn": [
+          "Mean",
+          "Median",
+          "Mode",
+          "Range"
+        ],
+        "ans": "माध्यक",
+        "correctIndex": 1,
+        "exp": "दोनों तोरणों के कटान बिंदु का x-निर्देशांक माध्यक (Median) दर्शाता है।",
+        "explanation": "दोनों तोरणों के कटान बिंदु का x-निर्देशांक माध्यक (Median) दर्शाता है।",
+        "explanationEn": "The intersection abscissa of the two ogives directly yields the median."
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "mathematics10-14-27sq1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "question": "माध्य, माध्यक और बहुलक में आनुभविक संबंध लिखिए। यदि माध्य = 24 और बहुलक = 30 हो, तो माध्यक ज्ञात कीजिए।",
+        "questionEn": "State the empirical relationship between mean, median and mode. If mean = 24 and mode = 30, find the median.",
+        "answerPoints": [
+          "आनुभविक संबंध: 3 माध्यक = बहुलक + 2 माध्य।",
+          "3M = 30 + 2(24) = 30 + 48 = 78 ⇒ M = 78 / 3 = 26।"
+        ],
+        "answerPointsEn": [
+          "Empirical relation: 3 Median = Mode + 2 Mean.",
+          "3M = 30 + 2(24) = 78 ⇒ M = 26."
+        ]
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "mathematics10-14-27lq1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "question": "निम्नलिखित बारंबारता बंटन का माध्य प्रत्यक्ष विधि से ज्ञात कीजिए: वर्ग 0–10 (f=2), 10–20 (f=5), 20–30 (f=3)। (5 अंक)",
+        "questionEn": "Find the mean of the following grouped data by direct method: 0–10 (f=2), 10–20 (f=5), 20–30 (f=3). (5 marks)",
+        "answerPoints": [
+          "[1 अंक] वर्ग चिह्न xᵢ = (l + u)/2 ⇒ 0–10: 5, 10–20: 15, 20–30: 25।",
+          "[1 अंक] गुणनफल fᵢxᵢ: 2×5 = 10, 5×15 = 75, 3×25 = 75।",
+          "[1 अंक] कुल बारंबारता Σfᵢ = 2 + 5 + 3 = 10।",
+          "[1 अंक] कुल योग Σfᵢxᵢ = 10 + 75 + 75 = 160।",
+          "[1 अंक] सूत्र x̄ = Σfᵢxᵢ / Σfᵢ = 160 / 10 = 16।"
+        ],
+        "answerPointsEn": [
+          "[1 mark] Class marks xᵢ: 5, 15, 25.",
+          "[1 mark] Products fᵢxᵢ: 2×5 = 10, 5×15 = 75, 3×25 = 75.",
+          "[1 mark] Total frequency Σfᵢ = 2 + 5 + 3 = 10.",
+          "[1 mark] Total Σfᵢxᵢ = 10 + 75 + 75 = 160.",
+          "[1 mark] Mean x̄ = Σfᵢxᵢ / Σfᵢ = 160 / 10 = 16."
+        ]
+      }
+    ]
+  }
+}

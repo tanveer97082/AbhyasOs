@@ -1,0 +1,474 @@
+{
+  "id": 9,
+  "unitId": "hin-u1",
+  "unitLabel": "गद्य खंड (दिगंत भाग 2)",
+  "titleHindi": "9. प्रगीत और समाज (नामवर सिंह)",
+  "titleEnglish": "Pragit aur Samaj (Namvar Singh)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "आलोचक नामवर सिंह का निबंध जो आधुनिक हिंदी कविता में प्रगीतात्मकता और सामाजिक यथार्थ के संबंध की विवेचना करता है।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "आलोचक नामवर सिंह का निबंध जो आधुनिक हिंदी कविता में प्रगीतात्मकता और सामाजिक यथार्थ के संबंध की विवेचना करता है।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "आलोचक नामवर सिंह का निबंध जो आधुनिक हिंदी कविता में प्रगीतात्मकता और सामाजिक यथार्थ के संबंध की विवेचना करता है।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "9. प्रगीत और समाज (नामवर सिंह)"
+      ],
+      [
+        "खंड",
+        "गद्य खंड (दिगंत भाग 2)"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "आलोचक नामवर सिंह का निबंध जो आधुनिक हिंदी कविता में प्रगीतात्मकता और सामाजिक यथार्थ के संबंध की विवेचना करता है।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch9-mcq-1",
+      "q": "\"प्रगीत और समाज\" के लेखक कौन हैं?",
+      "options": [
+        "नामवर सिंह",
+        "रामविलास शर्मा",
+        "हजारी प्रसाद द्विवेदी",
+        "अज्ञेय"
+      ],
+      "ans": 0,
+      "exp": "नामवर सिंह इसके लेखक हैं।",
+      "explanation": "नामवर सिंह इसके लेखक हैं।",
+      "question": "\"प्रगीत और समाज\" के लेखक कौन हैं?",
+      "correctIndex": 0,
+      "questionEn": "Who is the author of “Pragit aur Samaj”?",
+      "optionsEn": [
+        "Namvar Singh",
+        "Ramvilas Sharma",
+        "Hazari Prasad Dwivedi",
+        "Agyeya"
+      ],
+      "explanationEn": "Namvar Singh is its author.",
+      "questionType": "mcq",
+      "topicId": "hin-9-t1",
+      "topicCode": "9.1",
+      "subTopicId": "hin-9-t1-s1"
+    },
+    {
+      "id": "hin-ch9-mcq-2",
+      "q": "नामवर सिंह किस रूप में प्रसिद्ध हैं?",
+      "question": "नामवर सिंह किस रूप में प्रसिद्ध हैं?",
+      "questionEn": "In what capacity is Namvar Singh famous?",
+      "options": [
+        "कवि",
+        "उपन्यासकार",
+        "नाटककार",
+        "आलोचक"
+      ],
+      "optionsEn": [
+        "Poet",
+        "Novelist",
+        "Dramatist",
+        "Critic"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "पाठ नामवर सिंह को आलोचक बताता है।",
+      "explanation": "पाठ नामवर सिंह को आलोचक बताता है।",
+      "explanationEn": "The lesson calls Namvar Singh a critic.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-9-t1",
+      "topicCode": "9.1"
+    },
+    {
+      "id": "hin-ch9-mcq-3",
+      "q": "“प्रगीत और समाज” किस विधा की रचना है?",
+      "question": "“प्रगीत और समाज” किस विधा की रचना है?",
+      "questionEn": "Of which genre is “Pragit aur Samaj”?",
+      "options": [
+        "आलोचनात्मक निबंध",
+        "कहानी",
+        "एकांकी",
+        "आत्मकथा"
+      ],
+      "optionsEn": [
+        "A critical essay",
+        "Story",
+        "Ekanki",
+        "Autobiography"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "यह आलोचक नामवर सिंह का निबंध है।",
+      "explanation": "यह आलोचक नामवर सिंह का निबंध है।",
+      "explanationEn": "This is critic Namvar Singh's essay.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-9-t1",
+      "topicCode": "9.1"
+    },
+    {
+      "id": "hin-ch9-mcq-4",
+      "q": "प्रगीत में कवि क्या व्यक्त करता है?",
+      "question": "प्रगीत में कवि क्या व्यक्त करता है?",
+      "questionEn": "What does the poet express in a pragit?",
+      "options": [
+        "केवल प्रकृति-वर्णन",
+        "व्यक्तिगत सुख-दुःख और आंतरिक अनुभूति",
+        "केवल युद्ध-वर्णन",
+        "केवल नीति-उपदेश"
+      ],
+      "optionsEn": [
+        "Only description of nature",
+        "His personal joys and sorrows and inner experience",
+        "Only description of war",
+        "Only moral instruction"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "प्रगीत में व्यक्तिगत सुख-दुःख और आंतरिक अनुभूति संगीत के साथ व्यक्त होती है।",
+      "explanation": "प्रगीत में व्यक्तिगत सुख-दुःख और आंतरिक अनुभूति संगीत के साथ व्यक्त होती है।",
+      "explanationEn": "In a pragit personal joys and sorrows and inner experience are expressed with music.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-9-t1",
+      "topicCode": "9.1"
+    },
+    {
+      "id": "hin-ch9-mcq-5",
+      "q": "प्रगीत का अनिवार्य तत्त्व कौन-सा बताया गया है?",
+      "question": "प्रगीत का अनिवार्य तत्त्व कौन-सा बताया गया है?",
+      "questionEn": "Which element is stated essential in a pragit?",
+      "options": [
+        "केवल लंबाई",
+        "केवल छंद-बंधन",
+        "संगीतात्मकता",
+        "केवल अलंकार"
+      ],
+      "optionsEn": [
+        "Only length",
+        "Only metre-binding",
+        "Musicality",
+        "Only figures of speech"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "संगीत के साथ अभिव्यक्ति प्रगीत की पहचान है।",
+      "explanation": "संगीत के साथ अभिव्यक्ति प्रगीत की पहचान है।",
+      "explanationEn": "Expression with music is the identity of a pragit.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-9-t1",
+      "topicCode": "9.1"
+    },
+    {
+      "id": "hin-ch9-mcq-6",
+      "q": "निबंध के अनुसार प्रगीत किससे जुड़ा होता है?",
+      "question": "निबंध के अनुसार प्रगीत किससे जुड़ा होता है?",
+      "questionEn": "According to the essay, with what is a pragit joined?",
+      "options": [
+        "केवल कवि के मन से",
+        "केवल प्रकृति से",
+        "किसी से नहीं",
+        "सामाजिक चेतना और युग के यथार्थ से"
+      ],
+      "optionsEn": [
+        "Only with the poet's mind",
+        "Only with nature",
+        "With nothing",
+        "With social consciousness and the reality of the age"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "प्रगीत में सामाजिक चेतना और युग का यथार्थ गहराई से जुड़ा होता है।",
+      "explanation": "प्रगीत में सामाजिक चेतना और युग का यथार्थ गहराई से जुड़ा होता है।",
+      "explanationEn": "Social consciousness and the reality of the age are deeply joined in a pragit.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-9-t1",
+      "topicCode": "9.1"
+    },
+    {
+      "id": "hin-ch9-mcq-7",
+      "q": "आधुनिक हिंदी कविता के संदर्भ में निबंध किस संबंध की विवेचना करता है?",
+      "question": "आधुनिक हिंदी कविता के संदर्भ में निबंध किस संबंध की विवेचना करता है?",
+      "questionEn": "In the context of modern Hindi poetry, which relation does the essay examine?",
+      "options": [
+        "प्रगीतात्मकता और सामाजिक यथार्थ के संबंध की",
+        "कविता और अनुवाद के संबंध की",
+        "कविता और संगीत-वाद्य के संबंध की",
+        "कविता और राजनीति दल के संबंध की"
+      ],
+      "optionsEn": [
+        "The relation of lyricality and social reality",
+        "The relation of poetry and translation",
+        "The relation of poetry and musical instruments",
+        "The relation of poetry and political parties"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "निबंध प्रगीतात्मकता और सामाजिक यथार्थ के संबंध की विवेचना करता है।",
+      "explanation": "निबंध प्रगीतात्मकता और सामाजिक यथार्थ के संबंध की विवेचना करता है।",
+      "explanationEn": "The essay examines the relation of lyricality and social reality.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch9-mcq-8",
+      "q": "निम्न में से कौन-सा कथन सही नहीं है?",
+      "question": "निम्न में से कौन-सा कथन सही नहीं है?",
+      "questionEn": "Which of the following statements is NOT correct?",
+      "options": [
+        "प्रगीत गीतिकाव्य है",
+        "प्रगीत का समाज से कोई संबंध नहीं होता",
+        "प्रगीत में व्यक्तिगत अनुभूति व्यक्त होती है",
+        "प्रगीत में युग-यथार्थ जुड़ा होता है"
+      ],
+      "optionsEn": [
+        "A pragit is lyric poetry",
+        "A pragit has no relation to society",
+        "Personal experience is expressed in a pragit",
+        "Reality of the age is joined in a pragit"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "समाज से असंबंध वाला कथन निबंध के तर्क के विरुद्ध है।",
+      "explanation": "समाज से असंबंध वाला कथन निबंध के तर्क के विरुद्ध है।",
+      "explanationEn": "The no-relation statement is against the argument of the essay.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch9-mcq-9",
+      "q": "‘प्रगीत’ शब्द का सामान्य अर्थ क्या है?",
+      "question": "‘प्रगीत’ शब्द का सामान्य अर्थ क्या है?",
+      "questionEn": "What is the general meaning of the word ‘pragit’?",
+      "options": [
+        "केवल लोकगीत",
+        "केवल भजन",
+        "गीत जैसा भावपूर्ण काव्य",
+        "केवल शोकगीत"
+      ],
+      "optionsEn": [
+        "Merely a folk song",
+        "Merely a bhajan",
+        "Emotional poetry like a song",
+        "Merely an elegy"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "प्रगीत गीतिकाव्य का रूप है, जिसमें अनुभूति संगीत के साथ आती है।",
+      "explanation": "प्रगीत गीतिकाव्य का रूप है, जिसमें अनुभूति संगीत के साथ आती है।",
+      "explanationEn": "A pragit is a form of lyric poetry in which experience comes with music.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-9-t1",
+      "topicCode": "9.1"
+    },
+    {
+      "id": "hin-ch9-mcq-10",
+      "q": "कवि का ‘मैं’ निबंध के अनुसार कैसा होता है?",
+      "question": "कवि का ‘मैं’ निबंध के अनुसार कैसा होता है?",
+      "questionEn": "How is the poet's ‘I’ according to the essay?",
+      "options": [
+        "समाज से पूर्णतः कटा हुआ",
+        "केवल अतीत से जुड़ा",
+        "केवल प्रकृति से जुड़ा",
+        "समाज से जुड़ा हुआ, कटा हुआ नहीं"
+      ],
+      "optionsEn": [
+        "Completely cut off from society",
+        "Joined only to the past",
+        "Joined only to nature",
+        "Joined to society, not cut off"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "कवि के सुख-दुःख में युग और समाज की छाप होती है।",
+      "explanation": "कवि के सुख-दुःख में युग और समाज की छाप होती है।",
+      "explanationEn": "The stamp of the age and society is in the poet's joys and sorrows.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch9-mcq-11",
+      "q": "इस निबंध से किस प्रकार का प्रश्न मुख्यतः अपेक्षित है?",
+      "question": "इस निबंध से किस प्रकार का प्रश्न मुख्यतः अपेक्षित है?",
+      "questionEn": "What type of question is chiefly expected from this essay?",
+      "options": [
+        "सारांश/परिभाषा (प्रगीत किसे कहते हैं?)",
+        "कथा-सारांश",
+        "चरित्र-चित्रण",
+        "संवाद-लेखन"
+      ],
+      "optionsEn": [
+        "Summary/definition (What is a pragit?)",
+        "Story summary",
+        "Character portrayal",
+        "Dialogue writing"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "आलोचनात्मक निबंध से सारांश और परिभाषा प्रश्न बनते हैं।",
+      "explanation": "आलोचनात्मक निबंध से सारांश और परिभाषा प्रश्न बनते हैं।",
+      "explanationEn": "From a critical essay, summary and definition questions are formed.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-9-t2",
+      "topicCode": "9.2",
+      "subTopicId": "hin-9-t2-s3"
+    },
+    {
+      "id": "hin-ch9-mcq-12",
+      "q": "निबंधकार का नाम चुनें — ‘प्रगीत और समाज’:",
+      "question": "निबंधकार का नाम चुनें — ‘प्रगीत और समाज’:",
+      "questionEn": "Choose the essayist's name - ‘Pragit aur Samaj’:",
+      "options": [
+        "रघुवीर सहाय",
+        "नामवर सिंह",
+        "ज्ञानेंद्रपति",
+        "अशोक वाजपेयी"
+      ],
+      "optionsEn": [
+        "Raghuvir Sahay",
+        "Namvar Singh",
+        "Gyanendrapati",
+        "Ashok Vajpeyi"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "नामवर सिंह इस निबंध के लेखक हैं।",
+      "explanation": "नामवर सिंह इस निबंध के लेखक हैं।",
+      "explanationEn": "Namvar Singh is the author of this essay.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-9-t1",
+      "topicCode": "9.1"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch9-sq-1",
+      "q": "प्रगीत किसे कहते हैं?",
+      "a": "वह गीतिकाव्य जिसमें कवि अपने व्यक्तिगत सुख-दुःख और आंतरिक अनुभूति को संगीत के साथ व्यक्त करता है।",
+      "marks": 2,
+      "answerPoints": [
+        "वह गीतिकाव्य जिसमें कवि अपने व्यक्तिगत सुख-दुःख और आंतरिक अनुभूति को संगीत के साथ व्यक्त करता है।"
+      ],
+      "questionEn": "What is a pragit (lyrical poem)?",
+      "answerPointsEn": [
+        "That lyric poetry in which the poet expresses his personal joys and sorrows and inner experience with music."
+      ],
+      "topicId": "hin-9-t1",
+      "topicCode": "9.1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch9-lq-1",
+      "q": "\"प्रगीत और समाज\" निबंध का सारांश लिखें।",
+      "a": "नामवर सिंह सिद्ध करते हैं कि प्रगीत केवल व्यक्तिगत भावना नहीं, बल्कि उसमें सामाजिक चेतना और युग का यथार्थ भी गहराई से जुड़ा होता है।",
+      "marks": 5,
+      "answerPoints": [
+        "नामवर सिंह सिद्ध करते हैं कि प्रगीत केवल व्यक्तिगत भावना नहीं, बल्कि उसमें सामाजिक चेतना और युग का यथार्थ भी गहराई से जुड़ा होता है।"
+      ],
+      "questionEn": "Write the summary of the essay “Pragit aur Samaj”.",
+      "answerPointsEn": [
+        "Namvar Singh proves that the lyrical poem is not merely personal feeling; rather, social consciousness and the reality of the age are also deeply joined in it."
+      ],
+      "topicId": "hin-9-t1",
+      "topicCode": "9.1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Pragit aur Samaj (Namvar Singh) का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>9. प्रगीत और समाज (नामवर सिंह)</h2><p>“प्रगीत और समाज” आलोचक नामवर सिंह का निबंध है, जो आधुनिक हिंदी कविता में प्रगीतात्मकता और सामाजिक यथार्थ के संबंध की विवेचना करता है। निबंध का मुख्य तर्क है कि प्रगीत केवल व्यक्तिगत भावना नहीं होता — उसमें सामाजिक चेतना और युग का यथार्थ भी गहराई से जुड़ा होता है।</p><h3>परिचय (Overview)</h3><p>आलोचक नामवर सिंह का निबंध जो आधुनिक हिंदी कविता में प्रगीतात्मकता और सामाजिक यथार्थ के संबंध की विवेचना करता है।</p><h3>लेखक-परिचय</h3><p>नामवर सिंह हिंदी के आलोचक के रूप में प्रसिद्ध हैं — प्रस्तुत पाठ उनका आलोचनात्मक निबंध है, रचनात्मक कविता नहीं। ‘आलोचक’ शब्द ही परीक्षा का संकेत है: प्रश्न पूछेगा कि लेखक किस रूप में जाने जाते हैं, उत्तर — आलोचक।</p><h3>प्रगीत की परिभाषा</h3><p>प्रगीत वह गीतिकाव्य है जिसमें कवि अपने व्यक्तिगत सुख-दुःख और आंतरिक अनुभूति को संगीत के साथ व्यक्त करता है। परिभाषा के तीन तत्त्व याद रखें: व्यक्तिगत अनुभूति, सुख-दुःख की अभिव्यक्ति और संगीतात्मकता। Short Question ठीक इसी परिभाषा पर आधारित है।</p><h3>प्रगीत और समाज का संबंध</h3><p>नामवर सिंह सिद्ध करते हैं कि प्रगीत केवल व्यक्तिगत भावना नहीं, बल्कि उसमें सामाजिक चेतना और युग का यथार्थ भी गहराई से जुड़ा होता है। अर्थात् कवि का ‘मैं’ समाज से कटा हुआ नहीं होता — उसके सुख-दुःख में युग की छाप होती है। यही निबंध का केंद्रीय तर्क है।</p><h3>परीक्षा-योग्य बिंदु</h3><ul><li>परिभाषा-त्रिकोण: व्यक्तिगत अनुभूति + सुख-दुःख + संगीत।</li><li>केंद्रीय तर्क: प्रगीत = व्यक्तिगत भावना + सामाजिक चेतना + युग-यथार्थ।</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>आलोचक नामवर सिंह का निबंध जो आधुनिक हिंदी कविता में प्रगीतात्मकता और सामाजिक यथार्थ के संबंध की विवेचना करता है।</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>आलोचक नामवर सिंह का निबंध जो आधुनिक हिंदी कविता में प्रगीतात्मकता और सामाजिक यथार्थ के संबंध की विवेचना करता है।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>9. प्रगीत और समाज (नामवर सिंह)</td></tr><tr><td>खंड</td><td>गद्य खंड (दिगंत भाग 2)</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>वह गीतिकाव्य जिसमें कवि अपने व्यक्तिगत सुख-दुःख और आंतरिक अनुभूति को संगीत के साथ व्यक्त करता है।</li><li>नामवर सिंह सिद्ध करते हैं कि प्रगीत केवल व्यक्तिगत भावना नहीं, बल्कि उसमें सामाजिक चेतना और युग का यथार्थ भी गहराई से जुड़ा होता है।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>प्रगीत — गीतिकाव्य का एक रूप</li><li>गीतिकाव्य — संगीतात्मक काव्य</li><li>प्रगीतात्मकता — प्रगीत-भाव का होना</li><li>सामाजिक यथार्थ — समाज की वास्तविक स्थिति</li><li>आलोचक — समीक्षक / विश्लेषक</li><li>आंतरिक अनुभूति — भीतर का अनुभव</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>प्रगीत किसे कहते हैं? — व्यक्तिगत अनुभूति + संगीत वाली परिभाषा लिखें।</li><li>नामवर सिंह किस रूप में प्रसिद्ध हैं? — आलोचक लिखें।</li><li>प्रगीत और समाज का संबंध क्या है? — सामाजिक चेतना और युग-यथार्थ का संबंध लिखें।</li><li>निबंध किस संबंध की विवेचना करता है? — प्रगीतात्मकता और सामाजिक यथार्थ लिखें।</li><li>निबंध का सारांश लिखें — परिभाषा, तत्त्व, केंद्रीय तर्क लिखें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>नामवर सिंह आलोचक हैं — कवि के रूप में उत्तर न लिखें।</li><li>प्रगीत केवल व्यक्तिगत नहीं है — सामाजिक चेतना भी जुड़ी है।</li><li>परिभाषा में संगीतात्मकता अनिवार्य तत्त्व है।</li><li>आलोचक नामवर सिंह का निबंध जो आधुनिक हिंदी कविता में प्रगीतात्मकता और सामाजिक यथार्थ के संबंध की विवेचना करता है।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>इस निबंध से सारांश या परिभाषा (3–5 अंक) अपेक्षित है। उत्तर में आलोचक-परिचय, प्रगीत-परिभाषा और समाज-संबंध का तर्क अवश्य लिखें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में लेखक और विधा लिखें; (2) केंद्रीय भाव/घटना को क्रम से तीन-चार बिंदुओं में विकसित करें — तथ्य-तालिका और मुख्य बिंदुओं का क्रम ही उत्तर की रूपरेखा है; (3) अंत में एक निष्कर्षात्मक पंक्ति लिखें। लंबी भूमिका से बचें — इस खंड में अंक तथ्यों के क्रम से मिलते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Pragit aur Samaj (Namvar Singh) का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Pragit aur Samaj (Namvar Singh)</h2><p>“Pragit aur Samaj” is an essay of the critic Namvar Singh, which examines the relation between lyricality and social reality in modern Hindi poetry. The main argument of the essay is that the lyrical poem is not merely personal feeling - social consciousness and the reality of the age are also deeply joined in it.</p><h3>Introduction (Overview)</h3><p>Critic Namvar Singh's essay examining the relation of lyricality and social reality in modern Hindi poetry.</p><h3>Author introduction</h3><p>Namvar Singh is famous as a critic of Hindi - the present lesson is his critical essay, not creative poetry. The word ‘critic’ itself is the hint of the examination: if asked in what capacity the author is known, the answer is - critic.</p><h3>Definition of the lyrical poem</h3><p>A lyrical poem (pragit) is that lyric poetry in which the poet expresses his personal joys and sorrows and inner experience with music. Remember the three elements of the definition: personal experience, expression of joy-sorrow and musicality. The short question is based on this very definition.</p><h3>Relation of the lyrical poem and society</h3><p>Namvar Singh proves that the lyrical poem is not merely personal feeling; rather, social consciousness and the reality of the age are also deeply joined in it. That is, the poet's ‘I’ is not cut off from society - the stamp of the age is in his joys and sorrows. This is the central argument of the essay.</p><h3>Examination-worthy points</h3><ul><li>Definition triangle: personal experience + joy-sorrow + music.</li><li>Central argument: the lyrical poem = personal feeling + social consciousness + reality of the age.</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Pragit — a form of lyric poetry</li><li>Gitikavya — musical poetry</li><li>Pragitatmakata — having the lyrical quality</li><li>Samajik yatharth — the real condition of society</li><li>Aalochak — a critic/analyst</li><li>Aantarik anubhooti — inner experience</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>What is a pragit? - write the definition with personal experience + music.</li><li>In what capacity is Namvar Singh famous? - write critic.</li><li>What is the relation of pragit and society? - write the relation of social consciousness and reality of the age.</li><li>Which relation does the essay examine? - write lyricality and social reality.</li><li>Write the summary of the essay - write definition, elements, central argument.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>Namvar Singh is a critic - do not write the answer as a poet.</li><li>The lyrical poem is not merely personal - social consciousness is also joined.</li><li>Musicality is an essential element in the definition.</li></ul><h3>Exam Writing Expansion</h3><p>Summary or definition (3-5 marks) is expected from this essay. In the answer definitely write the introduction as a critic, the definition of the lyrical poem and the argument of its relation to society.</p><p>Answer-writing method: (1) write the author and genre in the first line; (2) develop the central idea/event in three-four points in order - the order of the fact table and key points is itself the outline of the answer; (3) end with one concluding line. Avoid a long introduction - in this section marks come from the order of facts.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Pragit aur Samaj (Namvar Singh) का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — Summary or definition (3-5 marks) is expected from this essay. In the answer definitely write the introduction as a critic, the definition of the lyrical poem and the argument of its relation to society.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-9-t1",
+      "code": "9.1",
+      "titleHi": "9. प्रगीत और समाज (नामवर सिंह) — मुख्य अवधारणाएँ",
+      "titleEn": "Pragit aur Samaj (Namvar Singh) — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-9-t1-s1",
+          "code": "9.1.1",
+          "titleHi": "लेखक/कवि परिचय",
+          "titleEn": "Author introduction"
+        },
+        {
+          "id": "hin-9-t1-s2",
+          "code": "9.1.2",
+          "titleHi": "केंद्रीय भाव/विषय",
+          "titleEn": "Central idea"
+        },
+        {
+          "id": "hin-9-t1-s3",
+          "code": "9.1.3",
+          "titleHi": "पाठ का सारांश",
+          "titleEn": "Summary of the lesson"
+        },
+        {
+          "id": "hin-9-t1-s4",
+          "code": "9.1.4",
+          "titleHi": "शब्दावली और परिभाषाएँ",
+          "titleEn": "Vocabulary and definitions"
+        }
+      ]
+    },
+    {
+      "id": "hin-9-t2",
+      "code": "9.2",
+      "titleHi": "9. प्रगीत और समाज (नामवर सिंह) — प्रमुख तथ्य",
+      "titleEn": "Pragit aur Samaj (Namvar Singh) — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-9-t2-s1",
+          "code": "9.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-9-t2-s2",
+          "code": "9.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-9-t2-s3",
+          "code": "9.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-9-t2-s4",
+          "code": "9.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,481 @@
+{
+  "id": 19,
+  "unitId": "hin-u2",
+  "unitLabel": "काव्य खंड (दिगंत भाग 2)",
+  "titleHindi": "19. तुमुल कोलाहल कलह में (जयशंकर प्रसाद)",
+  "titleEnglish": "Tumul Kolahal Kalah Mein (Prasad)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "कामायनी से संकलित इस गीत में श्रद्धा स्वयं को मन के अशांत जीवन की शांति और आशा की किरण बताती है।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "कामायनी से संकलित इस गीत में श्रद्धा स्वयं को मन के अशांत जीवन की शांति और आशा की किरण बताती है।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "कामायनी से संकलित इस गीत में श्रद्धा स्वयं को मन के अशांत जीवन की शांति और आशा की किरण बताती है।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "19. तुमुल कोलाहल कलह में (जयशंकर प्रसाद)"
+      ],
+      [
+        "खंड",
+        "काव्य खंड (दिगंत भाग 2)"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "कामायनी से संकलित इस गीत में श्रद्धा स्वयं को मन के अशांत जीवन की शांति और आशा की किरण बताती है।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch19-mcq-1",
+      "q": "\"तुमुल कोलाहल कलह में\" किस महाकाव्य से लिया गया है?",
+      "options": [
+        "साकेत",
+        "कामायनी",
+        "पद्मावत",
+        "रामचरितमानस"
+      ],
+      "ans": 1,
+      "exp": "यह कामायनी से लिया गया है।",
+      "explanation": "यह कामायनी से लिया गया है।",
+      "question": "\"तुमुल कोलाहल कलह में\" किस महाकाव्य से लिया गया है?",
+      "correctIndex": 1,
+      "questionEn": "“Tumul Kolahal Kalah Mein” is taken from which mahakavya?",
+      "optionsEn": [
+        "Saket",
+        "Kamayani",
+        "Padmavat",
+        "Ramcharitmanas"
+      ],
+      "explanationEn": "It is taken from Kamayani.",
+      "questionType": "mcq",
+      "topicId": "hin-19-t1",
+      "topicCode": "19.1"
+    },
+    {
+      "id": "hin-ch19-mcq-2",
+      "q": "“तुमुल कोलाहल कलह में” के कवि कौन हैं?",
+      "question": "“तुमुल कोलाहल कलह में” के कवि कौन हैं?",
+      "questionEn": "Who is the poet of “Tumul Kolahal Kalah Mein”?",
+      "options": [
+        "जयशंकर प्रसाद",
+        "सुभद्रा कुमारी चौहान",
+        "शमशेर बहादुर सिंह",
+        "मुक्तिबोध"
+      ],
+      "optionsEn": [
+        "Jaishankar Prasad",
+        "Subhadra Kumari Chauhan",
+        "Shamsher Bahadur Singh",
+        "Muktibodh"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "कवि जयशंकर प्रसाद हैं।",
+      "explanation": "कवि जयशंकर प्रसाद हैं।",
+      "explanationEn": "The poet is Jaishankar Prasad.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-19-t1",
+      "topicCode": "19.1"
+    },
+    {
+      "id": "hin-ch19-mcq-3",
+      "q": "गीत में कौन स्वयं को शांति और आशा की किरण बताती है?",
+      "question": "गीत में कौन स्वयं को शांति और आशा की किरण बताती है?",
+      "questionEn": "Who calls herself a ray of peace and hope in the song?",
+      "options": [
+        "निराशा",
+        "श्रद्धा",
+        "कोलाहल",
+        "कलह"
+      ],
+      "optionsEn": [
+        "Despair",
+        "Shraddha",
+        "Noise (kolahal)",
+        "Conflict (kalah)"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "श्रद्धा स्वयं को शांति और आशा की किरण बताती है।",
+      "explanation": "श्रद्धा स्वयं को शांति और आशा की किरण बताती है।",
+      "explanationEn": "Shraddha calls herself a ray of peace and hope.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch19-mcq-4",
+      "q": "चातकी किसके लिए तरसती है?",
+      "question": "चातकी किसके लिए तरसती है?",
+      "questionEn": "For what does the chataki thirst?",
+      "options": [
+        "सावन की पहली वर्षा के लिए",
+        "चंद्रमा की किरण के लिए",
+        "स्वाति नक्षत्र की पहली बूँद के लिए",
+        "समुद्र की लहर के लिए"
+      ],
+      "optionsEn": [
+        "For the first rain of Sawan",
+        "For the moon's rays",
+        "For the first drop of the Swati nakshatra",
+        "For the ocean's waves"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "चातकी स्वाति नक्षत्र की पहली बूँद के लिए तरसती है।",
+      "explanation": "चातकी स्वाति नक्षत्र की पहली बूँद के लिए तरसती है।",
+      "explanationEn": "The chataki thirsts for the first drop of the Swati nakshatra.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch19-mcq-5",
+      "q": "‘स्वाति’ क्या है?",
+      "question": "‘स्वाति’ क्या है?",
+      "questionEn": "What is ‘Swati’?",
+      "options": [
+        "एक नदी",
+        "एक पर्वत",
+        "एक ऋतु",
+        "एक नक्षत्र"
+      ],
+      "optionsEn": [
+        "A river",
+        "A mountain",
+        "A season",
+        "A nakshatra"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "स्वाति एक नक्षत्र है।",
+      "explanation": "स्वाति एक नक्षत्र है।",
+      "explanationEn": "Swati is a nakshatra.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch19-mcq-6",
+      "q": "‘तुमुल कोलाहल कलह’ का अर्थ है —",
+      "question": "‘तुमुल कोलाहल कलह’ का अर्थ है —",
+      "questionEn": "What does ‘tumul kolahal kalah’ mean?",
+      "options": [
+        "शोर और संघर्ष/अशांति",
+        "केवल संगीत",
+        "केवल शांति",
+        "केवल वर्षा"
+      ],
+      "optionsEn": [
+        "Noise and struggle / unrest",
+        "Only music",
+        "Only peace",
+        "Only rain"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "तुमुल कोलाहल कलह अर्थात् शोर और संघर्ष।",
+      "explanation": "तुमुल कोलाहल कलह अर्थात् शोर और संघर्ष।",
+      "explanationEn": "Tumul kolahal kalah means noise and struggle.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-19-t1",
+      "topicCode": "19.1"
+    },
+    {
+      "id": "hin-ch19-mcq-7",
+      "q": "श्रद्धा किस रूप में हृदय में आती है?",
+      "question": "श्रद्धा किस रूप में हृदय में आती है?",
+      "questionEn": "In what form does Shraddha come into the heart?",
+      "options": [
+        "केवल स्वप्न बनकर",
+        "हृदय की बात बनकर",
+        "केवल शोर बनकर",
+        "केवल भय बनकर"
+      ],
+      "optionsEn": [
+        "Only as a dream",
+        "As the heart's voice",
+        "Only as noise",
+        "Only as fear"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "श्रद्धा हृदय की बात बनकर शांति-प्रेम-आशा का संचार करती है।",
+      "explanation": "श्रद्धा हृदय की बात बनकर शांति-प्रेम-आशा का संचार करती है।",
+      "explanationEn": "Shraddha, becoming the heart's voice, conveys peace, love and hope.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch19-mcq-8",
+      "q": "श्रद्धा किनका संचार करती है?",
+      "question": "श्रद्धा किनका संचार करती है?",
+      "questionEn": "What does Shraddha convey?",
+      "options": [
+        "भय, क्रोध और निराशा का",
+        "शोर, कलह और युद्ध का",
+        "शांति, प्रेम और आशा का",
+        "धन, यश और सत्ता का"
+      ],
+      "optionsEn": [
+        "Fear, anger and despair",
+        "Noise, conflict and war",
+        "Peace, love and hope",
+        "Wealth, fame and power"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "शांति, प्रेम और आशा का संचार श्रद्धा से होता है।",
+      "explanation": "शांति, प्रेम और आशा का संचार श्रद्धा से होता है।",
+      "explanationEn": "Peace, love and hope are conveyed by Shraddha.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch19-mcq-9",
+      "q": "कविता का केंद्रीय भाव क्या है?",
+      "question": "कविता का केंद्रीय भाव क्या है?",
+      "questionEn": "What is the central feeling of the poem?",
+      "options": [
+        "कोलाहल का महिमामंडन",
+        "निराशा का प्रचार",
+        "युद्ध का वर्णन",
+        "कोलाहल-संघर्ष के बीच श्रद्धा से शांति और आशा"
+      ],
+      "optionsEn": [
+        "Glorification of noise",
+        "Propagation of despair",
+        "Description of war",
+        "Peace and hope through Shraddha amid noise and struggle"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "केंद्रीय भाव कोलाहल के बीच आशा-शांति है।",
+      "explanation": "केंद्रीय भाव कोलाहल के बीच आशा-शांति है।",
+      "explanationEn": "The central feeling is hope and peace amid noise.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch19-mcq-10",
+      "q": "‘चातकी’ का प्रतीकात्मक अर्थ (पाठ-प्रसंग में) क्या उभरता है?",
+      "question": "‘चातकी’ का प्रतीकात्मक अर्थ (पाठ-प्रसंग में) क्या उभरता है?",
+      "questionEn": "What symbolic sense of the chataki emerges in the lesson's context?",
+      "options": [
+        "आशा-भरी प्रतीक्षा/तृष्णा",
+        "केवल एक पक्षी का नाम मात्र",
+        "केवल वर्षा का नाम",
+        "केवल नक्षत्र का नाम"
+      ],
+      "optionsEn": [
+        "Hope-filled waiting / longing",
+        "Only the name of a bird",
+        "Only the name of rain",
+        "Only the name of a nakshatra"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "चातकी की तृष्णा यहाँ आशा-भरी प्रतीक्षा का संकेत है।",
+      "explanation": "चातकी की तृष्णा यहाँ आशा-भरी प्रतीक्षा का संकेत है।",
+      "explanationEn": "The chataki's thirst here indicates hope-filled waiting.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch19-mcq-11",
+      "q": "निम्न में कौन-सा कथन सही नहीं है?",
+      "question": "निम्न में कौन-सा कथन सही नहीं है?",
+      "questionEn": "Which of the following statements is NOT correct?",
+      "options": [
+        "श्रद्धा आशा की किरण है",
+        "श्रद्धा कोलाहल और कलह बढ़ाती है",
+        "चातकी स्वाति-बूँद के लिए तरसती है",
+        "श्रद्धा शांति-प्रेम-आशा का संचार करती है"
+      ],
+      "optionsEn": [
+        "Shraddha is a ray of hope",
+        "Shraddha increases noise and conflict",
+        "The chataki thirsts for the Swati drop",
+        "Shraddha conveys peace, love and hope"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "कोलाहल बढ़ाने वाला कथन पाठ के विरुद्ध है।",
+      "explanation": "कोलाहल बढ़ाने वाला कथन पाठ के विरुद्ध है।",
+      "explanationEn": "The noise-increasing statement is against the lesson.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch19-mcq-12",
+      "q": "यह रचना किस रूप में सामने आती है?",
+      "question": "यह रचना किस रूप में सामने आती है?",
+      "questionEn": "In what form does this work appear?",
+      "options": [
+        "मात्र गद्य-निबंध",
+        "केवल एकांकी",
+        "गीत (कामायनी से संकलित)",
+        "केवल लोकगीत-संग्रह"
+      ],
+      "optionsEn": [
+        "Merely a prose essay",
+        "Only an ekanki",
+        "A song (compiled from Kamayani)",
+        "Only a folk-song collection"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "पाठ्य तथ्य में इसे कामायनी से संकलित गीत कहा गया है।",
+      "explanation": "पाठ्य तथ्य में इसे कामायनी से संकलित गीत कहा गया है।",
+      "explanationEn": "It is stated in the lesson fact as a song compiled from Kamayani.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch19-mcq-13",
+      "q": "मन के अशांत जीवन में श्रद्धा क्या बनती है?",
+      "question": "मन के अशांत जीवन में श्रद्धा क्या बनती है?",
+      "questionEn": "In man's unrestful life, what does Shraddha become?",
+      "options": [
+        "अशांति का कारण",
+        "निराशा का स्रोत",
+        "शोर का प्रतीक",
+        "शांति और आशा की किरण"
+      ],
+      "optionsEn": [
+        "A cause of unrest",
+        "A source of despair",
+        "A symbol of noise",
+        "A ray of peace and hope"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "अशांत जीवन में श्रद्धा शांति-आशा की किरण बनती है।",
+      "explanation": "अशांत जीवन में श्रद्धा शांति-आशा की किरण बनती है।",
+      "explanationEn": "In unrestful life Shraddha becomes a ray of peace and hope.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch19-sq-1",
+      "q": "चातकी किसके लिए तरसती है?",
+      "a": "स्वाति नक्षत्र की पहली बूँद के लिए।",
+      "marks": 2,
+      "answerPoints": [
+        "स्वाति नक्षत्र की पहली बूँद के लिए।"
+      ],
+      "questionEn": "For what does the chataki thirst?",
+      "answerPointsEn": [
+        "For the first drop of the Swati nakshatra."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch19-lq-1",
+      "q": "इस कविता का भावार्थ लिखें।",
+      "a": "जीवन के कोलाहल और संघर्षों के बीच श्रद्धा हृदय की बात बनकर शांति, प्रेम और आशा का संचार करती है।",
+      "marks": 5,
+      "answerPoints": [
+        "जीवन के कोलाहल और संघर्षों के बीच श्रद्धा हृदय की बात बनकर शांति, प्रेम और आशा का संचार करती है।"
+      ],
+      "questionEn": "Write the meaning of this poem.",
+      "answerPointsEn": [
+        "Amid life's noise and struggles Shraddha, becoming the heart's voice, conveys peace, love and hope."
+      ]
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Tumul Kolahal Kalah Mein (Prasad) का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>19. तुमुल कोलाहल कलह में (जयशंकर प्रसाद)</h2><p>“तुमुल कोलाहल कलह में” जयशंकर प्रसाद की कामायनी से संकलित गीत है, जिसमें श्रद्धा स्वयं को मन के अशांत जीवन की शांति और आशा की किरण बताती है। जीवन के कोलाहल और संघर्षों के बीच श्रद्धा हृदय की बात बनकर शांति, प्रेम और आशा का संचार करती है। चातकी की स्वाति-नक्षत्र की पहली बूँद के लिए तृष्णा इसी आशा-भरी प्रतीक्षा का संकेत है।</p><h3>परिचय (Overview)</h3><p>कामायनी से संकलित इस गीत में श्रद्धा स्वयं को मन के अशांत जीवन की शांति और आशा की किरण बताती है।</p><h3>कवि और स्रोत — जयशंकर प्रसाद, कामायनी</h3><p>कवि जयशंकर प्रसाद हैं और यह गीत कामायनी से संकलित है — स्रोत MCQ में पूछा गया है। ‘संकलित’ का अर्थ है कि यह अंश कामायनी से लिया गया है। परीक्षा में कवि-नाम और स्रोत-नाम दोनों साथ लिखें, क्योंकि एक से दूसरे की पहचान बनती है।</p><ul><li>युग्म याद रखें: प्रसाद — कामायनी (गीतांश)।</li></ul><h3>केंद्रीय भाव — श्रद्धा : शांति और आशा की किरण</h3><p>गीत का केंद्रीय भाव है कि जीवन के कोलाहल और संघर्षों के बीच श्रद्धा हृदय की बात बनकर शांति, प्रेम और आशा का संचार करती है। श्रद्धा स्वयं को मन के अशांत जीवन की शांति और आशा की किरण बताती है — अर्थात् अशांति के बीच भी भीतर से उठने वाली आशा ही मनुष्य को थामे रखती है। Long उत्तर में तीनों भाव (शांति, प्रेम, आशा) अवश्य गिनाएँ।</p><ul><li>‘तुमुल कोलाहल कलह’ अशांति का पृष्ठ है; श्रद्धा उसी के बीच की किरण है — यह द्वंद्व ही उत्तर की रूपरेखा है।</li></ul><h3>कविता का सारांश — चातकी और स्वाति-बूँद</h3><p>सारांश में एक प्रसिद्ध उदाहरण आता है: चातकी स्वाति नक्षत्र की पहली बूँद के लिए तरसती है — Short प्रश्न ठीक इसी पर है। यह तृष्णा आशा-भरी प्रतीक्षा का संकेत है: जैसे चातकी पहली बूँद की राह देखती है, वैसे ही अशांत मन श्रद्धा के माध्यम से शांति और आशा की ओर देखता है। सारांश में श्रद्धा का आत्म-परिचय, चातकी का उदाहरण और तीनों भावों का संचार — क्रम से लिखें।</p><ul><li>शब्द याद रखें: चातकी — स्वाति नक्षत्र — पहली बूँद।</li></ul><h3>परीक्षा-योग्य बिंदु</h3><ul><li>स्रोत-युग्म: गीत — कामायनी से संकलित; कवि — जयशंकर प्रसाद।</li><li>भाव-त्रिकोण: शांति, प्रेम, आशा — श्रद्धा का संचार।</li><li>क्रम-परीक्षा: पहले स्रोत (कामायनी) और श्रद्धा-पहचान, फिर चातकी-उदाहरण, अंत में शांति-प्रेम-आशा का संचार — यही क्रम लंबे उत्तर की रूपरेखा है।</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>कामायनी से संकलित इस गीत में श्रद्धा स्वयं को मन के अशांत जीवन की शांति और आशा की किरण बताती है।</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>कामायनी से संकलित इस गीत में श्रद्धा स्वयं को मन के अशांत जीवन की शांति और आशा की किरण बताती है।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>19. तुमुल कोलाहल कलह में (जयशंकर प्रसाद)</td></tr><tr><td>खंड</td><td>काव्य खंड (दिगंत भाग 2)</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>स्वाति नक्षत्र की पहली बूँद के लिए।</li><li>जीवन के कोलाहल और संघर्षों के बीच श्रद्धा हृदय की बात बनकर शांति, प्रेम और आशा का संचार करती है।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>कोलाहल — शोर</li><li>कलह — संघर्ष/झगड़ा</li><li>श्रद्धा — विश्वास और आशा-भाव</li><li>चातकी — स्वाति-बूँद के लिए तरसने वाली चिड़िया</li><li>स्वाति — एक नक्षत्र</li><li>किरण — प्रकाश की रेखा</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>यह गीत किससे संकलित है? — कामायनी लिखें।</li><li>श्रद्धा स्वयं को क्या बताती है? — शांति-आशा की किरण लिखें।</li><li>चातकी किसके लिए तरसती है? — स्वाति की पहली बूँद लिखें।</li><li>श्रद्धा किनका संचार करती है? — शांति, प्रेम, आशा लिखें।</li><li>गीत का भावार्थ लिखें — कवि-स्रोत, श्रद्धा-परिचय, चातकी, भाव-त्रिकोण क्रम से लिखें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>स्रोत साकेत या पद्मावत नहीं, कामायनी है।</li><li>चातकी सावन-बूँद के लिए नहीं, स्वाति की पहली बूँद के लिए तरसती है।</li><li>श्रद्धा कोलाहल नहीं बढ़ाती — शांति और आशा का संचार करती है।</li><li>कामायनी से संकलित इस गीत में श्रद्धा स्वयं को मन के अशांत जीवन की शांति और आशा की किरण बताती है।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>इस गीत से भावार्थ (3–5 अंक) अपेक्षित है। उत्तर में कवि-स्रोत, श्रद्धा का आत्म-परिचय, चातकी-स्वाति उदाहरण और शांति-प्रेम-आशा का संचार क्रम से लिखें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में कवि और काव्य-रूप/रस/विधा लिखें; (2) केंद्रीय भाव को क्रम से तीन-चार बिंदुओं में विकसित करें — तथ्य-तालिका और मुख्य बिंदुओं का क्रम ही उत्तर की रूपरेखा है; (3) अंत में एक निष्कर्षात्मक पंक्ति लिखें। लंबी भूमिका से बचें — इस खंड में अंक तथ्यों के क्रम से मिलते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Tumul Kolahal Kalah Mein (Prasad) का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Tumul Kolahal Kalah Mein (Prasad)</h2><p>“Tumul Kolahal Kalah Mein” is a song compiled from Jaishankar Prasad's Kamayani, in which Shraddha calls herself a ray of peace and hope for man's unrestful life. Amid the noise and struggles of life, Shraddha, becoming the heart's voice, conveys peace, love and hope. The chataki's thirst for the first drop of the Swati nakshatra is the indication of this hope-filled waiting.</p><h3>Introduction (Overview)</h3><p>In this song compiled from Kamayani, Shraddha calls herself a ray of peace and hope for the unrestful life of the mind.</p><h3>Poet and source — Jaishankar Prasad, Kamayani</h3><p>The poet is Jaishankar Prasad and this song is compiled from Kamayani - the source has been asked in the MCQ. ‘Sankalit’ (compiled) means this excerpt is taken from Kamayani. In the examination write both poet-name and source-name together, because each identifies the other.</p><ul><li>Remember the pair: Prasad - Kamayani (song excerpt).</li></ul><h3>Central idea — Shraddha: a ray of peace and hope</h3><p>The central feeling of the song is that amid the noise and struggles of life Shraddha, becoming the heart's voice, conveys peace, love and hope. Shraddha calls herself a ray of peace and hope for the unrestful life of the mind - that is, even amid unrest it is the hope arising from within that holds man up. In the long answer definitely count all three feelings (peace, love, hope).</p><ul><li>‘Tumul kolahal kalah’ is the background of unrest; Shraddha is the ray amid it - this very duality is the outline of the answer.</li></ul><h3>Summary of the poem — the chataki and the Swati drop</h3><p>A famous example comes in the summary: the chataki thirsts for the first drop of the Swati nakshatra - the short question is precisely on this. This thirst is the indication of hope-filled waiting: just as the chataki awaits the first drop, so the unrestful mind looks towards peace and hope through Shraddha. In the summary write in order Shraddha's self-introduction, the chataki example and the conveying of the three feelings.</p><ul><li>Remember the words: chataki - Swati nakshatra - first drop.</li></ul><h3>Examination-worthy points</h3><ul><li>Source-pair: song - compiled from Kamayani; poet - Jaishankar Prasad.</li><li>Feeling-triangle: peace, love, hope - Shraddha's conveying.</li><li>Order-check: first the source (Kamayani) and Shraddha's identity, then the chataki example, finally the conveying of peace, love and hope - this very order is the outline of the long answer.</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Kolahal — noise</li><li>Kalah — struggle/conflict</li><li>Shraddha — faith and hope-feeling</li><li>Chataki — the bird thirsting for the Swati drop</li><li>Swati — a nakshatra</li><li>Kiran — a ray of light</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>From what is this song compiled? - write Kamayani.</li><li>What does Shraddha call herself? - write a ray of peace and hope.</li><li>For what does the chataki thirst? - write the first drop of Swati.</li><li>Whose conveying does Shraddha do? - write peace, love, hope.</li><li>Write the meaning of the song - write poet-source, Shraddha-introduction, chataki, feeling-triangle in order.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>The source is Kamayani - not Saket or Padmavat.</li><li>The chataki thirsts not for a Sawan drop but for the first drop of Swati.</li><li>Shraddha does not increase noise - she conveys peace and hope.</li></ul><h3>Exam Writing Expansion</h3><p>The meaning (3-5 marks) is expected from this song. In the answer write in order the poet-source, Shraddha's self-introduction, the chataki-Swati example and the conveying of peace, love and hope.</p><p>Answer-writing method: (1) write the poet and the poetic form/ras/genre in the first line; (2) develop the central idea in three-four points in order - the order of the fact table and key points is itself the outline of the answer; (3) end with one concluding line. Avoid a long introduction - in this section marks come from the order of facts.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Tumul Kolahal Kalah Mein (Prasad) का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — The meaning (3-5 marks) is expected from this song. In the answer write in order the poet-source, Shraddha's self-introduction, the chataki-Swati example and the conveying of peace, love and hope.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-19-t1",
+      "code": "19.1",
+      "titleHi": "19. तुमुल कोलाहल कलह में (जयशंकर प्रसाद) — मुख्य अवधारणाएँ",
+      "titleEn": "Tumul Kolahal Kalah Mein (Prasad) — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-19-t1-s1",
+          "code": "19.1.1",
+          "titleHi": "लेखक/कवि परिचय",
+          "titleEn": "Author introduction"
+        },
+        {
+          "id": "hin-19-t1-s2",
+          "code": "19.1.2",
+          "titleHi": "केंद्रीय भाव/विषय",
+          "titleEn": "Central idea"
+        },
+        {
+          "id": "hin-19-t1-s3",
+          "code": "19.1.3",
+          "titleHi": "पाठ का सारांश",
+          "titleEn": "Summary of the lesson"
+        },
+        {
+          "id": "hin-19-t1-s4",
+          "code": "19.1.4",
+          "titleHi": "शब्दावली और परिभाषाएँ",
+          "titleEn": "Vocabulary and definitions"
+        }
+      ]
+    },
+    {
+      "id": "hin-19-t2",
+      "code": "19.2",
+      "titleHi": "19. तुमुल कोलाहल कलह में (जयशंकर प्रसाद) — प्रमुख तथ्य",
+      "titleEn": "Tumul Kolahal Kalah Mein (Prasad) — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-19-t2-s1",
+          "code": "19.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-19-t2-s2",
+          "code": "19.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-19-t2-s3",
+          "code": "19.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-19-t2-s4",
+          "code": "19.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

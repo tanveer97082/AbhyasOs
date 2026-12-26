@@ -1,0 +1,2221 @@
+{
+  "subjectId": "biology8",
+  "totalMcqs": 65,
+  "mcqs": [
+    {
+      "id": "biology8-pb1",
+      "chapterId": 1,
+      "chapterTitle": "फसल उत्पादन एवं प्रबंधन",
+      "chapterTitleEn": "Crop Production and Management",
+      "topicId": "biology8-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "धान जैसी फसलें जो वर्षा ऋतु में बोई जाती हैं, कहलाती हैं—",
+      "questionEn": "Crops like paddy sown in rainy season are called—",
+      "options": [
+        "रबी फसल",
+        "खरीफ फसल",
+        "मिश्रित फसल",
+        "वर्धी फसल"
+      ],
+      "optionsEn": [
+        "Rabi crop",
+        "Kharif crop",
+        "Mixed crop",
+        "Vegetative crop"
+      ],
+      "correctIndex": 1,
+      "explanation": "धान, मक्का व सोयाबीन वर्षा ऋतु में बोई जाने वाली खरीफ फसलें हैं; गेहूँ व चना रबी हैं।",
+      "explanationEn": "Paddy, maize and soybean are kharif crops sown in rains; wheat and gram are rabi.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb2",
+      "chapterId": 1,
+      "chapterTitle": "फसल उत्पादन एवं प्रबंधन",
+      "chapterTitleEn": "Crop Production and Management",
+      "topicId": "biology8-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "केस: किसान एक खेत में धान के बाद चने (दलहन) की फसल लेता है। चना मिट्टी में नाइट्रोजन बढ़ाकर अगली फसल को लाभ देता है। यह है—",
+      "questionEn": "Case: A farmer grows gram (pulse) after paddy in a field. Gram increases nitrogen in soil benefiting next crop. This is—",
+      "options": [
+        "फसल चक्र",
+        "सिंचाई",
+        "खरपतवार नियंत्रण",
+        "भंडारण"
+      ],
+      "optionsEn": [
+        "Crop rotation",
+        "Irrigation",
+        "Weed control",
+        "Storage"
+      ],
+      "correctIndex": 0,
+      "explanation": "एक ही खेत में ऋतु अनुसार भिन्न फसलें लेना फसल चक्र है; दलहन से नाइट्रोजन बढ़ती है।",
+      "explanationEn": "Growing different crops in the same field seasonally is crop rotation; pulses increase nitrogen.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology8-pb3",
+      "chapterId": 1,
+      "chapterTitle": "फसल उत्पादन एवं प्रबंधन",
+      "chapterTitleEn": "Crop Production and Management",
+      "topicId": "biology8-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): उर्वरक फसल को पोषक तत्व शीघ्रता से उपलब्ध कराते हैं।\nकारण (R): उर्वरक रासायनिक पदार्थों (NPK) के बने होते हैं जो मिट्टी में घुलकर तुरंत पौधों को मिलते हैं।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Fertilisers provide nutrients to crops quickly.\nReason (R): Fertilisers are made of chemicals (NPK) which dissolve in soil and reach plants immediately.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "घुलनशील NPK के कारण उर्वरक त्वरित पोषण देते हैं, जबकि खाद धीरे-धीरे ह्यूमस बनाती है।",
+      "explanationEn": "Due to soluble NPK fertilisers give quick nutrition, while manure slowly forms humus.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology8-pb4",
+      "chapterId": 1,
+      "chapterTitle": "फसल उत्पादन एवं प्रबंधन",
+      "chapterTitleEn": "Crop Production and Management",
+      "topicId": "biology8-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कथन I: धान खरीफ फसल है। कथन II: गेहूँ रबी फसल है। कथन III: मक्का शीत ऋतु (रबी) की फसल है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Paddy is a kharif crop. Statement II: Wheat is a rabi crop. Statement III: Maize is a winter (rabi) crop. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "मक्का खरीफ फसल है, रबी नहीं; इसलिए कथन III गलत है।",
+      "explanationEn": "Maize is a kharif crop, not rabi; hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology8-pb5",
+      "chapterId": 1,
+      "chapterTitle": "फसल उत्पादन एवं प्रबंधन",
+      "chapterTitleEn": "Crop Production and Management",
+      "topicId": "biology8-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "गेहूँ — खरीफ",
+        "धान — खरीफ",
+        "चना — रबी",
+        "सरसों — रबी"
+      ],
+      "optionsEn": [
+        "Wheat — kharif",
+        "Paddy — kharif",
+        "Gram — rabi",
+        "Mustard — rabi"
+      ],
+      "correctIndex": 0,
+      "explanation": "गेहूँ रबी फसल है, खरीफ नहीं — इसलिए यह युग्म गलत है।",
+      "explanationEn": "Wheat is a rabi crop, not kharif — hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb6",
+      "chapterId": 1,
+      "chapterTitle": "फसल उत्पादन एवं प्रबंधन",
+      "chapterTitleEn": "Crop Production and Management",
+      "topicId": "biology8-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "चित्र में वर्णित यंत्र पहचानिए: ट्रैक्टर से जुड़ा उपकरण जो बीजों को समान गहराई व दूरी पर बोता है।",
+      "questionEn": "Identify the implement described: a tractor-drawn device that sows seeds at uniform depth and distance.",
+      "options": [
+        "हल",
+        "सीड ड्रिल",
+        "खुरपी",
+        "थ्रेशर"
+      ],
+      "optionsEn": [
+        "Plough",
+        "Seed drill",
+        "Khurpi",
+        "Thresher"
+      ],
+      "correctIndex": 1,
+      "explanation": "सीड ड्रिल बीज समान रूप से सही गहराई पर बोता है, जिससे अंकुरण समान होता है।",
+      "explanationEn": "Seed drill sows seeds uniformly at correct depth, giving uniform germination.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb7",
+      "chapterId": 1,
+      "chapterTitle": "फसल उत्पादन एवं प्रबंधन",
+      "chapterTitleEn": "Crop Production and Management",
+      "topicId": "biology8-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "खाद (मैन्योर) और उर्वरक में सही अंतर है—",
+      "questionEn": "The correct difference between manure and fertiliser is—",
+      "options": [
+        "दोनों एक ही हैं",
+        "खाद जैव पदार्थ है जो मिट्टी की संरचना व ह्यूमस सुधारता है; उर्वरक रासायनिक है जो शीघ्र पोषण देता है",
+        "उर्वरक केवल जैव है",
+        "खाद शीघ्र घुलनशील है"
+      ],
+      "optionsEn": [
+        "Both are same",
+        "Manure is organic matter improving soil texture and humus; fertiliser is chemical giving quick nutrition",
+        "Fertiliser is only organic",
+        "Manure is quickly soluble"
+      ],
+      "correctIndex": 1,
+      "explanation": "खाद गोबर आदि जैव पदार्थ से बनती है और मिट्टी उर्वर बनाती है; उर्वरक NPK युक्त रसायन है जो तुरंत पोषण देता है।",
+      "explanationEn": "Manure is made of organic matter like dung and enriches soil; fertiliser is NPK chemical giving immediate nutrition.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb8",
+      "chapterId": 1,
+      "chapterTitle": "फसल उत्पादन एवं प्रबंधन",
+      "chapterTitleEn": "Crop Production and Management",
+      "topicId": "biology8-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: किसान गेहूँ के साथ उगे जंगली पौधों को खुरपी से निकाल देता है क्योंकि वे—",
+      "questionEn": "Case: A farmer removes wild plants growing with wheat by khurpi because they—",
+      "options": [
+        "मिट्टी उर्वर बनाते हैं",
+        "पोषक तत्व, जल, प्रकाश और स्थान के लिए फसल से प्रतिस्पर्धा करते हैं",
+        "केवल फूल देते हैं",
+        "बीज फैलाते हैं"
+      ],
+      "optionsEn": [
+        "Make soil fertile",
+        "Compete with crop for nutrients, water, light and space",
+        "Only give flowers",
+        "Spread seeds"
+      ],
+      "correctIndex": 1,
+      "explanation": "खरपतवार फसल के साथ पोषण, जल, प्रकाश व स्थान के लिए प्रतिस्पर्धा करते हैं, इसलिए हटाना आवश्यक है।",
+      "explanationEn": "Weeds compete with crop for nutrients, water, light and space, so removal is necessary.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology8-pb9",
+      "chapterId": 1,
+      "chapterTitle": "फसल उत्पादन एवं प्रबंधन",
+      "chapterTitleEn": "Crop Production and Management",
+      "topicId": "biology8-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): बूँद-बूँद सिंचाई (ड्रिप) से जल की बचत होती है।\nकारण (R): इसमें जल बूँद-बूँद करके सीधा जड़ों तक पहुँचता है, वाष्पीकरण व बहाव कम होता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Drip irrigation saves water.\nReason (R): In this water reaches directly to roots drop by.drop, evaporation and runoff reduce.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "जड़ों तक सीधी आपूर्ति से जल अपव्यय घटता है — यही ड्रिप सिंचाई का लाभ है।",
+      "explanationEn": "Direct supply to roots reduces wastage — this is the benefit of drip irrigation.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology8-pb10",
+      "chapterId": 1,
+      "chapterTitle": "फसल उत्पादन एवं प्रबंधन",
+      "chapterTitleEn": "Crop Production and Management",
+      "topicId": "biology8-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कथन I: जुताई से मिट्टी ढीली होकर वायु मिलती है। कथन II: समतलीकरण से जल समान फैलता है। कथन III: भंडारण में नमी की कोई भूमिका नहीं है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Ploughing loosens soil for aeration. Statement II: Levelling spreads water evenly. Statement III: Moisture has no role in storage. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "भंडारण में नमी कीटों व कवक वृद्धि करती है, इसलिए शुष्क भंडारण आवश्यक है; कथन III गलत है।",
+      "explanationEn": "Moisture in storage grows pests and fungi, so dry storage is needed; statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology8-pb11",
+      "chapterId": 1,
+      "chapterTitle": "फसल उत्पादन एवं प्रबंधन",
+      "chapterTitleEn": "Crop Production and Management",
+      "topicId": "biology8-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अनाज के भंडारण में कीट व कवक से बचाव के लिए आवश्यक है— अनाज को—",
+      "questionEn": "To protect grain in storage from pests and fungi, grain should be—",
+      "options": [
+        "गीला रखना",
+        "धूप में सुखाकर शुष्क, हवादार गोदाम/साइलो में रखना",
+        "खुले में छोड़ना",
+        "मिट्टी में गाड़ना"
+      ],
+      "optionsEn": [
+        "Kept wet",
+        "Dried in sun and kept in dry ventilated godown/silo",
+        "Left in open",
+        "Buried in soil"
+      ],
+      "correctIndex": 1,
+      "explanation": "शुष्क व साफ़ अनाज गोदामों व साइलो में सुरक्षित रहता है; नमी कवक व कीट बढ़ाती है।",
+      "explanationEn": "Dry clean grain stays safe in godowns and silos; moisture increases fungi and pests.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb12",
+      "chapterId": 1,
+      "chapterTitle": "फसल उत्पादन एवं प्रबंधन",
+      "chapterTitleEn": "Crop Production and Management",
+      "topicId": "biology8-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: रेतीली मिट्टी वाले खेत में किसान फव्वारा (स्प्रिंकलर) सिंचाई करता है, जिसमें जल बूँदों के रूप में बरसता है। यह विधि उपयोगी है क्योंकि—",
+      "questionEn": "Case: In a sandy soil field a farmer uses sprinkler irrigation where water falls as droplets. This method is useful because—",
+      "options": [
+        "जल अधिक बहता है",
+        "रेतीली मिट्टी में जल कम बहाव से धीरे-धीरे पहुँचता है",
+        "उर्वरक घुलता नहीं",
+        "बिजली बचती है"
+      ],
+      "optionsEn": [
+        "More water flows away",
+        "Water reaches slowly with less runoff in sandy soil",
+        "Fertiliser does not dissolve",
+        "Electricity is saved"
+      ],
+      "correctIndex": 1,
+      "explanation": "स्प्रिंकलर में कृत्रिम वर्षा-जैसी बूँदें रेतीली मिट्टी में बहाव कम करके जल बचाती हैं।",
+      "explanationEn": "In sprinkler, rain-like droplets reduce runoff in sandy soil and save water.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology8-pb13",
+      "chapterId": 1,
+      "chapterTitle": "फसल उत्पादन एवं प्रबंधन",
+      "chapterTitleEn": "Crop Production and Management",
+      "topicId": "biology8-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "questionEn": "Which of the following statements is untrue?",
+      "options": [
+        "खाद मिट्टी में ह्यूमस बढ़ाती है",
+        "उर्वरक में N, P, K मुख्य तत्व हैं",
+        "उर्वरक का अत्यधिक उपयोग मिट्टी व जल प्रदूषित कर सकता है",
+        "खाद सदैव उर्वरक से शीघ्र घुलनशील होती है"
+      ],
+      "optionsEn": [
+        "Manure increases humus in soil",
+        "N, P, K are main elements in fertiliser",
+        "Excess fertiliser can pollute soil and water",
+        "Manure is always more quickly soluble than fertiliser"
+      ],
+      "correctIndex": 3,
+      "explanation": "खाद धीरे-धीरे अपघटित होकर पोषण देती है; शीघ्र घुलनशील उर्वरक है — कथन III असत्य है।",
+      "explanationEn": "Manure decomposes slowly to give nutrition; fertiliser is quickly soluble — statement is untrue.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb14",
+      "chapterId": 2,
+      "chapterTitle": "सूक्ष्मजीव — मित्र एवं शत्रु",
+      "chapterTitleEn": "Microorganisms: Friend and Foe",
+      "topicId": "biology8-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "दही जमाने में सहायक जीवाणु है—",
+      "questionEn": "The bacterium helping in setting curd is—",
+      "options": [
+        "राइजोबियम",
+        "लैक्टोबैसिलस",
+        "एज़ोटोबैक्टर",
+        "प्लाज्मोडियम"
+      ],
+      "optionsEn": [
+        "Rhizobium",
+        "Lactobacillus",
+        "Azotobacter",
+        "Plasmodium"
+      ],
+      "correctIndex": 1,
+      "explanation": "लैक्टोबैसिलस दूध की शर्करा को लैक्टिक अम्ल में बदलकर दही जमाता है।",
+      "explanationEn": "Lactobacillus converts milk sugar into lactic acid and sets curd.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb15",
+      "chapterId": 2,
+      "chapterTitle": "सूक्ष्मजीव — मित्र एवं शत्रु",
+      "chapterTitleEn": "Microorganisms: Friend and Foe",
+      "topicId": "biology8-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "question": "केस: आटे का घोल खमीर (यीस्ट) डालने से फूल जाता है और उससे अल्कोहल बनता है। यह प्रक्रिया है—",
+      "questionEn": "Case: Dough rises after adding yeast and alcohol is formed. This process is—",
+      "options": [
+        "किण्वन (फर्मेंटेशन)",
+        "प्रकाश-संश्लेषण",
+        "श्वसन",
+        "परागण"
+      ],
+      "optionsEn": [
+        "Fermentation",
+        "Photosynthesis",
+        "Respiration",
+        "Pollination"
+      ],
+      "correctIndex": 0,
+      "explanation": "यीस्ट शर्करा का किण्वन करके अल्कोहल व CO2 बनाता है; CO2 से ब्रेड फूलती है।",
+      "explanationEn": "Yeast ferments sugar to alcohol and CO2; CO2 raises bread.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology8-pb16",
+      "chapterId": 2,
+      "chapterTitle": "सूक्ष्मजीव — मित्र एवं शत्रु",
+      "chapterTitleEn": "Microorganisms: Friend and Foe",
+      "topicId": "biology8-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): विषाणु (वायरस) केवल जीवित पोषक कोशिका में ही गुणन कर सकते हैं।\nकारण (R): विषाणु अकोशिकीय होते हैं और उनके पास स्वयं गुणन की व्यवस्था नहीं होती।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Viruses can multiply only in a living host cell.\nReason (R): Viruses are non-cellular and lack machinery to multiply themselves.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "पोषक कोशिका के भीतर ही विषाणु अपने घटक बनाकर गुणन करते हैं — यही इनकी विशेषता है।",
+      "explanationEn": "Only inside a host cell viruses multiply by assembling their components — this is their feature.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology8-pb17",
+      "chapterId": 2,
+      "chapterTitle": "सूक्ष्मजीव — मित्र एवं शत्रु",
+      "chapterTitleEn": "Microorganisms: Friend and Foe",
+      "topicId": "biology8-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कथन I: जीवाणु एककोशिकीय होते हैं। कथन II: विषाणु कोशिका से बने वास्तव में जीव नहीं हैं। कथन III: सभी कवक बहुकोशिकीय होते हैं। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Bacteria are unicellular. Statement II: Viruses are not truly organisms made of cells. Statement III: All fungi are multicellular. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "यीस्ट एककोशिकीय कवक है, इसलिए कथन III गलत है। जीवाणु एककोशिकीय और विषाणु अकोशिकीय होते हैं।",
+      "explanationEn": "Yeast is a unicellular fungus, so statement III is wrong. Bacteria are unicellular and viruses non-cellular.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology8-pb18",
+      "chapterId": 2,
+      "chapterTitle": "सूक्ष्मजीव — मित्र एवं शत्रु",
+      "chapterTitleEn": "Microorganisms: Friend and Foe",
+      "topicId": "biology8-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "मलेरिया — प्रोटोज़ोआ (प्लाज्मोडियम)",
+        "पोलियो — विषाणु",
+        "हैजा — जीवाणु",
+        "मलेरिया — विषाणु"
+      ],
+      "optionsEn": [
+        "Malaria — protozoa (Plasmodium)",
+        "Polio — virus",
+        "Cholera — bacterium",
+        "Malaria — virus"
+      ],
+      "correctIndex": 3,
+      "explanation": "मलेरिया प्रोटोज़ोआ प्लाज्मोडियम से होता है, विषाणु से नहीं — इसलिए यह युग्म गलत है।",
+      "explanationEn": "Malaria is caused by protozoan Plasmodium, not virus — hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb19",
+      "chapterId": 2,
+      "chapterTitle": "सूक्ष्मजीव — मित्र एवं शत्रु",
+      "chapterTitleEn": "Microorganisms: Friend and Foe",
+      "topicId": "biology8-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "चित्र में वर्णित घटना पहचानिए: कवक (मोल्ड) के चारों ओर जीवाणुओं की वृद्धि रुक जाती है क्योंकि उससे पेनिसिलिन नामक पदार्थ निकलता है।",
+      "questionEn": "Identify the event described: bacterial growth stops around a fungus (mould) because it releases a substance called penicillin.",
+      "options": [
+        "टीकाकरण",
+        "प्रतिजैविक (एंटीबायोटिक) का निर्माण",
+        "किण्वन",
+        "पाश्चुरीकरण"
+      ],
+      "optionsEn": [
+        "Vaccination",
+        "Discovery of antibiotic",
+        "Fermentation",
+        "Pasteurisation"
+      ],
+      "correctIndex": 1,
+      "explanation": "फ्लेमिंग ने देखा कि पेनिसिलियम कवक से पेनिसिलिन निकलकर जीवाणुओं को मारता है — यही पहला प्रतिजैविक बना।",
+      "explanationEn": "Fleming saw penicillin released by Penicillium fungus kills bacteria — this became the first antibiotic.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb20",
+      "chapterId": 2,
+      "chapterTitle": "सूक्ष्मजीव — मित्र एवं शत्रु",
+      "chapterTitleEn": "Microorganisms: Friend and Foe",
+      "topicId": "biology8-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "टीके (वैक्सीन) द्वारा शरीर में रोग-प्रतिरोधक क्षमता कैसे बनती है?",
+      "questionEn": "How does a vaccine build immunity in the body?",
+      "options": [
+        "शरीर में वास्तविक विषाणु डालकर",
+        "मृत/दुर्बल रोगाणुओं से प्रतिरक्षी (एंटीबॉडी) बनवाकर",
+        "रक्त बढ़ाकर",
+        "बुखार घटाकर"
+      ],
+      "optionsEn": [
+        "By putting real viruses",
+        "By producing antibodies against dead/weakened germs",
+        "By increasing blood",
+        "By reducing fever"
+      ],
+      "correctIndex": 1,
+      "explanation": "टीके में मृत/दुर्बल रोगाणु होने से शरीर प्रतिरक्षी बनाता है, जो बाद में वास्तविक संक्रमण से लड़ते हैं।",
+      "explanationEn": "Dead/weakened germs in vaccine make the body produce antibodies which later fight real infection.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb21",
+      "chapterId": 2,
+      "chapterTitle": "सूक्ष्मजीव — मित्र एवं शत्रु",
+      "chapterTitleEn": "Microorganisms: Friend and Foe",
+      "topicId": "biology8-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: एक आदमी को तेज़ बुखार व कँपकँपी है; जाँच में रक्त में प्लाज्मोडियम मिलता है। रोग का वाहक है—",
+      "questionEn": "Case: A man has high fever with chills; Plasmodium is found in blood. The disease carrier is—",
+      "options": [
+        "घर की मक्खी",
+        "मादा एनोफ़िलीज़ मच्छर",
+        "चूहा",
+        "कुत्ता"
+      ],
+      "optionsEn": [
+        "Housefly",
+        "Female Anopheles mosquito",
+        "Rat",
+        "Dog"
+      ],
+      "correctIndex": 1,
+      "explanation": "मलेरिया मादा एनोफ़िलीज़ मच्छर द्वारा फैलता है; प्लाज्मोडियम प्रोटोज़ोआ इसका रोगकारक है।",
+      "explanationEn": "Malaria spreads through female Anopheles mosquito; protozoan Plasmodium is its pathogen.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology8-pb22",
+      "chapterId": 2,
+      "chapterTitle": "सूक्ष्मजीव — मित्र एवं शत्रु",
+      "chapterTitleEn": "Microorganisms: Friend and Foe",
+      "topicId": "biology8-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अभिकथन (A): राइजोबियम दलहन पौधों की जड़ों में रहकर दोनों को लाभ देता है।\nकारण (R): राइजोबियम वायु नाइट्रोजन को यौगिक बनाता है और बदले में पौधे से भोजन पाता है — यह सहजीवन है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Rhizobium living in legume roots benefits both.\nReason (R): Rhizobium fixes atmospheric nitrogen into compounds and gets food from plant in return — this is symbiosis.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "दोनों जीवों को लाभ मिलने वाला सहजीवन मिट्टी की उर्वरता भी बढ़ाता है।",
+      "explanationEn": "This mutual symbiosis also increases soil fertility.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology8-pb23",
+      "chapterId": 2,
+      "chapterTitle": "सूक्ष्मजीव — मित्र एवं शत्रु",
+      "chapterTitleEn": "Microorganisms: Friend and Foe",
+      "topicId": "biology8-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कथन I: पाश्चुरीकरण में दूध गर्म करके रोगाणु नष्ट किए जाते हैं। कथन II: किण्वन से अल्कोहल व CO2 बनती है। कथन III: सभी सूक्ष्मजीव हानिकारक होते हैं। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: In pasteurisation milk is heated to kill germs. Statement II: Fermentation produces alcohol and CO2. Statement III: All microorganisms are harmful. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "अनेक सूक्ष्मजीव उपयोगी हैं — दही, ब्रेड, प्रतिजैविक व नाइट्रोजन स्थिरीकरण इन्हीं से होता है; इसलिए कथन III गलत है।",
+      "explanationEn": "Many microorganisms are useful — curd, bread, antibiotics and nitrogen fixation are due to them; hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology8-pb24",
+      "chapterId": 2,
+      "chapterTitle": "सूक्ष्मजीव — मित्र एवं शत्रु",
+      "chapterTitleEn": "Microorganisms: Friend and Foe",
+      "topicId": "biology8-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "मुक्त-जीवी नाइट्रोजन स्थिरीकारक जीवाणु (नोड्यूल के बिना) है—",
+      "questionEn": "The free-living nitrogen-fixing bacterium (without nodules) is—",
+      "options": [
+        "राइजोबियम",
+        "एज़ोटोबैक्टर",
+        "लैक्टोबैसिलस",
+        "यीस्ट"
+      ],
+      "optionsEn": [
+        "Rhizobium",
+        "Azotobacter",
+        "Lactobacillus",
+        "Yeast"
+      ],
+      "correctIndex": 1,
+      "explanation": "एज़ोटोबैक्टर मिट्टी में स्वतंत्र रहकर वायु नाइट्रोजन स्थिरीकृत करता है, जबकि राइजोबियम दलहन जड़ों में रहता है।",
+      "explanationEn": "Azotobacter lives freely in soil fixing atmospheric nitrogen, while Rhizobium lives in legume roots.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb25",
+      "chapterId": 2,
+      "chapterTitle": "सूक्ष्मजीव — मित्र एवं शत्रु",
+      "chapterTitleEn": "Microorganisms: Friend and Foe",
+      "topicId": "biology8-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: सिरका (विनेगर) बनाने में अल्कोहल का आगे किण्वन होता है। सिरके का मुख्य अम्ल है—",
+      "questionEn": "Case: In making vinegar alcohol undergoes further fermentation. The main acid of vinegar is—",
+      "options": [
+        "लैक्टिक अम्ल",
+        "एसिटिक अम्ल",
+        "साइट्रिक अम्ल",
+        "हाइड्रोक्लोरिक अम्ल"
+      ],
+      "optionsEn": [
+        "Lactic acid",
+        "Acetic acid",
+        "Citric acid",
+        "Hydrochloric acid"
+      ],
+      "correctIndex": 1,
+      "explanation": "अल्कोहल के एसिटिक अम्ल में बदलने से सिरका बनता है; दही में लैक्टिक अम्ल बनता है।",
+      "explanationEn": "Alcohol converting to acetic acid makes vinegar; in curd lactic acid is formed.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology8-pb26",
+      "chapterId": 2,
+      "chapterTitle": "सूक्ष्मजीव — मित्र एवं शत्रु",
+      "chapterTitleEn": "Microorganisms: Friend and Foe",
+      "topicId": "biology8-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "questionEn": "Which of the following statements is untrue?",
+      "options": [
+        "पेनिसिलिन एक प्रतिजैविक है",
+        "प्रतिजैविक विषाणु-जनित सर्दी-जुकाम का उपचार करते हैं",
+        "टीकाकरण से पोलियो से बचाव होता है",
+        "लैक्टोबैसिलस दही जमाता है"
+      ],
+      "optionsEn": [
+        "Penicillin is an antibiotic",
+        "Antibiotics cure viral cold and cough",
+        "Vaccination protects from polio",
+        "Lactobacillus sets curd"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रतिजैविक जीवाणुओं पर प्रभावी हैं, विषाणु-जनित सर्दी पर नहीं — यह कथन असत्य है।",
+      "explanationEn": "Antibiotics work on bacteria, not on viral cold — this statement is untrue.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb27",
+      "chapterId": 3,
+      "chapterTitle": "पौधों एवं जन्तुओं का संरक्षण",
+      "chapterTitleEn": "Conservation of Plants and Animals",
+      "topicId": "biology8-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "स्थानिक (एंडेमिक) प्रजाति वह है जो— केवल—",
+      "questionEn": "An endemic species is one that is found— only—",
+      "options": [
+        "पूरे विश्व में",
+        "किसी विशेष क्षेत्र में, वहाँ के बाहर प्राकृतिक रूप से नहीं",
+        "केवल चिड़ियाघर में",
+        "केवल समुद्र में"
+      ],
+      "optionsEn": [
+        "All over the world",
+        "In a particular region, not naturally elsewhere",
+        "Only in zoos",
+        "Only in oceans"
+      ],
+      "correctIndex": 1,
+      "explanation": "स्थानिक प्रजाति केवल निश्चित क्षेत्र में पाई जाती है, अन्यत्र प्राकृतिक रूप से नहीं मिलती।",
+      "explanationEn": "An endemic species is found only in a particular region, not naturally elsewhere.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb28",
+      "chapterId": 3,
+      "chapterTitle": "पौधों एवं जन्तुओं का संरक्षण",
+      "chapterTitleEn": "Conservation of Plants and Animals",
+      "topicId": "biology8-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: मॉरीशस का डोडो पक्षी अंतिम जीव की मृत्यु के बाद पूर्णतः समाप्त हो गया। यह कहलाता है—",
+      "questionEn": "Case: The dodo bird of Mauritius disappeared completely after the death of its last individual. This is called—",
+      "options": [
+        "संकटग्रस्त",
+        "विलुप्त",
+        "स्थानिक",
+        "प्रवासी"
+      ],
+      "optionsEn": [
+        "Endangered",
+        "Extinct",
+        "Endemic",
+        "Migratory"
+      ],
+      "correctIndex": 1,
+      "explanation": "जब किसी प्रजाति का कोई जीव शेष न रहे, वह विलुप्त कहलाती है — डोडो इसका उदाहरण है।",
+      "explanationEn": "When no individual of a species remains, it is extinct — dodo is its example.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology8-pb29",
+      "chapterId": 3,
+      "chapterTitle": "पौधों एवं जन्तुओं का संरक्षण",
+      "chapterTitleEn": "Conservation of Plants and Animals",
+      "topicId": "biology8-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): राष्ट्रीय उद्यानों में मानव गतिविधियाँ अत्यंत प्रतिबंधित होती हैं।\nकारण (R): राष्ट्रीय उद्यान संरक्षित क्षेत्र हैं जहाँ वन्यजीव व उनके आवास की सुरक्षा प्राथमिक है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Human activities are highly restricted in national parks.\nReason (R): National parks are protected areas where wildlife and habitat protection is primary.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रतिबंध के कारण उद्यान में प्रजातियाँ सुरक्षित रहती हैं; अभयारण्यों में सीमित नियंत्रित गतिविधियाँ अनुमत होती हैं।",
+      "explanationEn": "Due to restriction species stay safe in parks; limited controlled activities are allowed in sanctuaries.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology8-pb30",
+      "chapterId": 3,
+      "chapterTitle": "पौधों एवं जन्तुओं का संरक्षण",
+      "chapterTitleEn": "Conservation of Plants and Animals",
+      "topicId": "biology8-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कथन I: राष्ट्रीय उद्यान में सुरक्षा कठोर होती है। कथन II: अभयारण्य में कुछ नियंत्रित गतिविधियाँ अनुमत होती हैं। कथन III: जीवमंडल आरक्षित क्षेत्र में केवल जन्तु रहते हैं। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Protection is strict in national parks. Statement II: Some controlled activities are allowed in sanctuaries. Statement III: Only animals live in biosphere reserves. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "जीवमंडल आरक्षित क्षेत्रों में पादप, जन्तु व स्थानीय समुदाय सहित पारितंत्र संरक्षित होता है, केवल जन्तु नहीं।",
+      "explanationEn": "Biosphere reserves protect ecosystem including plants, animals and local communities, not only animals.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology8-pb31",
+      "chapterId": 3,
+      "chapterTitle": "पौधों एवं जन्तुओं का संरक्षण",
+      "chapterTitleEn": "Conservation of Plants and Animals",
+      "topicId": "biology8-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "जिम कॉर्बेट — बंगाल बाघ",
+        "पचमढ़ी — जीवमंडल आरक्षित क्षेत्र",
+        "डोडो — वर्तमान जीवित प्रजाति",
+        "सुंदरवन — मैंग्रोव वन"
+      ],
+      "optionsEn": [
+        "Jim Corbett — Bengal tiger",
+        "Pachmarhi — biosphere reserve",
+        "Dodo — a presently living species",
+        "Sunderbans — mangrove forest"
+      ],
+      "correctIndex": 2,
+      "explanation": "डोडो विलुप्त प्रजाति है, वर्तमान जीवित नहीं — इसलिए यह युग्म गलत है।",
+      "explanationEn": "Dodo is an extinct species, not presently living — hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb32",
+      "chapterId": 3,
+      "chapterTitle": "पौधों एवं जन्तुओं का संरक्षण",
+      "chapterTitleEn": "Conservation of Plants and Animals",
+      "topicId": "biology8-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "चित्र में वर्णित क्षेत्र पहचानिए: विशाल संरक्षित क्षेत्र जहाँ प्रजातियों के आवास, पादप-जन्तु और परंपरागत जीवन-शैली एक साथ सुरक्षित किए जाते हैं।",
+      "questionEn": "Identify the area described: a large protected area where species habitats, plants-animals and traditional lifestyles are together protected.",
+      "options": [
+        "राष्ट्रीय उद्यान",
+        "वन्यजीव अभयारण्य",
+        "जीवमंडल आरक्षित क्षेत्र",
+        "चिड़ियाघर"
+      ],
+      "optionsEn": [
+        "National park",
+        "Wildlife sanctuary",
+        "Biosphere reserve",
+        "Zoo"
+      ],
+      "correctIndex": 2,
+      "explanation": "जीवमंडल आरक्षित क्षेत्र विशाल पारितंत्र की रक्षा करता है जिसमें मानव समुदाय भी शामिल होता है।",
+      "explanationEn": "Biosphere reserve protects a large ecosystem including human communities as well.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb33",
+      "chapterId": 3,
+      "chapterTitle": "पौधों एवं जन्तुओं का संरक्षण",
+      "chapterTitleEn": "Conservation of Plants and Animals",
+      "topicId": "biology8-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक टन काग़ज़ के पुनर्चक्रण (रीसाइक्लिंग) से अनुमानतः कितने पूर्ण विकसित वृक्ष बचते हैं?",
+      "questionEn": "By recycling one tonne of paper, approximately how many full-grown trees are saved?",
+      "options": [
+        "लगभग 17 वृक्ष",
+        "लगभग 2 वृक्ष",
+        "कोई नहीं",
+        "लगभग 100 वृक्ष"
+      ],
+      "optionsEn": [
+        "About 17 trees",
+        "About 2 trees",
+        "None",
+        "About 100 trees"
+      ],
+      "correctIndex": 0,
+      "explanation": "काग़ज़ रीसाइक्लिंग से वन बचते हैं — एक टन रीसाइक्ल्ड काग़ज़ लगभग 17 वृक्षों के बराबर बचत करता है।",
+      "explanationEn": "Paper recycling saves forests — one tonne recycled paper saves about 17 trees.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb34",
+      "chapterId": 3,
+      "chapterTitle": "पौधों एवं जन्तुओं का संरक्षण",
+      "chapterTitleEn": "Conservation of Plants and Animals",
+      "topicId": "biology8-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "केस: वन काटे जाने से हिरनों का आवास घटा और उनकी संख्या तेजी से गिरने लगी। हिरन अब कहलाएगा—",
+      "questionEn": "Case: Cutting forests reduced deer habitat and their number fell sharply. Deer will now be called—",
+      "options": [
+        "स्थानिक प्रजाति",
+        "संकटग्रस्त प्रजाति",
+        "विलुप्त प्रजाति",
+        "प्रवासी प्रजाति"
+      ],
+      "optionsEn": [
+        "Endemic species",
+        "Endangered species",
+        "Extinct species",
+        "Migratory species"
+      ],
+      "correctIndex": 1,
+      "explanation": "जिन प्रजातियों की संख्या घट रही है और विलुप्ति का खतरा है, वे संकटग्रस्त कहलाती हैं।",
+      "explanationEn": "Species whose numbers are decreasing and face extinction risk are endangered.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology8-pb35",
+      "chapterId": 3,
+      "chapterTitle": "पौधों एवं जन्तुओं का संरक्षण",
+      "chapterTitleEn": "Conservation of Plants and Animals",
+      "topicId": "biology8-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): पुनः वनरोपण (रीफ़ॉरेस्टेशन) कटे वनों को पुनः भरता है।\nकारण (R): यह नए वृक्ष लगाकर उन क्षेत्रों में वन आवरण पुनः स्थापित करता है जहाँ वन नष्ट हुए थे।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Reforestation replenishes cut forests.\nReason (R): It re-establishes forest cover by planting new trees in areas where forests were destroyed.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "नए वृक्ष लगाने से आवास लौटता है और मृदा-संरक्षण होता है।",
+      "explanationEn": "Planting new trees restores habitat and conserves soil.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology8-pb36",
+      "chapterId": 3,
+      "chapterTitle": "पौधों एवं जन्तुओं का संरक्षण",
+      "chapterTitleEn": "Conservation of Plants and Animals",
+      "topicId": "biology8-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कथन I: संकटग्रस्त प्रजातियों की संख्या घट रही है। कथन II: विलुप्त प्रजाति का कोई जीव शेष नहीं रहता। कथन III: स्थानिक प्रजातियाँ विश्व भर में फैली होती हैं। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Endangered species numbers are decreasing. Statement II: No individual of an extinct species remains. Statement III: Endemic species are spread worldwide. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "स्थानिक प्रजाति केवल विशेष क्षेत्र की होती है, विश्व भर में फैली नहीं — इसलिए कथन III गलत है।",
+      "explanationEn": "Endemic species belong only to a particular region, not spread worldwide — hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology8-pb37",
+      "chapterId": 3,
+      "chapterTitle": "पौधों एवं जन्तुओं का संरक्षण",
+      "chapterTitleEn": "Conservation of Plants and Animals",
+      "topicId": "biology8-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "वर्षा जल संचयन (रेनवाटर हार्वेस्टिंग) से मुख्य लाभ है—",
+      "questionEn": "The main benefit of rainwater harvesting is—",
+      "options": [
+        "नदियों का सूखना",
+        "भूजल स्तर बढ़ना व जल-कमी घटना",
+        "बाढ़ बढ़ना",
+        "मिट्टी का कठोर होना"
+      ],
+      "optionsEn": [
+        "Drying of rivers",
+        "Raising groundwater level and reducing water scarcity",
+        "Increasing floods",
+        "Hardening of soil"
+      ],
+      "correctIndex": 1,
+      "explanation": "वर्षा जल को रोककर भूमि में रिसाने देने से भूजल स्तर बढ़ता है और जल-कमी दूर होती है।",
+      "explanationEn": "Storing rainwater to percolate into ground raises groundwater level and removes scarcity.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb38",
+      "chapterId": 3,
+      "chapterTitle": "पौधों एवं जन्तुओं का संरक्षण",
+      "chapterTitleEn": "Conservation of Plants and Animals",
+      "topicId": "biology8-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "केस: स्कूल के विद्यार्थी पुराने काग़ज़ इकट्ठा करके रीसाइक्लिंग को देते हैं। इसका पर्यावरणीय लाभ है—",
+      "questionEn": "Case: School students collect old paper and give it for recycling. Its environmental benefit is—",
+      "options": [
+        "अधिक वृक्ष कटेंगे",
+        "नए काग़ज़ के लिए वृक्ष बचेंगे व ऊर्जा बचेगी",
+        "कूड़ा बढ़ेगा",
+        "जल बढ़ेगा"
+      ],
+      "optionsEn": [
+        "More trees will be cut",
+        "Trees saved for new paper and energy saved",
+        "Garbage will increase",
+        "Water will increase"
+      ],
+      "correctIndex": 1,
+      "explanation": "रीसाइक्ल्ड काग़ज़ से नए पल्प की आवश्यकता व वृक्ष-कटाई घटती है और ऊर्जा भी बचती है।",
+      "explanationEn": "Recycled paper reduces need for fresh pulp and tree felling and also saves energy.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology8-pb39",
+      "chapterId": 3,
+      "chapterTitle": "पौधों एवं जन्तुओं का संरक्षण",
+      "chapterTitleEn": "Conservation of Plants and Animals",
+      "topicId": "biology8-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "questionEn": "Which of the following statements is untrue?",
+      "options": [
+        "राष्ट्रीय उद्यान में सुरक्षा अभयारण्य से अधिक कठोर है",
+        "अभयारण्य में नियंत्रित मानव गतिविधियाँ अनुमत हैं",
+        "जीवमंडल आरक्षित क्षेत्र में कोई मानवीय उपस्थिति नहीं होती",
+        "पुनः वनरोपण से वन आवरण लौटता है"
+      ],
+      "optionsEn": [
+        "Protection in national parks is stricter than in sanctuaries",
+        "Controlled human activities are allowed in sanctuaries",
+        "There is no human presence in biosphere reserves",
+        "Reforestation restores forest cover"
+      ],
+      "correctIndex": 2,
+      "explanation": "जीवमंडल आरक्षित क्षेत्र में स्थानीय समुदायों की उपस्थिति सहित पारितंत्र संरक्षित होता है — 'कोई मानवीय उपस्थिति नहीं' कथन असत्य है।",
+      "explanationEn": "Biosphere reserves protect ecosystem including local communities — 'no human presence' statement is untrue.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb40",
+      "chapterId": 4,
+      "chapterTitle": "कोशिका — संरचना एवं प्रकार्य",
+      "chapterTitleEn": "Cell — Structure and Functions",
+      "topicId": "biology8-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कोशिका का 'ऊर्जा-गृह' (पावरहाउस) कहलाने वाला अंगक है—",
+      "questionEn": "The cell organelle called the 'powerhouse' of the cell is—",
+      "options": [
+        "हरितलवक",
+        "माइटोकॉन्ड्रिया",
+        "केन्द्रक",
+        "रसधानी"
+      ],
+      "optionsEn": [
+        "Chloroplast",
+        "Mitochondria",
+        "Nucleus",
+        "Vacuole"
+      ],
+      "correctIndex": 1,
+      "explanation": "माइटोकॉन्ड्रिया श्वसन से ATP (ऊर्जा) बनाता है, इसलिए इसे कोशिका का ऊर्जा-गृह कहते हैं।",
+      "explanationEn": "Mitochondria makes ATP (energy) by respiration, hence it is called the powerhouse of the cell.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb41",
+      "chapterId": 4,
+      "chapterTitle": "कोशिका — संरचना एवं प्रकार्य",
+      "chapterTitleEn": "Cell — Structure and Functions",
+      "topicId": "biology8-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: पत्ती की कोशिका में सूर्य प्रकाश से भोजन बनता है। भोजन-निर्माण से जुड़ा अंगक है—",
+      "questionEn": "Case: Food is made in sunlight in a leaf cell. The organelle linked to food formation is—",
+      "options": [
+        "माइटोकॉन्ड्रिया",
+        "हरितलवक (क्लोरोप्लास्ट)",
+        "क्केंद्रक",
+        "कोशिका झिल्ली"
+      ],
+      "optionsEn": [
+        "Mitochondria",
+        "Chloroplast",
+        "Nucleus",
+        "Cell membrane"
+      ],
+      "correctIndex": 1,
+      "explanation": "हरितलवक में क्लोरोफिल सूर्य प्रकाश अवशोषित करके प्रकाश-संश्लेषण करता है; यह केवल पादप कोशिकाओं में होता है।",
+      "explanationEn": "Chlorophyll in chloroplast absorbs sunlight for photosynthesis; it occurs only in plant cells.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology8-pb42",
+      "chapterId": 4,
+      "chapterTitle": "कोशिका — संरचना एवं प्रकार्य",
+      "chapterTitleEn": "Cell — Structure and Functions",
+      "topicId": "biology8-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अभिकथन (A): पादप कोशिका की कोशिका भित्ति सुरक्षा व आकार देती है।\nकारण (R): कोशिका भित्ति सेल्यूलोज़ की कठोर परत होती है जो कोशिका झिल्ली के बाहर स्थित है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): The plant cell wall gives protection and shape.\nReason (R): Cell wall is a rigid layer of cellulose lying outside the cell membrane.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "सेल्यूलोज़ की कठोर बाहरी परत कोशिका को आकार व दृढ़ता देती है — यह जन्तु कोशिका में नहीं होती।",
+      "explanationEn": "The rigid outer cellulose layer gives shape and firmness — it is absent in animal cells.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology8-pb43",
+      "chapterId": 4,
+      "chapterTitle": "कोशिका — संरचना एवं प्रकार्य",
+      "chapterTitleEn": "Cell — Structure and Functions",
+      "topicId": "biology8-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कथन I: पादप कोशिका में कोशिका भित्ति होती है। कथन II: जन्तु कोशिका में कोशिका भित्ति होती है। कथन III: हरितलवक जन्तु कोशिका में पाया जाता है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Plant cell has a cell wall. Statement II: Animal cell has a cell wall. Statement III: Chloroplast is found in animal cell. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I",
+        "केवल I और III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I",
+        "Only I and III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "जन्तु कोशिका में भित्ति व हरितलवक दोनों अनुपस्थित होते हैं; केवल कथन I सही है।",
+      "explanationEn": "Animal cells lack both wall and chloroplast; only statement I is correct.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology8-pb44",
+      "chapterId": 4,
+      "chapterTitle": "कोशिका — संरचना एवं प्रकार्य",
+      "chapterTitleEn": "Cell — Structure and Functions",
+      "topicId": "biology8-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "माइटोकॉन्ड्रिया — प्रकाश-संश्लेषण",
+        "हरितलवक — प्रकाश-संश्लेषण",
+        "केन्द्रक — कोशिका का नियंत्रण",
+        "कोशिका झिल्ली — पदार्थों का आवागमन नियंत्रित करना"
+      ],
+      "optionsEn": [
+        "Mitochondria — photosynthesis",
+        "Chloroplast — photosynthesis",
+        "Nucleus — control of cell",
+        "Cell membrane — controlling movement of substances"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रकाश-संश्लेषण हरितलवक करता है; माइटोकॉन्ड्रिया श्वसन द्वारा ऊर्जा (ATP) बनाता है — इसलिए यह युग्म गलत है।",
+      "explanationEn": "Photosynthesis is done by chloroplast; mitochondria makes energy (ATP) by respiration — hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb45",
+      "chapterId": 4,
+      "chapterTitle": "कोशिका — संरचना एवं प्रकार्य",
+      "chapterTitleEn": "Cell — Structure and Functions",
+      "topicId": "biology8-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "चित्र में वर्णित पदार्थ पहचानिए: कोशिका के भीतर जैली-जैसा पदार्थ जिसमें सभी अंगक तैरते हैं।",
+      "questionEn": "Identify the substance described: the jelly-like substance inside the cell in which all organelles float.",
+      "options": [
+        "कोशिका भित्ति",
+        "कोशिकाद्रव्य (साइटोप्लाज़्म)",
+        "केंद्रक",
+        "झिल्ली"
+      ],
+      "optionsEn": [
+        "Cell wall",
+        "Cytoplasm",
+        "Nucleus",
+        "Membrane"
+      ],
+      "correctIndex": 1,
+      "explanation": "कोशिका झिल्ली के भीतर का जैली-जैसा जीवित पदार्थ कोशिकाद्रव्य कहलाता है; इसी में अंगक रहते हैं।",
+      "explanationEn": "The jelly-like living substance inside the cell membrane is cytoplasm; organelles remain in it.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb46",
+      "chapterId": 4,
+      "chapterTitle": "कोशिका — संरचना एवं प्रकार्य",
+      "chapterTitleEn": "Cell — Structure and Functions",
+      "topicId": "biology8-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "गुणसूत्र (क्रोमोसोम) किससे बने होते हैं और क्या रखते हैं?",
+      "questionEn": "Chromosomes are made of what and carry what?",
+      "options": [
+        "प्रोटीन मात्र, और जल",
+        "DNA व प्रोटीन, और आनुवंशिक लक्षणों की जानकारी (जीन)",
+        "वसा, और ऊर्जा",
+        "खनिज, और ऑक्सीजन"
+      ],
+      "optionsEn": [
+        "Only protein, and water",
+        "DNA and protein, and information of hereditary traits (genes)",
+        "Fat, and energy",
+        "Minerals, and oxygen"
+      ],
+      "correctIndex": 1,
+      "explanation": "गुणसूत्र DNA व प्रोटीन से बने धागे-जैसी संरचनाएँ हैं जिनमें जीन होते हैं — ये आनुवंशिकता रखते हैं।",
+      "explanationEn": "Chromosomes are thread-like structures of DNA and protein containing genes — they carry heredity.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb47",
+      "chapterId": 4,
+      "chapterTitle": "कोशिका — संरचना एवं प्रकार्य",
+      "chapterTitleEn": "Cell — Structure and Functions",
+      "topicId": "biology8-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "केस: विद्यार्थी प्याज़ की झिल्ली को सूक्ष्मदर्शी में देखता है और ईंट-जैसी संरचनाएँ पाता है। उसने देखी हैं—",
+      "questionEn": "Case: A student looks at onion peel under a microscope and finds brick-like structures. She has seen—",
+      "options": [
+        "विषाणु",
+        "कोशिकाएँ",
+        "अणु",
+        "ऊतक मात्र"
+      ],
+      "optionsEn": [
+        "Viruses",
+        "Cells",
+        "Molecules",
+        "Only tissues"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्याज़ की झिल्ली पादप कोशिकाओं की एक परत है; रॉबर्ट हुक ने भी कॉर्क में ऐसी ही कोशिकाएँ देखी थीं।",
+      "explanationEn": "Onion peel is a layer of plant cells; Robert Hooke also saw similar cells in cork.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology8-pb48",
+      "chapterId": 4,
+      "chapterTitle": "कोशिका — संरचना एवं प्रकार्य",
+      "chapterTitleEn": "Cell — Structure and Functions",
+      "topicId": "biology8-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): कोशिका झिल्ली अर्धपारगम्य होती है।\nकारण (R): यह कुछ पदार्थों को अंदर-बाहर आने देती है और अन्य को रोकती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Cell membrane is semi-permeable.\nReason (R): It allows some substances in and out and stops others.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "चयनात्मक आवागमन के कारण आवश्यक पदार्थ अंदर आते हैं और हानिकारक रुक जाते हैं।",
+      "explanationEn": "Due to selective movement needed substances enter and harmful ones are stopped.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology8-pb49",
+      "chapterId": 4,
+      "chapterTitle": "कोशिका — संरचना एवं प्रकार्य",
+      "chapterTitleEn": "Cell — Structure and Functions",
+      "topicId": "biology8-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कथन I: जीवाणु प्रोकैरियोटिक कोशिका वाले होते हैं। कथन II: अमीबा एककोशिकीय जीव है। कथन III: सभी कोशिकाएँ नंगी आँखों से दिखाई देती हैं। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Bacteria have prokaryotic cells. Statement II: Amoeba is a unicellular organism. Statement III: All cells are visible to naked eyes. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "अधिकांश कोशिकाएँ सूक्ष्म होती हैं और सूक्ष्मदर्शी चाहिए; इसलिए कथन III गलत है। जीवाणु प्रोकैरियोटिक होते हैं।",
+      "explanationEn": "Most cells are microscopic and need a microscope; hence statement III is wrong. Bacteria are prokaryotic.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology8-pb50",
+      "chapterId": 4,
+      "chapterTitle": "कोशिका — संरचना एवं प्रकार्य",
+      "chapterTitleEn": "Cell — Structure and Functions",
+      "topicId": "biology8-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "पादप कोशिका की बड़ी रसधानी मुख्य कार्य करती है—",
+      "questionEn": "The large vacuole of a plant cell mainly does—",
+      "options": [
+        "प्रकाश-संश्लेषण",
+        "रस (cell sap) संचित करना व कोशिका को दृढ़ता (turgor) देना",
+        "DNA बनाना",
+        "ATP बनाना"
+      ],
+      "optionsEn": [
+        "Photosynthesis",
+        "Storing cell sap and giving firmness (turgor) to cell",
+        "Making DNA",
+        "Making ATP"
+      ],
+      "correctIndex": 1,
+      "explanation": "पादप कोशिका की बड़ी केंद्रीय रसधानी रस संचित करती है और दबाव से कोशिका को सहारा देती है; जन्तु कोशिका में रसधानियाँ छोटी होती हैं।",
+      "explanationEn": "The large central vacuole of plant cell stores sap and supports the cell by pressure; vacuoles in animal cells are small.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb51",
+      "chapterId": 4,
+      "chapterTitle": "कोशिका — संरचना एवं प्रकार्य",
+      "chapterTitleEn": "Cell — Structure and Functions",
+      "topicId": "biology8-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "केस: अमीबा कूटपाद (pseudopodia) फैलाकर भोजन को घेर लेता है। यह क्रिया दर्शाती है कि अमीबा—",
+      "questionEn": "Case: Amoeba surrounds food by extending pseudopodia. This action shows Amoeba—",
+      "options": [
+        "बहुकोशिकीय है",
+        "एककोशिकीय है और गति व पोषण स्वयं करता है",
+        "केवल पादप है",
+        "श्वसन नहीं करता"
+      ],
+      "optionsEn": [
+        "Is multicellular",
+        "Is unicellular and itself performs movement and nutrition",
+        "Is only a plant",
+        "Does not respire"
+      ],
+      "correctIndex": 1,
+      "explanation": "एक ही कोशिका द्वारा गति, पोषण व श्वसन करना एककोशिकीय जीवन का उदाहरण है — अमीबा ऐसा ही है।",
+      "explanationEn": "Movement, nutrition and respiration by a single cell is unicellular life — Amoeba is such.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology8-pb52",
+      "chapterId": 4,
+      "chapterTitle": "कोशिका — संरचना एवं प्रकार्य",
+      "chapterTitleEn": "Cell — Structure and Functions",
+      "topicId": "biology8-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "questionEn": "Which of the following statements is untrue?",
+      "options": [
+        "सभी स्पष्ट केन्द्रक वाली कोशिकाएँ यूकैरियोटिक कहलाती हैं",
+        "सभी कोशिकाओं में स्पष्ट केन्द्रक होता है",
+        "कोशिका झिल्ली सभी कोशिकाओं में होती है",
+        "केंद्रक कोशिका के कार्य नियंत्रित करता है"
+      ],
+      "optionsEn": [
+        "All cells with distinct nucleus are eukaryotic",
+        "All cells have a distinct nucleus",
+        "Cell membrane is present in all cells",
+        "Nucleus controls cell activities"
+      ],
+      "correctIndex": 1,
+      "explanation": "जीवाणुओं में स्पष्ट केन्द्रक नहीं होता; उनमें केंद्रकीय पदार्थ (न्यूक्लिओइड) बिखरा होता है — कथन असत्य है।",
+      "explanationEn": "Bacteria have no distinct nucleus; their nuclear material (nucleoid) is scattered — statement is untrue.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb53",
+      "chapterId": 5,
+      "chapterTitle": "वायु एवं जल प्रदूषण",
+      "chapterTitleEn": "Air and Water Pollution",
+      "topicId": "biology8-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अम्ल वर्षा मुख्यतः किन गैसों से बनती है?",
+      "questionEn": "Acid rain mainly forms from which gases?",
+      "options": [
+        "O2 व N2",
+        "सल्फर डाइऑक्साइड व नाइट्रोजन ऑक्साइड",
+        "H2 व O2",
+        "CO2 व जल वाष्प"
+      ],
+      "optionsEn": [
+        "O2 and N2",
+        "Sulphur dioxide and nitrogen oxides",
+        "H2 and O2",
+        "CO2 and water vapour"
+      ],
+      "correctIndex": 1,
+      "explanation": "SO2 व NO2 वर्षा-जल में घुलकर सल्फ़्यूरिक व नाइट्रिक अम्ल बनाते हैं; अम्ल वर्षा का pH 5.6 से कम होता है।",
+      "explanationEn": "SO2 and NO2 dissolve in rainwater forming sulphuric and nitric acids; acid rain pH is less than 5.6.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb54",
+      "chapterId": 5,
+      "chapterTitle": "वायु एवं जल प्रदूषण",
+      "chapterTitleEn": "Air and Water Pollution",
+      "topicId": "biology8-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "केस: खेतों से बहकर आया उर्वरक तालाब में मिलता है; शैवाल तेज़ी से बढ़ते हैं, फिर सड़कर जल की ऑक्सीजन घटा देते हैं और मछलियाँ मरती हैं। यह घटना है—",
+      "questionEn": "Case: Fertiliser runoff reaches a pond; algae grow fast, then decay reducing oxygen and fish die. This event is—",
+      "options": [
+        "प्रकाश-संश्लेषण",
+        "सुपोषण (यूट्रोफिकेशन)",
+        "वाष्पीकरण",
+        "अवसादन"
+      ],
+      "optionsEn": [
+        "Photosynthesis",
+        "Eutrophication",
+        "Evaporation",
+        "Sedimentation"
+      ],
+      "correctIndex": 1,
+      "explanation": "पोषक तत्वों की अधिकता से शैवाल वृद्धि व ऑक्सीजन-कमी को सुपोषण कहते हैं; इससे जलीय जीवन प्रभावित होता है।",
+      "explanationEn": "Excess nutrients causing algae growth and oxygen depletion is eutrophication; aquatic life is affected.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology8-pb55",
+      "chapterId": 5,
+      "chapterTitle": "वायु एवं जल प्रदूषण",
+      "chapterTitleEn": "Air and Water Pollution",
+      "topicId": "biology8-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): CFC (क्लोरोफ्लोरोकार्बन) ओज़ोन परत को नुकसान पहुँचाते हैं।\nकारण (R): CFC से निकला क्लोरीन ऊपरी वायुमंडल में ओज़ोन को विघटित करता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): CFCs damage the ozone layer.\nReason (R): Chlorine from CFC breaks down ozone in the upper atmosphere.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "ओज़ोन परत हानिकारक पराबैंगनी (UV) किरणें सोखती है; CFC से उसके क्षय से UV बढ़ता है।",
+      "explanationEn": "Ozone layer absorbs harmful ultraviolet (UV) rays; its depletion by CFC increases UV.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology8-pb56",
+      "chapterId": 5,
+      "chapterTitle": "वायु एवं जल प्रदूषण",
+      "chapterTitleEn": "Air and Water Pollution",
+      "topicId": "biology8-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कथन I: CO (कार्बन मोनोऑक्साइड) विषैली गैस है। कथन II: CO2 ग्रीनहाउस गैस है। कथन III: धूम्र-कोहरा (smog) केवल वर्षा से बनता है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: CO (carbon monoxide) is a poisonous gas. Statement II: CO2 is a greenhouse gas. Statement III: Smog forms only from rain. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "धूम्र-कोहरा धुएँ व कोहरे के मिलने से बनता है, वर्षा से नहीं — इसलिए कथन III गलत है।",
+      "explanationEn": "Smog forms from smoke and fog mixing, not from rain — hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology8-pb57",
+      "chapterId": 5,
+      "chapterTitle": "वायु एवं जल प्रदूषण",
+      "chapterTitleEn": "Air and Water Pollution",
+      "topicId": "biology8-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "सल्फर डाइऑक्साइड — अम्ल वर्षा",
+        "CFC — ओज़ोन क्षय",
+        "कार्बन डाइऑक्साइड — ग्रीनहाउस प्रभाव",
+        "धूल — ओज़ोन छिद्र का मुख्य कारण"
+      ],
+      "optionsEn": [
+        "Sulphur dioxide — acid rain",
+        "CFC — ozone depletion",
+        "Carbon dioxide — greenhouse effect",
+        "Dust — main cause of ozone hole"
+      ],
+      "correctIndex": 3,
+      "explanation": "ओज़ोन छिद्र का मुख्य कारण CFC है, धूल नहीं — इसलिए यह युग्म गलत है।",
+      "explanationEn": "Main cause of ozone hole is CFC, not dust — hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb58",
+      "chapterId": 5,
+      "chapterTitle": "वायु एवं जल प्रदूषण",
+      "chapterTitleEn": "Air and Water Pollution",
+      "topicId": "biology8-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "चित्र में वर्णित माप पहचानिए: जल का नमूना लेकर उसमें सूक्ष्मजीवों द्वारा उपभोग की गई ऑक्सीजन की मात्रा। यह कहलाती है—",
+      "questionEn": "Identify the measure described: taking a water sample and measuring oxygen consumed by microorganisms in it. This is called—",
+      "options": [
+        "pH",
+        "जैविक ऑक्सीजन माँग (BOD)",
+        "तापमान",
+        "कठोरता"
+      ],
+      "optionsEn": [
+        "pH",
+        "Biological oxygen demand (BOD)",
+        "Temperature",
+        "Hardness"
+      ],
+      "correctIndex": 1,
+      "explanation": "जल में जैव पदार्थ अधिक होने पर सूक्ष्मजीव अधिक ऑक्सीजन माँगते हैं — BOD प्रदूषण का सूचक है।",
+      "explanationEn": "With more organic matter in water microbes demand more oxygen — BOD indicates pollution.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb59",
+      "chapterId": 5,
+      "chapterTitle": "वायु एवं जल प्रदूषण",
+      "chapterTitleEn": "Air and Water Pollution",
+      "topicId": "biology8-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "ग्रीनहाउस गैसें पृथ्वी को गर्म क्यों करती हैं?",
+      "questionEn": "Why do greenhouse gases warm the Earth?",
+      "options": [
+        "वे सूर्य को बड़ा करती हैं",
+        "वे पृथ्वी से उत्सर्जित ऊष्मा को रोककर वायुमंडल में बनाए रखती हैं",
+        "वे वर्षा रोकती हैं",
+        "वे ओज़ोन बनाती हैं"
+      ],
+      "optionsEn": [
+        "They enlarge the Sun",
+        "They trap heat emitted from Earth in the atmosphere",
+        "They stop rain",
+        "They make ozone"
+      ],
+      "correctIndex": 1,
+      "explanation": "CO2, मीथेन व CFC जैसी गैसें ऊष्मा रोकती हैं, जिससे वैश्विक तापन होता है।",
+      "explanationEn": "Gases like CO2, methane and CFC trap heat, causing global warming.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb60",
+      "chapterId": 5,
+      "chapterTitle": "वायु एवं जल प्रदूषण",
+      "chapterTitleEn": "Air and Water Pollution",
+      "topicId": "biology8-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: कुएँ के जल में सीवेज मिल जाने से हैज़ा फैलता है। पेयजल प्रदूषण का कारण है—",
+      "questionEn": "Case: Cholera spreads after sewage mixes into well water. Cause of drinking water pollution is—",
+      "options": [
+        "केवल वर्षा",
+        "रोगाणुयुक्त सीवेज व अपशिष्ट का मिलना",
+        "खारेपन",
+        "शीतलता"
+      ],
+      "optionsEn": [
+        "Only rain",
+        "Mixing of germ-containing sewage and waste",
+        "Salinity",
+        "Coldness"
+      ],
+      "correctIndex": 1,
+      "explanation": "सीवेज से जीवाणु व अन्य रोगाणु जल में मिलते हैं; पेयजल रोगाणु-मुक्त, साफ़ व स्वादहीन होना चाहिए।",
+      "explanationEn": "Sewage brings bacteria and other germs into water; drinking water should be germ-free, clear and tasteless.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology8-pb61",
+      "chapterId": 5,
+      "chapterTitle": "वायु एवं जल प्रदूषण",
+      "chapterTitleEn": "Air and Water Pollution",
+      "topicId": "biology8-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): अपूर्ण दहन से जहरीली CO गैस बनती है।\nकारण (R): ऑक्सीजन की कमी में ईंधन पूर्णतः नहीं जल पाता।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Incomplete combustion produces poisonous CO gas.\nReason (R): In oxygen shortage fuel does not burn completely.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "कम ऑक्सीजन में कार्बन CO बनाता है जो विषैली है; पूर्ण दहन से CO2 बनती है।",
+      "explanationEn": "In less oxygen carbon forms poisonous CO; complete combustion gives CO2.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology8-pb62",
+      "chapterId": 5,
+      "chapterTitle": "वायु एवं जल प्रदूषण",
+      "chapterTitleEn": "Air and Water Pollution",
+      "topicId": "biology8-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कथन I: सुपोषण में शैवाल वृद्धि बढ़ती है। कथन II: BOD अधिक होने से प्रदूषण अधिक सूचित होता है। कथन III: अम्ल वर्षा का pH 5.6 से अधिक होता है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: In eutrophication algae growth increases. Statement II: High BOD indicates more pollution. Statement III: Acid rain pH is more than 5.6. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "अम्ल वर्षा का pH 5.6 से कम होता है — कथन III गलत है। शैवाल वृद्धि व उच्च BOD प्रदूषण दर्शाते हैं।",
+      "explanationEn": "Acid rain pH is less than 5.6 — statement III is wrong. Algae growth and high BOD indicate pollution.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology8-pb63",
+      "chapterId": 5,
+      "chapterTitle": "वायु एवं जल प्रदूषण",
+      "chapterTitleEn": "Air and Water Pollution",
+      "topicId": "biology8-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "पेयजल (पोटेबल वाटर) की विशेषता है—",
+      "questionEn": "A feature of potable (drinking) water is—",
+      "options": [
+        "रोगाणु युक्त होना",
+        "रोगाणु-मुक्त, रंगहीन व स्वादहीन होना",
+        "केवल वर्षा जल होना",
+        "धातुयुक्त होना"
+      ],
+      "optionsEn": [
+        "Containing germs",
+        "Germ-free, colourless and tasteless",
+        "Only rain water",
+        "Metallic"
+      ],
+      "correctIndex": 1,
+      "explanation": "पेयजल में रोगाणु नहीं होने चाहिए; यह स्पष्ट, रंगहीन व बिना बुरे स्वाद का होता है।",
+      "explanationEn": "Drinking water must have no germs; it is clear, colourless and without bad taste.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology8-pb64",
+      "chapterId": 5,
+      "chapterTitle": "वायु एवं जल प्रदूषण",
+      "chapterTitleEn": "Air and Water Pollution",
+      "topicId": "biology8-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: औद्योगिक नगर में धुएँ व कोहरे से लोगों को साँस व आँखों की तकलीफ बढ़ती है। यह स्थिति है—",
+      "questionEn": "Case: In an industrial city smoke and fog increase breathing and eye problems. This condition is—",
+      "options": [
+        "अम्ल वर्षा",
+        "धूम्र-कोहरा (smog)",
+        "ग्रीनहाउस प्रभाव",
+        "ओज़ोन क्षय"
+      ],
+      "optionsEn": [
+        "Acid rain",
+        "Smog",
+        "Greenhouse effect",
+        "Ozone depletion"
+      ],
+      "correctIndex": 1,
+      "explanation": "धुएँ और कोहरे के मिश्रण से धूम्र-कोहरा बनता है जो श्वसन व नेत्रों के लिए हानिकारक है।",
+      "explanationEn": "Mixture of smoke and fog forms smog which harms breathing and eyes.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology8-pb65",
+      "chapterId": 5,
+      "chapterTitle": "वायु एवं जल प्रदूषण",
+      "chapterTitleEn": "Air and Water Pollution",
+      "topicId": "biology8-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "questionEn": "Which of the following statements is untrue?",
+      "options": [
+        "अम्ल वर्षा संगमरमर की इमारतों को नुकसान पहुँचाती है",
+        "अम्ल वर्षा केवल तालाबों में पड़ती है",
+        "वाहन धुएँ से वायु प्रदूषण बढ़ता है",
+        "जल सुपोषण से ऑक्सीजन घटती है"
+      ],
+      "optionsEn": [
+        "Acid rain damages marble buildings",
+        "Acid rain falls only in ponds",
+        "Vehicle smoke increases air pollution",
+        "Oxygen decreases due to water eutrophication"
+      ],
+      "correctIndex": 1,
+      "explanation": "'अम्ल वर्षा केवल तालाबों में पड़ती है' असत्य है — यह इमारतों, मृदा व जल निकायों सहित सर्वत्र प्रभाव डालती है।",
+      "explanationEn": "'Acid rain falls only in ponds' is untrue — it affects buildings, soil and water bodies everywhere.",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "biology8-pb-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "खरीफ और रबी फसलों में अंतर उदाहरण-सहित दीजिए।",
+      "questionEn": "Distinguish between kharif and rabi crops with examples.",
+      "answerPoints": [
+        "खरीफ वर्षा ऋतु में बोई जाती है — धान, मक्का, सोयाबीन।",
+        "रबी शीत ऋतु में बोई जाती है — गेहूँ, चना, सरसों।",
+        "किसान मौसम अनुसार फसल चुनकर फसल चक्र अपनाता है।"
+      ],
+      "answerPointsEn": [
+        "Kharif is sown in rainy season — paddy, maize, soybean.",
+        "Rabi is sown in winter season — wheat, gram, mustard.",
+        "Farmer adopts crop rotation by choosing crop seasonally."
+      ]
+    },
+    {
+      "id": "biology8-pb-s2",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "खाद (मैन्योर) और उर्वरक में अंतर स्पष्ट कीजिए।",
+      "questionEn": "Distinguish between manure and fertiliser.",
+      "answerPoints": [
+        "खाद जैव पदार्थ (गोबर आदि) से बनती है, धीरे-धीरे ह्यूमस बनाकर मिट्टी सुधारती है।",
+        "उर्वरक रासायनिक (NPK) है, शीघ्र घुलकर पोषण देता है।",
+        "अत्यधिक उर्वरक जल-प्रदूषण कर सकता है; खाद मिट्टी की संरचना बनाए रखती है।"
+      ],
+      "answerPointsEn": [
+        "Manure is made of organic matter (dung etc.), slowly forms humus improving soil.",
+        "Fertiliser is chemical (NPK), dissolves quickly giving nutrition.",
+        "Excess fertiliser can pollute water; manure maintains soil structure."
+      ]
+    },
+    {
+      "id": "biology8-pb-s3",
+      "year": "Practice",
+      "marks": 2,
+      "question": "बूँद-बूँद सिंचाई और फव्वारा सिंचाई कब-कब उपयोगी हैं? कारण दीजिए।",
+      "questionEn": "When are drip irrigation and sprinkler irrigation useful? Give reasons.",
+      "answerPoints": [
+        "ड्रिप में जल बूँद-बूँद सीधा जड़ों तक जाता है, वाष्पीकरण कम, जल-बचत अधिक।",
+        "स्प्रिंकलर कृत्रिम वर्षा-जैसी बूँदें देता है, रेतीली मिट्टी में बहाव घटाकर उपयोगी है।",
+        "दोनों विधियाँ नहर-सिंचाई की तुलना में जल अपव्यय घटाती हैं।"
+      ],
+      "answerPointsEn": [
+        "In drip water goes drop by drop directly to roots, evaporation less, water saving more.",
+        "Sprinkler gives rain-like droplets, useful in sandy soil reducing runoff.",
+        "Both methods reduce water wastage compared to canal irrigation."
+      ]
+    },
+    {
+      "id": "biology8-pb-s4",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "जीवाणु, विषाणु और कवक में अंतर उदाहरण-सहित दीजिए।",
+      "questionEn": "Distinguish between bacteria, virus and fungi with examples.",
+      "answerPoints": [
+        "जीवाणु एककोशिकीय हैं — लैक्टोबैसिलस (दही), हैज़ा-जीवाणु।",
+        "विषाणु अकोशिकीय हैं, पोषक कोशिका में गुणन करते हैं — पोलियो विषाणु।",
+        "कवक यूकैरियोटिक हैं — पेनिसिलियम (प्रतिजैविक), यीस्ट (किण्वन)।"
+      ],
+      "answerPointsEn": [
+        "Bacteria are unicellular — Lactobacillus (curd), cholera bacterium.",
+        "Viruses are non-cellular, multiply in host cells — polio virus.",
+        "Fungi are eukaryotic — Penicillium (antibiotic), yeast (fermentation)."
+      ]
+    },
+    {
+      "id": "biology8-pb-s5",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "टीकाकरण और प्रतिजैविक में अंतर स्पष्ट कीजिए। किण्वन के दो उपयोग लिखिए।",
+      "questionEn": "Distinguish between vaccination and antibiotic. Write two uses of fermentation.",
+      "answerPoints": [
+        "टीका मृत/दुर्बल रोगाणुओं से प्रतिरक्षी बनाकर बचाव करता है; प्रतिजैविक जीवाणुओं को मारता है।",
+        "प्रतिजैविक विषाणु-जनित सर्दी पर प्रभावी नहीं होते।",
+        "किण्वन उपयोग — दही जमाना (लैक्टिक अम्ल) और ब्रेड/अल्कोहल बनाना (यीस्ट)।"
+      ],
+      "answerPointsEn": [
+        "Vaccine protects by producing antibodies from dead/weak germs; antibiotic kills bacteria.",
+        "Antibiotics are not effective on viral cold.",
+        "Fermentation uses — setting curd (lactic acid) and making bread/alcohol (yeast)."
+      ]
+    },
+    {
+      "id": "biology8-pb-s6",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "स्थानिक, संकटग्रस्त और विलुप्त प्रजातियों में अंतर उदाहरणों से स्पष्ट कीजिए।",
+      "questionEn": "Explain differences between endemic, endangered and extinct species with examples.",
+      "answerPoints": [
+        "स्थानिक केवल विशेष क्षेत्र की होती है — पश्चिमी घाट की कुछ प्रजातियाँ।",
+        "संकटग्रस्त संख्या घट रही है और खतरा है — बंगाल बाघ संरक्षण सूची में।",
+        "विलुप्त का कोई जीव शेष नहीं — डोडो (मॉरीशस)।"
+      ],
+      "answerPointsEn": [
+        "Endemic belongs only to a particular region — some Western Ghat species.",
+        "Endangered numbers decreasing and threatened — Bengal tiger in protection lists.",
+        "Extinct has no individual left — dodo (Mauritius)."
+      ]
+    },
+    {
+      "id": "biology8-pb-s7",
+      "year": "Practice",
+      "marks": 2,
+      "question": "राष्ट्रीय उद्यान, वन्यजीव अभयारण्य और जीवमंडल आरक्षित क्षेत्र में अंतर दीजिए।",
+      "questionEn": "Distinguish between national park, wildlife sanctuary and biosphere reserve.",
+      "answerPoints": [
+        "राष्ट्रीय उद्यान में सुरक्षा कठोर, मानव गतिविधियाँ प्रतिबंधित — जिम कॉर्बेट।",
+        "अभयारण्य में सीमित नियंत्रित गतिविधियाँ अनुमत होती हैं।",
+        "जीवमंडल आरक्षित विशाल पारितंत्र है जिसमें स्थानीय समुदाय सहित संरक्षण होता है — पचमढ़ी।"
+      ],
+      "answerPointsEn": [
+        "National park has strict protection, human activities restricted — Jim Corbett.",
+        "Limited controlled activities are allowed in sanctuary.",
+        "Biosphere reserve is large ecosystem protected including local communities — Pachmarhi."
+      ]
+    },
+    {
+      "id": "biology8-pb-s8",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "पादप कोशिका और जन्तु कोशिका में अंतर स्पष्ट कीजिए।",
+      "questionEn": "Distinguish between plant cell and animal cell.",
+      "answerPoints": [
+        "पादप कोशिका में कोशिका भित्ति (सेल्यूलोज़) होती है, जन्तु में नहीं।",
+        "हरितलवक केवल पादप में होता है; बड़ी रसधानी पादप की पहचान है।",
+        "दोनों में केन्द्रक, कोशिकाद्रव्य, माइटोकॉन्ड्रिया व झिल्ली पाए जाते हैं।"
+      ],
+      "answerPointsEn": [
+        "Plant cell has cell wall (cellulose), animal cell does not.",
+        "Chloroplast only in plants; large vacuole marks plant cell.",
+        "Both have nucleus, cytoplasm, mitochondria and membrane."
+      ]
+    },
+    {
+      "id": "biology8-pb-s9",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "अम्ल वर्षा और सुपोषण के कारण व प्रभाव लिखिए। BOD प्रदूषण का सूचक क्यों है?",
+      "questionEn": "Write causes and effects of acid rain and eutrophication. Why is BOD an indicator of pollution?",
+      "answerPoints": [
+        "SO2 व NO2 से अम्ल वर्षा (pH < 5.6) संगमरमर व मिट्टी को हानि पहुँचाती है।",
+        "उर्वरक-प्रवाह से शैवाल वृद्धि (सुपोषण) होती है, सड़ने से O2 घटती है।",
+        "अधिक जैव पदार्थ पर सूक्ष्मजीव अधिक O2 माँगते हैं — BOD अधिक = प्रदूषण अधिक।"
+      ],
+      "answerPointsEn": [
+        "Acid rain (pH < 5.6) from SO2 and NO2 harms marble and soil.",
+        "Fertiliser runoff causes algae growth (eutrophication), decay reduces O2.",
+        "Microbes demand more O2 on more organic matter — high BOD means more pollution."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "biology8-pb-l1",
+      "year": "Exemplar",
+      "marks": 5,
+      "question": "फसल उत्पादन के चरण मृदा-तैयारी से भंडारण तक क्रमवार समझाइए। खरीफ-रबी, खाद-उर्वरक व सिंचाई-विधियों का उल्लेख कीजिए।",
+      "questionEn": "Explain steps of crop production from soil preparation to storage sequentially. Mention kharif-rabi, manure-fertiliser and irrigation methods.",
+      "answerPoints": [
+        "मृदा तैयारी — जुताई व समतलीकरण से मिट्टी ढीली व जल-समान वितरण; हल व ट्रैक्टर उपयोग।",
+        "बुवाई — सीड ड्रिल से समान गहराई-दूरी पर बीज; खरीफ (धान, मक्का) वर्षा में, रबी (गेहूँ, चना) शीत में।",
+        "पोषण — खाद (जैव, ह्यूमस) व उर्वरक (NPK, शीघ्र) संतुलित मात्रा में; दलहन फसल चक्र से नाइट्रोजन बढ़ती है।",
+        "खरपतवार नियंत्रण — खुरपी व खरपतवारनाशी से प्रतिस्पर्धा घटाना; कीट-रोग नियंत्रण भी आवश्यक।",
+        "सिंचाई — कुआँ, नहर, टांका; ड्रिप बूँद-बूँद जड़ों तक, स्प्रिंकलर रेतीली मिट्टी में उपयोगी।",
+        "कटाई व थ्रेसर से दाने अलग करना; अनाज सुखाकर गोदाम/साइलो में शुष्क भंडारण।",
+        "भंडारण — नमी से कीट-कवक बढ़ते हैं, इसलिए शीतल शुष्क व हवादार स्थान आवश्यक है।",
+        "फसल चक्र से मिट्टी की उर्वरता बनी रहती है और उत्पादन टिकाऊ होता है।"
+      ],
+      "answerPointsEn": [
+        "Soil preparation — loosening by ploughing and levelling for even water; plough and tractor used.",
+        "Sowing — seed drill at uniform depth-distance; kharif (paddy, maize) in rains, rabi (wheat, gram) in winter.",
+        "Nutrition — manure (organic, humus) and fertiliser (NPK, quick) in balanced amount; legume rotation increases nitrogen.",
+        "Weed control — khurpi and weedicides reducing competition; pest-disease control also needed.",
+        "Irrigation — well, canal, tank; drip drop-by-drop to roots, sprinkler useful in sandy soil.",
+        "Harvesting and threshing separating grains; drying grain and dry storage in godown/silo.",
+        "Storage — moisture grows pests-fungi, so cool dry ventilated place is needed.",
+        "Crop rotation maintains soil fertility and sustains production."
+      ]
+    },
+    {
+      "id": "biology8-pb-l2",
+      "year": "Practice",
+      "marks": 5,
+      "question": "सूक्ष्मजीवों के उपयोगी व हानिकारक पक्षों की तुलना बिंदुओं में कीजिए। किण्वन, प्रतिजैविक, टीकाकरण व नाइट्रोजन-स्थिरीकरण के उदाहरण दीजिए।",
+      "questionEn": "Compare useful and harmful aspects of microorganisms in points. Give examples of fermentation, antibiotic, vaccination and nitrogen fixation.",
+      "answerPoints": [
+        "उपयोगी — लैक्टोबैसिलस से दही, यीस्ट किण्वन से ब्रेड व अल्कोहल, सिरके में एसिटिक अम्ल।",
+        "राइजोबियम दलहन जड़ों व एज़ोटोबैक्टर मुक्त रूप से नाइट्रोजन स्थिरीकृत करते हैं, मिट्टी उर्वर बनती है।",
+        "फ्लेमिंग का पेनिसिलिन पहला प्रतिजैविक बना — कवक से जीवाणु-हत्या; टीके प्रतिरक्षी बनाकर पोलियो से बचाते हैं।",
+        "हानिकारक — हैज़ा (जीवाणु), पोलियो (विषाणु), मलेरिया (प्रोटोज़ोआ प्लाज्मोडियम, वाहक मादा एनोफ़िलीज़)।",
+        "विषाणु अकोशिकीय हैं, पोषक कोशिका में गुणन करते हैं; प्रतिजैविक विषाणु-सर्दी पर प्रभावी नहीं।",
+        "पाश्चुरीकरण से दूध के रोगाणु गर्म करके नष्ट किए जाते हैं; अपघटक मृत पदार्थ सड़ाते हैं।",
+        "सभी सूक्ष्मजीव हानिकारक नहीं — अधिकांश उपयोगी हैं, संतुलन आवश्यक है।",
+        "खाद्य संरक्षण में शुष्कीकरण, नमक व पाश्चुरीकरण से वृद्धि रोकी जाती है।"
+      ],
+      "answerPointsEn": [
+        "Useful — curd by Lactobacillus, bread and alcohol by yeast fermentation, acetic acid in vinegar.",
+        "Rhizobium in legume roots and Azotobacter freely fix nitrogen, making soil fertile.",
+        "Fleming's penicillin became first antibiotic — fungus kills bacteria; vaccines protect from polio by antibodies.",
+        "Harmful — cholera (bacterium), polio (virus), malaria (protozoan Plasmodium, carrier female Anopheles).",
+        "Viruses are non-cellular, multiply in host cells; antibiotics ineffective on viral cold.",
+        "Pasteurisation kills milk germs by heating; decomposers decay dead matter.",
+        "Not all microorganisms are harmful — most are useful, balance is needed.",
+        "In food preservation growth is stopped by drying, salting and pasteurisation."
+      ]
+    },
+    {
+      "id": "biology8-pb-l3",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "जैव विविधता-हानि के कारण और संरक्षण के उपाय बिंदुओं में समझाइए। राष्ट्रीय उद्यान, अभयारण्य, जीवमंडल क्षेत्र, पुनः वनरोपण व काग़ज़-पुनर्चक्रण का उल्लेख कीजिए।",
+      "questionEn": "Explain causes of biodiversity loss and conservation measures in points. Mention national park, sanctuary, biosphere reserve, reforestation and paper recycling.",
+      "answerPoints": [
+        "हानि के कारण — वनोन्मूलन, आवास-क्षति, शिकार, प्रदूषण; इससे प्रजातियाँ संकटग्रस्त व विलुप्त होती हैं (डोडो)।",
+        "स्थानिक प्रजाति केवल विशेष क्षेत्र की होती है; संकटग्रस्त संख्या घटती है, विलुप्त में कोई शेष नहीं।",
+        "राष्ट्रीय उद्यान — कठोर सुरक्षा, मानव प्रतिबंध (जिम कॉर्बेट, बंगाल बाघ)।",
+        "वन्यजीव अभयारण्य — सीमित नियंत्रित गतिविधियाँ अनुमत; जीवमंडल आरक्षित — समुदाय सहित विशाल पारितंत्र (पचमढ़ी)।",
+        "पुनः वनरोपण — कटे क्षेत्रों में नए वृक्ष लगाना; वर्षा जल संचयन से भूजल बढ़ाना।",
+        "काग़ज़ पुनर्चक्रण — एक टन से ~17 वृक्ष बचते हैं, ऊर्जा भी बचती है।",
+        "सतत विकास — वर्तमान आवश्यकताएँ पूरी करते हुए भविष्य के संसाधन सुरक्षित रखना।",
+        "जन-सहभागिता — स्थानीय लोगों की भागीदारी से योजनाएँ सफल होती हैं (चिपको, अरबारी)।"
+      ],
+      "answerPointsEn": [
+        "Causes of loss — deforestation, habitat destruction, hunting, pollution; species become endangered and extinct (dodo).",
+        "Endemic species belongs only to particular region; endangered numbers fall, extinct has none left.",
+        "National park — strict protection, human restriction (Jim Corbett, Bengal tiger).",
+        "Wildlife sanctuary — limited controlled activities allowed; biosphere reserve — large ecosystem with communities (Pachmarhi).",
+        "Reforestation — planting new trees in cut areas; rainwater harvesting raises groundwater.",
+        "Paper recycling — saves ~17 trees per tonne, also saves energy.",
+        "Sustainable development — meeting present needs while preserving resources for future.",
+        "People's participation — involvement of local people makes plans succeed (Chipko, Arabari)."
+      ]
+    },
+    {
+      "id": "biology8-pb-l4",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "पादप कोशिका की शब्द-चित्र सहित संरचना समझाइए। कोशिका भित्ति, झिल्ली, केंद्रक, हरितलवक, माइटोकॉन्ड्रिया व रसधानी के कार्य लिखिए। जन्तु कोशिका से अंतर भी दीजिए।",
+      "questionEn": "Explain structure of plant cell with word-diagram. Write functions of cell wall, membrane, nucleus, chloroplast, mitochondria and vacuole. Also give differences from animal cell.",
+      "answerPoints": [
+        "कोशिका भित्ति — सेल्यूलोज़ की कठोर बाहरी परत, आकार व सुरक्षा देती है; जन्तु कोशिका में अनुपस्थित।",
+        "कोशिका झिल्ली — अर्धपारगम्य, पदार्थों का आवागमन नियंत्रित करती है; सभी कोशिकाओं में होती है।",
+        "कोशिकाद्रव्य — जैली-जैसा पदार्थ जिसमें अंगक तैरते हैं; केन्द्रक — DNA-युक्त गुणसूत्रों से नियंत्रण व आनुवंशिकता।",
+        "हरितलवक — क्लोरोफिल से प्रकाश-संश्लेषण, केवल पादप में; माइटोकॉन्ड्रिया — ATP ऊर्जा-गृह, दोनों प्रकारों में।",
+        "बड़ी केंद्रीय रसधानी — रस संचित करना व दृढ़ता (turgor) देना; जन्तु कोशिका में छोटी रसधानियाँ।",
+        "गुणसूत्र — DNA व प्रोटीन के धागे, जीन रखते हैं; जीवाणु प्रोकैरियोटिक हैं, स्पष्ट केन्द्रक नहीं होता।",
+        "अमीबा एककोशिकीय जीव है जो एक कोशिका से सभी कार्य करता है; प्याज़-झिल्ली पादप कोशिकाओं की परत है।",
+        "रॉबर्ट हुक ने कॉर्क में मृत कोशिकाएँ देखीं; कोशिका सिद्धान्त सभी जीवों पर लागू होता है।"
+      ],
+      "answerPointsEn": [
+        "Cell wall — rigid outer cellulose layer giving shape and protection; absent in animal cell.",
+        "Cell membrane — semi-permeable, controls movement of substances; present in all cells.",
+        "Cytoplasm — jelly-like substance with organelles floating; nucleus — controls by DNA chromosomes and heredity.",
+        "Chloroplast — photosynthesis by chlorophyll, only in plants; mitochondria — ATP powerhouse, in both types.",
+        "Large central vacuole — stores sap and gives firmness (turgor); small vacuoles in animal cell.",
+        "Chromosomes — threads of DNA and protein containing genes; bacteria are prokaryotic without distinct nucleus.",
+        "Amoeba is unicellular doing all functions by one cell; onion peel is layer of plant cells.",
+        "Robert Hooke saw dead cells in cork; cell theory applies to all organisms."
+      ]
+    }
+  ]
+}

@@ -1297,14 +1297,16 @@ html[data-theme="amoled"] .bs-option.selected {
 /* ==================== DEDICATED QUICK REVISION 6-MODE STUDIO ==================== */
 .rev-mode-strip {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  /* 13 モードを等列に並べると最後の行に 1 アイテムが孤立する（13 は素数）。
+     モバイルは auto-fill で画面幅に応じ列数を適応、デスクトップは 5 列（13÷5=2余3）で孤立を回避。 */
+  grid-template-columns: repeat(auto-fill, minmax(95px, 1fr));
   gap: 6px;
   margin-bottom: 12px;
 }
 
 @media (min-width: 720px) {
   .rev-mode-strip {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 }
 

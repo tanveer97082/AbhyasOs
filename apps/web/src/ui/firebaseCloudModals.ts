@@ -128,6 +128,14 @@ export function renderTopperLoungeModalHtml(ctx: FirebaseUiContext): string {
                   : rows.length === 0
                     ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'No verified toppers listed yet. Reach 85%+ accuracy & 7-day streak or get promoted by Admin!', 'अभी कोई वेरिफ़ाइड टॉपर सूचीबद्ध नहीं है। 85%+ सटीकता व 7-दिन की स्ट्रीक हासिल करें!'))}</div>`
                     : `<div class="fb-table-list">
+                        <div class="fb-topper-header">
+                          ${lb.showRank ? `<div class="fb-topper-rank">${escHtml(t(ctx.isEn, 'Rank', 'रैंक'))}</div>` : ''}
+                          <div class="fb-topper-name-col">${escHtml(t(ctx.isEn, 'Name', 'नाम'))}</div>
+                          ${lb.showScore ? `<div class="fb-topper-meta-col">${escHtml(t(ctx.isEn, 'Score', 'स्कोर'))}</div>` : ''}
+                          ${lb.showStreak ? `<div class="fb-topper-meta-col">${escHtml(t(ctx.isEn, 'Streak', 'स्ट्रीक'))}</div>` : ''}
+                          ${lb.showLocation ? `<div class="fb-topper-meta-col">${escHtml(t(ctx.isEn, 'Location', 'स्थान'))}</div>` : ''}
+                          ${lb.showNotesButton ? `<div class="fb-topper-notes-col">${escHtml(t(ctx.isEn, 'Notes', 'नोट्स'))}</div>` : ''}
+                        </div>
                         ${rows
                           .map((tp, i) => {
                             const metaParts: string[] = [];
@@ -138,7 +146,7 @@ export function renderTopperLoungeModalHtml(ctx: FirebaseUiContext): string {
                           <div class="fb-topper-row">
                             ${lb.showRank ? `<div class="fb-topper-rank">${i === 0 ? '🥇' : i === 1 ? '🥈' : i === 2 ? '🥉' : `#${i + 1}`}</div>` : ''}
                             <div style="min-width:0;flex:1;">
-                              <div class="fb-topper-name">${escHtml(tp.name)} <span class="fb-gold-mini">🏅 Topper</span></div>
+                              <div class="fb-topper-name">${escHtml(tp.name)} <span class="fb-gold-mini">🏅 ${escHtml(t(ctx.isEn, 'Topper', 'टॉपर'))}</span></div>
                               ${metaParts.length ? `<div class="fb-topper-meta">${metaParts.join(' · ')}</div>` : ''}
                             </div>
                             ${lb.showNotesButton ? `<button type="button" class="btn btn-sm" data-read-topper-notes="${escHtml(tp.uid)}">📖 ${escHtml(t(ctx.isEn, `Notes (${tp.notesCount})`, `नोट्स (${tp.notesCount})`))}</button>` : ''}

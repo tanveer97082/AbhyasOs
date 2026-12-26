@@ -1,0 +1,500 @@
+{
+  "id": 31,
+  "unitId": "eng-u4",
+  "unitLabel": "English Grammar & Composition",
+  "titleHindi": "31. Essay, Letter/Application, Precis & Comprehension",
+  "titleEnglish": "Essay, Letter/Application, Precis & Comprehension",
+  "bsebMarksRange": "5–8 Marks",
+  "overview": "Complete BSEB Subjective Writing Section guide (8-mark Essay, 5-mark Letter/Application, 4-mark Precis, and 4-mark Unseen Comprehension) with formats and model templates.",
+  "keyPointGroups": [
+    {
+      "heading": "Writing Formats (BSEB Pattern)",
+      "points": [
+        "Essay (8 Marks, ~150–200 words): Introduction -> Main Body (Causes/Effects/Merits) -> Conclusion. Hot topics: Discipline, Pollution, Digital India, Unemployment, Terrorism.",
+        "Application (5 Marks): To The Principal -> Subject -> Sir/Madam -> Body -> Yours obediently.",
+        "Precis Writing (4 Marks): Reduce passage to 1/3rd length in own words + give a suitable Title."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Precis",
+      "def": "A concise summary of a passage, roughly one-third of the original word count, with an appropriate title."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Section",
+      "Marks",
+      "Key Tip"
+    ],
+    "rows": [
+      [
+        "Essay",
+        "8 Marks",
+        "Use 3 clear paragraphs: Intro, Body, Conclusion"
+      ],
+      [
+        "Letter / Application",
+        "5 Marks",
+        "Follow neat formal layout"
+      ],
+      [
+        "Precis",
+        "4 Marks",
+        "1/3rd length + Title"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Always write a Title for Precis writing.",
+    "Keep applications polite and to the point."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch31-mcq-1",
+      "q": "A precis should be roughly ___ of the original passage:",
+      "options": [
+        "half",
+        "one-third",
+        "double",
+        "one-tenth"
+      ],
+      "ans": 1,
+      "exp": "A precis is about one-third of the original length.",
+      "explanation": "A precis is about one-third of the original length.",
+      "question": "A precis should be roughly ___ of the original passage:",
+      "correctIndex": 1,
+      "questionEn": "A precis should be roughly ___ of the original passage:",
+      "optionsEn": [
+        "half",
+        "one-third",
+        "double",
+        "one-tenth"
+      ],
+      "explanationEn": "A precis is about one-third of the original length.",
+      "questionType": "case-based",
+      "topicId": "eng-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "eng-31-t1-s3"
+    },
+    {
+      "id": "eng-ch31-mcq-2",
+      "q": "In a formal application to the Principal, we end with:",
+      "options": [
+        "Yours lovingly",
+        "Yours obediently",
+        "Your friend",
+        "Bye"
+      ],
+      "ans": 1,
+      "exp": "Students use \"Yours obediently\".",
+      "explanation": "Students use \"Yours obediently\".",
+      "question": "In a formal application to the Principal, we end with:",
+      "correctIndex": 1,
+      "questionEn": "In a formal application to the Principal, we end with:",
+      "optionsEn": [
+        "Yours lovingly",
+        "Yours obediently",
+        "Your friend",
+        "Bye"
+      ],
+      "explanationEn": "Students use \"Yours obediently\".",
+      "questionType": "mcq",
+      "topicId": "eng-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "eng-31-t1-s2"
+    },
+    {
+      "id": "eng-ch31-mcq-3",
+      "q": "An essay in BSEB is of how many marks (per the chapter)?",
+      "question": "An essay in BSEB is of how many marks (per the chapter)?",
+      "questionEn": "An essay in BSEB is of how many marks (per the chapter)?",
+      "options": [
+        "4 marks",
+        "5 marks",
+        "8 marks",
+        "10 marks"
+      ],
+      "optionsEn": [
+        "4 marks",
+        "5 marks",
+        "8 marks",
+        "10 marks"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Essay is 8 marks.",
+      "explanation": "Essay is 8 marks.",
+      "explanationEn": "Essay is 8 marks.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "eng-31-t1-s1"
+    },
+    {
+      "id": "eng-ch31-mcq-4",
+      "q": "The three parts of a good essay are:",
+      "question": "The three parts of a good essay are:",
+      "questionEn": "The three parts of a good essay are:",
+      "options": [
+        "Title, names, date",
+        "Start, middle name, end signature",
+        "Question, option, answer",
+        "Intro, Body, Conclusion"
+      ],
+      "optionsEn": [
+        "Title, names, date",
+        "Start, middle name, end signature",
+        "Question, option, answer",
+        "Intro, Body, Conclusion"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Intro, Body and Conclusion.",
+      "explanation": "Intro, Body and Conclusion.",
+      "explanationEn": "Intro, Body and Conclusion.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "eng-31-t1-s1"
+    },
+    {
+      "id": "eng-ch31-mcq-5",
+      "q": "Which is a listed hot topic for the essay?",
+      "question": "Which is a listed hot topic for the essay?",
+      "questionEn": "Which is a listed hot topic for the essay?",
+      "options": [
+        "Discipline",
+        "Cricket only",
+        "Cinema only",
+        "None of these"
+      ],
+      "optionsEn": [
+        "Discipline",
+        "Cricket only",
+        "Cinema only",
+        "None of these"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Discipline is a hot topic (also Pollution, Digital India).",
+      "explanation": "Discipline is a hot topic (also Pollution, Digital India).",
+      "explanationEn": "Discipline is a hot topic (also Pollution, Digital India).",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "eng-31-t1-s1"
+    },
+    {
+      "id": "eng-ch31-mcq-6",
+      "q": "In an application to the Principal the correct closing is:",
+      "question": "In an application to the Principal the correct closing is:",
+      "questionEn": "In an application to the Principal the correct closing is:",
+      "options": [
+        "Yours lovingly",
+        "Yours obediently",
+        "Your friend",
+        "With love"
+      ],
+      "optionsEn": [
+        "Yours lovingly",
+        "Yours obediently",
+        "Your friend",
+        "With love"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Students end with 'Yours obediently'.",
+      "explanation": "Students end with 'Yours obediently'.",
+      "explanationEn": "Students end with 'Yours obediently'.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "eng-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "eng-31-t1-s2"
+    },
+    {
+      "id": "eng-ch31-mcq-7",
+      "q": "A precis should have a:",
+      "question": "A precis should have a:",
+      "questionEn": "A precis should have a:",
+      "options": [
+        "long title",
+        "no title",
+        "suitable title",
+        "question"
+      ],
+      "optionsEn": [
+        "long title",
+        "no title",
+        "suitable title",
+        "question"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Always write a title for precis.",
+      "explanation": "Always write a title for precis.",
+      "explanationEn": "Always write a title for precis.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "eng-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "eng-31-t1-s3"
+    },
+    {
+      "id": "eng-ch31-mcq-8",
+      "q": "For unseen comprehension, answers should be given:",
+      "question": "For unseen comprehension, answers should be given:",
+      "questionEn": "For unseen comprehension, answers should be given:",
+      "options": [
+        "from general knowledge",
+        "from the textbook",
+        "in one word only always",
+        "from the facts of the passage"
+      ],
+      "optionsEn": [
+        "from general knowledge",
+        "from the textbook",
+        "in one word only always",
+        "from the facts of the passage"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Answers come from the passage itself.",
+      "explanation": "Answers come from the passage itself.",
+      "explanationEn": "Answers come from the passage itself.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "eng-31-t1-s4"
+    },
+    {
+      "id": "eng-ch31-mcq-9",
+      "q": "Precis is written in:",
+      "question": "Precis is written in:",
+      "questionEn": "Precis is written in:",
+      "options": [
+        "one's own words, about one-third length",
+        "the passage's exact lines copied",
+        "double length",
+        "poetry"
+      ],
+      "optionsEn": [
+        "one's own words, about one-third length",
+        "the passage's exact lines copied",
+        "double length",
+        "poetry"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Precis: own words, about one-third length.",
+      "explanation": "Precis: own words, about one-third length.",
+      "explanationEn": "Precis: own words, about one-third length.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "eng-31-t1-s3"
+    },
+    {
+      "id": "eng-ch31-mcq-10",
+      "q": "An application should be:",
+      "question": "An application should be:",
+      "questionEn": "An application should be:",
+      "options": [
+        "long and scolding",
+        "polite and to the point",
+        "poetic",
+        "in Hindi slang"
+      ],
+      "optionsEn": [
+        "long and scolding",
+        "polite and to the point",
+        "poetic",
+        "in Hindi slang"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Keep applications polite and to the point.",
+      "explanation": "Keep applications polite and to the point.",
+      "explanationEn": "Keep applications polite and to the point.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "eng-31-t1-s2"
+    },
+    {
+      "id": "eng-ch31-mcq-11",
+      "q": "The order in an application is:",
+      "question": "The order in an application is:",
+      "questionEn": "The order in an application is:",
+      "options": [
+        "yours obediently first",
+        "date in the middle only",
+        "To The Principal, Subject, Sir/Madam, Body, Yours obediently",
+        "no subject needed"
+      ],
+      "optionsEn": [
+        "yours obediently first",
+        "date in the middle only",
+        "To The Principal, Subject, Sir/Madam, Body, Yours obediently",
+        "no subject needed"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "To The Principal to Subject to Sir/Madam to Body to Yours obediently.",
+      "explanation": "To The Principal to Subject to Sir/Madam to Body to Yours obediently.",
+      "explanationEn": "To The Principal to Subject to Sir/Madam to Body to Yours obediently.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "eng-31-t1-s2"
+    },
+    {
+      "id": "eng-ch31-mcq-12",
+      "q": "Unseen comprehension in BSEB (per the table) carries:",
+      "question": "Unseen comprehension in BSEB (per the table) carries:",
+      "questionEn": "Unseen comprehension in BSEB (per the table) carries:",
+      "options": [
+        "8 marks",
+        "5 marks",
+        "2 marks",
+        "4 marks"
+      ],
+      "optionsEn": [
+        "8 marks",
+        "5 marks",
+        "2 marks",
+        "4 marks"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Comprehension carries 4 marks.",
+      "explanation": "Comprehension carries 4 marks.",
+      "explanationEn": "Comprehension carries 4 marks.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "eng-31-t1-s4"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch31-sq-1",
+      "q": "What are the essential parts of a good Essay?",
+      "a": "1. A catchy Introduction, 2. A well-organized Body with facts/examples, and 3. A balanced Conclusion.",
+      "marks": 2,
+      "answerPoints": [
+        "1. A catchy Introduction, 2. A well-organized Body with facts/examples, and 3. A balanced Conclusion."
+      ],
+      "questionEn": "What are the essential parts of a good Essay?",
+      "answerPointsEn": [
+        "1. A catchy Introduction, 2. A well-organized Body with facts/examples, and 3. A balanced Conclusion."
+      ],
+      "topicId": "eng-31-t2",
+      "topicCode": "31.2",
+      "subTopicId": "eng-31-t2-s3"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch31-lq-1",
+      "q": "Write a model Application to your Principal requesting 5 days’ leave for your sister’s marriage.",
+      "a": "To,\nThe Principal,\n[School/College Name],\nDate: ...\nSubject: Application for 5 days’ leave.\nSir,\nWith due respect, I beg to state that my sister’s marriage is going to be held on [Date]. Therefore, I will not be able to attend classes from [Date] to [Date]. Kindly grant me leave for 5 days.\nYours obediently,\n[Name], Class XII.",
+      "marks": 5,
+      "answerPoints": [
+        "To,\nThe Principal,\n[School/College Name],\nDate: ...\nSubject: Application for 5 days’ leave.\nSir,\nWith due respect, I beg to state that my sister’s marriage is going to be held on [Date]. Therefore, I will not be able to attend classes from [Date] to [Date]. Kindly grant me leave for 5 days.\nYours obediently,\n[Name], Class XII."
+      ],
+      "questionEn": "Write a model Application to your Principal requesting 5 days’ leave for your sister’s marriage.",
+      "answerPointsEn": [
+        "To,\nThe Principal,\n[School/College Name],\nDate: ...\nSubject: Application for 5 days’ leave.\nSir,\nWith due respect, I beg to state that my sister’s marriage is going to be held on [Date]. Therefore, I will not be able to attend classes from [Date] to [Date]. Kindly grant me leave for 5 days.\nYours obediently,\n[Name], Class XII."
+      ],
+      "topicId": "eng-31-t1",
+      "topicCode": "31.1",
+      "subTopicId": "eng-31-t1-s2"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Essay (8 Marks)",
+    "Application to Principal (5 Marks)",
+    "Precis Writing (4 Marks)"
+  ],
+  "fullNotesHtml": "<h2>31. Essay, Letter/Application, Precis &amp; Comprehension</h2><p>इस अध्याय में बिहार बोर्ड का Subjective Writing भाग समझाया गया है — आठ अंकों का निबंध, पाँच अंकों का पत्र/आवेदन, चार अंकों का Precis और चार अंकों की Unseen Comprehension। Writing में अंक प्रारूप (format) और क्रम से मिलते हैं, इसलिए प्रत्येक भाग का ढाँचा रटना आवश्यक है।</p><h3>परिचय (Overview)</h3><p>Complete BSEB Subjective Writing Section guide (8-mark Essay, 5-mark Letter/Application, 4-mark Precis, and 4-mark Unseen Comprehension) with formats and model templates.</p><h3>Essay — प्रारूप और विषय</h3><p>Essay (8 Marks, लगभग 150–200 शब्द) की तीन स्पष्ट अनुच्छेद-संरचना होती है: Introduction → Main Body (कारण/प्रभाव/गुण-दोष) → Conclusion। लोकप्रिय विषयों में Discipline, Pollution, Digital India, Unemployment और Terrorism आते हैं। Body में तथ्य और उदाहरण दें, भूमिका में केवल विषय का परिचय लिखें, और Conclusion संतुलित (balanced) हो।</p><h3>Application / Letter — औपचारिक प्रारूप</h3><p>Application (5 Marks) का क्रम है: To The Principal → Subject → Sir/Madam → Body → Yours obediently। प्रारूप की स्वच्छता ही अंक है — प्रत्येक भाग अपने स्थान पर लिखें, आवेदन विनम्र और संक्षिप्त रखें, और अंत में ‘Yours obediently’ ही लिखें, ‘Yours lovingly’ कभी नहीं। पत्र (Letter) में भी यही औपचारिक क्रम अपनाएँ।</p><h3>Precis और Comprehension</h3><p>Precis Writing (4 Marks) में passage को लगभग एक-तिहाई (1/3) लंबाई में अपने शब्दों में संक्षेपित करें और एक उपयुक्त Title अवश्य दें — Title के बिना precis अधूरा माना जाता है। Unseen Comprehension (4 Marks) में passage ध्यान से पढ़कर प्रश्नों के उत्तर passage के तथ्यों से ही दें; सामान्य ज्ञान का प्रयोग reply में न करें।</p><h3>उत्तर लिखने की विधि</h3><ul><li>प्रत्येक Writing उत्तर से पहले प्रारूप की रूपरेखा मन में बना लें, फिर लिखें — प्रारूप की गलती पर अंक कटते हैं।</li><li>Precis में passage की प्रत्येक पंक्ति को दोहराएँ नहीं; मुख्य भाव को अपने शब्दों में एक-तिहाई तक घटाएँ।</li></ul><h3>Model प्रारूप और Precis विधि</h3><ul><li>Application का ढाँचा: ‘To, The Principal, [विद्यालय का नाम], [स्थान], दिनांक: … Subject: … के लिए आवेदन। Sir, … Yours obediently, [नाम], Class XII’ — यही क्रम LQ के model application में भी है।</li><li>Precis की विधि: (1) passage दो बार पढ़ें, (2) केंद्रीय भाव एक पंक्ति में लिखें, (3) अपने शब्दों में 1/3 लंबाई तक घटाएँ, (4) अंत में उपयुक्त Title दें। Comprehension में पहले प्रश्न पढ़ें, फिर passage में पंक्तियाँ खोजें और उत्तर उन्हीं तथ्यों से दें।</li></ul><h3>खंड-वार अंक-सूची</h3><ul><li>Essay (8): Intro → Body → Conclusion, 150–200 शब्द, लोकप्रिय विषयों की तैयारी। Letter/Application (5): प्रारूप क्रम और ‘Yours obediently’। Precis (4): 1/3 लंबाई + अपने शब्द + Title। Comprehension (4): उत्तर केवल passage के तथ्यों से।</li><li>अंतिम जाँच: क्या प्रारूप सही क्रम में है? Title दिया है? Precis 1/3 के आसपास है? — ये तीन जाँचें Writing में सबसे अधिक अंक बचाती हैं।</li></ul><h3>मुख्य बिंदु</h3><h3>Writing Formats (BSEB Pattern)</h3><ul><li>Essay (8 Marks, ~150–200 words): Introduction -&gt; Main Body (Causes/Effects/Merits) -&gt; Conclusion. Hot topics: Discipline, Pollution, Digital India, Unemployment, Terrorism.</li><li>Application (5 Marks): To The Principal -&gt; Subject -&gt; Sir/Madam -&gt; Body -&gt; Yours obediently.</li><li>Precis Writing (4 Marks): Reduce passage to 1/3rd length in own words + give a suitable Title.</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>Precis</td><td>A concise summary of a passage, roughly one-third of the original word count, with an appropriate title.</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Section</th><th>Marks</th><th>Key Tip</th></tr><tr><td>Essay</td><td>8 Marks</td><td>Use 3 clear paragraphs: Intro, Body, Conclusion</td></tr><tr><td>Letter / Application</td><td>5 Marks</td><td>Follow neat formal layout</td></tr><tr><td>Precis</td><td>4 Marks</td><td>1/3rd length + Title</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Precis की लंबाई मूल passage की लगभग एक-तिहाई होती है — आधी कभी नहीं।</li><li>Precis में Title अनिवार्य है; Application का अंत ‘Yours obediently’ होता है।</li><li>Essay में तीन अनुच्छेद रखें — Intro, Body, Conclusion।</li><li>Always write a Title for Precis writing.</li><li>Keep applications polite and to the point.</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>Essay (8 Marks), Principal को आवेदन (5 Marks) और Precis (4 Marks) — यही तीनों 2027 में अपेक्षित हैं। प्रारूप तालिका रट लें।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Essay (8 Marks)</li><li>Application to Principal (5 Marks)</li><li>Precis Writing (4 Marks)</li><li>Marks range (BSEB): 5–8 Marks — Essay (8 Marks), Principal को आवेदन (5 Marks) और Precis (4 Marks) — यही तीनों 2027 में अपेक्षित हैं। प्रारूप तालिका रट लें।</li></ul>",
+  "fullNotesHtmlEn": "<h2>Essay, Letter/Application, Precis &amp; Comprehension</h2><p>This chapter explains the Subjective Writing section of the Bihar Board - the eight-mark essay, the five-mark letter/application, the four-mark precis and the four-mark unseen comprehension. In writing marks come from format and order, so memorising the structure of every part is necessary.</p><h3>Introduction (Overview)</h3><p>Complete BSEB Subjective Writing Section guide (8-mark Essay, 5-mark Letter/Application, 4-mark Precis, and 4-mark Unseen Comprehension) with formats and model templates.</p><h3>Essay - format and topics</h3><p>The essay (8 marks, about 150-200 words) has a clear three-paragraph structure: Introduction to Main Body (causes/effects/merits) to Conclusion. Popular topics include Discipline, Pollution, Digital India, Unemployment and Terrorism. In the body give facts and examples, in the introduction write only an introduction to the subject, and let the conclusion be balanced.</p><h3>Application/letter - formal format</h3><p>The order of the application (5 marks) is: To The Principal to Subject to Sir/Madam to Body to Yours obediently. Neatness of format itself is the mark - write every part in its place, keep the application polite and to the point, and at the end write only 'Yours obediently', never 'Yours lovingly'. Follow the same formal order in a letter as well.</p><h3>Precis and comprehension</h3><p>In precis writing (4 marks) summarise the passage in your own words in about one-third (1/3) of its length and definitely give a suitable title - without a title the precis is taken as incomplete. In unseen comprehension (4 marks) read the passage carefully and answer the questions from the facts of the passage itself; do not use general knowledge in the reply.</p><h3>How to write the answer</h3><ul><li>Before every writing answer, make the outline of the format in the mind, then write - marks are cut for format errors.</li><li>In precis do not repeat every line of the passage; reduce the main idea in your own words to one-third.</li></ul><h3>Model format and precis method</h3><ul><li>The structure of an application: 'To, The Principal, [name of the school], [place], Date: ... Subject: Application for ... Sir, ... Yours obediently, [name], Class XII' - this same order is in the model application of the long question.</li><li>Precis method: (1) read the passage twice, (2) write the central idea in one line, (3) reduce it in your own words to one-third length, (4) at the end give a suitable title. In comprehension first read the questions, then find the lines in the passage and answer from those very facts.</li></ul><h3>Section-wise marks checklist</h3><ul><li>Essay (8): Intro to Body to Conclusion, 150-200 words, prepare popular topics. Letter/Application (5): order of format and 'Yours obediently'. Precis (4): one-third length + own words + title. Comprehension (4): answers only from the facts of the passage.</li><li>Final check: Is the format in the correct order? Has a title been given? Is the precis around one-third? - these three checks save the most marks in writing.</li></ul><h3>Key Points</h3><h3>Writing Formats (BSEB Pattern)</h3><ul><li>Essay (8 Marks, ~150–200 words): Introduction -&gt; Main Body (Causes/Effects/Merits) -&gt; Conclusion. Hot topics: Discipline, Pollution, Digital India, Unemployment, Terrorism.</li><li>Application (5 Marks): To The Principal -&gt; Subject -&gt; Sir/Madam -&gt; Body -&gt; Yours obediently.</li><li>Precis Writing (4 Marks): Reduce passage to 1/3rd length in own words + give a suitable Title.</li></ul><h3>Vocabulary and Definitions</h3><table><tr><th>Term</th><th>Definition</th></tr><tr><td>Precis</td><td>A concise summary of a passage, roughly one-third of the original word count, with an appropriate title.</td></tr></table><h3>Fact Table</h3><table><tr><th>Section</th><th>Marks</th><th>Key Tip</th></tr><tr><td>Essay</td><td>8 Marks</td><td>Use 3 clear paragraphs: Intro, Body, Conclusion</td></tr><tr><td>Letter / Application</td><td>5 Marks</td><td>Follow neat formal layout</td></tr><tr><td>Precis</td><td>4 Marks</td><td>1/3rd length + Title</td></tr></table><h3>Important Facts and Exam Traps</h3><ul><li>The length of a precis is about one-third of the original passage - never half.</li><li>A title is compulsory in precis; the end of an application is 'Yours obediently'.</li><li>Keep three paragraphs in an essay - Intro, Body, Conclusion.</li><li>Always write a Title for Precis writing.</li><li>Keep applications polite and to the point.</li></ul><h3>Exam Writing Expansion</h3><p>Essay (8 marks), application to the Principal (5 marks) and precis (4 marks) - these three are expected in 2027. Memorise the format table.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Essay (8 Marks)</li><li>Application to Principal (5 Marks)</li><li>Precis Writing (4 Marks)</li><li>Marks range (BSEB): 5–8 Marks — Essay (8 marks), application to the Principal (5 marks) and precis (4 marks) - these three are expected in 2027. Memorise the format table.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "eng-31-t1",
+      "code": "31.1",
+      "titleHi": "Essay, Letter और Precis — मुख्य अवधारणाएँ",
+      "titleEn": "Essay, Letter and Precis — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-31-t1-s1",
+          "code": "31.1.1",
+          "titleHi": "Essay प्रारूप (8 Marks)",
+          "titleEn": "Essay format (8 marks)"
+        },
+        {
+          "id": "eng-31-t1-s2",
+          "code": "31.1.2",
+          "titleHi": "Application प्रारूप (5 Marks)",
+          "titleEn": "Application format (5 marks)"
+        },
+        {
+          "id": "eng-31-t1-s3",
+          "code": "31.1.3",
+          "titleHi": "Precis Writing (4 Marks)",
+          "titleEn": "Precis writing (4 marks)"
+        },
+        {
+          "id": "eng-31-t1-s4",
+          "code": "31.1.4",
+          "titleHi": "Unseen Comprehension (4 Marks)",
+          "titleEn": "Unseen comprehension (4 marks)"
+        }
+      ]
+    },
+    {
+      "id": "eng-31-t2",
+      "code": "31.2",
+      "titleHi": "Essay, Letter और Precis — प्रमुख तथ्य",
+      "titleEn": "Essay, Letter and Precis — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-31-t2-s1",
+          "code": "31.2.1",
+          "titleHi": "Precis में Title",
+          "titleEn": "Title in precis"
+        },
+        {
+          "id": "eng-31-t2-s2",
+          "code": "31.2.2",
+          "titleHi": "Yours obediently",
+          "titleEn": "Yours obediently"
+        },
+        {
+          "id": "eng-31-t2-s3",
+          "code": "31.2.3",
+          "titleHi": "Essay के लोकप्रिय विषय",
+          "titleEn": "Popular essay topics"
+        },
+        {
+          "id": "eng-31-t2-s4",
+          "code": "31.2.4",
+          "titleHi": "विनम्र और संक्षिप्त आवेदन",
+          "titleEn": "Polite and brief application"
+        }
+      ]
+    }
+  ]
+}

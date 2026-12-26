@@ -1,0 +1,1025 @@
+{
+  "id": 21,
+  "unitId": "sst10-u4",
+  "unitLabel": "इकाई IV · अर्थशास्त्र: आर्थिक विकास की समझ",
+  "titleHindi": "वैश्वीकरण और भारतीय अर्थव्यवस्था",
+  "titleEnglish": "Globalisation and the Indian Economy",
+  "bsebMarksRange": "4 अंक",
+  "overview": "इस अध्याय में वैश्वीकरण का अर्थ, उसे संभव बनाने वाले कारक और भारतीय अर्थव्यवस्था पर उसके प्रभाव का वर्णन है। विश्व व्यापार संगठन की भूमिका भी बताई गई है।",
+  "overviewEn": "This chapter describes the meaning of globalisation, factors enabling it and its impact on the Indian economy. The role of the World Trade Organisation is also explained.",
+  "keyPointGroups": [
+    {
+      "heading": "1. वैश्वीकरण और भारतीय अर्थव्यवस्था — मुख्य अवधारणाएँ",
+      "points": [
+        "वैश्वीकरण: देशों की अर्थव्यवस्थाओं का विश्व स्तर पर जुड़ना जिससे व्यापार, पूँजी और तकनीक का मुक्त प्रवाह होता है।",
+        "उदारीकरण: व्यापार और उद्योग पर लगे नियंत्रणों को हटाकर बाज़ार को खोलने की नीति; भारत में 1991 में अपनाई गई।",
+        "बहुराष्ट्रीय कंपनियाँ (MNCs): एक से अधिक देशों में उत्पादन और व्यापार करने वाली विशाल कंपनियाँ जैसे पेप्सिको और नोकिया।",
+        "विश्व व्यापार संगठन: अंतर्राष्ट्रीय व्यापार के नियम बनाने वाली संस्था जिसकी स्थापना 1995 में हुई; इसका मुख्यालय जेनेवा में है।"
+      ]
+    },
+    {
+      "heading": "2. वैश्वीकरण और भारतीय अर्थव्यवस्था — प्रमुख तथ्य",
+      "points": [
+        "निवेश: विदेशी कंपनियों द्वारा उत्पादन क्षमता बढ़ाने के लिए लगाया गया धन जो रोज़गार पैदा करता है।",
+        "प्रतिस्पर्धा का प्रभाव: वैश्वीकरण से भारतीय कंपनियों पर प्रतिस्पर्धा का दबाव बढ़ा जिससे गुणवत्ता में सुधार हुआ।",
+        "उपभोक्ताओं को लाभ: वैश्वीकरण से उपभोक्ताओं को अधिक विकल्प और कम दाम पर वस्तुएँ मिलीं।",
+        "न्यायसंगत वैश्वीकरण: वैश्वीकरण का वह स्वरूप जो सभी वर्गों को समान अवसर और सुरक्षा दे।"
+      ]
+    },
+    {
+      "heading": "3. वैश्वीकरण के कारक एवं प्रभाव",
+      "points": [
+        "वैश्वीकरण के मुख्य कारक: तकनीक, उदारीकरण और MNC निवेश।",
+        "MNC एक से अधिक देशों में उत्पादन करती है और सस्ते श्रम-बाज़ार की खोज में निवेश करती है।",
+        "WTO 1995 में बना; इसका मुख्यालय जेनेवा में है और यह व्यापार नियम बनाता है।",
+        "टैरिफ आयात पर कर है; उदारीकरण के बाद यह घटा।",
+        "उपभोक्ताओं को विकल्प-लाभ मिला, परंतु छोटे उत्पादकों-श्रमिकों पर दबाव बढ़ा।",
+        "निष्पक्ष वैश्वीकरण के लिए सरकार को श्रमिक सुरक्षा और समान व्यापार नियम सुनिश्चित करने चाहिए।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Globalisation and the Indian Economy — Key Concepts",
+      "points": [
+        "Globalisation: The linking of countries economies at world level allowing free flow of trade, capital and technology.",
+        "Liberalisation: The policy of removing controls on trade and industry opening markets; adopted in India in 1991.",
+        "Multinational Corporations: Giant companies producing and trading in more than one country like PepsiCo and Nokia.",
+        "World Trade Organisation (WTO): The institution making rules for international trade established in 1995; headquarters at Geneva."
+      ]
+    },
+    {
+      "heading": "2. Globalisation and the Indian Economy — Important Facts",
+      "points": [
+        "Investment: Money put by foreign companies to raise production capacity creating employment.",
+        "Impact of Competition: Globalisation increased competitive pressure on Indian companies improving quality.",
+        "Benefits to Consumers: Through globalisation consumers got more choices and goods at lower prices.",
+        "Fair Globalisation: The form of globalisation giving equal opportunity and protection to all sections."
+      ]
+    },
+    {
+      "heading": "3. Drivers and Effects of Globalisation",
+      "points": [
+        "Main drivers: technology, liberalisation and MNC investment.",
+        "MNCs produce in more than one country, investing to find cheaper labour and markets.",
+        "The WTO was created in 1995, is based in Geneva and makes trade rules.",
+        "A tariff is a tax on imports; it fell after liberalisation.",
+        "Consumers gained choice, while small producers and workers faced pressure.",
+        "For fair globalisation, governments must ensure worker protection and equal trade rules."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "वैश्वीकरण",
+      "englishTerm": "Globalisation",
+      "definition": "देशों की अर्थव्यवस्थाओं का विश्व स्तर पर जुड़ना जिससे व्यापार, पूँजी और तकनीक का मुक्त प्रवाह होता है।"
+    },
+    {
+      "term": "उदारीकरण",
+      "englishTerm": "Liberalisation",
+      "definition": "व्यापार और उद्योग पर लगे नियंत्रणों को हटाकर बाज़ार को खोलने की नीति; भारत में 1991 में अपनाई गई।"
+    },
+    {
+      "term": "बहुराष्ट्रीय कंपनियाँ (MNCs)",
+      "englishTerm": "Multinational Corporations",
+      "definition": "एक से अधिक देशों में उत्पादन और व्यापार करने वाली विशाल कंपनियाँ जैसे पेप्सिको और नोकिया।"
+    },
+    {
+      "term": "विश्व व्यापार संगठन",
+      "englishTerm": "World Trade Organisation (WTO)",
+      "definition": "अंतर्राष्ट्रीय व्यापार के नियम बनाने वाली संस्था जिसकी स्थापना 1995 में हुई; इसका मुख्यालय जेनेवा में है।"
+    }
+  ],
+  "table": {
+    "title": "वैश्वीकरण और भारतीय अर्थव्यवस्था — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "वैश्वीकरण",
+        "देशों की अर्थव्यवस्थाओं का विश्व स्तर पर जुड़ना जिससे व्यापार, पूँजी और तकनीक का मुक्त प्रवाह होता है।"
+      ],
+      [
+        "उदारीकरण",
+        "व्यापार और उद्योग पर लगे नियंत्रणों को हटाकर बाज़ार को खोलने की नीति; भारत में 1991 में अपनाई गई।"
+      ],
+      [
+        "बहुराष्ट्रीय कंपनियाँ (MNCs)",
+        "एक से अधिक देशों में उत्पादन और व्यापार करने वाली विशाल कंपनियाँ जैसे पेप्सिको और नोकिया।"
+      ],
+      [
+        "विश्व व्यापार संगठन",
+        "अंतर्राष्ट्रीय व्यापार के नियम बनाने वाली संस्था जिसकी स्थापना 1995 में हुई; इसका मुख्यालय जेनेवा में है।"
+      ],
+      [
+        "निवेश",
+        "विदेशी कंपनियों द्वारा उत्पादन क्षमता बढ़ाने के लिए लगाया गया धन जो रोज़गार पैदा करता है।"
+      ],
+      [
+        "प्रतिस्पर्धा का प्रभाव",
+        "वैश्वीकरण से भारतीय कंपनियों पर प्रतिस्पर्धा का दबाव बढ़ा जिससे गुणवत्ता में सुधार हुआ।"
+      ],
+      [
+        "उपभोक्ताओं को लाभ",
+        "वैश्वीकरण से उपभोक्ताओं को अधिक विकल्प और कम दाम पर वस्तुएँ मिलीं।"
+      ],
+      [
+        "न्यायसंगत वैश्वीकरण",
+        "वैश्वीकरण का वह स्वरूप जो सभी वर्गों को समान अवसर और सुरक्षा दे।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Globalisation and the Indian Economy — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Globalisation",
+        "The linking of countries economies at world level allowing free flow of trade, capital and technology."
+      ],
+      [
+        "Liberalisation",
+        "The policy of removing controls on trade and industry opening markets; adopted in India in 1991."
+      ],
+      [
+        "Multinational Corporations",
+        "Giant companies producing and trading in more than one country like PepsiCo and Nokia."
+      ],
+      [
+        "World Trade Organisation (WTO)",
+        "The institution making rules for international trade established in 1995; headquarters at Geneva."
+      ],
+      [
+        "Investment",
+        "Money put by foreign companies to raise production capacity creating employment."
+      ],
+      [
+        "Impact of Competition",
+        "Globalisation increased competitive pressure on Indian companies improving quality."
+      ],
+      [
+        "Benefits to Consumers",
+        "Through globalisation consumers got more choices and goods at lower prices."
+      ],
+      [
+        "Fair Globalisation",
+        "The form of globalisation giving equal opportunity and protection to all sections."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "देशों की अर्थव्यवस्थाओं का विश्व स्तर पर जुड़ना जिससे व्यापार, पूँजी और तकनीक का मुक्त प्रवाह होता है।",
+    "व्यापार और उद्योग पर लगे नियंत्रणों को हटाकर बाज़ार को खोलने की नीति; भारत में 1991 में अपनाई गई।",
+    "एक से अधिक देशों में उत्पादन और व्यापार करने वाली विशाल कंपनियाँ जैसे पेप्सिको और नोकिया।",
+    "अंतर्राष्ट्रीय व्यापार के नियम बनाने वाली संस्था जिसकी स्थापना 1995 में हुई; इसका मुख्यालय जेनेवा में है।",
+    "विदेशी कंपनियों द्वारा उत्पादन क्षमता बढ़ाने के लिए लगाया गया धन जो रोज़गार पैदा करता है।",
+    "वैश्वीकरण से भारतीय कंपनियों पर प्रतिस्पर्धा का दबाव बढ़ा जिससे गुणवत्ता में सुधार हुआ।",
+    "वैश्वीकरण से उपभोक्ताओं को अधिक विकल्प और कम दाम पर वस्तुएँ मिलीं।",
+    "वैश्वीकरण का वह स्वरूप जो सभी वर्गों को समान अवसर और सुरक्षा दे।",
+    "भारत ने 1991 में उदारीकरण की नीति अपनाई जिससे विदेशी निवेश और व्यापार के रास्ते खुले।",
+    "विश्व व्यापार संगठन की स्थापना 1995 में हुई और इसका मुख्यालय जेनेवा (स्विट्ज़रलैंड) में है।",
+    "विदेशी व्यापार के बढ़ने से भारतीय उपभोक्ताओं को अधिक विकल्प और अंतर्राष्ट्रीय गुणवत्ता की वस्तुएँ मिलीं।"
+  ],
+  "importantFactsEn": [
+    "The linking of countries economies at world level allowing free flow of trade, capital and technology.",
+    "The policy of removing controls on trade and industry opening markets; adopted in India in 1991.",
+    "Giant companies producing and trading in more than one country like PepsiCo and Nokia.",
+    "The institution making rules for international trade established in 1995; headquarters at Geneva.",
+    "Money put by foreign companies to raise production capacity creating employment.",
+    "Globalisation increased competitive pressure on Indian companies improving quality.",
+    "Through globalisation consumers got more choices and goods at lower prices.",
+    "The form of globalisation giving equal opportunity and protection to all sections.",
+    "India adopted liberalisation in 1991, opening the way for foreign investment and trade.",
+    "The WTO was founded in 1995 and is headquartered in Geneva, Switzerland.",
+    "Growing foreign trade gave Indian consumers more choices and internationally priced quality goods."
+  ],
+  "mcqs": [
+    {
+      "id": "socialscience10-ch21-m1",
+      "chapterId": 21,
+      "chapterTitle": "अध्याय 21",
+      "chapterTitleEn": "Chapter 21",
+      "topicId": "socialscience10-21-t1",
+      "subTopicId": "socialscience10-21-t1-s1",
+      "topicCode": "21.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "विभिन्न देशों के बीच परस्पर संबंध और तीव्र एकीकरण की प्रक्रिया को क्या कहा जाता है?",
+      "questionEn": "What is the process of rapid integration or interconnection between countries called?",
+      "options": [
+        "उदारीकरण",
+        "वैश्वीकरण (Globalisation)",
+        "राष्ट्रीयकरण",
+        "निजीकरण"
+      ],
+      "optionsEn": [
+        "Liberalisation",
+        "Globalisation",
+        "Nationalisation",
+        "Privatisation"
+      ],
+      "correctIndex": 1,
+      "explanation": "विभिन्न देशों के बीच परस्पर संबंध और तीव्र एकीकरण की प्रक्रिया ही \"वैश्वीकरण\" (Globalisation) है।",
+      "explanationEn": "Globalisation is the process of rapid integration or interconnection between countries."
+    },
+    {
+      "id": "socialscience10-ch21-m2",
+      "chapterId": 21,
+      "chapterTitle": "अध्याय 21",
+      "chapterTitleEn": "Chapter 21",
+      "topicId": "socialscience10-21-t1",
+      "subTopicId": "socialscience10-21-t1-s3",
+      "topicCode": "21.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "पिछले दो दशकों में वैश्वीकरण के कारण अधिकांशतः किस प्रकार के प्रवाह में तेजी से वृद्धि हुई है?",
+      "questionEn": "Globalisation, by connecting countries, results in:",
+      "options": [
+        "उत्पादकों के बीच कम प्रतिस्पर्धा",
+        "उत्पादकों के बीच अधिक प्रतिस्पर्धा (Greater competition among producers)",
+        "उत्पादकों के बीच प्रतिस्पर्धा में कोई बदलाव नहीं",
+        "विदेशी व्यापार पर पूर्ण प्रतिबंध"
+      ],
+      "optionsEn": [
+        "Lesser competition among producers",
+        "Greater competition among producers",
+        "No change in competition among producers",
+        "Complete ban on foreign trade"
+      ],
+      "correctIndex": 1,
+      "explanation": "वैश्वीकरण और बाजारों के एकीकरण से स्थानीय तथा विदेशी उत्पादकों के बीच प्रतिस्पर्धा बढ़ी है, जिससे उपभोक्ताओं को अधिक विकल्प व बेहतर गुणवत्ता मिली है।",
+      "explanationEn": "Globalisation leads to greater competition among both local and foreign producers, benefiting consumers with wider choice."
+    },
+    {
+      "id": "socialscience10-ch21-m3",
+      "chapterId": 21,
+      "chapterTitle": "अध्याय 21",
+      "chapterTitleEn": "Chapter 21",
+      "topicId": "socialscience10-21-t2",
+      "subTopicId": "socialscience10-21-t2-s1",
+      "topicCode": "21.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "सरकार द्वारा विदेशी व्यापार और निवेश पर लगाए गए अवरोधकों अथवा प्रतिबंधों को हटाने की प्रक्रिया को क्या कहा जाता है?",
+      "questionEn": "Removing barriers or restrictions set by the government on foreign trade and investment is known as:",
+      "options": [
+        "संरक्षणवाद",
+        "वैश्वीकरण",
+        "उदारीकरण (Liberalisation)",
+        "समाजीकरण"
+      ],
+      "optionsEn": [
+        "Protectionism",
+        "Globalisation",
+        "Liberalisation",
+        "Socialisation"
+      ],
+      "correctIndex": 2,
+      "explanation": "सरकार द्वारा व्यापार व निवेश से जुड़े अवरोधकों या प्रतिबंधों को हटाने की प्रक्रिया को \"उदारीकरण\" (Liberalisation) कहते हैं (भारत में 1991 में)।",
+      "explanationEn": "Removing barriers or restrictions set by the government is what is known as Liberalisation (adopted in India in 1991)."
+    },
+    {
+      "id": "socialscience10-ch21-m4",
+      "chapterId": 21,
+      "chapterTitle": "अध्याय 21",
+      "chapterTitleEn": "Chapter 21",
+      "topicId": "socialscience10-21-t1",
+      "subTopicId": "socialscience10-21-t1-s3",
+      "topicCode": "21.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "बहुराष्ट्रीय कंपनियों (MNCs) द्वारा भारत में किए जाने वाले निवेश का सबसे सामान्य रास्ता कौन-सा है?",
+      "questionEn": "The most common route for investments by MNCs in countries around the world is to:",
+      "options": [
+        "नए कारखाने लगाना",
+        "स्थानीय कंपनियों से साझेदारी करना",
+        "सरकारी मंत्रालयों को खरीदना",
+        "मौजूदा स्थानीय कंपनियों को खरीदना (Buy up local companies)"
+      ],
+      "optionsEn": [
+        "Set up new factories only",
+        "Form partnerships with local companies",
+        "Buy government ministries",
+        "Buy up existing local companies"
+      ],
+      "correctIndex": 3,
+      "explanation": "MNCs द्वारा निवेश का सबसे आम रास्ता स्थानीय कंपनियों को खरीदना और उसके बाद उत्पादन का प्रसार करना है (जैसे कारगिल फूड्स ने परख फूड्स को खरीदा)।",
+      "explanationEn": "The most common route for MNC investments is to buy up local companies and then expand production (e.g., Cargill Foods buying Parakh Foods)."
+    },
+    {
+      "id": "socialscience10-ch21-m5",
+      "chapterId": 21,
+      "chapterTitle": "अध्याय 21",
+      "chapterTitleEn": "Chapter 21",
+      "topicId": "socialscience10-21-t1",
+      "subTopicId": "socialscience10-21-t1-s3",
+      "topicCode": "21.1",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": "Board Practice",
+      "questionType": "mcq",
+      "question": "निम्नलिखित में से कौन-सी भारतीय कंपनियाँ वैश्वीकरण के कारण स्वयं बहुराष्ट्रीय कंपनियों (MNCs) के रूप में उभरी हैं?",
+      "questionEn": "Which of the following Indian companies have emerged as Multinational Corporations (MNCs) themselves?",
+      "options": [
+        "टाटा मोटर्स, इंफोसिस, रैनबैक्सी और एशियन पेंट्स",
+        "केवल स्थानीय किराना दुकानें",
+        "केवल ग्राम पंचायत समितियाँ",
+        "केवल राज्य परिवहन निगम"
+      ],
+      "optionsEn": [
+        "Tata Motors, Infosys, Ranbaxy and Asian Paints",
+        "Local grocery shops only",
+        "Gram Panchayat committees only",
+        "State Road Transport Corporations only"
+      ],
+      "correctIndex": 0,
+      "explanation": "वैश्वीकरण ने कुछ बड़ी भारतीय कंपनियों जैसे टाटा मोटर्स (ऑटोमोबाइल), इंफोसिस (IT), रैनबैक्सी (दवाइयाँ), एशियन पेंट्स व सुंदरम फास्टनर्स को MNCs के रूप में उभरने में मदद की।",
+      "explanationEn": "Globalisation enabled several large Indian companies—Tata Motors, Infosys, Ranbaxy, Asian Paints and Sundaram Fasteners—to emerge as MNCs."
+    },
+    {
+      "id": "socialscience10-ch21-m6",
+      "chapterId": 21,
+      "chapterTitle": "अध्याय 21",
+      "chapterTitleEn": "Chapter 21",
+      "topicId": "socialscience10-21-t2",
+      "subTopicId": "socialscience10-21-t2-s1",
+      "topicCode": "21.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT Exemplar",
+      "questionType": "mcq",
+      "question": "विदेशी निवेश आकर्षित करने के लिए भारत में स्थापित \"विशेष आर्थिक क्षेत्रों\" (SEZs) में कंपनियों को शुरुआती कितने वर्षों तक कर (Tax) नहीं देना पड़ता है?",
+      "questionEn": "Companies setting up production units in Special Economic Zones (SEZs) in India do not have to pay taxes for an initial period of how many years?",
+      "options": [
+        "दो वर्ष",
+        "पाँच वर्ष",
+        "दस वर्ष",
+        "एक वर्ष"
+      ],
+      "optionsEn": [
+        "Two years",
+        "Five years",
+        "Ten years",
+        "One year"
+      ],
+      "correctIndex": 1,
+      "explanation": "SEZs में विश्वस्तरीय सुविधाओं के साथ-साथ उत्पादन इकाइयाँ स्थापित करने वाली कंपनियों को शुरुआती पाँच वर्षों तक कोई कर नहीं देना पड़ता है।",
+      "explanationEn": "Companies setting up production units in SEZs do not have to pay taxes for an initial period of five years."
+    },
+    {
+      "id": "socialscience10-ch21-m7",
+      "chapterId": 21,
+      "chapterTitle": "अध्याय 21",
+      "chapterTitleEn": "Chapter 21",
+      "topicId": "socialscience10-21-t1",
+      "subTopicId": "socialscience10-21-t1-s4",
+      "topicCode": "21.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "mcq",
+      "question": "किस अंतर्राष्ट्रीय संगठन की स्थापना 1995 में अंतर्राष्ट्रीय व्यापार को उदार बनाने के उद्देश्य से की गई थी?",
+      "questionEn": "Which international organisation was established in 1995 with the aim to liberalise international trade?",
+      "options": [
+        "अंतर्राष्ट्रीय मुद्रा कोष (IMF)",
+        "संयुक्त राष्ट्र शिक्षा कोष (UNESCO)",
+        "विश्व व्यापार संगठन (WTO)",
+        "विश्व स्वास्थ्य संगठन (WHO)"
+      ],
+      "optionsEn": [
+        "International Monetary Fund (IMF)",
+        "UNESCO",
+        "World Trade Organisation (WTO)",
+        "World Health Organisation (WHO)"
+      ],
+      "correctIndex": 2,
+      "explanation": "विश्व व्यापार संगठन (WTO) की स्थापना 1995 में (GATT के स्थान पर) अंतर्राष्ट्रीय व्यापार से संबंधित नियम बनाने और व्यापार को उदार बनाने हेतु की गई।",
+      "explanationEn": "The World Trade Organisation (WTO) was established in 1995 to frame rules for international trade and promote trade liberalisation."
+    },
+    {
+      "id": "socialscience10-ch21-m8",
+      "chapterId": 21,
+      "chapterTitle": "अध्याय 21",
+      "chapterTitleEn": "Chapter 21",
+      "topicId": "socialscience10-21-t1",
+      "subTopicId": "socialscience10-21-t1-s2",
+      "topicCode": "21.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "mcq",
+      "question": "निम्नलिखित में से कौन-सा एक \"व्यापार अवरोधक\" (Trade Barrier) का उदाहरण है?",
+      "questionEn": "Which one of the following is an example of a \"trade barrier\"?",
+      "options": [
+        "निर्यात पुरस्कार",
+        "सस्ते बैंक ऋण",
+        "नए हवाई अड्डों का निर्माण",
+        "आयात पर कर (Tax on imports)"
+      ],
+      "optionsEn": [
+        "Export awards",
+        "Cheap bank credit",
+        "Building new airports",
+        "Tax on imports"
+      ],
+      "correctIndex": 3,
+      "explanation": "आयात पर कर लगाना एक व्यापार अवरोधक कहलाता है क्योंकि इससे विदेशी वस्तुएँ महंगी होकर आयात की मात्रा प्रतिबंधित होती है।",
+      "explanationEn": "Tax on imports is an example of a trade barrier because it restricts the quantity and raises the price of imported goods."
+    },
+    {
+      "id": "socialscience10-ch21-m9",
+      "chapterId": 21,
+      "chapterTitle": "अध्याय 21",
+      "chapterTitleEn": "Chapter 21",
+      "topicId": "socialscience10-21-t1",
+      "subTopicId": "socialscience10-21-t1-s3",
+      "topicCode": "21.1",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": "Board Practice",
+      "questionType": "mcq",
+      "question": "अमेरिकी बहुराष्ट्रीय कंपनी \"कारगिल फूड्स\" ने किस छोटी भारतीय कंपनी को खरीदकर भारत की सबसे बड़ी खाद्य तेल उत्पादक कंपनी का रूप ले लिया?",
+      "questionEn": "Which smaller Indian company was bought over by the large American MNC \"Cargill Foods\" to become India's largest edible oil producer?",
+      "options": [
+        "परख फूड्स",
+        "हल्दीराम फूड्स",
+        "मदर डेयरी",
+        "अमूल"
+      ],
+      "optionsEn": [
+        "Parakh Foods",
+        "Haldiram Foods",
+        "Mother Dairy",
+        "Amul"
+      ],
+      "correctIndex": 0,
+      "explanation": "एक बहुत बड़ी अमेरिकी MNC कारगिल फूड्स ने \"परख फूड्स\" जैसी छोटी भारतीय कंपनी को खरीद लिया, जिसके पास 4 तेल शोधन केंद्र व बड़ा विपणन नेटवर्क था।",
+      "explanationEn": "Cargill Foods, a large American MNC, bought over smaller Indian company Parakh Foods along with its 4 oil refineries and marketing network."
+    },
+    {
+      "id": "socialscience10-ch21-m10",
+      "chapterId": 21,
+      "chapterTitle": "अध्याय 21",
+      "chapterTitleEn": "Chapter 21",
+      "topicId": "socialscience10-21-t1",
+      "subTopicId": "socialscience10-21-t1-s4",
+      "topicCode": "21.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "statement",
+      "question": "विश्व व्यापार संगठन (WTO) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. सैद्धांतिक रूप से WTO सभी देशों के लिए मुक्त व्यापार की अनुमति देता है, पर व्यवहार में विकसित देशों ने अनुचित ढंग से व्यापार अवरोधकों को बरकरार रखा है।\n2. विकसित देश अपने किसानों को भारी कृषि सब्सिडी देते हैं, जबकि WTO के नियमों ने विकासशील देशों को व्यापार अवरोधक हटाने को विवश किया है।\nसही कथन चुनिए:",
+      "questionEn": "Consider the following statements regarding the WTO:\n1. Though WTO is supposed to allow free trade for all, in practice developed countries have unfairly retained trade barriers.\n2. Developed nations pay massive agricultural subsidies to their farmers while WTO rules forced developing countries to remove trade barriers.\nSelect the correct option:",
+      "options": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "optionsEn": [
+        "Only 1",
+        "Only 2",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "एनसीईआरटी के अनुसार WTO में विकसित देशों के दोहरे मापदंड साफ दिखते हैं (जैसे अमेरिकी किसानों को भारी सरकारी मदद)। दोनों कथन सत्य हैं।",
+      "explanationEn": "Both statements reflect NCERT's exact critique of double standards at the WTO regarding farm subsidies in developed countries."
+    },
+    {
+      "id": "socialscience10-ch21-m11",
+      "chapterId": 21,
+      "chapterTitle": "अध्याय 21",
+      "chapterTitleEn": "Chapter 21",
+      "topicId": "socialscience10-21-t2",
+      "subTopicId": "socialscience10-21-t2-s4",
+      "topicCode": "21.2",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "statement",
+      "question": "‘न्यायसंगत वैश्वीकरण’ (Fair Globalisation) में सरकार की भूमिका के बारे में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+      "questionEn": "Which of the following statements about the government's role in \"Fair Globalisation\" is INCORRECT?",
+      "options": [
+        "सरकार यह सुनिश्चित करे कि श्रम कानूनों का उचित कार्यान्वयन हो और श्रमिकों को उनके अधिकार मिलें",
+        "सरकार को सभी छोटे घरेलू उद्योगों को बंद कराकर केवल विदेशी कंपनियों को अनुमति देनी चाहिए",
+        "सरकार छोटे उत्पादकों को प्रतिस्पर्धा करने लायक बनने तक तकनीकी व वित्तीय सहारा दे सकती है",
+        "सरकार न्यायसंगत नियमों के लिए WTO में समान हितों वाले विकासशील देशों से गठबंधन कर सकती है"
+      ],
+      "optionsEn": [
+        "Government can ensure labour laws are properly implemented and workers get their rights",
+        "Government should shut down all small domestic units and allow only foreign MNCs",
+        "Government can support small producers to improve performance until strong enough to compete",
+        "Government can negotiate at WTO for fairer rules and align with other developing countries"
+      ],
+      "correctIndex": 1,
+      "explanation": "न्यायसंगत वैश्वीकरण छोटे उत्पादकों व श्रमिकों के संरक्षण पर बल देता है, न कि घरेलू लघु उद्योगों को बंद करने पर। अतः कथन (B) गलत है।",
+      "explanationEn": "Fair globalisation aims to support small producers and protect workers, never to shut down domestic small units. Statement (B) is false."
+    },
+    {
+      "id": "socialscience10-ch21-m12",
+      "chapterId": 21,
+      "chapterTitle": "अध्याय 21",
+      "chapterTitleEn": "Chapter 21",
+      "topicId": "socialscience10-21-t1",
+      "subTopicId": "socialscience10-21-t1-s1",
+      "topicCode": "21.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "statement",
+      "question": "भारत में वैश्वीकरण के प्रभाव से जुड़े कथनों की जाँच कीजिए:\n1. सस्ते आयात की प्रतिस्पर्धा से भारत में बैटरी, संधारित्र, प्लास्टिक, खिलौने, टायर व डेयरी जैसे छोटे उद्योग बुरी तरह प्रभावित हुए।\n2. वैश्वीकरण से केवल उपभोक्ताओं को हानि हुई है और किसी भारतीय कंपनी को कोई लाभ नहीं मिला।\nसही विकल्प चुनिए:",
+      "questionEn": "Examine the statements on globalisation's impact in India:\n1. Small manufacturers of batteries, capacitors, plastics, toys, tyres and dairy products were hit hard by cheap imports.\n2. Globalisation brought losses to all consumers and no Indian company benefited.\nChoose the correct option:",
+      "options": [
+        "केवल 1 सही है",
+        "केवल 2 सही है",
+        "1 और 2 दोनों सही हैं",
+        "दोनों गलत हैं"
+      ],
+      "optionsEn": [
+        "Only 1 is correct",
+        "Only 2 is correct",
+        "Both 1 and 2 are correct",
+        "Both are wrong"
+      ],
+      "correctIndex": 0,
+      "explanation": "कथन 1 सत्य है, परंतु कथन 2 असत्य है क्योंकि उपभोक्ताओं को बेहतर विकल्प व कम कीमतें मिलीं और टाटा मोटर्स, इंफोसिस जैसी भारतीय कंपनियाँ MNCs बनीं।",
+      "explanationEn": "Statement 1 is true, whereas statement 2 is false because consumers gained wider choice and top Indian firms emerged as MNCs. Only 1 is correct."
+    },
+    {
+      "id": "socialscience10-ch21-m13",
+      "chapterId": 21,
+      "chapterTitle": "अध्याय 21",
+      "chapterTitleEn": "Chapter 21",
+      "topicId": "socialscience10-21-t1",
+      "subTopicId": "socialscience10-21-t1-s1",
+      "topicCode": "21.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "vvi",
+      "year": "Board Practice",
+      "questionType": "assertion-reason",
+      "question": "अभिकथन (A): सूचना और संचार प्रौद्योगिकी (IT) ने विभिन्न देशों के बीच सेवाओं के उत्पादन के प्रसार में मुख्य भूमिका निभाई है।\nकारण (R): दूरसंचार, कंप्यूटर और इंटरनेट द्वारा दुनिया भर से तुरंत संपर्क कर कम लागत वाले देशों (जैसे भारत) में डिजाइन, प्रकाशन और कॉल सेंटर सेवाएँ संचालित करना संभव हुआ है।\nसही विकल्प चुनिए:",
+      "questionEn": "Assertion (A): Information and Communication Technology (IT) has played a major role in spreading out production of services across countries.\nReason (R): Telecommunications, computers and internet allow instant global contact so design, publishing and customer-care services can run from low-cost nations like India.\nChoose the correct option:",
+      "options": [
+        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+        "A सत्य है किंतु R असत्य है",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A असत्य है किंतु R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true but R is not the explanation of A",
+        "A is true but R is false",
+        "Both A and R are true and R is the correct explanation of A",
+        "A is false but R is true"
+      ],
+      "correctIndex": 2,
+      "explanation": "इंटरनेट, ई-मेल व दूरसंचार ने सीमाओं के पार सेवाओं का उत्पादन व त्वरित संपादन संभव बनाया है, इसलिए R, A की सटीक व्याख्या है।",
+      "explanationEn": "Telecom, computers and internet directly enable cross-border service production and instant transfer, explaining A."
+    },
+    {
+      "id": "socialscience10-ch21-m14",
+      "chapterId": 21,
+      "chapterTitle": "अध्याय 21",
+      "chapterTitleEn": "Chapter 21",
+      "topicId": "socialscience10-21-t1",
+      "subTopicId": "socialscience10-21-t1-s1",
+      "topicCode": "21.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "assertion-reason",
+      "question": "अभिकथन (A): वैश्वीकरण की बढ़ती प्रतिस्पर्धा ने अनेक भारतीय श्रमिकों के रोजगार को असुरक्षित बना दिया है।\nकारण (R): विदेशी ऑर्डर पाने हेतु श्रम लागत घटाने के लिए नियोक्ता अब श्रमिकों को स्थायी के बजाय \"अस्थायी/लचीले आधार\" पर रखते हैं और काम के घंटे बढ़ा देते हैं।\nसही विकल्प चुनिए:",
+      "questionEn": "Assertion (A): Rising competition under globalisation has made jobs of many Indian workers insecure.\nReason (R): To cut labour costs and win MNC export orders, employers now hire workers \"flexibly\" on temporary terms with longer hours and lower pay.\nChoose the correct option:",
+      "options": [
+        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+        "A सत्य है किंतु R असत्य है",
+        "A असत्य है किंतु R सत्य है",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है"
+      ],
+      "optionsEn": [
+        "Both A and R are true but R is not the explanation of A",
+        "A is true but R is false",
+        "A is false but R is true",
+        "Both A and R are true and R is the correct explanation of A"
+      ],
+      "correctIndex": 3,
+      "explanation": "MNCs सस्ते उत्पाद खोजती हैं जिससे भारतीय निर्यातक श्रम लागत कम करने हेतु अस्थायी व लचीला रोजगार अपनाते हैं और श्रमिक अधिकार प्रभावित होते हैं।",
+      "explanationEn": "Exporters cut labour costs via flexible temporary hiring to meet MNC price demands, directly explaining worker insecurity."
+    },
+    {
+      "id": "socialscience10-ch21-m15",
+      "chapterId": 21,
+      "chapterTitle": "अध्याय 21",
+      "chapterTitleEn": "Chapter 21",
+      "topicId": "socialscience10-21-t1",
+      "subTopicId": "socialscience10-21-t1-s1",
+      "topicCode": "21.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "case-based",
+      "question": "केस-आधारित प्रश्न: \"लंदन में छपने वाली एक समाचार पत्रिका का डिजाइन व मुद्रण कार्य दिल्ली के एक कार्यालय में कंप्यूटर व इंटरनेट द्वारा किया जाता है, जिसके भुगतान की राशि लंदन के बैंक से दिल्ली के बैंक में इंटरनेट से तुरंत भेज दी जाती है।\" यह किस बात का उदाहरण है?",
+      "questionEn": "Case-based Question: \"A news magazine published for London readers is designed and printed in Delhi via computers and internet, with payment transferred instantly online from a London bank to a Delhi bank.\" What does this illustrate?",
+      "options": [
+        "सूचना प्रौद्योगिकी द्वारा अंतरदेशीय सेवा उत्पादन का एकीकरण",
+        "वस्तु विनिमय प्रणाली",
+        "व्यापार अवरोधक लगाना",
+        "स्थानीय कुटीर उद्योग"
+      ],
+      "optionsEn": [
+        "Global integration of service production enabled by Information Technology",
+        "Barter exchange system",
+        "Imposing trade barriers",
+        "Local cottage industry"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह एनसीईआरटी का प्रसिद्ध उदाहरण है जो दर्शाता है कि सूचना और संचार प्रौद्योगिकी (IT) ने विभिन्न देशों के बीच सेवाओं के उत्पादन को कैसे जोड़ दिया है।",
+      "explanationEn": "This NCERT case illustrates how Information and Communication Technology (IT) links production of services across countries."
+    },
+    {
+      "id": "socialscience10-ch21-m16",
+      "chapterId": 21,
+      "chapterTitle": "अध्याय 21",
+      "chapterTitleEn": "Chapter 21",
+      "topicId": "socialscience10-21-t2",
+      "subTopicId": "socialscience10-21-t2-s2",
+      "topicCode": "21.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "case-based",
+      "question": "केस-आधारित प्रश्न: \"एक बड़ी बहुराष्ट्रीय कंपनी विश्व के छोटे उत्पादकों को वस्त्र, जूते-चप्पल और खेल के सामान बनाने का ऑर्डर देती है, तैयार वस्तुओं की गुणवत्ता जाँचती है और उन पर अपना ब्रांड नाम लगाकर ऊँची कीमत पर दुनिया भर में बेचती है।\" यह MNCs द्वारा उत्पादन फैलाने का कौन-सा तरीका है?",
+      "questionEn": "Case-based Question: \"A large MNC places orders for garments, footwear and sports items with small producers worldwide, checks quality and sells the finished products under its own brand names globally.\" Which MNC strategy is this?",
+      "options": [
+        "सरकारी राष्ट्रीयकरण",
+        "छोटे उत्पादकों को उत्पादन का ऑर्डर देकर नियंत्रित करना (आउटसोर्सिंग)",
+        "स्थानीय कंपनी खरीदना",
+        "कृषि सब्सिडी देना"
+      ],
+      "optionsEn": [
+        "State nationalisation",
+        "Controlling production by placing orders with small producers",
+        "Acquiring a local company",
+        "Giving farm subsidies"
+      ],
+      "correctIndex": 1,
+      "explanation": "वस्त्र, जूते-चप्पल व खेल के सामान ऐसे उद्योग हैं जहाँ MNCs छोटे उत्पादकों को ऑर्डर देकर उत्पादन कराती हैं और कीमत, गुणवत्ता व श्रम शर्तें तय करती हैं।",
+      "explanationEn": "In garments, footwear and sports goods, large MNCs control production globally by placing orders with small producers."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "socialscience10-ch21-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "socialscience10-21-t1-s1",
+      "question": "वैश्वीकरण से आप क्या समझते हैं? अपने शब्दों में स्पष्ट कीजिए।",
+      "questionEn": "What do you understand by globalisation? Explain in your own words.",
+      "answer": "विभिन्न देशों के बीच वस्तुओं, सेवाओं, निवेश व प्रौद्योगिकी के माध्यम से परस्पर संबंध और तीव्र एकीकरण की प्रक्रिया को वैश्वीकरण कहते हैं। इसमें बहुराष्ट्रीय कंपनियाँ (MNCs) मुख्य भूमिका निभाती हैं।",
+      "answerEn": "Globalisation is the process of rapid integration or interconnection between countries through greater flows of goods, services, foreign investment and technology, with MNCs playing a major role.",
+      "answerPoints": [
+        "अर्थ: विभिन्न देशों की अर्थव्यवस्थाओं का विदेशी व्यापार व विदेशी निवेश द्वारा तीव्र एकीकरण।",
+        "भूमिका: बहुराष्ट्रीय कंपनियाँ (MNCs) वस्तुओं, सेवाओं, निवेश व तकनीक का आदान-प्रदान बढ़ाकर देशों को जोड़ती हैं।"
+      ],
+      "answerPointsEn": [
+        "Meaning: Rapid integration of national economies through foreign trade and foreign investment.",
+        "Role: MNCs drive cross-border movement of goods, services, capital and technology."
+      ]
+    },
+    {
+      "id": "socialscience10-ch21-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "socialscience10-21-t1-s2",
+      "question": "‘व्यापार अवरोधक’ क्या है? सरकार द्वारा इसे हटाने (उदारीकरण) के क्या प्रभाव होते हैं?",
+      "questionEn": "What is a \"trade barrier\"? What happens when a government removes it (liberalisation)?",
+      "answer": "आयात पर कर या कोटा जैसे प्रतिबंध जिनसे सरकार विदेशी व्यापार को नियंत्रित करती है, व्यापार अवरोधक कहलाते हैं। 1991 के उदारीकरण द्वारा इन्हें हटाने से वस्तुओं का आयात-निर्यात सुगम हुआ और विदेशी कंपनियाँ भारत में निवेश करने लगीं।",
+      "answerEn": "Restrictions like import taxes or quotas used by government to regulate foreign trade are trade barriers. Removing them (liberalisation, 1991) eased import-export and encouraged foreign firms to invest and compete in India.",
+      "answerPoints": [
+        "व्यापार अवरोधक: आयात पर कर या मात्रा सीमित करके विदेशी प्रतिस्पर्धा को नियंत्रित करना।",
+        "उदारीकरण का प्रभाव: कंपनियाँ स्वतंत्र रूप से आयात-निर्यात निर्णय ले पाती हैं, जिससे बाजार में प्रतिस्पर्धा व गुणवत्ता बढ़ती है।"
+      ],
+      "answerPointsEn": [
+        "Trade barrier: Tax on imports or quotas regulating how much and what goods enter a country.",
+        "Effect of liberalisation: Businesses make free import/export decisions, increasing competition and product quality."
+      ]
+    },
+    {
+      "id": "socialscience10-ch21-s3",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-21-t2",
+      "topicCode": "21.2",
+      "subTopicId": "socialscience10-21-t2-s2",
+      "question": "श्रम कानूनों में लचीलापन (Flexibility in labour laws) कंपनियों की कैसे मदद करता है और श्रमिकों को कैसे प्रभावित करता है?",
+      "questionEn": "How does flexibility in labour laws help companies and affect workers?",
+      "answer": "श्रम कानूनों में लचीलेपन से कंपनियाँ अधिक काम होने पर अस्थायी श्रमिक रखकर व काम घटने पर हटाकर श्रम लागत घटा लेती हैं; परंतु इससे श्रमिकों की नौकरी अस्थायी, वेतन कम व काम के घंटे लंबे हो जाते हैं।",
+      "answerEn": "Flexibility in labour laws lets companies hire workers temporarily during peak demand and cut labour costs; however, workers face job insecurity, lower wages, denied benefits and long hours.",
+      "answerPoints": [
+        "कंपनियों को लाभ: नियमित रोजगार की शर्तों के बिना कम लागत पर अस्थायी श्रमिक रखकर विदेशी ऑर्डर की कीमत घटाना।",
+        "श्रमिकों पर असर: रोजगार असुरक्षा, कम मजदूरी, ओवरटाइम का अभाव व नौकरी की अनिश्चितता।"
+      ],
+      "answerPointsEn": [
+        "Help to companies: Cuts labour costs by hiring workers temporarily on short notice without permanent benefits.",
+        "Impact on workers: Job insecurity, low pay, long working hours and lack of social security."
+      ]
+    },
+    {
+      "id": "socialscience10-ch21-s4",
+      "year": "NCERT Exemplar",
+      "marks": 2,
+      "topicId": "socialscience10-21-t2",
+      "topicCode": "21.2",
+      "subTopicId": "socialscience10-21-t2-s1",
+      "question": "‘विशेष आर्थिक क्षेत्र’ (SEZ) क्या हैं? इन्हें क्यों स्थापित किया गया है?",
+      "questionEn": "What are \"Special Economic Zones\" (SEZs)? Why have they been set up?",
+      "answer": "विशेष आर्थिक क्षेत्र (SEZ) विदेशी कंपनियों को भारत में निवेश हेतु आकर्षित करने के लिए बनाए गए औद्योगिक क्षेत्र हैं, जहाँ बिजली, पानी, सड़क व भंडारण जैसी विश्वस्तरीय सुविधाएँ और शुरुआती पाँच वर्षों की कर-छूट दी जाती है।",
+      "answerEn": "Special Economic Zones (SEZs) are industrial zones set up to attract foreign investment by offering world-class infrastructure (electricity, water, roads, transport, storage) and five-year tax exemptions.",
+      "answerPoints": [
+        "विदेशी निवेश (FDI) आकर्षित करने हेतु विश्वस्तरीय बुनियादी सुविधाओं वाले विशेष औद्योगिक क्षेत्र।",
+        "प्रोत्साहन: उत्पादन इकाइयों को शुरुआती पाँच वर्षों तक कोई कर नहीं देना पड़ता व श्रम कानूनों में लचीलापन मिलता है।"
+      ],
+      "answerPointsEn": [
+        "Industrial zones created to attract foreign companies to invest in India with world-class infrastructure.",
+        "Incentives: Five-year initial tax exemption and flexible labour rules for production units."
+      ]
+    },
+    {
+      "id": "socialscience10-ch21-s5",
+      "year": "Board Practice",
+      "marks": 2,
+      "topicId": "socialscience10-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "socialscience10-21-t1-s4",
+      "question": "विश्व व्यापार संगठन (WTO) के दो मुख्य उद्देश्य तथा इसकी एक प्रमुख आलोचना लिखिए।",
+      "questionEn": "State two main objectives of the World Trade Organisation (WTO) and one major criticism against it.",
+      "answer": "WTO का उद्देश्य अंतर्राष्ट्रीय व्यापार को उदार बनाना और मुक्त व्यापार नियम तय करना है। इसकी आलोचना यह है कि व्यवहार में विकसित देशों ने भारी कृषि सब्सिडी के रूप में व्यापार अवरोधक बनाए रखे हैं जबकि विकासशील देशों से उन्हें हटवा दिया।",
+      "answerEn": "WTO aims to liberalise international trade and establish rules for free trade. Its major criticism is that developed countries unfairly kept trade barriers via huge farm subsidies while forcing developing countries to remove barriers.",
+      "answerPoints": [
+        "उद्देश्य: अंतर्राष्ट्रीय व्यापार के नियम निर्धारित करना और सभी देशों द्वारा उनका पालन सुनिश्चित कर मुक्त व्यापार बढ़ाना।",
+        "आलोचना: विकसित देशों (जैसे USA) द्वारा अपने किसानों को भारी सब्सिडी देना—जो मुक्त व न्यायसंगत व्यापार के विरुद्ध है।"
+      ],
+      "answerPointsEn": [
+        "Objective: Frame international trade rules and promote free trade liberalisation across member nations.",
+        "Criticism: Double standards—developed countries retain massive agricultural subsidies while pressuring developing nations to open markets."
+      ]
+    },
+    {
+      "id": "socialscience10-ch21-s6",
+      "year": "Board Practice",
+      "marks": 2,
+      "topicId": "socialscience10-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "socialscience10-21-t1-s1",
+      "question": "वैश्वीकरण ने भारतीय उपभोक्ताओं को किस प्रकार लाभ पहुँचाया है? दो बिंदु लिखिए।",
+      "questionEn": "How has globalisation benefited Indian consumers? Write two points.",
+      "answer": "वैश्वीकरण व उत्पादकों के बीच प्रतिस्पर्धा से भारतीय उपभोक्ताओं (विशेषकर शहरी धनी वर्ग) के पास पहले से कहीं अधिक विकल्प उपलब्ध हैं और उन्हें कम कीमतों पर उच्च गुणवत्ता वाले उत्पाद मिल रहे हैं।",
+      "answerEn": "Globalisation and competition among producers gave Indian consumers—especially well-off urban sections—far greater choice of products and improved quality at lower prices.",
+      "answerPoints": [
+        "वस्तुओं व ब्रांडों के व्यापक विकल्प उपलब्ध होना (जैसे मोबाइल, कार, इलेक्ट्रॉनिक्स व परिधान)।",
+        "उत्पादकों की प्रतिस्पर्धा से बेहतर गुणवत्ता व अपेक्षाकृत कम कीमतें मिलना जिससे जीवन स्तर ऊँचा हुआ है।"
+      ],
+      "answerPointsEn": [
+        "Greater choice among domestic and global brands (phones, cars, electronics, garments).",
+        "Improved quality and lower prices driven by stiff competition, raising living standards."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "socialscience10-ch21-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "socialscience10-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "socialscience10-21-t1-s3",
+      "question": "बहुराष्ट्रीय कंपनियाँ (MNCs) किस प्रकार विभिन्न देशों में उत्पादन प्रक्रियाओं को आपस में जोड़ती और फैलाती हैं? उदाहरण सहित स्पष्ट कीजिए।",
+      "questionEn": "Describe the various ways in which Multinational Corporations (MNCs) set up, control and interlink production across countries with examples.",
+      "answer": "MNCs सस्ते श्रम, बाजार की निकटता व अनुकूल नीतियों वाले स्थानों पर कारखाने लगाती हैं और मुख्यतः तीन तरीकों से उत्पादन जोड़ती हैं: स्थानीय कंपनियों से साझेदारी, स्थानीय कंपनियों को खरीदना (कारगिल द्वारा परख फूड्स), और छोटे उत्पादकों को ऑर्डर देना।",
+      "answerEn": "MNCs locate production where labour is cheap, markets are close and policies favourable, spreading operations in three main ways: joint ventures with local firms, buying local companies (Cargill acquiring Parakh Foods), and outsourcing orders to small producers.",
+      "answerPoints": [
+        "स्थान चयन: MNCs वहीं इकाइयाँ लगाती हैं जहाँ सस्ता व कुशल श्रम, संसाधन, बाजार की निकटता और अनुकूल सरकारी नीतियाँ उपलब्ध हों।",
+        "तरीका 1 — संयुक्त उत्पादन (साझेदारी): स्थानीय कंपनी के साथ मिलकर उत्पादन करना (जैसे फोर्ड मोटर्स ने महिंद्रा एंड महिंद्रा के साथ), जिससे स्थानीय कंपनी को धन व नई तकनीक मिलती है।",
+        "तरीका 2 — स्थानीय कंपनियों को खरीदना: यह निवेश का सबसे आम रास्ता है—जैसे अमेरिकी कंपनी कारगिल फूड्स ने भारतीय कंपनी \"परख फूड्स\" को खरीदकर उसके तेल शोधन केंद्र व बाजार नेटवर्क पर अधिकार कर लिया।",
+        "तरीका 3 — छोटे उत्पादकों को ऑर्डर (आउटसोर्सिंग): वस्त्र, जूते-चप्पल व खेल सामान में MNCs छोटे उत्पादकों को ऑर्डर देती हैं और तैयार माल पर अपना ब्रांड लगाकर दुनिया भर में बेचती हैं।",
+        "परिणाम: विभिन्न देशों में बिखरे उत्पादन का आपस में एकीकरण होता है और MNCs मूल्य, गुणवत्ता, आपूर्ति व श्रम शर्तों को नियंत्रित करती हैं।"
+      ],
+      "answerPointsEn": [
+        "Location criteria: Proximity to markets, cheap skilled/unskilled labour, resource availability and supportive government policies.",
+        "Way 1 — Joint production: Partnering with local firms (e.g., Ford Motors with Mahindra & Mahindra), bringing capital and latest technology.",
+        "Way 2 — Buying up local companies: Most common route—American MNC Cargill Foods acquired Parakh Foods along with its 4 oil refineries and marketing network.",
+        "Way 3 — Orders to small producers: In garments, footwear and sports goods, large MNCs place orders with small producers and sell globally under their own brand.",
+        "Outcome: Widely dispersed production across countries becomes interlinked, with MNCs determining price, quality, delivery and labour terms."
+      ]
+    },
+    {
+      "id": "socialscience10-ch21-l2",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "socialscience10-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "socialscience10-21-t1-s2",
+      "question": "वैश्वीकरण को संभव बनाने वाले प्रमुख कारकों—प्रौद्योगिकी में तीव्र प्रगति और 1991 की उदारीकरण नीति—की व्याख्या कीजिए।",
+      "questionEn": "Explain the major factors that have enabled globalisation—specifically rapid improvement in technology and the 1991 liberalisation of foreign trade and investment.",
+      "answer": "वैश्वीकरण को दो मुख्य कारकों ने गति दी: (1) परिवहन में कंटेनर तकनीक व सूचना-संचार प्रौद्योगिकी (इंटरनेट/कंप्यूटर) की क्रांति; और (2) 1991 में भारत सरकार द्वारा व्यापार अवरोधकों को हटाने की उदारीकरण नीति।",
+      "answerEn": "Globalisation was driven by two major factors: (1) rapid advances in containerised transport and Information & Communication Technology (internet, telecom, computers); and (2) India's 1991 liberalisation policy removing trade and investment barriers.",
+      "answerPoints": [
+        "परिवहन प्रौद्योगिकी: वस्तुओं की ढुलाई के लिए कंटेनरों के प्रयोग से जहाजों, रेल और ट्रकों के बीच लदान लागत घटी व गति कई गुना बढ़ी (वायु यातायात भी सस्ता हुआ)।",
+        "सूचना एवं संचार प्रौद्योगिकी (IT): दूरसंचार, कंप्यूटर, इंटरनेट, ई-मेल व वॉयस मेल से पल भर में वैश्विक संपर्क और सेवाओं का सीमा-पार उत्पादन संभव हुआ।",
+        "1991 से पूर्व व्यापार अवरोधक: आजादी के बाद नवजात घरेलू उद्योगों को बचाने हेतु आयात कर व कोटा लगाए गए थे।",
+        "1991 का उदारीकरण: भारत ने विदेशी व्यापार व निवेश से अवरोधक हटाए ताकि कंपनियाँ स्वतंत्र निर्णय लें और वैश्विक प्रतिस्पर्धा से गुणवत्ता बढ़े।",
+        "WTO का समर्थन: अंतर्राष्ट्रीय संगठनों ने भी मुक्त व्यापार नियमों से वैश्विक एकीकरण को आगे बढ़ाया।"
+      ],
+      "answerPointsEn": [
+        "Transport technology: Use of containers slashed port handling costs and accelerated global movement of goods; air freight also became cheaper.",
+        "Information & Communication Technology (IT): Telecom, computers, internet and e-mail enabled instant global communication and cross-border services.",
+        "Pre-1991 barriers: After Independence, import taxes and quotas protected nascent Indian producers from foreign competition.",
+        "1991 Liberalisation: Removing government restrictions on trade and investment allowed free business decisions and improved quality via competition.",
+        "Institutional push: International bodies like WTO promoted trade barrier reductions globally."
+      ]
+    },
+    {
+      "id": "socialscience10-ch21-l3",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "socialscience10-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "socialscience10-21-t1-s1",
+      "question": "भारत में वैश्वीकरण के सकारात्मक और नकारात्मक प्रभावों की समीक्षा कीजिए। छोटे उत्पादकों व श्रमिकों को इससे किस प्रकार की चुनौतियाँ झेलनी पड़ी हैं?",
+      "questionEn": "Analyse both the positive and negative impacts of globalisation in India. What challenges have small producers and workers faced?",
+      "answer": "वैश्वीकरण से उपभोक्ताओं को विकल्प व सस्ती कीमतें, बड़ी भारतीय कंपनियों (टाटा मोटर्स, इंफोसिस) को वैश्विक पहचान व IT रोजगार मिले; किंतु सस्ते आयात से छोटे उद्योग (बैटरी, प्लास्टिक, खिलौने) बंद हुए और श्रमिकों की नौकरी अस्थायी व असुरक्षित हुई।",
+      "answerEn": "Globalisation brought wider consumer choice, global rise of top Indian firms (Tata Motors, Infosys) and IT jobs; yet cheap imports hit small units (batteries, plastics, toys) hard and pushed workers into insecure temporary employment.",
+      "answerPoints": [
+        "सकारात्मक 1 (उपभोक्ता लाभ): विशेषकर शहरी धनी वर्ग को अधिक विकल्प, बेहतर गुणवत्ता व कम कीमतें मिलीं।",
+        "सकारात्मक 2 (बड़ी भारतीय कंपनियाँ व IT रोजगार): टाटा मोटर्स, इंफोसिस, रैनबैक्सी, एशियन पेंट्स व सुंदरम फास्टनर्स MNCs बनीं तथा कॉल सेंटर-IT में रोजगार बढ़े।",
+        "नकारात्मक 1 (छोटे उत्पादकों पर संकट): बैटरी, संधारित्र, प्लास्टिक, खिलौने, टायर, डेयरी व खाद्य तेल उद्योग सस्ते आयात से प्रतिस्पर्धा न कर पाने पर बंद हुए (जैसे रवि की इकाई)।",
+        "नकारात्मक 2 (श्रम असुरक्षा): लागत घटाने हेतु कंपनियाँ स्थायी के बजाय अस्थायी/लचीले श्रमिक रखती हैं—कम मजदूरी, ओवरटाइम बिना काम और नौकरी का डर (जैसे सुशीला)।",
+        "निष्कर्ष: लाभ समान रूप से नहीं बँटे हैं, इसलिए सरकारी संरक्षण व न्यायसंगत नीतियाँ आवश्यक हैं।"
+      ],
+      "answerPointsEn": [
+        "Positive 1 (Consumers): Well-off urban buyers gained greater choice, better quality and lower prices.",
+        "Positive 2 (Indian MNCs & IT jobs): Tata Motors, Infosys, Ranbaxy, Asian Paints and Sundaram Fasteners grew globally; IT/BPO jobs expanded.",
+        "Negative 1 (Small producers): Batteries, capacitors, plastics, toys, tyres, dairy and edible oil units suffered closures under cheap import pressure (e.g., Ravi's unit).",
+        "Negative 2 (Workers' insecurity): Flexible hiring replaced permanent jobs with temporary contracts, low pay and long hours (e.g., Sushila).",
+        "Conclusion: Benefits remain unevenly shared, demanding protective domestic and global policies."
+      ]
+    },
+    {
+      "id": "socialscience10-ch21-l4",
+      "year": "NCERT Exemplar",
+      "marks": 5,
+      "topicId": "socialscience10-21-t1",
+      "topicCode": "21.1",
+      "subTopicId": "socialscience10-21-t1-s4",
+      "question": "“न्यायसंगत वैश्वीकरण” (Fair Globalisation) का क्या अर्थ है? इसे प्राप्त करने में सरकार और जन-संगठन क्या भूमिका निभा सकते हैं?",
+      "questionEn": "What is meant by \"Fair Globalisation\"? What role can the government and people's organisations play in making globalisation fair?",
+      "answer": "न्यायसंगत वैश्वीकरण का अर्थ ऐसा वैश्वीकरण है जो सभी के लिए अवसर सृजित करे और लाभ का न्यायपूर्ण वितरण सुनिश्चित करे। सरकार श्रम कानून लागू कर, छोटे उत्पादकों की मदद कर, चयनात्मक अवरोधक लगाकर व WTO में विकासशील देशों का गठबंधन बनाकर इसे संभव कर सकती है।",
+      "answerEn": "Fair globalisation creates opportunities for all and ensures benefits are shared better. Governments can enforce labour laws, support small producers, use trade barriers selectively and align with developing nations at the WTO, backed by people's campaigns.",
+      "answerPoints": [
+        "न्यायसंगत वैश्वीकरण की आवश्यकता: अभी तक शिक्षित, कुशल व संपन्न वर्ग ने ही लाभ उठाया है जबकि छोटे उत्पादक व श्रमिक हाशिए पर रहे हैं।",
+        "भूमिका 1 (श्रम कानूनों का पालन): सरकार सुनिश्चित करे कि श्रम कानूनों का कड़ाई से पालन हो और श्रमिकों को उचित वेतन व सुरक्षा मिले।",
+        "भूमिका 2 (छोटे उत्पादकों को सहारा): लघु उद्योगों को सस्ते ऋण, बिजली व आधुनिक तकनीक उपलब्ध कराना जब तक वे प्रतिस्पर्धा के योग्य न हों।",
+        "भूमिका 3 (चयनात्मक व्यापार अवरोधक): यदि आवश्यक हो तो घरेलू रोजगार व कृषि की रक्षा के लिए व्यापार और निवेश अवरोधकों का उपयोग करना।",
+        "भूमिका 4 (WTO में गठबंधन व जन-अभियान): न्यायसंगत नियमों हेतु विकासशील देशों का समूह बनाना; जन-संगठनों के अभियानों ने भी WTO के निर्णयों को प्रभावित किया है।"
+      ],
+      "answerPointsEn": [
+        "Need for Fair Globalisation: So far, educated, skilled and wealthy groups gained most while small producers and workers bore the costs.",
+        "Role 1 (Enforcing labour laws): Ensure labour laws are properly implemented so workers get fair wages and job rights.",
+        "Role 2 (Supporting small producers): Provide affordable credit, technology and power until small firms are strong enough to compete.",
+        "Role 3 (Selective barriers): Use trade and investment barriers when necessary to safeguard vulnerable domestic sectors.",
+        "Role 4 (WTO coalitions & people's campaigns): Negotiate fairer rules with like-minded developing nations at WTO, supported by citizen campaigns."
+      ]
+    }
+  ],
+  "fullNotesHtml": "<h2>वैश्वीकरण और भारतीय अर्थव्यवस्था (Globalisation and the Indian Economy)</h2><p>दो दशक पहले तक भारतीय बाजारों में वस्तुओं का चयन सीमित था, परंतु आज हमारे बाजारों में विश्व भर की कंपनियों के मोबाइल, कारें, इलेक्ट्रॉनिक्स, कपड़े और पेय उपलब्ध हैं। विभिन्न देशों के बीच परस्पर संबंध और तीव्र एकीकरण की इसी प्रक्रिया को &quot;वैश्वीकरण&quot; (Globalisation) कहा जाता है। वैश्वीकरण के अंतर्गत विभिन्न देशों के बीच वस्तुओं, सेवाओं, निवेश और प्रौद्योगिकी का आदान-प्रदान तेजी से बढ़ता है।</p><p>इस प्रक्रिया में &quot;बहुराष्ट्रीय कंपनियाँ&quot; (MNCs) मुख्य भूमिका निभाती हैं जो एक से अधिक देशों में उत्पादन पर नियंत्रण या स्वामित्व रखती हैं। बोर्ड परीक्षा में MNCs द्वारा उत्पादन फैलाने के तरीके (जैसे कारगिल फूड्स द्वारा परख फूड्स खरीदना, फोर्ड मोटर्स), 1991 का आर्थिक उदारीकरण व व्यापार अवरोधक, WTO के दोहरे मापदंड, विशेष आर्थिक क्षेत्र (SEZ), छोटे उत्पादकों व श्रमिकों पर प्रभाव और &quot;न्यायसंगत वैश्वीकरण&quot; पर नियमित लघु व दीर्घ प्रश्न पूछे जाते हैं।</p><h3>1. बहुराष्ट्रीय कंपनियाँ (MNCs) और अंतरदेशीय उत्पादन का जुड़ाव</h3><p>एक &quot;बहुराष्ट्रीय कंपनी&quot; (MNC) वह है जो एक से अधिक देशों में उत्पादन पर नियंत्रण अथवा स्वामित्व रखती है। MNCs उत्पादन लागत कम रखने व अधिक लाभ कमाने के लिए ऐसे स्थानों पर कार्यालय और कारखाने स्थापित करती हैं जहाँ उन्हें सस्ता श्रम, बाजार की निकटता, कुशल इंजीनियर, और अनुकूल सरकारी नीतियाँ मिलती हैं (जैसे चीन में सस्ता विनिर्माण, मेक्सिको/पूर्वी यूरोप में अमेरिकी-यूरोपीय बाजार की निकटता, और भारत में कुशल इंजीनियर व अंग्रेजी बोलने वाले युवा)।</p><p>MNCs द्वारा परिसंपत्तियाँ (भूमि, भवन, मशीनें) खरीदने में व्यय मुद्रा को &quot;विदेशी निवेश&quot; (Foreign Investment) कहते हैं। MNCs मुख्यतः तीन तरीकों से अन्य देशों में अपना उत्पादन फैलाती हैं: (1) स्थानीय कंपनियों के साथ संयुक्त रूप से उत्पादन करना (स्थानीय कंपनी को अतिरिक्त निवेश व नवीनतम तकनीक मिलती है); (2) स्थानीय कंपनियों को खरीदकर उत्पादन का प्रसार करना—यह सबसे आम रास्ता है (जैसे अमेरिकी MNC कारगिल फूड्स ने छोटी भारतीय कंपनी परख फूड्स को खरीद लिया); और (3) छोटे उत्पादकों को उत्पादन का ऑर्डर देना—वस्त्र, जूते-चप्पल व खेल के सामान जैसे उद्योगों में MNCs छोटे उत्पादकों को ऑर्डर देती हैं और तैयार उत्पाद पर अपना ब्रांड लगाकर दुनिया भर में बेचती हैं।</p><ul><li>MNC उत्पादन स्थल चुनने के कारक: बाजार की निकटता, कम लागत पर कुशल व अकुशल श्रम, अन्य उत्पादन कारकों की उपलब्धता व अनुकूल सरकारी नीतियाँ।</li><li>विदेशी निवेश (FDI): बहुराष्ट्रीय कंपनियों द्वारा भूमि, भवन, मशीनों व अन्य परिसंपत्तियों में किया गया निवेश।</li><li>MNC जुड़ाव के 3 मार्ग: (1) स्थानीय कंपनी से साझेदारी, (2) स्थानीय कंपनी का अधिग्रहण (जैसे कारगिल द्वारा परख फूड्स), (3) छोटे उत्पादकों से आउटसोर्सिंग।</li></ul><h3>2. वैश्वीकरण को संभव बनाने वाले कारक: प्रौद्योगिकी, उदारीकरण (1991) और WTO</h3><p>वैश्वीकरण को संभव बनाने वाले दो प्रमुख कारक हैं—प्रौद्योगिकी में तीव्र उन्नति और व्यापार व निवेश नीतियों का उदारीकरण। परिवहन तकनीक (विशेषकर वस्तुओं की ढुलाई के लिए &quot;कंटेनरों&quot; का प्रयोग) से जल और वायु परिवहन की लागत में भारी कमी आई और माल तेजी से बाजारों तक पहुँचने लगा। इससे भी बड़ा प्रभाव &quot;सूचना एवं संचार प्रौद्योगिकी&quot; (IT/दूरसंचार, कंप्यूटर, इंटरनेट, ई-मेल, वॉयस मेल) का रहा है, जिससे पल भर में विश्व भर में संपर्क और लंदन में छपने वाली पत्रिका का भारत में डिजाइन व संपादन संभव हुआ।</p><p>स्वतंत्रता के बाद भारत सरकार ने विदेशी प्रतिस्पर्धा से देश के नए उत्पादकों की रक्षा के लिए विदेशी व्यापार व निवेश पर &quot;व्यापार अवरोधक&quot; (Trade Barriers—जैसे आयात पर कर लगाना या कोटा तय करना) लगाए थे। परंतु वर्ष 1991 में भारत सरकार ने तय किया कि भारतीय उत्पादकों को विश्व स्तर पर प्रतिस्पर्धा करनी होगी जिससे गुणवत्ता सुधरेगी—इसलिए विदेशी व्यापार व निवेश पर लगे अवरोधकों को हटा दिया गया। सरकार द्वारा अवरोधकों अथवा प्रतिबंधों को हटाने की इसी प्रक्रिया को &quot;उदारीकरण&quot; (Liberalisation) कहते हैं। &quot;विश्व व्यापार संगठन&quot; (WTO, स्थापना 1995; वर्तमान ~160+ सदस्य देश) अंतर्राष्ट्रीय व्यापार को उदार बनाने का कार्य करता है, पर व्यवहार में विकसित देशों ने अपने किसानों को भारी कृषि सब्सिडी देकर व्यापार अवरोधक बरकरार रखे हैं जबकि विकासशील देशों को अवरोधक हटाने को मजबूर किया है।</p><ul><li>परिवहन व IT क्रांति: कंटेनर तकनीक से ढुलाई लागत घटी; इंटरनेट व दूरसंचार ने सीमाओं के पार सेवाओं का उत्पादन संभव बनाया।</li><li>व्यापार अवरोधक (Trade Barrier): आयात पर कर या मात्रा सीमित कर विदेशी व्यापार को नियंत्रित करना।</li><li>उदारीकरण (1991): भारत द्वारा विदेशी व्यापार व निवेश के सरकारी प्रतिबंध हटाना ताकि कंपनियाँ स्वतंत्र निर्णय ले सकें।</li><li>WTO (विश्व व्यापार संगठन): अंतर्राष्ट्रीय व्यापार नियम बनाता है, पर विकसित देशों के पक्ष में दोहरे मापदंड की आलोचना झेलता है।</li></ul><h3>3. भारत में वैश्वीकरण का प्रभाव (लाभ, चुनौतियाँ व SEZ)</h3><p>वैश्वीकरण और उत्पादकों (स्थानीय एवं विदेशी) के बीच बढ़ी प्रतिस्पर्धा से विभिन्न वर्गों पर अलग-अलग प्रभाव पड़ा है: (1) &quot;उपभोक्ताओं को लाभ&quot;—विशेषकर शहरी धनी वर्ग को वस्तुओं के अधिक विकल्प, बेहतर गुणवत्ता और कम कीमतें मिली हैं जिससे जीवन स्तर ऊँचा हुआ है; (2) &quot;शीर्ष भारतीय कंपनियों को लाभ&quot;—कई बड़ी भारतीय कंपनियों ने उन्नत तकनीक व निवेश अपनाकर उत्पादन मानक सुधारे और स्वयं MNCs बनकर उभरीं (जैसे टाटा मोटर्स—ऑटोमोबाइल, इंफोसिस—IT, रैनबैक्सी—दवाइयाँ, एशियन पेंट्स—पेंट, सुंदरम फास्टनर्स—नट-बोल्ट); (3) सेवा क्षेत्रक (IT, कॉल सेंटर, डेटा एंट्री, लेखाकरण) में नए रोजगार बने। इसके अलावा विदेशी निवेश आकर्षित करने हेतु भारत में &quot;विशेष आर्थिक क्षेत्र&quot; (SEZs) स्थापित किए गए हैं जहाँ विश्वस्तरीय बिजली, पानी, सड़कें व शुरुआती पाँच वर्षों तक कर से छूट दी जाती है।</p><p>परंतु इसके नकारात्मक प्रभाव छोटे उत्पादकों और श्रमिकों पर दिखे हैं: (1) बैटरी, संधारित्र, प्लास्टिक, खिलौने, टायर, डेयरी और खाद्य तेल जैसे छोटे विनिर्माताओं को सस्ते आयात की कड़ी प्रतिस्पर्धा के कारण भारी नुकसान हुआ और कई इकाइयाँ बंद हो गईं (जैसे रवि की कैपेसिटर कंपनी), जिससे अनेक श्रमिक बेरोजगार हुए; (2) प्रतिस्पर्धा के दबाव में नियोक्ता अब श्रमिकों को स्थायी रोजगार देने के बजाय &quot;अस्थायी/लचीले आधार&quot; पर काम देते हैं—कम मजदूरी, लंबे काम के घंटे और नौकरी की असुरक्षा बढ़ी है (जैसा गारमेंट मजदूर सुशीला के मामले में दिखता है)।</p><ul><li>प्रमुख भारतीय MNCs: टाटा मोटर्स, इंफोसिस, रैनबैक्सी, एशियन पेंट्स, सुंदरम फास्टनर्स।</li><li>विशेष आर्थिक क्षेत्र (SEZ): विदेशी निवेश आकर्षित करने हेतु विश्वस्तरीय सुविधाएँ व शुरुआती 5 वर्षों की कर-छूट वाले औद्योगिक क्षेत्र, जहाँ श्रम कानूनों में लचीलापन दिया गया।</li><li>छोटे उत्पादक व श्रमिक संकट: सस्ते आयात से लघु इकाइयों की बंदी (बैटरी, प्लास्टिक, खिलौने, डेयरी) तथा अनियमित अस्थायी रोजगार से श्रम असुरक्षा।</li></ul><h3>4. न्यायसंगत वैश्वीकरण (Fair Globalisation) के लिए संघर्ष</h3><p>उपरोक्त प्रमाण स्पष्ट दिखाते हैं कि वैश्वीकरण सबके लिए लाभदायक नहीं रहा है—शिक्षित, कुशल और संपन्न लोगों ने नए अवसरों का पूरा लाभ उठाया है, जबकि अनगिनत छोटे उत्पादकों व श्रमिकों को लाभ में उचित हिस्सा नहीं मिला। अब प्रश्न यह है कि वैश्वीकरण को अधिक &quot;न्यायसंगत&quot; (Fair) कैसे बनाया जाए जो सभी के लिए अवसर सृजित करे और लाभ का बेहतर वितरण सुनिश्चित करे?</p><p>इसमें सरकार की भूमिका अत्यंत महत्वपूर्ण है: (1) सरकार की नीतियाँ केवल धनी व प्रभावशाली लोगों के नहीं बल्कि देश के सभी लोगों के हितों की रक्षा करने वाली होनी चाहिए; (2) सरकार सुनिश्चित करे कि श्रम कानूनों का उचित कार्यान्वयन हो और श्रमिकों को उनके अधिकार मिलें; (3) सरकार छोटे उत्पादकों को तब तक तकनीकी व वित्तीय सहारा दे जब तक वे प्रतिस्पर्धा करने लायक न बन जाएँ; (4) यदि आवश्यक हो तो सरकार व्यापार और निवेश अवरोधकों का उपयोग भी कर सकती है; और (5) न्यायसंगत नियमों के लिए WTO में समझौते करने हेतु समान हितों वाले विकासशील देशों के साथ गठबंधन कर सकती है—साथ ही जन-संगठनों के अभियानों ने भी WTO के अन्यायपूर्ण निर्णयों को प्रभावित किया है।</p><ul><li>न्यायसंगत वैश्वीकरण का अर्थ: सभी वर्गों के लिए समान अवसर व लाभ में न्यायपूर्ण हिस्सेदारी।</li><li>सरकार के 4 कदम: (1) श्रम कानूनों का कड़ा पालन, (2) छोटे उत्पादकों को सस्ता ऋण व तकनीकी सहायता, (3) आवश्यक होने पर चयनात्मक व्यापार अवरोधक, (4) WTO में विकासशील देशों का गठबंधन।</li></ul><h3>भारत पर वैश्वीकरण का प्रभाव: विजेता बनाम प्रभावित वर्ग</h3><table><thead><tr><th>वर्ग</th><th>सकारात्मक प्रभाव / अवसर</th><th>नकारात्मक प्रभाव / चुनौतियाँ</th></tr></thead><tbody><tr><td>उपभोक्ता (विशेषकर शहरी वर्ग)</td><td>वस्तुओं के व्यापक विकल्प, उच्च गुणवत्ता व कम कीमतें</td><td>ग्रामीण व निर्धन उपभोक्ताओं तक लाभ सीमित</td></tr><tr><td>बड़ी भारतीय कंपनियाँ</td><td>उन्नत तकनीक, साझेदारी व भारतीय MNCs का उदय (टाटा मोटर्स, इंफोसिस, रैनबैक्सी)</td><td>निवेश व आधुनिकीकरण न करने वाली कंपनियाँ पिछड़ीं</td></tr><tr><td>छोटे उत्पादक (लघु उद्योग)</td><td>कुछ इकाइयाँ MNCs के लिए कलपुर्जे बनाने की आपूर्तिकर्ता बनीं</td><td>सस्ते आयात से बैटरी, प्लास्टिक, खिलौने, टायर, डेयरी उद्योगों पर संकट व बंदी</td></tr><tr><td>श्रमिक वर्ग</td><td>IT, कॉल सेंटर व संगठित निर्यात में नए रोजगार</td><td>रोजगार में लचीलापन: अस्थायी नौकरी, लंबे घंटे व कम मजदूरी</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: फोर्ड मोटर्स (भारत में निवेश) और कारगिल फूड्स द्वारा परख फूड्स की खरीद</h4><p>अमेरिकी कार कंपनी फोर्ड मोटर्स ने 1995 में भारत आकर ₹1,700 करोड़ का निवेश किया और चेन्नई के निकट महिंद्रा एंड महिंद्रा के साथ सहयोग कर विशाल संयंत्र लगाया—यहाँ से न केवल भारत में कारें बिकीं बल्कि विश्व भर के अन्य संयंत्रों को कलपुर्जे भी निर्यात हुए। वहीं दूसरी ओर अमेरिकी MNC कारगिल फूड्स ने छोटी भारतीय कंपनी &quot;परख फूड्स&quot; को खरीद लिया, जिससे परख के चार तेल शोधन केंद्र व विशाल विपणन नेटवर्क कारगिल के हाथ में आ गए और वह भारत की सबसे बड़ी खाद्य तेल उत्पादक बन गई।</p><h4>केस-2: रवि की कैपेसिटर इकाई बनाम सुशीला (लचीले श्रम कानून)</h4><p>होसुर (तमिलनाडु) के उद्योगपति रवि ने 1992 में कैपेसिटर बनाने की कंपनी खोली, परंतु 2001 के बाद उदारीकरण व आयात प्रतिबंध हटने पर सस्ते आयातित कैपेसिटरों से प्रतिस्पर्धा न कर पाने के कारण उनका उत्पादन आधा रह गया व अधिकांश इकाइयाँ बंद हो गईं। इसी प्रकार गारमेंट निर्यातक भारतीय कंपनियाँ MNCs से ऑर्डर पाने के लिए लागत घटाती हैं और सुशीला जैसी महिला श्रमिकों को अब स्थायी नौकरी के बजाय अस्थायी रूप से कम वेतन पर रखती हैं। यही &quot;न्यायसंगत वैश्वीकरण&quot; की आवश्यकता को रेखांकित करता है।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): ‘विदेशी व्यापार’ और ‘विदेशी निवेश’ में क्या अंतर है?</h4><p>दोनों अंतर्राष्ट्रीय आर्थिक प्रवाह से जुड़े हैं पर इनकी प्रकृति भिन्न है:</p><ul><li>विदेशी व्यापार: विभिन्न देशों के बीच वस्तुओं और सेवाओं का आयात-निर्यात जो अलग-अलग देशों के बाजारों को जोड़ता है।</li><li>विदेशी निवेश (FDI): बहुराष्ट्रीय कंपनियों (MNCs) द्वारा दूसरे देश में भूमि, भवन, मशीनों व परिसंपत्तियों को खरीदने में व्यय की गई मुद्रा।</li></ul><h4>प्रश्न 2 (2 अंक): भारत सरकार ने 1991 के पहले विदेशी व्यापार व निवेश पर अवरोधक क्यों लगाए थे और बाद में क्यों हटाए?</h4><p>दोनों निर्णय भारत की तत्कालीन औद्योगिक स्थिति के अनुसार लिए गए:</p><ul><li>1991 से पहले अवरोधक: स्वतंत्रता के बाद देश के नवजात भारतीय उत्पादकों को विदेशी प्रतिस्पर्धा से संरक्षण प्रदान करने के लिए।</li><li>1991 में उदारीकरण: सरकार ने माना कि अब भारतीय उत्पादक विश्व स्तर पर प्रतिस्पर्धा करने के योग्य हो गए हैं जिससे उनके उत्पादों की गुणवत्ता सुधरेगी।</li></ul><h4>प्रश्न 3 (5 अंक): &quot;वैश्वीकरण का प्रभाव एक समान नहीं रहा है।&quot; भारत के विभिन्न वर्गों (उपभोक्ताओं, बड़ी कंपनियों, छोटे उत्पादकों व श्रमिकों) पर इसके प्रभावों का विश्लेषण कीजिए।</h4><p>भारत में वैश्वीकरण के सकारात्मक व नकारात्मक दोनों प्रकार के परिणाम देखने को मिले हैं:</p><ul><li>उपभोक्ताओं पर प्रभाव: विशेषकर शहरी धनी उपभोक्ताओं को अधिक विकल्प, बेहतर गुणवत्ता और कम कीमतें प्राप्त हुईं।</li><li>बड़ी भारतीय कंपनियों पर प्रभाव: टाटा मोटर्स, इंफोसिस, रैनबैक्सी व एशियन पेंट्स जैसी कंपनियाँ उन्नत तकनीक अपनाकर स्वयं MNCs बन गईं।</li><li>सेवा क्षेत्रक रोजगार: IT, कॉल सेंटर, डेटा एंट्री व लेखाकरण में नए रोजगार सृजित हुए।</li><li>छोटे उत्पादकों पर संकट: बैटरी, प्लास्टिक, खिलौने, टायर व डेयरी उद्योग सस्ते आयात की प्रतिस्पर्धा से बंद होने लगे।</li><li>श्रमिकों पर दबाव: प्रतिस्पर्धा के कारण नियोक्ता अब स्थायी के बजाय अस्थायी रोजगार, कम वेतन व लंबे काम के घंटे थोपते हैं—इसलिए न्यायसंगत वैश्वीकरण आवश्यक है।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>वैश्वीकरण (Globalisation):</strong> विभिन्न देशों के बीच वस्तुओं, सेवाओं, निवेश व प्रौद्योगिकी के माध्यम से परस्पर संबंध और तीव्र एकीकरण की प्रक्रिया।</li><li><strong>बहुराष्ट्रीय कंपनी (MNC):</strong> वह कंपनी जो एक से अधिक देशों में उत्पादन पर नियंत्रण अथवा स्वामित्व रखती है।</li><li><strong>उदारीकरण (Liberalisation):</strong> सरकार द्वारा विदेशी व्यापार और निवेश पर लगाए गए अवरोधों अथवा प्रतिबंधों को हटाने की प्रक्रिया।</li><li><strong>विशेष आर्थिक क्षेत्र (SEZ):</strong> विदेशी निवेश आकर्षित करने हेतु विश्वस्तरीय सुविधाएँ और शुरुआती पाँच वर्षों की कर-छूट वाले औद्योगिक क्षेत्र।</li><li><strong>विश्व व्यापार संगठन (WTO):</strong> अंतर्राष्ट्रीय व्यापार को उदार बनाने और नियम तय करने वाला वैश्विक संगठन (लगभग 160+ देश सदस्य)।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>आयात कर (Import tax) एक &quot;व्यापार अवरोधक&quot; का उदाहरण है—उदारीकरण में इन अवरोधकों को हटाया जाता है (1991 में भारत में)।</li><li>विदेशी व्यापार अलग-अलग देशों के &quot;बाजारों को जोड़ने&quot; का काम करता है, जबकि विदेशी निवेश MNCs द्वारा परिसंपत्तियाँ खरीदने की पूँजी है।</li><li>वैश्वीकरण से सभी भारतीय उत्पादकों को लाभ नहीं हुआ—छोटे उत्पादकों (बैटरी, प्लास्टिक, खिलौने) को भारी हानि हुई और श्रमिकों की नौकरी अस्थायी हुई।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>MNC उत्पादन जोड़ने के 3 तरीके: (1) स्थानीय कंपनी से साझेदारी, (2) स्थानीय कंपनी खरीदना (कारगिल ने परख फूड्स), (3) छोटे उत्पादकों को ऑर्डर देना।</li><li>5 भारतीय MNCs के नाम याद रखें: टाटा मोटर्स, इंफोसिस, रैनबैक्सी, एशियन पेंट्स, सुंदरम फास्टनर्स।</li><li>SEZ (5 वर्ष कर छूट), 1991 उदारीकरण और WTO के दोहरे मापदंड (विकसित देशों की कृषि सब्सिडी) 2-अंक व 5-अंक के लिए तैयार रखें।</li></ul></div>",
+  "fullNotesHtmlEn": "<h2>Globalisation and the Indian Economy</h2><p>Until two decades ago, choices in Indian markets were limited, whereas today our markets offer latest models of mobile phones, cars, electronics and garments from leading global brands. This process of rapid integration or interconnection between countries is called &quot;Globalisation&quot;, driven by growing flows of goods, services, investments and technology.</p><p>Multinational Corporations (MNCs)—companies owning or controlling production in more than one nation—play the central role in globalisation. Key board-exam topics include ways MNCs interlink production (e.g., Cargill Foods acquiring Parakh Foods, Ford Motors), technology &amp; 1991 liberalisation, trade barriers, WTO bias, SEZs, impact on Indian consumers/small producers/workers, and Fair Globalisation.</p><h3>1. Multinational Corporations (MNCs) &amp; Interlinking Production</h3><p>A Multinational Corporation (MNC) is a company that owns or controls production in more than one nation. MNCs set up offices and factories in regions where they can get cheap labour and other resources to keep production costs low and earn greater profits—for example, manufacturing in China for cheap costs, eastern Europe/Mexico for proximity to US/European markets, and India for skilled engineers and English-speaking customer-care youth.</p><p>Money spent by MNCs to buy assets like land, building, machines and equipment is called &quot;Foreign Investment&quot;. MNCs spread and interlink production across countries primarily in three ways: (1) Setting up production jointly with local companies (bringing investment and latest technology); (2) Buying up local companies and expanding production—the most common route (e.g., American MNC Cargill Foods bought Indian company Parakh Foods); and (3) Placing orders for production with small producers around the world (garments, footwear, sports goods) and selling them under their own brand names.</p><ul><li>MNC location factors: Closeness to markets, availability of skilled/unskilled labour at low cost, assured resources and favourable government policies.</li><li>Foreign Investment (FDI): Investment made by MNCs to acquire land, buildings, machines and other assets.</li><li>3 ways MNCs spread production: (1) Joint ventures with local firms, (2) Acquiring local firms (Cargill buying Parakh Foods), (3) Outsourcing orders to small producers.</li></ul><h3>2. Drivers of Globalisation: Technology, Liberalisation (1991) &amp; WTO</h3><p>Two major factors enabled rapid globalisation: advances in technology and liberalisation of foreign trade and investment policies. Rapid improvement in transportation technology—especially using &quot;containers&quot; for easy ship/rail/truck loading—vastly reduced handling costs and accelerated global goods movement. Even more remarkable has been Information and Communication Technology (IT, telecommunications, computers, internet, e-mail, voice-mail), enabling instant global communication and cross-border service production (e.g., designing a London magazine in Delhi).</p><p>After Independence, the Indian government placed &quot;trade barriers&quot; (such as taxes on imports) on foreign trade and investment to protect domestic producers from foreign competition. In 1991, deciding that Indian producers were ready to compete globally and improve quality, the government removed major barriers on foreign trade and investment. Removing barriers or restrictions set by the government is known as &quot;Liberalisation&quot;. The World Trade Organisation (WTO, formed 1995; ~160+ members) aims to liberalise international trade, yet in practice developed countries unfairly retained trade barriers (huge agricultural subsidies) while forcing developing countries to remove theirs.</p><ul><li>Transport &amp; IT drivers: Containerisation slashed freight costs; internet/telecom enabled instant cross-border services.</li><li>Trade Barrier: Government restrictions like import taxes or quotas to regulate foreign trade.</li><li>Liberalisation (1991): Removing government-imposed trade and investment restrictions so businesses decide imports/exports freely.</li><li>WTO criticism: Supposed to ensure free/fair global rules, yet tolerates developed-nation farm subsidies while pressuring developing nations.</li></ul><h3>3. Impact of Globalisation in India (Gains, Challenges &amp; SEZs)</h3><p>Globalisation and greater competition among domestic and foreign producers brought varied outcomes across groups: (1) Consumers—particularly well-off urban buyers—enjoy greater choice, improved quality and lower prices, raising living standards; (2) Top Indian companies benefited by investing in newer technology and production methods, emerging as MNCs themselves (Tata Motors in automobiles, Infosys in IT, Ranbaxy in medicines, Asian Paints in paints, Sundaram Fasteners in nuts and bolts); and (3) Service-sector jobs expanded in IT, data entry, accounting and engineering. To attract foreign investment, governments established Special Economic Zones (SEZs) offering world-class electricity, water, roads, storage and five-year tax exemptions alongside flexible labour laws.</p><p>Conversely, small producers and workers suffered severe pressures: (1) Small manufacturers producing batteries, capacitors, plastics, toys, tyres, dairy products and vegetable oil were hit hard by cheap imports, forcing units like Ravi's capacitor business to shut down and causing job losses; and (2) Facing stiff competition, employers increasingly hire workers &quot;flexibly&quot; on temporary contracts—resulting in long working hours, low wages, denied overtime and loss of job security (illustrated by garment worker Sushila).</p><ul><li>Leading Indian MNCs: Tata Motors, Infosys, Ranbaxy, Asian Paints, Sundaram Fasteners.</li><li>Special Economic Zones (SEZs): Industrial zones with world-class infrastructure, 5-year tax holidays and relaxed labour laws to attract FDI.</li><li>Adverse effects: Closure of small domestic producers (batteries, toys, plastics, dairy) and informalisation/insecurity of workers' jobs.</li></ul><h3>4. The Struggle for a Fair Globalisation</h3><p>Evidence shows globalisation has not benefited everyone equally: people with education, skill and wealth made the best use of new opportunities, whereas countless small producers and workers did not share the gains fairly. &quot;Fair globalisation&quot; would create opportunities for all and ensure that the benefits of globalisation are shared better.</p><p>The government can play a major role in achieving fair globalisation: (1) Its policies must protect the interests of all citizens, not just the rich and powerful; (2) It can ensure labour laws are properly implemented and workers get their rights; (3) It can support small producers to improve their performance until they become strong enough to compete; (4) If necessary, the government can use trade and investment barriers selectively; and (5) It can negotiate at the WTO for fairer rules and align with other developing countries with similar interests, reinforced by people's campaigns and organisations.</p><ul><li>Meaning of Fair Globalisation: Creating opportunities for all and ensuring benefits of globalisation are equitably shared.</li><li>4 Government levers: (1) Strict enforcement of labour laws, (2) Support to small producers, (3) Selective trade/investment barriers when needed, (4) Coalition with developing countries at WTO.</li></ul><h3>Impact of Globalisation in India: Gains vs Challenges by Group</h3><table><thead><tr><th>Group</th><th>Positive Impact / Gains</th><th>Negative Impact / Challenges</th></tr></thead><tbody><tr><td>Consumers (especially urban)</td><td>Greater choice, improved quality and lower prices</td><td>Benefits unevenly shared with poor rural consumers</td></tr><tr><td>Large Indian Companies</td><td>Adopted modern tech and emerged as global MNCs (Tata Motors, Infosys, Ranbaxy)</td><td>Firms failing to upgrade faced stiff competition</td></tr><tr><td>Small Producers</td><td>Some grew as component suppliers to global MNCs</td><td>Cheap imports crushed small units in batteries, plastics, toys, tyres, dairy</td></tr><tr><td>Workers</td><td>New jobs in IT, customer care and export sectors</td><td>Flexible hiring led to temporary jobs, long hours, low wages and insecurity</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Ford Motors Investment &amp; Cargill Foods Buying Parakh Foods</h4><p>American automaker Ford Motors entered India in 1995 investing ₹1,700 crore to set up a large plant near Chennai in collaboration with Mahindra &amp; Mahindra—producing cars for India and exporting components globally. Meanwhile, American MNC Cargill Foods acquired the smaller Indian company Parakh Foods, gaining Parakh's well-established marketing network and four oil refineries to become India's largest edible oil producer.</p><h4>Case 2: Ravi's Capacitor Unit vs Sushila — Costs of Unchecked Competition</h4><p>Ravi started a capacitor manufacturing firm in Hosur (Tamil Nadu) in 1992, but after import restrictions were removed post-2001 under WTO commitments, cheap imports halved his output and forced most local units to close. Similarly, Indian garment exporters cut labour costs to win MNC orders, leaving workers like Sushila with temporary contracts, lower wages and no job security—underscoring the need for Fair Globalisation.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): Distinguish between &quot;foreign trade&quot; and &quot;foreign investment&quot;.</h4><p>Both link national economies, yet operate differently:</p><ul><li>Foreign trade: Import and export of goods and services across national borders, connecting markets of different countries.</li><li>Foreign investment: Money spent by MNCs to buy assets such as land, building, machines and other equipment in another country.</li></ul><h4>Q2 (2 Marks): Why did the Indian government put barriers to foreign trade and investment after Independence, and why did it remove them in 1991?</h4><p>India's policy shifted based on domestic industrial readiness:</p><ul><li>Before 1991: Barriers were imposed to protect domestic producers in the nascent post-Independence economy from foreign competition.</li><li>In 1991 (Liberalisation): Government felt domestic producers had matured enough to compete globally, which would improve product quality and efficiency.</li></ul><h4>Q3 (5 Marks): &quot;The impact of globalisation has not been uniform.&quot; Analyse its impact across consumers, large Indian firms, small producers and workers.</h4><p>Globalisation produced uneven gains and pressures across Indian socio-economic groups:</p><ul><li>Consumers: Well-off urban consumers gained wider choice, improved quality and lower prices.</li><li>Top Indian companies: Firms like Tata Motors, Infosys, Ranbaxy and Asian Paints upgraded technology and emerged as global MNCs.</li><li>Service-sector jobs: New opportunities expanded in IT, call centres, data entry and accounting.</li><li>Small producers hit hard: Industries like batteries, capacitors, plastics, toys, tyres and dairy struggled against cheap imports and many shut down.</li><li>Workers' insecurity: Employers adopted flexible temporary hiring with lower wages and long hours—making Fair Globalisation policies essential.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Globalisation:</strong> Process of rapid integration or interconnection between countries via trade, investment and technology.</li><li><strong>Multinational Corporation (MNC):</strong> A company that owns or controls production in more than one nation.</li><li><strong>Liberalisation:</strong> Removing barriers or restrictions set by the government on foreign trade and foreign investment.</li><li><strong>Special Economic Zone (SEZ):</strong> Industrial zones with world-class infrastructure and 5-year tax exemptions established to attract foreign investment.</li><li><strong>World Trade Organisation (WTO):</strong> International organisation aimed at liberalising international trade and framing global trade rules.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>Tax on imports is an example of a TRADE BARRIER—liberalisation (1991 in India) removes such barriers.</li><li>Foreign trade connects MARKETS across countries, whereas foreign investment is capital spent by MNCs to acquire productive assets.</li><li>Globalisation did NOT benefit all Indian producers equally: small manufacturers (capacitors, toys, plastics, dairy) suffered severe competition.</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>3 MNC production routes: (1) Joint production, (2) Buying local firms (Cargill buying Parakh Foods), (3) Ordering from small producers.</li><li>Remember 5 Indian MNCs: Tata Motors, Infosys, Ranbaxy, Asian Paints, Sundaram Fasteners.</li><li>Keep SEZs (5-year tax exemption), 1991 Liberalisation and WTO bias (developed-nation farm subsidies) sharp.</li></ul></div>",
+  "unitLabelEn": "Unit IV · Economics: Understanding Economic Development",
+  "ncertTopics": [
+    {
+      "id": "socialscience10-21-t1",
+      "code": "21.1",
+      "titleHi": "वैश्वीकरण और भारतीय अर्थव्यवस्था — मुख्य अवधारणाएँ",
+      "titleEn": "Globalisation and the Indian Economy — Key Concepts",
+      "subTopics": [
+        {
+          "id": "socialscience10-21-t1-s1",
+          "code": "21.1.1",
+          "titleHi": "वैश्वीकरण",
+          "titleEn": "Globalisation"
+        },
+        {
+          "id": "socialscience10-21-t1-s2",
+          "code": "21.1.2",
+          "titleHi": "उदारीकरण",
+          "titleEn": "Liberalisation"
+        },
+        {
+          "id": "socialscience10-21-t1-s3",
+          "code": "21.1.3",
+          "titleHi": "बहुराष्ट्रीय कंपनियाँ (MNCs)",
+          "titleEn": "Multinational Corporations"
+        },
+        {
+          "id": "socialscience10-21-t1-s4",
+          "code": "21.1.4",
+          "titleHi": "विश्व व्यापार संगठन",
+          "titleEn": "World Trade Organisation (WTO)"
+        }
+      ]
+    },
+    {
+      "id": "socialscience10-21-t2",
+      "code": "21.2",
+      "titleHi": "वैश्वीकरण और भारतीय अर्थव्यवस्था — प्रमुख तथ्य",
+      "titleEn": "Globalisation and the Indian Economy — Important Facts",
+      "subTopics": [
+        {
+          "id": "socialscience10-21-t2-s1",
+          "code": "21.2.1",
+          "titleHi": "निवेश",
+          "titleEn": "Investment"
+        },
+        {
+          "id": "socialscience10-21-t2-s2",
+          "code": "21.2.2",
+          "titleHi": "प्रतिस्पर्धा का प्रभाव",
+          "titleEn": "Impact of Competition"
+        },
+        {
+          "id": "socialscience10-21-t2-s3",
+          "code": "21.2.3",
+          "titleHi": "उपभोक्ताओं को लाभ",
+          "titleEn": "Benefits to Consumers"
+        },
+        {
+          "id": "socialscience10-21-t2-s4",
+          "code": "21.2.4",
+          "titleHi": "न्यायसंगत वैश्वीकरण",
+          "titleEn": "Fair Globalisation"
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "title": "वैश्वीकरण, बहुराष्ट्रीय कंपनियाँ (MNCs), उदारीकरण एवं WTO",
+    "titleEn": "Globalisation, Multinational Corporations (MNCs), Liberalisation & WTO",
+    "caption": "MNCs द्वारा उत्पादन विस्तार के तरीके, वैश्वीकरण के प्रेरक (प्रौद्योगिकी व 1991 उदारीकरण) और न्यायसंगत वैश्वीकरण।",
+    "captionEn": "Ways MNCs spread production, drivers of globalisation (technology & 1991 liberalisation) and fair globalisation.",
+    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">वैश्वीकरण और भारतीय अर्थव्यवस्था (Globalisation &amp; India)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">विभिन्न देशों के बीच परस्पर संबंध और तीव्र एकीकरण की प्रक्रिया ही वैश्वीकरण है</text><line x1=\"230\" y1=\"112\" x2=\"258\" y2=\"112\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"462\" y1=\"112\" x2=\"490\" y2=\"112\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"26\" y=\"68\" width=\"204\" height=\"90\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"128\" y=\"89\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">MNCs उत्पादन कैसे फैलाती हैं?</text><text x=\"128\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">1. स्थानीय कंपनियों से साझेदारी</text><text x=\"128\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">2. स्थानीय कंपनियों को खरीदना</text><text x=\"128\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">   (जैसे कारगिल ने परख फूड्स)</text><text x=\"128\" y=\"156\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">3. छोटे उत्पादकों को ऑर्डर देना</text><rect x=\"258\" y=\"68\" width=\"204\" height=\"90\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"360\" y=\"89\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">वैश्वीकरण के प्रेरक कारक</text><text x=\"360\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">परिवहन व सूचना प्रौद्योगिकी (IT)</text><text x=\"360\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">1991 भारत में उदारीकरण नीति:</text><text x=\"360\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">व्यापार अवरोधक व लाइसेंस हटाना</text><text x=\"360\" y=\"156\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">विदेशी निवेश (FDI) आमंत्रित</text><rect x=\"490\" y=\"68\" width=\"204\" height=\"90\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"592\" y=\"89\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">विश्व व्यापार संगठन (WTO)</text><text x=\"592\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">अंतर्राष्ट्रीय व्यापार उदारीकरण</text><text x=\"592\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">लगभग 160+ देश सदस्य (1995)</text><text x=\"592\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">चुनौती: विकसित देशों द्वारा</text><text x=\"592\" y=\"156\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">कृषि सब्सिडी व दोहरे मापदंड</text><rect x=\"26\" y=\"182\" width=\"210\" height=\"118\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#0891b2\" stroke-width=\"1.8\"/><text x=\"131\" y=\"203\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#155e75\">सकारात्मक प्रभाव (लाभ)</text><text x=\"131\" y=\"222\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">उपभोक्ताओं को बेहतर विकल्प व</text><text x=\"131\" y=\"238\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">कम कीमतें · नई नौकरियाँ (IT/ऑटो)</text><text x=\"131\" y=\"254\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">टाटा मोटर्स, इंफोसिस, रैनबैक्सी</text><text x=\"131\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">जैसी भारतीय कंपनियाँ भी MNC बनीं</text><rect x=\"255\" y=\"182\" width=\"210\" height=\"118\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"360\" y=\"203\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">नकारात्मक प्रभाव (चुनौतियाँ)</text><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">छोटे उत्पादकों पर भारी संकट</text><text x=\"360\" y=\"238\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">(बैटरी, प्लास्टिक, डेयरी, खिलौने)</text><text x=\"360\" y=\"254\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">अस्थायी व लचीले रोजगार से</text><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">श्रमिकों की नौकरी की असुरक्षा</text><rect x=\"484\" y=\"182\" width=\"210\" height=\"118\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"589\" y=\"203\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">न्यायसंगत वैश्वीकरण (Fair)</text><text x=\"589\" y=\"222\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">श्रम कानूनों का कड़ाई से पालन</text><text x=\"589\" y=\"238\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">छोटे उत्पादकों को सरकारी सहारा</text><text x=\"589\" y=\"254\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">WTO में विकासशील देशों से</text><text x=\"589\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">समानता हेतु गठबंधन व संघर्ष</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">न्यायसंगत वैश्वीकरण सभी के लिए अवसर सृजित कर लाभ का न्यायपूर्ण वितरण सुनिश्चित करता है</text></svg>"
+  },
+  "expected2027": {
+    "weightage": "4 अंक",
+    "weightageEn": "4 Marks",
+    "mcqs": 2,
+    "shortQuestions": 2,
+    "longQuestions": 1,
+    "priorityTopics": [
+      "बहुराष्ट्रीय कंपनियाँ (MNCs) और अंतरदेशीय उत्पादन व निवेश (FDI) के तीन प्रमुख तरीके",
+      "वैश्वीकरण का अर्थ एवं इसे संभव बनाने वाले कारक (परिवहन-सूचना प्रौद्योगिकी व 1991 का उदारीकरण)",
+      "व्यापार अवरोधक (आयात कर), उदारीकरण व विश्व व्यापार संगठन (WTO) की भूमिका व दोहरे मापदंड",
+      "भारत पर वैश्वीकरण का प्रभाव: उपभोक्ताओं व शीर्ष भारतीय कंपनियों को लाभ बनाम छोटे उत्पादकों व श्रमिकों को संकट",
+      "विशेष आर्थिक क्षेत्र (SEZ) तथा \"न्यायसंगत वैश्वीकरण\" (Fair Globalisation) में सरकार की भूमिका"
+    ],
+    "priorityTopicsEn": [
+      "Multinational Corporations (MNCs), foreign investment (FDI) and three ways of spreading production",
+      "Meaning of globalisation and enabling factors (transport, IT & 1991 liberalisation)",
+      "Trade barriers, liberalisation and World Trade Organisation (WTO) criticisms",
+      "Impact of globalisation in India: gains for consumers/top Indian firms vs challenges for small producers/workers",
+      "Special Economic Zones (SEZs) and government's role in Fair Globalisation"
+    ]
+  }
+}

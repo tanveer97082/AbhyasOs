@@ -1,0 +1,511 @@
+{
+  "id": 13,
+  "unitId": "eng-u2",
+  "unitLabel": "Poetry (Rainbow Part II)",
+  "titleHindi": "13. Song of Myself (स्वयं का गीत) — Walt Whitman",
+  "titleEnglish": "Song of Myself — Walt Whitman",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "Walt Whitman’s \"Song of Myself\" (from Leaves of Grass) celebrates individuality, democracy, nature, and universal brotherhood. The poet declares that every atom belonging to him as good belongs to the reader.",
+  "keyPointGroups": [
+    {
+      "heading": "Poet & Core Message",
+      "points": [
+        "Poet: Walt Whitman (1819–1892), American \"People’s Poet\".",
+        "Collection: Leaves of Grass (1855), written in Free Verse.",
+        "Age in poem: 37 years old, in perfect health."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Free Verse",
+      "def": "Poetry without a regular rhyme scheme or fixed meter."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Concept",
+      "Meaning"
+    ],
+    "rows": [
+      [
+        "Universal Brotherhood",
+        "Every atom of my blood is formed from this soil, this air"
+      ],
+      [
+        "Creeds & Schools",
+        "Held in abeyance (kept aside) to embrace nature freely"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Walt Whitman is known as the People’s Poet.",
+    "He was 37 years old when he wrote this poem."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch13-mcq-1",
+      "q": "\"Song of Myself\" is written by:",
+      "options": [
+        "Walt Whitman",
+        "John Donne",
+        "T. S. Eliot",
+        "D. H. Lawrence"
+      ],
+      "ans": 0,
+      "exp": "Walt Whitman wrote Song of Myself.",
+      "explanation": "Walt Whitman wrote Song of Myself.",
+      "question": "\"Song of Myself\" is written by:",
+      "correctIndex": 0,
+      "questionEn": "\"Song of Myself\" is written by:",
+      "optionsEn": [
+        "Walt Whitman",
+        "John Donne",
+        "T. S. Eliot",
+        "D. H. Lawrence"
+      ],
+      "explanationEn": "Walt Whitman wrote Song of Myself.",
+      "questionType": "mcq",
+      "topicId": "eng-13-t1",
+      "topicCode": "13.1",
+      "subTopicId": "eng-13-t1-s1"
+    },
+    {
+      "id": "eng-ch13-mcq-2",
+      "q": "How old is the poet in \"Song of Myself\"?",
+      "options": [
+        "30",
+        "35",
+        "37",
+        "40"
+      ],
+      "ans": 2,
+      "exp": "He says \"I, now thirty-seven years old in perfect health begin.\"",
+      "explanation": "He says \"I, now thirty-seven years old in perfect health begin.\"",
+      "question": "How old is the poet in \"Song of Myself\"?",
+      "correctIndex": 2,
+      "questionEn": "How old is the poet in \"Song of Myself\"?",
+      "optionsEn": [
+        "30",
+        "35",
+        "37",
+        "40"
+      ],
+      "explanationEn": "He says \"I, now thirty-seven years old in perfect health begin.\"",
+      "questionType": "mcq",
+      "topicId": "eng-13-t1",
+      "topicCode": "13.1"
+    },
+    {
+      "id": "eng-ch13-mcq-3",
+      "q": "\"Song of Myself\" is from Whitman's collection:",
+      "question": "\"Song of Myself\" is from Whitman's collection:",
+      "options": [
+        "Old Possum's Book",
+        "Leaves of Grass (1855)",
+        "The Age of Anxiety",
+        "Rainbow Part II"
+      ],
+      "optionsEn": [
+        "Old Possum's Book",
+        "Leaves of Grass (1855)",
+        "The Age of Anxiety",
+        "Rainbow Part II"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Song of Myself is from Leaves of Grass (1855), written in free verse.",
+      "explanation": "Song of Myself is from Leaves of Grass (1855), written in free verse.",
+      "explanationEn": "Song of Myself is from Leaves of Grass (1855), written in free verse.",
+      "questionEn": "\"Song of Myself\" is from Whitman's collection:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-13-t1",
+      "topicCode": "13.1",
+      "subTopicId": "eng-13-t1-s1"
+    },
+    {
+      "id": "eng-ch13-mcq-4",
+      "q": "'Free verse' means poetry without:",
+      "question": "'Free verse' means poetry without:",
+      "options": [
+        "any meaning",
+        "images",
+        "a regular rhyme scheme or fixed meter",
+        "the poet's voice"
+      ],
+      "optionsEn": [
+        "any meaning",
+        "images",
+        "a regular rhyme scheme or fixed meter",
+        "the poet's voice"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Free verse is poetry without a regular rhyme scheme or fixed meter.",
+      "explanation": "Free verse is poetry without a regular rhyme scheme or fixed meter.",
+      "explanationEn": "Free verse is poetry without a regular rhyme scheme or fixed meter.",
+      "questionEn": "'Free verse' means poetry without:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch13-mcq-5",
+      "q": "Walt Whitman (1819-1892) is known as the American:",
+      "question": "Walt Whitman (1819-1892) is known as the American:",
+      "options": [
+        "War Poet",
+        "Metaphysical poet",
+        "Romantic laureate",
+        "People's Poet"
+      ],
+      "optionsEn": [
+        "War Poet",
+        "Metaphysical poet",
+        "Romantic laureate",
+        "People's Poet"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Walt Whitman is known as the People's Poet.",
+      "explanation": "Walt Whitman is known as the People's Poet.",
+      "explanationEn": "Walt Whitman is known as the People's Poet.",
+      "questionEn": "Walt Whitman (1819-1892) is known as the American:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-13-t1",
+      "topicCode": "13.1",
+      "subTopicId": "eng-13-t1-s1"
+    },
+    {
+      "id": "eng-ch13-mcq-6",
+      "q": "The central celebration of \"Song of Myself\" includes:",
+      "question": "The central celebration of \"Song of Myself\" includes:",
+      "options": [
+        "individuality, democracy, nature and universal brotherhood",
+        "only war and conquest",
+        "only city machines",
+        "only private sorrow"
+      ],
+      "optionsEn": [
+        "individuality, democracy, nature and universal brotherhood",
+        "only war and conquest",
+        "only city machines",
+        "only private sorrow"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "The poem celebrates individuality, democracy, nature and universal brotherhood.",
+      "explanation": "The poem celebrates individuality, democracy, nature and universal brotherhood.",
+      "explanationEn": "The poem celebrates individuality, democracy, nature and universal brotherhood.",
+      "questionEn": "The central celebration of \"Song of Myself\" includes:",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-13-t2",
+      "topicCode": "13.2",
+      "subTopicId": "eng-13-t2-s2"
+    },
+    {
+      "id": "eng-ch13-mcq-7",
+      "q": "\"Every atom belonging to me as good belongs to you\" means that all humans share:",
+      "question": "\"Every atom belonging to me as good belongs to you\" means that all humans share:",
+      "options": [
+        "wealth and land",
+        "the same physical and spiritual essence",
+        "the same profession",
+        "the same age"
+      ],
+      "optionsEn": [
+        "wealth and land",
+        "the same physical and spiritual essence",
+        "the same profession",
+        "the same age"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "All human beings share the same physical and spiritual essence, symbolizing universal brotherhood.",
+      "explanation": "All human beings share the same physical and spiritual essence, symbolizing universal brotherhood.",
+      "explanationEn": "All human beings share the same physical and spiritual essence, symbolizing universal brotherhood.",
+      "questionEn": "\"Every atom belonging to me as good belongs to you\" means that all humans share:",
+      "difficulty": "vvi",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch13-mcq-8",
+      "q": "In the summary, Whitman observes a spear of summer ___ and reflects on nature and unity.",
+      "question": "In the summary, Whitman observes a spear of summer ___ and reflects on nature and unity.",
+      "options": [
+        "sword",
+        "tree",
+        "grass",
+        "river"
+      ],
+      "optionsEn": [
+        "sword",
+        "tree",
+        "grass",
+        "river"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Observing a spear of summer grass, he reflects on nature, unity and democracy.",
+      "explanation": "Observing a spear of summer grass, he reflects on nature, unity and democracy.",
+      "explanationEn": "Observing a spear of summer grass, he reflects on nature, unity and democracy.",
+      "questionEn": "In the summary, Whitman observes a spear of summer ___ and reflects on nature and unity.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-13-t1",
+      "topicCode": "13.1",
+      "subTopicId": "eng-13-t1-s3"
+    },
+    {
+      "id": "eng-ch13-mcq-9",
+      "q": "Whitman holds creeds and schools in abeyance in order to:",
+      "question": "Whitman holds creeds and schools in abeyance in order to:",
+      "options": [
+        "reject nature",
+        "follow rules strictly",
+        "praise cities only",
+        "embrace nature freely"
+      ],
+      "optionsEn": [
+        "reject nature",
+        "follow rules strictly",
+        "praise cities only",
+        "embrace nature freely"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Creeds and schools are held in abeyance (kept aside) to embrace nature freely.",
+      "explanation": "Creeds and schools are held in abeyance (kept aside) to embrace nature freely.",
+      "explanationEn": "Creeds and schools are held in abeyance (kept aside) to embrace nature freely.",
+      "questionEn": "Whitman holds creeds and schools in abeyance in order to:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-13-t1",
+      "topicCode": "13.1",
+      "subTopicId": "eng-13-t1-s1"
+    },
+    {
+      "id": "eng-ch13-mcq-10",
+      "q": "Whitman promises to speak ___ with original energy.",
+      "question": "Whitman promises to speak ___ with original energy.",
+      "options": [
+        "without check",
+        "in rhyme only",
+        "for kings only",
+        "in whispers"
+      ],
+      "optionsEn": [
+        "without check",
+        "in rhyme only",
+        "for kings only",
+        "in whispers"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "He promises to speak without check with original energy.",
+      "explanation": "He promises to speak without check with original energy.",
+      "explanationEn": "He promises to speak without check with original energy.",
+      "questionEn": "Whitman promises to speak ___ with original energy.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-13-t1",
+      "topicCode": "13.1",
+      "subTopicId": "eng-13-t1-s1"
+    },
+    {
+      "id": "eng-ch13-mcq-11",
+      "q": "Whitman celebrates himself as a representative of:",
+      "question": "Whitman celebrates himself as a representative of:",
+      "options": [
+        "kings only",
+        "all humanity",
+        "one profession",
+        "one country only"
+      ],
+      "optionsEn": [
+        "kings only",
+        "all humanity",
+        "one profession",
+        "one country only"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "He celebrates himself as a representative of all humanity.",
+      "explanation": "He celebrates himself as a representative of all humanity.",
+      "explanationEn": "He celebrates himself as a representative of all humanity.",
+      "questionEn": "Whitman celebrates himself as a representative of:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-13-t1",
+      "topicCode": "13.1",
+      "subTopicId": "eng-13-t1-s1"
+    },
+    {
+      "id": "eng-ch13-mcq-12",
+      "q": "\"Every atom of my blood is formed from this soil, this air\" supports the idea of:",
+      "question": "\"Every atom of my blood is formed from this soil, this air\" supports the idea of:",
+      "options": [
+        "private ownership",
+        "urban machines",
+        "universal brotherhood",
+        "old age"
+      ],
+      "optionsEn": [
+        "private ownership",
+        "urban machines",
+        "universal brotherhood",
+        "old age"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "The table links this line to universal brotherhood: a shared soil and air.",
+      "explanation": "The table links this line to universal brotherhood: a shared soil and air.",
+      "explanationEn": "The table links this line to universal brotherhood: a shared soil and air.",
+      "questionEn": "\"Every atom of my blood is formed from this soil, this air\" supports the idea of:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-13-t2",
+      "topicCode": "13.2",
+      "subTopicId": "eng-13-t2-s4"
+    },
+    {
+      "id": "eng-ch13-mcq-13",
+      "q": "Whitman says he begins at thirty-seven years old in:",
+      "question": "Whitman says he begins at thirty-seven years old in:",
+      "options": [
+        "perfect wealth",
+        "perfect silence",
+        "perfect fame",
+        "perfect health"
+      ],
+      "optionsEn": [
+        "perfect wealth",
+        "perfect silence",
+        "perfect fame",
+        "perfect health"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "He says he is thirty-seven years old in perfect health when he begins.",
+      "explanation": "He says he is thirty-seven years old in perfect health when he begins.",
+      "explanationEn": "He says he is thirty-seven years old in perfect health when he begins.",
+      "questionEn": "Whitman says he begins at thirty-seven years old in:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-13-t1",
+      "topicCode": "13.1",
+      "subTopicId": "eng-13-t1-s1"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch13-sq-1",
+      "q": "What does Walt Whitman mean by \"Every atom belonging to me as good belongs to you\"?",
+      "a": "He means all human beings share the same physical and spiritual essence, symbolizing universal brotherhood.",
+      "marks": 2,
+      "answerPoints": [
+        "He means all human beings share the same physical and spiritual essence, symbolizing universal brotherhood."
+      ],
+      "questionEn": "What does Walt Whitman mean by \"Every atom belonging to me as good belongs to you\"?",
+      "answerPointsEn": [
+        "He means all human beings share the same physical and spiritual essence, symbolizing universal brotherhood."
+      ],
+      "topicId": "eng-13-t1",
+      "topicCode": "13.1",
+      "subTopicId": "eng-13-t1-s1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch13-lq-1",
+      "q": "Summarize \"Song of Myself\".",
+      "a": "Walt Whitman celebrates himself as a representative of all humanity. Observing a spear of summer grass, he reflects on nature, unity, and democracy, promising to speak without check with original energy.",
+      "marks": 5,
+      "answerPoints": [
+        "Walt Whitman celebrates himself as a representative of all humanity. Observing a spear of summer grass, he reflects on nature, unity, and democracy, promising to speak without check with original energy."
+      ],
+      "questionEn": "Summarize \"Song of Myself\".",
+      "answerPointsEn": [
+        "Walt Whitman celebrates himself as a representative of all humanity. Observing a spear of summer grass, he reflects on nature, unity, and democracy, promising to speak without check with original energy."
+      ],
+      "topicId": "eng-13-t1",
+      "topicCode": "13.1",
+      "subTopicId": "eng-13-t1-s3"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Theme of universal brotherhood in Song of Myself"
+  ],
+  "fullNotesHtml": "<h2>13. Song of Myself (स्वयं का गीत) — Walt Whitman</h2><p>“Song of Myself” Walt Whitman की Leaves of Grass (1855) की प्रसिद्ध free-verse कविता है। कवि अपने ‘स्वयं’ का गीत गाता है, परंतु वह स्वयं समस्त मानवता का प्रतिनिधि बन जाता है — individuality, democracy, nature और universal brotherhood का संगम।</p><h3>कवि परिचय</h3><p>Walt Whitman (1819–1892) अमेरिकी “People’s Poet” कहलाते हैं। उनकी Leaves of Grass (1855, 1855 में प्रकाशित) में यह कविता free verse में लिखी गई है — नियमित तुक-बंदी या निश्चित छंद के बिना। कविता में वे स्वयं को 37 वर्ष का, पूर्ण स्वस्थ घोषित करते हैं और पाठक को अपने भीतर के ‘हर परमाणु’ में साझा करते हैं।</p><h3>केंद्रीय भाव</h3><p>केंद्रीय भाव यह है कि कवि का ‘मैं’ केवल व्यक्तिगत अहं नहीं है: हर मनुष्य में वही मृदा, वही वायु, वही सार है। “Every atom belonging to me as good belongs to you” का अर्थ है कि सभी मनुष्य एक ही भौतिक और आध्यात्मिक सार साझा करते हैं — यही universal brotherhood है। कवि creeds और schools को کنارे रखकर (held in abeyance) प्रकृति को स्वतंत्र रूप से अपनाता है, और बिना रोक (without check) मौलिक ऊर्जा से बोलने का वचन देता है। लोकतंत्र यहाँ राजनीतिक नारा नहीं, आत्मा की समानता है।</p><h3>कविता का सारांश — चरणबद्ध ढंग से</h3><p>आरंभिक चरण में कवि स्वयं को प्रस्तुत करता है: 37 वर्ष, पूर्ण स्वास्थ्य, और ‘मैं’ का उत्सव। परंतु यह उत्सव अहंकार नहीं है, क्योंकि कवि स्वयं को समस्त मानवता का प्रतिनिधि मानता है। Summers grass के अंकुर को देखकर वह प्रकृति, एकता और लोकतंत्र पर चिंतन करता है — प्रकृति यहाँ पृष्ठभूमि नहीं, समानता का प्रमाण है।</p><p>मध्य चरण में परमाणु-भाव आता है: मेरे रक्त का हर परमाणु इसी मृदा और वायु से बना है, और मेरे लिए जो अच्छा है वह तुम्हारे लिए भी है। इस प्रकार ‘मेरा’ और ‘आपका’ की सीमा मिटती है। Creeds और schools को अभ्यास-विराम (abeyance) में रखकर कवि प्रकृति को स्वतंत्रता से अपनाता है — मतवादों से आगे मानवता।</p><p>अंतिम चरण में कवि बिना रोक, मौलिक ऊर्जा से बोलने का वचन देता है। LQ-सारांश का क्रम लिखिए: स्वयं-उत्सव (मानवता-प्रतिनिधि) → summer grass का अवलोकन → प्रकृति-एकता-लोकतंत्र चिंतन → परमाणु-साझेदारी → बिना-रोक वचन। निष्कर्ष-पंक्ति: मेरा गीत मेरा नहीं, सबका है।</p><h3>मुख्य बिंदु</h3><h3>Poet &amp; Core Message</h3><ul><li>Poet: Walt Whitman (1819–1892), American &quot;People’s Poet&quot;.</li><li>Collection: Leaves of Grass (1855), written in Free Verse.</li><li>Age in poem: 37 years old, in perfect health.</li></ul><h3>कठिन शब्द और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>Free Verse</strong></td><td>Poetry without a regular rhyme scheme or fixed meter.</td></tr></table><h3>साहित्यिक उपकरण</h3><table><tr><th>उपकरण / Device</th><th>प्रमाण / Evidence</th></tr><tr><td><strong>Free Verse (मुक्त छंद)</strong></td><td>नियमित तुक या निश्चित मीटर नहीं — परिभाषा Leaf of Grass के extended free mode की पहचान है।</td></tr><tr><td><strong>चित्रण (Imagery)</strong></td><td>Summer grass का अंकुर और मृदा-वायु — प्रकृति से मानव-एकता का दृश्य प्रमाण।</td></tr><tr><td><strong>प्रतीक (Symbol) — परमाणु</strong></td><td>‘हर परमाणु’ = साझा भौतिक-आध्यात्मिक सार; universal brotherhood का प्रतीक।</td></tr><tr><td><strong>स्वर (Tone)</strong></td><td>उत्सवपूर्ण और लोकतांत्रिक — स्वयं का गान, परंतु सबके लिए खुला।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Concept</th><th>Meaning</th></tr><tr><td>Universal Brotherhood</td><td>Every atom of my blood is formed from this soil, this air</td></tr><tr><td>Creeds &amp; Schools</td><td>Held in abeyance (kept aside) to embrace nature freely</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Walt Whitman is known as the People’s Poet.</li><li>He was 37 years old when he wrote this poem.</li><li>ट्रैप: कवि 37 वर्ष का है, 30 या 35 का नहीं; ‘perfect health’ भी उसी वाक्य का भाग है।</li><li>ट्रैप: संग्रह Leaves of Grass (1855) है; free verse का अर्थ तुक-मीटर की अनुपस्थिति है, अर्थ की अनुपस्थिति नहीं।</li><li>ट्रैप: Whitman “People’s Poet” हैं (1819–1892) — Metaphysical या War कवि नहीं।</li><li>ट्रैप: creeds-schools को abeyance में रखकर प्रकृति अपनाई जाती है; मतवादों का पालन आदेश नहीं है।</li><li>ट्रैप: ‘मेरा परमाणु तुम्हारा भी’ अहं-विस्तार नहीं, साझा सार है — universal brotherhood ही अर्थ है।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>प्रश्न-लेखन विस्तार: “Every atom…” (SQ, 2 अंक) के उत्तर में अर्थ के तीन शब्द अवश्य लिखिए — साझा भौतिक सार, साझा आध्यात्मिक सार, और इन दोनों का फल universal brotherhood। केवल “सब एक हैं” लिखना आधा उत्तर है। LQ में कवि के प्रतिनिधित्व को स्पष्ट कीजिए: स्वयं का उत्सव इसलिए वैध है क्योंकि ‘मैं’ समस्त मानवता का प्रतिनिधि है।</p><p>संदर्भ-प्रश्नों में तीन प्रमाण-चিহ्न याद रखिए: summer grass (प्रकृति-अवलोकन), soil-air atoms (साझा सार), और creeds in abeyance (प्रकृति-स्वीकृति)। MCQ में free verse दिखते ही ‘नियमित तुक/छंद नहीं’ वाला विकल्प चुनिए; metre शब्द देखकर रुकिए — यहाँ मीटर का अभाव ही पहचान है।</p><p>त्वरित स्मरण: Whitman, People’s Poet, Leaves of Grass (1855), free verse, 37 वर्ष perfect health, summer grass अवलोकन, परमाणु-साझेदारी, creeds abeyance में, बिना रोक बोलने का वचन।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Theme of universal brotherhood in Song of Myself</li></ul><p>संभाव्य प्रश्न-2027: सारांश (LQ), परमाणु-पंक्ति का अर्थ (SQ), free verse की परिभाषा, universal brotherhood का प्रमाण। तैयारी क्रम: आयु-स्वास्थ्य → grass अवलोकन → परमाणु-साझेदारी → लोकतंत्र-निष्कर्ष।</p>",
+  "fullNotesHtmlEn": "<h2>Song of Myself — Walt Whitman</h2><p>&quot;Song of Myself&quot; is Walt Whitman's famous free-verse poem from Leaves of Grass (1855). The poet sings of himself, yet himself becomes a representative of all humanity — a meeting of individuality, democracy, nature and universal brotherhood.</p><h3>Poet Introduction</h3><p>Walt Whitman (1819-1892) is known as the American &quot;People's Poet&quot;. This poem, from Leaves of Grass (1855), is written in free verse — without a regular rhyme scheme or fixed meter. In it he declares himself thirty-seven years old, in perfect health, and shares every atom belonging to him with the reader.</p><h3>Central Idea</h3><p>The central feeling is that the poet's &quot;I&quot; is not mere private ego: every human shares the same soil, air and essence. &quot;Every atom belonging to me as good belongs to you&quot; means all human beings share the same physical and spiritual essence — this is universal brotherhood. The poet holds creeds and schools in abeyance (kept aside) to embrace nature freely, and promises to speak without check with original energy. Democracy here is not a political slogan but equality of souls.</p><h3>Summary of the Poem — Movement by Movement</h3><p>In the opening movement the poet presents himself: thirty-seven years old, in perfect health, celebrating the &quot;I&quot;. Yet this is not egoism, because he regards himself as a representative of all humanity. Observing a spear of summer grass, he reflects on nature, unity and democracy — nature here is not backdrop but proof of equality.</p><p>The middle movement brings the atom idea: every atom of my blood is formed from this soil and this air, and what belongs to me as good belongs to you. The boundary between mine and yours dissolves. Holding creeds and schools in abeyance, the poet embraces nature freely — humanity beyond doctrines.</p><p>The closing movement promises to speak without check with original energy. For the long summary follow this order: celebration of self as representative of humanity, observation of summer grass, reflection on nature-unity-democracy, sharing of atoms, promise to speak unchecked. Conclude: my song is not mine alone, it is everyone's.</p><h3>Key Points</h3><h3>Poet &amp; Core Message</h3><ul><li>Poet: Walt Whitman (1819–1892), American &quot;People’s Poet&quot;.</li><li>Collection: Leaves of Grass (1855), written in Free Verse.</li><li>Age in poem: 37 years old, in perfect health.</li></ul><h3>Difficult Words and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>Free Verse</strong></td><td>Poetry without a regular rhyme scheme or fixed meter.</td></tr></table><h3>Literary Devices</h3><table><tr><th>उपकरण / Device</th><th>प्रमाण / Evidence</th></tr><tr><td><strong>Free Verse</strong></td><td>No regular rhyme scheme or fixed meter — the defining form of this Leaves of Grass poem.</td></tr><tr><td><strong>Imagery</strong></td><td>The spear of summer grass, soil and air — visible proofs of human unity in nature.</td></tr><tr><td><strong>Symbol — the atom</strong></td><td>Every atom stands for the shared physical and spiritual essence of universal brotherhood.</td></tr><tr><td><strong>Tone</strong></td><td>Celebratory and democratic — a song of self open to all.</td></tr></table><h3>Fact Table</h3><table><tr><th>Concept</th><th>Meaning</th></tr><tr><td>Universal Brotherhood</td><td>Every atom of my blood is formed from this soil, this air</td></tr><tr><td>Creeds &amp; Schools</td><td>Held in abeyance (kept aside) to embrace nature freely</td></tr></table><h3>Important Facts and Examination Traps</h3><ul><li>Walt Whitman is known as the People’s Poet.</li><li>He was 37 years old when he wrote this poem.</li><li>Trap: the poet is 37, not 30 or 35; &quot;in perfect health&quot; belongs to the same sentence.</li><li>Trap: the collection is Leaves of Grass (1855); free verse means no rhyme/meter, not no meaning.</li><li>Trap: Whitman is the &quot;People's Poet&quot; (1819-1892) — not Metaphysical or War poet.</li><li>Trap: creeds and schools are held in abeyance to embrace nature; doctrines are not obeyed as orders.</li><li>Trap: &quot;my atom is yours too&quot; is not ego-expansion but shared essence — universal brotherhood is the meaning.</li></ul><h3>Answer-Writing Expansion</h3><p>Answer-writing expansion: for &quot;Every atom…&quot; (SQ, 2 marks) include the three meaning words — shared physical essence, shared spiritual essence, and their fruit, universal brotherhood. Writing only &quot;all are one&quot; is half an answer. In the long answer clarify the representative claim: the celebration of self is valid because the &quot;I&quot; represents all humanity.</p><p>For reference questions remember three evidence-marks: summer grass (observation of nature), soil-air atoms (shared essence), and creeds in abeyance (embrace of nature). In MCQs, on seeing free verse choose the option &quot;no regular rhyme or meter&quot;; pause at the word meter — its absence is the identity here.</p><p>Quick recall: Whitman, People's Poet, Leaves of Grass (1855), free verse, 37 years old in perfect health, spear of summer grass observed, atoms shared, creeds in abeyance, promise to speak without check.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Theme of universal brotherhood in Song of Myself</li></ul><p>Probable 2027 questions: the summary (LQ), meaning of the atom line (SQ), definition of free verse, proof of universal brotherhood. Prepare in order: age-health, grass observation, atom-sharing, democratic conclusion.</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-13-t1",
+      "code": "13.1",
+      "titleHi": "स्वयं का गीत — मुख्य अवधारणाएँ",
+      "titleEn": "Song of Myself — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-13-t1-s1",
+          "code": "13.1.1",
+          "titleHi": "कवि Walt Whitman परिचय",
+          "titleEn": "Walt Whitman"
+        },
+        {
+          "id": "eng-13-t1-s2",
+          "code": "13.1.2",
+          "titleHi": "Leaves of Grass और ‘मैं’",
+          "titleEn": "Leaves of Grass and the Self"
+        },
+        {
+          "id": "eng-13-t1-s3",
+          "code": "13.1.3",
+          "titleHi": "Summer Grass अवलोकन",
+          "titleEn": "Spear of Summer Grass"
+        },
+        {
+          "id": "eng-13-t1-s4",
+          "code": "13.1.4",
+          "titleHi": "परमाणु और साझा सार",
+          "titleEn": "Atoms and Shared Essence"
+        }
+      ]
+    },
+    {
+      "id": "eng-13-t2",
+      "code": "13.2",
+      "titleHi": "स्वयं का गीत — प्रमुख तथ्य",
+      "titleEn": "Song of Myself — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-13-t2-s1",
+          "code": "13.2.1",
+          "titleHi": "Free Verse",
+          "titleEn": "Free Verse"
+        },
+        {
+          "id": "eng-13-t2-s2",
+          "code": "13.2.2",
+          "titleHi": "Universal Brotherhood",
+          "titleEn": "Universal Brotherhood"
+        },
+        {
+          "id": "eng-13-t2-s3",
+          "code": "13.2.3",
+          "titleHi": "Creeds in Abeyance",
+          "titleEn": "Creeds in Abeyance"
+        },
+        {
+          "id": "eng-13-t2-s4",
+          "code": "13.2.4",
+          "titleHi": "Images: Soil and Air",
+          "titleEn": "Soil and Air Imagery"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2307 @@
+{
+  "subjectId": "physics6",
+  "totalMcqs": 65,
+  "mcqs": [
+    {
+      "id": "physics6-pb1",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t1",
+      "topicCode": "1.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "लंबाई का मानक अंतर्राष्ट्रीय (SI) मात्रक क्या है?",
+      "questionEn": "What is the standard International (SI) unit of length?",
+      "options": [
+        "सेंटीमीटर",
+        "मीटर",
+        "किलोमीटर",
+        "इंच"
+      ],
+      "optionsEn": [
+        "Centimetre",
+        "Metre",
+        "Kilometre",
+        "Inch"
+      ],
+      "correctIndex": 1,
+      "explanation": "SI प्रणाली में लंबाई का मानक मात्रक मीटर (m) है। 1 मीटर = 100 सेंटीमीटर तथा 1 किलोमीटर = 1000 मीटर होता है।",
+      "explanationEn": "In the SI system, the standard unit of length is the metre (m). 1 metre = 100 cm and 1 kilometre = 1000 m.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb2",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "बित्ता (Handspan) या कदम का उपयोग मानक मात्रक के रूप में क्यों नहीं किया जाता?",
+      "questionEn": "Why is a handspan or pace not used as a standard unit of length?",
+      "options": [
+        "क्योंकि इनका आकार हर व्यक्ति के लिए अलग-अलग होता है",
+        "क्योंकि इनसे केवल पानी की गहराई मापी जाती है",
+        "क्योंकि ये केवल रात में काम करते हैं",
+        "क्योंकि इनकी लंबाई मीटर से अधिक होती है"
+      ],
+      "optionsEn": [
+        "Because their size varies from person to person",
+        "Because they can only measure depth of water",
+        "Because they work only at night",
+        "Because their length is greater than a metre"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रत्येक व्यक्ति के हाथ और कदम का आकार भिन्न होता है, इसलिए इनसे समान माप नहीं मिलती। मानक मात्रक सबके लिए एक समान रहता है।",
+      "explanationEn": "Different people have different hand and step sizes, so measurements are inconsistent. A standard unit stays uniform for everyone.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb3",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t1",
+      "topicCode": "1.1.4",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "राधा के घर और उसके विद्यालय के बीच की दूरी 3250 मीटर है। इस दूरी को किलोमीटर में ज्ञात कीजिए।",
+      "questionEn": "The distance between Radha’s home and her school is 3250 m. Find the value of this distance in kilometres.",
+      "options": [
+        "32.5 km",
+        "0.325 km",
+        "3.25 km",
+        "325 km"
+      ],
+      "optionsEn": [
+        "32.5 km",
+        "0.325 km",
+        "3.25 km",
+        "325 km"
+      ],
+      "correctIndex": 2,
+      "explanation": "चूँकि 1 km = 1000 m होता है, इसलिए 3250 m = 3250 / 1000 km = 3.25 km होगा।",
+      "explanationEn": "Since 1 km = 1000 m, 3250 m = 3250 / 1000 km = 3.25 km.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics6-pb4",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t1",
+      "topicCode": "1.1.4",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसी व्यक्ति की लंबाई 1.65 m है। इसे सेंटीमीटर (cm) और मिलीमीटर (mm) में ज्ञात कीजिए।",
+      "questionEn": "The height of a person is 1.65 m. Find the value in centimetres (cm) and millimetres (mm).",
+      "options": [
+        "16.5 cm, 165 mm",
+        "165 cm, 16500 mm",
+        "1650 cm, 165 mm",
+        "165 cm, 1650 mm"
+      ],
+      "optionsEn": [
+        "16.5 cm, 165 mm",
+        "165 cm, 16500 mm",
+        "1650 cm, 165 mm",
+        "165 cm, 1650 mm"
+      ],
+      "correctIndex": 3,
+      "explanation": "1 m = 100 cm, अतः 1.65 m = 165 cm। चूँकि 1 cm = 10 mm, इसलिए 165 cm = 1650 mm होगा।",
+      "explanationEn": "1 m = 100 cm, so 1.65 m = 165 cm. Since 1 cm = 10 mm, 165 cm = 1650 mm.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics6-pb5",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t1",
+      "topicCode": "1.1.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "एक टूटे हुए पैमाने का शून्य (0) चिह्न गायब है। यदि पेंसिल का एक सिरा 2.0 cm पर और दूसरा सिरा 14.3 cm पर है, तो पेंसिल की वास्तविक लंबाई कितनी होगी?",
+      "questionEn": "The zero mark of a broken scale is missing. If one end of a pencil is at 2.0 cm and the other end is at 14.3 cm, what is the actual length of the pencil?",
+      "options": [
+        "16.3 cm",
+        "12.3 cm",
+        "14.3 cm",
+        "10.3 cm"
+      ],
+      "optionsEn": [
+        "16.3 cm",
+        "12.3 cm",
+        "14.3 cm",
+        "10.3 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "जब शून्य चिह्न टूटा हो तो किसी भी पूर्णांक चिह्न से माप शुरू कर अंतिम पाठ्यांक में से प्रारंभिक पाठ्यांक घटाते हैं: 14.3 - 2.0 = 12.3 cm।",
+      "explanationEn": "When the zero mark is broken, start from any full mark and subtract the initial reading from the final reading: 14.3 - 2.0 = 12.3 cm.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb6",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t1",
+      "topicCode": "1.1.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "पैमाने से लंबाई मापते समय सही पाठ्यांक प्राप्त करने के लिए आँख की स्थिति कहाँ होनी चाहिए?",
+      "questionEn": "Where should the eye be positioned while reading a scale to get an accurate measurement?",
+      "options": [
+        "मापे जाने वाले बिंदु के ठीक ऊपर लंबवत",
+        "पैमाने के बाएँ कोने से तिरछी",
+        "पैमाने के दाएँ कोने से तिरछी",
+        "पैमाने से कम से कम 1 मीटर दूर"
+      ],
+      "optionsEn": [
+        "Vertically directly above the point where reading is taken",
+        "Slanted from the left corner of the scale",
+        "Slanted from the right corner of the scale",
+        "At least 1 metre away from the scale"
+      ],
+      "correctIndex": 0,
+      "explanation": "तिरछी दृष्टि से लंबन त्रुटि (parallax error) होती है। सटीक माप के लिए आँख को पाठ्यांक बिंदु के ठीक ऊपर रखना चाहिए।",
+      "explanationEn": "Viewing from an angle causes parallax error. For accurate reading, the eye must be directly above the mark.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb7",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t1",
+      "topicCode": "1.1.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "किसी पेड़ के तने का घेरा (परिधि) मापने के लिए सबसे उपयुक्त साधन कौन-सा है?",
+      "questionEn": "Which is the most suitable tool for measuring the girth (circumference) of a tree trunk?",
+      "options": [
+        "लकड़ी का सीधा मीटर पैमाना",
+        "लचीला मापने वाला फीता (दर्जी का टेप)",
+        "कलाई घड़ी",
+        "स्प्रिंग तुला"
+      ],
+      "optionsEn": [
+        "Rigid wooden metre scale",
+        "Flexible measuring tape",
+        "Wristwatch",
+        "Spring balance"
+      ],
+      "correctIndex": 1,
+      "explanation": "पेड़ का तना वक्राकार होता है; सीधा पैमाना उस पर नहीं मुड़ सकता, इसलिए लचीला मापने वाला फीता या धागा उपयुक्त है।",
+      "explanationEn": "A tree trunk is curved; a rigid scale cannot bend around it, so a flexible measuring tape or thread is suitable.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb8",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t2",
+      "topicCode": "1.2.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सीधी सड़क पर परेड करते हुए सैनिकों की गति किस प्रकार की गति का उदाहरण है?",
+      "questionEn": "The motion of soldiers marching in a parade along a straight road is an example of which type of motion?",
+      "options": [
+        "वृत्तीय गति",
+        "आवर्ती गति",
+        "सरल रेखीय गति",
+        "घूर्णन गति"
+      ],
+      "optionsEn": [
+        "Circular motion",
+        "Periodic motion",
+        "Rectilinear motion",
+        "Rotational motion"
+      ],
+      "correctIndex": 2,
+      "explanation": "जब कोई वस्तु सीधी रेखा के अनुदिश चलती है, तो उसकी गति सरल रेखीय गति (rectilinear motion) कहलाती है।",
+      "explanationEn": "When an object moves along a straight line, its motion is called rectilinear motion.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb9",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t2",
+      "topicCode": "1.2.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "चलते हुए बिजली के पंखे के ब्लेड पर अंकित एक बिंदु किस प्रकार की गति करता है?",
+      "questionEn": "What type of motion does a point marked on the blade of a moving electric fan perform?",
+      "options": [
+        "सरल रेखीय गति",
+        "केवल अनियमित गति",
+        "कंपन गति",
+        "वृत्तीय गति"
+      ],
+      "optionsEn": [
+        "Rectilinear motion",
+        "Only random motion",
+        "Vibratory motion",
+        "Circular motion"
+      ],
+      "correctIndex": 3,
+      "explanation": "पंखे के ब्लेड पर बना बिंदु एक स्थिर केंद्र (धुरी) से समान दूरी पर गोल पथ में घूमता है, इसलिए यह वृत्तीय गति है।",
+      "explanationEn": "A point on a fan blade moves in a circular path at a constant distance from a fixed axis, so it is circular motion.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb10",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t2",
+      "topicCode": "1.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "झूले पर झूलते बच्चे और दीवार घड़ी के लोलक में किस प्रकार की गति होती है?",
+      "questionEn": "Which type of motion is shown by a child on a swing and the pendulum of a wall clock?",
+      "options": [
+        "आवर्ती गति",
+        "सरल रेखीय गति",
+        "स्थानांतरीय गति",
+        "यादृच्छिक गति"
+      ],
+      "optionsEn": [
+        "Periodic motion",
+        "Rectilinear motion",
+        "Translatory motion",
+        "Random motion"
+      ],
+      "correctIndex": 0,
+      "explanation": "जो गति एक निश्चित समय-अंतराल के बाद स्वयं को दोहराती है, उसे आवर्ती गति (periodic motion) कहते हैं।",
+      "explanationEn": "Motion that repeats itself after fixed intervals of time is called periodic motion.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb11",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t2",
+      "topicCode": "1.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "केस: एक साइकिल सीधी सड़क पर चल रही है। उसके पहिये अपने अक्ष पर घूमते हैं और साइकिल आगे बढ़ती है। पहिये में एक साथ कौन-सी दो गतियाँ हो रही हैं?",
+      "questionEn": "Case: A bicycle moves along a straight road. Its wheels spin on their axle while the bicycle advances. Which two motions occur together in the wheel?",
+      "options": [
+        "आवर्ती और दोलनी गति",
+        "सरल रेखीय और घूर्णन (वृत्तीय) गति",
+        "केवल कंपन गति",
+        "केवल विराम अवस्था"
+      ],
+      "optionsEn": [
+        "Periodic and oscillatory motion",
+        "Rectilinear and rotational (circular) motion",
+        "Only vibratory motion",
+        "Only state of rest"
+      ],
+      "correctIndex": 1,
+      "explanation": "साइकिल का पहिया आगे बढ़ते समय सीधी रेखा में स्थानांतरीय/सरल रेखीय गति और अपनी धुरी के परितः घूर्णन/वृत्तीय गति दोनों करता है।",
+      "explanationEn": "A rolling bicycle wheel undergoes rectilinear motion forward along the road as well as rotational (circular) motion about its axle.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics6-pb12",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t1",
+      "topicCode": "1.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "निम्नलिखित कथनों पर विचार कीजिए:\nकथन I: 1 मीटर = 100 सेंटीमीटर।\nकथन II: 1 सेंटीमीटर = 10 मिलीमीटर।\nकथन III: 1 किलोमीटर = 100 मीटर।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the following statements:\nStatement I: 1 metre = 100 centimetres.\nStatement II: 1 centimetre = 10 millimetres.\nStatement III: 1 kilometre = 100 metres.\nWhich statements are correct?",
+      "options": [
+        "केवल I और III",
+        "केवल II और III",
+        "केवल I और II",
+        "I, II और III सभी"
+      ],
+      "optionsEn": [
+        "Only I and III",
+        "Only II and III",
+        "Only I and II",
+        "All I, II and III"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 m = 100 cm और 1 cm = 10 mm सही हैं। कथन III गलत है क्योंकि 1 किलोमीटर में 1000 मीटर होते हैं, 100 नहीं।",
+      "explanationEn": "1 m = 100 cm and 1 cm = 10 mm are correct. Statement III is false because 1 kilometre equals 1000 metres, not 100.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics6-pb13",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "अभिकथन (A): किसी वस्तु की लंबाई मापने के लिए मीटर मानक मात्रक है।\nकारण (R): मीटर का मान स्थान और व्यक्ति के साथ बदलता नहीं है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Metre is a standard unit for measuring the length of an object.\nReason (R): The value of a metre does not change with place or person.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "मानक मात्रक वही होता है जिसका परिमाण हर स्थान और हर व्यक्ति के लिए समान रहे, अतः R, A की सही व्याख्या है।",
+      "explanationEn": "A standard unit has a fixed magnitude regardless of person or place, so R correctly explains A.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics6-pb14",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t2",
+      "topicCode": "1.2.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "निम्नलिखित को उनके परिमाण के बढ़ते क्रम में व्यवस्थित कीजिए: 1 मीटर, 1 सेंटीमीटर, 1 किलोमीटर, 1 मिलीमीटर।",
+      "questionEn": "Arrange the following in increasing order of magnitude: 1 metre, 1 centimetre, 1 kilometre, 1 millimetre.",
+      "options": [
+        "1 cm < 1 mm < 1 m < 1 km",
+        "1 m < 1 cm < 1 mm < 1 km",
+        "1 mm < 1 m < 1 cm < 1 km",
+        "1 mm < 1 cm < 1 m < 1 km"
+      ],
+      "optionsEn": [
+        "1 cm < 1 mm < 1 m < 1 km",
+        "1 m < 1 cm < 1 mm < 1 km",
+        "1 mm < 1 m < 1 cm < 1 km",
+        "1 mm < 1 cm < 1 m < 1 km"
+      ],
+      "correctIndex": 3,
+      "explanation": "1 mm (0.001 m) सबसे छोटा है, फिर 1 cm (0.01 m), फिर 1 m, और सबसे बड़ा 1 km (1000 m) है।",
+      "explanationEn": "1 mm (0.001 m) is smallest, followed by 1 cm (0.01 m), 1 m, and 1 km (1000 m) is largest.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb15",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t1",
+      "topicCode": "1.1.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "एक धावक 400 m लंबे वृत्ताकार ट्रैक के 5 पूरे चक्कर लगाता है। उसके द्वारा तय की गई कुल दूरी किलोमीटर में ज्ञात कीजिए।",
+      "questionEn": "A runner completes 5 full laps of a 400 m circular track. Find the total distance covered in kilometres.",
+      "options": [
+        "2.0 km",
+        "20 km",
+        "0.2 km",
+        "4.0 km"
+      ],
+      "optionsEn": [
+        "2.0 km",
+        "20 km",
+        "0.2 km",
+        "4.0 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "कुल दूरी = 5 × 400 m = 2000 m = 2000 / 1000 km = 2.0 km।",
+      "explanationEn": "Total distance = 5 × 400 m = 2000 m = 2000 / 1000 km = 2.0 km.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics6-pb16",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सिलाई मशीन की सुई की ऊपर-नीचे गति किस प्रकार की गति का उदाहरण है?",
+      "questionEn": "The up-and-down motion of the needle of a sewing machine is an example of which motion?",
+      "options": [
+        "सरल रेखीय अनियमित गति",
+        "आवर्ती गति",
+        "घूर्णन गति",
+        "प्रक्षेप्य गति"
+      ],
+      "optionsEn": [
+        "Random linear motion",
+        "Periodic motion",
+        "Rotational motion",
+        "Projectile motion"
+      ],
+      "correctIndex": 1,
+      "explanation": "सिलाई मशीन की सुई बराबर समय अंतराल पर ऊपर-नीचे अपनी गति दोहराती है, इसलिए यह आवर्ती गति है।",
+      "explanationEn": "The needle of a sewing machine repeats its up-and-down motion at regular time intervals, which is periodic motion.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb17",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t1",
+      "topicCode": "1.1.4",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "एक स्वेटर बुनने वाली सलाई की लंबाई 33.1 cm है और दूसरी सलाई की लंबाई 3.0 cm से शुरू होकर 33.1 cm पर समाप्त होती है। पहली सलाई दूसरी से कितनी लंबी है?",
+      "questionEn": "One knitting needle measures 33.1 cm from 0, while a second needle spans from 3.0 cm to 33.1 cm on a scale. How much longer is the first needle than the second?",
+      "options": [
+        "30.1 cm",
+        "33.1 cm",
+        "3.0 cm",
+        "6.0 cm"
+      ],
+      "optionsEn": [
+        "30.1 cm",
+        "33.1 cm",
+        "3.0 cm",
+        "6.0 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "दूसरी सलाई की लंबाई = 33.1 - 3.0 = 30.1 cm। दोनों का अंतर = 33.1 - 30.1 = 3.0 cm।",
+      "explanationEn": "Length of second needle = 33.1 - 3.0 = 30.1 cm. Difference = 33.1 - 30.1 = 3.0 cm.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics6-pb18",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा एक दीप्त (Luminous) पिंड का उदाहरण है?",
+      "questionEn": "Which of the following is an example of a luminous object?",
+      "options": [
+        "चंद्रमा",
+        "काँच का दर्पण",
+        "सूर्य",
+        "लकड़ी की मेज"
+      ],
+      "optionsEn": [
+        "Moon",
+        "Glass mirror",
+        "Sun",
+        "Wooden table"
+      ],
+      "correctIndex": 2,
+      "explanation": "जो वस्तुएँ स्वयं का प्रकाश उत्सर्जित करती हैं वे दीप्त पिंड कहलाती हैं, जैसे सूर्य और जलता हुआ बल्ब। चंद्रमा सूर्य के प्रकाश को परावर्तित करता है।",
+      "explanationEn": "Objects that emit their own light are called luminous, like the Sun and a glowing bulb. The Moon only reflects sunlight.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb19",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t1",
+      "topicCode": "2.1.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से किस पदार्थ से होकर प्रकाश पूर्ण रूप से आर-पार गुजर सकता है?",
+      "questionEn": "Through which of the following materials can light pass completely?",
+      "options": [
+        "लकड़ी का तख्ता",
+        "गत्ता",
+        "तैलीय कागज",
+        "स्वच्छ काँच"
+      ],
+      "optionsEn": [
+        "Wooden plank",
+        "Cardboard",
+        "Oiled paper",
+        "Clear glass"
+      ],
+      "correctIndex": 3,
+      "explanation": "स्वच्छ काँच पारदर्शी (transparent) पदार्थ है, जिससे प्रकाश लगभग पूरी तरह आर-पार निकल जाता है।",
+      "explanationEn": "Clear glass is a transparent material through which light passes completely.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb20",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t1",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "घिस (Frosted) काँच या तेल लगा कागज किस प्रकार का पदार्थ है?",
+      "questionEn": "What type of material is frosted glass or oiled paper?",
+      "options": [
+        "पारभासी (Translucent)",
+        "पारदर्शी (Transparent)",
+        "अपारदर्शी (Opaque)",
+        "दीप्त (Luminous)"
+      ],
+      "optionsEn": [
+        "Translucent",
+        "Transparent",
+        "Opaque",
+        "Luminous"
+      ],
+      "correctIndex": 0,
+      "explanation": "पारभासी पदार्थों से प्रकाश केवल आंशिक रूप से गुजरता है, इसलिए उनके पीछे की वस्तुएँ धुंधली दिखती हैं।",
+      "explanationEn": "Translucent materials allow light to pass only partially, so objects behind them appear blurred.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb21",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "छाया (Shadow) बनने के लिए निम्नलिखित में से किन तीनों की आवश्यकता होती है?",
+      "questionEn": "Which three things are necessary for the formation of a shadow?",
+      "options": [
+        "केवल दर्पण, पानी और हवा",
+        "प्रकाश स्रोत, अपारदर्शी वस्तु और पर्दा",
+        "केवल पारदर्शी काँच और लेंस",
+        "चुम्बक, तार और प्रकाश स्रोत"
+      ],
+      "optionsEn": [
+        "Only mirror, water and air",
+        "Light source, opaque object and a screen",
+        "Only transparent glass and lens",
+        "Magnet, wire and light source"
+      ],
+      "correctIndex": 1,
+      "explanation": "छाया तभी बनती है जब किसी प्रकाश स्रोत के मार्ग में अपारदर्शी वस्तु आए और उसके पीछे कोई पर्दा (जैसे दीवार या जमीन) हो।",
+      "explanationEn": "A shadow forms only when an opaque object blocks light from a source and falls onto a screen (like a wall or ground).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb22",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "यदि लाल रंग के फूल और नीले रंग के फूल दोनों पर सफेद प्रकाश डाला जाए, तो पर्दे पर उनकी छायाओं का रंग कैसा होगा?",
+      "questionEn": "If white light shines on both a red flower and a blue flower, what will be the colour of their shadows on a screen?",
+      "options": [
+        "लाल और नीला",
+        "सफेद",
+        "दोनों की छाया काली (गहरी) होगी",
+        "बैंगनी"
+      ],
+      "optionsEn": [
+        "Red and blue",
+        "White",
+        "Both shadows will be dark/black",
+        "Violet"
+      ],
+      "correctIndex": 2,
+      "explanation": "छाया वह क्षेत्र है जहाँ प्रकाश नहीं पहुँच पाता, इसलिए वस्तु का रंग चाहे जो हो, छाया सदैव काली/गहरी होती है।",
+      "explanationEn": "A shadow is simply the absence of light; regardless of the object’s colour, its shadow is always dark/black.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb23",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: एक छात्र तीन गत्ते एक सीध में रखता है जिनके बीचों-बीच छोटे छिद्र हैं। मोमबत्ती की लौ तभी दिखती है जब तीनों छिद्र एक सीधी रेखा में हों। यह प्रयोग प्रकाश का कौन-सा गुण दर्शाता है?",
+      "questionEn": "Case: A student aligns three cardboards each with a small pinhole in the centre. The candle flame is visible only when all three holes lie in a straight line. Which property of light does this demonstrate?",
+      "options": [
+        "प्रकाश केवल मुड़े हुए पथ पर चलता है",
+        "प्रकाश का विक्षेपण",
+        "प्रकाश का अपवर्तन",
+        "प्रकाश का सरल रेखीय गमन (सीधी रेखा में चलना)"
+      ],
+      "optionsEn": [
+        "Light travels only along curved paths",
+        "Dispersion of light",
+        "Refraction of light",
+        "Rectilinear propagation (light travels in a straight line)"
+      ],
+      "correctIndex": 3,
+      "explanation": "यदि एक भी गत्ता खिसका दिया जाए तो प्रकाश छिद्र से पार नहीं जाता, जो सिद्ध करता है कि प्रकाश सरल रेखा में गमन करता है।",
+      "explanationEn": "Displacing any one cardboard blocks the flame from view, proving that light travels in a straight line.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics6-pb24",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t2",
+      "topicCode": "2.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "पिनहोल (सूचीछिद्र) कैमरे द्वारा पर्दे पर बनने वाला प्रतिबिंब कैसा होता है?",
+      "questionEn": "What is the nature of the image formed on the screen of a pinhole camera?",
+      "options": [
+        "उल्टा (Inverted)",
+        "सदैव सीधा",
+        "सदैव वस्तु से कई गुना बड़ा",
+        "केवल श्वेत-श्याम"
+      ],
+      "optionsEn": [
+        "Inverted (upside down)",
+        "Always erect",
+        "Always much larger than the object",
+        "Always black and white"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रकाश के सीधी रेखा में चलने के कारण वस्तु के ऊपरी सिरे की किरणें नीचे और निचले सिरे की किरणें ऊपर पहुँचती हैं, जिससे उल्टा प्रतिबिंब बनता है।",
+      "explanationEn": "Because light travels in straight lines, rays from the top go to the bottom and vice versa, forming an inverted image.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb25",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t2",
+      "topicCode": "2.2.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "जब प्रकाश की किरण किसी चमकदार समतल दर्पण से टकराकर वापस उसी माध्यम में लौटती है, तो इस घटना को क्या कहते हैं?",
+      "questionEn": "When a ray of light strikes a shiny plane mirror and bounces back into the same medium, what is this phenomenon called?",
+      "options": [
+        "अपवर्तन",
+        "प्रकाश का परावर्तन",
+        "अवशोषण",
+        "प्रकीर्णन"
+      ],
+      "optionsEn": [
+        "Refraction",
+        "Reflection of light",
+        "Absorption",
+        "Scattering"
+      ],
+      "correctIndex": 1,
+      "explanation": "किसी चिकनी पॉलिश की हुई सतह से टकराकर प्रकाश का उसी दिशा/माध्यम में लौटना प्रकाश का परावर्तन (reflection) कहलाता है।",
+      "explanationEn": "The bouncing back of light from a smooth polished surface into the same medium is called reflection of light.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb26",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t2",
+      "topicCode": "2.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "समतल दर्पण द्वारा बने प्रतिबिंब और वस्तु की छाया में क्या मुख्य अंतर है?",
+      "questionEn": "What is the main difference between an image formed by a plane mirror and a shadow of an object?",
+      "options": [
+        "छाया रंगीन होती है जबकि प्रतिबिंब काला होता है",
+        "छाया में वस्तु के सभी विवरण साफ दिखते हैं",
+        "प्रतिबिंब वस्तु का रंग और विवरण दिखाता है जबकि छाया केवल बाहरी आकृति दिखाती है",
+        "दोनों के बीच कोई अंतर नहीं होता"
+      ],
+      "optionsEn": [
+        "A shadow is coloured whereas an image is black",
+        "A shadow shows all details of the object clearly",
+        "An image shows the colour and details of the object whereas a shadow shows only a dark outline",
+        "There is no difference between the two"
+      ],
+      "correctIndex": 2,
+      "explanation": "समतल दर्पण का प्रतिबिंब प्रकाश के परावर्तन से बनता है और रंग व विवरण दिखाता है; छाया प्रकाश रुकने से बनती है और केवल काली रूपरेखा दिखाती है।",
+      "explanationEn": "A plane mirror image forms by reflection and preserves colour and details, while a shadow forms due to blocking of light and shows only a dark outline.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb27",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): पूर्णतः अंधेरे कमरे में किसी अपारदर्शी गेंद की छाया दिखाई नहीं देती।\nकारण (R): बिना प्रकाश स्रोत के भी किसी अपारदर्शी वस्तु की स्पष्ट छाया बन सकती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): No shadow of an opaque ball is seen in a completely dark room.\nReason (R): A clear shadow of an opaque object can form even without a light source.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "A सही है क्योंकि अंधेरे कमरे में प्रकाश न होने से छाया नहीं दिखती। R गलत है क्योंकि छाया बनने के लिए प्रकाश स्रोत अनिवार्य है।",
+      "explanationEn": "A is true because without light in a dark room no shadow is visible. R is false because a light source is essential to form a shadow.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics6-pb28",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): पूर्णतः अंधेरे कमरे में किसी अपारदर्शी गेंद की छाया बनती है।\nकारण (R): छाया बनने के लिए प्रकाश के स्रोत की आवश्यकता नहीं होती।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): A shadow of an opaque ball is formed in a completely dark room.\nReason (R): A source of light is not needed for shadow formation.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "WAIT",
+      "explanationEn": "WAIT",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics6-pb29",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t2",
+      "topicCode": "2.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "समतल दर्पण में प्रतिबिंब के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nकथन I: प्रतिबिंब का आकार वस्तु के आकार के बराबर होता है।\nकथन II: प्रतिबिंब में पार्श्व परिवर्तन (बायाँ-दायाँ उलटाव) होता है।\nकथन III: समतल दर्पण से बना प्रतिबिंब हमेशा उल्टा (सिर नीचे) होता है।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the following statements about a plane mirror image:\nStatement I: The image is of the same size as the object.\nStatement II: The image undergoes lateral inversion (left-right reversal).\nStatement III: The image formed by a plane mirror is always upside down.\nWhich statements are correct?",
+      "options": [
+        "केवल I और II",
+        "केवल II और III",
+        "केवल I और III",
+        "I, II और III सभी"
+      ],
+      "optionsEn": [
+        "Only I and II",
+        "Only II and III",
+        "Only I and III",
+        "All I, II and III"
+      ],
+      "correctIndex": 0,
+      "explanation": "समतल दर्पण में प्रतिबिंब सीधा (erect), वस्तु के बराबर और पार्श्व उल्टा (laterally inverted) बनता है, सिर नीचे नहीं होता।",
+      "explanationEn": "A plane mirror forms an erect, same-sized, laterally inverted image, not an upside-down image.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics6-pb30",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t2",
+      "topicCode": "2.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "यदि कोई लड़का समतल दर्पण से 3 m की दूरी पर खड़ा है, तो लड़के और उसके प्रतिबिंब के बीच कुल दूरी कितनी होगी?",
+      "questionEn": "If a boy stands at a distance of 3 m in front of a plane mirror, what is the total distance between the boy and his image?",
+      "options": [
+        "3 m",
+        "1.5 m",
+        "6 m",
+        "9 m"
+      ],
+      "optionsEn": [
+        "3 m",
+        "1.5 m",
+        "6 m",
+        "9 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "समतल दर्पण में प्रतिबिंब दर्पण के उतनी ही पीछे (3 m) बनता है जितनी दूर वस्तु आगे होती है। अतः कुल दूरी = 3 + 3 = 6 m।",
+      "explanationEn": "In a plane mirror, the image forms as far behind the mirror (3 m) as the object is in front. Total distance = 3 + 3 = 6 m.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics6-pb31",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t1",
+      "topicCode": "2.1.4",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सी वस्तुएँ अपारदर्शी समूह में आती हैं?",
+      "questionEn": "Which set of objects belongs entirely to the opaque group?",
+      "options": [
+        "हवा, जल, साफ काँच",
+        "धुंधला काँच, बटर पेपर, कोहरा",
+        "काँच का गिलास, तेल लगा कागज, पानी",
+        "पत्थर, लकड़ी का दरवाजा, एल्यूमीनियम की चादर"
+      ],
+      "optionsEn": [
+        "Air, water, clear glass",
+        "Frosted glass, butter paper, fog",
+        "Glass tumbler, oiled paper, water",
+        "Stone, wooden door, aluminium sheet"
+      ],
+      "correctIndex": 3,
+      "explanation": "पत्थर, लकड़ी और धातु की चादर अपने भीतर से प्रकाश को बिल्कुल नहीं गुजरने देते, अतः ये अपारदर्शी हैं।",
+      "explanationEn": "Stone, wood, and aluminium sheet do not allow any light to pass through, so all three are opaque.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb32",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "दोपहर के समय जब सूर्य ठीक सिर के ऊपर होता है, तब मैदान में खड़े खंभे की छाया की लंबाई कैसी होती है?",
+      "questionEn": "At noon when the Sun is directly overhead, how is the length of the shadow of a pole standing in an open ground?",
+      "options": [
+        "सबसे छोटी",
+        "सबसे लंबी",
+        "सुबह के बराबर",
+        "शाम से दोगुनी"
+      ],
+      "optionsEn": [
+        "Shortest",
+        "Longest",
+        "Equal to morning length",
+        "Twice the evening length"
+      ],
+      "correctIndex": 0,
+      "explanation": "जब प्रकाश स्रोत ठीक ऊपर होता है तो आपतन कोण बहुत छोटा होता है और छाया सबसे छोटी बनती है; सुबह और शाम छाया लंबी होती है।",
+      "explanationEn": "When the Sun is overhead at noon, rays fall nearly vertically and the shadow is shortest; in morning and evening shadows are long.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb33",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t2",
+      "topicCode": "2.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "परिदर्शी (Periscope) में वस्तुओं को देखने के लिए दो समतल दर्पण किस कोण पर लगाए जाते हैं?",
+      "questionEn": "At what angle are two plane mirrors placed inside a periscope to see objects around obstacles?",
+      "options": [
+        "90°",
+        "45°",
+        "30°",
+        "60°"
+      ],
+      "optionsEn": [
+        "90°",
+        "45°",
+        "30°",
+        "60°"
+      ],
+      "correctIndex": 1,
+      "explanation": "परिदर्शी में दो समतल दर्पण 45° के कोण पर समानांतर रखे जाते हैं ताकि क्षैतिज प्रकाश 90° मुड़कर आँख तक पहुँच सके।",
+      "explanationEn": "In a periscope, two plane mirrors are placed at 45° to turn horizontal light rays by 90° twice into the observer’s eye.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb34",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "विद्युत सेल (Electric cell) में विद्युत धारा किस ऊर्जा के रूपांतरण से उत्पन्न होती है?",
+      "questionEn": "Electric current in an electric cell is produced by the conversion of which energy?",
+      "options": [
+        "ध्वनि ऊर्जा से विद्युत ऊर्जा",
+        "यांत्रिक ऊर्जा से रासायनिक ऊर्जा",
+        "रासायनिक ऊर्जा से विद्युत ऊर्जा",
+        "प्रकाश ऊर्जा से ध्वनि ऊर्जा"
+      ],
+      "optionsEn": [
+        "Sound energy to electrical energy",
+        "Mechanical energy to chemical energy",
+        "Chemical energy to electrical energy",
+        "Light energy to sound energy"
+      ],
+      "correctIndex": 2,
+      "explanation": "विद्युत सेल के भीतर संचित रासायनिक पदार्थों की रासायनिक ऊर्जा विद्युत ऊर्जा में बदलती है। रसायन समाप्त होने पर सेल काम करना बंद कर देता है।",
+      "explanationEn": "Inside an electric cell, chemical energy stored in chemicals is converted into electrical energy. When the chemicals are used up, the cell stops working.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb35",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक साधारण शुष्क सेल में कितने टर्मिनल होते हैं और धातु की टोपी वाला सिरा कौन-सा टर्मिनल होता है?",
+      "questionEn": "How many terminals does a simple dry cell have, and which terminal is the metal cap?",
+      "options": [
+        "तीन टर्मिनल; धातु की टोपी उदासीन होती है",
+        "एक टर्मिनल; धातु की टोपी ऋणात्मक होती है",
+        "दो टर्मिनल; धातु की टोपी ऋणात्मक होती है",
+        "दो टर्मिनल; धातु की टोपी धनात्मक (+) होती है"
+      ],
+      "optionsEn": [
+        "Three terminals; metal cap is neutral",
+        "One terminal; metal cap is negative",
+        "Two terminals; metal cap is negative",
+        "Two terminals; metal cap is positive (+)"
+      ],
+      "correctIndex": 3,
+      "explanation": "शुष्क सेल में दो टर्मिनल होते हैं: ऊपर की धातु की टोपी धनात्मक (+) टर्मिनल तथा नीचे की धातु की चकती ऋणात्मक (-) टर्मिनल होती है।",
+      "explanationEn": "A dry cell has two terminals: the metal cap on top is positive (+) and the flat metal disc at the base is negative (-).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb36",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t1",
+      "topicCode": "3.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "टॉर्च के बल्ब का वह पतला कुंडलीदार तार जो विद्युत धारा प्रवाहित होने पर प्रकाश देता है, क्या कहलाता है?",
+      "questionEn": "What is the thin coiled wire inside a torch bulb that glows when electric current passes through it called?",
+      "options": [
+        "तंतु (Filament)",
+        "फ्यूज",
+        "आर्मेचर",
+        "स्विच"
+      ],
+      "optionsEn": [
+        "Filament",
+        "Fuse",
+        "Armature",
+        "Switch"
+      ],
+      "correctIndex": 0,
+      "explanation": "बल्ब के भीतर का पतला तार तंतु (filament) कहलाता है, जो प्रायः टंगस्टन का बना होता है।",
+      "explanationEn": "The thin wire inside a bulb is called the filament, typically made of tungsten.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb37",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "यदि परिपथ में सेल और बल्ब ठीक जुड़े हों, फिर भी बल्ब न जले, तो इसका सबसे संभावित कारण क्या हो सकता है?",
+      "questionEn": "If a cell and a bulb are properly connected in a circuit yet the bulb does not glow, what is the most likely reason?",
+      "options": [
+        "तार की लंबाई अधिक है",
+        "बल्ब फ्यूज हो गया है (उसका तंतु टूट गया है)",
+        "बल्ब का काँच पारदर्शी है",
+        "स्विच ऑन स्थिति में है"
+      ],
+      "optionsEn": [
+        "The wire is too long",
+        "The bulb is fused (its filament is broken)",
+        "The glass of the bulb is transparent",
+        "The switch is in the ON position"
+      ],
+      "correctIndex": 1,
+      "explanation": "तंतु टूट जाने (फ्यूज होने) पर बल्ब के भीतर विद्युत धारा का मार्ग टूट जाता है और परिपथ खुला रह जाने से बल्ब नहीं जलता।",
+      "explanationEn": "When the filament breaks (fused bulb), the path for current inside the bulb breaks, leaving the circuit open.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb38",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t2",
+      "topicCode": "3.2.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा पदार्थ विद्युत का सुचालक (Conductor) है?",
+      "questionEn": "Which of the following materials is a good conductor of electricity?",
+      "options": [
+        "रबड़ का दस्ताना",
+        "प्लास्टिक स्केल",
+        "लोहे की कील",
+        "सूखी लकड़ी"
+      ],
+      "optionsEn": [
+        "Rubber glove",
+        "Plastic ruler",
+        "Iron nail",
+        "Dry wood"
+      ],
+      "correctIndex": 2,
+      "explanation": "धातुएँ (जैसे ताँबा, लोहा, एल्यूमीनियम) विद्युत धारा को आसानी से प्रवाहित होने देती हैं, इसलिए ये विद्युत चालक हैं।",
+      "explanationEn": "Metals like copper, iron, and aluminium allow electric current to flow easily and are electrical conductors.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb39",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t2",
+      "topicCode": "3.2.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "बिजली के तारों के ऊपर प्लास्टिक या रबड़ का आवरण क्यों चढ़ाया जाता है?",
+      "questionEn": "Why are electric wires covered with plastic or rubber?",
+      "options": [
+        "तार को भारी बनाने के लिए",
+        "विद्युत धारा की गति बढ़ाने के लिए",
+        "तार को चुम्बक बनाने के लिए",
+        "प्लास्टिक और रबड़ विद्युतरोधी हैं जो बिजली के झटके से बचाते हैं"
+      ],
+      "optionsEn": [
+        "To make the wire heavier",
+        "To increase the speed of current",
+        "To turn the wire into a magnet",
+        "Plastic and rubber are insulators that protect against electric shock"
+      ],
+      "correctIndex": 3,
+      "explanation": "रबड़ और प्लास्टिक विद्युतरोधी (insulators) हैं। इनसे धारा बाहर नहीं निकलती और छूने वाले को झटका नहीं लगता।",
+      "explanationEn": "Rubber and plastic are electrical insulators. They prevent current leakage and protect users from electric shocks.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb40",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "विद्युत परिपथ में धारा की पारंपरिक दिशा किस ओर मानी जाती है?",
+      "questionEn": "In an electric circuit, what is the conventional direction of electric current?",
+      "options": [
+        "सेल के धनात्मक (+) टर्मिनल से ऋणात्मक (-) टर्मिनल की ओर",
+        "सेल के ऋणात्मक (-) टर्मिनल से धनात्मक (+) टर्मिनल की ओर",
+        "केवल बल्ब से स्विच की ओर",
+        "दोनों दिशाओं में एक साथ"
+      ],
+      "optionsEn": [
+        "From the positive (+) terminal to the negative (-) terminal of the cell",
+        "From the negative (-) terminal to the positive (+) terminal of the cell",
+        "Only from the bulb to the switch",
+        "In both directions simultaneously"
+      ],
+      "correctIndex": 0,
+      "explanation": "किसी बंद विद्युत परिपथ में पारंपरिक धारा सेल के धनात्मक टर्मिनल से बाह्य परिपथ होते हुए ऋणात्मक टर्मिनल की ओर बहती मानी जाती है।",
+      "explanationEn": "In a closed circuit, conventional current is taken to flow from the positive terminal through the external circuit to the negative terminal.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb41",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t1",
+      "topicCode": "3.1.4",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "केस: पहेली ने सेल, बल्ब और एक सेफ्टी पिन से परिपथ बनाया। जब सेफ्टी पिन थर्माकोल पर लगी दोनों ड्राइंग पिनों को छूती है तो बल्ब जलता है, और हटाने पर बुझ जाता है। यहाँ सेफ्टी पिन किसकी तरह कार्य कर रही है?",
+      "questionEn": "Case: Paheli builds a circuit using a cell, a bulb, and a safety pin. When the safety pin touches both drawing pins on thermocol, the bulb glows; when moved away, it turns off. Here the safety pin acts as a:",
+      "options": [
+        "विद्युत सेल",
+        "स्विच (कुंजी)",
+        "विद्युतरोधी",
+        "फिलामेंट"
+      ],
+      "optionsEn": [
+        "Electric cell",
+        "Switch",
+        "Insulator",
+        "Filament"
+      ],
+      "correctIndex": 1,
+      "explanation": "सेफ्टी पिन धातु की होने से चालक है और परिपथ को जोड़ने या तोड़ने का काम करती है, अतः यह एक स्विच की भाँति कार्य करती है।",
+      "explanationEn": "Being metallic, the safety pin conducts electricity and completes or breaks the circuit, functioning as a switch.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics6-pb42",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t2",
+      "topicCode": "3.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "चालक और विद्युतरोधी के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nकथन I: ताँबा और ग्रेफाइट (पेंसिल की नोक) विद्युत का चालन करते हैं।\nकथन II: मानव शरीर विद्युत का सुचालक है।\nकथन III: शुद्ध प्लास्टिक विद्युत का सुचालक है।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the following statements about conductors and insulators:\nStatement I: Copper and graphite (pencil lead) conduct electricity.\nStatement II: The human body is a conductor of electricity.\nStatement III: Pure plastic is a good conductor of electricity.\nWhich statements are correct?",
+      "options": [
+        "केवल II और III",
+        "केवल I और III",
+        "केवल I और II",
+        "I, II और III सभी"
+      ],
+      "optionsEn": [
+        "Only II and III",
+        "Only I and III",
+        "Only I and II",
+        "All I, II and III"
+      ],
+      "correctIndex": 2,
+      "explanation": "ताँबा, ग्रेफाइट और मानव शरीर विद्युत के चालक हैं; प्लास्टिक एक विद्युतरोधी है, इसलिए कथन III गलत है।",
+      "explanationEn": "Copper, graphite, and the human body conduct electricity; plastic is an insulator, so Statement III is false.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics6-pb43",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "अभिकथन (A): किसी विद्युत सेल के दोनों टर्मिनलों को बिना किसी बल्ब या उपकरण के सीधे तार से नहीं जोड़ना चाहिए।\nकारण (R): ऐसा करने से सेल के भीतर के रसायन बहुत तेजी से समाप्त हो जाते हैं और सेल बेकार हो जाता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): The two terminals of an electric cell should never be joined directly with a wire without a bulb or device.\nReason (R): Doing so uses up the chemicals inside the cell very rapidly and damages the cell.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "सीधे जोड़ने से लघु-पथन (short circuit) जैसी स्थिति बनती है और अत्यधिक धारा से सेल के रसायन तुरंत खत्म हो जाते हैं।",
+      "explanationEn": "Direct connection causes rapid discharge, quickly exhausting the chemicals inside the cell.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics6-pb44",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t1",
+      "topicCode": "3.1.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "विद्युत बल्ब में दो टर्मिनल क्यों होते हैं?",
+      "questionEn": "Why does an electric bulb have two terminals?",
+      "options": [
+        "दो अलग-अलग रंग का प्रकाश देने के लिए",
+        "केवल सजावट के लिए",
+        "बल्ब को भारी बनाने के लिए",
+        "ताकि तंतु से होकर धारा प्रवेश करे और वापस बाहर निकलकर परिपथ पूरा कर सके"
+      ],
+      "optionsEn": [
+        "To emit two different colours of light",
+        "Only for decoration",
+        "To make the bulb heavier",
+        "So current can enter through one end of the filament and exit through the other to complete the circuit"
+      ],
+      "correctIndex": 3,
+      "explanation": "बल्ब के तंतु के दोनों सिरे दो अलग टर्मिनलों से जुड़े होते हैं: एक आधार का धातु सिरा और दूसरा धातु का आवरण, ताकि धारा का बंद पथ बन सके।",
+      "explanationEn": "The two ends of the filament connect to the two terminals (base tip and metal casing) so current has a complete closed path.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb45",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): जब स्विच ‘ऑफ’ (OFF) स्थिति में होता है, तो बल्ब नहीं जलता।\nकारण (R): ‘ऑफ’ स्थिति में परिपथ बंद (पूर्ण) हो जाता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): When the switch is in the OFF position, the bulb does not glow.\nReason (R): In the OFF position, the circuit becomes closed (complete).\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "A सही है कि OFF स्थिति में बल्ब नहीं जलता, परंतु R गलत है क्योंकि OFF स्थिति में परिपथ खुला (टूट) जाता है, बंद नहीं।",
+      "explanationEn": "A is true that the bulb does not glow when OFF, but R is false because the OFF position opens (breaks) the circuit rather than closing it.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics6-pb46",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t2",
+      "topicCode": "3.2.3",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "बिजली मिस्त्री मरम्मत करते समय रबड़ के दस्ताने क्यों पहनते हैं?",
+      "questionEn": "Why do electricians wear rubber gloves while repairing electrical appliances?",
+      "options": [
+        "रबड़ विद्युतरोधी है जो शरीर से धारा प्रवाहित होने से रोकता है",
+        "रबड़ गर्मी पैदा करता है",
+        "रबड़ बिजली को आकर्षित करता है",
+        "रबड़ तार को काटने में मदद करता है"
+      ],
+      "optionsEn": [
+        "Rubber is an insulator that prevents current from flowing through the body",
+        "Rubber generates heat",
+        "Rubber attracts electricity",
+        "Rubber helps cut wires"
+      ],
+      "correctIndex": 0,
+      "explanation": "मानव शरीर सुचालक है, इसलिए सुरक्षा के लिए विद्युतरोधी रबड़ के दस्ताने पहने जाते हैं ताकि करंट शरीर में न आए।",
+      "explanationEn": "Since the human body conducts electricity, insulating rubber gloves prevent electric current from passing through the body.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb47",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t1",
+      "topicCode": "3.1.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "एक टॉर्च में 1.5 V के 3 विद्युत सेल श्रेणीक्रम में लगे हैं। टॉर्च को मिलने वाला कुल वोल्टेज (विभवांतर) कितना होगा?",
+      "questionEn": "A torch uses 3 electric cells of 1.5 V each connected in series. What is the total voltage supplied to the torch?",
+      "options": [
+        "1.5 V",
+        "4.5 V",
+        "3.0 V",
+        "0.5 V"
+      ],
+      "optionsEn": [
+        "1.5 V",
+        "4.5 V",
+        "3.0 V",
+        "0.5 V"
+      ],
+      "correctIndex": 1,
+      "explanation": "श्रेणीक्रम में जुड़े सेलों का वोल्टेज जुड़ जाता है: 1.5 V + 1.5 V + 1.5 V = 4.5 V।",
+      "explanationEn": "Voltages of cells connected in series add up: 1.5 V + 1.5 V + 1.5 V = 4.5 V.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics6-pb48",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t2",
+      "topicCode": "3.2.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "नीचे दी गई वस्तुओं में से किसका उपयोग चालकता परीक्षक (Conductivity tester) के अंतराल में रखने पर बल्ब जलेगा?",
+      "questionEn": "Placing which of the following items in the gap of a simple circuit tester will make the bulb glow?",
+      "options": [
+        "सूखा माचिस का तिनका",
+        "प्लास्टिक का बटन",
+        "एल्यूमीनियम की चाबी",
+        "रबड़ का इरेज़र"
+      ],
+      "optionsEn": [
+        "Dry matchstick",
+        "Plastic button",
+        "Aluminium key",
+        "Rubber eraser"
+      ],
+      "correctIndex": 2,
+      "explanation": "एल्यूमीनियम एक धातु और विद्युत का सुचालक है, जो परिपथ को पूरा कर देगा, जबकि अन्य तीनों विद्युतरोधी हैं।",
+      "explanationEn": "Aluminium is a metal and a conductor that completes the circuit, whereas the other three are insulators.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb49",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t1",
+      "topicCode": "3.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "विद्युत बल्ब में तंतु किस धातु का बनाया जाता है जिसका गलनांक बहुत उच्च होता है?",
+      "questionEn": "Which high-melting-point metal is used to make the filament of an electric bulb?",
+      "options": [
+        "सोडियम",
+        "एल्यूमीनियम",
+        "सीसा",
+        "टंगस्टन"
+      ],
+      "optionsEn": [
+        "Sodium",
+        "Aluminium",
+        "Lead",
+        "Tungsten"
+      ],
+      "correctIndex": 3,
+      "explanation": "टंगस्टन का गलनांक बहुत ऊँचा (लगभग 3400 °C) होता है, इसलिए सफेद-तप्त होकर चमकने पर भी यह पिघलता नहीं है।",
+      "explanationEn": "Tungsten has a very high melting point (around 3400 °C), so it glows brightly without melting.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb50",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t1",
+      "topicCode": "4.1.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "प्रकृति में पाए जाने वाले उस पत्थर का क्या नाम है जिसमें चुम्बकीय गुण होते हैं?",
+      "questionEn": "What is the name of the naturally occurring rock that possesses magnetic properties?",
+      "options": [
+        "मैग्नेटाइट",
+        "संगमरमर",
+        "चूना पत्थर",
+        "क्वार्ट्ज"
+      ],
+      "optionsEn": [
+        "Magnetite",
+        "Marble",
+        "Limestone",
+        "Quartz"
+      ],
+      "correctIndex": 0,
+      "explanation": "मैग्नेटाइट (Magnetite) एक प्राकृतिक चुम्बक है जिसमें लोहा होता है और जो लौह-कणों को आकर्षित करता है।",
+      "explanationEn": "Magnetite is a natural magnet containing iron that attracts magnetic materials.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb51",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t1",
+      "topicCode": "4.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा समूह पूर्णतः चुम्बकीय पदार्थों (Magnetic materials) का है?",
+      "questionEn": "Which of the following groups consists entirely of magnetic materials?",
+      "options": [
+        "ताँबा, काँच, प्लास्टिक",
+        "लोहा, निकिल, कोबाल्ट",
+        "एल्यूमीनियम, रबड़, लकड़ी",
+        "सोना, चाँदी, कागज"
+      ],
+      "optionsEn": [
+        "Copper, glass, plastic",
+        "Iron, nickel, cobalt",
+        "Aluminium, rubber, wood",
+        "Gold, silver, paper"
+      ],
+      "correctIndex": 1,
+      "explanation": "लोहा, निकिल और कोबाल्ट चुम्बक की ओर आकर्षित होते हैं, इसलिए ये चुम्बकीय पदार्थ कहलाते हैं।",
+      "explanationEn": "Iron, nickel, and cobalt are attracted towards a magnet and are called magnetic materials.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb52",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t1",
+      "topicCode": "4.1.4",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक छड़ चुम्बक को धागे से बाँधकर स्वतंत्रतापूर्वक लटकाने पर वह सदैव किस दिशा में ठहरता है?",
+      "questionEn": "In which direction does a freely suspended bar magnet always come to rest?",
+      "options": [
+        "पूर्व-पश्चिम दिशा में",
+        "उत्तर-पूर्व दिशा में",
+        "उत्तर-दक्षिण दिशा में",
+        "किसी भी अनियमित दिशा में"
+      ],
+      "optionsEn": [
+        "East-West direction",
+        "North-East direction",
+        "North-South direction",
+        "Any random direction"
+      ],
+      "correctIndex": 2,
+      "explanation": "पृथ्वी स्वयं एक विशाल चुम्बक की तरह व्यवहार करती है, इसलिए स्वतंत्र रूप से लटकाया गया चुम्बक सदैव उत्तर-दक्षिण दिशा में ठहरता है।",
+      "explanationEn": "Because Earth behaves like a giant magnet, a freely suspended bar magnet always aligns along the North-South direction.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb53",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "जब एक छड़ चुम्बक को लोहे के बुरादे (Iron filings) में घुमाया जाता है, तो सबसे अधिक बुरादा कहाँ चिपकता है?",
+      "questionEn": "When a bar magnet is rolled in iron filings, where do most of the filings stick?",
+      "options": [
+        "केवल चुम्बक के ठीक बीच में",
+        "पूरे चुम्बक पर बिल्कुल बराबर",
+        "केवल ऊपरी सतह पर",
+        "चुम्बक के दोनों सिरों (ध्रुवों) के पास"
+      ],
+      "optionsEn": [
+        "Only at the exact middle of the magnet",
+        "Uniformly along the whole magnet",
+        "Only on the top face",
+        "Near the two ends (poles) of the magnet"
+      ],
+      "correctIndex": 3,
+      "explanation": "चुम्बक की आकर्षण शक्ति उसके दोनों सिरों अर्थात उत्तरी और दक्षिणी ध्रुवों पर सर्वाधिक होती है।",
+      "explanationEn": "The magnetic strength of a bar magnet is concentrated near its two ends, called its poles.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb54",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t2",
+      "topicCode": "4.2.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "दो चुम्बकों के समान ध्रुव (जैसे N और N, या S और S) पास लाने पर क्या होता है?",
+      "questionEn": "What happens when like poles of two magnets (e.g., N and N, or S and S) are brought close together?",
+      "options": [
+        "वे एक दूसरे को प्रतिकर्षित (दूर धकेलते) हैं",
+        "वे एक दूसरे को आकर्षित करते हैं",
+        "कोई बल नहीं लगता",
+        "उनका चुम्बकत्व समाप्त हो जाता है"
+      ],
+      "optionsEn": [
+        "They repel (push away) each other",
+        "They attract each other",
+        "No force acts between them",
+        "They lose their magnetism"
+      ],
+      "correctIndex": 0,
+      "explanation": "समान ध्रुव एक दूसरे को प्रतिकर्षित करते हैं जबकि असमान (विपरीत) ध्रुव एक दूसरे को आकर्षित करते हैं।",
+      "explanationEn": "Like poles repel each other, whereas unlike (opposite) poles attract each other.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb55",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t2",
+      "topicCode": "4.2.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "केस: आपके पास दो एक-जैसी दिखने वाली लोहे की छड़ें A और B हैं, जिनमें से एक चुम्बक है और दूसरी साधारण लोहे की छड़। बिना किसी तीसरे पदार्थ का उपयोग किए चुम्बक की पहचान कैसे करेंगे?",
+      "questionEn": "Case: You are given two identical-looking iron bars A and B; one is a magnet and the other is an ordinary iron bar. How can you identify the magnet without using any other object?",
+      "options": [
+        "दोनों के सिरों को सटाकर आकर्षण देखकर",
+        "एक छड़ के सिरे को दूसरी छड़ के बीच के भाग के पास लाकर (चुम्बक के बीच में आकर्षण न्यूनतम होता है)",
+        "दोनों को पानी में डुबोकर",
+        "दोनों का वजन तौलकर"
+      ],
+      "optionsEn": [
+        "By touching their ends to see attraction",
+        "By bringing one end of a bar near the middle of the other (a magnet has almost no attraction at its centre)",
+        "By dipping both in water",
+        "By weighing both bars"
+      ],
+      "correctIndex": 1,
+      "explanation": "सिरों पर आकर्षण दोनों स्थितियों में होगा। यदि एक छड़ का सिरा दूसरी के मध्य भाग में चिपकता है तो मध्य वाली छड़ साधारण लोहा है और सिरों वाली चुम्बक है।",
+      "explanationEn": "End-to-end attraction happens either way. Moving one bar’s end to the middle of the other reveals the magnet, since a magnet attracts strongly only at its poles and negligibly at its middle.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics6-pb56",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "यदि एक छड़ चुम्बक को बीच से तोड़कर दो टुकड़ों में बाँट दिया जाए, तो क्या होगा?",
+      "questionEn": "What happens if a bar magnet is broken from the middle into two pieces?",
+      "options": [
+        "एक टुकड़े में केवल उत्तरी ध्रुव और दूसरे में केवल दक्षिणी ध्रुव होगा",
+        "दोनों टुकड़ों का चुम्बकत्व नष्ट हो जाएगा",
+        "प्रत्येक टुकड़ा स्वयं एक पूर्ण चुम्बक बन जाएगा जिसमें N और S दोनों ध्रुव होंगे",
+        "केवल बड़ा टुकड़ा चुम्बक रहेगा"
+      ],
+      "optionsEn": [
+        "One piece will have only a North pole and the other only a South pole",
+        "Both pieces will lose all magnetism",
+        "Each piece becomes a complete magnet with both N and S poles",
+        "Only the larger piece remains a magnet"
+      ],
+      "correctIndex": 2,
+      "explanation": "चुम्बक के ध्रुव सदैव युग्म (जोड़े) में रहते हैं। किसी चुम्बक को तोड़ने पर प्रत्येक छोटे टुकड़े में फिर से उत्तरी और दक्षिणी दोनों ध्रुव बन जाते हैं।",
+      "explanationEn": "Magnetic poles always exist in pairs. Breaking a magnet produces two smaller complete magnets, each having both North and South poles.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb57",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t1",
+      "topicCode": "4.1.4",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "नाविकों और यात्रियों द्वारा दिशा ज्ञात करने के लिए किस चुम्बकीय यंत्र का उपयोग किया जाता है?",
+      "questionEn": "Which magnetic device is used by sailors and travellers to find directions?",
+      "options": [
+        "बैरोमीटर",
+        "थर्मामीटर",
+        "अमीटर",
+        "दिक्सूचक (Magnetic compass)"
+      ],
+      "optionsEn": [
+        "Barometer",
+        "Thermometer",
+        "Ammeter",
+        "Magnetic compass"
+      ],
+      "correctIndex": 3,
+      "explanation": "दिक्सूचक (कंपास) में एक छोटी चुम्बकीय सुई होती है जो स्वतंत्र रूप से घूमकर सदैव उत्तर-दक्षिण दिशा दिखाती है।",
+      "explanationEn": "A magnetic compass contains a freely pivoted magnetic needle that always points in the North-South direction.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb58",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t2",
+      "topicCode": "4.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "यह निश्चित रूप से जाँचने के लिए कि दी गई वस्तु चुम्बक है (न कि केवल लोहा), सबसे विश्वसनीय परीक्षण क्या है?",
+      "questionEn": "What is the sure test to confirm that a given object is a magnet (and not just iron)?",
+      "options": [
+        "प्रतिकर्षण (Repulsion)",
+        "आकर्षण (Attraction)",
+        "रंग देखना",
+        "पानी में तैरना"
+      ],
+      "optionsEn": [
+        "Repulsion",
+        "Attraction",
+        "Checking colour",
+        "Floating on water"
+      ],
+      "correctIndex": 0,
+      "explanation": "एक चुम्बक लोहे को भी आकर्षित करता है और दूसरे चुम्बक के विपरीत ध्रुव को भी, परंतु प्रतिकर्षण केवल दो चुम्बकों के समान ध्रुवों के बीच ही होता है।",
+      "explanationEn": "A magnet attracts both iron and an opposite pole, whereas repulsion occurs only between two like magnetic poles.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb59",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "चुम्बक के गुणों को सुरक्षित रखने के लिए निम्नलिखित कथनों पर विचार कीजिए:\nकथन I: चुम्बक को गर्म करने या हथौड़े से पीटने पर उसका चुम्बकत्व कम हो सकता है।\nकथन II: छड़ चुम्बकों को जोड़े में इस प्रकार रखना चाहिए कि असमान ध्रुव एक ओर हों और बीच में लकड़ी का टुकड़ा हो।\nकथन III: चुम्बक को ऊँचाई से बार-बार गिराने पर उसका चुम्बकत्व बढ़ता है।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the following statements regarding care of magnets:\nStatement I: Heating or hammering a magnet can weaken its magnetism.\nStatement II: Bar magnets should be stored in pairs with unlike poles on the same side separated by wood.\nStatement III: Dropping a magnet repeatedly from a height increases its magnetism.\nWhich statements are correct?",
+      "options": [
+        "केवल II और III",
+        "केवल I और II",
+        "केवल I और III",
+        "I, II और III सभी"
+      ],
+      "optionsEn": [
+        "Only II and III",
+        "Only I and II",
+        "Only I and III",
+        "All I, II and III"
+      ],
+      "correctIndex": 1,
+      "explanation": "गर्म करने, पीटने या गिराने से चुम्बक का चुम्बकत्व घटता है (नष्ट होता है), बढ़ता नहीं। अतः केवल I और II सही हैं।",
+      "explanationEn": "Heating, hammering, or dropping a magnet weakens its magnetism rather than increasing it. Hence only I and II are correct.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics6-pb60",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t2",
+      "topicCode": "4.2.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "एक खिलौना कार के आगे N-ध्रुव वाला चुम्बक लगा है। यदि उसके सामने 10 cm दूर रखे दूसरे चुम्बक का S-ध्रुव लाया जाए तो कार आगे बढ़ेगी। यदि चार चुम्बकों के जोड़ों में से 3 जोड़े विपरीत ध्रुव (N-S) और 1 जोड़ा समान ध्रुव (N-N) आमने-सामने रखे जाएँ, तो कितने जोड़ों में आकर्षण होगा?",
+      "questionEn": "If 3 pairs of magnets are arranged facing opposite poles (N-S) and 1 pair is arranged facing like poles (N-N), how many pairs will experience attraction?",
+      "options": [
+        "1 जोड़ा",
+        "4 जोड़े",
+        "3 जोड़े",
+        "0 जोड़े"
+      ],
+      "optionsEn": [
+        "1 pair",
+        "4 pairs",
+        "3 pairs",
+        "0 pairs"
+      ],
+      "correctIndex": 2,
+      "explanation": "असमान ध्रुव (N-S) आकर्षित करते हैं, अतः 3 जोड़ों में आकर्षण होगा और 1 जोड़े (N-N) में प्रतिकर्षण होगा।",
+      "explanationEn": "Unlike poles (N-S) attract each other, so 3 pairs experience attraction while the 1 like-pole pair (N-N) repels.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics6-pb61",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t1",
+      "topicCode": "4.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "बढ़ई की दुकान में लकड़ी के बुरादे में गलती से लोहे की बहुत-सी कीलें गिर गई हैं। उन्हें जल्दी अलग करने का सबसे आसान तरीका क्या है?",
+      "questionEn": "Many iron nails have accidentally fallen into sawdust in a carpenter’s shop. What is the easiest way to separate them quickly?",
+      "options": [
+        "पानी डालकर कीलों को तैराना",
+        "मिश्रण को आग में जलाना",
+        "लकड़ी के पैमाने से बीनना",
+        "मिश्रण के ऊपर एक शक्तिशाली चुम्बक घुमाना"
+      ],
+      "optionsEn": [
+        "Adding water so the nails float",
+        "Burning the mixture",
+        "Picking them with a wooden scale",
+        "Moving a strong magnet through the mixture"
+      ],
+      "correctIndex": 3,
+      "explanation": "लोहा चुम्बकीय पदार्थ है और लकड़ी अचुम्बकीय; चुम्बक घुमाने पर सारी कीलें चुम्बक से चिपककर अलग हो जाएँगी।",
+      "explanationEn": "Iron is magnetic while sawdust is non-magnetic; passing a magnet attracts all the iron nails cleanly.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb62",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): चुम्बकीय दिक्सूचक की सुई उत्तर-दक्षिण दिशा बताती है।\nकारण (R): चुम्बकीय सुई लोहे की बनी होती है जिसमें चुम्बकत्व नहीं होता।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): The needle of a magnetic compass indicates the North-South direction.\nReason (R): The compass needle is made of ordinary unmagnetised iron.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "कंपास की सुई उत्तर-दक्षिण दिशा बताती है (A सही है), परंतु वह स्वयं एक चुम्बकित सुई होती है, अचुम्बकित लोहा नहीं (R गलत है)।",
+      "explanationEn": "A is true, but R is false because a compass needle is itself a magnetised needle, not ordinary unmagnetised iron.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics6-pb63",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t2",
+      "topicCode": "4.2.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): दो छड़ चुम्बकों के उत्तरी ध्रुव पास लाने पर एक दूसरे को आकर्षित करते हैं।\nकारण (R): दो चुम्बकों के विपरीत ध्रुवों के बीच आकर्षण बल कार्य करता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): The North poles of two bar magnets attract each other when brought close.\nReason (R): Unlike poles of two magnets exert an attractive force on each other.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "A गलत है क्योंकि दो उत्तरी (समान) ध्रुव एक दूसरे को प्रतिकर्षित करते हैं; R सही है कि विपरीत ध्रुवों में आकर्षण होता है।",
+      "explanationEn": "A is false because two North (like) poles repel each other; R is true that opposite poles attract.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics6-pb64",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "लोहे की एक कील को एक दिशा में छड़ चुम्बक से बार-बार रगड़कर (स्पर्श विधि द्वारा) अस्थायी चुम्बक बनाया जा सकता है। इसमें रगड़ने की दिशा कैसी होनी चाहिए?",
+      "questionEn": "An iron nail can be turned into a temporary magnet by stroking it with a bar magnet. How should the stroking be done?",
+      "options": [
+        "चुम्बक के एक ही ध्रुव से कील के एक सिरे से दूसरे सिरे तक एक ही दिशा में बार-बार रगड़ना",
+        "कील पर आगे-पीछे दोनों दिशाओं में तेजी से रगड़ना",
+        "चुम्बक को कील से 50 cm दूर रखकर घुमाना",
+        "कील को पानी में डुबोकर चुम्बक से छूना"
+      ],
+      "optionsEn": [
+        "Stroking repeatedly in the same direction from one end to the other using the same pole",
+        "Rubbing back and forth rapidly in both directions",
+        "Rotating the magnet 50 cm away from the nail",
+        "Dipping the nail in water and touching it with the magnet"
+      ],
+      "correctIndex": 0,
+      "explanation": "स्पर्श विधि में चुम्बक के एक ही ध्रुव को उठा-उठाकर हमेशा एक ही दिशा में (लगभग 30-40 बार) रगड़ने से कील में चुम्बकत्व आ जाता है।",
+      "explanationEn": "In the stroking method, rubbing along the nail repeatedly in the same direction with the same pole induces magnetism in the nail.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics6-pb65",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "यदि तीन चुम्बकों में A का N-ध्रुव, चुम्बक B के X सिरे को प्रतिकर्षित करता है, तो B के X सिरे और उसके दूसरे सिरे Y पर क्रमशः कौन-से ध्रुव होंगे?",
+      "questionEn": "If the North pole of magnet A repels end X of bar magnet B, which poles are at end X and the opposite end Y of magnet B respectively?",
+      "options": [
+        "X = दक्षिणी ध्रुव, Y = उत्तरी ध्रुव",
+        "X = उत्तरी ध्रुव, Y = दक्षिणी ध्रुव",
+        "X और Y दोनों उत्तरी ध्रुव",
+        "X और Y दोनों दक्षिणी ध्रुव"
+      ],
+      "optionsEn": [
+        "X = South pole, Y = North pole",
+        "X = North pole, Y = South pole",
+        "Both X and Y are North poles",
+        "Both X and Y are South poles"
+      ],
+      "correctIndex": 1,
+      "explanation": "समान ध्रुव प्रतिकर्षित करते हैं। चूँकि A का N-ध्रुव X को प्रतिकर्षित करता है, इसलिए X उत्तरी ध्रुव (N) है और छड़ चुम्बक का दूसरा सिरा Y दक्षिणी ध्रुव (S) होगा।",
+      "explanationEn": "Like poles repel. Since the N-pole of A repels X, X must be the North pole (N), and the opposite end Y of bar magnet B must be the South pole (S).",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "physics6-pb-s1",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t1",
+      "topicCode": "1.1.3",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "मापन के लिए मानक मात्रकों की आवश्यकता क्यों होती है? दो प्राचीन अमानक मात्रकों के नाम लिखिए।",
+      "questionEn": "Why are standard units needed for measurement? Name two ancient non-standard units.",
+      "answer": "शरीर के अंगों (बित्ता, कदम, हाथ) से ली गई माप व्यक्ति-व्यक्ति के अनुसार बदलती रहती है, जिससे भ्रम होता है। मानक मात्रक (जैसे SI मात्रक मीटर) हर स्थान और हर व्यक्ति के लिए समान रहते हैं, जिससे तुलना और व्यापार संभव होता है। दो अमानक मात्रक — बित्ता (handspan) और कदम (pace/footstep)।",
+      "answerEn": "Measurements using body parts (handspan, pace, cubit) vary from person to person, causing inconsistency. Standard units (such as the SI unit metre) remain identical everywhere for everyone, enabling accurate comparison and trade. Two non-standard units — handspan and pace (footstep).",
+      "answerPoints": [
+        "शरीर के अंगों (बित्ता, कदम, हाथ) से ली गई माप व्यक्ति-व्यक्ति के अनुसार बदलती रहती है, जिससे भ्रम होता है।",
+        "मानक मात्रक (जैसे SI मात्रक मीटर) हर स्थान और हर व्यक्ति के लिए समान रहते हैं, जिससे तुलना और व्यापार संभव होता है।",
+        "दो अमानक मात्रक — बित्ता (handspan) और कदम (pace/footstep)।"
+      ],
+      "answerPointsEn": [
+        "Measurements using body parts (handspan, pace, cubit) vary from person to person, causing inconsistency.",
+        "Standard units (such as the SI unit metre) remain identical everywhere for everyone, enabling accurate comparison and trade.",
+        "Two non-standard units — handspan and pace (footstep)."
+      ]
+    },
+    {
+      "id": "physics6-pb-s2",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t1",
+      "topicCode": "1.1.2",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "marks": 2,
+      "question": "किसी वक्र रेखा की लंबाई सीधे पैमाने से क्यों नहीं मापी जा सकती? इसे मापने की सही विधि लिखिए।",
+      "questionEn": "Why cannot the length of a curved line be measured directly with a rigid metre scale? Write the correct method to measure it.",
+      "answer": "सीधा पैमाना कठोर होता है और वक्र मोड़ों के साथ नहीं मुड़ सकता, जिससे सही लंबाई नहीं मिलती। इसे मापने के लिए एक धागे को वक्र रेखा के ठीक ऊपर रखते हुए एक सिरे से दूसरे सिरे तक ले जाते हैं और धागे पर निशान लगाते हैं। इसके बाद धागे को सीधा खींचकर दोनों निशानों के बीच की लंबाई पैमाने से माप लेते हैं।",
+      "answerEn": "A straight scale is rigid and cannot bend along curves, so it cannot follow the path accurately. To measure it, place a thread carefully along the curved line from one end to the other and mark both points on the thread. Then stretch the thread straight along a metre scale to read the exact length between the marks.",
+      "answerPoints": [
+        "सीधा पैमाना कठोर होता है और वक्र मोड़ों के साथ नहीं मुड़ सकता, जिससे सही लंबाई नहीं मिलती।",
+        "इसे मापने के लिए एक धागे को वक्र रेखा के ठीक ऊपर रखते हुए एक सिरे से दूसरे सिरे तक ले जाते हैं और धागे पर निशान लगाते हैं।",
+        "इसके बाद धागे को सीधा खींचकर दोनों निशानों के बीच की लंबाई पैमाने से माप लेते हैं।"
+      ],
+      "answerPointsEn": [
+        "A straight scale is rigid and cannot bend along curves, so it cannot follow the path accurately.",
+        "To measure it, place a thread carefully along the curved line from one end to the other and mark both points on the thread.",
+        "Then stretch the thread straight along a metre scale to read the exact length between the marks."
+      ]
+    },
+    {
+      "id": "physics6-pb-s3",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t2",
+      "topicCode": "1.2.2",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "सरल रेखीय गति, वृत्तीय गति और आवर्ती गति में एक-एक उदाहरण देते हुए अंतर लिखिए।",
+      "questionEn": "Distinguish between rectilinear motion, circular motion, and periodic motion with one example each.",
+      "answer": "सरल रेखीय गति: वस्तु सीधी रेखा के अनुदिश चलती है — जैसे सीधी सड़क पर चलती कार। वृत्तीय गति: वस्तु किसी स्थिर बिंदु से समान दूरी रखते हुए गोल पथ पर घूमती है — जैसे पंखे के ब्लेड का सिरा। आवर्ती गति: गति निश्चित समय अंतराल पर दोहराई जाती है — जैसे घड़ी के लोलक या झूले की गति।",
+      "answerEn": "Rectilinear motion: an object moves along a straight line — e.g., a car moving on a straight road. Circular motion: an object moves in a circular path at a fixed distance from a centre — e.g., the tip of a fan blade. Periodic motion: motion repeats itself after equal intervals of time — e.g., a clock pendulum or a swing.",
+      "answerPoints": [
+        "सरल रेखीय गति: वस्तु सीधी रेखा के अनुदिश चलती है — जैसे सीधी सड़क पर चलती कार।",
+        "वृत्तीय गति: वस्तु किसी स्थिर बिंदु से समान दूरी रखते हुए गोल पथ पर घूमती है — जैसे पंखे के ब्लेड का सिरा।",
+        "आवर्ती गति: गति निश्चित समय अंतराल पर दोहराई जाती है — जैसे घड़ी के लोलक या झूले की गति।"
+      ],
+      "answerPointsEn": [
+        "Rectilinear motion: an object moves along a straight line — e.g., a car moving on a straight road.",
+        "Circular motion: an object moves in a circular path at a fixed distance from a centre — e.g., the tip of a fan blade.",
+        "Periodic motion: motion repeats itself after equal intervals of time — e.g., a clock pendulum or a swing."
+      ]
+    },
+    {
+      "id": "physics6-pb-s4",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t1",
+      "topicCode": "2.1.2",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "पारदर्शी, पारभासी और अपारदर्शी पदार्थों में अंतर उदाहरण सहित लिखिए।",
+      "questionEn": "Differentiate between transparent, translucent, and opaque materials with examples.",
+      "answer": "पारदर्शी: जिनसे प्रकाश पूरा आर-पार गुजरता है और दूसरी ओर स्पष्ट दिखता है — जैसे स्वच्छ काँच, जल। पारभासी: जिनसे प्रकाश आंशिक रूप से गुजरता है और वस्तुएँ धुंधली दिखती हैं — जैसे तैलीय कागज, घिसा काँच। अपारदर्शी: जिनसे प्रकाश बिल्कुल आर-पार नहीं गुजरता — जैसे लकड़ी, पत्थर, गत्ता।",
+      "answerEn": "Transparent: allow light to pass completely so objects are seen clearly — e.g., clear glass, water. Translucent: allow light to pass partially so objects appear blurred — e.g., oiled paper, frosted glass. Opaque: do not allow any light to pass through — e.g., wood, stone, cardboard.",
+      "answerPoints": [
+        "पारदर्शी: जिनसे प्रकाश पूरा आर-पार गुजरता है और दूसरी ओर स्पष्ट दिखता है — जैसे स्वच्छ काँच, जल।",
+        "पारभासी: जिनसे प्रकाश आंशिक रूप से गुजरता है और वस्तुएँ धुंधली दिखती हैं — जैसे तैलीय कागज, घिसा काँच।",
+        "अपारदर्शी: जिनसे प्रकाश बिल्कुल आर-पार नहीं गुजरता — जैसे लकड़ी, पत्थर, गत्ता।"
+      ],
+      "answerPointsEn": [
+        "Transparent: allow light to pass completely so objects are seen clearly — e.g., clear glass, water.",
+        "Translucent: allow light to pass partially so objects appear blurred — e.g., oiled paper, frosted glass.",
+        "Opaque: do not allow any light to pass through — e.g., wood, stone, cardboard."
+      ]
+    },
+    {
+      "id": "physics6-pb-s5",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t2",
+      "topicCode": "2.2.3",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "marks": 2,
+      "question": "समतल दर्पण द्वारा बनने वाले प्रतिबिंब की तीन मुख्य विशेषताएँ लिखिए।",
+      "questionEn": "Write three main characteristics of an image formed by a plane mirror.",
+      "answer": "प्रतिबिंब सदैव सीधा (erect) तथा आभासी होता है और वस्तु के समान आकार का बनता है। प्रतिबिंब दर्पण के उतनी ही पीछे बनता है जितनी दूर वस्तु दर्पण के आगे होती है। इसमें पार्श्व परिवर्तन (lateral inversion) होता है, अर्थात वस्तु का बायाँ भाग दायाँ दिखता है।",
+      "answerEn": "The image is always erect, virtual, and of the exact same size as the object. The image is formed as far behind the mirror as the object is in front of it. It shows lateral inversion, meaning the left side of the object appears as the right side in the image.",
+      "answerPoints": [
+        "प्रतिबिंब सदैव सीधा (erect) तथा आभासी होता है और वस्तु के समान आकार का बनता है।",
+        "प्रतिबिंब दर्पण के उतनी ही पीछे बनता है जितनी दूर वस्तु दर्पण के आगे होती है।",
+        "इसमें पार्श्व परिवर्तन (lateral inversion) होता है, अर्थात वस्तु का बायाँ भाग दायाँ दिखता है।"
+      ],
+      "answerPointsEn": [
+        "The image is always erect, virtual, and of the exact same size as the object.",
+        "The image is formed as far behind the mirror as the object is in front of it.",
+        "It shows lateral inversion, meaning the left side of the object appears as the right side in the image."
+      ]
+    },
+    {
+      "id": "physics6-pb-s6",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t2",
+      "topicCode": "3.2.1",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "बंद विद्युत परिपथ और खुले विद्युत परिपथ में क्या अंतर है? विद्युत स्विच की क्या भूमिका है?",
+      "questionEn": "What is the difference between a closed electric circuit and an open electric circuit? What is the role of a switch?",
+      "answer": "बंद परिपथ में सेल के एक टर्मिनल से बल्ब होते हुए दूसरे टर्मिनल तक धारा का मार्ग निरंतर पूरा रहता है, जिससे बल्ब जलता है। खुले परिपथ में मार्ग कहीं टूट जाने के कारण धारा प्रवाहित नहीं होती और बल्ब नहीं जलता। स्विच एक सरल युक्ति है जो परिपथ को सुविधानुसार जोड़कर (ON) या तोड़कर (OFF) धारा को नियंत्रित करती है।",
+      "answerEn": "In a closed circuit, the conducting path from one terminal of the cell through the bulb to the other terminal is unbroken, so current flows and the bulb glows. In an open circuit, the path is broken somewhere, so no current flows and the bulb stays off. A switch is a simple device that safely closes (ON) or opens (OFF) the circuit as needed.",
+      "answerPoints": [
+        "बंद परिपथ में सेल के एक टर्मिनल से बल्ब होते हुए दूसरे टर्मिनल तक धारा का मार्ग निरंतर पूरा रहता है, जिससे बल्ब जलता है।",
+        "खुले परिपथ में मार्ग कहीं टूट जाने के कारण धारा प्रवाहित नहीं होती और बल्ब नहीं जलता।",
+        "स्विच एक सरल युक्ति है जो परिपथ को सुविधानुसार जोड़कर (ON) या तोड़कर (OFF) धारा को नियंत्रित करती है।"
+      ],
+      "answerPointsEn": [
+        "In a closed circuit, the conducting path from one terminal of the cell through the bulb to the other terminal is unbroken, so current flows and the bulb glows.",
+        "In an open circuit, the path is broken somewhere, so no current flows and the bulb stays off.",
+        "A switch is a simple device that safely closes (ON) or opens (OFF) the circuit as needed."
+      ]
+    },
+    {
+      "id": "physics6-pb-s7",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t2",
+      "topicCode": "3.2.2",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "marks": 2,
+      "question": "बिजली के स्क्रूड्राइवर और प्लायर के हत्थों पर प्लास्टिक या रबड़ का आवरण क्यों चढ़ा होता है?",
+      "questionEn": "Why do screwdrivers and pliers used by electricians have plastic or rubber covers on their handles?",
+      "answer": "स्क्रूड्राइवर और प्लायर के आगे के भाग धातु (लोहा/स्टील) के होते हैं, जो विद्युत के सुचालक हैं। रबड़ और प्लास्टिक विद्युतरोधी (insulators) हैं, जो अपने में से विद्युत धारा को प्रवाहित नहीं होने देते। यह आवरण काम करते समय मिस्त्री को बिजली के खतरनाक झटके लगने से सुरक्षित रखता है।",
+      "answerEn": "The working tips of screwdrivers and pliers are made of metal (steel/iron), which conducts electricity. Rubber and plastic are electrical insulators that block the flow of electric current. The insulating cover protects the electrician from dangerous electric shocks while handling live wires.",
+      "answerPoints": [
+        "स्क्रूड्राइवर और प्लायर के आगे के भाग धातु (लोहा/स्टील) के होते हैं, जो विद्युत के सुचालक हैं।",
+        "रबड़ और प्लास्टिक विद्युतरोधी (insulators) हैं, जो अपने में से विद्युत धारा को प्रवाहित नहीं होने देते।",
+        "यह आवरण काम करते समय मिस्त्री को बिजली के खतरनाक झटके लगने से सुरक्षित रखता है।"
+      ],
+      "answerPointsEn": [
+        "The working tips of screwdrivers and pliers are made of metal (steel/iron), which conducts electricity.",
+        "Rubber and plastic are electrical insulators that block the flow of electric current.",
+        "The insulating cover protects the electrician from dangerous electric shocks while handling live wires."
+      ]
+    },
+    {
+      "id": "physics6-pb-s8",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t1",
+      "topicCode": "4.1.4",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "दिक्सूचक (Magnetic compass) की संरचना और उपयोग समझाइए।",
+      "questionEn": "Explain the construction and use of a magnetic compass.",
+      "answer": "दिक्सूचक काँच के ढक्कन वाली एक छोटी डिबिया होती है जिसके केंद्र में एक चुम्बकीय सुई धुरी पर स्वतंत्र रूप से घूमने के लिए लगी होती है। इस डिबिया के भीतर एक डायल होता है जिस पर पूर्व, पश्चिम, उत्तर, दक्षिण दिशाएँ अंकित रहती हैं। स्वतंत्र सुई सदैव उत्तर-दक्षिण दिशा में ठहरती है, जिससे नाविक और यात्री अज्ञात स्थानों पर दिशा ज्ञात करते हैं।",
+      "answerEn": "A magnetic compass is a small glass-covered box containing a magnetised needle pivoted freely at its centre. Inside the box is a dial marked with directions (North, South, East, West). Because the free needle always settles along the North-South direction, sailors and travellers use it to navigate.",
+      "answerPoints": [
+        "दिक्सूचक काँच के ढक्कन वाली एक छोटी डिबिया होती है जिसके केंद्र में एक चुम्बकीय सुई धुरी पर स्वतंत्र रूप से घूमने के लिए लगी होती है।",
+        "इस डिबिया के भीतर एक डायल होता है जिस पर पूर्व, पश्चिम, उत्तर, दक्षिण दिशाएँ अंकित रहती हैं।",
+        "स्वतंत्र सुई सदैव उत्तर-दक्षिण दिशा में ठहरती है, जिससे नाविक और यात्री अज्ञात स्थानों पर दिशा ज्ञात करते हैं।"
+      ],
+      "answerPointsEn": [
+        "A magnetic compass is a small glass-covered box containing a magnetised needle pivoted freely at its centre.",
+        "Inside the box is a dial marked with directions (North, South, East, West).",
+        "Because the free needle always settles along the North-South direction, sailors and travellers use it to navigate."
+      ]
+    },
+    {
+      "id": "physics6-pb-s9",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t2",
+      "topicCode": "4.2.2",
+      "source": "practice",
+      "year": "Concept Practice",
+      "marks": 2,
+      "question": "चुम्बक अपना चुम्बकत्व किन तीन कारणों से खो सकता है? इसे सुरक्षित रखने का एक उपाय लिखिए।",
+      "questionEn": "Mention three ways by which a magnet can lose its magnetism. Write one method to store magnets safely.",
+      "answer": "चुम्बक को तेज गर्म करने पर, हथौड़े से बार-बार पीटने पर, या ऊँचाई से कठोर सतह पर गिराने से उसका चुम्बकत्व कम या नष्ट हो जाता है। सुरक्षित रखने के लिए दो छड़ चुम्बकों को जोड़े में इस प्रकार रखें कि असमान ध्रुव एक ही तरफ हों, बीच में लकड़ी का टुकड़ा लगाएँ और दोनों सिरों पर नरम लोहे के रक्षक (keepers) रखें।",
+      "answerEn": "A magnet loses its magnetism if heated strongly, hammered repeatedly, or dropped from a height onto a hard floor. To store bar magnets safely, keep them in pairs with unlike poles on the same side separated by wood, and place soft-iron keepers across their ends.",
+      "answerPoints": [
+        "चुम्बक को तेज गर्म करने पर, हथौड़े से बार-बार पीटने पर, या ऊँचाई से कठोर सतह पर गिराने से उसका चुम्बकत्व कम या नष्ट हो जाता है।",
+        "सुरक्षित रखने के लिए दो छड़ चुम्बकों को जोड़े में इस प्रकार रखें कि असमान ध्रुव एक ही तरफ हों, बीच में लकड़ी का टुकड़ा लगाएँ और दोनों सिरों पर नरम लोहे के रक्षक (keepers) रखें।"
+      ],
+      "answerPointsEn": [
+        "A magnet loses its magnetism if heated strongly, hammered repeatedly, or dropped from a height onto a hard floor.",
+        "To store bar magnets safely, keep them in pairs with unlike poles on the same side separated by wood, and place soft-iron keepers across their ends."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "physics6-pb-l1",
+      "chapterId": 1,
+      "chapterTitle": "मापन एवं दूरी",
+      "chapterTitleEn": "Motion and Measurement of Distances",
+      "topicId": "physics6-1-t1",
+      "topicCode": "1.1.2",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "लंबाई मापते समय पैमाने का सही उपयोग करने की तीन सावधानियाँ लिखिए। साथ ही सरल रेखीय, वृत्तीय और आवर्ती गतियों का उदाहरण सहित वर्णन कीजिए।",
+      "questionEn": "Write three precautions to follow while measuring length with a scale. Also describe rectilinear, circular, and periodic motion with examples.",
+      "answer": "सावधानी 1: पैमाने को वस्तु की लंबाई के ठीक समानांतर सटाकर रखना चाहिए। सावधानी 2: यदि शून्य (0) चिह्न टूटा हो तो किसी पूर्णांक चिह्न (जैसे 1.0 cm) से माप शुरू करके अंतिम पाठ्यांक से प्रारंभिक पाठ्यांक घटाएँ। सावधानी 3: लंबन त्रुटि से बचने के लिए पाठ्यांक लेते समय आँख को चिह्न के ठीक ऊपर लंबवत रखना चाहिए। सरल रेखीय गति: किसी सीधी रेखा में गति, जैसे परेड में चलते सैनिक या सीधी पटरी पर ट्रेन। वृत्तीय गति: केंद्र से नियत दूरी पर गोल पथ में गति, जैसे चलते पंखे के ब्लेड पर कोई बिंदु। आवर्ती गति: समान समय अंतराल में दोहराई जाने वाली गति, जैसे पेंडुलम, झूला या सितार के कंपन करते तार।",
+      "answerEn": "Precaution 1: Place the scale strictly parallel and in contact along the length of the object. Precaution 2: If the zero mark is damaged, start from another clear full mark (e.g., 1.0 cm) and subtract the initial reading from the final reading. Precaution 3: Keep the eye vertically directly above the reading mark to avoid parallax error. Rectilinear motion: motion along a straight line, e.g., soldiers marching in a parade or a train on a straight track. Circular motion: motion along a circular path at fixed distance from a centre, e.g., a point on a spinning fan blade. Periodic motion: motion repeating after equal intervals of time, e.g., a pendulum, swing, or plucked guitar string.",
+      "answerPoints": [
+        "सावधानी 1: पैमाने को वस्तु की लंबाई के ठीक समानांतर सटाकर रखना चाहिए।",
+        "सावधानी 2: यदि शून्य (0) चिह्न टूटा हो तो किसी पूर्णांक चिह्न (जैसे 1.0 cm) से माप शुरू करके अंतिम पाठ्यांक से प्रारंभिक पाठ्यांक घटाएँ।",
+        "सावधानी 3: लंबन त्रुटि से बचने के लिए पाठ्यांक लेते समय आँख को चिह्न के ठीक ऊपर लंबवत रखना चाहिए।",
+        "सरल रेखीय गति: किसी सीधी रेखा में गति, जैसे परेड में चलते सैनिक या सीधी पटरी पर ट्रेन।",
+        "वृत्तीय गति: केंद्र से नियत दूरी पर गोल पथ में गति, जैसे चलते पंखे के ब्लेड पर कोई बिंदु।",
+        "आवर्ती गति: समान समय अंतराल में दोहराई जाने वाली गति, जैसे पेंडुलम, झूला या सितार के कंपन करते तार।"
+      ],
+      "answerPointsEn": [
+        "Precaution 1: Place the scale strictly parallel and in contact along the length of the object.",
+        "Precaution 2: If the zero mark is damaged, start from another clear full mark (e.g., 1.0 cm) and subtract the initial reading from the final reading.",
+        "Precaution 3: Keep the eye vertically directly above the reading mark to avoid parallax error.",
+        "Rectilinear motion: motion along a straight line, e.g., soldiers marching in a parade or a train on a straight track.",
+        "Circular motion: motion along a circular path at fixed distance from a centre, e.g., a point on a spinning fan blade.",
+        "Periodic motion: motion repeating after equal intervals of time, e.g., a pendulum, swing, or plucked guitar string."
+      ]
+    },
+    {
+      "id": "physics6-pb-l2",
+      "chapterId": 2,
+      "chapterTitle": "प्रकाश, छाया एवं परावर्तन",
+      "chapterTitleEn": "Light, Shadows and Reflection",
+      "topicId": "physics6-2-t2",
+      "topicCode": "2.2.1",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "छाया बनने की आवश्यक शर्तें और छाया की प्रमुख विशेषताएँ लिखिए। पिनहोल कैमरे का सिद्धांत और उपयोग भी स्पष्ट कीजिए।",
+      "questionEn": "State the necessary conditions for shadow formation and key characteristics of a shadow. Also explain the principle and use of a pinhole camera.",
+      "answer": "छाया बनने की शर्तें: एक प्रकाश स्रोत, मार्ग में आने वाली एक अपारदर्शी वस्तु, तथा पीछे एक पर्दा (दीवार, जमीन आदि) आवश्यक हैं। विशेषता 1: छाया सदैव काली या गहरी होती है, चाहे वस्तु का रंग कुछ भी हो। विशेषता 2: छाया केवल वस्तु की बाहरी रूपरेखा दिखाती है, अंदर के विवरण या रंग नहीं। विशेषता 3: छाया की लंबाई प्रकाश स्रोत के कोण के अनुसार बदलती है (सुबह-शाम लंबी, दोपहर में छोटी)। पिनहोल कैमरा: यह प्रकाश के सीधी रेखा में गमन करने के सिद्धांत पर कार्य करता है। इसके पर्दे पर वस्तु का उल्टा, वास्तविक और रंगीन प्रतिबिंब बनता है; सूर्य ग्रहण सुरक्षित देखने में इसका उपयोग होता है।",
+      "answerEn": "Conditions: a light source, an opaque object blocking the light, and a screen (wall, ground, or paper) behind it. Property 1: A shadow is always dark regardless of the colour of the object. Property 2: A shadow shows only the outer outline of the object, not internal details. Property 3: Shadow length changes with light angle (longest in morning/evening, shortest at noon). Pinhole camera: works on the principle of rectilinear propagation of light. It forms a real, inverted, coloured image on the screen and is safely used to view solar eclipses indirectly.",
+      "answerPoints": [
+        "छाया बनने की शर्तें: एक प्रकाश स्रोत, मार्ग में आने वाली एक अपारदर्शी वस्तु, तथा पीछे एक पर्दा (दीवार, जमीन आदि) आवश्यक हैं।",
+        "विशेषता 1: छाया सदैव काली या गहरी होती है, चाहे वस्तु का रंग कुछ भी हो।",
+        "विशेषता 2: छाया केवल वस्तु की बाहरी रूपरेखा दिखाती है, अंदर के विवरण या रंग नहीं।",
+        "विशेषता 3: छाया की लंबाई प्रकाश स्रोत के कोण के अनुसार बदलती है (सुबह-शाम लंबी, दोपहर में छोटी)।",
+        "पिनहोल कैमरा: यह प्रकाश के सीधी रेखा में गमन करने के सिद्धांत पर कार्य करता है।",
+        "इसके पर्दे पर वस्तु का उल्टा, वास्तविक और रंगीन प्रतिबिंब बनता है; सूर्य ग्रहण सुरक्षित देखने में इसका उपयोग होता है।"
+      ],
+      "answerPointsEn": [
+        "Conditions: a light source, an opaque object blocking the light, and a screen (wall, ground, or paper) behind it.",
+        "Property 1: A shadow is always dark regardless of the colour of the object.",
+        "Property 2: A shadow shows only the outer outline of the object, not internal details.",
+        "Property 3: Shadow length changes with light angle (longest in morning/evening, shortest at noon).",
+        "Pinhole camera: works on the principle of rectilinear propagation of light.",
+        "It forms a real, inverted, coloured image on the screen and is safely used to view solar eclipses indirectly."
+      ]
+    },
+    {
+      "id": "physics6-pb-l3",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत एवं परिपथ",
+      "chapterTitleEn": "Electricity and Circuits",
+      "topicId": "physics6-3-t2",
+      "topicCode": "3.2.1",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "विद्युत सेल, बल्ब और स्विच की सहायता से एक पूर्ण टॉर्च परिपथ की कार्यविधि समझाइए। चालक और विद्युतरोधी का अंतर एवं उपयोग भी लिखिए।",
+      "questionEn": "Explain the working of a complete torch circuit using an electric cell, bulb, and switch. Also write differences and uses of conductors and insulators.",
+      "answer": "विद्युत सेल में दो टर्मिनल (+ धातु टोपी, - समतल चकती) होते हैं जो रासायनिक ऊर्जा से धारा देते हैं। टॉर्च में दो या अधिक सेल श्रेणीक्रम में (+ से - मिलाकर) रखे जाते हैं ताकि वोल्टेज बढ़े। स्विच को ON करने पर धातु की पत्ती परिपथ पूरा करती है और धारा सेल से बल्ब के तंतु से होकर लौटती है, जिससे बल्ब चमकता है। बल्ब फ्यूज होने पर तंतु टूट जाता है और परिपथ खुल जाने से बल्ब नहीं जलता। चालक (ताँबा, एल्यूमीनियम): धारा प्रवाहित करने वाले तार व स्विच के संपर्क हिस्से बनाने में उपयोग। विद्युतरोधी (रबड़, प्लास्टिक): तारों के आवरण, स्विच के बाहरी केस और दस्तानों में सुरक्षा के लिए उपयोग।",
+      "answerEn": "An electric cell has two terminals (+ metal cap and - flat disc) converting chemical energy to electrical energy. In a torch, two or more cells are placed in series (+ touching -) to provide higher voltage. Sliding the switch ON bridges the gap with a metal strip, completing the closed path so current heats the bulb filament to glow. If the filament breaks (fused bulb), the circuit opens and the bulb does not light up. Conductors (copper, aluminium): used to make connecting wires and switch contacts that carry current. Insulators (rubber, plastic): used for wire coatings, switch housings, and protective gloves to prevent electric shock.",
+      "answerPoints": [
+        "विद्युत सेल में दो टर्मिनल (+ धातु टोपी, - समतल चकती) होते हैं जो रासायनिक ऊर्जा से धारा देते हैं।",
+        "टॉर्च में दो या अधिक सेल श्रेणीक्रम में (+ से - मिलाकर) रखे जाते हैं ताकि वोल्टेज बढ़े।",
+        "स्विच को ON करने पर धातु की पत्ती परिपथ पूरा करती है और धारा सेल से बल्ब के तंतु से होकर लौटती है, जिससे बल्ब चमकता है।",
+        "बल्ब फ्यूज होने पर तंतु टूट जाता है और परिपथ खुल जाने से बल्ब नहीं जलता।",
+        "चालक (ताँबा, एल्यूमीनियम): धारा प्रवाहित करने वाले तार व स्विच के संपर्क हिस्से बनाने में उपयोग।",
+        "विद्युतरोधी (रबड़, प्लास्टिक): तारों के आवरण, स्विच के बाहरी केस और दस्तानों में सुरक्षा के लिए उपयोग।"
+      ],
+      "answerPointsEn": [
+        "An electric cell has two terminals (+ metal cap and - flat disc) converting chemical energy to electrical energy.",
+        "In a torch, two or more cells are placed in series (+ touching -) to provide higher voltage.",
+        "Sliding the switch ON bridges the gap with a metal strip, completing the closed path so current heats the bulb filament to glow.",
+        "If the filament breaks (fused bulb), the circuit opens and the bulb does not light up.",
+        "Conductors (copper, aluminium): used to make connecting wires and switch contacts that carry current.",
+        "Insulators (rubber, plastic): used for wire coatings, switch housings, and protective gloves to prevent electric shock."
+      ]
+    },
+    {
+      "id": "physics6-pb-l4",
+      "chapterId": 4,
+      "chapterTitle": "चुम्बकों के साथ मज़ा",
+      "chapterTitleEn": "Fun with Magnets",
+      "topicId": "physics6-4-t1",
+      "topicCode": "4.1.1",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "marks": 5,
+      "question": "चुम्बक के चार मुख्य गुण लिखिए। चुम्बकीय एवं अचुम्बकीय पदार्थों में अंतर बताते हुए एक लोहे की पट्टी को चुम्बक बनाने की स्पर्श विधि का वर्णन कीजिए।",
+      "questionEn": "Write four main properties of a magnet. Distinguish between magnetic and non-magnetic materials and describe the stroking method to magnetise an iron strip.",
+      "answer": "गुण 1 (आकर्षण): चुम्बक लोहा, निकिल, कोबाल्ट जैसे पदार्थों को आकर्षित करता है; ध्रुवों पर शक्ति सर्वाधिक होती है। गुण 2 (दिशात्मक): स्वतंत्र रूप से लटकाने पर चुम्बक सदैव उत्तर-दक्षिण दिशा में ठहरता है। गुण 3 (ध्रुव नियम): समान ध्रुव (N-N, S-S) प्रतिकर्षित करते हैं और विपरीत ध्रुव (N-S) आकर्षित करते हैं; ध्रुव सदैव जोड़े में रहते हैं। चुम्बकीय बनाम अचुम्बकीय: लोहा, निकिल, कोबाल्ट चुम्बक से आकर्षित होते हैं; लकड़ी, प्लास्टिक, ताँबा, काँच आकर्षित नहीं होते। स्पर्श विधि: लोहे की पट्टी मेज पर रखकर छड़ चुम्बक के एक ध्रुव को पट्टी के एक सिरे से दूसरे सिरे तक एक ही दिशा में रगड़ते हैं। अंतिम सिरे से चुम्बक को ऊपर उठाकर पुनः प्रारंभिक सिरे पर लाते हैं; इसे 30-40 बार दोहराने पर पट्टी चुम्बक बन जाती है।",
+      "answerEn": "Property 1 (Attraction): Magnets attract iron, nickel, and cobalt, with maximum strength at the two poles. Property 2 (Directive): A freely suspended magnet always aligns along the North-South direction. Property 3 (Pole law): Like poles repel and unlike poles attract; magnetic poles always exist in pairs. Magnetic vs non-magnetic: iron, nickel, and cobalt are attracted by magnets, whereas wood, plastic, copper, and glass are not. Stroking method: place an iron strip on a table and stroke it along its length in one direction using one pole of a bar magnet. Lift the magnet at the end, return to the starting end in the air, and repeat 30-40 times; the iron strip becomes magnetised.",
+      "answerPoints": [
+        "गुण 1 (आकर्षण): चुम्बक लोहा, निकिल, कोबाल्ट जैसे पदार्थों को आकर्षित करता है; ध्रुवों पर शक्ति सर्वाधिक होती है।",
+        "गुण 2 (दिशात्मक): स्वतंत्र रूप से लटकाने पर चुम्बक सदैव उत्तर-दक्षिण दिशा में ठहरता है।",
+        "गुण 3 (ध्रुव नियम): समान ध्रुव (N-N, S-S) प्रतिकर्षित करते हैं और विपरीत ध्रुव (N-S) आकर्षित करते हैं; ध्रुव सदैव जोड़े में रहते हैं।",
+        "चुम्बकीय बनाम अचुम्बकीय: लोहा, निकिल, कोबाल्ट चुम्बक से आकर्षित होते हैं; लकड़ी, प्लास्टिक, ताँबा, काँच आकर्षित नहीं होते।",
+        "स्पर्श विधि: लोहे की पट्टी मेज पर रखकर छड़ चुम्बक के एक ध्रुव को पट्टी के एक सिरे से दूसरे सिरे तक एक ही दिशा में रगड़ते हैं।",
+        "अंतिम सिरे से चुम्बक को ऊपर उठाकर पुनः प्रारंभिक सिरे पर लाते हैं; इसे 30-40 बार दोहराने पर पट्टी चुम्बक बन जाती है।"
+      ],
+      "answerPointsEn": [
+        "Property 1 (Attraction): Magnets attract iron, nickel, and cobalt, with maximum strength at the two poles.",
+        "Property 2 (Directive): A freely suspended magnet always aligns along the North-South direction.",
+        "Property 3 (Pole law): Like poles repel and unlike poles attract; magnetic poles always exist in pairs.",
+        "Magnetic vs non-magnetic: iron, nickel, and cobalt are attracted by magnets, whereas wood, plastic, copper, and glass are not.",
+        "Stroking method: place an iron strip on a table and stroke it along its length in one direction using one pole of a bar magnet.",
+        "Lift the magnet at the end, return to the starting end in the air, and repeat 30-40 times; the iron strip becomes magnetised."
+      ]
+    }
+  ]
+}

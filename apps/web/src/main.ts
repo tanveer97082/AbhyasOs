@@ -3854,20 +3854,21 @@ function renderAppInner(): void {
   // Bottom navigation: respects the guest preview scope and drops the Notices
   // tab (notices stay reachable from the top-bar bell / nav drawer).
   const guestTabTarget = authGateMod.getGuestPickerTargetTab();
-  const bottomNavTabs: Array<{ id: ActiveTab; ico: string; label: string }> = isGuestMode
+  const bottomNavTabs: Array<{ id: ActiveTab; ico: string; labelEn: string; labelHi: string }> = isGuestMode
     ? [
-        { id: 'dashboard', ico: '📊', label: 'Home' },
+        { id: 'dashboard', ico: '📊', labelEn: 'Home', labelHi: 'होम' },
         {
           id: guestTabTarget,
           ico: guestTabTarget === 'tests' ? '📝' : '📖',
-          label: guestTabTarget === 'tests' ? 'Tests' : 'Notes',
+          labelEn: guestTabTarget === 'tests' ? 'Tests' : 'Notes',
+          labelHi: guestTabTarget === 'tests' ? 'टेस्ट' : 'नोट्स',
         },
       ]
     : [
-        { id: 'dashboard', ico: '📊', label: 'Home' },
-        { id: 'notes', ico: '📖', label: 'Notes' },
-        { id: 'revision', ico: '⚡', label: 'Revise' },
-        { id: 'tests', ico: '📝', label: 'Tests' },
+        { id: 'dashboard', ico: '📊', labelEn: 'Home', labelHi: 'होम' },
+        { id: 'notes', ico: '📖', labelEn: 'Notes', labelHi: 'नोट्स' },
+        { id: 'revision', ico: '⚡', labelEn: 'Revise', labelHi: 'रिविज़न' },
+        { id: 'tests', ico: '📝', labelEn: 'Tests', labelHi: 'टेस्ट' },
       ];
 
   root.innerHTML = `
@@ -3898,7 +3899,7 @@ function renderAppInner(): void {
                 .map(
                   (bt) => `<button type="button" class="bottom-tab ${state.tab === bt.id ? 'active' : ''}" data-tab="${bt.id}">
                 <span class="tab-ico">${bt.ico}</span>
-                <span>${bt.label}</span>
+                <span>${ui(bt.labelEn, bt.labelHi)}</span>
               </button>`,
                 )
                 .join('')}

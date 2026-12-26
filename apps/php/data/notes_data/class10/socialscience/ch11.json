@@ -1,0 +1,1031 @@
+{
+  "id": 11,
+  "unitId": "sst10-u2",
+  "unitLabel": "इकाई II · भूगोल: समकालीन भारत-II",
+  "titleHindi": "विनिर्माण उद्योग",
+  "titleEnglish": "Manufacturing Industries",
+  "bsebMarksRange": "3–4 अंक",
+  "overview": "इस अध्याय में उद्योगों का वर्गीकरण और प्रमुख उद्योगों — सूती वस्त्र, चीनी, लौह-इस्पात और सूचना प्रौद्योगिकी — की स्थिति का वर्णन है। औद्योगिक विकास की समस्याएँ भी बताई गई हैं।",
+  "overviewEn": "This chapter describes classification of industries and position of major industries — cotton textiles, sugar, iron-steel and information technology. Problems of industrial development are also given.",
+  "keyPointGroups": [
+    {
+      "heading": "1. विनिर्माण उद्योग — मुख्य अवधारणाएँ",
+      "points": [
+        "विनिर्माण: कच्चे माल को प्रसंस्करण द्वारा तैयार उत्पादों में बदलने की प्रक्रिया।",
+        "सूती वस्त्र उद्योग: कपास से कपड़ा बनाने का सबसे बड़ा उद्योग जिसके प्रमुख केंद्र मुंबई और अहमदाबाद हैं।",
+        "चीनी उद्योग: गन्ने से चीनी बनाने का उद्योग उत्तर प्रदेश और महाराष्ट्र में केंद्रित है।",
+        "लौह-इस्पात उद्योग: अर्थव्यवस्था का आधारभूत उद्योग जिसके केंद्र जमशेदपुर, भिलाई और राउरकेला हैं।"
+      ]
+    },
+    {
+      "heading": "2. विनिर्माण उद्योग — प्रमुख तथ्य",
+      "points": [
+        "स्वामित्व के आधार पर वर्गीकरण: उद्योगों का सार्वजनिक, निजी और संयुक्त क्षेत्र में वर्गीकरण।",
+        "जनपद उद्योग: घरेलू स्तर पर हाथ से चलने वाले लघु उद्योग जैसे हथकरघा और हस्तशिल्प।",
+        "प्रदूषण नियंत्रण: उद्योगों से होने वाले जल और वायु प्रदूषण की रोकथाम के उपाय।",
+        "औद्योगिक अवस्थिति: उद्योग स्थापित करने के लिए कच्चा माल, बाज़ार, शक्ति और परिवहन जैसे कारक।"
+      ]
+    },
+    {
+      "heading": "3. उद्योगों का वर्गीकरण एवं स्थान निर्धारण",
+      "points": [
+        "उद्योग कच्चे माल, भूमिका, पूँजी-श्रम और स्वामित्व के आधार पर वर्गीकृत होते हैं।",
+        "सूती वस्त्र उद्योग मुंबई व अहमदाबाद में; चीनी उद्योग गन्ना क्षेत्रों (उत्तर प्रदेश, महाराष्ट्र) में; लौह-इस्पात जमशेदपुर, भिलाई, राउरकेला आदि में।",
+        "उद्योग की स्थिति कच्चा माल, बाज़ार, जल, शक्ति, परिवहन, पूँजी और श्रम पर निर्भर करती है।",
+        "आधारभूत उद्योग (लौह-इस्पात) अन्य उद्योगों के लिए आधार बनते हैं; उपभोक्ता उद्योग अंतिम वस्तुएँ बनाते हैं।",
+        "औद्योगिक प्रदूषण (जल, वायु, भूमि, ध्वनि) को फिल्टर, पुनश्चक्रण और स्थान-नियोजन से कम किया जाता है।",
+        "सूचना प्रौद्योगिकी उद्योग बेंगलुरु, हैदराबाद और चेन्नई जैसे शहरों में केंद्रित है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Manufacturing Industries — Key Concepts",
+      "points": [
+        "Manufacturing: The process of converting raw materials into finished products through processing.",
+        "Cotton Textile Industry: The largest industry of making cloth from cotton with major centres at Mumbai and Ahmedabad.",
+        "Sugar Industry: The industry of making sugar from sugarcane concentrated in Uttar Pradesh and Maharashtra.",
+        "Iron-Steel Industry: The basic industry of the economy with centres at Jamshedpur, Bhilai and Rourkela."
+      ]
+    },
+    {
+      "heading": "2. Manufacturing Industries — Important Facts",
+      "points": [
+        "Classification by Ownership: Classification of industries into public, private and joint sectors.",
+        "Cottage Industries: Small home-based industries run by hand such as handloom and handicrafts.",
+        "Pollution Control: Measures to check water and air pollution from industries.",
+        "Industrial Location: Factors like raw material, market, power and transport for siting industries."
+      ]
+    },
+    {
+      "heading": "3. Classification of Industries and Siting",
+      "points": [
+        "Industries are classified by raw material, role, capital-labour and ownership.",
+        "Cotton textiles in Mumbai and Ahmedabad; sugar in cane areas (Uttar Pradesh, Maharashtra); iron and steel in Jamshedpur, Bhilai, Rourkela and others.",
+        "The location of an industry depends on raw material, market, water, power, transport, capital and labour.",
+        "Basic industries (iron and steel) form the base for other industries; consumer industries make final goods.",
+        "Industrial pollution (water, air, land, noise) is reduced by filters, recycling and proper siting.",
+        "The IT industry is concentrated in cities such as Bengaluru, Hyderabad and Chennai."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "विनिर्माण",
+      "englishTerm": "Manufacturing",
+      "definition": "कच्चे माल को प्रसंस्करण द्वारा तैयार उत्पादों में बदलने की प्रक्रिया।"
+    },
+    {
+      "term": "सूती वस्त्र उद्योग",
+      "englishTerm": "Cotton Textile Industry",
+      "definition": "कपास से कपड़ा बनाने का सबसे बड़ा उद्योग जिसके प्रमुख केंद्र मुंबई और अहमदाबाद हैं।"
+    },
+    {
+      "term": "चीनी उद्योग",
+      "englishTerm": "Sugar Industry",
+      "definition": "गन्ने से चीनी बनाने का उद्योग उत्तर प्रदेश और महाराष्ट्र में केंद्रित है।"
+    },
+    {
+      "term": "लौह-इस्पात उद्योग",
+      "englishTerm": "Iron-Steel Industry",
+      "definition": "अर्थव्यवस्था का आधारभूत उद्योग जिसके केंद्र जमशेदपुर, भिलाई और राउरकेला हैं।"
+    }
+  ],
+  "table": {
+    "title": "विनिर्माण उद्योग — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "विनिर्माण",
+        "कच्चे माल को प्रसंस्करण द्वारा तैयार उत्पादों में बदलने की प्रक्रिया।"
+      ],
+      [
+        "सूती वस्त्र उद्योग",
+        "कपास से कपड़ा बनाने का सबसे बड़ा उद्योग जिसके प्रमुख केंद्र मुंबई और अहमदाबाद हैं।"
+      ],
+      [
+        "चीनी उद्योग",
+        "गन्ने से चीनी बनाने का उद्योग उत्तर प्रदेश और महाराष्ट्र में केंद्रित है।"
+      ],
+      [
+        "लौह-इस्पात उद्योग",
+        "अर्थव्यवस्था का आधारभूत उद्योग जिसके केंद्र जमशेदपुर, भिलाई और राउरकेला हैं।"
+      ],
+      [
+        "स्वामित्व के आधार पर वर्गीकरण",
+        "उद्योगों का सार्वजनिक, निजी और संयुक्त क्षेत्र में वर्गीकरण।"
+      ],
+      [
+        "जनपद उद्योग",
+        "घरेलू स्तर पर हाथ से चलने वाले लघु उद्योग जैसे हथकरघा और हस्तशिल्प।"
+      ],
+      [
+        "प्रदूषण नियंत्रण",
+        "उद्योगों से होने वाले जल और वायु प्रदूषण की रोकथाम के उपाय।"
+      ],
+      [
+        "औद्योगिक अवस्थिति",
+        "उद्योग स्थापित करने के लिए कच्चा माल, बाज़ार, शक्ति और परिवहन जैसे कारक।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Manufacturing Industries — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Manufacturing",
+        "The process of converting raw materials into finished products through processing."
+      ],
+      [
+        "Cotton Textile Industry",
+        "The largest industry of making cloth from cotton with major centres at Mumbai and Ahmedabad."
+      ],
+      [
+        "Sugar Industry",
+        "The industry of making sugar from sugarcane concentrated in Uttar Pradesh and Maharashtra."
+      ],
+      [
+        "Iron-Steel Industry",
+        "The basic industry of the economy with centres at Jamshedpur, Bhilai and Rourkela."
+      ],
+      [
+        "Classification by Ownership",
+        "Classification of industries into public, private and joint sectors."
+      ],
+      [
+        "Cottage Industries",
+        "Small home-based industries run by hand such as handloom and handicrafts."
+      ],
+      [
+        "Pollution Control",
+        "Measures to check water and air pollution from industries."
+      ],
+      [
+        "Industrial Location",
+        "Factors like raw material, market, power and transport for siting industries."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "कच्चे माल को प्रसंस्करण द्वारा तैयार उत्पादों में बदलने की प्रक्रिया।",
+    "कपास से कपड़ा बनाने का सबसे बड़ा उद्योग जिसके प्रमुख केंद्र मुंबई और अहमदाबाद हैं।",
+    "गन्ने से चीनी बनाने का उद्योग उत्तर प्रदेश और महाराष्ट्र में केंद्रित है।",
+    "अर्थव्यवस्था का आधारभूत उद्योग जिसके केंद्र जमशेदपुर, भिलाई और राउरकेला हैं।",
+    "उद्योगों का सार्वजनिक, निजी और संयुक्त क्षेत्र में वर्गीकरण।",
+    "घरेलू स्तर पर हाथ से चलने वाले लघु उद्योग जैसे हथकरघा और हस्तशिल्प।",
+    "उद्योगों से होने वाले जल और वायु प्रदूषण की रोकथाम के उपाय।",
+    "उद्योग स्थापित करने के लिए कच्चा माल, बाज़ार, शक्ति और परिवहन जैसे कारक।",
+    "लौह-इस्पात उद्योग के प्रमुख केंद्र जमशेदपुर, भिलाई और राउरकेला हैं।",
+    "सूती वस्त्र उद्योग मुंबई और अहमदाबाद में विकसित हुआ; कपास, जलवायु और बंदरगाह कारक थे।",
+    "औद्योगिक प्रदूषण को कम करने के लिए फिल्टर, जल के पुनश्चक्रण और उद्योगों के समुचित स्थान-नियोजन की आवश्यकता है।"
+  ],
+  "importantFactsEn": [
+    "The process of converting raw materials into finished products through processing.",
+    "The largest industry of making cloth from cotton with major centres at Mumbai and Ahmedabad.",
+    "The industry of making sugar from sugarcane concentrated in Uttar Pradesh and Maharashtra.",
+    "The basic industry of the economy with centres at Jamshedpur, Bhilai and Rourkela.",
+    "Classification of industries into public, private and joint sectors.",
+    "Small home-based industries run by hand such as handloom and handicrafts.",
+    "Measures to check water and air pollution from industries.",
+    "Factors like raw material, market, power and transport for siting industries.",
+    "Major iron and steel centres are Jamshedpur, Bhilai and Rourkela.",
+    "The cotton textile industry grew in Mumbai and Ahmedabad; cotton, climate and ports were factors.",
+    "Cutting industrial pollution needs filters, water recycling and proper siting of industries."
+  ],
+  "mcqs": [
+    {
+      "id": "socialscience10-ch11-m1",
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "topicId": "socialscience10-11-t2",
+      "subTopicId": "socialscience10-11-t2-s2",
+      "topicCode": "11.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "निम्नलिखित में से कौन-सा उद्योग चूना पत्थर को कच्चे माल के रूप में प्रयुक्त करता है?",
+      "questionEn": "Which one of the following industries uses limestone as a raw material?",
+      "options": [
+        "एल्युमिनियम",
+        "सीमेंट",
+        "चीनी",
+        "पटसन"
+      ],
+      "optionsEn": [
+        "Aluminium",
+        "Cement",
+        "Sugar",
+        "Jute"
+      ],
+      "correctIndex": 1,
+      "explanation": "सीमेंट उद्योग को भारी व स्थूल कच्चे माल जैसे चूना पत्थर, सिलिका और जिप्सम की आवश्यकता होती है।",
+      "explanationEn": "The cement industry requires bulky and heavy raw materials like limestone, silica and gypsum."
+    },
+    {
+      "id": "socialscience10-ch11-m2",
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "topicId": "socialscience10-11-t2",
+      "subTopicId": "socialscience10-11-t2-s1",
+      "topicCode": "11.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "निम्नलिखित में से कौन-सी एजेंसी सार्वजनिक क्षेत्र में स्टील को बाजार में उपलब्ध कराती है?",
+      "questionEn": "Which one of the following agencies markets steel for the public sector plants?",
+      "options": [
+        "HAIL",
+        "TATA Steel",
+        "SAIL",
+        "MNCC"
+      ],
+      "optionsEn": [
+        "HAIL",
+        "TATA Steel",
+        "SAIL",
+        "MNCC"
+      ],
+      "correctIndex": 2,
+      "explanation": "सार्वजनिक क्षेत्र के लगभग सभी इस्पात कारखाने अपने इस्पात को स्टील अथॉरिटी ऑफ इंडिया लिमिटेड (SAIL) के माध्यम से बेचते हैं।",
+      "explanationEn": "All public sector undertakings market their steel through the Steel Authority of India Ltd. (SAIL)."
+    },
+    {
+      "id": "socialscience10-ch11-m3",
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "topicId": "socialscience10-11-t2",
+      "subTopicId": "socialscience10-11-t2-s2",
+      "topicCode": "11.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "निम्नलिखित में से कौन-सा उद्योग बॉक्साइट को कच्चे माल के रूप में प्रयोग करता है?",
+      "questionEn": "Which one of the following industries uses bauxite as a raw material?",
+      "options": [
+        "एल्युमिनियम प्रगलन",
+        "सीमेंट",
+        "कागज",
+        "स्टील"
+      ],
+      "optionsEn": [
+        "Aluminium Smelting",
+        "Cement",
+        "Paper",
+        "Steel"
+      ],
+      "correctIndex": 0,
+      "explanation": "एल्युमिनियम प्रगलन उद्योग में कच्चे माल के रूप में भारी व गहरे लाल रंग की चट्टान \"बॉक्साइट\" का उपयोग होता है।",
+      "explanationEn": "Aluminium smelting uses bauxite, a very bulky, dark reddish coloured rock, as its raw material."
+    },
+    {
+      "id": "socialscience10-ch11-m4",
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "topicId": "socialscience10-11-t2",
+      "subTopicId": "socialscience10-11-t2-s4",
+      "topicCode": "11.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "निम्नलिखित में से कौन-सा उद्योग दूरभाष, कंप्यूटर आदि संयंत्र निर्मित करता है?",
+      "questionEn": "Which one of the following industries manufactures telephones, computer, etc.?",
+      "options": [
+        "स्टील",
+        "एल्युमिनियम प्रगलन",
+        "सूचना प्रौद्योगिकी",
+        "इलेक्ट्रॉनिक"
+      ],
+      "optionsEn": [
+        "Steel",
+        "Aluminium Smelting",
+        "Information Technology",
+        "Electronic"
+      ],
+      "correctIndex": 3,
+      "explanation": "इलेक्ट्रॉनिक उद्योग के अंतर्गत ट्रांजिस्टर, टेलीविजन, टेलीफोन, सेल्यूलर टेलीकॉम, रडार व कंप्यूटर जैसे संयंत्र निर्मित होते हैं (बेंगलुरु इलेक्ट्रॉनिक राजधानी है)।",
+      "explanationEn": "The electronic industry covers products ranging from transistor sets to television, telephones, cellular telecom, radars and computers."
+    },
+    {
+      "id": "socialscience10-ch11-m5",
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "topicId": "socialscience10-11-t1",
+      "subTopicId": "socialscience10-11-t1-s2",
+      "topicCode": "11.1",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": "Board Practice",
+      "questionType": "mcq",
+      "question": "भारत में पहला सफल आधुनिक सूती वस्त्र उद्योग कारखाना वर्ष 1854 में कहाँ लगाया गया था?",
+      "questionEn": "Where was the first successful modern cotton textile mill established in India in 1854?",
+      "options": [
+        "मुंबई",
+        "कोलकाता",
+        "अहमदाबाद",
+        "सूरत"
+      ],
+      "optionsEn": [
+        "Mumbai",
+        "Kolkata",
+        "Ahmedabad",
+        "Surat"
+      ],
+      "correctIndex": 0,
+      "explanation": "भारत में पहला सफल सूती वस्त्र मिल वर्ष 1854 में मुंबई में लगाया गया था।",
+      "explanationEn": "The first successful textile mill in India was established in Mumbai in 1854."
+    },
+    {
+      "id": "socialscience10-ch11-m6",
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "topicId": "socialscience10-11-t1",
+      "subTopicId": "socialscience10-11-t1-s4",
+      "topicCode": "11.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT Exemplar",
+      "questionType": "mcq",
+      "question": "इस्पात निर्माण में लौह अयस्क, कोकिंग कोल तथा चूना पत्थर का लगभग अनुपात क्या होता है?",
+      "questionEn": "What is the approximate ratio of iron ore, coking coal and limestone required to manufacture steel?",
+      "options": [
+        "2 : 4 : 1",
+        "4 : 2 : 1",
+        "1 : 2 : 4",
+        "3 : 3 : 1"
+      ],
+      "optionsEn": [
+        "2 : 4 : 1",
+        "4 : 2 : 1",
+        "1 : 2 : 4",
+        "3 : 3 : 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "लौह-इस्पात उद्योग में लौह अयस्क, कोकिंग कोल और चूना पत्थर का अनुपात लगभग 4 : 2 : 1 होता है।",
+      "explanationEn": "Iron ore, coking coal and limestone are required in the ratio of approximately 4 : 2 : 1 to manufacture steel."
+    },
+    {
+      "id": "socialscience10-ch11-m7",
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "topicId": "socialscience10-11-t2",
+      "subTopicId": "socialscience10-11-t2-s1",
+      "topicCode": "11.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "mcq",
+      "question": "ऑयल इंडिया लिमिटेड (OIL) स्वामित्व के आधार पर किस प्रकार के उद्योग का उदाहरण है?",
+      "questionEn": "Oil India Ltd. (OIL) is an example of which type of industry on the basis of ownership?",
+      "options": [
+        "सार्वजनिक क्षेत्र",
+        "निजी क्षेत्र",
+        "संयुक्त क्षेत्र",
+        "सहकारी क्षेत्र"
+      ],
+      "optionsEn": [
+        "Public sector",
+        "Private sector",
+        "Joint sector",
+        "Cooperative sector"
+      ],
+      "correctIndex": 2,
+      "explanation": "संयुक्त क्षेत्र के उद्योग राज्य सरकार और निजी क्षेत्र के संयुक्त प्रयास से चलाए जाते हैं, जैसे ऑयल इंडिया लिमिटेड (OIL)।",
+      "explanationEn": "Joint sector industries are jointly run by the state and individuals or a group of individuals, such as Oil India Ltd. (OIL)."
+    },
+    {
+      "id": "socialscience10-ch11-m8",
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "topicId": "socialscience10-11-t2",
+      "subTopicId": "socialscience10-11-t2-s4",
+      "topicCode": "11.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "mcq",
+      "question": "निम्नलिखित में से किस भारतीय शहर को \"भारत की इलेक्ट्रॉनिक राजधानी\" के रूप में जाना जाता है?",
+      "questionEn": "Which Indian city has emerged as the \"electronic capital of India\"?",
+      "options": [
+        "पुणे",
+        "हैदराबाद",
+        "चेन्नई",
+        "बेंगलुरु"
+      ],
+      "optionsEn": [
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "Bengaluru"
+      ],
+      "correctIndex": 3,
+      "explanation": "बेंगलुरु भारत की इलेक्ट्रॉनिक राजधानी के रूप में उभरा है और सॉफ्टवेयर टेक्नोलॉजी पार्क का प्रमुख केंद्र है।",
+      "explanationEn": "Bengaluru has emerged as the electronic capital of India and a major hub for the IT industry."
+    },
+    {
+      "id": "socialscience10-ch11-m9",
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "topicId": "socialscience10-11-t1",
+      "subTopicId": "socialscience10-11-t1-s1",
+      "topicCode": "11.1",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": "Board Practice",
+      "questionType": "mcq",
+      "question": "भारत का पहला पटसन (जूट) उद्योग वर्ष 1855 में कोलकाता के पास किस स्थान पर लगाया गया था?",
+      "questionEn": "Where near Kolkata was the first jute mill set up in India in 1855?",
+      "options": [
+        "रिशरा",
+        "दुर्गापुर",
+        "रानीगंज",
+        "बरनपुर"
+      ],
+      "optionsEn": [
+        "Rishra",
+        "Durgapur",
+        "Raniganj",
+        "Burnpur"
+      ],
+      "correctIndex": 0,
+      "explanation": "भारत का पहला पटसन उद्योग कोलकाता के निकट रिशरा में वर्ष 1855 में लगाया गया था।",
+      "explanationEn": "The first jute mill was set up near Kolkata in 1855 at Rishra."
+    },
+    {
+      "id": "socialscience10-ch11-m10",
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "topicId": "socialscience10-11-t1",
+      "subTopicId": "socialscience10-11-t1-s3",
+      "topicCode": "11.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "statement",
+      "question": "भारत के चीनी उद्योग के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. चीनी उत्पादन में भारत विश्व में दूसरे स्थान पर है, लेकिन गुड़ और खांडसारी के उत्पादन में इसका स्थान प्रथम है।\n2. हाल के वर्षों में चीनी मिलें दक्षिणी और पश्चिमी राज्यों (विशेषकर महाराष्ट्र) की ओर स्थानांतरित हो रही हैं।\nसही कथन चुनिए:",
+      "questionEn": "Consider the following statements regarding India's sugar industry:\n1. India stands second as a world producer of sugar but occupies the first place in production of gur and khandsari.\n2. In recent years, sugar mills have tended to shift to southern and western states, especially Maharashtra.\nSelect the correct option:",
+      "options": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "optionsEn": [
+        "Only 1",
+        "Only 2",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "भारत चीनी में द्वितीय व गुड़-खांडसारी में प्रथम है, और अधिक सुक्रोज़, ठंडी जलवायु व सफल सहकारिता के कारण मिलें महाराष्ट्र व दक्षिण की ओर बढ़ रही हैं।",
+      "explanationEn": "India ranks second in sugar and first in gur/khandsari, and mills are shifting to Maharashtra/southern states due to higher sucrose, cooler climate and successful cooperatives."
+    },
+    {
+      "id": "socialscience10-ch11-m11",
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "topicId": "socialscience10-11-t2",
+      "subTopicId": "socialscience10-11-t2-s3",
+      "topicCode": "11.2",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "statement",
+      "question": "औद्योगिक जल प्रदूषण नियंत्रण से संबंधित निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+      "questionEn": "Which of the following statements regarding control of industrial water pollution is INCORRECT?",
+      "options": [
+        "विभिन्न प्रक्रियाओं में जल का न्यूनतम उपयोग कर उसका दो या अधिक उत्तरोत्तर अवस्थाओं में पुनर्चक्रण करना चाहिए",
+        "कारखानों से निकलने वाले गर्म जल को बिना ठंडा किए सीधे नदियों में बहा देना चाहिए",
+        "जल की आवश्यकता पूर्ति हेतु वर्षा जल संग्रहण किया जाना चाहिए",
+        "नदियों व तालाबों में छोड़ने से पहले अपशिष्ट का तीन चरणों में शोधन आवश्यक है"
+      ],
+      "optionsEn": [
+        "Minimising water use by reusing and recycling it in two or more successive stages",
+        "Hot water from factories should be drained directly into rivers without cooling",
+        "Harvesting of rainwater to meet water requirements",
+        "Treating hot water and effluents in three phases before releasing them in rivers and ponds"
+      ],
+      "correctIndex": 1,
+      "explanation": "गर्म जल को बिना ठंडा किए नदियों में बहाने से तापीय प्रदूषण होता है जो जलीय जीवन को नष्ट करता है; इसे ठंडा व शोधित करके ही विसर्जित करना चाहिए।",
+      "explanationEn": "Discharging hot water untreated into rivers causes thermal pollution harming aquatic life; it must be cooled and treated first."
+    },
+    {
+      "id": "socialscience10-ch11-m12",
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "topicId": "socialscience10-11-t1",
+      "subTopicId": "socialscience10-11-t1-s3",
+      "topicCode": "11.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "statement",
+      "question": "स्वामित्व और भूमिका के आधार पर उद्योगों के निम्नलिखित कथनों की जाँच कीजिए:\n1. सहकारी क्षेत्र के उद्योगों का स्वामित्व कच्चे माल की पूर्ति करने वाले उत्पादकों, श्रमिकों या दोनों के हाथों में होता है (जैसे महाराष्ट्र के चीनी उद्योग)।\n2. भारत में उर्वरक उद्योग अपनी संपूर्ण आवश्यकता के लिए पोटाश देश में ही उत्पादित करता है।\nसही विकल्प चुनिए:",
+      "questionEn": "Examine the following statements:\n1. Cooperative sector industries are owned and operated by producers or suppliers of raw materials, workers or both (e.g., Maharashtra sugar industry).\n2. India produces all its potash requirement domestically for the fertiliser industry.\nChoose the correct option:",
+      "options": [
+        "केवल 1 सही है",
+        "केवल 2 सही है",
+        "1 और 2 दोनों सही हैं",
+        "दोनों गलत हैं"
+      ],
+      "optionsEn": [
+        "Only 1 is correct",
+        "Only 2 is correct",
+        "Both 1 and 2 are correct",
+        "Both are wrong"
+      ],
+      "correctIndex": 0,
+      "explanation": "कथन 1 सत्य है, परंतु भारत में वाणिज्यिक प्रयोग योग्य पोटाश के भंडार नहीं हैं—यह पूर्णतः आयात किया जाता है। अतः केवल 1 सही है।",
+      "explanationEn": "Statement 1 is correct, whereas India has no reserves of commercially usable potash/potassium compounds and imports all of it. Only 1 is correct."
+    },
+    {
+      "id": "socialscience10-ch11-m13",
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "topicId": "socialscience10-11-t1",
+      "subTopicId": "socialscience10-11-t1-s4",
+      "topicCode": "11.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "vvi",
+      "year": "Board Practice",
+      "questionType": "assertion-reason",
+      "question": "अभिकथन (A): भारत में अधिकांश लौह तथा इस्पात संयंत्र छोटानागपुर के पठारी क्षेत्र में केंद्रित हैं।\nकारण (R): इस क्षेत्र में लौह अयस्क की कम लागत, उच्च कोटि के कच्चे माल की निकटता, सस्ते श्रमिक और स्थानीय बाजार में माँग की अपार संभावनाएँ उपलब्ध हैं।\nसही विकल्प चुनिए:",
+      "questionEn": "Assertion (A): The Chota Nagpur plateau region has the maximum concentration of iron and steel industries in India.\nReason (R): This region offers low cost of iron ore, high-grade raw materials in proximity, cheap labour and vast growth potential in the home market.\nChoose the correct option:",
+      "options": [
+        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+        "A सत्य है किंतु R असत्य है",
+        "A असत्य है किंतु R सत्य है",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है"
+      ],
+      "optionsEn": [
+        "Both A and R are true but R is not the explanation of A",
+        "A is true but R is false",
+        "A is false but R is true",
+        "Both A and R are true and R is the correct explanation of A"
+      ],
+      "correctIndex": 3,
+      "explanation": "छोटानागपुर पठार में लौह अयस्क, कोयला, चूना पत्थर, सस्ता श्रम व बाजार के सापेक्षिक लाभ होने के कारण ही यहाँ सर्वाधिक इस्पात संयंत्र केंद्रित हैं।",
+      "explanationEn": "Relative advantages of low-cost iron ore, proximate raw materials, cheap labour and domestic market directly explain why Chota Nagpur hosts most steel plants."
+    },
+    {
+      "id": "socialscience10-ch11-m14",
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "topicId": "socialscience10-11-t1",
+      "subTopicId": "socialscience10-11-t1-s1",
+      "topicCode": "11.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "assertion-reason",
+      "question": "अभिकथन (A): विनिर्माण उद्योगों का विकास किसी देश की आर्थिक शक्ति का प्रमुख मापक माना जाता है।\nकारण (R): विनिर्माण कृषि के आधुनिकीकरण में सहायक है, द्वितीयक-तृतीयक रोजगार पैदा करता है और निर्यात से विदेशी मुद्रा अर्जित करता है।\nसही विकल्प चुनिए:",
+      "questionEn": "Assertion (A): The development of manufacturing industries is considered a measure of a country's economic strength.\nReason (R): Manufacturing helps modernise agriculture, creates jobs in secondary and tertiary sectors and earns foreign exchange through exports.\nChoose the correct option:",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+        "A सत्य है किंतु R असत्य है",
+        "A असत्य है किंतु R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "विनिर्माण कृषि पर निर्भरता घटाकर रोजगार, निर्यात व समृद्धि लाता है, इसलिए यह आर्थिक शक्ति का मापक है। A व R दोनों सत्य हैं और R सही व्याख्या है।",
+      "explanationEn": "Manufacturing reduces over-dependence on agriculture, creates jobs and earns forex via exports, which explains why it measures economic strength."
+    },
+    {
+      "id": "socialscience10-ch11-m15",
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "topicId": "socialscience10-11-t1",
+      "subTopicId": "socialscience10-11-t1-s2",
+      "topicCode": "11.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "case-based",
+      "question": "केस-आधारित प्रश्न: \"पश्चिम बंगाल में एक नदी के किनारे 98 किमी लंबी और 3 किमी चौड़ी संकीर्ण पेटी में भारत की अधिकांश पटसन मिलें स्थित हैं। यहाँ सस्ता जल परिवहन, कच्चे माल की निकटता, प्रचुर जल और एक बड़े पत्तन नगर की बैंकिंग व बीमा सुविधाएँ उपलब्ध हैं।\" यह किस नदी की पेटी है?",
+      "questionEn": "Case-based Question: \"Most of India's jute mills are located in a narrow belt 98 km long and 3 km wide along a river in West Bengal, offering cheap water transport, proximity to raw jute, abundant water and banking/port facilities.\" Identify this river.",
+      "options": [
+        "दामोदर नदी",
+        "हुगली नदी",
+        "कोसी नदी",
+        "ब्रह्मपुत्र नदी"
+      ],
+      "optionsEn": [
+        "Damodar river",
+        "Hugli river",
+        "Kosi river",
+        "Brahmaputra river"
+      ],
+      "correctIndex": 1,
+      "explanation": "पश्चिम बंगाल में अधिकांश जूट मिलें हुगली नदी के तट पर 98 किमी लंबी और 3 किमी चौड़ी संकीर्ण पेटी में स्थित हैं।",
+      "explanationEn": "Most jute mills in West Bengal are concentrated in a narrow 98 km × 3 km belt along the banks of the Hugli river."
+    },
+    {
+      "id": "socialscience10-ch11-m16",
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "topicId": "socialscience10-11-t2",
+      "subTopicId": "socialscience10-11-t2-s3",
+      "topicCode": "11.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "case-based",
+      "question": "केस-आधारित प्रश्न: \"भारत की एक प्रमुख विद्युत कंपनी ने पर्यावरण प्रबंधन तंत्र के लिए ISO 14001 प्रमाणन प्राप्त किया है। यह राख के अधिकतम उपयोग द्वारा अपशिष्ट कम करती है और हरित पट्टी विकसित करती है।\" यह कौन-सा निगम है?",
+      "questionEn": "Case-based Question: \"A major power-providing corporation in India holds ISO 14001 certification for EMS, minimises waste via maximum ash utilisation and nurtures green belts.\" Identify this corporation.",
+      "options": [
+        "SAIL",
+        "BHEL",
+        "NTPC",
+        "OIL"
+      ],
+      "optionsEn": [
+        "SAIL",
+        "BHEL",
+        "NTPC",
+        "OIL"
+      ],
+      "correctIndex": 2,
+      "explanation": "NTPC भारत में विद्युत प्रदान करने वाला प्रमुख निगम है जिसके पास पर्यावरण प्रबंधन तंत्र (EMS) 14001 के लिए ISO प्रमाणन है।",
+      "explanationEn": "NTPC is the major power-providing corporation in India with ISO certification for EMS (Environment Management System) 14001."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "socialscience10-ch11-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-11-t1",
+      "topicCode": "11.1",
+      "subTopicId": "socialscience10-11-t1-s1",
+      "question": "विनिर्माण क्या है? इसे किसी देश के आर्थिक विकास की रीढ़ क्यों माना जाता है?",
+      "questionEn": "What is manufacturing? Why is it considered the backbone of economic development?",
+      "answer": "कच्चे माल को मूल्यवान उत्पाद में परिवर्तित कर अधिक मात्रा में वस्तुओं का उत्पादन विनिर्माण है। यह कृषि के आधुनिकीकरण, द्वितीयक-तृतीयक रोजगार सृजन तथा निर्मित वस्तुओं के निर्यात से विदेशी मुद्रा अर्जन द्वारा देश को समृद्ध करता है।",
+      "answerEn": "Manufacturing is production of goods in large quantities after processing raw materials into more valuable products. It modernises agriculture, generates secondary/tertiary jobs, reduces poverty and earns foreign exchange through exports.",
+      "answerPoints": [
+        "परिभाषा: कच्चे माल को प्रसंस्करण द्वारा अधिक मूल्यवान तैयार माल में बदलना (द्वितीयक क्रिया)।",
+        "महत्व: कृषि पर जनसंख्या निर्भरता घटाकर रोजगार देना, क्षेत्रीय असमानता कम करना व निर्यात से विदेशी मुद्रा कमाना।"
+      ],
+      "answerPointsEn": [
+        "Definition: Processing raw materials into higher-value goods in large quantities.",
+        "Importance: Creates non-farm jobs, reduces regional disparities and earns foreign exchange via exports."
+      ]
+    },
+    {
+      "id": "socialscience10-ch11-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-11-t2",
+      "topicCode": "11.2",
+      "subTopicId": "socialscience10-11-t2-s2",
+      "question": "आधारभूत उद्योग क्या है? दो उदाहरण सहित समझाइए।",
+      "questionEn": "What are basic industries? Explain with two examples.",
+      "answer": "वे उद्योग जिनके उत्पाद या कच्चे माल पर अन्य उद्योग निर्भर रहते हैं, आधारभूत उद्योग कहलाते हैं—जैसे लोहा तथा इस्पात उद्योग और ताँबा व एल्युमिनियम प्रगलन उद्योग।",
+      "answerEn": "Basic or key industries are those which supply their products as raw materials to manufacture other goods—for example, iron and steel, and copper/aluminium smelting.",
+      "answerPoints": [
+        "ये उद्योग अन्य भारी, मध्यम व हल्के उद्योगों को मशीनरी और बुनियादी धातु/रसायन कच्चा माल उपलब्ध कराते हैं।",
+        "उदाहरण: लौह-इस्पात उद्योग, ताँबा प्रगलन और एल्युमिनियम प्रगलन उद्योग।"
+      ],
+      "answerPointsEn": [
+        "They supply essential raw materials and machinery inputs to other heavy, medium and light industries.",
+        "Examples: Iron and steel industry, copper smelting and aluminium smelting."
+      ]
+    },
+    {
+      "id": "socialscience10-ch11-s3",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-11-t2",
+      "topicCode": "11.2",
+      "subTopicId": "socialscience10-11-t2-s4",
+      "question": "उद्योगों की अवस्थिति को प्रभावित करने वाले तीन भौतिक और तीन मानवीय कारक बताइए।",
+      "questionEn": "Name any three physical factors and three human factors for the location of an industry.",
+      "answer": "भौतिक कारक: कच्चे माल की उपलब्धता, ऊर्जा संसाधन व अनुकूल जलवायु/जल स्रोत। मानवीय कारक: सस्ता व कुशल श्रम, पूँजी व बैंकिंग सुविधाएँ तथा बाजार व परिवहन नेटवर्क।",
+      "answerEn": "Physical factors: Availability of raw materials, power/energy resources and water/favourable climate. Human factors: Cheap/skilled labour, capital and banking, and market/transport facilities.",
+      "answerPoints": [
+        "तीन भौतिक कारक: (1) कच्चे माल की उपलब्धता, (2) ऊर्जा/शक्ति के साधन, (3) जल स्रोत व अनुकूल जलवायु।",
+        "तीन मानवीय कारक: (1) सस्ते व कुशल श्रमिक, (2) पूँजी, बैंकिंग व बीमा, (3) बाजार और परिवहन संचार।"
+      ],
+      "answerPointsEn": [
+        "Three physical factors: (1) Availability of raw materials, (2) Power/energy sources, (3) Water and suitable climate.",
+        "Three human factors: (1) Labour, (2) Capital and banking services, (3) Markets and transport."
+      ]
+    },
+    {
+      "id": "socialscience10-ch11-s4",
+      "year": "NCERT Exemplar",
+      "marks": 2,
+      "topicId": "socialscience10-11-t1",
+      "topicCode": "11.1",
+      "subTopicId": "socialscience10-11-t1-s3",
+      "question": "चीनी मिलें हाल के वर्षों में दक्षिणी और पश्चिमी राज्यों (विशेषकर महाराष्ट्र) की ओर क्यों स्थानांतरित हो रही हैं?",
+      "questionEn": "Why are sugar mills shifting toward southern and western states, especially Maharashtra, in recent years?",
+      "answer": "महाराष्ट्र और दक्षिणी राज्यों के गन्ने में सुक्रोज़ की मात्रा अधिक होती है, ठंडी जलवायु के कारण पेराई का मौसम लंबा रहता है तथा वहाँ सहकारी समितियाँ अधिक सफल हैं।",
+      "answerEn": "Cane produced in Maharashtra and southern states has higher sucrose content, a cooler climate ensures a longer crushing season, and cooperatives are more successful there.",
+      "answerPoints": [
+        "यहाँ के गन्ने में सुक्रोज़ की मात्रा उत्तरी राज्यों की तुलना में अधिक होती है।",
+        "अपेक्षाकृत ठंडी जलवायु से पेराई का मौसम लंबा चलता है तथा सहकारी समितियाँ अधिक सफल हैं।"
+      ],
+      "answerPointsEn": [
+        "Sugarcane grown there has higher sucrose content.",
+        "Cooler climate ensures a longer crushing season and cooperative mills perform much better."
+      ]
+    },
+    {
+      "id": "socialscience10-ch11-s5",
+      "year": "Board Practice",
+      "marks": 2,
+      "topicId": "socialscience10-11-t2",
+      "topicCode": "11.2",
+      "subTopicId": "socialscience10-11-t2-s2",
+      "question": "‘सार्वजनिक क्षेत्र’ और ‘सहकारी क्षेत्र’ के उद्योगों में दो अंतर उदाहरण सहित लिखिए।",
+      "questionEn": "Distinguish between Public Sector and Cooperative Sector industries with examples.",
+      "answer": "सार्वजनिक क्षेत्र के उद्योग सरकार की एजेंसियों द्वारा प्रबंधित व संचालित होते हैं (जैसे BHEL, SAIL), जबकि सहकारी क्षेत्र के उद्योग कच्चे माल के उत्पादकों, श्रमिकों या दोनों द्वारा संचालित होते हैं और लाभ-हानि आपस में बाँटते हैं (जैसे महाराष्ट्र के चीनी उद्योग)।",
+      "answerEn": "Public sector industries are owned and operated by government agencies (e.g., BHEL, SAIL), whereas cooperative sector industries are owned and run by raw material producers/suppliers, workers or both, pooling resources and sharing profits/losses (e.g., Maharashtra sugar mills).",
+      "answerPoints": [
+        "सार्वजनिक क्षेत्र: स्वामित्व व संचालन सरकारी एजेंसियों के पास; उदाहरण—BHEL, SAIL।",
+        "सहकारी क्षेत्र: संसाधन कोष संयुक्त व लाभ-हानि उत्पादक/श्रमिकों में वितरित; उदाहरण—महाराष्ट्र का चीनी उद्योग व केरल का नारियल उद्योग।"
+      ],
+      "answerPointsEn": [
+        "Public sector: Owned and operated by government agencies (e.g., BHEL, SAIL).",
+        "Cooperative sector: Owned/operated by producers or workers sharing profits/losses proportionally (e.g., Maharashtra sugar industry, Kerala coir)."
+      ]
+    },
+    {
+      "id": "socialscience10-ch11-s6",
+      "year": "Board Practice",
+      "marks": 2,
+      "topicId": "socialscience10-11-t2",
+      "topicCode": "11.2",
+      "subTopicId": "socialscience10-11-t2-s3",
+      "question": "औद्योगिक ‘तापीय प्रदूषण’ और ‘ध्वनि प्रदूषण’ के दो-दो दुष्प्रभाव लिखिए।",
+      "questionEn": "Write two harmful effects each of industrial \"thermal pollution\" and \"noise pollution\".",
+      "answer": "तापीय प्रदूषण से नदियों-तालाबों का तापमान बढ़कर जलीय जीवन नष्ट होता है, जबकि ध्वनि प्रदूषण से चिड़चिड़ापन, श्रवण असक्षमता और हृदय गति व रक्तचाप बढ़ने जैसी समस्याएँ होती हैं।",
+      "answerEn": "Thermal pollution raises water temperature harming aquatic life, while noise pollution causes irritation, hearing impairment, increased heart rate and high blood pressure.",
+      "answerPoints": [
+        "तापीय प्रदूषण: गर्म जल से जलीय जीवन पर घातक प्रभाव तथा परमाणु संयंत्रों के अपशिष्ट से कैंसर व जन्मजात विकारों का खतरा।",
+        "ध्वनि प्रदूषण: चिड़चिड़ापन व उत्तेजना, श्रवण असक्षमता तथा हृदय गति व रक्तचाप में वृद्धि।"
+      ],
+      "answerPointsEn": [
+        "Thermal pollution: Damages aquatic ecosystems; nuclear plant wastes increase risks of cancer and birth defects.",
+        "Noise pollution: Causes irritation, anger, hearing impairment, increased heart rate and blood pressure."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "socialscience10-ch11-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "socialscience10-11-t1",
+      "topicCode": "11.1",
+      "subTopicId": "socialscience10-11-t1-s4",
+      "question": "उद्योग पर्यावरण को कैसे प्रदूषित करते हैं? औद्योगिक जल और वायु प्रदूषण को कम करने के पाँच प्रमुख उपाय स्पष्ट कीजिए।",
+      "questionEn": "How do industries pollute the environment? Discuss five steps to be taken to minimise environmental degradation by industry.",
+      "answer": "उद्योग वायु (जहरीली गैसें, धुआँ), जल (रसायन, रंग, भारी धातुएँ), भूमि, तापीय और ध्वनि प्रदूषण करते हैं। इन्हें नियंत्रित करने के लिए जल का पुनर्चक्रण, तीन चरणों में अपशिष्ट शोधन, वर्षा जल संग्रहण, ऊँची चिमनियों में फिल्टर और ऊर्जा-दक्ष तकनीकें आवश्यक हैं।",
+      "answerEn": "Industries cause air, water, thermal and noise pollution through toxic gases, chemical effluents, hot water and machinery noise. Minimisation requires water recycling, three-phase effluent treatment, rainwater harvesting, smoke-stack filters and fuel switching.",
+      "answerPoints": [
+        "प्रदूषण के 4 रूप: वायु (SO2, CO, धूल), जल (रंग, अम्ल, सीसा-पारा), तापीय (गर्म जल) व ध्वनि (मशीन-जेनरेटर)।",
+        "उपाय 1 — जल पुनर्चक्रण: विभिन्न प्रक्रियाओं में जल का न्यूनतम उपयोग तथा दो या अधिक अवस्थाओं में पुनर्चक्रण।",
+        "उपाय 2 — वर्षा जल संग्रहण: उद्योगों की जल आवश्यकता पूर्ति हेतु छत व परिसर वर्षा जल संचय।",
+        "उपाय 3 — तीन-चरणीय अपशिष्ट शोधन: प्राथमिक (यांत्रिक), द्वितीयक (जैविक) व तृतीयक (रासायनिक-भौतिक) शोधन के बाद ही नदी में विसर्जन।",
+        "उपाय 4 — वायु प्रदूषण नियंत्रण: चिमनियों में इलेक्ट्रोस्टेटिक अवक्षेपक, स्क्रबर व कोयले के बजाय तेल-गैस का प्रयोग।",
+        "उपाय 5 — ध्वनि व हरित पट्टी: मशीनों व जेनरेटरों पर साइलेंसर लगाना तथा NTPC की भाँति हरित पट्टी व राख प्रबंधन।"
+      ],
+      "answerPointsEn": [
+        "Four pollution types: Air (SO2, CO, dust), Water (dyes, acids, heavy metals), Thermal (hot water) and Noise.",
+        "Step 1 — Water recycling: Minimising water use by reusing and recycling in two or more successive stages.",
+        "Step 2 — Rainwater harvesting: Meeting industrial water requirements sustainably.",
+        "Step 3 — Three-phase treatment: Primary (mechanical), Secondary (biological) and Tertiary (chemical-physical) treatment before river discharge.",
+        "Step 4 — Particulate & gas control: Fitting smoke stacks with electrostatic precipitators, fabric filters, scrubbers and switching from coal to oil/gas.",
+        "Step 5 — Noise & green belts: Fitting silencers on generators/machinery and maintaining green belts (NTPC ISO 14001 model)."
+      ]
+    },
+    {
+      "id": "socialscience10-ch11-l2",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "socialscience10-11-t1",
+      "topicCode": "11.1",
+      "subTopicId": "socialscience10-11-t1-s4",
+      "question": "भारत के छोटानागपुर पठारी क्षेत्र में लौह तथा इस्पात उद्योग के अधिकतम संकेंद्रण के प्रमुख कारणों की व्याख्या कीजिए।",
+      "questionEn": "Explain the major factors responsible for the maximum concentration of iron and steel industries in the Chota Nagpur plateau region.",
+      "answer": "लौह-इस्पात एक भारी व आधारभूत उद्योग है जिसमें भारी कच्चा माल (लौह अयस्क : कोकिंग कोल : चूना पत्थर = 4 : 2 : 1) प्रयुक्त होता है। छोटानागपुर पठार में इन खनिजों की सस्ती निकटता, सस्ता श्रम, परिवहन व बाजार इसकी सफलता के मुख्य कारण हैं।",
+      "answerEn": "Iron and steel is a heavy basic industry consuming bulky inputs (iron ore : coking coal : limestone = 4 : 2 : 1). The Chota Nagpur plateau concentrates most steel plants due to low-cost proximity of raw materials, cheap labour, transport and strong domestic demand.",
+      "answerPoints": [
+        "कच्चे माल का भारी स्वरूप: 4 : 2 : 1 अनुपात के कारण कारखाने कच्चे माल (खनिज क्षेत्रों) के समीप लगाना परिवहन की दृष्टि से मितव्ययी है।",
+        "सस्ता लौह अयस्क: झारखंड व ओडिशा के सिंहभूम, गुआ, नोआमुंडी व बादामपहाड़ से उच्च कोटि का लौह अयस्क पास में उपलब्ध।",
+        "उच्च कोटि का कोयला व चूना पत्थर: झरिया, बोकारो व रानीगंज का कोकिंग कोल और पास में चूना पत्थर व मैंगनीज उपलब्ध।",
+        "सस्ते श्रमिक: झारखंड, बिहार, पश्चिम बंगाल और ओडिशा से सस्ते व प्रचुर श्रम की आसान उपलब्धता।",
+        "परिवहन व पत्तन सुविधा: रेल-सड़क जाल और कोलकाता बंदरगाह द्वारा आयात-निर्यात व विशाल घरेलू बाजार की सुविधा।"
+      ],
+      "answerPointsEn": [
+        "Bulky input ratio: Because iron ore, coking coal and limestone are used in a 4 : 2 : 1 ratio, locating near raw materials minimises freight costs.",
+        "Low-cost iron ore: Abundant high-grade ore nearby in Gua, Noamundi (Jharkhand) and Badampahar (Odisha).",
+        "Proximity to coking coal & flux: High-grade coal from Jharia, Bokaro and Raniganj along with nearby limestone and manganese.",
+        "Cheap labour: Abundant low-cost workforce from Jharkhand, Bihar, West Bengal and Odisha.",
+        "Market & transport links: Dense rail-road network, Kolkata port access and vast growth potential in the home market."
+      ]
+    },
+    {
+      "id": "socialscience10-ch11-l3",
+      "year": "NCERT Exemplar",
+      "marks": 5,
+      "topicId": "socialscience10-11-t1",
+      "topicCode": "11.1",
+      "subTopicId": "socialscience10-11-t1-s2",
+      "question": "भारत में सूती वस्त्र और पटसन (जूट) उद्योग के महत्व, आरंभिक संकेंद्रण के कारणों तथा चुनौतियों की तुलना कीजिए।",
+      "questionEn": "Compare the importance, early location factors and challenges of India's cotton textile and jute textile industries.",
+      "answer": "सूती वस्त्र और पटसन भारत के दो प्रमुख कृषि-आधारित उद्योग हैं। सूती वस्त्र (पहला मिल 1854 मुंबई) महाराष्ट्र-गुजरात में तथा पटसन (पहला मिल 1855 रिशरा) हुगली नदी तट पर केंद्रित हुए; दोनों रोजगार व निर्यात में प्रमुख योगदान देते हैं।",
+      "answerEn": "Cotton and jute textiles are India's two premier agro-based industries. Cotton textiles (first mill 1854 Mumbai) concentrated in Maharashtra-Gujarat and jute (first mill 1855 Rishra) along the Hugli river; both play vital roles in jobs and exports.",
+      "answerPoints": [
+        "सूती वस्त्र का महत्व: कच्चे माल से तैयार परिधान तक की संपूर्ण मूल्य शृंखला में आत्मनिर्भर अकेला भारतीय उद्योग।",
+        "सूती वस्त्र का संकेंद्रण: महाराष्ट्र व गुजरात में कच्चा कपास, बाजार, परिवहन, पत्तन, सस्ता श्रम व नम जलवायु।",
+        "सूती वस्त्र की चुनौतियाँ: अनियमित विद्युत आपूर्ति, पुरानी मशीनरी व कृत्रिम रेशों से कड़ी प्रतिस्पर्धा।",
+        "पटसन उद्योग का महत्व: भारत कच्चे जूट व सामान का सबसे बड़ा उत्पादक व बांग्लादेश के बाद दूसरा सबसे बड़ा निर्यातक।",
+        "हुगली तट पर संकेंद्रण: कच्चे जूट की निकटता, सस्ता जल परिवहन, प्रचुर जल, सस्ते श्रम (WB, बिहार, ओडिशा) व कोलकाता पत्तन-बैंकिंग सुविधा।",
+        "पटसन की स्थिति: राष्ट्रीय पटसन नीति (2005) ने अनिवार्य पैकेजिंग व पर्यावरण-अनुकूल मांग से नई ऊर्जा दी।"
+      ],
+      "answerPointsEn": [
+        "Cotton importance: Only Indian industry self-reliant and complete in the value chain from raw fibre to finished garments.",
+        "Cotton location factors: Raw cotton belt in Maharashtra/Gujarat, moist climate, cheap labour, market and Mumbai port.",
+        "Cotton challenges: Erratic power supply, outdated machinery (especially weaving/processing) and stiff competition from synthetic fibres.",
+        "Jute importance: India is the largest producer of raw jute/goods and second largest exporter after Bangladesh.",
+        "Hugli location factors: Proximity to jute-producing areas, cheap water transport, abundant water, cheap labour (WB, Bihar, Odisha) and Kolkata port.",
+        "Jute revival: National Jute Policy (2005) boosted productivity, quality and global demand for biodegradable jute."
+      ]
+    },
+    {
+      "id": "socialscience10-ch11-l4",
+      "year": "Board Practice",
+      "marks": 5,
+      "topicId": "socialscience10-11-t1",
+      "topicCode": "11.1",
+      "subTopicId": "socialscience10-11-t1-s1",
+      "question": "विनिर्माण उद्योगों को कच्चे माल के स्रोत, भूमिका और स्वामित्व के आधार पर सोदाहरण वर्गीकृत कीजिए।",
+      "questionEn": "Classify manufacturing industries on the basis of source of raw materials, main role and ownership with examples.",
+      "answer": "उद्योगों को तीन प्रमुख आधारों पर वर्गीकृत किया जाता है: (1) कच्चा माल—कृषि व खनिज आधारित; (2) भूमिका—आधारभूत व उपभोक्ता; (3) स्वामित्व—सार्वजनिक, निजी, संयुक्त व सहकारी क्षेत्र।",
+      "answerEn": "Industries are classified across three major criteria: (1) Raw material—agro-based and mineral-based; (2) Main role—basic/key and consumer; (3) Ownership—public, private, joint and cooperative sectors.",
+      "answerPoints": [
+        "कच्चे माल के आधार पर (कृषि आधारित): कपास, ऊनी, पटसन, रेशम वस्त्र, रबर, चीनी, चाय, कॉफी, वनस्पति तेल।",
+        "कच्चे माल के आधार पर (खनिज आधारित): लोहा-इस्पात, सीमेंट, एल्युमिनियम, मशीन-औजार और पेट्रोरसायन।",
+        "प्रमुख भूमिका के आधार पर (आधारभूत उद्योग): जिनके उत्पाद पर अन्य उद्योग निर्भर हों—लोहा-इस्पात, ताँबा व एल्युमिनियम प्रगलन।",
+        "प्रमुख भूमिका के आधार पर (उपभोक्ता उद्योग): सीधे उपभोक्ता प्रयोग की वस्तुएँ—चीनी, दंतमंजन, कागज, पंखे, सिलाई मशीन।",
+        "स्वामित्व के आधार पर (सार्वजनिक व निजी): सार्वजनिक (सरकारी—BHEL, SAIL) और निजी (व्यक्ति/समूह—TISCO, बजाज, डाबर)।",
+        "स्वामित्व के आधार पर (संयुक्त व सहकारी): संयुक्त (राज्य + निजी—OIL) और सहकारी (उत्पादक/श्रमिक—महाराष्ट्र चीनी उद्योग, केरल नारियल उद्योग)।"
+      ],
+      "answerPointsEn": [
+        "By raw material (Agro-based): Cotton, woollen, jute, silk textiles, rubber, sugar, tea, coffee, edible oil.",
+        "By raw material (Mineral-based): Iron and steel, cement, aluminium, machine tools, petrochemicals.",
+        "By role (Basic/Key): Supply raw materials to manufacture other goods (iron & steel, copper/aluminium smelting).",
+        "By role (Consumer): Produce goods for direct consumer use (sugar, toothpaste, paper, fans, sewing machines).",
+        "By ownership (Public & Private): Public (BHEL, SAIL) run by government; Private (TISCO, Bajaj Auto, Dabur) run by individuals/groups.",
+        "By ownership (Joint & Cooperative): Joint (state + private—OIL); Cooperative (producers/workers—Maharashtra sugar mills, Kerala coir)."
+      ]
+    }
+  ],
+  "fullNotesHtml": "<h2>विनिर्माण उद्योग (Manufacturing Industries)</h2><p>कच्चे माल को मूल्यवान उत्पाद में परिवर्तित कर अधिक मात्रा में वस्तुओं के उत्पादन को &quot;विनिर्माण&quot; (Manufacturing) कहा जाता है। यह द्वितीयक क्रिया है जिसमें कागज लकड़ी से, चीनी गन्ने से, लोहा-इस्पात लौह अयस्क से और एल्युमिनियम बॉक्साइट से बनाया जाता है। किसी देश की आर्थिक उन्नति विनिर्माण उद्योगों के विकास से मापी जाती है क्योंकि विनिर्माण को सामान्यतः विकास तथा विशेषतः आर्थिक विकास की रीढ़ समझा जाता है।</p><p>कृषि और उद्योग एक-दूसरे से पृथक नहीं हैं, बल्कि एक-दूसरे के पूरक हैं: कृषि-आधारित उद्योगों ने कृषि की पैदावार बढ़ाने के लिए सिंचाई पंप, उर्वरक, कीटनाशक, प्लास्टिक पाइप और कृषि मशीनें उपलब्ध कराई हैं, जबकि कृषि इन उद्योगों को कच्चा माल देती है। बोर्ड परीक्षा में इस अध्याय से उद्योगों के वर्गीकरण, जूट उद्योग के हुगली तट पर संकेंद्रण, चीनी मिलों के दक्षिण-पश्चिम की ओर खिसकने, छोटानागपुर पठार में लौह-इस्पात उद्योग तथा NTPC के पर्यावरण संरक्षण मॉडल से नियमित प्रश्न पूछे जाते हैं।</p><h3>1. विनिर्माण का महत्व और उद्योगों का वर्गीकरण</h3><p>विनिर्माण उद्योग न केवल कृषि के आधुनिकीकरण में सहायक हैं, बल्कि द्वितीयक व तृतीयक सेवाओं में रोजगार उपलब्ध कराकर कृषि पर लोगों की निर्भरता कम करते हैं। भारत में औद्योगिक विकास बेरोजगारी तथा गरीबी उन्मूलन की एक आवश्यक शर्त है, और सार्वजनिक तथा संयुक्त क्षेत्र के उद्योग जनजातीय व पिछड़े क्षेत्रों में क्षेत्रीय असमानता घटाते हैं। निर्मित वस्तुओं के निर्यात से वाणिज्य व्यापार बढ़ता है व विदेशी मुद्रा प्राप्त होती है, तथा जो देश कच्चे माल को उच्च मूल्य वाले तैयार माल में बदलते हैं वे अधिक समृद्ध होते हैं।</p><p>उद्योगों को कई आधारों पर वर्गीकृत किया जाता है: (1) कच्चे माल के स्रोत के आधार पर—कृषि आधारित (सूती, ऊनी, पटसन, रेशम, रबर, चीनी, चाय, कॉफी) व खनिज आधारित (लोहा-इस्पात, सीमेंट, एल्युमिनियम, मशीन-औजार, पेट्रोरसायन); (2) प्रमुख भूमिका के आधार पर—आधारभूत उद्योग जिनके उत्पाद पर अन्य उद्योग निर्भर हैं (लौह-इस्पात, ताँबा, एल्युमिनियम प्रगलन) व उपभोक्ता उद्योग जो सीधे उपभोक्ताओं हेतु उत्पाद बनाते हैं (चीनी, दंतमंजन, कागज, पंखे, सिलाई मशीन); (3) पूँजी निवेश के आधार पर—लघु उद्योग (अधिकतम 1 करोड़ रु. निवेश); (4) स्वामित्व के आधार पर—सार्वजनिक (BHEL, SAIL), निजी (TISCO, बजाज ऑटो, डाबर), संयुक्त (OIL — ऑयल इंडिया लिमिटेड) व सहकारी (महाराष्ट्र के चीनी उद्योग, केरल के नारियल उद्योग); और (5) तैयार माल की मात्रा व भार के आधार पर—भारी (लौह-इस्पात) व हल्के उद्योग (विद्युत)।</p><ul><li>आधारभूत उद्योग (Basic/Key): लोहा-इस्पात, ताँबा व एल्युमिनियम प्रगलन (अन्य उद्योगों के लिए कच्चा माल)।</li><li>उपभोक्ता उद्योग (Consumer): चीनी, कागज, दंतमंजन, सिलाई मशीन (सीधे उपभोक्ता उपयोग)।</li><li>स्वामित्व के 4 वर्ग: सार्वजनिक (BHEL, SAIL), निजी (TISCO, बजाज), संयुक्त (OIL — राज्य व निजी संयुक्त), सहकारी (उत्पादक/श्रमिक द्वारा संचालित जैसे महाराष्ट्र की चीनी मिलें व अमूल)।</li><li>अवस्थिति व समूहन बचत (Agglomeration Economies): कच्चा माल, श्रम, पूँजी, शक्ति, बाजार व नगरीय बैंकिंग-परिवहन सुविधाओं की निकटता।</li></ul><h3>2. कृषि-आधारित उद्योग: सूती वस्त्र, जूट (पटसन) और चीनी उद्योग</h3><p>भारतीय अर्थव्यवस्था में वस्त्र उद्योग का विशेष स्थान है क्योंकि यह देश का अकेला ऐसा उद्योग है जो कच्चे माल से उच्चतम अतिरिक्त मूल्य उत्पाद तक की शृंखला में परिपूर्ण तथा आत्मनिर्भर है। प्राचीन भारत में कपास वस्त्र हाथ से कताई व हथकरघा से बनते थे; पहला सफल आधुनिक सूती वस्त्र उद्योग 1854 में मुंबई में लगा। आरंभिक वर्षों में सूती वस्त्र उद्योग महाराष्ट्र और गुजरात की कपास उत्पादन पेटी में केंद्रित था क्योंकि कच्ची कपास, बाजार, परिवहन, पत्तन (मुंबई/कांडला), सस्ता श्रम और नम जलवायु उपलब्ध थी। कताई महाराष्ट्र, गुजरात व तमिलनाडु में केंद्रित है जबकि बुनाई अत्यंत विकेंद्रीकृत है (खादी कुटीर उद्योग सहित)।</p><p>भारत पटसन व पटसन निर्मित सामान का सबसे बड़ा उत्पादक है और बांग्लादेश के बाद दूसरा सबसे बड़ा निर्यातक है। अधिकांश जूट मिलें पश्चिम बंगाल में हुगली नदी के तट पर (98 किमी लंबी, 3 किमी चौड़ी संकीर्ण पेटी में) स्थित हैं—पहला जूट कारखाना 1855 में कोलकाता के पास रिशरा में लगा था। हुगली तट के कारण पटसन उत्पादक क्षेत्रों की निकटता, सस्ता जल परिवहन, जल, सस्ता श्रम (प. बंगाल, बिहार, ओडिशा, यूपी) और कोलकाता बंदरगाह व बैंकिंग सुविधाएँ मिलती हैं। चीनी उत्पादन में भारत विश्व में दूसरे स्थान पर है (गुड़ व खांडसारी में प्रथम)। उत्तर प्रदेश व बिहार में लगभग 60% चीनी मिलें हैं, परंतु हाल के वर्षों में चीनी मिलें दक्षिण व पश्चिमी राज्यों (विशेषकर महाराष्ट्र) की ओर स्थानांतरित हो रही हैं क्योंकि वहाँ गन्ने में सुक्रोज़ की मात्रा अधिक है, ठंडी जलवायु से पेराई का मौसम लंबा होता है और सहकारी मिलें अधिक सफल हैं।</p><ul><li>सूती वस्त्र उद्योग: पहला सफल मिल मुंबई (1854); कच्ची कपास, नम जलवायु व पत्तन से महाराष्ट्र-गुजरात में आरंभिक संकेंद्रण।</li><li>पटसन (जूट) उद्योग: 1855 रिशरा (कोलकाता); हुगली नदी पेटी में संकेंद्रण; राष्ट्रीय पटसन नीति (2005) ने उत्पादकता व गुणवत्ता बढ़ाई।</li><li>चीनी उद्योग: भार-ह्रास कच्चा माल (सुक्रोज़ घटने से मिलें गन्ना क्षेत्रों के पास); UP व बिहार में ~60% मिलें पर महाराष्ट्र में सहकारी मॉडल व अधिक सुक्रोज़ से तेज़ विस्तार।</li></ul><h3>3. खनिज-आधारित उद्योग: लौह-इस्पात, एल्युमिनियम, रसायन व सीमेंट</h3><p>लौह और इस्पात एक आधारभूत (Basic) व भारी उद्योग है क्योंकि सभी भारी, मध्यम और हल्के उद्योग अपनी मशीनरी के लिए इसी पर निर्भर करते हैं। इस्पात उत्पादन व खपत को देश के विकास का पैमाना माना जाता है। इस्पात बनाने में लौह अयस्क, कोकिंग कोल और चूना पत्थर का अनुपात लगभग 4 : 2 : 1 होता है (साथ ही इस्पात को कठोर बनाने हेतु मैंगनीज मिलाया जाता है)। भारत में अधिकांश एकीकृत इस्पात संयंत्र छोटानागपुर पठारी क्षेत्र (झारखंड, प. बंगाल, ओडिशा, छत्तीसगढ़) में केंद्रित हैं क्योंकि यहाँ सस्ता लौह अयस्क, उच्च कोटि का कच्चा माल, सस्ते श्रमिक और स्थानीय बाजार में वृद्धि की विशाल संभावना उपलब्ध है।</p><p>एल्युमिनियम प्रगलन भारत का दूसरा सर्वाधिक महत्वपूर्ण धातुशोधन उद्योग है—एक टन एल्युमिनियम बनाने में लगभग 4 से 6 टन बॉक्साइट (2 टन एल्युमिना) और भारी विद्युत ऊर्जा (18,600 kWh) लगती है, इसलिए इसके संयंत्र ओडिशा, प. बंगाल, केरल, यूपी, छत्तीसगढ़, महाराष्ट्र व तमिलनाडु में सस्ती बिजली व बॉक्साइट निकटता पर स्थित हैं। रसायन उद्योग में अकार्बनिक (सल्फ्यूरिक अम्ल, नाइट्रिक अम्ल, सोडा ऐश—काँच, साबुन, कागज में) व कार्बनिक (पेट्रोरसायन—कृत्रिम वस्त्र, रबर, प्लास्टिक, दवाइयाँ) दोनों तेजी से बढ़ रहे हैं। उर्वरक उद्योग नाइट्रोजनी (यूरिया), फॉस्फेटिक (DAP) व मिश्रित उर्वरक बनाता है (पोटाश पूर्णतः आयातित)। सीमेंट निर्माण में भारी-स्थूल कच्चे माल (चूना पत्थर, सिलिका व जिप्सम) की आवश्यकता होती है; पहला सीमेंट संयंत्र 1904 में चेन्नई में लगा था।</p><ul><li>लौह-इस्पात अनुपात: लौह अयस्क : कोकिंग कोल : चूना पत्थर = 4 : 2 : 1; छोटानागपुर पठार में अधिकतम संकेंद्रण।</li><li>सार्वजनिक क्षेत्र के इस्पात संयंत्र अपने उत्पाद SAIL (Steel Authority of India Ltd.) के माध्यम से बेचते हैं।</li><li>एल्युमिनियम प्रगलन: हल्का, जंग-रोधी, ऊष्मा-विद्युत सुचालक; हवाई जहाज, बर्तन व तार में उपयोग; मुख्य कारक नियमित विद्युत आपूर्ति व कम कीमत बॉक्साइट।</li><li>सीमेंट उद्योग: पहला कारखाना चेन्नई (1904); गुजरात के कारखानों को खाड़ी देशों के बाजार की सुविधा।</li></ul><h3>4. मोटरगाड़ी, सूचना प्रौद्योगिकी तथा इलेक्ट्रॉनिक्स उद्योग</h3><p>मोटरगाड़ी (Automobile) उद्योग यात्रियों व सामान के तीव्र परिवहन के साधन उपलब्ध कराता है। भारत में ट्रक, बस, कार, मोटरसाइकिल, स्कूटर, तिपहिया और बहु-उपयोगी वाहन बनाए जाते हैं। उदारीकरण के पश्चात नए और आधुनिक मॉडल के वाहनों का बाजार व माँग तेजी से बढ़ी है, जिससे दिल्ली, गुरुग्राम, मुंबई, पुणे, चेन्नई, कोलकाता, लखनऊ, इंदौर, हैदराबाद, जमशेदपुर और बेंगलुरु प्रमुख केंद्र बनकर उभरे हैं।</p><p>इलेक्ट्रॉनिक्स व सूचना प्रौद्योगिकी (IT) उद्योग में ट्रांजिस्टर सेट से लेकर टेलीविजन, टेलीफोन, सेल्यूलर टेलीकॉम, टेलीफोन एक्सचेंज, रडार, कंप्यूटर तथा दूरसंचार उपकरण शामिल हैं। &quot;बेंगलुरु&quot; भारत की इलेक्ट्रॉनिक राजधानी के रूप में उभरा है, जबकि अन्य प्रमुख केंद्र मुंबई, दिल्ली, हैदराबाद, पुणे, चेन्नई, कोलकाता, लखनऊ और कोयंबटूर हैं। इस उद्योग ने भारत में रोजगार सृजन (हार्डवेयर व सॉफ्टवेयर पार्कों में लाखों कार्यरत, जिनमें महिलाओं का बड़ा प्रतिशत) तथा विदेशी मुद्रा अर्जन (BPO सेक्टर) में क्रांतिकारी योगदान दिया है।</p><ul><li>मोटरगाड़ी केंद्र: दिल्ली, गुरुग्राम, मुंबई, पुणे, चेन्नई, कोलकाता, लखनऊ, इंदौर, हैदराबाद, जमशेदपुर, बेंगलुरु।</li><li>भारत की इलेक्ट्रॉनिक राजधानी: बेंगलुरु (सॉफ्टवेयर टेक्नोलॉजी पार्क सहित कई केंद्र)।</li><li>IT व BPO योगदान: उच्च रोजगार सृजन, महिलाओं की भागीदारी और विदेशी मुद्रा आय में तीव्र वृद्धि।</li></ul><h3>5. औद्योगिक प्रदूषण, पर्यावरणीय निम्नीकरण एवं NTPC का नियंत्रण मॉडल</h3><p>यद्यपि उद्योगों की भारतीय अर्थव्यवस्था में महत्वपूर्ण भूमिका है, तथापि इनके द्वारा भूमि, वायु, जल व पर्यावरण प्रदूषण में वृद्धि हुई है। उद्योग चार प्रकार के प्रदूषण के लिए उत्तरदायी हैं: वायु प्रदूषण (सल्फर डाइऑक्साइड व कार्बन मोनोऑक्साइड जैसी जहरीली गैसें, धूल, धुआँ व धुंध; रासायनिक व कागज उद्योग, ईंट भट्ठे, तेल शोधनशालाएँ, प्रगलन उद्योग), जल प्रदूषण (कार्बनिक व अकार्बनिक औद्योगिक अपशिष्ट—रंग, अपमार्जक, अम्ल, लवण, भारी धातुएँ जैसे सीसा-पारा, प्लास्टिक व रबर; कागज, लुगदी, रसायन, वस्त्र, रंगाई, तेल शोधन व चमड़ा उद्योग), तापीय प्रदूषण (कारखानों व ताप घरों से गर्म पानी को बिना ठंडा किए नदियों-तालाबों में छोड़ना) तथा ध्वनि प्रदूषण (औद्योगिक निर्माण, मशीनें, जेनरेटर, ड्रिल—चिड़चिड़ापन, श्रवण असक्षमता व हृदय गति/रक्तचाप बढ़ाना)।</p><p>जल प्रदूषण कम करने के लिए विभिन्न प्रक्रियाओं में जल का न्यूनतम उपयोग व दो या अधिक उत्तरोत्तर अवस्थाओं में पुनर्चक्रण, वर्षा जल संग्रहण, और नदियों-तालाबों में विसर्जन से पहले गर्म जल व अपशिष्ट का तीन चरणों में शोधन (यांत्रिक साधनों से प्राथमिक शोधन, जैविक प्रक्रिया से द्वितीयक शोधन, व जैविक-रासायनिक-भौतिक प्रक्रिया से तृतीयक शोधन) आवश्यक है। वायु प्रदूषण हेतु कारखानों में ऊँची चिमनियाँ, इलेक्ट्रोस्टेटिक अवक्षेपक, स्क्रबर उपकरण और कोयले के बजाय तेल व गैस का प्रयोग किया जाता है। भारत में विद्युत प्रदान करने वाली मुख्य निगम NTPC ने पर्यावरण प्रबंधन तंत्र (EMS) ISO 14001 प्रमाणन प्राप्त कर दिखाया है कि राख प्रबंधन, हरित क्षेत्र विकास और पारिस्थितिक निगरानी से औद्योगिक विकास और पर्यावरण संरक्षण साथ चल सकते हैं।</p><ul><li>जल शोधन के 3 चरण: प्राथमिक (छनाई, पिसाई, अवसादन), द्वितीयक (जैविक प्रक्रिया), तृतीयक (रासायनिक व भौतिक पुनः प्रयोग)।</li><li>तापीय प्रदूषण प्रभाव: जलीय जीवन पर घातक असर; परमाणु ऊर्जा संयंत्र के अपशिष्ट से कैंसर व जन्मजात विकारों का खतरा।</li><li>NTPC (ISO 14001 प्रमाणित) पहल: उपकरणों का उन्नत आधुनिकीकरण, राख पुनर्चक्रण से न्यूनतम अपशिष्ट, हरित पट्टी (Green Belt) व तालाबों में राख जल पुनर्भरण प्रबंधन।</li></ul><h3>भारत के प्रमुख विनिर्माण उद्योग एवं अवस्थिति कारक</h3><table><thead><tr><th>उद्योग</th><th>कच्चा माल / वर्गीकरण</th><th>प्रमुख क्षेत्र / केंद्र</th><th>विशेष तथ्य</th></tr></thead><tbody><tr><td>सूती वस्त्र</td><td>कृषि आधारित (कपास)</td><td>मुंबई, अहमदाबाद, कोयंबटूर, कानपुर</td><td>पहला सफल मिल 1854 मुंबई; संपूर्ण मूल्य शृंखला में आत्मनिर्भर</td></tr><tr><td>पटसन (जूट)</td><td>कृषि आधारित (कच्चा जूट)</td><td>पश्चिम बंगाल (हुगली नदी तट)</td><td>पहला मिल 1855 रिशरा; राष्ट्रीय पटसन नीति 2005</td></tr><tr><td>चीनी उद्योग</td><td>कृषि आधारित (गन्ना)</td><td>उत्तर प्रदेश, बिहार, महाराष्ट्र, कर्नाटक</td><td>UP-बिहार में ~60% मिलें; दक्षिण/महाराष्ट्र में उच्च सुक्रोज़ व सहकारी सफलता</td></tr><tr><td>लौह-इस्पात</td><td>खनिज/आधारभूत/भारी</td><td>छोटानागपुर पठार (जमशेदपुर, बोकारो, भिलाई, दुर्गापुर, राउरकेला)</td><td>लौह अयस्क : कोकिंग कोल : चूना पत्थर = 4 : 2 : 1</td></tr><tr><td>सीमेंट व रसायन</td><td>खनिज आधारित</td><td>चेन्नई, गुजरात, मध्य प्रदेश, राजस्थान</td><td>पहला सीमेंट कारखाना 1904 चेन्नई; पोटाश पूर्णतः आयातित</td></tr><tr><td>IT व इलेक्ट्रॉनिक्स</td><td>हल्का व ज्ञान-आधारित</td><td>बेंगलुरु (इलेक्ट्रॉनिक राजधानी), पुणे, हैदराबाद, नोएडा</td><td>BPO व सॉफ्टवेयर निर्यात से विशाल रोजगार व विदेशी मुद्रा</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: चीनी उद्योग का उत्तर भारत (यूपी-बिहार) से दक्षिण-पश्चिम (महाराष्ट्र) स्थानांतरण</h4><p>यद्यपि उत्तर प्रदेश और बिहार में भारत की लगभग 60 प्रतिशत चीनी मिलें स्थित हैं, तथापि पिछले कुछ दशकों में चीनी उद्योग की प्रवृत्ति दक्षिणी और पश्चिमी राज्यों (विशेषकर महाराष्ट्र) की ओर स्थानांतरित होने की रही है। इसके तीन प्रमुख कारण हैं: महाराष्ट्र के गन्ने में सुक्रोज़ की मात्रा अधिक होना, अपेक्षाकृत ठंडी जलवायु के कारण पेराई का लंबा मौसम मिलना, और इन राज्यों में सहकारी समितियों का अधिक सफल होना।</p><h4>केस-2: NTPC द्वारा पर्यावरण संरक्षण का सक्रिय दृष्टिकोण (ISO 14001)</h4><p>भारत की प्रमुख विद्युत उत्पादक कंपनी NTPC ने पर्यावरण प्रबंधन तंत्र (EMS) के लिए ISO 14001 प्रमाणन प्राप्त किया है। यह निगम आधुनिक तकनीक अपनाकर अधिकतम राख का उपयोग कर अपशिष्ट न्यूनतम रखता है, हरित क्षेत्र के लिए सघन वृक्षारोपण करता है, राख जल के पुनर्चक्रण से जल प्रदूषण घटाता है और सभी ऊर्जा संयंत्रों की पारिस्थितिक निगरानी व ऑनलाइन आँकड़ों की समीक्षा करता है।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): &quot;कृषि तथा उद्योग एक-दूसरे से पृथक नहीं हैं बल्कि एक-दूसरे के पूरक हैं।&quot; दो उदाहरणों से स्पष्ट कीजिए।</h4><p>कृषि और विनिर्माण उद्योग एक-दूसरे के विकास को गति देते हैं:</p><ul><li>कृषि से उद्योग को लाभ: सूती वस्त्र, जूट, चीनी, चाय व रबर जैसे उद्योगों को कच्चा माल कृषि से प्राप्त होता है।</li><li>उद्योग से कृषि को लाभ: उद्योगों ने किसानों को सिंचाई पंप, उर्वरक, कीटनाशक, पीवीसी पाइप व आधुनिक मशीनें देकर कृषि उत्पादकता बढ़ाई है।</li></ul><h4>प्रश्न 2 (2 अंक): स्वामित्व के आधार पर उद्योगों का वर्गीकरण उदाहरण सहित लिखिए।</h4><p>स्वामित्व के आधार पर उद्योगों को चार वर्गों में बाँटा जाता है:</p><ul><li>सार्वजनिक क्षेत्र (सरकार द्वारा संचालित): BHEL, SAIL; निजी क्षेत्र (व्यक्ति/समूह): TISCO, बजाज ऑटो, डाबर।</li><li>संयुक्त क्षेत्र (राज्य व निजी दोनों): ऑयल इंडिया लिमिटेड (OIL); सहकारी क्षेत्र (कच्चे माल के उत्पादक व श्रमिक): महाराष्ट्र के चीनी उद्योग।</li></ul><h4>प्रश्न 3 (5 अंक): भारत में अधिकांश जूट मिलें हुगली नदी के तट पर तथा अधिकांश लौह-इस्पात संयंत्र छोटानागपुर पठार में क्यों केंद्रित हैं?</h4><p>दोनों उद्योग अपने विशिष्ट भौगोलिक व आर्थिक लाभों के कारण इन क्षेत्रों में केंद्रित हुए हैं:</p><ul><li>हुगली तट पर जूट उद्योग (1) कच्चे माल की निकटता: पटसन उत्पादक क्षेत्र पश्चिम बंगाल व बिहार के पास स्थित हैं।</li><li>हुगली तट पर जूट उद्योग (2) सस्ता जल परिवहन, सड़क-रेल नेटवर्क, जूट प्रसंस्करण हेतु प्रचुर जल व सस्ते श्रमिक।</li><li>हुगली तट पर जूट उद्योग (3) कोलकाता जैसा बड़ा नगरीय केंद्र जहाँ बैंकिंग, बीमा और जूट निर्यात के लिए पत्तन सुविधा उपलब्ध है।</li><li>छोटानागपुर में लौह-इस्पात (4) कम लागत पर उच्च कोटि का लौह अयस्क व कोकिंग कोल एक-दूसरे के समीप उपलब्ध होना।</li><li>छोटानागपुर में लौह-इस्पात (5) सस्ते कुशल-अकुशल श्रमिकों की उपलब्धता व देशी बाजार में माँग वृद्धि की विशाल संभावना।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>विनिर्माण (Manufacturing):</strong> कच्चे माल को मूल्यवान उत्पाद में परिवर्तित कर बड़े पैमाने पर वस्तुओं का उत्पादन करना।</li><li><strong>समूहन बचत (Agglomeration Economies):</strong> नगरों द्वारा उपलब्ध बैंकिंग, बीमा, परिवहन व बाजार सुविधाओं से उद्योगों को मिलने वाले लाभ।</li><li><strong>आधारभूत उद्योग (Basic Industry):</strong> वे उद्योग जिनके उत्पाद या कच्चे माल पर अन्य उद्योग निर्भर रहते हैं (जैसे लौह-इस्पात)।</li><li><strong>संयुक्त व सहकारी क्षेत्र:</strong> संयुक्त = राज्य व निजी स्वामित्व (OIL); सहकारी = कच्चा माल उत्पादकों/श्रमिकों द्वारा संचालित (महाराष्ट्र की चीनी मिलें)।</li><li><strong>तापीय प्रदूषण (Thermal Pollution):</strong> कारखानों व ताप घरों से गर्म जल को बिना ठंडा किए नदियों-तालाबों में छोड़ने से होने वाला प्रदूषण।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>भारत का पहला सफल सूती वस्त्र मिल 1854 में मुंबई में लगा (कोलकाता में 1818 फोर्ट ग्लॉस्टर का मिल असफल रहा था), जबकि पहला जूट कारखाना 1855 में रिशरा (कोलकाता) में लगा।</li><li>पटसन (जूट) में भारत &quot;सबसे बड़ा उत्पादक&quot; है और &quot;दूसरा सबसे बड़ा निर्यातक&quot; (बांग्लादेश के बाद)—दोनों अंतर स्पष्ट रखें।</li><li>उर्वरक उद्योग में भारत &quot;पोटाश&quot; का उत्पादन नहीं करता; पोटाश के संपूर्ण भंडार विदेशों से आयात किए जाते हैं।</li><li>NTPC को ISO 14001 प्रमाणन प्राप्त है, ISO 9000 नहीं।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>इस्पात निर्माण अनुपात 4 : 2 : 1 (लौह अयस्क : कोकिंग कोल : चूना पत्थर) याद रखें।</li><li>प्रमुख प्रथम वर्ष: 1854 (मुंबई सूती मिल), 1855 (रिशरा जूट मिल), 1904 (चेन्नई सीमेंट संयंत्र), 2005 (राष्ट्रीय पटसन नीति)।</li><li>प्रदूषण नियंत्रण में जल शोधन के 3 चरण (प्राथमिक-यांत्रिक, द्वितीयक-जैविक, तृतीयक-रासायनिक/भौतिक) अवश्य लिखें।</li><li>इलेक्ट्रॉनिक राजधानी: बेंगलुरु; संयुक्त क्षेत्र उदाहरण: ऑयल इंडिया लिमिटेड (OIL)।</li></ul></div>",
+  "fullNotesHtmlEn": "<h2>Manufacturing Industries</h2><p>Production of goods in large quantities after processing from raw materials to more valuable products is called manufacturing. It is a secondary activity—paper from wood, sugar from sugarcane, iron and steel from iron ore, and aluminium from bauxite. The economic strength of a country is measured by the development of manufacturing industries, considered the backbone of general and economic development.</p><p>Agriculture and industry are not exclusive of each other; they move hand in hand. Agro-industries in India have boosted agricultural productivity by supplying irrigation pumps, fertilisers, insecticides, pesticides, PVC pipes and farm machinery, while agriculture supplies raw materials to industry. High-yield exam topics include classification of industries, Hugli jute concentration, sugar mills shifting south/west, Chota Nagpur steel concentration, and pollution control.</p><h3>1. Importance of Manufacturing &amp; Classification of Industries</h3><p>Manufacturing industries not only help modernise agriculture—the backbone of India's economy—but also reduce heavy dependence on agricultural income by providing jobs in secondary and tertiary sectors. Industrial development is a precondition for eradicating unemployment and poverty, while public-sector and joint-sector ventures bring down regional disparities in tribal and backward areas. Export of manufactured goods expands trade and earns precious foreign exchange.</p><p>Industries are classified on five criteria: (1) Raw materials: Agro-based (cotton, woollen, jute, silk, rubber, sugar, tea, coffee) and Mineral-based (iron and steel, cement, aluminium, machine tools, petrochemicals); (2) Main role: Basic/key industries supplying raw materials to others (iron and steel, copper/aluminium smelting) vs Consumer industries producing for direct use (sugar, toothpaste, paper, fans); (3) Capital investment: Small-scale industry (max investment ₹1 crore); (4) Ownership: Public sector (BHEL, SAIL), Private sector (TISCO, Bajaj Auto, Dabur), Joint sector (OIL — Oil India Ltd) and Cooperative sector (sugar industry in Maharashtra, coir industry in Kerala); and (5) Bulk and weight: Heavy (iron and steel) vs Light industries (electrical goods).</p><ul><li>Basic/Key industries: Iron &amp; steel, copper and aluminium smelting supply materials to downstream factories.</li><li>Consumer industries: Sugar, paper, toothpaste, sewing machines serve end consumers directly.</li><li>Ownership classes: Public (BHEL, SAIL), Private (TISCO, Bajaj), Joint (OIL), Cooperative (Maharashtra sugar mills).</li><li>Agglomeration Economies: Industries cluster near urban centres to share banking, insurance, transport, labour and market services.</li></ul><h3>2. Agro-Based Industries: Cotton Textiles, Jute &amp; Sugar</h3><p>The textile industry occupies a unique position in India because it is the only industry in the country that is self-reliant and complete in the value chain—from raw material to highest value-added products. The first successful textile mill was established in Mumbai in 1854. Initially concentrated in Maharashtra and Gujarat due to raw cotton availability, market, transport, port access (Mumbai), cheap labour and moist climate, spinning remains centralised in Maharashtra, Gujarat and Tamil Nadu while weaving is highly decentralised (including handloom, powerloom and mills).</p><p>India is the largest producer of raw jute and jute goods and ranks second as an exporter after Bangladesh. Most jute mills lie in West Bengal along a narrow belt (98 km long, 3 km wide) on the banks of the Hugli river—the first mill was set up near Kolkata in 1855 at Rishra—benefiting from proximity to jute areas, cheap water transport, abundant water, cheap labour from WB, Bihar, Odisha and UP, and Kolkata's banking and port facilities. India ranks second globally in sugar production (first in gur and khandsari). Around 60% of mills are in UP and Bihar, but mills are shifting toward southern and western states (especially Maharashtra) due to higher sucrose content in cane, a cooler climate enabling a longer crushing season, and more successful cooperatives.</p><ul><li>Cotton textiles: First successful mill in Mumbai (1854); complete value chain from fibre to garments.</li><li>Jute textiles: First mill at Rishra near Kolkata (1855); Hugli river concentration; National Jute Policy (2005) boosted productivity and eco-friendly demand.</li><li>Sugar industry: Bulky, weight-losing crop (sucrose content drops during haulage); shifting toward Maharashtra and southern states.</li></ul><h3>3. Mineral-Based Industries: Iron &amp; Steel, Aluminium, Chemicals &amp; Cement</h3><p>Iron and steel is the basic industry since all heavy, medium and light industries depend on it for machinery; steel production and consumption are often viewed as an index of a country's development. Iron ore, coking coal and limestone are required in a ratio of approximately 4 : 2 : 1, with some manganese added to harden the steel. The Chota Nagpur plateau region has the maximum concentration of iron and steel industries due to low-cost iron ore, high-grade raw materials in proximity, cheap labour and vast home market growth potential.</p><p>Aluminium smelting is India's second most important metallurgical industry—light, corrosion-resistant, good conductor of heat, malleable and strong when alloyed; used for aircraft, utensils and wires (Odisha, WB, Kerala, UP, Chhattisgarh, Maharashtra, Tamil Nadu). Regular power supply (18,600 kWh/tonne) and assured raw material at minimum cost are prime location factors. Chemical industry covers inorganic chemicals (sulphuric acid, nitric acid, soda ash) and organic petrochemicals (synthetic fibres, rubber, plastics, drugs). Cement requires bulky limestone, silica and gypsum; the first cement plant was set up in Chennai in 1904.</p><ul><li>Steel input ratio: Iron ore : Coking coal : Limestone ≈ 4 : 2 : 1; Chota Nagpur plateau dominates integrated plants.</li><li>SAIL (Steel Authority of India Ltd.) markets steel for public sector plants.</li><li>Aluminium smelting: 4–6 tonnes of bauxite yield 2 tonnes of alumina and 1 tonne of aluminium.</li><li>Cement: First plant set up in Chennai in 1904; Gujarat plants enjoy access to Gulf export markets.</li></ul><h3>4. Automobile, Information Technology &amp; Electronics Industries</h3><p>The automobile industry provides vehicles for quick transport of goods and passengers—trucks, buses, cars, motorcycles, scooters, three-wheelers and multi-utility vehicles. Following liberalisation, the entry of new and contemporary models stimulated domestic demand, leading to rapid growth around Delhi, Gurugram, Mumbai, Pune, Chennai, Kolkata, Lucknow, Indore, Hyderabad, Jamshedpur and Bengaluru.</p><p>The electronics industry covers products from transistor sets to television, telephones, cellular telecom, telephone exchange, radars and computers. Bengaluru has emerged as the electronic capital of India, alongside Mumbai, Delhi, Hyderabad, Pune, Chennai, Kolkata, Lucknow and Coimbatore. The IT industry and Business Process Outsourcing (BPO) sector have made a major impact on employment generation (including a high proportion of women) and foreign exchange earnings.</p><ul><li>Automobile hubs: Delhi, Gurugram, Mumbai, Pune, Chennai, Kolkata, Lucknow, Indore, Hyderabad, Jamshedpur, Bengaluru.</li><li>Electronic Capital of India: Bengaluru (major Software Technology Parks across India).</li><li>IT &amp; BPO impact: Rapid employment generation, rising women's participation and strong forex inflows.</li></ul><h3>5. Industrial Pollution, Environmental Degradation &amp; NTPC Model</h3><p>Although industries contribute significantly to economic growth, they cause four major types of pollution: Air pollution (high proportion of undesirable gases like sulphur dioxide and carbon monoxide plus airborne particulate sprays/dust from chemical/paper factories, brick kilns, refineries, smelting plants), Water pollution (organic and inorganic industrial wastes—dyes, detergents, acids, salts, heavy metals like lead and mercury, plastics—from paper, pulp, chemical, textile, dyeing, petroleum and tannery industries), Thermal pollution (hot water from factories and thermal plants drained into rivers without cooling), and Noise pollution (industrial machinery, generators, drills causing irritation, hearing impairment and high blood pressure).</p><p>Control measures include minimising water use via reusing and recycling in two or more successive stages, rainwater harvesting, and three-phase effluent treatment before discharge: primary (mechanical screening, grinding, flocculation, sedimentation), secondary (biological process) and tertiary (biological, chemical and physical recycling). Smoke is curbed using electrostatic precipitators, fabric filters, scrubbers and switching from coal to oil/gas. NTPC, a major power-providing corporation in India with ISO 14001 certification for EMS, demonstrates proactive conservation via equipment upgrades, ash-utilisation, green belts and ash-pond water recycling.</p><ul><li>Three effluent treatment phases: Primary (mechanical), Secondary (biological), Tertiary (biological + chemical + physical recycling).</li><li>Air pollution control: Fitting smoke stacks with electrostatic precipitators, fabric filters, scrubbers and inertial separators.</li><li>NTPC (ISO 14001 EMS): Optimum equipment use, ash recycling, green belts for ecological balance and liquid-waste/ash-pond management.</li></ul><h3>Major Manufacturing Industries of India &amp; Location Factors</h3><table><thead><tr><th>Industry</th><th>Raw Material / Class</th><th>Major Centres / Regions</th><th>Key Facts</th></tr></thead><tbody><tr><td>Cotton Textiles</td><td>Agro-based (Cotton)</td><td>Mumbai, Ahmedabad, Coimbatore, Kanpur</td><td>First successful mill 1854 Mumbai; self-reliant value chain</td></tr><tr><td>Jute Textiles</td><td>Agro-based (Raw jute)</td><td>West Bengal (Hugli river basin)</td><td>First mill 1855 Rishra; National Jute Policy 2005</td></tr><tr><td>Sugar Industry</td><td>Agro-based (Sugarcane)</td><td>UP, Bihar, Maharashtra, Karnataka</td><td>~60% mills in UP/Bihar; shifting to Maharashtra for higher sucrose &amp; co-ops</td></tr><tr><td>Iron &amp; Steel</td><td>Mineral / Basic / Heavy</td><td>Chota Nagpur (Jamshedpur, Bokaro, Bhilai, Durgapur, Rourkela)</td><td>Iron ore : Coking coal : Limestone = 4 : 2 : 1</td></tr><tr><td>Cement &amp; Chemicals</td><td>Mineral-based</td><td>Chennai, Gujarat, MP, Rajasthan</td><td>First cement plant 1904 Chennai; potash entirely imported</td></tr><tr><td>IT &amp; Electronics</td><td>Light / Knowledge-based</td><td>Bengaluru (Electronic capital), Pune, Hyderabad, Noida</td><td>Major job creation and forex earnings via software &amp; BPO</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Sugar Mills Shifting from UP–Bihar to Southern &amp; Western States</h4><p>Although about 60 per cent of India's sugar mills are located in Uttar Pradesh and Bihar, in recent years there has been a clear shift toward southern and western states, especially Maharashtra. This is because sugarcane produced there has higher sucrose content, the cooler climate ensures a longer crushing season, and cooperatives are far more successful in these states.</p><h4>Case 2: NTPC's Proactive Approach to Environmental Preservation (ISO 14001)</h4><p>NTPC, a major power-providing corporation in India, holds ISO certification for Environment Management System (EMS) 14001. It preserves the natural environment by adopting latest equipment upgrades, minimising waste through maximum ash utilisation, nurturing green belts for ecological balance, reducing pollution via ash-pond and liquid-waste management, and conducting continuous ecological monitoring across all stations.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): &quot;Agriculture and industry move hand in hand.&quot; Justify with two examples.</h4><p>Agriculture and manufacturing industries depend mutually on each other:</p><ul><li>Agriculture supplies raw materials to agro-based industries like cotton textiles, jute, sugar and tea.</li><li>Industries boost agricultural productivity by supplying irrigation pumps, fertilisers, insecticides, PVC pipes and farm machines.</li></ul><h4>Q2 (2 Marks): Classify industries on the basis of ownership with one example each.</h4><p>On the basis of ownership, industries fall into four categories:</p><ul><li>Public sector (government-owned): BHEL, SAIL; Private sector (individuals/groups): TISCO, Bajaj Auto, Dabur.</li><li>Joint sector (state + private): Oil India Ltd (OIL); Cooperative sector (producers/workers): Sugar industry in Maharashtra.</li></ul><h4>Q3 (5 Marks): Why are most jute mills concentrated along the Hugli river and most iron-steel plants in the Chota Nagpur plateau?</h4><p>Distinct geographical and economic advantages explain both regional concentrations:</p><ul><li>Hugli Jute Belt (1) Proximity to jute-producing areas of West Bengal and Bihar.</li><li>Hugli Jute Belt (2) Inexpensive water transport supported by good rail-road network, abundant water for processing raw jute, and cheap labour.</li><li>Hugli Jute Belt (3) Kolkata provides banking, insurance and port facilities for export of jute goods.</li><li>Chota Nagpur Steel Belt (4) Low cost of iron ore and high-grade raw materials (coal, limestone) available in close proximity.</li><li>Chota Nagpur Steel Belt (5) Abundant cheap labour and vast growth potential in the domestic market.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Manufacturing:</strong> Production of goods in large quantities after processing raw materials into more valuable products.</li><li><strong>Agglomeration Economies:</strong> Cost and service advantages industries gain by clustering near urban centres with banking, transport and markets.</li><li><strong>Basic Industry:</strong> Industries that supply their products or raw materials to manufacture other goods (e.g., iron &amp; steel).</li><li><strong>Joint &amp; Cooperative Sector:</strong> Joint = jointly run by state and private (OIL); Cooperative = owned/operated by raw-material producers or workers.</li><li><strong>Thermal Pollution:</strong> Water pollution caused when hot water from factories and thermal plants is drained into rivers before cooling.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>First successful cotton mill was in Mumbai (1854), whereas the first jute mill was at Rishra near Kolkata (1855).</li><li>India is the largest PRODUCER of raw jute/jute goods, and the second largest EXPORTER after Bangladesh.</li><li>India has no reserves of commercially usable potash/potassium compounds—potash is entirely imported for fertilisers.</li><li>NTPC holds ISO 14001 certification for Environment Management System (EMS).</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Remember steel input ratio 4 : 2 : 1 (Iron ore : Coking coal : Limestone).</li><li>Key landmark years: 1854 (Mumbai cotton mill), 1855 (Rishra jute mill), 1904 (Chennai cement plant), 2005 (National Jute Policy).</li><li>Mention the three wastewater treatment stages (Primary-mechanical, Secondary-biological, Tertiary-chemical/physical) in pollution answers.</li><li>Electronic capital: Bengaluru; Joint sector example: Oil India Ltd (OIL).</li></ul></div>",
+  "unitLabelEn": "Unit II · Geography: Contemporary India-II",
+  "ncertTopics": [
+    {
+      "id": "socialscience10-11-t1",
+      "code": "11.1",
+      "titleHi": "विनिर्माण उद्योग — मुख्य अवधारणाएँ",
+      "titleEn": "Manufacturing Industries — Key Concepts",
+      "subTopics": [
+        {
+          "id": "socialscience10-11-t1-s1",
+          "code": "11.1.1",
+          "titleHi": "विनिर्माण",
+          "titleEn": "Manufacturing"
+        },
+        {
+          "id": "socialscience10-11-t1-s2",
+          "code": "11.1.2",
+          "titleHi": "सूती वस्त्र उद्योग",
+          "titleEn": "Cotton Textile Industry"
+        },
+        {
+          "id": "socialscience10-11-t1-s3",
+          "code": "11.1.3",
+          "titleHi": "चीनी उद्योग",
+          "titleEn": "Sugar Industry"
+        },
+        {
+          "id": "socialscience10-11-t1-s4",
+          "code": "11.1.4",
+          "titleHi": "लौह-इस्पात उद्योग",
+          "titleEn": "Iron-Steel Industry"
+        }
+      ]
+    },
+    {
+      "id": "socialscience10-11-t2",
+      "code": "11.2",
+      "titleHi": "विनिर्माण उद्योग — प्रमुख तथ्य",
+      "titleEn": "Manufacturing Industries — Important Facts",
+      "subTopics": [
+        {
+          "id": "socialscience10-11-t2-s1",
+          "code": "11.2.1",
+          "titleHi": "स्वामित्व के आधार पर वर्गीकरण",
+          "titleEn": "Classification by Ownership"
+        },
+        {
+          "id": "socialscience10-11-t2-s2",
+          "code": "11.2.2",
+          "titleHi": "जनपद उद्योग",
+          "titleEn": "Cottage Industries"
+        },
+        {
+          "id": "socialscience10-11-t2-s3",
+          "code": "11.2.3",
+          "titleHi": "प्रदूषण नियंत्रण",
+          "titleEn": "Pollution Control"
+        },
+        {
+          "id": "socialscience10-11-t2-s4",
+          "code": "11.2.4",
+          "titleHi": "औद्योगिक अवस्थिति",
+          "titleEn": "Industrial Location"
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "title": "विनिर्माण उद्योगों का वर्गीकरण एवं प्रदूषण नियंत्रण",
+    "titleEn": "Classification of Manufacturing Industries & Pollution Control",
+    "caption": "कच्चे माल, स्वामित्व व भार के आधार पर उद्योग वर्ग, प्रमुख भारतीय उद्योग और पर्यावरणीय नियंत्रण।",
+    "captionEn": "Classification by raw material, ownership and weight, major Indian industries and pollution control.",
+    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">विनिर्माण उद्योग: संरचना, अवस्थिति एवं नियंत्रण (Manufacturing)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">विनिर्माण किसी देश की आर्थिक शक्ति का मापक · राष्ट्रीय जूट नीति (2005) · NTPC ISO 14001</text><line x1=\"360\" y1=\"112\" x2=\"140\" y2=\"162\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"360\" y1=\"112\" x2=\"360\" y2=\"162\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"360\" y1=\"112\" x2=\"580\" y2=\"162\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"190\" y=\"66\" width=\"340\" height=\"48\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"360\" y=\"87\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">उद्योगों के प्रमुख वर्गीकरण आधार</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">अवस्थिति कारक: कच्चा माल, श्रम, पूँजी, ऊर्जा, बाजार, परिवहन</text><rect x=\"28\" y=\"164\" width=\"210\" height=\"86\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"133\" y=\"185\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">कृषि-आधारित उद्योग</text><text x=\"133\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सूती वस्त्र (मुंबई/अहमदाबाद),</text><text x=\"133\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">पटसन/जूट (हुगली नदी तट),</text><text x=\"133\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">चीनी (UP, बिहार, महाराष्ट्र)</text><rect x=\"255\" y=\"164\" width=\"210\" height=\"86\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"360\" y=\"185\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">खनिज-आधारित उद्योग</text><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">लौह-इस्पात (छोटानागपुर पठार),</text><text x=\"360\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">एल्युमिनियम प्रगलन, रसायन,</text><text x=\"360\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">उर्वरक, सीमेंट, मोटरगाड़ी व IT</text><rect x=\"482\" y=\"164\" width=\"210\" height=\"86\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"587\" y=\"185\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">स्वामित्व के 4 प्रकार</text><text x=\"587\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सार्वजनिक (BHEL, SAIL),</text><text x=\"587\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">निजी (TISCO, बजाज),</text><text x=\"587\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">संयुक्त (OIL) व सहकारी (चीनी मिल)</text><rect x=\"28\" y=\"262\" width=\"324\" height=\"48\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"190\" y=\"283\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">4 प्रमुख औद्योगिक प्रदूषण</text><text x=\"190\" y=\"302\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">वायु (SO2/CO), जल (रंग-रसायन), तापीय व ध्वनि प्रदूषण</text><rect x=\"368\" y=\"262\" width=\"324\" height=\"48\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#0891b2\" stroke-width=\"1.8\"/><text x=\"530\" y=\"283\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#155e75\">नियंत्रण एवं NTPC मॉडल</text><text x=\"530\" y=\"302\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">जल का पुनर्चक्रण, ETP के 3 चरण, फ्लाई-ऐश उपयोग व हरित पट्टी</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">कृषि और उद्योग एक-दूसरे के पूरक हैं—दोनों साथ-साथ विकास को गति देते हैं</text></svg>"
+  },
+  "expected2027": {
+    "weightage": "3–4 अंक",
+    "weightageEn": "3–4 Marks",
+    "mcqs": 2,
+    "shortQuestions": 2,
+    "longQuestions": 1,
+    "priorityTopics": [
+      "विनिर्माण का महत्व एवं कृषि-उद्योग का परस्पर पूरक संबंध",
+      "उद्योगों का वर्गीकरण (कृषि/खनिज, आधारभूत/उपभोक्ता, स्वामित्व—सार्वजनिक/निजी/संयुक्त/सहकारी)",
+      "सूती वस्त्र, जूट (हुगली बेसिन) और चीनी उद्योग (दक्षिण-पश्चिम भारत में स्थानांतरण के कारण)",
+      "लौह-इस्पात उद्योग (छोटानागपुर पठार में संकेंद्रण), एल्युमिनियम, सीमेंट व IT उद्योग (बेंगलुरु)",
+      "औद्योगिक प्रदूषण (वायु, जल, तापीय, ध्वनि) व नियंत्रण के उपाय (NTPC EMS 14001)"
+    ],
+    "priorityTopicsEn": [
+      "Importance of manufacturing & complementarity between agriculture and industry",
+      "Classification of industries (raw material, role, ownership—public/private/joint/cooperative)",
+      "Cotton textiles, Jute (Hugli basin) and Sugar industry (shift to southern/western states)",
+      "Iron & Steel (Chota Nagpur concentration), Aluminium, Cement and IT industry (Bengaluru)",
+      "Industrial pollution (air, water, thermal, noise) and control measures (NTPC ISO 14001)"
+    ]
+  }
+}

@@ -1,0 +1,485 @@
+{
+  "id": 28,
+  "unitId": "eng-u4",
+  "unitLabel": "English Grammar & Composition",
+  "titleHindi": "28. Prepositions, Articles & Determiners",
+  "titleEnglish": "Prepositions, Articles & Determiners",
+  "bsebMarksRange": "5–8 Marks",
+  "overview": "High-frequency BSEB Grammar rules for Prepositions (in, on, at, by, with, from, since, for, into, upon, between, among) and Articles (a, an, the, zero article).",
+  "keyPointGroups": [
+    {
+      "heading": "Prepositions & Articles",
+      "points": [
+        "At (exact time/small place), On (days/dates/surface), In (months/years/large places).",
+        "Between (two persons/things), Among (more than two).",
+        "By (agent/doer), With (instrument: \"cut with a knife\").",
+        "A/An (indefinite, based on vowel/consonant SOUND: \"an honest man\", \"a university\").",
+        "The (definite: rivers, mountains, holy books, superlatives, unique objects)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Zero Article",
+      "def": "Omission of a/an/the before proper nouns, uncountable nouns in general sense, and languages."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Preposition",
+      "Usage Example"
+    ],
+    "rows": [
+      [
+        "afraid of / fond of",
+        "He is afraid of dogs."
+      ],
+      [
+        "good at",
+        "She is good at English."
+      ],
+      [
+        "die of (disease)",
+        "He died of malaria."
+      ],
+      [
+        "prefer ... to",
+        "I prefer tea to coffee."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "\"An\" is used before silent h (an hour, an honest man).",
+    "\"A\" is used before \"yu\" sound (a university, a European)."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch28-mcq-1",
+      "q": "He is ___ honest man.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "ans": 1,
+      "exp": "\"honest\" starts with a vowel sound -> an.",
+      "explanation": "\"honest\" starts with a vowel sound -> an.",
+      "question": "He is ___ honest man.",
+      "correctIndex": 1,
+      "questionEn": "He is ___ honest man.",
+      "optionsEn": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "explanationEn": "\"honest\" starts with a vowel sound -> an.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch28-mcq-2",
+      "q": "I prefer coffee ___ tea.",
+      "options": [
+        "than",
+        "to",
+        "from",
+        "with"
+      ],
+      "ans": 1,
+      "exp": "\"prefer\" always takes \"to\".",
+      "explanation": "\"prefer\" always takes \"to\".",
+      "question": "I prefer coffee ___ tea.",
+      "correctIndex": 1,
+      "questionEn": "I prefer coffee ___ tea.",
+      "optionsEn": [
+        "than",
+        "to",
+        "from",
+        "with"
+      ],
+      "explanationEn": "\"prefer\" always takes \"to\".",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch28-mcq-3",
+      "q": "Distribute these sweets ___ the four children.",
+      "options": [
+        "between",
+        "among",
+        "with",
+        "by"
+      ],
+      "ans": 1,
+      "exp": "More than two -> among.",
+      "explanation": "More than two -> among.",
+      "question": "Distribute these sweets ___ the four children.",
+      "correctIndex": 1,
+      "questionEn": "Distribute these sweets ___ the four children.",
+      "optionsEn": [
+        "between",
+        "among",
+        "with",
+        "by"
+      ],
+      "explanationEn": "More than two -> among.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch28-mcq-4",
+      "q": "He died ___ malaria.",
+      "question": "He died ___ malaria.",
+      "questionEn": "He died ___ malaria.",
+      "options": [
+        "from",
+        "by",
+        "of",
+        "with"
+      ],
+      "optionsEn": [
+        "from",
+        "by",
+        "of",
+        "with"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Die of (disease): died of malaria.",
+      "explanation": "Die of (disease): died of malaria.",
+      "explanationEn": "Die of (disease): died of malaria.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch28-mcq-5",
+      "q": "She is good ___ English.",
+      "question": "She is good ___ English.",
+      "questionEn": "She is good ___ English.",
+      "options": [
+        "in",
+        "on",
+        "for",
+        "at"
+      ],
+      "optionsEn": [
+        "in",
+        "on",
+        "for",
+        "at"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Good at is a fixed pair: good at English.",
+      "explanation": "Good at is a fixed pair: good at English.",
+      "explanationEn": "Good at is a fixed pair: good at English.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch28-mcq-6",
+      "q": "He is afraid ___ dogs.",
+      "question": "He is afraid ___ dogs.",
+      "questionEn": "He is afraid ___ dogs.",
+      "options": [
+        "of",
+        "from",
+        "with",
+        "by"
+      ],
+      "optionsEn": [
+        "of",
+        "from",
+        "with",
+        "by"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Afraid of is a fixed pair.",
+      "explanation": "Afraid of is a fixed pair.",
+      "explanationEn": "Afraid of is a fixed pair.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch28-mcq-7",
+      "q": "He is ___ university student. (yu sound)",
+      "question": "He is ___ university student. (yu sound)",
+      "questionEn": "He is ___ university student. (yu sound)",
+      "options": [
+        "an",
+        "a",
+        "the",
+        "no article"
+      ],
+      "optionsEn": [
+        "an",
+        "a",
+        "the",
+        "no article"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Before yu sound comes a: a university.",
+      "explanation": "Before yu sound comes a: a university.",
+      "explanationEn": "Before yu sound comes a: a university.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "eng-ch28-mcq-8",
+      "q": "___ Ganga is a holy river.",
+      "question": "___ Ganga is a holy river.",
+      "questionEn": "___ Ganga is a holy river.",
+      "options": [
+        "A",
+        "An",
+        "The",
+        "No article"
+      ],
+      "optionsEn": [
+        "A",
+        "An",
+        "The",
+        "No article"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Rivers take 'the': the Ganga.",
+      "explanation": "Rivers take 'the': the Ganga.",
+      "explanationEn": "Rivers take 'the': the Ganga.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch28-mcq-9",
+      "q": "The book is ___ the table. (surface)",
+      "question": "The book is ___ the table. (surface)",
+      "questionEn": "The book is ___ the table. (surface)",
+      "options": [
+        "in",
+        "at",
+        "into",
+        "on"
+      ],
+      "optionsEn": [
+        "in",
+        "at",
+        "into",
+        "on"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Surface takes 'on': on the table.",
+      "explanation": "Surface takes 'on': on the table.",
+      "explanationEn": "Surface takes 'on': on the table.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch28-mcq-10",
+      "q": "We meet ___ 7 o'clock.",
+      "question": "We meet ___ 7 o'clock.",
+      "questionEn": "We meet ___ 7 o'clock.",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "by"
+      ],
+      "optionsEn": [
+        "at",
+        "in",
+        "on",
+        "by"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Exact time takes 'at': at 7 o'clock.",
+      "explanation": "Exact time takes 'at': at 7 o'clock.",
+      "explanationEn": "Exact time takes 'at': at 7 o'clock.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch28-mcq-11",
+      "q": "Share the sweets between Ram ___ Shyam. (two persons)",
+      "question": "Share the sweets between Ram ___ Shyam. (two persons)",
+      "questionEn": "Share the sweets between Ram ___ Shyam. (two persons)",
+      "options": [
+        "among",
+        "and",
+        "with",
+        "amongst"
+      ],
+      "optionsEn": [
+        "among",
+        "and",
+        "with",
+        "amongst"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Between is for two: between Ram and Shyam.",
+      "explanation": "Between is for two: between Ram and Shyam.",
+      "explanationEn": "Between is for two: between Ram and Shyam.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch28-mcq-12",
+      "q": "Tokyo is the capital ___ Japan.",
+      "question": "Tokyo is the capital ___ Japan.",
+      "questionEn": "Tokyo is the capital ___ Japan.",
+      "options": [
+        "from",
+        "by",
+        "of",
+        "with"
+      ],
+      "optionsEn": [
+        "from",
+        "by",
+        "of",
+        "with"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Capital of ... fixed pair: capital of Japan.",
+      "explanation": "Capital of ... fixed pair: capital of Japan.",
+      "explanationEn": "Capital of ... fixed pair: capital of Japan.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch28-mcq-13",
+      "q": "Ram is ___ best boy in the class.",
+      "question": "Ram is ___ best boy in the class.",
+      "questionEn": "Ram is ___ best boy in the class.",
+      "options": [
+        "a",
+        "an",
+        "no article",
+        "the"
+      ],
+      "optionsEn": [
+        "a",
+        "an",
+        "no article",
+        "the"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Superlative takes 'the': the best boy.",
+      "explanation": "Superlative takes 'the': the best boy.",
+      "explanationEn": "Superlative takes 'the': the best boy.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch28-sq-1",
+      "q": "When do we use \"a\" before a word starting with a vowel letter?",
+      "a": "When the vowel letter produces a consonant sound, e.g., \"a university\" (yu sound), \"a one-rupee note\" (wa sound).",
+      "marks": 2,
+      "answerPoints": [
+        "When the vowel letter produces a consonant sound, e.g., \"a university\" (yu sound), \"a one-rupee note\" (wa sound)."
+      ],
+      "questionEn": "When do we use \"a\" before a word starting with a vowel letter?",
+      "answerPointsEn": [
+        "When the vowel letter produces a consonant sound, e.g., \"a university\" (yu sound), \"a one-rupee note\" (wa sound)."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch28-lq-1",
+      "q": "Explain the uses of Definite Article \"The\" with examples.",
+      "a": "\"The\" is used before unique objects (the sun), rivers and oceans (the Ganga), mountain ranges (the Himalayas), holy books (the Gita), superlatives (the best), and specific nouns already mentioned.",
+      "marks": 5,
+      "answerPoints": [
+        "\"The\" is used before unique objects (the sun), rivers and oceans (the Ganga), mountain ranges (the Himalayas), holy books (the Gita), superlatives (the best), and specific nouns already mentioned."
+      ],
+      "questionEn": "Explain the uses of Definite Article \"The\" with examples.",
+      "answerPointsEn": [
+        "\"The\" is used before unique objects (the sun), rivers and oceans (the Ganga), mountain ranges (the Himalayas), holy books (the Gita), superlatives (the best), and specific nouns already mentioned."
+      ],
+      "topicId": "eng-28-t2",
+      "topicCode": "28.2",
+      "subTopicId": "eng-28-t2-s3"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Preposition & Article MCQs (6–8 marks)"
+  ],
+  "fullNotesHtml": "<h2>28. Prepositions, Articles &amp; Determiners</h2><p>Preposition संबंध बताता है — समय का, स्थान का या साधन का — और Article यह बताता है कि संज्ञा निश्चित है या अनिश्चित। दोनों ही छोटे शब्द हैं परंतु Bihar Board में इनसे 6–8 अंकों के प्रश्न आते हैं, क्योंकि नियम स्पष्ट है और अनुमान लगाने पर गलती निश्चित है। ध्वनि (sound) के आधार पर a/an का चुनाव इस अध्याय का सबसे पूछा जाने वाला बिंदु है।</p><h3>परिचय (Overview)</h3><p>High-frequency BSEB Grammar rules for Prepositions (in, on, at, by, with, from, since, for, into, upon, between, among) and Articles (a, an, the, zero article).</p><h3>At, On, In — समय और स्थान</h3><ul><li>At: सटीक समय (at 7 o'clock) और छोटे स्थान के लिए। On: दिनों, तिथियों और सतह (surface) के लिए — ‘The book is on the table’। In: महीनों, वर्षों और बड़े स्थानों के लिए।</li><li>Between दो व्यक्तियों/वस्तुओं के लिए और Among दो से अधिक के लिए — ‘Distribute sweets among the four children’ में चार बच्चे हैं इसलिए among आया।</li><li>By कर्ता (agent/doer) के लिए और With साधन (instrument) के लिए — ‘Cut with a knife’। Since बिंदु-समय और for अवधि-समय के लिए आता है।</li></ul><h3>A और An — ध्वनि का नियम</h3><p>A/An का चुनाव अक्षर से नहीं, ध्वनि (sound) से होता है। स्वर-ध्वनि से पहले an और व्यंजन-ध्वनि से पहले a आता है। इसलिए ‘an honest man’ (h मौन है) और ‘an hour’ में an आता है, परंतु ‘a university’ (yu-ध्वनि) और ‘a one-rupee note’ (wa-ध्वनि) में a आता है — स्वर अक्षर से आरंभ होने पर भी ध्वनि व्यंजन जैसी है तो a ही लगेगा।</p><h3>The और Zero Article</h3><p>The निश्चित (definite) संज्ञा से पहले आता है: अद्वितीय वस्तुएँ (the sun), नदियाँ और सागर (the Ganga), पर्वत-श्रृंखलाएँ (the Himalayas), पवित्र ग्रंथ (the Gita), superlatives (the best) और पहले से उल्लिखित विशिष्ट संज्ञाएँ। इसके विपरीत proper nouns, सामान्य अर्थ में uncountable nouns और भाषाओं से पहले zero article (कोई article नहीं) आता है — ‘English is easy’ में English से पहले कुछ नहीं।</p><h3>साधारण preposition-युग्म</h3><p>afraid of, fond of, good at, die of (रोग से), prefer … to — ये निश्चित युग्म हैं। ‘He died of malaria’, ‘She is good at English’, ‘He is afraid of dogs’, ‘I prefer tea to coffee’ — prefer के साथ than नहीं, to आता है। इन युग्मों को वाक्य सहित याद करें, केवल preposition नहीं।</p><h3>Determiners और मिश्रित उदाहरण</h3><ul><li>Determiners: some (सकारात्मक वाक्य — ‘some water’), any (नकारात्मक/प्रश्न — ‘any money?’), much (अगणनीय — ‘much time’), many (गणनीय — ‘many books’)।</li><li>मिश्रित अभ्यास: ‘The sun rises in the east’ (the + unique), ‘An honest officer’ (an + silent h), ‘A university town’ (a + yu ध्वनि), ‘Born in 2010 at Patna on a Sunday’ (in वर्ष, at स्थान/समय-बिंदु, on दिन)।</li></ul><h3>Article चुनने की विधि</h3><ul><li>चरण 1: संज्ञा अद्वितीय/superlative/नदी-पर्वत श्रेणी/पवित्र ग्रंथ है तो the लें। चरण 2: एकवचन गणनीय संज्ञा पहली बार आए तो a/an लें और ध्वनि देखकर चुनें। चरण 3: proper noun, भाषा या सामान्य uncountable हो तो कोई article न लगाएँ (zero article)।</li><li>संयुक्त अभ्यास: ‘The Himalayas are…’, ‘An honest man…’, ‘A university…’, ‘English is easy’ — चारों वाक्य चारों नियम दिखाते हैं।</li></ul><h3>मुख्य बिंदु</h3><h3>Prepositions &amp; Articles</h3><ul><li>At (exact time/small place), On (days/dates/surface), In (months/years/large places).</li><li>Between (two persons/things), Among (more than two).</li><li>By (agent/doer), With (instrument: &quot;cut with a knife&quot;).</li><li>A/An (indefinite, based on vowel/consonant SOUND: &quot;an honest man&quot;, &quot;a university&quot;).</li><li>The (definite: rivers, mountains, holy books, superlatives, unique objects).</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>Zero Article</td><td>Omission of a/an/the before proper nouns, uncountable nouns in general sense, and languages.</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Preposition</th><th>Usage Example</th></tr><tr><td>afraid of / fond of</td><td>He is afraid of dogs.</td></tr><tr><td>good at</td><td>She is good at English.</td></tr><tr><td>die of (disease)</td><td>He died of malaria.</td></tr><tr><td>prefer ... to</td><td>I prefer tea to coffee.</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>A/An अक्षर से नहीं, ध्वनि से तय होता है — an honest, a university।</li><li>Prefer के साथ to आता है, than नहीं।</li><li>Die of रोग के लिए; भाषाओं और proper nouns से पहले zero article आता है।</li><li>&quot;An&quot; is used before silent h (an hour, an honest man).</li><li>&quot;A&quot; is used before &quot;yu&quot; sound (a university, a European).</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>Preposition और Article के MCQ 6–8 अंकों के अपेक्षित हैं। At/On/In, Between/Among और a/an के ध्वनि-नियम की तालिका रट लें।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Preposition &amp; Article MCQs (6–8 marks)</li><li>Marks range (BSEB): 5–8 Marks — Preposition और Article के MCQ 6–8 अंकों के अपेक्षित हैं। At/On/In, Between/Among और a/an के ध्वनि-नियम की तालिका रट लें।</li></ul>",
+  "fullNotesHtmlEn": "<h2>Prepositions, Articles &amp; Determiners</h2><p>A preposition shows a relation - of time, of place or of means - and an article shows whether a noun is definite or indefinite. Both are small words, yet questions worth six to eight marks come from them in the Bihar Board, because the rule is clear and guessing surely leads to error. The choice of a/an according to sound is the most asked point of this chapter.</p><h3>Introduction (Overview)</h3><p>High-frequency BSEB Grammar rules for Prepositions (in, on, at, by, with, from, since, for, into, upon, between, among) and Articles (a, an, the, zero article).</p><h3>At, on, in - time and place</h3><ul><li>At: for an exact time (at 7 o'clock) and a small place. On: for days, dates and surface - 'The book is on the table'. In: for months, years and large places.</li><li>Between is for two persons/things and among for more than two - in 'Distribute sweets among the four children' there are four children, so among came.</li><li>By is for the agent/doer and with for the instrument - 'Cut with a knife'. Since comes for a point of time and for for a period of time.</li></ul><h3>A and an - the rule of sound</h3><p>The choice of a/an is by sound, not by letter. Before a vowel sound comes an and before a consonant sound comes a. So an honest man (h is silent) and an hour take an, but a university (yu-sound) and a one-rupee note (wa-sound) take a - even beginning with a vowel letter, if the sound is consonant-like, a alone is used.</p><h3>The and the zero article</h3><p>The comes before a definite noun: unique objects (the sun), rivers and oceans (the Ganga), mountain ranges (the Himalayas), holy books (the Gita), superlatives (the best), and specific nouns already mentioned. On the contrary, before proper nouns, uncountable nouns in the general sense and languages comes the zero article (no article) - in 'English is easy' nothing comes before English.</p><h3>Common preposition pairs</h3><p>Afraid of, fond of, good at, die of (of a disease), prefer ... to - these are fixed pairs. 'He died of malaria', 'She is good at English', 'He is afraid of dogs', 'I prefer tea to coffee' - with prefer comes to, not than. Memorise these pairs with sentences, not the preposition alone.</p><h3>Determiners and mixed examples</h3><ul><li>Determiners: some (in positive sentences - 'some water'), any (negative/question - 'any money?'), much (uncountable - 'much time'), many (countable - 'many books').</li><li>Mixed practice: 'The sun rises in the east' (the + unique), 'An honest officer' (an + silent h), 'A university town' (a + yu sound), 'Born in 2010 at Patna on a Sunday' (in for year, at for place/point, on for day).</li></ul><h3>Method of choosing an article</h3><ul><li>Step 1: if the noun is unique/a superlative/a river-mountain range/a holy book, take the. Step 2: if a countable singular noun comes for the first time, take a/an and choose by sound. Step 3: if it is a proper noun, a language or a general uncountable, use no article (zero article).</li><li>Combined practice: 'The Himalayas are...', 'An honest man...', 'A university...', 'English is easy' - all four sentences show the four rules.</li></ul><h3>Key Points</h3><h3>Prepositions &amp; Articles</h3><ul><li>At (exact time/small place), On (days/dates/surface), In (months/years/large places).</li><li>Between (two persons/things), Among (more than two).</li><li>By (agent/doer), With (instrument: &quot;cut with a knife&quot;).</li><li>A/An (indefinite, based on vowel/consonant SOUND: &quot;an honest man&quot;, &quot;a university&quot;).</li><li>The (definite: rivers, mountains, holy books, superlatives, unique objects).</li></ul><h3>Vocabulary and Definitions</h3><table><tr><th>Term</th><th>Definition</th></tr><tr><td>Zero Article</td><td>Omission of a/an/the before proper nouns, uncountable nouns in general sense, and languages.</td></tr></table><h3>Fact Table</h3><table><tr><th>Preposition</th><th>Usage Example</th></tr><tr><td>afraid of / fond of</td><td>He is afraid of dogs.</td></tr><tr><td>good at</td><td>She is good at English.</td></tr><tr><td>die of (disease)</td><td>He died of malaria.</td></tr><tr><td>prefer ... to</td><td>I prefer tea to coffee.</td></tr></table><h3>Important Facts and Exam Traps</h3><ul><li>A/an is decided by sound, not by letter - an honest, a university.</li><li>With prefer comes to, not than.</li><li>Die of is for a disease; before languages and proper nouns comes the zero article.</li><li>&quot;An&quot; is used before silent h (an hour, an honest man).</li><li>&quot;A&quot; is used before &quot;yu&quot; sound (a university, a European).</li></ul><h3>Exam Writing Expansion</h3><p>Preposition and article MCQs worth six to eight marks are expected. Memorise the table of At/On/In, Between/Among and the sound rule of a/an.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Preposition &amp; Article MCQs (6–8 marks)</li><li>Marks range (BSEB): 5–8 Marks — Preposition and article MCQs worth six to eight marks are expected. Memorise the table of At/On/In, Between/Among and the sound rule of a/an.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "eng-28-t1",
+      "code": "28.1",
+      "titleHi": "Prepositions, Articles और Determiners — मुख्य अवधारणाएँ",
+      "titleEn": "Prepositions, Articles and Determiners — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-28-t1-s1",
+          "code": "28.1.1",
+          "titleHi": "At, On, In का प्रयोग",
+          "titleEn": "Use of at, on, in"
+        },
+        {
+          "id": "eng-28-t1-s2",
+          "code": "28.1.2",
+          "titleHi": "Between और Among",
+          "titleEn": "Between and among"
+        },
+        {
+          "id": "eng-28-t1-s3",
+          "code": "28.1.3",
+          "titleHi": "By और With",
+          "titleEn": "By and with"
+        },
+        {
+          "id": "eng-28-t1-s4",
+          "code": "28.1.4",
+          "titleHi": "Since और For",
+          "titleEn": "Since and for"
+        }
+      ]
+    },
+    {
+      "id": "eng-28-t2",
+      "code": "28.2",
+      "titleHi": "Prepositions, Articles और Determiners — प्रमुख तथ्य",
+      "titleEn": "Prepositions, Articles and Determiners — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-28-t2-s1",
+          "code": "28.2.1",
+          "titleHi": "A/An ध्वनि नियम",
+          "titleEn": "A/an sound rule"
+        },
+        {
+          "id": "eng-28-t2-s2",
+          "code": "28.2.2",
+          "titleHi": "The के प्रयोग",
+          "titleEn": "Uses of the"
+        },
+        {
+          "id": "eng-28-t2-s3",
+          "code": "28.2.3",
+          "titleHi": "Zero Article",
+          "titleEn": "Zero article"
+        },
+        {
+          "id": "eng-28-t2-s4",
+          "code": "28.2.4",
+          "titleHi": "निश्चित preposition-युग्म",
+          "titleEn": "Fixed preposition pairs"
+        }
+      ]
+    }
+  ]
+}

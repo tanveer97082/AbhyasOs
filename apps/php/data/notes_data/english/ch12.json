@@ -1,0 +1,505 @@
+{
+  "id": 12,
+  "unitId": "eng-u2",
+  "unitLabel": "Poetry (Rainbow Part II)",
+  "titleHindi": "12. Sweetest Love I Do Not Goe (प्यारी प्रिया मैं नहीं जाता) — John Donne",
+  "titleEnglish": "Sweetest Love I Do Not Goe — John Donne",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "A metaphysical love poem by John Donne addressed to his wife Anne More before departing on a journey. He assures her that he is not leaving out of weariness or to find a fitter love, but to practice parting so that death will not separate them in spirit.",
+  "keyPointGroups": [
+    {
+      "heading": "Poet & Literary Features",
+      "points": [
+        "Poet: John Donne (1572–1631), pioneer of Metaphysical Poetry.",
+        "Addressed to: His wife, Anne More.",
+        "Metaphor of the Sun: The sun sets every night and returns the next morning, though it has no desire or sense; Donne has both, so he will return faster."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Metaphysical Poetry",
+      "def": "Poetry characterized by intellectual wit, conceits (far-fetched comparisons), and philosophical themes."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Theme",
+      "Explanation"
+    ],
+    "rows": [
+      [
+        "True Love",
+        "Two lovers’ souls are one; they never truly part"
+      ],
+      [
+        "Death",
+        "Practice separation now to soften the blow of death"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "John Donne is called the pioneer of Metaphysical poetry.",
+    "He compares his return to the journey of the sun."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch12-mcq-1",
+      "q": "Who wrote \"Sweetest Love I Do Not Goe\"?",
+      "options": [
+        "John Donne",
+        "Walt Whitman",
+        "John Keats",
+        "W. H. Auden"
+      ],
+      "ans": 0,
+      "exp": "John Donne wrote this metaphysical poem.",
+      "explanation": "John Donne wrote this metaphysical poem.",
+      "question": "Who wrote \"Sweetest Love I Do Not Goe\"?",
+      "correctIndex": 0,
+      "questionEn": "Who wrote \"Sweetest Love I Do Not Goe\"?",
+      "optionsEn": [
+        "John Donne",
+        "Walt Whitman",
+        "John Keats",
+        "W. H. Auden"
+      ],
+      "explanationEn": "John Donne wrote this metaphysical poem.",
+      "questionType": "mcq",
+      "topicId": "eng-12-t1",
+      "topicCode": "12.1",
+      "subTopicId": "eng-12-t1-s1"
+    },
+    {
+      "id": "eng-ch12-mcq-2",
+      "q": "John Donne is a ___ poet:",
+      "options": [
+        "Romantic",
+        "Metaphysical",
+        "War",
+        "Modern"
+      ],
+      "ans": 1,
+      "exp": "He is a Metaphysical poet.",
+      "explanation": "He is a Metaphysical poet.",
+      "question": "John Donne is a ___ poet:",
+      "correctIndex": 1,
+      "questionEn": "John Donne is a ___ poet:",
+      "optionsEn": [
+        "Romantic",
+        "Metaphysical",
+        "War",
+        "Modern"
+      ],
+      "explanationEn": "He is a Metaphysical poet.",
+      "questionType": "mcq",
+      "topicId": "eng-12-t1",
+      "topicCode": "12.1",
+      "subTopicId": "eng-12-t1-s1"
+    },
+    {
+      "id": "eng-ch12-mcq-3",
+      "q": "The poet compares his journey to that of the:",
+      "options": [
+        "moon",
+        "sun",
+        "wind",
+        "river"
+      ],
+      "ans": 1,
+      "exp": "He compares his return to the sun.",
+      "explanation": "He compares his return to the sun.",
+      "question": "The poet compares his journey to that of the:",
+      "correctIndex": 1,
+      "questionEn": "The poet compares his journey to that of the:",
+      "optionsEn": [
+        "moon",
+        "sun",
+        "wind",
+        "river"
+      ],
+      "explanationEn": "He compares his return to the sun.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch12-mcq-4",
+      "q": "To whom is \"Sweetest Love I Do Not Goe\" addressed?",
+      "question": "To whom is \"Sweetest Love I Do Not Goe\" addressed?",
+      "options": [
+        "His wife Anne More",
+        "A queen of England",
+        "His friend in London",
+        "His mother"
+      ],
+      "optionsEn": [
+        "His wife Anne More",
+        "A queen of England",
+        "His friend in London",
+        "His mother"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "The poem is addressed to Donne's wife, Anne More, before he departs on a journey.",
+      "explanation": "The poem is addressed to Donne's wife, Anne More, before he departs on a journey.",
+      "explanationEn": "The poem is addressed to Donne's wife, Anne More, before he departs on a journey.",
+      "questionEn": "To whom is \"Sweetest Love I Do Not Goe\" addressed?",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-12-t1",
+      "topicCode": "12.1",
+      "subTopicId": "eng-12-t1-s2"
+    },
+    {
+      "id": "eng-ch12-mcq-5",
+      "q": "Why does Donne leave his beloved for a journey?",
+      "question": "Why does Donne leave his beloved for a journey?",
+      "options": [
+        "Because he is tired of her",
+        "To practise parting so death will not separate them in spirit",
+        "Because he seeks a fitter love",
+        "Because the sun compels him"
+      ],
+      "optionsEn": [
+        "Because he is tired of her",
+        "To practise parting so death will not separate them in spirit",
+        "Because he seeks a fitter love",
+        "Because the sun compels him"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "He leaves not from weariness or to find a fitter love, but to practise separation so they can bear death's separation.",
+      "explanation": "He leaves not from weariness or to find a fitter love, but to practise separation so they can bear death's separation.",
+      "explanationEn": "He leaves not from weariness or to find a fitter love, but to practise separation so they can bear death's separation.",
+      "questionEn": "Why does Donne leave his beloved for a journey?",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-12-t1",
+      "topicCode": "12.1",
+      "subTopicId": "eng-12-t1-s1"
+    },
+    {
+      "id": "eng-ch12-mcq-6",
+      "q": "Donne says he does NOT leave because he is ___ of her.",
+      "question": "Donne says he does NOT leave because he is ___ of her.",
+      "options": [
+        "afraid",
+        "proud",
+        "tired",
+        "ashamed"
+      ],
+      "optionsEn": [
+        "afraid",
+        "proud",
+        "tired",
+        "ashamed"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "He assures her he is not leaving out of weariness or being tired of her.",
+      "explanation": "He assures her he is not leaving out of weariness or being tired of her.",
+      "explanationEn": "He assures her he is not leaving out of weariness or being tired of her.",
+      "questionEn": "Donne says he does NOT leave because he is ___ of her.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-12-t1",
+      "topicCode": "12.1",
+      "subTopicId": "eng-12-t1-s1"
+    },
+    {
+      "id": "eng-ch12-mcq-7",
+      "q": "In this poem, true love means that the two lovers' souls are ___ and never truly part.",
+      "question": "In this poem, true love means that the two lovers' souls are ___ and never truly part.",
+      "options": [
+        "separate and free",
+        "distant",
+        "silent",
+        "one"
+      ],
+      "optionsEn": [
+        "separate and free",
+        "distant",
+        "silent",
+        "one"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "True love: two lovers' souls are one; they never truly part.",
+      "explanation": "True love: two lovers' souls are one; they never truly part.",
+      "explanationEn": "True love: two lovers' souls are one; they never truly part.",
+      "questionEn": "In this poem, true love means that the two lovers' souls are ___ and never truly part.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-12-t1",
+      "topicCode": "12.1",
+      "subTopicId": "eng-12-t1-s4"
+    },
+    {
+      "id": "eng-ch12-mcq-8",
+      "q": "Metaphysical poetry is characterized by:",
+      "question": "Metaphysical poetry is characterized by:",
+      "options": [
+        "intellectual wit, conceits and philosophical themes",
+        "simple folk songs",
+        "only descriptions of nature",
+        "war reports in verse"
+      ],
+      "optionsEn": [
+        "intellectual wit, conceits and philosophical themes",
+        "simple folk songs",
+        "only descriptions of nature",
+        "war reports in verse"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Metaphysical poetry is marked by intellectual wit, conceits (far-fetched comparisons) and philosophical themes.",
+      "explanation": "Metaphysical poetry is marked by intellectual wit, conceits (far-fetched comparisons) and philosophical themes.",
+      "explanationEn": "Metaphysical poetry is marked by intellectual wit, conceits (far-fetched comparisons) and philosophical themes.",
+      "questionEn": "Metaphysical poetry is characterized by:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-12-t2",
+      "topicCode": "12.2",
+      "subTopicId": "eng-12-t2-s1"
+    },
+    {
+      "id": "eng-ch12-mcq-9",
+      "q": "A 'conceit' in the definition given here is a ___ comparison.",
+      "question": "A 'conceit' in the definition given here is a ___ comparison.",
+      "options": [
+        "simple and literal",
+        "far-fetched",
+        "silent",
+        "historical"
+      ],
+      "optionsEn": [
+        "simple and literal",
+        "far-fetched",
+        "silent",
+        "historical"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Conceits are far-fetched comparisons, a hallmark of Metaphysical poetry.",
+      "explanation": "Conceits are far-fetched comparisons, a hallmark of Metaphysical poetry.",
+      "explanationEn": "Conceits are far-fetched comparisons, a hallmark of Metaphysical poetry.",
+      "questionEn": "A 'conceit' in the definition given here is a ___ comparison.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-12-t2",
+      "topicCode": "12.2",
+      "subTopicId": "eng-12-t2-s2"
+    },
+    {
+      "id": "eng-ch12-mcq-10",
+      "q": "Why will Donne return faster than the sun, according to the sun metaphor?",
+      "question": "Why will Donne return faster than the sun, according to the sun metaphor?",
+      "options": [
+        "Because the sun is slow",
+        "Because Anne will call him back",
+        "Because Donne, unlike the sun, has both desire and sense",
+        "Because the journey is short"
+      ],
+      "optionsEn": [
+        "Because the sun is slow",
+        "Because Anne will call him back",
+        "Because Donne, unlike the sun, has both desire and sense",
+        "Because the journey is short"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "The sun returns though it has no desire or sense; Donne has both, so he will return faster.",
+      "explanation": "The sun returns though it has no desire or sense; Donne has both, so he will return faster.",
+      "explanationEn": "The sun returns though it has no desire or sense; Donne has both, so he will return faster.",
+      "questionEn": "Why will Donne return faster than the sun, according to the sun metaphor?",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-12-t1",
+      "topicCode": "12.1",
+      "subTopicId": "eng-12-t1-s3"
+    },
+    {
+      "id": "eng-ch12-mcq-11",
+      "q": "The theme of death in the table is linked with:",
+      "question": "The theme of death in the table is linked with:",
+      "options": [
+        "celebrating separation",
+        "fearing the sun",
+        "forgetting the beloved",
+        "practising separation now to soften the blow of death"
+      ],
+      "optionsEn": [
+        "celebrating separation",
+        "fearing the sun",
+        "forgetting the beloved",
+        "practising separation now to soften the blow of death"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Practice separation now to soften the blow of death — this is the poem's death theme.",
+      "explanation": "Practice separation now to soften the blow of death — this is the poem's death theme.",
+      "explanationEn": "Practice separation now to soften the blow of death — this is the poem's death theme.",
+      "questionEn": "The theme of death in the table is linked with:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch12-mcq-12",
+      "q": "John Donne (1572-1631) is called the pioneer of:",
+      "question": "John Donne (1572-1631) is called the pioneer of:",
+      "options": [
+        "Metaphysical poetry",
+        "Romantic poetry",
+        "War poetry",
+        "Free verse"
+      ],
+      "optionsEn": [
+        "Metaphysical poetry",
+        "Romantic poetry",
+        "War poetry",
+        "Free verse"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "John Donne is called the pioneer of Metaphysical poetry.",
+      "explanation": "John Donne is called the pioneer of Metaphysical poetry.",
+      "explanationEn": "John Donne is called the pioneer of Metaphysical poetry.",
+      "questionEn": "John Donne (1572-1631) is called the pioneer of:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-12-t1",
+      "topicCode": "12.1",
+      "subTopicId": "eng-12-t1-s1"
+    },
+    {
+      "id": "eng-ch12-mcq-13",
+      "q": "The tone of the poem, as Donne consoles his wife before the journey, is best described as:",
+      "question": "The tone of the poem, as Donne consoles his wife before the journey, is best described as:",
+      "options": [
+        "angry and complaining",
+        "reassuring and consoling",
+        "mocking and comic",
+        "cold and indifferent"
+      ],
+      "optionsEn": [
+        "angry and complaining",
+        "reassuring and consoling",
+        "mocking and comic",
+        "cold and indifferent"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Donne consoles his weeping wife and assures her of his swift return like the sun.",
+      "explanation": "Donne consoles his weeping wife and assures her of his swift return like the sun.",
+      "explanationEn": "Donne consoles his weeping wife and assures her of his swift return like the sun.",
+      "questionEn": "The tone of the poem, as Donne consoles his wife before the journey, is best described as:",
+      "difficulty": "vvi",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch12-sq-1",
+      "q": "Why does the poet want to go away from his beloved?",
+      "a": "Not because he is tired of her, but to practice temporary separation so they can bear the final separation of death.",
+      "marks": 2,
+      "answerPoints": [
+        "Not because he is tired of her, but to practice temporary separation so they can bear the final separation of death."
+      ],
+      "questionEn": "Why does the poet want to go away from his beloved?",
+      "answerPointsEn": [
+        "Not because he is tired of her, but to practice temporary separation so they can bear the final separation of death."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch12-lq-1",
+      "q": "Write the summary of \"Sweetest Love I Do Not Goe\".",
+      "a": "John Donne consoles his weeping wife before a journey, assuring her of his swift return like the sun and reminding her that true lovers’ souls remain united even when physically apart.",
+      "marks": 5,
+      "answerPoints": [
+        "John Donne consoles his weeping wife before a journey, assuring her of his swift return like the sun and reminding her that true lovers’ souls remain united even when physically apart."
+      ],
+      "questionEn": "Write the summary of \"Sweetest Love I Do Not Goe\".",
+      "answerPointsEn": [
+        "John Donne consoles his weeping wife before a journey, assuring her of his swift return like the sun and reminding her that true lovers’ souls remain united even when physically apart."
+      ],
+      "topicId": "eng-12-t1",
+      "topicCode": "12.1",
+      "subTopicId": "eng-12-t1-s1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Summary of Sweetest Love I Do Not Goe"
+  ],
+  "fullNotesHtml": "<h2>12. Sweetest Love I Do Not Goe (प्यारी प्रिया मैं नहीं जाता) — John Donne</h2><p>“Sweetest Love I Do Not Goe” John Donne की मेटाफ़िज़िकल प्रेम-कविता है, जो उन्होंने यात्रा पर जाने से पहले अपनी पत्नी Anne More को संबोधित की है। कवि कहता है — प्यारी प्रिय, मैं जा तो रहा हूँ, पर प्रेम से नहीं जा रहा हूँ: यह विदाई मृत्यु की अंतिम विदाई का अभ्यास है।</p><h3>कवि परिचय</h3><p>John Donne (1572–1631) मेटाफ़िज़िकल कविता के अग्रणी (pioneer) कवि कहलाते हैं। मेटाफ़िज़िकल कविता बौद्धिक चातुर्य (intellectual wit), conceits — दूर की खींची हुई उपमाओं — और दार्शनिक विषयों से पहचानी जाती है। इस कविता में Donne पति के रूप में बोलते हैं: पत्नी Anne More के सामने वे यात्रा का कारण स्पष्ट करते हैं और आत्मा की एकता का दर्शन समझाते हैं।</p><h3>केंद्रीय भाव</h3><p>केंद्रीय भाव true love है: दो प्रेमियों की आत्माएँ एक हैं, इसलिए वे सचमुच कभी अलग नहीं होते। कवि थकान के कारण या किसी और उपयुक्त प्रेम की खोज में नहीं जा रहा है; वह अस्थायी वियोग का अभ्यास इसलिए कर रहा है ताकि मृत्यु के अंतिम वियोग को सह सकें। सूर्य-रूपक इसी भाव को ठोस बनाता है — सूर्य हर रात अस्त होता है और सुबह लौट आता है, यद्यपि उसमें इच्छा या बोध नहीं है; Donne के पास दोनों हैं, इसलिए वह और शीघ्र लौटेगा। स्वर सांत्वनादायक है: रोती हुई पत्नी को कवि आश्वस्त करता है कि शारीरिक दूरी में भी आत्मिक एकता बनी रहेगी।</p><h3>कविता का सारांश — चरणबद्ध ढंग से</h3><p>आरंभ में कवि प्रियतमा को संबोधित करके स्पष्ट करता है कि उसका जाना प्रेम की कमी से नहीं है। वह Anne More से कहता है कि वह थकान से ऊबकर या अधिक उपयुक्त प्रेम ढूँढने नहीं जा रहा है। यात्रा का कारण दार्शनिक है — वियोग का अभ्यास, ताकि मृत्यु का वियोग उन्हें आत्मा से न तोड़ सके। इस पहले चरण में तीन बातें क्रम से लिखिए: संबोधन (Anne More), निषेध (थकान/और प्रेम नहीं), और उद्देश्य (मृत्यु-वियोग का अभ्यास)।</p><p>मुख्य चरण सूर्य-रूपक का है। जिस प्रकार सूर्य बोध और इच्छा के बिना भी हर रात ढलकर प्रातः लौट आता है, उसी प्रकार Donne लौट आएगा — और सूर्य से भी शीघ्र, क्योंकि उसमें प्रेम की इच्छा और बोध दोनों हैं। यह metaphysical conceit है: दूर की तुलना से प्रेम-सत्य को बौद्धिक रूप में सिद्ध करना। परीक्षा में इस रूपक को केवल सजावट न कहकर प्रेम की निश्चित वापसी का प्रमाण बताइए।</p><p>अंतिम चरण true love के दर्शन पर टिकता है: दो आत्माएँ एक हैं, इसलिए भौतिक दूरी उन्हें सचमुच अलग नहीं करती। LQ-सारांश का क्रम यही है — यात्रा से पहले पत्नी को सांत्वना, सूर्य जैसी शीघ्र वापसी का आश्वासन, और यह स्मरण कि सच्चे प्रेमी शारीरिक अलगाव में भी आत्मा से संयुक्त रहते हैं। निष्कर्ष एक वाक्य में लिखिए: कवि जा रहा है घटना से, प्रेम से नहीं।</p><h3>मुख्य बिंदु</h3><h3>Poet &amp; Literary Features</h3><ul><li>Poet: John Donne (1572–1631), pioneer of Metaphysical Poetry.</li><li>Addressed to: His wife, Anne More.</li><li>Metaphor of the Sun: The sun sets every night and returns the next morning, though it has no desire or sense; Donne has both, so he will return faster.</li></ul><h3>कठिन शब्द और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>Metaphysical Poetry</strong></td><td>Poetry characterized by intellectual wit, conceits (far-fetched comparisons), and philosophical themes.</td></tr></table><h3>साहित्यिक उपकरण</h3><table><tr><th>उपकरण / Device</th><th>प्रमाण / Evidence</th></tr><tr><td><strong>रूपक (Metaphor) — सूर्य</strong></td><td>सूर्य अस्त होकर प्रातः लौटता है; Donne उसी भाँति लौटेगा — कवि की वापसी का प्रमाण।</td></tr><tr><td><strong>कंसीट / मेटाफ़िज़िकल चातुर्य (Conceit)</strong></td><td>बुद्धि से दूर की तुलना द्वारा दार्शनिक विषय सिद्ध करना — परिभाषा में ‘far-fetched comparisons’।</td></tr><tr><td><strong>चित्रण (Imagery)</strong></td><td>रात्रि-अस्त और प्रातः-वापसी का सूर्य-चित्र — अदृश्य प्रेम-सत्य को दृश्य रूप देता है।</td></tr><tr><td><strong>स्वर (Tone)</strong></td><td>सांत्वना और आश्वासन — रोती पत्नी के लिए सांत्वनादायक, तर्कपूर्ण स्वर।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Theme</th><th>Explanation</th></tr><tr><td>True Love</td><td>Two lovers’ souls are one; they never truly part</td></tr><tr><td>Death</td><td>Practice separation now to soften the blow of death</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>John Donne is called the pioneer of Metaphysical poetry.</li><li>He compares his return to the journey of the sun.</li><li>ट्रैप: संबोधित Anne More है — कवि की पत्नी; कोई रानी या मित्रा नहीं।</li><li>ट्रैप: जाने का कारण थकान या अधिक उपयुक्त प्रेम नहीं है; कारण वियोग-अभ्यास है ताकि मृत्यु का वियोग सह सकें।</li><li>ट्रैप: सूर्य में इच्छा-बोध नहीं है, Donne में दोनों हैं — इसलिए वह सूर्य से शीघ्र लौटेगा; क्रम उलट न करें।</li><li>ट्रैप: ‘सच्चा प्रेम’ का अर्थ आत्मा की एकता है, शारीरिक निकटता नहीं; दूरी में भी एकता बनी रहती है।</li><li>ट्रैप: Donne मेटाफ़िज़िकल कविता के pioneer हैं (1572–1631) — Romantic या War कवि नहीं।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>प्रश्न-लेखन विस्तार: “Why does the poet want to go away?” (SQ, 2 अंक) के उत्तर में तीनों निषेध-उद्देश्य एक साथ लिखिए — (1) थकान नहीं, (2) और उपयुक्त प्रेम की खोज नहीं, (3) मृत्यु-वियोग का अभ्यास। केवल “यात्रा पर जा रहा है” लिखना उत्तर को अधूरा छोड़ देगा। LQ-सारांश में सांत्वना → सूर्य-रूपक → आत्मा-एकता का यही क्रम रखिए और अंत में एक पंक्ति जोड़िए कि वियोग घटना का है, प्रेम का नहीं।</p><p>संदर्भ-आधारित उत्तर के लिए conceit की परिभाषा को सूर्य-रूपक से जोड़िए: far-fetched तुलना यहाँ सजावट नहीं, तर्क है — सूर्य बोधहीन होकर भी लौटता है, तो प्रेम और बोध से युक्त कवि अवश्य लौटेगा। इसी तर्क-क्रम को MCQ के विकल्पों में पहचानिए: जहाँ “इच्छा और बोध” वाला विकल्प हो, वही सूर्य-रूपक की कसौटी है।</p><p>त्वरित स्मरण: Anne More को संबोधन, थकान/और-प्रेम का निषेध, मृत्यु-अभ्यास, सूर्य-रूपक (बोधहीन सूर्य भी लौटता है, Donne शीघ्र लौटेगा), आत्मा-एकता। यही पाँच कड़ियाँ पूरे अध्याय की तालिका हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Summary of Sweetest Love I Do Not Goe</li></ul><p>संभाव्य प्रश्न-2027: सारांश (LQ), “वह क्यों जाता है?” (SQ), सूर्य-रूपक की व्याख्या, true love का अर्थ। तैयारी का क्रम: निषेध-उद्देश्य (SQ) → रूपक-तर्क → आत्मा-एकता → निष्कर्ष-पंक्ति।</p>",
+  "fullNotesHtmlEn": "<h2>Sweetest Love I Do Not Goe — John Donne</h2><p>&quot;Sweetest Love I Do Not Goe&quot; is John Donne's metaphysical love poem addressed to his wife Anne More before departing on a journey. Sweetest love, he says, he does not go — this parting is a practice for death's final parting.</p><h3>Poet Introduction</h3><p>John Donne (1572-1631) is called the pioneer of Metaphysical Poetry. Metaphysical poetry is characterized by intellectual wit, conceits (far-fetched comparisons) and philosophical themes. Here Donne speaks as a husband: before his wife Anne More he explains why he must travel and the philosophy of united souls.</p><h3>Central Idea</h3><p>The central feeling is true love: two lovers' souls are one, so they never truly part. He is not leaving out of weariness or to find a fitter love, but to practise temporary separation so they can bear death's final separation. The sun metaphor makes this concrete — the sun sets nightly and returns each morning though it has no desire or sense; Donne has both, so he will return faster. The tone is consoling: he assures his weeping wife that in physical absence the souls stay united.</p><h3>Summary of the Poem — Movement by Movement</h3><p>At the opening the poet addresses his beloved and clarifies that his going is not from lack of love. He tells Anne More he does not leave out of weariness, nor to find a fitter love. The reason is philosophical — to practise separation, so that death's separation cannot break them in spirit. Write this first movement in order: addressee (Anne More), denial (not weariness, not another love), purpose (practice for death).</p><p>The main movement is the sun metaphor. Just as the sun, without desire or sense, sets every night and returns next morning, Donne will return — and faster than the sun, because he has both desire and sense. This is a metaphysical conceit: a far-fetched comparison proving a truth of love by intellect. Present it not as decoration but as proof of love's certain return.</p><p>The closing movement rests on the philosophy of true love: two souls are one, so physical distance never truly parts them. The long-question summary runs in exactly this order — consolation of the wife before the journey, assurance of a sun-like swift return, and the reminder that true lovers remain united in spirit even when physically apart. Conclude in one line: he goes from place, not from love.</p><h3>Key Points</h3><h3>Poet &amp; Literary Features</h3><ul><li>Poet: John Donne (1572–1631), pioneer of Metaphysical Poetry.</li><li>Addressed to: His wife, Anne More.</li><li>Metaphor of the Sun: The sun sets every night and returns the next morning, though it has no desire or sense; Donne has both, so he will return faster.</li></ul><h3>Difficult Words and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>Metaphysical Poetry</strong></td><td>Poetry characterized by intellectual wit, conceits (far-fetched comparisons), and philosophical themes.</td></tr></table><h3>Literary Devices</h3><table><tr><th>उपकरण / Device</th><th>प्रमाण / Evidence</th></tr><tr><td><strong>Metaphor — the sun</strong></td><td>The sun sets and returns next morning; so will Donne — offered as proof of return.</td></tr><tr><td><strong>Conceit / metaphysical wit</strong></td><td>A far-fetched comparison proving a philosophical theme by intellect (definition).</td></tr><tr><td><strong>Imagery</strong></td><td>Nightly setting and morning return of the sun makes an invisible truth visible.</td></tr><tr><td><strong>Tone</strong></td><td>Consoling and reassuring — reasoned comfort to a weeping wife.</td></tr></table><h3>Fact Table</h3><table><tr><th>Theme</th><th>Explanation</th></tr><tr><td>True Love</td><td>Two lovers’ souls are one; they never truly part</td></tr><tr><td>Death</td><td>Practice separation now to soften the blow of death</td></tr></table><h3>Important Facts and Examination Traps</h3><ul><li>John Donne is called the pioneer of Metaphysical poetry.</li><li>He compares his return to the journey of the sun.</li><li>Trap: the addressee is Anne More — the poet's wife; not a queen or a friend.</li><li>Trap: he does not go from weariness or for a fitter love; he goes to practise separation against death.</li><li>Trap: the sun has no desire or sense, Donne has both — so he returns faster; do not reverse it.</li><li>Trap: true love means oneness of souls, not mere physical nearness; unity survives distance.</li><li>Trap: Donne is the pioneer of Metaphysical poetry (1572-1631) — not Romantic or War poet.</li></ul><h3>Answer-Writing Expansion</h3><p>Answer-writing expansion: for &quot;Why does the poet want to go away?&quot; (SQ, 2 marks) write all three parts together — (1) not weariness, (2) not seeking a fitter love, (3) practice for death's separation. Writing only &quot;he is going on a journey&quot; leaves the answer incomplete. For the long summary keep the order consolation, sun metaphor, oneness of souls, and end with: the separation is of place, not of love.</p><p>For reference-based answers join the definition of conceit to the sun metaphor: the far-fetched comparison is argument, not ornament — if the senseless sun returns, the lover gifted with desire and sense must surely return. Recognise this logic in MCQ options: the option mentioning desire and sense is the test of the metaphor.</p><p>Quick recall: addressed to Anne More, denial of weariness and another love, practice against death, the sun metaphor (the senseless sun still returns; Donne returns faster), oneness of souls. These five links are the whole chapter's table.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Summary of Sweetest Love I Do Not Goe</li></ul><p>Probable 2027 questions: the summary (LQ), why he goes (SQ), explanation of the sun metaphor, meaning of true love. Prepare in the order denial-purpose (SQ), metaphor-logic, oneness of souls, concluding line.</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-12-t1",
+      "code": "12.1",
+      "titleHi": "प्यारी प्रिया, मैं नहीं जाता — मुख्य अवधारणाएँ",
+      "titleEn": "Sweetest Love I Do Not Goe — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-12-t1-s1",
+          "code": "12.1.1",
+          "titleHi": "कवि John Donne परिचय",
+          "titleEn": "John Donne"
+        },
+        {
+          "id": "eng-12-t1-s2",
+          "code": "12.1.2",
+          "titleHi": "Anne More को संबोधन",
+          "titleEn": "Address to Anne More"
+        },
+        {
+          "id": "eng-12-t1-s3",
+          "code": "12.1.3",
+          "titleHi": "सूर्य-रूपक",
+          "titleEn": "Sun Metaphor"
+        },
+        {
+          "id": "eng-12-t1-s4",
+          "code": "12.1.4",
+          "titleHi": "सच्चा प्रेम: आत्मा-एकता",
+          "titleEn": "True Love as Oneness"
+        }
+      ]
+    },
+    {
+      "id": "eng-12-t2",
+      "code": "12.2",
+      "titleHi": "प्यारी प्रिया, मैं नहीं जाता — प्रमुख तथ्य",
+      "titleEn": "Sweetest Love I Do Not Goe — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-12-t2-s1",
+          "code": "12.2.1",
+          "titleHi": "Metaphysical Poetry",
+          "titleEn": "Metaphysical Poetry"
+        },
+        {
+          "id": "eng-12-t2-s2",
+          "code": "12.2.2",
+          "titleHi": "Conceit: दूर की तुलना",
+          "titleEn": "Conceit"
+        },
+        {
+          "id": "eng-12-t2-s3",
+          "code": "12.2.3",
+          "titleHi": "मृत्यु-वियोग का अभ्यास",
+          "titleEn": "Practice Against Death"
+        },
+        {
+          "id": "eng-12-t2-s4",
+          "code": "12.2.4",
+          "titleHi": "सांत्वना और आश्वासन",
+          "titleEn": "Consolation and Assurance"
+        }
+      ]
+    }
+  ]
+}

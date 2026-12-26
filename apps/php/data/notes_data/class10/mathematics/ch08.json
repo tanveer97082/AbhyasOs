@@ -1,0 +1,1126 @@
+{
+  "id": 8,
+  "unitId": "math10-u4",
+  "unitLabel": "इकाई IV · त्रिकोणमिति",
+  "titleHindi": "त्रिकोणमिति का परिचय",
+  "titleEnglish": "Introduction to Trigonometry",
+  "bsebMarksRange": "6 अंक",
+  "overview": "इस अध्याय में समकोण त्रिभुज के त्रिकोणमितीय अनुपातों sin, cos, tan और उनके व्युत्क्रमों का परिचय दिया गया है। मानक कोणों के मान और sin^2θ + cos^2θ = 1 सर्वसमिका भी शामिल हैं।",
+  "overviewEn": "This chapter introduces trigonometric ratios sin, cos, tan and their reciprocals in a right triangle. Values for standard angles and the identity sin^2θ + cos^2θ = 1 are also included.",
+  "keyPointGroups": [
+    {
+      "heading": "1. त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+      "points": [
+        "ज्या (sinθ): समकोण त्रिभुज में कोण θ के सामने वाली भुजा और कर्ण का अनुपात, अर्थात् sinθ = लंब/कर्ण।",
+        "कोज्या (cosθ): समकोण त्रिभुज में कोण θ से लगी भुजा और कर्ण का अनुपात, अर्थात् cosθ = आधार/कर्ण।",
+        "स्पर्शज्या (tanθ): समकोण त्रिभुज में लंब और आधार का अनुपात, अर्थात् tanθ = लंब/आधार = sinθ/cosθ।",
+        "कोसेक (cosecθ): कर्ण और लंब का अनुपात, अर्थात् cosecθ = कर्ण/लंब = 1/sinθ।"
+      ]
+    },
+    {
+      "heading": "2. त्रिकोणमिति का परिचय — प्रमुख तथ्य",
+      "points": [
+        "सेक (secθ): कर्ण और आधार का अनुपात, अर्थात् secθ = कर्ण/आधार = 1/cosθ।",
+        "कोट (cotθ): आधार और लंब का अनुपात, अर्थात् cotθ = आधार/लंब = 1/tanθ।",
+        "पाइथागोरस सर्वसमिका: प्रत्येक कोण θ के लिए sin^2θ + cos^2θ = 1 सत्य होने वाली सर्वसमिका।"
+      ]
+    },
+    {
+      "heading": "3. मानक कोण, सर्वसमिकाएँ एवं पूरक कोण",
+      "points": [
+        "sinθ = लंब/कर्ण, cosθ = आधार/कर्ण, tanθ = लंब/आधार।",
+        "sin^2θ + cos^2θ = 1; 1 + tan^2θ = sec^2θ; 1 + cot^2θ = cosec^2θ।",
+        "sin30° = 1/2, cos30° = √3/2, tan30° = 1/√3 तथा sin45° = cos45° = 1/√2।",
+        "sin(90° − θ) = cosθ, tan(90° − θ) = cotθ, sec(90° − θ) = cosecθ।",
+        "0° से 90° तक sinθ बढ़ता है, cosθ घटता है और tanθ बढ़ता है।",
+        "tan90° अपरिभाषित है क्योंकि cos90° = 0।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Introduction to Trigonometry — Key Concepts",
+      "points": [
+        "Sine (sinθ): In a right triangle, the ratio of the side opposite angle θ to the hypotenuse, sinθ = perpendicular/hypotenuse.",
+        "Cosine (cosθ): In a right triangle, the ratio of the side adjacent to angle θ to the hypotenuse, cosθ = base/hypotenuse.",
+        "Tangent (tanθ): In a right triangle, the ratio of perpendicular to base, tanθ = perpendicular/base = sinθ/cosθ.",
+        "Cosecant (cosecθ): The ratio of hypotenuse to perpendicular, cosecθ = hypotenuse/perpendicular = 1/sinθ."
+      ]
+    },
+    {
+      "heading": "2. Introduction to Trigonometry — Important Facts",
+      "points": [
+        "Secant (secθ): The ratio of hypotenuse to base, secθ = hypotenuse/base = 1/cosθ.",
+        "Cotangent (cotθ): The ratio of base to perpendicular, cotθ = base/perpendicular = 1/tanθ.",
+        "Pythagorean identity: The identity sin^2θ + cos^2θ = 1 which holds for every angle θ."
+      ]
+    },
+    {
+      "heading": "3. Standard Angles, Identities and Complementary Angles",
+      "points": [
+        "sinθ = perpendicular/hypotenuse, cosθ = base/hypotenuse, tanθ = perpendicular/base.",
+        "sin^2θ + cos^2θ = 1; 1 + tan^2θ = sec^2θ; 1 + cot^2θ = cosec^2θ.",
+        "sin30° = 1/2, cos30° = √3/2, tan30° = 1/√3 and sin45° = cos45° = 1/√2.",
+        "sin(90° − θ) = cosθ, tan(90° − θ) = cotθ, sec(90° − θ) = cosecθ.",
+        "From 0° to 90°, sinθ increases, cosθ decreases and tanθ increases.",
+        "tan90° is not defined because cos90° = 0."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "ज्या (sinθ)",
+      "englishTerm": "Sine (sinθ)",
+      "definition": "समकोण त्रिभुज में कोण θ के सामने वाली भुजा और कर्ण का अनुपात, अर्थात् sinθ = लंब/कर्ण।"
+    },
+    {
+      "term": "कोज्या (cosθ)",
+      "englishTerm": "Cosine (cosθ)",
+      "definition": "समकोण त्रिभुज में कोण θ से लगी भुजा और कर्ण का अनुपात, अर्थात् cosθ = आधार/कर्ण।"
+    },
+    {
+      "term": "स्पर्शज्या (tanθ)",
+      "englishTerm": "Tangent (tanθ)",
+      "definition": "समकोण त्रिभुज में लंब और आधार का अनुपात, अर्थात् tanθ = लंब/आधार = sinθ/cosθ।"
+    },
+    {
+      "term": "कोसेक (cosecθ)",
+      "englishTerm": "Cosecant (cosecθ)",
+      "definition": "कर्ण और लंब का अनुपात, अर्थात् cosecθ = कर्ण/लंब = 1/sinθ।"
+    }
+  ],
+  "table": {
+    "title": "त्रिकोणमिति का परिचय — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "ज्या (sinθ)",
+        "समकोण त्रिभुज में कोण θ के सामने वाली भुजा और कर्ण का अनुपात, अर्थात् sinθ = लंब/कर्ण।"
+      ],
+      [
+        "कोज्या (cosθ)",
+        "समकोण त्रिभुज में कोण θ से लगी भुजा और कर्ण का अनुपात, अर्थात् cosθ = आधार/कर्ण।"
+      ],
+      [
+        "स्पर्शज्या (tanθ)",
+        "समकोण त्रिभुज में लंब और आधार का अनुपात, अर्थात् tanθ = लंब/आधार = sinθ/cosθ।"
+      ],
+      [
+        "कोसेक (cosecθ)",
+        "कर्ण और लंब का अनुपात, अर्थात् cosecθ = कर्ण/लंब = 1/sinθ।"
+      ],
+      [
+        "सेक (secθ)",
+        "कर्ण और आधार का अनुपात, अर्थात् secθ = कर्ण/आधार = 1/cosθ।"
+      ],
+      [
+        "कोट (cotθ)",
+        "आधार और लंब का अनुपात, अर्थात् cotθ = आधार/लंब = 1/tanθ।"
+      ],
+      [
+        "पाइथागोरस सर्वसमिका",
+        "प्रत्येक कोण θ के लिए sin^2θ + cos^2θ = 1 सत्य होने वाली सर्वसमिका।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Introduction to Trigonometry — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Sine (sinθ)",
+        "In a right triangle, the ratio of the side opposite angle θ to the hypotenuse, sinθ = perpendicular/hypotenuse."
+      ],
+      [
+        "Cosine (cosθ)",
+        "In a right triangle, the ratio of the side adjacent to angle θ to the hypotenuse, cosθ = base/hypotenuse."
+      ],
+      [
+        "Tangent (tanθ)",
+        "In a right triangle, the ratio of perpendicular to base, tanθ = perpendicular/base = sinθ/cosθ."
+      ],
+      [
+        "Cosecant (cosecθ)",
+        "The ratio of hypotenuse to perpendicular, cosecθ = hypotenuse/perpendicular = 1/sinθ."
+      ],
+      [
+        "Secant (secθ)",
+        "The ratio of hypotenuse to base, secθ = hypotenuse/base = 1/cosθ."
+      ],
+      [
+        "Cotangent (cotθ)",
+        "The ratio of base to perpendicular, cotθ = base/perpendicular = 1/tanθ."
+      ],
+      [
+        "Pythagorean identity",
+        "The identity sin^2θ + cos^2θ = 1 which holds for every angle θ."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "समकोण त्रिभुज में कोण θ के सामने वाली भुजा और कर्ण का अनुपात, अर्थात् sinθ = लंब/कर्ण।",
+    "समकोण त्रिभुज में कोण θ से लगी भुजा और कर्ण का अनुपात, अर्थात् cosθ = आधार/कर्ण।",
+    "समकोण त्रिभुज में लंब और आधार का अनुपात, अर्थात् tanθ = लंब/आधार = sinθ/cosθ।",
+    "कर्ण और लंब का अनुपात, अर्थात् cosecθ = कर्ण/लंब = 1/sinθ।",
+    "कर्ण और आधार का अनुपात, अर्थात् secθ = कर्ण/आधार = 1/cosθ।",
+    "आधार और लंब का अनुपात, अर्थात् cotθ = आधार/लंब = 1/tanθ।",
+    "प्रत्येक कोण θ के लिए sin^2θ + cos^2θ = 1 सत्य होने वाली सर्वसमिका।",
+    "sin^2θ + cos^2θ = 1 से 1 + tan^2θ = sec^2θ और 1 + cot^2θ = cosec^2θ प्राप्त होते हैं।",
+    "sin30° = 1/2, cos30° = √3/2 तथा tan30° = 1/√3 होते हैं।",
+    "पूरक कोणों के लिए sin(90° − θ) = cosθ तथा tan(90° − θ) = cotθ।"
+  ],
+  "importantFactsEn": [
+    "In a right triangle, the ratio of the side opposite angle θ to the hypotenuse, sinθ = perpendicular/hypotenuse.",
+    "In a right triangle, the ratio of the side adjacent to angle θ to the hypotenuse, cosθ = base/hypotenuse.",
+    "In a right triangle, the ratio of perpendicular to base, tanθ = perpendicular/base = sinθ/cosθ.",
+    "The ratio of hypotenuse to perpendicular, cosecθ = hypotenuse/perpendicular = 1/sinθ.",
+    "The ratio of hypotenuse to base, secθ = hypotenuse/base = 1/cosθ.",
+    "The ratio of base to perpendicular, cotθ = base/perpendicular = 1/tanθ.",
+    "The identity sin^2θ + cos^2θ = 1 which holds for every angle θ.",
+    "From sin^2θ + cos^2θ = 1 we get 1 + tan^2θ = sec^2θ and 1 + cot^2θ = cosec^2θ.",
+    "sin30° = 1/2, cos30° = √3/2 and tan30° = 1/√3.",
+    "For complementary angles sin(90° − θ) = cosθ and tan(90° − θ) = cotθ."
+  ],
+  "mcqs": [
+    {
+      "id": "mathematics10-ch8-m1",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "9 sec²A − 9 tan²A बराबर है:",
+      "question": "9 sec²A − 9 tan²A बराबर है:",
+      "questionEn": "9 sec²A − 9 tan²A is equal to:",
+      "options": [
+        "9",
+        "1",
+        "8",
+        "0"
+      ],
+      "optionsEn": [
+        "9",
+        "1",
+        "8",
+        "0"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "9(sec²A − tan²A) = 9(1) = 9।",
+      "explanation": "9(sec²A − tan²A) = 9(1) = 9।",
+      "explanationEn": "9(sec²A − tan²A) = 9(1) = 9."
+    },
+    {
+      "id": "mathematics10-ch8-m2",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "2 tan 30° / (1 + tan²30°) का मान बराबर है:",
+      "question": "2 tan 30° / (1 + tan²30°) का मान बराबर है:",
+      "questionEn": "2 tan 30° / (1 + tan²30°) equals:",
+      "options": [
+        "cos 60°",
+        "sin 60°",
+        "tan 60°",
+        "sin 30°"
+      ],
+      "optionsEn": [
+        "cos 60°",
+        "sin 60°",
+        "tan 60°",
+        "sin 30°"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "(2/√3)/(1 + 1/3) = (2/√3)/(4/3) = √3/2 = sin 60°।",
+      "explanation": "(2/√3)/(1 + 1/3) = (2/√3)/(4/3) = √3/2 = sin 60°।",
+      "explanationEn": "(2/√3)/(4/3) = √3/2 = sin 60°."
+    },
+    {
+      "id": "mathematics10-ch8-m3",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "(1 − tan²45°) / (1 + tan²45°) बराबर है:",
+      "question": "(1 − tan²45°) / (1 + tan²45°) बराबर है:",
+      "questionEn": "(1 − tan²45°) / (1 + tan²45°) equals:",
+      "options": [
+        "tan 90°",
+        "1",
+        "0",
+        "sin 45°"
+      ],
+      "optionsEn": [
+        "tan 90°",
+        "1",
+        "0",
+        "sin 45°"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "tan 45° = 1 ⇒ (1 − 1)/(1 + 1) = 0/2 = 0।",
+      "explanation": "tan 45° = 1 ⇒ (1 − 1)/(1 + 1) = 0/2 = 0।",
+      "explanationEn": "tan 45° = 1 ⇒ (1−1)/(1+1) = 0."
+    },
+    {
+      "id": "mathematics10-ch8-m4",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "sin 18° / cos 72° का मान है:",
+      "question": "sin 18° / cos 72° का मान है:",
+      "questionEn": "The value of sin 18° / cos 72° is:",
+      "options": [
+        "0",
+        "1/2",
+        "−1",
+        "1"
+      ],
+      "optionsEn": [
+        "0",
+        "1/2",
+        "−1",
+        "1"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "sin 18° = sin(90° − 72°) = cos 72° ⇒ cos 72°/cos 72° = 1।",
+      "explanation": "sin 18° = sin(90° − 72°) = cos 72° ⇒ cos 72°/cos 72° = 1।",
+      "explanationEn": "sin 18° = cos 72° ⇒ ratio is 1."
+    },
+    {
+      "id": "mathematics10-ch8-m5",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "यदि sin A = 3/4 हो, तो cos A का मान होगा:",
+      "question": "यदि sin A = 3/4 हो, तो cos A का मान होगा:",
+      "questionEn": "If sin A = 3/4, then cos A equals:",
+      "options": [
+        "√7/4",
+        "5/4",
+        "4/3",
+        "3/√7"
+      ],
+      "optionsEn": [
+        "√7/4",
+        "5/4",
+        "4/3",
+        "3/√7"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "B = √(4² − 3²) = √7 ⇒ cos A = B/H = √7/4।",
+      "explanation": "B = √(4² − 3²) = √7 ⇒ cos A = B/H = √7/4।",
+      "explanationEn": "B = √(16 − 9) = √7 ⇒ cos A = √7/4."
+    },
+    {
+      "id": "mathematics10-ch8-m6",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "यदि 15 cot A = 8 हो, तो sin A का मान क्या होगा?",
+      "question": "यदि 15 cot A = 8 हो, तो sin A का मान क्या होगा?",
+      "questionEn": "If 15 cot A = 8, then sin A equals:",
+      "options": [
+        "8/17",
+        "15/17",
+        "17/15",
+        "8/15"
+      ],
+      "optionsEn": [
+        "8/17",
+        "15/17",
+        "17/15",
+        "8/15"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "cot A = 8/15 ⇒ B = 8, P = 15, H = √(64+225) = 17 ⇒ sin A = 15/17।",
+      "explanation": "cot A = 8/15 ⇒ B = 8, P = 15, H = √(64+225) = 17 ⇒ sin A = 15/17।",
+      "explanationEn": "B = 8, P = 15 ⇒ H = 17 ⇒ sin A = 15/17."
+    },
+    {
+      "id": "mathematics10-ch8-m7",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "conceptual",
+      "q": "θ = 0° से θ = 90° तक cos θ का मान:",
+      "question": "θ = 0° से θ = 90° तक cos θ का मान:",
+      "questionEn": "As θ increases from 0° to 90°, the value of cos θ:",
+      "options": [
+        "बढ़ता है",
+        "समान रहता है",
+        "घटता है",
+        "पहले बढ़ता है फिर घटता है"
+      ],
+      "optionsEn": [
+        "Increases",
+        "Remains constant",
+        "Decreases",
+        "Increases then decreases"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "cos 0° = 1 और cos 90° = 0 ⇒ मान घटता है।",
+      "explanation": "cos 0° = 1 और cos 90° = 0 ⇒ मान घटता है।",
+      "explanationEn": "cos 0° = 1 and cos 90° = 0, so it decreases."
+    },
+    {
+      "id": "mathematics10-ch8-m8",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "(sec A + tan A)(1 − sin A) बराबर है:",
+      "question": "(sec A + tan A)(1 − sin A) बराबर है:",
+      "questionEn": "(sec A + tan A)(1 − sin A) equals:",
+      "options": [
+        "sec A",
+        "sin A",
+        "cosec A",
+        "cos A"
+      ],
+      "optionsEn": [
+        "sec A",
+        "sin A",
+        "cosec A",
+        "cos A"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "((1 + sin A)/cos A)(1 − sin A) = (1 − sin²A)/cos A = cos²A/cos A = cos A।",
+      "explanation": "((1 + sin A)/cos A)(1 − sin A) = (1 − sin²A)/cos A = cos²A/cos A = cos A।",
+      "explanationEn": "(1 − sin²A)/cos A = cos²A/cos A = cos A."
+    },
+    {
+      "id": "mathematics10-ch8-m9",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "tan 48° · tan 23° · tan 42° · tan 67° का मान है:",
+      "question": "tan 48° · tan 23° · tan 42° · tan 67° का मान है:",
+      "questionEn": "The value of tan 48° · tan 23° · tan 42° · tan 67° is:",
+      "options": [
+        "1",
+        "0",
+        "−1",
+        "2"
+      ],
+      "optionsEn": [
+        "1",
+        "0",
+        "−1",
+        "2"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "(tan 48° cot 48°)(tan 23° cot 23°) = 1 × 1 = 1।",
+      "explanation": "(tan 48° cot 48°)(tan 23° cot 23°) = 1 × 1 = 1।",
+      "explanationEn": "Using tan(90−θ)=cot θ: (tan48°·cot48°)(tan23°·cot23°) = 1."
+    },
+    {
+      "id": "mathematics10-ch8-m10",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "conceptual",
+      "q": "किस कोण θ के लिए sin θ = cos θ होता है?",
+      "question": "किस कोण θ के लिए sin θ = cos θ होता है?",
+      "questionEn": "For which acute angle θ is sin θ = cos θ?",
+      "options": [
+        "0°",
+        "45°",
+        "30°",
+        "60°"
+      ],
+      "optionsEn": [
+        "0°",
+        "45°",
+        "30°",
+        "60°"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "sin 45° = 1/√2 = cos 45°।",
+      "explanation": "sin 45° = 1/√2 = cos 45°।",
+      "explanationEn": "sin 45° = cos 45° = 1/√2."
+    },
+    {
+      "id": "mathematics10-ch8-m11",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): sin(A + B) = sin A + sin B सदैव सत्य है। तर्क (R): A = 30°, B = 60° रखने पर LHS = 1 और RHS = (1 + √3)/2 ≠ 1।",
+      "question": "अभिकथन (A): sin(A + B) = sin A + sin B सदैव सत्य है। तर्क (R): A = 30°, B = 60° रखने पर LHS = 1 और RHS = (1 + √3)/2 ≠ 1।",
+      "questionEn": "Assertion (A): sin(A + B) = sin A + sin B is always true. Reason (R): At A = 30°, B = 60°, LHS = 1 while RHS = (1 + √3)/2 ≠ 1.",
+      "options": [
+        "A और R दोनों सत्य हैं, R सही व्याख्या है",
+        "A और R दोनों सत्य हैं, R सही व्याख्या नहीं है",
+        "A सत्य है, R असत्य है",
+        "A असत्य है, R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R true, R explains A",
+        "Both A and R true, R does not explain A",
+        "A true, R false",
+        "A false, R true"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "उदाहरण से स्पष्ट है कि sin(A+B) ≠ sin A + sin B। अतः A असत्य और R सत्य है।",
+      "explanation": "उदाहरण से स्पष्ट है कि sin(A+B) ≠ sin A + sin B। अतः A असत्य और R सत्य है।",
+      "explanationEn": "The counterexample proves A is false, while R is true."
+    },
+    {
+      "id": "mathematics10-ch8-m12",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "mathematics10-8-t2",
+      "subTopicId": "mathematics10-8-t2-s3",
+      "topicCode": "8.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): किसी न्यूनकोण θ के लिए sin²θ + cos²θ = 1 होता है। तर्क (R): समकोण त्रिभुज में P² + B² = H² को H² से भाग देने पर यह सर्वसमिका मिलती है।",
+      "question": "अभिकथन (A): किसी न्यूनकोण θ के लिए sin²θ + cos²θ = 1 होता है। तर्क (R): समकोण त्रिभुज में P² + B² = H² को H² से भाग देने पर यह सर्वसमिका मिलती है।",
+      "questionEn": "Assertion (A): sin²θ + cos²θ = 1 for any acute angle θ. Reason (R): Dividing P² + B² = H² by H² yields this identity.",
+      "options": [
+        "A और R दोनों सत्य हैं, R सही व्याख्या है",
+        "A और R दोनों सत्य हैं, R सही व्याख्या नहीं है",
+        "A सत्य है, R असत्य है",
+        "A असत्य है, R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R true, R explains A",
+        "Both A and R true, R does not explain A",
+        "A true, R false",
+        "A false, R true"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "(P/H)² + (B/H)² = 1 ⇒ sin²θ + cos²θ = 1।",
+      "explanation": "(P/H)² + (B/H)² = 1 ⇒ sin²θ + cos²θ = 1।",
+      "explanationEn": "(P/H)² + (B/H)² = 1 directly gives sin²θ + cos²θ = 1."
+    },
+    {
+      "id": "mathematics10-ch8-m13",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "case-based",
+      "q": "यदि tan(A + B) = √3 और tan(A − B) = 1/√3 हो, तो A और B के मान क्रमशः होंगे:",
+      "question": "यदि tan(A + B) = √3 और tan(A − B) = 1/√3 हो, तो A और B के मान क्रमशः होंगे:",
+      "questionEn": "If tan(A + B) = √3 and tan(A − B) = 1/√3, then A and B are:",
+      "options": [
+        "45°, 15°",
+        "60°, 30°",
+        "30°, 15°",
+        "45°, 30°"
+      ],
+      "optionsEn": [
+        "45°, 15°",
+        "60°, 30°",
+        "30°, 15°",
+        "45°, 30°"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "A+B = 60° और A−B = 30° ⇒ हल करने पर A = 45°, B = 15°।",
+      "explanation": "A+B = 60° और A−B = 30° ⇒ हल करने पर A = 45°, B = 15°।",
+      "explanationEn": "A+B = 60° and A−B = 30° ⇒ A = 45°, B = 15°."
+    },
+    {
+      "id": "mathematics10-ch8-m14",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "case-based",
+      "q": "एक समकोण त्रिभुज ABC (∠B = 90°) में AB = 24 cm और BC = 7 cm हैं। sin A का मान होगा:",
+      "question": "एक समकोण त्रिभुज ABC (∠B = 90°) में AB = 24 cm और BC = 7 cm हैं। sin A का मान होगा:",
+      "questionEn": "In right △ABC (∠B = 90°), AB = 24 cm and BC = 7 cm. What is sin A?",
+      "options": [
+        "24/25",
+        "7/25",
+        "7/24",
+        "25/7"
+      ],
+      "optionsEn": [
+        "24/25",
+        "7/25",
+        "7/24",
+        "25/7"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "AC = √(24² + 7²) = 25 cm। कोण A के सामने लंब BC = 7 है ⇒ sin A = 7/25।",
+      "explanation": "AC = √(24² + 7²) = 25 cm। कोण A के सामने लंब BC = 7 है ⇒ sin A = 7/25।",
+      "explanationEn": "AC = 25 cm. Opposite side to A is BC = 7 ⇒ sin A = 7/25."
+    },
+    {
+      "id": "mathematics10-ch8-m15",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "cot²θ − cosec²θ का मान है:",
+      "question": "cot²θ − cosec²θ का मान है:",
+      "questionEn": "The value of cot²θ − cosec²θ is:",
+      "options": [
+        "1",
+        "0",
+        "−1",
+        "2"
+      ],
+      "optionsEn": [
+        "1",
+        "0",
+        "−1",
+        "2"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "cosec²θ − cot²θ = 1 ⇒ उलटा घटाने पर cot²θ − cosec²θ = −1।",
+      "explanation": "cosec²θ − cot²θ = 1 ⇒ उलटा घटाने पर cot²θ − cosec²θ = −1।",
+      "explanationEn": "Since cosec²θ − cot²θ = 1, reversing gives −1."
+    },
+    {
+      "id": "mathematics10-ch8-m16",
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "topicId": "mathematics10-8-t1",
+      "subTopicId": "mathematics10-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "conceptual",
+      "q": "tan 60° का मान क्या है?",
+      "question": "tan 60° का मान क्या है?",
+      "questionEn": "What is the value of tan 60°?",
+      "options": [
+        "1/√3",
+        "1",
+        "√3/2",
+        "√3"
+      ],
+      "optionsEn": [
+        "1/√3",
+        "1",
+        "√3/2",
+        "√3"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "tan 60° = sin 60° / cos 60° = (√3/2) / (1/2) = √3।",
+      "explanation": "tan 60° = sin 60° / cos 60° = (√3/2) / (1/2) = √3।",
+      "explanationEn": "tan 60° = sin 60° / cos 60° = √3."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "mathematics10-ch8-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "यदि sin A = 3/4 हो, तो cos A और tan A का मान ज्ञात कीजिए।",
+      "questionEn": "If sin A = 3/4, calculate cos A and tan A.",
+      "answerPoints": [
+        "माना P = 3k और H = 4k।",
+        "B = √(H² − P²) = √(16k² − 9k²) = √7 k।",
+        "cos A = B/H = √7/4 तथा tan A = P/B = 3/√7।"
+      ],
+      "answerPointsEn": [
+        "Let P = 3k, H = 4k.",
+        "B = √(16k² − 9k²) = √7 k.",
+        "cos A = √7/4 and tan A = 3/√7."
+      ]
+    },
+    {
+      "id": "mathematics10-ch8-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "मान ज्ञात कीजिए: 2tan²45° + cos²30° − sin²60°।",
+      "questionEn": "Evaluate: 2tan²45° + cos²30° − sin²60°.",
+      "answerPoints": [
+        "tan 45° = 1, cos 30° = √3/2, sin 60° = √3/2।",
+        "मान रखने पर: 2(1)² + (√3/2)² − (√3/2)²।",
+        "= 2 + 3/4 − 3/4 = 2।"
+      ],
+      "answerPointsEn": [
+        "tan 45° = 1, cos 30° = √3/2, sin 60° = √3/2.",
+        "2(1)² + (√3/2)² − (√3/2)².",
+        "= 2 + 3/4 − 3/4 = 2."
+      ]
+    },
+    {
+      "id": "mathematics10-ch8-s3",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "यदि tan 2A = cot(A − 18°), जहाँ 2A एक न्यूनकोण है, तो A का मान ज्ञात कीजिए।",
+      "questionEn": "If tan 2A = cot(A − 18°), where 2A is an acute angle, find A.",
+      "answerPoints": [
+        "tan 2A को cot(90° − 2A) लिखने पर: cot(90° − 2A) = cot(A − 18°)।",
+        "90° − 2A = A − 18° ⇒ 3A = 108°।",
+        "अतः A = 36°।"
+      ],
+      "answerPointsEn": [
+        "Write tan 2A = cot(90° − 2A).",
+        "90° − 2A = A − 18° ⇒ 3A = 108°.",
+        "Hence A = 36°."
+      ]
+    },
+    {
+      "id": "mathematics10-ch8-s4",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "मान ज्ञात कीजिए: sin 60° cos 30° + sin 30° cos 60°।",
+      "questionEn": "Evaluate: sin 60° cos 30° + sin 30° cos 60°.",
+      "answerPoints": [
+        "(√3/2)(√3/2) + (1/2)(1/2)।",
+        "= 3/4 + 1/4 = 4/4।",
+        "= 1 (सत्यापित: sin(60°+30°) = sin 90° = 1)।"
+      ],
+      "answerPointsEn": [
+        "(√3/2)(√3/2) + (1/2)(1/2).",
+        "= 3/4 + 1/4 = 4/4.",
+        "= 1."
+      ]
+    },
+    {
+      "id": "mathematics10-ch8-s5",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "सिद्ध कीजिए कि tan 48° tan 23° tan 42° tan 67° = 1।",
+      "questionEn": "Show that tan 48° tan 23° tan 42° tan 67° = 1.",
+      "answerPoints": [
+        "tan 42° = cot(90°−42°) = cot 48° तथा tan 67° = cot 23°।",
+        "LHS = (tan 48° · cot 48°) · (tan 23° · cot 23°)।",
+        "= 1 × 1 = 1 = RHS।"
+      ],
+      "answerPointsEn": [
+        "tan 42° = cot 48° and tan 67° = cot 23°.",
+        "LHS = (tan 48°·cot 48°)(tan 23°·cot 23°).",
+        "= 1 × 1 = 1 = RHS."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "mathematics10-ch8-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "सिद्ध कीजिए: √[(1 + sin A) / (1 − sin A)] = sec A + tan A।",
+      "questionEn": "Prove that: √[(1 + sin A) / (1 − sin A)] = sec A + tan A.",
+      "answerPoints": [
+        "[1 अंक] LHS = √[(1 + sin A)/(1 − sin A)]।",
+        "[1 अंक] अंश व हर में (1 + sin A) से गुणा करने पर: √[(1 + sin A)² / (1 − sin²A)]।",
+        "[1 अंक] सर्वसमिका 1 − sin²A = cos²A रखने पर: √[(1 + sin A)² / cos²A]।",
+        "[1 अंक] वर्गमूल लेने पर: (1 + sin A) / cos A = 1/cos A + sin A/cos A।",
+        "[1 अंक] = sec A + tan A = RHS (इति सिद्धम्)।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] LHS = √[(1 + sin A)/(1 − sin A)].",
+        "[1 mark] Multiply numerator and denominator by (1 + sin A).",
+        "[1 mark] Apply 1 − sin²A = cos²A ⇒ √[(1 + sin A)²/cos²A].",
+        "[1 mark] Take square root: (1 + sin A)/cos A = 1/cos A + sin A/cos A.",
+        "[1 mark] = sec A + tan A = RHS."
+      ]
+    },
+    {
+      "id": "mathematics10-ch8-l2",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "सिद्ध कीजिए: (cosec θ − cot θ)² = (1 − cos θ) / (1 + cos θ)।",
+      "questionEn": "Prove that: (cosec θ − cot θ)² = (1 − cos θ) / (1 + cos θ).",
+      "answerPoints": [
+        "[1 अंक] LHS को sin व cos में बदलें: (1/sin θ − cos θ/sin θ)²।",
+        "[1 अंक] = [(1 − cos θ) / sin θ]² = (1 − cos θ)² / sin²θ।",
+        "[1 अंक] sin²θ = 1 − cos²θ रखने पर: (1 − cos θ)² / (1 − cos²θ)।",
+        "[1 अंक] a² − b² = (a−b)(a+b) से: (1 − cos θ)² / [(1 − cos θ)(1 + cos θ)]।",
+        "[1 अंक] एक गुणनखंड काटने पर: (1 − cos θ) / (1 + cos θ) = RHS।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Convert LHS to sin & cos: (1/sin θ − cos θ/sin θ)².",
+        "[1 mark] = (1 − cos θ)² / sin²θ.",
+        "[1 mark] Use sin²θ = 1 − cos²θ.",
+        "[1 mark] Factor denominator as (1 − cos θ)(1 + cos θ).",
+        "[1 mark] Cancel (1 − cos θ) to get (1 − cos θ)/(1 + cos θ) = RHS."
+      ]
+    },
+    {
+      "id": "mathematics10-ch8-l3",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "सिद्ध कीजिए: cos A / (1 + sin A) + (1 + sin A) / cos A = 2 sec A।",
+      "questionEn": "Prove that: cos A / (1 + sin A) + (1 + sin A) / cos A = 2 sec A.",
+      "answerPoints": [
+        "[1 अंक] LCM = (1 + sin A) cos A लेने पर: LHS = [cos²A + (1 + sin A)²] / [(1 + sin A) cos A]।",
+        "[1 अंक] (1 + sin A)² का विस्तार: [cos²A + 1 + 2sin A + sin²A] / [(1 + sin A) cos A]।",
+        "[1 अंक] सर्वसमिका cos²A + sin²A = 1 से अंश = 2 + 2sin A = 2(1 + sin A)।",
+        "[1 अंक] = 2(1 + sin A) / [(1 + sin A) cos A] = 2 / cos A।",
+        "[1 अंक] = 2 sec A = RHS (इति सिद्धम्)।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Take LCM (1 + sin A)cos A.",
+        "[1 mark] Expand: [cos²A + 1 + 2sin A + sin²A] / [(1 + sin A)cos A].",
+        "[1 mark] Replace cos²A + sin²A = 1 ⇒ numerator = 2(1 + sin A).",
+        "[1 mark] Cancel (1 + sin A) ⇒ 2/cos A.",
+        "[1 mark] = 2 sec A = RHS."
+      ]
+    }
+  ],
+  "fullNotesHtml": "<div class=\"notes-enriched\">\n<h2>अध्याय 8: त्रिकोणमिति का परिचय (Introduction to Trigonometry)</h2>\n<p class=\"lead\"><strong>BSEB परीक्षा भार:</strong> 6 अंक (सभी अध्यायों में सर्वाधिक भार वाले अध्यायों में से एक — 3–4 वस्तुनिष्ठ MCQ + 1 लघु/दीर्घ सर्वसमिका सिद्धि)। यदि मान तालिका और तीनों मुख्य सर्वसमिकाएँ याद हों, तो पूरे अंक पक्के हैं।</p>\n\n<h3>1. समकोण त्रिभुज एवं छह त्रिकोणमितीय अनुपात</h3>\n<p>कोण <code>θ</code> के संदर्भ में समकोण त्रिभुज में: सामने वाली भुजा <strong>लंब (P)</strong>, संलग्न भुजा <strong>आधार (B)</strong> और समकोण के सामने सबसे बड़ी भुजा <strong>कर्ण (H)</strong> कहलाती है।</p>\n\n<div class=\"diagram-box\">\n  <h4>आरेख 8.1: समकोण त्रिभुज में लंब, आधार, कर्ण एवं अनुपात</h4>\n  <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 250\" role=\"img\" aria-label=\"Right triangle showing perpendicular, base, hypotenuse and sin cos tan ratios for angle theta\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g transform=\"translate(20,12)\">\n    <polygon points=\"40,205 245,205 245,40\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n    <polyline points=\"227,205 227,187 245,187\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n    <path d=\"M 88 205 A 48 48 0 0 0 77 175\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"95\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\">θ</text>\n    <text x=\"26\" y=\"218\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">A</text>\n    <text x=\"252\" y=\"218\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">B</text>\n    <text x=\"252\" y=\"38\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">C</text>\n    <text x=\"142\" y=\"226\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">आधार (B = Base)</text>\n    <text x=\"255\" y=\"128\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">लंब (P)</text>\n    <text x=\"118\" y=\"108\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\" transform=\"rotate(-38,118,108)\">कर्ण (H = Hyp.)</text>\n  </g>\n  <g transform=\"translate(335,24)\">\n    <rect x=\"0\" y=\"0\" width=\"245\" height=\"200\" rx=\"10\" fill=\"rgba(124,58,237,0.08)\" stroke=\"#7c3aed\" stroke-width=\"1.5\"/>\n    <text x=\"122\" y=\"28\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#7c3aed\">मुख्य त्रिकोणमितीय अनुपात</text>\n    <text x=\"22\" y=\"60\" font-size=\"12.5\" fill=\"currentColor\">sin θ = P / H   |   cosec θ = H / P</text>\n    <text x=\"22\" y=\"88\" font-size=\"12.5\" fill=\"currentColor\">cos θ = B / H   |   sec θ = H / B</text>\n    <text x=\"22\" y=\"116\" font-size=\"12.5\" fill=\"currentColor\">tan θ = P / B   |   cot θ = B / P</text>\n    <line x1=\"18\" y1=\"132\" x2=\"227\" y2=\"132\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/>\n    <text x=\"122\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">sin²θ + cos²θ = 1</text>\n    <text x=\"122\" y=\"176\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">1 + tan²θ = sec²θ  |  1 + cot²θ = cosec²θ</text>\n  </g>\n</svg>\n  <p class=\"caption\">व्युत्क्रम संबंध: sin θ = 1/cosec θ, cos θ = 1/sec θ, tan θ = 1/cot θ = sin θ / cos θ।</p>\n</div>\n\n<h3>2. मानक कोणों की त्रिकोणमितीय मान तालिका (अत्यंत महत्वपूर्ण)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>अनुपात</th><th>0°</th><th>30°</th><th>45°</th><th>60°</th><th>90°</th></tr>\n  </thead>\n  <tbody>\n    <tr><td><strong>sin θ</strong></td><td>0</td><td>1/2</td><td>1/√2</td><td>√3/2</td><td>1</td></tr>\n    <tr><td><strong>cos θ</strong></td><td>1</td><td>√3/2</td><td>1/√2</td><td>1/2</td><td>0</td></tr>\n    <tr><td><strong>tan θ</strong></td><td>0</td><td>1/√3</td><td>1</td><td>√3</td><td>अपरिभाषित (∞)</td></tr>\n    <tr><td><strong>cot θ</strong></td><td>अपरिभाषित (∞)</td><td>√3</td><td>1</td><td>1/√3</td><td>0</td></tr>\n    <tr><td><strong>sec θ</strong></td><td>1</td><td>2/√3</td><td>√2</td><td>2</td><td>अपरिभाषित (∞)</td></tr>\n    <tr><td><strong>cosec θ</strong></td><td>अपरिभाषित (∞)</td><td>2</td><td>√2</td><td>2/√3</td><td>1</td></tr>\n  </tbody>\n</table>\n\n<h3>3. पूरक कोण सूत्र एवं तीन मूल सर्वसमिकाएँ</h3>\n<div class=\"formula-box\">\n  <h4>पूरक कोण (Complementary Angles):</h4>\n  <ul>\n    <li><code>sin(90° − θ) = cos θ</code> &nbsp;|&nbsp; <code>cos(90° − θ) = sin θ</code></li>\n    <li><code>tan(90° − θ) = cot θ</code> &nbsp;|&nbsp; <code>cot(90° − θ) = tan θ</code></li>\n    <li><code>sec(90° − θ) = cosec θ</code> &nbsp;|&nbsp; <code>cosec(90° − θ) = sec θ</code></li>\n  </ul>\n  <h4>तीन मूल त्रिकोणमितीय सर्वसमिकाएँ (0° ≤ θ ≤ 90°):</h4>\n  <ul>\n    <li><strong>सर्वसमिका 1:</strong> <code>sin²θ + cos²θ = 1</code> &nbsp;(⇒ sin²θ = 1 − cos²θ, cos²θ = 1 − sin²θ)</li>\n    <li><strong>सर्वसमिका 2:</strong> <code>1 + tan²θ = sec²θ</code> &nbsp;(⇒ sec²θ − tan²θ = 1)</li>\n    <li><strong>सर्वसमिका 3:</strong> <code>1 + cot²θ = cosec²θ</code> &nbsp;(⇒ cosec²θ − cot²θ = 1)</li>\n  </ul>\n</div>\n\n<h3>4. चरण-दर-चरण हल किए गए उदाहरण (Worked Numericals)</h3>\n<div class=\"example-box\">\n  <h4>उदाहरण 1: यदि sin A = 3/4 हो, तो cos A और tan A के मान परिकलित कीजिए।</h4>\n  <ol>\n    <li>sin A = P/H = 3/4 ⇒ माना P = 3k, H = 4k।</li>\n    <li>पाइथागोरस से: B = √(H² − P²) = √(16k² − 9k²) = √7 k।</li>\n    <li><strong>cos A = B/H = √7 / 4</strong> तथा <strong>tan A = P/B = 3 / √7</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 2: मान ज्ञात कीजिए: 2tan²45° + cos²30° − sin²60°।</h4>\n  <ol>\n    <li>मान रखने पर: 2(1)² + (√3/2)² − (√3/2)²</li>\n    <li>= 2 + 3/4 − 3/4 = <strong>2</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 3: यदि tan(A + B) = √3 और tan(A − B) = 1/√3 हो (0° &lt; A + B ≤ 90°, A &gt; B), तो A व B ज्ञात कीजिए।</h4>\n  <ol>\n    <li>tan(A + B) = √3 = tan 60° ⇒ A + B = 60° … (1)</li>\n    <li>tan(A − B) = 1/√3 = tan 30° ⇒ A − B = 30° … (2)</li>\n    <li>जोड़ने पर 2A = 90° ⇒ <strong>A = 45°</strong> तथा <strong>B = 60° − 45° = 15°</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 4: सिद्ध कीजिए: (cosec θ − cot θ)² = (1 − cos θ) / (1 + cos θ)।</h4>\n  <ol>\n    <li>LHS = (1/sin θ − cos θ/sin θ)² = (1 − cos θ)² / sin²θ</li>\n    <li>sin²θ = 1 − cos²θ = (1 − cos θ)(1 + cos θ) रखने पर:</li>\n    <li>= (1 − cos θ)² / [(1 − cos θ)(1 + cos θ)] = <strong>(1 − cos θ)/(1 + cos θ) = RHS</strong> (सत्यापित ✓)।</li>\n  </ol>\n</div>\n\n<h3>5. सामान्य परीक्षा जाल व त्रुटियाँ (Common Board Traps)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>सामान्य भ्रम / गलती</th><th>सही गणितीय तथ्य</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>sin A को \"sin × A\" समझ लेना</td><td>sin A एक कोण A पर लागू फलन है, गुणनफल नहीं! इसी प्रकार sin(A+B) ≠ sin A + sin B।</td></tr>\n    <tr><td>sin A = 3/4 होने पर B = 5 मान लेना (3-4-5 त्रिक!)</td><td>कर्ण सबसे बड़ी भुजा होती है! यहाँ H = 4, P = 3 ⇒ B = √(16−9) = <strong>√7</strong> (5 नहीं)।</td></tr>\n    <tr><td>sec²θ − tan²θ = −1 लिख देना</td><td>सही मान <strong>+1</strong> है। 9sec²A − 9tan²A = 9।</td></tr>\n    <tr><td>cos θ का मान θ बढ़ने पर बढ़ता मान लेना</td><td>0° से 90° तक sin θ बढ़ता है (0→1), पर <strong>cos θ घटता है (1→0)</strong>।</td></tr>\n  </tbody>\n</table>\n\n<h3>6. प्रमुख शब्दावली एवं मानक रूपांतरण सूत्र</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>शब्दावली / सूत्र</th><th>सटीक संबंध</th><th>उपयोगिता</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>त्रिकोणमितीय अनुपात की सीमा</td><td>0 ≤ sin θ ≤ 1,  0 ≤ cos θ ≤ 1 (0° ≤ θ ≤ 90°)</td><td>MCQ में असंभव मान पहचानने हेतु</td></tr>\n    <tr><td>sec व cosec की सीमा</td><td>sec θ ≥ 1,  cosec θ ≥ 1 (न्यूनकोण हेतु)</td><td>sec θ = 1/2 संभव नहीं!</td></tr>\n    <tr><td>याद रखने की ट्रिक (SOH-CAH-TOA)</td><td>L/K (sin), A/K (cos), L/A (tan)</td><td>लाल / कक्का (हिंदी स्मृति सूत्र)</td></tr>\n    <tr><td>tan और cot का भागफल रूप</td><td>tan θ = sin θ / cos θ,  cot θ = cos θ / sin θ</td><td>सर्वसमिका सिद्धि का मुख्य हथियार</td></tr>\n    <tr><td>बीजगणितीय गुणनखंडन रूप</td><td>sec²θ − tan²θ = (sec θ − tan θ)(sec θ + tan θ) = 1</td><td>व्युत्क्रम मान निकालने हेतु</td></tr>\n  </tbody>\n</table>\n\n<h3>7. अतिरिक्त बोर्ड-स्तरीय हल किए गए उदाहरण</h3>\n<div class=\"example-box\">\n  <h4>उदाहरण 5: यदि sec θ + tan θ = p हो, तो सिद्ध कीजिए कि sec θ − tan θ = 1/p तथा sec θ = (p² + 1)/(2p)।</h4>\n  <ol>\n    <li>सर्वसमिका से: sec²θ − tan²θ = 1 ⇒ (sec θ + tan θ)(sec θ − tan θ) = 1।</li>\n    <li>p(sec θ − tan θ) = 1 ⇒ <strong>sec θ − tan θ = 1/p</strong>।</li>\n    <li>दोनों समीकरण जोड़ें: 2 sec θ = p + 1/p = (p² + 1)/p ⇒ <strong>sec θ = (p² + 1)/(2p)</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 6: मान ज्ञात कीजिए: (5 cos²60° + 4 sec²30° − tan²45°) / (sin²30° + cos²30°)।</h4>\n  <ol>\n    <li>हर: sin²30° + cos²30° = 1 (सर्वसमिका से सीधे)।</li>\n    <li>अंश: 5(1/2)² + 4(2/√3)² − (1)² = 5/4 + 16/3 − 1।</li>\n    <li>LCM 12 लेने पर: (15 + 64 − 12)/12 = <strong>67/12</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 7: यदि A, B, C किसी त्रिभुज ABC के अंतःकोण हों, तो दिखाइए कि sin((B + C)/2) = cos(A/2)।</h4>\n  <ol>\n    <li>त्रिभुज के कोण योग से: A + B + C = 180° ⇒ B + C = 180° − A।</li>\n    <li>2 से भाग देने पर: (B + C)/2 = 90° − A/2।</li>\n    <li>दोनों पक्षों का sin लेने पर: sin((B + C)/2) = sin(90° − A/2) = <strong>cos(A/2)</strong>।</li>\n  </ol>\n</div>\n\n<h3>8. मान तालिका याद करने की सरल ट्रिक व परीक्षा चेकलिस्ट</h3>\n<ul>\n  <li><strong>sin θ ट्रिक:</strong> 0°, 30°, 45°, 60°, 90° के लिए क्रमशः <code>√0/2, √1/2, √2/2, √3/2, √4/2</code> लिखें और सरल कर लें: <code>0, 1/2, 1/√2, √3/2, 1</code>।</li>\n  <li><strong>cos θ ट्रिक:</strong> sin θ के मानों को ठीक उलटे क्रम में लिख दें।</li>\n  <li><strong>tan θ ट्रिक:</strong> sin θ ÷ cos θ कर दें (जहाँ हर 0 आए वहाँ अपरिभाषित ∞)।</li>\n  <li>सर्वसमिका सिद्धि चेकलिस्ट: (1) LHS को sin/cos में बदलें, (2) LCM या परिमेयीकरण करें, (3) <code>a² − b²</code> व <code>sin²θ + cos²θ = 1</code> लगाएँ।</li>\n</ul>\n\n<h3>9. NCERT Exemplar स्तर के त्वरित अभ्यास प्रश्न (Quick-Solve Bank)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>त्रिकोणमिति प्रश्न</th><th>कुंजी सूत्र व चरण</th><th>अंतिम उत्तर</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>sin²63° + sin²27° का मान</td><td>sin²63° + cos²63° = 1</td><td><strong>1</strong></td></tr>\n    <tr><td>cos 48° − sin 42° का मान</td><td>cos 48° − cos 48° = 0</td><td><strong>0</strong></td></tr>\n    <tr><td>यदि sin A = cos A (न्यूनकोण), तो A</td><td>tan A = 1 ⇒ A = 45°</td><td><strong>45°</strong></td></tr>\n    <tr><td>sec²θ − 1 बराबर है</td><td>1 + tan²θ = sec²θ से</td><td><strong>tan²θ</strong></td></tr>\n    <tr><td>यदि tan θ = 4/3 हो, तो sin θ</td><td>P=4, B=3 ⇒ H=5</td><td><strong>4/5</strong></td></tr>\n  </tbody>\n</table>\n<h3>10. सर्वसमिका सिद्धि में सर्वाधिक काम आने वाले बीजगणितीय रूप</h3>\n<ul>\n  <li><code>1 − sin²θ = cos²θ = (1 − sin θ)(1 + sin θ)</code></li>\n  <li><code>1 − cos²θ = sin²θ = (1 − cos θ)(1 + cos θ)</code></li>\n  <li><code>(sin θ + cos θ)² = 1 + 2 sin θ cos θ</code></li>\n  <li><code>(sin θ − cos θ)² = 1 − 2 sin θ cos θ</code></li>\n  <li><code>sin⁴θ − cos⁴θ = (sin²θ + cos²θ)(sin²θ − cos²θ) = sin²θ − cos²θ</code></li>\n</ul>\n<div class=\"example-box\">\n  <h4>अतिरिक्त त्वरित जाँच: 1 − 2sin²θ व cos²θ − sin²θ रूप</h4>\n  <p>चूँकि sin²θ + cos²θ = 1, अतः <code>cos²θ − sin²θ = 1 − 2sin²θ = 2cos²θ − 1</code>। यदि sin θ = 1/2 (θ = 30°) रखें तो दोनों पक्ष 1/2 देते हैं ✓। इसी प्रकार <code>sec²θ + cosec²θ = sec²θ · cosec²θ</code> एक अत्यंत महत्वपूर्ण सर्वसमिका है।</p>\n</div>\n\n<div class=\"expected-box\">\n  <h4>Expected 2027 — BSEB बोर्ड परीक्षा भार एवं फोकस</h4>\n  <ul>\n    <li><strong>अनुमानित अंक:</strong> 6–9 अंक (3–4 वस्तुनिष्ठ MCQ + 1 लघु मान/पूरक + 1 दीर्घ सर्वसमिका सिद्धि)।</li>\n    <li><strong>उच्च प्राथमिकता विषय:</strong> 0°–90° मान तालिका, 9sec²A − 9tan²A प्रकार के MCQ, पूरक कोण (sin18°/cos72°), tan(A+B) वाले प्रश्न, सिद्ध करने वाली सर्वसमिकाएँ।</li>\n    <li><strong>लेखन टिप:</strong> सर्वसमिका सिद्ध करने में अटकने पर हमेशा पूरे व्यंजक को <code>sin θ</code> और <code>cos θ</code> में बदल दें — 90% प्रश्न तुरंत हल हो जाते हैं।</li>\n  </ul>\n</div>\n</div>",
+  "fullNotesHtmlEn": "<div class=\"notes-enriched\">\n<h2>Chapter 8: Introduction to Trigonometry</h2>\n<p class=\"lead\"><strong>BSEB Exam Weightage:</strong> 6 Marks (one of the highest-weightage chapters — 3–4 objective MCQs + 1 short/long identity proof). Mastering the standard angle table and three Pythagorean identities guarantees top marks.</p>\n\n<h3>1. Right Triangle &amp; Six Trigonometric Ratios</h3>\n<p>With respect to acute angle <code>θ</code> in a right triangle: the side opposite θ is <strong>Perpendicular (P)</strong>, the adjacent side is <strong>Base (B)</strong>, and the longest side opposite the right angle is <strong>Hypotenuse (H)</strong>.</p>\n\n<div class=\"diagram-box\">\n  <h4>Diagram 8.1: Right Triangle Labelling &amp; Core Ratios</h4>\n  <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 250\" role=\"img\" aria-label=\"Right triangle showing perpendicular, base, hypotenuse and sin cos tan ratios for angle theta\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g transform=\"translate(20,12)\">\n    <polygon points=\"40,205 245,205 245,40\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n    <polyline points=\"227,205 227,187 245,187\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n    <path d=\"M 88 205 A 48 48 0 0 0 77 175\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"95\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\">θ</text>\n    <text x=\"26\" y=\"218\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">A</text>\n    <text x=\"252\" y=\"218\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">B</text>\n    <text x=\"252\" y=\"38\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">C</text>\n    <text x=\"142\" y=\"226\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">आधार (B = Base)</text>\n    <text x=\"255\" y=\"128\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">लंब (P)</text>\n    <text x=\"118\" y=\"108\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\" transform=\"rotate(-38,118,108)\">कर्ण (H = Hyp.)</text>\n  </g>\n  <g transform=\"translate(335,24)\">\n    <rect x=\"0\" y=\"0\" width=\"245\" height=\"200\" rx=\"10\" fill=\"rgba(124,58,237,0.08)\" stroke=\"#7c3aed\" stroke-width=\"1.5\"/>\n    <text x=\"122\" y=\"28\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#7c3aed\">मुख्य त्रिकोणमितीय अनुपात</text>\n    <text x=\"22\" y=\"60\" font-size=\"12.5\" fill=\"currentColor\">sin θ = P / H   |   cosec θ = H / P</text>\n    <text x=\"22\" y=\"88\" font-size=\"12.5\" fill=\"currentColor\">cos θ = B / H   |   sec θ = H / B</text>\n    <text x=\"22\" y=\"116\" font-size=\"12.5\" fill=\"currentColor\">tan θ = P / B   |   cot θ = B / P</text>\n    <line x1=\"18\" y1=\"132\" x2=\"227\" y2=\"132\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/>\n    <text x=\"122\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">sin²θ + cos²θ = 1</text>\n    <text x=\"122\" y=\"176\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">1 + tan²θ = sec²θ  |  1 + cot²θ = cosec²θ</text>\n  </g>\n</svg>\n  <p class=\"caption\">Reciprocal relations: sin θ = 1/cosec θ, cos θ = 1/sec θ, tan θ = 1/cot θ = sin θ / cos θ.</p>\n</div>\n\n<h3>2. Standard Angle Table (0° to 90° — Must Memorise)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Ratio</th><th>0°</th><th>30°</th><th>45°</th><th>60°</th><th>90°</th></tr>\n  </thead>\n  <tbody>\n    <tr><td><strong>sin θ</strong></td><td>0</td><td>1/2</td><td>1/√2</td><td>√3/2</td><td>1</td></tr>\n    <tr><td><strong>cos θ</strong></td><td>1</td><td>√3/2</td><td>1/√2</td><td>1/2</td><td>0</td></tr>\n    <tr><td><strong>tan θ</strong></td><td>0</td><td>1/√3</td><td>1</td><td>√3</td><td>Not defined (∞)</td></tr>\n    <tr><td><strong>cot θ</strong></td><td>Not defined (∞)</td><td>√3</td><td>1</td><td>1/√3</td><td>0</td></tr>\n    <tr><td><strong>sec θ</strong></td><td>1</td><td>2/√3</td><td>√2</td><td>2</td><td>Not defined (∞)</td></tr>\n    <tr><td><strong>cosec θ</strong></td><td>Not defined (∞)</td><td>2</td><td>√2</td><td>2/√3</td><td>1</td></tr>\n  </tbody>\n</table>\n\n<h3>3. Complementary Angles &amp; Three Fundamental Identities</h3>\n<div class=\"formula-box\">\n  <h4>Complementary Angle Formulae:</h4>\n  <ul>\n    <li><code>sin(90° − θ) = cos θ</code> &nbsp;|&nbsp; <code>cos(90° − θ) = sin θ</code></li>\n    <li><code>tan(90° − θ) = cot θ</code> &nbsp;|&nbsp; <code>cot(90° − θ) = tan θ</code></li>\n    <li><code>sec(90° − θ) = cosec θ</code> &nbsp;|&nbsp; <code>cosec(90° − θ) = sec θ</code></li>\n  </ul>\n  <h4>Three Pythagorean Identities (0° ≤ θ ≤ 90°):</h4>\n  <ul>\n    <li><strong>Identity 1:</strong> <code>sin²θ + cos²θ = 1</code> &nbsp;(⇒ sin²θ = 1 − cos²θ)</li>\n    <li><strong>Identity 2:</strong> <code>1 + tan²θ = sec²θ</code> &nbsp;(⇒ sec²θ − tan²θ = 1)</li>\n    <li><strong>Identity 3:</strong> <code>1 + cot²θ = cosec²θ</code> &nbsp;(⇒ cosec²θ − cot²θ = 1)</li>\n  </ul>\n</div>\n\n<h3>4. Step-by-Step Worked Numericals</h3>\n<div class=\"example-box\">\n  <h4>Example 1: If sin A = 3/4, calculate cos A and tan A.</h4>\n  <ol>\n    <li>sin A = P/H = 3/4 ⇒ let P = 3k, H = 4k.</li>\n    <li>By Pythagoras: B = √(H² − P²) = √(16k² − 9k²) = √7 k.</li>\n    <li><strong>cos A = √7 / 4</strong> and <strong>tan A = 3 / √7</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 2: Evaluate 2tan²45° + cos²30° − sin²60°.</h4>\n  <ol>\n    <li>Substitute values: 2(1)² + (√3/2)² − (√3/2)²</li>\n    <li>= 2 + 3/4 − 3/4 = <strong>2</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 3: If tan(A + B) = √3 and tan(A − B) = 1/√3 (0° &lt; A + B ≤ 90°, A &gt; B), find A and B.</h4>\n  <ol>\n    <li>tan(A + B) = √3 = tan 60° ⇒ A + B = 60° … (1)</li>\n    <li>tan(A − B) = 1/√3 = tan 30° ⇒ A − B = 30° … (2)</li>\n    <li>Adding: 2A = 90° ⇒ <strong>A = 45°</strong> and <strong>B = 15°</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 4: Prove that (cosec θ − cot θ)² = (1 − cos θ) / (1 + cos θ).</h4>\n  <ol>\n    <li>LHS = (1/sin θ − cos θ/sin θ)² = (1 − cos θ)² / sin²θ</li>\n    <li>Replace sin²θ = 1 − cos²θ = (1 − cos θ)(1 + cos θ):</li>\n    <li>= (1 − cos θ)² / [(1 − cos θ)(1 + cos θ)] = <strong>(1 − cos θ)/(1 + cos θ) = RHS</strong> ✓.</li>\n  </ol>\n</div>\n\n<h3>5. Common Board Exam Traps &amp; Mistakes</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Common Trap / Mistake</th><th>Correct Mathematical Fact</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Treating sin A as \"sin × A\"</td><td>sin A is a function of angle A, not a product! Also sin(A+B) ≠ sin A + sin B.</td></tr>\n    <tr><td>Using base = 5 when sin A = 3/4</td><td>Hypotenuse is the longest side! Since H = 4, P = 3 ⇒ B = √(16−9) = <strong>√7</strong>.</td></tr>\n    <tr><td>Writing sec²θ − tan²θ = −1</td><td>The identity equals <strong>+1</strong>; hence 9sec²A − 9tan²A = 9.</td></tr>\n    <tr><td>Assuming cos θ increases from 0° to 90°</td><td>sin θ increases (0→1), whereas <strong>cos θ decreases (1→0)</strong>.</td></tr>\n  </tbody>\n</table>\n\n<h3>6. Core Bounds, Glossary &amp; Conversion Formulae</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Concept / Identity</th><th>Exact Relation</th><th>Exam Utility</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Range of sin &amp; cos (acute)</td><td>0 ≤ sin θ ≤ 1,  0 ≤ cos θ ≤ 1</td><td>Spotting impossible MCQ values</td></tr>\n    <tr><td>Range of sec &amp; cosec (acute)</td><td>sec θ ≥ 1,  cosec θ ≥ 1</td><td>sec θ = 1/2 is impossible!</td></tr>\n    <tr><td>Memory Aid (SOH-CAH-TOA)</td><td>sin = P/H, cos = B/H, tan = P/B</td><td>Fast ratio recall</td></tr>\n    <tr><td>Quotient Identities</td><td>tan θ = sin θ / cos θ,  cot θ = cos θ / sin θ</td><td>Primary identity-proof tool</td></tr>\n    <tr><td>Factored Identity</td><td>(sec θ − tan θ)(sec θ + tan θ) = 1</td><td>Reciprocal problems</td></tr>\n  </tbody>\n</table>\n\n<h3>7. Additional Board-Level Worked Numericals</h3>\n<div class=\"example-box\">\n  <h4>Example 5: If sec θ + tan θ = p, prove that sec θ − tan θ = 1/p and sec θ = (p² + 1)/(2p).</h4>\n  <ol>\n    <li>From identity: sec²θ − tan²θ = 1 ⇒ (sec θ + tan θ)(sec θ − tan θ) = 1.</li>\n    <li>Thus p(sec θ − tan θ) = 1 ⇒ <strong>sec θ − tan θ = 1/p</strong>.</li>\n    <li>Adding both equations: 2 sec θ = p + 1/p = (p² + 1)/p ⇒ <strong>sec θ = (p² + 1)/(2p)</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 6: Evaluate (5 cos²60° + 4 sec²30° − tan²45°) / (sin²30° + cos²30°).</h4>\n  <ol>\n    <li>Denominator: sin²30° + cos²30° = 1 (direct identity).</li>\n    <li>Numerator: 5(1/2)² + 4(2/√3)² − 1 = 5/4 + 16/3 − 1.</li>\n    <li>Taking LCM 12: (15 + 64 − 12)/12 = <strong>67/12</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 7: If A, B, C are interior angles of △ABC, show that sin((B + C)/2) = cos(A/2).</h4>\n  <ol>\n    <li>Angle sum property: A + B + C = 180° ⇒ B + C = 180° − A.</li>\n    <li>Divide by 2: (B + C)/2 = 90° − A/2.</li>\n    <li>Take sin on both sides: sin((B + C)/2) = sin(90° − A/2) = <strong>cos(A/2)</strong>.</li>\n  </ol>\n</div>\n\n<h3>8. Angle-Table Memory Trick &amp; Exam Checklist</h3>\n<ul>\n  <li><strong>sin θ row:</strong> Compute <code>√0/2, √1/2, √2/2, √3/2, √4/2</code> → <code>0, 1/2, 1/√2, √3/2, 1</code>.</li>\n  <li><strong>cos θ row:</strong> Reverse the sin θ row.</li>\n  <li><strong>tan θ row:</strong> Divide sin θ by cos θ (denominator 0 gives undefined ∞).</li>\n  <li>Proof checklist: (1) convert to sin/cos, (2) take LCM or rationalise, (3) apply <code>a² − b²</code> and <code>sin²θ + cos²θ = 1</code>.</li>\n</ul>\n\n<h3>9. NCERT Exemplar Quick-Solve Practice Table</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Trigonometry Prompt</th><th>Key Step</th><th>Final Answer</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Value of sin²63° + sin²27°</td><td>sin²63° + cos²63° = 1</td><td><strong>1</strong></td></tr>\n    <tr><td>Value of cos 48° − sin 42°</td><td>cos 48° − cos 48° = 0</td><td><strong>0</strong></td></tr>\n    <tr><td>Acute A if sin A = cos A</td><td>tan A = 1 ⇒ A = 45°</td><td><strong>45°</strong></td></tr>\n    <tr><td>sec²θ − 1 equals</td><td>From 1 + tan²θ = sec²θ</td><td><strong>tan²θ</strong></td></tr>\n    <tr><td>If tan θ = 4/3, find sin θ</td><td>P=4, B=3 ⇒ H=5</td><td><strong>4/5</strong></td></tr>\n  </tbody>\n</table>\n<h3>10. Most-Used Algebraic Forms in Identity Proofs</h3>\n<ul>\n  <li><code>1 − sin²θ = cos²θ = (1 − sin θ)(1 + sin θ)</code></li>\n  <li><code>1 − cos²θ = sin²θ = (1 − cos θ)(1 + cos θ)</code></li>\n  <li><code>(sin θ + cos θ)² = 1 + 2 sin θ cos θ</code></li>\n  <li><code>(sin θ − cos θ)² = 1 − 2 sin θ cos θ</code></li>\n  <li><code>sin⁴θ − cos⁴θ = (sin²θ + cos²θ)(sin²θ − cos²θ) = sin²θ − cos²θ</code></li>\n</ul>\n<div class=\"example-box\">\n  <h4>Bonus Quick Check: Converting Trigonometric Expressions</h4>\n  <p>Since sin²θ + cos²θ = 1, we also get <code>cos²θ − sin²θ = 1 − 2sin²θ = 2cos²θ − 1</code>. Testing at θ = 30° (sin θ = 1/2, cos θ = √3/2) confirms both sides equal 1/2 ✓. Similarly, <code>sec²θ + cosec²θ = sec²θ · cosec²θ</code> is a classic high-yield identity proof. Always verify tricky numerical substitutions using θ = 0°, 30°, 45°, 60° whenever possible in objective MCQs, and double-check that every angle satisfies 0° ≤ θ ≤ 90° and denominators stay non-zero.</p>\n</div>\n\n<div class=\"expected-box\">\n  <h4>Expected 2027 — BSEB Board Exam Weightage &amp; Focus</h4>\n  <ul>\n    <li><strong>Estimated Marks:</strong> 6–9 marks (3–4 objective MCQs + 1 short evaluation + 1 long identity proof).</li>\n    <li><strong>High-Priority Topics:</strong> 0°–90° value table, 9sec²A − 9tan²A style MCQs, complementary ratios (sin18°/cos72°), tan(A+B) equations, identity proofs.</li>\n    <li><strong>Scoring Tip:</strong> When stuck proving an identity, convert every ratio into <code>sin θ</code> and <code>cos θ</code> — over 90% of board proofs simplify right away.</li>\n  </ul>\n</div>\n</div>",
+  "unitLabelEn": "Unit IV · Trigonometry",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-8-t1",
+      "code": "8.1",
+      "titleHi": "त्रिकोणमिति का परिचय — मुख्य अवधारणाएँ",
+      "titleEn": "Introduction to Trigonometry — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-8-t1-s1",
+          "code": "8.1.1",
+          "titleHi": "ज्या (sinθ)",
+          "titleEn": "Sine (sinθ)"
+        },
+        {
+          "id": "mathematics10-8-t1-s2",
+          "code": "8.1.2",
+          "titleHi": "कोज्या (cosθ)",
+          "titleEn": "Cosine (cosθ)"
+        },
+        {
+          "id": "mathematics10-8-t1-s3",
+          "code": "8.1.3",
+          "titleHi": "स्पर्शज्या (tanθ)",
+          "titleEn": "Tangent (tanθ)"
+        },
+        {
+          "id": "mathematics10-8-t1-s4",
+          "code": "8.1.4",
+          "titleHi": "कोसेक (cosecθ)",
+          "titleEn": "Cosecant (cosecθ)"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-8-t2",
+      "code": "8.2",
+      "titleHi": "त्रिकोणमिति का परिचय — प्रमुख तथ्य",
+      "titleEn": "Introduction to Trigonometry — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-8-t2-s1",
+          "code": "8.2.1",
+          "titleHi": "सेक (secθ)",
+          "titleEn": "Secant (secθ)"
+        },
+        {
+          "id": "mathematics10-8-t2-s2",
+          "code": "8.2.2",
+          "titleHi": "कोट (cotθ)",
+          "titleEn": "Cotangent (cotθ)"
+        },
+        {
+          "id": "mathematics10-8-t2-s3",
+          "code": "8.2.3",
+          "titleHi": "पाइथागोरस सर्वसमिका",
+          "titleEn": "Pythagorean identity"
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "title": "समकोण त्रिभुज में लंब, आधार, कर्ण एवं अनुपात",
+    "titleEn": "Right Triangle Ratios & Identities",
+    "caption": "sin θ = P/H, cos θ = B/H, tan θ = P/B और sin²θ + cos²θ = 1।",
+    "captionEn": "sin θ = P/H, cos θ = B/H, tan θ = P/B and sin²θ + cos²θ = 1.",
+    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 250\" role=\"img\" aria-label=\"Right triangle showing perpendicular, base, hypotenuse and sin cos tan ratios for angle theta\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g transform=\"translate(20,12)\">\n    <polygon points=\"40,205 245,205 245,40\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n    <polyline points=\"227,205 227,187 245,187\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n    <path d=\"M 88 205 A 48 48 0 0 0 77 175\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"95\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\">θ</text>\n    <text x=\"26\" y=\"218\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">A</text>\n    <text x=\"252\" y=\"218\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">B</text>\n    <text x=\"252\" y=\"38\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">C</text>\n    <text x=\"142\" y=\"226\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">आधार (B = Base)</text>\n    <text x=\"255\" y=\"128\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">लंब (P)</text>\n    <text x=\"118\" y=\"108\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\" transform=\"rotate(-38,118,108)\">कर्ण (H = Hyp.)</text>\n  </g>\n  <g transform=\"translate(335,24)\">\n    <rect x=\"0\" y=\"0\" width=\"245\" height=\"200\" rx=\"10\" fill=\"rgba(124,58,237,0.08)\" stroke=\"#7c3aed\" stroke-width=\"1.5\"/>\n    <text x=\"122\" y=\"28\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#7c3aed\">मुख्य त्रिकोणमितीय अनुपात</text>\n    <text x=\"22\" y=\"60\" font-size=\"12.5\" fill=\"currentColor\">sin θ = P / H   |   cosec θ = H / P</text>\n    <text x=\"22\" y=\"88\" font-size=\"12.5\" fill=\"currentColor\">cos θ = B / H   |   sec θ = H / B</text>\n    <text x=\"22\" y=\"116\" font-size=\"12.5\" fill=\"currentColor\">tan θ = P / B   |   cot θ = B / P</text>\n    <line x1=\"18\" y1=\"132\" x2=\"227\" y2=\"132\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/>\n    <text x=\"122\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0d9488\">sin²θ + cos²θ = 1</text>\n    <text x=\"122\" y=\"176\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">1 + tan²θ = sec²θ  |  1 + cot²θ = cosec²θ</text>\n  </g>\n</svg>"
+  },
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "math10-ch8-27m1",
+        "chapterId": 8,
+        "chapterTitle": "अध्याय 8",
+        "chapterTitleEn": "Chapter 8",
+        "topicId": "mathematics10-8-t1",
+        "subTopicId": "mathematics10-8-t1-s1",
+        "topicCode": "8.1.1",
+        "layer": 2,
+        "difficulty": "easy",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "9 sec²A − 9 tan²A बराबर है:",
+        "question": "9 sec²A − 9 tan²A बराबर है:",
+        "questionEn": "9 sec²A − 9 tan²A is equal to:",
+        "options": [
+          "9",
+          "1",
+          "8",
+          "0"
+        ],
+        "optionsEn": [
+          "9",
+          "1",
+          "8",
+          "0"
+        ],
+        "ans": 0,
+        "correctIndex": 0,
+        "exp": "9(sec²A − tan²A) = 9(1) = 9।",
+        "explanation": "9(sec²A − tan²A) = 9(1) = 9।",
+        "explanationEn": "9(sec²A − tan²A) = 9(1) = 9."
+      },
+      {
+        "id": "math10-ch8-27m2",
+        "chapterId": 8,
+        "chapterTitle": "अध्याय 8",
+        "chapterTitleEn": "Chapter 8",
+        "topicId": "mathematics10-8-t1",
+        "subTopicId": "mathematics10-8-t1-s1",
+        "topicCode": "8.1.1",
+        "layer": 2,
+        "difficulty": "medium",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "2 tan 30° / (1 + tan²30°) का मान बराबर है:",
+        "question": "2 tan 30° / (1 + tan²30°) का मान बराबर है:",
+        "questionEn": "2 tan 30° / (1 + tan²30°) equals:",
+        "options": [
+          "cos 60°",
+          "sin 60°",
+          "tan 60°",
+          "sin 30°"
+        ],
+        "optionsEn": [
+          "cos 60°",
+          "sin 60°",
+          "tan 60°",
+          "sin 30°"
+        ],
+        "ans": 1,
+        "correctIndex": 1,
+        "exp": "(2/√3)/(1 + 1/3) = (2/√3)/(4/3) = √3/2 = sin 60°।",
+        "explanation": "(2/√3)/(1 + 1/3) = (2/√3)/(4/3) = √3/2 = sin 60°।",
+        "explanationEn": "(2/√3)/(4/3) = √3/2 = sin 60°."
+      },
+      {
+        "id": "math10-ch8-27m3",
+        "chapterId": 8,
+        "chapterTitle": "अध्याय 8",
+        "chapterTitleEn": "Chapter 8",
+        "topicId": "mathematics10-8-t1",
+        "subTopicId": "mathematics10-8-t1-s1",
+        "topicCode": "8.1.1",
+        "layer": 2,
+        "difficulty": "easy",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "questionType": "assertion-reason",
+        "q": "अभिकथन (A): sin(A + B) = sin A + sin B सदैव सत्य है। तर्क (R): A = 30°, B = 60° रखने पर LHS = 1 और RHS = (1 + √3)/2 ≠ 1।",
+        "question": "अभिकथन (A): sin(A + B) = sin A + sin B सदैव सत्य है। तर्क (R): A = 30°, B = 60° रखने पर LHS = 1 और RHS = (1 + √3)/2 ≠ 1।",
+        "questionEn": "Assertion (A): sin(A + B) = sin A + sin B is always true. Reason (R): At A = 30°, B = 60°, LHS = 1 while RHS = (1 + √3)/2 ≠ 1.",
+        "options": [
+          "A और R दोनों सत्य हैं, R सही व्याख्या है",
+          "A और R दोनों सत्य हैं, R सही व्याख्या नहीं है",
+          "A सत्य है, R असत्य है",
+          "A असत्य है, R सत्य है"
+        ],
+        "optionsEn": [
+          "Both A and R true, R explains A",
+          "Both A and R true, R does not explain A",
+          "A true, R false",
+          "A false, R true"
+        ],
+        "ans": 3,
+        "correctIndex": 3,
+        "exp": "उदाहरण से स्पष्ट है कि sin(A+B) ≠ sin A + sin B। अतः A असत्य और R सत्य है।",
+        "explanation": "उदाहरण से स्पष्ट है कि sin(A+B) ≠ sin A + sin B। अतः A असत्य और R सत्य है।",
+        "explanationEn": "The counterexample proves A is false, while R is true."
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "math10-ch8-27s1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "difficulty": "medium",
+        "source": "ncert",
+        "question": "यदि tan 2A = cot(A − 18°), जहाँ 2A एक न्यूनकोण है, तो A का मान ज्ञात कीजिए।",
+        "questionEn": "If tan 2A = cot(A − 18°), where 2A is an acute angle, find A.",
+        "answerPoints": [
+          "tan 2A को cot(90° − 2A) लिखने पर: cot(90° − 2A) = cot(A − 18°)।",
+          "90° − 2A = A − 18° ⇒ 3A = 108°।",
+          "अतः A = 36°।"
+        ],
+        "answerPointsEn": [
+          "Write tan 2A = cot(90° − 2A).",
+          "90° − 2A = A − 18° ⇒ 3A = 108°.",
+          "Hence A = 36°."
+        ]
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "math10-ch8-27l1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "difficulty": "medium",
+        "source": "ncert",
+        "question": "सिद्ध कीजिए: √[(1 + sin A) / (1 − sin A)] = sec A + tan A।",
+        "questionEn": "Prove that: √[(1 + sin A) / (1 − sin A)] = sec A + tan A.",
+        "answerPoints": [
+          "[1 अंक] LHS = √[(1 + sin A)/(1 − sin A)]।",
+          "[1 अंक] अंश व हर में (1 + sin A) से गुणा करने पर: √[(1 + sin A)² / (1 − sin²A)]।",
+          "[1 अंक] सर्वसमिका 1 − sin²A = cos²A रखने पर: √[(1 + sin A)² / cos²A]।",
+          "[1 अंक] वर्गमूल लेने पर: (1 + sin A) / cos A = 1/cos A + sin A/cos A।",
+          "[1 अंक] = sec A + tan A = RHS (इति सिद्धम्)।"
+        ],
+        "answerPointsEn": [
+          "[1 mark] LHS = √[(1 + sin A)/(1 − sin A)].",
+          "[1 mark] Multiply numerator and denominator by (1 + sin A).",
+          "[1 mark] Apply 1 − sin²A = cos²A ⇒ √[(1 + sin A)²/cos²A].",
+          "[1 mark] Take square root: (1 + sin A)/cos A = 1/cos A + sin A/cos A.",
+          "[1 mark] = sec A + tan A = RHS."
+        ]
+      }
+    ]
+  }
+}

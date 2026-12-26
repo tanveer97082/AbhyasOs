@@ -1,0 +1,1077 @@
+{
+  "id": 12,
+  "unitId": "math10-u5",
+  "unitLabel": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+  "titleHindi": "वृत्तों से संबंधित क्षेत्रफल",
+  "titleEnglish": "Areas Related to Circles",
+  "bsebMarksRange": "3 अंक",
+  "overview": "इस अध्याय में वृत्त का क्षेत्रफल, परिधि, त्रिज्यखंड और वृत्तखंड के क्षेत्रफल के सूत्रों का वर्णन है। चाप की लंबाई तथा लघु व दीर्घ त्रिज्यखंडों के क्षेत्रफल भी शामिल हैं।",
+  "overviewEn": "This chapter describes formulas for area and circumference of a circle, area of a sector and a segment. Arc length and areas of minor and major sectors are also included.",
+  "keyPointGroups": [
+    {
+      "heading": "1. वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+      "points": [
+        "वृत्त की परिधि: वृत्त की सीमा की लंबाई, जो 2πr द्वारा दी जाती है जहाँ r वृत्त की त्रिज्या है।",
+        "वृत्त का क्षेत्रफल: वृत्त से घिरे क्षेत्र का माप, जो πr^2 द्वारा दिया जाता है जहाँ r वृत्त की त्रिज्या है।",
+        "त्रिज्यखंड: वृत्त का वह क्षेत्र जो दो त्रिज्याओं और संगत चाप से घिरा होता है।",
+        "लघु त्रिज्यखंड: वह त्रिज्यखंड जिसका संगत चाप लघु चाप हो और जिसका कोण 180° से कम या बराबर हो।"
+      ]
+    },
+    {
+      "heading": "2. वृत्तों से संबंधित क्षेत्रफल — प्रमुख तथ्य",
+      "points": [
+        "दीर्घ त्रिज्यखंड: वह त्रिज्यखंड जिसका संगत चाप दीर्घ चाप हो और जिसका कोण 180° से अधिक हो।",
+        "वृत्तखंड (Segment): वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।",
+        "चाप की लंबाई: वृत्त की परिधि के उस भाग की लंबाई जो दो बिंदुओं के बीच है, l = (θ/360°) × 2πr द्वारा दी जाती है।"
+      ]
+    },
+    {
+      "heading": "3. त्रिज्यखंड एवं वृत्तखंड के सूत्र",
+      "points": [
+        "चाप की लंबाई l = (θ/360°) × 2πr।",
+        "त्रिज्यखंड का क्षेत्रफल = (θ/360°)πr² = (1/2)lr।",
+        "वृत्तखंड = त्रिज्यखंड − त्रिभुज = (θ/360°)πr² − (1/2)r² sin θ।",
+        "दीर्घ त्रिज्यखंड = πr² − लघु त्रिज्यखंड।",
+        "त्रिज्यखंड का परिमाप = l + 2r।",
+        "वलय का क्षेत्रफल = π(R² − r²)।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Areas Related to Circles — Key Concepts",
+      "points": [
+        "Circumference of a circle: The length of the boundary of a circle, given by 2πr where r is the radius of the circle.",
+        "Area of a circle: The measure of the region enclosed by a circle, given by πr^2 where r is the radius of the circle.",
+        "Sector: The region of a circle bound by two radii and the corresponding arc.",
+        "Minor sector: The sector whose corresponding arc is minor and whose angle is less than or equal to 180°."
+      ]
+    },
+    {
+      "heading": "2. Areas Related to Circles — Important Facts",
+      "points": [
+        "Major sector: The sector whose corresponding arc is major and whose angle is greater than 180°.",
+        "Segment of a circle: The region of a circle lying between a chord and the corresponding minor arc.",
+        "Length of an arc: The length of the part of the circumference between two points, given by l = (θ/360°) × 2πr."
+      ]
+    },
+    {
+      "heading": "3. Sector and Segment Formulae",
+      "points": [
+        "Arc length l = (θ/360°) × 2πr.",
+        "Area of sector = (θ/360°)πr² = (1/2)lr.",
+        "Segment = sector − triangle = (θ/360°)πr² − (1/2)r² sin θ.",
+        "Major sector = πr² − minor sector.",
+        "Perimeter of sector = l + 2r.",
+        "Area of ring = π(R² − r²)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "वृत्त की परिधि",
+      "englishTerm": "Circumference of a circle",
+      "definition": "वृत्त की सीमा की लंबाई, जो 2πr द्वारा दी जाती है जहाँ r वृत्त की त्रिज्या है।"
+    },
+    {
+      "term": "वृत्त का क्षेत्रफल",
+      "englishTerm": "Area of a circle",
+      "definition": "वृत्त से घिरे क्षेत्र का माप, जो πr^2 द्वारा दिया जाता है जहाँ r वृत्त की त्रिज्या है।"
+    },
+    {
+      "term": "त्रिज्यखंड",
+      "englishTerm": "Sector",
+      "definition": "वृत्त का वह क्षेत्र जो दो त्रिज्याओं और संगत चाप से घिरा होता है।"
+    },
+    {
+      "term": "लघु त्रिज्यखंड",
+      "englishTerm": "Minor sector",
+      "definition": "वह त्रिज्यखंड जिसका संगत चाप लघु चाप हो और जिसका कोण 180° से कम या बराबर हो।"
+    }
+  ],
+  "table": {
+    "title": "वृत्तों से संबंधित क्षेत्रफल — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "वृत्त की परिधि",
+        "वृत्त की सीमा की लंबाई, जो 2πr द्वारा दी जाती है जहाँ r वृत्त की त्रिज्या है।"
+      ],
+      [
+        "वृत्त का क्षेत्रफल",
+        "वृत्त से घिरे क्षेत्र का माप, जो πr^2 द्वारा दिया जाता है जहाँ r वृत्त की त्रिज्या है।"
+      ],
+      [
+        "त्रिज्यखंड",
+        "वृत्त का वह क्षेत्र जो दो त्रिज्याओं और संगत चाप से घिरा होता है।"
+      ],
+      [
+        "लघु त्रिज्यखंड",
+        "वह त्रिज्यखंड जिसका संगत चाप लघु चाप हो और जिसका कोण 180° से कम या बराबर हो।"
+      ],
+      [
+        "दीर्घ त्रिज्यखंड",
+        "वह त्रिज्यखंड जिसका संगत चाप दीर्घ चाप हो और जिसका कोण 180° से अधिक हो।"
+      ],
+      [
+        "वृत्तखंड (Segment)",
+        "वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।"
+      ],
+      [
+        "चाप की लंबाई",
+        "वृत्त की परिधि के उस भाग की लंबाई जो दो बिंदुओं के बीच है, l = (θ/360°) × 2πr द्वारा दी जाती है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Areas Related to Circles — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Circumference of a circle",
+        "The length of the boundary of a circle, given by 2πr where r is the radius of the circle."
+      ],
+      [
+        "Area of a circle",
+        "The measure of the region enclosed by a circle, given by πr^2 where r is the radius of the circle."
+      ],
+      [
+        "Sector",
+        "The region of a circle bound by two radii and the corresponding arc."
+      ],
+      [
+        "Minor sector",
+        "The sector whose corresponding arc is minor and whose angle is less than or equal to 180°."
+      ],
+      [
+        "Major sector",
+        "The sector whose corresponding arc is major and whose angle is greater than 180°."
+      ],
+      [
+        "Segment of a circle",
+        "The region of a circle lying between a chord and the corresponding minor arc."
+      ],
+      [
+        "Length of an arc",
+        "The length of the part of the circumference between two points, given by l = (θ/360°) × 2πr."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "वृत्त की सीमा की लंबाई, जो 2πr द्वारा दी जाती है जहाँ r वृत्त की त्रिज्या है।",
+    "वृत्त से घिरे क्षेत्र का माप, जो πr^2 द्वारा दिया जाता है जहाँ r वृत्त की त्रिज्या है।",
+    "वृत्त का वह क्षेत्र जो दो त्रिज्याओं और संगत चाप से घिरा होता है।",
+    "वह त्रिज्यखंड जिसका संगत चाप लघु चाप हो और जिसका कोण 180° से कम या बराबर हो।",
+    "वह त्रिज्यखंड जिसका संगत चाप दीर्घ चाप हो और जिसका कोण 180° से अधिक हो।",
+    "वृत्त का वह क्षेत्र जो एक जीवा और संगत लघु चाप के बीच स्थित होता है।",
+    "वृत्त की परिधि के उस भाग की लंबाई जो दो बिंदुओं के बीच है, l = (θ/360°) × 2πr द्वारा दी जाती है।",
+    "त्रिज्यखंड का क्षेत्रफल चाप की लंबाई और त्रिज्या के गुणनफल का आधा, अर्थात (1/2)lr भी होता है।",
+    "90° वाले त्रिज्यखंड का क्षेत्रफल वृत्त के क्षेत्रफल का चौथाई भाग होता है।",
+    "वृत्तखंड का क्षेत्रफल = त्रिज्यखंड का क्षेत्रफल − त्रिज्या और जीवा से बने त्रिभुज का क्षेत्रफल।"
+  ],
+  "importantFactsEn": [
+    "The length of the boundary of a circle, given by 2πr where r is the radius of the circle.",
+    "The measure of the region enclosed by a circle, given by πr^2 where r is the radius of the circle.",
+    "The region of a circle bound by two radii and the corresponding arc.",
+    "The sector whose corresponding arc is minor and whose angle is less than or equal to 180°.",
+    "The sector whose corresponding arc is major and whose angle is greater than 180°.",
+    "The region of a circle lying between a chord and the corresponding minor arc.",
+    "The length of the part of the circumference between two points, given by l = (θ/360°) × 2πr.",
+    "The area of a sector also equals half the product of arc length and radius, i.e. (1/2)lr.",
+    "The area of a 90° sector is one quarter of the area of the circle.",
+    "Area of a segment = area of the sector − area of the triangle formed by the two radii and the chord."
+  ],
+  "mcqs": [
+    {
+      "id": "mathematics10-ch12-m1",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s2",
+      "topicCode": "12.1",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "यदि किसी वृत्त का परिमाप और क्षेत्रफल संख्यात्मक रूप से बराबर हों, तो उस वृत्त की त्रिज्या होगी:",
+      "question": "यदि किसी वृत्त का परिमाप और क्षेत्रफल संख्यात्मक रूप से बराबर हों, तो उस वृत्त की त्रिज्या होगी:",
+      "questionEn": "If the perimeter and the area of a circle are numerically equal, then the radius of the circle is:",
+      "options": [
+        "2 मात्रक",
+        "π मात्रक",
+        "4 मात्रक",
+        "7 मात्रक"
+      ],
+      "optionsEn": [
+        "2 units",
+        "π units",
+        "4 units",
+        "7 units"
+      ],
+      "ans": "2 मात्रक",
+      "correctIndex": 0,
+      "exp": "2πr = πr² ⇒ r = 2 मात्रक।",
+      "explanation": "2πr = πr² ⇒ r = 2 मात्रक।",
+      "explanationEn": "2πr = πr² ⇒ r = 2 units."
+    },
+    {
+      "id": "mathematics10-ch12-m2",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s2",
+      "topicCode": "12.1",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "numerical",
+      "q": "दो वृत्तों की त्रिज्याओं का अनुपात 3 : 4 है। उनके क्षेत्रफलों का अनुपात क्या होगा?",
+      "question": "दो वृत्तों की त्रिज्याओं का अनुपात 3 : 4 है। उनके क्षेत्रफलों का अनुपात क्या होगा?",
+      "questionEn": "The radii of two circles are in the ratio 3 : 4. What is the ratio of their areas?",
+      "options": [
+        "3 : 4",
+        "9 : 16",
+        "6 : 8",
+        "√3 : 2"
+      ],
+      "optionsEn": [
+        "3 : 4",
+        "9 : 16",
+        "6 : 8",
+        "√3 : 2"
+      ],
+      "ans": "9 : 16",
+      "correctIndex": 1,
+      "exp": "क्षेत्रफल का अनुपात = r₁² : r₂² = 3² : 4² = 9 : 16।",
+      "explanation": "क्षेत्रफल का अनुपात = r₁² : r₂² = 3² : 4² = 9 : 16।",
+      "explanationEn": "Ratio of areas = r₁² : r₂² = 3² : 4² = 9 : 16."
+    },
+    {
+      "id": "mathematics10-ch12-m3",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s2",
+      "topicCode": "12.1",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "त्रिज्या R वाले वृत्त के उस त्रिज्यखंड का क्षेत्रफल क्या होगा जिसका केंद्रीय कोण p° है?",
+      "question": "त्रिज्या R वाले वृत्त के उस त्रिज्यखंड का क्षेत्रफल क्या होगा जिसका केंद्रीय कोण p° है?",
+      "questionEn": "What is the area of a sector of angle p° (in degrees) of a circle with radius R?",
+      "options": [
+        "(p/180)×2πR",
+        "(p/360)×2πR",
+        "(p/360)×πR²",
+        "(p/720)×πR²"
+      ],
+      "optionsEn": [
+        "(p/180)×2πR",
+        "(p/360)×2πR",
+        "(p/360)×πR²",
+        "(p/720)×πR²"
+      ],
+      "ans": "(p/360)×πR²",
+      "correctIndex": 2,
+      "exp": "त्रिज्यखंड का मानक क्षेत्रफल सूत्र (θ/360°)πr² होता है।",
+      "explanation": "त्रिज्यखंड का मानक क्षेत्रफल सूत्र (θ/360°)πr² होता है।",
+      "explanationEn": "Standard sector area formula is (θ/360°)πr²."
+    },
+    {
+      "id": "mathematics10-ch12-m4",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s1",
+      "topicCode": "12.1.4",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "mcq",
+      "q": "त्रिज्या r वाले अर्धवृत्त का परिमाप (परिधि + व्यास) होता है:",
+      "question": "त्रिज्या r वाले अर्धवृत्त का परिमाप (परिधि + व्यास) होता है:",
+      "questionEn": "The perimeter of a semicircle of radius r is:",
+      "options": [
+        "πr",
+        "2πr",
+        "πr + r",
+        "(π + 2)r"
+      ],
+      "optionsEn": [
+        "πr",
+        "2πr",
+        "πr + r",
+        "(π + 2)r"
+      ],
+      "ans": "(π + 2)r",
+      "correctIndex": 3,
+      "exp": "अर्धवृत्त का परिमाप = अर्ध-परिधि + व्यास = πr + 2r = (π + 2)r।",
+      "explanation": "अर्धवृत्त का परिमाप = अर्ध-परिधि + व्यास = πr + 2r = (π + 2)r।",
+      "explanationEn": "Perimeter of a semicircle = half-circumference + diameter = πr + 2r = (π + 2)r."
+    },
+    {
+      "id": "mathematics10-ch12-m5",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "घड़ी की मिनट की सुई द्वारा 5 मिनट में केंद्र पर कितने डिग्री का कोण अंतरित होता है?",
+      "question": "घड़ी की मिनट की सुई द्वारा 5 मिनट में केंद्र पर कितने डिग्री का कोण अंतरित होता है?",
+      "questionEn": "What angle is swept at the center by the minute hand of a clock in 5 minutes?",
+      "options": [
+        "30°",
+        "5°",
+        "60°",
+        "15°"
+      ],
+      "optionsEn": [
+        "30°",
+        "5°",
+        "60°",
+        "15°"
+      ],
+      "ans": "30°",
+      "correctIndex": 0,
+      "exp": "60 मिनट में 360° ⇒ 1 मिनट में 6° ⇒ 5 मिनट में 5 × 6° = 30°।",
+      "explanation": "60 मिनट में 360° ⇒ 1 मिनट में 6° ⇒ 5 मिनट में 5 × 6° = 30°।",
+      "explanationEn": "360° in 60 min ⇒ 6° per min ⇒ 5 × 6° = 30° in 5 minutes."
+    },
+    {
+      "id": "mathematics10-ch12-m6",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t2",
+      "subTopicId": "mathematics10-12-t2-s3",
+      "topicCode": "12.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "21 cm त्रिज्या वाले वृत्त में 60° कोण वाले चाप की लंबाई क्या होगी? (π = 22/7)",
+      "question": "21 cm त्रिज्या वाले वृत्त में 60° कोण वाले चाप की लंबाई क्या होगी? (π = 22/7)",
+      "questionEn": "Find the length of an arc subtending an angle of 60° at the center of a circle of radius 21 cm. (π = 22/7)",
+      "options": [
+        "11 cm",
+        "22 cm",
+        "44 cm",
+        "14 cm"
+      ],
+      "optionsEn": [
+        "11 cm",
+        "22 cm",
+        "44 cm",
+        "14 cm"
+      ],
+      "ans": "22 cm",
+      "correctIndex": 1,
+      "exp": "l = (60/360) × 2 × (22/7) × 21 = (1/6) × 2 × 66 = 22 cm।",
+      "explanation": "l = (60/360) × 2 × (22/7) × 21 = (1/6) × 2 × 66 = 22 cm।",
+      "explanationEn": "l = (60/360) × 2 × (22/7) × 21 = 22 cm."
+    },
+    {
+      "id": "mathematics10-ch12-m7",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s2",
+      "topicCode": "12.1",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "दो वृत्तों की त्रिज्याएँ 8 cm और 6 cm हैं। उस वृत्त की त्रिज्या क्या होगी जिसका क्षेत्रफल दोनों के क्षेत्रफल के योग के बराबर है?",
+      "question": "दो वृत्तों की त्रिज्याएँ 8 cm और 6 cm हैं। उस वृत्त की त्रिज्या क्या होगी जिसका क्षेत्रफल दोनों के क्षेत्रफल के योग के बराबर है?",
+      "questionEn": "The radii of two circles are 8 cm and 6 cm. Find the radius of the circle having area equal to the sum of their areas.",
+      "options": [
+        "14 cm",
+        "7 cm",
+        "10 cm",
+        "12 cm"
+      ],
+      "optionsEn": [
+        "14 cm",
+        "7 cm",
+        "10 cm",
+        "12 cm"
+      ],
+      "ans": "10 cm",
+      "correctIndex": 2,
+      "exp": "πR² = π(8² + 6²) ⇒ R² = 64 + 36 = 100 ⇒ R = 10 cm।",
+      "explanation": "πR² = π(8² + 6²) ⇒ R² = 64 + 36 = 100 ⇒ R = 10 cm।",
+      "explanationEn": "πR² = π(8² + 6²) ⇒ R² = 100 ⇒ R = 10 cm."
+    },
+    {
+      "id": "mathematics10-ch12-m8",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s1",
+      "topicCode": "12.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "यदि एक वृत्त की परिधि 22 cm है, तो इसके चतुर्थांश (quadrant) का क्षेत्रफल क्या होगा?",
+      "question": "यदि एक वृत्त की परिधि 22 cm है, तो इसके चतुर्थांश (quadrant) का क्षेत्रफल क्या होगा?",
+      "questionEn": "If the circumference of a circle is 22 cm, find the area of its quadrant.",
+      "options": [
+        "77/4 cm²",
+        "77/2 cm²",
+        "154/8 cm²",
+        "77/8 cm²"
+      ],
+      "optionsEn": [
+        "77/4 cm²",
+        "77/2 cm²",
+        "154/8 cm²",
+        "77/8 cm²"
+      ],
+      "ans": "77/8 cm²",
+      "correctIndex": 3,
+      "exp": "2πr = 22 ⇒ r = 7/2 cm। चतुर्थांश क्षेत्रफल = (1/4)×(22/7)×(7/2)×(7/2) = 77/8 cm²।",
+      "explanation": "2πr = 22 ⇒ r = 7/2 cm। चतुर्थांश क्षेत्रफल = (1/4)×(22/7)×(7/2)×(7/2) = 77/8 cm²।",
+      "explanationEn": "2πr = 22 ⇒ r = 7/2 cm. Quadrant area = (1/4)×(22/7)×(49/4) = 77/8 cm²."
+    },
+    {
+      "id": "mathematics10-ch12-m9",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s2",
+      "topicCode": "12.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "6 cm त्रिज्या वाले वृत्त के 60° कोण वाले त्रिज्यखंड का क्षेत्रफल क्या होगा? (π = 22/7)",
+      "question": "6 cm त्रिज्या वाले वृत्त के 60° कोण वाले त्रिज्यखंड का क्षेत्रफल क्या होगा? (π = 22/7)",
+      "questionEn": "Find the area of a sector of a circle of radius 6 cm with central angle 60°. (π = 22/7)",
+      "options": [
+        "132/7 cm²",
+        "66/7 cm²",
+        "264/7 cm²",
+        "44/7 cm²"
+      ],
+      "optionsEn": [
+        "132/7 cm²",
+        "66/7 cm²",
+        "264/7 cm²",
+        "44/7 cm²"
+      ],
+      "ans": "132/7 cm²",
+      "correctIndex": 0,
+      "exp": "A = (60/360) × (22/7) × 6 × 6 = 132/7 cm²।",
+      "explanation": "A = (60/360) × (22/7) × 6 × 6 = 132/7 cm²।",
+      "explanationEn": "A = (60/360) × (22/7) × 36 = 132/7 cm²."
+    },
+    {
+      "id": "mathematics10-ch12-m10",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s2",
+      "topicCode": "12.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): किसी वृत्त का लघु वृत्तखंड सदैव उसके संगत त्रिज्यखंड से छोटा होता है (θ < 180° के लिए)।\nकारण (R): लघु वृत्तखंड = लघु त्रिज्यखंड का क्षेत्रफल − केंद्र व जीवा द्वारा बने त्रिभुज का क्षेत्रफल।",
+      "question": "अभिकथन (A): किसी वृत्त का लघु वृत्तखंड सदैव उसके संगत त्रिज्यखंड से छोटा होता है (θ < 180° के लिए)।\nकारण (R): लघु वृत्तखंड = लघु त्रिज्यखंड का क्षेत्रफल − केंद्र व जीवा द्वारा बने त्रिभुज का क्षेत्रफल।",
+      "questionEn": "Assertion (A): The minor segment of a circle is always smaller than its corresponding minor sector (for θ < 180°).\nReason (R): Minor segment area = Minor sector area − area of the triangle formed by the center and chord.",
+      "options": [
+        "A और R दोनों सत्य हैं, पर R सही व्याख्या नहीं है",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, but R is not the correct explanation",
+        "Both A and R are true and R is the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "ans": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+      "correctIndex": 1,
+      "exp": "त्रिज्यखंड में से धनात्मक क्षेत्रफल वाला ΔOAB घटाने से वृत्तखंड प्राप्त होता है, इसलिए वह सदैव छोटा होता है।",
+      "explanation": "त्रिज्यखंड में से धनात्मक क्षेत्रफल वाला ΔOAB घटाने से वृत्तखंड प्राप्त होता है, इसलिए वह सदैव छोटा होता है।",
+      "explanationEn": "Subtracting the positive area of ΔOAB from the sector guarantees the minor segment is smaller."
+    },
+    {
+      "id": "mathematics10-ch12-m11",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t2",
+      "subTopicId": "mathematics10-12-t2-s2",
+      "topicCode": "12.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "case-based",
+      "q": "केस आधारित: 10 cm त्रिज्या वाले एक वृत्ताकार शीशे से 90° कोण वाला लघु वृत्तखंड काटा गया। इसका क्षेत्रफल (π = 3.14 लेने पर) होगा:",
+      "question": "केस आधारित: 10 cm त्रिज्या वाले एक वृत्ताकार शीशे से 90° कोण वाला लघु वृत्तखंड काटा गया। इसका क्षेत्रफल (π = 3.14 लेने पर) होगा:",
+      "questionEn": "Case-based: A minor segment subtending 90° is cut from a circular mirror of radius 10 cm. Taking π = 3.14, its area is:",
+      "options": [
+        "78.5 cm²",
+        "50 cm²",
+        "28.5 cm²",
+        "31.4 cm²"
+      ],
+      "optionsEn": [
+        "78.5 cm²",
+        "50 cm²",
+        "28.5 cm²",
+        "31.4 cm²"
+      ],
+      "ans": "28.5 cm²",
+      "correctIndex": 2,
+      "exp": "त्रिज्यखंड = 78.5 cm², ΔOAB = 50 cm² ⇒ वृत्तखंड = 78.5 − 50 = 28.5 cm²।",
+      "explanation": "त्रिज्यखंड = 78.5 cm², ΔOAB = 50 cm² ⇒ वृत्तखंड = 78.5 − 50 = 28.5 cm²।",
+      "explanationEn": "Sector = 78.5 cm², ΔOAB = 50 cm² ⇒ Segment = 78.5 − 50 = 28.5 cm²."
+    },
+    {
+      "id": "mathematics10-ch12-m12",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s2",
+      "topicCode": "12.1",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "7 cm त्रिज्या वाले वृत्त का क्षेत्रफल क्या होगा? (π = 22/7)",
+      "question": "7 cm त्रिज्या वाले वृत्त का क्षेत्रफल क्या होगा? (π = 22/7)",
+      "questionEn": "What is the area of a circle of radius 7 cm? (π = 22/7)",
+      "options": [
+        "44 cm²",
+        "22 cm²",
+        "88 cm²",
+        "154 cm²"
+      ],
+      "optionsEn": [
+        "44 cm²",
+        "22 cm²",
+        "88 cm²",
+        "154 cm²"
+      ],
+      "ans": "154 cm²",
+      "correctIndex": 3,
+      "exp": "A = πr² = (22/7) × 7 × 7 = 154 cm²।",
+      "explanation": "A = πr² = (22/7) × 7 × 7 = 154 cm²।",
+      "explanationEn": "A = πr² = (22/7) × 7 × 7 = 154 cm²."
+    },
+    {
+      "id": "mathematics10-ch12-m13",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s2",
+      "topicCode": "12.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "दो संकेंद्री वृत्तों की त्रिज्याएँ 10 cm और 7 cm हैं। उनके बीच बने वलय (ring) का क्षेत्रफल है (π = 22/7):",
+      "question": "दो संकेंद्री वृत्तों की त्रिज्याएँ 10 cm और 7 cm हैं। उनके बीच बने वलय (ring) का क्षेत्रफल है (π = 22/7):",
+      "questionEn": "Two concentric circles have radii 10 cm and 7 cm. The area of the ring between them is (π = 22/7):",
+      "options": [
+        "160.29 cm² (लगभग)",
+        "154 cm²",
+        "314 cm²",
+        "44 cm²"
+      ],
+      "optionsEn": [
+        "≈ 160.29 cm²",
+        "154 cm²",
+        "314 cm²",
+        "44 cm²"
+      ],
+      "ans": "160.29 cm² (लगभग)",
+      "correctIndex": 0,
+      "exp": "A = π(R² − r²) = (22/7)(100 − 49) = (22/7)×51 = 1122/7 ≈ 160.29 cm²।",
+      "explanation": "A = π(R² − r²) = (22/7)(100 − 49) = (22/7)×51 = 1122/7 ≈ 160.29 cm²।",
+      "explanationEn": "A = π(100 − 49) = (22/7)×51 = 1122/7 ≈ 160.29 cm²."
+    },
+    {
+      "id": "mathematics10-ch12-m14",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s1",
+      "topicCode": "12.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "यदि एक वृत्त के क्षेत्रफलों का अनुपात 25 : 49 हो, तो उनकी परिधियों का अनुपात क्या होगा?",
+      "question": "यदि एक वृत्त के क्षेत्रफलों का अनुपात 25 : 49 हो, तो उनकी परिधियों का अनुपात क्या होगा?",
+      "questionEn": "If the areas of two circles are in the ratio 25 : 49, what is the ratio of their circumferences?",
+      "options": [
+        "25 : 49",
+        "5 : 7",
+        "49 : 25",
+        "10 : 7"
+      ],
+      "optionsEn": [
+        "25 : 49",
+        "5 : 7",
+        "49 : 25",
+        "10 : 7"
+      ],
+      "ans": "5 : 7",
+      "correctIndex": 1,
+      "exp": "परिधियों का अनुपात = r₁ : r₂ = √25 : √49 = 5 : 7।",
+      "explanation": "परिधियों का अनुपात = r₁ : r₂ = √25 : √49 = 5 : 7।",
+      "explanationEn": "Circumference ratio = r₁ : r₂ = √25 : √49 = 5 : 7."
+    },
+    {
+      "id": "mathematics10-ch12-m15",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t2",
+      "subTopicId": "mathematics10-12-t2-s1",
+      "topicCode": "12.2.3",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "एक अर्धवृत्ताकार चाँदे का व्यास 14 cm है। इसका परिमाप क्या होगा? (π = 22/7)",
+      "question": "एक अर्धवृत्ताकार चाँदे का व्यास 14 cm है। इसका परिमाप क्या होगा? (π = 22/7)",
+      "questionEn": "The diameter of a semicircular protractor is 14 cm. Find its perimeter. (π = 22/7)",
+      "options": [
+        "22 cm",
+        "44 cm",
+        "36 cm",
+        "29 cm"
+      ],
+      "optionsEn": [
+        "22 cm",
+        "44 cm",
+        "36 cm",
+        "29 cm"
+      ],
+      "ans": "36 cm",
+      "correctIndex": 2,
+      "exp": "r = 7 cm। परिमाप = πr + 2r = (22/7)×7 + 14 = 22 + 14 = 36 cm।",
+      "explanation": "r = 7 cm। परिमाप = πr + 2r = (22/7)×7 + 14 = 22 + 14 = 36 cm।",
+      "explanationEn": "r = 7 cm. Perimeter = πr + 2r = 22 + 14 = 36 cm."
+    },
+    {
+      "id": "mathematics10-ch12-m16",
+      "chapterId": 12,
+      "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+      "chapterTitleEn": "Areas Related to Circles",
+      "topicId": "mathematics10-12-t1",
+      "subTopicId": "mathematics10-12-t1-s2",
+      "topicCode": "12.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "एक घड़ी की 14 cm लंबी मिनट की सुई 5 मिनट में कितना क्षेत्रफल पार करेगी?",
+      "question": "एक घड़ी की 14 cm लंबी मिनट की सुई 5 मिनट में कितना क्षेत्रफल पार करेगी?",
+      "questionEn": "How much area is swept in 5 minutes by a 14 cm long minute hand of a clock?",
+      "options": [
+        "154 cm²",
+        "77 cm²",
+        "102.67 cm²",
+        "154/3 cm²"
+      ],
+      "optionsEn": [
+        "154 cm²",
+        "77 cm²",
+        "102.67 cm²",
+        "154/3 cm²"
+      ],
+      "ans": "154/3 cm²",
+      "correctIndex": 3,
+      "exp": "θ = 30°। A = (30/360)×(22/7)×14×14 = 154/3 ≈ 51.33 cm²।",
+      "explanation": "θ = 30°। A = (30/360)×(22/7)×14×14 = 154/3 ≈ 51.33 cm²।",
+      "explanationEn": "θ = 30°. A = (30/360)×(22/7)×196 = 154/3 ≈ 51.33 cm²."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "mathematics10-ch12-sq1",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "एक वृत्त के त्रिज्यखंड और वृत्तखंड में दो अंतर स्पष्ट कीजिए तथा दोनों के सूत्र लिखिए।",
+      "questionEn": "Differentiate between a sector and a segment of a circle with their area formulas.",
+      "answerPoints": [
+        "त्रिज्यखंड दो त्रिज्याओं और एक चाप से घिरा क्षेत्र है; इसका क्षेत्रफल = (θ/360°)πr²।",
+        "वृत्तखंड एक जीवा और एक चाप से घिरा क्षेत्र है; इसका क्षेत्रफल = (θ/360°)πr² − ½r² sin θ।"
+      ],
+      "answerPointsEn": [
+        "A sector is bounded by two radii and an arc; Area = (θ/360°)πr².",
+        "A segment is bounded by a chord and an arc; Area = (θ/360°)πr² − ½r² sin θ."
+      ],
+      "topicId": "mathematics10-12-t2",
+      "topicCode": "12.2",
+      "subTopicId": "mathematics10-12-t2-s2"
+    },
+    {
+      "id": "mathematics10-ch12-sq2",
+      "year": "Practice",
+      "marks": 2,
+      "question": "दो वृत्तों की त्रिज्याएँ क्रमशः 19 cm और 9 cm हैं। उस वृत्त की त्रिज्या ज्ञात कीजिए जिसकी परिधि इन दोनों वृत्तों की परिधियों के योग के बराबर है।",
+      "questionEn": "Find the radius of a circle whose circumference equals the sum of the circumferences of two circles of radii 19 cm and 9 cm.",
+      "answerPoints": [
+        "2πR = 2πr₁ + 2πr₂ ⇒ R = r₁ + r₂।",
+        "R = 19 + 9 = 28 cm।"
+      ],
+      "answerPointsEn": [
+        "2πR = 2πr₁ + 2πr₂ ⇒ R = r₁ + r₂.",
+        "R = 19 + 9 = 28 cm."
+      ],
+      "topicId": "mathematics10-12-t1",
+      "topicCode": "12.1",
+      "subTopicId": "mathematics10-12-t1-s1"
+    },
+    {
+      "id": "mathematics10-ch12-sq3",
+      "year": "Practice",
+      "marks": 2,
+      "question": "एक घड़ी की मिनट की सुई की लंबाई 14 cm है। इस सुई द्वारा 5 मिनट में रचित क्षेत्रफल ज्ञात कीजिए।",
+      "questionEn": "Find the area swept by a 14 cm long minute hand of a clock in 5 minutes.",
+      "answerPoints": [
+        "5 मिनट में कोण θ = 5 × 6° = 30°।",
+        "क्षेत्रफल = (30/360) × (22/7) × 14 × 14 = 154/3 ≈ 51.33 cm²।"
+      ],
+      "answerPointsEn": [
+        "Angle swept in 5 minutes: θ = 5 × 6° = 30°.",
+        "Area = (30/360) × (22/7) × 14 × 14 = 154/3 ≈ 51.33 cm²."
+      ],
+      "topicId": "mathematics10-12-t1",
+      "topicCode": "12.1",
+      "subTopicId": "mathematics10-12-t1-s2"
+    },
+    {
+      "id": "mathematics10-ch12-sq4",
+      "year": "Practice",
+      "marks": 2,
+      "question": "एक वृत्त का परिमाप 22 cm है। इसके चतुर्थांश का क्षेत्रफल ज्ञात कीजिए।",
+      "questionEn": "Find the area of a quadrant of a circle whose circumference is 22 cm.",
+      "answerPoints": [
+        "2πr = 22 ⇒ r = 7/2 cm।",
+        "चतुर्थांश क्षेत्रफल = (1/4) × (22/7) × (7/2)² = 77/8 = 9.625 cm²।"
+      ],
+      "answerPointsEn": [
+        "2πr = 22 ⇒ r = 7/2 cm.",
+        "Quadrant area = (1/4) × (22/7) × (49/4) = 77/8 = 9.625 cm²."
+      ],
+      "topicId": "mathematics10-12-t1",
+      "topicCode": "12.1",
+      "subTopicId": "mathematics10-12-t1-s1"
+    },
+    {
+      "id": "mathematics10-ch12-sq5",
+      "year": "Practice",
+      "marks": 2,
+      "question": "एक अर्धवृत्ताकार पार्क का व्यास 14 m है। इसके चारों ओर बाड़ लगाने के लिए कुल परिमाप ज्ञात कीजिए।",
+      "questionEn": "A semicircular park has a diameter of 14 m. Find its total perimeter for fencing.",
+      "answerPoints": [
+        "त्रिज्या r = 14/2 = 7 m।",
+        "परिमाप = πr + 2r = (22/7)×7 + 14 = 22 + 14 = 36 m।"
+      ],
+      "answerPointsEn": [
+        "Radius r = 14/2 = 7 m.",
+        "Perimeter = πr + 2r = 22 + 14 = 36 m."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "mathematics10-ch12-lq1",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "त्रिज्या 21 cm वाले वृत्त का एक चाप केंद्र पर 60° का कोण अंतरित करता है। ज्ञात कीजिए: (i) चाप की लंबाई, (ii) त्रिज्यखंड का क्षेत्रफल, (iii) संगत वृत्तखंड का क्षेत्रफल। (5 अंक)",
+      "questionEn": "In a circle of radius 21 cm, an arc subtends an angle of 60° at the center. Find: (i) length of the arc, (ii) area of the sector, (iii) area of the minor segment. (5 marks)",
+      "answerPoints": [
+        "[1 अंक] दिया है: r = 21 cm, θ = 60°, π = 22/7।",
+        "[1 अंक] (i) चाप की लंबाई l = (60/360) × 2 × (22/7) × 21 = 22 cm।",
+        "[1 अंक] (ii) त्रिज्यखंड का क्षेत्रफल = (60/360) × (22/7) × 21 × 21 = 231 cm²।",
+        "[1 अंक] समबाहु ΔOAB का क्षेत्रफल = (√3/4) × 21² = (441√3)/4 cm²।",
+        "[1 अंक] (iii) लघु वृत्तखंड = [231 − (441√3)/4] cm² ≈ 40.05 cm²।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Given: r = 21 cm, θ = 60°, π = 22/7.",
+        "[1 mark] (i) Arc length l = (60/360) × 2 × (22/7) × 21 = 22 cm.",
+        "[1 mark] (ii) Sector area = (60/360) × (22/7) × 21 × 21 = 231 cm².",
+        "[1 mark] Area of equilateral ΔOAB = (√3/4) × 21² = (441√3)/4 cm².",
+        "[1 mark] (iii) Minor segment = [231 − (441√3)/4] cm² ≈ 40.05 cm²."
+      ],
+      "topicId": "mathematics10-12-t1",
+      "topicCode": "12.1",
+      "subTopicId": "mathematics10-12-t1-s2"
+    },
+    {
+      "id": "mathematics10-ch12-lq2",
+      "year": "Practice",
+      "marks": 5,
+      "question": "किसी कार के प्रत्येक पहिए का व्यास 80 cm है। यदि यह कार 66 km प्रति घंटे की चाल से चल रही है, तो 10 मिनट में प्रत्येक पहिया कितने चक्कर लगाएगा? (5 अंक)",
+      "questionEn": "The wheels of a car are of diameter 80 cm each. How many complete revolutions does each wheel make in 10 minutes when the car travels at 66 km/h? (5 marks)",
+      "answerPoints": [
+        "[1 अंक] व्यास d = 80 cm ⇒ त्रिज्या r = 40 cm।",
+        "[1 अंक] पहिए की परिधि = 2πr = 2 × (22/7) × 40 = 1760/7 cm।",
+        "[1 अंक] 1 घंटे में दूरी = 66 km ⇒ 10 मिनट (1/6 घंटे) में दूरी = 11 km।",
+        "[1 अंक] इकाई रूपांतरण: 11 km = 11 × 1,00,000 = 11,00,000 cm।",
+        "[1 अंक] चक्करों की संख्या = 11,00,000 ÷ (1760/7) = (11,00,000 × 7)/1760 = 4375 चक्कर।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Diameter d = 80 cm ⇒ radius r = 40 cm.",
+        "[1 mark] Circumference = 2πr = 2 × (22/7) × 40 = 1760/7 cm.",
+        "[1 mark] Distance in 10 min (1/6 hr) = 66 / 6 = 11 km.",
+        "[1 mark] Convert units: 11 km = 11 × 100,000 = 1,100,000 cm.",
+        "[1 mark] Revolutions = 1,100,000 ÷ (1760/7) = 4375 revolutions."
+      ]
+    },
+    {
+      "id": "mathematics10-ch12-lq3",
+      "year": "Practice",
+      "marks": 5,
+      "question": "10 cm त्रिज्या वाले एक वृत्त की कोई जीवा केंद्र पर समकोण (90°) बनाती है। (i) संगत लघु वृत्तखंड तथा (ii) संगत दीर्घ त्रिज्यखंड का क्षेत्रफल ज्ञात कीजिए। (π = 3.14) (5 अंक)",
+      "questionEn": "A chord of a circle of radius 10 cm subtends a right angle at the center. Find the area of: (i) minor segment, and (ii) major sector. (Use π = 3.14) (5 marks)",
+      "answerPoints": [
+        "[1 अंक] दिया है: r = 10 cm, θ = 90°, π = 3.14।",
+        "[1 अंक] लघु त्रिज्यखंड = (90/360) × 3.14 × 10² = 78.5 cm²।",
+        "[1 अंक] समकोण ΔOAB = ½ × 10 × 10 = 50 cm²।",
+        "[1 अंक] (i) लघु वृत्तखंड = 78.5 − 50 = 28.5 cm²।",
+        "[1 अंक] (ii) दीर्घ त्रिज्यखंड = πr² − 78.5 = 314 − 78.5 = 235.5 cm²।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Given: r = 10 cm, θ = 90°, π = 3.14.",
+        "[1 mark] Minor sector = (90/360) × 3.14 × 10² = 78.5 cm².",
+        "[1 mark] Right triangle ΔOAB = ½ × 10 × 10 = 50 cm².",
+        "[1 mark] (i) Minor segment = 78.5 − 50 = 28.5 cm².",
+        "[1 mark] (ii) Major sector = 314 − 78.5 = 235.5 cm²."
+      ],
+      "topicId": "mathematics10-12-t1",
+      "topicCode": "12.1",
+      "subTopicId": "mathematics10-12-t1-s2"
+    }
+  ],
+  "fullNotesHtml": "<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>अध्याय 12: वृत्तों से संबंधित क्षेत्रफल (Areas Related to Circles)</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB बोर्ड भार (Expected 2027):</strong> कुल <strong>3 अंक</strong> (1–2 वस्तुनिष्ठ MCQ + कभी-कभी 1 लघु उत्तरीय प्रश्न)। इस अध्याय से त्रिज्यखंड का क्षेत्रफल, चाप की लंबाई, घड़ी की मिनट-सुई द्वारा तय क्षेत्रफल, और वृत्तखंड के क्षेत्रफल से सीधे सूत्र-आधारित प्रश्न पूछे जाते हैं।\n</div>\n\n<h3>12.1 वृत्त, त्रिज्यखंड, वृत्तखंड एवं वलय के प्रमुख सूत्र</h3>\n<p>केंद्र <code>O</code> तथा त्रिज्या <code>r</code> वाले वृत्त में यदि कोई चाप केंद्र पर <code>θ</code> कोण बनाता है, तो सभी क्षेत्रफल व लंबाइयाँ पूर्ण वृत्त के <code>θ/360°</code> अनुपात में प्राप्त होती हैं। जब तक प्रश्न में <code>π = 3.14</code> न दिया हो, तब तक हमेशा <code>π = 22/7</code> लें।</p>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(217,119,6,0.04);\">\n<svg viewBox=\"0 0 560 270\" role=\"img\" aria-label=\"वृत्त का त्रिज्यखंड, वृत्तखंड और चाप की लंबाई\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <circle cx=\"215\" cy=\"145\" r=\"95\" fill=\"rgba(37,99,235,0.07)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <path d=\"M215,145 L297,192 A95,95 0 0,0 297,98 Z\" fill=\"rgba(217,119,6,0.22)\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n  <path d=\"M297,98 A95,95 0 0,1 297,192 Z\" fill=\"rgba(220,38,38,0.28)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <line x1=\"215\" y1=\"145\" x2=\"297\" y2=\"98\" stroke=\"#059669\" stroke-width=\"2.2\"/>\n  <line x1=\"215\" y1=\"145\" x2=\"297\" y2=\"192\" stroke=\"#059669\" stroke-width=\"2.2\"/>\n  <line x1=\"297\" y1=\"98\" x2=\"297\" y2=\"192\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <path d=\"M242,129 A31,31 0 0,1 242,161\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <circle cx=\"215\" cy=\"145\" r=\"4\" fill=\"#2563eb\"/>\n  <circle cx=\"297\" cy=\"98\" r=\"3.5\" fill=\"#059669\"/>\n  <circle cx=\"297\" cy=\"192\" r=\"3.5\" fill=\"#059669\"/>\n  <text x=\"197\" y=\"149\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">O</text>\n  <text x=\"299\" y=\"92\" font-size=\"13\" font-weight=\"700\" fill=\"#059669\">A</text>\n  <text x=\"299\" y=\"206\" font-size=\"13\" font-weight=\"700\" fill=\"#059669\">B</text>\n  <text x=\"249\" y=\"149\" font-size=\"13\" font-weight=\"700\" fill=\"#d97706\">θ</text>\n  <text x=\"252\" y=\"114\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">r</text>\n  <text x=\"252\" y=\"182\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">r</text>\n  <text x=\"142\" y=\"128\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">दीर्घ त्रिज्यखंड</text>\n  <text x=\"142\" y=\"145\" font-size=\"11\" fill=\"currentColor\">(360° − θ)</text>\n  <text x=\"336\" y=\"102\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">लघु त्रिज्यखंड = (θ/360°)πr²</text>\n  <text x=\"336\" y=\"136\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">लघु वृत्तखंड (छायांकित)</text>\n  <text x=\"336\" y=\"154\" font-size=\"11\" fill=\"currentColor\">= त्रिज्यखंड − ΔOAB</text>\n  <text x=\"336\" y=\"172\" font-size=\"11\" fill=\"currentColor\">= r²[(θ/360°)π − ½ sin θ]</text>\n  <text x=\"336\" y=\"204\" font-size=\"12\" font-weight=\"700\" fill=\"#059669\">चाप AB (l) = (θ/360°) × 2πr</text>\n  <text x=\"26\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">वृत्त के भाग: त्रिज्यखंड (Sector), वृत्तखंड (Segment) एवं चाप (Arc)</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">चित्र 12.1: केंद्र O और त्रिज्या r वाले वृत्त में लघु/दीर्घ त्रिज्यखंड, चाप AB तथा जीवा AB द्वारा बना वृत्तखंड।</figcaption>\n</figure>\n\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">राशि / भाग</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">सूत्र (Formula)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">विशेष टिप्पणी</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>वृत्त की परिधि एवं क्षेत्रफल</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>C = 2πr = πd</code>, <code>A = πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">अर्धवृत्त का परिमाप = <code>πr + 2r = (π + 2)r</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>चतुर्थांश (Quadrant, θ = 90°)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>A = πr² / 4</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">परिमाप = <code>(πr/2) + 2r</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>चाप की लंबाई (l)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>l = (θ/360°) × 2πr</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">त्रिज्यखंड का परिमाप = <code>l + 2r</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>लघु त्रिज्यखंड (Minor Sector)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>A = (θ/360°) × πr² = ½ l r</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">दीर्घ त्रिज्यखंड = <code>πr² − लघु त्रिज्यखंड</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>लघु वृत्तखंड (Minor Segment)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>A = (θ/360°)πr² − ½r² sin θ</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">दीर्घ वृत्तखंड = <code>πr² − लघु वृत्तखंड</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>वृत्ताकार वलय (Ring / Annulus)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>A = π(R² − r²) = π(R+r)(R−r)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">बाह्य त्रिज्या <code>R</code>, अंतः त्रिज्या <code>r</code></td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>12.2 घड़ी की सुई और पहियों से संबंधित त्वरित तथ्य</h3>\n<ul>\n  <li><strong>घड़ी की मिनट-सुई:</strong> 60 मिनट में <code>360°</code> घूमती है ⇒ <strong>1 मिनट में <code>6°</code></strong> और <strong>5 मिनट में <code>30°</code></strong> कोण बनाती है।</li>\n  <li><strong>घड़ी की घंटे-सुई:</strong> 12 घंटे में <code>360°</code> घूमती है ⇒ <strong>1 घंटे में <code>30°</code></strong> और <strong>1 मिनट में <code>0.5°</code></strong>।</li>\n  <li><strong>पहिए के चक्कर:</strong> एक चक्कर में तय दूरी = <code>2πr</code>। कुल चक्कर <code>N = कुल तय दूरी / (2πr)</code>। (ध्यान रखें कि दूरी और त्रिज्या एक ही इकाई में हों।)</li>\n  <li><strong>सम-परिमाप व सम-क्षेत्रफल:</strong> यदि दो वृत्तों की त्रिज्याओं का अनुपात <code>a : b</code> हो, तो परिधियों का अनुपात <code>a : b</code> और क्षेत्रफलों का अनुपात <strong><code>a² : b²</code></strong> होता है।</li>\n</ul>\n\n<h3>12.3 त्रिज्यखंड बनाम वृत्तखंड की तुलना</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(5,150,105,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">गुण</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">त्रिज्यखंड (Sector)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">वृत्तखंड (Segment)</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">सीमाएँ</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">दो त्रिज्याएँ + एक चाप (पिज़्ज़ा स्लाइस जैसा)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">एक जीवा + एक चाप</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">क्षेत्रफल सूत्र</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>(θ/360°)πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>त्रिज्यखंड − ΔOAB का क्षेत्रफल</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">θ = 180° होने पर</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">अर्धवृत्त (<code>½πr²</code>)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">अर्धवृत्त (<code>½πr²</code>, क्योंकि <code>sin 180° = 0</code>)</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>12.4 चरणबद्ध हल किए गए संख्यात्मक उदाहरण (Worked Examples)</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 1 (त्रिज्यखंड का क्षेत्रफल):</strong> 6 cm त्रिज्या वाले एक वृत्त के एक त्रिज्यखंड का क्षेत्रफल ज्ञात कीजिए, जिसका कोण 60° है। (<code>π = 22/7</code>)</p>\n<p><strong>हल:</strong> दिया है <code>r = 6 cm</code>, <code>θ = 60°</code>।</p>\n<p><code>A = (θ/360°) × πr² = (60/360) × (22/7) × 6 × 6 = (1/6) × (22/7) × 36 = (22 × 6)/7 = 132/7 ≈ 18.86 cm²</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 2 (घड़ी की मिनट सुई):</strong> एक घड़ी की मिनट की सुई जिसकी लंबाई 14 cm है। इस सुई द्वारा 5 मिनट में रचित क्षेत्रफल ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> 1 मिनट में कोण = <code>6°</code> ⇒ 5 मिनट में <code>θ = 5 × 6° = 30°</code>। यहाँ <code>r = 14 cm</code>।</p>\n<p>रचित क्षेत्रफल = <code>(30/360) × (22/7) × 14 × 14 = (1/12) × 22 × 2 × 14 = 616/12 = 154/3 ≈ 51.33 cm²</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 3 (लघु वृत्तखंड — 90° कोण):</strong> 10 cm त्रिज्या वाले एक वृत्त की एक जीवा केंद्र पर समकोण (90°) बनाती है। संगत लघु वृत्तखंड का क्षेत्रफल ज्ञात कीजिए। (<code>π = 3.14</code>)</p>\n<p><strong>हल:</strong> लघु त्रिज्यखंड का क्षेत्रफल = <code>(90/360) × 3.14 × 10² = (1/4) × 314 = 78.5 cm²</code>।</p>\n<p>समकोण <code>ΔOAB</code> का क्षेत्रफल = <code>½ × 10 × 10 = 50 cm²</code>।</p>\n<p>अतः लघु वृत्तखंड = <code>78.5 − 50 = 28.5 cm²</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 4 (संयुक्त परिमाप):</strong> दो वृत्तों की त्रिज्याएँ क्रमशः 19 cm और 9 cm हैं। उस वृत्त की त्रिज्या ज्ञात कीजिए जिसकी परिधि इन दोनों वृत्तों की परिधियों के योग के बराबर है।</p>\n<p><strong>हल:</strong> <code>2πR = 2πr₁ + 2πr₂</code> ⇒ <code>R = r₁ + r₂ = 19 + 9 = 28 cm</code>।</p>\n</div>\n\n<h3>12.5 सामान्य गलतियाँ और परीक्षा सावधानियाँ (Common Traps)</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>त्रिज्या और व्यास का भ्रम:</strong> प्रश्न में व्यास <code>d</code> दिया हो, तो तुरंत <code>r = d/2</code> निकालें।</li>\n  <li><strong>अर्धवृत्त के परिमाप में 2r भूलना:</strong> अर्धवृत्त का परिमाप केवल <code>πr</code> नहीं, बल्कि <strong><code>πr + 2r</code></strong> (चाप + व्यास) होता है।</li>\n  <li><strong>त्रिज्यखंड और वृत्तखंड को एक समझना:</strong> वृत्तखंड निकालते समय त्रिज्यखंड के क्षेत्रफल में से <code>ΔOAB</code> का क्षेत्रफल घटाना आवश्यक है।</li>\n  <li><strong>घड़ी की सुई का गलत कोण:</strong> मिनट-सुई 5 मिनट में <code>5°</code> नहीं, बल्कि <strong><code>30°</code></strong> (<code>5 × 6°</code>) घूमती है।</li>\n  <li><strong>इकाई परिवर्तन भूलना:</strong> पहिए के चक्करों वाले प्रश्नों में <code>km</code> को <code>cm</code> में बदलें (<code>1 km = 1000 m = 1,00,000 cm</code>)।</li>\n</ul>\n</div>\n\n<h3>12.6 Expected 2027 बोर्ड रणनीति</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>अपेक्षित प्रश्न पैटर्न (कुल ~3 अंक):</strong></p>\n<ul>\n  <li><strong>2 MCQ (1 अंक प्रत्येक):</strong> परिधि = क्षेत्रफल पर त्रिज्या (<code>r = 2</code>), क्षेत्रफलों का अनुपात <code>r₁² : r₂²</code>, अर्धवृत्त परिमाप <code>(π+2)r</code>, या चतुर्थांश क्षेत्रफल।</li>\n  <li><strong>1 लघु उत्तरीय (2 अंक):</strong> घड़ी की सुई द्वारा तय क्षेत्रफल, चाप की लंबाई, या सरल त्रिज्यखंड/वृत्तखंड गणना।</li>\n</ul>\n</div>\n</section>",
+  "fullNotesHtmlEn": "<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>Chapter 12: Areas Related to Circles</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB Board Weightage (Expected 2027):</strong> Approximately <strong>3 Marks</strong> (1–2 objective MCQs plus an occasional 2-mark short numerical). Direct formula-based questions on sector area, arc length, clock hands, semicircle perimeter, and minor segments dominate.\n</div>\n\n<h3>12.1 Core Formulas: Circle, Sector, Segment &amp; Ring</h3>\n<p>In a circle of center <code>O</code> and radius <code>r</code>, every arc or sector subtending central angle <code>θ</code> scales linearly as the fraction <code>θ / 360°</code> of the full circle. Use <code>π = 22/7</code> unless the problem explicitly specifies <code>π = 3.14</code>.</p>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(217,119,6,0.04);\">\n<svg viewBox=\"0 0 560 270\" role=\"img\" aria-label=\"Sector, segment and arc length of a circle\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <circle cx=\"215\" cy=\"145\" r=\"95\" fill=\"rgba(37,99,235,0.07)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/>\n  <path d=\"M215,145 L297,192 A95,95 0 0,0 297,98 Z\" fill=\"rgba(217,119,6,0.22)\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n  <path d=\"M297,98 A95,95 0 0,1 297,192 Z\" fill=\"rgba(220,38,38,0.28)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <line x1=\"215\" y1=\"145\" x2=\"297\" y2=\"98\" stroke=\"#059669\" stroke-width=\"2.2\"/>\n  <line x1=\"215\" y1=\"145\" x2=\"297\" y2=\"192\" stroke=\"#059669\" stroke-width=\"2.2\"/>\n  <line x1=\"297\" y1=\"98\" x2=\"297\" y2=\"192\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <path d=\"M242,129 A31,31 0 0,1 242,161\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <circle cx=\"215\" cy=\"145\" r=\"4\" fill=\"#2563eb\"/>\n  <circle cx=\"297\" cy=\"98\" r=\"3.5\" fill=\"#059669\"/>\n  <circle cx=\"297\" cy=\"192\" r=\"3.5\" fill=\"#059669\"/>\n  <text x=\"197\" y=\"149\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">O</text>\n  <text x=\"299\" y=\"92\" font-size=\"13\" font-weight=\"700\" fill=\"#059669\">A</text>\n  <text x=\"299\" y=\"206\" font-size=\"13\" font-weight=\"700\" fill=\"#059669\">B</text>\n  <text x=\"249\" y=\"149\" font-size=\"13\" font-weight=\"700\" fill=\"#d97706\">θ</text>\n  <text x=\"252\" y=\"114\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">r</text>\n  <text x=\"252\" y=\"182\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">r</text>\n  <text x=\"145\" y=\"128\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">Major Sector</text>\n  <text x=\"148\" y=\"145\" font-size=\"11\" fill=\"currentColor\">(360° − θ)</text>\n  <text x=\"336\" y=\"102\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">Minor Sector = (θ/360°)πr²</text>\n  <text x=\"336\" y=\"136\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">Minor Segment (shaded)</text>\n  <text x=\"336\" y=\"154\" font-size=\"11\" fill=\"currentColor\">= Sector − Area(ΔOAB)</text>\n  <text x=\"336\" y=\"172\" font-size=\"11\" fill=\"currentColor\">= r²[(θ/360°)π − ½ sin θ]</text>\n  <text x=\"336\" y=\"204\" font-size=\"12\" font-weight=\"700\" fill=\"#059669\">Arc AB (l) = (θ/360°) × 2πr</text>\n  <text x=\"26\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Parts of a Circle: Sector, Segment and Arc Length</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">Fig. 12.1: Minor/major sectors, arc AB, and minor segment bounded by chord AB in a circle of center O and radius r.</figcaption>\n</figure>\n\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Quantity / Part</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Formula</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Key Note</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Circumference &amp; Area</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>C = 2πr = πd</code>, <code>A = πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Semicircle perimeter = <code>πr + 2r = (π + 2)r</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Quadrant (θ = 90°)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>A = πr² / 4</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Perimeter = <code>(πr/2) + 2r</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Arc Length (l)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>l = (θ/360°) × 2πr</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Sector perimeter = <code>l + 2r</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Minor Sector Area</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>A = (θ/360°) × πr² = ½ l r</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Major sector = <code>πr² − Minor sector</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Minor Segment Area</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>A = (θ/360°)πr² − ½r² sin θ</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Major segment = <code>πr² − Minor segment</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Circular Ring / Annulus</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>A = π(R² − r²) = π(R+r)(R−r)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Outer radius <code>R</code>, inner radius <code>r</code></td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>12.2 Clock Hands, Wheels &amp; Ratio Shortcuts</h3>\n<ul>\n  <li><strong>Minute hand of a clock:</strong> Sweeps <code>360°</code> in 60 minutes ⇒ <strong><code>6°</code> per minute</strong> and <strong><code>30°</code> in 5 minutes</strong>.</li>\n  <li><strong>Hour hand of a clock:</strong> Sweeps <code>360°</code> in 12 hours ⇒ <strong><code>30°</code> per hour</strong> and <strong><code>0.5°</code> per minute</strong>.</li>\n  <li><strong>Wheel revolutions:</strong> Distance per revolution = <code>2πr</code>. Total revolutions <code>N = Total distance / (2πr)</code> (convert to identical units first).</li>\n  <li><strong>Scaling ratios:</strong> If two circles have radii in ratio <code>a : b</code>, circumferences are in ratio <code>a : b</code> and areas are in ratio <strong><code>a² : b²</code></strong>.</li>\n</ul>\n\n<h3>12.3 Comparison: Sector vs. Segment</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(5,150,105,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Property</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Sector</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Segment</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Boundary</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Two radii + one arc (pizza slice shape)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">One chord + one arc</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Area formula</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>(θ/360°)πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><code>Area(Sector) − Area(ΔOAB)</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">At θ = 180°</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Semicircle (<code>½πr²</code>)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Semicircle (<code>½πr²</code>, since <code>sin 180° = 0</code>)</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>12.4 Step-by-Step Worked Numericals</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 1 (Area of a Sector):</strong> Find the area of a sector of a circle with radius 6 cm if the angle of the sector is 60°. (<code>π = 22/7</code>)</p>\n<p><strong>Solution:</strong> Given <code>r = 6 cm</code>, <code>θ = 60°</code>.</p>\n<p><code>A = (60/360) × (22/7) × 6 × 6 = (1/6) × (22/7) × 36 = 132/7 ≈ 18.86 cm²</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 2 (Minute Hand of a Clock):</strong> The length of the minute hand of a clock is 14 cm. Find the area swept by it in 5 minutes.</p>\n<p><strong>Solution:</strong> Angle in 1 minute = <code>6°</code> ⇒ in 5 minutes <code>θ = 30°</code>. Here <code>r = 14 cm</code>.</p>\n<p>Area = <code>(30/360) × (22/7) × 14 × 14 = (1/12) × 22 × 2 × 14 = 154/3 ≈ 51.33 cm²</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 3 (Minor Segment with 90° Angle):</strong> A chord of a circle of radius 10 cm subtends a right angle at the center. Find the area of the minor segment. (<code>π = 3.14</code>)</p>\n<p><strong>Solution:</strong> Minor sector area = <code>(90/360) × 3.14 × 10² = 78.5 cm²</code>.</p>\n<p>Right triangle area <code>ΔOAB = ½ × 10 × 10 = 50 cm²</code>.</p>\n<p>Minor segment = <code>78.5 − 50 = 28.5 cm²</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 4 (Sum of Circumferences):</strong> The radii of two circles are 19 cm and 9 cm. Find the radius of the circle whose circumference equals the sum of their circumferences.</p>\n<p><strong>Solution:</strong> <code>2πR = 2πr₁ + 2πr₂</code> ⇒ <code>R = r₁ + r₂ = 19 + 9 = 28 cm</code>.</p>\n</div>\n\n<h3>12.5 Common Formula &amp; Unit Traps</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>Diameter vs. Radius:</strong> Whenever diameter <code>d</code> is given, immediately halve it to <code>r = d/2</code>.</li>\n  <li><strong>Missing +2r in semicircle perimeter:</strong> Perimeter of a semicircle is <strong><code>πr + 2r</code></strong> (curved arc plus diameter), NOT just <code>πr</code>.</li>\n  <li><strong>Sector vs. Segment confusion:</strong> Never forget to subtract <code>Area(ΔOAB)</code> from sector area when asked for a <em>segment</em>.</li>\n  <li><strong>Clock minute-hand angle:</strong> In 5 minutes it sweeps <strong><code>30°</code></strong> (<code>5 × 6°</code>), NOT <code>5°</code>.</li>\n  <li><strong>Unit mismatch in wheel problems:</strong> Convert <code>km</code> into <code>cm</code> (<code>1 km = 1,00,000 cm</code>) before dividing by <code>2πr</code>.</li>\n</ul>\n</div>\n\n<h3>12.6 Expected 2027 Board Exam Strategy</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>Expected Paper Pattern (~3 Marks):</strong></p>\n<ul>\n  <li><strong>2 MCQs (1 mark each):</strong> Radius when area equals circumference (<code>r = 2</code>), area ratio <code>r₁² : r₂²</code>, semicircle perimeter <code>(π+2)r</code>, or quadrant area.</li>\n  <li><strong>1 Short Question (2 marks):</strong> Area swept by clock hand, arc length, or minor sector/segment numerical.</li>\n</ul>\n</div>\n</section>",
+  "unitLabelEn": "Unit V · Mensuration, Statistics & Probability",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-12-t1",
+      "code": "12.1",
+      "titleHi": "वृत्तों से संबंधित क्षेत्रफल — मुख्य अवधारणाएँ",
+      "titleEn": "Areas Related to Circles — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-12-t1-s1",
+          "code": "12.1.1",
+          "titleHi": "वृत्त की परिधि",
+          "titleEn": "Circumference of a circle"
+        },
+        {
+          "id": "mathematics10-12-t1-s2",
+          "code": "12.1.2",
+          "titleHi": "वृत्त का क्षेत्रफल",
+          "titleEn": "Area of a circle"
+        },
+        {
+          "id": "mathematics10-12-t1-s3",
+          "code": "12.1.3",
+          "titleHi": "त्रिज्यखंड",
+          "titleEn": "Sector"
+        },
+        {
+          "id": "mathematics10-12-t1-s4",
+          "code": "12.1.4",
+          "titleHi": "लघु त्रिज्यखंड",
+          "titleEn": "Minor sector"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-12-t2",
+      "code": "12.2",
+      "titleHi": "वृत्तों से संबंधित क्षेत्रफल — प्रमुख तथ्य",
+      "titleEn": "Areas Related to Circles — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-12-t2-s1",
+          "code": "12.2.1",
+          "titleHi": "दीर्घ त्रिज्यखंड",
+          "titleEn": "Major sector"
+        },
+        {
+          "id": "mathematics10-12-t2-s2",
+          "code": "12.2.2",
+          "titleHi": "वृत्तखंड (Segment)",
+          "titleEn": "Segment of a circle"
+        },
+        {
+          "id": "mathematics10-12-t2-s3",
+          "code": "12.2.3",
+          "titleHi": "चाप की लंबाई",
+          "titleEn": "Length of an arc"
+        }
+      ]
+    }
+  ],
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "mathematics10-12-27m1",
+        "chapterId": 12,
+        "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+        "chapterTitleEn": "Areas Related to Circles",
+        "topicId": "mathematics10-12-t1",
+        "subTopicId": "mathematics10-12-t1-s2",
+        "topicCode": "12.1",
+        "layer": 1,
+        "difficulty": "vvi",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "यदि किसी वृत्त का परिमाप और क्षेत्रफल संख्यात्मक रूप से बराबर हों, तो उस वृत्त की त्रिज्या होगी:",
+        "question": "यदि किसी वृत्त का परिमाप और क्षेत्रफल संख्यात्मक रूप से बराबर हों, तो उस वृत्त की त्रिज्या होगी:",
+        "questionEn": "If the perimeter and the area of a circle are numerically equal, then the radius of the circle is:",
+        "options": [
+          "2 मात्रक",
+          "π मात्रक",
+          "4 मात्रक",
+          "7 मात्रक"
+        ],
+        "optionsEn": [
+          "2 units",
+          "π units",
+          "4 units",
+          "7 units"
+        ],
+        "ans": "2 मात्रक",
+        "correctIndex": 0,
+        "exp": "2πr = πr² ⇒ r = 2 मात्रक।",
+        "explanation": "2πr = πr² ⇒ r = 2 मात्रक।",
+        "explanationEn": "2πr = πr² ⇒ r = 2 units."
+      },
+      {
+        "id": "mathematics10-12-27m2",
+        "chapterId": 12,
+        "chapterTitle": "वृत्तों से संबंधित क्षेत्रफल",
+        "chapterTitleEn": "Areas Related to Circles",
+        "topicId": "mathematics10-12-t1",
+        "subTopicId": "mathematics10-12-t1-s2",
+        "topicCode": "12.1",
+        "layer": 1,
+        "difficulty": "vvi",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "दो वृत्तों की त्रिज्याओं का अनुपात 3 : 4 है। उनके क्षेत्रफलों का अनुपात क्या होगा?",
+        "question": "दो वृत्तों की त्रिज्याओं का अनुपात 3 : 4 है। उनके क्षेत्रफलों का अनुपात क्या होगा?",
+        "questionEn": "The radii of two circles are in the ratio 3 : 4. What is the ratio of their areas?",
+        "options": [
+          "3 : 4",
+          "9 : 16",
+          "6 : 8",
+          "√3 : 2"
+        ],
+        "optionsEn": [
+          "3 : 4",
+          "9 : 16",
+          "6 : 8",
+          "√3 : 2"
+        ],
+        "ans": "9 : 16",
+        "correctIndex": 1,
+        "exp": "क्षेत्रफल का अनुपात = r₁² : r₂² = 3² : 4² = 9 : 16।",
+        "explanation": "क्षेत्रफल का अनुपात = r₁² : r₂² = 3² : 4² = 9 : 16।",
+        "explanationEn": "Ratio of areas = r₁² : r₂² = 3² : 4² = 9 : 16."
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "mathematics10-12-27sq1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "question": "एक वृत्त के त्रिज्यखंड और वृत्तखंड में दो अंतर स्पष्ट कीजिए तथा दोनों के सूत्र लिखिए।",
+        "questionEn": "Differentiate between a sector and a segment of a circle with their area formulas.",
+        "answerPoints": [
+          "त्रिज्यखंड दो त्रिज्याओं और एक चाप से घिरा क्षेत्र है; इसका क्षेत्रफल = (θ/360°)πr²।",
+          "वृत्तखंड एक जीवा और एक चाप से घिरा क्षेत्र है; इसका क्षेत्रफल = (θ/360°)πr² − ½r² sin θ।"
+        ],
+        "answerPointsEn": [
+          "A sector is bounded by two radii and an arc; Area = (θ/360°)πr².",
+          "A segment is bounded by a chord and an arc; Area = (θ/360°)πr² − ½r² sin θ."
+        ],
+        "topicId": "mathematics10-12-t2",
+        "topicCode": "12.2",
+        "subTopicId": "mathematics10-12-t2-s2"
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "mathematics10-12-27lq1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "question": "त्रिज्या 21 cm वाले वृत्त का एक चाप केंद्र पर 60° का कोण अंतरित करता है। ज्ञात कीजिए: (i) चाप की लंबाई, (ii) त्रिज्यखंड का क्षेत्रफल, (iii) संगत वृत्तखंड का क्षेत्रफल। (5 अंक)",
+        "questionEn": "In a circle of radius 21 cm, an arc subtends an angle of 60° at the center. Find: (i) length of the arc, (ii) area of the sector, (iii) area of the minor segment. (5 marks)",
+        "answerPoints": [
+          "[1 अंक] दिया है: r = 21 cm, θ = 60°, π = 22/7।",
+          "[1 अंक] (i) चाप की लंबाई l = (60/360) × 2 × (22/7) × 21 = 22 cm।",
+          "[1 अंक] (ii) त्रिज्यखंड का क्षेत्रफल = (60/360) × (22/7) × 21 × 21 = 231 cm²।",
+          "[1 अंक] समबाहु ΔOAB का क्षेत्रफल = (√3/4) × 21² = (441√3)/4 cm²।",
+          "[1 अंक] (iii) लघु वृत्तखंड = [231 − (441√3)/4] cm² ≈ 40.05 cm²।"
+        ],
+        "answerPointsEn": [
+          "[1 mark] Given: r = 21 cm, θ = 60°, π = 22/7.",
+          "[1 mark] (i) Arc length l = (60/360) × 2 × (22/7) × 21 = 22 cm.",
+          "[1 mark] (ii) Sector area = (60/360) × (22/7) × 21 × 21 = 231 cm².",
+          "[1 mark] Area of equilateral ΔOAB = (√3/4) × 21² = (441√3)/4 cm².",
+          "[1 mark] (iii) Minor segment = [231 − (441√3)/4] cm² ≈ 40.05 cm²."
+        ],
+        "topicId": "mathematics10-12-t1",
+        "topicCode": "12.1",
+        "subTopicId": "mathematics10-12-t1-s2"
+      }
+    ]
+  }
+}

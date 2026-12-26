@@ -1,0 +1,541 @@
+{
+  "id": 20,
+  "unitId": "eng-u2",
+  "unitLabel": "Poetry (Rainbow Part II)",
+  "titleHindi": "20. Snake (साँप) — D. H. Lawrence",
+  "titleEnglish": "Snake — D. H. Lawrence",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "D. H. Lawrence’s \"Snake\" narrates an encounter on a hot Sicilian day when a golden-brown venomous snake comes to drink at the poet’s water-trough. Torn between natural awe and the \"voice of education\" telling him to kill it, the poet throws a log at the snake and immediately regrets his mean act.",
+  "keyPointGroups": [
+    {
+      "heading": "Poet & Conflict",
+      "points": [
+        "Poet: D. H. Lawrence (1885–1930), British novelist and poet.",
+        "Setting: Taormina, Sicily, on a hot July day near Mount Etna.",
+        "Conflict: Natural instinct (respect for a guest/king in exile) vs. Voice of Education (kill golden-brown venomous snakes)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "King in Exile",
+      "def": "The poet compares the snake to an uncrowned king in exile."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Aspect",
+      "Detail"
+    ],
+    "rows": [
+      [
+        "Snake Colour",
+        "Yellow-brown / golden"
+      ],
+      [
+        "Poet’s Action",
+        "Threw a clumsy log as the snake retreated"
+      ],
+      [
+        "Aftermath",
+        "Deeply regretted his pettiness"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "The poet was wearing pyjamas and carrying a pitcher.",
+    "He felt he had something to expiate (a pettiness)."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch20-mcq-1",
+      "q": "\"Snake\" is written by:",
+      "options": [
+        "D. H. Lawrence",
+        "T. S. Eliot",
+        "John Keats",
+        "Walt Whitman"
+      ],
+      "ans": 0,
+      "exp": "D. H. Lawrence wrote Snake.",
+      "explanation": "D. H. Lawrence wrote Snake.",
+      "question": "\"Snake\" is written by:",
+      "correctIndex": 0,
+      "questionEn": "\"Snake\" is written by:",
+      "optionsEn": [
+        "D. H. Lawrence",
+        "T. S. Eliot",
+        "John Keats",
+        "Walt Whitman"
+      ],
+      "explanationEn": "D. H. Lawrence wrote Snake.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch20-mcq-2",
+      "q": "In Sicily, black snakes are innocent, while ___ snakes are venomous:",
+      "options": [
+        "white",
+        "gold / yellow-brown",
+        "green",
+        "blue"
+      ],
+      "ans": 1,
+      "exp": "The voice of education said gold snakes are venomous.",
+      "explanation": "The voice of education said gold snakes are venomous.",
+      "question": "In Sicily, black snakes are innocent, while ___ snakes are venomous:",
+      "correctIndex": 1,
+      "questionEn": "In Sicily, black snakes are innocent, while ___ snakes are venomous:",
+      "optionsEn": [
+        "white",
+        "gold / yellow-brown",
+        "green",
+        "blue"
+      ],
+      "explanationEn": "The voice of education said gold snakes are venomous.",
+      "questionType": "mcq",
+      "topicId": "eng-20-t1",
+      "topicCode": "20.1",
+      "subTopicId": "eng-20-t1-s2"
+    },
+    {
+      "id": "eng-ch20-mcq-3",
+      "q": "D. H. Lawrence (1885-1930) was a British:",
+      "question": "D. H. Lawrence (1885-1930) was a British:",
+      "options": [
+        "novelist and poet",
+        "war poet",
+        "Metaphysical poet",
+        "children's writer only"
+      ],
+      "optionsEn": [
+        "novelist and poet",
+        "war poet",
+        "Metaphysical poet",
+        "children's writer only"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "D. H. Lawrence (1885-1930) was a British novelist and poet.",
+      "explanation": "D. H. Lawrence (1885-1930) was a British novelist and poet.",
+      "explanationEn": "D. H. Lawrence (1885-1930) was a British novelist and poet.",
+      "questionEn": "D. H. Lawrence (1885-1930) was a British:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-20-t1",
+      "topicCode": "20.1",
+      "subTopicId": "eng-20-t1-s1"
+    },
+    {
+      "id": "eng-ch20-mcq-4",
+      "q": "The setting of \"Snake\" is Taormina, Sicily, on a hot ___ day near Mount Etna.",
+      "question": "The setting of \"Snake\" is Taormina, Sicily, on a hot ___ day near Mount Etna.",
+      "options": [
+        "December",
+        "July",
+        "monsoon",
+        "winter"
+      ],
+      "optionsEn": [
+        "December",
+        "July",
+        "monsoon",
+        "winter"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Setting: Taormina, Sicily, hot July day near Mount Etna.",
+      "explanation": "Setting: Taormina, Sicily, hot July day near Mount Etna.",
+      "explanationEn": "Setting: Taormina, Sicily, hot July day near Mount Etna.",
+      "questionEn": "The setting of \"Snake\" is Taormina, Sicily, on a hot ___ day near Mount Etna.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-20-t1",
+      "topicCode": "20.1",
+      "subTopicId": "eng-20-t1-s2"
+    },
+    {
+      "id": "eng-ch20-mcq-5",
+      "q": "When the poet met the snake, he was wearing pyjamas and carrying a:",
+      "question": "When the poet met the snake, he was wearing pyjamas and carrying a:",
+      "options": [
+        "stick",
+        "book",
+        "pitcher",
+        "log"
+      ],
+      "optionsEn": [
+        "stick",
+        "book",
+        "pitcher",
+        "log"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "He was wearing pyjamas and carrying a pitcher.",
+      "explanation": "He was wearing pyjamas and carrying a pitcher.",
+      "explanationEn": "He was wearing pyjamas and carrying a pitcher.",
+      "questionEn": "When the poet met the snake, he was wearing pyjamas and carrying a:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch20-mcq-6",
+      "q": "The golden-brown snake came to drink at the poet's:",
+      "question": "The golden-brown snake came to drink at the poet's:",
+      "options": [
+        "well in the town",
+        "river",
+        "bottle",
+        "water-trough"
+      ],
+      "optionsEn": [
+        "well in the town",
+        "river",
+        "bottle",
+        "water-trough"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "A golden-brown venomous snake comes to drink at the water-trough.",
+      "explanation": "A golden-brown venomous snake comes to drink at the water-trough.",
+      "explanationEn": "A golden-brown venomous snake comes to drink at the water-trough.",
+      "questionEn": "The golden-brown snake came to drink at the poet's:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-20-t2",
+      "topicCode": "20.2",
+      "subTopicId": "eng-20-t2-s1"
+    },
+    {
+      "id": "eng-ch20-mcq-7",
+      "q": "The snake's colour in the table is:",
+      "question": "The snake's colour in the table is:",
+      "options": [
+        "yellow-brown / golden",
+        "black",
+        "green",
+        "white"
+      ],
+      "optionsEn": [
+        "yellow-brown / golden",
+        "black",
+        "green",
+        "white"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Snake colour: yellow-brown / golden.",
+      "explanation": "Snake colour: yellow-brown / golden.",
+      "explanationEn": "Snake colour: yellow-brown / golden.",
+      "questionEn": "The snake's colour in the table is:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-20-t2",
+      "topicCode": "20.2",
+      "subTopicId": "eng-20-t2-s1"
+    },
+    {
+      "id": "eng-ch20-mcq-8",
+      "q": "The central conflict is natural instinct versus the:",
+      "question": "The central conflict is natural instinct versus the:",
+      "options": [
+        "voice of the king",
+        "voice of education",
+        "sound of the sea",
+        "custom of kings"
+      ],
+      "optionsEn": [
+        "voice of the king",
+        "voice of education",
+        "sound of the sea",
+        "custom of kings"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Conflict: natural instinct (respect) vs the voice of education (kill it).",
+      "explanation": "Conflict: natural instinct (respect) vs the voice of education (kill it).",
+      "explanationEn": "Conflict: natural instinct (respect) vs the voice of education (kill it).",
+      "questionEn": "The central conflict is natural instinct versus the:",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-20-t2",
+      "topicCode": "20.2",
+      "subTopicId": "eng-20-t2-s4"
+    },
+    {
+      "id": "eng-ch20-mcq-9",
+      "q": "The poet compares the snake to a king in exile, defined as an ___ king.",
+      "question": "The poet compares the snake to a king in exile, defined as an ___ king.",
+      "options": [
+        "ancient",
+        "foreign only",
+        "uncrowned",
+        "silent"
+      ],
+      "optionsEn": [
+        "ancient",
+        "foreign only",
+        "uncrowned",
+        "silent"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "King in exile: an uncrowned king in exile — the snake compared to him.",
+      "explanation": "King in exile: an uncrowned king in exile — the snake compared to him.",
+      "explanationEn": "King in exile: an uncrowned king in exile — the snake compared to him.",
+      "questionEn": "The poet compares the snake to a king in exile, defined as an ___ king.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-20-t1",
+      "topicCode": "20.1",
+      "subTopicId": "eng-20-t1-s3"
+    },
+    {
+      "id": "eng-ch20-mcq-10",
+      "q": "As the snake retreated, the poet threw a:",
+      "question": "As the snake retreated, the poet threw a:",
+      "options": [
+        "stone",
+        "pitcher",
+        "stick only",
+        "clumsy log"
+      ],
+      "optionsEn": [
+        "stone",
+        "pitcher",
+        "stick only",
+        "clumsy log"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "He threw a clumsy log as the snake retreated.",
+      "explanation": "He threw a clumsy log as the snake retreated.",
+      "explanationEn": "He threw a clumsy log as the snake retreated.",
+      "questionEn": "As the snake retreated, the poet threw a:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-20-t2",
+      "topicCode": "20.2",
+      "subTopicId": "eng-20-t2-s2"
+    },
+    {
+      "id": "eng-ch20-mcq-11",
+      "q": "After throwing the log, the poet deeply ___ his pettiness.",
+      "question": "After throwing the log, the poet deeply ___ his pettiness.",
+      "options": [
+        "regretted",
+        "praised",
+        "forgot",
+        "repeated"
+      ],
+      "optionsEn": [
+        "regretted",
+        "praised",
+        "forgot",
+        "repeated"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "He deeply regretted his pettiness, feeling something to expiate.",
+      "explanation": "He deeply regretted his pettiness, feeling something to expiate.",
+      "explanationEn": "He deeply regretted his pettiness, feeling something to expiate.",
+      "questionEn": "After throwing the log, the poet deeply ___ his pettiness.",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-20-t2",
+      "topicCode": "20.2",
+      "subTopicId": "eng-20-t2-s3"
+    },
+    {
+      "id": "eng-ch20-mcq-12",
+      "q": "The voice of education told the poet that golden-brown snakes are:",
+      "question": "The voice of education told the poet that golden-brown snakes are:",
+      "options": [
+        "innocent",
+        "venomous and should be killed",
+        "sacred guests",
+        "too rare to touch"
+      ],
+      "optionsEn": [
+        "innocent",
+        "venomous and should be killed",
+        "sacred guests",
+        "too rare to touch"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Education said gold snakes are venomous, though black Sicilian snakes are innocent.",
+      "explanation": "Education said gold snakes are venomous, though black Sicilian snakes are innocent.",
+      "explanationEn": "Education said gold snakes are venomous, though black Sicilian snakes are innocent.",
+      "questionEn": "The voice of education told the poet that golden-brown snakes are:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-20-t1",
+      "topicCode": "20.1",
+      "subTopicId": "eng-20-t1-s4"
+    },
+    {
+      "id": "eng-ch20-mcq-13",
+      "q": "At first the poet shows natural awe and admiration, feeling the snake like a:",
+      "question": "At first the poet shows natural awe and admiration, feeling the snake like a:",
+      "options": [
+        "dangerous enemy only",
+        "pet",
+        "god / honoured guest",
+        "king of Sicily"
+      ],
+      "optionsEn": [
+        "dangerous enemy only",
+        "pet",
+        "god / honoured guest",
+        "king of Sicily"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Torn between natural awe (like a god/guest) and education, he acts against instinct.",
+      "explanation": "Torn between natural awe (like a god/guest) and education, he acts against instinct.",
+      "explanationEn": "Torn between natural awe (like a god/guest) and education, he acts against instinct.",
+      "questionEn": "At first the poet shows natural awe and admiration, feeling the snake like a:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch20-mcq-14",
+      "q": "The aftermath is that the poet feels he has something to expiate — a:",
+      "question": "The aftermath is that the poet feels he has something to expiate — a:",
+      "options": [
+        "bravery",
+        "victory",
+        "joke",
+        "pettiness"
+      ],
+      "optionsEn": [
+        "bravery",
+        "victory",
+        "joke",
+        "pettiness"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "He felt he had something to expiate: a pettiness.",
+      "explanation": "He felt he had something to expiate: a pettiness.",
+      "explanationEn": "He felt he had something to expiate: a pettiness.",
+      "questionEn": "The aftermath is that the poet feels he has something to expiate — a:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-20-t2",
+      "topicCode": "20.2",
+      "subTopicId": "eng-20-t2-s3"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch20-sq-1",
+      "q": "Why did the poet throw a log at the snake and how did he feel afterward?",
+      "a": "He threw a log out of fear and the \"voice of education,\" and immediately regretted his cowardly, mean act.",
+      "marks": 2,
+      "answerPoints": [
+        "He threw a log out of fear and the \"voice of education,\" and immediately regretted his cowardly, mean act."
+      ],
+      "questionEn": "Why did the poet throw a log at the snake and how did he feel afterward?",
+      "answerPointsEn": [
+        "He threw a log out of fear and the \"voice of education,\" and immediately regretted his cowardly, mean act."
+      ],
+      "topicId": "eng-20-t1",
+      "topicCode": "20.1",
+      "subTopicId": "eng-20-t1-s4"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch20-lq-1",
+      "q": "Summarize \"Snake\" by D. H. Lawrence.",
+      "a": "On a hot Sicilian day, a golden snake visits the poet’s water-trough. The poet admires it like a god, yet listens to his social conditioning and throws a log at it as it leaves, feeling deep guilt afterward.",
+      "marks": 5,
+      "answerPoints": [
+        "On a hot Sicilian day, a golden snake visits the poet’s water-trough. The poet admires it like a god, yet listens to his social conditioning and throws a log at it as it leaves, feeling deep guilt afterward."
+      ],
+      "questionEn": "Summarize \"Snake\" by D. H. Lawrence.",
+      "answerPointsEn": [
+        "On a hot Sicilian day, a golden snake visits the poet’s water-trough. The poet admires it like a god, yet listens to his social conditioning and throws a log at it as it leaves, feeling deep guilt afterward."
+      ],
+      "topicId": "eng-20-t1",
+      "topicCode": "20.1",
+      "subTopicId": "eng-20-t1-s1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Conflict between instinct and education in Snake"
+  ],
+  "fullNotesHtml": "<h2>20. Snake (साँप) — D. H. Lawrence</h2><p>“Snake” D. H. Lawrence की वह कविता है जिसमें Sicily की गर्मी में एक golden-brown सर्प कवि के water-trough पर पानी पीने आता है। कवि प्राकृतिक श्रद्धा और ‘voice of education’ के बीच फँसता है, सर्प पर लट्ठा फेंकता है — और तुरंत अपने तुच्छ कृत्य पर पछताता है।</p><h3>कवि परिचय</h3><p>D. H. Lawrence (1885–1930) ब्रिटिश उपन्यासकार और कवि थे। इस कविता की घटना Taormina, Sicily में उष्ण July के दिन Mount Etna के निकट घटती है। कवि उस समय pyjamas पहने, pitcher लिए हुए था। कविता का संघर्ष उनके दो स्वरों का है: प्रकृति-प्रवृत्ति (guest/king के प्रति सम्मान) और शिक्षा की आवाज़ (golden-brown venomous सर्प को मार डालो)।</p><h3>केंद्रीय भाव</h3><p>केंद्रीय भाव instinct बनाम education का संघर्ष है। कवि सर्प को god की भाँति सम्मान देता है — uncrowned king in exile, अतिथि जो पानी पीने आया है — परंतु शिक्षा की आवाज़ कहती है कि Sicily में black सर्प निर्दोष हैं, golden-brown venomous हैं, इसलिए मार डालो। कवि शिक्षा की सुनकर, सर्प के लौटते समय clumsy log फेंकता है, और तुरंत अपने कृत्य की तुच्छता (pettiness) पर पछताता है; उसे लगता है कि प्रायश्चित्त (expiate) करना है। कविता का संदेश है कि conditioning प्रवृत्ति को दबा देती है, परंतु आत्मा उसी क्षण विरोध करती है।</p><h3>कविता का सारांश — चरणबद्ध ढंग से</h3><p>पहले चरण में घटना है: उष्ण Sicilian दिन, Taormina, Mount Etna के निकट; कवि pyjamas में pitcher लिए water-trough के पास है, और golden-brown सर्प पानी पीने आता है। कवि उसे god की भाँति, अतिथि और exile में king की भाँति सम्मान देता है — यही natural awe है। Setting के तीन शब्द (Taormina, July, Etna) और दो वस्त्र-वस्तुएँ (pyjamas, pitcher) तथ्य-सूची से लिखिए।</p><p>दूसरे चरण में voice of education प्रवेश करती है: black सर्प निर्दोष, golden सर्प venomous — इसलिए मार डालो। कवि शिक्षा की सुनकर, सर्प के पीछे हटते समय clumsy log फेंकता है। ध्यान दीजिए: log सर्प के आते समय नहीं, लौटते समय फेंका गया — तालिका का ‘Poet’s Action’ यही कहता है।</p><p>तीसरे चरण में पछतावा है: कवि तुरंत अपनी तुच्छता (pettiness) पर पछताता है; उसे लगता है कि कुछ प्रायश्चित्त करना है (something to expiate)। LQ-सारांश क्रम: trough पर सर्प-दर्शन → सम्मान-विरोधाभास → log फेंकना → गहरा पछतावा। निष्कर्ष-पंक्ति: शिक्षा ने हाथ चलाया, प्रवृत्ति ने मन को धिक्कारा।</p><h3>मुख्य बिंदु</h3><h3>Poet &amp; Conflict</h3><ul><li>Poet: D. H. Lawrence (1885–1930), British novelist and poet.</li><li>Setting: Taormina, Sicily, on a hot July day near Mount Etna.</li><li>Conflict: Natural instinct (respect for a guest/king in exile) vs. Voice of Education (kill golden-brown venomous snakes).</li></ul><h3>कठिन शब्द और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>King in Exile</strong></td><td>The poet compares the snake to an uncrowned king in exile.</td></tr></table><h3>साहित्यिक उपकरण</h3><table><tr><th>उपकरण / Device</th><th>प्रमाण / Evidence</th></tr><tr><td><strong>रूपक (Metaphor) — King in Exile</strong></td><td>सर्प = बिना ताज का exile में king; स्वागत और सम्मान का रूपक — परिभाषा में स्पष्ट।</td></tr><tr><td><strong>चित्रण (Imagery)</strong></td><td>Golden-brown सर्प, water-trough पर — गर्म दिन का दृश्य-चित्र।</td></tr><tr><td><strong>स्वर-मानवीकरण (Personified Voice)</strong></td><td>‘Voice of education’ — शिक्षा एक आंतरिक वक्ता बनकर आदेश देती है; conflict का यंत्र।</td></tr><tr><td><strong>स्वर-परिवर्तन (Tone Shift)</strong></td><td>Awe/सम्मान से पछतावा/प्रायश्चित्त तक — कविता की भाव-गति।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Aspect</th><th>Detail</th></tr><tr><td>Snake Colour</td><td>Yellow-brown / golden</td></tr><tr><td>Poet’s Action</td><td>Threw a clumsy log as the snake retreated</td></tr><tr><td>Aftermath</td><td>Deeply regretted his pettiness</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>The poet was wearing pyjamas and carrying a pitcher.</li><li>He felt he had something to expiate (a pettiness).</li><li>ट्रैप: Setting Taormina, Sicily, hot July, Mount Etna के निकट है — तीनों शब्द आवश्यक हैं।</li><li>ट्रैप: कवि pyjamas में था और pitcher लिए था — तथ्य-सूची के दोनों विवरण लिखिए।</li><li>ट्रैप: black सर्प निर्दोष, golden-brown venomous — शिक्षा की आवाज़ का नियम यही है; रंग उलटना भूल है।</li><li>ट्रैप: log सर्प के लौटते (retreat) समय फेंका गया, आते समय नहीं; और वह clumsy log था।</li><li>ट्रैप: परिणाम pettiness पर पछतावा और expiate का भाव है — विजय या निर्भयता नहीं।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>प्रश्न-लेखन विस्तार: “Why did the poet throw a log…?” (SQ, 2 अंक) के उत्तर में दो कारण लिखिए — भय और voice of education — और परिणाम में तुरंत पछतावा। केवल भय लिखना उत्तर को आधा कर देगा। LQ-सारांश में सम्मान (god/guest/king) → शिक्षा-आदेश → log → पछतावा का क्रम रखिए और अंत में expiate शब्द अवश्य जोड़िए।</p><p>संदर्भ-प्रश्नों में King in Exile की परिभाषा (uncrowned king) पहला प्रमाण है। MCQ में setting के तीन शब्द और रंग-नियम (black innocent, gold venomous) सबसे अधिक tested हैं; इन्हें तालिका-क्रम से याद रखिए। साथ ही log का समय (retreat) और विशेषण (clumsy) — दोनों trap-योग्य हैं।</p><p>त्वरित स्मरण: Lawrence 1885–1930, Taormina Sicily hot July Etna, pyjamas+pitcher, golden-brown सर्प trough पर, king in exile = uncrowned king, शिक्षा-आवाज़ vs प्रवृत्ति, लौटते सर्प पर clumsy log, फिर pettiness पर पछतावा/expiate।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Conflict between instinct and education in Snake</li></ul><p>संभाव्य प्रश्न-2027: सारांश (LQ), log क्यों फेंका और भाव क्या रहा (SQ), instinct-education संघर्ष, king in exile परिभाषा। तैयारी क्रम: setting → सम्मान → शिक्षा-आदेश → log → पछतावा।</p>",
+  "fullNotesHtmlEn": "<h2>Snake — D. H. Lawrence</h2><p>&quot;Snake&quot; is D. H. Lawrence's poem in which, in Sicilian heat, a golden-brown snake comes to drink at the poet's water-trough. Torn between natural awe and the &quot;voice of education&quot;, the poet throws a log at the snake — and immediately regrets his mean act.</p><h3>Poet Introduction</h3><p>D. H. Lawrence (1885-1930) was a British novelist and poet. This poem's incident occurs at Taormina, Sicily, on a hot July day near Mount Etna. The poet was then wearing pyjamas and carrying a pitcher. The poem's conflict is between his two voices: natural instinct (respect for a guest/king) and the voice of education (kill the golden-brown venomous snake).</p><h3>Central Idea</h3><p>The central feeling is the conflict of instinct versus education. The poet honours the snake like a god — an uncrowned king in exile, a guest come to drink — but the voice of education says that in Sicily black snakes are innocent and golden-brown ones venomous, so kill it. Listening to education, as the snake retreats the poet throws a clumsy log, and immediately regrets the pettiness of his act; he feels he has something to expiate. The poem's message is that conditioning suppresses instinct, yet the soul protests at once.</p><h3>Summary of the Poem — Movement by Movement</h3><p>The first movement is the incident: a hot Sicilian day at Taormina, near Mount Etna; the poet in pyjamas with a pitcher is by the water-trough, and a golden-brown snake comes to drink. The poet honours it like a god, as a guest and a king in exile — this is natural awe. Write the setting's three words (Taormina, July, Etna) and the two dress-object facts (pyjamas, pitcher) from the fact list.</p><p>The second movement brings the voice of education: black snakes are innocent, golden snakes venomous — so kill it. Listening to education, as the snake is retreating the poet throws a clumsy log. Note: the log was thrown not as the snake came but as it withdrew — the table's Poet's Action says exactly this.</p><p>The third movement is regret: the poet at once regrets his pettiness; he feels he has something to expiate. The long summary runs: sight of the snake at the trough, the contradiction of honour, throwing of the log, deep regret. Concluding line: education moved the hand, instinct rebuked the mind.</p><h3>Key Points</h3><h3>Poet &amp; Conflict</h3><ul><li>Poet: D. H. Lawrence (1885–1930), British novelist and poet.</li><li>Setting: Taormina, Sicily, on a hot July day near Mount Etna.</li><li>Conflict: Natural instinct (respect for a guest/king in exile) vs. Voice of Education (kill golden-brown venomous snakes).</li></ul><h3>Difficult Words and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>King in Exile</strong></td><td>The poet compares the snake to an uncrowned king in exile.</td></tr></table><h3>Literary Devices</h3><table><tr><th>उपकरण / Device</th><th>प्रमाण / Evidence</th></tr><tr><td><strong>Metaphor — King in Exile</strong></td><td>The snake as an uncrowned king in exile — a metaphor of welcome and honour, as defined.</td></tr><tr><td><strong>Imagery</strong></td><td>The golden-brown snake at the water-trough — the hot day made visible.</td></tr><tr><td><strong>Personified voice</strong></td><td>The voice of education speaks as an inner speaker giving orders — the conflict's engine.</td></tr><tr><td><strong>Tone shift</strong></td><td>From awe and honour to regret and expiation — the poem's emotional movement.</td></tr></table><h3>Fact Table</h3><table><tr><th>Aspect</th><th>Detail</th></tr><tr><td>Snake Colour</td><td>Yellow-brown / golden</td></tr><tr><td>Poet’s Action</td><td>Threw a clumsy log as the snake retreated</td></tr><tr><td>Aftermath</td><td>Deeply regretted his pettiness</td></tr></table><h3>Important Facts and Examination Traps</h3><ul><li>The poet was wearing pyjamas and carrying a pitcher.</li><li>He felt he had something to expiate (a pettiness).</li><li>Trap: the setting is Taormina, Sicily, a hot July day, near Mount Etna — all three words are needed.</li><li>Trap: the poet wore pyjamas and carried a pitcher — write both fact-list details.</li><li>Trap: black snakes are innocent, golden-brown venomous — this is education's rule; reversing colours is an error.</li><li>Trap: the log was thrown as the snake retreated, not as it came; and it was a clumsy log.</li><li>Trap: the result is regret at pettiness and a feeling to expiate — not victory or fearlessness.</li></ul><h3>Answer-Writing Expansion</h3><p>Answer-writing expansion: for &quot;Why did the poet throw a log…?&quot; (SQ, 2 marks) write two reasons — fear and the voice of education — and in the result immediate regret. Writing fear alone halves the answer. In the long summary keep the order honour (god/guest/king), education's order, the log, regret, and always add the word expiate at the end.</p><p>In reference questions the definition of King in Exile (uncrowned king) is the first proof. In MCQs the setting's three words and the colour rule (black innocent, gold venomous) are most tested; learn them in table order. Note also the log's timing (retreat) and adjective (clumsy) — both are trap-worthy.</p><p>Quick recall: Lawrence 1885-1930, Taormina Sicily hot July Etna, pyjamas plus pitcher, golden-brown snake at the trough, king in exile equals uncrowned king, voice of education versus instinct, clumsy log at the retreating snake, then regret at pettiness and expiation.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Conflict between instinct and education in Snake</li></ul><p>Probable 2027 questions: the summary (LQ), why the log was thrown and the feeling after (SQ), instinct-education conflict, king in exile definition. Prepare in order: setting, honour, education's order, log, regret.</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-20-t1",
+      "code": "20.1",
+      "titleHi": "साँप — मुख्य अवधारणाएँ",
+      "titleEn": "Snake — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-20-t1-s1",
+          "code": "20.1.1",
+          "titleHi": "कवि D. H. Lawrence परिचय",
+          "titleEn": "D. H. Lawrence"
+        },
+        {
+          "id": "eng-20-t1-s2",
+          "code": "20.1.2",
+          "titleHi": "Taormina Sicily Setting",
+          "titleEn": "Taormina Sicily Setting"
+        },
+        {
+          "id": "eng-20-t1-s3",
+          "code": "20.1.3",
+          "titleHi": "King in Exile रूपक",
+          "titleEn": "King in Exile"
+        },
+        {
+          "id": "eng-20-t1-s4",
+          "code": "20.1.4",
+          "titleHi": "Voice of Education",
+          "titleEn": "Voice of Education"
+        }
+      ]
+    },
+    {
+      "id": "eng-20-t2",
+      "code": "20.2",
+      "titleHi": "साँप — प्रमुख तथ्य",
+      "titleEn": "Snake — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-20-t2-s1",
+          "code": "20.2.1",
+          "titleHi": "Golden-Brown सर्प",
+          "titleEn": "Golden-Brown Snake"
+        },
+        {
+          "id": "eng-20-t2-s2",
+          "code": "20.2.2",
+          "titleHi": "Clumsy Log प्रसंग",
+          "titleEn": "Clumsy Log Episode"
+        },
+        {
+          "id": "eng-20-t2-s3",
+          "code": "20.2.3",
+          "titleHi": "Pettiness और Expiate",
+          "titleEn": "Pettiness and Expiate"
+        },
+        {
+          "id": "eng-20-t2-s4",
+          "code": "20.2.4",
+          "titleHi": "Instinct बनाम Education",
+          "titleEn": "Instinct Versus Education"
+        }
+      ]
+    }
+  ]
+}

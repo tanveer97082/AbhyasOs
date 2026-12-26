@@ -1,0 +1,1153 @@
+{
+  "id": 1,
+  "unitId": "math10-u1",
+  "unitLabel": "इकाई I · संख्या पद्धति",
+  "titleHindi": "वास्तविक संख्याएँ",
+  "titleEnglish": "Real Numbers",
+  "bsebMarksRange": "3 अंक",
+  "overview": "इस अध्याय में अभाज्य गुणनखंडन, यूक्लिड विभाजन एल्गोरिथ्म द्वारा HCF और LCM की अवधारणाएँ दी गई हैं। परिमेय व अपरिमेय संख्याओं के दशमलव प्रसार और प्रमेय भी शामिल हैं।",
+  "overviewEn": "This chapter presents prime factorisation, concepts of HCF and LCM by the Euclid division algorithm. Decimal expansions and theorems about rational and irrational numbers are also included.",
+  "keyPointGroups": [
+    {
+      "heading": "1. वास्तविक संख्याएँ — मुख्य अवधारणाएँ",
+      "points": [
+        "अभाज्य संख्या: 1 से बड़ी वह पूर्ण संख्या जिसके गुणनखंड केवल 1 और स्वयं वह संख्या हो, जैसे 2, 3, 5 और 7।",
+        "भाज्य संख्या: 1 से बड़ी वह पूर्ण संख्या जो अभाज्य न हो और जिसके 1 तथा स्वयं के अतिरिक्त भी गुणनखंड हों, जैसे 4, 6 और 8।",
+        "यूक्लिड विभाजन एल्गोरिथ्म: दो संख्याओं का HCF ज्ञात करने की विधि जिसमें भाज्य = भाजक × भागफल + शेषफल पुनरावृत्त करके शेषफल शून्य होने तक भाग दिया जाता है।",
+        "महत्तम समापवर्तक (HCF): दो या अधिक संख्याओं का सबसे बड़ा उभयनिष्ठ गुणनखंड जो प्रत्येक संख्या को पूर्णतः विभाजित करता है।"
+      ]
+    },
+    {
+      "heading": "2. वास्तविक संख्याएँ — प्रमुख तथ्य",
+      "points": [
+        "लघुत्तम समापवर्त्य (LCM): दो या अधिक संख्याओं का सबसे छोटा उभयनिष्ठ गुणज जो प्रत्येक संख्या का पूर्ण गुणज हो।",
+        "परिमेय संख्या: p/q रूप की संख्या जहाँ p और q पूर्णांक हैं तथा q ≠ 0 है, जिसका दशमलव प्रसार सांत या पुनरावर्ती होता है।",
+        "अपरिमेय संख्या: वह वास्तविक संख्या जो p/q रूप में व्यक्त न हो सके जहाँ p और q पूर्णांक हैं तथा q ≠ 0 है, जिसका दशमलव प्रसार असांत और अनावर्ती होता है, जैसे √2 और π।"
+      ]
+    },
+    {
+      "heading": "3. यूक्लिड एल्गोरिथ्म, HCF–LCM एवं दशमलव प्रसार",
+      "points": [
+        "यूक्लिड विभाजन प्रमेयिका: a = bq + r, 0 ≤ r < b; शेषफल 0 होने पर अंतिम भाजक HCF होता है।",
+        "दो धनात्मक पूर्णांकों के लिए HCF × LCM = a × b, अर्थात् LCM = a × b / HCF।",
+        "अंकगणित की आधारभूत प्रमेय से प्रत्येक भाज्य संख्या का अभाज्य गुणनखंडन अद्वितीय होता है।",
+        "p/q का दशमलव प्रसार सांत होता है यदि q = 2^m × 5^n हो, अन्यथा असांत आवर्ती।",
+        "√2, √3, √5 जैसी संख्याएँ अपरिमेय हैं; इन्हें विरोधाभास विधि से सिद्ध करते हैं।",
+        "परिमेय और अपरिमेय के योग से अपरिमेय प्राप्त होता है, परंतु अपरिमेय × 0 = 0 परिमेय होता है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Real Numbers — Key Concepts",
+      "points": [
+        "Prime number: An integer greater than 1 whose factors are only 1 and itself, such as 2, 3, 5 and 7.",
+        "Composite number: An integer greater than 1 which is not prime and has factors other than 1 and itself, such as 4, 6 and 8.",
+        "Euclid division algorithm: A method of finding the HCF of two numbers in which dividend = divisor × quotient + remainder is repeated until the remainder is zero.",
+        "Highest Common Factor (HCF): The greatest common divisor of two or more numbers which divides each number exactly."
+      ]
+    },
+    {
+      "heading": "2. Real Numbers — Important Facts",
+      "points": [
+        "Least Common Multiple (LCM): The smallest common multiple of two or more numbers which is an exact multiple of each number.",
+        "Rational number: A number of the form p/q where p and q are integers and q ≠ 0, whose decimal expansion terminates or repeats.",
+        "Irrational number: A real number which cannot be expressed as p/q where p and q are integers and q ≠ 0, whose decimal expansion is non-terminating and non-repeating, such as √2 and π."
+      ]
+    },
+    {
+      "heading": "3. Euclid Algorithm, HCF–LCM and Decimal Expansions",
+      "points": [
+        "Euclid division lemma: a = bq + r with 0 ≤ r < b; when the remainder becomes 0 the last divisor is the HCF.",
+        "For two positive integers HCF × LCM = a × b, that is, LCM = a × b / HCF.",
+        "By the fundamental theorem of arithmetic every composite number has a unique prime factorisation.",
+        "The decimal expansion of p/q terminates when q = 2^m × 5^n, otherwise it is non-terminating repeating.",
+        "Numbers like √2, √3, √5 are irrational; they are proved so by the method of contradiction.",
+        "The sum of a rational and an irrational is irrational, but irrational × 0 = 0 is rational."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "अभाज्य संख्या",
+      "englishTerm": "Prime number",
+      "definition": "1 से बड़ी वह पूर्ण संख्या जिसके गुणनखंड केवल 1 और स्वयं वह संख्या हो, जैसे 2, 3, 5 और 7।"
+    },
+    {
+      "term": "भाज्य संख्या",
+      "englishTerm": "Composite number",
+      "definition": "1 से बड़ी वह पूर्ण संख्या जो अभाज्य न हो और जिसके 1 तथा स्वयं के अतिरिक्त भी गुणनखंड हों, जैसे 4, 6 और 8।"
+    },
+    {
+      "term": "यूक्लिड विभाजन एल्गोरिथ्म",
+      "englishTerm": "Euclid division algorithm",
+      "definition": "दो संख्याओं का HCF ज्ञात करने की विधि जिसमें भाज्य = भाजक × भागफल + शेषफल पुनरावृत्त करके शेषफल शून्य होने तक भाग दिया जाता है।"
+    },
+    {
+      "term": "महत्तम समापवर्तक (HCF)",
+      "englishTerm": "Highest Common Factor (HCF)",
+      "definition": "दो या अधिक संख्याओं का सबसे बड़ा उभयनिष्ठ गुणनखंड जो प्रत्येक संख्या को पूर्णतः विभाजित करता है।"
+    }
+  ],
+  "table": {
+    "title": "वास्तविक संख्याएँ — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "अभाज्य संख्या",
+        "1 से बड़ी वह पूर्ण संख्या जिसके गुणनखंड केवल 1 और स्वयं वह संख्या हो, जैसे 2, 3, 5 और 7।"
+      ],
+      [
+        "भाज्य संख्या",
+        "1 से बड़ी वह पूर्ण संख्या जो अभाज्य न हो और जिसके 1 तथा स्वयं के अतिरिक्त भी गुणनखंड हों, जैसे 4, 6 और 8।"
+      ],
+      [
+        "यूक्लिड विभाजन एल्गोरिथ्म",
+        "दो संख्याओं का HCF ज्ञात करने की विधि जिसमें भाज्य = भाजक × भागफल + शेषफल पुनरावृत्त करके शेषफल शून्य होने तक भाग दिया जाता है।"
+      ],
+      [
+        "महत्तम समापवर्तक (HCF)",
+        "दो या अधिक संख्याओं का सबसे बड़ा उभयनिष्ठ गुणनखंड जो प्रत्येक संख्या को पूर्णतः विभाजित करता है।"
+      ],
+      [
+        "लघुत्तम समापवर्त्य (LCM)",
+        "दो या अधिक संख्याओं का सबसे छोटा उभयनिष्ठ गुणज जो प्रत्येक संख्या का पूर्ण गुणज हो।"
+      ],
+      [
+        "परिमेय संख्या",
+        "p/q रूप की संख्या जहाँ p और q पूर्णांक हैं तथा q ≠ 0 है, जिसका दशमलव प्रसार सांत या पुनरावर्ती होता है।"
+      ],
+      [
+        "अपरिमेय संख्या",
+        "वह वास्तविक संख्या जो p/q रूप में व्यक्त न हो सके जहाँ p और q पूर्णांक हैं तथा q ≠ 0 है, जिसका दशमलव प्रसार असांत और अनावर्ती होता है, जैसे √2 और π।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Real Numbers — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Prime number",
+        "An integer greater than 1 whose factors are only 1 and itself, such as 2, 3, 5 and 7."
+      ],
+      [
+        "Composite number",
+        "An integer greater than 1 which is not prime and has factors other than 1 and itself, such as 4, 6 and 8."
+      ],
+      [
+        "Euclid division algorithm",
+        "A method of finding the HCF of two numbers in which dividend = divisor × quotient + remainder is repeated until the remainder is zero."
+      ],
+      [
+        "Highest Common Factor (HCF)",
+        "The greatest common divisor of two or more numbers which divides each number exactly."
+      ],
+      [
+        "Least Common Multiple (LCM)",
+        "The smallest common multiple of two or more numbers which is an exact multiple of each number."
+      ],
+      [
+        "Rational number",
+        "A number of the form p/q where p and q are integers and q ≠ 0, whose decimal expansion terminates or repeats."
+      ],
+      [
+        "Irrational number",
+        "A real number which cannot be expressed as p/q where p and q are integers and q ≠ 0, whose decimal expansion is non-terminating and non-repeating, such as √2 and π."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "1 से बड़ी वह पूर्ण संख्या जिसके गुणनखंड केवल 1 और स्वयं वह संख्या हो, जैसे 2, 3, 5 और 7।",
+    "1 से बड़ी वह पूर्ण संख्या जो अभाज्य न हो और जिसके 1 तथा स्वयं के अतिरिक्त भी गुणनखंड हों, जैसे 4, 6 और 8।",
+    "दो संख्याओं का HCF ज्ञात करने की विधि जिसमें भाज्य = भाजक × भागफल + शेषफल पुनरावृत्त करके शेषफल शून्य होने तक भाग दिया जाता है।",
+    "दो या अधिक संख्याओं का सबसे बड़ा उभयनिष्ठ गुणनखंड जो प्रत्येक संख्या को पूर्णतः विभाजित करता है।",
+    "दो या अधिक संख्याओं का सबसे छोटा उभयनिष्ठ गुणज जो प्रत्येक संख्या का पूर्ण गुणज हो।",
+    "p/q रूप की संख्या जहाँ p और q पूर्णांक हैं तथा q ≠ 0 है, जिसका दशमलव प्रसार सांत या पुनरावर्ती होता है।",
+    "वह वास्तविक संख्या जो p/q रूप में व्यक्त न हो सके जहाँ p और q पूर्णांक हैं तथा q ≠ 0 है, जिसका दशमलव प्रसार असांत और अनावर्ती होता है, जैसे √2 और π।",
+    "यूक्लिड विभाजन एल्गोरिथ्म बड़ी संख्याओं का HCF हाथ से निकालने की सरल विधि है: 90 = 84 × 1 + 6, 84 = 6 × 14 + 0 ⇒ HCF 6।",
+    "13/3125 = 0.00416 सांत है क्योंकि 3125 = 5^5; 1/7 = 0.142857... असांत आवर्ती है क्योंकि हर में 7 है।",
+    "किसी अभाज्य p के लिए √p अपरिमेय होता है, परंतु √4 = 2 परिमेय है क्योंकि 4 पूर्ण वर्ग है।"
+  ],
+  "importantFactsEn": [
+    "An integer greater than 1 whose factors are only 1 and itself, such as 2, 3, 5 and 7.",
+    "An integer greater than 1 which is not prime and has factors other than 1 and itself, such as 4, 6 and 8.",
+    "A method of finding the HCF of two numbers in which dividend = divisor × quotient + remainder is repeated until the remainder is zero.",
+    "The greatest common divisor of two or more numbers which divides each number exactly.",
+    "The smallest common multiple of two or more numbers which is an exact multiple of each number.",
+    "A number of the form p/q where p and q are integers and q ≠ 0, whose decimal expansion terminates or repeats.",
+    "A real number which cannot be expressed as p/q where p and q are integers and q ≠ 0, whose decimal expansion is non-terminating and non-repeating, such as √2 and π.",
+    "The Euclid division algorithm is a simple way to find the HCF of large numbers by hand: 90 = 84 × 1 + 6, 84 = 6 × 14 + 0 ⇒ HCF 6.",
+    "13/3125 = 0.00416 terminates because 3125 = 5^5; 1/7 = 0.142857... repeats because the denominator contains 7.",
+    "For a prime p, √p is irrational, but √4 = 2 is rational because 4 is a perfect square."
+  ],
+  "mcqs": [
+    {
+      "id": "mathematics10-ch1-m1",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "mathematics10-1-t1",
+      "subTopicId": "mathematics10-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "conceptual",
+      "q": "अभाज्य संख्याओं p और q के लिए यदि a = p³q² तथा b = pq³ हो, तो HCF(a, b) क्या होगा?",
+      "question": "अभाज्य संख्याओं p और q के लिए यदि a = p³q² तथा b = pq³ हो, तो HCF(a, b) क्या होगा?",
+      "questionEn": "If two positive integers a and b are written as a = p³q² and b = pq³ (p, q prime), then HCF(a, b) is:",
+      "options": [
+        "pq²",
+        "pq",
+        "p³q³",
+        "p²q²"
+      ],
+      "optionsEn": [
+        "pq²",
+        "pq",
+        "p³q³",
+        "p²q²"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "HCF उभयनिष्ठ अभाज्य गुणनखंडों की सबसे छोटी घातों का गुणनफल होता है। अतः HCF = p¹q² = pq²।",
+      "explanation": "HCF उभयनिष्ठ अभाज्य गुणनखंडों की सबसे छोटी घातों का गुणनफल होता है। अतः HCF = p¹q² = pq²।",
+      "explanationEn": "HCF is the product of the smallest powers of common prime factors: p¹q² = pq²."
+    },
+    {
+      "id": "mathematics10-ch1-m2",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "mathematics10-1-t1",
+      "subTopicId": "mathematics10-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "संख्या 140 का अभाज्य गुणनखंडन क्या है?",
+      "question": "संख्या 140 का अभाज्य गुणनखंडन क्या है?",
+      "questionEn": "What is the prime factorisation of 140?",
+      "options": [
+        "2 × 5 × 7",
+        "2² × 5 × 7",
+        "2³ × 5 × 7",
+        "4 × 5 × 7"
+      ],
+      "optionsEn": [
+        "2 × 5 × 7",
+        "2² × 5 × 7",
+        "2³ × 5 × 7",
+        "4 × 5 × 7"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "140 = 2 × 70 = 2 × 2 × 35 = 2² × 5 × 7। (4 अभाज्य नहीं है।)",
+      "explanation": "140 = 2 × 70 = 2 × 2 × 35 = 2² × 5 × 7। (4 अभाज्य नहीं है।)",
+      "explanationEn": "140 = 2 × 70 = 2 × 2 × 35 = 2² × 5 × 7. Note that 4 is composite, not prime."
+    },
+    {
+      "id": "mathematics10-ch1-m3",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "mathematics10-1-t1",
+      "subTopicId": "mathematics10-1-t1-s2",
+      "topicCode": "1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "conceptual",
+      "q": "सबसे छोटी अभाज्य संख्या और सबसे छोटी भाज्य संख्या का HCF और LCM क्रमशः हैं:",
+      "question": "सबसे छोटी अभाज्य संख्या और सबसे छोटी भाज्य संख्या का HCF और LCM क्रमशः हैं:",
+      "questionEn": "The HCF and LCM of the smallest prime number and the smallest composite number are respectively:",
+      "options": [
+        "2, 8",
+        "1, 4",
+        "2, 4",
+        "1, 2"
+      ],
+      "optionsEn": [
+        "2, 8",
+        "1, 4",
+        "2, 4",
+        "1, 2"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "सबसे छोटी अभाज्य = 2 और सबसे छोटी भाज्य = 4। इसलिए HCF(2, 4) = 2 और LCM(2, 4) = 4।",
+      "explanation": "सबसे छोटी अभाज्य = 2 और सबसे छोटी भाज्य = 4। इसलिए HCF(2, 4) = 2 और LCM(2, 4) = 4।",
+      "explanationEn": "Smallest prime is 2 and smallest composite is 4. Thus HCF(2, 4) = 2 and LCM(2, 4) = 4."
+    },
+    {
+      "id": "mathematics10-ch1-m4",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "mathematics10-1-t1",
+      "subTopicId": "mathematics10-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "यदि HCF(306, 657) = 9 है, तो LCM(306, 657) का मान होगा:",
+      "question": "यदि HCF(306, 657) = 9 है, तो LCM(306, 657) का मान होगा:",
+      "questionEn": "If HCF(306, 657) = 9, then LCM(306, 657) equals:",
+      "options": [
+        "20338",
+        "22383",
+        "23238",
+        "22338"
+      ],
+      "optionsEn": [
+        "20338",
+        "22383",
+        "23238",
+        "22338"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "LCM = (306 × 657) / 9 = 34 × 657 = 22338।",
+      "explanation": "LCM = (306 × 657) / 9 = 34 × 657 = 22338।",
+      "explanationEn": "LCM = (306 × 657) / 9 = 34 × 657 = 22338."
+    },
+    {
+      "id": "mathematics10-ch1-m5",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "mathematics10-1-t1",
+      "subTopicId": "mathematics10-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "numerical",
+      "q": "परिमेय संख्या 14587 / 1250 का दशमलव प्रसार कितने दशमलव स्थानों के बाद समाप्त होगा?",
+      "question": "परिमेय संख्या 14587 / 1250 का दशमलव प्रसार कितने दशमलव स्थानों के बाद समाप्त होगा?",
+      "questionEn": "After how many decimal places will the decimal expansion of 14587 / 1250 terminate?",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "1"
+      ],
+      "optionsEn": [
+        "4",
+        "2",
+        "3",
+        "1"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "1250 = 2 × 5⁴। अधिकतम घात max(1, 4) = 4 है, अतः प्रसार 4 दशमलव स्थानों के बाद सांत होगा।",
+      "explanation": "1250 = 2 × 5⁴। अधिकतम घात max(1, 4) = 4 है, अतः प्रसार 4 दशमलव स्थानों के बाद सांत होगा।",
+      "explanationEn": "1250 = 2¹ × 5⁴. Since max(1, 4) = 4, it terminates after 4 decimal places."
+    },
+    {
+      "id": "mathematics10-ch1-m6",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "mathematics10-1-t2",
+      "subTopicId": "mathematics10-1-t2-s2",
+      "topicCode": "1.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "conceptual",
+      "q": "निम्नलिखित में से किस परिमेय संख्या का दशमलव प्रसार सांत (terminating) है?",
+      "question": "निम्नलिखित में से किस परिमेय संख्या का दशमलव प्रसार सांत (terminating) है?",
+      "questionEn": "Which of the following rational numbers has a terminating decimal expansion?",
+      "options": [
+        "29/343",
+        "6/15",
+        "17/210",
+        "1/3"
+      ],
+      "optionsEn": [
+        "29/343",
+        "6/15",
+        "17/210",
+        "1/3"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "सरल करने पर 6/15 = 2/5 = 0.4, जिसका हर 5¹ है। इसलिए यह सांत है। (बाकी के हरों में 3 या 7 हैं।)",
+      "explanation": "सरल करने पर 6/15 = 2/5 = 0.4, जिसका हर 5¹ है। इसलिए यह सांत है। (बाकी के हरों में 3 या 7 हैं।)",
+      "explanationEn": "Simplifying gives 6/15 = 2/5 = 0.4, with denominator 5¹. Hence it terminates."
+    },
+    {
+      "id": "mathematics10-ch1-m7",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "mathematics10-1-t1",
+      "subTopicId": "mathematics10-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "conceptual",
+      "q": "π और 22/7 के विषय में सही कथन कौन-सा है?",
+      "question": "π और 22/7 के विषय में सही कथन कौन-सा है?",
+      "questionEn": "Which statement is TRUE about π and 22/7?",
+      "options": [
+        "दोनों परिमेय हैं",
+        "दोनों अपरिमेय हैं",
+        "π अपरिमेय है और 22/7 परिमेय है",
+        "π परिमेय है और 22/7 अपरिमेय है"
+      ],
+      "optionsEn": [
+        "Both are rational",
+        "Both are irrational",
+        "π is irrational and 22/7 is rational",
+        "π is rational and 22/7 is irrational"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "π एक अपरिमेय संख्या है जबकि 22/7 दो पूर्णांकों का अनुपात होने से परिमेय संख्या है।",
+      "explanation": "π एक अपरिमेय संख्या है जबकि 22/7 दो पूर्णांकों का अनुपात होने से परिमेय संख्या है।",
+      "explanationEn": "π is irrational, while 22/7 is a ratio of two integers and therefore rational."
+    },
+    {
+      "id": "mathematics10-ch1-m8",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "mathematics10-1-t1",
+      "subTopicId": "mathematics10-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "96 और 404 का HCF कितना है?",
+      "question": "96 और 404 का HCF कितना है?",
+      "questionEn": "What is the HCF of 96 and 404?",
+      "options": [
+        "2",
+        "12",
+        "8",
+        "4"
+      ],
+      "optionsEn": [
+        "2",
+        "12",
+        "8",
+        "4"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "96 = 2⁵ × 3 और 404 = 2² × 101। उभयनिष्ठ गुणनखंड की न्यूनतम घात 2² = 4 है।",
+      "explanation": "96 = 2⁵ × 3 और 404 = 2² × 101। उभयनिष्ठ गुणनखंड की न्यूनतम घात 2² = 4 है।",
+      "explanationEn": "96 = 2⁵ × 3 and 404 = 2² × 101. Smallest common prime power is 2² = 4."
+    },
+    {
+      "id": "mathematics10-ch1-m9",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "mathematics10-1-t2",
+      "subTopicId": "mathematics10-1-t2-s3",
+      "topicCode": "1.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "संख्या 7 × 11 × 13 + 13 कैसी संख्या है?",
+      "question": "संख्या 7 × 11 × 13 + 13 कैसी संख्या है?",
+      "questionEn": "The number 7 × 11 × 13 + 13 is:",
+      "options": [
+        "भाज्य संख्या",
+        "अभाज्य संख्या",
+        "अपरिमेय संख्या",
+        "ऋणात्मक पूर्णांक"
+      ],
+      "optionsEn": [
+        "A composite number",
+        "A prime number",
+        "An irrational number",
+        "A negative integer"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "7×11×13 + 13 = 13(77 + 1) = 13 × 78 = 1014, जिसके 2 से अधिक गुणनखंड हैं। अतः यह भाज्य है।",
+      "explanation": "7×11×13 + 13 = 13(77 + 1) = 13 × 78 = 1014, जिसके 2 से अधिक गुणनखंड हैं। अतः यह भाज्य है।",
+      "explanationEn": "Factoring out 13 gives 13(77 + 1) = 13 × 78, which has more than two factors, so it is composite."
+    },
+    {
+      "id": "mathematics10-ch1-m10",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "mathematics10-1-t1",
+      "subTopicId": "mathematics10-1-t1-s1",
+      "topicCode": "1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "conceptual",
+      "q": "किन्हीं दो क्रमिक सम संख्याओं का HCF सदैव होता है:",
+      "question": "किन्हीं दो क्रमिक सम संख्याओं का HCF सदैव होता है:",
+      "questionEn": "The HCF of any two consecutive even numbers is always:",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "0"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "4",
+        "0"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "उदाहरण: (2, 4), (4, 6), (8, 10) — हर जोड़े का HCF सदैव 2 होता है।",
+      "explanation": "उदाहरण: (2, 4), (4, 6), (8, 10) — हर जोड़े का HCF सदैव 2 होता है।",
+      "explanationEn": "Examples: (2, 4), (4, 6), (8, 10) all have HCF = 2."
+    },
+    {
+      "id": "mathematics10-ch1-m11",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "mathematics10-1-t1",
+      "subTopicId": "mathematics10-1-t1-s1",
+      "topicCode": "1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): संख्या 6ⁿ (जहाँ n ∈ ℕ) कभी भी अंक 0 पर समाप्त नहीं हो सकती। तर्क (R): 0 पर समाप्त होने के लिए अभाज्य गुणनखंडन में 2 और 5 दोनों होना अनिवार्य है।",
+      "question": "अभिकथन (A): संख्या 6ⁿ (जहाँ n ∈ ℕ) कभी भी अंक 0 पर समाप्त नहीं हो सकती। तर्क (R): 0 पर समाप्त होने के लिए अभाज्य गुणनखंडन में 2 और 5 दोनों होना अनिवार्य है।",
+      "questionEn": "Assertion (A): 6ⁿ (n ∈ ℕ) can never end with digit 0. Reason (R): A number ending in 0 must have both 2 and 5 in its prime factorisation.",
+      "options": [
+        "A और R दोनों सत्य हैं, R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं, R सही व्याख्या नहीं है",
+        "A सत्य है, R असत्य है",
+        "A असत्य है, R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "6ⁿ = 2ⁿ × 3ⁿ में अभाज्य गुणनखंड 5 नहीं है, इसलिए यह कभी 10 से विभाज्य नहीं होगा।",
+      "explanation": "6ⁿ = 2ⁿ × 3ⁿ में अभाज्य गुणनखंड 5 नहीं है, इसलिए यह कभी 10 से विभाज्य नहीं होगा।",
+      "explanationEn": "6ⁿ = 2ⁿ × 3ⁿ lacks prime factor 5, so it can never be divisible by 10. R correctly explains A."
+    },
+    {
+      "id": "mathematics10-ch1-m12",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "mathematics10-1-t2",
+      "subTopicId": "mathematics10-1-t2-s3",
+      "topicCode": "1.2",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): √2 + √3 एक परिमेय संख्या है। तर्क (R): दो अपरिमेय संख्याओं का योग सदैव अपरिमेय होता है।",
+      "question": "अभिकथन (A): √2 + √3 एक परिमेय संख्या है। तर्क (R): दो अपरिमेय संख्याओं का योग सदैव अपरिमेय होता है।",
+      "questionEn": "Assertion (A): √2 + √3 is a rational number. Reason (R): The sum of two irrational numbers is always irrational.",
+      "options": [
+        "A और R दोनों सत्य हैं, R सही व्याख्या है",
+        "A और R दोनों सत्य हैं, R सही व्याख्या नहीं है",
+        "A सत्य है, R असत्य है",
+        "A और R दोनों असत्य हैं"
+      ],
+      "optionsEn": [
+        "Both A and R are true, R explains A",
+        "Both A and R are true, R does not explain A",
+        "A is true, R is false",
+        "Both A and R are false"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "√2 + √3 अपरिमेय है (A असत्य)। साथ ही √2 + (−√2) = 0 परिमेय है, अतः योग सदैव अपरिमेय नहीं होता (R असत्य)।",
+      "explanation": "√2 + √3 अपरिमेय है (A असत्य)। साथ ही √2 + (−√2) = 0 परिमेय है, अतः योग सदैव अपरिमेय नहीं होता (R असत्य)।",
+      "explanationEn": "√2 + √3 is irrational (A false), and √2 + (−√2) = 0 is rational, so the sum isn't always irrational (R false)."
+    },
+    {
+      "id": "mathematics10-ch1-m13",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "mathematics10-1-t1",
+      "subTopicId": "mathematics10-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "case-based",
+      "q": "एक वृत्ताकार पथ के एक चक्कर में सोनिया को 18 मिनट और रवि को 12 मिनट लगते हैं। यदि दोनों एक साथ शुरू करें, तो कितने मिनट बाद वे फिर प्रारंभिक स्थान पर मिलेंगे?",
+      "question": "एक वृत्ताकार पथ के एक चक्कर में सोनिया को 18 मिनट और रवि को 12 मिनट लगते हैं। यदि दोनों एक साथ शुरू करें, तो कितने मिनट बाद वे फिर प्रारंभिक स्थान पर मिलेंगे?",
+      "questionEn": "Sonia takes 18 minutes and Ravi takes 12 minutes to drive one round of a circular field. If they start together, after how many minutes will they meet again at the starting point?",
+      "options": [
+        "36 मिनट",
+        "24 मिनट",
+        "6 मिनट",
+        "72 मिनट"
+      ],
+      "optionsEn": [
+        "36 minutes",
+        "24 minutes",
+        "6 minutes",
+        "72 minutes"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "दोनों LCM(18, 12) समय बाद मिलेंगे। 18 = 2 × 3², 12 = 2² × 3 ⇒ LCM = 2² × 3² = 36 मिनट।",
+      "explanation": "दोनों LCM(18, 12) समय बाद मिलेंगे। 18 = 2 × 3², 12 = 2² × 3 ⇒ LCM = 2² × 3² = 36 मिनट।",
+      "explanationEn": "They meet after LCM(18, 12) minutes. 18 = 2×3², 12 = 2²×3 ⇒ LCM = 4×9 = 36 minutes."
+    },
+    {
+      "id": "mathematics10-ch1-m14",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "mathematics10-1-t1",
+      "subTopicId": "mathematics10-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "156 को अभाज्य गुणनखंडों के गुणनफल के रूप में लिखने पर 2 और 3 की घातों का योगफल होगा:",
+      "question": "156 को अभाज्य गुणनखंडों के गुणनफल के रूप में लिखने पर 2 और 3 की घातों का योगफल होगा:",
+      "questionEn": "When 156 is expressed as a product of primes, the sum of the exponents of 2 and 3 is:",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "optionsEn": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "156 = 2² × 3¹ × 13¹। 2 की घात (2) + 3 की घात (1) = 3।",
+      "explanation": "156 = 2² × 3¹ × 13¹। 2 की घात (2) + 3 की घात (1) = 3।",
+      "explanationEn": "156 = 2² × 3¹ × 13¹. Sum of exponents of 2 and 3 is 2 + 1 = 3."
+    },
+    {
+      "id": "mathematics10-ch1-m15",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "mathematics10-1-t2",
+      "subTopicId": "mathematics10-1-t2-s2",
+      "topicCode": "1.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "conceptual",
+      "q": "दो परिमेय संख्याओं के बीच कितनी परिमेय संख्याएँ हो सकती हैं?",
+      "question": "दो परिमेय संख्याओं के बीच कितनी परिमेय संख्याएँ हो सकती हैं?",
+      "questionEn": "How many rational numbers lie between any two distinct rational numbers?",
+      "options": [
+        "केवल एक",
+        "दो",
+        "अनंत (Infinitely many)",
+        "सीमित"
+      ],
+      "optionsEn": [
+        "Only one",
+        "Two",
+        "Infinitely many",
+        "Finite"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "परिमेय संख्याओं के घनत्व गुण (density property) के कारण किन्हीं दो भिन्न परिमेय संख्याओं के बीच अनंत परिमेय संख्याएँ होती हैं।",
+      "explanation": "परिमेय संख्याओं के घनत्व गुण (density property) के कारण किन्हीं दो भिन्न परिमेय संख्याओं के बीच अनंत परिमेय संख्याएँ होती हैं।",
+      "explanationEn": "By the density property, there are infinitely many rational numbers between any two distinct rationals."
+    },
+    {
+      "id": "mathematics10-ch1-m16",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "mathematics10-1-t1",
+      "subTopicId": "mathematics10-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "numerical",
+      "q": "वह सबसे बड़ी संख्या कौन-सी है जो 70 और 125 को विभाजित करने पर क्रमशः 5 और 8 शेषफल देती है?",
+      "question": "वह सबसे बड़ी संख्या कौन-सी है जो 70 और 125 को विभाजित करने पर क्रमशः 5 और 8 शेषफल देती है?",
+      "questionEn": "The largest number which divides 70 and 125, leaving remainders 5 and 8 respectively, is:",
+      "options": [
+        "1750",
+        "65",
+        "875",
+        "13"
+      ],
+      "optionsEn": [
+        "1750",
+        "65",
+        "875",
+        "13"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "अभीष्ट संख्या = HCF(70−5, 125−8) = HCF(65, 117)। 65 = 5×13, 117 = 3²×13 ⇒ HCF = 13।",
+      "explanation": "अभीष्ट संख्या = HCF(70−5, 125−8) = HCF(65, 117)। 65 = 5×13, 117 = 3²×13 ⇒ HCF = 13।",
+      "explanationEn": "Required number = HCF(70−5, 125−8) = HCF(65, 117). 65 = 5×13, 117 = 9×13 ⇒ HCF = 13."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "mathematics10-ch1-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "अभाज्य गुणनखंडन विधि से 6, 72 और 120 का HCF और LCM ज्ञात कीजिए।",
+      "questionEn": "Find the HCF and LCM of 6, 72, and 120 using the prime factorisation method.",
+      "answerPoints": [
+        "6 = 2¹ × 3¹,  72 = 2³ × 3²,  120 = 2³ × 3¹ × 5¹",
+        "HCF = उभयनिष्ठ अभाज्य गुणनखंडों की सबसे छोटी घात = 2¹ × 3¹ = 6",
+        "LCM = सभी अभाज्य गुणनखंडों की सबसे बड़ी घात = 2³ × 3² × 5¹ = 8 × 9 × 5 = 360"
+      ],
+      "answerPointsEn": [
+        "6 = 2¹ × 3¹,  72 = 2³ × 3²,  120 = 2³ × 3¹ × 5¹",
+        "HCF = product of smallest powers of common primes = 2¹ × 3¹ = 6",
+        "LCM = product of greatest powers of all primes = 2³ × 3² × 5¹ = 8 × 9 × 5 = 360"
+      ],
+      "topicId": "mathematics10-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "mathematics10-1-t1-s4"
+    },
+    {
+      "id": "mathematics10-ch1-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "सिद्ध कीजिए कि 5 − √3 एक अपरिमेय संख्या है (दिया है: √3 अपरिमेय है)।",
+      "questionEn": "Prove that 5 − √3 is irrational (given that √3 is irrational).",
+      "answerPoints": [
+        "माना विपरीत है कि 5 − √3 एक परिमेय संख्या है, तो सह-अभाज्य पूर्णांक a, b (b ≠ 0) के लिए 5 − √3 = a/b।",
+        "पुनर्व्यवस्थित करने पर: √3 = 5 − a/b = (5b − a)/b।",
+        "चूँकि (5b − a)/b परिमेय है, अतः √3 परिमेय होगा — जो इस तथ्य का विरोधाभास है कि √3 अपरिमेय है।",
+        "अतः 5 − √3 एक अपरिमेय संख्या है।"
+      ],
+      "answerPointsEn": [
+        "Assume to the contrary that 5 − √3 is rational; write 5 − √3 = a/b for co-prime integers a, b (b ≠ 0).",
+        "Rearranging gives √3 = 5 − a/b = (5b − a)/b.",
+        "Since (5b − a)/b is rational, √3 would be rational, contradicting the given fact that √3 is irrational.",
+        "Hence, 5 − √3 is irrational."
+      ],
+      "topicId": "mathematics10-1-t2",
+      "topicCode": "1.2",
+      "subTopicId": "mathematics10-1-t2-s3"
+    },
+    {
+      "id": "mathematics10-ch1-s3",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "जाँच कीजिए कि क्या किसी प्राकृत संख्या n के लिए संख्या 4ⁿ अंक 0 पर समाप्त हो सकती है?",
+      "questionEn": "Check whether 4ⁿ can end with the digit 0 for any natural number n.",
+      "answerPoints": [
+        "अंक 0 पर समाप्त होने के लिए संख्या का 10 (= 2 × 5) से विभाज्य होना आवश्यक है।",
+        "4ⁿ = (2²)ⁿ = 2²ⁿ का एकमात्र अभाज्य गुणनखंड 2 है; इसमें 5 नहीं है।",
+        "अंकगणित की आधारभूत प्रमेय के अनुसार कोई अन्य अभाज्य गुणनखंड नहीं हो सकता, अतः 4ⁿ कभी 0 पर समाप्त नहीं होगा।"
+      ],
+      "answerPointsEn": [
+        "To end in 0, a number must be divisible by 10 = 2 × 5.",
+        "4ⁿ = (2²)ⁿ = 2²ⁿ has only 2 as a prime factor; 5 does not appear.",
+        "By uniqueness in the Fundamental Theorem of Arithmetic, 4ⁿ can never end with digit 0."
+      ]
+    },
+    {
+      "id": "mathematics10-ch1-s4",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "यूक्लिड विभाजन एल्गोरिथ्म से 135 और 225 का HCF ज्ञात कीजिए।",
+      "questionEn": "Use Euclid's division algorithm to find the HCF of 135 and 225.",
+      "answerPoints": [
+        "चरण 1: 225 = 135 × 1 + 90 (शेषफल 90 ≠ 0)",
+        "चरण 2: 135 = 90 × 1 + 45 (शेषफल 45 ≠ 0)",
+        "चरण 3: 90 = 45 × 2 + 0 (शेषफल 0)",
+        "चूँकि अंतिम भाजक 45 है, अतः HCF(135, 225) = 45।"
+      ],
+      "answerPointsEn": [
+        "Step 1: 225 = 135 × 1 + 90 (remainder 90 ≠ 0)",
+        "Step 2: 135 = 90 × 1 + 45 (remainder 45 ≠ 0)",
+        "Step 3: 90 = 45 × 2 + 0 (remainder 0)",
+        "The divisor at this stage is 45, so HCF(135, 225) = 45."
+      ],
+      "topicId": "mathematics10-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "mathematics10-1-t1-s3"
+    },
+    {
+      "id": "mathematics10-ch1-s5",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 17/8 और 64/455 में से किसका दशमलव प्रसार सांत है और क्यों?",
+      "questionEn": "Without long division, state which of 17/8 and 64/455 has a terminating decimal expansion and why.",
+      "answerPoints": [
+        "17/8 में हर 8 = 2³ = 2³ × 5⁰ है, जो 2ⁿ × 5ᵐ रूप का है ⇒ दशमलव प्रसार सांत (2.125) है।",
+        "64/455 सरलतम रूप में है तथा हर 455 = 5 × 7 × 13 में 7 और 13 भी हैं।",
+        "चूँकि हर 2ⁿ × 5ᵐ रूप का नहीं है, अतः 64/455 का दशमलव प्रसार असांत आवर्ती है।"
+      ],
+      "answerPointsEn": [
+        "In 17/8, denominator 8 = 2³ × 5⁰ is of the form 2ⁿ × 5ᵐ ⇒ terminating (2.125).",
+        "64/455 is in lowest terms and denominator 455 = 5 × 7 × 13 contains primes 7 and 13.",
+        "Since it is not of the form 2ⁿ × 5ᵐ, 64/455 is non-terminating repeating."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "mathematics10-ch1-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "सिद्ध कीजिए कि √2 एक अपरिमेय संख्या है। (पूर्ण विरोधाभास विधि द्वारा)",
+      "questionEn": "Prove that √2 is an irrational number using the method of contradiction.",
+      "answerPoints": [
+        "[1 अंक] मान लीजिए √2 परिमेय है। तब सह-अभाज्य पूर्णांक a, b (b ≠ 0) के लिए √2 = a/b।",
+        "[1 अंक] दोनों पक्षों का वर्ग करने पर: 2 = a²/b² ⇒ a² = 2b²।",
+        "[1 अंक] अतः 2, a² को विभाजित करता है। प्रमेय 1.3 के अनुसार 2, a को भी विभाजित करेगा। माना a = 2c (c कोई पूर्णांक)।",
+        "[1 अंक] a = 2c रखने पर: (2c)² = 2b² ⇒ 4c² = 2b² ⇒ b² = 2c²। अतः 2, b को भी विभाजित करता है।",
+        "[1 अंक] इस प्रकार a और b का उभयनिष्ठ गुणनखंड 2 है, जो हमारी इस मान्यता का विरोधाभास है कि a, b सह-अभाज्य हैं। अतः √2 अपरिमेय है।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Assume √2 is rational; write √2 = a/b where a, b are co-prime integers and b ≠ 0.",
+        "[1 mark] Squaring both sides: 2 = a²/b² ⇒ a² = 2b².",
+        "[1 mark] Thus 2 divides a², so by Theorem 1.3, 2 divides a. Let a = 2c for some integer c.",
+        "[1 mark] Substituting: 4c² = 2b² ⇒ b² = 2c², so 2 also divides b.",
+        "[1 mark] Hence 2 is a common factor of a and b, contradicting co-primality. Therefore √2 is irrational."
+      ],
+      "topicId": "mathematics10-1-t2",
+      "topicCode": "1.2",
+      "subTopicId": "mathematics10-1-t2-s3"
+    },
+    {
+      "id": "mathematics10-ch1-l2",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "दो संख्याओं 510 और 92 के HCF व LCM अभाज्य गुणनखंडन से ज्ञात कीजिए तथा सिद्ध कीजिए कि तीन संख्याओं 6, 72, 120 के लिए HCF × LCM ≠ 6 × 72 × 120 होता है।",
+      "questionEn": "Find HCF and LCM of 510 and 92 by prime factorisation and verify HCF × LCM = product. Also show that for 6, 72, 120, HCF × LCM ≠ 6 × 72 × 120.",
+      "answerPoints": [
+        "[1 अंक] 510 = 2 × 3 × 5 × 17 तथा 92 = 2² × 23।",
+        "[1 अंक] HCF(510, 92) = 2; LCM(510, 92) = 2² × 3 × 5 × 17 × 23 = 23460।",
+        "[1 अंक] सत्यापन: HCF × LCM = 2 × 23460 = 46920 तथा 510 × 92 = 46920 (समान ✓)।",
+        "[1 अंक] 6 = 2×3, 72 = 2³×3², 120 = 2³×3×5 ⇒ HCF = 6, LCM = 360।",
+        "[1 अंक] HCF × LCM = 6 × 360 = 2160, जबकि 6 × 72 × 120 = 51840। स्पष्टतः 2160 ≠ 51840।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] 510 = 2 × 3 × 5 × 17 and 92 = 2² × 23.",
+        "[1 mark] HCF(510, 92) = 2; LCM(510, 92) = 2² × 3 × 5 × 17 × 23 = 23460.",
+        "[1 mark] Verify: HCF × LCM = 2 × 23460 = 46920 = 510 × 92 (matches ✓).",
+        "[1 mark] For 6, 72, 120: HCF = 6 and LCM = 360.",
+        "[1 mark] HCF × LCM = 6 × 360 = 2160, whereas 6 × 72 × 120 = 51840. Clearly 2160 ≠ 51840."
+      ],
+      "topicId": "mathematics10-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "mathematics10-1-t1-s4"
+    },
+    {
+      "id": "mathematics10-ch1-l3",
+      "year": "Practice",
+      "marks": 5,
+      "difficulty": "hard",
+      "source": "practice",
+      "question": "एक संगोष्ठी में हिंदी, अंग्रेजी और गणित में भाग लेने वाले प्रतिभागियों की संख्या क्रमशः 60, 84 और 108 है। यदि प्रत्येक कमरे में बराबर संख्या में एक ही विषय के प्रतिभागी बैठाए जाएँ, तो आवश्यक कमरों की न्यूनतम संख्या ज्ञात कीजिए।",
+      "questionEn": "In a seminar, the number of participants in Hindi, English, and Mathematics are 60, 84, and 108 respectively. Find the minimum number of rooms required if the same number of participants of the same subject are seated in each room.",
+      "answerPoints": [
+        "[1 अंक] कमरों की संख्या न्यूनतम करने के लिए प्रत्येक कमरे में प्रतिभागियों की संख्या अधिकतम होनी चाहिए = HCF(60, 84, 108)।",
+        "[1 अंक] अभाज्य गुणनखंडन: 60 = 2² × 3 × 5,  84 = 2² × 3 × 7,  108 = 2² × 3³।",
+        "[1 अंक] HCF(60, 84, 108) = 2² × 3 = 12 (प्रत्येक कमरे में 12 प्रतिभागी)।",
+        "[1 अंक] विषयवार कमरे: हिंदी = 60/12 = 5, अंग्रेजी = 84/12 = 7, गणित = 108/12 = 9।",
+        "[1 अंक] कुल न्यूनतम कमरों की संख्या = 5 + 7 + 9 = 21 कमरे।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] To minimise rooms, each room must hold the maximum equal number = HCF(60, 84, 108).",
+        "[1 mark] Prime factorisation: 60 = 2² × 3 × 5,  84 = 2² × 3 × 7,  108 = 2² × 3³.",
+        "[1 mark] HCF = 2² × 3 = 12 participants per room.",
+        "[1 mark] Rooms per subject: Hindi = 60/12 = 5, English = 84/12 = 7, Maths = 108/12 = 9.",
+        "[1 mark] Total minimum rooms = 5 + 7 + 9 = 21 rooms."
+      ]
+    }
+  ],
+  "fullNotesHtml": "<div class=\"notes-enriched\">\n<h2>अध्याय 1: वास्तविक संख्याएँ (Real Numbers)</h2>\n<p class=\"lead\"><strong>BSEB परीक्षा भार:</strong> 3 अंक (प्रायः 1–2 वस्तुनिष्ठ + 1 लघु उत्तरीय या सिद्ध करने वाला प्रश्न)। यह अध्याय संख्या पद्धति की आधारशिला है और अंकगणित की आधारभूत प्रमेय, HCF-LCM संबंध, अपरिमेयता प्रमाण तथा दशमलव प्रसार की समझ पर केंद्रित है।</p>\n\n<h3>1. वास्तविक संख्याओं का वर्गीकरण</h3>\n<p>वास्तविक संख्याएँ (ℝ) वे सभी संख्याएँ हैं जिन्हें संख्या रेखा पर निरूपित किया जा सकता है। इनमें दो मुख्य परिवार होते हैं: <strong>परिमेय संख्याएँ (ℚ)</strong> जिन्हें <code>p/q</code> (जहाँ p, q ∈ ℤ और q ≠ 0) के रूप में लिखा जा सकता है, तथा <strong>अपरिमेय संख्याएँ</strong> जिन्हें <code>p/q</code> के रूप में नहीं लिखा जा सकता (जैसे √2, √3, √5, π, 0.1010010001…)।</p>\n<ul>\n  <li><strong>प्राकृत संख्याएँ (ℕ):</strong> 1, 2, 3, 4, …</li>\n  <li><strong>पूर्ण संख्याएँ (W):</strong> 0, 1, 2, 3, …</li>\n  <li><strong>पूर्णांक (ℤ):</strong> …, −3, −2, −1, 0, 1, 2, 3, …</li>\n  <li><strong>अभाज्य संख्या (Prime Number):</strong> 1 से बड़ी वह संख्या जिसके केवल दो धनात्मक गुणनखंड हों — 1 और स्वयं वह संख्या (2, 3, 5, 7, 11, 13, …)। <strong>2 एकमात्र सम अभाज्य संख्या है।</strong></li>\n  <li><strong>भाज्य संख्या (Composite Number):</strong> 1 से बड़ी वह संख्या जिसके दो से अधिक गुणनखंड हों (4, 6, 8, 9, 10, 12, …)। सबसे छोटी भाज्य संख्या <strong>4</strong> है और सबसे छोटी विषम भाज्य संख्या <strong>9</strong> है।</li>\n  <li><strong>सह-अभाज्य संख्याएँ (Co-prime):</strong> दो संख्याएँ जिनका HCF = 1 हो, जैसे (8, 15) या (9, 25)। ध्यान दें: सह-अभाज्य होने के लिए दोनों का अभाज्य होना आवश्यक नहीं है।</li>\n  <li>संख्या <strong>1</strong> न तो अभाज्य है और न ही भाज्य।</li>\n</ul>\n\n<h3>2. यूक्लिड विभाजन प्रमेयिका एवं एल्गोरिथ्म</h3>\n<div class=\"formula-box\">\n  <p><strong>यूक्लिड विभाजन प्रमेयिका:</strong> दो धनात्मक पूर्णांक <code>a</code> और <code>b</code> दिए होने पर ऐसी अद्वितीय पूर्ण संख्याएँ <code>q</code> और <code>r</code> विद्यमान हैं कि:</p>\n  <p><strong>a = bq + r, जहाँ 0 ≤ r &lt; b</strong></p>\n  <p>यहाँ <code>a</code> भाज्य, <code>b</code> भाजक, <code>q</code> भागफल और <code>r</code> शेषफल है।</p>\n</div>\n<p>यूक्लिड विभाजन एल्गोरिथ्म इसी प्रमेयिका का क्रमिक प्रयोग है जिससे दो धनात्मक पूर्णांकों का HCF निकाला जाता है। जब शेषफल <code>r = 0</code> हो जाता है, उस चरण का भाजक <code>b</code> ही अभीष्ट HCF होता है।</p>\n\n<h3>3. अंकगणित की आधारभूत प्रमेय (Fundamental Theorem of Arithmetic)</h3>\n<div class=\"formula-box\">\n  <p><strong>प्रमेय:</strong> प्रत्येक भाज्य संख्या को अभाज्य संख्याओं के एक गुणनफल के रूप में व्यक्त (गुणनखंडित) किया जा सकता है, तथा यह गुणनखंडन अभाज्य गुणनखंडों के आने वाले क्रम के बिना <strong>अद्वितीय</strong> होता है।</p>\n</div>\n<p>किसी भी दो धनात्मक पूर्णांकों <code>a</code> और <code>b</code> के लिए:</p>\n<ul>\n  <li><strong>HCF(a, b)</strong> = उभयनिष्ठ अभाज्य गुणनखंडों की सबसे <strong>छोटी घातों</strong> का गुणनफल।</li>\n  <li><strong>LCM(a, b)</strong> = शामिल प्रत्येक अभाज्य गुणनखंड की सबसे <strong>बड़ी घातों</strong> का गुणनफल।</li>\n  <li><strong>मुख्य संबंध सूत्र:</strong> <code>HCF(a, b) × LCM(a, b) = a × b</code> <em>(चेतावनी: यह सूत्र केवल दो संख्याओं के लिए सत्य है, तीन संख्याओं के लिए सामान्यतः सत्य नहीं होता!)</em></li>\n</ul>\n\n<div class=\"diagram-box\">\n  <h4>आरेख 1.1: संख्या 360 का अभाज्य गुणनखंडन वृक्ष (Factor Tree)</h4>\n  <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 290\" role=\"img\" aria-label=\"Prime Factorization Tree of 360\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g stroke=\"currentColor\" stroke-width=\"2\" stroke-opacity=\"0.55\">\n    <line x1=\"300\" y1=\"54\" x2=\"180\" y2=\"106\"/>\n    <line x1=\"300\" y1=\"54\" x2=\"420\" y2=\"106\"/>\n    <line x1=\"180\" y1=\"138\" x2=\"100\" y2=\"190\"/>\n    <line x1=\"180\" y1=\"138\" x2=\"250\" y2=\"190\"/>\n    <line x1=\"420\" y1=\"138\" x2=\"350\" y2=\"190\"/>\n    <line x1=\"420\" y1=\"138\" x2=\"500\" y2=\"190\"/>\n    <line x1=\"250\" y1=\"222\" x2=\"205\" y2=\"258\"/>\n    <line x1=\"250\" y1=\"222\" x2=\"295\" y2=\"258\"/>\n    <line x1=\"500\" y1=\"222\" x2=\"455\" y2=\"258\"/>\n    <line x1=\"500\" y1=\"222\" x2=\"545\" y2=\"258\"/>\n  </g>\n  <rect x=\"260\" y=\"18\" width=\"80\" height=\"36\" rx=\"10\" fill=\"rgba(37,99,235,0.18)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"300\" y=\"42\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"currentColor\">360</text>\n  <rect x=\"145\" y=\"106\" width=\"70\" height=\"32\" rx=\"8\" fill=\"rgba(124,58,237,0.14)\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/>\n  <text x=\"180\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">8</text>\n  <rect x=\"385\" y=\"106\" width=\"70\" height=\"32\" rx=\"8\" fill=\"rgba(124,58,237,0.14)\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/>\n  <text x=\"420\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">45</text>\n  <circle cx=\"100\" cy=\"206\" r=\"18\" fill=\"rgba(13,148,136,0.2)\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <text x=\"100\" y=\"211\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0d9488\">2</text>\n  <rect x=\"220\" y=\"190\" width=\"60\" height=\"32\" rx=\"8\" fill=\"rgba(124,58,237,0.14)\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/>\n  <text x=\"250\" y=\"212\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">4</text>\n  <circle cx=\"350\" cy=\"206\" r=\"18\" fill=\"rgba(13,148,136,0.2)\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <text x=\"350\" y=\"211\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0d9488\">5</text>\n  <rect x=\"470\" y=\"190\" width=\"60\" height=\"32\" rx=\"8\" fill=\"rgba(124,58,237,0.14)\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/>\n  <text x=\"500\" y=\"212\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">9</text>\n  <circle cx=\"205\" cy=\"264\" r=\"16\" fill=\"rgba(13,148,136,0.2)\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <text x=\"205\" y=\"269\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0d9488\">2</text>\n  <circle cx=\"295\" cy=\"264\" r=\"16\" fill=\"rgba(13,148,136,0.2)\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <text x=\"295\" y=\"269\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0d9488\">2</text>\n  <circle cx=\"455\" cy=\"264\" r=\"16\" fill=\"rgba(13,148,136,0.2)\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <text x=\"455\" y=\"269\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0d9488\">3</text>\n  <circle cx=\"545\" cy=\"264\" r=\"16\" fill=\"rgba(13,148,136,0.2)\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <text x=\"545\" y=\"269\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0d9488\">3</text>\n  <text x=\"20\" y=\"282\" font-size=\"12\" fill=\"currentColor\" opacity=\"0.85\">360 = 2³ × 3² × 5</text>\n</svg>\n  <p class=\"caption\">हरे वृत्त अभाज्य गुणनखंड दर्शाते हैं: 360 = 2 × 2 × 2 × 3 × 3 × 5 = 2³ × 3² × 5।</p>\n</div>\n\n<h3>4. अपरिमेयता सिद्ध करने की प्रमेय (विरोधाभास विधि)</h3>\n<p><strong>प्रमेय 1.3:</strong> मान लीजिए <code>p</code> एक अभाज्य संख्या है। यदि <code>p</code>, संख्या <code>a²</code> को विभाजित करती है, तो <code>p</code>, <code>a</code> को भी विभाजित करेगी (जहाँ <code>a</code> एक धनात्मक पूर्णांक है)। इस प्रमेय की सहायता से विरोधाभास विधि (Proof by Contradiction) द्वारा √2, √3, √5, 3 + 2√5 जैसी संख्याओं की अपरिमेयता सिद्ध की जाती है।</p>\n\n<h3>5. परिमेय संख्याओं का दशमलव प्रसार</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>परिमेय रूप x = p/q (सह-अभाज्य)</th><th>हर q का अभाज्य गुणनखंडन</th><th>दशमलव प्रसार की प्रकृति</th><th>उदाहरण</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>सरलीकृत भिन्न (HCF(p,q)=1)</td><td>q = 2ⁿ × 5ᵐ (n, m ≥ 0)</td><td>सांत (Terminating)</td><td>13/3125 = 13/5⁵ = 0.00416</td></tr>\n    <tr><td>सरलीकृत भिन्न (HCF(p,q)=1)</td><td>q ≠ 2ⁿ × 5ᵐ (अन्य अभाज्य भी)</td><td>असांत आवर्ती (Non-terminating repeating)</td><td>1/7 = 0.142857…</td></tr>\n    <tr><td>अपरिमेय संख्या</td><td>p/q रूप में संभव नहीं</td><td>असांत अनावर्ती (Non-terminating non-repeating)</td><td>√2 = 1.414213… , π</td></tr>\n  </tbody>\n</table>\n<p><strong>सांत दशमलव में अंकों की संख्या:</strong> यदि q = 2ⁿ × 5ᵐ हो, तो दशमलव के ठीक <strong>max(n, m)</strong> अंकों बाद प्रसार समाप्त हो जाता है।</p>\n\n<h3>6. चरण-दर-चरण हल किए गए उदाहरण (Worked Numericals)</h3>\n<div class=\"example-box\">\n  <h4>उदाहरण 1: 96 और 404 का अभाज्य गुणनखंडन से HCF व LCM ज्ञात कीजिए तथा सत्यापित कीजिए।</h4>\n  <ol>\n    <li>96 का अभाज्य गुणनखंडन: 96 = 2 × 2 × 2 × 2 × 2 × 3 = 2⁵ × 3¹</li>\n    <li>404 का अभाज्य गुणनखंडन: 404 = 2 × 2 × 101 = 2² × 101¹</li>\n    <li>उभयनिष्ठ अभाज्य गुणनखंड केवल 2 है, जिसकी न्यूनतम घात 2² है ⇒ <strong>HCF(96, 404) = 4</strong></li>\n    <li>LCM(96, 404) = (96 × 404) / 4 = 96 × 101 = <strong>9696</strong></li>\n    <li>सत्यापन: HCF × LCM = 4 × 9696 = 38784 तथा 96 × 404 = 38784 (सत्यापित ✓)।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 2: यदि HCF(306, 657) = 9 है, तो LCM(306, 657) ज्ञात कीजिए।</h4>\n  <ol>\n    <li>सूत्र: HCF(a, b) × LCM(a, b) = a × b</li>\n    <li>LCM(306, 657) = (306 × 657) / 9</li>\n    <li>306 ÷ 9 = 34 ⇒ LCM = 34 × 657 = <strong>22338</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 3: बिना लंबी विभाजन प्रक्रिया के बताइए कि 13/3125 सांत है या असांत, और इसका दशमलव मान भी लिखिए।</h4>\n  <ol>\n    <li>हर 3125 का अभाज्य गुणनखंडन: 3125 = 5 × 5 × 5 × 5 × 5 = 5⁵ = 2⁰ × 5⁵।</li>\n    <li>चूँकि हर 2ⁿ × 5ᵐ के रूप का है, अतः 13/3125 का दशमलव प्रसार <strong>सांत</strong> होगा।</li>\n    <li>अंश व हर में 2⁵ = 32 से गुणा करने पर: (13 × 32) / (5⁵ × 2⁵) = 416 / 10⁵ = <strong>0.00416</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 4: सिद्ध कीजिए कि 3 + 2√5 एक अपरिमेय संख्या है (दिया है कि √5 अपरिमेय है)।</h4>\n  <ol>\n    <li>माना विपरीत है कि 3 + 2√5 एक परिमेय संख्या है। तब सह-अभाज्य पूर्णांक a, b (b ≠ 0) ऐसे होंगे कि <code>3 + 2√5 = a/b</code>।</li>\n    <li>पुनर्व्यवस्थित करने पर: <code>2√5 = (a/b) − 3 = (a − 3b)/b</code></li>\n    <li>अतः <code>√5 = (a − 3b)/(2b)</code></li>\n    <li>चूँकि a, b पूर्णांक हैं, इसलिए (a − 3b)/(2b) एक परिमेय संख्या है, जिसका अर्थ है √5 परिमेय है।</li>\n    <li>यह इस तथ्य का विरोधाभास है कि √5 अपरिमेय है। अतः <strong>3 + 2√5 एक अपरिमेय संख्या है।</strong></li>\n  </ol>\n</div>\n\n<h3>7. सामान्य परीक्षा जाल व त्रुटियाँ (Common Board Traps)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>सामान्य भ्रम / गलती</th><th>सही गणितीय तथ्य</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>तीन संख्याओं के लिए HCF × LCM = a × b × c लगा देना</td><td>यह केवल <strong>दो संख्याओं</strong> के लिए मान्य है। जाँच: 6, 72, 120 का HCF=6, LCM=360; 6×360 = 2160 ≠ 51840।</td></tr>\n    <tr><td>6/15 में हर 15 = 3×5 देखकर असांत लिख देना</td><td>पहले भिन्न को <strong>सरलतम रूप</strong> में लाएँ! 6/15 = 2/5, हर = 5¹, अतः यह <strong>सांत (0.4)</strong> है।</td></tr>\n    <tr><td>22/7 और π दोनों को एक ही मान लेना</td><td>π एक <strong>अपरिमेय</strong> संख्या है, जबकि 22/7 एक <strong>परिमेय</strong> संख्या (π का केवल सन्निकट मान) है।</td></tr>\n    <tr><td>1 को सबसे छोटी अभाज्य संख्या मान लेना</td><td>सबसे छोटी अभाज्य संख्या <strong>2</strong> है और सबसे छोटी भाज्य संख्या <strong>4</strong> है। 1 न अभाज्य है न भाज्य।</td></tr>\n    <tr><td>2ⁿ का इकाई अंक 0 मान बैठना (जैसे 6ⁿ)</td><td>इकाई अंक 0 होने के लिए अभाज्य गुणनखंडन में <strong>2 और 5 दोनों</strong> होने चाहिए। 6ⁿ = (2×3)ⁿ में 5 नहीं है, अतः यह कभी 0 पर समाप्त नहीं होता।</td></tr>\n  </tbody>\n</table>\n\n<h3>8. त्वरित सूत्र संकलन (Quick Revision Sheet)</h3>\n<ul>\n  <li>दो संख्याओं का गुणनफल = HCF × LCM (केवल 2 संख्याओं हेतु)</li>\n  <li>क्रमिक दो सम संख्याओं का HCF सदैव <strong>2</strong> होता है।</li>\n  <li>किसी दो क्रमिक संख्याओं (जैसे n और n+1) का HCF सदैव <strong>1</strong> होता है।</li>\n  <li>यदि a = p³q² और b = pq³ (जहाँ p, q अभाज्य हैं), तो HCF = pq² और LCM = p³q³।</li>\n  <li>दो अपरिमेय संख्याओं का योग, अंतर, गुणनफल या भागफल परिमेय <em>या</em> अपरिमेय कुछ भी हो सकता है (उदाहरण: √2 × √2 = 2 परिमेय, √2 × √3 = √6 अपरिमेय)।</li>\n</ul>\n\n<div class=\"expected-box\">\n  <h4>Expected 2027 — BSEB बोर्ड परीक्षा भार एवं फोकस</h4>\n  <ul>\n    <li><strong>अनुमानित अंक:</strong> 3–5 अंक (1–2 वस्तुनिष्ठ MCQ + 1 लघु उत्तरीय प्रश्न)।</li>\n    <li><strong>उच्च प्राथमिकता विषय:</strong> अभाज्य गुणनखंडन से HCF/LCM, p³q² व pq³ प्रकार के बहुविकल्पीय प्रश्न, √2/√3/√5 की अपरिमेयता प्रमाण, बिना भाग किए सांत/असांत जाँच (विशेषकर 6/15 जैसे सरलीकरण वाले प्रश्न)।</li>\n    <li><strong>लेखन टिप:</strong> अपरिमेयता सिद्ध करते समय \"सह-अभाज्य पूर्णांक a और b (b ≠ 0)\" तथा \"विरोधाभास\" शब्द अवश्य लिखें ताकि पूरे अंक मिलें।</li>\n  </ul>\n</div>\n</div>",
+  "fullNotesHtmlEn": "<div class=\"notes-enriched\">\n<h2>Chapter 1: Real Numbers</h2>\n<p class=\"lead\"><strong>BSEB Exam Weightage:</strong> 3 Marks (typically 1–2 objective MCQs + 1 short proof or HCF/LCM numerical). This chapter builds the foundation of the number system, focusing on the Fundamental Theorem of Arithmetic, HCF–LCM relationships, proofs of irrationality, and decimal expansion rules.</p>\n\n<h3>1. Classification of Real Numbers</h3>\n<p>Real numbers (ℝ) include all numbers that can be represented on the number line. They split into two disjoint families: <strong>Rational numbers (ℚ)</strong> expressible as <code>p/q</code> (with integers p, q and q ≠ 0), and <strong>Irrational numbers</strong> that cannot be written as <code>p/q</code> (such as √2, √3, √5, π, and 0.1010010001…).</p>\n<ul>\n  <li><strong>Natural Numbers (ℕ):</strong> 1, 2, 3, 4, …</li>\n  <li><strong>Whole Numbers (W):</strong> 0, 1, 2, 3, …</li>\n  <li><strong>Integers (ℤ):</strong> …, −3, −2, −1, 0, 1, 2, 3, …</li>\n  <li><strong>Prime Number:</strong> A natural number greater than 1 with exactly two positive factors: 1 and itself (2, 3, 5, 7, 11, 13, …). <strong>2 is the only even prime number.</strong></li>\n  <li><strong>Composite Number:</strong> A natural number greater than 1 having more than two factors (4, 6, 8, 9, 10, 12, …). Smallest composite is <strong>4</strong>; smallest odd composite is <strong>9</strong>.</li>\n  <li><strong>Co-prime Numbers:</strong> Two integers whose HCF is 1, e.g., (8, 15) or (9, 25). Neither number needs to be prime individually.</li>\n  <li>The number <strong>1</strong> is neither prime nor composite.</li>\n</ul>\n\n<h3>2. Euclid's Division Lemma &amp; Algorithm</h3>\n<div class=\"formula-box\">\n  <p><strong>Euclid's Division Lemma:</strong> Given positive integers <code>a</code> and <code>b</code>, there exist unique whole numbers <code>q</code> and <code>r</code> such that:</p>\n  <p><strong>a = bq + r, where 0 ≤ r &lt; b</strong></p>\n  <p>Here <code>a</code> is dividend, <code>b</code> is divisor, <code>q</code> is quotient, and <code>r</code> is remainder.</p>\n</div>\n<p>Euclid's Division Algorithm repeatedly applies this lemma to compute the HCF of two positive integers. At the step where remainder <code>r = 0</code>, the divisor <code>b</code> is the required HCF.</p>\n\n<h3>3. Fundamental Theorem of Arithmetic</h3>\n<div class=\"formula-box\">\n  <p><strong>Theorem:</strong> Every composite number can be expressed (factorised) as a product of primes, and this factorisation is <strong>unique</strong>, apart from the order in which the prime factors occur.</p>\n</div>\n<p>For any two positive integers <code>a</code> and <code>b</code>:</p>\n<ul>\n  <li><strong>HCF(a, b)</strong> = Product of the <strong>smallest power</strong> of each <em>common</em> prime factor.</li>\n  <li><strong>LCM(a, b)</strong> = Product of the <strong>greatest power</strong> of <em>every</em> prime factor involved.</li>\n  <li><strong>Identity:</strong> <code>HCF(a, b) × LCM(a, b) = a × b</code> <em>(Warning: Valid ONLY for two numbers, NOT generally true for three numbers!)</em></li>\n</ul>\n\n<div class=\"diagram-box\">\n  <h4>Diagram 1.1: Prime Factorisation Tree of 360</h4>\n  <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 290\" role=\"img\" aria-label=\"Prime Factorization Tree of 360\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g stroke=\"currentColor\" stroke-width=\"2\" stroke-opacity=\"0.55\">\n    <line x1=\"300\" y1=\"54\" x2=\"180\" y2=\"106\"/>\n    <line x1=\"300\" y1=\"54\" x2=\"420\" y2=\"106\"/>\n    <line x1=\"180\" y1=\"138\" x2=\"100\" y2=\"190\"/>\n    <line x1=\"180\" y1=\"138\" x2=\"250\" y2=\"190\"/>\n    <line x1=\"420\" y1=\"138\" x2=\"350\" y2=\"190\"/>\n    <line x1=\"420\" y1=\"138\" x2=\"500\" y2=\"190\"/>\n    <line x1=\"250\" y1=\"222\" x2=\"205\" y2=\"258\"/>\n    <line x1=\"250\" y1=\"222\" x2=\"295\" y2=\"258\"/>\n    <line x1=\"500\" y1=\"222\" x2=\"455\" y2=\"258\"/>\n    <line x1=\"500\" y1=\"222\" x2=\"545\" y2=\"258\"/>\n  </g>\n  <rect x=\"260\" y=\"18\" width=\"80\" height=\"36\" rx=\"10\" fill=\"rgba(37,99,235,0.18)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"300\" y=\"42\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"currentColor\">360</text>\n  <rect x=\"145\" y=\"106\" width=\"70\" height=\"32\" rx=\"8\" fill=\"rgba(124,58,237,0.14)\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/>\n  <text x=\"180\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">8</text>\n  <rect x=\"385\" y=\"106\" width=\"70\" height=\"32\" rx=\"8\" fill=\"rgba(124,58,237,0.14)\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/>\n  <text x=\"420\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">45</text>\n  <circle cx=\"100\" cy=\"206\" r=\"18\" fill=\"rgba(13,148,136,0.2)\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <text x=\"100\" y=\"211\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0d9488\">2</text>\n  <rect x=\"220\" y=\"190\" width=\"60\" height=\"32\" rx=\"8\" fill=\"rgba(124,58,237,0.14)\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/>\n  <text x=\"250\" y=\"212\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">4</text>\n  <circle cx=\"350\" cy=\"206\" r=\"18\" fill=\"rgba(13,148,136,0.2)\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <text x=\"350\" y=\"211\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0d9488\">5</text>\n  <rect x=\"470\" y=\"190\" width=\"60\" height=\"32\" rx=\"8\" fill=\"rgba(124,58,237,0.14)\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/>\n  <text x=\"500\" y=\"212\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">9</text>\n  <circle cx=\"205\" cy=\"264\" r=\"16\" fill=\"rgba(13,148,136,0.2)\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <text x=\"205\" y=\"269\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0d9488\">2</text>\n  <circle cx=\"295\" cy=\"264\" r=\"16\" fill=\"rgba(13,148,136,0.2)\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <text x=\"295\" y=\"269\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0d9488\">2</text>\n  <circle cx=\"455\" cy=\"264\" r=\"16\" fill=\"rgba(13,148,136,0.2)\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <text x=\"455\" y=\"269\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0d9488\">3</text>\n  <circle cx=\"545\" cy=\"264\" r=\"16\" fill=\"rgba(13,148,136,0.2)\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <text x=\"545\" y=\"269\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0d9488\">3</text>\n  <text x=\"20\" y=\"282\" font-size=\"12\" fill=\"currentColor\" opacity=\"0.85\">360 = 2³ × 3² × 5</text>\n</svg>\n  <p class=\"caption\">Green circles represent prime factors: 360 = 2 × 2 × 2 × 3 × 3 × 5 = 2³ × 3² × 5.</p>\n</div>\n\n<h3>4. Proving Irrationality (Proof by Contradiction)</h3>\n<p><strong>Theorem 1.3:</strong> Let <code>p</code> be a prime number. If <code>p</code> divides <code>a²</code>, then <code>p</code> divides <code>a</code>, where <code>a</code> is a positive integer. This key result underpins the contradiction proof showing that √2, √3, √5, and combinations like 3 + 2√5 are irrational.</p>\n\n<h3>5. Decimal Expansions of Rational &amp; Irrational Numbers</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Number Form (co-prime p, q)</th><th>Prime Factorisation of q</th><th>Decimal Expansion</th><th>Example</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Simplified fraction (HCF(p,q)=1)</td><td>q = 2ⁿ × 5ᵐ (n, m ≥ 0)</td><td>Terminating</td><td>13/3125 = 13/5⁵ = 0.00416</td></tr>\n    <tr><td>Simplified fraction (HCF(p,q)=1)</td><td>q ≠ 2ⁿ × 5ᵐ (other prime factor)</td><td>Non-terminating repeating</td><td>1/7 = 0.142857…</td></tr>\n    <tr><td>Irrational number</td><td>Cannot be written as p/q</td><td>Non-terminating non-repeating</td><td>√2 = 1.414213… , π</td></tr>\n  </tbody>\n</table>\n<p><strong>Decimal places rule:</strong> When simplified denominator q = 2ⁿ × 5ᵐ, the decimal expansion terminates after exactly <strong>max(n, m)</strong> decimal places.</p>\n\n<h3>6. Step-by-Step Worked Numericals</h3>\n<div class=\"example-box\">\n  <h4>Example 1: Find HCF and LCM of 96 and 404 using prime factorisation, and verify.</h4>\n  <ol>\n    <li>96 = 2 × 2 × 2 × 2 × 2 × 3 = 2⁵ × 3¹</li>\n    <li>404 = 2 × 2 × 101 = 2² × 101¹</li>\n    <li>Common prime factor is 2 with smallest power 2² ⇒ <strong>HCF(96, 404) = 4</strong></li>\n    <li>LCM(96, 404) = (96 × 404) / 4 = 96 × 101 = <strong>9696</strong></li>\n    <li>Verification: HCF × LCM = 4 × 9696 = 38784 = 96 × 404 (Verified ✓).</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 2: Given HCF(306, 657) = 9, find LCM(306, 657).</h4>\n  <ol>\n    <li>Use identity: HCF(a, b) × LCM(a, b) = a × b</li>\n    <li>LCM(306, 657) = (306 × 657) / 9</li>\n    <li>Since 306 ÷ 9 = 34, LCM = 34 × 657 = <strong>22338</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 3: Without long division, determine whether 13/3125 terminates and find its decimal value.</h4>\n  <ol>\n    <li>Factorise the denominator: 3125 = 5⁵ = 2⁰ × 5⁵.</li>\n    <li>Since denominator is of the form 2ⁿ × 5ᵐ, the expansion is <strong>terminating</strong> (5 decimal places).</li>\n    <li>Multiply numerator and denominator by 2⁵ = 32: (13 × 32) / (5⁵ × 2⁵) = 416 / 10⁵ = <strong>0.00416</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 4: Prove that 3 + 2√5 is irrational (given that √5 is irrational).</h4>\n  <ol>\n    <li>Assume to the contrary that 3 + 2√5 is rational. Then there exist co-prime integers a, b (b ≠ 0) with <code>3 + 2√5 = a/b</code>.</li>\n    <li>Rearranging gives: <code>2√5 = (a/b) − 3 = (a − 3b)/b</code></li>\n    <li>Dividing by 2: <code>√5 = (a − 3b)/(2b)</code></li>\n    <li>Since a and b are integers, (a − 3b)/(2b) is rational, implying √5 is rational.</li>\n    <li>This contradicts the known fact that √5 is irrational. Hence, <strong>3 + 2√5 is irrational.</strong></li>\n  </ol>\n</div>\n\n<h3>7. Common Board Exam Traps &amp; Mistakes</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Common Trap / Mistake</th><th>Correct Mathematical Fact</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Applying HCF × LCM = a × b × c for three numbers</td><td>This holds strictly for <strong>two numbers</strong>. Check: 6, 72, 120 have HCF=6, LCM=360; 6×360 = 2160 ≠ 51840.</td></tr>\n    <tr><td>Calling 6/15 non-terminating because 15 = 3 × 5</td><td>Always <strong>reduce to lowest terms first</strong>! 6/15 = 2/5, so denominator is 5¹ — it <strong>terminates (0.4)</strong>.</td></tr>\n    <tr><td>Treating π and 22/7 as identical</td><td>π is <strong>irrational</strong>, whereas 22/7 is a <strong>rational</strong> approximation of π.</td></tr>\n    <tr><td>Counting 1 as the smallest prime number</td><td>Smallest prime is <strong>2</strong>; smallest composite is <strong>4</strong>. 1 is neither prime nor composite.</td></tr>\n    <tr><td>Assuming 6ⁿ can end in digit 0</td><td>A number ends in 0 only if its prime factorisation contains <strong>both 2 and 5</strong>. 6ⁿ = 2ⁿ × 3ⁿ lacks 5.</td></tr>\n  </tbody>\n</table>\n\n<h3>8. Quick Formula Revision Sheet</h3>\n<ul>\n  <li>Product of two numbers = HCF × LCM (two numbers only)</li>\n  <li>HCF of any two consecutive even numbers is always <strong>2</strong>.</li>\n  <li>HCF of any two consecutive integers (n and n+1) is always <strong>1</strong>.</li>\n  <li>If a = p³q² and b = pq³ (p, q primes), then HCF = pq² and LCM = p³q³.</li>\n  <li>Sum, difference, product, or quotient of two irrational numbers can be <em>either</em> rational or irrational (e.g., √2 × √2 = 2 is rational; √2 × √3 = √6 is irrational).</li>\n</ul>\n\n<div class=\"expected-box\">\n  <h4>Expected 2027 — BSEB Board Exam Weightage &amp; Focus</h4>\n  <ul>\n    <li><strong>Estimated Marks:</strong> 3–5 marks (1–2 objective MCQs + 1 short-answer question).</li>\n    <li><strong>High-Priority Topics:</strong> HCF/LCM via prime factorisation, algebraic exponent MCQs (p³q², pq³), irrationality proof of √2/√3/√5, terminating decimal check (especially simplification traps like 6/15).</li>\n    <li><strong>Scoring Tip:</strong> In contradiction proofs, explicitly state \"co-prime integers a and b (b ≠ 0)\" and clearly highlight the contradiction statement for full marks.</li>\n  </ul>\n</div>\n</div>",
+  "unitLabelEn": "Unit I · Number Systems",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-1-t1",
+      "code": "1.1",
+      "titleHi": "वास्तविक संख्याएँ — मुख्य अवधारणाएँ",
+      "titleEn": "Real Numbers — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-1-t1-s1",
+          "code": "1.1.1",
+          "titleHi": "अभाज्य संख्या",
+          "titleEn": "Prime number"
+        },
+        {
+          "id": "mathematics10-1-t1-s2",
+          "code": "1.1.2",
+          "titleHi": "भाज्य संख्या",
+          "titleEn": "Composite number"
+        },
+        {
+          "id": "mathematics10-1-t1-s3",
+          "code": "1.1.3",
+          "titleHi": "यूक्लिड विभाजन एल्गोरिथ्म",
+          "titleEn": "Euclid division algorithm"
+        },
+        {
+          "id": "mathematics10-1-t1-s4",
+          "code": "1.1.4",
+          "titleHi": "महत्तम समापवर्तक (HCF)",
+          "titleEn": "Highest Common Factor (HCF)"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-1-t2",
+      "code": "1.2",
+      "titleHi": "वास्तविक संख्याएँ — प्रमुख तथ्य",
+      "titleEn": "Real Numbers — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-1-t2-s1",
+          "code": "1.2.1",
+          "titleHi": "लघुत्तम समापवर्त्य (LCM)",
+          "titleEn": "Least Common Multiple (LCM)"
+        },
+        {
+          "id": "mathematics10-1-t2-s2",
+          "code": "1.2.2",
+          "titleHi": "परिमेय संख्या",
+          "titleEn": "Rational number"
+        },
+        {
+          "id": "mathematics10-1-t2-s3",
+          "code": "1.2.3",
+          "titleHi": "अपरिमेय संख्या",
+          "titleEn": "Irrational number"
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "title": "360 का अभाज्य गुणनखंडन वृक्ष",
+    "titleEn": "Prime Factorisation Tree of 360",
+    "caption": "हरे वृत्त अभाज्य गुणनखंड दर्शाते हैं: 360 = 2³ × 3² × 5।",
+    "captionEn": "Green circles indicate prime factors: 360 = 2³ × 3² × 5.",
+    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 290\" role=\"img\" aria-label=\"Prime Factorization Tree of 360\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g stroke=\"currentColor\" stroke-width=\"2\" stroke-opacity=\"0.55\">\n    <line x1=\"300\" y1=\"54\" x2=\"180\" y2=\"106\"/>\n    <line x1=\"300\" y1=\"54\" x2=\"420\" y2=\"106\"/>\n    <line x1=\"180\" y1=\"138\" x2=\"100\" y2=\"190\"/>\n    <line x1=\"180\" y1=\"138\" x2=\"250\" y2=\"190\"/>\n    <line x1=\"420\" y1=\"138\" x2=\"350\" y2=\"190\"/>\n    <line x1=\"420\" y1=\"138\" x2=\"500\" y2=\"190\"/>\n    <line x1=\"250\" y1=\"222\" x2=\"205\" y2=\"258\"/>\n    <line x1=\"250\" y1=\"222\" x2=\"295\" y2=\"258\"/>\n    <line x1=\"500\" y1=\"222\" x2=\"455\" y2=\"258\"/>\n    <line x1=\"500\" y1=\"222\" x2=\"545\" y2=\"258\"/>\n  </g>\n  <rect x=\"260\" y=\"18\" width=\"80\" height=\"36\" rx=\"10\" fill=\"rgba(37,99,235,0.18)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"300\" y=\"42\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"currentColor\">360</text>\n  <rect x=\"145\" y=\"106\" width=\"70\" height=\"32\" rx=\"8\" fill=\"rgba(124,58,237,0.14)\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/>\n  <text x=\"180\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">8</text>\n  <rect x=\"385\" y=\"106\" width=\"70\" height=\"32\" rx=\"8\" fill=\"rgba(124,58,237,0.14)\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/>\n  <text x=\"420\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">45</text>\n  <circle cx=\"100\" cy=\"206\" r=\"18\" fill=\"rgba(13,148,136,0.2)\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <text x=\"100\" y=\"211\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0d9488\">2</text>\n  <rect x=\"220\" y=\"190\" width=\"60\" height=\"32\" rx=\"8\" fill=\"rgba(124,58,237,0.14)\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/>\n  <text x=\"250\" y=\"212\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">4</text>\n  <circle cx=\"350\" cy=\"206\" r=\"18\" fill=\"rgba(13,148,136,0.2)\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <text x=\"350\" y=\"211\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0d9488\">5</text>\n  <rect x=\"470\" y=\"190\" width=\"60\" height=\"32\" rx=\"8\" fill=\"rgba(124,58,237,0.14)\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/>\n  <text x=\"500\" y=\"212\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"currentColor\">9</text>\n  <circle cx=\"205\" cy=\"264\" r=\"16\" fill=\"rgba(13,148,136,0.2)\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <text x=\"205\" y=\"269\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0d9488\">2</text>\n  <circle cx=\"295\" cy=\"264\" r=\"16\" fill=\"rgba(13,148,136,0.2)\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <text x=\"295\" y=\"269\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0d9488\">2</text>\n  <circle cx=\"455\" cy=\"264\" r=\"16\" fill=\"rgba(13,148,136,0.2)\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <text x=\"455\" y=\"269\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0d9488\">3</text>\n  <circle cx=\"545\" cy=\"264\" r=\"16\" fill=\"rgba(13,148,136,0.2)\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <text x=\"545\" y=\"269\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0d9488\">3</text>\n  <text x=\"20\" y=\"282\" font-size=\"12\" fill=\"currentColor\" opacity=\"0.85\">360 = 2³ × 3² × 5</text>\n</svg>"
+  },
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "math10-ch1-27m1",
+        "chapterId": 1,
+        "chapterTitle": "अध्याय 1",
+        "chapterTitleEn": "Chapter 1",
+        "topicId": "mathematics10-1-t1",
+        "subTopicId": "mathematics10-1-t1-s1",
+        "topicCode": "1.1.1",
+        "layer": 2,
+        "difficulty": "medium",
+        "source": "ncert-exemplar",
+        "year": "Expected 2027",
+        "questionType": "conceptual",
+        "q": "अभाज्य संख्याओं p और q के लिए यदि a = p³q² तथा b = pq³ हो, तो HCF(a, b) क्या होगा?",
+        "question": "अभाज्य संख्याओं p और q के लिए यदि a = p³q² तथा b = pq³ हो, तो HCF(a, b) क्या होगा?",
+        "questionEn": "If two positive integers a and b are written as a = p³q² and b = pq³ (p, q prime), then HCF(a, b) is:",
+        "options": [
+          "pq²",
+          "pq",
+          "p³q³",
+          "p²q²"
+        ],
+        "optionsEn": [
+          "pq²",
+          "pq",
+          "p³q³",
+          "p²q²"
+        ],
+        "ans": 0,
+        "correctIndex": 0,
+        "exp": "HCF उभयनिष्ठ अभाज्य गुणनखंडों की सबसे छोटी घातों का गुणनफल होता है। अतः HCF = p¹q² = pq²।",
+        "explanation": "HCF उभयनिष्ठ अभाज्य गुणनखंडों की सबसे छोटी घातों का गुणनफल होता है। अतः HCF = p¹q² = pq²।",
+        "explanationEn": "HCF is the product of the smallest powers of common prime factors: p¹q² = pq²."
+      },
+      {
+        "id": "math10-ch1-27m2",
+        "chapterId": 1,
+        "chapterTitle": "अध्याय 1",
+        "chapterTitleEn": "Chapter 1",
+        "topicId": "mathematics10-1-t2",
+        "subTopicId": "mathematics10-1-t2-s2",
+        "topicCode": "1.2",
+        "layer": 2,
+        "difficulty": "medium",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "questionType": "conceptual",
+        "q": "निम्नलिखित में से किस परिमेय संख्या का दशमलव प्रसार सांत (terminating) है?",
+        "question": "निम्नलिखित में से किस परिमेय संख्या का दशमलव प्रसार सांत (terminating) है?",
+        "questionEn": "Which of the following rational numbers has a terminating decimal expansion?",
+        "options": [
+          "29/343",
+          "6/15",
+          "17/210",
+          "1/3"
+        ],
+        "optionsEn": [
+          "29/343",
+          "6/15",
+          "17/210",
+          "1/3"
+        ],
+        "ans": 1,
+        "correctIndex": 1,
+        "exp": "सरल करने पर 6/15 = 2/5 = 0.4, जिसका हर 5¹ है। इसलिए यह सांत है। (बाकी के हरों में 3 या 7 हैं।)",
+        "explanation": "सरल करने पर 6/15 = 2/5 = 0.4, जिसका हर 5¹ है। इसलिए यह सांत है। (बाकी के हरों में 3 या 7 हैं।)",
+        "explanationEn": "Simplifying gives 6/15 = 2/5 = 0.4, with denominator 5¹. Hence it terminates."
+      },
+      {
+        "id": "math10-ch1-27m3",
+        "chapterId": 1,
+        "chapterTitle": "अध्याय 1",
+        "chapterTitleEn": "Chapter 1",
+        "topicId": "mathematics10-1-t1",
+        "subTopicId": "mathematics10-1-t1-s1",
+        "topicCode": "1.1",
+        "layer": 2,
+        "difficulty": "medium",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "questionType": "assertion-reason",
+        "q": "अभिकथन (A): संख्या 6ⁿ (जहाँ n ∈ ℕ) कभी भी अंक 0 पर समाप्त नहीं हो सकती। तर्क (R): 0 पर समाप्त होने के लिए अभाज्य गुणनखंडन में 2 और 5 दोनों होना अनिवार्य है।",
+        "question": "अभिकथन (A): संख्या 6ⁿ (जहाँ n ∈ ℕ) कभी भी अंक 0 पर समाप्त नहीं हो सकती। तर्क (R): 0 पर समाप्त होने के लिए अभाज्य गुणनखंडन में 2 और 5 दोनों होना अनिवार्य है।",
+        "questionEn": "Assertion (A): 6ⁿ (n ∈ ℕ) can never end with digit 0. Reason (R): A number ending in 0 must have both 2 and 5 in its prime factorisation.",
+        "options": [
+          "A और R दोनों सत्य हैं, R, A की सही व्याख्या है",
+          "A और R दोनों सत्य हैं, R सही व्याख्या नहीं है",
+          "A सत्य है, R असत्य है",
+          "A असत्य है, R सत्य है"
+        ],
+        "optionsEn": [
+          "Both A and R are true, and R is the correct explanation of A",
+          "Both A and R are true, but R is not the correct explanation",
+          "A is true, R is false",
+          "A is false, R is true"
+        ],
+        "ans": 0,
+        "correctIndex": 0,
+        "exp": "6ⁿ = 2ⁿ × 3ⁿ में अभाज्य गुणनखंड 5 नहीं है, इसलिए यह कभी 10 से विभाज्य नहीं होगा।",
+        "explanation": "6ⁿ = 2ⁿ × 3ⁿ में अभाज्य गुणनखंड 5 नहीं है, इसलिए यह कभी 10 से विभाज्य नहीं होगा।",
+        "explanationEn": "6ⁿ = 2ⁿ × 3ⁿ lacks prime factor 5, so it can never be divisible by 10. R correctly explains A."
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "math10-ch1-27s1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "difficulty": "medium",
+        "source": "ncert",
+        "question": "सिद्ध कीजिए कि 5 − √3 एक अपरिमेय संख्या है (दिया है: √3 अपरिमेय है)।",
+        "questionEn": "Prove that 5 − √3 is irrational (given that √3 is irrational).",
+        "answerPoints": [
+          "माना विपरीत है कि 5 − √3 एक परिमेय संख्या है, तो सह-अभाज्य पूर्णांक a, b (b ≠ 0) के लिए 5 − √3 = a/b।",
+          "पुनर्व्यवस्थित करने पर: √3 = 5 − a/b = (5b − a)/b।",
+          "चूँकि (5b − a)/b परिमेय है, अतः √3 परिमेय होगा — जो इस तथ्य का विरोधाभास है कि √3 अपरिमेय है।",
+          "अतः 5 − √3 एक अपरिमेय संख्या है।"
+        ],
+        "answerPointsEn": [
+          "Assume to the contrary that 5 − √3 is rational; write 5 − √3 = a/b for co-prime integers a, b (b ≠ 0).",
+          "Rearranging gives √3 = 5 − a/b = (5b − a)/b.",
+          "Since (5b − a)/b is rational, √3 would be rational, contradicting the given fact that √3 is irrational.",
+          "Hence, 5 − √3 is irrational."
+        ],
+        "topicId": "mathematics10-1-t2",
+        "topicCode": "1.2",
+        "subTopicId": "mathematics10-1-t2-s3"
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "math10-ch1-27l1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "difficulty": "medium",
+        "source": "ncert",
+        "question": "सिद्ध कीजिए कि √2 एक अपरिमेय संख्या है। (पूर्ण विरोधाभास विधि द्वारा)",
+        "questionEn": "Prove that √2 is an irrational number using the method of contradiction.",
+        "answerPoints": [
+          "[1 अंक] मान लीजिए √2 परिमेय है। तब सह-अभाज्य पूर्णांक a, b (b ≠ 0) के लिए √2 = a/b।",
+          "[1 अंक] दोनों पक्षों का वर्ग करने पर: 2 = a²/b² ⇒ a² = 2b²।",
+          "[1 अंक] अतः 2, a² को विभाजित करता है। प्रमेय 1.3 के अनुसार 2, a को भी विभाजित करेगा। माना a = 2c (c कोई पूर्णांक)।",
+          "[1 अंक] a = 2c रखने पर: (2c)² = 2b² ⇒ 4c² = 2b² ⇒ b² = 2c²। अतः 2, b को भी विभाजित करता है।",
+          "[1 अंक] इस प्रकार a और b का उभयनिष्ठ गुणनखंड 2 है, जो हमारी इस मान्यता का विरोधाभास है कि a, b सह-अभाज्य हैं। अतः √2 अपरिमेय है।"
+        ],
+        "answerPointsEn": [
+          "[1 mark] Assume √2 is rational; write √2 = a/b where a, b are co-prime integers and b ≠ 0.",
+          "[1 mark] Squaring both sides: 2 = a²/b² ⇒ a² = 2b².",
+          "[1 mark] Thus 2 divides a², so by Theorem 1.3, 2 divides a. Let a = 2c for some integer c.",
+          "[1 mark] Substituting: 4c² = 2b² ⇒ b² = 2c², so 2 also divides b.",
+          "[1 mark] Hence 2 is a common factor of a and b, contradicting co-primality. Therefore √2 is irrational."
+        ],
+        "topicId": "mathematics10-1-t2",
+        "topicCode": "1.2",
+        "subTopicId": "mathematics10-1-t2-s3"
+      }
+    ]
+  }
+}

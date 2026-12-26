@@ -1,0 +1,462 @@
+{
+  "id": 13,
+  "unitId": "hin-u1",
+  "unitLabel": "गद्य खंड (दिगंत भाग 2)",
+  "titleHindi": "13. शिक्षा (जे. कृष्णमूर्ति)",
+  "titleEnglish": "Shiksha (J. Krishnamurti)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "दार्शनिक जे. कृष्णमूर्ति का संभाषण जो बताता है कि सच्ची शिक्षा केवल नौकरी पाना नहीं, बल्कि भयमुक्त होकर जीवन को समझना है।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "दार्शनिक जे. कृष्णमूर्ति का संभाषण जो बताता है कि सच्ची शिक्षा केवल नौकरी पाना नहीं, बल्कि भयमुक्त होकर जीवन को समझना है।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "दार्शनिक जे. कृष्णमूर्ति का संभाषण जो बताता है कि सच्ची शिक्षा केवल नौकरी पाना नहीं, बल्कि भयमुक्त होकर जीवन को समझना है।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "13. शिक्षा (जे. कृष्णमूर्ति)"
+      ],
+      [
+        "खंड",
+        "गद्य खंड (दिगंत भाग 2)"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "दार्शनिक जे. कृष्णमूर्ति का संभाषण जो बताता है कि सच्ची शिक्षा केवल नौकरी पाना नहीं, बल्कि भयमुक्त होकर जीवन को समझना है।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch13-mcq-1",
+      "q": "\"शिक्षा\" पाठ के लेखक कौन हैं?",
+      "options": [
+        "जे. कृष्णमूर्ति",
+        "गांधीजी",
+        "टैगोर",
+        "दिनकर"
+      ],
+      "ans": 0,
+      "exp": "जे. कृष्णमूर्ति।",
+      "explanation": "जे. कृष्णमूर्ति।",
+      "question": "\"शिक्षा\" पाठ के लेखक कौन हैं?",
+      "correctIndex": 0,
+      "questionEn": "Who is the author of the lesson “Shiksha”?",
+      "optionsEn": [
+        "J. Krishnamurti",
+        "Gandhiji",
+        "Tagore",
+        "Dinkar"
+      ],
+      "explanationEn": "J. Krishnamurti.",
+      "questionType": "mcq",
+      "topicId": "hin-13-t1",
+      "topicCode": "13.1",
+      "subTopicId": "hin-13-t1-s1"
+    },
+    {
+      "id": "hin-ch13-mcq-2",
+      "q": "“शिक्षा” पाठ के वक्ता/लेखक कौन हैं?",
+      "question": "“शिक्षा” पाठ के वक्ता/लेखक कौन हैं?",
+      "questionEn": "Who is the speaker/author of the lesson “Shiksha”?",
+      "options": [
+        "महात्मा गांधी",
+        "रवींद्रनाथ ठाकुर",
+        "रामधारी सिंह दिनकर",
+        "जे. कृष्णमूर्ति"
+      ],
+      "optionsEn": [
+        "Mahatma Gandhi",
+        "Rabindranath Tagore",
+        "Ramdhari Singh Dinkar",
+        "J. Krishnamurti"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "पाठ दार्शनिक जे. कृष्णमूर्ति का संभाषण है।",
+      "explanation": "पाठ दार्शनिक जे. कृष्णमूर्ति का संभाषण है।",
+      "explanationEn": "The lesson is philosopher J. Krishnamurti's discourse.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-13-t1",
+      "topicCode": "13.1",
+      "subTopicId": "hin-13-t1-s1"
+    },
+    {
+      "id": "hin-ch13-mcq-3",
+      "q": "कृष्णमूर्ति के अनुसार सच्ची शिक्षा क्या नहीं है?",
+      "question": "कृष्णमूर्ति के अनुसार सच्ची शिक्षा क्या नहीं है?",
+      "questionEn": "According to Krishnamurti, what is true education NOT?",
+      "options": [
+        "केवल नौकरी पाना",
+        "भयमुक्त होकर जीवन समझना",
+        "परंपराओं के अंधानुकरण से मुक्ति",
+        "स्वतंत्र सोच का विकास"
+      ],
+      "optionsEn": [
+        "Merely getting a job",
+        "Understanding life fearlessly",
+        "Freedom from blind imitation of traditions",
+        "Development of free thinking"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "सच्ची शिक्षा केवल नौकरी पाना नहीं बताई गई है।",
+      "explanation": "सच्ची शिक्षा केवल नौकरी पाना नहीं बताई गई है।",
+      "explanationEn": "True education is stated not to be merely getting a job.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-13-t1",
+      "topicCode": "13.1"
+    },
+    {
+      "id": "hin-ch13-mcq-4",
+      "q": "सच्ची शिक्षा मनुष्य को किससे मुक्त करती है?",
+      "question": "सच्ची शिक्षा मनुष्य को किससे मुक्त करती है?",
+      "questionEn": "From what does true education free man?",
+      "options": [
+        "केवल गरीबी से",
+        "परंपराओं के अंधानुकरण और भय से",
+        "केवल अशिक्षा से",
+        "केवल बीमारी से"
+      ],
+      "optionsEn": [
+        "Only from poverty",
+        "From blind imitation of traditions and fear",
+        "Only from illiteracy",
+        "Only from illness"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "अंधानुकरण और भय से मुक्ति सच्ची शिक्षा का कार्य है।",
+      "explanation": "अंधानुकरण और भय से मुक्ति सच्ची शिक्षा का कार्य है।",
+      "explanationEn": "Freedom from blind imitation and fear is the work of true education.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch13-mcq-5",
+      "q": "जहाँ भय है वहाँ मेधा क्यों नहीं हो सकती?",
+      "question": "जहाँ भय है वहाँ मेधा क्यों नहीं हो सकती?",
+      "questionEn": "Why can intellect not exist where there is fear?",
+      "options": [
+        "क्योंकि भय धन देता है",
+        "क्योंकि भय स्मरण बढ़ाता है",
+        "क्योंकि भय स्वतंत्र सोच व सृजनात्मकता को कुचल देता है",
+        "क्योंकि भय अनुशासन बढ़ाता है"
+      ],
+      "optionsEn": [
+        "Because fear gives wealth",
+        "Because fear increases memory",
+        "Because fear crushes free thinking and creativity",
+        "Because fear increases discipline"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "भय स्वतंत्र सोच और सृजनात्मकता को कुचल देता है।",
+      "explanation": "भय स्वतंत्र सोच और सृजनात्मकता को कुचल देता है।",
+      "explanationEn": "Fear crushes free thinking and creativity.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch13-mcq-6",
+      "q": "सच्ची शिक्षा किस प्रकार के समाज की क्षमता देती है?",
+      "question": "सच्ची शिक्षा किस प्रकार के समाज की क्षमता देती है?",
+      "questionEn": "Of what kind of society does true education give the capacity?",
+      "options": [
+        "केवल धनी समाज",
+        "केवल सैन्य-प्रधान समाज",
+        "केवल परंपरागत समाज",
+        "नया, स्वतंत्र और करुणामय समाज"
+      ],
+      "optionsEn": [
+        "Only a rich society",
+        "Only a military-dominant society",
+        "Only a traditional society",
+        "A new, free and compassionate society"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "नया, स्वतंत्र और करुणामय समाज बनाने की क्षमता शिक्षा देती है।",
+      "explanation": "नया, स्वतंत्र और करुणामय समाज बनाने की क्षमता शिक्षा देती है।",
+      "explanationEn": "True education gives the capacity to create a new, free and compassionate society.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch13-mcq-7",
+      "q": "यह पाठ किस विधा का है?",
+      "question": "यह पाठ किस विधा का है?",
+      "questionEn": "Of which genre is this lesson?",
+      "options": [
+        "संभाषण",
+        "कहानी",
+        "एकांकी",
+        "आत्मकथा"
+      ],
+      "optionsEn": [
+        "Discourse (sambhashan)",
+        "Story",
+        "Ekanki",
+        "Autobiography"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "पाठ कृष्णमूर्ति का संभाषण है।",
+      "explanation": "पाठ कृष्णमूर्ति का संभाषण है।",
+      "explanationEn": "The lesson is Krishnamurti's discourse.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch13-mcq-8",
+      "q": "कृष्णमूर्ति किस रूप में जाने जाते हैं?",
+      "question": "कृष्णमूर्ति किस रूप में जाने जाते हैं?",
+      "questionEn": "In what capacity is Krishnamurti known?",
+      "options": [
+        "कवि",
+        "दार्शनिक",
+        "उपन्यासकार",
+        "राजनेता"
+      ],
+      "optionsEn": [
+        "Poet",
+        "Philosopher",
+        "Novelist",
+        "Politician"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "जे. कृष्णमूर्ति दार्शनिक हैं।",
+      "explanation": "जे. कृष्णमूर्ति दार्शनिक हैं।",
+      "explanationEn": "J. Krishnamurti is a philosopher.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-13-t1",
+      "topicCode": "13.1"
+    },
+    {
+      "id": "hin-ch13-mcq-9",
+      "q": "भयमुक्त होकर किसे समझना शिक्षा है?",
+      "question": "भयमुक्त होकर किसे समझना शिक्षा है?",
+      "questionEn": "Understanding what fearlessly is education?",
+      "options": [
+        "केवल पाठ्यपुस्तक को",
+        "केवल परीक्षा को",
+        "जीवन को",
+        "केवल नौकरी को"
+      ],
+      "optionsEn": [
+        "Only the textbook",
+        "Only the examination",
+        "Life",
+        "Only the job"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "भयमुक्त होकर जीवन को समझना सच्ची शिक्षा है।",
+      "explanation": "भयमुक्त होकर जीवन को समझना सच्ची शिक्षा है।",
+      "explanationEn": "Understanding life fearlessly is true education.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch13-mcq-10",
+      "q": "निम्न में से कौन-सा कथन सही नहीं है?",
+      "question": "निम्न में से कौन-सा कथन सही नहीं है?",
+      "questionEn": "Which of the following statements is NOT correct?",
+      "options": [
+        "भय से मेधा कुचलती है",
+        "शिक्षा अंधानुकरण से मुक्त करती है",
+        "समाज नया और करुणामय बन सकता है",
+        "अच्छी शिक्षा का अर्थ है अधिक अंक और नौकरी ही"
+      ],
+      "optionsEn": [
+        "Fear crushes intellect",
+        "Education frees from blind imitation",
+        "Society can become new and compassionate",
+        "Good education means only high marks and a job"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "अंक-नौकरी वाला कथन पाठ के विरुद्ध है।",
+      "explanation": "अंक-नौकरी वाला कथन पाठ के विरुद्ध है।",
+      "explanationEn": "The marks-and-job statement is against the lesson.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch13-mcq-11",
+      "q": "‘मेधा’ के विकास के लिए किसकी आवश्यकता बताई गई है?",
+      "question": "‘मेधा’ के विकास के लिए किसकी आवश्यकता बताई गई है?",
+      "questionEn": "For the development of ‘medha’ (intellect), what is stated necessary?",
+      "options": [
+        "भयमुक्त वातावरण की",
+        "केवल रटने की",
+        "केवल डराने की",
+        "केवल पुरस्कार की"
+      ],
+      "optionsEn": [
+        "An atmosphere free from fear",
+        "Only rote-learning",
+        "Only frightening",
+        "Only rewards"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "भय स्वतंत्र सोच को कुचलता है — मेधा के लिए भयमुक्ति चाहिए।",
+      "explanation": "भय स्वतंत्र सोच को कुचलता है — मेधा के लिए भयमुक्ति चाहिए।",
+      "explanationEn": "Fear crushes free thinking - fearlessness is needed for intellect.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch13-mcq-12",
+      "q": "सच्ची शिक्षा की दृष्टि में परंपरा का स्थान क्या है?",
+      "question": "सच्ची शिक्षा की दृष्टि में परंपरा का स्थान क्या है?",
+      "questionEn": "What is the place of tradition in true education's view?",
+      "options": [
+        "परंपरा का पूर्ण पालन ही शिक्षा है",
+        "अंधानुकरण का विरोध",
+        "परंपरा से कोई संबंध नहीं",
+        "परंपरा केवल सजावट है"
+      ],
+      "optionsEn": [
+        "Complete obedience to tradition is education",
+        "Opposition to blind imitation",
+        "Tradition has no relation",
+        "Tradition is mere decoration"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "परंपराओं के अंधानुकरण से मुक्ति शिक्षा का भाग है।",
+      "explanation": "परंपराओं के अंधानुकरण से मुक्ति शिक्षा का भाग है।",
+      "explanationEn": "Freedom from blind imitation of traditions is part of education.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch13-sq-1",
+      "q": "जहाँ भय है, वहाँ मेधा क्यों नहीं हो सकती?",
+      "a": "क्योंकि भय मनुष्य की स्वतंत्र सोच और सृजनात्मकता को कुचल देता है।",
+      "marks": 2,
+      "answerPoints": [
+        "क्योंकि भय मनुष्य की स्वतंत्र सोच और सृजनात्मकता को कुचल देता है।"
+      ],
+      "questionEn": "Where there is fear, why can intellect not exist?",
+      "answerPointsEn": [
+        "Because fear crushes man's free thinking and creativity."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch13-lq-1",
+      "q": "जे. कृष्णमूर्ति के अनुसार सच्ची शिक्षा क्या है?",
+      "a": "सच्ची शिक्षा वह है जो मनुष्य को परंपराओं के अंधानुकरण और भय से मुक्त कर एक नया, स्वतंत्र और करुणामय समाज बनाने की क्षमता दे।",
+      "marks": 5,
+      "answerPoints": [
+        "सच्ची शिक्षा वह है जो मनुष्य को परंपराओं के अंधानुकरण और भय से मुक्त कर एक नया, स्वतंत्र और करुणामय समाज बनाने की क्षमता दे।"
+      ],
+      "questionEn": "According to J. Krishnamurti, what is true education?",
+      "answerPointsEn": [
+        "True education is that which frees man from blind imitation of traditions and fear and gives him the capacity to create a new, free and compassionate society."
+      ],
+      "topicId": "hin-13-t1",
+      "topicCode": "13.1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Shiksha (J. Krishnamurti) का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>13. शिक्षा (जे. कृष्णमूर्ति)</h2><p>“शिक्षा” दार्शनिक जे. कृष्णमूर्ति का संभाषण है, जो बताता है कि सच्ची शिक्षा केवल नौकरी पाना नहीं, बल्कि भयमुक्त होकर जीवन को समझना है। कृष्णमूर्ति शिक्षा को सूचना-संग्रह से हटाकर मुक्ति की प्रक्रिया बनाते हैं — परंपराओं के अंधानुकरण और भय से मुक्ति।</p><h3>परिचय (Overview)</h3><p>दार्शनिक जे. कृष्णमूर्ति का संभाषण जो बताता है कि सच्ची शिक्षा केवल नौकरी पाना नहीं, बल्कि भयमुक्त होकर जीवन को समझना है।</p><h3>लेखक और विधा</h3><p>जे. कृष्णमूर्ति दार्शनिक हैं और प्रस्तुत पाठ उनका संभाषण है — अर्थात् बोला गया प्रवचन, लिखित निबंध नहीं। संभाषण होने के कारण इसमें प्रश्नोत्तर और प्रत्यक्ष संबोधन की शैली मिलती है।</p><h3>सच्ची शिक्षा का अर्थ</h3><p>सच्ची शिक्षा वह है जो केवल नौकरी पाना नहीं है, बल्कि भयमुक्त होकर जीवन को समझना है। यह मनुष्य को परंपराओं के अंधानुकरण और भय से मुक्त कर एक नया, स्वतंत्र और करुणामय समाज बनाने की क्षमता देती है। तीन विशेषण — नया, स्वतंत्र, करुणामय — Long उत्तर की कुंजी हैं।</p><h3>भय और मेधा</h3><p>जहाँ भय है, वहाँ मेधा क्यों नहीं हो सकती? क्योंकि भय मनुष्य की स्वतंत्र सोच और सृजनात्मकता को कुचल देता है। अर्थात् भययुक्त वातावरण में मेधा (बुद्धि/प्रतिभा) का विकास असंभव है — यह प्रश्न Short रूप में बार-बार पूछा जाता है।</p><h3>परीक्षा-योग्य बिंदु</h3><ul><li>वक्ता-विधा युग्म: जे. कृष्णमूर्ति (दार्शनिक) — संभाषण।</li><li>परिभाषा-त्रिकोण: नौकरी नहीं → भयमुक्त जीवन-बोध → नया, स्वतंत्र, करुणामय समाज।</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>दार्शनिक जे. कृष्णमूर्ति का संभाषण जो बताता है कि सच्ची शिक्षा केवल नौकरी पाना नहीं, बल्कि भयमुक्त होकर जीवन को समझना है।</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>दार्शनिक जे. कृष्णमूर्ति का संभाषण जो बताता है कि सच्ची शिक्षा केवल नौकरी पाना नहीं, बल्कि भयमुक्त होकर जीवन को समझना है।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>13. शिक्षा (जे. कृष्णमूर्ति)</td></tr><tr><td>खंड</td><td>गद्य खंड (दिगंत भाग 2)</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>क्योंकि भय मनुष्य की स्वतंत्र सोच और सृजनात्मकता को कुचल देता है।</li><li>सच्ची शिक्षा वह है जो मनुष्य को परंपराओं के अंधानुकरण और भय से मुक्त कर एक नया, स्वतंत्र और करुणामय समाज बनाने की क्षमता दे।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>संभाषण — बोला गया प्रवचन / भाषण</li><li>मेधा — बुद्धि और प्रतिभा</li><li>भयमुक्त — भय से रहित</li><li>अंधानुकरण — बिना सोचे नकल करना</li><li>सृजनात्मकता — कुछ नया रचने की क्षमता</li><li>करुणामय — करुणा से भरा</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>‘शिक्षा’ पाठ के लेखक कौन हैं? — जे. कृष्णमूर्ति लिखें।</li><li>सच्ची शिक्षा क्या है? — भयमुक्त जीवन-बोध लिखें।</li><li>जहाँ भय है वहाँ मेधा क्यों नहीं? — भय सोच व सृजनात्मकता कुचलता है, यही लिखें।</li><li>सच्ची शिक्षा किस समाज की क्षमता देती है? — नया, स्वतंत्र, करुणामय लिखें।</li><li>पाठ का सारांश लिखें — वक्ता, विधा, परिभाषा, भय-मेधा संबंध लिखें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>सच्ची शिक्षा नौकरी नहीं है — जीवन को भयमुक्त होकर समझना है।</li><li>भय स्वतंत्र सोच और सृजनात्मकता को कुचलता है।</li><li>विधा संभाषण है, निबंध नहीं।</li><li>दार्शनिक जे. कृष्णमूर्ति का संभाषण जो बताता है कि सच्ची शिक्षा केवल नौकरी पाना नहीं, बल्कि भयमुक्त होकर जीवन को समझना है।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>इस पाठ से सच्ची शिक्षा की परिभाषा (3–5 अंक) अपेक्षित है। उत्तर में वक्ता-परिचय, भय-मेधा संबंध और नया-स्वतंत्र-करुणामय समाज वाला कथन अवश्य लिखें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में लेखक और विधा लिखें; (2) केंद्रीय भाव/घटना को क्रम से तीन-चार बिंदुओं में विकसित करें — तथ्य-तालिका और मुख्य बिंदुओं का क्रम ही उत्तर की रूपरेखा है; (3) अंत में एक निष्कर्षात्मक पंक्ति लिखें। लंबी भूमिका से बचें — इस खंड में अंक तथ्यों के क्रम से मिलते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Shiksha (J. Krishnamurti) का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Shiksha (J. Krishnamurti)</h2><p>“Shiksha” is a discourse of the philosopher J. Krishnamurti, which tells that true education is not merely getting a job but understanding life being free from fear. Krishnamurti turns education from information-gathering into a process of liberation - liberation from blind imitation of traditions and from fear.</p><h3>Introduction (Overview)</h3><p>Philosopher J. Krishnamurti's discourse telling that true education is not merely getting a job but understanding life fearlessly.</p><h3>Author and genre</h3><p>J. Krishnamurti is a philosopher and the present lesson is his discourse - that is, a spoken address, not a written essay. Being a discourse, in it the style of question-answer and direct address is found.</p><h3>Meaning of true education</h3><p>True education is that which is not merely getting a job but understanding life being free from fear. It frees man from blind imitation of traditions and from fear and gives him the capacity to create a new, free and compassionate society. The three epithets - new, free, compassionate - are the key to the long answer.</p><h3>Fear and intellect</h3><p>Why can intellect not exist where there is fear? Because fear crushes man's free thinking and creativity. That is, in an atmosphere of fear the development of intellect (medha) is impossible - this question is repeatedly asked in short form.</p><h3>Examination-worthy points</h3><ul><li>Speaker-genre pair: J. Krishnamurti (philosopher) - discourse.</li><li>Definition triangle: not a job to fearless understanding of life to a new, free, compassionate society.</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Sambhashan — a spoken discourse/address</li><li>Medha — intellect and talent</li><li>Bhaymukt — free from fear</li><li>Andhanukaran — imitating without thinking</li><li>Srijnatmakta — capacity to create something new</li><li>Karunamay — full of compassion</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>Who is the author of ‘Shiksha’? - write J. Krishnamurti.</li><li>What is true education? - write fearless understanding of life.</li><li>Why is there no intellect where there is fear? - write fear crushes thinking and creativity.</li><li>What society's capacity does true education give? - write new, free, compassionate.</li><li>Write the summary of the lesson - write speaker, genre, definition, fear-intellect relation.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>True education is not a job - it is understanding life fearlessly.</li><li>Fear crushes free thinking and creativity.</li><li>The genre is discourse, not essay.</li></ul><h3>Exam Writing Expansion</h3><p>The definition of true education (3-5 marks) is expected from this lesson. In the answer definitely write the speaker's introduction, the fear-intellect relation and the statement of a new, free, compassionate society.</p><p>Answer-writing method: (1) write the author and genre in the first line; (2) develop the central idea/event in three-four points in order - the order of the fact table and key points is itself the outline of the answer; (3) end with one concluding line. Avoid a long introduction - in this section marks come from the order of facts.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Shiksha (J. Krishnamurti) का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — The definition of true education (3-5 marks) is expected from this lesson. In the answer definitely write the speaker's introduction, the fear-intellect relation and the statement of a new, free, compassionate society.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-13-t1",
+      "code": "13.1",
+      "titleHi": "13. शिक्षा (जे. कृष्णमूर्ति) — मुख्य अवधारणाएँ",
+      "titleEn": "Shiksha (J. Krishnamurti) — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-13-t1-s1",
+          "code": "13.1.1",
+          "titleHi": "लेखक/कवि परिचय",
+          "titleEn": "Author introduction"
+        },
+        {
+          "id": "hin-13-t1-s2",
+          "code": "13.1.2",
+          "titleHi": "केंद्रीय भाव/विषय",
+          "titleEn": "Central idea"
+        },
+        {
+          "id": "hin-13-t1-s3",
+          "code": "13.1.3",
+          "titleHi": "पाठ का सारांश",
+          "titleEn": "Summary of the lesson"
+        },
+        {
+          "id": "hin-13-t1-s4",
+          "code": "13.1.4",
+          "titleHi": "शब्दावली और परिभाषाएँ",
+          "titleEn": "Vocabulary and definitions"
+        }
+      ]
+    },
+    {
+      "id": "hin-13-t2",
+      "code": "13.2",
+      "titleHi": "13. शिक्षा (जे. कृष्णमूर्ति) — प्रमुख तथ्य",
+      "titleEn": "Shiksha (J. Krishnamurti) — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-13-t2-s1",
+          "code": "13.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-13-t2-s2",
+          "code": "13.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-13-t2-s3",
+          "code": "13.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-13-t2-s4",
+          "code": "13.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

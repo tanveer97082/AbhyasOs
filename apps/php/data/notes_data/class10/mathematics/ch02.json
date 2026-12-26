@@ -1,0 +1,1147 @@
+{
+  "id": 2,
+  "unitId": "math10-u2",
+  "unitLabel": "इकाई II · बीजगणित",
+  "titleHindi": "बहुपद",
+  "titleEnglish": "Polynomials",
+  "bsebMarksRange": "3 अंक",
+  "overview": "इस अध्याय में बहुपद की घात, शून्यक और विभिन्न प्रकार के बहुपदों का परिचय दिया गया है। द्विघात बहुपद के शून्यकों के योगफल व गुणनफल के संबंध भी बताए गए हैं।",
+  "overviewEn": "This chapter introduces the degree and zeroes of a polynomial and types of polynomials. Relations between sum and product of zeroes of a quadratic polynomial are also explained.",
+  "keyPointGroups": [
+    {
+      "heading": "1. बहुपद — मुख्य अवधारणाएँ",
+      "points": [
+        "बहुपद: चर के परिमेय गुणांकों वाले पदों का परिमित योग जिसमें चर की घातें पूर्णांक हों, जैसे 2x^2 − 3x + 5।",
+        "घात: एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार और पदों की प्रकृति निर्धारित करती है।",
+        "शून्य: चर का वह मान जिस पर बहुपद का मान शून्य हो जाता है, अर्थात् x = a पर p(a) = 0 होने पर a बहुपद का शून्य है।",
+        "रैखिक बहुपद: घात 1 वाला बहुपद ax + b, जहाँ a ≠ 0 है और इसका आलेख एक सरल रेखा होता है।"
+      ]
+    },
+    {
+      "heading": "2. बहुपद — प्रमुख तथ्य",
+      "points": [
+        "द्विघात बहुपद: घात 2 वाला बहुपद ax^2 + bx + c, जहाँ a ≠ 0 है और इसका आलेख परवलय होता है।",
+        "शून्यकों का योगफल: द्विघात बहुपद ax^2 + bx + c के दो शून्यक α और β का योग α + β = −b/a।",
+        "शून्यकों का गुणनफल: द्विघात बहुपद ax^2 + bx + c के दो शून्यक α और β का गुणनफल αβ = c/a।"
+      ]
+    },
+    {
+      "heading": "3. द्विघात एवं त्रिघात बहुपदों के शून्यकों के संबंध",
+      "points": [
+        "द्विघात ax^2 + bx + c के लिए α + β = −b/a तथा αβ = c/a।",
+        "त्रिघात ax^3 + bx^2 + cx + d के लिए α + β + γ = −b/a, αβ + βγ + γα = c/a तथा αβγ = −d/a।",
+        "दिए शून्यक α, β से बहुपद x^2 − (α + β)x + αβ होता है।",
+        "शेषफल प्रमेय: p(x) को (x − a) से भाग देने पर शेषफल p(a) होता है।",
+        "गुणनखंड प्रमेय: p(a) = 0 ⇔ (x − a), p(x) का गुणनखंड है।",
+        "आलेख पर शून्यक x-अंतरखंड होते हैं; घात n के बहुपद के अधिकतम n शून्यक हो सकते हैं।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Polynomials — Key Concepts",
+      "points": [
+        "Polynomial: A finite sum of terms with rational coefficients in a variable in which the powers of the variable are integers, such as 2x^2 − 3x + 5.",
+        "Degree: The highest power of the variable in a polynomial in one variable, which determines the type and nature of the polynomial.",
+        "Zero of a polynomial: A value of the variable at which the polynomial becomes zero, that is, x = a is a zero when p(a) = 0.",
+        "Linear polynomial: A polynomial of degree 1 of the form ax + b, where a ≠ 0 and its graph is a straight line."
+      ]
+    },
+    {
+      "heading": "2. Polynomials — Important Facts",
+      "points": [
+        "Quadratic polynomial: A polynomial of degree 2 of the form ax^2 + bx + c, where a ≠ 0 and its graph is a parabola.",
+        "Sum of zeroes: The sum α + β of the two zeroes α and β of the quadratic polynomial ax^2 + bx + c is −b/a.",
+        "Product of zeroes: The product αβ of the two zeroes α and β of the quadratic polynomial ax^2 + bx + c is c/a."
+      ]
+    },
+    {
+      "heading": "3. Relations Between Zeroes of Quadratic and Cubic Polynomials",
+      "points": [
+        "For the quadratic ax^2 + bx + c: α + β = −b/a and αβ = c/a.",
+        "For the cubic ax^3 + bx^2 + cx + d: α + β + γ = −b/a, αβ + βγ + γα = c/a and αβγ = −d/a.",
+        "Given zeroes α, β the polynomial is x^2 − (α + β)x + αβ.",
+        "Remainder theorem: the remainder of p(x) divided by (x − a) is p(a).",
+        "Factor theorem: p(a) = 0 ⇔ (x − a) is a factor of p(x).",
+        "Zeroes are the x-intercepts of the graph; a polynomial of degree n has at most n zeroes."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "बहुपद",
+      "englishTerm": "Polynomial",
+      "definition": "चर के परिमेय गुणांकों वाले पदों का परिमित योग जिसमें चर की घातें पूर्णांक हों, जैसे 2x^2 − 3x + 5।"
+    },
+    {
+      "term": "घात",
+      "englishTerm": "Degree",
+      "definition": "एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार और पदों की प्रकृति निर्धारित करती है।"
+    },
+    {
+      "term": "शून्य",
+      "englishTerm": "Zero of a polynomial",
+      "definition": "चर का वह मान जिस पर बहुपद का मान शून्य हो जाता है, अर्थात् x = a पर p(a) = 0 होने पर a बहुपद का शून्य है।"
+    },
+    {
+      "term": "रैखिक बहुपद",
+      "englishTerm": "Linear polynomial",
+      "definition": "घात 1 वाला बहुपद ax + b, जहाँ a ≠ 0 है और इसका आलेख एक सरल रेखा होता है।"
+    }
+  ],
+  "table": {
+    "title": "बहुपद — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "बहुपद",
+        "चर के परिमेय गुणांकों वाले पदों का परिमित योग जिसमें चर की घातें पूर्णांक हों, जैसे 2x^2 − 3x + 5।"
+      ],
+      [
+        "घात",
+        "एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार और पदों की प्रकृति निर्धारित करती है।"
+      ],
+      [
+        "शून्य",
+        "चर का वह मान जिस पर बहुपद का मान शून्य हो जाता है, अर्थात् x = a पर p(a) = 0 होने पर a बहुपद का शून्य है।"
+      ],
+      [
+        "रैखिक बहुपद",
+        "घात 1 वाला बहुपद ax + b, जहाँ a ≠ 0 है और इसका आलेख एक सरल रेखा होता है।"
+      ],
+      [
+        "द्विघात बहुपद",
+        "घात 2 वाला बहुपद ax^2 + bx + c, जहाँ a ≠ 0 है और इसका आलेख परवलय होता है।"
+      ],
+      [
+        "शून्यकों का योगफल",
+        "द्विघात बहुपद ax^2 + bx + c के दो शून्यक α और β का योग α + β = −b/a।"
+      ],
+      [
+        "शून्यकों का गुणनफल",
+        "द्विघात बहुपद ax^2 + bx + c के दो शून्यक α और β का गुणनफल αβ = c/a।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Polynomials — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Polynomial",
+        "A finite sum of terms with rational coefficients in a variable in which the powers of the variable are integers, such as 2x^2 − 3x + 5."
+      ],
+      [
+        "Degree",
+        "The highest power of the variable in a polynomial in one variable, which determines the type and nature of the polynomial."
+      ],
+      [
+        "Zero of a polynomial",
+        "A value of the variable at which the polynomial becomes zero, that is, x = a is a zero when p(a) = 0."
+      ],
+      [
+        "Linear polynomial",
+        "A polynomial of degree 1 of the form ax + b, where a ≠ 0 and its graph is a straight line."
+      ],
+      [
+        "Quadratic polynomial",
+        "A polynomial of degree 2 of the form ax^2 + bx + c, where a ≠ 0 and its graph is a parabola."
+      ],
+      [
+        "Sum of zeroes",
+        "The sum α + β of the two zeroes α and β of the quadratic polynomial ax^2 + bx + c is −b/a."
+      ],
+      [
+        "Product of zeroes",
+        "The product αβ of the two zeroes α and β of the quadratic polynomial ax^2 + bx + c is c/a."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "चर के परिमेय गुणांकों वाले पदों का परिमित योग जिसमें चर की घातें पूर्णांक हों, जैसे 2x^2 − 3x + 5।",
+    "एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार और पदों की प्रकृति निर्धारित करती है।",
+    "चर का वह मान जिस पर बहुपद का मान शून्य हो जाता है, अर्थात् x = a पर p(a) = 0 होने पर a बहुपद का शून्य है।",
+    "घात 1 वाला बहुपद ax + b, जहाँ a ≠ 0 है और इसका आलेख एक सरल रेखा होता है।",
+    "घात 2 वाला बहुपद ax^2 + bx + c, जहाँ a ≠ 0 है और इसका आलेख परवलय होता है।",
+    "द्विघात बहुपद ax^2 + bx + c के दो शून्यक α और β का योग α + β = −b/a।",
+    "द्विघात बहुपद ax^2 + bx + c के दो शून्यक α और β का गुणनफल αβ = c/a।",
+    "x^2 − 5x + 6 के शून्यक 2 और 3 हैं; उनका योग 5 = −(−5)/1 तथा गुणनफल 6 = 6/1 है।",
+    "शून्यक 3 और −2 वाला द्विघात बहुपद x^2 − x − 6 है, क्योंकि योग 1 और गुणनफल −6 है।",
+    "2x^2 − 3x + 5 को (x − 2) से भाग देने पर शेषफल 7 आता है क्योंकि p(2) = 7।"
+  ],
+  "importantFactsEn": [
+    "A finite sum of terms with rational coefficients in a variable in which the powers of the variable are integers, such as 2x^2 − 3x + 5.",
+    "The highest power of the variable in a polynomial in one variable, which determines the type and nature of the polynomial.",
+    "A value of the variable at which the polynomial becomes zero, that is, x = a is a zero when p(a) = 0.",
+    "A polynomial of degree 1 of the form ax + b, where a ≠ 0 and its graph is a straight line.",
+    "A polynomial of degree 2 of the form ax^2 + bx + c, where a ≠ 0 and its graph is a parabola.",
+    "The sum α + β of the two zeroes α and β of the quadratic polynomial ax^2 + bx + c is −b/a.",
+    "The product αβ of the two zeroes α and β of the quadratic polynomial ax^2 + bx + c is c/a.",
+    "The zeroes of x^2 − 5x + 6 are 2 and 3; their sum is 5 = −(−5)/1 and their product is 6 = 6/1.",
+    "The quadratic polynomial with zeroes 3 and −2 is x^2 − x − 6, since the sum is 1 and the product is −6.",
+    "Dividing 2x^2 − 3x + 5 by (x − 2) leaves remainder 7 because p(2) = 7."
+  ],
+  "mcqs": [
+    {
+      "id": "mathematics10-ch2-m1",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "mathematics10-2-t1",
+      "subTopicId": "mathematics10-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "conceptual",
+      "q": "निम्नलिखित में से कौन-सा व्यंजक एक बहुपद (polynomial) है?",
+      "question": "निम्नलिखित में से कौन-सा व्यंजक एक बहुपद (polynomial) है?",
+      "questionEn": "Which of the following expressions is a polynomial?",
+      "options": [
+        "x² − 2x + √5",
+        "x + 1/x",
+        "√x + 3",
+        "x^(−2) + 4"
+      ],
+      "optionsEn": [
+        "x² − 2x + √5",
+        "x + 1/x",
+        "√x + 3",
+        "x^(−2) + 4"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "x² − 2x + √5 में चर x की सभी घातें अऋणात्मक पूर्णांक (2, 1, 0) हैं। (√5 केवल अचर गुणांक है।)",
+      "explanation": "x² − 2x + √5 में चर x की सभी घातें अऋणात्मक पूर्णांक (2, 1, 0) हैं। (√5 केवल अचर गुणांक है।)",
+      "explanationEn": "In x² − 2x + √5, all exponents of x are non-negative integers (2, 1, 0). √5 is just a constant term."
+    },
+    {
+      "id": "mathematics10-ch2-m2",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "mathematics10-2-t1",
+      "subTopicId": "mathematics10-2-t1-s3",
+      "topicCode": "2.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "बहुपद x² − 3 के शून्यक हैं:",
+      "question": "बहुपद x² − 3 के शून्यक हैं:",
+      "questionEn": "The zeros of the polynomial x² − 3 are:",
+      "options": [
+        "3, −3",
+        "√3, −√3",
+        "√3, √3",
+        "9, −9"
+      ],
+      "optionsEn": [
+        "3, −3",
+        "√3, −√3",
+        "√3, √3",
+        "9, −9"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "x² − 3 = 0 ⇒ x² = 3 ⇒ x = ±√3।",
+      "explanation": "x² − 3 = 0 ⇒ x² = 3 ⇒ x = ±√3।",
+      "explanationEn": "x² − 3 = 0 ⇒ x² = 3 ⇒ x = ±√3."
+    },
+    {
+      "id": "mathematics10-ch2-m3",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "mathematics10-2-t1",
+      "subTopicId": "mathematics10-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "यदि α और β बहुपद 2x² − 5x + 3 के शून्यक हैं, तो (α + β) का मान होगा:",
+      "question": "यदि α और β बहुपद 2x² − 5x + 3 के शून्यक हैं, तो (α + β) का मान होगा:",
+      "questionEn": "If α and β are zeros of 2x² − 5x + 3, then the value of (α + β) is:",
+      "options": [
+        "−5/2",
+        "3/2",
+        "5/2",
+        "−3/2"
+      ],
+      "optionsEn": [
+        "−5/2",
+        "3/2",
+        "5/2",
+        "−3/2"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "α + β = −b/a = −(−5)/2 = 5/2।",
+      "explanation": "α + β = −b/a = −(−5)/2 = 5/2।",
+      "explanationEn": "α + β = −b/a = −(−5)/2 = 5/2."
+    },
+    {
+      "id": "mathematics10-ch2-m4",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "mathematics10-2-t2",
+      "subTopicId": "mathematics10-2-t2-s3",
+      "topicCode": "2.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "बहुपद x² − 2x − 8 के शून्यकों का गुणनफल क्या है?",
+      "question": "बहुपद x² − 2x − 8 के शून्यकों का गुणनफल क्या है?",
+      "questionEn": "What is the product of zeros of x² − 2x − 8?",
+      "options": [
+        "8",
+        "−2",
+        "2",
+        "−8"
+      ],
+      "optionsEn": [
+        "8",
+        "−2",
+        "2",
+        "−8"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "αβ = c/a = −8/1 = −8।",
+      "explanation": "αβ = c/a = −8/1 = −8।",
+      "explanationEn": "αβ = c/a = −8/1 = −8."
+    },
+    {
+      "id": "mathematics10-ch2-m5",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "mathematics10-2-t2",
+      "subTopicId": "mathematics10-2-t2-s1",
+      "topicCode": "2.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "वह द्विघात बहुपद जिसके शून्यकों का योग 0 और गुणनफल √5 है, होगा:",
+      "question": "वह द्विघात बहुपद जिसके शून्यकों का योग 0 और गुणनफल √5 है, होगा:",
+      "questionEn": "A quadratic polynomial whose sum and product of zeros are 0 and √5 respectively is:",
+      "options": [
+        "x² + √5",
+        "x² − √5",
+        "x² + √5x",
+        "√5x² + 1"
+      ],
+      "optionsEn": [
+        "x² + √5",
+        "x² − √5",
+        "x² + √5x",
+        "√5x² + 1"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "p(x) = x² − (0)x + √5 = x² + √5।",
+      "explanation": "p(x) = x² − (0)x + √5 = x² + √5।",
+      "explanationEn": "p(x) = x² − (sum)x + (product) = x² − 0·x + √5 = x² + √5."
+    },
+    {
+      "id": "mathematics10-ch2-m6",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "mathematics10-2-t1",
+      "subTopicId": "mathematics10-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "यदि α और β बहुपद x² + x + 1 के शून्यक हों, तो (1/α + 1/β) का मान है:",
+      "question": "यदि α और β बहुपद x² + x + 1 के शून्यक हों, तो (1/α + 1/β) का मान है:",
+      "questionEn": "If α and β are zeros of x² + x + 1, then the value of (1/α + 1/β) is:",
+      "options": [
+        "1",
+        "−1",
+        "0",
+        "2"
+      ],
+      "optionsEn": [
+        "1",
+        "−1",
+        "0",
+        "2"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "1/α + 1/β = (α+β)/(αβ) = (−1)/1 = −1।",
+      "explanation": "1/α + 1/β = (α+β)/(αβ) = (−1)/1 = −1।",
+      "explanationEn": "1/α + 1/β = (α+β)/(αβ) = (−1)/1 = −1."
+    },
+    {
+      "id": "mathematics10-ch2-m7",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "mathematics10-2-t1",
+      "subTopicId": "mathematics10-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "conceptual",
+      "q": "बहुपद 6x² − 3 − 7x में x का गुणांक (b) क्या है?",
+      "question": "बहुपद 6x² − 3 − 7x में x का गुणांक (b) क्या है?",
+      "questionEn": "In the polynomial 6x² − 3 − 7x, the coefficient of x (b) is:",
+      "options": [
+        "−3",
+        "3",
+        "−7",
+        "7"
+      ],
+      "optionsEn": [
+        "−3",
+        "3",
+        "−7",
+        "7"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "मानक रूप 6x² − 7x − 3 में x का गुणांक b = −7 है।",
+      "explanation": "मानक रूप 6x² − 7x − 3 में x का गुणांक b = −7 है।",
+      "explanationEn": "In standard form 6x² − 7x − 3, the coefficient of x is b = −7."
+    },
+    {
+      "id": "mathematics10-ch2-m8",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "mathematics10-2-t1",
+      "subTopicId": "mathematics10-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "numerical",
+      "q": "यदि बहुपद (k² + 4)x² + 13x + 4k का एक शून्यक दूसरे का व्युत्क्रम है, तो k का मान है:",
+      "question": "यदि बहुपद (k² + 4)x² + 13x + 4k का एक शून्यक दूसरे का व्युत्क्रम है, तो k का मान है:",
+      "questionEn": "If one zero of (k² + 4)x² + 13x + 4k is the reciprocal of the other, then k equals:",
+      "options": [
+        "1",
+        "−2",
+        "4",
+        "2"
+      ],
+      "optionsEn": [
+        "1",
+        "−2",
+        "4",
+        "2"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "गुणनफल = 4k/(k²+4) = 1 ⇒ k² − 4k + 4 = 0 ⇒ (k − 2)² = 0 ⇒ k = 2।",
+      "explanation": "गुणनफल = 4k/(k²+4) = 1 ⇒ k² − 4k + 4 = 0 ⇒ (k − 2)² = 0 ⇒ k = 2।",
+      "explanationEn": "Product = 4k/(k²+4) = 1 ⇒ k² − 4k + 4 = 0 ⇒ (k − 2)² = 0 ⇒ k = 2."
+    },
+    {
+      "id": "mathematics10-ch2-m9",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "mathematics10-2-t1",
+      "subTopicId": "mathematics10-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "conceptual",
+      "q": "किसी द्विघात बहुपद ax² + bx + c के आलेख (परवलय) का मुख नीचे की ओर खुलता है जब:",
+      "question": "किसी द्विघात बहुपद ax² + bx + c के आलेख (परवलय) का मुख नीचे की ओर खुलता है जब:",
+      "questionEn": "The parabola representing y = ax² + bx + c opens downward when:",
+      "options": [
+        "a < 0",
+        "a > 0",
+        "c < 0",
+        "b = 0"
+      ],
+      "optionsEn": [
+        "a < 0",
+        "a > 0",
+        "c < 0",
+        "b = 0"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "x² के गुणांक a का चिह्न परवलय की दिशा तय करता है: a < 0 होने पर यह नीचे की ओर खुलता है।",
+      "explanation": "x² के गुणांक a का चिह्न परवलय की दिशा तय करता है: a < 0 होने पर यह नीचे की ओर खुलता है।",
+      "explanationEn": "The sign of a determines direction: when a < 0, the parabola opens downward."
+    },
+    {
+      "id": "mathematics10-ch2-m10",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "mathematics10-2-t1",
+      "subTopicId": "mathematics10-2-t1-s3",
+      "topicCode": "2.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "बहुपद 4u² + 8u के शून्यक हैं:",
+      "question": "बहुपद 4u² + 8u के शून्यक हैं:",
+      "questionEn": "The zeros of the polynomial 4u² + 8u are:",
+      "options": [
+        "0, 2",
+        "0, −2",
+        "4, −8",
+        "2, −2"
+      ],
+      "optionsEn": [
+        "0, 2",
+        "0, −2",
+        "4, −8",
+        "2, −2"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "4u(u + 2) = 0 ⇒ u = 0 या u = −2।",
+      "explanation": "4u(u + 2) = 0 ⇒ u = 0 या u = −2।",
+      "explanationEn": "Factoring: 4u(u + 2) = 0 ⇒ u = 0 or u = −2."
+    },
+    {
+      "id": "mathematics10-ch2-m11",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "mathematics10-2-t1",
+      "subTopicId": "mathematics10-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): बहुपद x² + 99x + 127 के दोनों शून्यक ऋणात्मक हैं। तर्क (R): जब a, b, c तीनों धनात्मक हों तो α + β < 0 और αβ > 0 होता है।",
+      "question": "अभिकथन (A): बहुपद x² + 99x + 127 के दोनों शून्यक ऋणात्मक हैं। तर्क (R): जब a, b, c तीनों धनात्मक हों तो α + β < 0 और αβ > 0 होता है।",
+      "questionEn": "Assertion (A): Both zeros of x² + 99x + 127 are negative. Reason (R): When a, b, c are all positive, α + β < 0 and αβ > 0.",
+      "options": [
+        "A और R दोनों सत्य हैं, R सही व्याख्या है",
+        "A और R दोनों सत्य हैं, R सही व्याख्या नहीं है",
+        "A सत्य है, R असत्य है",
+        "A असत्य है, R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, and R correctly explains A",
+        "Both A and R are true, R does not explain A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "गुणनफल > 0 मतलब दोनों शून्यकों के चिह्न समान हैं, और योग < 0 मतलब दोनों ऋणात्मक हैं।",
+      "explanation": "गुणनफल > 0 मतलब दोनों शून्यकों के चिह्न समान हैं, और योग < 0 मतलब दोनों ऋणात्मक हैं।",
+      "explanationEn": "Positive product implies same sign, and negative sum implies both zeros are negative."
+    },
+    {
+      "id": "mathematics10-ch2-m12",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "mathematics10-2-t1",
+      "subTopicId": "mathematics10-2-t1-s3",
+      "topicCode": "2.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): त्रिघात बहुपद के अधिकतम 3 वास्तविक शून्यक हो सकते हैं। तर्क (R): घात n के बहुपद के अधिकतम n वास्तविक शून्यक होते हैं।",
+      "question": "अभिकथन (A): त्रिघात बहुपद के अधिकतम 3 वास्तविक शून्यक हो सकते हैं। तर्क (R): घात n के बहुपद के अधिकतम n वास्तविक शून्यक होते हैं।",
+      "questionEn": "Assertion (A): A cubic polynomial can have at most 3 real zeros. Reason (R): A polynomial of degree n has at most n real zeros.",
+      "options": [
+        "A और R दोनों सत्य हैं, R सही व्याख्या है",
+        "A और R दोनों सत्य हैं, R सही व्याख्या नहीं है",
+        "A सत्य है, R असत्य है",
+        "A असत्य है, R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, and R correctly explains A",
+        "Both A and R are true, R does not explain A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "त्रिघात बहुपद की घात 3 होती है, इसलिए अधिकतम 3 वास्तविक शून्यक संभव हैं।",
+      "explanation": "त्रिघात बहुपद की घात 3 होती है, इसलिए अधिकतम 3 वास्तविक शून्यक संभव हैं।",
+      "explanationEn": "A cubic polynomial has degree 3, so it has at most 3 real zeros. R directly explains A."
+    },
+    {
+      "id": "mathematics10-ch2-m13",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "mathematics10-2-t1",
+      "subTopicId": "mathematics10-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "case-based",
+      "q": "एक झूले/पुल के मेहराब का आकार बहुपद y = x² − 2x − 3 द्वारा दिया जाता है। यह X-अक्ष को किन बिंदुओं पर काटता है?",
+      "question": "एक झूले/पुल के मेहराब का आकार बहुपद y = x² − 2x − 3 द्वारा दिया जाता है। यह X-अक्ष को किन बिंदुओं पर काटता है?",
+      "questionEn": "A suspension arch follows the curve y = x² − 2x − 3. At which points does it meet the X-axis?",
+      "options": [
+        "(−1, 0) और (3, 0)",
+        "(1, 0) और (−3, 0)",
+        "(2, 0) और (3, 0)",
+        "(0, −3) और (1, −4)"
+      ],
+      "optionsEn": [
+        "(−1, 0) and (3, 0)",
+        "(1, 0) and (−3, 0)",
+        "(2, 0) and (3, 0)",
+        "(0, −3) and (1, −4)"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "x² − 2x − 3 = (x − 3)(x + 1) = 0 ⇒ x = −1, 3। अतः प्रतिच्छेद बिंदु (−1, 0) और (3, 0) हैं।",
+      "explanation": "x² − 2x − 3 = (x − 3)(x + 1) = 0 ⇒ x = −1, 3। अतः प्रतिच्छेद बिंदु (−1, 0) और (3, 0) हैं।",
+      "explanationEn": "x² − 2x − 3 = (x − 3)(x + 1) = 0 ⇒ x = −1, 3. Intercepts are (−1, 0) and (3, 0)."
+    },
+    {
+      "id": "mathematics10-ch2-m14",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "mathematics10-2-t1",
+      "subTopicId": "mathematics10-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "numerical",
+      "q": "यदि x² + (a + 1)x + b के शून्यक 2 और −3 हैं, तो (a, b) का मान होगा:",
+      "question": "यदि x² + (a + 1)x + b के शून्यक 2 और −3 हैं, तो (a, b) का मान होगा:",
+      "questionEn": "If the zeros of x² + (a + 1)x + b are 2 and −3, then (a, b) equals:",
+      "options": [
+        "a = −7, b = −1",
+        "a = 0, b = −6",
+        "a = 2, b = −6",
+        "a = 5, b = −1"
+      ],
+      "optionsEn": [
+        "a = −7, b = −1",
+        "a = 0, b = −6",
+        "a = 2, b = −6",
+        "a = 5, b = −1"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "योग: 2 + (−3) = −1 = −(a+1) ⇒ a+1 = 1 ⇒ a = 0। गुणनफल: 2(−3) = −6 = b।",
+      "explanation": "योग: 2 + (−3) = −1 = −(a+1) ⇒ a+1 = 1 ⇒ a = 0। गुणनफल: 2(−3) = −6 = b।",
+      "explanationEn": "Sum: 2+(−3) = −1 = −(a+1) ⇒ a = 0. Product: 2(−3) = −6 = b."
+    },
+    {
+      "id": "mathematics10-ch2-m15",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "mathematics10-2-t1",
+      "subTopicId": "mathematics10-2-t1-s4",
+      "topicCode": "2.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "conceptual",
+      "q": "किसी रैखिक बहुपद ax + b (a ≠ 0) का शून्यक होता है:",
+      "question": "किसी रैखिक बहुपद ax + b (a ≠ 0) का शून्यक होता है:",
+      "questionEn": "The zero of the linear polynomial ax + b (a ≠ 0) is:",
+      "options": [
+        "b/a",
+        "a/b",
+        "−b/a",
+        "−a/b"
+      ],
+      "optionsEn": [
+        "b/a",
+        "a/b",
+        "−b/a",
+        "−a/b"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "ax + b = 0 ⇒ ax = −b ⇒ x = −b/a।",
+      "explanation": "ax + b = 0 ⇒ ax = −b ⇒ x = −b/a।",
+      "explanationEn": "Setting ax + b = 0 gives x = −b/a."
+    },
+    {
+      "id": "mathematics10-ch2-m16",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "mathematics10-2-t1",
+      "subTopicId": "mathematics10-2-t1-s3",
+      "topicCode": "2.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "यदि त्रिघात बहुपद 2x³ − 5x² − 14x + 8 के शून्यक α, β, γ हैं, तो αβγ का मान क्या होगा?",
+      "question": "यदि त्रिघात बहुपद 2x³ − 5x² − 14x + 8 के शून्यक α, β, γ हैं, तो αβγ का मान क्या होगा?",
+      "questionEn": "If α, β, γ are zeros of the cubic polynomial 2x³ − 5x² − 14x + 8, then αβγ equals:",
+      "options": [
+        "4",
+        "5/2",
+        "−7",
+        "−4"
+      ],
+      "optionsEn": [
+        "4",
+        "5/2",
+        "−7",
+        "−4"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "त्रिघात बहुपद में αβγ = −d/a = −8/2 = −4।",
+      "explanation": "त्रिघात बहुपद में αβγ = −d/a = −8/2 = −4।",
+      "explanationEn": "For a cubic polynomial, αβγ = −d/a = −8/2 = −4."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "mathematics10-ch2-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "एक द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग √2 तथा गुणनफल 1/3 है।",
+      "questionEn": "Find a quadratic polynomial whose sum and product of zeros are √2 and 1/3 respectively.",
+      "answerPoints": [
+        "दिया है: α + β = √2,  αβ = 1/3।",
+        "सूत्र: p(x) = k [x² − (α + β)x + αβ] = k [x² − √2x + 1/3]।",
+        "k = 3 रखने पर अभीष्ट बहुपद: p(x) = 3x² − 3√2x + 1।"
+      ],
+      "answerPointsEn": [
+        "Given: α + β = √2,  αβ = 1/3.",
+        "Formula: p(x) = k [x² − (α + β)x + αβ] = k [x² − √2x + 1/3].",
+        "Setting k = 3 gives the required polynomial: p(x) = 3x² − 3√2x + 1."
+      ],
+      "topicId": "mathematics10-2-t2",
+      "topicCode": "2.2",
+      "subTopicId": "mathematics10-2-t2-s1"
+    },
+    {
+      "id": "mathematics10-ch2-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "बहुपद x² − 2x − 8 के शून्यक ज्ञात कीजिए तथा योग एवं गुणनफल की जाँच कीजिए।",
+      "questionEn": "Find the zeros of x² − 2x − 8 and verify the sum and product with its coefficients.",
+      "answerPoints": [
+        "x² − 2x − 8 = x² − 4x + 2x − 8 = (x − 4)(x + 2) ⇒ शून्यक α = 4, β = −2।",
+        "योग जाँच: α + β = 4 + (−2) = 2 तथा −b/a = −(−2)/1 = 2 ✓।",
+        "गुणनफल जाँच: αβ = 4(−2) = −8 तथा c/a = −8/1 = −8 ✓।"
+      ],
+      "answerPointsEn": [
+        "x² − 2x − 8 = (x − 4)(x + 2) ⇒ zeros α = 4, β = −2.",
+        "Sum check: α + β = 4 − 2 = 2 = −b/a = −(−2)/1 ✓.",
+        "Product check: αβ = 4(−2) = −8 = c/a = −8/1 ✓."
+      ],
+      "topicId": "mathematics10-2-t2",
+      "topicCode": "2.2",
+      "subTopicId": "mathematics10-2-t2-s3"
+    },
+    {
+      "id": "mathematics10-ch2-s3",
+      "year": "Practice",
+      "marks": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "question": "यदि α और β द्विघात बहुपद 3x² − 5x − 2 के शून्यक हों, तो α² + β² का मान ज्ञात कीजिए।",
+      "questionEn": "If α and β are zeros of 3x² − 5x − 2, find the value of α² + β².",
+      "answerPoints": [
+        "यहाँ a = 3, b = −5, c = −2 ⇒ α + β = 5/3 और αβ = −2/3।",
+        "सर्वसमिका: α² + β² = (α + β)² − 2αβ।",
+        "मान रखने पर: (5/3)² − 2(−2/3) = 25/9 + 4/3 = (25 + 12)/9 = 37/9।"
+      ],
+      "answerPointsEn": [
+        "Here a = 3, b = −5, c = −2 ⇒ α + β = 5/3 and αβ = −2/3.",
+        "Identity: α² + β² = (α + β)² − 2αβ.",
+        "Substituting: (5/3)² − 2(−2/3) = 25/9 + 4/3 = (25 + 12)/9 = 37/9."
+      ]
+    },
+    {
+      "id": "mathematics10-ch2-s4",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "रैखिक, द्विघात और त्रिघात बहुपदों में कोई तीन मुख्य अंतर लिखिए।",
+      "questionEn": "Write three key differences between linear, quadratic, and cubic polynomials.",
+      "answerPoints": [
+        "घात (Degree): रैखिक की घात 1, द्विघात की 2 तथा त्रिघात की 3 होती है।",
+        "अधिकतम वास्तविक शून्यक: क्रमशः 1, 2 और 3।",
+        "आलेख (Graph): रैखिक का सरल रेखा, द्विघात का परवलय (parabola) और त्रिघात का S-आकार वक्र होता है।"
+      ],
+      "answerPointsEn": [
+        "Degree: linear = 1, quadratic = 2, cubic = 3.",
+        "Maximum real zeros: 1, 2, and 3 respectively.",
+        "Graph shape: straight line, parabola, and cubic S-curve respectively."
+      ],
+      "topicId": "mathematics10-2-t1",
+      "topicCode": "2.1",
+      "subTopicId": "mathematics10-2-t1-s4"
+    },
+    {
+      "id": "mathematics10-ch2-s5",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "बहुपद t² − 15 के शून्यक ज्ञात कीजिए और गुणांकों से संबंध सत्यापित कीजिए।",
+      "questionEn": "Find the zeros of t² − 15 and verify the relationship with its coefficients.",
+      "answerPoints": [
+        "t² − 15 = (t − √15)(t + √15) = 0 ⇒ शून्यक √15 और −√15।",
+        "मानक रूप t² + 0·t − 15 में a = 1, b = 0, c = −15।",
+        "योग = √15 + (−√15) = 0 = −b/a; गुणनफल = (√15)(−√15) = −15 = c/a ✓।"
+      ],
+      "answerPointsEn": [
+        "t² − 15 = (t − √15)(t + √15) = 0 ⇒ zeros are √15 and −√15.",
+        "In standard form t² + 0·t − 15: a = 1, b = 0, c = −15.",
+        "Sum = √15 − √15 = 0 = −b/a; Product = (√15)(−√15) = −15 = c/a ✓."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "mathematics10-ch2-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "बहुपद 6x² − 3 − 7x के शून्यक ज्ञात कीजिए और शून्यकों तथा गुणांकों के बीच संबंध की पूर्ण सत्यता जाँच कीजिए। फिर ऐसे बहुपद को भी ज्ञात कीजिए जिसके शून्यक (2α) और (2β) हों।",
+      "questionEn": "Find the zeros of 6x² − 3 − 7x and verify the relationship between zeros and coefficients. Also find the quadratic polynomial whose zeros are 2α and 2β.",
+      "answerPoints": [
+        "[1 अंक] मानक रूप: 6x² − 7x − 3 (a = 6, b = −7, c = −3)।",
+        "[1 अंक] गुणनखंडन: (3x + 1)(2x − 3) = 0 ⇒ α = −1/3, β = 3/2।",
+        "[1 अंक] योग सत्यापन: α + β = −1/3 + 3/2 = 7/6 = −b/a; गुणनफल: αβ = (−1/3)(3/2) = −1/2 = c/a ✓।",
+        "[1 अंक] नए शून्यक: योग = 2(α+β) = 7/3; गुणनफल = 4(αβ) = −2।",
+        "[1 अंक] अभीष्ट बहुपद = k[x² − (7/3)x − 2] = 3x² − 7x − 6 (k = 3 रखने पर)।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Standard form: 6x² − 7x − 3 (a = 6, b = −7, c = −3).",
+        "[1 mark] Factorisation: (3x + 1)(2x − 3) = 0 ⇒ α = −1/3, β = 3/2.",
+        "[1 mark] Verify: α + β = 7/6 = −b/a and αβ = −1/2 = c/a ✓.",
+        "[1 mark] For new zeros 2α, 2β: sum = 2(α+β) = 7/3; product = 4αβ = −2.",
+        "[1 mark] Required polynomial = k[x² − (7/3)x − 2] = 3x² − 7x − 6 (for k = 3)."
+      ],
+      "topicId": "mathematics10-2-t2",
+      "topicCode": "2.2",
+      "subTopicId": "mathematics10-2-t2-s1"
+    },
+    {
+      "id": "mathematics10-ch2-l2",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "hard",
+      "source": "ncert",
+      "question": "त्रिघात बहुपद p(x) = 2x³ − 5x² − 14x + 8 के शून्यकों और गुणांकों के संबंध सूत्र लिखिए तथा जाँचिए कि 4, −2 और 1/2 इसके शून्यक हैं या नहीं।",
+      "questionEn": "State the coefficient-zero relations for a cubic polynomial and verify whether 4, −2, and 1/2 are zeros of p(x) = 2x³ − 5x² − 14x + 8.",
+      "answerPoints": [
+        "[1 अंक] सूत्र: α+β+γ = −b/a,  αβ+βγ+γα = c/a,  αβγ = −d/a।",
+        "[1 अंक] p(4) = 2(64) − 5(16) − 14(4) + 8 = 128 − 80 − 56 + 8 = 0 ⇒ 4 शून्यक है।",
+        "[1 अंक] p(−2) = 2(−8) − 5(4) − 14(−2) + 8 = −16 − 20 + 28 + 8 = 0 ⇒ −2 शून्यक है।",
+        "[1 अंक] p(1/2) = 2(1/8) − 5(1/4) − 14(1/2) + 8 = 1/4 − 5/4 − 7 + 8 = −1 + 1 = 0 ⇒ 1/2 शून्यक है।",
+        "[1 अंक] सत्यापन: योग = 4−2+1/2 = 5/2 = −(−5)/2; गुणनफल = 4(−2)(1/2) = −4 = −8/2 ✓।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Formulae: α+β+γ = −b/a,  αβ+βγ+γα = c/a,  αβγ = −d/a.",
+        "[1 mark] p(4) = 128 − 80 − 56 + 8 = 0 ⇒ 4 is a zero.",
+        "[1 mark] p(−2) = −16 − 20 + 28 + 8 = 0 ⇒ −2 is a zero.",
+        "[1 mark] p(1/2) = 1/4 − 5/4 − 7 + 8 = 0 ⇒ 1/2 is a zero.",
+        "[1 mark] Verify: sum = 5/2 = −b/a; product = −4 = −d/a ✓."
+      ],
+      "topicId": "mathematics10-2-t1",
+      "topicCode": "2.1",
+      "subTopicId": "mathematics10-2-t1-s3"
+    },
+    {
+      "id": "mathematics10-ch2-l3",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "बहुपदों की विभाजन एल्गोरिथ्म का कथन लिखिए और बहुपद 3x³ + x² + 2x + 5 को (1 + 2x + x²) से भाग देकर भागफल व शेषफल ज्ञात कीजिए।",
+      "questionEn": "State the division algorithm for polynomials. Divide 3x³ + x² + 2x + 5 by (1 + 2x + x²) and find quotient and remainder.",
+      "answerPoints": [
+        "[1 अंक] विभाजन एल्गोरिथ्म: p(x) = g(x)·q(x) + r(x), जहाँ r(x) = 0 या घात r(x) < घात g(x)।",
+        "[1 अंक] भाजक को मानक रूप में लिखें: g(x) = x² + 2x + 1।",
+        "[1 अंक] पहला पद: 3x³ ÷ x² = 3x। घटाने पर शेष = (x²−6x²) + (2x−3x) + 5 = −5x² − x + 5।",
+        "[1 अंक] दूसरा पद: −5x² ÷ x² = −5। घटाने पर शेष = (−x + 10x) + (5 + 5) = 9x + 10।",
+        "[1 अंक] अंतिम उत्तर: भागफल q(x) = 3x − 5,  शेषफल r(x) = 9x + 10।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Statement: p(x) = g(x)·q(x) + r(x), with r(x) = 0 or deg r(x) < deg g(x).",
+        "[1 mark] Rewrite divisor in standard form: g(x) = x² + 2x + 1.",
+        "[1 mark] First term of quotient: 3x³ ÷ x² = 3x. Remainder after step 1: −5x² − x + 5.",
+        "[1 mark] Second term: −5x² ÷ x² = −5. Final remainder: 9x + 10.",
+        "[1 mark] Result: q(x) = 3x − 5 and r(x) = 9x + 10."
+      ],
+      "topicId": "mathematics10-2-t1",
+      "topicCode": "2.1",
+      "subTopicId": "mathematics10-2-t1-s1"
+    }
+  ],
+  "fullNotesHtml": "<div class=\"notes-enriched\">\n<h2>अध्याय 2: बहुपद (Polynomials)</h2>\n<p class=\"lead\"><strong>BSEB परीक्षा भार:</strong> 3 अंक (1–2 वस्तुनिष्ठ MCQ + 1 लघु उत्तरीय प्रश्न)। यह अध्याय बहुपद की घात, शून्यकों का ज्यामितीय अर्थ (परवलय ग्राफ), शून्यकों और गुणांकों के बीच संबंध तथा विभाजन एल्गोरिथ्म पर आधारित है।</p>\n\n<h3>1. बहुपद की परिभाषा एवं प्रकार</h3>\n<p>चर <code>x</code> में व्यंजक <code>p(x) = a₀ + a₁x + a₂x² + … + aₙxⁿ</code> (जहाँ <code>aₙ ≠ 0</code> तथा <code>n</code> एक <strong>अऋणात्मक पूर्णांक</strong> है) घात <code>n</code> का बहुपद कहलाता है। ध्यान दें: √x, 1/x, x⁻² या x^(1/2) वाले व्यंजक बहुपद <strong>नहीं</strong> होते।</p>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>बहुपद का प्रकार</th><th>घात (Degree)</th><th>व्यापक रूप (Standard Form)</th><th>अधिकतम वास्तविक शून्यक</th><th>आलेख (Graph)</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>अचर बहुपद (Constant)</td><td>0</td><td>p(x) = c (c ≠ 0)</td><td>0</td><td>X-अक्ष के समांतर रेखा</td></tr>\n    <tr><td>रैखिक बहुपद (Linear)</td><td>1</td><td>ax + b (a ≠ 0)</td><td>1 (−b/a)</td><td>सरल रेखा</td></tr>\n    <tr><td>द्विघात बहुपद (Quadratic)</td><td>2</td><td>ax² + bx + c (a ≠ 0)</td><td>2</td><td>परवलय (Parabola)</td></tr>\n    <tr><td>त्रिघात बहुपद (Cubic)</td><td>3</td><td>ax³ + bx² + cx + d (a ≠ 0)</td><td>3</td><td>वक्र (S-आकार का वक्र)</td></tr>\n  </tbody>\n</table>\n\n<h3>2. शून्यकों का ज्यामितीय अर्थ</h3>\n<p>किसी बहुपद <code>y = p(x)</code> का आलेख X-अक्ष को जितने बिंदुओं पर प्रतिच्छेद करता है, उतने ही उस बहुपद के वास्तविक शून्यक होते हैं।</p>\n<ul>\n  <li>यदि द्विघात बहुपद <code>ax² + bx + c</code> में <strong>a &gt; 0</strong> हो, तो परवलय <strong>ऊपर की ओर खुलता है</strong> (U-आकार)।</li>\n  <li>यदि <strong>a &lt; 0</strong> हो, तो परवलय <strong>नीचे की ओर खुलता है</strong> (∩-आकार)।</li>\n  <li>परवलय X-अक्ष को 2 भिन्न बिंदुओं पर काट सकता है (2 भिन्न शून्यक), 1 बिंदु पर स्पर्श कर सकता है (2 समान शून्यक), या बिल्कुल न काटे (0 वास्तविक शून्यक)।</li>\n</ul>\n\n<div class=\"diagram-box\">\n  <h4>आरेख 2.1: द्विघात बहुपद y = x² − 2x − 3 का परवलय आलेख</h4>\n  <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 290\" role=\"img\" aria-label=\"Parabola graph showing zeros of quadratic polynomial x^2 - 2x - 3\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g stroke=\"currentColor\" stroke-opacity=\"0.12\" stroke-width=\"1\">\n    <line x1=\"60\" y1=\"30\" x2=\"60\" y2=\"260\"/><line x1=\"120\" y1=\"30\" x2=\"120\" y2=\"260\"/>\n    <line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"260\"/><line x1=\"240\" y1=\"30\" x2=\"240\" y2=\"260\"/>\n    <line x1=\"360\" y1=\"30\" x2=\"360\" y2=\"260\"/><line x1=\"420\" y1=\"30\" x2=\"420\" y2=\"260\"/>\n    <line x1=\"480\" y1=\"30\" x2=\"480\" y2=\"260\"/><line x1=\"540\" y1=\"30\" x2=\"540\" y2=\"260\"/>\n    <line x1=\"40\" y1=\"50\" x2=\"560\" y2=\"50\"/><line x1=\"40\" y1=\"100\" x2=\"560\" y2=\"100\"/>\n    <line x1=\"40\" y1=\"200\" x2=\"560\" y2=\"200\"/><line x1=\"40\" y1=\"250\" x2=\"560\" y2=\"250\"/>\n  </g>\n  <g stroke=\"currentColor\" stroke-width=\"1.8\" opacity=\"0.8\">\n    <line x1=\"40\" y1=\"150\" x2=\"560\" y2=\"150\"/>\n    <line x1=\"300\" y1=\"25\" x2=\"300\" y2=\"265\"/>\n  </g>\n  <text x=\"556\" y=\"142\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">X</text>\n  <text x=\"308\" y=\"34\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Y</text>\n  <text x=\"286\" y=\"166\" font-size=\"11\" fill=\"currentColor\">O</text>\n  <path d=\"M 192 25 Q 345 430 498 25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <circle cx=\"240\" cy=\"150\" r=\"6\" fill=\"#dc2626\"/>\n  <text x=\"200\" y=\"138\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">α = (−1, 0)</text>\n  <circle cx=\"480\" cy=\"150\" r=\"6\" fill=\"#dc2626\"/>\n  <text x=\"488\" y=\"138\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">β = (3, 0)</text>\n  <circle cx=\"300\" cy=\"210\" r=\"5\" fill=\"#0d9488\"/>\n  <text x=\"220\" y=\"222\" font-size=\"11\" font-weight=\"600\" fill=\"#0d9488\">(0, −3) y-अंतःखंड</text>\n  <circle cx=\"360\" cy=\"230\" r=\"5.5\" fill=\"#d97706\"/>\n  <text x=\"372\" y=\"246\" font-size=\"11\" font-weight=\"700\" fill=\"#d97706\">Vertex (1, −4)</text>\n  <rect x=\"44\" y=\"22\" width=\"168\" height=\"28\" rx=\"6\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"1\"/>\n  <text x=\"128\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">y = x² − 2x − 3 (a &gt; 0)</text>\n</svg>\n  <p class=\"caption\">आलेख X-अक्ष को (−1, 0) और (3, 0) पर काटता है ⇒ शून्यक α = −1, β = 3। शीर्ष (1, −4) न्यूनतम बिंदु है।</p>\n</div>\n\n<h3>3. शून्यकों और गुणांकों के बीच संबंध (अत्यंत महत्वपूर्ण सूत्र)</h3>\n<div class=\"formula-box\">\n  <h4>द्विघात बहुपद p(x) = ax² + bx + c (a ≠ 0) के शून्यक α, β हों तो:</h4>\n  <ul>\n    <li><strong>शून्यकों का योग:</strong> <code>α + β = −b / a</code> = −(x का गुणांक) / (x² का गुणांक)</li>\n    <li><strong>शून्यकों का गुणनफल:</strong> <code>α · β = c / a</code> = (अचर पद) / (x² का गुणांक)</li>\n    <li><strong>शून्यकों से बहुपद बनाना:</strong> <code>p(x) = k [ x² − (α + β)x + αβ ]</code> (जहाँ k ≠ 0 अचर है)</li>\n  </ul>\n  <h4>त्रिघात बहुपद p(x) = ax³ + bx² + cx + d (a ≠ 0) के शून्यक α, β, γ हों तो:</h4>\n  <ul>\n    <li><code>α + β + γ = −b / a</code></li>\n    <li><code>αβ + βγ + γα = c / a</code></li>\n    <li><code>α · β · γ = −d / a</code></li>\n  </ul>\n  <h4>उपयोगी बीजगणितीय सर्वसमिकाएँ:</h4>\n  <ul>\n    <li><code>α² + β² = (α + β)² − 2αβ</code></li>\n    <li><code>1/α + 1/β = (α + β) / (αβ) = −b / c</code></li>\n  </ul>\n</div>\n\n<h3>4. बहुपदों के लिए विभाजन एल्गोरिथ्म</h3>\n<p>यदि <code>p(x)</code> और <code>g(x)</code> (g(x) ≠ 0) दो बहुपद हैं, तो अद्वितीय बहुपद <code>q(x)</code> और <code>r(x)</code> होते हैं कि: <strong>p(x) = g(x) · q(x) + r(x)</strong>, जहाँ <code>r(x) = 0</code> या <code>घात r(x) &lt; घात g(x)</code>।</p>\n\n<h3>5. चरण-दर-चरण हल किए गए उदाहरण (Worked Numericals)</h3>\n<div class=\"example-box\">\n  <h4>उदाहरण 1: बहुपद x² + 7x + 10 के शून्यक ज्ञात कीजिए तथा शून्यकों व गुणांकों के संबंध की जाँच कीजिए।</h4>\n  <ol>\n    <li>मध्य पद विभाजन: x² + 7x + 10 = x² + 5x + 2x + 10 = x(x+5) + 2(x+5) = (x+2)(x+5)।</li>\n    <li>शून्यक: x + 2 = 0 ⇒ x = −2; x + 5 = 0 ⇒ x = −5। अतः α = −2, β = −5।</li>\n    <li>योग जाँच: α + β = −2 + (−5) = −7 तथा −b/a = −7/1 = −7 (सत्यापित ✓)।</li>\n    <li>गुणनफल जाँच: αβ = (−2)(−5) = 10 तथा c/a = 10/1 = 10 (सत्यापित ✓)।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 2: बहुपद 6x² − 3 − 7x के शून्यक और उनके योग व गुणनफल ज्ञात कीजिए।</h4>\n  <ol>\n    <li>पहले मानक रूप में लिखें: 6x² − 7x − 3 (यहाँ a = 6, b = −7, c = −3)।</li>\n    <li>गुणनखंडन: 6x² − 9x + 2x − 3 = 3x(2x − 3) + 1(2x − 3) = (3x + 1)(2x − 3)।</li>\n    <li>शून्यक: <strong>x = −1/3</strong> तथा <strong>x = 3/2</strong>।</li>\n    <li>जाँच: योग = −1/3 + 3/2 = (−2+9)/6 = 7/6 = −(−7)/6। गुणनफल = (−1/3)(3/2) = −1/2 = −3/6 ✓।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 3: एक द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग 1/4 और गुणनफल −1 है।</h4>\n  <ol>\n    <li>दिया है: α + β = 1/4 तथा αβ = −1।</li>\n    <li>सूत्र: p(x) = k [x² − (α + β)x + αβ] = k [x² − (1/4)x − 1]।</li>\n    <li>भिन्नात्मक हर हटाने के लिए k = 4 लेने पर: <strong>p(x) = 4x² − x − 4</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 4: यदि बहुपद (k² + 4)x² + 13x + 4k का एक शून्यक दूसरे का व्युत्क्रम है, तो k का मान ज्ञात कीजिए।</h4>\n  <ol>\n    <li>माना शून्यक α और 1/α हैं।</li>\n    <li>गुणनफल: α · (1/α) = 1 = c/a = 4k / (k² + 4)।</li>\n    <li>अतः k² + 4 = 4k ⇒ k² − 4k + 4 = 0 ⇒ (k − 2)² = 0 ⇒ <strong>k = 2</strong>।</li>\n  </ol>\n</div>\n\n<h3>6. सामान्य परीक्षा जाल व त्रुटियाँ (Common Board Traps)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>सामान्य भ्रम / गलती</th><th>सही गणितीय तथ्य</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>6x² − 3 − 7x में b = −3 और c = −7 मान लेना</td><td>पहले <strong>घटती घातों</strong> (मानक रूप 6x² − 7x − 3) में सजाएँ! यहाँ b = −7, c = −3 है।</td></tr>\n    <tr><td>α + β = b/a लिख देना (ऋण चिह्न भूलना)</td><td>योग में ऋण चिह्न अनिवार्य है: <strong>α + β = −b/a</strong>; गुणनफल में धन: αβ = c/a।</td></tr>\n    <tr><td>1/α + 1/β को 1/(α+β) समझ लेना</td><td>सही सूत्र: 1/α + 1/β = (α+β)/(αβ) = (−b/a)/(c/a) = <strong>−b/c</strong>।</td></tr>\n    <tr><td>√x + 2 को रैखिक बहुपद मान लेना</td><td>x की घात 1/2 (पूर्ण संख्या नहीं) है, अतः यह बहुपद <strong>नहीं</strong> है।</td></tr>\n    <tr><td>y = p(x) में Y-अक्ष के प्रतिच्छेद भी गिन लेना</td><td>शून्यक केवल <strong>X-अक्ष</strong> के प्रतिच्छेद बिंदुओं की संख्या के बराबर होते हैं।</td></tr>\n  </tbody>\n</table>\n\n<h3>7. प्रमुख शब्दावली एवं गुणधर्म तालिका (Key Glossary)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>शब्दावली</th><th>सटीक गणितीय अर्थ</th><th>महत्वपूर्ण उदाहरण</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>बहुपद की घात (Degree)</td><td>बहुपद में चर <code>x</code> की उच्चतम पूर्ण संख्या घात</td><td>4x³ − 2x + 7 की घात = 3</td></tr>\n    <tr><td>अग्रणी गुणांक (Leading Coefficient)</td><td>उच्चतम घात वाले पद का संख्यात्मक गुणांक</td><td>−5x² + 3x + 1 में −5</td></tr>\n    <tr><td>शून्यक (Zero of Polynomial)</td><td>चर <code>x</code> का वह मान जिसके लिए <code>p(x) = 0</code></td><td>p(x) = x − 4 का शून्यक = 4</td></tr>\n    <tr><td>परवलय (Parabola)</td><td>द्विघात बहुपद के आलेख का सममित U या ∩ वक्र</td><td>y = x² का शीर्ष (0, 0)</td></tr>\n    <tr><td>सममिति अक्ष (Axis of Symmetry)</td><td>वह ऊर्ध्वाधर रेखा जो परवलय को दो समान भागों में बाँटे</td><td>x = −b / (2a)</td></tr>\n    <tr><td>विवेकपूर्ण जांच (Remainder Check)</td><td>यदि (x − a), p(x) का गुणनखंड है तो p(a) = 0 होता है</td><td>x² − 1 में x = 1 पर p(1) = 0</td></tr>\n  </tbody>\n</table>\n\n<h3>8. अतिरिक्त बोर्ड-स्तरीय हल किए गए उदाहरण</h3>\n<div class=\"example-box\">\n  <h4>उदाहरण 5 (NCERT Exemplar स्तर): यदि α और β बहुपद 2x² + 5x + k के शून्यक इस प्रकार हैं कि α² + β² + αβ = 21/4, तो k का मान ज्ञात कीजिए।</h4>\n  <ol>\n    <li>यहाँ a = 2, b = 5, c = k ⇒ α + β = −5/2 तथा αβ = k/2।</li>\n    <li>दिए व्यंजक को लिखें: α² + β² + αβ = (α + β)² − αβ = 21/4।</li>\n    <li>मान रखने पर: (−5/2)² − k/2 = 21/4 ⇒ 25/4 − k/2 = 21/4।</li>\n    <li>k/2 = 25/4 − 21/4 = 4/4 = 1 ⇒ <strong>k = 2</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 6: बहुपद p(x) = x⁴ − 3x² + 4x + 5 को g(x) = x² + 1 − x से भाग देकर भागफल और शेषफल ज्ञात कीजिए।</h4>\n  <ol>\n    <li>भाजक को घटती घात में सजाएँ: g(x) = x² − x + 1। भाज्य: x⁴ + 0·x³ − 3x² + 4x + 5।</li>\n    <li>प्रथम पद: x⁴ ÷ x² = x²। घटाने पर शेष: x³ − 4x² + 4x + 5।</li>\n    <li>द्वितीय पद: x³ ÷ x² = +x। घटाने पर शेष: −3x² + 3x + 5।</li>\n    <li>तृतीय पद: −3x² ÷ x² = −3। घटाने पर शेष: <strong>8</strong> (घात 0 &lt; घात 2, भाग समाप्त)।</li>\n    <li>परिणाम: भागफल <strong>q(x) = x² + x − 3</strong>, शेषफल <strong>r(x) = 8</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 7: यदि 3x² − 10x + 3 के शून्यक α और β हों, तो α/β + β/α का मान ज्ञात कीजिए।</h4>\n  <ol>\n    <li>यहाँ α + β = 10/3 तथा αβ = 3/3 = 1।</li>\n    <li>व्यंजक: α/β + β/α = (α² + β²)/(αβ) = [(α + β)² − 2αβ] / (αβ)।</li>\n    <li>मान रखने पर: [(10/3)² − 2(1)] / 1 = 100/9 − 2 = (100 − 18)/9 = <strong>82/9</strong>।</li>\n  </ol>\n</div>\n\n<h3>9. त्वरित सूत्र संकलन व परीक्षा चेकलिस्ट</h3>\n<ul>\n  <li>द्विघात बहुपद के लिए: <code>α + β = −b/a</code>, <code>αβ = c/a</code>, <code>α² + β² = (α+β)² − 2αβ</code>।</li>\n  <li>अंतर सर्वसमिका: <code>|α − β| = √[(α + β)² − 4αβ] = √(b² − 4ac) / |a|</code>।</li>\n  <li>यदि दोनों शून्यक बराबर पर विपरीत चिह्न के हों (α, −α), तो <code>α + (−α) = 0 ⇒ b = 0</code>।</li>\n  <li>यदि एक शून्यक दूसरे का व्युत्क्रम हो (α, 1/α), तो <code>α · (1/α) = 1 ⇒ c = a</code>।</li>\n  <li>परीक्षा से पहले अभ्यास: (i) मानक रूप में सजाकर a, b, c पहचानना, (ii) शून्यकों का ज्यामितीय अर्थ X-अक्ष पर गिनना, (iii) विभाजन एल्गोरिथ्म का सत्यापन।</li>\n</ul>\n\n<div class=\"expected-box\">\n  <h4>Expected 2027 — BSEB बोर्ड परीक्षा भार एवं फोकस</h4>\n  <ul>\n    <li><strong>अनुमानित अंक:</strong> 3–5 अंक (2 वस्तुनिष्ठ MCQ + 1 लघु उत्तरीय प्रश्न)।</li>\n    <li><strong>उच्च प्राथमिकता विषय:</strong> α+β, αβ व 1/α+1/β के मान; शून्यकों से द्विघात बहुपद बनाना; x²−3 व 4u²+8u जैसे बहुपदों के शून्यक; k का मान ज्ञात करना (व्युत्क्रम शून्यक)।</li>\n    <li><strong>लेखन टिप:</strong> शून्यकों व गुणांकों का संबंध सत्यापित करते समय LHS और RHS दोनों को अलग-अलग निकालकर बराबर दिखाएँ।</li>\n  </ul>\n</div>\n</div>",
+  "fullNotesHtmlEn": "<div class=\"notes-enriched\">\n<h2>Chapter 2: Polynomials</h2>\n<p class=\"lead\"><strong>BSEB Exam Weightage:</strong> 3 Marks (1–2 objective MCQs + 1 short-answer question). This chapter covers the degree of polynomials, geometrical meaning of zeros (parabola graphs), relationships between zeros and coefficients, and the division algorithm.</p>\n\n<h3>1. Definition &amp; Types of Polynomials</h3>\n<p>An algebraic expression <code>p(x) = a₀ + a₁x + a₂x² + … + aₙxⁿ</code> (with <code>aₙ ≠ 0</code> and <code>n</code> a <strong>non-negative integer</strong>) is a polynomial of degree <code>n</code>. Expressions containing √x, 1/x, x⁻², or fractional exponents like x^(1/2) are <strong>NOT</strong> polynomials.</p>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Type of Polynomial</th><th>Degree</th><th>Standard Form</th><th>Max Real Zeros</th><th>Shape of Graph</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Constant</td><td>0</td><td>p(x) = c (c ≠ 0)</td><td>0</td><td>Line parallel to X-axis</td></tr>\n    <tr><td>Linear</td><td>1</td><td>ax + b (a ≠ 0)</td><td>1 (−b/a)</td><td>Straight line</td></tr>\n    <tr><td>Quadratic</td><td>2</td><td>ax² + bx + c (a ≠ 0)</td><td>2</td><td>Parabola</td></tr>\n    <tr><td>Cubic</td><td>3</td><td>ax³ + bx² + cx + d (a ≠ 0)</td><td>3</td><td>Cubic S-curve</td></tr>\n  </tbody>\n</table>\n\n<h3>2. Geometrical Meaning of Zeros</h3>\n<p>The real zeros of a polynomial <code>y = p(x)</code> are the x-coordinates of the points where the graph intersects the <strong>X-axis</strong>.</p>\n<ul>\n  <li>For a quadratic <code>ax² + bx + c</code>, if <strong>a &gt; 0</strong>, the parabola opens <strong>upward</strong> (U-shape).</li>\n  <li>If <strong>a &lt; 0</strong>, the parabola opens <strong>downward</strong> (∩-shape).</li>\n  <li>A parabola can cut the X-axis at 2 distinct points (2 distinct zeros), touch it at 1 point (2 equal zeros), or not meet it at all (0 real zeros).</li>\n</ul>\n\n<div class=\"diagram-box\">\n  <h4>Diagram 2.1: Parabola Graph of y = x² − 2x − 3</h4>\n  <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 290\" role=\"img\" aria-label=\"Parabola graph showing zeros of quadratic polynomial x^2 - 2x - 3\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g stroke=\"currentColor\" stroke-opacity=\"0.12\" stroke-width=\"1\">\n    <line x1=\"60\" y1=\"30\" x2=\"60\" y2=\"260\"/><line x1=\"120\" y1=\"30\" x2=\"120\" y2=\"260\"/>\n    <line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"260\"/><line x1=\"240\" y1=\"30\" x2=\"240\" y2=\"260\"/>\n    <line x1=\"360\" y1=\"30\" x2=\"360\" y2=\"260\"/><line x1=\"420\" y1=\"30\" x2=\"420\" y2=\"260\"/>\n    <line x1=\"480\" y1=\"30\" x2=\"480\" y2=\"260\"/><line x1=\"540\" y1=\"30\" x2=\"540\" y2=\"260\"/>\n    <line x1=\"40\" y1=\"50\" x2=\"560\" y2=\"50\"/><line x1=\"40\" y1=\"100\" x2=\"560\" y2=\"100\"/>\n    <line x1=\"40\" y1=\"200\" x2=\"560\" y2=\"200\"/><line x1=\"40\" y1=\"250\" x2=\"560\" y2=\"250\"/>\n  </g>\n  <g stroke=\"currentColor\" stroke-width=\"1.8\" opacity=\"0.8\">\n    <line x1=\"40\" y1=\"150\" x2=\"560\" y2=\"150\"/>\n    <line x1=\"300\" y1=\"25\" x2=\"300\" y2=\"265\"/>\n  </g>\n  <text x=\"556\" y=\"142\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">X</text>\n  <text x=\"308\" y=\"34\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Y</text>\n  <text x=\"286\" y=\"166\" font-size=\"11\" fill=\"currentColor\">O</text>\n  <path d=\"M 192 25 Q 345 430 498 25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <circle cx=\"240\" cy=\"150\" r=\"6\" fill=\"#dc2626\"/>\n  <text x=\"200\" y=\"138\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">α = (−1, 0)</text>\n  <circle cx=\"480\" cy=\"150\" r=\"6\" fill=\"#dc2626\"/>\n  <text x=\"488\" y=\"138\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">β = (3, 0)</text>\n  <circle cx=\"300\" cy=\"210\" r=\"5\" fill=\"#0d9488\"/>\n  <text x=\"220\" y=\"222\" font-size=\"11\" font-weight=\"600\" fill=\"#0d9488\">(0, −3) y-अंतःखंड</text>\n  <circle cx=\"360\" cy=\"230\" r=\"5.5\" fill=\"#d97706\"/>\n  <text x=\"372\" y=\"246\" font-size=\"11\" font-weight=\"700\" fill=\"#d97706\">Vertex (1, −4)</text>\n  <rect x=\"44\" y=\"22\" width=\"168\" height=\"28\" rx=\"6\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"1\"/>\n  <text x=\"128\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">y = x² − 2x − 3 (a &gt; 0)</text>\n</svg>\n  <p class=\"caption\">The curve intersects the X-axis at (−1, 0) and (3, 0) ⇒ zeros α = −1, β = 3. The vertex (1, −4) is the minimum point.</p>\n</div>\n\n<h3>3. Relationship Between Zeros &amp; Coefficients (Key Formulae)</h3>\n<div class=\"formula-box\">\n  <h4>For Quadratic Polynomial p(x) = ax² + bx + c (a ≠ 0) with zeros α, β:</h4>\n  <ul>\n    <li><strong>Sum of zeros:</strong> <code>α + β = −b / a</code> = −(coefficient of x) / (coefficient of x²)</li>\n    <li><strong>Product of zeros:</strong> <code>α · β = c / a</code> = (constant term) / (coefficient of x²)</li>\n    <li><strong>Forming a quadratic from zeros:</strong> <code>p(x) = k [ x² − (α + β)x + αβ ]</code> (k ≠ 0)</li>\n  </ul>\n  <h4>For Cubic Polynomial p(x) = ax³ + bx² + cx + d (a ≠ 0) with zeros α, β, γ:</h4>\n  <ul>\n    <li><code>α + β + γ = −b / a</code></li>\n    <li><code>αβ + βγ + γα = c / a</code></li>\n    <li><code>α · β · γ = −d / a</code></li>\n  </ul>\n  <h4>High-Yield Identities:</h4>\n  <ul>\n    <li><code>α² + β² = (α + β)² − 2αβ</code></li>\n    <li><code>1/α + 1/β = (α + β) / (αβ) = −b / c</code></li>\n  </ul>\n</div>\n\n<h3>4. Division Algorithm for Polynomials</h3>\n<p>Given polynomials <code>p(x)</code> and <code>g(x)</code> (g(x) ≠ 0), there exist unique polynomials <code>q(x)</code> and <code>r(x)</code> such that <strong>p(x) = g(x) · q(x) + r(x)</strong>, where either <code>r(x) = 0</code> or <code>deg r(x) &lt; deg g(x)</code>.</p>\n\n<h3>5. Step-by-Step Worked Numericals</h3>\n<div class=\"example-box\">\n  <h4>Example 1: Find the zeros of x² + 7x + 10 and verify the relationship with coefficients.</h4>\n  <ol>\n    <li>Split the middle term: x² + 5x + 2x + 10 = x(x+5) + 2(x+5) = (x+2)(x+5).</li>\n    <li>Zeros: x + 2 = 0 ⇒ α = −2; x + 5 = 0 ⇒ β = −5.</li>\n    <li>Sum check: α + β = −2 + (−5) = −7 = −b/a = −7/1 (Verified ✓).</li>\n    <li>Product check: αβ = (−2)(−5) = 10 = c/a = 10/1 (Verified ✓).</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 2: Find the zeros of 6x² − 3 − 7x and verify sum and product.</h4>\n  <ol>\n    <li>Rewrite in standard form: 6x² − 7x − 3 (a = 6, b = −7, c = −3).</li>\n    <li>Factorise: 6x² − 9x + 2x − 3 = 3x(2x − 3) + 1(2x − 3) = (3x + 1)(2x − 3).</li>\n    <li>Zeros: <strong>x = −1/3</strong> and <strong>x = 3/2</strong>.</li>\n    <li>Verify: Sum = −1/3 + 3/2 = 7/6 = −(−7)/6; Product = (−1/3)(3/2) = −1/2 = −3/6 ✓.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 3: Find a quadratic polynomial whose sum and product of zeros are 1/4 and −1.</h4>\n  <ol>\n    <li>Given: α + β = 1/4 and αβ = −1.</li>\n    <li>Substitute in p(x) = k [x² − (α + β)x + αβ] = k [x² − (1/4)x − 1].</li>\n    <li>Choosing k = 4 to clear fractions yields: <strong>p(x) = 4x² − x − 4</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 4: If one zero of (k² + 4)x² + 13x + 4k is the reciprocal of the other, find k.</h4>\n  <ol>\n    <li>Let the zeros be α and 1/α.</li>\n    <li>Product of zeros: α · (1/α) = 1 = c/a = 4k / (k² + 4).</li>\n    <li>Therefore k² + 4 = 4k ⇒ k² − 4k + 4 = 0 ⇒ (k − 2)² = 0 ⇒ <strong>k = 2</strong>.</li>\n  </ol>\n</div>\n\n<h3>6. Common Board Exam Traps &amp; Mistakes</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Common Trap / Mistake</th><th>Correct Mathematical Fact</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Taking b = −3 and c = −7 in 6x² − 3 − 7x</td><td>Always rewrite in <strong>descending powers</strong> first (6x² − 7x − 3). Thus b = −7, c = −3.</td></tr>\n    <tr><td>Writing α + β = b/a (dropping the minus sign)</td><td>Sum always has a minus sign: <strong>α + β = −b/a</strong>; product is positive: αβ = c/a.</td></tr>\n    <tr><td>Simplifying 1/α + 1/β as 1/(α+β)</td><td>Correct formula: 1/α + 1/β = (α+β)/(αβ) = <strong>−b/c</strong>.</td></tr>\n    <tr><td>Treating √x + 2 as a linear polynomial</td><td>Exponent of x is 1/2 (not a whole number), so it is <strong>not</strong> a polynomial.</td></tr>\n    <tr><td>Counting Y-axis intercepts as zeros of y = p(x)</td><td>Zeros equal the number of intersections with the <strong>X-axis only</strong>.</td></tr>\n  </tbody>\n</table>\n\n<h3>7. Key Glossary &amp; Property Table</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Term</th><th>Exact Mathematical Meaning</th><th>Example</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Degree of Polynomial</td><td>Highest whole-number exponent of variable <code>x</code></td><td>Degree of 4x³ − 2x + 7 is 3</td></tr>\n    <tr><td>Leading Coefficient</td><td>Numerical coefficient of the highest-degree term</td><td>−5 in −5x² + 3x + 1</td></tr>\n    <tr><td>Zero of Polynomial</td><td>Value of <code>x</code> for which <code>p(x) = 0</code></td><td>Zero of x − 4 is 4</td></tr>\n    <tr><td>Parabola</td><td>Symmetric U or ∩ curve of a quadratic polynomial</td><td>Vertex of y = x² is (0, 0)</td></tr>\n    <tr><td>Axis of Symmetry</td><td>Vertical line dividing a parabola into two mirror halves</td><td>x = −b / (2a)</td></tr>\n    <tr><td>Factor Check</td><td>If (x − a) is a factor of p(x), then p(a) = 0</td><td>For x² − 1, p(1) = 0</td></tr>\n  </tbody>\n</table>\n\n<h3>8. Additional Board-Level Worked Numericals</h3>\n<div class=\"example-box\">\n  <h4>Example 5 (NCERT Exemplar Level): If α, β are zeros of 2x² + 5x + k such that α² + β² + αβ = 21/4, find k.</h4>\n  <ol>\n    <li>Here a = 2, b = 5, c = k ⇒ α + β = −5/2 and αβ = k/2.</li>\n    <li>Rewrite the expression: α² + β² + αβ = (α + β)² − αβ = 21/4.</li>\n    <li>Substitute: (−5/2)² − k/2 = 21/4 ⇒ 25/4 − k/2 = 21/4.</li>\n    <li>Therefore k/2 = 4/4 = 1 ⇒ <strong>k = 2</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 6: Divide p(x) = x⁴ − 3x² + 4x + 5 by g(x) = x² + 1 − x and find quotient &amp; remainder.</h4>\n  <ol>\n    <li>Arrange divisor in standard form: g(x) = x² − x + 1. Dividend: x⁴ + 0·x³ − 3x² + 4x + 5.</li>\n    <li>First quotient term: x⁴ ÷ x² = x². Remainder: x³ − 4x² + 4x + 5.</li>\n    <li>Second term: x³ ÷ x² = +x. Remainder: −3x² + 3x + 5.</li>\n    <li>Third term: −3x² ÷ x² = −3. Remainder: <strong>8</strong> (degree 0 &lt; degree 2, stop).</li>\n    <li>Result: quotient <strong>q(x) = x² + x − 3</strong>, remainder <strong>r(x) = 8</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 7: If α and β are zeros of 3x² − 10x + 3, find the value of α/β + β/α.</h4>\n  <ol>\n    <li>Here α + β = 10/3 and αβ = 3/3 = 1.</li>\n    <li>Rewrite: α/β + β/α = (α² + β²)/(αβ) = [(α + β)² − 2αβ] / (αβ).</li>\n    <li>Substitute: [(10/3)² − 2] / 1 = 100/9 − 2 = (100 − 18)/9 = <strong>82/9</strong>.</li>\n  </ol>\n</div>\n\n<h3>9. Quick Formula Cheat-Sheet &amp; Exam Checklist</h3>\n<ul>\n  <li>Quadratic relations: <code>α + β = −b/a</code>, <code>αβ = c/a</code>, <code>α² + β² = (α+β)² − 2αβ</code>.</li>\n  <li>Difference identity: <code>|α − β| = √[(α + β)² − 4αβ] = √(b² − 4ac) / |a|</code>.</li>\n  <li>If zeros are equal in magnitude and opposite in sign (α, −α), then <code>b = 0</code>.</li>\n  <li>If one zero is the reciprocal of the other (α, 1/α), then <code>c = a</code>.</li>\n  <li>Pre-exam checklist: (i) arrange terms in descending powers before extracting a, b, c; (ii) count zeros on the X-axis only; (iii) verify long division using p = gq + r.</li>\n</ul>\n\n<div class=\"expected-box\">\n  <h4>Expected 2027 — BSEB Board Exam Weightage &amp; Focus</h4>\n  <ul>\n    <li><strong>Estimated Marks:</strong> 3–5 marks (2 objective MCQs + 1 short-answer question).</li>\n    <li><strong>High-Priority Topics:</strong> Evaluating α+β, αβ, 1/α+1/β; forming quadratics from sum/product; finding zeros of x²−3 and 4u²+8u; reciprocal-zero parameter problems for k.</li>\n    <li><strong>Scoring Tip:</strong> When verifying zero-coefficient relationships, compute LHS and RHS separately before concluding they are equal.</li>\n  </ul>\n</div>\n</div>",
+  "unitLabelEn": "Unit II · Algebra",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-2-t1",
+      "code": "2.1",
+      "titleHi": "बहुपद — मुख्य अवधारणाएँ",
+      "titleEn": "Polynomials — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-2-t1-s1",
+          "code": "2.1.1",
+          "titleHi": "बहुपद",
+          "titleEn": "Polynomial"
+        },
+        {
+          "id": "mathematics10-2-t1-s2",
+          "code": "2.1.2",
+          "titleHi": "घात",
+          "titleEn": "Degree"
+        },
+        {
+          "id": "mathematics10-2-t1-s3",
+          "code": "2.1.3",
+          "titleHi": "शून्य",
+          "titleEn": "Zero of a polynomial"
+        },
+        {
+          "id": "mathematics10-2-t1-s4",
+          "code": "2.1.4",
+          "titleHi": "रैखिक बहुपद",
+          "titleEn": "Linear polynomial"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-2-t2",
+      "code": "2.2",
+      "titleHi": "बहुपद — प्रमुख तथ्य",
+      "titleEn": "Polynomials — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-2-t2-s1",
+          "code": "2.2.1",
+          "titleHi": "द्विघात बहुपद",
+          "titleEn": "Quadratic polynomial"
+        },
+        {
+          "id": "mathematics10-2-t2-s2",
+          "code": "2.2.2",
+          "titleHi": "शून्यकों का योगफल",
+          "titleEn": "Sum of zeroes"
+        },
+        {
+          "id": "mathematics10-2-t2-s3",
+          "code": "2.2.3",
+          "titleHi": "शून्यकों का गुणनफल",
+          "titleEn": "Product of zeroes"
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "title": "द्विघात बहुपद y = x² − 2x − 3 का आलेख",
+    "titleEn": "Parabola Graph of y = x² − 2x − 3",
+    "caption": "आलेख X-अक्ष को (−1, 0) और (3, 0) पर काटता है; शीर्ष (1, −4) है।",
+    "captionEn": "The curve cuts the X-axis at (−1, 0) and (3, 0); vertex is at (1, −4).",
+    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 290\" role=\"img\" aria-label=\"Parabola graph showing zeros of quadratic polynomial x^2 - 2x - 3\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g stroke=\"currentColor\" stroke-opacity=\"0.12\" stroke-width=\"1\">\n    <line x1=\"60\" y1=\"30\" x2=\"60\" y2=\"260\"/><line x1=\"120\" y1=\"30\" x2=\"120\" y2=\"260\"/>\n    <line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"260\"/><line x1=\"240\" y1=\"30\" x2=\"240\" y2=\"260\"/>\n    <line x1=\"360\" y1=\"30\" x2=\"360\" y2=\"260\"/><line x1=\"420\" y1=\"30\" x2=\"420\" y2=\"260\"/>\n    <line x1=\"480\" y1=\"30\" x2=\"480\" y2=\"260\"/><line x1=\"540\" y1=\"30\" x2=\"540\" y2=\"260\"/>\n    <line x1=\"40\" y1=\"50\" x2=\"560\" y2=\"50\"/><line x1=\"40\" y1=\"100\" x2=\"560\" y2=\"100\"/>\n    <line x1=\"40\" y1=\"200\" x2=\"560\" y2=\"200\"/><line x1=\"40\" y1=\"250\" x2=\"560\" y2=\"250\"/>\n  </g>\n  <g stroke=\"currentColor\" stroke-width=\"1.8\" opacity=\"0.8\">\n    <line x1=\"40\" y1=\"150\" x2=\"560\" y2=\"150\"/>\n    <line x1=\"300\" y1=\"25\" x2=\"300\" y2=\"265\"/>\n  </g>\n  <text x=\"556\" y=\"142\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">X</text>\n  <text x=\"308\" y=\"34\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Y</text>\n  <text x=\"286\" y=\"166\" font-size=\"11\" fill=\"currentColor\">O</text>\n  <path d=\"M 192 25 Q 345 430 498 25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <circle cx=\"240\" cy=\"150\" r=\"6\" fill=\"#dc2626\"/>\n  <text x=\"200\" y=\"138\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">α = (−1, 0)</text>\n  <circle cx=\"480\" cy=\"150\" r=\"6\" fill=\"#dc2626\"/>\n  <text x=\"488\" y=\"138\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">β = (3, 0)</text>\n  <circle cx=\"300\" cy=\"210\" r=\"5\" fill=\"#0d9488\"/>\n  <text x=\"220\" y=\"222\" font-size=\"11\" font-weight=\"600\" fill=\"#0d9488\">(0, −3) y-अंतःखंड</text>\n  <circle cx=\"360\" cy=\"230\" r=\"5.5\" fill=\"#d97706\"/>\n  <text x=\"372\" y=\"246\" font-size=\"11\" font-weight=\"700\" fill=\"#d97706\">Vertex (1, −4)</text>\n  <rect x=\"44\" y=\"22\" width=\"168\" height=\"28\" rx=\"6\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"1\"/>\n  <text x=\"128\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">y = x² − 2x − 3 (a &gt; 0)</text>\n</svg>"
+  },
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "math10-ch2-27m1",
+        "chapterId": 2,
+        "chapterTitle": "अध्याय 2",
+        "chapterTitleEn": "Chapter 2",
+        "topicId": "mathematics10-2-t1",
+        "subTopicId": "mathematics10-2-t1-s1",
+        "topicCode": "2.1.1",
+        "layer": 2,
+        "difficulty": "medium",
+        "source": "practice",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "यदि α और β बहुपद x² + x + 1 के शून्यक हों, तो (1/α + 1/β) का मान है:",
+        "question": "यदि α और β बहुपद x² + x + 1 के शून्यक हों, तो (1/α + 1/β) का मान है:",
+        "questionEn": "If α and β are zeros of x² + x + 1, then the value of (1/α + 1/β) is:",
+        "options": [
+          "1",
+          "−1",
+          "0",
+          "2"
+        ],
+        "optionsEn": [
+          "1",
+          "−1",
+          "0",
+          "2"
+        ],
+        "ans": 1,
+        "correctIndex": 1,
+        "exp": "1/α + 1/β = (α+β)/(αβ) = (−1)/1 = −1।",
+        "explanation": "1/α + 1/β = (α+β)/(αβ) = (−1)/1 = −1।",
+        "explanationEn": "1/α + 1/β = (α+β)/(αβ) = (−1)/1 = −1."
+      },
+      {
+        "id": "math10-ch2-27m2",
+        "chapterId": 2,
+        "chapterTitle": "अध्याय 2",
+        "chapterTitleEn": "Chapter 2",
+        "topicId": "mathematics10-2-t1",
+        "subTopicId": "mathematics10-2-t1-s1",
+        "topicCode": "2.1.1",
+        "layer": 2,
+        "difficulty": "hard",
+        "source": "ncert-exemplar",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "यदि बहुपद (k² + 4)x² + 13x + 4k का एक शून्यक दूसरे का व्युत्क्रम है, तो k का मान है:",
+        "question": "यदि बहुपद (k² + 4)x² + 13x + 4k का एक शून्यक दूसरे का व्युत्क्रम है, तो k का मान है:",
+        "questionEn": "If one zero of (k² + 4)x² + 13x + 4k is the reciprocal of the other, then k equals:",
+        "options": [
+          "1",
+          "−2",
+          "4",
+          "2"
+        ],
+        "optionsEn": [
+          "1",
+          "−2",
+          "4",
+          "2"
+        ],
+        "ans": 3,
+        "correctIndex": 3,
+        "exp": "गुणनफल = 4k/(k²+4) = 1 ⇒ k² − 4k + 4 = 0 ⇒ (k − 2)² = 0 ⇒ k = 2।",
+        "explanation": "गुणनफल = 4k/(k²+4) = 1 ⇒ k² − 4k + 4 = 0 ⇒ (k − 2)² = 0 ⇒ k = 2।",
+        "explanationEn": "Product = 4k/(k²+4) = 1 ⇒ k² − 4k + 4 = 0 ⇒ (k − 2)² = 0 ⇒ k = 2."
+      },
+      {
+        "id": "math10-ch2-27m3",
+        "chapterId": 2,
+        "chapterTitle": "अध्याय 2",
+        "chapterTitleEn": "Chapter 2",
+        "topicId": "mathematics10-2-t1",
+        "subTopicId": "mathematics10-2-t1-s1",
+        "topicCode": "2.1.1",
+        "layer": 2,
+        "difficulty": "medium",
+        "source": "ncert-exemplar",
+        "year": "Expected 2027",
+        "questionType": "assertion-reason",
+        "q": "अभिकथन (A): बहुपद x² + 99x + 127 के दोनों शून्यक ऋणात्मक हैं। तर्क (R): जब a, b, c तीनों धनात्मक हों तो α + β < 0 और αβ > 0 होता है।",
+        "question": "अभिकथन (A): बहुपद x² + 99x + 127 के दोनों शून्यक ऋणात्मक हैं। तर्क (R): जब a, b, c तीनों धनात्मक हों तो α + β < 0 और αβ > 0 होता है।",
+        "questionEn": "Assertion (A): Both zeros of x² + 99x + 127 are negative. Reason (R): When a, b, c are all positive, α + β < 0 and αβ > 0.",
+        "options": [
+          "A और R दोनों सत्य हैं, R सही व्याख्या है",
+          "A और R दोनों सत्य हैं, R सही व्याख्या नहीं है",
+          "A सत्य है, R असत्य है",
+          "A असत्य है, R सत्य है"
+        ],
+        "optionsEn": [
+          "Both A and R are true, and R correctly explains A",
+          "Both A and R are true, R does not explain A",
+          "A is true, R is false",
+          "A is false, R is true"
+        ],
+        "ans": 0,
+        "correctIndex": 0,
+        "exp": "गुणनफल > 0 मतलब दोनों शून्यकों के चिह्न समान हैं, और योग < 0 मतलब दोनों ऋणात्मक हैं।",
+        "explanation": "गुणनफल > 0 मतलब दोनों शून्यकों के चिह्न समान हैं, और योग < 0 मतलब दोनों ऋणात्मक हैं।",
+        "explanationEn": "Positive product implies same sign, and negative sum implies both zeros are negative."
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "math10-ch2-27s1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "difficulty": "medium",
+        "source": "practice",
+        "question": "यदि α और β द्विघात बहुपद 3x² − 5x − 2 के शून्यक हों, तो α² + β² का मान ज्ञात कीजिए।",
+        "questionEn": "If α and β are zeros of 3x² − 5x − 2, find the value of α² + β².",
+        "answerPoints": [
+          "यहाँ a = 3, b = −5, c = −2 ⇒ α + β = 5/3 और αβ = −2/3।",
+          "सर्वसमिका: α² + β² = (α + β)² − 2αβ।",
+          "मान रखने पर: (5/3)² − 2(−2/3) = 25/9 + 4/3 = (25 + 12)/9 = 37/9।"
+        ],
+        "answerPointsEn": [
+          "Here a = 3, b = −5, c = −2 ⇒ α + β = 5/3 and αβ = −2/3.",
+          "Identity: α² + β² = (α + β)² − 2αβ.",
+          "Substituting: (5/3)² − 2(−2/3) = 25/9 + 4/3 = (25 + 12)/9 = 37/9."
+        ]
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "math10-ch2-27l1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "difficulty": "medium",
+        "source": "ncert",
+        "question": "बहुपद 6x² − 3 − 7x के शून्यक ज्ञात कीजिए और शून्यकों तथा गुणांकों के बीच संबंध की पूर्ण सत्यता जाँच कीजिए। फिर ऐसे बहुपद को भी ज्ञात कीजिए जिसके शून्यक (2α) और (2β) हों।",
+        "questionEn": "Find the zeros of 6x² − 3 − 7x and verify the relationship between zeros and coefficients. Also find the quadratic polynomial whose zeros are 2α and 2β.",
+        "answerPoints": [
+          "[1 अंक] मानक रूप: 6x² − 7x − 3 (a = 6, b = −7, c = −3)।",
+          "[1 अंक] गुणनखंडन: (3x + 1)(2x − 3) = 0 ⇒ α = −1/3, β = 3/2।",
+          "[1 अंक] योग सत्यापन: α + β = −1/3 + 3/2 = 7/6 = −b/a; गुणनफल: αβ = (−1/3)(3/2) = −1/2 = c/a ✓।",
+          "[1 अंक] नए शून्यक: योग = 2(α+β) = 7/3; गुणनफल = 4(αβ) = −2।",
+          "[1 अंक] अभीष्ट बहुपद = k[x² − (7/3)x − 2] = 3x² − 7x − 6 (k = 3 रखने पर)।"
+        ],
+        "answerPointsEn": [
+          "[1 mark] Standard form: 6x² − 7x − 3 (a = 6, b = −7, c = −3).",
+          "[1 mark] Factorisation: (3x + 1)(2x − 3) = 0 ⇒ α = −1/3, β = 3/2.",
+          "[1 mark] Verify: α + β = 7/6 = −b/a and αβ = −1/2 = c/a ✓.",
+          "[1 mark] For new zeros 2α, 2β: sum = 2(α+β) = 7/3; product = 4αβ = −2.",
+          "[1 mark] Required polynomial = k[x² − (7/3)x − 2] = 3x² − 7x − 6 (for k = 3)."
+        ],
+        "topicId": "mathematics10-2-t2",
+        "topicCode": "2.2",
+        "subTopicId": "mathematics10-2-t2-s1"
+      }
+    ]
+  }
+}

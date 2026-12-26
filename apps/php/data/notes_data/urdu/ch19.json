@@ -1,0 +1,458 @@
+{
+  "id": 19,
+  "unitId": "urd-u3",
+  "unitLabel": "اردو قواعد و انشاء (Grammar)",
+  "titleHindi": "19. اسم، ضمیر، صفت اور فعل (اردو قواعد)",
+  "titleEnglish": "Ism, Zameer, Sifat & Fail",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "اردو گرامر کے بنیادی ارکان: اسم کی قسمیں (معرفہ، نکرہ)، ضمیر، صفت اور فعل (ماضی، حال، مستقبل) کی مکمل تعریف اور مثالیں۔",
+  "keyPointGroups": [
+    {
+      "heading": "مصنف / شاعر کا تعارف اور اہم نکات",
+      "points": [
+        "اردو گرامر کے بنیادی ارکان: اسم کی قسمیں (معرفہ، نکرہ)، ضمیر، صفت اور فعل (ماضی، حال، مستقبل) کی مکمل تعریف اور مثالیں۔"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "مرکزی خیال",
+      "def": "اردو گرامر کے بنیادی ارکان: اسم کی قسمیں (معرفہ، نکرہ)، ضمیر، صفت اور فعل (ماضی، حال، مستقبل) کی مکمل تعریف اور مثالیں۔"
+    }
+  ],
+  "table": {
+    "headers": [
+      "عنوان",
+      "تفصیل"
+    ],
+    "rows": [
+      [
+        "سبق / باب",
+        "19. اسم، ضمیر، صفت اور فعل (اردو قواعد)"
+      ],
+      [
+        "حصہ",
+        "اردو قواعد و انشاء (Grammar)"
+      ],
+      [
+        "بورڈ نمبر",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "اردو گرامر کے بنیادی ارکان: اسم کی قسمیں (معرفہ، نکرہ)، ضمیر، صفت اور فعل (ماضی، حال، مستقبل) کی مکمل تعریف اور مثالیں۔"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "urd-ch19-mcq-1",
+      "q": "کسی خاص نام کو کیا کہتے ہیں؟",
+      "options": [
+        "اسم نکرہ",
+        "اسم معرفہ",
+        "ضمیر",
+        "فعل"
+      ],
+      "ans": 1,
+      "exp": "اسم معرفہ (Proper Noun)۔",
+      "explanation": "اسم معرفہ (Proper Noun)۔",
+      "question": "کسی خاص نام کو کیا کہتے ہیں؟",
+      "correctIndex": 1,
+      "questionEn": "What is a specific/proper name called in Urdu grammar?",
+      "optionsEn": [
+        "Ism-e-Nakira (Common Noun)",
+        "Ism-e-Ma'rifa (Proper Noun)",
+        "Zameer (Pronoun)",
+        "Fe'l (Verb)"
+      ],
+      "explanationEn": "A specific name of a particular person, place, or thing is called Ism-e-Ma'rifa (Proper Noun).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch19-mcq-2",
+      "q": "وہ کلمہ جو اسم کی جگہ بولا جائے، کہلاتا ہے:",
+      "options": [
+        "صفت",
+        "ضمیر",
+        "فعل",
+        "حرف"
+      ],
+      "ans": 1,
+      "exp": "ضمیر (Pronoun)۔",
+      "explanation": "ضمیر (Pronoun)۔",
+      "question": "وہ کلمہ جو اسم کی جگہ بولا جائے، کہلاتا ہے:",
+      "correctIndex": 1,
+      "questionEn": "A word used in place of a noun is called:",
+      "optionsEn": [
+        "Sifat (Adjective)",
+        "Zameer (Pronoun)",
+        "Fe'l (Verb)",
+        "Harf (Preposition/Particle)"
+      ],
+      "explanationEn": "A word that replaces a noun to avoid repetition is called a Zameer (Pronoun).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch19-mcq-3",
+      "q": "\"پٹنہ\" قواعد کی رو سے کیا ہے؟",
+      "question": "\"پٹنہ\" قواعد کی رو سے کیا ہے؟",
+      "questionEn": "Grammatically, what type of word is \"Patna\"?",
+      "options": [
+        "اسم معرفہ",
+        "اسم نکرہ",
+        "فعل",
+        "صفت"
+      ],
+      "optionsEn": [
+        "Ism-e-Ma'rifa",
+        "Ism-e-Nakira",
+        "Fe'l",
+        "Sifat"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "\"پٹنہ\" ایک خاص شہر کا نام ہے، اس لیے یہ اسم معرفہ ہے۔",
+      "explanation": "\"پٹنہ\" ایک خاص شہر کا نام ہے، اس لیے یہ اسم معرفہ ہے۔",
+      "explanationEn": "\"Patna\" is the name of a specific city, so it is an Ism-e-Ma'rifa (Proper Noun).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch19-mcq-4",
+      "q": "وہ لفظ جو کسی اسم کی اچھائی یا برائی بیان کرے، کیا کہلاتا ہے؟",
+      "question": "وہ لفظ جو کسی اسم کی اچھائی یا برائی بیان کرے، کیا کہلاتا ہے؟",
+      "questionEn": "What is a word that describes the good or bad quality of a noun called?",
+      "options": [
+        "ضمیر",
+        "فعل",
+        "صفت",
+        "مفعول"
+      ],
+      "optionsEn": [
+        "Zameer",
+        "Fe'l",
+        "Sifat",
+        "Maf'ool"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "اسم کی خوبی، خامی، رنگ یا مقدار بتانے والے لفظ کو \"صفت\" کہتے ہیں۔",
+      "explanation": "اسم کی خوبی، خامی، رنگ یا مقدار بتانے والے لفظ کو \"صفت\" کہتے ہیں۔",
+      "explanationEn": "A word describing the quality, color, or quantity of a noun is called Sifat (Adjective).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch19-mcq-5",
+      "q": "جملے \"احمد نے کتاب پڑھی\" میں فعل کیا ہے؟",
+      "question": "جملے \"احمد نے کتاب پڑھی\" میں فعل کیا ہے؟",
+      "questionEn": "In the sentence \"Ahmad ne kitab parhi\" (Ahmad read a book), which word is the verb (Fe'l)?",
+      "options": [
+        "احمد",
+        "کتاب",
+        "نے",
+        "پڑھی"
+      ],
+      "optionsEn": [
+        "Ahmad",
+        "kitab",
+        "ne",
+        "parhi"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "کسی کام کے کرنے یا ہونے کو فعل کہتے ہیں، لہٰذا \"پڑھی\" فعل ہے۔",
+      "explanation": "کسی کام کے کرنے یا ہونے کو فعل کہتے ہیں، لہٰذا \"پڑھی\" فعل ہے۔",
+      "explanationEn": "A verb expresses an action; therefore 'parhi' (read) is the verb.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch19-mcq-6",
+      "q": "\"وہ اسکول جائے گا\" یہ جملہ زمانے کے لحاظ سے کس فعل کی مثال ہے؟",
+      "question": "\"وہ اسکول جائے گا\" یہ جملہ زمانے کے لحاظ سے کس فعل کی مثال ہے؟",
+      "questionEn": "Which tense is represented by \"Woh school jayega\" (He will go to school)?",
+      "options": [
+        "فعل مستقبل",
+        "فعل حال",
+        "فعل ماضی",
+        "فعل امر"
+      ],
+      "optionsEn": [
+        "Future (Mustaqbil)",
+        "Present (Haal)",
+        "Past (Maazi)",
+        "Imperative (Amr)"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "\"جائے گا\" آنے والے زمانے کو ظاہر کرتا ہے، اس لیے یہ فعل مستقبل ہے۔",
+      "explanation": "\"جائے گا\" آنے والے زمانے کو ظاہر کرتا ہے، اس لیے یہ فعل مستقبل ہے۔",
+      "explanationEn": "'Jayega' (will go) indicates future time, so it is Fe'l-e-Mustaqbil.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch19-mcq-7",
+      "q": "مندرجہ ذیل میں سے کون سا لفظ \"اسم نکرہ\" ہے؟",
+      "question": "مندرجہ ذیل میں سے کون سا لفظ \"اسم نکرہ\" ہے؟",
+      "questionEn": "Which of the following is an Ism-e-Nakira (Common Noun)?",
+      "options": [
+        "گنگا",
+        "دہلی",
+        "شہر",
+        "غالب"
+      ],
+      "optionsEn": [
+        "Ganga",
+        "Delhi",
+        "Shehar (City)",
+        "Ghalib"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "\"شہر\" ایک عام نام ہے جو ہر شہر کے لیے بولا جاتا ہے، جبکہ باقی خاص نام ہیں۔",
+      "explanation": "\"شہر\" ایک عام نام ہے جو ہر شہر کے لیے بولا جاتا ہے، جبکہ باقی خاص نام ہیں۔",
+      "explanationEn": "'Shehar' (city) is a general noun applicable to any city, whereas the others are proper nouns.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch19-mcq-8",
+      "q": "جملے \"کالا گھوڑا دوڑتا ہے\" میں \"کالا\" کیا ہے؟",
+      "question": "جملے \"کالا گھوڑا دوڑتا ہے\" میں \"کالا\" کیا ہے؟",
+      "questionEn": "In \"Kala ghora daurta hai\" (The black horse runs), what is \"kala\"?",
+      "options": [
+        "فعل",
+        "ضمیر",
+        "حرف",
+        "صفت"
+      ],
+      "optionsEn": [
+        "Verb",
+        "Pronoun",
+        "Particle",
+        "Adjective (Sifat)"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "\"کالا\" اسم \"گھوڑا\" کا رنگ اور وصف بتا رہا ہے، اس لیے یہ صفت ہے۔",
+      "explanation": "\"کالا\" اسم \"گھوڑا\" کا رنگ اور وصف بتا رہا ہے، اس لیے یہ صفت ہے۔",
+      "explanationEn": "'Kala' describes the color of the noun 'ghora', making it an adjective (sifat).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch19-mcq-9",
+      "q": "کلمہ کی بنیادی طور پر کتنی قسمیں ہوتی ہیں؟",
+      "question": "کلمہ کی بنیادی طور پر کتنی قسمیں ہوتی ہیں؟",
+      "questionEn": "How many basic kinds of meaningful words (Kalima) exist in Urdu grammar?",
+      "options": [
+        "تین (اسم، فعل، حرف)",
+        "دو",
+        "چار",
+        "پانچ"
+      ],
+      "optionsEn": [
+        "Three (Ism, Fe'l, Harf)",
+        "Two",
+        "Four",
+        "Five"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "اردو قواعد میں کلمہ کی تین بنیادی اقسام ہیں: اسم، فعل اور حرف۔",
+      "explanation": "اردو قواعد میں کلمہ کی تین بنیادی اقسام ہیں: اسم، فعل اور حرف۔",
+      "explanationEn": "In Urdu grammar, Kalima has three fundamental types: Ism (noun), Fe'l (verb), and Harf (particle).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch19-mcq-10",
+      "q": "اس لفظ کو کیا کہتے ہیں جس کا استعمال \"میں، تم، وہ\" کی شکل میں ہو؟",
+      "question": "اس لفظ کو کیا کہتے ہیں جس کا استعمال \"میں، تم، وہ\" کی شکل میں ہو؟",
+      "questionEn": "What grammatical category do \"main\" (I), \"tum\" (you), and \"woh\" (he/she) belong to?",
+      "options": [
+        "فعل",
+        "ضمیر",
+        "صفت",
+        "اسم جامد"
+      ],
+      "optionsEn": [
+        "Fe'l (Verb)",
+        "Zameer (Pronoun)",
+        "Sifat (Adjective)",
+        "Ism-e-Jamid"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "میں، تم، وہ، ہم سب ضمیرِ شخصی (Personal Pronouns) ہیں۔",
+      "explanation": "میں، تم، وہ، ہم سب ضمیرِ شخصی (Personal Pronouns) ہیں۔",
+      "explanationEn": "Main, tum, woh, and hum are all personal pronouns (Zameer-e-Shakhsi).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch19-mcq-11",
+      "q": "\"بچہ سو رہا ہے\" — اس جملے میں کون سا زمانہ پایا جاتا ہے؟",
+      "question": "\"بچہ سو رہا ہے\" — اس جملے میں کون سا زمانہ پایا جاتا ہے؟",
+      "questionEn": "Which tense is used in \"Bachcha so raha hai\" (The child is sleeping)?",
+      "options": [
+        "ماضی",
+        "مستقبل",
+        "حال",
+        "امر"
+      ],
+      "optionsEn": [
+        "Past",
+        "Future",
+        "Present",
+        "Imperative"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "کام موجودہ وقت میں جاری ہے، اس لیے یہ فعل حال (حال جاری) ہے۔",
+      "explanation": "کام موجودہ وقت میں جاری ہے، اس لیے یہ فعل حال (حال جاری) ہے۔",
+      "explanationEn": "The action is ongoing in the present time, so it is Present Tense (Fe'l-e-Haal).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch19-mcq-12",
+      "q": "جس اسم کی صفت بیان کی جائے، اسے کیا کہتے ہیں؟",
+      "question": "جس اسم کی صفت بیان کی جائے، اسے کیا کہتے ہیں؟",
+      "questionEn": "What is the noun described by an adjective (Sifat) called?",
+      "options": [
+        "متکلم",
+        "فاعل",
+        "مفعول",
+        "موصوف"
+      ],
+      "optionsEn": [
+        "Mutakallim",
+        "Fa'il",
+        "Maf'ool",
+        "Mausoof"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "جیسے \"اچھا لڑکا\" میں \"اچھا\" صفت ہے اور \"لڑکا\" موصوف ہے۔",
+      "explanation": "جیسے \"اچھا لڑکا\" میں \"اچھا\" صفت ہے اور \"لڑکا\" موصوف ہے۔",
+      "explanationEn": "For example, in 'achchha larka', 'achchha' is the sifat and 'larka' is the mausoof.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch19-mcq-13",
+      "q": "جملہ \"تم سچ بولو\" میں فعل کی کون سی قسم ہے؟",
+      "question": "جملہ \"تم سچ بولو\" میں فعل کی کون سی قسم ہے؟",
+      "questionEn": "Which type of verb is used in \"Tum sach bolo\" (Speak the truth)?",
+      "options": [
+        "فعل امر (حکم یا نصیحت)",
+        "فعل نہی",
+        "فعل ماضی",
+        "فعل مستقبل"
+      ],
+      "optionsEn": [
+        "Fe'l-e-Amr (command/instruction)",
+        "Fe'l-e-Nahi",
+        "Fe'l-e-Maazi",
+        "Fe'l-e-Mustaqbil"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "جس فعل میں کسی کام کے کرنے کا حکم یا نصیحت ہو، اسے فعل امر کہتے ہیں۔",
+      "explanation": "جس فعل میں کسی کام کے کرنے کا حکم یا نصیحت ہو، اسے فعل امر کہتے ہیں۔",
+      "explanationEn": "A verb giving an order or instruction is called Fe'l-e-Amr (imperative).",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch19-mcq-14",
+      "q": "مفعول کی صحیح مثال کس جملے میں ہے؟ \"زید نے خط لکھا۔\"",
+      "question": "مفعول کی صحیح مثال کس جملے میں ہے؟ \"زید نے خط لکھا۔\"",
+      "questionEn": "In \"Zaid ne khat likha\" (Zaid wrote a letter), which word is the object (Maf'ool)?",
+      "options": [
+        "زید",
+        "خط",
+        "لکھا",
+        "نے"
+      ],
+      "optionsEn": [
+        "Zaid",
+        "khat (letter)",
+        "likha",
+        "ne"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "کام کرنے والا (زید) فاعل ہے، اور جس چیز پر کام ہو (خط) وہ مفعول ہے۔",
+      "explanation": "کام کرنے والا (زید) فاعل ہے، اور جس چیز پر کام ہو (خط) وہ مفعول ہے۔",
+      "explanationEn": "Zaid is the doer (Fa'il), and 'khat' (the letter being written) is the object (Maf'ool).",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "urd-ch19-sq-1",
+      "q": "اسم معرفہ اور اسم نکرہ میں فرق مثال سے واضح کریں۔",
+      "a": "اسم معرفہ خاص نام ہے جیسے \"پٹنہ\"، جبکہ اسم نکرہ عام نام ہے جیسے \"شہر\"۔",
+      "marks": 2,
+      "answerPoints": [
+        "اسم معرفہ خاص نام ہے جیسے \"پٹنہ\"، جبکہ اسم نکرہ عام نام ہے جیسے \"شہر\"۔"
+      ],
+      "questionEn": "Clarify the difference between Ism-e-Ma'rifa and Ism-e-Nakira with an example.",
+      "answerPointsEn": [
+        "Ism-e-Ma'rifa (Proper Noun) names a specific person, place, or thing, e.g., 'Patna', 'Ganga', 'Mirza Ghalib'.",
+        "Ism-e-Nakira (Common Noun) names a general class of persons, places, or things, e.g., 'shehar' (city), 'darya' (river), 'shair' (poet)."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "urd-ch19-lq-1",
+      "q": "فعل کی اقسام زمانے کے لحاظ سے بیان کریں۔",
+      "a": "زمانے کے لحاظ سے فعل کی تین قسمیں ہیں: فعل ماضی (گزرا ہوا)، فعل حال (موجودہ)، اور فعل مستقبل (آنے والا)۔",
+      "marks": 5,
+      "answerPoints": [
+        "زمانے کے لحاظ سے فعل کی تین قسمیں ہیں: فعل ماضی (گزرا ہوا)، فعل حال (موجودہ)، اور فعل مستقبل (آنے والا)۔"
+      ],
+      "questionEn": "Explain the types of verbs (Fe'l) according to tense.",
+      "answerPointsEn": [
+        "Fe'l-e-Maazi (Past Tense): denotes an action completed in past time (e.g., 'woh aaya').",
+        "Fe'l-e-Haal (Present Tense): denotes an action occurring in present time (e.g., 'woh aata hai').",
+        "Fe'l-e-Mustaqbil (Future Tense): denotes an action that will occur in future time (e.g., 'woh aayega')."
+      ]
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Ism, Zameer, Sifat & Fail کا خلاصہ اور اہم سوالات"
+  ],
+  "fullNotesHtml": "<h2>19. اسم، ضمیر، صفت اور فعل — اردو قواعد و انشاء</h2>\n<p>بہار بورڈ (BSEB) کلاس 12 کے اردو پرچے میں <strong>قواعد (Grammar)</strong> سے معروضی اور مختصر سوالات بڑی تعداد میں آتے ہیں۔ کلمہ کی بنیادی اقسام — <strong>اسم، ضمیر، صفت اور فعل</strong> — کو واضح تعریف اور مثالوں کے ساتھ سمجھ لینا اچھے نمبرات کی ضمانت ہے۔</p>\n\n<h3>1. اسم (Noun)</h3>\n<p>وہ کلمہ جو کسی شخص، جگہ، چیز یا کیفیت کا نام ہو، <strong>اسم</strong> کہلاتا ہے۔ جیسے: احمد، پٹنہ، کتاب، سچائی۔</p>\n<ul>\n  <li><strong>اسم معرفہ (Proper Noun):</strong> کسی خاص شخص، جگہ یا چیز کا نام۔ مثال: <em>مرزا غالب، دہلی، گنگا، قرآن شریف</em>۔</li>\n  <li><strong>اسم نکرہ (Common Noun):</strong> کسی عام شخص، جگہ یا چیز کا نام۔ مثال: <em>شاعر، شہر، دریا، کتاب</em>۔</li>\n</ul>\n\n<h3>2. ضمیر (Pronoun)</h3>\n<p>وہ کلمہ جو کسی اسم کے بجائے بولا جائے تاکہ نام بار بار دہرانا نہ پڑے، <strong>ضمیر</strong> کہلاتا ہے۔ جیسے: <em>میں، ہم، تم، آپ، وہ، یہ</em>۔</p>\n<ul>\n  <li><strong>ضمیرِ متکلم:</strong> بات کرنے والا (میں، ہم)۔</li>\n  <li><strong>ضمیرِ مخاطب:</strong> جس سے بات کی جائے (تو، تم، آپ)۔</li>\n  <li><strong>ضمیرِ غائب:</strong> جس کے بارے میں بات ہو (وہ، انہوں نے)۔</li>\n</ul>\n\n<h3>3. صفت اور موصوف (Adjective &amp; Modified Noun)</h3>\n<p>وہ کلمہ جو کسی اسم کی اچھائی، برائی، رنگ، شکل یا مقدار ظاہر کرے، <strong>صفت</strong> کہلاتا ہے۔ جس اسم کی خوبی بیان کی جائے، اسے <strong>موصوف</strong> کہتے ہیں۔</p>\n<p>مثالیں: <em>اچھا لڑکا</em> (اچھا = صفت، لڑکا = موصوف)، <em>کالا گھوڑا</em>، <em>پانچ کلو چاول</em>۔</p>\n\n<h3>4. فعل (Verb) اور زمانے کے لحاظ سے اقسام</h3>\n<p>وہ کلمہ جس سے کسی کام کا کرنا یا ہونا معلوم ہو اور اس میں زمانہ پایا جائے، <strong>فعل</strong> کہلاتا ہے۔</p>\n<table>\n  <thead>\n    <tr><th>قسم</th><th>تعریف</th><th>مثال</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>فعل ماضی</td><td>گزرا ہوا زمانہ</td><td>احمد نے کتاب پڑھی۔ / وہ آیا۔</td></tr>\n    <tr><td>فعل حال</td><td>موجودہ زمانہ</td><td>بچہ سو رہا ہے۔ / وہ آتا ہے۔</td></tr>\n    <tr><td>فعل مستقبل</td><td>آنے والا زمانہ</td><td>ہم امتحان دیں گے۔ / وہ آئے گا۔</td></tr>\n    <tr><td>فعل امر</td><td>کام کرنے کا حکم</td><td>سچ بولو۔ / کتاب کھولو۔</td></tr>\n    <tr><td>فعل نہی</td><td>کام سے منع کرنا</td><td>جھوٹ مت بولو۔</td></tr>\n  </tbody>\n</table>\n\n<h3>فاعل اور مفعول (Subject &amp; Object)</h3>\n<p>جملے <em>&laquo;زید نے خط لکھا&raquo;</em> میں: <strong>زید</strong> = فاعل (کام کرنے والا)، <strong>خط</strong> = مفعول (جس پر کام ہو)، اور <strong>لکھا</strong> = فعل (کام)۔</p>\n\n<h3>اہم امتحانی نکات</h3>\n<ul>\n  <li>معرفہ (خاص) اور نکرہ (عام) کا فرق ہر سال پوچھا جاتا ہے۔</li>\n  <li>جملہ دے کر فعل ماضی، حال یا مستقبل پہچاننے والے سوالات کی مشق ضرور کریں۔</li>\n  <li><strong>عام غلطی:</strong> صفت اور ضمیر میں فرق یاد رکھیں؛ ضمیر اسم کی جگہ آتا ہے، صفت اسم کی خصوصیت بتاتی ہے۔</li>\n</ul>\n<h3>مشقی جدول: جملوں سے اسم، ضمیر، صفت اور فعل پہچاننا</h3>\n<table>\n  <thead>\n    <tr><th>جملہ</th><th>اسم</th><th>ضمیر</th><th>صفت</th><th>فعل (زمانہ)</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>احمد اچھا طالب علم ہے اور وہ روز پڑھتا ہے۔</td><td>احمد، طالب علم</td><td>وہ</td><td>اچھا</td><td>پڑھتا ہے (حال)</td></tr>\n    <tr><td>سارہ نے نئی کتاب خریدی۔</td><td>سارہ، کتاب</td><td>&mdash;</td><td>نئی</td><td>خریدی (ماضی)</td></tr>\n    <tr><td>ہم کل پٹنہ جائیں گے۔</td><td>پٹنہ</td><td>ہم</td><td>&mdash;</td><td>جائیں گے (مستقبل)</td></tr>\n  </tbody>\n</table>\n<h3>مختصر دہرائی: حرف (Particle) کیا ہے؟</h3>\n<p>کلمہ کی تیسری قسم <strong>حرف</strong> ہے جو اکیلا کوئی مکمل معنی نہیں دیتا لیکن اسموں اور فعلوں کو آپس میں جوڑتا ہے۔ مثالیں: <em>نے، کو، سے، میں، پر، اور، لیکن</em>۔ مثال: <em>&laquo;کتاب میز <strong>پر</strong> ہے&raquo;</em> میں &laquo;پر&raquo; حرف ہے۔</p>\n<h3>فوری مشق کے سوالات (خود جانچیں)</h3>\n<ul>\n  <li>&laquo;دریا&raquo; اور &laquo;گنگا&raquo; میں کون سا اسم معرفہ اور کون سا اسم نکرہ ہے؟ (جواب: گنگا = معرفہ، دریا = نکرہ)</li>\n  <li>&laquo;علی نے سیب کھایا&raquo; میں فاعل اور مفعول کیا ہیں؟ (جواب: علی = فاعل، سیب = مفعول)</li>\n  <li>&laquo;وہ خط لکھے گا&raquo; میں زمانہ کون سا ہے؟ (جواب: فعل مستقبل)</li>\n  <li>&laquo;کالا کتا دوڑتا ہے&raquo; میں صفت اور موصوف کی نشاندہی کریں۔ (جواب: کالا = صفت، کتا = موصوف)</li>\n</ul>\n<p><strong>خلاصہ:</strong> جملے کی درست ساخت سمجھنے کے لیے ہمیشہ فاعل، مفعول اور فعل کا تعلق دیکھیں تاکہ معروضی سوالات میں غلطی کا امکان نہ رہے۔</p>",
+  "fullNotesHtmlEn": "<h2>19. Ism, Zameer, Sifat &amp; Fe&rsquo;l (Urdu Grammar)</h2>\n<p>Grammar contributes heavily to objective and short-answer marks in the BSEB Class 12 Urdu examination. Mastering the core parts of speech&mdash;<strong>Ism (Noun), Zameer (Pronoun), Sifat (Adjective), and Fe&rsquo;l (Verb)</strong>&mdash;ensures quick, accurate scoring.</p>\n\n<h3>1. Ism (Noun)</h3>\n<p>A word that names a person, place, thing, or quality is called an <strong>Ism</strong> (e.g., Ahmad, Patna, book, honesty).</p>\n<ul>\n  <li><strong>Ism-e-Ma&rsquo;rifa (Proper Noun):</strong> Names a specific entity, e.g., <em>Mirza Ghalib, Delhi, Ganga</em>.</li>\n  <li><strong>Ism-e-Nakira (Common Noun):</strong> Names a general category, e.g., <em>shair (poet), shehar (city), darya (river)</em>.</li>\n</ul>\n\n<h3>2. Zameer (Pronoun)</h3>\n<p>A word used in place of a noun to avoid repetition is called a <strong>Zameer</strong>: <em>main (I), hum (we), tum (you), woh (he/she)</em>.</p>\n<ul>\n  <li><strong>Mutakallim (1st person):</strong> Speaker (main, hum).</li>\n  <li><strong>Mukhatib (2nd person):</strong> Listener (tu, tum, aap).</li>\n  <li><strong>Ghaib (3rd person):</strong> Person spoken about (woh, unhone).</li>\n</ul>\n\n<h3>3. Sifat &amp; Mausoof (Adjective &amp; Noun)</h3>\n<p>A word describing a noun&rsquo;s quality, color, number, or condition is a <strong>Sifat</strong>, while the noun it describes is the <strong>Mausoof</strong>. Example: in <em>achchha larka</em>, <em>achchha</em> is the sifat and <em>larka</em> is the mausoof.</p>\n\n<h3>4. Fe&rsquo;l (Verb) &amp; Its Tenses</h3>\n<table>\n  <thead>\n    <tr><th>Verb Type</th><th>Meaning</th><th>Example</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Fe&rsquo;l-e-Maazi</td><td>Past tense</td><td>Ahmad ne kitab parhi. (Ahmad read a book.)</td></tr>\n    <tr><td>Fe&rsquo;l-e-Haal</td><td>Present tense</td><td>Bachcha so raha hai. (The child is sleeping.)</td></tr>\n    <tr><td>Fe&rsquo;l-e-Mustaqbil</td><td>Future tense</td><td>Hum imtihan denge. (We will take the exam.)</td></tr>\n    <tr><td>Fe&rsquo;l-e-Amr</td><td>Imperative (command)</td><td>Sach bolo. (Speak the truth.)</td></tr>\n    <tr><td>Fe&rsquo;l-e-Nahi</td><td>Prohibitive</td><td>Jhooth mat bolo. (Do not lie.)</td></tr>\n  </tbody>\n</table>\n\n<h3>Fa&rsquo;il (Subject) vs. Maf&rsquo;ool (Object)</h3>\n<p>In <em>&ldquo;Zaid ne khat likha&rdquo;</em>: <strong>Zaid</strong> is the doer (<em>Fa&rsquo;il</em>), <strong>khat</strong> (letter) is the object (<em>Maf&rsquo;ool</em>), and <strong>likha</strong> (wrote) is the verb (<em>Fe&rsquo;l</em>).</p>\n\n<h3>Exam Tips</h3>\n<ul>\n  <li>Memorize the distinction between <em>Ism-e-Ma&rsquo;rifa</em> and <em>Ism-e-Nakira</em> with two examples each.</li>\n  <li>Do not confuse pronouns (replace nouns) with adjectives (describe nouns).</li>\n</ul>\n<h3>Practice Table: Identifying Parts of Speech in Sentences</h3>\n<table>\n  <thead>\n    <tr><th>Sentence</th><th>Ism (Noun)</th><th>Zameer</th><th>Sifat</th><th>Fe&rsquo;l (Tense)</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Ahmad achchha talib-e-ilm hai aur woh roz parhta hai.</td><td>Ahmad, talib-e-ilm</td><td>woh</td><td>achchha</td><td>parhta hai (Present)</td></tr>\n    <tr><td>Sara ne nayi kitab khareedi.</td><td>Sara, kitab</td><td>&mdash;</td><td>nayi</td><td>khareedi (Past)</td></tr>\n    <tr><td>Hum kal Patna jayenge.</td><td>Patna</td><td>hum</td><td>&mdash;</td><td>jayenge (Future)</td></tr>\n  </tbody>\n</table>\n<h3>Quick Recap: What is Harf (Particle)?</h3>\n<p>The third basic type of <em>Kalima</em> is <strong>Harf</strong>, which has no complete independent meaning on its own but connects nouns and verbs. Examples: <em>ne, ko, se, mein, par, aur, lekin</em>. In <em>&ldquo;Kitab mez <strong>par</strong> hai&rdquo;</em>, <em>par</em> is a Harf.</p>\n<h3>Self-Check Drill</h3>\n<ul>\n  <li>Between <em>darya</em> (river) and <em>Ganga</em>, which is proper? (<strong>Ganga</strong> = Ma&rsquo;rifa; <strong>darya</strong> = Nakira.)</li>\n  <li>In <em>&ldquo;Ali ne seb khaya&rdquo;</em>, identify subject and object. (<strong>Ali</strong> = Fa&rsquo;il; <strong>seb</strong> = Maf&rsquo;ool.)</li>\n</ul>",
+  "ncertTopics": [
+    "اسم معرفہ اور اسم نکرہ / Proper and Common Nouns",
+    "ضمیر اور اس کی اقسام / Pronouns and their types",
+    "صفت اور موصوف / Adjective and modified noun",
+    "فعل کی اقسام (ماضی، حال، مستقبل) / Verb tenses"
+  ]
+}

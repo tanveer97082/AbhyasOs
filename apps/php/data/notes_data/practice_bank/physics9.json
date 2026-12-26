@@ -1,0 +1,2345 @@
+{
+  "subjectId": "physics9",
+  "totalMcqs": 65,
+  "mcqs": [
+    {
+      "id": "physics9-pb1",
+      "chapterId": 1,
+      "chapterTitle": "गति",
+      "chapterTitleEn": "Motion",
+      "topicId": "physics9-1-t1",
+      "topicCode": "1.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक कण 7 m त्रिज्या वाले अर्धवृत्ताकार पथ पर एक सिरे से दूसरे सिरे तक जाता है। उसका विस्थापन (Displacement) कितना होगा?",
+      "questionEn": "A particle moves along a semicircular path of radius 7 m from one end to the diametrically opposite end. What is its displacement?",
+      "options": [
+        "22 m",
+        "14 m",
+        "7 m",
+        "44 m"
+      ],
+      "optionsEn": [
+        "22 m",
+        "14 m",
+        "7 m",
+        "44 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "विस्थापन प्रारंभिक और अंतिम बिंदु के बीच की न्यूनतम सीधी दूरी होती है, जो यहाँ वृत्त के व्यास = 2r = 2 × 7 = 14 m के बराबर है।",
+      "explanationEn": "Displacement is the shortest straight-line distance between initial and final positions, equal to the diameter = 2r = 2 × 7 = 14 m.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb2",
+      "chapterId": 1,
+      "chapterTitle": "गति",
+      "chapterTitleEn": "Motion",
+      "topicId": "physics9-1-t2",
+      "topicCode": "1.2.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक बस की चाल 5 सेकंड में 80 km/h से घटकर 60 km/h हो जाती है। लगभग सही त्वरण ज्ञात कीजिए।",
+      "questionEn": "A bus decreases its speed from 80 km/h to 60 km/h in 5 s. Find the approximate acceleration of the bus.",
+      "options": [
+        "-1.11 m/s²",
+        "+1.11 m/s²",
+        "-4.0 m/s²",
+        "-0.55 m/s²"
+      ],
+      "optionsEn": [
+        "-1.11 m/s²",
+        "+1.11 m/s²",
+        "-4.0 m/s²",
+        "-0.55 m/s²"
+      ],
+      "correctIndex": 0,
+      "explanation": "Δv = (60 - 80) km/h = -20 × (5/18) = -5.56 m/s। त्वरण a = Δv / t = -5.56 / 5 ≈ -1.11 m/s²।",
+      "explanationEn": "Δv = (60 - 80) km/h = -20 × (5/18) = -5.56 m/s. Acceleration a = Δv / t = -5.56 / 5 ≈ -1.11 m/s².",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb3",
+      "chapterId": 1,
+      "chapterTitle": "गति",
+      "chapterTitleEn": "Motion",
+      "topicId": "physics9-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "वेग-समय (v-t) ग्राफ और समय-अक्ष के बीच घिरा क्षेत्रफल किस भौतिक राशि को दर्शाता है?",
+      "questionEn": "What physical quantity does the area enclosed under a velocity-time (v-t) graph represent?",
+      "options": [
+        "त्वरण",
+        "संवेग",
+        "विस्थापन (या चली गई दूरी का परिमाण)",
+        "बल"
+      ],
+      "optionsEn": [
+        "Acceleration",
+        "Momentum",
+        "Displacement (magnitude of distance covered)",
+        "Force"
+      ],
+      "correctIndex": 2,
+      "explanation": "वेग-समय ग्राफ के नीचे का क्षेत्रफल वेग × समय अर्थात विस्थापन देता है, जबकि ग्राफ की ढाल (slope) त्वरण देती है।",
+      "explanationEn": "The area under a velocity-time graph gives displacement (velocity × time), whereas the slope gives acceleration.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb4",
+      "chapterId": 1,
+      "chapterTitle": "गति",
+      "chapterTitleEn": "Motion",
+      "topicId": "physics9-1-t2",
+      "topicCode": "1.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक ट्रॉली आनत तल पर 2 cm/s² के त्वरण से नीचे जा रही है। विराम से शुरू होने के 3 s बाद उसका वेग क्या होगा?",
+      "questionEn": "A trolley moving down an inclined plane has an acceleration of 2 cm/s². What will be its velocity 3 s after starting from rest?",
+      "options": [
+        "1.5 cm/s",
+        "3 cm/s",
+        "9 cm/s",
+        "6 cm/s"
+      ],
+      "optionsEn": [
+        "1.5 cm/s",
+        "3 cm/s",
+        "9 cm/s",
+        "6 cm/s"
+      ],
+      "correctIndex": 3,
+      "explanation": "प्रथम समीकरण v = u + at से: u = 0, a = 2 cm/s², t = 3 s ⇒ v = 0 + 2 × 3 = 6 cm/s।",
+      "explanationEn": "Using v = u + at: u = 0, a = 2 cm/s², t = 3 s ⇒ v = 0 + 2 × 3 = 6 cm/s.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb5",
+      "chapterId": 1,
+      "chapterTitle": "गति",
+      "chapterTitleEn": "Motion",
+      "topicId": "physics9-1-t1",
+      "topicCode": "1.1.4",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अब्दुल गाड़ी से स्कूल जाते समय औसत चाल 20 km/h पाता है और उसी रास्ते से लौटते समय औसत चाल 30 km/h है। पूरी यात्रा की औसत चाल कितनी होगी?",
+      "questionEn": "Abdul drives to school at an average speed of 20 km/h and returns along the same route at 30 km/h. What is his average speed for the whole trip?",
+      "options": [
+        "24 km/h",
+        "25 km/h",
+        "26 km/h",
+        "50 km/h"
+      ],
+      "optionsEn": [
+        "24 km/h",
+        "25 km/h",
+        "26 km/h",
+        "50 km/h"
+      ],
+      "correctIndex": 0,
+      "explanation": "समान दूरी d के लिए औसत चाल = 2v₁v₂ / (v₁ + v₂) = (2 × 20 × 30) / (20 + 30) = 1200 / 50 = 24 km/h।",
+      "explanationEn": "For equal distances, average speed = 2v₁v₂ / (v₁ + v₂) = (2 × 20 × 30) / (20 + 30) = 24 km/h.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb6",
+      "chapterId": 1,
+      "chapterTitle": "गति",
+      "chapterTitleEn": "Motion",
+      "topicId": "physics9-1-t2",
+      "topicCode": "1.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "केस: एक उपग्रह पृथ्वी के चारों ओर वृत्ताकार कक्षा में 8 km/s की नियत चाल से घूम रहा है। क्या इसकी गति त्वरित है? सही कारण चुनिए।",
+      "questionEn": "Case: A satellite moves in a circular orbit around the Earth at a constant speed of 8 km/s. Is its motion accelerated? Choose the correct reason.",
+      "options": [
+        "नहीं, क्योंकि चाल नियत है इसलिए त्वरण शून्य है",
+        "हाँ, क्योंकि प्रत्येक बिंदु पर गति की दिशा बदलने से वेग लगातार बदल रहा है",
+        "नहीं, क्योंकि अंतरिक्ष में कोई बल नहीं लगता",
+        "हाँ, क्योंकि चाल लगातार बढ़ रही है"
+      ],
+      "optionsEn": [
+        "No, because constant speed means zero acceleration",
+        "Yes, because the direction of motion changes continuously at every point, changing velocity",
+        "No, because no force acts in space",
+        "Yes, because speed keeps increasing"
+      ],
+      "correctIndex": 1,
+      "explanation": "वेग एक सदिश राशि है। एकसमान वृत्तीय गति में चाल नियत रहने पर भी दिशा लगातार बदलने से वेग बदलता है, अतः यह त्वरित गति है।",
+      "explanationEn": "Velocity is a vector. In uniform circular motion, even though speed is constant, direction changes continuously, so velocity changes and the motion is accelerated.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics9-pb7",
+      "chapterId": 1,
+      "chapterTitle": "गति",
+      "chapterTitleEn": "Motion",
+      "topicId": "physics9-1-t1",
+      "topicCode": "1.1.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "दूरी और विस्थापन के बारे में कथनों पर विचार कीजिए:\nकथन I: दूरी सदैव धनात्मक या शून्य होती है, कभी ऋणात्मक नहीं होती।\nकथन II: विस्थापन का परिमाण वस्तु द्वारा तय की गई दूरी से अधिक भी हो सकता है।\nकथन III: वृत्ताकार पथ पर एक पूरा चक्कर लगाने पर विस्थापन शून्य होता है।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the statements on distance and displacement:\nStatement I: Distance is always positive or zero, never negative.\nStatement II: Magnitude of displacement can exceed distance travelled.\nStatement III: Displacement after one complete round on a circular track is zero.\nWhich statements are correct?",
+      "options": [
+        "केवल I और II",
+        "केवल II और III",
+        "केवल I और III",
+        "I, II और III सभी"
+      ],
+      "optionsEn": [
+        "Only I and II",
+        "Only II and III",
+        "Only I and III",
+        "All I, II and III"
+      ],
+      "correctIndex": 2,
+      "explanation": "विस्थापन का परिमाण कभी भी तय की गई दूरी से अधिक नहीं हो सकता (|विस्थापन| ≤ दूरी), अतः कथन II गलत है और I व III सही हैं।",
+      "explanationEn": "The magnitude of displacement can never exceed the distance covered (|displacement| ≤ distance), so Statement II is false and I and III are true.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics9-pb8",
+      "chapterId": 1,
+      "chapterTitle": "गति",
+      "chapterTitleEn": "Motion",
+      "topicId": "physics9-1-t2",
+      "topicCode": "1.2.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक मोटरबोट झील में विराम अवस्था से सरल रेखा में 3.0 m/s² के नियत त्वरण से 8.0 s तक चलती है। इस समय में मोटरबोट कितनी दूरी तय करेगी?",
+      "questionEn": "A motorboat starting from rest on a lake accelerates in a straight line at a constant rate of 3.0 m/s² for 8.0 s. Calculate the distance travelled during this time.",
+      "options": [
+        "24 m",
+        "48 m",
+        "192 m",
+        "96 m"
+      ],
+      "optionsEn": [
+        "24 m",
+        "48 m",
+        "192 m",
+        "96 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "s = ut + (1/2)at² में u = 0, a = 3.0 m/s², t = 8.0 s रखने पर: s = 0 + 0.5 × 3 × 64 = 96 m।",
+      "explanationEn": "Using s = ut + (1/2)at² with u = 0, a = 3.0 m/s², t = 8.0 s: s = 0.5 × 3 × 64 = 96 m.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb9",
+      "chapterId": 1,
+      "chapterTitle": "गति",
+      "chapterTitleEn": "Motion",
+      "topicId": "physics9-1-t2",
+      "topicCode": "1.2.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "अभिकथन (A): एकसमान वृत्तीय गति करती हुई वस्तु का वेग प्रत्येक बिंदु पर बदलता है।\nकारण (R): वृत्ताकार पथ के प्रत्येक बिंदु पर गति की दिशा स्पर्शरेखा के अनुदिश लगातार बदलती रहती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): The velocity of a body in uniform circular motion changes at every point.\nReason (R): The direction of motion along a circular path continuously changes along the tangent.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "वेग में परिमाण और दिशा दोनों होते हैं; वृत्तीय पथ पर दिशा लगातार बदलने के कारण वेग बदलता है, अतः R, A की सही व्याख्या है।",
+      "explanationEn": "Velocity has both magnitude and direction; since tangent direction changes continuously, velocity changes—so R correctly explains A.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics9-pb10",
+      "chapterId": 1,
+      "chapterTitle": "गति",
+      "chapterTitleEn": "Motion",
+      "topicId": "physics9-1-t1",
+      "topicCode": "1.1.3",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक किसान 10 m की भुजा वाले वर्गाकार खेत की सीमा पर 40 s में एक पूरा चक्कर लगाता है। 2 मिनट 20 सेकंड के बाद किसान के विस्थापन का परिमाण कितना होगा?",
+      "questionEn": "A farmer moves along the boundary of a square field of side 10 m in 40 s. What will be the magnitude of displacement at the end of 2 minutes 20 seconds?",
+      "options": [
+        "10√2 m (लगभग 14.14 m)",
+        "140 m",
+        "40 m",
+        "0 m"
+      ],
+      "optionsEn": [
+        "10√2 m (approx 14.14 m)",
+        "140 m",
+        "40 m",
+        "0 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "कुल समय = 140 s। चक्कर = 140 / 40 = 3.5 चक्कर। 3 चक्कर में प्रारंभिक कोने पर लौटकर आधा चक्कर (2 भुजाएँ) आगे जाने पर विकर्ण के दूसरे कोने पर पहुँचेगा, जहाँ विस्थापन = √(10² + 10²) = 10√2 m।",
+      "explanationEn": "Total time = 140 s = 3.5 rounds. After 3.5 rounds, the farmer ends at the diagonally opposite corner, giving displacement = √(10² + 10²) = 10√2 m.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb11",
+      "chapterId": 1,
+      "chapterTitle": "गति",
+      "chapterTitleEn": "Motion",
+      "topicId": "physics9-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "एक रेलगाड़ी 90 km/h की चाल से चल रही है। ब्रेक लगाने पर वह -0.5 m/s² का एकसमान त्वरण उत्पन्न करती है। विरामावस्था में आने से पहले रेलगाड़ी कितनी दूरी तय करेगी?",
+      "questionEn": "A train is travelling at 90 km/h. Brakes are applied to produce a uniform acceleration of -0.5 m/s². Find how far the train goes before coming to rest.",
+      "options": [
+        "250 m",
+        "625 m",
+        "500 m",
+        "1250 m"
+      ],
+      "optionsEn": [
+        "250 m",
+        "625 m",
+        "500 m",
+        "1250 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "u = 90 × (5/18) = 25 m/s, v = 0, a = -0.5 m/s²। सूत्र v² - u² = 2as से: 0 - 625 = 2(-0.5)s ⇒ s = 625 m।",
+      "explanationEn": "u = 90 × (5/18) = 25 m/s, v = 0, a = -0.5 m/s². Using v² - u² = 2as: 0 - 625 = -1 × s ⇒ s = 625 m.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb12",
+      "chapterId": 1,
+      "chapterTitle": "गति",
+      "chapterTitleEn": "Motion",
+      "topicId": "physics9-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सी एक सदिश राशि (Vector quantity) है?",
+      "questionEn": "Which of the following is a vector quantity?",
+      "options": [
+        "चाल",
+        "दूरी",
+        "विस्थापन",
+        "समय"
+      ],
+      "optionsEn": [
+        "Speed",
+        "Distance",
+        "Displacement",
+        "Time"
+      ],
+      "correctIndex": 2,
+      "explanation": "विस्थापन में परिमाण के साथ-साथ निश्चित दिशा भी होती है, जबकि चाल, दूरी और समय अदिश राशियाँ हैं।",
+      "explanationEn": "Displacement has both magnitude and direction, making it a vector, whereas speed, distance, and time are scalars.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb13",
+      "chapterId": 1,
+      "chapterTitle": "गति",
+      "chapterTitleEn": "Motion",
+      "topicId": "physics9-1-t2",
+      "topicCode": "1.2.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): किसी गतिमान वस्तु की औसत चाल कभी शून्य हो सकती है, भले ही उसने दूरी तय की हो।\nकारण (R): यदि वस्तु प्रारंभिक बिंदु पर लौट आती है तो उसका कुल विस्थापन शून्य होता है, इसलिए औसत वेग शून्य हो जाता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): The average speed of a moving body can become zero even when it has covered non-zero distance.\nReason (R): If the body returns to its starting point, total displacement is zero, making average velocity zero.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "A गलत है क्योंकि दूरी > 0 होने पर औसत चाल = कुल दूरी / समय > 0 ही रहेगी; R सही है कि प्रारंभिक बिंदु पर लौटने से औसत वेग शून्य होता है।",
+      "explanationEn": "A is false because average speed (distance/time) cannot be zero if distance > 0; R is true that average velocity becomes zero on returning to the start.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics9-pb14",
+      "chapterId": 2,
+      "chapterTitle": "बल एवं गति के नियम",
+      "chapterTitleEn": "Force and Laws of Motion",
+      "topicId": "physics9-2-t1",
+      "topicCode": "2.1.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसी वस्तु का जड़त्व (Inertia) किस भौतिक राशि पर निर्भर करता है?",
+      "questionEn": "On which physical quantity does the inertia of an object depend?",
+      "options": [
+        "आयतन",
+        "वेग",
+        "क्षेत्रफल",
+        "द्रव्यमान (Mass)"
+      ],
+      "optionsEn": [
+        "Volume",
+        "Velocity",
+        "Area",
+        "Mass"
+      ],
+      "correctIndex": 3,
+      "explanation": "जड़त्व वस्तु के द्रव्यमान की माप है — अधिक द्रव्यमान वाली वस्तु (जैसे रेलगाड़ी) का जड़त्व कम द्रव्यमान वाली वस्तु (साइकिल) से अधिक होता है।",
+      "explanationEn": "Mass is the measure of inertia—heavier objects have greater inertia than lighter objects.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb15",
+      "chapterId": 2,
+      "chapterTitle": "बल एवं गति के नियम",
+      "chapterTitleEn": "Force and Laws of Motion",
+      "topicId": "physics9-2-t1",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "जब कोई रुकी हुई बस अचानक आगे चल पड़ती है, तो उसमें खड़े यात्री पीछे की ओर क्यों झुक जाते हैं?",
+      "questionEn": "When a stationary bus suddenly starts moving forward, why do standing passengers lean backward?",
+      "options": [
+        "विराम के जड़त्व (Inertia of rest) के कारण शरीर का ऊपरी हिस्सा विराम में रहना चाहता है",
+        "वायु के दबाव के कारण",
+        "संवेग संरक्षण के कारण",
+        "त्वरण के शून्य होने के कारण"
+      ],
+      "optionsEn": [
+        "Due to inertia of rest, the upper body tends to stay at rest while the feet move with the bus",
+        "Due to air pressure",
+        "Due to conservation of momentum",
+        "Because acceleration is zero"
+      ],
+      "correctIndex": 0,
+      "explanation": "यात्री के पैर बस के फर्श के संपर्क में होने से तुरंत आगे बढ़ जाते हैं, पर ऊपरी भाग विराम के जड़त्व के कारण अपनी पुरानी स्थिति में बना रहना चाहता है।",
+      "explanationEn": "Passengers’ feet move forward with the bus floor, while the upper body tends to remain at rest due to inertia of rest.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb16",
+      "chapterId": 2,
+      "chapterTitle": "बल एवं गति के नियम",
+      "chapterTitleEn": "Force and Laws of Motion",
+      "topicId": "physics9-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसी वस्तु के संवेग (Momentum) का सूत्र और SI मात्रक क्या है?",
+      "questionEn": "What are the formula and SI unit of momentum of a body?",
+      "options": [
+        "p = m/v, kg/m·s",
+        "p = mv, kg·m/s",
+        "p = ma, N",
+        "p = ½mv², J"
+      ],
+      "optionsEn": [
+        "p = m/v, kg/m·s",
+        "p = mv, kg·m/s",
+        "p = ma, N",
+        "p = ½mv², J"
+      ],
+      "correctIndex": 1,
+      "explanation": "संवेग द्रव्यमान और वेग का गुणनफल है (p = mv) और इसका SI मात्रक kg·m/s होता है।",
+      "explanationEn": "Momentum is the product of mass and velocity (p = mv), with SI unit kg·m/s.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb17",
+      "chapterId": 2,
+      "chapterTitle": "बल एवं गति के नियम",
+      "chapterTitleEn": "Force and Laws of Motion",
+      "topicId": "physics9-2-t1",
+      "topicCode": "2.1.4",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "5 kg द्रव्यमान की एक वस्तु पर 2 s के लिए एक नियत बल लगता है, जिससे उसका वेग 3 m/s से बढ़कर 7 m/s हो जाता है। लगाए गए बल का परिमाण ज्ञात कीजिए।",
+      "questionEn": "A constant force acts on an object of mass 5 kg for 2 s, increasing its velocity from 3 m/s to 7 m/s. Find the magnitude of the applied force.",
+      "options": [
+        "5 N",
+        "20 N",
+        "10 N",
+        "2.5 N"
+      ],
+      "optionsEn": [
+        "5 N",
+        "20 N",
+        "10 N",
+        "2.5 N"
+      ],
+      "correctIndex": 2,
+      "explanation": "न्यूटन के द्वितीय नियम से F = m(v - u)/t = 5 × (7 - 3) / 2 = 20 / 2 = 10 N।",
+      "explanationEn": "By Newton’s second law, F = m(v - u)/t = 5 × (7 - 3) / 2 = 10 N.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb18",
+      "chapterId": 2,
+      "chapterTitle": "बल एवं गति के नियम",
+      "chapterTitleEn": "Force and Laws of Motion",
+      "topicId": "physics9-2-t2",
+      "topicCode": "2.2.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "न्यूटन के गति के तृतीय नियम के अनुसार क्रिया और प्रतिक्रिया बल किन पर कार्य करते हैं?",
+      "questionEn": "According to Newton’s third law of motion, action and reaction forces act on:",
+      "options": [
+        "सदैव एक ही वस्तु पर एक ही दिशा में",
+        "सदैव एक ही वस्तु पर विपरीत दिशाओं में",
+        "दो भिन्न वस्तुओं पर एक ही दिशा में",
+        "दो भिन्न वस्तुओं पर बराबर परिमाण एवं विपरीत दिशाओं में"
+      ],
+      "optionsEn": [
+        "Always on the same object in the same direction",
+        "Always on the same object in opposite directions",
+        "On two different objects in the same direction",
+        "On two different objects with equal magnitude and opposite directions"
+      ],
+      "correctIndex": 3,
+      "explanation": "क्रिया और प्रतिक्रिया सदैव परिमाण में बराबर, दिशा में विपरीत होते हैं तथा दो अलग-अलग वस्तुओं पर कार्य करते हैं, इसलिए वे एक दूसरे को निरस्त नहीं करते।",
+      "explanationEn": "Action and reaction are equal and opposite and always act on two different objects, so they never cancel each other.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb19",
+      "chapterId": 2,
+      "chapterTitle": "बल एवं गति के नियम",
+      "chapterTitleEn": "Force and Laws of Motion",
+      "topicId": "physics9-2-t1",
+      "topicCode": "2.1.4",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: क्रिकेट का खिलाड़ी तेजी से आती गेंद को लपकते समय अपने हाथों को पीछे की ओर खींचता है। न्यूटन के द्वितीय नियम के अनुसार इससे खिलाड़ी को क्या लाभ होता है?",
+      "questionEn": "Case: A cricket fielder pulls his hands backward while catching a fast-moving ball. According to Newton’s second law, how does this help?",
+      "options": [
+        "संवेग परिवर्तन का समय बढ़ जाता है, जिससे हाथों पर लगने वाला आवेगी बल कम हो जाता है",
+        "गेंद का द्रव्यमान घट जाता है",
+        "संवेग परिवर्तन बढ़ जाता है",
+        "गेंद का वेग बढ़ जाता है"
+      ],
+      "optionsEn": [
+        "It increases the time of momentum change, thereby reducing the force exerted on the hands",
+        "It decreases the mass of the ball",
+        "It increases the total change in momentum",
+        "It increases the velocity of the ball"
+      ],
+      "correctIndex": 0,
+      "explanation": "F = Δp / Δt। हाथ पीछे खींचने से गेंद को रोकने का समय (Δt) बढ़ जाता है, जिससे बल (F) कम होता है और हाथ में चोट नहीं लगती।",
+      "explanationEn": "Since F = Δp / Δt, increasing the stopping time Δt reduces the impact force F on the hands.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics9-pb20",
+      "chapterId": 2,
+      "chapterTitle": "बल एवं गति के नियम",
+      "chapterTitleEn": "Force and Laws of Motion",
+      "topicId": "physics9-2-t2",
+      "topicCode": "2.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "2 kg की एक पिस्तौल से 20 g की गोली 150 m/s के क्षैतिज वेग से छोड़ी जाती है। पिस्तौल के प्रतिक्षिप्त (Recoil) वेग का परिमाण ज्ञात कीजिए।",
+      "questionEn": "A bullet of mass 20 g is horizontally fired with a velocity of 150 m/s from a pistol of mass 2 kg. Calculate the recoil velocity of the pistol.",
+      "options": [
+        "15 m/s",
+        "1.5 m/s",
+        "3.0 m/s",
+        "0.15 m/s"
+      ],
+      "optionsEn": [
+        "15 m/s",
+        "1.5 m/s",
+        "3.0 m/s",
+        "0.15 m/s"
+      ],
+      "correctIndex": 1,
+      "explanation": "संवेग संरक्षण से: m₁v₁ + m₂v₂ = 0 ⇒ (0.02 kg)(150) + (2 kg)v = 0 ⇒ 3 + 2v = 0 ⇒ v = -1.5 m/s (परिमाण 1.5 m/s)।",
+      "explanationEn": "By conservation of momentum: (0.02 kg)(150) + (2 kg)v = 0 ⇒ v = -1.5 m/s (magnitude 1.5 m/s).",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb21",
+      "chapterId": 2,
+      "chapterTitle": "बल एवं गति के नियम",
+      "chapterTitleEn": "Force and Laws of Motion",
+      "topicId": "physics9-2-t2",
+      "topicCode": "2.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "संतुलित और असंतुलित बलों के बारे में कथनों पर विचार कीजिए:\nकथन I: संतुलित बल किसी वस्तु की गति की अवस्था (विराम या एकसमान वेग) को नहीं बदलते, परंतु उसकी आकृति बदल सकते हैं।\nकथन II: किसी वस्तु में त्वरण उत्पन्न करने के लिए असंतुलित बाह्य बल आवश्यक है।\nकथन III: किसी वस्तु पर असंतुलित बल शून्य होने पर वह तुरंत रुक जाती है।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the statements on balanced and unbalanced forces:\nStatement I: Balanced forces do not change the state of motion, though they may change shape.\nStatement II: An unbalanced external force is required to accelerate a body.\nStatement III: If net unbalanced force becomes zero, a moving body stops immediately.\nWhich statements are correct?",
+      "options": [
+        "केवल II और III",
+        "केवल I और III",
+        "केवल I और II",
+        "I, II और III सभी"
+      ],
+      "optionsEn": [
+        "Only II and III",
+        "Only I and III",
+        "Only I and II",
+        "All I, II and III"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्रथम नियम के अनुसार कुल बाह्य बल शून्य होने पर गतिमान वस्तु नियत वेग से चलती रहती है, रुकती नहीं; अतः कथन III गलत है।",
+      "explanationEn": "By Newton’s first law, when net force is zero, a moving body continues at constant velocity rather than stopping immediately; hence III is false.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics9-pb22",
+      "chapterId": 2,
+      "chapterTitle": "बल एवं गति के नियम",
+      "chapterTitleEn": "Force and Laws of Motion",
+      "topicId": "physics9-2-t1",
+      "topicCode": "2.1.4",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "एक 1500 kg द्रव्यमान की कार का वेग 72 km/h से विराम में 10 सेकंड में आ जाता है। ब्रेक द्वारा लगाया गया मंदक बल कितना होगा?",
+      "questionEn": "A car of mass 1500 kg slows down from 72 km/h to rest in 10 s. Find the magnitude of the braking force.",
+      "options": [
+        "1500 N",
+        "7500 N",
+        "10800 N",
+        "3000 N"
+      ],
+      "optionsEn": [
+        "1500 N",
+        "7500 N",
+        "10800 N",
+        "3000 N"
+      ],
+      "correctIndex": 3,
+      "explanation": "u = 72 × (5/18) = 20 m/s, v = 0, t = 10 s। मंदन |a| = 20 / 10 = 2 m/s²। बल F = ma = 1500 × 2 = 3000 N।",
+      "explanationEn": "u = 20 m/s, v = 0, t = 10 s ⇒ |a| = 2 m/s². Force F = ma = 1500 × 2 = 3000 N.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb23",
+      "chapterId": 2,
+      "chapterTitle": "बल एवं गति के नियम",
+      "chapterTitleEn": "Force and Laws of Motion",
+      "topicId": "physics9-2-t2",
+      "topicCode": "2.2.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "अभिकथन (A): जब नाविक नाव से आगे की ओर कूदता है, तो नाव पीछे की ओर खिसक जाती है।\nकारण (R): नाविक द्वारा नाव पर पीछे की ओर लगाया गया बल प्रतिक्रिया है, जो नाव को पीछे धकेलता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): When a sailor jumps forward out of a boat, the boat moves backward.\nReason (R): The backward push exerted by the sailor on the boat acts as an equal and opposite reaction force moving the boat back.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "नाविक आगे कूदने के लिए नाव को पैरों से पीछे धकेलता है; प्रतिक्रिया में नाव नाविक को आगे धकेलती है और स्वयं पीछे हटती है।",
+      "explanationEn": "To jump forward, the sailor pushes the boat backward; the boat pushes the sailor forward while recoiling backward.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics9-pb24",
+      "chapterId": 2,
+      "chapterTitle": "बल एवं गति के नियम",
+      "chapterTitleEn": "Force and Laws of Motion",
+      "topicId": "physics9-2-t1",
+      "topicCode": "2.1.2",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से किस वस्तु का जड़त्व सबसे अधिक होगा?",
+      "questionEn": "Which of the following has the highest inertia?",
+      "options": [
+        "एक रेलगाड़ी",
+        "एक साइकिल",
+        "पाँच रुपये का सिक्का",
+        "एक फुटबॉल"
+      ],
+      "optionsEn": [
+        "A train",
+        "A bicycle",
+        "A five-rupee coin",
+        "A football"
+      ],
+      "correctIndex": 0,
+      "explanation": "चूँकि जड़त्व द्रव्यमान के समानुपाती है, इसलिए इन चारों में सबसे अधिक द्रव्यमान वाली रेलगाड़ी का जड़त्व सर्वाधिक होगा।",
+      "explanationEn": "Since inertia is directly proportional to mass, the train—having the greatest mass—has the highest inertia.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb25",
+      "chapterId": 2,
+      "chapterTitle": "बल एवं गति के नियम",
+      "chapterTitleEn": "Force and Laws of Motion",
+      "topicId": "physics9-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "10 kg की एक वस्तु का संवेग 50 kg·m/s है। यदि उसका वेग दोगुना कर दिया जाए, तो नया संवेग क्या होगा?",
+      "questionEn": "An object of mass 10 kg has a momentum of 50 kg·m/s. If its velocity is doubled, what will be its new momentum?",
+      "options": [
+        "25 kg·m/s",
+        "100 kg·m/s",
+        "200 kg·m/s",
+        "50 kg·m/s"
+      ],
+      "optionsEn": [
+        "25 kg·m/s",
+        "100 kg·m/s",
+        "200 kg·m/s",
+        "50 kg·m/s"
+      ],
+      "correctIndex": 1,
+      "explanation": "p = mv; द्रव्यमान नियत रखते हुए वेग दोगुना करने पर संवेग भी दोगुना (2 × 50 = 100 kg·m/s) हो जाता है।",
+      "explanationEn": "Since p = mv, doubling velocity at constant mass doubles momentum to 2 × 50 = 100 kg·m/s.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb26",
+      "chapterId": 2,
+      "chapterTitle": "बल एवं गति के नियम",
+      "chapterTitleEn": "Force and Laws of Motion",
+      "topicId": "physics9-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): कार में सीट बेल्ट पहनने से अचानक ब्रेक लगने पर यात्री आगे टकराने से बचते हैं।\nकारण (R): सीट बेल्ट यात्री के शरीर पर पीछे की ओर बल लगाकर उसके गति के जड़त्व को रोकती है जिससे संवेग परिवर्तन की दर कम होती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Wearing seat belts prevents passengers from hitting the dashboard when brakes are suddenly applied.\nReason (R): Seat belts apply a backward force opposing inertia of motion and increase stopping time.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "ब्रेक लगने पर यात्री का शरीर गति के जड़त्व से आगे बढ़ता है; लचीली सीट बेल्ट संवेग परिवर्तन का समय बढ़ाकर चोट से बचाती है।",
+      "explanationEn": "Due to inertia of motion the body lurches forward; the seat belt slows it down gently over more time, reducing impact force.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics9-pb27",
+      "chapterId": 3,
+      "chapterTitle": "गुरुत्वाकर्षण",
+      "chapterTitleEn": "Gravitation",
+      "topicId": "physics9-3-t1",
+      "topicCode": "3.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सार्वत्रिक गुरुत्वाकर्षण स्थिरांक (G) का SI मात्रक और मान क्या है?",
+      "questionEn": "What are the SI unit and value of the universal gravitational constant (G)?",
+      "options": [
+        "9.8 m/s²",
+        "6.67 × 10⁻¹¹ N·m²/kg²",
+        "6.67 × 10¹¹ N·m²/kg²",
+        "9.8 N/kg"
+      ],
+      "optionsEn": [
+        "9.8 m/s²",
+        "6.67 × 10⁻¹¹ N·m²/kg²",
+        "6.67 × 10¹¹ N·m²/kg²",
+        "9.8 N/kg"
+      ],
+      "correctIndex": 1,
+      "explanation": "F = Gm₁m₂/r² से G = Fr²/(m₁m₂), जिसका SI मात्रक N·m²/kg² और मान 6.67 × 10⁻¹¹ N·m²/kg² होता है।",
+      "explanationEn": "From F = Gm₁m₂/r², G has SI unit N·m²/kg² and value 6.67 × 10⁻¹¹ N·m²/kg².",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb28",
+      "chapterId": 3,
+      "chapterTitle": "गुरुत्वाकर्षण",
+      "chapterTitleEn": "Gravitation",
+      "topicId": "physics9-3-t1",
+      "topicCode": "3.1.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "यदि दो वस्तुओं के बीच की दूरी को आधा (d/2) कर दिया जाए (द्रव्यमान वही रखते हुए), तो उनके बीच लगने वाला गुरुत्वाकर्षण बल कितने गुना हो जाएगा?",
+      "questionEn": "If the distance between two objects is halved (d/2) while keeping their masses unchanged, how does the gravitational force between them change?",
+      "options": [
+        "आधा हो जाएगा",
+        "दोगुना हो जाएगा",
+        "चार गुना (4 गुना) हो जाएगा",
+        "एक-चौथाई हो जाएगा"
+      ],
+      "optionsEn": [
+        "Becomes half",
+        "Doubles",
+        "Becomes 4 times",
+        "Becomes one-fourth"
+      ],
+      "correctIndex": 2,
+      "explanation": "व्युत्क्रम वर्ग नियम F ∝ 1/r² के अनुसार दूरी आधी करने पर r² एक-चौथाई हो जाता है, अतः बल 4 गुना बढ़ जाता है।",
+      "explanationEn": "By the inverse-square law F ∝ 1/r², halving distance makes r² one-fourth, so force increases 4 times.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb29",
+      "chapterId": 3,
+      "chapterTitle": "गुरुत्वाकर्षण",
+      "chapterTitleEn": "Gravitation",
+      "topicId": "physics9-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "पृथ्वी की सतह पर किसी वस्तु का भार 60 N है। चंद्रमा की सतह पर उसका भार कितना होगा?",
+      "questionEn": "The weight of an object on Earth’s surface is 60 N. What will be its weight on the surface of the Moon?",
+      "options": [
+        "60 N",
+        "360 N",
+        "6 N",
+        "10 N"
+      ],
+      "optionsEn": [
+        "60 N",
+        "360 N",
+        "6 N",
+        "10 N"
+      ],
+      "correctIndex": 3,
+      "explanation": "चंद्रमा पर गुरुत्वीय त्वरण पृथ्वी का 1/6 होता है, इसलिए चंद्रमा पर भार = 60 N / 6 = 10 N होगा (द्रव्यमान समान रहता है)।",
+      "explanationEn": "Gravity on the Moon is 1/6 of Earth’s, so weight on the Moon = 60 N / 6 = 10 N (mass stays constant).",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb30",
+      "chapterId": 3,
+      "chapterTitle": "गुरुत्वाकर्षण",
+      "chapterTitleEn": "Gravitation",
+      "topicId": "physics9-3-t2",
+      "topicCode": "3.2.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "द्रव्यमान और भार के विषय में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is true regarding mass and weight?",
+      "options": [
+        "द्रव्यमान हर स्थान पर नियत रहता है जबकि भार स्थान के साथ बदलता है",
+        "भार हर स्थान पर नियत रहता है जबकि द्रव्यमान बदलता है",
+        "दोनों का SI मात्रक किलोग्राम है",
+        "दोनों अदिश राशियाँ हैं"
+      ],
+      "optionsEn": [
+        "Mass remains constant everywhere whereas weight varies from place to place",
+        "Weight remains constant everywhere whereas mass varies",
+        "Both have kilogram as their SI unit",
+        "Both are scalar quantities"
+      ],
+      "correctIndex": 0,
+      "explanation": "द्रव्यमान पदार्थ की मात्रा (kg, अदिश, सर्वत्र नियत) है, जबकि भार गुरुत्व बल W = mg (न्यूटन, सदिश) है जो g के साथ बदलता है।",
+      "explanationEn": "Mass is the amount of matter (kg, scalar, constant everywhere), while weight is gravitational pull W = mg (newton, vector) varying with g.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb31",
+      "chapterId": 3,
+      "chapterTitle": "गुरुत्वाकर्षण",
+      "chapterTitleEn": "Gravitation",
+      "topicId": "physics9-3-t2",
+      "topicCode": "3.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: यदि एक भारी लोहे के गोले (5 kg) और एक हल्के कागज की गोली (50 g) को निर्वात में समान ऊँचाई से एक साथ गिराया जाए, तो कौन पहले जमीन पर पहुँचेगा?",
+      "questionEn": "Case: If a heavy iron sphere (5 kg) and a light paper ball (50 g) are dropped simultaneously from the same height in a vacuum, which reaches the ground first?",
+      "options": [
+        "लोहे का गोला पहले पहुँचेगा",
+        "दोनों ठीक एक साथ पृथ्वी पर पहुँचेंगे",
+        "कागज की गोली पहले पहुँचेगी",
+        "दोनों हवा में तैरते रहेंगे"
+      ],
+      "optionsEn": [
+        "The iron sphere reaches first",
+        "Both reach the ground at the exact same time",
+        "The paper ball reaches first",
+        "Both float in vacuum"
+      ],
+      "correctIndex": 1,
+      "explanation": "मुक्त पतन में गुरुत्वीय त्वरण g = GM/R² गिरने वाली वस्तु के द्रव्यमान पर निर्भर नहीं करता। निर्वात में वायु प्रतिरोध न होने से दोनों साथ गिरते हैं।",
+      "explanationEn": "In free fall, acceleration due to gravity g = GM/R² is independent of the falling object’s mass; without air drag, both land together.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics9-pb32",
+      "chapterId": 3,
+      "chapterTitle": "गुरुत्वाकर्षण",
+      "chapterTitleEn": "Gravitation",
+      "topicId": "physics9-3-t1",
+      "topicCode": "3.1.4",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "पृथ्वी पर गुरुत्वीय त्वरण (g) का मान भूमध्य रेखा (Equator) की अपेक्षा ध्रुवों (Poles) पर अधिक क्यों होता है?",
+      "questionEn": "Why is the value of acceleration due to gravity (g) greater at the poles than at the equator?",
+      "options": [
+        "क्योंकि ध्रुवों पर बर्फ अधिक है",
+        "क्योंकि पृथ्वी की त्रिज्या ध्रुवों पर अधिक है",
+        "क्योंकि पृथ्वी ध्रुवों पर चपटी होने से ध्रुवों की त्रिज्या कम है और g ∝ 1/R²",
+        "क्योंकि भूमध्य रेखा पर सूर्य की गर्मी अधिक होती है"
+      ],
+      "optionsEn": [
+        "Because there is more ice at the poles",
+        "Because Earth’s radius is larger at the poles",
+        "Because Earth is flattened at the poles so polar radius is smaller and g ∝ 1/R²",
+        "Because sunlight is stronger at the equator"
+      ],
+      "correctIndex": 2,
+      "explanation": "पृथ्वी की त्रिज्या ध्रुवों से भूमध्य रेखा की ओर बढ़ती है; चूँकि g = GM/R², इसलिए कम त्रिज्या वाले ध्रुवों पर g का मान अधिक होता है।",
+      "explanationEn": "Earth’s radius is smaller at the poles than at the equator; since g = GM/R², g is slightly higher at the poles.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb33",
+      "chapterId": 3,
+      "chapterTitle": "गुरुत्वाकर्षण",
+      "chapterTitleEn": "Gravitation",
+      "topicId": "physics9-3-t2",
+      "topicCode": "3.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक गेंद को 49 m/s के वेग से ऊर्ध्वाधर ऊपर की ओर फेंका जाता है। गेंद द्वारा प्राप्त अधिकतम ऊँचाई ज्ञात कीजिए (g = 9.8 m/s² लीजिए)।",
+      "questionEn": "A ball is thrown vertically upwards with a velocity of 49 m/s. Calculate the maximum height to which it rises (take g = 9.8 m/s²).",
+      "options": [
+        "49 m",
+        "245 m",
+        "98 m",
+        "122.5 m"
+      ],
+      "optionsEn": [
+        "49 m",
+        "245 m",
+        "98 m",
+        "122.5 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "शीर्ष बिंदु पर v = 0, a = -g = -9.8 m/s²। v² = u² - 2gh से h = u²/(2g) = (49 × 49) / (2 × 9.8) = 2401 / 19.6 = 122.5 m।",
+      "explanationEn": "At maximum height v = 0, so h = u²/(2g) = (49 × 49)/(2 × 9.8) = 122.5 m.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb34",
+      "chapterId": 3,
+      "chapterTitle": "गुरुत्वाकर्षण",
+      "chapterTitleEn": "Gravitation",
+      "topicId": "physics9-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "उत्प्लावन बल (Buoyant force) और आर्किमिडीज के सिद्धांत पर विचार कीजिए:\nकथन I: जब कोई वस्तु किसी तरल में डूबती है, तो उस पर ऊपर की ओर एक उत्प्लावन बल लगता है।\nकथन II: यदि वस्तु का घनत्व तरल के घनत्व से कम हो, तो वह तरल की सतह पर तैरती है।\nकथन III: उत्प्लावन बल वस्तु द्वारा विस्थापित तरल के भार के बराबर होता है।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the statements on buoyancy and Archimedes’ principle:\nStatement I: An upward buoyant force acts on a body immersed in a fluid.\nStatement II: An object of density less than the liquid floats on it.\nStatement III: The buoyant force equals the weight of the fluid displaced by the object.\nWhich statements are correct?",
+      "options": [
+        "I, II और III सभी",
+        "केवल I और II",
+        "केवल II और III",
+        "केवल I"
+      ],
+      "optionsEn": [
+        "All I, II and III",
+        "Only I and II",
+        "Only II and III",
+        "Only I"
+      ],
+      "correctIndex": 0,
+      "explanation": "आर्किमिडीज का सिद्धांत और प्लवन नियम के अनुसार ऊपर की ओर लगने वाला उत्प्लावन बल विस्थापित द्रव के भार के बराबर होता है। तीनों कथन सही हैं।",
+      "explanationEn": "According to Archimedes’ principle and laws of floatation, all three statements are completely true.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics9-pb35",
+      "chapterId": 3,
+      "chapterTitle": "गुरुत्वाकर्षण",
+      "chapterTitleEn": "Gravitation",
+      "topicId": "physics9-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "50 g के किसी पदार्थ का आयतन 20 cm³ है। यदि पानी का घनत्व 1 g/cm³ है, तो यह पदार्थ पानी में तैरेगा या डूबेगा? (घनत्व भी बताइए)",
+      "questionEn": "The volume of 50 g of a substance is 20 cm³. If the density of water is 1 g/cm³, what is the substance’s density and will it float or sink?",
+      "options": [
+        "0.4 g/cm³, तैरेगा",
+        "2.5 g/cm³, डूबेगा",
+        "1.0 g/cm³, बीच में लटकेगा",
+        "2.5 g/cm³, तैरेगा"
+      ],
+      "optionsEn": [
+        "0.4 g/cm³, floats",
+        "2.5 g/cm³, sinks",
+        "1.0 g/cm³, stays suspended",
+        "2.5 g/cm³, floats"
+      ],
+      "correctIndex": 1,
+      "explanation": "पदार्थ का घनत्व = द्रव्यमान / आयतन = 50 g / 20 cm³ = 2.5 g/cm³, जो पानी (1 g/cm³) से अधिक है, अतः यह पानी में डूब जाएगा।",
+      "explanationEn": "Density = 50 g / 20 cm³ = 2.5 g/cm³, which is greater than water’s density (1 g/cm³), so the substance will sink.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb36",
+      "chapterId": 3,
+      "chapterTitle": "गुरुत्वाकर्षण",
+      "chapterTitleEn": "Gravitation",
+      "topicId": "physics9-3-t1",
+      "topicCode": "3.1.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): एक सेब पृथ्वी की ओर गिरता है, लेकिन पृथ्वी सेब की ओर गति करती हुई नहीं दिखती।\nकारण (R): दोनों पर लगने वाला गुरुत्वाकर्षण बल समान है, परंतु पृथ्वी का द्रव्यमान सेब की तुलना में अत्यंत विशाल होने से पृथ्वी का त्वरण नगण्य होता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): An apple falls towards Earth, yet Earth is not seen moving towards the apple.\nReason (R): Though both pull each other with equal gravitational force, Earth’s huge mass makes its acceleration negligibly small.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "a = F/m होने के कारण विशाल द्रव्यमान वाली पृथ्वी का त्वरण (~10⁻²⁴ m/s²) लगभग शून्य रहता है। R, A की सही व्याख्या है।",
+      "explanationEn": "Since a = F/m, Earth’s enormous mass produces a vanishingly tiny acceleration, so R correctly explains A.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics9-pb37",
+      "chapterId": 3,
+      "chapterTitle": "गुरुत्वाकर्षण",
+      "chapterTitleEn": "Gravitation",
+      "topicId": "physics9-3-t1",
+      "topicCode": "3.1.4",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक पत्थर को किसी मीनार की चोटी से छोड़ा जाता है और वह 19.6 m नीचे जमीन पर गिरता है। जमीन पर पहुँचने से ठीक पहले उसका अंतिम वेग ज्ञात कीजिए (g = 9.8 m/s²)।",
+      "questionEn": "A stone is released from the top of a tower of height 19.6 m. Calculate its final velocity just before touching the ground (g = 9.8 m/s²).",
+      "options": [
+        "9.8 m/s",
+        "39.2 m/s",
+        "19.6 m/s",
+        "4.9 m/s"
+      ],
+      "optionsEn": [
+        "9.8 m/s",
+        "39.2 m/s",
+        "19.6 m/s",
+        "4.9 m/s"
+      ],
+      "correctIndex": 2,
+      "explanation": "v² = u² + 2gh में u = 0, g = 9.8, h = 19.6 रखने पर v² = 2 × 9.8 × 19.6 = (19.6)² ⇒ v = 19.6 m/s।",
+      "explanationEn": "v² = 0 + 2 × 9.8 × 19.6 = (19.6)² ⇒ v = 19.6 m/s.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb38",
+      "chapterId": 3,
+      "chapterTitle": "गुरुत्वाकर्षण",
+      "chapterTitleEn": "Gravitation",
+      "topicId": "physics9-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "किसी तरल के घनत्व तथा पानी के घनत्व के अनुपात को क्या कहते हैं, और इसका मात्रक क्या होता है?",
+      "questionEn": "What is the ratio of the density of a substance to the density of water called, and what is its unit?",
+      "options": [
+        "उत्प्लावन बल, न्यूटन",
+        "दाब, पास्कल",
+        "प्रणोद, N/m²",
+        "आपेक्षिक घनत्व (Relative density), इसका कोई मात्रक नहीं होता"
+      ],
+      "optionsEn": [
+        "Buoyant force, newton",
+        "Pressure, pascal",
+        "Thrust, N/m²",
+        "Relative density, it has no unit"
+      ],
+      "correctIndex": 3,
+      "explanation": "आपेक्षिक घनत्व = पदार्थ का घनत्व / पानी का घनत्व। दो समान राशियों का अनुपात होने से यह मात्रकहीन होता है।",
+      "explanationEn": "Relative density is the ratio of two densities, so it is a dimensionless quantity with no unit.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb39",
+      "chapterId": 3,
+      "chapterTitle": "गुरुत्वाकर्षण",
+      "chapterTitleEn": "Gravitation",
+      "topicId": "physics9-3-t1",
+      "topicCode": "3.1.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): सार्वत्रिक गुरुत्वीय स्थिरांक G का मान चंद्रमा और पृथ्वी पर अलग-अलग होता है।\nकारण (R): गुरुत्वीय त्वरण g का मान ग्रह के द्रव्यमान और त्रिज्या के साथ बदलता रहता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): The universal gravitational constant G has different values on the Moon and on Earth.\nReason (R): Acceleration due to gravity g varies with the mass and radius of the planet.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "A गलत है क्योंकि G एक सार्वत्रिक नियतांक है जो पूरे ब्रह्मांड में हर जगह समान (6.67 × 10⁻¹¹ N·m²/kg²) रहता है; R सही है।",
+      "explanationEn": "A is false because G is universal and constant everywhere; R is true that g depends on planetary mass and radius.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics9-pb40",
+      "chapterId": 4,
+      "chapterTitle": "कार्य एवं ऊर्जा",
+      "chapterTitleEn": "Work and Energy",
+      "topicId": "physics9-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "भौतिक विज्ञान में कार्य (Work) शून्य कब माना जाता है?",
+      "questionEn": "When is work done considered to be zero in physics?",
+      "options": [
+        "जब विस्थापन शून्य हो या बल विस्थापन के लंबवत (90°) हो",
+        "जब बल और विस्थापन एक ही दिशा में हों",
+        "जब कोई वस्तु ऊपर उठाई जाती है",
+        "जब वस्तु तेज गति से दौड़ रही हो"
+      ],
+      "optionsEn": [
+        "When displacement is zero or force is perpendicular (90°) to displacement",
+        "When force and displacement are in the same direction",
+        "When a body is lifted vertically upward",
+        "When an object runs fast"
+      ],
+      "correctIndex": 0,
+      "explanation": "W = F s cosθ। यदि s = 0 हो (जैसे दीवार को धक्का देना) या θ = 90° हो (सिर पर बोझ रखकर समतल चलना), तो किया गया कार्य शून्य होता है।",
+      "explanationEn": "Since W = F s cosθ, work is zero when s = 0 (pushing a rigid wall) or when θ = 90° (carrying a load horizontally on the head).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb41",
+      "chapterId": 4,
+      "chapterTitle": "कार्य एवं ऊर्जा",
+      "chapterTitleEn": "Work and Energy",
+      "topicId": "physics9-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसी वस्तु पर 7 N का बल लग रहा है। बल की दिशा में वस्तु 8 m विस्थापित होती है। किया गया कार्य ज्ञात कीजिए।",
+      "questionEn": "A force of 7 N acts on an object, and the displacement is 8 m in the direction of the force. Calculate the work done.",
+      "options": [
+        "15 J",
+        "56 J",
+        "1.14 J",
+        "28 J"
+      ],
+      "optionsEn": [
+        "15 J",
+        "56 J",
+        "1.14 J",
+        "28 J"
+      ],
+      "correctIndex": 1,
+      "explanation": "कार्य W = F × s = 7 N × 8 m = 56 J।",
+      "explanationEn": "Work done W = F × s = 7 N × 8 m = 56 J.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb42",
+      "chapterId": 4,
+      "chapterTitle": "कार्य एवं ऊर्जा",
+      "chapterTitleEn": "Work and Energy",
+      "topicId": "physics9-4-t1",
+      "topicCode": "4.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "15 kg द्रव्यमान की एक वस्तु 4 m/s के एकसमान वेग से गतिशील है। वस्तु की गतिज ऊर्जा (Kinetic energy) कितनी होगी?",
+      "questionEn": "An object of mass 15 kg is moving with a uniform velocity of 4 m/s. What is the kinetic energy possessed by the object?",
+      "options": [
+        "60 J",
+        "240 J",
+        "120 J",
+        "30 J"
+      ],
+      "optionsEn": [
+        "60 J",
+        "240 J",
+        "120 J",
+        "30 J"
+      ],
+      "correctIndex": 2,
+      "explanation": "KE = ½ mv² = 0.5 × 15 × (4)² = 0.5 × 15 × 16 = 120 J।",
+      "explanationEn": "KE = ½ mv² = 0.5 × 15 × 16 = 120 J.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb43",
+      "chapterId": 4,
+      "chapterTitle": "कार्य एवं ऊर्जा",
+      "chapterTitleEn": "Work and Energy",
+      "topicId": "physics9-4-t1",
+      "topicCode": "4.1.4",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "10 kg द्रव्यमान की एक वस्तु को धरती से 6 m की ऊँचाई तक उठाया गया है। वस्तु में संचित स्थितिज ऊर्जा ज्ञात कीजिए (g = 9.8 m/s²)।",
+      "questionEn": "Find the potential energy stored in an object of mass 10 kg when raised to a height of 6 m above the ground (g = 9.8 m/s²).",
+      "options": [
+        "60 J",
+        "98 J",
+        "294 J",
+        "588 J"
+      ],
+      "optionsEn": [
+        "60 J",
+        "98 J",
+        "294 J",
+        "588 J"
+      ],
+      "correctIndex": 3,
+      "explanation": "PE = mgh = 10 × 9.8 × 6 = 588 J।",
+      "explanationEn": "PE = mgh = 10 × 9.8 × 6 = 588 J.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb44",
+      "chapterId": 4,
+      "chapterTitle": "कार्य एवं ऊर्जा",
+      "chapterTitleEn": "Work and Energy",
+      "topicId": "physics9-4-t2",
+      "topicCode": "4.2.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "विद्युत ऊर्जा का व्यावसायिक मात्रक 1 किलोवाट-घंटा (1 kWh / 1 यूनिट) कितने जूल के बराबर होता है?",
+      "questionEn": "One commercial unit of electrical energy (1 kWh) is equal to how many joules?",
+      "options": [
+        "3.6 × 10⁶ J",
+        "3.6 × 10³ J",
+        "3.6 × 10⁵ J",
+        "1000 J"
+      ],
+      "optionsEn": [
+        "3.6 × 10⁶ J",
+        "3.6 × 10³ J",
+        "3.6 × 10⁵ J",
+        "1000 J"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 kWh = 1000 W × 3600 s = 3,600,000 J = 3.6 × 10⁶ J।",
+      "explanationEn": "1 kWh = 1000 J/s × 3600 s = 3.6 × 10⁶ J.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb45",
+      "chapterId": 4,
+      "chapterTitle": "कार्य एवं ऊर्जा",
+      "chapterTitleEn": "Work and Energy",
+      "topicId": "physics9-4-t2",
+      "topicCode": "4.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "केस: एक गेंद को ऊँचाई h से स्वतंत्र रूप से गिराया जाता है। जैसे-जैसे वह नीचे आती है, उसकी गति बढ़ती जाती है। इस पतन के दौरान ऊर्जा में क्या परिवर्तन होता है?",
+      "questionEn": "Case: A ball is dropped freely from a height h. As it falls, its speed increases. What energy transformation occurs during this fall?",
+      "options": [
+        "गतिज ऊर्जा स्थितिज ऊर्जा में बदलती है",
+        "स्थितिज ऊर्जा गतिज ऊर्जा में बदलती है और कुल यांत्रिक ऊर्जा नियत रहती है",
+        "ऊर्जा नष्ट होकर शून्य हो जाती है",
+        "रासायनिक ऊर्जा प्रकाश में बदलती है"
+      ],
+      "optionsEn": [
+        "Kinetic energy converts into potential energy",
+        "Potential energy converts into kinetic energy while total mechanical energy remains constant",
+        "Energy is destroyed to zero",
+        "Chemical energy converts into light"
+      ],
+      "correctIndex": 1,
+      "explanation": "ऊँचाई घटने से PE घटती है और वेग बढ़ने से KE बढ़ती है, पर ऊर्जा संरक्षण के नियम से PE + KE सदैव अचर रहती है।",
+      "explanationEn": "As height decreases, PE drops and KE rises equally so that total mechanical energy (PE + KE) stays conserved.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics9-pb46",
+      "chapterId": 4,
+      "chapterTitle": "कार्य एवं ऊर्जा",
+      "chapterTitleEn": "Work and Energy",
+      "topicId": "physics9-4-t1",
+      "topicCode": "4.1.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक वस्तु का वेग 5 m/s होने पर उसकी गतिज ऊर्जा 25 J है। यदि इसका वेग तीन गुना (15 m/s) कर दिया जाए, तो इसकी गतिज ऊर्जा कितनी हो जाएगी?",
+      "questionEn": "The kinetic energy of an object moving at 5 m/s is 25 J. What will be its kinetic energy when its velocity is increased three times (to 15 m/s)?",
+      "options": [
+        "75 J",
+        "125 J",
+        "225 J",
+        "50 J"
+      ],
+      "optionsEn": [
+        "75 J",
+        "125 J",
+        "225 J",
+        "50 J"
+      ],
+      "correctIndex": 2,
+      "explanation": "KE ∝ v²। वेग 3 गुना करने पर गतिज ऊर्जा 3² = 9 गुना हो जाएगी: 9 × 25 J = 225 J।",
+      "explanationEn": "Since KE ∝ v², tripling velocity increases KE by 3² = 9 times: 9 × 25 J = 225 J.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb47",
+      "chapterId": 4,
+      "chapterTitle": "कार्य एवं ऊर्जा",
+      "chapterTitleEn": "Work and Energy",
+      "topicId": "physics9-4-t2",
+      "topicCode": "4.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "शक्ति (Power) और ऊर्जा के बारे में कथनों पर विचार कीजिए:\nकथन I: शक्ति कार्य करने की दर है (P = W/t) और इसका SI मात्रक वाट (W) है।\nकथन II: 1 किलोवाट = 1000 J/s।\nकथन III: किलोवाट-घंटा (kWh) शक्ति का मात्रक है।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the statements on power and energy:\nStatement I: Power is the rate of doing work (P = W/t) and its SI unit is watt (W).\nStatement II: 1 kilowatt = 1000 J/s.\nStatement III: Kilowatt-hour (kWh) is a unit of power.\nWhich statements are correct?",
+      "options": [
+        "केवल II और III",
+        "केवल I और III",
+        "I, II और III सभी",
+        "केवल I और II"
+      ],
+      "optionsEn": [
+        "Only II and III",
+        "Only I and III",
+        "All I, II and III",
+        "Only I and II"
+      ],
+      "correctIndex": 3,
+      "explanation": "kWh ऊर्जा का मात्रक है, शक्ति का नहीं (kW शक्ति का मात्रक है)। अतः केवल I और II सही हैं।",
+      "explanationEn": "kWh is a unit of energy, not power (kW is power). Hence only Statements I and II are correct.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics9-pb48",
+      "chapterId": 4,
+      "chapterTitle": "कार्य एवं ऊर्जा",
+      "chapterTitleEn": "Work and Energy",
+      "topicId": "physics9-4-t2",
+      "topicCode": "4.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक 60 W का विद्युत बल्ब प्रतिदिन 6 घंटे उपयोग किया जाता है। बल्ब द्वारा एक दिन में खर्च की गई ऊर्जा ‘यूनिट’ (kWh) में ज्ञात कीजिए।",
+      "questionEn": "An electric bulb of 60 W is used for 6 h per day. Calculate the units (kWh) of energy consumed in one day by the bulb.",
+      "options": [
+        "0.36 यूनिट",
+        "3.6 यूनिट",
+        "36 यूनिट",
+        "0.036 यूनिट"
+      ],
+      "optionsEn": [
+        "0.36 units",
+        "3.6 units",
+        "36 units",
+        "0.036 units"
+      ],
+      "correctIndex": 0,
+      "explanation": "शक्ति = 60 W = 0.06 kW; समय = 6 h। ऊर्जा = 0.06 × 6 = 0.36 kWh (0.36 यूनिट)।",
+      "explanationEn": "Power = 0.06 kW, time = 6 h. Energy = 0.06 × 6 = 0.36 kWh (0.36 units).",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb49",
+      "chapterId": 4,
+      "chapterTitle": "कार्य एवं ऊर्जा",
+      "chapterTitleEn": "Work and Energy",
+      "topicId": "physics9-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "अभिकथन (A): किसी बल द्वारा किया गया कार्य ऋणात्मक हो सकता है।\nकारण (R): जब विस्थापन की दिशा लगाए गए बल की दिशा के ठीक विपरीत (180°) होती है, जैसे ब्रेक लगाने पर घर्षण बल द्वारा किया गया कार्य, तब कार्य ऋणात्मक होता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Work done by a force can be negative.\nReason (R): When displacement is opposite (180°) to the applied force, such as work done by friction during braking, work done is negative.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "W = F s cos 180° = -Fs, अर्थात विपरीत बल द्वारा किया गया कार्य ऋणात्मक होता है। R, A की सही व्याख्या है।",
+      "explanationEn": "W = F s cos 180° = -Fs, so opposing forces do negative work. R correctly explains A.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics9-pb50",
+      "chapterId": 4,
+      "chapterTitle": "कार्य एवं ऊर्जा",
+      "chapterTitleEn": "Work and Energy",
+      "topicId": "physics9-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "जलविद्युत संयंत्र (Hydroelectric power plant) में मुख्यतः कौन-सा ऊर्जा रूपांतरण होता है?",
+      "questionEn": "Which main energy transformation takes place in a hydroelectric power plant?",
+      "options": [
+        "रासायनिक ऊर्जा → प्रकाश ऊर्जा",
+        "बाँध में संचित जल की स्थितिज ऊर्जा → गतिज ऊर्जा → विद्युत ऊर्जा",
+        "सौर ऊर्जा → ध्वनि ऊर्जा",
+        "नाभिकीय ऊर्जा → यांत्रिक ऊर्जा"
+      ],
+      "optionsEn": [
+        "Chemical energy → light energy",
+        "Potential energy of stored water → kinetic energy → electrical energy",
+        "Solar energy → sound energy",
+        "Nuclear energy → mechanical energy"
+      ],
+      "correctIndex": 1,
+      "explanation": "ऊँचाई पर संचित पानी की स्थितिज ऊर्जा गिरते समय गतिज ऊर्जा में बदलती है, जो टरबाइन व जनित्र को घुमाकर विद्युत बनाती है।",
+      "explanationEn": "Gravitational potential energy of stored water turns into kinetic energy as it falls, spinning turbines to generate electricity.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb51",
+      "chapterId": 4,
+      "chapterTitle": "कार्य एवं ऊर्जा",
+      "chapterTitleEn": "Work and Energy",
+      "topicId": "physics9-4-t2",
+      "topicCode": "4.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक लड़का जिसका द्रव्यमान 50 kg है, 45 सीढ़ियाँ 9 s में दौड़कर चढ़ता है। यदि प्रत्येक सीढ़ी की ऊँचाई 15 cm है, तो उसकी शक्ति ज्ञात कीजिए (g = 10 m/s²)।",
+      "questionEn": "A boy of mass 50 kg runs up a staircase of 45 steps in 9 s. If the height of each step is 15 cm, find his power (take g = 10 m/s²).",
+      "options": [
+        "250 W",
+        "500 W",
+        "375 W",
+        "750 W"
+      ],
+      "optionsEn": [
+        "250 W",
+        "500 W",
+        "375 W",
+        "750 W"
+      ],
+      "correctIndex": 2,
+      "explanation": "कुल ऊँचाई h = 45 × 0.15 = 6.75 m। शक्ति P = mgh / t = (50 × 10 × 6.75) / 9 = 3375 / 9 = 375 W।",
+      "explanationEn": "Total height h = 45 × 0.15 = 6.75 m. Power P = mgh / t = (50 × 10 × 6.75) / 9 = 375 W.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb52",
+      "chapterId": 4,
+      "chapterTitle": "कार्य एवं ऊर्जा",
+      "chapterTitleEn": "Work and Energy",
+      "topicId": "physics9-4-t2",
+      "topicCode": "4.2.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): दोलन करते हुए सरल लोलक में ऊर्जा हमेशा के लिए बनी रहती है और वास्तविक जीवन में यह कभी नहीं रुकता।\nकारण (R): ऊर्जा संरक्षण के नियम के अनुसार ऊर्जा को न तो उत्पन्न किया जा सकता है और न ही नष्ट किया जा सकता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): A swinging simple pendulum in air keeps oscillating forever and never stops.\nReason (R): According to the law of conservation of energy, energy can neither be created nor destroyed.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "A गलत है क्योंकि हवा के घर्षण के कारण लोलक की यांत्रिक ऊर्जा धीरे-धीरे ऊष्मा में बदल जाती है और वह रुक जाता है; R ऊर्जा संरक्षण का सही नियम है।",
+      "explanationEn": "A is false because air resistance gradually converts mechanical energy into heat, stopping the pendulum; R correctly states energy conservation.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics9-pb53",
+      "chapterId": 5,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics9-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "वायु में ध्वनि तरंगें किस प्रकार की तरंगें होती हैं?",
+      "questionEn": "What type of waves are sound waves in air?",
+      "options": [
+        "अनुदैर्ध्य यांत्रिक तरंगें (Longitudinal mechanical waves)",
+        "अनुप्रस्थ विद्युतचुम्बकीय तरंगें",
+        "केवल प्रकाश तरंगें",
+        "अनुप्रस्थ गुरुत्व तरंगें"
+      ],
+      "optionsEn": [
+        "Longitudinal mechanical waves",
+        "Transverse electromagnetic waves",
+        "Only light waves",
+        "Transverse gravitational waves"
+      ],
+      "correctIndex": 0,
+      "explanation": "वायु में ध्वनि के संचरण के दौरान माध्यम के कण तरंग की गति की दिशा के समानांतर आगे-पीछे (संपीडन और विरलन बनाकर) कंपन करते हैं, अतः ये अनुदैर्ध्य तरंगें हैं।",
+      "explanationEn": "Air particles vibrate back and forth parallel to the direction of sound propagation via compressions and rarefactions, making sound waves longitudinal.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb54",
+      "chapterId": 5,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics9-5-t1",
+      "topicCode": "5.1.4",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसी ध्वनि तरंग की आवृत्ति 2 kHz और तरंगदैर्घ्य 35 cm है। इसे 1.5 km की दूरी तय करने में कितना समय लगेगा?",
+      "questionEn": "A sound wave has a frequency of 2 kHz and wavelength 35 cm. How long will it take to travel 1.5 km?",
+      "options": [
+        "1.5 s",
+        "2.14 s",
+        "3.0 s",
+        "0.7 s"
+      ],
+      "optionsEn": [
+        "1.5 s",
+        "2.14 s",
+        "3.0 s",
+        "0.7 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "ν = 2000 Hz, λ = 0.35 m ⇒ चाल v = νλ = 2000 × 0.35 = 700 m/s। समय t = दूरी / चाल = 1500 / 700 ≈ 2.14 s।",
+      "explanationEn": "v = νλ = 2000 × 0.35 = 700 m/s. Time t = 1500 / 700 ≈ 2.14 s.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb55",
+      "chapterId": 5,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics9-5-t2",
+      "topicCode": "5.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "वायु में ध्वनि की चाल 344 m/s होने पर, एक स्पष्ट प्रतिध्वनि (Echo) सुनने के लिए ध्वनि स्रोत और परावर्तक सतह के बीच न्यूनतम दूरी कितनी होनी चाहिए (मस्तिष्क में ध्वनि की संवेदना 0.1 s रहती है)?",
+      "questionEn": "With speed of sound 344 m/s in air, what is the minimum distance from a reflecting obstacle to hear a distinct echo (persistence of hearing = 0.1 s)?",
+      "options": [
+        "34.4 m",
+        "8.6 m",
+        "17.2 m",
+        "68.8 m"
+      ],
+      "optionsEn": [
+        "34.4 m",
+        "8.6 m",
+        "17.2 m",
+        "68.8 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "कुल दूरी 2d = v × t = 344 × 0.1 = 34.4 m ⇒ न्यूनतम दूरी d = 34.4 / 2 = 17.2 m।",
+      "explanationEn": "Total path 2d = 344 × 0.1 = 34.4 m ⇒ minimum distance d = 17.2 m.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb56",
+      "chapterId": 5,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics9-5-t2",
+      "topicCode": "5.2.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसी बड़े हॉल में बार-बार परावर्तन के कारण ध्वनि के काफी देर तक बने रहने की घटना को क्या कहते हैं?",
+      "questionEn": "What is the repeated reflection of sound that results in persistence of sound in a large hall called?",
+      "options": [
+        "अपवर्तन",
+        "व्यतिकरण",
+        "डॉप्लर प्रभाव",
+        "अनुरणन (Reverberation)"
+      ],
+      "optionsEn": [
+        "Refraction",
+        "Interference",
+        "Doppler effect",
+        "Reverberation"
+      ],
+      "correctIndex": 3,
+      "explanation": "दीवारों व छत से बार-बार परावर्तन द्वारा ध्वनि का बने रहना अनुरणन (reverberation) कहलाता है; इसे कम करने को ध्वनि-अवशोषक पैनल लगाते हैं।",
+      "explanationEn": "Persistence of sound due to repeated reflections in a hall is called reverberation; sound-absorbing panels reduce it.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb57",
+      "chapterId": 5,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics9-5-t1",
+      "topicCode": "5.1.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: एक जहाज SONAR प्रणाली से समुद्र तल की ओर पराध्वनि स्पंद भेजता है और 3.42 s बाद परावर्तित प्रतिध्वनि प्राप्त करता है। यदि समुद्री जल में पराध्वनि की चाल 1531 m/s है, तो समुद्र तल की गहराई कितनी होगी?",
+      "questionEn": "Case: A ship sends out ultrasound that returns from the seabed and is detected after 3.42 s. If the speed of ultrasound through seawater is 1531 m/s, what is the depth of the seabed?",
+      "options": [
+        "2618 m",
+        "5236 m",
+        "1309 m",
+        "1531 m"
+      ],
+      "optionsEn": [
+        "2618 m",
+        "5236 m",
+        "1309 m",
+        "1531 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "गहराई d = (v × t) / 2 = (1531 × 3.42) / 2 = 5236.02 / 2 ≈ 2618 m।",
+      "explanationEn": "Depth d = (v × t) / 2 = (1531 × 3.42) / 2 ≈ 2618 m.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics9-pb58",
+      "chapterId": 5,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics9-5-t1",
+      "topicCode": "5.1.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "निम्नलिखित में से किस अनुप्रयोग में पराश्रव्य (Ultrasound) तरंगों का उपयोग किया जाता है?",
+      "questionEn": "Which of the following applications uses ultrasonic waves?",
+      "options": [
+        "धूप घड़ी में समय देखने में",
+        "धातु के ब्लॉकों की दरारों का पता लगाने, चिकित्सा इमेजिंग (ECG/सोनोग्राफी) व SONAR में",
+        "रेडियो प्रसारण में",
+        "चुम्बकीय दिक्सूचक बनाने में"
+      ],
+      "optionsEn": [
+        "Reading time on a sundial",
+        "Detecting flaws in metal blocks, medical ultrasound imaging, and SONAR",
+        "Radio broadcasting",
+        "Making magnetic compasses"
+      ],
+      "correctIndex": 1,
+      "explanation": "उच्च आवृत्ति (>20 kHz) की पराध्वनि तरंगें अवरोधों से तीक्ष्ण परावर्तित होती हैं, अतः धातु-परीक्षण, चिकित्सा सोनोग्राफी और SONAR में काम आती हैं।",
+      "explanationEn": "High-frequency (>20 kHz) ultrasound reflects sharply off small flaws and interfaces, making it ideal for flaw detection, medical scans, and SONAR.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb59",
+      "chapterId": 5,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics9-5-t1",
+      "topicCode": "5.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "ध्वनि के अभिलक्षणों के बारे में कथनों पर विचार कीजिए:\nकथन I: ध्वनि का तारत्व आवृत्ति पर निर्भर करता है।\nकथन II: तरंग वेग v, आवृत्ति ν तथा तरंगदैर्घ्य λ में संबंध v = νλ होता है।\nकथन III: किसी माध्यम में समान भौतिक अवस्थाओं में ध्वनि की चाल आवृत्ति बढ़ाने पर दोगुनी हो जाती है।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the statements on sound characteristics:\nStatement I: Pitch of sound depends on frequency.\nStatement II: Wave speed v, frequency ν, and wavelength λ are related by v = νλ.\nStatement III: Increasing frequency doubles the speed of sound in the same medium.\nWhich statements are correct?",
+      "options": [
+        "केवल II और III",
+        "केवल I और III",
+        "केवल I और II",
+        "I, II और III सभी"
+      ],
+      "optionsEn": [
+        "Only II and III",
+        "Only I and III",
+        "Only I and II",
+        "All I, II and III"
+      ],
+      "correctIndex": 2,
+      "explanation": "समान माध्यम में किसी ताप पर सभी आवृत्तियों की ध्वनि लगभग समान चाल से चलती है (आवृत्ति बढ़ने पर तरंगदैर्घ्य घटती है)। अतः I और II सही हैं।",
+      "explanationEn": "In a given medium at constant temperature, sound speed stays nearly the same across frequencies (wavelength decreases as frequency increases). So only I and II are true.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics9-pb60",
+      "chapterId": 5,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics9-5-t2",
+      "topicCode": "5.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "यदि एक ध्वनि स्रोत 1 मिनट में 6000 बार कंपन करता है, तो इसकी आवृत्ति और आवर्तकाल क्रमशः कितने होंगे?",
+      "questionEn": "If a sound source vibrates 6000 times in 1 minute, find its frequency and time period respectively.",
+      "options": [
+        "6000 Hz, 1 s",
+        "1000 Hz, 0.001 s",
+        "60 Hz, 0.016 s",
+        "100 Hz, 0.01 s"
+      ],
+      "optionsEn": [
+        "6000 Hz, 1 s",
+        "1000 Hz, 0.001 s",
+        "60 Hz, 0.016 s",
+        "100 Hz, 0.01 s"
+      ],
+      "correctIndex": 3,
+      "explanation": "समय = 60 s। आवृत्ति ν = 6000 / 60 = 100 Hz। आवर्तकाल T = 1 / ν = 1 / 100 = 0.01 s।",
+      "explanationEn": "Frequency ν = 6000 / 60 s = 100 Hz. Time period T = 1 / 100 = 0.01 s.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb61",
+      "chapterId": 5,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics9-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "अभिकथन (A): गरजने (Thunder) से कुछ सेकंड पहले ही आसमान में बिजली की चमक (Lightning) दिखाई दे जाती है।\nकारण (R): प्रकाश की चाल (3 × 10⁸ m/s) वायु में ध्वनि की चाल (~344 m/s) से बहुत अधिक होती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Flash of lightning is seen a few seconds before thunder is heard.\nReason (R): The speed of light (3 × 10⁸ m/s) is enormously greater than the speed of sound in air (~344 m/s).\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "दोनों घटनाएँ एक साथ होती हैं, पर प्रकाश लगभग तुरंत आँख तक पहुँच जाता है जबकि ध्वनि धीमी गति के कारण कुछ देर से पहुँचती है।",
+      "explanationEn": "Both occur simultaneously, but light arrives almost instantaneously while slower sound takes several seconds.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics9-pb62",
+      "chapterId": 5,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics9-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "ध्वनि तरंग के किस भाग में माध्यम के कण सबसे पास-पास होते हैं और दाब व घनत्व अधिकतम होता है?",
+      "questionEn": "In which region of a longitudinal sound wave are particles closest together with maximum pressure and density?",
+      "options": [
+        "संपीडन (Compression)",
+        "विरलन (Rarefaction)",
+        "गर्त (Trough)",
+        "शून्य निस्पंद"
+      ],
+      "optionsEn": [
+        "Compression",
+        "Rarefaction",
+        "Trough",
+        "Node"
+      ],
+      "correctIndex": 0,
+      "explanation": "संपीडन (C) उच्च दाब व उच्च घनत्व का क्षेत्र है, जबकि विरलन (R) निम्न दाब व निम्न घनत्व का क्षेत्र है।",
+      "explanationEn": "Compression is a region of high pressure and high density, whereas rarefaction is a region of low pressure and density.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb63",
+      "chapterId": 5,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics9-5-t1",
+      "topicCode": "5.1.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "किसी माध्यम में 440 Hz आवृत्ति वाली ध्वनि की चाल 330 m/s है। इस ध्वनि तरंग का तरंगदैर्घ्य (λ) ज्ञात कीजिए।",
+      "questionEn": "Sound of frequency 440 Hz travels through a medium at 330 m/s. Find the wavelength (λ) of the sound wave.",
+      "options": [
+        "1.33 m",
+        "0.75 m",
+        "0.50 m",
+        "1.50 m"
+      ],
+      "optionsEn": [
+        "1.33 m",
+        "0.75 m",
+        "0.50 m",
+        "1.50 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "λ = v / ν = 330 / 440 = 3 / 4 = 0.75 m।",
+      "explanationEn": "λ = v / ν = 330 / 440 = 0.75 m.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics9-pb64",
+      "chapterId": 5,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics9-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "यदि दो ध्वनि तरंगों की आवृत्ति समान हो परंतु एक का आयाम दूसरी से अधिक हो, तो वे किस गुण में भिन्न होंगी?",
+      "questionEn": "If two sound waves have the same frequency but different amplitudes, in which property will they differ?",
+      "options": [
+        "तारत्व (Pitch)",
+        "तरंग की चाल",
+        "प्रबलता (Loudness)",
+        "तरंगदैर्घ्य"
+      ],
+      "optionsEn": [
+        "Pitch",
+        "Wave speed",
+        "Loudness",
+        "Wavelength"
+      ],
+      "correctIndex": 2,
+      "explanation": "आवृत्ति समान होने से तारत्व समान रहेगा, जबकि आयाम अलग होने से प्रबलता (ऊँची या धीमी आवाज) भिन्न होगी।",
+      "explanationEn": "Same frequency gives the same pitch, whereas different amplitudes give different loudness.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics9-pb65",
+      "chapterId": 5,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics9-5-t2",
+      "topicCode": "5.2.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): सभागार की छतों को वक्र (Curved) बनाया जाता है और दीवारों पर ध्वनि-अवशोषक सामग्री लगाई जाती है।\nकारण (R): वक्र छत परावर्तन के बाद ध्वनि को हॉल के हर कोने में समान रूप से पहुँचाती है और अवशोषक सामग्री अनुरणन बढ़ाती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Ceilings of concert halls are curved and walls are lined with sound-absorbing materials.\nReason (R): Curved ceilings reflect sound evenly across the hall, while sound-absorbing linings increase reverberation.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "A सही है; R में पहला भाग सही है किंतु ध्वनि-अवशोषक सामग्री अनुरणन को बढ़ाती नहीं बल्कि कम करती है, इसलिए R गलत है।",
+      "explanationEn": "A is true, but R is false because sound-absorbing materials reduce reverberation rather than increasing it.",
+      "questionType": "assertion-reason"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "physics9-pb-s1",
+      "chapterId": 1,
+      "chapterTitle": "गति",
+      "chapterTitleEn": "Motion",
+      "topicId": "physics9-1-t1",
+      "topicCode": "1.1.3",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "दूरी और विस्थापन में तीन अंतर स्पष्ट कीजिए।",
+      "questionEn": "Write three differences between distance and displacement.",
+      "answer": "दूरी वस्तु द्वारा तय किए गए वास्तविक पथ की कुल लंबाई है, जबकि विस्थापन प्रारंभिक और अंतिम स्थिति के बीच की न्यूनतम सीधी दूरी है। दूरी एक अदिश राशि है (सदैव धनात्मक/शून्य), जबकि विस्थापन एक सदिश राशि है (धनात्मक, ऋणात्मक या शून्य हो सकता है)। किसी गतिमान वस्तु के लिए तय दूरी कभी शून्य नहीं होती, परंतु प्रारंभिक स्थान पर लौट आने पर विस्थापन शून्य हो जाता है।",
+      "answerEn": "Distance is the total path length travelled, whereas displacement is the shortest straight-line distance from initial to final position. Distance is a scalar (always ≥ 0), whereas displacement is a vector (can be positive, negative, or zero). For a moving body, distance cannot be zero, whereas displacement is zero if it returns to its starting point.",
+      "answerPoints": [
+        "दूरी वस्तु द्वारा तय किए गए वास्तविक पथ की कुल लंबाई है, जबकि विस्थापन प्रारंभिक और अंतिम स्थिति के बीच की न्यूनतम सीधी दूरी है।",
+        "दूरी एक अदिश राशि है (सदैव धनात्मक/शून्य), जबकि विस्थापन एक सदिश राशि है (धनात्मक, ऋणात्मक या शून्य हो सकता है)।",
+        "किसी गतिमान वस्तु के लिए तय दूरी कभी शून्य नहीं होती, परंतु प्रारंभिक स्थान पर लौट आने पर विस्थापन शून्य हो जाता है।"
+      ],
+      "answerPointsEn": [
+        "Distance is the total path length travelled, whereas displacement is the shortest straight-line distance from initial to final position.",
+        "Distance is a scalar (always ≥ 0), whereas displacement is a vector (can be positive, negative, or zero).",
+        "For a moving body, distance cannot be zero, whereas displacement is zero if it returns to its starting point."
+      ]
+    },
+    {
+      "id": "physics9-pb-s2",
+      "chapterId": 1,
+      "chapterTitle": "गति",
+      "chapterTitleEn": "Motion",
+      "topicId": "physics9-1-t2",
+      "topicCode": "1.2.2",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "एकसमान त्वरण और असमान त्वरण किसे कहते हैं? एक-एक उदाहरण दीजिए।",
+      "questionEn": "What are uniform acceleration and non-uniform acceleration? Give one example of each.",
+      "answer": "एकसमान त्वरण: जब किसी सरल रेखा में चलती वस्तु का वेग समान समयांतराल में समान मात्रा में बदलता है — जैसे मुक्त पतन में गिरता हुआ पत्थर। असमान त्वरण: जब वस्तु का वेग समान समयांतराल में असमान मात्रा में बदलता है — जैसे भीड़ वाली सड़क पर चलती कार।",
+      "answerEn": "Uniform acceleration: velocity changes by equal amounts in equal intervals of time along a straight line — e.g., a freely falling stone. Non-uniform acceleration: velocity changes by unequal amounts in equal time intervals — e.g., a car in city traffic.",
+      "answerPoints": [
+        "एकसमान त्वरण: जब किसी सरल रेखा में चलती वस्तु का वेग समान समयांतराल में समान मात्रा में बदलता है — जैसे मुक्त पतन में गिरता हुआ पत्थर।",
+        "असमान त्वरण: जब वस्तु का वेग समान समयांतराल में असमान मात्रा में बदलता है — जैसे भीड़ वाली सड़क पर चलती कार।"
+      ],
+      "answerPointsEn": [
+        "Uniform acceleration: velocity changes by equal amounts in equal intervals of time along a straight line — e.g., a freely falling stone.",
+        "Non-uniform acceleration: velocity changes by unequal amounts in equal time intervals — e.g., a car in city traffic."
+      ]
+    },
+    {
+      "id": "physics9-pb-s3",
+      "chapterId": 2,
+      "chapterTitle": "बल एवं गति के नियम",
+      "chapterTitleEn": "Force and Laws of Motion",
+      "topicId": "physics9-2-t1",
+      "topicCode": "2.1.3",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "न्यूटन के गति के प्रथम नियम (जड़त्व के नियम) को लिखिए और इसका एक दैनिक उदाहरण समझाइए।",
+      "questionEn": "State Newton’s first law of motion (law of inertia) and explain one everyday example.",
+      "answer": "प्रथम नियम: कोई वस्तु अपनी विराम अवस्था अथवा सरल रेखा में एकसमान गति की अवस्था में तब तक बनी रहती है जब तक उस पर कोई बाह्य असंतुलित बल न लगे। उदाहरण: दरी को डंडे से पीटने पर दरी गति में आ जाती है, जबकि धूल के कण विराम के जड़त्व के कारण अपनी जगह स्थिर रहकर नीचे झड़ जाते हैं।",
+      "answerEn": "First law: every object remains at rest or in uniform motion in a straight line unless acted upon by an unbalanced external force. Example: beating a carpet sets the carpet in motion while dust particles stay behind due to inertia of rest and fall out.",
+      "answerPoints": [
+        "प्रथम नियम: कोई वस्तु अपनी विराम अवस्था अथवा सरल रेखा में एकसमान गति की अवस्था में तब तक बनी रहती है जब तक उस पर कोई बाह्य असंतुलित बल न लगे।",
+        "उदाहरण: दरी को डंडे से पीटने पर दरी गति में आ जाती है, जबकि धूल के कण विराम के जड़त्व के कारण अपनी जगह स्थिर रहकर नीचे झड़ जाते हैं।"
+      ],
+      "answerPointsEn": [
+        "First law: every object remains at rest or in uniform motion in a straight line unless acted upon by an unbalanced external force.",
+        "Example: beating a carpet sets the carpet in motion while dust particles stay behind due to inertia of rest and fall out."
+      ]
+    },
+    {
+      "id": "physics9-pb-s4",
+      "chapterId": 2,
+      "chapterTitle": "बल एवं गति के नियम",
+      "chapterTitleEn": "Force and Laws of Motion",
+      "topicId": "physics9-2-t2",
+      "topicCode": "2.2.1",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "marks": 2,
+      "question": "संवेग संरक्षण का नियम लिखिए। 1000 kg की एक कार 10 m/s से चल रही है — उसका संवेग ज्ञात कीजिए।",
+      "questionEn": "State the law of conservation of momentum. Calculate the momentum of a 1000 kg car moving at 10 m/s.",
+      "answer": "संवेग संरक्षण नियम: यदि दो या अधिक वस्तुओं के निकाय पर कोई बाह्य असंतुलित बल न लगे, तो टकराने से पहले और बाद में कुल संवेग संरक्षित (नियत) रहता है। यहाँ m = 1000 kg, v = 10 m/s। संवेग p = mv = 1000 × 10 = 10,000 kg·m/s।",
+      "answerEn": "Law of conservation of momentum: in the absence of an external unbalanced force, the total momentum of a system of colliding objects remains constant. Given m = 1000 kg, v = 10 m/s. Momentum p = mv = 1000 × 10 = 10,000 kg·m/s.",
+      "answerPoints": [
+        "संवेग संरक्षण नियम: यदि दो या अधिक वस्तुओं के निकाय पर कोई बाह्य असंतुलित बल न लगे, तो टकराने से पहले और बाद में कुल संवेग संरक्षित (नियत) रहता है।",
+        "यहाँ m = 1000 kg, v = 10 m/s।",
+        "संवेग p = mv = 1000 × 10 = 10,000 kg·m/s।"
+      ],
+      "answerPointsEn": [
+        "Law of conservation of momentum: in the absence of an external unbalanced force, the total momentum of a system of colliding objects remains constant.",
+        "Given m = 1000 kg, v = 10 m/s.",
+        "Momentum p = mv = 1000 × 10 = 10,000 kg·m/s."
+      ]
+    },
+    {
+      "id": "physics9-pb-s5",
+      "chapterId": 3,
+      "chapterTitle": "गुरुत्वाकर्षण",
+      "chapterTitleEn": "Gravitation",
+      "topicId": "physics9-3-t1",
+      "topicCode": "3.1.2",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "सार्वत्रिक गुरुत्वाकर्षण के नियम का गणितीय सूत्र लिखिए और इसके दो महत्व बताइए।",
+      "questionEn": "Write the mathematical formula for the universal law of gravitation and state two phenomena it explains.",
+      "answer": "सूत्र: F = G (m₁ m₂) / r², जहाँ G = 6.67 × 10⁻¹¹ N·m²/kg² सार्वत्रिक गुरुत्वीय स्थिरांक है। महत्व 1: यह बल हमें पृथ्वी से बाँधे रखता है और चंद्रमा को पृथ्वी के चारों ओर तथा ग्रहों को सूर्य के चारों ओर कक्षा में रखता है। महत्व 2: सूर्य और चंद्रमा के गुरुत्वाकर्षण के कारण समुद्र में ज्वार-भाटा आता है।",
+      "answerEn": "Formula: F = G (m₁ m₂) / r², where G = 6.67 × 10⁻¹¹ N·m²/kg². Importance 1: It binds us to Earth and keeps the Moon orbiting Earth and planets orbiting the Sun. Importance 2: Gravitational pull of the Moon and Sun causes ocean tides.",
+      "answerPoints": [
+        "सूत्र: F = G (m₁ m₂) / r², जहाँ G = 6.67 × 10⁻¹¹ N·m²/kg² सार्वत्रिक गुरुत्वीय स्थिरांक है।",
+        "महत्व 1: यह बल हमें पृथ्वी से बाँधे रखता है और चंद्रमा को पृथ्वी के चारों ओर तथा ग्रहों को सूर्य के चारों ओर कक्षा में रखता है।",
+        "महत्व 2: सूर्य और चंद्रमा के गुरुत्वाकर्षण के कारण समुद्र में ज्वार-भाटा आता है।"
+      ],
+      "answerPointsEn": [
+        "Formula: F = G (m₁ m₂) / r², where G = 6.67 × 10⁻¹¹ N·m²/kg².",
+        "Importance 1: It binds us to Earth and keeps the Moon orbiting Earth and planets orbiting the Sun.",
+        "Importance 2: Gravitational pull of the Moon and Sun causes ocean tides."
+      ]
+    },
+    {
+      "id": "physics9-pb-s6",
+      "chapterId": 3,
+      "chapterTitle": "गुरुत्वाकर्षण",
+      "chapterTitleEn": "Gravitation",
+      "topicId": "physics9-3-t2",
+      "topicCode": "3.2.1",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "marks": 2,
+      "question": "लोहे की एक कील पानी में डूब जाती है, जबकि लोहे का बना विशाल जहाज पानी पर तैरता रहता है — क्यों?",
+      "questionEn": "An iron nail sinks in water whereas a huge iron ship floats on water. Explain why.",
+      "answer": "ठोस लोहे की कील का घनत्व पानी से अधिक है, इसलिए उसका भार विस्थापित पानी के भार (उत्प्लावन बल) से अधिक होने से वह डूब जाती है। जहाज को खोखला और बड़े आयतन का बनाया जाता है; इसका औसत घनत्व (हवा सहित) पानी से कम हो जाता है और यह अपने भार के बराबर पानी विस्थापित कर तैरता है।",
+      "answerEn": "A solid iron nail has higher density than water, so its weight exceeds the upward buoyant force and it sinks. A ship is hollow with a large volume, making its average density less than water; it displaces enough water to balance its weight and floats.",
+      "answerPoints": [
+        "ठोस लोहे की कील का घनत्व पानी से अधिक है, इसलिए उसका भार विस्थापित पानी के भार (उत्प्लावन बल) से अधिक होने से वह डूब जाती है।",
+        "जहाज को खोखला और बड़े आयतन का बनाया जाता है; इसका औसत घनत्व (हवा सहित) पानी से कम हो जाता है और यह अपने भार के बराबर पानी विस्थापित कर तैरता है।"
+      ],
+      "answerPointsEn": [
+        "A solid iron nail has higher density than water, so its weight exceeds the upward buoyant force and it sinks.",
+        "A ship is hollow with a large volume, making its average density less than water; it displaces enough water to balance its weight and floats."
+      ]
+    },
+    {
+      "id": "physics9-pb-s7",
+      "chapterId": 4,
+      "chapterTitle": "कार्य एवं ऊर्जा",
+      "chapterTitleEn": "Work and Energy",
+      "topicId": "physics9-4-t1",
+      "topicCode": "4.1.3",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "कार्य को परिभाषित कीजिए। 1500 kg द्रव्यमान की कार का वेग 30 km/h से 60 km/h करने में किया गया कार्य ज्ञात कीजिए।",
+      "questionEn": "Define work. Calculate the work required to increase the velocity of a 1500 kg car from 30 km/h to 60 km/h.",
+      "answer": "कार्य: बल और बल की दिशा में हुए विस्थापन के गुणनफल को कार्य कहते हैं (W = F s cosθ); SI मात्रक जूल (J) है। u = 30 × (5/18) = 25/3 m/s, v = 60 × (5/18) = 50/3 m/s। किया गया कार्य W = ΔKE = ½ m (v² - u²) = 0.5 × 1500 × [(2500 - 625)/9] = 750 × (1875/9) = 156,250 J।",
+      "answerEn": "Work is the product of force and displacement along the force (W = F s cosθ); SI unit is joule (J). u = 30 × (5/18) = 25/3 m/s, v = 60 × (5/18) = 50/3 m/s. Work done W = ΔKE = ½ m (v² - u²) = 750 × (1875/9) = 156,250 J.",
+      "answerPoints": [
+        "कार्य: बल और बल की दिशा में हुए विस्थापन के गुणनफल को कार्य कहते हैं (W = F s cosθ); SI मात्रक जूल (J) है।",
+        "u = 30 × (5/18) = 25/3 m/s, v = 60 × (5/18) = 50/3 m/s।",
+        "किया गया कार्य W = ΔKE = ½ m (v² - u²) = 0.5 × 1500 × [(2500 - 625)/9] = 750 × (1875/9) = 156,250 J।"
+      ],
+      "answerPointsEn": [
+        "Work is the product of force and displacement along the force (W = F s cosθ); SI unit is joule (J).",
+        "u = 30 × (5/18) = 25/3 m/s, v = 60 × (5/18) = 50/3 m/s.",
+        "Work done W = ΔKE = ½ m (v² - u²) = 750 × (1875/9) = 156,250 J."
+      ]
+    },
+    {
+      "id": "physics9-pb-s8",
+      "chapterId": 4,
+      "chapterTitle": "कार्य एवं ऊर्जा",
+      "chapterTitleEn": "Work and Energy",
+      "topicId": "physics9-4-t2",
+      "topicCode": "4.2.2",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "शक्ति (Power) और 1 वाट को परिभाषित कीजिए। यदि कोई लैंप 10 s में 1000 J विद्युत ऊर्जा खर्च करता है, तो उसकी शक्ति क्या है?",
+      "questionEn": "Define power and 1 watt. A lamp consumes 1000 J of electrical energy in 10 s. What is its power?",
+      "answer": "शक्ति: कार्य करने की दर या ऊर्जा रूपांतरण की दर (P = W/t)। यदि 1 सेकंड में 1 जूल कार्य हो तो शक्ति 1 वाट कहलाती है। यहाँ W = 1000 J, t = 10 s ⇒ शक्ति P = 1000 / 10 = 100 W।",
+      "answerEn": "Power is the rate of doing work or energy transfer (P = W/t). Power is 1 watt when 1 joule of work is done in 1 second. Given W = 1000 J, t = 10 s ⇒ Power P = 1000 / 10 = 100 W.",
+      "answerPoints": [
+        "शक्ति: कार्य करने की दर या ऊर्जा रूपांतरण की दर (P = W/t)। यदि 1 सेकंड में 1 जूल कार्य हो तो शक्ति 1 वाट कहलाती है।",
+        "यहाँ W = 1000 J, t = 10 s ⇒ शक्ति P = 1000 / 10 = 100 W।"
+      ],
+      "answerPointsEn": [
+        "Power is the rate of doing work or energy transfer (P = W/t). Power is 1 watt when 1 joule of work is done in 1 second.",
+        "Given W = 1000 J, t = 10 s ⇒ Power P = 1000 / 10 = 100 W."
+      ]
+    },
+    {
+      "id": "physics9-pb-s9",
+      "chapterId": 5,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics9-5-t2",
+      "topicCode": "5.2.3",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "अनुरणन (Reverberation) क्या है? सभागारों में इसे कम करने के लिए कौन-से दो उपाय अपनाए जाते हैं?",
+      "questionEn": "What is reverberation? State two ways to reduce it in auditoriums and concert halls.",
+      "answer": "बड़े हॉल की दीवारों व छत से ध्वनि के बार-बार परावर्तन के कारण ध्वनि के लंबे समय तक सुनाई देते रहने को अनुरणन कहते हैं। उपाय 1: हॉल की छतों और दीवारों पर संपीडित फाइबर बोर्ड, खुरदरे प्लास्टर या पर्दे जैसे ध्वनि-अवशोषक पदार्थ लगाना। उपाय 2: सीटों के लिए गद्देदार और ध्वनि-अवशोषक सामग्री का चयन करना।",
+      "answerEn": "Reverberation is the persistence of sound in a large hall caused by repeated reflections from walls, floor, and ceiling. Method 1: Covering roofs and walls with sound-absorbent materials like compressed fibreboard, rough plaster, or heavy draperies. Method 2: Selecting cushioned seat materials with sound-absorbing properties.",
+      "answerPoints": [
+        "बड़े हॉल की दीवारों व छत से ध्वनि के बार-बार परावर्तन के कारण ध्वनि के लंबे समय तक सुनाई देते रहने को अनुरणन कहते हैं।",
+        "उपाय 1: हॉल की छतों और दीवारों पर संपीडित फाइबर बोर्ड, खुरदरे प्लास्टर या पर्दे जैसे ध्वनि-अवशोषक पदार्थ लगाना।",
+        "उपाय 2: सीटों के लिए गद्देदार और ध्वनि-अवशोषक सामग्री का चयन करना।"
+      ],
+      "answerPointsEn": [
+        "Reverberation is the persistence of sound in a large hall caused by repeated reflections from walls, floor, and ceiling.",
+        "Method 1: Covering roofs and walls with sound-absorbent materials like compressed fibreboard, rough plaster, or heavy draperies.",
+        "Method 2: Selecting cushioned seat materials with sound-absorbing properties."
+      ]
+    },
+    {
+      "id": "physics9-pb-s10",
+      "chapterId": 5,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics9-5-t1",
+      "topicCode": "5.1.2",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "marks": 2,
+      "question": "चमगादड़ अंधेरे में बिना टकराए कैसे उड़ते हैं और शिकार पकड़ते हैं?",
+      "questionEn": "How do bats fly and catch prey safely in complete darkness without colliding?",
+      "answer": "चमगादड़ उड़ते समय उच्च आवृत्ति की पराश्रव्य (ultrasonic) चीखें उत्सर्जित करते हैं। ये तरंगें रास्ते की बाधाओं या कीटों से टकराकर परावर्तित होती हैं और चमगादड़ के कानों तक लौटती हैं, जिससे वे बाधा या शिकार की दूरी व दिशा पहचान लेते हैं।",
+      "answerEn": "Bats emit high-frequency ultrasonic squeaks while flying. These waves reflect off obstacles or insects and return to the bat’s ears, revealing exact distance, direction, and size (echolocation).",
+      "answerPoints": [
+        "चमगादड़ उड़ते समय उच्च आवृत्ति की पराश्रव्य (ultrasonic) चीखें उत्सर्जित करते हैं।",
+        "ये तरंगें रास्ते की बाधाओं या कीटों से टकराकर परावर्तित होती हैं और चमगादड़ के कानों तक लौटती हैं, जिससे वे बाधा या शिकार की दूरी व दिशा पहचान लेते हैं।"
+      ],
+      "answerPointsEn": [
+        "Bats emit high-frequency ultrasonic squeaks while flying.",
+        "These waves reflect off obstacles or insects and return to the bat’s ears, revealing exact distance, direction, and size (echolocation)."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "physics9-pb-l1",
+      "chapterId": 1,
+      "chapterTitle": "गति",
+      "chapterTitleEn": "Motion",
+      "topicId": "physics9-1-t2",
+      "topicCode": "1.2.2",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "एकसमान त्वरित गति के लिए गति के तीनों समीकरण लिखिए तथा वेग-समय (v-t) ग्राफ की सहायता से द्वितीय समीकरण s = ut + ½at² की व्युत्पत्ति कीजिए।",
+      "questionEn": "State the three equations of uniformly accelerated motion and derive the second equation s = ut + ½at² using a velocity-time graph.",
+      "answer": "तीन समीकरण: (1) v = u + at, (2) s = ut + ½at², (3) v² - u² = 2as। मान लीजिए t = 0 पर प्रारंभिक वेग u (बिंदु A) है और समय t में नियत त्वरण a से वेग बढ़कर v (बिंदु B) हो जाता है। v-t ग्राफ एक सीधी झुकी हुई रेखा AB होगी। ग्राफ के नीचे बना समलंब चतुर्भुज (trapezium) दो भागों से मिलकर बनता है: एक आयत (भुजाएँ u और t) और एक त्रिभुज (आधार t, ऊँचाई v - u)। तय दूरी s = आयत का क्षेत्रफल + त्रिभुज का क्षेत्रफल = (u × t) + ½ × t × (v - u)। चूँकि प्रथम समीकरण से v - u = at है, अतः मान रखने पर s = ut + ½at² सिद्ध होता है।",
+      "answerEn": "Three equations: (1) v = u + at, (2) s = ut + ½at², (3) v² - u² = 2as. Let initial velocity at t = 0 be u (point A), rising uniformly to v (point B) at time t under constant acceleration a. The v-t graph is an inclined straight line AB; the area under AB consists of a rectangle of sides u, t and a triangle of base t and height (v - u). Distance s = area of rectangle + area of triangle = ut + ½ × t × (v - u). Substituting (v - u) = at from the first equation gives s = ut + ½at².",
+      "answerPoints": [
+        "तीन समीकरण: (1) v = u + at, (2) s = ut + ½at², (3) v² - u² = 2as।",
+        "मान लीजिए t = 0 पर प्रारंभिक वेग u (बिंदु A) है और समय t में नियत त्वरण a से वेग बढ़कर v (बिंदु B) हो जाता है।",
+        "v-t ग्राफ एक सीधी झुकी हुई रेखा AB होगी। ग्राफ के नीचे बना समलंब चतुर्भुज (trapezium) दो भागों से मिलकर बनता है: एक आयत (भुजाएँ u और t) और एक त्रिभुज (आधार t, ऊँचाई v - u)।",
+        "तय दूरी s = आयत का क्षेत्रफल + त्रिभुज का क्षेत्रफल = (u × t) + ½ × t × (v - u)।",
+        "चूँकि प्रथम समीकरण से v - u = at है, अतः मान रखने पर s = ut + ½at² सिद्ध होता है।"
+      ],
+      "answerPointsEn": [
+        "Three equations: (1) v = u + at, (2) s = ut + ½at², (3) v² - u² = 2as.",
+        "Let initial velocity at t = 0 be u (point A), rising uniformly to v (point B) at time t under constant acceleration a.",
+        "The v-t graph is an inclined straight line AB; the area under AB consists of a rectangle of sides u, t and a triangle of base t and height (v - u).",
+        "Distance s = area of rectangle + area of triangle = ut + ½ × t × (v - u).",
+        "Substituting (v - u) = at from the first equation gives s = ut + ½at²."
+      ]
+    },
+    {
+      "id": "physics9-pb-l2",
+      "chapterId": 2,
+      "chapterTitle": "बल एवं गति के नियम",
+      "chapterTitleEn": "Force and Laws of Motion",
+      "topicId": "physics9-2-t1",
+      "topicCode": "2.1.4",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "न्यूटन के गति के द्वितीय नियम को लिखिए और सिद्ध कीजिए कि F = ma। इसके दो व्यावहारिक उपयोग (जैसे क्रिकेट कैच और ऊँची कूद में गद्दे) स्पष्ट कीजिए।",
+      "questionEn": "State Newton’s second law of motion and derive F = ma. Explain two practical applications (catching a cricket ball and cushioned mats in high jump).",
+      "answer": "द्वितीय नियम: किसी वस्तु के संवेग परिवर्तन की दर उस पर लगाए गए असंतुलित बल के समानुपाती होती है और बल की दिशा में होती है। व्युत्पत्ति: माना m द्रव्यमान की वस्तु u वेग से चलकर t समय में F बल लगने पर v वेग प्राप्त करती है। प्रारंभिक संवेग p₁ = mu, अंतिम संवेग p₂ = mv। संवेग परिवर्तन की दर = m(v - u)/t = ma। अतः F ∝ ma ⇒ F = kma; SI मात्रक में k = 1 चुनने पर F = ma। अनुप्रयोग 1 (क्रिकेट कैच): खिलाड़ी हाथ पीछे खींचकर संवेग बदलने का समय Δt बढ़ा देता है, जिससे बल F घटता है और हाथ सुरक्षित रहते हैं। अनुप्रयोग 2 (ऊँची कूद): गद्दे या रेत पर गिरने से रुकने का समय बढ़ जाता है, जिससे शरीर पर लगने वाला चोटिल बल काफी कम हो जाता है।",
+      "answerEn": "Second law: the rate of change of momentum of an object is proportional to the applied unbalanced force and occurs in the direction of force. Derivation: for mass m accelerating from u to v in time t, initial p₁ = mu and final p₂ = mv. Rate of momentum change = m(v - u)/t = ma. Thus F = kma, and defining 1 N sets k = 1, giving F = ma. Application 1 (cricket catch): pulling hands back increases stopping time Δt, reducing impact force on hands. Application 2 (high jump): cushioned mats/sand increase stopping time upon landing, drastically reducing impact injury.",
+      "answerPoints": [
+        "द्वितीय नियम: किसी वस्तु के संवेग परिवर्तन की दर उस पर लगाए गए असंतुलित बल के समानुपाती होती है और बल की दिशा में होती है।",
+        "व्युत्पत्ति: माना m द्रव्यमान की वस्तु u वेग से चलकर t समय में F बल लगने पर v वेग प्राप्त करती है। प्रारंभिक संवेग p₁ = mu, अंतिम संवेग p₂ = mv।",
+        "संवेग परिवर्तन की दर = m(v - u)/t = ma। अतः F ∝ ma ⇒ F = kma; SI मात्रक में k = 1 चुनने पर F = ma।",
+        "अनुप्रयोग 1 (क्रिकेट कैच): खिलाड़ी हाथ पीछे खींचकर संवेग बदलने का समय Δt बढ़ा देता है, जिससे बल F घटता है और हाथ सुरक्षित रहते हैं।",
+        "अनुप्रयोग 2 (ऊँची कूद): गद्दे या रेत पर गिरने से रुकने का समय बढ़ जाता है, जिससे शरीर पर लगने वाला चोटिल बल काफी कम हो जाता है।"
+      ],
+      "answerPointsEn": [
+        "Second law: the rate of change of momentum of an object is proportional to the applied unbalanced force and occurs in the direction of force.",
+        "Derivation: for mass m accelerating from u to v in time t, initial p₁ = mu and final p₂ = mv.",
+        "Rate of momentum change = m(v - u)/t = ma. Thus F = kma, and defining 1 N sets k = 1, giving F = ma.",
+        "Application 1 (cricket catch): pulling hands back increases stopping time Δt, reducing impact force on hands.",
+        "Application 2 (high jump): cushioned mats/sand increase stopping time upon landing, drastically reducing impact injury."
+      ]
+    },
+    {
+      "id": "physics9-pb-l3",
+      "chapterId": 3,
+      "chapterTitle": "गुरुत्वाकर्षण",
+      "chapterTitleEn": "Gravitation",
+      "topicId": "physics9-3-t1",
+      "topicCode": "3.1.4",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "गुरुत्वीय त्वरण (g) तथा सार्वत्रिक गुरुत्वीय स्थिरांक (G) के बीच संबंध g = GM/R² व्युत्पन्न कीजिए। साथ ही पृथ्वी और चंद्रमा पर किसी वस्तु के भार का अनुपात 6:1 क्यों होता है, स्पष्ट कीजिए।",
+      "questionEn": "Derive the relation g = GM/R² between acceleration due to gravity (g) and universal gravitational constant (G). Also explain why weight on Earth vs Moon is in the ratio 6:1.",
+      "answer": "माना पृथ्वी का द्रव्यमान M और त्रिज्या R है, तथा सतह के पास m द्रव्यमान की वस्तु रखी है। गुरुत्वाकर्षण नियम से F = G M m / R²; और द्वितीय नियम से गुरुत्वीय बल F = m g। दोनों को बराबर रखने पर: m g = G M m / R² ⇒ g = G M / R² (g वस्तु के द्रव्यमान से स्वतंत्र है)। पृथ्वी पर मान: g = (6.67 × 10⁻¹¹ × 6 × 10²⁴) / (6.4 × 10⁶)² ≈ 9.8 m/s²। चंद्रमा का द्रव्यमान पृथ्वी का ~1/100 और त्रिज्या ~1/4 होने से g_moon = G M_m / R_m² ≈ (1/6) g_earth होता है, इसलिए चंद्रमा पर भार पृथ्वी का 1/6 रहता है।",
+      "answerEn": "Let Earth have mass M and radius R, and an object of mass m be near its surface. Gravitational force F = G M m / R², while by Newton’s second law F = m g. Equating both: m g = G M m / R² ⇒ g = G M / R² (independent of object mass m). Using Earth’s M and R yields g ≈ 9.8 m/s². Because the Moon’s smaller mass and radius yield g_moon ≈ g_earth / 6, an object weighs one-sixth on the Moon compared to Earth.",
+      "answerPoints": [
+        "माना पृथ्वी का द्रव्यमान M और त्रिज्या R है, तथा सतह के पास m द्रव्यमान की वस्तु रखी है।",
+        "गुरुत्वाकर्षण नियम से F = G M m / R²; और द्वितीय नियम से गुरुत्वीय बल F = m g।",
+        "दोनों को बराबर रखने पर: m g = G M m / R² ⇒ g = G M / R² (g वस्तु के द्रव्यमान से स्वतंत्र है)।",
+        "पृथ्वी पर मान: g = (6.67 × 10⁻¹¹ × 6 × 10²⁴) / (6.4 × 10⁶)² ≈ 9.8 m/s²।",
+        "चंद्रमा का द्रव्यमान पृथ्वी का ~1/100 और त्रिज्या ~1/4 होने से g_moon = G M_m / R_m² ≈ (1/6) g_earth होता है, इसलिए चंद्रमा पर भार पृथ्वी का 1/6 रहता है।"
+      ],
+      "answerPointsEn": [
+        "Let Earth have mass M and radius R, and an object of mass m be near its surface.",
+        "Gravitational force F = G M m / R², while by Newton’s second law F = m g.",
+        "Equating both: m g = G M m / R² ⇒ g = G M / R² (independent of object mass m).",
+        "Using Earth’s M and R yields g ≈ 9.8 m/s².",
+        "Because the Moon’s smaller mass and radius yield g_moon ≈ g_earth / 6, an object weighs one-sixth on the Moon compared to Earth."
+      ]
+    },
+    {
+      "id": "physics9-pb-l4",
+      "chapterId": 4,
+      "chapterTitle": "कार्य एवं ऊर्जा",
+      "chapterTitleEn": "Work and Energy",
+      "topicId": "physics9-4-t1",
+      "topicCode": "4.1.3",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "गतिज ऊर्जा के लिए सूत्र KE = ½mv² व्युत्पन्न कीजिए। साथ ही सिद्ध कीजिए कि स्वतंत्र रूप से गिरती हुई वस्तु की कुल यांत्रिक ऊर्जा प्रत्येक बिंदु पर संरक्षित रहती है।",
+      "questionEn": "Derive the formula KE = ½mv² for kinetic energy. Also prove that the total mechanical energy of a freely falling body remains conserved at every point.",
+      "answer": "KE की व्युत्पत्ति: विराम (u = 0) से m द्रव्यमान की वस्तु पर बल F = ma लगाकर s दूरी तक वेग v करने में किया कार्य W = F s। v² - 0 = 2as से s = v²/(2a)। अतः KE = W = (ma) × v²/(2a) = ½ m v²। ऊर्जा संरक्षण (ऊँचाई h से मुक्त पतन): शीर्ष A पर वेग 0 होने से PE = mgh, KE = 0 ⇒ कुल ऊर्जा = mgh। मध्य बिंदु B (x दूरी नीचे गिरने पर): v² = 2gx ⇒ KE = mgx, तथा शेष ऊँचाई (h - x) पर PE = mg(h - x) ⇒ कुल ऊर्जा = mgx + mgh - mgx = mgh। भूमि C पर (h नीचे पहुँचने पर): PE = 0, v² = 2gh ⇒ KE = mgh ⇒ कुल ऊर्जा = mgh। प्रत्येक बिंदु पर योग अचर रहता है।",
+      "answerEn": "Derivation of KE: work done accelerating mass m from rest to velocity v over distance s is W = Fs = (ma)s. Using v² = 2as gives s = v²/(2a), so KE = W = (ma)(v²/2a) = ½mv². Conservation during free fall from height h: at top A, PE = mgh and KE = 0 ⇒ Total = mgh. At point B after falling distance x: v² = 2gx gives KE = mgx, while PE = mg(h - x) ⇒ Total = mgh. At ground C: PE = 0 and KE = ½m(2gh) = mgh ⇒ Total = mgh everywhere.",
+      "answerPoints": [
+        "KE की व्युत्पत्ति: विराम (u = 0) से m द्रव्यमान की वस्तु पर बल F = ma लगाकर s दूरी तक वेग v करने में किया कार्य W = F s।",
+        "v² - 0 = 2as से s = v²/(2a)। अतः KE = W = (ma) × v²/(2a) = ½ m v²।",
+        "ऊर्जा संरक्षण (ऊँचाई h से मुक्त पतन): शीर्ष A पर वेग 0 होने से PE = mgh, KE = 0 ⇒ कुल ऊर्जा = mgh।",
+        "मध्य बिंदु B (x दूरी नीचे गिरने पर): v² = 2gx ⇒ KE = mgx, तथा शेष ऊँचाई (h - x) पर PE = mg(h - x) ⇒ कुल ऊर्जा = mgx + mgh - mgx = mgh।",
+        "भूमि C पर (h नीचे पहुँचने पर): PE = 0, v² = 2gh ⇒ KE = mgh ⇒ कुल ऊर्जा = mgh। प्रत्येक बिंदु पर योग अचर रहता है।"
+      ],
+      "answerPointsEn": [
+        "Derivation of KE: work done accelerating mass m from rest to velocity v over distance s is W = Fs = (ma)s.",
+        "Using v² = 2as gives s = v²/(2a), so KE = W = (ma)(v²/2a) = ½mv².",
+        "Conservation during free fall from height h: at top A, PE = mgh and KE = 0 ⇒ Total = mgh.",
+        "At point B after falling distance x: v² = 2gx gives KE = mgx, while PE = mg(h - x) ⇒ Total = mgh.",
+        "At ground C: PE = 0 and KE = ½m(2gh) = mgh ⇒ Total = mgh everywhere."
+      ]
+    },
+    {
+      "id": "physics9-pb-l5",
+      "chapterId": 5,
+      "chapterTitle": "ध्वनि",
+      "chapterTitleEn": "Sound",
+      "topicId": "physics9-5-t1",
+      "topicCode": "5.1.2",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "SONAR का पूरा नाम, सिद्धांत और कार्यविधि लिखिए। इसके अतिरिक्त मानव कान में ध्वनि सुनने की प्रक्रिया का संक्षिप्त वर्णन कीजिए।",
+      "questionEn": "Write the full form, principle, and working of SONAR. Also briefly describe how the human ear detects sound.",
+      "answer": "SONAR (Sound Navigation And Ranging): यह जल के भीतर पिंडों की दूरी, दिशा और चाल मापने के लिए पराध्वनि (ultrasound) तरंगों का उपयोग करता है। कार्यविधि: जहाज की तली में लगा प्रेषित्र (transmitter) पराध्वनि स्पंद भेजता है जो समुद्र तल या पनडुब्बी से टकराकर संसूचक (detector) में लौटती है। समय अंतराल t और जल में ध्वनि चाल v ज्ञात होने पर गहराई d = (v × t)/2 सूत्र से निकाल ली जाती है। मानव कान: बाहरी कर्ण पल्लव ध्वनि को नलिका से कर्णपटह तक ले जाता है जिससे वह कंपित होता है। मध्य कान की तीन अस्थियाँ (मुद्गरक, निहाई, वलयक) कंपन को कई गुना बढ़ाकर भीतरी कान के कर्णावर्त (cochlea) को भेजती हैं, जो इसे विद्युत संकेतों में बदलकर मस्तिष्क को भेजता है।",
+      "answerEn": "SONAR (Sound Navigation And Ranging) uses ultrasonic waves to measure the distance, direction, and speed of underwater objects. Working: a transmitter emits ultrasound pulses that reflect off the seabed or obstacle and return to a detector. Knowing travel time t and speed v in water gives depth d = (v × t)/2. Human ear: the outer pinna collects sound through the auditory canal to vibrate the eardrum. Three middle-ear bones (hammer, anvil, stirrup) amplify vibrations to the inner ear’s cochlea, which converts them into nerve impulses for the brain.",
+      "answerPoints": [
+        "SONAR (Sound Navigation And Ranging): यह जल के भीतर पिंडों की दूरी, दिशा और चाल मापने के लिए पराध्वनि (ultrasound) तरंगों का उपयोग करता है।",
+        "कार्यविधि: जहाज की तली में लगा प्रेषित्र (transmitter) पराध्वनि स्पंद भेजता है जो समुद्र तल या पनडुब्बी से टकराकर संसूचक (detector) में लौटती है।",
+        "समय अंतराल t और जल में ध्वनि चाल v ज्ञात होने पर गहराई d = (v × t)/2 सूत्र से निकाल ली जाती है।",
+        "मानव कान: बाहरी कर्ण पल्लव ध्वनि को नलिका से कर्णपटह तक ले जाता है जिससे वह कंपित होता है।",
+        "मध्य कान की तीन अस्थियाँ (मुद्गरक, निहाई, वलयक) कंपन को कई गुना बढ़ाकर भीतरी कान के कर्णावर्त (cochlea) को भेजती हैं, जो इसे विद्युत संकेतों में बदलकर मस्तिष्क को भेजता है।"
+      ],
+      "answerPointsEn": [
+        "SONAR (Sound Navigation And Ranging) uses ultrasonic waves to measure the distance, direction, and speed of underwater objects.",
+        "Working: a transmitter emits ultrasound pulses that reflect off the seabed or obstacle and return to a detector.",
+        "Knowing travel time t and speed v in water gives depth d = (v × t)/2.",
+        "Human ear: the outer pinna collects sound through the auditory canal to vibrate the eardrum.",
+        "Three middle-ear bones (hammer, anvil, stirrup) amplify vibrations to the inner ear’s cochlea, which converts them into nerve impulses for the brain."
+      ]
+    }
+  ]
+}

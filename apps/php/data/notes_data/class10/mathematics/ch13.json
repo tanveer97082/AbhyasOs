@@ -1,0 +1,1081 @@
+{
+  "id": 13,
+  "unitId": "math10-u5",
+  "unitLabel": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+  "titleHindi": "पृष्ठीय क्षेत्रफल एवं आयतन",
+  "titleEnglish": "Surface Areas and Volumes",
+  "bsebMarksRange": "5 अंक",
+  "overview": "इस अध्याय में घनाभ, बेलन, शंकु और गोले जैसे ठोसों के पृष्ठीय क्षेत्रफल व आयतन के सूत्रों का वर्णन है। संयोजित ठोसों के क्षेत्रफल व आयतन की गणना भी शामिल है।",
+  "overviewEn": "This chapter describes formulas for surface areas and volumes of solids such as cuboid, cylinder, cone and sphere. Finding areas and volumes of combined solids is also included.",
+  "keyPointGroups": [
+    {
+      "heading": "1. पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+      "points": [
+        "घनाभ: छह आयताकार फलकों वाला ठोस जिसकी लंबाई, चौड़ाई और ऊँचाई तीन विमाएँ होती हैं, जिसका आयतन lbh है।",
+        "बेलन: दो समान वृत्ताकार आधारों वाला ठोस जो आयत को उसकी एक भुजा के परितः घुमाने से बनता है, जिसका आयतन πr^2h है।",
+        "शंकु: वृत्ताकार आधार और एक शीर्ष वाला ठोस जो समकोण त्रिभुज को एक भुजा के परितः घुमाने से बनता है, जिसका आयतन (1/3)πr^2h है।",
+        "गोला: एक नियत बिंदु केंद्र से नियत दूरी पर स्थित बिंदुओं से घिरा ठोस, जिसका आयतन (4/3)πr^3 है।"
+      ]
+    },
+    {
+      "heading": "2. पृष्ठीय क्षेत्रफल एवं आयतन — प्रमुख तथ्य",
+      "points": [
+        "अर्धगोला: गोले को उसके व्यास वाले समतल से काटकर बना आधा भाग, जिसका आयतन (2/3)πr^3 है।",
+        "आयतन: किसी ठोस द्वारा घेरा गया स्थान का माप, जिसे घन इकाइयों में व्यक्त किया जाता है।",
+        "पृष्ठीय क्षेत्रफल: किसी ठोस के सभी बाह्य पृष्ठों के क्षेत्रफल का योग, जिसे वर्ग इकाइयों में व्यक्त किया जाता है।"
+      ]
+    },
+    {
+      "heading": "3. ठोसों के सूत्र एवं इकाई परिवर्तन",
+      "points": [
+        "बेलन: वक्र पृष्ठ 2πrh, संपूर्ण पृष्ठ 2πr(h + r), आयतन πr²h।",
+        "शंकु: l = √(r² + h²), वक्र पृष्ठ πrl, आयतन (1/3)πr²h।",
+        "गोला: पृष्ठ 4πr², आयतन (4/3)πr³; अर्धगोला: संपूर्ण पृष्ठ 3πr², आयतन (2/3)πr³।",
+        "घनाभ: संपूर्ण पृष्ठ 2(lb + bh + hl), आयतन lbh।",
+        "1 m³ = 1000 लीटर और 1 लीटर = 1000 cm³।",
+        "पिघलाने या डुबोने वाले प्रश्नों में आयतन संरक्षित रहता है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Surface Areas and Volumes — Key Concepts",
+      "points": [
+        "Cuboid: A solid having six rectangular faces with three dimensions length, breadth and height, whose volume is lbh.",
+        "Cylinder: A solid with two equal circular bases formed by revolving a rectangle about one side, whose volume is πr^2h.",
+        "Cone: A solid with a circular base and one vertex formed by revolving a right triangle about one side, whose volume is (1/3)πr^2h.",
+        "Sphere: A solid bound by points at a fixed distance from a fixed centre, whose volume is (4/3)πr^3."
+      ]
+    },
+    {
+      "heading": "2. Surface Areas and Volumes — Important Facts",
+      "points": [
+        "Hemisphere: Half of a sphere cut by a plane through its diameter, whose volume is (2/3)πr^3.",
+        "Volume: The measure of the space occupied by a solid, expressed in cubic units.",
+        "Surface area: The sum of the areas of all outer surfaces of a solid, expressed in square units."
+      ]
+    },
+    {
+      "heading": "3. Formulae for Solids and Unit Conversion",
+      "points": [
+        "Cylinder: curved 2πrh, total 2πr(h + r), volume πr²h.",
+        "Cone: l = √(r² + h²), curved πrl, volume (1/3)πr²h.",
+        "Sphere: surface 4πr², volume (4/3)πr³; hemisphere: total 3πr², volume (2/3)πr³.",
+        "Cuboid: total surface 2(lb + bh + hl), volume lbh.",
+        "1 m³ = 1000 litres and 1 litre = 1000 cm³.",
+        "In melting or immersion problems the volume is conserved."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "घनाभ",
+      "englishTerm": "Cuboid",
+      "definition": "छह आयताकार फलकों वाला ठोस जिसकी लंबाई, चौड़ाई और ऊँचाई तीन विमाएँ होती हैं, जिसका आयतन lbh है।"
+    },
+    {
+      "term": "बेलन",
+      "englishTerm": "Cylinder",
+      "definition": "दो समान वृत्ताकार आधारों वाला ठोस जो आयत को उसकी एक भुजा के परितः घुमाने से बनता है, जिसका आयतन πr^2h है।"
+    },
+    {
+      "term": "शंकु",
+      "englishTerm": "Cone",
+      "definition": "वृत्ताकार आधार और एक शीर्ष वाला ठोस जो समकोण त्रिभुज को एक भुजा के परितः घुमाने से बनता है, जिसका आयतन (1/3)πr^2h है।"
+    },
+    {
+      "term": "गोला",
+      "englishTerm": "Sphere",
+      "definition": "एक नियत बिंदु केंद्र से नियत दूरी पर स्थित बिंदुओं से घिरा ठोस, जिसका आयतन (4/3)πr^3 है।"
+    }
+  ],
+  "table": {
+    "title": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "घनाभ",
+        "छह आयताकार फलकों वाला ठोस जिसकी लंबाई, चौड़ाई और ऊँचाई तीन विमाएँ होती हैं, जिसका आयतन lbh है।"
+      ],
+      [
+        "बेलन",
+        "दो समान वृत्ताकार आधारों वाला ठोस जो आयत को उसकी एक भुजा के परितः घुमाने से बनता है, जिसका आयतन πr^2h है।"
+      ],
+      [
+        "शंकु",
+        "वृत्ताकार आधार और एक शीर्ष वाला ठोस जो समकोण त्रिभुज को एक भुजा के परितः घुमाने से बनता है, जिसका आयतन (1/3)πr^2h है।"
+      ],
+      [
+        "गोला",
+        "एक नियत बिंदु केंद्र से नियत दूरी पर स्थित बिंदुओं से घिरा ठोस, जिसका आयतन (4/3)πr^3 है।"
+      ],
+      [
+        "अर्धगोला",
+        "गोले को उसके व्यास वाले समतल से काटकर बना आधा भाग, जिसका आयतन (2/3)πr^3 है।"
+      ],
+      [
+        "आयतन",
+        "किसी ठोस द्वारा घेरा गया स्थान का माप, जिसे घन इकाइयों में व्यक्त किया जाता है।"
+      ],
+      [
+        "पृष्ठीय क्षेत्रफल",
+        "किसी ठोस के सभी बाह्य पृष्ठों के क्षेत्रफल का योग, जिसे वर्ग इकाइयों में व्यक्त किया जाता है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Surface Areas and Volumes — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Cuboid",
+        "A solid having six rectangular faces with three dimensions length, breadth and height, whose volume is lbh."
+      ],
+      [
+        "Cylinder",
+        "A solid with two equal circular bases formed by revolving a rectangle about one side, whose volume is πr^2h."
+      ],
+      [
+        "Cone",
+        "A solid with a circular base and one vertex formed by revolving a right triangle about one side, whose volume is (1/3)πr^2h."
+      ],
+      [
+        "Sphere",
+        "A solid bound by points at a fixed distance from a fixed centre, whose volume is (4/3)πr^3."
+      ],
+      [
+        "Hemisphere",
+        "Half of a sphere cut by a plane through its diameter, whose volume is (2/3)πr^3."
+      ],
+      [
+        "Volume",
+        "The measure of the space occupied by a solid, expressed in cubic units."
+      ],
+      [
+        "Surface area",
+        "The sum of the areas of all outer surfaces of a solid, expressed in square units."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "छह आयताकार फलकों वाला ठोस जिसकी लंबाई, चौड़ाई और ऊँचाई तीन विमाएँ होती हैं, जिसका आयतन lbh है।",
+    "दो समान वृत्ताकार आधारों वाला ठोस जो आयत को उसकी एक भुजा के परितः घुमाने से बनता है, जिसका आयतन πr^2h है।",
+    "वृत्ताकार आधार और एक शीर्ष वाला ठोस जो समकोण त्रिभुज को एक भुजा के परितः घुमाने से बनता है, जिसका आयतन (1/3)πr^2h है।",
+    "एक नियत बिंदु केंद्र से नियत दूरी पर स्थित बिंदुओं से घिरा ठोस, जिसका आयतन (4/3)πr^3 है।",
+    "गोले को उसके व्यास वाले समतल से काटकर बना आधा भाग, जिसका आयतन (2/3)πr^3 है।",
+    "किसी ठोस द्वारा घेरा गया स्थान का माप, जिसे घन इकाइयों में व्यक्त किया जाता है।",
+    "किसी ठोस के सभी बाह्य पृष्ठों के क्षेत्रफल का योग, जिसे वर्ग इकाइयों में व्यक्त किया जाता है।",
+    "शंकु की तिर्यक ऊँचाई l = √(r² + h²) होती है; r = 7 cm और h = 24 cm पर l = 25 cm।",
+    "गोले का आयतन (4/3)πr³ और पृष्ठ 4πr² होता है, जबकि अर्धगोले का संपूर्ण पृष्ठ 3πr² होता है।",
+    "ठोस को पिघलाकर दूसरे आकार में ढालने पर आयतन अपरिवर्तित रहता है और 1 m³ = 1000 लीटर होता है।"
+  ],
+  "importantFactsEn": [
+    "A solid having six rectangular faces with three dimensions length, breadth and height, whose volume is lbh.",
+    "A solid with two equal circular bases formed by revolving a rectangle about one side, whose volume is πr^2h.",
+    "A solid with a circular base and one vertex formed by revolving a right triangle about one side, whose volume is (1/3)πr^2h.",
+    "A solid bound by points at a fixed distance from a fixed centre, whose volume is (4/3)πr^3.",
+    "Half of a sphere cut by a plane through its diameter, whose volume is (2/3)πr^3.",
+    "The measure of the space occupied by a solid, expressed in cubic units.",
+    "The sum of the areas of all outer surfaces of a solid, expressed in square units.",
+    "The slant height of a cone is l = √(r² + h²); for r = 7 cm and h = 24 cm, l = 25 cm.",
+    "A sphere has volume (4/3)πr³ and surface 4πr², while a hemisphere has total surface 3πr².",
+    "Melting a solid and recasting it keeps the volume unchanged, and 1 m³ = 1000 litres."
+  ],
+  "mcqs": [
+    {
+      "id": "mathematics10-ch13-m1",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s3",
+      "topicCode": "13.2",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "त्रिज्या r वाले ठोस अर्धगोले का कुल पृष्ठीय क्षेत्रफल (TSA) क्या होता है?",
+      "question": "त्रिज्या r वाले ठोस अर्धगोले का कुल पृष्ठीय क्षेत्रफल (TSA) क्या होता है?",
+      "questionEn": "What is the total surface area (TSA) of a solid hemisphere of radius r?",
+      "options": [
+        "3πr²",
+        "2πr²",
+        "4πr²",
+        "πr²"
+      ],
+      "optionsEn": [
+        "3πr²",
+        "2πr²",
+        "4πr²",
+        "πr²"
+      ],
+      "ans": "3πr²",
+      "correctIndex": 0,
+      "exp": "अर्धगोले का वक्र पृष्ठ (2πr²) + समतल वृत्ताकार आधार (πr²) = 3πr²।",
+      "explanation": "अर्धगोले का वक्र पृष्ठ (2πr²) + समतल वृत्ताकार आधार (πr²) = 3πr²।",
+      "explanationEn": "Curved surface (2πr²) + flat circular base (πr²) = 3πr²."
+    },
+    {
+      "id": "mathematics10-ch13-m2",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s2",
+      "topicCode": "13.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "numerical",
+      "q": "समान आधार त्रिज्या और समान ऊँचाई वाले बेलन तथा शंकु के आयतनों का अनुपात होगा:",
+      "question": "समान आधार त्रिज्या और समान ऊँचाई वाले बेलन तथा शंकु के आयतनों का अनुपात होगा:",
+      "questionEn": "What is the ratio of the volumes of a cylinder and a cone having the same base radius and same height?",
+      "options": [
+        "1 : 3",
+        "3 : 1",
+        "2 : 3",
+        "3 : 2"
+      ],
+      "optionsEn": [
+        "1 : 3",
+        "3 : 1",
+        "2 : 3",
+        "3 : 2"
+      ],
+      "ans": "3 : 1",
+      "correctIndex": 1,
+      "exp": "V_बेलन / V_शंकु = (πr²h) / (⅓πr²h) = 3 : 1।",
+      "explanation": "V_बेलन / V_शंकु = (πr²h) / (⅓πr²h) = 3 : 1।",
+      "explanationEn": "V_cylinder / V_cone = (πr²h) / (⅓πr²h) = 3 : 1."
+    },
+    {
+      "id": "mathematics10-ch13-m3",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s1",
+      "topicCode": "13.1.3",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "numerical",
+      "q": "यदि एक घन की भुजा a = 4 cm हो, तो उसके विकर्ण की लंबाई क्या होगी?",
+      "question": "यदि एक घन की भुजा a = 4 cm हो, तो उसके विकर्ण की लंबाई क्या होगी?",
+      "questionEn": "If the edge of a cube is 4 cm, what is the length of its main diagonal?",
+      "options": [
+        "4√2 cm",
+        "8 cm",
+        "4√3 cm",
+        "12 cm"
+      ],
+      "optionsEn": [
+        "4√2 cm",
+        "8 cm",
+        "4√3 cm",
+        "12 cm"
+      ],
+      "ans": "4√3 cm",
+      "correctIndex": 2,
+      "exp": "घन का विकर्ण = a√3 = 4√3 cm।",
+      "explanation": "घन का विकर्ण = a√3 = 4√3 cm।",
+      "explanationEn": "Diagonal of a cube = a√3 = 4√3 cm."
+    },
+    {
+      "id": "mathematics10-ch13-m4",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s2",
+      "topicCode": "13.2",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "शंकु के छिन्नक (ऊँचाई h, त्रिज्याएँ r₁ और r₂) का आयतन सूत्र है:",
+      "question": "शंकु के छिन्नक (ऊँचाई h, त्रिज्याएँ r₁ और r₂) का आयतन सूत्र है:",
+      "questionEn": "The volume formula for a frustum of a cone of height h and radii r₁, r₂ is:",
+      "options": [
+        "πh(r₁² + r₂²)",
+        "½πh(r₁² + r₂² + r₁r₂)",
+        "⅓πh(r₁ + r₂)²",
+        "⅓πh(r₁² + r₂² + r₁r₂)"
+      ],
+      "optionsEn": [
+        "πh(r₁² + r₂²)",
+        "½πh(r₁² + r₂² + r₁r₂)",
+        "⅓πh(r₁ + r₂)²",
+        "⅓πh(r₁² + r₂² + r₁r₂)"
+      ],
+      "ans": "⅓πh(r₁² + r₂² + r₁r₂)",
+      "correctIndex": 3,
+      "exp": "छिन्नक का मानक आयतन = ⅓πh(r₁² + r₂² + r₁r₂)।",
+      "explanation": "छिन्नक का मानक आयतन = ⅓πh(r₁² + r₂² + r₁r₂)।",
+      "explanationEn": "Standard volume of a frustum = ⅓πh(r₁² + r₂² + r₁r₂)."
+    },
+    {
+      "id": "mathematics10-ch13-m5",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s3",
+      "topicCode": "13.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "दो घनों, जिनमें प्रत्येक का आयतन 64 cm³ है, को सटाकर रखने पर बने घनाभ का कुल पृष्ठीय क्षेत्रफल होगा:",
+      "question": "दो घनों, जिनमें प्रत्येक का आयतन 64 cm³ है, को सटाकर रखने पर बने घनाभ का कुल पृष्ठीय क्षेत्रफल होगा:",
+      "questionEn": "Two cubes each of volume 64 cm³ are joined end to end. The total surface area of the resulting cuboid is:",
+      "options": [
+        "160 cm²",
+        "192 cm²",
+        "128 cm²",
+        "144 cm²"
+      ],
+      "optionsEn": [
+        "160 cm²",
+        "192 cm²",
+        "128 cm²",
+        "144 cm²"
+      ],
+      "ans": "160 cm²",
+      "correctIndex": 0,
+      "exp": "भुजा a = 4 cm। घनाभ: 8 × 4 × 4 cm ⇒ TSA = 2(32 + 16 + 32) = 160 cm²।",
+      "explanation": "भुजा a = 4 cm। घनाभ: 8 × 4 × 4 cm ⇒ TSA = 2(32 + 16 + 32) = 160 cm²।",
+      "explanationEn": "Side a = 4 cm. Cuboid is 8×4×4 cm ⇒ TSA = 2(32 + 16 + 32) = 160 cm²."
+    },
+    {
+      "id": "mathematics10-ch13-m6",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s2",
+      "topicCode": "13.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "यदि किसी गोले की त्रिज्या दोगुनी कर दी जाए, तो उसका आयतन कितने गुना हो जाएगा?",
+      "question": "यदि किसी गोले की त्रिज्या दोगुनी कर दी जाए, तो उसका आयतन कितने गुना हो जाएगा?",
+      "questionEn": "If the radius of a sphere is doubled, its volume becomes how many times the original?",
+      "options": [
+        "4 गुना",
+        "8 गुना",
+        "2 गुना",
+        "6 गुना"
+      ],
+      "optionsEn": [
+        "4 times",
+        "8 times",
+        "2 times",
+        "6 times"
+      ],
+      "ans": "8 गुना",
+      "correctIndex": 1,
+      "exp": "V ∝ r³ ⇒ (2r)³ = 8r³, अतः आयतन 8 गुना हो जाएगा।",
+      "explanation": "V ∝ r³ ⇒ (2r)³ = 8r³, अतः आयतन 8 गुना हो जाएगा।",
+      "explanationEn": "Since V ∝ r³, doubling r multiplies volume by 2³ = 8."
+    },
+    {
+      "id": "mathematics10-ch13-m7",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s1",
+      "topicCode": "13.1.3",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "एक शंकु के आधार की त्रिज्या 3 cm और ऊँचाई 4 cm है। इसकी तिर्यक ऊँचाई (l) क्या होगी?",
+      "question": "एक शंकु के आधार की त्रिज्या 3 cm और ऊँचाई 4 cm है। इसकी तिर्यक ऊँचाई (l) क्या होगी?",
+      "questionEn": "The base radius of a cone is 3 cm and height is 4 cm. What is its slant height?",
+      "options": [
+        "7 cm",
+        "12 cm",
+        "5 cm",
+        "√7 cm"
+      ],
+      "optionsEn": [
+        "7 cm",
+        "12 cm",
+        "5 cm",
+        "√7 cm"
+      ],
+      "ans": "5 cm",
+      "correctIndex": 2,
+      "exp": "l = √(r² + h²) = √(3² + 4²) = √25 = 5 cm।",
+      "explanation": "l = √(r² + h²) = √(3² + 4²) = √25 = 5 cm।",
+      "explanationEn": "l = √(3² + 4²) = √25 = 5 cm."
+    },
+    {
+      "id": "mathematics10-ch13-m8",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t1",
+      "subTopicId": "mathematics10-13-t1-s1",
+      "topicCode": "13.1.4",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "जब किसी धातु के ठोस को पिघलाकर दूसरे आकार में ढाला जाता है, तो कौन-सी राशि अपरिवर्तित रहती है?",
+      "question": "जब किसी धातु के ठोस को पिघलाकर दूसरे आकार में ढाला जाता है, तो कौन-सी राशि अपरिवर्तित रहती है?",
+      "questionEn": "When a metallic solid is melted and recast into another shape, which quantity remains unchanged?",
+      "options": [
+        "पृष्ठीय क्षेत्रफल",
+        "ऊँचाई",
+        "परिमाप",
+        "आयतन"
+      ],
+      "optionsEn": [
+        "Surface area",
+        "Height",
+        "Perimeter",
+        "Volume"
+      ],
+      "ans": "आयतन",
+      "correctIndex": 3,
+      "exp": "पिघलाकर ढालने पर पदार्थ की मात्रा (आयतन) सदैव संरक्षित रहती है।",
+      "explanation": "पिघलाकर ढालने पर पदार्थ की मात्रा (आयतन) सदैव संरक्षित रहती है।",
+      "explanationEn": "Volume is always conserved when a solid is melted and recast."
+    },
+    {
+      "id": "mathematics10-ch13-m9",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s2",
+      "topicCode": "13.2",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "3 cm त्रिज्या वाले गोले का आयतन π के पद में कितना होगा?",
+      "question": "3 cm त्रिज्या वाले गोले का आयतन π के पद में कितना होगा?",
+      "questionEn": "Find the volume of a sphere of radius 3 cm in terms of π.",
+      "options": [
+        "36π cm³",
+        "27π cm³",
+        "18π cm³",
+        "12π cm³"
+      ],
+      "optionsEn": [
+        "36π cm³",
+        "27π cm³",
+        "18π cm³",
+        "12π cm³"
+      ],
+      "ans": "36π cm³",
+      "correctIndex": 0,
+      "exp": "V = (4/3)πr³ = (4/3)π(27) = 36π cm³।",
+      "explanation": "V = (4/3)πr³ = (4/3)π(27) = 36π cm³।",
+      "explanationEn": "V = (4/3)π(3³) = 36π cm³."
+    },
+    {
+      "id": "mathematics10-ch13-m10",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s3",
+      "topicCode": "13.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): एक बेलन और उसके दोनों सिरों पर चिपके दो अर्धगोलों (कैप्सूल) का पृष्ठीय क्षेत्रफल = 2πrh + 4πr² होता है।\nकारण (R): संयोजित ठोस का पृष्ठीय क्षेत्रफल निकालते समय उभयनिष्ठ चिपके वृत्ताकार आधारों को नहीं जोड़ा जाता।",
+      "question": "अभिकथन (A): एक बेलन और उसके दोनों सिरों पर चिपके दो अर्धगोलों (कैप्सूल) का पृष्ठीय क्षेत्रफल = 2πrh + 4πr² होता है।\nकारण (R): संयोजित ठोस का पृष्ठीय क्षेत्रफल निकालते समय उभयनिष्ठ चिपके वृत्ताकार आधारों को नहीं जोड़ा जाता।",
+      "questionEn": "Assertion (A): The surface area of a capsule (cylinder with two hemispherical ends) is 2πrh + 4πr².\nReason (R): While finding the surface area of combined solids, the hidden circular bases joined together are excluded.",
+      "options": [
+        "A और R दोनों सत्य हैं, पर R सही व्याख्या नहीं है",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, but R is not the correct explanation",
+        "Both A and R are true and R is the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "ans": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+      "correctIndex": 1,
+      "exp": "केवल बाहरी दृश्य वक्र पृष्ठ (बेलन 2πrh + दो अर्धगोले 2×2πr²) जोड़े जाते हैं।",
+      "explanation": "केवल बाहरी दृश्य वक्र पृष्ठ (बेलन 2πrh + दो अर्धगोले 2×2πr²) जोड़े जाते हैं।",
+      "explanationEn": "Only exposed curved surfaces (cylinder 2πrh + two hemispheres 4πr²) contribute to total exterior surface area."
+    },
+    {
+      "id": "mathematics10-ch13-m11",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s1",
+      "topicCode": "13.2.3",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "case-based",
+      "q": "केस आधारित: एक बेलनाकार पानी की टंकी की त्रिज्या 7 m और ऊँचाई 1 m है। इसमें कितने लीटर पानी आ सकता है? (1 m³ = 1000 L, π = 22/7)",
+      "question": "केस आधारित: एक बेलनाकार पानी की टंकी की त्रिज्या 7 m और ऊँचाई 1 m है। इसमें कितने लीटर पानी आ सकता है? (1 m³ = 1000 L, π = 22/7)",
+      "questionEn": "Case-based: A cylindrical water tank has radius 7 m and height 1 m. How many litres of water can it hold? (1 m³ = 1000 L, π = 22/7)",
+      "options": [
+        "15,400 L",
+        "44,000 L",
+        "1,54,000 L",
+        "77,000 L"
+      ],
+      "optionsEn": [
+        "15,400 L",
+        "44,000 L",
+        "154,000 L",
+        "77,000 L"
+      ],
+      "ans": "1,54,000 L",
+      "correctIndex": 2,
+      "exp": "V = (22/7)×7×7×1 = 154 m³ = 154 × 1000 = 1,54,000 L।",
+      "explanation": "V = (22/7)×7×7×1 = 154 m³ = 154 × 1000 = 1,54,000 L।",
+      "explanationEn": "V = (22/7)×49×1 = 154 m³ = 154,000 litres."
+    },
+    {
+      "id": "mathematics10-ch13-m12",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s3",
+      "topicCode": "13.2",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "numerical",
+      "q": "यदि दो गोलों के आयतनों का अनुपात 64 : 27 हो, तो उनके पृष्ठीय क्षेत्रफलों का अनुपात होगा:",
+      "question": "यदि दो गोलों के आयतनों का अनुपात 64 : 27 हो, तो उनके पृष्ठीय क्षेत्रफलों का अनुपात होगा:",
+      "questionEn": "If the volumes of two spheres are in the ratio 64 : 27, what is the ratio of their surface areas?",
+      "options": [
+        "4 : 3",
+        "64 : 27",
+        "8 : 3",
+        "16 : 9"
+      ],
+      "optionsEn": [
+        "4 : 3",
+        "64 : 27",
+        "8 : 3",
+        "16 : 9"
+      ],
+      "ans": "16 : 9",
+      "correctIndex": 3,
+      "exp": "r₁ : r₂ = ∛64 : ∛27 = 4 : 3 ⇒ पृष्ठीय क्षेत्रफल अनुपात = r₁² : r₂² = 16 : 9।",
+      "explanation": "r₁ : r₂ = ∛64 : ∛27 = 4 : 3 ⇒ पृष्ठीय क्षेत्रफल अनुपात = r₁² : r₂² = 16 : 9।",
+      "explanationEn": "r₁ : r₂ = ∛64 : ∛27 = 4 : 3 ⇒ surface area ratio = 4² : 3² = 16 : 9."
+    },
+    {
+      "id": "mathematics10-ch13-m13",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s3",
+      "topicCode": "13.2",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "यदि एक घन का कुल पृष्ठीय क्षेत्रफल 96 cm² है, तो उसका आयतन क्या होगा?",
+      "question": "यदि एक घन का कुल पृष्ठीय क्षेत्रफल 96 cm² है, तो उसका आयतन क्या होगा?",
+      "questionEn": "If the total surface area of a cube is 96 cm², find its volume.",
+      "options": [
+        "64 cm³",
+        "16 cm³",
+        "36 cm³",
+        "216 cm³"
+      ],
+      "optionsEn": [
+        "64 cm³",
+        "16 cm³",
+        "36 cm³",
+        "216 cm³"
+      ],
+      "ans": "64 cm³",
+      "correctIndex": 0,
+      "exp": "6a² = 96 ⇒ a² = 16 ⇒ a = 4 cm ⇒ V = 4³ = 64 cm³।",
+      "explanation": "6a² = 96 ⇒ a² = 16 ⇒ a = 4 cm ⇒ V = 4³ = 64 cm³।",
+      "explanationEn": "6a² = 96 ⇒ a = 4 cm ⇒ V = 4³ = 64 cm³."
+    },
+    {
+      "id": "mathematics10-ch13-m14",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s2",
+      "topicCode": "13.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "एक अर्धगोले, बेलन और शंकु की त्रिज्या और ऊँचाई समान हैं। उनके आयतनों का अनुपात होगा:",
+      "question": "एक अर्धगोले, बेलन और शंकु की त्रिज्या और ऊँचाई समान हैं। उनके आयतनों का अनुपात होगा:",
+      "questionEn": "A cylinder, a hemisphere and a cone have equal base radius and equal height. Their volumes are in the ratio:",
+      "options": [
+        "1 : 2 : 3",
+        "3 : 2 : 1",
+        "3 : 1 : 2",
+        "2 : 3 : 1"
+      ],
+      "optionsEn": [
+        "1 : 2 : 3",
+        "3 : 2 : 1",
+        "3 : 1 : 2",
+        "2 : 3 : 1"
+      ],
+      "ans": "3 : 2 : 1",
+      "correctIndex": 1,
+      "exp": "h = r रखने पर बेलन = πr³, अर्धगोला = (2/3)πr³, शंकु = (1/3)πr³ ⇒ अनुपात = 3 : 2 : 1।",
+      "explanation": "h = r रखने पर बेलन = πr³, अर्धगोला = (2/3)πr³, शंकु = (1/3)πr³ ⇒ अनुपात = 3 : 2 : 1।",
+      "explanationEn": "Setting h = r gives πr³ : (2/3)πr³ : (1/3)πr³ = 3 : 2 : 1."
+    },
+    {
+      "id": "mathematics10-ch13-m15",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s3",
+      "topicCode": "13.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "7 cm त्रिज्या और 10 cm ऊँचाई वाले बेलन का वक्र पृष्ठीय क्षेत्रफल होगा (π = 22/7):",
+      "question": "7 cm त्रिज्या और 10 cm ऊँचाई वाले बेलन का वक्र पृष्ठीय क्षेत्रफल होगा (π = 22/7):",
+      "questionEn": "Find the curved surface area of a cylinder of radius 7 cm and height 10 cm (π = 22/7).",
+      "options": [
+        "220 cm²",
+        "154 cm²",
+        "440 cm²",
+        "748 cm²"
+      ],
+      "optionsEn": [
+        "220 cm²",
+        "154 cm²",
+        "440 cm²",
+        "748 cm²"
+      ],
+      "ans": "440 cm²",
+      "correctIndex": 2,
+      "exp": "CSA = 2πrh = 2 × (22/7) × 7 × 10 = 440 cm²।",
+      "explanation": "CSA = 2πrh = 2 × (22/7) × 7 × 10 = 440 cm²।",
+      "explanationEn": "CSA = 2πrh = 2 × (22/7) × 7 × 10 = 440 cm²."
+    },
+    {
+      "id": "mathematics10-ch13-m16",
+      "chapterId": 13,
+      "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+      "chapterTitleEn": "Surface Areas and Volumes",
+      "topicId": "mathematics10-13-t2",
+      "subTopicId": "mathematics10-13-t2-s1",
+      "topicCode": "13.2.4",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "3 cm, 4 cm और 5 cm त्रिज्या वाले तीन छोटे गोलों को पिघलाकर एक बड़ा गोला बनाया गया। बड़े गोले की त्रिज्या होगी:",
+      "question": "3 cm, 4 cm और 5 cm त्रिज्या वाले तीन छोटे गोलों को पिघलाकर एक बड़ा गोला बनाया गया। बड़े गोले की त्रिज्या होगी:",
+      "questionEn": "Three small metallic spheres of radii 3 cm, 4 cm and 5 cm are melted to form a single large sphere. Find its radius.",
+      "options": [
+        "12 cm",
+        "9 cm",
+        "8 cm",
+        "6 cm"
+      ],
+      "optionsEn": [
+        "12 cm",
+        "9 cm",
+        "8 cm",
+        "6 cm"
+      ],
+      "ans": "6 cm",
+      "correctIndex": 3,
+      "exp": "R³ = 3³ + 4³ + 5³ = 27 + 64 + 125 = 216 ⇒ R = ∛216 = 6 cm।",
+      "explanation": "R³ = 3³ + 4³ + 5³ = 27 + 64 + 125 = 216 ⇒ R = ∛216 = 6 cm।",
+      "explanationEn": "R³ = 27 + 64 + 125 = 216 ⇒ R = ∛216 = 6 cm."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "mathematics10-ch13-sq1",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "दो घनों, जिनमें से प्रत्येक का आयतन 64 cm³ है, के संलग्न फलकों को मिलाकर एक घनाभ बनाया जाता है। घनाभ का पृष्ठीय क्षेत्रफल ज्ञात कीजिए।",
+      "questionEn": "Two cubes each of volume 64 cm³ are joined end to end. Find the surface area of the resulting cuboid.",
+      "answerPoints": [
+        "घन का आयतन a³ = 64 ⇒ a = 4 cm।",
+        "घनाभ की विमाएँ: l = 8 cm, b = 4 cm, h = 4 cm।",
+        "TSA = 2(lb + bh + hl) = 2(32 + 16 + 32) = 160 cm²।"
+      ],
+      "answerPointsEn": [
+        "Cube side a³ = 64 ⇒ a = 4 cm.",
+        "Cuboid dimensions: l = 8 cm, b = 4 cm, h = 4 cm.",
+        "TSA = 2(lb + bh + hl) = 2(32 + 16 + 32) = 160 cm²."
+      ],
+      "topicId": "mathematics10-13-t2",
+      "topicCode": "13.2",
+      "subTopicId": "mathematics10-13-t2-s3"
+    },
+    {
+      "id": "mathematics10-ch13-sq2",
+      "year": "Practice",
+      "marks": 2,
+      "question": "6 cm त्रिज्या वाले एक ठोस अर्धगोले का आयतन एवं कुल पृष्ठीय क्षेत्रफल π के पद में ज्ञात कीजिए।",
+      "questionEn": "Find the volume and total surface area of a solid hemisphere of radius 6 cm in terms of π.",
+      "answerPoints": [
+        "आयतन V = (2/3)πr³ = (2/3)π × 216 = 144π cm³।",
+        "कुल पृष्ठीय क्षेत्रफल TSA = 3πr² = 3π × 36 = 108π cm²।"
+      ],
+      "answerPointsEn": [
+        "Volume V = (2/3)πr³ = (2/3)π × 216 = 144π cm³.",
+        "TSA = 3πr² = 3π × 36 = 108π cm²."
+      ],
+      "topicId": "mathematics10-13-t2",
+      "topicCode": "13.2",
+      "subTopicId": "mathematics10-13-t2-s3"
+    },
+    {
+      "id": "mathematics10-ch13-sq3",
+      "year": "Practice",
+      "marks": 2,
+      "question": "क्रमशः 6 cm, 8 cm और 10 cm त्रिज्याओं वाले धातु के तीन ठोस गोलों को पिघलाकर एक बड़ा गोला बनाया जाता है। बड़े गोले की त्रिज्या ज्ञात कीजिए।",
+      "questionEn": "Metallic spheres of radii 6 cm, 8 cm and 10 cm are melted to form a single solid sphere. Find the radius of the resulting sphere.",
+      "answerPoints": [
+        "आयतन संरक्षण: (4/3)πR³ = (4/3)π(6³ + 8³ + 10³)।",
+        "R³ = 216 + 512 + 1000 = 1728 ⇒ R = ∛1728 = 12 cm।"
+      ],
+      "answerPointsEn": [
+        "Volume conservation: R³ = 6³ + 8³ + 10³.",
+        "R³ = 216 + 512 + 1000 = 1728 ⇒ R = 12 cm."
+      ]
+    },
+    {
+      "id": "mathematics10-ch13-sq4",
+      "year": "Practice",
+      "marks": 2,
+      "question": "एक शंकु के छिन्नक की तिर्यक ऊँचाई 4 cm है तथा इसके वृत्तीय सिरों की परिधियाँ 18 cm और 6 cm हैं। छिन्नक का वक्र पृष्ठीय क्षेत्रफल ज्ञात कीजिए।",
+      "questionEn": "The slant height of a frustum of a cone is 4 cm and the perimeters of its circular ends are 18 cm and 6 cm. Find its curved surface area.",
+      "answerPoints": [
+        "2πr₁ = 18 ⇒ πr₁ = 9; 2πr₂ = 6 ⇒ πr₂ = 3।",
+        "वक्र पृष्ठीय क्षेत्रफल = π(r₁ + r₂)l = (9 + 3) × 4 = 48 cm²।"
+      ],
+      "answerPointsEn": [
+        "2πr₁ = 18 ⇒ πr₁ = 9; 2πr₂ = 6 ⇒ πr₂ = 3.",
+        "CSA = π(r₁ + r₂)l = (9 + 3) × 4 = 48 cm²."
+      ],
+      "topicId": "mathematics10-13-t2",
+      "topicCode": "13.2",
+      "subTopicId": "mathematics10-13-t2-s3"
+    },
+    {
+      "id": "mathematics10-ch13-sq5",
+      "year": "Practice",
+      "marks": 2,
+      "question": "समान आधार और ऊँचाई के बेलन और शंकु के आयतनों में क्या संबंध होता है? सूत्र सहित लिखिए।",
+      "questionEn": "State the relationship between the volumes of a cylinder and a cone of the same base radius and height.",
+      "answerPoints": [
+        "बेलन का आयतन = πr²h और शंकु का आयतन = ⅓πr²h।",
+        "अतः बेलन का आयतन शंकु के आयतन का 3 गुना होता है (अनुपात 3 : 1)।"
+      ],
+      "answerPointsEn": [
+        "Cylinder volume = πr²h and cone volume = ⅓πr²h.",
+        "Thus cylinder volume is 3 times the cone volume (ratio 3 : 1)."
+      ],
+      "topicId": "mathematics10-13-t2",
+      "topicCode": "13.2",
+      "subTopicId": "mathematics10-13-t2-s2"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "mathematics10-ch13-lq1",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "एक खिलौना त्रिज्या 3.5 cm वाले एक शंकु के आकार का है जो उसी त्रिज्या वाले एक अर्धगोले पर अध्यारोपित है। खिलौने की कुल ऊँचाई 15.5 cm है। इस खिलौने का संपूर्ण पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (5 अंक)",
+      "questionEn": "A toy is in the form of a cone of radius 3.5 cm mounted on a hemisphere of the same radius. The total height of the toy is 15.5 cm. Find its total surface area. (5 marks)",
+      "answerPoints": [
+        "[1 अंक] दिया है: r = 3.5 cm, कुल ऊँचाई = 15.5 cm।",
+        "[1 अंक] शंकु की ऊँचाई h = 15.5 − 3.5 = 12 cm।",
+        "[1 अंक] तिर्यक ऊँचाई l = √(r² + h²) = √(3.5² + 12²) = √156.25 = 12.5 cm।",
+        "[1 अंक] संपूर्ण पृष्ठीय क्षेत्रफल = शंकु का CSA + अर्धगोले का CSA = πrl + 2πr² = πr(l + 2r)।",
+        "[1 अंक] गणना: (22/7) × 3.5 × (12.5 + 7) = 11 × 19.5 = 214.5 cm²।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Given: r = 3.5 cm, total height = 15.5 cm.",
+        "[1 mark] Height of cone h = 15.5 − 3.5 = 12 cm.",
+        "[1 mark] Slant height l = √(3.5² + 12²) = √156.25 = 12.5 cm.",
+        "[1 mark] TSA = CSA(cone) + CSA(hemisphere) = πrl + 2πr² = πr(l + 2r).",
+        "[1 mark] Calculation: (22/7) × 3.5 × 19.5 = 11 × 19.5 = 214.5 cm²."
+      ],
+      "topicId": "mathematics10-13-t2",
+      "topicCode": "13.2",
+      "subTopicId": "mathematics10-13-t2-s3"
+    },
+    {
+      "id": "mathematics10-ch13-lq2",
+      "year": "Practice",
+      "marks": 5,
+      "question": "त्रिज्या 4.2 cm वाले धातु के एक गोले को पिघलाकर त्रिज्या 6 cm वाले एक बेलन के रूप में ढाला जाता है। बेलन की ऊँचाई ज्ञात कीजिए। (5 अंक)",
+      "questionEn": "A metallic sphere of radius 4.2 cm is melted and recast into the shape of a cylinder of radius 6 cm. Find the height of the cylinder. (5 marks)",
+      "answerPoints": [
+        "[1 अंक] दिया है: गोले की त्रिज्या r = 4.2 cm, बेलन की त्रिज्या R = 6 cm।",
+        "[1 अंक] आयतन संरक्षण सिद्धांत: बेलन का आयतन = गोले का आयतन।",
+        "[1 अंक] समीकरण: πR²h = (4/3)πr³ ⇒ R²h = (4/3)r³।",
+        "[1 अंक] मान रखने पर: 36h = (4/3) × (4.2)³ = (4/3) × 74.088 = 98.784।",
+        "[1 अंक] अतः बेलन की ऊँचाई h = 98.784 / 36 = 2.744 cm।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Given: sphere radius r = 4.2 cm, cylinder radius R = 6 cm.",
+        "[1 mark] Volume conservation: Volume(cylinder) = Volume(sphere).",
+        "[1 mark] Equation: πR²h = (4/3)πr³ ⇒ R²h = (4/3)r³.",
+        "[1 mark] Substitute: 36h = (4/3) × 74.088 = 98.784.",
+        "[1 mark] Cylinder height h = 98.784 / 36 = 2.744 cm."
+      ]
+    },
+    {
+      "id": "mathematics10-ch13-lq3",
+      "year": "Practice",
+      "marks": 5,
+      "question": "कोई बर्तन एक खोखले अर्धगोले के आकार का है जिसके ऊपर एक खोखला बेलन अध्यारोपित है। अर्धगोले का व्यास 14 cm है और बर्तन की कुल ऊँचाई 13 cm है। इस बर्तन का आंतरिक पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (5 अंक)",
+      "questionEn": "A vessel is in the form of a hollow hemisphere mounted by a hollow cylinder. The diameter of the hemisphere is 14 cm and the total height of the vessel is 13 cm. Find the inner surface area of the vessel. (5 marks)",
+      "answerPoints": [
+        "[1 अंक] व्यास = 14 cm ⇒ त्रिज्या r = 7 cm।",
+        "[1 अंक] बेलनाकार भाग की ऊँचाई h = 13 − 7 = 6 cm।",
+        "[1 अंक] आंतरिक पृष्ठीय क्षेत्रफल = बेलन का CSA + अर्धगोले का CSA = 2πrh + 2πr² = 2πr(h + r)।",
+        "[1 अंक] मान रखने पर: 2 × (22/7) × 7 × (6 + 7)।",
+        "[1 अंक] गणना: 44 × 13 = 572 cm²।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Diameter = 14 cm ⇒ radius r = 7 cm.",
+        "[1 mark] Height of cylindrical part h = 13 − 7 = 6 cm.",
+        "[1 mark] Inner surface area = 2πrh + 2πr² = 2πr(h + r).",
+        "[1 mark] Substituting values: 2 × (22/7) × 7 × (6 + 7).",
+        "[1 mark] Result: 44 × 13 = 572 cm²."
+      ],
+      "topicId": "mathematics10-13-t2",
+      "topicCode": "13.2",
+      "subTopicId": "mathematics10-13-t2-s3"
+    }
+  ],
+  "fullNotesHtml": "<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>अध्याय 13: पृष्ठीय क्षेत्रफल एवं आयतन (Surface Areas and Volumes)</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB बोर्ड भार (Expected 2027):</strong> कुल <strong>5 अंक</strong> (2–3 वस्तुनिष्ठ MCQ + 1 लघु/दीर्घ उत्तरीय ठोस रूपांतरण या संयोजन प्रश्न)। ठोसों के पिघलाने (आयतन संरक्षण), तंबू/खिलौने का बाहरी पृष्ठ क्षेत्रफल, और शंकु के छिन्नक (बाल्टी) के सूत्र सबसे अधिक पूछे जाते हैं।\n</div>\n\n<h3>13.1 सभी 3D ठोसों के मानक सूत्र (Complete Formula Sheet)</h3>\n<p>इस अध्याय में सफलता की पहली शर्त सही <strong>CSA (वक्र पृष्ठीय क्षेत्रफल)</strong>, <strong>TSA (कुल पृष्ठीय क्षेत्रफल)</strong> और <strong>V (आयतन)</strong> सूत्र का चुनाव है।</p>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(37,99,235,0.04);\">\n<svg viewBox=\"0 0 560 250\" role=\"img\" aria-label=\"बेलन, शंकु, गोला और शंकु के छिन्नक का आरेख\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <text x=\"22\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">प्रमुख 3D ठोस: पृष्ठीय क्षेत्रफल एवं आयतन के मानक आरेख</text>\n  <!-- Cylinder -->\n  <ellipse cx=\"82\" cy=\"72\" rx=\"34\" ry=\"11\" fill=\"rgba(37,99,235,0.18)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <path d=\"M48,72 L48,162 A34,11 0 0,0 116,162 L116,72\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <line x1=\"82\" y1=\"72\" x2=\"116\" y2=\"72\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <line x1=\"82\" y1=\"72\" x2=\"82\" y2=\"162\" stroke=\"#059669\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <text x=\"95\" y=\"67\" font-size=\"11\" fill=\"#dc2626\">r</text>\n  <text x=\"86\" y=\"122\" font-size=\"11\" fill=\"#059669\">h</text>\n  <text x=\"58\" y=\"196\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">बेलन</text>\n  <text x=\"48\" y=\"213\" font-size=\"11\" fill=\"currentColor\">V = πr²h</text>\n  <text x=\"38\" y=\"229\" font-size=\"11\" fill=\"currentColor\">CSA = 2πrh</text>\n  <!-- Cone -->\n  <line x1=\"215\" y1=\"58\" x2=\"177\" y2=\"162\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <line x1=\"215\" y1=\"58\" x2=\"253\" y2=\"162\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <ellipse cx=\"215\" cy=\"162\" rx=\"38\" ry=\"11\" fill=\"rgba(5,150,105,0.14)\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <line x1=\"215\" y1=\"58\" x2=\"215\" y2=\"162\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <text x=\"242\" y=\"114\" font-size=\"11\" font-weight=\"600\" fill=\"#059669\">l</text>\n  <text x=\"219\" y=\"122\" font-size=\"11\" fill=\"#dc2626\">h</text>\n  <text x=\"197\" y=\"196\" font-size=\"12\" font-weight=\"700\" fill=\"#059669\">शंकु</text>\n  <text x=\"180\" y=\"213\" font-size=\"11\" fill=\"currentColor\">V = ⅓πr²h</text>\n  <text x=\"176\" y=\"229\" font-size=\"11\" fill=\"currentColor\">l = √(r²+h²)</text>\n  <!-- Sphere -->\n  <circle cx=\"348\" cy=\"118\" r=\"46\" fill=\"rgba(217,119,6,0.13)\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <ellipse cx=\"348\" cy=\"118\" rx=\"46\" ry=\"13\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <line x1=\"348\" y1=\"118\" x2=\"394\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <text x=\"368\" y=\"112\" font-size=\"11\" fill=\"#dc2626\">r</text>\n  <text x=\"330\" y=\"196\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">गोला</text>\n  <text x=\"312\" y=\"213\" font-size=\"11\" fill=\"currentColor\">V = (4/3)πr³</text>\n  <text x=\"312\" y=\"229\" font-size=\"11\" fill=\"currentColor\">TSA = 4πr²</text>\n  <!-- Frustum -->\n  <ellipse cx=\"480\" cy=\"76\" rx=\"26\" ry=\"8\" fill=\"rgba(124,58,237,0.16)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <path d=\"M454,76 L438,162 A42,11 0 0,0 522,162 L506,76\" fill=\"rgba(124,58,237,0.08)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <text x=\"473\" y=\"70\" font-size=\"11\" fill=\"#dc2626\">r₂</text>\n  <text x=\"473\" y=\"166\" font-size=\"11\" fill=\"#dc2626\">r₁</text>\n  <text x=\"456\" y=\"196\" font-size=\"12\" font-weight=\"700\" fill=\"#7c3aed\">छिन्नक</text>\n  <text x=\"430\" y=\"213\" font-size=\"10.5\" fill=\"currentColor\">⅓πh(r₁²+r₂²+r₁r₂)</text>\n  <text x=\"436\" y=\"229\" font-size=\"10.5\" fill=\"currentColor\">CSA = π(r₁+r₂)l</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">चित्र 13.1: बेलन, शंकु, गोला एवं शंकु के छिन्नक के मुख्य सूत्र (संयोजन में केवल बाहरी पृष्ठ जुड़ता है)।</figcaption>\n</figure>\n\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\">ठोस (Solid)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\">वक्र पृष्ठ (CSA)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\">कुल पृष्ठ (TSA)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\">आयतन (Volume)</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>घनाभ (Cuboid)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2h(l + b)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2(lb + bh + hl)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>l × b × h</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>घन (Cube)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>4a²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>6a²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>a³</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>बेलन (Cylinder)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2πrh</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2πr(r + h)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>πr²h</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>शंकु (Cone)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>πrl</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>πr(l + r)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>⅓πr²h</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>गोला (Sphere)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>4πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>4πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>(4/3)πr³</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>अर्धगोला (Hemisphere)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>3πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>(2/3)πr³</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>शंकु का छिन्नक (Frustum)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>π(r₁ + r₂)l</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>π(r₁+r₂)l + πr₁² + πr₂²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>⅓πh(r₁² + r₂² + r₁r₂)</code></td>\n    </tr>\n  </tbody>\n</table>\n\n<p><strong>तिर्यक ऊँचाई (Slant Height) एवं विकर्ण सूत्र:</strong></p>\n<ul>\n  <li>शंकु में: <code>l = √(r² + h²)</code> | छिन्नक में: <code>l = √[h² + (r₁ − r₂)²]</code>।</li>\n  <li>घन का विकर्ण: <code>d = a√3</code> | घनाभ का विकर्ण: <code>d = √(l² + b² + h²)</code>।</li>\n  <li><strong>समान आधार व ऊँचाई का संबंध:</strong> बेलन : अर्धगोला : शंकु के आयतनों का अनुपात = <strong><code>3 : 2 : 1</code></strong>।</li>\n</ul>\n\n<h3>13.2 ठोसों का संयोजन और रूपांतरण नियम</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(5,150,105,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">स्थिति</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">क्या संरक्षित/जुड़ता है?</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">मुख्य उदाहरण</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">दो ठोसों को जोड़ना (पृष्ठीय क्षेत्रफल)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">केवल <strong>बाहरी दृश्य CSA</strong> जोड़ें (चिपका आधार नहीं)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">दवा का कैप्सूल = बेलन CSA + 2 × अर्धगोला CSA</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">दो ठोसों को जोड़ना (आयतन)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">कुल आयतन = <code>V₁ + V₂</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">अर्धगोले पर खड़ा शंकु (खिलौना)</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">एक ठोस पिघलाकर दूसरा बनाना</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>आयतन सदैव बराबर</strong> (<code>V₁ = n × V₂</code>)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">गोला पिघलाकर बेलनाकार तार या शंकु बनाना</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>13.3 चरणबद्ध हल किए गए संख्यात्मक उदाहरण (Worked Examples)</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 1 (दो घनों को जोड़ने पर बना घनाभ):</strong> 2 घनों, जिनमें से प्रत्येक का आयतन 64 cm³ है, के संलग्न फलकों को मिलाकर एक ठोस बनाया जाता है। इससे प्राप्त घनाभ का पृष्ठीय क्षेत्रफल ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> घन का आयतन <code>a³ = 64 ⇒ a = 4 cm</code>।</p>\n<p>दो घनों को जोड़ने से बने घनाभ की विमाएँ: <code>l = 4 + 4 = 8 cm</code>, <code>b = 4 cm</code>, <code>h = 4 cm</code>।</p>\n<p>कुल पृष्ठीय क्षेत्रफल = <code>2(lb + bh + hl) = 2(8×4 + 4×4 + 4×8) = 2(32 + 16 + 32) = 2 × 80 = 160 cm²</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 2 (गोले को पिघलाकर बेलन बनाना):</strong> त्रिज्या 4.2 cm वाले धातु के एक गोले को पिघलाकर त्रिज्या 6 cm वाले एक बेलन के रूप में ढाला जाता है। बेलन की ऊँचाई ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> रूपांतरण में आयतन समान रहता है: <code>बेलन का आयतन = गोले का आयतन</code>।</p>\n<p><code>π R² h = (4/3) π r³</code> ⇒ <code>6² × h = (4/3) × (4.2)³</code> (दोनों ओर से <code>π</code> कट गया)।</p>\n<p><code>36h = (4/3) × 74.088 = 98.784</code> ⇒ <code>h = 98.784 / 36 = 2.744 cm</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 3 (शंकु और अर्धगोले से बना खिलौना):</strong> एक खिलौने की त्रिज्या 3.5 cm है जो उसी त्रिज्या के एक अर्धगोले पर अध्यारोपित शंकु के रूप में है। खिलौने की कुल ऊँचाई 15.5 cm है। इसका कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> शंकु की ऊँचाई <code>h = 15.5 − 3.5 = 12 cm</code>। तिर्यक ऊँचाई <code>l = √(3.5² + 12²) = √(12.25 + 144) = √156.25 = 12.5 cm</code>।</p>\n<p>कुल पृष्ठ = शंकु का CSA + अर्धगोले का CSA = <code>πrl + 2πr² = πr(l + 2r)</code>।</p>\n<p>मान रखने पर: <code>(22/7) × 3.5 × (12.5 + 7) = 11 × 19.5 = 214.5 cm²</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 4 (अर्धगोले से ठोस का आयतन):</strong> 6 cm त्रिज्या वाले एक अर्धगोले का आयतन और कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए (<code>π</code> के पद में)।</p>\n<p><strong>हल:</strong> आयतन <code>V = (2/3)πr³ = (2/3)π × 216 = 144π cm³</code>।</p>\n<p>कुल पृष्ठीय क्षेत्रफल <code>TSA = 3πr² = 3π × 36 = 108π cm²</code> (वक्र पृष्ठ <code>2πr² = 72π cm²</code>)।</p>\n</div>\n\n<h3>13.4 सामान्य गलतियाँ और परीक्षा सावधानियाँ (Common Traps)</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>अर्धगोले का CSA (2πr²) vs TSA (3πr²):</strong> यदि अर्धगोला किसी खिलौने में जुड़ा हो तो केवल <code>2πr²</code> जोड़ें; यदि स्वतंत्र ठोस अर्धगोला हो तो <code>3πr²</code>।</li>\n  <li><strong>संयोजन में TSA जोड़ देने की गलती:</strong> कभी भी दो ठोसों के TSA सीधे न जोड़ें — चिपका हुआ उभयनिष्ठ आधार बाहर से नहीं दिखता।</li>\n  <li><strong>शंकु की ऊँचाई h और तिर्यक ऊँचाई l का भ्रम:</strong> आयतन में हमेशा ऊर्ध्वाधर ऊँचाई <code>h</code> और वक्र पृष्ठ (<code>πrl</code>) में तिर्यक ऊँचाई <code>l</code> रखें।</li>\n  <li><strong>पिघलाने के सवाल में π का मान पहले रखना:</strong> दोनों ओर <code>π</code> हो तो उसे पहले काट दें; इससे गणना बहुत सरल हो जाती है।</li>\n  <li><strong>वर्ग और घन इकाई:</strong> क्षेत्रफल में <code>cm²/m²</code> और आयतन में <code>cm³/m³</code> लिखें। धारिता में <code>1000 cm³ = 1 लीटर</code>।</li>\n</ul>\n</div>\n\n<h3>13.5 Expected 2027 बोर्ड रणनीति</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>अपेक्षित प्रश्न पैटर्न (कुल ~5 अंक):</strong></p>\n<ul>\n  <li><strong>2–3 MCQ (1 अंक प्रत्येक):</strong> सीधे सूत्र, गोला/बेलन/शंकु आयतन अनुपात, अर्धगोले का TSA (<code>3πr²</code>), घन का विकर्ण <code>a√3</code>।</li>\n  <li><strong>1 लघु (2 अंक) या दीर्घ (5 अंक):</strong> दो घनों से बना घनाभ, गोला पिघलाकर तार/शंकु, शंकु-अर्धगोला खिलौना, या बाल्टी (छिन्नक) की धारिता।</li>\n</ul>\n</div>\n</section>",
+  "fullNotesHtmlEn": "<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>Chapter 13: Surface Areas and Volumes</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB Board Weightage (Expected 2027):</strong> Approximately <strong>5 Marks</strong> (2–3 objective MCQs plus a short or long numerical on combined solids or melting/recasting). Mastering CSA vs. TSA selection and volume conservation guarantees full marks.\n</div>\n\n<h3>13.1 Complete 3D Solids Formula Sheet</h3>\n<p>Accurate selection between <strong>CSA (Curved Surface Area)</strong>, <strong>TSA (Total Surface Area)</strong>, and <strong>Volume (V)</strong> is the cornerstone of this chapter.</p>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(37,99,235,0.04);\">\n<svg viewBox=\"0 0 560 250\" role=\"img\" aria-label=\"Cylinder, cone, sphere and frustum diagrams with formulas\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <text x=\"22\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Key 3D Solids: Surface Areas and Volumes Overview</text>\n  <ellipse cx=\"82\" cy=\"72\" rx=\"34\" ry=\"11\" fill=\"rgba(37,99,235,0.18)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <path d=\"M48,72 L48,162 A34,11 0 0,0 116,162 L116,72\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <line x1=\"82\" y1=\"72\" x2=\"116\" y2=\"72\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <line x1=\"82\" y1=\"72\" x2=\"82\" y2=\"162\" stroke=\"#059669\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <text x=\"95\" y=\"67\" font-size=\"11\" fill=\"#dc2626\">r</text>\n  <text x=\"86\" y=\"122\" font-size=\"11\" fill=\"#059669\">h</text>\n  <text x=\"53\" y=\"196\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">Cylinder</text>\n  <text x=\"48\" y=\"213\" font-size=\"11\" fill=\"currentColor\">V = πr²h</text>\n  <text x=\"38\" y=\"229\" font-size=\"11\" fill=\"currentColor\">CSA = 2πrh</text>\n  <line x1=\"215\" y1=\"58\" x2=\"177\" y2=\"162\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <line x1=\"215\" y1=\"58\" x2=\"253\" y2=\"162\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <ellipse cx=\"215\" cy=\"162\" rx=\"38\" ry=\"11\" fill=\"rgba(5,150,105,0.14)\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <line x1=\"215\" y1=\"58\" x2=\"215\" y2=\"162\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <text x=\"242\" y=\"114\" font-size=\"11\" font-weight=\"600\" fill=\"#059669\">l</text>\n  <text x=\"219\" y=\"122\" font-size=\"11\" fill=\"#dc2626\">h</text>\n  <text x=\"196\" y=\"196\" font-size=\"12\" font-weight=\"700\" fill=\"#059669\">Cone</text>\n  <text x=\"180\" y=\"213\" font-size=\"11\" fill=\"currentColor\">V = ⅓πr²h</text>\n  <text x=\"176\" y=\"229\" font-size=\"11\" fill=\"currentColor\">l = √(r²+h²)</text>\n  <circle cx=\"348\" cy=\"118\" r=\"46\" fill=\"rgba(217,119,6,0.13)\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <ellipse cx=\"348\" cy=\"118\" rx=\"46\" ry=\"13\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n  <line x1=\"348\" y1=\"118\" x2=\"394\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <text x=\"368\" y=\"112\" font-size=\"11\" fill=\"#dc2626\">r</text>\n  <text x=\"326\" y=\"196\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">Sphere</text>\n  <text x=\"312\" y=\"213\" font-size=\"11\" fill=\"currentColor\">V = (4/3)πr³</text>\n  <text x=\"312\" y=\"229\" font-size=\"11\" fill=\"currentColor\">TSA = 4πr²</text>\n  <ellipse cx=\"480\" cy=\"76\" rx=\"26\" ry=\"8\" fill=\"rgba(124,58,237,0.16)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <path d=\"M454,76 L438,162 A42,11 0 0,0 522,162 L506,76\" fill=\"rgba(124,58,237,0.08)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <text x=\"473\" y=\"70\" font-size=\"11\" fill=\"#dc2626\">r₂</text>\n  <text x=\"473\" y=\"166\" font-size=\"11\" fill=\"#dc2626\">r₁</text>\n  <text x=\"454\" y=\"196\" font-size=\"12\" font-weight=\"700\" fill=\"#7c3aed\">Frustum</text>\n  <text x=\"430\" y=\"213\" font-size=\"10.5\" fill=\"currentColor\">⅓πh(r₁²+r₂²+r₁r₂)</text>\n  <text x=\"436\" y=\"229\" font-size=\"10.5\" fill=\"currentColor\">CSA = π(r₁+r₂)l</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">Fig. 13.1: Cylinder, cone, sphere and frustum with core volume and surface-area formulas.</figcaption>\n</figure>\n\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\">Solid Shape</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\">Curved SA (CSA)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\">Total SA (TSA)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\">Volume (V)</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>Cuboid</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2h(l + b)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2(lb + bh + hl)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>l × b × h</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>Cube</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>4a²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>6a²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>a³</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>Cylinder</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2πrh</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2πr(r + h)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>πr²h</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>Cone</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>πrl</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>πr(l + r)</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>⅓πr²h</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>Sphere</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>4πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>4πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>(4/3)πr³</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>Hemisphere</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>2πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>3πr²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>(2/3)πr³</code></td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><strong>Frustum of Cone</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>π(r₁ + r₂)l</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>π(r₁+r₂)l + πr₁² + πr₂²</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:7px;\"><code>⅓πh(r₁² + r₂² + r₁r₂)</code></td>\n    </tr>\n  </tbody>\n</table>\n\n<p><strong>Slant Height &amp; Diagonal Identities:</strong></p>\n<ul>\n  <li>Cone slant height: <code>l = √(r² + h²)</code> | Frustum slant height: <code>l = √[h² + (r₁ − r₂)²]</code>.</li>\n  <li>Cube diagonal: <code>d = a√3</code> | Cuboid diagonal: <code>d = √(l² + b² + h²)</code>.</li>\n  <li><strong>Same base radius &amp; height ratio:</strong> Volume(Cylinder) : Volume(Hemisphere) : Volume(Cone) = <strong><code>3 : 2 : 1</code></strong>.</li>\n</ul>\n\n<h3>13.2 Rules for Combining and Recasting Solids</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(5,150,105,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Scenario</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Rule to Apply</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Example</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Joining two solids (Surface Area)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Add <strong>exposed CSAs only</strong> (omit glued base)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Capsule = Cylinder CSA + 2 × Hemisphere CSA</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Joining two solids (Volume)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Total Volume = <code>V₁ + V₂</code></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Toy = Cone mounted on a hemisphere</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Melting &amp; Recasting</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Volume is conserved</strong> (<code>V₁ = n × V₂</code>)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Melting a sphere into a cylindrical wire or cones</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>13.3 Step-by-Step Worked Numericals</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 1 (Two Cubes Joined End-to-End):</strong> Two cubes each of volume 64 cm³ are joined end to end. Find the surface area of the resulting cuboid.</p>\n<p><strong>Solution:</strong> Edge of cube <code>a³ = 64 ⇒ a = 4 cm</code>.</p>\n<p>Resulting cuboid dimensions: <code>l = 4 + 4 = 8 cm</code>, <code>b = 4 cm</code>, <code>h = 4 cm</code>.</p>\n<p>TSA = <code>2(lb + bh + hl) = 2(32 + 16 + 32) = 2 × 80 = 160 cm²</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 2 (Sphere Melted into Cylinder):</strong> A metallic sphere of radius 4.2 cm is melted and recast into the shape of a cylinder of radius 6 cm. Find the height of the cylinder.</p>\n<p><strong>Solution:</strong> Equate volumes: <code>πR²h = (4/3)πr³</code>. Cancel <code>π</code> from both sides.</p>\n<p><code>36h = (4/3) × (4.2)³ = (4/3) × 74.088 = 98.784</code> ⇒ <code>h = 98.784 / 36 = 2.744 cm</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 3 (Cone on Hemisphere Toy):</strong> A toy is in the form of a cone of radius 3.5 cm mounted on a hemisphere of the same radius. The total height is 15.5 cm. Find its total surface area.</p>\n<p><strong>Solution:</strong> Cone height <code>h = 15.5 − 3.5 = 12 cm</code>. Slant height <code>l = √(3.5² + 12²) = √156.25 = 12.5 cm</code>.</p>\n<p>Total surface area = <code>πrl + 2πr² = πr(l + 2r) = (22/7) × 3.5 × (12.5 + 7) = 11 × 19.5 = 214.5 cm²</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 4 (Hemisphere Volume &amp; TSA):</strong> Find the volume and total surface area of a solid hemisphere of radius 6 cm in terms of <code>π</code>.</p>\n<p><strong>Solution:</strong> Volume <code>V = (2/3)πr³ = (2/3)π(216) = 144π cm³</code>.</p>\n<p>TSA = <code>3πr² = 3π(36) = 108π cm²</code> (CSA is <code>2πr² = 72π cm²</code>).</p>\n</div>\n\n<h3>13.4 Common Formula &amp; Unit Traps</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>Hemisphere CSA (2πr²) vs. TSA (3πr²):</strong> Use <code>2πr²</code> when mounted inside a composite solid; use <code>3πr²</code> for a standalone solid hemisphere.</li>\n  <li><strong>Adding TSAs directly:</strong> Never sum TSAs of joined solids—the hidden circular contact face is NOT exposed.</li>\n  <li><strong>Height h vs. slant height l:</strong> Always use vertical height <code>h</code> for cone volume and slant height <code>l</code> for cone CSA (<code>πrl</code>).</li>\n  <li><strong>Substituting π too early:</strong> In melting/recasting problems, cancel <code>π</code> on both sides before doing arithmetic.</li>\n  <li><strong>Capacity conversion:</strong> Remember <code>1000 cm³ = 1 litre</code> and <code>1 m³ = 1000 litres</code>.</li>\n</ul>\n</div>\n\n<h3>13.5 Expected 2027 Board Exam Strategy</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>Expected Paper Pattern (~5 Marks):</strong></p>\n<ul>\n  <li><strong>2–3 MCQs (1 mark each):</strong> Direct formula recall, cylinder:hemisphere:cone ratio (<code>3:2:1</code>), hemisphere TSA (<code>3πr²</code>), cube diagonal <code>a√3</code>.</li>\n  <li><strong>1 Short (2 marks) or Long (5 marks) Numerical:</strong> Joining cubes, melting sphere into wire/cone, toy surface area, or bucket (frustum) capacity.</li>\n</ul>\n</div>\n</section>",
+  "unitLabelEn": "Unit V · Mensuration, Statistics & Probability",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-13-t1",
+      "code": "13.1",
+      "titleHi": "पृष्ठीय क्षेत्रफल एवं आयतन — मुख्य अवधारणाएँ",
+      "titleEn": "Surface Areas and Volumes — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-13-t1-s1",
+          "code": "13.1.1",
+          "titleHi": "घनाभ",
+          "titleEn": "Cuboid"
+        },
+        {
+          "id": "mathematics10-13-t1-s2",
+          "code": "13.1.2",
+          "titleHi": "बेलन",
+          "titleEn": "Cylinder"
+        },
+        {
+          "id": "mathematics10-13-t1-s3",
+          "code": "13.1.3",
+          "titleHi": "शंकु",
+          "titleEn": "Cone"
+        },
+        {
+          "id": "mathematics10-13-t1-s4",
+          "code": "13.1.4",
+          "titleHi": "गोला",
+          "titleEn": "Sphere"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-13-t2",
+      "code": "13.2",
+      "titleHi": "पृष्ठीय क्षेत्रफल एवं आयतन — प्रमुख तथ्य",
+      "titleEn": "Surface Areas and Volumes — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-13-t2-s1",
+          "code": "13.2.1",
+          "titleHi": "अर्धगोला",
+          "titleEn": "Hemisphere"
+        },
+        {
+          "id": "mathematics10-13-t2-s2",
+          "code": "13.2.2",
+          "titleHi": "आयतन",
+          "titleEn": "Volume"
+        },
+        {
+          "id": "mathematics10-13-t2-s3",
+          "code": "13.2.3",
+          "titleHi": "पृष्ठीय क्षेत्रफल",
+          "titleEn": "Surface area"
+        }
+      ]
+    }
+  ],
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "mathematics10-13-27m1",
+        "chapterId": 13,
+        "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+        "chapterTitleEn": "Surface Areas and Volumes",
+        "topicId": "mathematics10-13-t2",
+        "subTopicId": "mathematics10-13-t2-s3",
+        "topicCode": "13.2",
+        "layer": 1,
+        "difficulty": "vvi",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "questionType": "mcq",
+        "q": "त्रिज्या r वाले ठोस अर्धगोले का कुल पृष्ठीय क्षेत्रफल (TSA) क्या होता है?",
+        "question": "त्रिज्या r वाले ठोस अर्धगोले का कुल पृष्ठीय क्षेत्रफल (TSA) क्या होता है?",
+        "questionEn": "What is the total surface area (TSA) of a solid hemisphere of radius r?",
+        "options": [
+          "3πr²",
+          "2πr²",
+          "4πr²",
+          "πr²"
+        ],
+        "optionsEn": [
+          "3πr²",
+          "2πr²",
+          "4πr²",
+          "πr²"
+        ],
+        "ans": "3πr²",
+        "correctIndex": 0,
+        "exp": "अर्धगोले का वक्र पृष्ठ (2πr²) + समतल वृत्ताकार आधार (πr²) = 3πr²।",
+        "explanation": "अर्धगोले का वक्र पृष्ठ (2πr²) + समतल वृत्ताकार आधार (πr²) = 3πr²।",
+        "explanationEn": "Curved surface (2πr²) + flat circular base (πr²) = 3πr²."
+      },
+      {
+        "id": "mathematics10-13-27m2",
+        "chapterId": 13,
+        "chapterTitle": "पृष्ठीय क्षेत्रफल एवं आयतन",
+        "chapterTitleEn": "Surface Areas and Volumes",
+        "topicId": "mathematics10-13-t2",
+        "subTopicId": "mathematics10-13-t2-s2",
+        "topicCode": "13.2",
+        "layer": 1,
+        "difficulty": "vvi",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "समान आधार त्रिज्या और समान ऊँचाई वाले बेलन तथा शंकु के आयतनों का अनुपात होगा:",
+        "question": "समान आधार त्रिज्या और समान ऊँचाई वाले बेलन तथा शंकु के आयतनों का अनुपात होगा:",
+        "questionEn": "What is the ratio of the volumes of a cylinder and a cone having the same base radius and same height?",
+        "options": [
+          "1 : 3",
+          "3 : 1",
+          "2 : 3",
+          "3 : 2"
+        ],
+        "optionsEn": [
+          "1 : 3",
+          "3 : 1",
+          "2 : 3",
+          "3 : 2"
+        ],
+        "ans": "3 : 1",
+        "correctIndex": 1,
+        "exp": "V_बेलन / V_शंकु = (πr²h) / (⅓πr²h) = 3 : 1।",
+        "explanation": "V_बेलन / V_शंकु = (πr²h) / (⅓πr²h) = 3 : 1।",
+        "explanationEn": "V_cylinder / V_cone = (πr²h) / (⅓πr²h) = 3 : 1."
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "mathematics10-13-27sq1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "question": "दो घनों, जिनमें से प्रत्येक का आयतन 64 cm³ है, के संलग्न फलकों को मिलाकर एक घनाभ बनाया जाता है। घनाभ का पृष्ठीय क्षेत्रफल ज्ञात कीजिए।",
+        "questionEn": "Two cubes each of volume 64 cm³ are joined end to end. Find the surface area of the resulting cuboid.",
+        "answerPoints": [
+          "घन का आयतन a³ = 64 ⇒ a = 4 cm।",
+          "घनाभ की विमाएँ: l = 8 cm, b = 4 cm, h = 4 cm।",
+          "TSA = 2(lb + bh + hl) = 2(32 + 16 + 32) = 160 cm²।"
+        ],
+        "answerPointsEn": [
+          "Cube side a³ = 64 ⇒ a = 4 cm.",
+          "Cuboid dimensions: l = 8 cm, b = 4 cm, h = 4 cm.",
+          "TSA = 2(lb + bh + hl) = 2(32 + 16 + 32) = 160 cm²."
+        ],
+        "topicId": "mathematics10-13-t2",
+        "topicCode": "13.2",
+        "subTopicId": "mathematics10-13-t2-s3"
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "mathematics10-13-27lq1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "question": "एक खिलौना त्रिज्या 3.5 cm वाले एक शंकु के आकार का है जो उसी त्रिज्या वाले एक अर्धगोले पर अध्यारोपित है। खिलौने की कुल ऊँचाई 15.5 cm है। इस खिलौने का संपूर्ण पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (5 अंक)",
+        "questionEn": "A toy is in the form of a cone of radius 3.5 cm mounted on a hemisphere of the same radius. The total height of the toy is 15.5 cm. Find its total surface area. (5 marks)",
+        "answerPoints": [
+          "[1 अंक] दिया है: r = 3.5 cm, कुल ऊँचाई = 15.5 cm।",
+          "[1 अंक] शंकु की ऊँचाई h = 15.5 − 3.5 = 12 cm।",
+          "[1 अंक] तिर्यक ऊँचाई l = √(r² + h²) = √(3.5² + 12²) = √156.25 = 12.5 cm।",
+          "[1 अंक] संपूर्ण पृष्ठीय क्षेत्रफल = शंकु का CSA + अर्धगोले का CSA = πrl + 2πr² = πr(l + 2r)।",
+          "[1 अंक] गणना: (22/7) × 3.5 × (12.5 + 7) = 11 × 19.5 = 214.5 cm²।"
+        ],
+        "answerPointsEn": [
+          "[1 mark] Given: r = 3.5 cm, total height = 15.5 cm.",
+          "[1 mark] Height of cone h = 15.5 − 3.5 = 12 cm.",
+          "[1 mark] Slant height l = √(3.5² + 12²) = √156.25 = 12.5 cm.",
+          "[1 mark] TSA = CSA(cone) + CSA(hemisphere) = πrl + 2πr² = πr(l + 2r).",
+          "[1 mark] Calculation: (22/7) × 3.5 × 19.5 = 11 × 19.5 = 214.5 cm²."
+        ],
+        "topicId": "mathematics10-13-t2",
+        "topicCode": "13.2",
+        "subTopicId": "mathematics10-13-t2-s3"
+      }
+    ]
+  }
+}

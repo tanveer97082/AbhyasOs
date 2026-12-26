@@ -1,0 +1,515 @@
+{
+  "id": 17,
+  "unitId": "eng-u2",
+  "unitLabel": "Poetry (Rainbow Part II)",
+  "titleHindi": "17. The Soldier (सैनिक) — Rupert Brooke",
+  "titleEnglish": "The Soldier — Rupert Brooke",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "Rupert Brooke’s patriotic sonnet \"The Soldier\" expresses a young English soldier’s deep love for his motherland, declaring that even if he dies in a foreign land, that corner of the field will remain \"forever England\".",
+  "keyPointGroups": [
+    {
+      "heading": "Poet & Structure",
+      "points": [
+        "Poet: Rupert Brooke (1887–1915), famous English War Poet of World War I.",
+        "Form: A 14-line Sonnet (Octave + Sestet)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Sonnet",
+      "def": "A 14-line poem with a formal rhyme scheme, divided into an 8-line octave and 6-line sestet."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Element",
+      "Detail"
+    ],
+    "rows": [
+      [
+        "Genre",
+        "War Sonnet (14 lines)"
+      ],
+      [
+        "Tone",
+        "Patriotic and idealistic"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Rupert Brooke is a War Poet.",
+    "The word \"England\" / \"English\" appears 6 times in the poem."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch17-mcq-1",
+      "q": "\"The Soldier\" is a ___ poem:",
+      "options": [
+        "nature",
+        "war",
+        "satirical",
+        "comic"
+      ],
+      "ans": 1,
+      "exp": "It is a patriotic war sonnet.",
+      "explanation": "It is a patriotic war sonnet.",
+      "question": "\"The Soldier\" is a ___ poem:",
+      "correctIndex": 1,
+      "questionEn": "\"The Soldier\" is a ___ poem:",
+      "optionsEn": [
+        "nature",
+        "war",
+        "satirical",
+        "comic"
+      ],
+      "explanationEn": "It is a patriotic war sonnet.",
+      "questionType": "mcq",
+      "topicId": "eng-17-t1",
+      "topicCode": "17.1"
+    },
+    {
+      "id": "eng-ch17-mcq-2",
+      "q": "A sonnet consists of ___ lines:",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "ans": 2,
+      "exp": "A sonnet has 14 lines.",
+      "explanation": "A sonnet has 14 lines.",
+      "question": "A sonnet consists of ___ lines:",
+      "correctIndex": 2,
+      "questionEn": "A sonnet consists of ___ lines:",
+      "optionsEn": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "explanationEn": "A sonnet has 14 lines.",
+      "questionType": "mcq",
+      "topicId": "eng-17-t1",
+      "topicCode": "17.1",
+      "subTopicId": "eng-17-t1-s2"
+    },
+    {
+      "id": "eng-ch17-mcq-3",
+      "q": "Rupert Brooke (1887-1915) was a famous English ___ poet of World War I.",
+      "question": "Rupert Brooke (1887-1915) was a famous English ___ poet of World War I.",
+      "options": [
+        "Romantic",
+        "War",
+        "Metaphysical",
+        "Nature"
+      ],
+      "optionsEn": [
+        "Romantic",
+        "War",
+        "Metaphysical",
+        "Nature"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Rupert Brooke was a famous English War Poet of World War I.",
+      "explanation": "Rupert Brooke was a famous English War Poet of World War I.",
+      "explanationEn": "Rupert Brooke was a famous English War Poet of World War I.",
+      "questionEn": "Rupert Brooke (1887-1915) was a famous English ___ poet of World War I.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-17-t1",
+      "topicCode": "17.1",
+      "subTopicId": "eng-17-t1-s1"
+    },
+    {
+      "id": "eng-ch17-mcq-4",
+      "q": "In a sonnet, the octave is the first ___ lines.",
+      "question": "In a sonnet, the octave is the first ___ lines.",
+      "options": [
+        "6",
+        "14",
+        "8",
+        "10"
+      ],
+      "optionsEn": [
+        "6",
+        "14",
+        "8",
+        "10"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "A sonnet is divided into an 8-line octave and a 6-line sestet.",
+      "explanation": "A sonnet is divided into an 8-line octave and a 6-line sestet.",
+      "explanationEn": "A sonnet is divided into an 8-line octave and a 6-line sestet.",
+      "questionEn": "In a sonnet, the octave is the first ___ lines.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-17-t1",
+      "topicCode": "17.1",
+      "subTopicId": "eng-17-t1-s2"
+    },
+    {
+      "id": "eng-ch17-mcq-5",
+      "q": "The tone of \"The Soldier\" in the table is:",
+      "question": "The tone of \"The Soldier\" in the table is:",
+      "options": [
+        "satirical and comic",
+        "bleak and hopeless",
+        "romantic and playful",
+        "patriotic and idealistic"
+      ],
+      "optionsEn": [
+        "satirical and comic",
+        "bleak and hopeless",
+        "romantic and playful",
+        "patriotic and idealistic"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "The Soldier's tone is patriotic and idealistic.",
+      "explanation": "The Soldier's tone is patriotic and idealistic.",
+      "explanationEn": "The Soldier's tone is patriotic and idealistic.",
+      "questionEn": "The tone of \"The Soldier\" in the table is:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-17-t2",
+      "topicCode": "17.2",
+      "subTopicId": "eng-17-t2-s1"
+    },
+    {
+      "id": "eng-ch17-mcq-6",
+      "q": "Even if the soldier dies abroad, that corner of foreign field will remain:",
+      "question": "Even if the soldier dies abroad, that corner of foreign field will remain:",
+      "options": [
+        "forever England",
+        "forever silent",
+        "forever empty",
+        "forever unknown"
+      ],
+      "optionsEn": [
+        "forever England",
+        "forever silent",
+        "forever empty",
+        "forever unknown"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "That corner will remain forever England because it holds his English body.",
+      "explanation": "That corner will remain forever England because it holds his English body.",
+      "explanationEn": "That corner will remain forever England because it holds his English body.",
+      "questionEn": "Even if the soldier dies abroad, that corner of foreign field will remain:",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-17-t2",
+      "topicCode": "17.2",
+      "subTopicId": "eng-17-t2-s3"
+    },
+    {
+      "id": "eng-ch17-mcq-7",
+      "q": "The words England / English appear ___ times in the poem.",
+      "question": "The words England / English appear ___ times in the poem.",
+      "options": [
+        "twice",
+        "six times",
+        "fourteen times",
+        "once"
+      ],
+      "optionsEn": [
+        "twice",
+        "six times",
+        "fourteen times",
+        "once"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "England / English appears 6 times in the poem.",
+      "explanation": "England / English appears 6 times in the poem.",
+      "explanationEn": "England / English appears 6 times in the poem.",
+      "questionEn": "The words England / English appear ___ times in the poem.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-17-t1",
+      "topicCode": "17.1",
+      "subTopicId": "eng-17-t1-s3"
+    },
+    {
+      "id": "eng-ch17-mcq-8",
+      "q": "The soldier does not fear death in war because his dust will:",
+      "question": "The soldier does not fear death in war because his dust will:",
+      "options": [
+        "fade away",
+        "return as rain only",
+        "enrich the foreign soil",
+        "be forgotten"
+      ],
+      "optionsEn": [
+        "fade away",
+        "return as rain only",
+        "enrich the foreign soil",
+        "be forgotten"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "He believes his dust will enrich the foreign soil.",
+      "explanation": "He believes his dust will enrich the foreign soil.",
+      "explanationEn": "He believes his dust will enrich the foreign soil.",
+      "questionEn": "The soldier does not fear death in war because his dust will:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-17-t1",
+      "topicCode": "17.1"
+    },
+    {
+      "id": "eng-ch17-mcq-9",
+      "q": "The speaker believes his soul will return to the peaceful ___ heaven.",
+      "question": "The speaker believes his soul will return to the peaceful ___ heaven.",
+      "options": [
+        "foreign",
+        "Roman",
+        "silent",
+        "English"
+      ],
+      "optionsEn": [
+        "foreign",
+        "Roman",
+        "silent",
+        "English"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "His soul will return to the peaceful English heaven.",
+      "explanation": "His soul will return to the peaceful English heaven.",
+      "explanationEn": "His soul will return to the peaceful English heaven.",
+      "questionEn": "The speaker believes his soul will return to the peaceful ___ heaven.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-17-t2",
+      "topicCode": "17.2",
+      "subTopicId": "eng-17-t2-s4"
+    },
+    {
+      "id": "eng-ch17-mcq-10",
+      "q": "The speaker's feeling toward England is one of ___ devotion.",
+      "question": "The speaker's feeling toward England is one of ___ devotion.",
+      "options": [
+        "complete",
+        "reluctant",
+        "secret",
+        "commercial"
+      ],
+      "optionsEn": [
+        "complete",
+        "reluctant",
+        "secret",
+        "commercial"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "The sonnet expresses complete devotion to England.",
+      "explanation": "The sonnet expresses complete devotion to England.",
+      "explanationEn": "The sonnet expresses complete devotion to England.",
+      "questionEn": "The speaker's feeling toward England is one of ___ devotion.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-17-t1",
+      "topicCode": "17.1",
+      "subTopicId": "eng-17-t1-s3"
+    },
+    {
+      "id": "eng-ch17-mcq-11",
+      "q": "The speaker is described as a ___ English soldier who loves his motherland.",
+      "question": "The speaker is described as a ___ English soldier who loves his motherland.",
+      "options": [
+        "old",
+        "young",
+        "foreign",
+        "silent"
+      ],
+      "optionsEn": [
+        "old",
+        "young",
+        "foreign",
+        "silent"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "A young English soldier expresses deep love for his motherland.",
+      "explanation": "A young English soldier expresses deep love for his motherland.",
+      "explanationEn": "A young English soldier expresses deep love for his motherland.",
+      "questionEn": "The speaker is described as a ___ English soldier who loves his motherland.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-17-t2",
+      "topicCode": "17.2",
+      "subTopicId": "eng-17-t2-s2"
+    },
+    {
+      "id": "eng-ch17-mcq-12",
+      "q": "Why should the foreign corner be thought of as England? Because it holds his ___ body.",
+      "question": "Why should the foreign corner be thought of as England? Because it holds his ___ body.",
+      "options": [
+        "young only",
+        "wounded only",
+        "English",
+        "unknown"
+      ],
+      "optionsEn": [
+        "young only",
+        "wounded only",
+        "English",
+        "unknown"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "It holds his English body, so it is forever England.",
+      "explanation": "It holds his English body, so it is forever England.",
+      "explanationEn": "It holds his English body, so it is forever England.",
+      "questionEn": "Why should the foreign corner be thought of as England? Because it holds his ___ body.",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-17-t1",
+      "topicCode": "17.1",
+      "subTopicId": "eng-17-t1-s3"
+    },
+    {
+      "id": "eng-ch17-mcq-13",
+      "q": "The sestet of a sonnet has ___ lines.",
+      "question": "The sestet of a sonnet has ___ lines.",
+      "options": [
+        "8",
+        "14",
+        "12",
+        "6"
+      ],
+      "optionsEn": [
+        "8",
+        "14",
+        "12",
+        "6"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "The sestet has 6 lines; octave 8 plus sestet 6 make 14.",
+      "explanation": "The sestet has 6 lines; octave 8 plus sestet 6 make 14.",
+      "explanationEn": "The sestet has 6 lines; octave 8 plus sestet 6 make 14.",
+      "questionEn": "The sestet of a sonnet has ___ lines.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-17-t1",
+      "topicCode": "17.1",
+      "subTopicId": "eng-17-t1-s2"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch17-sq-1",
+      "q": "How does the soldier want to be remembered if he dies in a foreign field?",
+      "a": "He wants that piece of foreign land to be thought of as \"forever England\" because it holds his English body.",
+      "marks": 2,
+      "answerPoints": [
+        "He wants that piece of foreign land to be thought of as \"forever England\" because it holds his English body."
+      ],
+      "questionEn": "How does the soldier want to be remembered if he dies in a foreign field?",
+      "answerPointsEn": [
+        "He wants that piece of foreign land to be thought of as \"forever England\" because it holds his English body."
+      ],
+      "topicId": "eng-17-t2",
+      "topicCode": "17.2",
+      "subTopicId": "eng-17-t2-s3"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch17-lq-1",
+      "q": "Summarize \"The Soldier\" by Rupert Brooke.",
+      "a": "In this patriotic sonnet, Rupert Brooke expresses complete devotion to England. The speaker does not fear death in war, believing that his dust will enrich the foreign soil and his soul will return to the peaceful English heaven.",
+      "marks": 5,
+      "answerPoints": [
+        "In this patriotic sonnet, Rupert Brooke expresses complete devotion to England. The speaker does not fear death in war, believing that his dust will enrich the foreign soil and his soul will return to the peaceful English heaven."
+      ],
+      "questionEn": "Summarize \"The Soldier\" by Rupert Brooke.",
+      "answerPointsEn": [
+        "In this patriotic sonnet, Rupert Brooke expresses complete devotion to England. The speaker does not fear death in war, believing that his dust will enrich the foreign soil and his soul will return to the peaceful English heaven."
+      ],
+      "topicId": "eng-17-t1",
+      "topicCode": "17.1",
+      "subTopicId": "eng-17-t1-s1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Summary of The Soldier"
+  ],
+  "fullNotesHtml": "<h2>17. The Soldier (सैनिक) — Rupert Brooke</h2><p>“The Soldier” Rupert Brooke का देशभक्तिपूर्ण war sonnet है। एक युवा अंग्रेज़ सैनिक कहता है कि यदि वह विदेशी भूमि में मरे भी, तो वह कोना सदा England रहेगा — “forever England” — क्योंकि वहाँ उसका अंग्रेज़ शरीर पड़ा होगा।</p><h3>कवि परिचय</h3><p>Rupert Brooke (1887–1915) World War I के प्रसिद्ध अंग्रेज़ War Poet थे। उनकी यह कविता 14-पंक्तियों वाला Sonnet है — 8 पंक्तियों का octave और 6 पंक्तियों का sestet। स्वर तालिका के अनुसार patriotic और idealistic है; England/English शब्द कविता में छह बार आता है, जो मातृभूमि-प्रेम की तीव्रता दर्शाता है।</p><h3>केंद्रीय भाव</h3><p>केंद्रीय भाव England के प्रति पूर्ण समर्पण है। सैनिक मृत्यु से नहीं डरता: उसकी धूल (dust) विदेशी मिट्टी को समृद्ध करेगी और उसकी आत्मा शांत अंग्रेज़ स्वर्ग (peaceful English heaven) को लौटेगी। मातृभूमि-प्रेम यहाँ भावना नहीं, पहचान है — विदेशी भूमि का वह टुकड़ा, जहाँ अंग्रेज़ शरीर होगा, अंग्रेज़ ही रहेगा। इसलिए कविता का प्रत्येक चित्र (कोना, धूल, स्वर्ग) एक ही दिशा में जाता है: शरीर जहाँ, England वहीं।</p><h3>कविता का सारांश — चरणबद्ध ढंग से</h3><p>Sonnet-ढाँचे को पहले स्पष्ट कीजिए: 14 पंक्तियाँ, octave (8) + sestet (6)। कविता का वक्ता युवा अंग्रेज़ सैनिक है, जो मातृभूमि से गहरा प्रेम व्यक्त करता है। आरंभिक घोषणा यही है: यदि मृत्यु विदेश में आए, तो भी वह भूमि-कोना “forever England” कहलाएगा, क्योंकि वहाँ उसका अंग्रेज़ शरीर रहेगा (SQ का उत्तर)।</p><p>मध्य चरण में धूल और मिट्टी का चित्र आता है: सैनिक की धूल विदेशी भूमि को समृद्ध (enrich) करेगी। मृत्यु यहाँ क्षति नहीं, समृद्धि है — शरीर जहाँ पड़ेगा, वहाँ भूमि अंग्रेज़ हो जाएगी। England/English की छह उपस्थितियाँ इस भाव को दोहराव से दृढ़ करती हैं; गिनती स्वयं तथ्य है (importantFacts)।</p><p>अंतिम चरण में आत्मा का भाव है: आत्मा शांत अंग्रेज़ स्वर्ग को लौटेगी। LQ-सारांश का क्रम लिखिए — पूर्ण समर्पण की घोषणा, मृत्यु-भयरहितता, धूल से भूमि-समृद्धि, आत्मा की अंग्रेज़ स्वर्ग-वापसी। निष्कर्ष-पंक्ति: शरीर विदेश में, परंतु England हृदय और आत्मा में — इसलिए कोना भी England ही रहेगा।</p><h3>मुख्य बिंदु</h3><h3>Poet &amp; Structure</h3><ul><li>Poet: Rupert Brooke (1887–1915), famous English War Poet of World War I.</li><li>Form: A 14-line Sonnet (Octave + Sestet).</li></ul><h3>कठिन शब्द और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>Sonnet</strong></td><td>A 14-line poem with a formal rhyme scheme, divided into an 8-line octave and 6-line sestet.</td></tr></table><h3>साहित्यिक उपकरण</h3><table><tr><th>उपकरण / Device</th><th>प्रमाण / Evidence</th></tr><tr><td><strong>Sonnet-रूप (Form)</strong></td><td>14 पंक्तियाँ: octave 8 + sestet 6 — औपचारिक तुक-योजना वाली बंदिश।</td></tr><tr><td><strong>पुनरावृत्ति (Repetition)</strong></td><td>England/English छह बार — मातृभूमि-प्रेम की तीव्रता का शब्द-प्रमान।</td></tr><tr><td><strong>रूपक-चित्र — forever England</strong></td><td>विदेशी भूमि का कोना = England, क्योंकि वहाँ अंग्रेज़ शरीर है; घोषणा-चित्र।</td></tr><tr><td><strong>स्वर (Tone)</strong></td><td>Patriotic और idealistic — पूर्ण समर्पण, मृत्यु-भय का अभाव।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Element</th><th>Detail</th></tr><tr><td>Genre</td><td>War Sonnet (14 lines)</td></tr><tr><td>Tone</td><td>Patriotic and idealistic</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Rupert Brooke is a War Poet.</li><li>The word &quot;England&quot; / &quot;English&quot; appears 6 times in the poem.</li><li>ट्रैप: sonnet 14 पंक्तियों का होता है — octave 8, sestet 6; 10/12/16 पंक्तियों वाले विकल्प भ्रम हैं।</li><li>ट्रैप: Brooke War Poet (1887–1915, WWI) हैं — Romantic या Metaphysical नहीं।</li><li>ट्रैप: England/English छह बार आता है — यह गिनती तथ्य है, अनुमान नहीं।</li><li>ट्रैप: धूल विदेशी मिट्टी को enrich करेगी; आत्मा peaceful English heaven को लौटेगी — दोनों क्रियाएँ अलग रखें।</li><li>ट्रैप: ‘forever England’ का कारण अंग्रेज़ शरीर का वहाँ होना है, भूमि का अंग्रेज़ होना नहीं।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>प्रश्न-लेखन विस्तार: “How does the soldier want to be remembered?” (SQ, 2 अंक) के उत्तर में कारण सहित घोषणा लिखिए — कोना forever England कहलाए, क्योंकि वहाँ अंग्रेज़ शरीर पड़ा है। LQ-सारांश में समर्पण, मृत्यु-भयरहितता, धूल-समृद्धि और आत्मा-वापसी — चारों बिंदु क्रम से लिखिए; कोई एक छोड़ने से चित्र अधूरा रहता है।</p><p>संदर्भ-प्रश्नों में sonnet की परिभाषा (14 = 8+6) पहला प्रमाण है, फिर England-शब्दों की छह-गिनती। MCQ में octave/sestet के प्रश्न केवल संख्या से हल होते हैं — 8 और 6 को उलटना सबसे सामान्य भूल है। साथ ही peaceful English heaven का विशेषण peaceful है, foreign नहीं।</p><p>त्वरित स्मरण: Brooke 1887–1915 War Poet, sonnet 14 (8+6), patriotic-idealistic स्वर, forever England (अंग्रेज़ शरीर), England/English छह बार, धूल = मिट्टी-समृद्धि, आत्मा = peaceful English heaven।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Summary of The Soldier</li></ul><p>संभाव्य प्रश्न-2027: सारांश (LQ), forever England का अर्थ (SQ), sonnet-परिभाषा, स्वर। तैयारी क्रम: ढाँचा-संख्या → घोषणा-कारण → धूल/आत्मा → निष्कर्ष।</p>",
+  "fullNotesHtmlEn": "<h2>The Soldier — Rupert Brooke</h2><p>&quot;The Soldier&quot; is Rupert Brooke's patriotic war sonnet. A young English soldier declares that even if he dies in a foreign land, that corner will remain &quot;forever England&quot; — because his English body will lie there.</p><h3>Poet Introduction</h3><p>Rupert Brooke (1887-1915) was a famous English War Poet of World War I. This poem is a 14-line Sonnet — an 8-line octave and a 6-line sestet. Its tone, per the table, is patriotic and idealistic; the word England/English appears six times, showing the intensity of love for the motherland.</p><h3>Central Idea</h3><p>The central feeling is complete devotion to England. The soldier does not fear death: his dust will enrich the foreign soil and his soul will return to the peaceful English heaven. Love of motherland here is not emotion but identity — that piece of foreign land holding an English body remains England itself. Every picture (corner, dust, heaven) moves in one direction: where the body is, there is England.</p><h3>Summary of the Poem — Movement by Movement</h3><p>First clarify the sonnet frame: 14 lines, octave (8) plus sestet (6). The speaker is a young English soldier expressing deep love for his motherland. The opening declaration is this: even if death comes abroad, that corner of foreign field will be called &quot;forever England&quot;, because his English body will lie there (the short answer).</p><p>The middle movement brings dust and soil: the soldier's dust will enrich the foreign soil. Death here is not loss but enrichment — wherever the body lies, the land becomes English. The six appearances of England/English strengthen this feeling by repetition; the count itself is a fact (importantFacts).</p><p>The closing movement is of the soul: the soul will return to the peaceful English heaven. For the long summary write the order — declaration of complete devotion, fearlessness of death, enrichment of soil by dust, return of the soul to the English heaven. Concluding line: the body is abroad, yet England is in heart and soul — so even the corner remains England.</p><h3>Key Points</h3><h3>Poet &amp; Structure</h3><ul><li>Poet: Rupert Brooke (1887–1915), famous English War Poet of World War I.</li><li>Form: A 14-line Sonnet (Octave + Sestet).</li></ul><h3>Difficult Words and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>Sonnet</strong></td><td>A 14-line poem with a formal rhyme scheme, divided into an 8-line octave and 6-line sestet.</td></tr></table><h3>Literary Devices</h3><table><tr><th>उपकरण / Device</th><th>प्रमाण / Evidence</th></tr><tr><td><strong>Sonnet form</strong></td><td>14 lines: octave 8 plus sestet 6 — a formal, rhymed structure.</td></tr><tr><td><strong>Repetition</strong></td><td>England/English six times — verbal proof of intense motherland love.</td></tr><tr><td><strong>Metaphor-image — forever England</strong></td><td>The foreign corner equals England, because an English body lies there.</td></tr><tr><td><strong>Tone</strong></td><td>Patriotic and idealistic — complete devotion, without fear of death.</td></tr></table><h3>Fact Table</h3><table><tr><th>Element</th><th>Detail</th></tr><tr><td>Genre</td><td>War Sonnet (14 lines)</td></tr><tr><td>Tone</td><td>Patriotic and idealistic</td></tr></table><h3>Important Facts and Examination Traps</h3><ul><li>Rupert Brooke is a War Poet.</li><li>The word &quot;England&quot; / &quot;English&quot; appears 6 times in the poem.</li><li>Trap: a sonnet has 14 lines — octave 8, sestet 6; 10/12/16-line options are traps.</li><li>Trap: Brooke is a War Poet (1887-1915, WWI) — not Romantic or Metaphysical.</li><li>Trap: England/English appears six times — this count is a fact, not a guess.</li><li>Trap: dust enriches the foreign soil; the soul returns to the peaceful English heaven — keep the two actions distinct.</li><li>Trap: the foreign corner is England because the English body lies there, not because the land was English.</li></ul><h3>Answer-Writing Expansion</h3><p>Answer-writing expansion: for &quot;How does the soldier want to be remembered?&quot; (SQ, 2 marks) write the declaration with its reason — the corner be called forever England, because the English body lies there. In the long summary write devotion, fearlessness of death, enrichment by dust, and return of the soul in order; omitting even one leaves the picture incomplete.</p><p>In reference questions the sonnet definition (14 = 8+6) is the first proof, then the sixfold count of England-words. In MCQs octave/sestet questions are solved by numbers alone — reversing 8 and 6 is the commonest error. Note also the adjective peaceful before English heaven, not foreign.</p><p>Quick recall: Brooke 1887-1915, War Poet, sonnet 14 (8+6), patriotic-idealistic tone, forever England (English body), England/English six times, dust equals soil enrichment, soul equals peaceful English heaven.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Summary of The Soldier</li></ul><p>Probable 2027 questions: the summary (LQ), meaning of forever England (SQ), sonnet definition, tone. Prepare in order: frame numbers, declaration-reason, dust/soul, conclusion.</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-17-t1",
+      "code": "17.1",
+      "titleHi": "सैनिक — मुख्य अवधारणाएँ",
+      "titleEn": "The Soldier — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-17-t1-s1",
+          "code": "17.1.1",
+          "titleHi": "कवि Rupert Brooke परिचय",
+          "titleEn": "Rupert Brooke"
+        },
+        {
+          "id": "eng-17-t1-s2",
+          "code": "17.1.2",
+          "titleHi": "Sonnet: Octave-Sestet",
+          "titleEn": "Sonnet Octave Sestet"
+        },
+        {
+          "id": "eng-17-t1-s3",
+          "code": "17.1.3",
+          "titleHi": "Forever England घोषणा",
+          "titleEn": "Forever England"
+        },
+        {
+          "id": "eng-17-t1-s4",
+          "code": "17.1.4",
+          "titleHi": "धूल और आत्मा",
+          "titleEn": "Dust and Soul"
+        }
+      ]
+    },
+    {
+      "id": "eng-17-t2",
+      "code": "17.2",
+      "titleHi": "सैनिक — प्रमुख तथ्य",
+      "titleEn": "The Soldier — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-17-t2-s1",
+          "code": "17.2.1",
+          "titleHi": "Patriotic-Idealistic स्वर",
+          "titleEn": "Patriotic Idealistic Tone"
+        },
+        {
+          "id": "eng-17-t2-s2",
+          "code": "17.2.2",
+          "titleHi": "England/English छह बार",
+          "titleEn": "England English Six Times"
+        },
+        {
+          "id": "eng-17-t2-s3",
+          "code": "17.2.3",
+          "titleHi": "विदेशी भूमि-कोना",
+          "titleEn": "Foreign Field Corner"
+        },
+        {
+          "id": "eng-17-t2-s4",
+          "code": "17.2.4",
+          "titleHi": "English Heaven वापसी",
+          "titleEn": "English Heaven Return"
+        }
+      ]
+    }
+  ]
+}

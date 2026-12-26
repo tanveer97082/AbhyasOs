@@ -1,0 +1,504 @@
+{
+  "id": 29,
+  "unitId": "hin-u3",
+  "unitLabel": "हिंदी व्याकरण एवं रचना",
+  "titleHindi": "29. पर्यायवाची, विलोम, अनेक शब्दों के लिए एक शब्द और लिंग/वचन",
+  "titleEnglish": "Paryayvachi, Vilom, One-Word & Ling-Vachan",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "बिहार बोर्ड वस्तुनिष्ठ (MCQ) परीक्षा में सर्वाधिक पूछे जाने वाले पर्यायवाची शब्द, विलोम शब्द, वाक्यांश के लिए एक शब्द और लिंग-निर्णय।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "बिहार बोर्ड वस्तुनिष्ठ (MCQ) परीक्षा में सर्वाधिक पूछे जाने वाले पर्यायवाची शब्द, विलोम शब्द, वाक्यांश के लिए एक शब्द और लिंग-निर्णय।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "बिहार बोर्ड वस्तुनिष्ठ (MCQ) परीक्षा में सर्वाधिक पूछे जाने वाले पर्यायवाची शब्द, विलोम शब्द, वाक्यांश के लिए एक शब्द और लिंग-निर्णय।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "29. पर्यायवाची, विलोम, अनेक शब्दों के लिए एक शब्द और लिंग/वचन"
+      ],
+      [
+        "खंड",
+        "हिंदी व्याकरण एवं रचना"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "बिहार बोर्ड वस्तुनिष्ठ (MCQ) परीक्षा में सर्वाधिक पूछे जाने वाले पर्यायवाची शब्द, विलोम शब्द, वाक्यांश के लिए एक शब्द और लिंग-निर्णय।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch29-mcq-1",
+      "q": "\"अग्नि\" का पर्यायवाची शब्द है:",
+      "options": [
+        "अनल",
+        "अनिल",
+        "सलिल",
+        "अंबु"
+      ],
+      "ans": 0,
+      "exp": "अनल आग का पर्यायवाची है (अनिल = हवा)।",
+      "explanation": "अनल आग का पर्यायवाची है (अनिल = हवा)।",
+      "question": "\"अग्नि\" का पर्यायवाची शब्द है:",
+      "correctIndex": 0,
+      "questionEn": "Which is a synonym (paryayvachi) of agni (fire)?",
+      "optionsEn": [
+        "Anal",
+        "Anil",
+        "Salil",
+        "Ambu"
+      ],
+      "explanationEn": "Anal is a synonym of agni (fire); anil means wind.",
+      "questionType": "mcq",
+      "topicId": "hin-29-t1",
+      "topicCode": "29.1",
+      "subTopicId": "hin-29-t1-s1"
+    },
+    {
+      "id": "hin-ch29-mcq-2",
+      "q": "\"आस्तिक\" का विलोम शब्द है:",
+      "options": [
+        "नास्तिक",
+        "धार्मिक",
+        "पापी",
+        "सज्जन"
+      ],
+      "ans": 0,
+      "exp": "आस्तिक का विलोम नास्तिक होता है।",
+      "explanation": "आस्तिक का विलोम नास्तिक होता है।",
+      "question": "\"आस्तिक\" का विलोम शब्द है:",
+      "correctIndex": 0,
+      "questionEn": "What is the antonym (vilom) of aastik?",
+      "optionsEn": [
+        "Nastik (atheist)",
+        "Dharmik (religious)",
+        "Papi (sinner)",
+        "Sajjan (gentle)"
+      ],
+      "explanationEn": "The antonym of aastik (believer) is nastik (atheist).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "hin-ch29-mcq-3",
+      "q": "‘कमल’ शब्द का सही पर्यायवाची शब्द कौन-सा है?",
+      "question": "‘कमल’ शब्द का सही पर्यायवाची शब्द कौन-सा है?",
+      "questionEn": "Which is the correct synonym (paryayvachi) of 'kamal' (lotus)?",
+      "options": [
+        "पंकज",
+        "अनल",
+        "पवन",
+        "गगन"
+      ],
+      "optionsEn": [
+        "Pankaj",
+        "Anal",
+        "Pavan",
+        "Gagan"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "‘पंकज’ शब्द ‘कमल’ का प्रसिद्ध पर्यायवाची है।",
+      "explanation": "‘पंकज’ शब्द ‘कमल’ का प्रसिद्ध पर्यायवाची है।",
+      "explanationEn": "'Pankaj' is a well-known synonym of 'kamal' (lotus).",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-29-t1",
+      "topicCode": "29.1",
+      "subTopicId": "hin-29-t1-s1"
+    },
+    {
+      "id": "hin-ch29-mcq-4",
+      "q": "‘सूर्य’ शब्द का सही पर्यायवाची शब्द कौन-सा है?",
+      "question": "‘सूर्य’ शब्द का सही पर्यायवाची शब्द कौन-सा है?",
+      "questionEn": "Which is the correct synonym (paryayvachi) of 'surya' (sun)?",
+      "options": [
+        "शशि",
+        "दिनकर",
+        "नीरद",
+        "वायु"
+      ],
+      "optionsEn": [
+        "Shashi",
+        "Dinkar",
+        "Neerad",
+        "Vayu"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "‘दिनकर’ शब्द ‘सूर्य’ का प्रसिद्ध पर्यायवाची है।",
+      "explanation": "‘दिनकर’ शब्द ‘सूर्य’ का प्रसिद्ध पर्यायवाची है।",
+      "explanationEn": "'Dinkar' is a well-known synonym of 'surya' (sun).",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-29-t1",
+      "topicCode": "29.1",
+      "subTopicId": "hin-29-t1-s1"
+    },
+    {
+      "id": "hin-ch29-mcq-5",
+      "q": "‘चंद्रमा’ शब्द का सही पर्यायवाची शब्द कौन-सा है?",
+      "question": "‘चंद्रमा’ शब्द का सही पर्यायवाची शब्द कौन-सा है?",
+      "questionEn": "Which is the correct synonym (paryayvachi) of 'chandrama' (moon)?",
+      "options": [
+        "भास्कर",
+        "पावक",
+        "शशि",
+        "समीर"
+      ],
+      "optionsEn": [
+        "Bhaskar",
+        "Pavak",
+        "Shashi",
+        "Sameer"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "‘शशि’ शब्द ‘चंद्रमा’ का प्रसिद्ध पर्यायवाची है।",
+      "explanation": "‘शशि’ शब्द ‘चंद्रमा’ का प्रसिद्ध पर्यायवाची है।",
+      "explanationEn": "'Shashi' is a well-known synonym of 'chandrama' (moon).",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-29-t1",
+      "topicCode": "29.1",
+      "subTopicId": "hin-29-t1-s1"
+    },
+    {
+      "id": "hin-ch29-mcq-6",
+      "q": "‘जल’ शब्द का सही पर्यायवाची शब्द कौन-सा है?",
+      "question": "‘जल’ शब्द का सही पर्यायवाची शब्द कौन-सा है?",
+      "questionEn": "Which is the correct synonym (paryayvachi) of 'jal' (water)?",
+      "options": [
+        "अनल",
+        "व्योम",
+        "रवि",
+        "नीर"
+      ],
+      "optionsEn": [
+        "Anal",
+        "Vyom",
+        "Ravi",
+        "Neer"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "‘नीर’ शब्द ‘जल’ का प्रसिद्ध पर्यायवाची है।",
+      "explanation": "‘नीर’ शब्द ‘जल’ का प्रसिद्ध पर्यायवाची है।",
+      "explanationEn": "'Neer' is a well-known synonym of 'jal' (water).",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-29-t1",
+      "topicCode": "29.1",
+      "subTopicId": "hin-29-t1-s1"
+    },
+    {
+      "id": "hin-ch29-mcq-7",
+      "q": "‘पृथ्वी’ शब्द का सही पर्यायवाची शब्द कौन-सा है?",
+      "question": "‘पृथ्वी’ शब्द का सही पर्यायवाची शब्द कौन-सा है?",
+      "questionEn": "Which is the correct synonym (paryayvachi) of 'prithvi' (earth)?",
+      "options": [
+        "वसुंधरा",
+        "गगन",
+        "सलिल",
+        "प्रभाकर"
+      ],
+      "optionsEn": [
+        "Vasundhara",
+        "Gagan",
+        "Salil",
+        "Prabhakar"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "‘वसुंधरा’ शब्द ‘पृथ्वी’ का प्रसिद्ध पर्यायवाची है।",
+      "explanation": "‘वसुंधरा’ शब्द ‘पृथ्वी’ का प्रसिद्ध पर्यायवाची है।",
+      "explanationEn": "'Vasundhara' is a well-known synonym of 'prithvi' (earth).",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-29-t1",
+      "topicCode": "29.1",
+      "subTopicId": "hin-29-t1-s1"
+    },
+    {
+      "id": "hin-ch29-mcq-8",
+      "q": "‘अनुराग’ शब्द का सही विलोम (विपरीतार्थक) शब्द क्या है?",
+      "question": "‘अनुराग’ शब्द का सही विलोम (विपरीतार्थक) शब्द क्या है?",
+      "questionEn": "What is the correct antonym (vilom) of 'anurag' (attachment)?",
+      "options": [
+        "प्रेम",
+        "विराग",
+        "स्नेह",
+        "राग"
+      ],
+      "optionsEn": [
+        "Prem",
+        "Virag",
+        "Sneh",
+        "Raag"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "‘अनुराग’ का सही विपरीतार्थक शब्द ‘विराग’ होता है।",
+      "explanation": "‘अनुराग’ का सही विपरीतार्थक शब्द ‘विराग’ होता है।",
+      "explanationEn": "The correct antonym of 'anurag' is 'virag' (detachment).",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch29-mcq-9",
+      "q": "‘उत्कर्ष’ शब्द का सही विलोम (विपरीतार्थक) शब्द क्या है?",
+      "question": "‘उत्कर्ष’ शब्द का सही विलोम (विपरीतार्थक) शब्द क्या है?",
+      "questionEn": "What is the correct antonym (vilom) of 'utkarsh' (rise)?",
+      "options": [
+        "उन्नति",
+        "विकास",
+        "अपकर्ष",
+        "प्रगति"
+      ],
+      "optionsEn": [
+        "Unnati",
+        "Vikas",
+        "Apakarsh",
+        "Pragati"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "‘उत्कर्ष’ का सही विपरीतार्थक शब्द ‘अपकर्ष’ होता है।",
+      "explanation": "‘उत्कर्ष’ का सही विपरीतार्थक शब्द ‘अपकर्ष’ होता है।",
+      "explanationEn": "The correct antonym of 'utkarsh' is 'apakarsh' (decline).",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch29-mcq-10",
+      "q": "‘कृतज्ञ’ शब्द का सही विलोम (विपरीतार्थक) शब्द क्या है?",
+      "question": "‘कृतज्ञ’ शब्द का सही विलोम (विपरीतार्थक) शब्द क्या है?",
+      "questionEn": "What is the correct antonym (vilom) of 'kritagya' (grateful)?",
+      "options": [
+        "आभारी",
+        "उपकारी",
+        "दयालु",
+        "कृतघ्न"
+      ],
+      "optionsEn": [
+        "Aabhari",
+        "Upakari",
+        "Dayalu",
+        "Kritaghn"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "‘कृतज्ञ’ का सही विपरीतार्थक शब्द ‘कृतघ्न’ होता है।",
+      "explanation": "‘कृतज्ञ’ का सही विपरीतार्थक शब्द ‘कृतघ्न’ होता है।",
+      "explanationEn": "The correct antonym of 'kritagya' is 'kritaghn' (ungrateful).",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch29-mcq-11",
+      "q": "‘स्थावर’ शब्द का सही विलोम (विपरीतार्थक) शब्द क्या है?",
+      "question": "‘स्थावर’ शब्द का सही विलोम (विपरीतार्थक) शब्द क्या है?",
+      "questionEn": "What is the correct antonym (vilom) of 'sthavar' (immovable)?",
+      "options": [
+        "जंगम",
+        "स्थिर",
+        "अचल",
+        "दृढ़"
+      ],
+      "optionsEn": [
+        "Jangam",
+        "Sthir",
+        "Achal",
+        "Dridh"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "‘स्थावर’ का सही विपरीतार्थक शब्द ‘जंगम’ होता है।",
+      "explanation": "‘स्थावर’ का सही विपरीतार्थक शब्द ‘जंगम’ होता है।",
+      "explanationEn": "The correct antonym of 'sthavar' is 'jangam' (movable).",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch29-mcq-12",
+      "q": "‘जो सब कुछ जानता हो’ — इस वाक्यांश के लिए एक उपयुक्त शब्द क्या है?",
+      "question": "‘जो सब कुछ जानता हो’ — इस वाक्यांश के लिए एक उपयुक्त शब्द क्या है?",
+      "questionEn": "What is one suitable word for the phrase 'one who knows everything'?",
+      "options": [
+        "अल्पज्ञ",
+        "सर्वज्ञ",
+        "अज्ञ",
+        "मर्मज्ञ"
+      ],
+      "optionsEn": [
+        "Alpagya",
+        "Sarvagya",
+        "Agya",
+        "Marmagya"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "‘जो सब कुछ जानता हो’ के लिए एक शब्द ‘सर्वज्ञ’ प्रयुक्त होता है।",
+      "explanation": "‘जो सब कुछ जानता हो’ के लिए एक शब्द ‘सर्वज्ञ’ प्रयुक्त होता है।",
+      "explanationEn": "One word used for 'one who knows everything' is 'sarvagya'.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-29-t1",
+      "topicCode": "29.1",
+      "subTopicId": "hin-29-t1-s3"
+    },
+    {
+      "id": "hin-ch29-mcq-13",
+      "q": "‘दही’ शब्द का लिंग निर्णय करें:",
+      "question": "‘दही’ शब्द का लिंग निर्णय करें:",
+      "questionEn": "Decide the gender of the word 'dahi' (curd):",
+      "options": [
+        "स्त्रीलिंग",
+        "उभयलिंग",
+        "पुल्लिंग",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "Striling (feminine)",
+        "Ubhayaling (common)",
+        "Pulling (masculine)",
+        "None of these"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "द्रव्यवाचक संज्ञा ‘दही’ (तथा घी, पानी) हिंदी व्याकरण में पुल्लिंग माना जाता है।",
+      "explanation": "द्रव्यवाचक संज्ञा ‘दही’ (तथा घी, पानी) हिंदी व्याकरण में पुल्लिंग माना जाता है।",
+      "explanationEn": "In Hindi grammar, material nouns like 'dahi' (and ghee, pani) are treated as masculine (pulling).",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-29-t1",
+      "topicCode": "29.1",
+      "subTopicId": "hin-29-t1-s4"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch29-sq-1",
+      "q": "अनेक शब्दों के लिए एक शब्द लिखें: (क) जो सब कुछ जानता हो, (ख) जिसका कोई शत्रु न हो।",
+      "a": "(क) सर्वज्ञ, (ख) अजातशत्रु।",
+      "marks": 2,
+      "answerPoints": [
+        "(क) सर्वज्ञ, (ख) अजातशत्रु।"
+      ],
+      "questionEn": "Write one word for each phrase: (a) one who knows everything, (b) one who has no enemy.",
+      "answerPointsEn": [
+        "(a) Sarvagya, (b) Ajatashatru."
+      ],
+      "topicId": "hin-29-t1",
+      "topicCode": "29.1",
+      "subTopicId": "hin-29-t1-s3"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch29-lq-1",
+      "q": "महत्वपूर्ण 10 विलोम शब्द लिखें।",
+      "a": "अंधकार-प्रकाश, अनुकूल-प्रतिकूल, अनुराग-विराग, आदि-अंत, आय-व्यय, उत्थान-पतन, उपकार-अपकार, क्रय-विक्रय, गुण-दोष, सजीव-निर्जीव।",
+      "marks": 5,
+      "answerPoints": [
+        "अंधकार-प्रकाश, अनुकूल-प्रतिकूल, अनुराग-विराग, आदि-अंत, आय-व्यय, उत्थान-पतन, उपकार-अपकार, क्रय-विक्रय, गुण-दोष, सजीव-निर्जीव।"
+      ],
+      "questionEn": "Write 10 important pairs of antonyms (vilom).",
+      "answerPointsEn": [
+        "Andhakar-prakash (darkness-light), anukul-pratikul (favourable-adverse), anurag-virag (attachment-detachment), aadi-ant (beginning-end), aay-vyay (income-expense), uthan-patan (rise-fall), upkar-apakar (benefit-harm), kray-vikray (purchase-sale), gun-dosh (virtue-fault), sajiv-nirjiv (living-lifeless)."
+      ],
+      "topicId": "hin-29-t2",
+      "topicCode": "29.2",
+      "subTopicId": "hin-29-t2-s1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Paryayvachi, Vilom, One-Word & Ling-Vachan का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>29. पर्यायवाची, विलोम, अनेक शब्दों के लिए एक शब्द और लिंग/वचन</h2><p>पर्यायवाची, विलोम, अनेक शब्दों के लिए एक शब्द और लिंग-निर्णय बिहार बोर्ड की वस्तुनिष्ठ (MCQ) परीक्षा में सर्वाधिक पूछे जाने वाले व्याकरण-प्रश्न हैं। यह अध्याय बोर्ड-स्तर की शब्द-सूचियों को युग्म-रूप में देता है ताकि परीक्षा में सूची सीधे उत्तर-पुस्तिका में उतरे।</p><h3>परिचय (Overview)</h3><p>बिहार बोर्ड वस्तुनिष्ठ (MCQ) परीक्षा में सर्वाधिक पूछे जाने वाले पर्यायवाची शब्द, विलोम शब्द, वाक्यांश के लिए एक शब्द और लिंग-निर्णय।</p><h3>पर्यायवाची शब्द</h3><p>पर्यायवाची शब्द उन्हें कहते हैं जिनका अर्थ समान हो — MCQ परीक्षा में व्याकरण का सर्वाधिक पूछा जाने वाला खंड यही है।</p><ul><li>नभ एवं प्रकृति-वर्ग: कमल — पंकज; सूर्य — दिनकर; चंद्रमा — शशि; अग्नि — अनल, पावक; जल — नीर, सलिल; आकाश — व्योम, गगन; पृथ्वी — वसुंधरा; वायु — समीर, अनिल; बादल — जलद, नीरद; समुद्र — रत्नाकर; नदी — सरिता; रात्रि — विभावरी।</li><li>प्राणी एवं शरीर-वर्ग: पर्वत — नग; पक्षी — विहग, खग; हाथी — कुंजर, गज; सिंह — शार्दूल; घोड़ा — तुरंग, हय; आँख — लोचन, नेत्र; फूल — प्रसून, कुसुम; वृक्ष — विटप, तरु।</li><li>सतर्कता: ‘अनल’ अग्नि का पर्याय है और ‘अनिल’ वायु का — इन्हें आपस में न बदलें।</li></ul><h3>विलोम शब्द</h3><p>विलोम शब्द विपरीत अर्थ वाले शब्द होते हैं; बोर्ड परीक्षा में 10 विलोम-युग्म लिखने का LQ नियमित है।</p><ul><li>पाठ्य सूची के 10 युग्म: अंधकार-प्रकाश, अनुकूल-प्रतिकूल, अनुराग-विराग, आदि-अंत, आय-व्यय, उत्थान-पतन, उपकार-अपकार, क्रय-विक्रय, गुण-दोष, सजीव-निर्जीव।</li><li>अतिरिक्त महत्वपूर्ण: आस्तिक-नास्तिक, उत्कर्ष-अपकर्ष, कृतज्ञ-कृतघ्न, स्थावर-जंगम, जड़-चेतन, आलोक-तिमिर, प्राचीन-अर्वाचीन, अल्पायु-दीर्घायु।</li><li>ट्रैप: ‘कृतज्ञ’ का विलोम ‘कृतघ्न’ है — ‘अकृतज्ञ’ को विलोम के रूप में न लिखें।</li></ul><h3>वाक्यांश के लिए एक शब्द</h3><p>इस प्रकार के प्रश्न में लंबे वाक्यांश के लिए एक सटीक शब्द माँगा जाता है।</p><ul><li>जो सब कुछ जानता हो — सर्वज्ञ।</li><li>जिसका कोई शत्रु न जन्मा हो — अजातशत्रु।</li><li>जो कभी न मरता हो — अमर।</li><li>जिसके पास कोई धन न हो — निर्धन।</li><li>जो घूमता-फिरता रहता हो — पर्यटक।</li></ul><h3>लिंग और वचन</h3><p>हिंदी में लिंग के दो मुख्य भेद हैं — पुल्लिंग और स्त्रीलिंग; कुछ शब्द उभयलिंग माने जाते हैं (जैसे ‘मित्र’, ‘साक्षी’)।</p><ul><li>द्रव्यों का लिंग रटना पड़ता है: दही, घी, पानी, सोना — पुल्लिंग; चाँदी — स्त्रीलिंग।</li><li>स्त्रीलिंग रूप: कवि → कवयित्री; विद्वान → विदुषी।</li><li>संज्ञा से विशेषण: भारत → भारतीय; समाज → सामाजिक; इतिहास → ऐतिहासिक; धर्म → धार्मिक; ग्राम → ग्रामीण; नमक → नमकीन।</li><li>वचन के दो भेद हैं — एकवचन और बहुवचन (लड़का/लड़के, नदी/नदियाँ)।</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>बिहार बोर्ड वस्तुनिष्ठ (MCQ) परीक्षा में सर्वाधिक पूछे जाने वाले पर्यायवाची शब्द, विलोम शब्द, वाक्यांश के लिए एक शब्द और लिंग-निर्णय।</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>बिहार बोर्ड वस्तुनिष्ठ (MCQ) परीक्षा में सर्वाधिक पूछे जाने वाले पर्यायवाची शब्द, विलोम शब्द, वाक्यांश के लिए एक शब्द और लिंग-निर्णय।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>29. पर्यायवाची, विलोम, अनेक शब्दों के लिए एक शब्द और लिंग/वचन</td></tr><tr><td>खंड</td><td>हिंदी व्याकरण एवं रचना</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>(क) सर्वज्ञ, (ख) अजातशत्रु।</li><li>अंधकार-प्रकाश, अनुकूल-प्रतिकूल, अनुराग-विराग, आदि-अंत, आय-व्यय, उत्थान-पतन, उपकार-अपकार, क्रय-विक्रय, गुण-दोष, सजीव-निर्जीव।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>पर्यायवाची — समान अर्थ वाले शब्द</li><li>विलोम — विपरीत अर्थ वाला शब्द</li><li>उभयलिंग — जो पुल्लिंग और स्त्रीलिंग दोनों रूपों में प्रयुक्त हो (मित्र, साक्षी)</li><li>वचन — संख्या का बोध (एकवचन/बहुवचन)</li><li>सर्वज्ञ — जो सब कुछ जानता हो</li><li>अजातशत्रु — जिसका कोई शत्रु न जन्मा हो</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>महत्वपूर्ण 10 विलोम शब्द लिखें — LQ रूप में पूछा जाता है।</li><li>अनेक शब्दों के लिए एक शब्द लिखें (सर्वज्ञ, अजातशत्रु जैसे) — SQ पक्ष।</li><li>प्रमुख पर्यायवाची शब्दों की सूची बनाएँ (कमल, सूर्य, चंद्रमा, अग्नि आदि)।</li><li>‘दही’, ‘घी’ और ‘चाँदी’ का लिंग-निर्णय करें।</li><li>‘कवि’ और ‘विद्वान’ का शुद्ध स्त्रीलिंग रूप लिखें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>‘अनल’ अग्नि और ‘अनिल’ वायु का पर्याय है — एक-अक्षर का यह अंतर MCQ में सबसे बड़ा ट्रैप है।</li><li>‘कृतज्ञ’ का विलोम ‘कृतघ्न’ है; ‘अकृतज्ञ’ लिखना अशुद्ध माना जाता है।</li><li>‘दही’, ‘घी’, ‘पानी’, ‘सोना’ पुल्लिंग हैं पर ‘चाँदी’ स्त्रीलिंग — द्रव्यों का लिंग रटना अनिवार्य है।</li><li>‘कवि’ का स्त्रीलिंग ‘कवयित्री’ है — ‘कवियित्री’ या ‘कवित्री’ की वर्तनी अशुद्ध है।</li><li>बिहार बोर्ड वस्तुनिष्ठ (MCQ) परीक्षा में सर्वाधिक पूछे जाने वाले पर्यायवाची शब्द, विलोम शब्द, वाक्यांश के लिए एक शब्द और लिंग-निर्णय।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>पर्यायवाची और विलोम पर MCQ निश्चित हैं; 10 विलोम-युग्म वाला LQ भी नियमित है। सूची को जोड़े (pair) में याद करें और परीक्षा में उसी क्रम में लिखें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में परिभाषा या नियम लिखें; (2) भेदों की सूची उसी क्रम में दें जिस क्रम में तालिका में है — हर भेद के साथ एक उदाहरण अनिवार्य है; (3) अंत में एक व्यावहारिक निष्कर्ष लिखें। परिभाषा और उदाहरण के अभाव में अंक काटे जाते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Paryayvachi, Vilom, One-Word &amp; Ling-Vachan का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Paryayvachi, Vilom, One-Word &amp; Ling-Vachan</h2><p>Synonyms, antonyms, one-word substitutes and gender decision are the grammar questions asked most often in the BSEB objective (MCQ) examination. This chapter gives board-level word lists in pairs so that the lists can be transferred straight to the answer-book in the exam.</p><h3>Introduction (Overview)</h3><p>The synonyms, antonyms, one-word substitutes and gender decisions most frequently asked in the BSEB objective (MCQ) examination.</p><h3>Synonyms (paryayvachi)</h3><p>Paryayvachi words are those of similar meaning - the most-asked grammar section in the MCQ examination.</p><ul><li>Sky and nature: kamal (lotus) - pankaj; surya (sun) - dinkar; chandrama (moon) - shashi; agni (fire) - anal, pavak; jal (water) - neer, salil; akash (sky) - vyom, gagan; prithvi (earth) - vasundhara; vayu (wind) - sameer, anil; badal (cloud) - jalad, nirad; samudra (sea) - ratnakar; nadi (river) - sarita; ratra (night) - vibhavari.</li><li>Beings and body: parvat (mountain) - nag; pakshi (bird) - vihag, khag; hathi (elephant) - kunjar, gaj; sinh (lion) - shardul; ghoda (horse) - turang, hay; aankh (eye) - lochan, netra; phool (flower) - prasoon, kusum; vriksh (tree) - vitap, taru.</li><li>Caution: anal is a synonym of fire and anil of wind - never interchange the two.</li></ul><h3>Antonyms (vilom)</h3><p>Vilom words have opposite meanings; the LQ of writing 10 antonym pairs is regular in the board exam.</p><ul><li>The 10 pairs of the syllabus: andhakar-prakash (darkness-light), anukul-pratikul (favourable-adverse), anurag-virag (attachment-detachment), aadi-ant (beginning-end), aay-vyay (income-expense), uthan-patan (rise-fall), upkar-apakar (benefit-harm), kray-vikray (purchase-sale), gun-dosh (virtue-fault), sajiv-nirjiv (living-lifeless).</li><li>Additional important ones: aastik-nastik (believer-atheist), utkarsh-apakarsh (rise-decline), kritagya-kritaghn (grateful-ungrateful), sthavar-jangam (immovable-movable), jad-chetan (inert-conscious), aalok-timir (light-darkness), prachin-arvachin (ancient-modern), alpayu-dirghayu (short-lived-long-lived).</li><li>Trap: the antonym of kritagya is kritaghn - do not write aakritagya as the antonym.</li></ul><h3>One word for a phrase</h3><p>In this type of question one exact word is asked for a long phrase.</p><ul><li>One who knows everything - sarvagya.</li><li>One born without an enemy - ajatashatru.</li><li>One who never dies - amar.</li><li>One who has no money - nirdhan.</li><li>One who keeps travelling - paryatak.</li></ul><h3>Gender and number</h3><p>Hindi gender has two chief kinds - masculine and feminine; some words are treated as of both genders (e.g., mitra, sakshi).</p><ul><li>The gender of substances must be memorised: dahi (curd), ghee, pani (water), sona (gold) - masculine; chaandi (silver) - feminine.</li><li>Feminine forms: kavi (poet) - kavayitri; vidvan (scholar) - vidushi.</li><li>Adjectives from nouns: Bharat - Bharatiya; samaj - samajik; itihas - aitihasik; dharm - dharmik; gram - grameen; namak - namkeen.</li><li>Number has two kinds - singular and plural (ladka/ladke, nadi/nadiyan).</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Paryayvachi - words of similar meaning</li><li>Vilom - a word of opposite meaning</li><li>Ubhayaling - usable in both masculine and feminine forms (mitra, sakshi)</li><li>Vachan - denoting number (singular/plural)</li><li>Sarvagya - one who knows everything</li><li>Ajatashatru - one born without an enemy</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>Write 10 important pairs of antonyms - asked as an LQ.</li><li>Write one word for phrases (like sarvagya, ajatashatru) - a short-question topic.</li><li>Make a list of chief synonyms (kamal, surya, chandrama, agni and so on).</li><li>Decide the gender of dahi, ghee and chaandi.</li><li>Write the correct feminine forms of kavi and vidvan.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>Anal is the synonym of fire and anil of wind - this one-letter difference is the biggest MCQ trap.</li><li>The antonym of kritagya is kritaghn; writing aakritagya is considered incorrect.</li><li>Dahi, ghee, pani and sona are masculine but chaandi is feminine - the gender of substances must be memorised.</li><li>The feminine of kavi is kavayitri - the spellings kaviyitri or kavitri are incorrect.</li></ul><h3>Exam Writing Expansion</h3><p>MCQs on synonyms and antonyms are certain, and the LQ of 10 antonym pairs is regular. Memorise the list in pairs and write it in the same order in the exam.</p><p>Answer-writing method: (1) write the definition or rule in the first line; (2) give the list of types in the same order as the table - one example with each type is compulsory; (3) end with a practical conclusion. Marks are cut in the absence of definition and examples.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Paryayvachi, Vilom, One-Word &amp; Ling-Vachan का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — MCQs on synonyms and antonyms are certain, and the LQ of 10 antonym pairs is regular. Memorise the list in pairs and write it in the same order in the exam.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-29-t1",
+      "code": "29.1",
+      "titleHi": "29. पर्यायवाची, विलोम, अनेक शब्दों के लिए एक शब्द और लिंग/वचन — मुख्य अवधारणाएँ",
+      "titleEn": "Paryayvachi, Vilom, One-Word & Ling-Vachan — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-29-t1-s1",
+          "code": "29.1.1",
+          "titleHi": "पर्यायवाची शब्द",
+          "titleEn": "Synonyms (paryayvachi)"
+        },
+        {
+          "id": "hin-29-t1-s2",
+          "code": "29.1.2",
+          "titleHi": "विलोम शब्द",
+          "titleEn": "Antonyms (vilom)"
+        },
+        {
+          "id": "hin-29-t1-s3",
+          "code": "29.1.3",
+          "titleHi": "वाक्यांश के लिए एक शब्द",
+          "titleEn": "One word for a phrase"
+        },
+        {
+          "id": "hin-29-t1-s4",
+          "code": "29.1.4",
+          "titleHi": "लिंग और वचन",
+          "titleEn": "Gender and number"
+        }
+      ]
+    },
+    {
+      "id": "hin-29-t2",
+      "code": "29.2",
+      "titleHi": "29. पर्यायवाची, विलोम, अनेक शब्दों के लिए एक शब्द और लिंग/वचन — प्रमुख तथ्य",
+      "titleEn": "Paryayvachi, Vilom, One-Word & Ling-Vachan — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-29-t2-s1",
+          "code": "29.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-29-t2-s2",
+          "code": "29.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-29-t2-s3",
+          "code": "29.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-29-t2-s4",
+          "code": "29.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

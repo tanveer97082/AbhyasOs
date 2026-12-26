@@ -1,0 +1,1092 @@
+{
+  "id": 9,
+  "unitId": "math10-u4",
+  "unitLabel": "इकाई IV · त्रिकोणमिति",
+  "titleHindi": "त्रिकोणमिति के कुछ अनुप्रयोग",
+  "titleEnglish": "Some Applications of Trigonometry",
+  "bsebMarksRange": "6 अंक",
+  "overview": "इस अध्याय में उन्नयन और अवनमन कोणों द्वारा ऊँचाई व दूरी की गणना का वर्णन है। दृष्टि रेखा और क्षैतिज रेखा की अवधारणाओं का प्रयोग मीनार, नदी आदि के मापन में किया गया है।",
+  "overviewEn": "This chapter describes finding heights and distances using angles of elevation and depression. Concepts of line of sight and horizontal line are applied to measuring towers, rivers and similar objects.",
+  "keyPointGroups": [
+    {
+      "heading": "1. त्रिकोणमिति के कुछ अनुप्रयोग — मुख्य अवधारणाएँ",
+      "points": [
+        "दृष्टि रेखा: प्रेक्षक की आँख से देखी जा रही वस्तु के बिंदु तक खींची गई काल्पनिक रेखा।",
+        "क्षैतिज रेखा: प्रेक्षक की आँख से होकर भूमि के समानांतर खींची गई रेखा, जिससे उन्नयन व अवनमन कोण मापे जाते हैं।",
+        "उन्नयन कोण: क्षैतिज रेखा और दृष्टि रेखा के बीच बना कोण जब वस्तु का बिंदु क्षैतिज रेखा से ऊपर हो।",
+        "अवनमन कोण: क्षैतिज रेखा और दृष्टि रेखा के बीच नीचे की ओर बना कोण जब वस्तु का बिंदु क्षैतिज रेखा से नीचे हो।"
+      ]
+    },
+    {
+      "heading": "2. त्रिकोणमिति के कुछ अनुप्रयोग — प्रमुख तथ्य",
+      "points": [
+        "प्रेक्षण बिंदु: वह स्थान जहाँ प्रेक्षक खड़ा होकर किसी वस्तु को देखता है और वहाँ से कोण मापे जाते हैं।",
+        "छाया की लंबाई: भूमि पर किसी वस्तु के आधार से उसकी छाया के सिरे तक की दूरी, जो सूर्य की किरणों की दिशा पर निर्भर करती है।",
+        "ऊँचाई की गणना: क्षैतिज दूरी d और उन्नयन कोण θ से ऊँचाई h = d tanθ के संबंध द्वारा ऊँचाई ज्ञात करना।"
+      ]
+    },
+    {
+      "heading": "3. ऊँचाई-दूरी के सूत्र एवं कोणों के गुण",
+      "points": [
+        "क्षैतिज दूरी d और उन्नयन कोण θ से ऊँचाई h = d tan θ मिलती है; इसका उल्टा d = h cot θ है।",
+        "उन्नयन कोण क्षैतिज से ऊपर की ओर तथा अवनमन कोण क्षैतिज से नीचे की ओर मापा जाता है।",
+        "समांतर क्षैतिज रेखाओं के कारण अवनमन कोण = संगत उन्नयन कोण (एकांतर कोण)।",
+        "tan 45° = 1 होने से 45° की स्थिति में ऊँचाई = क्षैतिज दूरी होती है।",
+        "मानक मान: tan 30° = 1/√3, tan 45° = 1, tan 60° = √3 तथा √3 ≈ 1.732।",
+        "उन्नयन कोण θ पर ऊर्ध्वाधर वस्तु की छाया की लंबाई = h cot θ होती है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Some Applications of Trigonometry — Key Concepts",
+      "points": [
+        "Line of sight: The imaginary line drawn from the eye of the observer to the point of the object being viewed.",
+        "Horizontal line: The line drawn through the eye of the observer parallel to the ground, from which angles of elevation and depression are measured.",
+        "Angle of elevation: The angle between the horizontal line and the line of sight when the point of the object is above the horizontal line.",
+        "Angle of depression: The angle below the horizontal line between the horizontal line and the line of sight when the point of the object is below the horizontal line."
+      ]
+    },
+    {
+      "heading": "2. Some Applications of Trigonometry — Important Facts",
+      "points": [
+        "Point of observation: The place where the observer stands to view an object and from which angles are measured.",
+        "Length of shadow: The distance on the ground from the base of an object to the tip of its shadow, depending on the direction of the sun rays.",
+        "Height calculation: Finding height by the relation h = d tanθ from horizontal distance d and angle of elevation θ."
+      ]
+    },
+    {
+      "heading": "3. Height-Distance Formulae and Angle Properties",
+      "points": [
+        "From horizontal distance d and elevation θ, height h = d tan θ; inversely d = h cot θ.",
+        "The angle of elevation is measured upward from the horizontal and the angle of depression downward.",
+        "Because the horizontal lines are parallel, angle of depression = corresponding angle of elevation (alternate angles).",
+        "Since tan 45° = 1, at 45° the height equals the horizontal distance.",
+        "Standard values: tan 30° = 1/√3, tan 45° = 1, tan 60° = √3 and √3 ≈ 1.732.",
+        "The shadow of a vertical object is h cot θ long when the elevation angle is θ."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "दृष्टि रेखा",
+      "englishTerm": "Line of sight",
+      "definition": "प्रेक्षक की आँख से देखी जा रही वस्तु के बिंदु तक खींची गई काल्पनिक रेखा।"
+    },
+    {
+      "term": "क्षैतिज रेखा",
+      "englishTerm": "Horizontal line",
+      "definition": "प्रेक्षक की आँख से होकर भूमि के समानांतर खींची गई रेखा, जिससे उन्नयन व अवनमन कोण मापे जाते हैं।"
+    },
+    {
+      "term": "उन्नयन कोण",
+      "englishTerm": "Angle of elevation",
+      "definition": "क्षैतिज रेखा और दृष्टि रेखा के बीच बना कोण जब वस्तु का बिंदु क्षैतिज रेखा से ऊपर हो।"
+    },
+    {
+      "term": "अवनमन कोण",
+      "englishTerm": "Angle of depression",
+      "definition": "क्षैतिज रेखा और दृष्टि रेखा के बीच नीचे की ओर बना कोण जब वस्तु का बिंदु क्षैतिज रेखा से नीचे हो।"
+    }
+  ],
+  "table": {
+    "title": "त्रिकोणमिति के कुछ अनुप्रयोग — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "दृष्टि रेखा",
+        "प्रेक्षक की आँख से देखी जा रही वस्तु के बिंदु तक खींची गई काल्पनिक रेखा।"
+      ],
+      [
+        "क्षैतिज रेखा",
+        "प्रेक्षक की आँख से होकर भूमि के समानांतर खींची गई रेखा, जिससे उन्नयन व अवनमन कोण मापे जाते हैं।"
+      ],
+      [
+        "उन्नयन कोण",
+        "क्षैतिज रेखा और दृष्टि रेखा के बीच बना कोण जब वस्तु का बिंदु क्षैतिज रेखा से ऊपर हो।"
+      ],
+      [
+        "अवनमन कोण",
+        "क्षैतिज रेखा और दृष्टि रेखा के बीच नीचे की ओर बना कोण जब वस्तु का बिंदु क्षैतिज रेखा से नीचे हो।"
+      ],
+      [
+        "प्रेक्षण बिंदु",
+        "वह स्थान जहाँ प्रेक्षक खड़ा होकर किसी वस्तु को देखता है और वहाँ से कोण मापे जाते हैं।"
+      ],
+      [
+        "छाया की लंबाई",
+        "भूमि पर किसी वस्तु के आधार से उसकी छाया के सिरे तक की दूरी, जो सूर्य की किरणों की दिशा पर निर्भर करती है।"
+      ],
+      [
+        "ऊँचाई की गणना",
+        "क्षैतिज दूरी d और उन्नयन कोण θ से ऊँचाई h = d tanθ के संबंध द्वारा ऊँचाई ज्ञात करना।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Some Applications of Trigonometry — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Line of sight",
+        "The imaginary line drawn from the eye of the observer to the point of the object being viewed."
+      ],
+      [
+        "Horizontal line",
+        "The line drawn through the eye of the observer parallel to the ground, from which angles of elevation and depression are measured."
+      ],
+      [
+        "Angle of elevation",
+        "The angle between the horizontal line and the line of sight when the point of the object is above the horizontal line."
+      ],
+      [
+        "Angle of depression",
+        "The angle below the horizontal line between the horizontal line and the line of sight when the point of the object is below the horizontal line."
+      ],
+      [
+        "Point of observation",
+        "The place where the observer stands to view an object and from which angles are measured."
+      ],
+      [
+        "Length of shadow",
+        "The distance on the ground from the base of an object to the tip of its shadow, depending on the direction of the sun rays."
+      ],
+      [
+        "Height calculation",
+        "Finding height by the relation h = d tanθ from horizontal distance d and angle of elevation θ."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "प्रेक्षक की आँख से देखी जा रही वस्तु के बिंदु तक खींची गई काल्पनिक रेखा।",
+    "प्रेक्षक की आँख से होकर भूमि के समानांतर खींची गई रेखा, जिससे उन्नयन व अवनमन कोण मापे जाते हैं।",
+    "क्षैतिज रेखा और दृष्टि रेखा के बीच बना कोण जब वस्तु का बिंदु क्षैतिज रेखा से ऊपर हो।",
+    "क्षैतिज रेखा और दृष्टि रेखा के बीच नीचे की ओर बना कोण जब वस्तु का बिंदु क्षैतिज रेखा से नीचे हो।",
+    "वह स्थान जहाँ प्रेक्षक खड़ा होकर किसी वस्तु को देखता है और वहाँ से कोण मापे जाते हैं।",
+    "भूमि पर किसी वस्तु के आधार से उसकी छाया के सिरे तक की दूरी, जो सूर्य की किरणों की दिशा पर निर्भर करती है।",
+    "क्षैतिज दूरी d और उन्नयन कोण θ से ऊँचाई h = d tanθ के संबंध द्वारा ऊँचाई ज्ञात करना।",
+    "किसी बिंदु से मीनार के शिखर का उन्नयन कोण 45° हो तो मीनार की ऊँचाई उस बिंदु से मीनार की दूरी के बराबर होती है, क्योंकि tan 45° = 1।",
+    "उन्नयन कोण 60° हो तो ऊँचाई क्षैतिज दूरी की √3 गुनी तथा 30° हो तो दूरी की 1/√3 गुनी होती है।",
+    "√3 ≈ 1.732 लेकर 30° और 60° वाले प्रश्नों का संख्यात्मक उत्तर निकाला जाता है।"
+  ],
+  "importantFactsEn": [
+    "The imaginary line drawn from the eye of the observer to the point of the object being viewed.",
+    "The line drawn through the eye of the observer parallel to the ground, from which angles of elevation and depression are measured.",
+    "The angle between the horizontal line and the line of sight when the point of the object is above the horizontal line.",
+    "The angle below the horizontal line between the horizontal line and the line of sight when the point of the object is below the horizontal line.",
+    "The place where the observer stands to view an object and from which angles are measured.",
+    "The distance on the ground from the base of an object to the tip of its shadow, depending on the direction of the sun rays.",
+    "Finding height by the relation h = d tanθ from horizontal distance d and angle of elevation θ.",
+    "When the angle of elevation of a tower top is 45° from a point, the height equals the distance of that point from the foot, because tan 45° = 1.",
+    "For elevation 60° the height is √3 times the horizontal distance, and for 30° it is 1/√3 times the distance.",
+    "Taking √3 ≈ 1.732 gives the numerical answers in 30° and 60° problems."
+  ],
+  "mcqs": [
+    {
+      "id": "mathematics10-ch9-m1",
+      "chapterId": 9,
+      "chapterTitle": "त्रिकोणमिति के कुछ अनुप्रयोग",
+      "chapterTitleEn": "Some Applications of Trigonometry",
+      "topicId": "mathematics10-9-t1",
+      "subTopicId": "mathematics10-9-t1-s3",
+      "topicCode": "9.1",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "यदि किसी ऊर्ध्वाधर स्तंभ की छाया की लंबाई उसकी ऊँचाई के बराबर हो, तो सूर्य का उन्नयन कोण कितना होगा?",
+      "question": "यदि किसी ऊर्ध्वाधर स्तंभ की छाया की लंबाई उसकी ऊँचाई के बराबर हो, तो सूर्य का उन्नयन कोण कितना होगा?",
+      "questionEn": "If the length of the shadow of a vertical pole equals its height, what is the angle of elevation of the sun?",
+      "options": [
+        "45°",
+        "30°",
+        "60°",
+        "90°"
+      ],
+      "optionsEn": [
+        "45°",
+        "30°",
+        "60°",
+        "90°"
+      ],
+      "ans": "45°",
+      "correctIndex": 0,
+      "exp": "tan θ = ऊँचाई / छाया = h / h = 1 ⇒ θ = 45°।",
+      "explanation": "tan θ = ऊँचाई / छाया = h / h = 1 ⇒ θ = 45°।",
+      "explanationEn": "tan θ = height / shadow = h / h = 1 ⇒ θ = 45°."
+    },
+    {
+      "id": "mathematics10-ch9-m2",
+      "chapterId": 9,
+      "chapterTitle": "त्रिकोणमिति के कुछ अनुप्रयोग",
+      "chapterTitleEn": "Some Applications of Trigonometry",
+      "topicId": "mathematics10-9-t1",
+      "subTopicId": "mathematics10-9-t1-s3",
+      "topicCode": "9.1",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "एक मीनार के पाद से 30 m दूर स्थित बिंदु से उसके शिखर का उन्नयन कोण 30° है। मीनार की ऊँचाई क्या होगी?",
+      "question": "एक मीनार के पाद से 30 m दूर स्थित बिंदु से उसके शिखर का उन्नयन कोण 30° है। मीनार की ऊँचाई क्या होगी?",
+      "questionEn": "From a point 30 m away from the foot of a tower, the angle of elevation of its top is 30°. Find the height of the tower.",
+      "options": [
+        "30√3 m",
+        "10√3 m",
+        "15√3 m",
+        "10 m"
+      ],
+      "optionsEn": [
+        "30√3 m",
+        "10√3 m",
+        "15√3 m",
+        "10 m"
+      ],
+      "ans": "10√3 m",
+      "correctIndex": 1,
+      "exp": "h = 30 × tan 30° = 30 / √3 = 10√3 m।",
+      "explanation": "h = 30 × tan 30° = 30 / √3 = 10√3 m।",
+      "explanationEn": "h = 30 × tan 30° = 30 / √3 = 10√3 m."
+    },
+    {
+      "id": "mathematics10-ch9-m3",
+      "chapterId": 9,
+      "chapterTitle": "त्रिकोणमिति के कुछ अनुप्रयोग",
+      "chapterTitleEn": "Some Applications of Trigonometry",
+      "topicId": "mathematics10-9-t1",
+      "subTopicId": "mathematics10-9-t1-s3",
+      "topicCode": "9.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "numerical",
+      "q": "एक 6 m ऊँचे खंभे की छाया की लंबाई 2√3 m है। सूर्य का उन्नयन कोण क्या होगा?",
+      "question": "एक 6 m ऊँचे खंभे की छाया की लंबाई 2√3 m है। सूर्य का उन्नयन कोण क्या होगा?",
+      "questionEn": "A 6 m tall pole casts a shadow of length 2√3 m. What is the sun's angle of elevation?",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "75°"
+      ],
+      "optionsEn": [
+        "30°",
+        "45°",
+        "60°",
+        "75°"
+      ],
+      "ans": "60°",
+      "correctIndex": 2,
+      "exp": "tan θ = 6 / (2√3) = 3 / √3 = √3 ⇒ θ = 60°।",
+      "explanation": "tan θ = 6 / (2√3) = 3 / √3 = √3 ⇒ θ = 60°।",
+      "explanationEn": "tan θ = 6 / (2√3) = 3 / √3 = √3 ⇒ θ = 60°."
+    },
+    {
+      "id": "mathematics10-ch9-m4",
+      "chapterId": 9,
+      "chapterTitle": "त्रिकोणमिति के कुछ अनुप्रयोग",
+      "chapterTitleEn": "Some Applications of Trigonometry",
+      "topicId": "mathematics10-9-t1",
+      "subTopicId": "mathematics10-9-t1-s2",
+      "topicCode": "9.1",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "यदि किसी प्रेक्षक की आँख से वस्तु क्षैतिज रेखा के नीचे हो, तो दृष्टि रेखा और क्षैतिज रेखा के बीच बने कोण को क्या कहते हैं?",
+      "question": "यदि किसी प्रेक्षक की आँख से वस्तु क्षैतिज रेखा के नीचे हो, तो दृष्टि रेखा और क्षैतिज रेखा के बीच बने कोण को क्या कहते हैं?",
+      "questionEn": "When an object lies below the horizontal level of the observer's eye, the angle between the line of sight and horizontal is called:",
+      "options": [
+        "उन्नयन कोण",
+        "समकोण",
+        "अधिककोण",
+        "अवनमन कोण"
+      ],
+      "optionsEn": [
+        "Angle of elevation",
+        "Right angle",
+        "Obtuse angle",
+        "Angle of depression"
+      ],
+      "ans": "अवनमन कोण",
+      "correctIndex": 3,
+      "exp": "क्षैतिज स्तर से नीचे की वस्तु को देखने पर अवनमन कोण (Angle of Depression) बनता है।",
+      "explanation": "क्षैतिज स्तर से नीचे की वस्तु को देखने पर अवनमन कोण (Angle of Depression) बनता है।",
+      "explanationEn": "Looking downward below the horizontal level forms the angle of depression."
+    },
+    {
+      "id": "mathematics10-ch9-m5",
+      "chapterId": 9,
+      "chapterTitle": "त्रिकोणमिति के कुछ अनुप्रयोग",
+      "chapterTitleEn": "Some Applications of Trigonometry",
+      "topicId": "mathematics10-9-t1",
+      "subTopicId": "mathematics10-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "भूमि से 60 m की ऊँचाई पर एक पतंग उड़ रही है। डोरी का भूमि से झुकाव 60° है। सीधी डोरी की लंबाई क्या होगी?",
+      "question": "भूमि से 60 m की ऊँचाई पर एक पतंग उड़ रही है। डोरी का भूमि से झुकाव 60° है। सीधी डोरी की लंबाई क्या होगी?",
+      "questionEn": "A kite flies at a height of 60 m above the ground with its string inclined at 60° to the ground. Find the length of the taut string.",
+      "options": [
+        "40√3 m",
+        "60√3 m",
+        "30√3 m",
+        "120 m"
+      ],
+      "optionsEn": [
+        "40√3 m",
+        "60√3 m",
+        "30√3 m",
+        "120 m"
+      ],
+      "ans": "40√3 m",
+      "correctIndex": 0,
+      "exp": "sin 60° = 60 / l ⇒ √3/2 = 60 / l ⇒ l = 120/√3 = 40√3 m।",
+      "explanation": "sin 60° = 60 / l ⇒ √3/2 = 60 / l ⇒ l = 120/√3 = 40√3 m।",
+      "explanationEn": "sin 60° = 60 / l ⇒ √3/2 = 60 / l ⇒ l = 120/√3 = 40√3 m."
+    },
+    {
+      "id": "mathematics10-ch9-m6",
+      "chapterId": 9,
+      "chapterTitle": "त्रिकोणमिति के कुछ अनुप्रयोग",
+      "chapterTitleEn": "Some Applications of Trigonometry",
+      "topicId": "mathematics10-9-t1",
+      "subTopicId": "mathematics10-9-t1-s3",
+      "topicCode": "9.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "numerical",
+      "q": "एक मीनार के पाद से a और b दूरी पर स्थित दो बिंदुओं से शिखर के उन्नयन कोण पूरक हैं। मीनार की ऊँचाई है:",
+      "question": "एक मीनार के पाद से a और b दूरी पर स्थित दो बिंदुओं से शिखर के उन्नयन कोण पूरक हैं। मीनार की ऊँचाई है:",
+      "questionEn": "The angles of elevation of the top of a tower from two points at distances a and b from its foot are complementary. The height of the tower is:",
+      "options": [
+        "a + b",
+        "√(ab)",
+        "(a + b)/2",
+        "ab"
+      ],
+      "optionsEn": [
+        "a + b",
+        "√(ab)",
+        "(a + b)/2",
+        "ab"
+      ],
+      "ans": "√(ab)",
+      "correctIndex": 1,
+      "exp": "h/a = tan θ और h/b = tan(90°−θ) = cot θ। गुणा करने पर h²/(ab) = 1 ⇒ h = √(ab)।",
+      "explanation": "h/a = tan θ और h/b = tan(90°−θ) = cot θ। गुणा करने पर h²/(ab) = 1 ⇒ h = √(ab)।",
+      "explanationEn": "h/a = tan θ and h/b = cot θ. Multiplying gives h²/(ab) = 1 ⇒ h = √(ab)."
+    },
+    {
+      "id": "mathematics10-ch9-m7",
+      "chapterId": 9,
+      "chapterTitle": "त्रिकोणमिति के कुछ अनुप्रयोग",
+      "chapterTitleEn": "Some Applications of Trigonometry",
+      "topicId": "mathematics10-9-t1",
+      "subTopicId": "mathematics10-9-t1-s1",
+      "topicCode": "9.1.3",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "15 m लंबी एक सीढ़ी दीवार के सहारे जमीन से 60° का कोण बनाती हुई टिकी है। सीढ़ी के पाद की दीवार से दूरी क्या है?",
+      "question": "15 m लंबी एक सीढ़ी दीवार के सहारे जमीन से 60° का कोण बनाती हुई टिकी है। सीढ़ी के पाद की दीवार से दूरी क्या है?",
+      "questionEn": "A 15 m long ladder leans against a wall making an angle of 60° with the ground. How far is the foot of the ladder from the wall?",
+      "options": [
+        "15√3/2 m",
+        "15 m",
+        "7.5 m",
+        "5√3 m"
+      ],
+      "optionsEn": [
+        "15√3/2 m",
+        "15 m",
+        "7.5 m",
+        "5√3 m"
+      ],
+      "ans": "7.5 m",
+      "correctIndex": 2,
+      "exp": "cos 60° = d / 15 ⇒ 1/2 = d / 15 ⇒ d = 7.5 m।",
+      "explanation": "cos 60° = d / 15 ⇒ 1/2 = d / 15 ⇒ d = 7.5 m।",
+      "explanationEn": "cos 60° = d / 15 ⇒ 1/2 = d / 15 ⇒ d = 7.5 m."
+    },
+    {
+      "id": "mathematics10-ch9-m8",
+      "chapterId": 9,
+      "chapterTitle": "त्रिकोणमिति के कुछ अनुप्रयोग",
+      "chapterTitleEn": "Some Applications of Trigonometry",
+      "topicId": "mathematics10-9-t1",
+      "subTopicId": "mathematics10-9-t1-s3",
+      "topicCode": "9.1",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "जैसे-जैसे सूर्य का उन्नयन कोण 30° से बढ़कर 60° होता है, एक ऊर्ध्वाधर मीनार की छाया की लंबाई:",
+      "question": "जैसे-जैसे सूर्य का उन्नयन कोण 30° से बढ़कर 60° होता है, एक ऊर्ध्वाधर मीनार की छाया की लंबाई:",
+      "questionEn": "As the sun's angle of elevation increases from 30° to 60°, the length of the shadow of a vertical tower:",
+      "options": [
+        "बढ़ जाती है",
+        "अपरिवर्तित रहती है",
+        "दोगुनी हो जाती है",
+        "घट जाती है"
+      ],
+      "optionsEn": [
+        "Increases",
+        "Remains unchanged",
+        "Doubles",
+        "Decreases"
+      ],
+      "ans": "घट जाती है",
+      "correctIndex": 3,
+      "exp": "छाया = h cot θ। कोण बढ़ने पर cot θ घटता है (√3 से 1/√3), अतः छाया घट जाती है।",
+      "explanation": "छाया = h cot θ। कोण बढ़ने पर cot θ घटता है (√3 से 1/√3), अतः छाया घट जाती है।",
+      "explanationEn": "Shadow = h cot θ. As θ increases, cot θ decreases from √3 to 1/√3, so shadow decreases."
+    },
+    {
+      "id": "mathematics10-ch9-m9",
+      "chapterId": 9,
+      "chapterTitle": "त्रिकोणमिति के कुछ अनुप्रयोग",
+      "chapterTitleEn": "Some Applications of Trigonometry",
+      "topicId": "mathematics10-9-t1",
+      "subTopicId": "mathematics10-9-t1-s3",
+      "topicCode": "9.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "numerical",
+      "q": "एक मीनार के पाद से 4 m और 9 m दूर स्थित दो बिंदुओं से शिखर के उन्नयन कोण पूरक हैं। मीनार की ऊँचाई क्या होगी?",
+      "question": "एक मीनार के पाद से 4 m और 9 m दूर स्थित दो बिंदुओं से शिखर के उन्नयन कोण पूरक हैं। मीनार की ऊँचाई क्या होगी?",
+      "questionEn": "From two points at distances 4 m and 9 m from the base of a tower, the angles of elevation are complementary. Find the tower's height.",
+      "options": [
+        "6 m",
+        "5 m",
+        "6.5 m",
+        "13 m"
+      ],
+      "optionsEn": [
+        "6 m",
+        "5 m",
+        "6.5 m",
+        "13 m"
+      ],
+      "ans": "6 m",
+      "correctIndex": 0,
+      "exp": "h = √(ab) = √(4 × 9) = √36 = 6 m।",
+      "explanation": "h = √(ab) = √(4 × 9) = √36 = 6 m।",
+      "explanationEn": "h = √(ab) = √(4 × 9) = √36 = 6 m."
+    },
+    {
+      "id": "mathematics10-ch9-m10",
+      "chapterId": 9,
+      "chapterTitle": "त्रिकोणमिति के कुछ अनुप्रयोग",
+      "chapterTitleEn": "Some Applications of Trigonometry",
+      "topicId": "mathematics10-9-t1",
+      "subTopicId": "mathematics10-9-t1-s3",
+      "topicCode": "9.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): किसी मीनार के शीर्ष से एक कार का अवनमन कोण 30° हो, तो कार से मीनार के शीर्ष का उन्नयन कोण भी 30° होता है।\nकारण (R): प्रेक्षक की क्षैतिज रेखा और भूमि समानांतर होती हैं, अतः एकांतर अंतः कोण बराबर होते हैं।",
+      "question": "अभिकथन (A): किसी मीनार के शीर्ष से एक कार का अवनमन कोण 30° हो, तो कार से मीनार के शीर्ष का उन्नयन कोण भी 30° होता है।\nकारण (R): प्रेक्षक की क्षैतिज रेखा और भूमि समानांतर होती हैं, अतः एकांतर अंतः कोण बराबर होते हैं।",
+      "questionEn": "Assertion (A): If the angle of depression of a car from a tower top is 30°, the angle of elevation of the tower top from the car is also 30°.\nReason (R): The observer's horizontal line and the ground are parallel, so alternate interior angles are equal.",
+      "options": [
+        "A और R दोनों सत्य हैं, पर R सही व्याख्या नहीं है",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, but R is not the correct explanation",
+        "Both A and R are true and R is the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "ans": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+      "correctIndex": 1,
+      "exp": "समानांतर रेखाओं को दृष्टि रेखा (तिर्यक रेखा) काटती है, इसलिए एकांतर अंतः कोण समान होते हैं।",
+      "explanation": "समानांतर रेखाओं को दृष्टि रेखा (तिर्यक रेखा) काटती है, इसलिए एकांतर अंतः कोण समान होते हैं।",
+      "explanationEn": "The line of sight acts as a transversal between two parallel horizontal lines, making alternate interior angles equal."
+    },
+    {
+      "id": "mathematics10-ch9-m11",
+      "chapterId": 9,
+      "chapterTitle": "त्रिकोणमिति के कुछ अनुप्रयोग",
+      "chapterTitleEn": "Some Applications of Trigonometry",
+      "topicId": "mathematics10-9-t1",
+      "subTopicId": "mathematics10-9-t1-s3",
+      "topicCode": "9.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "1.5 m लंबा एक प्रेक्षक 28.5 m दूर खड़ी एक चिमनी के शिखर को 45° के उन्नयन कोण से देखता है। चिमनी की कुल ऊँचाई है:",
+      "question": "1.5 m लंबा एक प्रेक्षक 28.5 m दूर खड़ी एक चिमनी के शिखर को 45° के उन्नयन कोण से देखता है। चिमनी की कुल ऊँचाई है:",
+      "questionEn": "A 1.5 m tall observer views the top of a chimney 28.5 m away at an angle of elevation of 45°. Find the total height of the chimney.",
+      "options": [
+        "28.5 m",
+        "27 m",
+        "30 m",
+        "31.5 m"
+      ],
+      "optionsEn": [
+        "28.5 m",
+        "27 m",
+        "30 m",
+        "31.5 m"
+      ],
+      "ans": "30 m",
+      "correctIndex": 2,
+      "exp": "आँख से ऊपर ऊँचाई = 28.5 × tan 45° = 28.5 m। कुल ऊँचाई = 28.5 + 1.5 = 30 m।",
+      "explanation": "आँख से ऊपर ऊँचाई = 28.5 × tan 45° = 28.5 m। कुल ऊँचाई = 28.5 + 1.5 = 30 m।",
+      "explanationEn": "Height above eye level = 28.5 × tan 45° = 28.5 m. Total height = 28.5 + 1.5 = 30 m."
+    },
+    {
+      "id": "mathematics10-ch9-m12",
+      "chapterId": 9,
+      "chapterTitle": "त्रिकोणमिति के कुछ अनुप्रयोग",
+      "chapterTitleEn": "Some Applications of Trigonometry",
+      "topicId": "mathematics10-9-t1",
+      "subTopicId": "mathematics10-9-t1-s3",
+      "topicCode": "9.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "एक मीनार की ऊँचाई 10 m है। सूर्य का उन्नयन कोण 45° होने पर उसकी छाया की लंबाई क्या होगी?",
+      "question": "एक मीनार की ऊँचाई 10 m है। सूर्य का उन्नयन कोण 45° होने पर उसकी छाया की लंबाई क्या होगी?",
+      "questionEn": "A tower is 10 m high. What is the length of its shadow when the sun's angle of elevation is 45°?",
+      "options": [
+        "10√3 m",
+        "5 m",
+        "20 m",
+        "10 m"
+      ],
+      "optionsEn": [
+        "10√3 m",
+        "5 m",
+        "20 m",
+        "10 m"
+      ],
+      "ans": "10 m",
+      "correctIndex": 3,
+      "exp": "tan 45° = 10 / छाया ⇒ 1 = 10 / छाया ⇒ छाया = 10 m।",
+      "explanation": "tan 45° = 10 / छाया ⇒ 1 = 10 / छाया ⇒ छाया = 10 m।",
+      "explanationEn": "tan 45° = 10 / shadow ⇒ 1 = 10 / shadow ⇒ shadow = 10 m."
+    },
+    {
+      "id": "mathematics10-ch9-m13",
+      "chapterId": 9,
+      "chapterTitle": "त्रिकोणमिति के कुछ अनुप्रयोग",
+      "chapterTitleEn": "Some Applications of Trigonometry",
+      "topicId": "mathematics10-9-t1",
+      "subTopicId": "mathematics10-9-t1-s4",
+      "topicCode": "9.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "case-based",
+      "q": "केस आधारित: एक प्रकाश स्तंभ (75 m ऊँचा) के शीर्ष से एक नाव का अवनमन कोण 45° है। नाव प्रकाश स्तंभ के पाद से कितनी दूरी पर है?",
+      "question": "केस आधारित: एक प्रकाश स्तंभ (75 m ऊँचा) के शीर्ष से एक नाव का अवनमन कोण 45° है। नाव प्रकाश स्तंभ के पाद से कितनी दूरी पर है?",
+      "questionEn": "Case-based: From the top of a 75 m tall lighthouse, the angle of depression of a boat is 45°. How far is the boat from the foot of the lighthouse?",
+      "options": [
+        "75 m",
+        "75√3 m",
+        "25√3 m",
+        "150 m"
+      ],
+      "optionsEn": [
+        "75 m",
+        "75√3 m",
+        "25√3 m",
+        "150 m"
+      ],
+      "ans": "75 m",
+      "correctIndex": 0,
+      "exp": "tan 45° = 75 / d ⇒ d = 75 m।",
+      "explanation": "tan 45° = 75 / d ⇒ d = 75 m।",
+      "explanationEn": "tan 45° = 75 / d ⇒ d = 75 m."
+    },
+    {
+      "id": "mathematics10-ch9-m14",
+      "chapterId": 9,
+      "chapterTitle": "त्रिकोणमिति के कुछ अनुप्रयोग",
+      "chapterTitleEn": "Some Applications of Trigonometry",
+      "topicId": "mathematics10-9-t1",
+      "subTopicId": "mathematics10-9-t1-s3",
+      "topicCode": "9.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "एक क्षैतिज तल पर स्थित मीनार की ओर 20 m चलने पर उन्नयन कोण 30° से 60° हो जाता है। मीनार की ऊँचाई क्या होगी?",
+      "question": "एक क्षैतिज तल पर स्थित मीनार की ओर 20 m चलने पर उन्नयन कोण 30° से 60° हो जाता है। मीनार की ऊँचाई क्या होगी?",
+      "questionEn": "Walking 20 m toward a tower on level ground changes the angle of elevation from 30° to 60°. Find the height of the tower.",
+      "options": [
+        "20√3 m",
+        "10√3 m",
+        "10 m",
+        "15√3 m"
+      ],
+      "optionsEn": [
+        "20√3 m",
+        "10√3 m",
+        "10 m",
+        "15√3 m"
+      ],
+      "ans": "10√3 m",
+      "correctIndex": 1,
+      "exp": "h = d / (cot 30° − cot 60°) = 20 / (√3 − 1/√3) = 20 / (2/√3) = 10√3 m।",
+      "explanation": "h = d / (cot 30° − cot 60°) = 20 / (√3 − 1/√3) = 20 / (2/√3) = 10√3 m।",
+      "explanationEn": "h = d / (cot 30° − cot 60°) = 20 / (√3 − 1/√3) = 20 / (2/√3) = 10√3 m."
+    },
+    {
+      "id": "mathematics10-ch9-m15",
+      "chapterId": 9,
+      "chapterTitle": "त्रिकोणमिति के कुछ अनुप्रयोग",
+      "chapterTitleEn": "Some Applications of Trigonometry",
+      "topicId": "mathematics10-9-t1",
+      "subTopicId": "mathematics10-9-t1-s3",
+      "topicCode": "9.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "यदि एक खंभे की ऊँचाई और उसकी छाया की लंबाई का अनुपात √3 : 1 हो, तो सूर्य का उन्नयन कोण है:",
+      "question": "यदि एक खंभे की ऊँचाई और उसकी छाया की लंबाई का अनुपात √3 : 1 हो, तो सूर्य का उन्नयन कोण है:",
+      "questionEn": "If the ratio of the height of a pole to the length of its shadow is √3 : 1, the angle of elevation of the sun is:",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "optionsEn": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "ans": "60°",
+      "correctIndex": 2,
+      "exp": "tan θ = √3 / 1 = √3 ⇒ θ = 60°।",
+      "explanation": "tan θ = √3 / 1 = √3 ⇒ θ = 60°।",
+      "explanationEn": "tan θ = √3 / 1 = √3 ⇒ θ = 60°."
+    },
+    {
+      "id": "mathematics10-ch9-m16",
+      "chapterId": 9,
+      "chapterTitle": "त्रिकोणमिति के कुछ अनुप्रयोग",
+      "chapterTitleEn": "Some Applications of Trigonometry",
+      "topicId": "mathematics10-9-t2",
+      "subTopicId": "mathematics10-9-t2-s1",
+      "topicCode": "9.2.4",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "एक सीढ़ी दीवार से 6 m दूर जमीन पर टिकी है और जमीन से 45° का कोण बनाती है। सीढ़ी की लंबाई होगी:",
+      "question": "एक सीढ़ी दीवार से 6 m दूर जमीन पर टिकी है और जमीन से 45° का कोण बनाती है। सीढ़ी की लंबाई होगी:",
+      "questionEn": "A ladder placed 6 m from a wall makes an angle of 45° with the ground. The length of the ladder is:",
+      "options": [
+        "6 m",
+        "12 m",
+        "6√3 m",
+        "6√2 m"
+      ],
+      "optionsEn": [
+        "6 m",
+        "12 m",
+        "6√3 m",
+        "6√2 m"
+      ],
+      "ans": "6√2 m",
+      "correctIndex": 3,
+      "exp": "cos 45° = 6 / l ⇒ 1/√2 = 6 / l ⇒ l = 6√2 m।",
+      "explanation": "cos 45° = 6 / l ⇒ 1/√2 = 6 / l ⇒ l = 6√2 m।",
+      "explanationEn": "cos 45° = 6 / l ⇒ 1/√2 = 6 / l ⇒ l = 6√2 m."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "mathematics10-ch9-sq1",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "उन्नयन कोण और अवनमन कोण में दो मुख्य अंतर लिखिए तथा स्पष्ट कीजिए कि दोनों कब बराबर होते हैं।",
+      "questionEn": "State two key differences between angle of elevation and angle of depression, and explain when they are equal.",
+      "answerPoints": [
+        "उन्नयन कोण तब बनता है जब वस्तु क्षैतिज रेखा से ऊपर हो; अवनमन कोण तब बनता है जब वस्तु क्षैतिज रेखा से नीचे हो।",
+        "उन्नयन कोण में प्रेक्षक ऊपर देखता है, जबकि अवनमन कोण में प्रेक्षक नीचे देखता है।",
+        "जब प्रेक्षक की क्षैतिज रेखा और भूमि समानांतर होती हैं, तो एकांतर अंतः कोण होने के कारण उन्नयन कोण = अवनमन कोण।"
+      ],
+      "answerPointsEn": [
+        "Angle of elevation forms when the object is above the horizontal level; angle of depression forms when it is below.",
+        "In elevation the observer looks upward, whereas in depression the observer looks downward.",
+        "Since the top horizontal line and the ground are parallel, alternate interior angles make them equal."
+      ],
+      "topicId": "mathematics10-9-t1",
+      "topicCode": "9.1",
+      "subTopicId": "mathematics10-9-t1-s3"
+    },
+    {
+      "id": "mathematics10-ch9-sq2",
+      "year": "Practice",
+      "marks": 2,
+      "question": "सर्कस का एक कलाकार 20 m लंबी डोरी पर चढ़ रहा है जो एक ऊर्ध्वाधर खंभे से भूमि तक तनी है और भूमि से 30° का कोण बनाती है। खंभे की ऊँचाई ज्ञात कीजिए।",
+      "questionEn": "A circus artist climbs a 20 m taut rope tied from the top of a vertical pole to the ground at an angle of 30°. Find the height of the pole.",
+      "answerPoints": [
+        "दिया है: डोरी (कर्ण AC) = 20 m तथा ∠ACB = 30°। माना खंभे की ऊँचाई AB = h।",
+        "समकोण ΔABC में, sin 30° = AB / AC = h / 20 ⇒ 1/2 = h / 20।",
+        "अतः h = 20 / 2 = 10 m।"
+      ],
+      "answerPointsEn": [
+        "Given: taut rope (hypotenuse AC) = 20 m and ∠ACB = 30°. Let pole height AB = h.",
+        "In right ΔABC, sin 30° = AB / AC = h / 20 ⇒ 1/2 = h / 20.",
+        "Therefore, h = 10 m."
+      ]
+    },
+    {
+      "id": "mathematics10-ch9-sq3",
+      "year": "Practice",
+      "marks": 2,
+      "question": "एक मीनार के पाद से 30 m दूर भूमि के एक बिंदु से शिखर का उन्नयन कोण 30° है। मीनार की ऊँचाई ज्ञात कीजिए।",
+      "questionEn": "The angle of elevation of the top of a tower from a point on the ground 30 m from its foot is 30°. Find the height of the tower.",
+      "answerPoints": [
+        "माना मीनार की ऊँचाई h है और आधार BC = 30 m।",
+        "tan 30° = h / 30 ⇒ 1/√3 = h / 30 ⇒ h = 30/√3।",
+        "परिमेयकरण करने पर h = 10√3 m ≈ 17.32 m।"
+      ],
+      "answerPointsEn": [
+        "Let tower height be h and base BC = 30 m.",
+        "tan 30° = h / 30 ⇒ 1/√3 = h / 30 ⇒ h = 30/√3.",
+        "Rationalizing: h = 10√3 m ≈ 17.32 m."
+      ],
+      "topicId": "mathematics10-9-t1",
+      "topicCode": "9.1",
+      "subTopicId": "mathematics10-9-t1-s3"
+    },
+    {
+      "id": "mathematics10-ch9-sq4",
+      "year": "Practice",
+      "marks": 2,
+      "question": "यदि किसी मीनार की छाया की लंबाई सूर्य के उन्नयन कोण 45° पर उसकी ऊँचाई से तुलना की जाए, तो 60° पर छाया छोटी क्यों हो जाती है?",
+      "questionEn": "Why does the shadow of a vertical tower become shorter when the sun's angle of elevation changes from 45° to 60°?",
+      "answerPoints": [
+        "समकोण त्रिभुज से, छाया की लंबाई s = h cot θ = h / tan θ।",
+        "θ = 45° पर tan 45° = 1 अतः s = h; θ = 60° पर tan 60° = √3 ≈ 1.732 अतः s = h/√3।",
+        "चूँकि θ बढ़ने पर tan θ बढ़ता है, इसलिए हर बड़ा होने से छाया छोटी हो जाती है।"
+      ],
+      "answerPointsEn": [
+        "From the right triangle, shadow length s = h cot θ = h / tan θ.",
+        "At θ = 45°, s = h; at θ = 60°, s = h/√3 ≈ 0.577h.",
+        "Because tan θ increases with θ in (0°, 90°), the shadow length decreases."
+      ],
+      "topicId": "mathematics10-9-t1",
+      "topicCode": "9.1",
+      "subTopicId": "mathematics10-9-t1-s3"
+    },
+    {
+      "id": "mathematics10-ch9-sq5",
+      "year": "Practice",
+      "marks": 2,
+      "question": "एक ऊर्ध्वाधर मीनार की ऊँचाई 12√3 m है। यदि उसकी छाया 12 m हो, तो सूर्य का उन्नयन कोण ज्ञात कीजिए।",
+      "questionEn": "A vertical tower is 12√3 m tall and casts a shadow of length 12 m. Find the angle of elevation of the sun.",
+      "answerPoints": [
+        "दिया है: ऊँचाई AB = 12√3 m, छाया BC = 12 m।",
+        "tan θ = AB / BC = 12√3 / 12 = √3।",
+        "चूँकि tan 60° = √3, इसलिए θ = 60°।"
+      ],
+      "answerPointsEn": [
+        "Given: height AB = 12√3 m and shadow BC = 12 m.",
+        "tan θ = AB / BC = 12√3 / 12 = √3.",
+        "Since tan 60° = √3, the sun's angle of elevation is 60°."
+      ],
+      "topicId": "mathematics10-9-t1",
+      "topicCode": "9.1",
+      "subTopicId": "mathematics10-9-t1-s3"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "mathematics10-ch9-lq1",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "सिद्ध कीजिए कि यदि एक मीनार के पाद से एक ही सरल रेखा में a और b दूरी पर स्थित दो बिंदुओं से मीनार के शिखर के उन्नयन कोण पूरक हैं, तो मीनार की ऊँचाई √(ab) होगी। (5 अंक)",
+      "questionEn": "Prove that if the angles of elevation of the top of a tower from two points at distances a and b from the base of the tower in the same straight line are complementary, the height of the tower is √(ab). (5 marks)",
+      "answerPoints": [
+        "[1 अंक] आरेख एवं मान्यता: माना AB = h मीनार है, C और D दो बिंदु हैं जहाँ BC = a और BD = b।",
+        "[1 अंक] पूरक कोण: यदि ∠ACB = θ है, तो ∠ADB = 90° − θ।",
+        "[1 अंक] समकोण ΔABC में: tan θ = AB / BC = h / a ...(i)",
+        "[1 अंक] समकोण ΔABD में: tan(90° − θ) = h / b ⇒ cot θ = h / b ...(ii)",
+        "[1 अंक] (i) × (ii) करने पर: tan θ · cot θ = h² / (ab) ⇒ 1 = h² / (ab) ⇒ h = √(ab)। इति सिद्धम्।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Diagram & setup: Let tower AB = h, points C and D on the same line with BC = a and BD = b.",
+        "[1 mark] Complementary angles: If ∠ACB = θ, then ∠ADB = 90° − θ.",
+        "[1 mark] In right ΔABC: tan θ = h / a ...(i)",
+        "[1 mark] In right ΔABD: tan(90° − θ) = h / b ⇒ cot θ = h / b ...(ii)",
+        "[1 mark] Multiplying (i) and (ii): tan θ · cot θ = h² / (ab) ⇒ 1 = h² / (ab) ⇒ h = √(ab). Hence proved."
+      ],
+      "topicId": "mathematics10-9-t1",
+      "topicCode": "9.1",
+      "subTopicId": "mathematics10-9-t1-s3"
+    },
+    {
+      "id": "mathematics10-ch9-lq2",
+      "year": "Practice",
+      "marks": 5,
+      "question": "एक 7 m ऊँचे भवन के शिखर से एक केबल टॉवर के शिखर का उन्नयन कोण 60° है और इसके पाद का अवनमन कोण 45° है। टॉवर की ऊँचाई ज्ञात कीजिए। (5 अंक)",
+      "questionEn": "From the top of a 7 m high building, the angle of elevation of the top of a cable tower is 60° and the angle of depression of its foot is 45°. Determine the height of the tower. (5 marks)",
+      "answerPoints": [
+        "[1 अंक] नामांकित आरेख: भवन AB = 7 m, टॉवर CD, और भवन के शीर्ष से क्षैतिज रेखा AE। यहाँ ED = AB = 7 m और CE = h।",
+        "[1 अंक] अवनमन कोण समानता: ∠EAD = ∠ADB = 45° (एकांतर अंतः कोण)।",
+        "[1 अंक] समकोण ΔABD में: tan 45° = 7 / BD ⇒ BD = 7 m। अतः क्षैतिज दूरी AE = BD = 7 m।",
+        "[1 अंक] समकोण ΔAEC में: tan 60° = CE / AE ⇒ √3 = h / 7 ⇒ h = 7√3 m।",
+        "[1 अंक] टॉवर की कुल ऊँचाई CD = CE + ED = 7√3 + 7 = 7(√3 + 1) m ≈ 19.12 m।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Labeled diagram: Building AB = 7 m, tower CD, horizontal AE from A to tower so ED = 7 m and CE = h.",
+        "[1 mark] Alternate interior angle: ∠EAD = ∠ADB = 45°.",
+        "[1 mark] In right ΔABD: tan 45° = 7 / BD ⇒ BD = 7 m, so AE = 7 m.",
+        "[1 mark] In right ΔAEC: tan 60° = CE / AE ⇒ √3 = h / 7 ⇒ h = 7√3 m.",
+        "[1 mark] Total tower height CD = 7√3 + 7 = 7(√3 + 1) m ≈ 19.12 m."
+      ],
+      "topicId": "mathematics10-9-t1",
+      "topicCode": "9.1",
+      "subTopicId": "mathematics10-9-t1-s3"
+    },
+    {
+      "id": "mathematics10-ch9-lq3",
+      "year": "Practice",
+      "marks": 5,
+      "question": "समुद्र तल से 75 m ऊँची लाइटहाउस के शिखर से देखने पर दो समुद्री जहाजों के अवनमन कोण 30° और 45° हैं। यदि एक जहाज दूसरे के ठीक पीछे हो, तो दोनों जहाजों के बीच की दूरी ज्ञात कीजिए। (5 अंक)",
+      "questionEn": "As observed from the top of a 75 m high lighthouse from sea level, the angles of depression of two ships are 30° and 45°. If one ship is exactly behind the other on the same side, find the distance between them. (5 marks)",
+      "answerPoints": [
+        "[1 अंक] आरेख: लाइटहाउस AB = 75 m, दोनों जहाज C (45°) और D (30°) एक ही ओर स्थित।",
+        "[1 अंक] एकांतर कोण नियम से ∠ACB = 45° और ∠ADB = 30°।",
+        "[1 अंक] समकोण ΔABC में: tan 45° = 75 / BC ⇒ BC = 75 m।",
+        "[1 अंक] समकोण ΔABD में: tan 30° = 75 / BD ⇒ 1/√3 = 75 / BD ⇒ BD = 75√3 m।",
+        "[1 अंक] दोनों जहाजों के बीच की दूरी CD = BD − BC = 75√3 − 75 = 75(√3 − 1) m ≈ 54.9 m।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Diagram: Lighthouse AB = 75 m, ships C (45°) and D (30°) on the same side.",
+        "[1 mark] By alternate interior angles: ∠ACB = 45° and ∠ADB = 30°.",
+        "[1 mark] In right ΔABC: tan 45° = 75 / BC ⇒ BC = 75 m.",
+        "[1 mark] In right ΔABD: tan 30° = 75 / BD ⇒ BD = 75√3 m.",
+        "[1 mark] Distance between ships CD = BD − BC = 75(√3 − 1) m ≈ 54.9 m."
+      ],
+      "topicId": "mathematics10-9-t1",
+      "topicCode": "9.1",
+      "subTopicId": "mathematics10-9-t1-s4"
+    }
+  ],
+  "fullNotesHtml": "<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>अध्याय 9: त्रिकोणमिति के कुछ अनुप्रयोग (ऊँचाई और दूरी)</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB बोर्ड भार (Expected 2027):</strong> कुल <strong>6 अंक</strong> (लगभग 1–2 वस्तुनिष्ठ MCQ, 1 लघु उत्तरीय प्रश्न या 1 दीर्घ उत्तरीय 5-अंकीय प्रश्न)। इस अध्याय से दो-समकोण त्रिभुज (दो कोणों वाले) मीनार/भवन/नदी-चौड़ाई/वायुयान वाले प्रश्न लगभग हर वर्ष पूछे जाते हैं।\n</div>\n\n<h3>9.1 मूल संकल्पनाएँ और शब्दावली</h3>\n<p>त्रिकोणमिति का उपयोग प्रत्यक्ष रूप से नापे बिना ऊँची मीनारों, भवनों, पेड़ों, नदियों की चौड़ाई, पुलों और उड़ते वायुयानों की ऊँचाई व दूरी ज्ञात करने के लिए किया जाता है। संपूर्ण अध्याय <strong>समकोण त्रिभुज (right-angled triangle)</strong> के तीन मुख्य अनुपातों (<code>sin θ</code>, <code>cos θ</code>, <code>tan θ</code>) और दो विशेष कोणों पर आधारित है:</p>\n<ul>\n  <li><strong>दृष्टि रेखा (Line of Sight):</strong> प्रेक्षक की आँख से देखी जा रही वस्तु के बिंदु को मिलाने वाली सीधी रेखा।</li>\n  <li><strong>क्षैतिज स्तर (Horizontal Level):</strong> प्रेक्षक की आँख से होकर पृथ्वी के समानांतर जाने वाली काल्पनिक रेखा।</li>\n  <li><strong>उन्नयन कोण (Angle of Elevation):</strong> जब वस्तु क्षैतिज स्तर से <em>ऊपर</em> स्थित हो, तो दृष्टि रेखा और क्षैतिज रेखा के बीच बना कोण। प्रेक्षक को सिर ऊपर उठाना पड़ता है।</li>\n  <li><strong>अवनमन कोण (Angle of Depression):</strong> जब वस्तु क्षैतिज स्तर से <em>नीचे</em> स्थित हो, तो दृष्टि रेखा और प्रेक्षक की आँख से खींची गई क्षैतिज रेखा के बीच बना कोण। प्रेक्षक को सिर नीचे झुकाना पड़ता है।</li>\n  <li><strong>ज्यामितीय समानता:</strong> चूँकि प्रेक्षक की क्षैतिज रेखा और भूमि समानांतर होती हैं, इसलिए <strong>उन्नयन कोण = अवनमन कोण</strong> (एकांतर अंतः कोण / Alternate Interior Angles)।</li>\n</ul>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(37,99,235,0.04);\">\n<svg viewBox=\"0 0 560 260\" role=\"img\" aria-label=\"उन्नयन कोण और अवनमन कोण का आरेख\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <line x1=\"40\" y1=\"215\" x2=\"520\" y2=\"215\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <rect x=\"380\" y=\"55\" width=\"22\" height=\"160\" fill=\"rgba(37,99,235,0.18)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <line x1=\"90\" y1=\"215\" x2=\"380\" y2=\"55\" stroke=\"#059669\" stroke-width=\"2.5\"/>\n  <line x1=\"90\" y1=\"55\" x2=\"380\" y2=\"55\" stroke=\"#d97706\" stroke-width=\"1.8\" stroke-dasharray=\"6,5\"/>\n  <line x1=\"90\" y1=\"55\" x2=\"90\" y2=\"215\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4,4\" opacity=\"0.5\"/>\n  <path d=\"M138,215 A48,48 0 0,0 132,192\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <path d=\"M332,55 A48,48 0 0,0 338,78\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <polyline points=\"366,215 366,201 380,201\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <circle cx=\"90\" cy=\"215\" r=\"4.5\" fill=\"#059669\"/>\n  <circle cx=\"380\" cy=\"55\" r=\"4.5\" fill=\"#dc2626\"/>\n  <text x=\"64\" y=\"232\" font-size=\"13\" font-weight=\"600\" fill=\"currentColor\">A (प्रेक्षक)</text>\n  <text x=\"366\" y=\"232\" font-size=\"13\" font-weight=\"600\" fill=\"currentColor\">B (पाद)</text>\n  <text x=\"410\" y=\"60\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\">C (शिखर)</text>\n  <text x=\"410\" y=\"140\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\">मीनार की ऊँचाई (h)</text>\n  <text x=\"200\" y=\"238\" font-size=\"13\" fill=\"currentColor\">क्षैतिज दूरी (d)</text>\n  <text x=\"148\" y=\"198\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">θ (उन्नयन कोण)</text>\n  <text x=\"202\" y=\"45\" font-size=\"12\" font-weight=\"600\" fill=\"#d97706\">क्षैतिज रेखा (शीर्ष से)</text>\n  <text x=\"255\" y=\"84\" font-size=\"12\" font-weight=\"600\" fill=\"#d97706\">θ (अवनमन कोण)</text>\n  <text x=\"180\" y=\"128\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\" transform=\"rotate(-29 180 128)\">दृष्टि रेखा (AC)</text>\n  <text x=\"28\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">उन्नयन कोण = अवनमन कोण (एकांतर अंतः कोण) | tan θ = h / d</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">चित्र 9.1: समकोण ΔABC में दृष्टि रेखा, क्षैतिज स्तर, उन्नयन कोण एवं अवनमन कोण का संबंध।</figcaption>\n</figure>\n\n<h3>9.2 मानक त्रिकोणमितीय अनुपात एवं त्वरित मान सारणी</h3>\n<p>अध्याय 9 के 95% से अधिक बोर्ड प्रश्न केवल <code>30°</code>, <code>45°</code> और <code>60°</code> पर बनते हैं। साथ ही गणनाओं में <code>√2 ≈ 1.414</code> और <code>√3 ≈ 1.732</code> के मान याद रखें।</p>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">अनुपात / सूत्र</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">θ = 30°</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">θ = 45°</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">θ = 60°</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">कब प्रयोग करें</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>sin θ = लंब / कर्ण</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1/2</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1/√2</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">√3/2</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">ऊँचाई और सीढ़ी/डोरी की लंबाई (कर्ण) में</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>cos θ = आधार / कर्ण</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">√3/2</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1/√2</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1/2</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">आधार दूरी और सीढ़ी/डोरी की लंबाई में</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>tan θ = लंब / आधार</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1/√3</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">√3</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">ऊँचाई और क्षैतिज दूरी/छाया में (सबसे अधिक प्रयुक्त)</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>cot θ = आधार / लंब</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">√3</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1/√3</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">जब दूरी को ऊँचाई के पद में सीधे लिखना हो</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>9.3 उन्नयन कोण एवं अवनमन कोण की तुलना और विशेष स्थितियाँ</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(5,150,105,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">आधार</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">उन्नयन कोण (Angle of Elevation)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">अवनमन कोण (Angle of Depression)</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">वस्तु की स्थिति</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">क्षैतिज स्तर से ऊपर</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">क्षैतिज स्तर से नीचे</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">दृष्टि की दिशा</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">नीचे से ऊपर की ओर</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">ऊपर से नीचे की ओर</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">प्रमुख उदाहरण</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">भूमि से मीनार के शिखर या उड़ते गुब्बारे को देखना</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">लाइटहाउस के शीर्ष से समुद्र में नाव या छत से कार को देखना</td>\n    </tr>\n  </tbody>\n</table>\n\n<p><strong>शॉर्टकट सूत्र (सत्यापन हेतु, मुख्य परीक्षा में चरण लिखना आवश्यक है):</strong></p>\n<ul>\n  <li>यदि प्रेक्षक मीनार की ओर <code>d</code> दूरी चलता है और उन्नयन कोण <code>α</code> से बढ़कर <code>β</code> (<code>β &gt; α</code>) हो जाता है, तो मीनार की ऊँचाई: <code>h = d / (cot α − cot β)</code>।</li>\n  <li>यदि मीनार की छाया की लंबाई <code>h</code> (मीनार की ऊँचाई) के बराबर हो, तो सूर्य का उन्नयन कोण सदैव <strong>45°</strong> होता है।</li>\n  <li>सूर्य का उन्नयन कोण बढ़ने पर छाया <strong>छोटी</strong> होती है और कोण घटने पर छाया <strong>लंबी</strong> होती है।</li>\n  <li>दो पूरक कोण (<code>θ</code> और <code>90° − θ</code>) से क्रमशः <code>a</code> और <code>b</code> दूरी पर स्थित बिंदुओं से मीनार के शिखर को देखने पर ऊँचाई <code>h = √(ab)</code> होती है।</li>\n</ul>\n\n<h3>9.4 चरणबद्ध हल किए गए संख्यात्मक उदाहरण (Worked Examples)</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 1 (एकल समकोण त्रिभुज — मीनार की ऊँचाई):</strong> भूमि के एक बिंदु से, जो मीनार के पाद-बिंदु से 30 m की दूरी पर है, मीनार के शिखर का उन्नयन कोण 30° है। मीनार की ऊँचाई ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> माना मीनार की ऊँचाई <code>AB = h</code> तथा क्षैतिज दूरी <code>BC = 30 m</code>, कोण <code>∠ACB = 30°</code>।</p>\n<p>समकोण <code>ΔABC</code> में: <code>tan 30° = AB / BC = h / 30</code> ⇒ <code>1/√3 = h / 30</code> ⇒ <code>h = 30 / √3</code>।</p>\n<p>हर का परिमेयकरण करने पर: <code>h = (30√3) / 3 = 10√3 m ≈ 17.32 m</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 2 (आँधी से टूटा हुआ पेड़):</strong> आँधी आने से एक पेड़ टूट जाता है और टूटा हुआ भाग इस तरह मुड़ जाता है कि पेड़ का शिखर जमीन को छूने लगता है और इसके साथ 30° का कोण बनाता है। पेड़ के पाद-बिंदु की दूरी, जहाँ शिखर जमीन को छूता है, 8 m है। पेड़ की कुल ऊँचाई ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> माना खड़ा भाग <code>AB = h₁</code> और टूटा भाग <code>AC = h₂</code> (कर्ण), तथा <code>BC = 8 m</code>।</p>\n<p>समकोण <code>ΔABC</code> में: <code>tan 30° = h₁ / 8</code> ⇒ <code>h₁ = 8/√3 m</code>।</p>\n<p>इसी प्रकार: <code>cos 30° = 8 / h₂</code> ⇒ <code>√3/2 = 8 / h₂</code> ⇒ <code>h₂ = 16/√3 m</code>।</p>\n<p>पेड़ की कुल ऊँचाई = <code>h₁ + h₂ = (8 + 16)/√3 = 24/√3 = (24√3)/3 = 8√3 m ≈ 13.86 m</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 3 (सड़क के दोनों ओर समान ऊँचाई के खंभे):</strong> एक 80 m चौड़ी सड़क के दोनों ओर आमने-सामने समान लंबाई वाले दो खंभे लगे हैं। सड़क के बीच एक बिंदु से खंभों के शिखरों के उन्नयन कोण क्रमशः 60° और 30° हैं। खंभों की ऊँचाई और बिंदु से खंभों की दूरियाँ ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> माना प्रत्येक खंभे की ऊँचाई <code>h</code> है और पहले खंभे से बिंदु की दूरी <code>x</code> है; तो दूसरे खंभे से दूरी <code>(80 − x)</code> होगी।</p>\n<p>पहले त्रिभुज में: <code>tan 60° = h / x ⇒ h = x√3</code> ...(i)</p>\n<p>दूसरे त्रिभुज में: <code>tan 30° = h / (80 − x) ⇒ 1/√3 = x√3 / (80 − x)</code> ⇒ <code>80 − x = 3x</code> ⇒ <code>4x = 80 ⇒ x = 20 m</code>।</p>\n<p>अतः दूरियाँ <strong>20 m</strong> और <strong>60 m</strong> हैं तथा ऊँचाई <code>h = 20√3 m ≈ 34.64 m</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 4 (प्रेक्षक की आँख की ऊँचाई सहित प्रश्न):</strong> 1.5 m लंबा एक प्रेक्षक एक चिमनी से 28.5 m की दूरी पर है। उसकी आँखों से चिमनी के शिखर का उन्नयन कोण 45° है। चिमनी की कुल ऊँचाई बताइए।</p>\n<p><strong>हल:</strong> आँख के क्षैतिज स्तर से ऊपर चिमनी की ऊँचाई <code>h = 28.5 × tan 45° = 28.5 × 1 = 28.5 m</code>।</p>\n<p>चिमनी की कुल ऊँचाई = <code>h + प्रेक्षक की लंबाई = 28.5 + 1.5 = 30 m</code>।</p>\n</div>\n\n<h3>9.5 सामान्य गलतियाँ और परीक्षा सावधानियाँ (Common Traps)</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>प्रेक्षक की ऊँचाई जोड़ना भूलना:</strong> यदि प्रश्न में छात्र/प्रेक्षक की लंबाई (जैसे 1.5 m या 1.6 m) दी है, तो अंतिम उत्तर में उसे अवश्य जोड़ें।</li>\n  <li><strong>टूटे पेड़ में केवल लंब निकालकर छोड़ देना:</strong> पेड़ की कुल ऊँचाई = <code>लंब + कर्ण</code> होता है, केवल लंब नहीं।</li>\n  <li><strong>उन्नयन और अवनमन कोण की स्थिति उलट देना:</strong> अवनमन कोण सदैव ऊपरी क्षैतिज रेखा से नीचे की ओर बनता है; ऊर्ध्वाधर रेखा से बना कोण न लें।</li>\n  <li><strong>हर का परिमेयकरण न करना:</strong> बोर्ड उत्तर हमेशा <code>10√3 m</code> के रूप में लिखें, <code>30/√3 m</code> पर अंक कट सकते हैं।</li>\n  <li><strong>एक ही त्रिभुज में गलत कोण लेना:</strong> वस्तु की ओर बढ़ने पर कोण बढ़ता है (30° → 60°)। मीनार के पास वाला कोण सदैव बड़ा होता है।</li>\n  <li><strong>इकाई (Unit) लिखना भूलना:</strong> प्रत्येक अंतिम उत्तर में <code>m</code> या <code>cm</code> अवश्य लिखें।</li>\n</ul>\n</div>\n\n<h3>9.6 Expected 2027 बोर्ड रणनीति</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>अपेक्षित प्रश्न पैटर्न (कुल ~6 अंक):</strong></p>\n<ul>\n  <li><strong>1–2 MCQ (1 अंक प्रत्येक):</strong> छाया = ऊँचाई पर सूर्य का कोण (45°), सरल <code>tan 30°/60°</code> मान, या पूरक कोण <code>h = √(ab)</code>।</li>\n  <li><strong>1 दीर्घ उत्तरीय (5 अंक) या लघु उत्तरीय (2 अंक):</strong> दो समकोण त्रिभुजों वाला प्रश्न — जैसे मीनार की ओर बढ़ने पर कोण बदलना, भवन और संचार मीनार, नदी की चौड़ाई, या प्रकाश स्तंभ से दो जहाजों के अवनमन कोण।</li>\n  <li><strong>अंक बचाने का नियम:</strong> स्पष्ट नामांकित आरेख (1 अंक), 'माना' कथन और समकोण त्रिभुजों के समीकरण (2 अंक), शुद्ध गणना + परिमेयकरण + इकाई (2 अंक)।</li>\n</ul>\n</div>\n</section>",
+  "fullNotesHtmlEn": "<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>Chapter 9: Some Applications of Trigonometry (Heights and Distances)</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB Board Weightage (Expected 2027):</strong> Approximately <strong>6 Marks</strong> (typically 1–2 objective MCQs plus either a 2-mark short question or a 5-mark long numerical). Double-right-triangle problems involving towers, buildings, rivers, bridges, or ships are high-probability board questions every year.\n</div>\n\n<h3>9.1 Core Terminology and Geometric Foundation</h3>\n<p>Trigonometry allows us to determine heights of tall towers, buildings, trees, distances across rivers, and altitudes of flying objects without direct physical measurement. Every problem in this chapter reduces to one or two <strong>right-angled triangles</strong> solved using <code>sin θ</code>, <code>cos θ</code>, and <code>tan θ</code>:</p>\n<ul>\n  <li><strong>Line of Sight:</strong> The straight line drawn from the eye of an observer to the point on the object being viewed.</li>\n  <li><strong>Horizontal Level:</strong> The horizontal line passing through the observer's eye parallel to the ground.</li>\n  <li><strong>Angle of Elevation:</strong> The angle between the horizontal level and the line of sight when the object lies <em>above</em> the horizontal level. The observer looks upward.</li>\n  <li><strong>Angle of Depression:</strong> The angle between the horizontal level and the line of sight when the object lies <em>below</em> the horizontal level. The observer looks downward.</li>\n  <li><strong>Key Equality:</strong> Since the observer's top horizontal line and the ground are parallel, <strong>Angle of Elevation = Angle of Depression</strong> (alternate interior angles).</li>\n</ul>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(37,99,235,0.04);\">\n<svg viewBox=\"0 0 560 260\" role=\"img\" aria-label=\"Angle of elevation and depression diagram\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <line x1=\"40\" y1=\"215\" x2=\"520\" y2=\"215\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <rect x=\"380\" y=\"55\" width=\"22\" height=\"160\" fill=\"rgba(37,99,235,0.18)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <line x1=\"90\" y1=\"215\" x2=\"380\" y2=\"55\" stroke=\"#059669\" stroke-width=\"2.5\"/>\n  <line x1=\"90\" y1=\"55\" x2=\"380\" y2=\"55\" stroke=\"#d97706\" stroke-width=\"1.8\" stroke-dasharray=\"6,5\"/>\n  <line x1=\"90\" y1=\"55\" x2=\"90\" y2=\"215\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4,4\" opacity=\"0.5\"/>\n  <path d=\"M138,215 A48,48 0 0,0 132,192\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <path d=\"M332,55 A48,48 0 0,0 338,78\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <polyline points=\"366,215 366,201 380,201\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n  <circle cx=\"90\" cy=\"215\" r=\"4.5\" fill=\"#059669\"/>\n  <circle cx=\"380\" cy=\"55\" r=\"4.5\" fill=\"#dc2626\"/>\n  <text x=\"58\" y=\"232\" font-size=\"13\" font-weight=\"600\" fill=\"currentColor\">A (Observer)</text>\n  <text x=\"366\" y=\"232\" font-size=\"13\" font-weight=\"600\" fill=\"currentColor\">B (Foot)</text>\n  <text x=\"410\" y=\"60\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\">C (Top)</text>\n  <text x=\"410\" y=\"140\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\">Tower Height (h)</text>\n  <text x=\"190\" y=\"238\" font-size=\"13\" fill=\"currentColor\">Horizontal Distance (d)</text>\n  <text x=\"148\" y=\"198\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">θ (Elevation)</text>\n  <text x=\"196\" y=\"45\" font-size=\"12\" font-weight=\"600\" fill=\"#d97706\">Horizontal (from top)</text>\n  <text x=\"248\" y=\"84\" font-size=\"12\" font-weight=\"600\" fill=\"#d97706\">θ (Depression)</text>\n  <text x=\"176\" y=\"128\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\" transform=\"rotate(-29 176 128)\">Line of Sight (AC)</text>\n  <text x=\"28\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Angle of Elevation = Angle of Depression (alternate interior) | tan θ = h / d</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">Fig. 9.1: Right triangle ΔABC illustrating line of sight, horizontal level, elevation and depression angles.</figcaption>\n</figure>\n\n<h3>9.2 Standard Trigonometric Ratios &amp; Quick Value Table</h3>\n<p>Over 95% of Class 10 board numericals use only three special angles: <code>30°</code>, <code>45°</code>, and <code>60°</code>. Keep <code>√2 ≈ 1.414</code> and <code>√3 ≈ 1.732</code> ready for decimal answers when requested.</p>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Ratio / Formula</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">θ = 30°</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">θ = 45°</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">θ = 60°</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">When to Use</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>sin θ = Perp / Hyp</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1/2</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1/√2</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">√3/2</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Linking height with ladder/string length (hypotenuse)</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>cos θ = Base / Hyp</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">√3/2</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1/√2</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1/2</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Linking ground distance with ladder/string length</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>tan θ = Perp / Base</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1/√3</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">√3</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Linking height with horizontal distance/shadow (most common)</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>cot θ = Base / Perp</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">√3</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1/√3</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Fast expression of horizontal distance in terms of height</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>9.3 Comparison: Angle of Elevation vs. Angle of Depression</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(5,150,105,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Feature</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Angle of Elevation</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Angle of Depression</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Object position</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Above the horizontal level</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Below the horizontal level</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Viewing direction</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Looking upward from below</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Looking downward from above</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Typical scenario</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Viewing a tower top or balloon from the ground</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Viewing a ship from a lighthouse or a car from a roof</td>\n    </tr>\n  </tbody>\n</table>\n\n<p><strong>Quick Verification Identities (always show full derivation in descriptive exams):</strong></p>\n<ul>\n  <li>When an observer walks distance <code>d</code> toward a tower and elevation increases from <code>α</code> to <code>β</code> (<code>β &gt; α</code>): <code>h = d / (cot α − cot β)</code>.</li>\n  <li>If a vertical pole's shadow equals its height (<code>h = s</code>), the sun's altitude is always <strong>45°</strong>.</li>\n  <li>As the sun's elevation angle increases, shadow length <strong>decreases</strong>; as it decreases, shadow length <strong>increases</strong>.</li>\n  <li>If angles of elevation from two points at distances <code>a</code> and <code>b</code> from the foot of a tower are complementary (<code>θ</code> and <code>90° − θ</code>), then <code>h = √(ab)</code>.</li>\n</ul>\n\n<h3>9.4 Step-by-Step Worked Numericals</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 1 (Single Right Triangle — Tower Height):</strong> From a point on the ground 30 m away from the foot of a tower, the angle of elevation of the top of the tower is 30°. Find the height of the tower.</p>\n<p><strong>Solution:</strong> Let tower height <code>AB = h</code>, horizontal distance <code>BC = 30 m</code>, and <code>∠ACB = 30°</code>.</p>\n<p>In right <code>ΔABC</code>: <code>tan 30° = AB / BC = h / 30</code> ⇒ <code>1/√3 = h / 30</code> ⇒ <code>h = 30 / √3</code>.</p>\n<p>Rationalizing the denominator: <code>h = (30√3)/3 = 10√3 m ≈ 17.32 m</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 2 (Tree Broken by Storm):</strong> A tree breaks due to a storm and the broken part bends so that the top touches the ground making an angle of 30° with it. The distance from the foot of the tree to the point where the top touches the ground is 8 m. Find the total height of the tree.</p>\n<p><strong>Solution:</strong> Let standing part <code>AB = h₁</code>, broken part (hypotenuse) <code>AC = h₂</code>, and <code>BC = 8 m</code>.</p>\n<p>In right <code>ΔABC</code>: <code>tan 30° = h₁ / 8</code> ⇒ <code>h₁ = 8/√3 m</code>.</p>\n<p>Also: <code>cos 30° = 8 / h₂</code> ⇒ <code>√3/2 = 8 / h₂</code> ⇒ <code>h₂ = 16/√3 m</code>.</p>\n<p>Total height of tree = <code>h₁ + h₂ = (8 + 16)/√3 = 24/√3 = 8√3 m ≈ 13.86 m</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 3 (Two Equal Poles Across a Road):</strong> Two poles of equal heights stand opposite each other on either side of an 80 m wide road. From a point between them on the road, the angles of elevation of their tops are 60° and 30°. Find the height of the poles and the distances of the point from the poles.</p>\n<p><strong>Solution:</strong> Let each pole have height <code>h</code> and let the point be at distance <code>x</code> from the first pole, hence <code>(80 − x)</code> from the second.</p>\n<p>From the first triangle: <code>tan 60° = h / x ⇒ h = x√3</code> ...(i)</p>\n<p>From the second triangle: <code>tan 30° = h / (80 − x) ⇒ 1/√3 = x√3 / (80 − x)</code> ⇒ <code>80 − x = 3x</code> ⇒ <code>4x = 80 ⇒ x = 20 m</code>.</p>\n<p>Hence distances are <strong>20 m</strong> and <strong>60 m</strong>, and height <code>h = 20√3 m ≈ 34.64 m</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 4 (Observer Height Included):</strong> A 1.5 m tall observer stands 28.5 m away from a chimney. The angle of elevation of the top of the chimney from her eyes is 45°. Find the total height of the chimney.</p>\n<p><strong>Solution:</strong> Height above eye level: <code>h = 28.5 × tan 45° = 28.5 × 1 = 28.5 m</code>.</p>\n<p>Total height of the chimney = <code>28.5 + 1.5 = 30 m</code>.</p>\n</div>\n\n<h3>9.5 Common Sign, Diagram &amp; Calculation Traps</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>Forgetting observer height:</strong> Whenever a person's height (e.g., 1.5 m or 1.6 m) is given, add it to the vertical leg above eye level at the end.</li>\n  <li><strong>Broken-tree trap:</strong> The original height is <code>perpendicular + hypotenuse</code>, NOT just the perpendicular standing stump.</li>\n  <li><strong>Misplacing angle of depression:</strong> Always measure depression downward from the <em>horizontal</em> line at the top, never from the vertical wall/tower.</li>\n  <li><strong>Unrationalized surds:</strong> Convert <code>30/√3</code> into <code>10√3</code> so full marks are awarded cleanly.</li>\n  <li><strong>Swapping near and far angles:</strong> The angle closer to the base of the tower is always <em>larger</em> (60° closer than 30°).</li>\n  <li><strong>Missing units:</strong> Always conclude with <code>m</code> or <code>cm</code> as given in the problem statement.</li>\n</ul>\n</div>\n\n<h3>9.6 Expected 2027 Board Exam Strategy</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>Expected Paper Pattern (~6 Marks):</strong></p>\n<ul>\n  <li><strong>1–2 MCQs (1 mark each):</strong> Sun elevation when shadow equals height (45°), direct <code>tan 30°/60°</code> values, or complementary-angle formula <code>h = √(ab)</code>.</li>\n  <li><strong>1 Long (5 marks) or Short (2 marks) Question:</strong> Double-triangle setup such as walking toward a tower, flagstaff on a building, bridge over a river, or two ships viewed from a lighthouse.</li>\n  <li><strong>Marking Scheme Focus:</strong> Neat labeled diagram (1 mark), defining variables and right-triangle equations (2 marks), exact algebra + rationalization + units (2 marks).</li>\n</ul>\n</div>\n</section>",
+  "unitLabelEn": "Unit IV · Trigonometry",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-9-t1",
+      "code": "9.1",
+      "titleHi": "त्रिकोणमिति के कुछ अनुप्रयोग — मुख्य अवधारणाएँ",
+      "titleEn": "Some Applications of Trigonometry — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-9-t1-s1",
+          "code": "9.1.1",
+          "titleHi": "दृष्टि रेखा",
+          "titleEn": "Line of sight"
+        },
+        {
+          "id": "mathematics10-9-t1-s2",
+          "code": "9.1.2",
+          "titleHi": "क्षैतिज रेखा",
+          "titleEn": "Horizontal line"
+        },
+        {
+          "id": "mathematics10-9-t1-s3",
+          "code": "9.1.3",
+          "titleHi": "उन्नयन कोण",
+          "titleEn": "Angle of elevation"
+        },
+        {
+          "id": "mathematics10-9-t1-s4",
+          "code": "9.1.4",
+          "titleHi": "अवनमन कोण",
+          "titleEn": "Angle of depression"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-9-t2",
+      "code": "9.2",
+      "titleHi": "त्रिकोणमिति के कुछ अनुप्रयोग — प्रमुख तथ्य",
+      "titleEn": "Some Applications of Trigonometry — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-9-t2-s1",
+          "code": "9.2.1",
+          "titleHi": "प्रेक्षण बिंदु",
+          "titleEn": "Point of observation"
+        },
+        {
+          "id": "mathematics10-9-t2-s2",
+          "code": "9.2.2",
+          "titleHi": "छाया की लंबाई",
+          "titleEn": "Length of shadow"
+        },
+        {
+          "id": "mathematics10-9-t2-s3",
+          "code": "9.2.3",
+          "titleHi": "ऊँचाई की गणना",
+          "titleEn": "Height calculation"
+        }
+      ]
+    }
+  ],
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "mathematics10-9-27m1",
+        "chapterId": 9,
+        "chapterTitle": "त्रिकोणमिति के कुछ अनुप्रयोग",
+        "chapterTitleEn": "Some Applications of Trigonometry",
+        "topicId": "mathematics10-9-t1",
+        "subTopicId": "mathematics10-9-t1-s3",
+        "topicCode": "9.1",
+        "layer": 1,
+        "difficulty": "vvi",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "questionType": "mcq",
+        "q": "यदि किसी ऊर्ध्वाधर स्तंभ की छाया की लंबाई उसकी ऊँचाई के बराबर हो, तो सूर्य का उन्नयन कोण कितना होगा?",
+        "question": "यदि किसी ऊर्ध्वाधर स्तंभ की छाया की लंबाई उसकी ऊँचाई के बराबर हो, तो सूर्य का उन्नयन कोण कितना होगा?",
+        "questionEn": "If the length of the shadow of a vertical pole equals its height, what is the angle of elevation of the sun?",
+        "options": [
+          "45°",
+          "30°",
+          "60°",
+          "90°"
+        ],
+        "optionsEn": [
+          "45°",
+          "30°",
+          "60°",
+          "90°"
+        ],
+        "ans": "45°",
+        "correctIndex": 0,
+        "exp": "tan θ = ऊँचाई / छाया = h / h = 1 ⇒ θ = 45°।",
+        "explanation": "tan θ = ऊँचाई / छाया = h / h = 1 ⇒ θ = 45°।",
+        "explanationEn": "tan θ = height / shadow = h / h = 1 ⇒ θ = 45°."
+      },
+      {
+        "id": "mathematics10-9-27m2",
+        "chapterId": 9,
+        "chapterTitle": "त्रिकोणमिति के कुछ अनुप्रयोग",
+        "chapterTitleEn": "Some Applications of Trigonometry",
+        "topicId": "mathematics10-9-t1",
+        "subTopicId": "mathematics10-9-t1-s3",
+        "topicCode": "9.1",
+        "layer": 1,
+        "difficulty": "vvi",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "एक मीनार के पाद से 30 m दूर स्थित बिंदु से उसके शिखर का उन्नयन कोण 30° है। मीनार की ऊँचाई क्या होगी?",
+        "question": "एक मीनार के पाद से 30 m दूर स्थित बिंदु से उसके शिखर का उन्नयन कोण 30° है। मीनार की ऊँचाई क्या होगी?",
+        "questionEn": "From a point 30 m away from the foot of a tower, the angle of elevation of its top is 30°. Find the height of the tower.",
+        "options": [
+          "30√3 m",
+          "10√3 m",
+          "15√3 m",
+          "10 m"
+        ],
+        "optionsEn": [
+          "30√3 m",
+          "10√3 m",
+          "15√3 m",
+          "10 m"
+        ],
+        "ans": "10√3 m",
+        "correctIndex": 1,
+        "exp": "h = 30 × tan 30° = 30 / √3 = 10√3 m।",
+        "explanation": "h = 30 × tan 30° = 30 / √3 = 10√3 m।",
+        "explanationEn": "h = 30 × tan 30° = 30 / √3 = 10√3 m."
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "mathematics10-9-27sq1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "question": "उन्नयन कोण और अवनमन कोण में दो मुख्य अंतर लिखिए तथा स्पष्ट कीजिए कि दोनों कब बराबर होते हैं।",
+        "questionEn": "State two key differences between angle of elevation and angle of depression, and explain when they are equal.",
+        "answerPoints": [
+          "उन्नयन कोण तब बनता है जब वस्तु क्षैतिज रेखा से ऊपर हो; अवनमन कोण तब बनता है जब वस्तु क्षैतिज रेखा से नीचे हो।",
+          "उन्नयन कोण में प्रेक्षक ऊपर देखता है, जबकि अवनमन कोण में प्रेक्षक नीचे देखता है।",
+          "जब प्रेक्षक की क्षैतिज रेखा और भूमि समानांतर होती हैं, तो एकांतर अंतः कोण होने के कारण उन्नयन कोण = अवनमन कोण।"
+        ],
+        "answerPointsEn": [
+          "Angle of elevation forms when the object is above the horizontal level; angle of depression forms when it is below.",
+          "In elevation the observer looks upward, whereas in depression the observer looks downward.",
+          "Since the top horizontal line and the ground are parallel, alternate interior angles make them equal."
+        ],
+        "topicId": "mathematics10-9-t1",
+        "topicCode": "9.1",
+        "subTopicId": "mathematics10-9-t1-s3"
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "mathematics10-9-27lq1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "question": "सिद्ध कीजिए कि यदि एक मीनार के पाद से एक ही सरल रेखा में a और b दूरी पर स्थित दो बिंदुओं से मीनार के शिखर के उन्नयन कोण पूरक हैं, तो मीनार की ऊँचाई √(ab) होगी। (5 अंक)",
+        "questionEn": "Prove that if the angles of elevation of the top of a tower from two points at distances a and b from the base of the tower in the same straight line are complementary, the height of the tower is √(ab). (5 marks)",
+        "answerPoints": [
+          "[1 अंक] आरेख एवं मान्यता: माना AB = h मीनार है, C और D दो बिंदु हैं जहाँ BC = a और BD = b।",
+          "[1 अंक] पूरक कोण: यदि ∠ACB = θ है, तो ∠ADB = 90° − θ।",
+          "[1 अंक] समकोण ΔABC में: tan θ = AB / BC = h / a ...(i)",
+          "[1 अंक] समकोण ΔABD में: tan(90° − θ) = h / b ⇒ cot θ = h / b ...(ii)",
+          "[1 अंक] (i) × (ii) करने पर: tan θ · cot θ = h² / (ab) ⇒ 1 = h² / (ab) ⇒ h = √(ab)। इति सिद्धम्।"
+        ],
+        "answerPointsEn": [
+          "[1 mark] Diagram & setup: Let tower AB = h, points C and D on the same line with BC = a and BD = b.",
+          "[1 mark] Complementary angles: If ∠ACB = θ, then ∠ADB = 90° − θ.",
+          "[1 mark] In right ΔABC: tan θ = h / a ...(i)",
+          "[1 mark] In right ΔABD: tan(90° − θ) = h / b ⇒ cot θ = h / b ...(ii)",
+          "[1 mark] Multiplying (i) and (ii): tan θ · cot θ = h² / (ab) ⇒ 1 = h² / (ab) ⇒ h = √(ab). Hence proved."
+        ],
+        "topicId": "mathematics10-9-t1",
+        "topicCode": "9.1",
+        "subTopicId": "mathematics10-9-t1-s3"
+      }
+    ]
+  }
+}

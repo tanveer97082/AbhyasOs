@@ -1,0 +1,886 @@
+{
+  "id": 4,
+  "unitId": "chem-u1",
+  "unitLabel": "भौतिक रसायन — अध्याय 4",
+  "titleHindi": "रासायनिक बलगतिकी",
+  "titleEnglish": "Chemical Kinetics",
+  "bsebMarksRange": "5 अंक",
+  "overview": "अभिक्रिया की दर, दर नियम, कोटि एवं आण्विकता, शून्य व प्रथम कोटि के समाकलित दर समीकरण व अर्द्ध-आयु (t₁/₂), छद्म प्रथम कोटि अभिक्रिया तथा आर्हीनियस समीकरण (सक्रियण ऊर्जा)।",
+  "keyPointGroups": [
+    {
+      "heading": "1. कोटि, प्रथम कोटि वेग समीकरण एवं आरेनियस समीकरण",
+      "points": [
+        "शून्य कोटि: k = ([R]₀ − [R])/t तथा t₁/2 = [R]₀ / (2k); k का मात्रक: mol L⁻¹ s⁻¹।",
+        "प्रथम कोटि (VVI): k = (2.303 / t) log([R]₀ / [R]) तथा t₁/2 = 0.693 / k (प्रारंभिक सांद्रता से स्वतंत्र!)।",
+        "आरेनियस समीकरण: k = A e^(−Eₐ / RT); ताप 10°C बढ़ाने पर वेग लगभग दोगुना हो जाता है।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "सक्रियण ऊर्जा (Eₐ)",
+      "englishTerm": "Activation Energy",
+      "definition": "अभिकारक अणुओं को देहली ऊर्जा तक पहुँचाकर उत्पाद बनाने हेतु आवश्यक अतिरिक्त ऊर्जा।"
+    }
+  ],
+  "table": {
+    "title": "अभिक्रिया की कोटि बनाम आण्विकता (VVI 2/5 अंक)",
+    "headers": [
+      "आधार",
+      "अभिक्रिया की कोटि (Order)",
+      "आण्विकता (Molecularity)"
+    ],
+    "rows": [
+      [
+        "प्रकृति",
+        "प्रायोगिक राशि",
+        "सैद्धांतिक राशि"
+      ],
+      [
+        "मान",
+        "शून्य, भिन्नात्मक या पूर्णांक हो सकता है",
+        "सदैव धनात्मक पूर्णांक (1, 2, 3), शून्य नहीं"
+      ],
+      [
+        "लागू",
+        "प्राथमिक व जटिल दोनों अभिक्रियाओं पर",
+        "केवल प्राथमिक अभिक्रियाओं पर"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "सभी रेडियोसक्रिय विघटन प्रथम कोटि (First Order) की अभिक्रियाएँ होती हैं।"
+  ],
+  "diagram": {
+    "title": "रासायनिक बलगतिकी — NCERT SVG आरेख",
+    "caption": "चित्र 4.1: रासायनिक बलगतिकी",
+    "svgMarkup": "<svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">शून्य कोटि ([R] vs t) एवं प्रथम कोटि (ln[R] vs t) अभिक्रिया ग्राफ</text><line x1=\"65\" y1=\"168\" x2=\"275\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"80\" y1=\"176\" x2=\"80\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"80\" y1=\"62\" x2=\"255\" y2=\"168\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><text x=\"175\" y=\"95\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1d4ed8\">Slope = -k</text><text x=\"175\" y=\"192\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\">Zero Order: t₁/₂ = [R]₀ / 2k</text><line x1=\"355\" y1=\"168\" x2=\"585\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"370\" y1=\"176\" x2=\"370\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"370\" y1=\"62\" x2=\"555\" y2=\"155\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"485\" y=\"95\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">Slope = -k / 2.303</text><text x=\"475\" y=\"192\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#991b1b\">First Order: t₁/₂ = 0.693 / k (Indep. of [R]₀)</text></svg>"
+  },
+  "mcqs": [
+    {
+      "id": "chem4-m1",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "chemistry-4-t4",
+      "subTopicId": "chemistry-4-t4-s1",
+      "topicCode": "4.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "question": "प्रथम कोटि की अभिक्रिया के लिए अर्द्ध-आयु (t₁/₂) का मान होता है:",
+      "questionEn": "The half-life (t₁/₂) for a first-order reaction is:",
+      "options": [
+        "0.693 / k (प्रारंभिक सांद्रता से स्वतंत्र)",
+        "[R]₀ / 2k",
+        "1 / k[R]₀",
+        "0.693 × k"
+      ],
+      "optionsEn": [
+        "0.693 / k (independent of initial conc.)",
+        "[R]₀ / 2k",
+        "1 / k[R]₀",
+        "0.693 × k"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रथम कोटि अभिक्रिया का अर्द्ध-आयु t₁/₂ = 0.693/k होता है जो प्रारंभिक सांद्रता पर निर्भर नहीं करता।",
+      "explanationEn": "First-order half-life t₁/₂ = 0.693/k is independent of initial concentration.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem4-m2",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "chemistry-4-t4",
+      "subTopicId": "chemistry-4-t4-s1",
+      "topicCode": "4.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "question": "प्रथम कोटि अभिक्रिया के वेग स्थिरांक (k) का मात्रक होता है:",
+      "questionEn": "The unit of rate constant (k) for a first-order reaction is:",
+      "options": [
+        "समय⁻¹ (s⁻¹)",
+        "mol·L⁻¹·s⁻¹",
+        "L·mol⁻¹·s⁻¹",
+        "L²·mol⁻²·s⁻¹"
+      ],
+      "optionsEn": [
+        "time⁻¹ (s⁻¹)",
+        "mol·L⁻¹·s⁻¹",
+        "L·mol⁻¹·s⁻¹",
+        "L²·mol⁻²·s⁻¹"
+      ],
+      "correctIndex": 0,
+      "explanation": "(mol·L⁻¹)^(1-1)·s⁻¹ = s⁻¹।",
+      "explanationEn": "For n=1, unit = (mol·L⁻¹)^(1-1)·s⁻¹ = s⁻¹.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem4-m3",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "chemistry-4-t3",
+      "subTopicId": "chemistry-4-t3-s1",
+      "topicCode": "4.3",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2014, 2018, 2022, 2026",
+      "question": "शून्य कोटि की अभिक्रिया के वेग स्थिरांक (k) की इकाई होती है:",
+      "questionEn": "The unit of rate constant (k) for a zero-order reaction is:",
+      "options": [
+        "mol·L⁻¹·s⁻¹",
+        "s⁻¹",
+        "L·mol⁻¹·s⁻¹",
+        "मात्रकहीन"
+      ],
+      "optionsEn": [
+        "mol·L⁻¹·s⁻¹",
+        "s⁻¹",
+        "L·mol⁻¹·s⁻¹",
+        "Unitless"
+      ],
+      "correctIndex": 0,
+      "explanation": "शून्य कोटि (n=0) में k का मात्रक अभिक्रिया दर के मात्रक (mol·L⁻¹·s⁻¹) के समान होता है।",
+      "explanationEn": "For zero order (n=0), unit of k equals rate unit: mol·L⁻¹·s⁻¹.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem4-m4",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "chemistry-4-t1",
+      "subTopicId": "chemistry-4-t1-s1",
+      "topicCode": "4.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2019, 2023",
+      "question": "अभिक्रिया H₂(g) + Cl₂(g) —(सूर्य प्रकाश)→ 2HCl की कोटि होती है:",
+      "questionEn": "The order of the photochemical reaction H₂(g) + Cl₂(g) —(hν)→ 2HCl is:",
+      "options": [
+        "शून्य (0)",
+        "1",
+        "2",
+        "3"
+      ],
+      "optionsEn": [
+        "Zero (0)",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "सूर्य प्रकाश में H₂ व Cl₂ की अभिक्रिया सांद्रता से स्वतंत्र (शून्य कोटि) होती है।",
+      "explanationEn": "Photochemical H₂ + Cl₂ → 2HCl is independent of reactant concentration (zero order).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem4-m5",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "chemistry-4-t5",
+      "subTopicId": "chemistry-4-t5-s1",
+      "topicCode": "4.5",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2016, 2020, 2024",
+      "question": "आर्हीनियस का समीकरण है:",
+      "questionEn": "The Arrhenius equation is:",
+      "options": [
+        "k = A · e^(-Eₐ / RT)",
+        "k = A · e^(Eₐ / RT)",
+        "k = A · Eₐ / RT",
+        "k = e^(-RT / Eₐ)"
+      ],
+      "optionsEn": [
+        "k = A · e^(-Eₐ / RT)",
+        "k = A · e^(Eₐ / RT)",
+        "k = A · Eₐ / RT",
+        "k = e^(-RT / Eₐ)"
+      ],
+      "correctIndex": 0,
+      "explanation": "आर्हीनियस समीकरण वेग स्थिरांक व ताप का संबंध k = A·e^(-Eₐ/RT) दर्शाता है।",
+      "explanationEn": "Arrhenius equation relates rate constant and temperature: k = A·e^(-Eₐ/RT).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem4-u1",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "chemistry-4-t1",
+      "subTopicId": "chemistry-4-t1-s1",
+      "topicCode": "4.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2021",
+      "question": "किसी अभिक्रिया का वेग = k[A]²[B]¹ हो, तो अभिक्रिया की कुल कोटि होगी:",
+      "questionEn": "If rate = k[A]²[B]¹, the overall order of the reaction is:",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "optionsEn": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "कुल कोटि = घातांकों का योग = 2 + 1 = 3।",
+      "explanationEn": "Overall order = sum of exponents = 2 + 1 = 3.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem4-u2",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "chemistry-4-t1",
+      "subTopicId": "chemistry-4-t1-s1",
+      "topicCode": "4.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2023",
+      "question": "अधिकांश रासायनिक अभिक्रियाओं का ताप 10°C बढ़ाने पर अभिक्रिया की दर लगभग हो जाती है:",
+      "questionEn": "Raising the temperature by 10°C generally changes the rate of a reaction by:",
+      "options": [
+        "2 गुना (दोगुनी)",
+        "आधी",
+        "10 गुना",
+        "अपरिवर्तित"
+      ],
+      "optionsEn": [
+        "2 times (doubles)",
+        "Half",
+        "10 times",
+        "Unchanged"
+      ],
+      "correctIndex": 0,
+      "explanation": "ताप गुणांक 2 से 3 के बीच होने के कारण प्रति 10°C वृद्धि पर वेग लगभग दोगुना होता है।",
+      "explanationEn": "Temperature coefficient is ~2–3, so rate roughly doubles per 10°C rise.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem4-u3",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "chemistry-4-t1",
+      "subTopicId": "chemistry-4-t1-s1",
+      "topicCode": "4.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2025",
+      "question": "उत्प्रेरक (Catalyst) अभिक्रिया की दर को किस प्रकार बढ़ाता है?",
+      "questionEn": "How does a catalyst increase the rate of a reaction?",
+      "options": [
+        "सक्रियण ऊर्जा (Eₐ) को कम करके",
+        "सक्रियण ऊर्जा बढ़ाकर",
+        "ΔH बदलकर",
+        "साम्य स्थिरांक बढ़ाकर"
+      ],
+      "optionsEn": [
+        "By lowering activation energy (Eₐ)",
+        "By raising activation energy",
+        "By changing ΔH",
+        "By raising Kₑq"
+      ],
+      "correctIndex": 0,
+      "explanation": "उत्प्रेरक कम सक्रियण ऊर्जा वाला वैकल्पिक पथ प्रदान करता है।",
+      "explanationEn": "A catalyst provides an alternative pathway with lower activation energy.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem4-m9",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "chemistry-4-t4",
+      "subTopicId": "chemistry-4-t4-s1",
+      "topicCode": "4.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2020, 2024",
+      "question": "प्रथम कोटि की अभिक्रिया के लिए वेग स्थिरांक (k) का मात्रक होता है:",
+      "questionEn": "Unit of rate constant (k) for a first-order reaction is:",
+      "options": [
+        "mol L⁻¹ s⁻¹",
+        "s⁻¹ (समय⁻¹)",
+        "L mol⁻¹ s⁻¹",
+        "L² mol⁻² s⁻¹"
+      ],
+      "optionsEn": [
+        "mol L⁻¹ s⁻¹",
+        "s⁻¹ (time⁻¹)",
+        "L mol⁻¹ s⁻¹",
+        "L² mol⁻² s⁻¹"
+      ],
+      "correctIndex": 1,
+      "explanation": "(mol L⁻¹)^(1-1) s⁻¹ = s⁻¹।",
+      "explanationEn": "For n=1, unit = (mol L⁻¹)⁰ s⁻¹ = s⁻¹.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem4-m10",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "chemistry-4-t4",
+      "subTopicId": "chemistry-4-t4-s1",
+      "topicCode": "4.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2016, 2021, 2025",
+      "question": "शून्य कोटि की अभिक्रिया के लिए अर्द्ध-आयु (t_½) समानुपाती होती है:",
+      "questionEn": "Half-life (t_½) of a zero-order reaction is proportional to:",
+      "options": [
+        "[R]₀",
+        "1/[R]₀",
+        "[R]₀⁰ (स्वतंत्र)",
+        "[R]₀²"
+      ],
+      "optionsEn": [
+        "[R]₀",
+        "1/[R]₀",
+        "[R]₀⁰ (independent)",
+        "[R]₀²"
+      ],
+      "correctIndex": 0,
+      "explanation": "शून्य कोटि हेतु t_½ = [R]₀ / (2k) ⇒ t_½ ∝ [R]₀।",
+      "explanationEn": "Zero order t_½ = [R]₀/(2k) ∝ [R]₀.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem4-m11",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "chemistry-4-t1",
+      "subTopicId": "chemistry-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2018, 2023",
+      "question": "सुक्रोज (C₁₂H₂₂O₁₁ + H₂O → ग्लूकोज + फ्रक्टोज) का अम्लीय जल-अपघटन किस कोटि की अभिक्रिया है?",
+      "questionEn": "Acid hydrolysis of sucrose is an example of:",
+      "options": [
+        "शून्य कोटि",
+        "छद्म प्रथम कोटि (Pseudo 1st order)",
+        "द्वितीय कोटि",
+        "तृतीय कोटि"
+      ],
+      "optionsEn": [
+        "Zero order",
+        "Pseudo first order",
+        "Second order",
+        "Third order"
+      ],
+      "correctIndex": 1,
+      "explanation": "जल आधिक्य में होने से आण्विकता 2 पर कोटि 1 होती है (छद्म प्रथम कोटि)।",
+      "explanationEn": "Water is in large excess, making order 1 despite molecularity 2.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem4-m12",
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "topicId": "chemistry-4-t1",
+      "subTopicId": "chemistry-4-t1-s1",
+      "topicCode": "4.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2019, 2024",
+      "question": "अधिकांश अभिक्रियाओं के लिए ताप 10°C बढ़ाने पर अभिक्रिया वेग लगभग:",
+      "questionEn": "For most reactions, raising temperature by 10°C makes the reaction rate:",
+      "options": [
+        "आधा हो जाता है",
+        "दोगुना से तिगुना हो जाता है",
+        "दस गुना हो जाता है",
+        "अपरिवर्तित रहता है"
+      ],
+      "optionsEn": [
+        "Halved",
+        "Doubled to tripled",
+        "Ten times",
+        "Unchanged"
+      ],
+      "correctIndex": 1,
+      "explanation": "ताप गुणांक (k<sub>T+10</sub>/kT) प्रायः 2 से 3 के बीच होता है।",
+      "explanationEn": "Temperature coefficient typically lies between 2 and 3.",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "chem4-s1",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "variants": [],
+      "question": "अभिक्रिया की कोटि (Order) तथा आण्विकता (Molecularity) में तीन अंतर लिखें।",
+      "questionEn": "Write three differences between order and molecularity of a reaction.",
+      "answerPoints": [
+        "1. कोटि प्रायोगिक राशि है जबकि आण्विकता सैद्धांतिक राशि है।",
+        "2. कोटि शून्य, पूर्णांक या भिन्नात्मक हो सकती है; आण्विकता सदैव धनात्मक पूर्णांक (1, 2, 3) होती है।",
+        "3. कोटि प्राथमिक व जटिल दोनों अभिक्रियाओं के लिए होती है; आण्विकता केवल प्राथमिक अभिक्रिया के लिए।"
+      ],
+      "answerPointsEn": [
+        "1. Order is experimental whereas molecularity is theoretical.",
+        "2. Order can be zero, integer, or fractional; molecularity is always a positive integer (1, 2, 3).",
+        "3. Order applies to elementary & complex reactions; molecularity only to elementary steps."
+      ],
+      "topicId": "chemistry-4-t4",
+      "topicCode": "4.4",
+      "subTopicId": "chemistry-4-t4-s1"
+    },
+    {
+      "id": "chem4-s2",
+      "year": "BSEB 2014, 2018, 2022, 2025",
+      "variants": [],
+      "question": "सक्रियण ऊर्जा (Activation Energy) तथा देहली ऊर्जा (Threshold Energy) को परिभाषित करें।",
+      "questionEn": "Define activation energy and threshold energy.",
+      "answerPoints": [
+        "देहली ऊर्जा: अभिकारक अणुओं की वह न्यूनतम कुल ऊर्जा जो प्रभावी टक्कर कर उत्पाद बनाने हेतु आवश्यक है।",
+        "सक्रियण ऊर्जा (Eₐ): सामान्य अणुओं को देहली ऊर्जा तक पहुँचाने हेतु दी गई अतिरिक्त न्यूनतम ऊर्जा (Eₐ = E_threshold - E_average)।"
+      ],
+      "answerPointsEn": [
+        "Threshold energy: Minimum total energy reactant molecules must possess for effective collisions.",
+        "Activation energy (Eₐ): Excess energy supplied to normal molecules to reach threshold energy."
+      ]
+    },
+    {
+      "id": "chem4-s3",
+      "year": "BSEB 2015, 2019, 2023",
+      "variants": [],
+      "question": "छद्म प्रथम कोटि (Pseudo-First Order) अभिक्रिया क्या है? एक उदाहरण दें।",
+      "questionEn": "What is a pseudo-first-order reaction? Give one example.",
+      "answerPoints": [
+        "ऐसी द्वि-आण्विक अभिक्रिया जिसमें एक अभिकारक (जैसे जल) अत्यधिक आधिक्य में होने से कोटि 1 प्रतीत होती है। उदाहरण: C₁₂H₂₂O₁₁ + H₂O(आधिक्य) —(H⁺)→ ग्लूकोज + फ्रुक्टोज।"
+      ],
+      "answerPointsEn": [
+        "A bimolecular reaction behaving as first-order because one reactant (water) is in huge excess. Example: Hydrolysis of sucrose or ethyl acetate."
+      ],
+      "topicId": "chemistry-4-t4",
+      "topicCode": "4.4",
+      "subTopicId": "chemistry-4-t4-s1"
+    },
+    {
+      "id": "chem4-su1",
+      "year": "BSEB 2022",
+      "variants": [],
+      "question": "शून्य कोटि की अभिक्रिया क्या है? एक उदाहरण एवं अर्द्ध-आयु सूत्र लिखें।",
+      "questionEn": "What is a zero-order reaction? Give one example and its half-life formula.",
+      "answerPoints": [
+        "वह अभिक्रिया जिसकी दर अभिकारक की सांद्रता के शून्य घात के समानुपाती (सांद्रता से स्वतंत्र) हो। उदाहरण: 2NH₃ —(Pt, 1130 K)→ N₂ + 3H₂। अर्द्ध-आयु: t₁/₂ = [R]₀ / (2k)।"
+      ],
+      "answerPointsEn": [
+        "A reaction whose rate is independent of reactant concentration. Example: Decomposition of NH₃ on Pt surface. Half-life: t₁/₂ = [R]₀/(2k)."
+      ],
+      "topicId": "chemistry-4-t4",
+      "topicCode": "4.4",
+      "subTopicId": "chemistry-4-t4-s1"
+    },
+    {
+      "id": "chem4-s5",
+      "year": "BSEB 2016, 2021",
+      "marks": 2,
+      "question": "सक्रियण ऊर्जा (Activation Energy) तथा देहली ऊर्जा (Threshold Energy) में संबंध लिखें।",
+      "questionEn": "Write the relation between Activation Energy and Threshold Energy.",
+      "answerPoints": [
+        "सक्रियण ऊर्जा (Eₐ): अभिकारक अणुओं को उत्पाद में बदलने हेतु आवश्यक अतिरिक्त न्यूनतम ऊर्जा। संबंध: सक्रियण ऊर्जा (Eₐ) = देहली ऊर्जा (Eₜₕ) - अभिकारकों की औसत ऊर्जा (ER)।"
+      ],
+      "answerPointsEn": [
+        "Extra minimum energy needed by reactants to reach transition state: Eₐ = Threshold Energy (Eₜₕ) - Average Energy of Reactants (ER)."
+      ],
+      "variants": []
+    },
+    {
+      "id": "chem4-s6",
+      "year": "BSEB 2019, 2024",
+      "marks": 2,
+      "question": "छद्म प्रथम कोटि अभिक्रिया (Pseudo First Order Reaction) को एक उदाहरण सहित समझाएँ।",
+      "questionEn": "Explain pseudo first-order reaction with one example.",
+      "answerPoints": [
+        "ऐसी उच्च कोटि की अभिक्रिया जो एक अभिकारक के अत्यधिक आधिक्य में होने के कारण प्रथम कोटि की तरह व्यवहार करती है। उदाहरण: CH₃COOC₂H₅ + H₂O (आधिक्य) → CH₃COOH + C₂H₅OH (वेग = k[CH₃COOC₂H₅])।"
+      ],
+      "answerPointsEn": [
+        "Higher molecularity reaction behaving as first-order because one reactant is in large excess. Example: Acid hydrolysis of ethyl acetate or cane sugar."
+      ],
+      "variants": [],
+      "topicId": "chemistry-4-t4",
+      "topicCode": "4.4",
+      "subTopicId": "chemistry-4-t4-s1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "chem4-l1",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "variants": [],
+      "question": "प्रथम कोटि की अभिक्रिया के लिए समाकलित वेग समीकरण व्युत्पन्न करें तथा सिद्ध करें कि इसका अर्द्ध-आयु प्रारंभिक सांद्रता पर निर्भर नहीं करता।",
+      "questionEn": "Derive the integrated rate equation for a first-order reaction and prove its half-life is independent of initial concentration.",
+      "answerPoints": [
+        "वेग -d[R]/dt = k[R] ⇒ d[R]/[R] = -k dt। समाकलन करने पर ln([R]₀/[R]) = kt ⇒ k = (2.303/t) log([R]₀/[R])।",
+        "अर्द्ध-आयु: t = t₁/₂ पर [R] = [R]₀/2 रखने पर t₁/₂ = (2.303/k) log 2 = 0.693 / k (इसमें [R]₀ का कोई पद नहीं है)।"
+      ],
+      "answerPointsEn": [
+        "Rate -d[R]/dt = k[R] ⇒ integrating gives ln([R]₀/[R]) = kt ⇒ k = (2.303/t) log([R]₀/[R]).",
+        "Setting [R] = [R]₀/2 at t = t₁/₂ yields t₁/₂ = (2.303/k) log 2 = 0.693/k, which is independent of [R]₀."
+      ],
+      "topicId": "chemistry-4-t3",
+      "topicCode": "4.3",
+      "subTopicId": "chemistry-4-t3-s1"
+    },
+    {
+      "id": "chem4-l2",
+      "year": "BSEB 2015, 2019, 2024",
+      "variants": [],
+      "question": "अभिक्रिया की दर को प्रभावित करने वाले कारकों का वर्णन करें तथा आर्हीनियस समीकरण से सक्रियण ऊर्जा निकालने की विधि लिखें।",
+      "questionEn": "Describe factors affecting reaction rate and explain how activation energy is calculated from the Arrhenius equation.",
+      "answerPoints": [
+        "कारक: (1) अभिकारकों की सांद्रता, (2) ताप (10°C पर दर ~2×), (3) उत्प्रेरक (Eₐ कम करता है), (4) पृष्ठ क्षेत्रफल।",
+        "आर्हीनियस समीकरण से दो तापों T₁, T₂ पर log(k₂/k₁) = [Eₐ/(2.303 R)]·[(T₂-T₁)/(T₁T₂)] द्वारा Eₐ ज्ञात किया जाता है।"
+      ],
+      "answerPointsEn": [
+        "Factors: (1) Concentration, (2) Temperature (~2× per 10°C), (3) Catalyst (lowers Eₐ), (4) Surface area.",
+        "From Arrhenius equation at two temperatures T₁, T₂: log(k₂/k₁) = [Eₐ/(2.303 R)]·[(T₂-T₁)/(T₁T₂)] gives Eₐ."
+      ],
+      "topicId": "chemistry-4-t5",
+      "topicCode": "4.5",
+      "subTopicId": "chemistry-4-t5-s1"
+    },
+    {
+      "id": "chem4-l3",
+      "year": "BSEB 2015, 2020, 2025",
+      "marks": 5,
+      "question": "प्रथम कोटि की अभिक्रिया के लिए समाकलित वेग समीकरण k = (2.303/t) log([R]₀/[R]) की व्युत्पत्ति करें तथा सिद्ध करें कि अर्द्ध-आयु (t_½) प्रारंभिक सांद्रता पर निर्भर नहीं करती।",
+      "questionEn": "Derive the integrated rate equation for a first-order reaction and prove that its half-life is independent of initial concentration.",
+      "answerPoints": [
+        "1. अवकल वेग समीकरण: R → उत्पाद; -d[R]/dt = k[R] ⇒ d[R]/[R] = -k dt।",
+        "2. समाकलन: ln[R] = -kt + I; t=0 पर [R]=[R]₀ ⇒ I = ln[R]₀।",
+        "3. मान रखने पर: ln([R]₀/[R]) = kt ⇒ k = (2.303/t) log₁₀([R]₀/[R])।",
+        "4. अर्द्ध-आयु: t = t_½ पर [R] = [R]₀/2 ⇒ t_½ = (2.303/k) log 2 = 0.693/k (इसमें [R]₀ का पद नहीं है, अतः प्रारंभिक सांद्रता से स्वतंत्र)।"
+      ],
+      "answerPointsEn": [
+        "1. Differential rate: -d[R]/dt = k[R] ⇒ d[R]/[R] = -k dt.",
+        "2. Integrating with t=0, [R]=[R]₀ gives ln([R]₀/[R]) = kt.",
+        "3. Converting to log₁₀: k = (2.303/t) log([R]₀/[R]).",
+        "4. Half-life at [R]=[R]₀/2: t_½ = (2.303 × 0.3010)/k = 0.693/k (independent of [R]₀)."
+      ],
+      "variants": [],
+      "topicId": "chemistry-4-t3",
+      "topicCode": "4.3",
+      "subTopicId": "chemistry-4-t3-s1"
+    }
+  ],
+  "extras": null,
+  "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"4.1\" data-section=\"theory\"><h2>4.1 रासायनिक अभिक्रिया का वेग (Rate of a Chemical Reaction)</h2>\n<p class=\"ncert-overview-lead\"><strong>अध्याय परिचय:</strong> अभिक्रिया की दर, दर नियम, कोटि एवं आण्विकता, शून्य व प्रथम कोटि के समाकलित दर समीकरण व अर्द्ध-आयु (t₁/₂), छद्म प्रथम कोटि अभिक्रिया तथा आर्हीनियस समीकरण (सक्रियण ऊर्जा)।</p>\n<div class=\"math-eq-callout\">Rate = -Δ[R]/Δt = +Δ[P]/Δt (Units: mol L⁻¹ s⁻¹)</div>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> रासायनिक अभिक्रिया का वेग अध्याय 4 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Rate = -Δ[R]/Δt = +Δ[P]/Δt (Units: mol L⁻¹ s⁻¹)</li>\n            <li><strong>बोर्ड परीक्षा फोकस:</strong> इस NCERT उप-टॉपिक की परिभाषा, SI मात्रक, शर्तें एवं व्यंजक 1-अंक, 2-अंक तथा 5-अंक के प्रश्नों के लिए अत्यंत उपयोगी हैं।</li>\n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"4.2\" data-section=\"theory\"><h2>4.2 अभिक्रिया वेग को प्रभावित करने वाले कारक एवं वेग नियम (Factors Influencing Rate &amp; Rate Law)</h2>\n<div class=\"math-eq-callout\">Rate = k[A]^x[B]^y; Order = x + y (experimental, can be zero/fraction); Molecularity (theoretical integer)</div>\n<div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB टॉपर NCERT अपवाद एवं स्कोरिंग मंत्र</span><p>प्रथम कोटि अभिक्रिया के लिए <strong>99.9% पूर्ण होने का समय (t<sub>99.9%</sub>) अर्द्ध-आयु (t<sub>1/2</sub>) का ठीक 10 गुना</strong> होता है! और उत्प्रेरक केवल सक्रियण ऊर्जा (Eₐ) घटाता है—यह Δ H, Δ G या साम्य स्थिरांक K को कभी नहीं बदलता।</p></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>अंतर बिंदु</th><th>अभिक्रिया की कोटि (Order)</th><th>आणविकता (Molecularity)</th></tr></thead><tbody><tr><td>निर्धारण</td><td>प्रायोगिक (वेग नियम के घातांकों का योग)</td><td>सैद्धांतिक (प्राथमिक पद में भाग लेने वाले अणु)</td></tr><tr><td>मान</td><td>शून्य, पूर्णांक या भिन्नात्मक हो सकता है</td><td>केवल धनात्मक पूर्णांक (1, 2, 3), शून्य नहीं</td></tr><tr><td>लागू होना</td><td>प्राथमिक एवं जटिल दोनों अभिक्रियाओं पर</td><td>केवल प्राथमिक (एकपदीय) अभिक्रियाओं पर</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>आधार</th><th>अभिक्रिया की कोटि (Order)</th><th>आण्विकता (Molecularity)</th></tr></thead><tbody><tr><td>निर्धारण</td><td>प्रायोगिक मान (वेग नियम से)</td><td>सैद्धांतिक मान (संतुलित प्राथमिक पद से)</td></tr><tr><td>संभावित मान</td><td>शून्य, पूर्णांक या भिन्नात्मक</td><td>केवल धनात्मक पूर्णांक (1, 2, 3; कभी 0 नहीं)</td></tr><tr><td>प्रयोज्यता</td><td>प्राथमिक एवं जटिल दोनों अभिक्रियाओं हेतु</td><td>केवल प्राथमिक अभिक्रियाओं हेतु</td></tr><tr><td>छद्म प्रथम कोटि उदाहरण</td><td colspan=\"2\">सुक्रोज (इक्षु शर्करा) का जल-अपघटन एवं एथिल एसीटेट का अम्लीय जल-अपघटन (आण्विकता = 2, कोटि = 1)</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 4.2)</div>\n    <div class=\"ncert-intext-q\">अभिक्रिया की कोटि (Order) तथा आण्विकता (Molecularity) में तीन अंतर लिखें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">1. कोटि प्रायोगिक राशि है जबकि आण्विकता सैद्धांतिक राशि है। 2. कोटि शून्य, पूर्णांक या भिन्नात्मक हो सकती है; आण्विकता सदैव धनात्मक पूर्णांक (1, 2, 3) होती है।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"4.3\" data-section=\"theory\"><h2>4.3 समाकलित वेग समीकरण (शून्य एवं प्रथम कोटि) (Integrated Rate Equations (Zero &amp; First Order))</h2>\n<div class=\"math-eq-callout\">Zero: k = ([R]₀-[R])/t, t₁/₂ = [R]₀/(2k); First: k = (2.303/t)log([R]₀/[R]), t₁/₂ = 0.693/k</div>\n<ul><li><b>दर स्थिरांक (k) की सामान्य इकाई:</b> <b>(mol·L⁻¹)^(1-n) · s⁻¹</b> (जहाँ n = कोटि)।</li><li><b>शून्य कोटि (n = 0):</b> <b>mol·L⁻¹·s⁻¹</b> | <b>प्रथम कोटि (n = 1):</b> <b>s⁻¹ (समय⁻¹) ⭐ VVI</b> | <b>द्वितीय कोटि (n = 2):</b> L·mol⁻¹·s⁻¹।</li><li><b>कोटि (Order):</b> प्रायोगिक राशि; 0, 1, 2 या भिन्नात्मक हो सकती है। <b>आण्विकता (Molecularity):</b> सैद्धांतिक राशि; सदैव धनात्मक पूर्णांक (1, 2, 3), कभी शून्य या भिन्न नहीं होती।</li></ul>\n<div class=\"notes-section\" data-section=\"theory\">\n<ul><li><b>शून्य कोटि अभिक्रिया:</b> k = ([R]₀ - [R]) / t; अर्द्ध-आयु <b>t₁/₂ = [R]₀ / (2k)</b> (प्रारंभिक सांद्रता के समानुपाती)। उदाहरण: प्लैटिनम पर NH₃ का विघटन।</li><li><b>प्रथम कोटि अभिक्रिया:</b> <b>k = (2.303 / t) log([R]₀ / [R])</b>; अर्द्ध-आयु <b>t₁/₂ = 0.693 / k</b> (प्रारंभिक सांद्रता से पूर्णतः स्वतंत्र!)। उदाहरण: सभी रेडियोधर्मी क्षय, N₂O₅ का विघटन।</li><li><b>छद्म प्रथम कोटि (Pseudo-First Order):</b> आण्विकता 2 पर कोटि 1 (जैसे सुक्रोज का प्रतिलोमन, एस्टर का जल-अपघटन)।</li></ul></div>\n<div class=\"notes-section\" data-section=\"theory\">\n<ul><li><b>ताप गुणांक:</b> ताप 10°C बढ़ाने पर अभिक्रिया की दर लगभग <b>2 से 3 गुना</b> हो जाती है।</li><li><b>आर्हीनियस समीकरण:</b> <b>k = A · e^(-Eₐ / RT)</b> या <b>log(k₂/k₁) = [Eₐ / (2.303 R)] · [(T₂ - T₁)/(T₁T₂)]</b>।</li><li><b>उत्प्रेरक (Catalyst):</b> सक्रियण ऊर्जा (Eₐ) को कम करके वैकल्पिक पथ प्रदान करता है जिससे अभिक्रिया तेज होती है (ΔG व K अपरिवर्तित)।</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 टीचर ट्रिक (Ch-04):</b> <b>प्रथम कोटि = t₁/₂ = 0.693/k (सांद्रता से स्वतंत्र), इकाई s⁻¹</b>! <b>शून्य कोटि = t₁/₂ ∝ [R]₀, इकाई mol·L⁻¹·s⁻¹</b>! और आर्हीनियस समीकरण <b>k = A·e^(-Ea/RT)</b>!</div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT मानक मान, सूत्र एवं प्रमुख अभिक्रिया सिद्धांत</span><p>वेग स्थिरांक k का मात्रक (n-वीं कोटि): (mol L⁻¹)^(1-n) s⁻¹ | शून्य कोटि: k = ([R]₀-[R])/t | प्रथम कोटि: k = (2.303/t) log([R]₀/[R]) | ताप 10°C बढ़ने पर वेग स्थिरांक लगभग दोगुना (ताप गुणांक ≈ 2–3) हो जाता है।</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n</div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 NCERT अपवाद एवं BSEB बोर्ड परीक्षा टिप</span><p>आभासी प्रथम कोटि अभिक्रिया (Pseudo First Order): ईस्टर का अम्लीय जल-अपघटन तथा इक्षु शर्करा (सुक्रोज) का प्रतिलोमन (आणविकता = 2, परंतु कोटि = 1 क्योंकि जल आधिक्य में होता है)। रेडियोधर्मी क्षय सदैव प्रथम कोटि का होता है।</p></div><div class=\"notes-section\" data-section=\"theory\"><h4>शिक्षक शैली गहन NCERT विश्लेषण: कोटि बनाम आण्विकता, समाकलित वेग समीकरण व आरेनियस सिद्धांत</h4><p><b>रासायनिक बलगतिकी का सार:</b> <b>कोटि (Order)</b> एक प्रायोगिक राशि है जो शून्य, भिन्न या ऋणात्मक भी हो सकती है, जबकि <b>आण्विकता (Molecularity)</b> सैद्धांतिक राशि है जो केवल 1, 2 या 3 (धनात्मक पूर्णांक) होती है और केवल प्राथमिक अभिक्रियाओं के लिए परिभाषित है। प्रथम कोटि अभिक्रिया (जैसे सभी रेडियोधर्मी क्षय, H₂O₂ विघटन) की <b>अर्द्ध-आयु (t<sub>1/2</sub> = 0.693/k) प्रारंभिक सांद्रता पर निर्भर नहीं करती</b>!</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">🧪 5M बोर्ड व्युत्पत्ति सूत्र (बलगतिकी)</span><ul><li><b>शून्य कोटि:</b> k = ([R]₀ - [R])/t; t<sub>1/2</sub> = [R]₀/2k; मात्रक: mol L⁻¹s⁻¹।</li><li><b>प्रथम कोटि:</b> k = 2.303/tlog[R]₀/[R]; t<sub>1/2</sub> = 0.693/k; मात्रक: s⁻¹ (या min⁻¹)।</li><li><b>n-वीं कोटि के वेग स्थिरांक का सामान्य मात्रक:</b> (mol L⁻¹)¹⁻ⁿs⁻¹।</li><li><b>आरेनियस दो-ताप रूप:</b> log k₂/k₁ = Eₐ/(2.303 R)((T₂ - T₁)/(T₁ T₂)) (प्रति 10°C ताप वृद्धि पर वेग 2–3 गुना)।</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<ul><li>शून्य कोटि: k = ([R]₀ − [R])/t तथा t₁/2 = [R]₀ / (2k); k का मात्रक: mol L⁻¹ s⁻¹।</li><li>प्रथम कोटि (VVI): k = (2.303 / t) log([R]₀ / [R]) तथा t₁/2 = 0.693 / k (प्रारंभिक सांद्रता से स्वतंत्र!)।</li><li>आरेनियस समीकरण: k = A e^(−Eₐ / RT); ताप 10°C बढ़ाने पर वेग लगभग दोगुना हो जाता है।</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">शून्य कोटि ([R] vs t) एवं प्रथम कोटि (ln[R] vs t) अभिक्रिया ग्राफ</text><line x1=\"65\" y1=\"168\" x2=\"275\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"80\" y1=\"176\" x2=\"80\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"80\" y1=\"62\" x2=\"255\" y2=\"168\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><text x=\"175\" y=\"95\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1d4ed8\">Slope = -k</text><text x=\"175\" y=\"192\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\">Zero Order: t₁/₂ = [R]₀ / 2k</text><line x1=\"355\" y1=\"168\" x2=\"585\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"370\" y1=\"176\" x2=\"370\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"370\" y1=\"62\" x2=\"555\" y2=\"155\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"485\" y=\"95\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">Slope = -k / 2.303</text><text x=\"475\" y=\"192\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#991b1b\">First Order: t₁/₂ = 0.693 / k (Indep. of [R]₀)</text></svg><div class=\"diagram-caption\">चित्र 4.1: शून्य कोटि ([R] vs t) एवं प्रथम कोटि (ln[R] vs t) अभिक्रिया ग्राफ</div>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">शून्य, प्रथम एवं द्वितीय कोटि की मास्टर तुलना</div><table class=\"bio-table\"><thead><tr><th>कोटि (n)</th><th>दर स्थिरांक (k) की इकाई</th><th>अर्द्ध-आयु (t₁/₂)</th><th>प्रारंभिक सांद्रता [R]₀ पर निर्भरता</th></tr></thead><tbody><tr><td>शून्य (n = 0)</td><td>mol·L⁻¹·s⁻¹</td><td>[R]₀ / (2k)</td><td>t₁/₂ ∝ [R]₀</td></tr><tr><td>प्रथम (n = 1)</td><td>s⁻¹ (समय⁻¹)</td><td>0.693 / k</td><td>स्वतंत्र (Independent)</td></tr><tr><td>द्वितीय (n = 2)</td><td>L·mol⁻¹·s⁻¹</td><td>1 / (k[R]₀)</td><td>t₁/₂ ∝ 1/[R]₀</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"4.4\" data-section=\"theory\"><h2>4.4 छद्म प्रथम कोटि अभिक्रिया (Pseudo First Order Reaction)</h2>\n<p class=\"ncert-concept-lead\">Inversion of cane sugar & acidic hydrolysis of ethyl acetate (water in large excess).</p>\n<ul><li>सभी रेडियोसक्रिय विघटन प्रथम कोटि (First Order) की अभिक्रियाएँ होती हैं।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 4.4)</div>\n    <div class=\"ncert-intext-q\">छद्म प्रथम कोटि अभिक्रिया (Pseudo First Order Reaction) को एक उदाहरण सहित समझाएँ।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">ऐसी उच्च कोटि की अभिक्रिया जो एक अभिकारक के अत्यधिक आधिक्य में होने के कारण प्रथम कोटि की तरह व्यवहार करती है। उदाहरण: CH₃COOC₂H₅ + H₂O (आधिक्य) → CH₃COOH + C₂H₅OH (वेग = k[CH₃COOC₂H₅])।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"4.5\" data-section=\"theory\"><h2>4.5 ताप पर निर्भरता — आरहेनियस समीकरण (Temperature Dependence — Arrhenius Equation)</h2>\n<div class=\"math-eq-callout\">k = A e^(-E_a/RT); log(k₂/k₁) = (E_a / 2.303R)[(T₂-T₁)/(T₁T₂)]</div>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> ताप पर निर्भरता — आरहेनियस समीकरण अध्याय 4 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: k = A e^(-E_a/RT); log(k₂/k₁) = (E_a / 2.303R)[(T₂-T₁)/(T₁T₂)]</li>\n            \n          </ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">सक्रियण ऊर्जा (Ea) आरेख: उत्प्रेरक सहित बनाम उत्प्रेरक रहित (Arrhenius)</text><line x1=\"65\" y1=\"172\" x2=\"380\" y2=\"172\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"80\" y1=\"180\" x2=\"80\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><path d=\"M90,122 Q200,15 340,152\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><path d=\"M90,122 Q200,66 340,152\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.4\" stroke-dasharray=\"5,3\"/><text x=\"200\" y=\"54\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">Ea (No Catalyst)</text><text x=\"200\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#065f46\">Ea' (Catalyst ↓)</text><rect x=\"400\" y=\"55\" width=\"215\" height=\"122\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"507\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">Arrhenius Equation</text><text x=\"507\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">k = A · e^(-Ea / RT)</text><text x=\"507\" y=\"134\" text-anchor=\"middle\" font-size=\"10.2\">log(k₂/k₁) = (Ea/2.303R)[1/T₁-1/T₂]</text><text x=\"507\" y=\"160\" text-anchor=\"middle\" font-size=\"10\" fill=\"#991b1b\">Catalyst alters Ea, NOT ΔG or K</text></svg><div class=\"diagram-caption\">चित्र 4.2: सक्रियण ऊर्जा (Ea) आरेख: उत्प्रेरक सहित बनाम उत्प्रेरक रहित (Arrhenius)</div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"4.6\" data-section=\"theory\"><h2>4.6 रासायनिक अभिक्रियाओं का संघट्ट सिद्धांत (Collision Theory of Chemical Reactions)</h2>\n<div class=\"math-eq-callout\">Rate = P · Z_AB · e^(-E_a/RT) (Threshold energy + proper steric orientation)</div>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> रासायनिक अभिक्रियाओं का संघट्ट सिद्धांत अध्याय 4 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Rate = P · Z_AB · e^(-E_a/RT) (Threshold energy + proper steric orientation)</li>\n            \n          </ul>\n<ul><li><strong>सक्रियण ऊर्जा (Eₐ) (Activation Energy):</strong> अभिकारक अणुओं को देहली ऊर्जा तक पहुँचाकर उत्पाद बनाने हेतु आवश्यक अतिरिक्त ऊर्जा।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 4.6)</div>\n    <div class=\"ncert-intext-q\">सक्रियण ऊर्जा (Activation Energy) तथा देहली ऊर्जा (Threshold Energy) को परिभाषित करें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">देहली ऊर्जा: अभिकारक अणुओं की वह न्यूनतम कुल ऊर्जा जो प्रभावी टक्कर कर उत्पाद बनाने हेतु आवश्यक है। सक्रियण ऊर्जा (Eₐ): सामान्य अणुओं को देहली ऊर्जा तक पहुँचाने हेतु दी गई अतिरिक्त न्यूनतम ऊर्जा (Eₐ = E_threshold - E_average)।</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>परीक्षा-उपयोगी मुख्य तथ्य (Board VVI One-Liners)</h3></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"4.EX\" data-section=\"theory\">\n    <h2>📘 NCERT हल किए गए उदाहरण (Solved Examples — अध्याय 4)</h2>\n    <p class=\"ncert-sec-intro\">बोर्ड परीक्षा में पूरे अंक पाने हेतु चरण-दर-चरण हल, सूत्र एवं व्यंजक:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 4.1</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">प्रथम कोटि की अभिक्रिया के लिए समाकलित वेग समीकरण व्युत्पन्न करें तथा सिद्ध करें कि इसका अर्द्ध-आयु प्रारंभिक सांद्रता पर निर्भर नहीं करता।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>वेग -d[R]/dt = k[R] ⇒ d[R]/[R] = -k dt। समाकलन करने पर ln([R]₀/[R]) = kt ⇒ k = (2.303/t) log([R]₀/[R])।</li><li>अर्द्ध-आयु: t = t₁/₂ पर [R] = [R]₀/2 रखने पर t₁/₂ = (2.303/k) log 2 = 0.693 / k (इसमें [R]₀ का कोई पद नहीं है)।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 4.2</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">अभिक्रिया की दर को प्रभावित करने वाले कारकों का वर्णन करें तथा आर्हीनियस समीकरण से सक्रियण ऊर्जा निकालने की विधि लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>कारक: (1) अभिकारकों की सांद्रता, (2) ताप (10°C पर दर ~2×), (3) उत्प्रेरक (Eₐ कम करता है), (4) पृष्ठ क्षेत्रफल।</li><li>आर्हीनियस समीकरण से दो तापों T₁, T₂ पर log(k₂/k₁) = [Eₐ/(2.303 R)]·[(T₂-T₁)/(T₁T₂)] द्वारा Eₐ ज्ञात किया जाता है।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 4.3</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">अभिक्रिया की कोटि (Order) तथा आण्विकता (Molecularity) में तीन अंतर लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>1. कोटि प्रायोगिक राशि है जबकि आण्विकता सैद्धांतिक राशि है।</li><li>2. कोटि शून्य, पूर्णांक या भिन्नात्मक हो सकती है; आण्विकता सदैव धनात्मक पूर्णांक (1, 2, 3) होती है।</li><li>3. कोटि प्राथमिक व जटिल दोनों अभिक्रियाओं के लिए होती है; आण्विकता केवल प्राथमिक अभिक्रिया के लिए।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 4.4</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">सक्रियण ऊर्जा (Activation Energy) तथा देहली ऊर्जा (Threshold Energy) को परिभाषित करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>देहली ऊर्जा: अभिकारक अणुओं की वह न्यूनतम कुल ऊर्जा जो प्रभावी टक्कर कर उत्पाद बनाने हेतु आवश्यक है।</li><li>सक्रियण ऊर्जा (Eₐ): सामान्य अणुओं को देहली ऊर्जा तक पहुँचाने हेतु दी गई अतिरिक्त न्यूनतम ऊर्जा (Eₐ = E_threshold - E_average)।</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"4.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT अंतिम अभ्यास प्रश्नोत्तर (Final Chapter-End Exercise — अध्याय 4)</h2>\n    <p class=\"ncert-sec-intro\">संपूर्ण बोर्ड-स्तरीय उत्तर देखने के लिए किसी भी NCERT अभ्यास प्रश्न पर टैप करें:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 4.1</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">अभिक्रिया की कोटि (Order) तथा आण्विकता (Molecularity) में तीन अंतर लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. कोटि प्रायोगिक राशि है जबकि आण्विकता सैद्धांतिक राशि है।</li><li>2. कोटि शून्य, पूर्णांक या भिन्नात्मक हो सकती है; आण्विकता सदैव धनात्मक पूर्णांक (1, 2, 3) होती है।</li><li>3. कोटि प्राथमिक व जटिल दोनों अभिक्रियाओं के लिए होती है; आण्विकता केवल प्राथमिक अभिक्रिया के लिए।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 4.2</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">सक्रियण ऊर्जा (Activation Energy) तथा देहली ऊर्जा (Threshold Energy) को परिभाषित करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>देहली ऊर्जा: अभिकारक अणुओं की वह न्यूनतम कुल ऊर्जा जो प्रभावी टक्कर कर उत्पाद बनाने हेतु आवश्यक है।</li><li>सक्रियण ऊर्जा (Eₐ): सामान्य अणुओं को देहली ऊर्जा तक पहुँचाने हेतु दी गई अतिरिक्त न्यूनतम ऊर्जा (Eₐ = E_threshold - E_average)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 4.3</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">छद्म प्रथम कोटि (Pseudo-First Order) अभिक्रिया क्या है? एक उदाहरण दें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>ऐसी द्वि-आण्विक अभिक्रिया जिसमें एक अभिकारक (जैसे जल) अत्यधिक आधिक्य में होने से कोटि 1 प्रतीत होती है। उदाहरण: C₁₂H₂₂O₁₁ + H₂O(आधिक्य) —(H⁺)→ ग्लूकोज + फ्रुक्टोज।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 4.4</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">शून्य कोटि की अभिक्रिया क्या है? एक उदाहरण एवं अर्द्ध-आयु सूत्र लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>वह अभिक्रिया जिसकी दर अभिकारक की सांद्रता के शून्य घात के समानुपाती (सांद्रता से स्वतंत्र) हो। उदाहरण: 2NH₃ —(Pt, 1130 K)→ N₂ + 3H₂। अर्द्ध-आयु: t₁/₂ = [R]₀ / (2k)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 4.5</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">सक्रियण ऊर्जा (Activation Energy) तथा देहली ऊर्जा (Threshold Energy) में संबंध लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>सक्रियण ऊर्जा (Eₐ): अभिकारक अणुओं को उत्पाद में बदलने हेतु आवश्यक अतिरिक्त न्यूनतम ऊर्जा। संबंध: सक्रियण ऊर्जा (Eₐ) = देहली ऊर्जा (Eₜₕ) - अभिकारकों की औसत ऊर्जा (ER)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 4.6</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">छद्म प्रथम कोटि अभिक्रिया (Pseudo First Order Reaction) को एक उदाहरण सहित समझाएँ।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>ऐसी उच्च कोटि की अभिक्रिया जो एक अभिकारक के अत्यधिक आधिक्य में होने के कारण प्रथम कोटि की तरह व्यवहार करती है। उदाहरण: CH₃COOC₂H₅ + H₂O (आधिक्य) → CH₃COOH + C₂H₅OH (वेग = k[CH₃COOC₂H₅])।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 4.7</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">प्रथम कोटि की अभिक्रिया के लिए समाकलित वेग समीकरण व्युत्पन्न करें तथा सिद्ध करें कि इसका अर्द्ध-आयु प्रारंभिक सांद्रता पर निर्भर नहीं करता।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>वेग -d[R]/dt = k[R] ⇒ d[R]/[R] = -k dt। समाकलन करने पर ln([R]₀/[R]) = kt ⇒ k = (2.303/t) log([R]₀/[R])।</li><li>अर्द्ध-आयु: t = t₁/₂ पर [R] = [R]₀/2 रखने पर t₁/₂ = (2.303/k) log 2 = 0.693 / k (इसमें [R]₀ का कोई पद नहीं है)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 4.8</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">अभिक्रिया की दर को प्रभावित करने वाले कारकों का वर्णन करें तथा आर्हीनियस समीकरण से सक्रियण ऊर्जा निकालने की विधि लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>कारक: (1) अभिकारकों की सांद्रता, (2) ताप (10°C पर दर ~2×), (3) उत्प्रेरक (Eₐ कम करता है), (4) पृष्ठ क्षेत्रफल।</li><li>आर्हीनियस समीकरण से दो तापों T₁, T₂ पर log(k₂/k₁) = [Eₐ/(2.303 R)]·[(T₂-T₁)/(T₁T₂)] द्वारा Eₐ ज्ञात किया जाता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 4.9</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">प्रथम कोटि की अभिक्रिया के लिए समाकलित वेग समीकरण k = (2.303/t) log([R]₀/[R]) की व्युत्पत्ति करें तथा सिद्ध करें कि अर्द्ध-आयु (t_½) प्रारंभिक सांद्रता पर निर्भर नहीं करती।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. अवकल वेग समीकरण: R → उत्पाद; -d[R]/dt = k[R] ⇒ d[R]/[R] = -k dt।</li><li>2. समाकलन: ln[R] = -kt + I; t=0 पर [R]=[R]₀ ⇒ I = ln[R]₀।</li><li>3. मान रखने पर: ln([R]₀/[R]) = kt ⇒ k = (2.303/t) log₁₀([R]₀/[R])।</li><li>4. अर्द्ध-आयु: t = t_½ पर [R] = [R]₀/2 ⇒ t_½ = (2.303/k) log 2 = 0.693/k (इसमें [R]₀ का पद नहीं है, अतः प्रारंभिक सांद्रता से स्वतंत्र)।</li></ul>\n        </details>\n      </div>\n  </section></div></div></div>",
+  "unitLabelEn": "Physical Chemistry — Chapter 4",
+  "overviewEn": "Rate of reaction, rate law, order vs molecularity, integrated rate equations & half-life (t₁/₂) for zero & first order, pseudo-first-order reactions, and Arrhenius equation (activation energy).",
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Order, Half-Life & Arrhenius Equation",
+      "points": [
+        "Zero order: k = ([R]₀ - [R])/t; t₁/₂ = [R]₀ / (2k); unit of k = mol·L⁻¹·s⁻¹.",
+        "First order: k = (2.303/t) log([R]₀/[R]); t₁/₂ = 0.693 / k (independent of initial concentration); unit of k = s⁻¹.",
+        "Arrhenius Equation: k = A e^(-Eₐ/RT); log(k₂/k₁) = (Eₐ / 2.303R)[(T₂ - T₁)/(T₁T₂)]."
+      ]
+    }
+  ],
+  "tableEn": {
+    "title": "Order vs Molecularity (BSEB VVI)",
+    "headers": [
+      "Feature",
+      "Order of Reaction",
+      "Molecularity"
+    ],
+    "rows": [
+      [
+        "Nature",
+        "Experimental quantity",
+        "Theoretical (elementary step)"
+      ],
+      [
+        "Values",
+        "Zero, fractional, or integer",
+        "Always positive integer (1, 2, 3)"
+      ]
+    ]
+  },
+  "importantFactsEn": [
+    "For a first-order reaction, half-life t₁/₂ = 0.693/k is independent of initial concentration.",
+    "Unit of rate constant for nth order: (mol·L⁻¹)^(1-n)·s⁻¹.",
+    "Catalyst lowers activation energy (Eₐ) without altering ΔH or equilibrium constant."
+  ],
+  "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"4.1\" data-section=\"theory\"><h2>4.1 Rate of a Chemical Reaction</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Rate of reaction, rate law, order vs molecularity, integrated rate equations & half-life (t₁/₂) for zero & first order, pseudo-first-order reactions, and Arrhenius equation (activation energy).</p>\n<div class=\"math-eq-callout\">Rate = -Δ[R]/Δt = +Δ[P]/Δt (Units: mol L⁻¹ s⁻¹)</div>\n<ul><li>For a first-order reaction, half-life t₁/₂ = 0.693/k is independent of initial concentration.</li><li>Unit of rate constant for nth order: (mol·L⁻¹)^(1-n)·s⁻¹.</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"4.2\" data-section=\"theory\"><h2>4.2 Factors Influencing Rate &amp; Rate Law</h2>\n<div class=\"math-eq-callout\">Rate = k[A]^x[B]^y; Order = x + y (experimental, can be zero/fraction); Molecularity (theoretical integer)</div>\n<ul><li><b>General Unit of k:</b> <b>(mol·L⁻¹)^(1-n) · s⁻¹</b> (where n = order).</li><li><b>Zero order (n = 0):</b> <b>mol·L⁻¹·s⁻¹</b> | <b>First order (n = 1):</b> <b>s⁻¹ (time⁻¹) ⭐ VVI</b> | <b>Second order (n = 2):</b> L·mol⁻¹·s⁻¹.</li><li><b>Order:</b> Experimental; can be zero, integer, or fractional. <b>Molecularity:</b> Theoretical; always a small positive integer (1, 2, 3), never zero or fractional.</li></ul>\n<div class=\"notes-section\" data-section=\"theory\">\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Feature</th><th>Order of Reaction</th><th>Molecularity</th></tr></thead><tbody><tr><td>Determination</td><td>Experimental (sum of rate-law powers)</td><td>Theoretical (reacting species in elementary step)</td></tr><tr><td>Possible Values</td><td>Zero, integer, or fractional</td><td>Only positive integers (1, 2, 3); never zero</td></tr><tr><td>Applicability</td><td>Both elementary & complex reactions</td><td>Elementary (single-step) reactions only</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Basis</th><th>Order of Reaction</th><th>Molecularity</th></tr></thead><tbody><tr><td>Determination</td><td>Experimental (from rate law)</td><td>Theoretical (from elementary step)</td></tr><tr><td>Possible Values</td><td>Zero, integer, or fractional</td><td>Positive integers only (1, 2, 3; never zero)</td></tr><tr><td>Applicability</td><td>Both elementary and complex reactions</td><td>Elementary reactions only</td></tr><tr><td>Pseudo First Order</td><td colspan=\"2\">Inversion of cane sugar &amp; acid hydrolysis of ethyl acetate (Molecularity = 2, Order = 1)</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (4.2)</div>\n    <div class=\"ncert-intext-q\">Write three differences between order and molecularity of a reaction.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">1. Order is experimental whereas molecularity is theoretical. 2. Order can be zero, integer, or fractional; molecularity is always a positive integer (1, 2, 3).</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"4.3\" data-section=\"theory\"><h2>4.3 Integrated Rate Equations (Zero &amp; First Order)</h2>\n<div class=\"math-eq-callout\">Zero: k = ([R]₀-[R])/t, t₁/₂ = [R]₀/(2k); First: k = (2.303/t)log([R]₀/[R]), t₁/₂ = 0.693/k</div>\n<ul><li><b>Zero Order:</b> k = ([R]₀ - [R])/t; Half-life <b>t₁/₂ = [R]₀ / (2k)</b> (proportional to initial concentration). Example: Thermal decomposition of NH₃ on Pt.</li><li><b>First Order:</b> <b>k = (2.303 / t) log([R]₀/[R])</b>; Half-life <b>t₁/₂ = 0.693 / k</b> (completely independent of initial concentration!). Examples: All radioactive decays, N₂O₅ decomposition.</li><li><b>Pseudo-First Order:</b> Molecularity 2 but order 1 (e.g., inversion of cane sugar, acidic hydrolysis of ester).</li></ul></div>\n<div class=\"notes-section\" data-section=\"theory\">\n<ul><li><b>Temperature Coefficient:</b> Every 10°C rise in temperature roughly <b>doubles (2–3×)</b> the reaction rate.</li><li><b>Arrhenius Equation:</b> <b>k = A · e^(-Eₐ / RT)</b> or <b>log(k₂/k₁) = [Eₐ/(2.303 R)]·[(T₂-T₁)/(T₁T₂)]</b>.</li><li><b>Catalyst:</b> Increases rate by lowering activation energy (Eₐ) via an alternate path (ΔG and K<sub>eq</sub> unchanged).</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 Teacher Trick (Ch-04):</b> <b>First order = t₁/₂ = 0.693/k (independent of [R]₀), unit s⁻¹</b>! <b>Zero order = t₁/₂ ∝ [R]₀, unit mol·L⁻¹·s⁻¹</b>! Arrhenius eq: <b>k = A·e^(-Ea/RT)</b>!</div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT Exact Values, Formulas & Key Chemical Principles</span><p>Unit of rate constant k (nth order): (mol L⁻¹)^(1-n) s⁻¹ | Zero order: k = ([R]₀-[R])/t | First order: k = (2.303/t) log([R]₀/[R]) | Every 10°C temperature rise roughly doubles k (temperature coefficient ≈ 2–3).</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB Topper NCERT Exception &amp; Scoring Tip</span><p>Classic BSEB Board Proof: For a first-order reaction, <strong>time for 99.9% completion is exactly 10 times its half-life (t<sub>99.9%</sub> = 10 t<sub>1/2</sub>)</strong>! A catalyst lowers Eₐ only—it never alters Δ H, Δ G, or equilibrium constant K.</p></div>\n<ul><li>Zero order: k = ([R]₀ - [R])/t; t₁/₂ = [R]₀ / (2k); unit of k = mol·L⁻¹·s⁻¹.</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Zero-Order ([R] vs t) & First-Order (ln[R] vs t) Kinetics Graphs</text><line x1=\"65\" y1=\"168\" x2=\"275\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"80\" y1=\"176\" x2=\"80\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"80\" y1=\"62\" x2=\"255\" y2=\"168\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><text x=\"175\" y=\"95\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1d4ed8\">Slope = -k</text><text x=\"175\" y=\"192\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\">Zero Order: t₁/₂ = [R]₀ / 2k</text><line x1=\"355\" y1=\"168\" x2=\"585\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"370\" y1=\"176\" x2=\"370\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"370\" y1=\"62\" x2=\"555\" y2=\"155\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"485\" y=\"95\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">Slope = -k / 2.303</text><text x=\"475\" y=\"192\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#991b1b\">First Order: t₁/₂ = 0.693 / k (Indep. of [R]₀)</text></svg><div class=\"diagram-caption\">Figure 4.1: Zero-Order ([R] vs t) & First-Order (ln[R] vs t) Kinetics Graphs</div>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">Master Comparison: Zero, First & Second Order Reactions</div><table class=\"bio-table\"><thead><tr><th>Order (n)</th><th>Unit of Rate Constant (k)</th><th>Half-Life (t₁/₂)</th><th>Dependence on [R]₀</th></tr></thead><tbody><tr><td>Zero (n = 0)</td><td>mol·L⁻¹·s⁻¹</td><td>[R]₀ / (2k)</td><td>t₁/₂ ∝ [R]₀</td></tr><tr><td>First (n = 1)</td><td>s⁻¹ (time⁻¹)</td><td>0.693 / k</td><td>Independent of [R]₀</td></tr><tr><td>Second (n = 2)</td><td>L·mol⁻¹·s⁻¹</td><td>1 / (k[R]₀)</td><td>t₁/₂ ∝ 1/[R]₀</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"4.4\" data-section=\"theory\"><h2>4.4 Pseudo First Order Reaction</h2>\n<p class=\"ncert-concept-lead\">Inversion of cane sugar & acidic hydrolysis of ethyl acetate (water in large excess).</p>\n</div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 NCERT Exceptions & BSEB Board Exam Tip</span><p>Pseudo First-Order Reactions: Acid hydrolysis of ethyl acetate and inversion of cane sugar (molecularity = 2, order = 1 because H₂O is in large excess). All radioactive nuclear decays follow strict first-order kinetics.</p></div><div class=\"notes-section\" data-section=\"theory\"><h4>Teacher-Style In-Depth NCERT Analysis: Order vs Molecularity, Integrated Rate Laws &amp; Arrhenius Theory</h4><p><b>Core Kinetics Mastery:</b> <b>Order</b> is an experimental quantity (can be zero, fractional, or negative), whereas <b>Molecularity</b> is theoretical, defined only for elementary reactions, and restricted to positive integers 1, 2, 3. For all first-order processes (radioactive decay, H₂O₂ decomposition), <b>half-life t<sub>1/2</sub> = 0.693/k is strictly independent of initial concentration</b>!</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">🧪 5M Board Derivation Formulas (Chemical Kinetics)</span><ul><li><b>Zero Order:</b> k = ([R]₀ - [R])/t; t<sub>1/2</sub> = [R]₀/(2k); unit: mol L⁻¹s⁻¹.</li><li><b>First Order:</b> k = 2.303/tlog[R]₀/[R]; t<sub>1/2</sub> = 0.693/k; unit: s⁻¹.</li><li><b>General Unit for n-th Order:</b> (mol L⁻¹)¹⁻ⁿs⁻¹.</li><li><b>Arrhenius Equation (Two Temperatures):</b> log(k₂/k₁) = Eₐ/2.303R((T₂-T₁)/T₁T₂) (rate doubles/triples per 10°C rise).</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (4.4)</div>\n    <div class=\"ncert-intext-q\">Explain pseudo first-order reaction with one example.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Higher molecularity reaction behaving as first-order because one reactant is in large excess. Example: Acid hydrolysis of ethyl acetate or cane sugar.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"4.5\" data-section=\"theory\"><h2>4.5 Temperature Dependence — Arrhenius Equation</h2>\n<div class=\"math-eq-callout\">k = A e^(-E_a/RT); log(k₂/k₁) = (E_a / 2.303R)[(T₂-T₁)/(T₁T₂)]</div>\n<ul><li>Arrhenius Equation: k = A e^(-Eₐ/RT); log(k₂/k₁) = (Eₐ / 2.303R)[(T₂ - T₁)/(T₁T₂)].</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Activation Energy (Ea) Profile: With Catalyst vs Without Catalyst</text><line x1=\"65\" y1=\"172\" x2=\"380\" y2=\"172\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"80\" y1=\"180\" x2=\"80\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><path d=\"M90,122 Q200,15 340,152\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><path d=\"M90,122 Q200,66 340,152\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.4\" stroke-dasharray=\"5,3\"/><text x=\"200\" y=\"54\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">Ea (No Catalyst)</text><text x=\"200\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#065f46\">Ea' (Catalyst ↓)</text><rect x=\"400\" y=\"55\" width=\"215\" height=\"122\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"507\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">Arrhenius Equation</text><text x=\"507\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">k = A · e^(-Ea / RT)</text><text x=\"507\" y=\"134\" text-anchor=\"middle\" font-size=\"10.2\">log(k₂/k₁) = (Ea/2.303R)[1/T₁-1/T₂]</text><text x=\"507\" y=\"160\" text-anchor=\"middle\" font-size=\"10\" fill=\"#991b1b\">Catalyst alters Ea, NOT ΔG or K</text></svg><div class=\"diagram-caption\">Figure 4.2: Activation Energy (Ea) Profile: With Catalyst vs Without Catalyst</div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"4.6\" data-section=\"theory\"><h2>4.6 Collision Theory of Chemical Reactions</h2>\n<div class=\"math-eq-callout\">Rate = P · Z_AB · e^(-E_a/RT) (Threshold energy + proper steric orientation)</div>\n<ul><li>Catalyst lowers activation energy (Eₐ) without altering ΔH or equilibrium constant.</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (4.6)</div>\n    <div class=\"ncert-intext-q\">Define activation energy and threshold energy.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Threshold energy: Minimum total energy reactant molecules must possess for effective collisions. Activation energy (Eₐ): Excess energy supplied to normal molecules to reach threshold energy.</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"4.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 4)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 4.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Derive the integrated rate equation for a first-order reaction and prove its half-life is independent of initial concentration.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Rate -d[R]/dt = k[R] ⇒ integrating gives ln([R]₀/[R]) = kt ⇒ k = (2.303/t) log([R]₀/[R]).</li><li>Setting [R] = [R]₀/2 at t = t₁/₂ yields t₁/₂ = (2.303/k) log 2 = 0.693/k, which is independent of [R]₀.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 4.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Describe factors affecting reaction rate and explain how activation energy is calculated from the Arrhenius equation.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Factors: (1) Concentration, (2) Temperature (~2× per 10°C), (3) Catalyst (lowers Eₐ), (4) Surface area.</li><li>From Arrhenius equation at two temperatures T₁, T₂: log(k₂/k₁) = [Eₐ/(2.303 R)]·[(T₂-T₁)/(T₁T₂)] gives Eₐ.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 4.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write three differences between order and molecularity of a reaction.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>1. Order is experimental whereas molecularity is theoretical.</li><li>2. Order can be zero, integer, or fractional; molecularity is always a positive integer (1, 2, 3).</li><li>3. Order applies to elementary & complex reactions; molecularity only to elementary steps.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 4.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Define activation energy and threshold energy.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Threshold energy: Minimum total energy reactant molecules must possess for effective collisions.</li><li>Activation energy (Eₐ): Excess energy supplied to normal molecules to reach threshold energy.</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"4.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 4)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 4.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write three differences between order and molecularity of a reaction.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Order is experimental whereas molecularity is theoretical.</li><li>2. Order can be zero, integer, or fractional; molecularity is always a positive integer (1, 2, 3).</li><li>3. Order applies to elementary & complex reactions; molecularity only to elementary steps.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 4.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Define activation energy and threshold energy.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Threshold energy: Minimum total energy reactant molecules must possess for effective collisions.</li><li>Activation energy (Eₐ): Excess energy supplied to normal molecules to reach threshold energy.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 4.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is a pseudo-first-order reaction? Give one example.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>A bimolecular reaction behaving as first-order because one reactant (water) is in huge excess. Example: Hydrolysis of sucrose or ethyl acetate.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 4.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is a zero-order reaction? Give one example and its half-life formula.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>A reaction whose rate is independent of reactant concentration. Example: Decomposition of NH₃ on Pt surface. Half-life: t₁/₂ = [R]₀/(2k).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 4.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write the relation between Activation Energy and Threshold Energy.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Extra minimum energy needed by reactants to reach transition state: Eₐ = Threshold Energy (Eₜₕ) - Average Energy of Reactants (ER).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 4.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Explain pseudo first-order reaction with one example.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Higher molecularity reaction behaving as first-order because one reactant is in large excess. Example: Acid hydrolysis of ethyl acetate or cane sugar.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 4.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Derive the integrated rate equation for a first-order reaction and prove its half-life is independent of initial concentration.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Rate -d[R]/dt = k[R] ⇒ integrating gives ln([R]₀/[R]) = kt ⇒ k = (2.303/t) log([R]₀/[R]).</li><li>Setting [R] = [R]₀/2 at t = t₁/₂ yields t₁/₂ = (2.303/k) log 2 = 0.693/k, which is independent of [R]₀.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 4.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Describe factors affecting reaction rate and explain how activation energy is calculated from the Arrhenius equation.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Factors: (1) Concentration, (2) Temperature (~2× per 10°C), (3) Catalyst (lowers Eₐ), (4) Surface area.</li><li>From Arrhenius equation at two temperatures T₁, T₂: log(k₂/k₁) = [Eₐ/(2.303 R)]·[(T₂-T₁)/(T₁T₂)] gives Eₐ.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 4.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Derive the integrated rate equation for a first-order reaction and prove that its half-life is independent of initial concentration.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Differential rate: -d[R]/dt = k[R] ⇒ d[R]/[R] = -k dt.</li><li>2. Integrating with t=0, [R]=[R]₀ gives ln([R]₀/[R]) = kt.</li><li>3. Converting to log₁₀: k = (2.303/t) log([R]₀/[R]).</li><li>4. Half-life at [R]=[R]₀/2: t_½ = (2.303 × 0.3010)/k = 0.693/k (independent of [R]₀).</li></ul>\n        </details>\n      </div>\n  </section></div></div>",
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "chem4-27m1",
+        "chapterId": 4,
+        "chapterTitle": "अध्याय 4",
+        "chapterTitleEn": "Chapter 4",
+        "topicId": "chemistry-4-t4",
+        "subTopicId": "chemistry-4-t4-s1",
+        "topicCode": "4.4",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "प्रथम कोटि की अभिक्रिया के 99.9% पूर्ण होने में लगा समय इसके अर्द्ध-आयु (t₁/₂) का लगभग कितना गुना होता है?",
+        "questionEn": "Time required for 99.9% completion of a first-order reaction is approximately how many times its half-life (t₁/₂)?",
+        "options": [
+          "10 गुना",
+          "2 गुना",
+          "3 गुना",
+          "5 गुना"
+        ],
+        "optionsEn": [
+          "10 times",
+          "2 times",
+          "3 times",
+          "5 times"
+        ],
+        "correctIndex": 0,
+        "explanation": "t₉₉.9% = (2.303/k) log(100/0.1) = (2.303×3)/k ≈ 10 × (0.693/k) = 10 t₁/₂।",
+        "explanationEn": "t₉₉.9% = (2.303/k) log(1000) ≈ 10 × t₁/₂.",
+        "questionType": "mcq"
+      },
+      {
+        "id": "chem4-27m2",
+        "chapterId": 4,
+        "chapterTitle": "अध्याय 4",
+        "chapterTitleEn": "Chapter 4",
+        "topicId": "chemistry-4-t1",
+        "subTopicId": "chemistry-4-t1-s1",
+        "topicCode": "4.1",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "किसी अभिक्रिया की आण्विकता (Molecularity) कभी नहीं हो सकती:",
+        "questionEn": "The molecularity of a reaction can never be:",
+        "options": [
+          "शून्य (0) या भिन्नात्मक",
+          "1",
+          "2",
+          "3"
+        ],
+        "optionsEn": [
+          "Zero (0) or fractional",
+          "1",
+          "2",
+          "3"
+        ],
+        "correctIndex": 0,
+        "explanation": "आण्विकता टकराने वाले अणुओं की वास्तविक संख्या है, अतः कभी शून्य या भिन्न नहीं होती।",
+        "explanationEn": "Molecularity is the number of colliding molecules, so it can never be zero or fractional.",
+        "questionType": "mcq"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "chem4-27s1",
+        "year": "Expected 2027",
+        "variants": [],
+        "question": "प्रथम कोटि अभिक्रिया का वेग स्थिरांक k = 6.93 × 10⁻³ s⁻¹ है, तो इसका अर्द्ध-आयु ज्ञात करें।",
+        "questionEn": "Find the half-life of a first-order reaction with rate constant k = 6.93 × 10⁻³ s⁻¹.",
+        "answerPoints": [
+          "t₁/₂ = 0.693 / k = 0.693 / (6.93 × 10⁻³) = 100 सेकंड।"
+        ],
+        "answerPointsEn": [
+          "t₁/₂ = 0.693/k = 0.693/(6.93 × 10⁻³) = 100 seconds."
+        ],
+        "topicId": "chemistry-4-t4",
+        "topicCode": "4.4",
+        "subTopicId": "chemistry-4-t4-s1"
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "chem4-27l1",
+        "year": "Expected 2027",
+        "variants": [],
+        "question": "शून्य कोटि की अभिक्रिया का समाकलित वेग व्यंजक निकालें तथा सिद्ध करें कि इसका अर्द्ध-आयु प्रारंभिक सांद्रता के समानुपाती होता है।",
+        "questionEn": "Derive the integrated rate law for a zero-order reaction and prove its half-life is proportional to initial concentration.",
+        "answerPoints": [
+          "-d[R]/dt = k[R]⁰ = k ⇒ समाकलन से [R] = -kt + [R]₀ ⇒ k = ([R]₀ - [R])/t। t = t₁/₂ पर [R] = [R]₀/2 रखने पर t₁/₂ = [R]₀/(2k) अर्थात् t₁/₂ ∝ [R]₀।"
+        ],
+        "answerPointsEn": [
+          "-d[R]/dt = k ⇒ integrating gives [R] = -kt + [R]₀ ⇒ k = ([R]₀ - [R])/t. At [R] = [R]₀/2, t₁/₂ = [R]₀/(2k), proving t₁/₂ ∝ [R]₀."
+        ],
+        "topicId": "chemistry-4-t3",
+        "topicCode": "4.3",
+        "subTopicId": "chemistry-4-t3-s1"
+      }
+    ]
+  },
+  "secondaryTable": {
+    "title": "अभिक्रिया कोटि बनाम आणविकता (BSEB 100% VVI)",
+    "headers": [
+      "अंतर बिंदु",
+      "अभिक्रिया की कोटि (Order)",
+      "आणविकता (Molecularity)"
+    ],
+    "rows": [
+      [
+        "निर्धारण",
+        "प्रायोगिक (वेग नियम के घातांकों का योग)",
+        "सैद्धांतिक (प्राथमिक पद में भाग लेने वाले अणु)"
+      ],
+      [
+        "मान",
+        "शून्य, पूर्णांक या भिन्नात्मक हो सकता है",
+        "केवल धनात्मक पूर्णांक (1, 2, 3), शून्य नहीं"
+      ],
+      [
+        "लागू होना",
+        "प्राथमिक एवं जटिल दोनों अभिक्रियाओं पर",
+        "केवल प्राथमिक (एकपदीय) अभिक्रियाओं पर"
+      ]
+    ]
+  },
+  "secondaryTableEn": {
+    "title": "Order vs Molecularity of Reaction (BSEB 100% VVI)",
+    "headers": [
+      "Feature",
+      "Order of Reaction",
+      "Molecularity"
+    ],
+    "rows": [
+      [
+        "Determination",
+        "Experimental (sum of rate-law powers)",
+        "Theoretical (reacting species in elementary step)"
+      ],
+      [
+        "Possible Values",
+        "Zero, integer, or fractional",
+        "Only positive integers (1, 2, 3); never zero"
+      ],
+      [
+        "Applicability",
+        "Both elementary & complex reactions",
+        "Elementary (single-step) reactions only"
+      ]
+    ]
+  },
+  "ncertTopics": [
+    {
+      "id": "chemistry-4-t1",
+      "code": "4.1",
+      "titleEn": "Rate of a Chemical Reaction",
+      "titleHi": "रासायनिक अभिक्रिया का वेग",
+      "subTopics": [
+        {
+          "id": "chemistry-4-t1-s1",
+          "code": "4.1.1",
+          "titleEn": "Rate of a Chemical Reaction",
+          "titleHi": "रासायनिक अभिक्रिया का वेग"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-4-t2",
+      "code": "4.2",
+      "titleEn": "Factors Influencing Rate & Rate Law",
+      "titleHi": "अभिक्रिया वेग को प्रभावित करने वाले कारक एवं वेग नियम",
+      "subTopics": [
+        {
+          "id": "chemistry-4-t2-s1",
+          "code": "4.2.1",
+          "titleEn": "Factors Influencing Rate & Rate Law",
+          "titleHi": "अभिक्रिया वेग को प्रभावित करने वाले कारक एवं वेग नियम"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-4-t3",
+      "code": "4.3",
+      "titleEn": "Integrated Rate Equations (Zero & First Order)",
+      "titleHi": "समाकलित वेग समीकरण (शून्य एवं प्रथम कोटि)",
+      "subTopics": [
+        {
+          "id": "chemistry-4-t3-s1",
+          "code": "4.3.1",
+          "titleEn": "Integrated Rate Equations (Zero & First Order)",
+          "titleHi": "समाकलित वेग समीकरण (शून्य एवं प्रथम कोटि)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-4-t4",
+      "code": "4.4",
+      "titleEn": "Pseudo First Order Reaction",
+      "titleHi": "छद्म प्रथम कोटि अभिक्रिया",
+      "subTopics": [
+        {
+          "id": "chemistry-4-t4-s1",
+          "code": "4.4.1",
+          "titleEn": "Pseudo First Order Reaction",
+          "titleHi": "छद्म प्रथम कोटि अभिक्रिया"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-4-t5",
+      "code": "4.5",
+      "titleEn": "Temperature Dependence — Arrhenius Equation",
+      "titleHi": "ताप पर निर्भरता — आरहेनियस समीकरण",
+      "subTopics": [
+        {
+          "id": "chemistry-4-t5-s1",
+          "code": "4.5.1",
+          "titleEn": "Temperature Dependence — Arrhenius Equation",
+          "titleHi": "ताप पर निर्भरता — आरहेनियस समीकरण"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-4-t6",
+      "code": "4.6",
+      "titleEn": "Collision Theory of Chemical Reactions",
+      "titleHi": "रासायनिक अभिक्रियाओं का संघट्ट सिद्धांत",
+      "subTopics": [
+        {
+          "id": "chemistry-4-t6-s1",
+          "code": "4.6.1",
+          "titleEn": "Collision Theory of Chemical Reactions",
+          "titleHi": "रासायनिक अभिक्रियाओं का संघट्ट सिद्धांत"
+        }
+      ]
+    }
+  ]
+}

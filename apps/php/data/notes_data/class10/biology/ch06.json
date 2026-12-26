@@ -1,0 +1,1210 @@
+{
+  "id": 6,
+  "unitId": "bio10-u3",
+  "unitLabel": "इकाई III · पर्यावरण एवं संसाधन प्रबंधन",
+  "titleHindi": "प्राकृतिक संसाधनों का प्रबंधन",
+  "titleEnglish": "Management of Natural Resources",
+  "bsebMarksRange": "3–4 अंक",
+  "overview": "इस अध्याय में वनों और वन्यजीवों के संरक्षण, नवीकरणीय एवं अनवीकरणीय संसाधनों तथा गंगा प्रदूषण की समस्या का वर्णन किया गया है। सतत विकास में लोगों की भागीदारी के महत्व को भी समझाया गया है।",
+  "overviewEn": "This chapter describes conservation of forests and wildlife, renewable and non-renewable resources and the problem of Ganga pollution. The importance of participation of people in sustainable development is also explained.",
+  "keyPointGroups": [
+    {
+      "heading": "1. प्राकृतिक संसाधनों का प्रबंधन — मुख्य अवधारणाएँ",
+      "points": [
+        "प्राकृतिक संसाधन: प्रकृति से प्राप्त वे पदार्थ और ऊर्जा स्रोत जिनका मनुष्य अपनी आवश्यकताओं के लिए उपयोग करता है जैसे जल, वायु, वन और खनिज।",
+        "नवीकरणीय संसाधन: वे संसाधन जिनका अपूर्ण उपयोग कम समय में प्रकृति द्वारा फिर से पूरा हो जाता है जैसे सौर ऊर्जा और वायु ऊर्जा।",
+        "अनवीकरणीय संसाधन: वे संसाधन जो एक बार उपयोग के बाद समाप्त हो जाते हैं और जिन्हें बनने में लाखों वर्ष लगते हैं जैसे कोयला और पेट्रोलियम।",
+        "वनोन्मूलन: वनों को बड़े पैमाने पर काटा जाना या नष्ट किया जाना जिससे जैव विविधता की हानि और जलवायु परिवर्तन होता है।",
+        "पुनः वनरोपण: कटे या नष्ट हुए वनों में फिर से नए वृक्ष लगाकर वन क्षेत्र को पुनः विकसित करने की प्रक्रिया।",
+        "राष्ट्रीय उद्यान: वन्यजीवों और उनके प्राकृतिक आवासों के संरक्षण के लिए आरक्षित ऐसा क्षेत्र जहाँ मानव गतिविधियाँ प्रतिबंधित रहती हैं।"
+      ]
+    },
+    {
+      "heading": "2. प्राकृतिक संसाधनों का प्रबंधन — प्रमुख तथ्य",
+      "points": [
+        "अभयारण्य: वन्यजीवों के संरक्षण के लिए आरक्षित क्षेत्र जहाँ कुछ नियंत्रित मानव गतिविधियों की अनुमति रहती है।",
+        "जैव विविधता: किसी क्षेत्र में पाए जाने वाले पादपों, जन्तुओं और सूक्ष्मजीवों की विविधता जो पारिस्थितिकी तंत्र के संतुलन के लिए आवश्यक है।",
+        "गंगा नदी प्रदूषण: औद्योगिक अपशिष्ट, सीवेज और कूड़ा-कचरा मिलने से गंगा नदी के जल का प्रदूषित होना।",
+        "सतत विकास: भविष्य की पीढ़ियों की आवश्यकताओं को ध्यान में रखते हुए प्राकृतिक संसाधनों का विवेकपूर्ण उपयोग।",
+        "जन सहभागिता: प्राकृतिक संसाधनों के संरक्षण में स्थानीय लोगों की सक्रिय भागीदारी जो योजनाओं की सफलता के लिए आवश्यक है।",
+        "वर्षा जल संचयन: वर्षा जल को रोककर संचित करने की विधि जिससे भूजल स्तर बढ़ता है और जल की कमी दूर होती है।"
+      ]
+    },
+    {
+      "heading": "3. संसाधन संरक्षण एवं सतत विकास",
+      "points": [
+        "3R: Reduce, Reuse, Recycle - अपशिष्ट और संसाधन उपभोग घटाने के उपाय।",
+        "नवीकरणीय संसाधन (सौर, वायु, जल) पुनः भरते हैं; अनवीकरणीय (कोयला, खनिज) सीमित हैं।",
+        "वर्षा जल संचयन (टांका, जोहड़, तालाब) भूजल स्तर बढ़ाता है।",
+        "चिपको आंदोलन वन संरक्षण में जन सहभागिता का उदाहरण है।",
+        "सतत विकास: भविष्य की पीढ़ियों की आवश्यकताओं का ध्यान रखते हुए संसाधनों का उपयोग।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Management of Natural Resources — Key Concepts",
+      "points": [
+        "Natural Resources: The substances and energy sources obtained from nature that humans use for their needs such as water, air, forests and minerals.",
+        "Renewable Resources: The resources whose use is replenished by nature in a short period such as solar energy and wind energy.",
+        "Non-Renewable Resources: The resources that get exhausted after use and take millions of years to form such as coal and petroleum.",
+        "Deforestation: Large scale cutting or destruction of forests leading to loss of biodiversity and climate change.",
+        "Reforestation: The process of restoring forest cover by planting new trees in cut or destroyed forests.",
+        "National Park: A protected area reserved for conservation of wildlife and natural habitats where human activities are restricted."
+      ]
+    },
+    {
+      "heading": "2. Management of Natural Resources — Important Facts",
+      "points": [
+        "Wildlife Sanctuary: A reserved area for conservation of wildlife where limited controlled human activities are allowed.",
+        "Biodiversity: The variety of plants, animals and microorganisms found in an area that is essential for balance of ecosystem.",
+        "Ganga River Pollution: Pollution of the water of the Ganga river due to industrial waste, sewage and garbage entering it.",
+        "Sustainable Development: Judicious use of natural resources keeping in mind the needs of future generations.",
+        "Peoples Participation: Active involvement of local people in conservation of natural resources that is necessary for success of plans.",
+        "Rainwater Harvesting: The method of collecting and storing rainwater to raise groundwater level and reduce water shortage."
+      ]
+    },
+    {
+      "heading": "3. Resource Conservation and Sustainable Development",
+      "points": [
+        "3R: Reduce, Reuse, Recycle - ways to cut waste and resource use.",
+        "Renewable resources (solar, wind, water) refill; non-renewable ones (coal, minerals) are limited.",
+        "Rainwater harvesting (tanka, johad, pond) raises groundwater levels.",
+        "The Chipko movement is an example of people's participation in forest conservation.",
+        "Sustainable development: using resources while caring for future generations' needs."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "प्राकृतिक संसाधन",
+      "englishTerm": "Natural Resources",
+      "definition": "प्रकृति से प्राप्त वे पदार्थ और ऊर्जा स्रोत जिनका मनुष्य अपनी आवश्यकताओं के लिए उपयोग करता है जैसे जल, वायु, वन और खनिज।"
+    },
+    {
+      "term": "नवीकरणीय संसाधन",
+      "englishTerm": "Renewable Resources",
+      "definition": "वे संसाधन जिनका अपूर्ण उपयोग कम समय में प्रकृति द्वारा फिर से पूरा हो जाता है जैसे सौर ऊर्जा और वायु ऊर्जा।"
+    },
+    {
+      "term": "अनवीकरणीय संसाधन",
+      "englishTerm": "Non-Renewable Resources",
+      "definition": "वे संसाधन जो एक बार उपयोग के बाद समाप्त हो जाते हैं और जिन्हें बनने में लाखों वर्ष लगते हैं जैसे कोयला और पेट्रोलियम।"
+    },
+    {
+      "term": "वनोन्मूलन",
+      "englishTerm": "Deforestation",
+      "definition": "वनों को बड़े पैमाने पर काटा जाना या नष्ट किया जाना जिससे जैव विविधता की हानि और जलवायु परिवर्तन होता है।"
+    }
+  ],
+  "table": {
+    "title": "प्राकृतिक संसाधनों का प्रबंधन — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "प्राकृतिक संसाधन",
+        "प्रकृति से प्राप्त वे पदार्थ और ऊर्जा स्रोत जिनका मनुष्य अपनी आवश्यकताओं के लिए उपयोग करता है जैसे जल, वायु, वन और खनिज।"
+      ],
+      [
+        "नवीकरणीय संसाधन",
+        "वे संसाधन जिनका अपूर्ण उपयोग कम समय में प्रकृति द्वारा फिर से पूरा हो जाता है जैसे सौर ऊर्जा और वायु ऊर्जा।"
+      ],
+      [
+        "अनवीकरणीय संसाधन",
+        "वे संसाधन जो एक बार उपयोग के बाद समाप्त हो जाते हैं और जिन्हें बनने में लाखों वर्ष लगते हैं जैसे कोयला और पेट्रोलियम।"
+      ],
+      [
+        "वनोन्मूलन",
+        "वनों को बड़े पैमाने पर काटा जाना या नष्ट किया जाना जिससे जैव विविधता की हानि और जलवायु परिवर्तन होता है।"
+      ],
+      [
+        "पुनः वनरोपण",
+        "कटे या नष्ट हुए वनों में फिर से नए वृक्ष लगाकर वन क्षेत्र को पुनः विकसित करने की प्रक्रिया।"
+      ],
+      [
+        "राष्ट्रीय उद्यान",
+        "वन्यजीवों और उनके प्राकृतिक आवासों के संरक्षण के लिए आरक्षित ऐसा क्षेत्र जहाँ मानव गतिविधियाँ प्रतिबंधित रहती हैं।"
+      ],
+      [
+        "अभयारण्य",
+        "वन्यजीवों के संरक्षण के लिए आरक्षित क्षेत्र जहाँ कुछ नियंत्रित मानव गतिविधियों की अनुमति रहती है।"
+      ],
+      [
+        "जैव विविधता",
+        "किसी क्षेत्र में पाए जाने वाले पादपों, जन्तुओं और सूक्ष्मजीवों की विविधता जो पारिस्थितिकी तंत्र के संतुलन के लिए आवश्यक है।"
+      ],
+      [
+        "गंगा नदी प्रदूषण",
+        "औद्योगिक अपशिष्ट, सीवेज और कूड़ा-कचरा मिलने से गंगा नदी के जल का प्रदूषित होना।"
+      ],
+      [
+        "सतत विकास",
+        "भविष्य की पीढ़ियों की आवश्यकताओं को ध्यान में रखते हुए प्राकृतिक संसाधनों का विवेकपूर्ण उपयोग।"
+      ],
+      [
+        "जन सहभागिता",
+        "प्राकृतिक संसाधनों के संरक्षण में स्थानीय लोगों की सक्रिय भागीदारी जो योजनाओं की सफलता के लिए आवश्यक है।"
+      ],
+      [
+        "वर्षा जल संचयन",
+        "वर्षा जल को रोककर संचित करने की विधि जिससे भूजल स्तर बढ़ता है और जल की कमी दूर होती है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Management of Natural Resources — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Natural Resources",
+        "The substances and energy sources obtained from nature that humans use for their needs such as water, air, forests and minerals."
+      ],
+      [
+        "Renewable Resources",
+        "The resources whose use is replenished by nature in a short period such as solar energy and wind energy."
+      ],
+      [
+        "Non-Renewable Resources",
+        "The resources that get exhausted after use and take millions of years to form such as coal and petroleum."
+      ],
+      [
+        "Deforestation",
+        "Large scale cutting or destruction of forests leading to loss of biodiversity and climate change."
+      ],
+      [
+        "Reforestation",
+        "The process of restoring forest cover by planting new trees in cut or destroyed forests."
+      ],
+      [
+        "National Park",
+        "A protected area reserved for conservation of wildlife and natural habitats where human activities are restricted."
+      ],
+      [
+        "Wildlife Sanctuary",
+        "A reserved area for conservation of wildlife where limited controlled human activities are allowed."
+      ],
+      [
+        "Biodiversity",
+        "The variety of plants, animals and microorganisms found in an area that is essential for balance of ecosystem."
+      ],
+      [
+        "Ganga River Pollution",
+        "Pollution of the water of the Ganga river due to industrial waste, sewage and garbage entering it."
+      ],
+      [
+        "Sustainable Development",
+        "Judicious use of natural resources keeping in mind the needs of future generations."
+      ],
+      [
+        "Peoples Participation",
+        "Active involvement of local people in conservation of natural resources that is necessary for success of plans."
+      ],
+      [
+        "Rainwater Harvesting",
+        "The method of collecting and storing rainwater to raise groundwater level and reduce water shortage."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "प्रकृति से प्राप्त वे पदार्थ और ऊर्जा स्रोत जिनका मनुष्य अपनी आवश्यकताओं के लिए उपयोग करता है जैसे जल, वायु, वन और खनिज।",
+    "वे संसाधन जिनका अपूर्ण उपयोग कम समय में प्रकृति द्वारा फिर से पूरा हो जाता है जैसे सौर ऊर्जा और वायु ऊर्जा।",
+    "वे संसाधन जो एक बार उपयोग के बाद समाप्त हो जाते हैं और जिन्हें बनने में लाखों वर्ष लगते हैं जैसे कोयला और पेट्रोलियम।",
+    "वनों को बड़े पैमाने पर काटा जाना या नष्ट किया जाना जिससे जैव विविधता की हानि और जलवायु परिवर्तन होता है।",
+    "कटे या नष्ट हुए वनों में फिर से नए वृक्ष लगाकर वन क्षेत्र को पुनः विकसित करने की प्रक्रिया।",
+    "वन्यजीवों और उनके प्राकृतिक आवासों के संरक्षण के लिए आरक्षित ऐसा क्षेत्र जहाँ मानव गतिविधियाँ प्रतिबंधित रहती हैं।",
+    "वन्यजीवों के संरक्षण के लिए आरक्षित क्षेत्र जहाँ कुछ नियंत्रित मानव गतिविधियों की अनुमति रहती है।",
+    "किसी क्षेत्र में पाए जाने वाले पादपों, जन्तुओं और सूक्ष्मजीवों की विविधता जो पारिस्थितिकी तंत्र के संतुलन के लिए आवश्यक है।",
+    "औद्योगिक अपशिष्ट, सीवेज और कूड़ा-कचरा मिलने से गंगा नदी के जल का प्रदूषित होना।",
+    "भविष्य की पीढ़ियों की आवश्यकताओं को ध्यान में रखते हुए प्राकृतिक संसाधनों का विवेकपूर्ण उपयोग।",
+    "प्राकृतिक संसाधनों के संरक्षण में स्थानीय लोगों की सक्रिय भागीदारी जो योजनाओं की सफलता के लिए आवश्यक है।",
+    "वर्षा जल को रोककर संचित करने की विधि जिससे भूजल स्तर बढ़ता है और जल की कमी दूर होती है।",
+    "कोयला, पेट्रोलियम और खनिज अनवीकरणीय संसाधन हैं।",
+    "वनोन्मूलन से जैव विविधता और जल संचयन दोनों प्रभावित होते हैं।",
+    "गंगा एक्शन प्लान नदी प्रदूषण कम करने के लिए 1985 में शुरू हुआ था।"
+  ],
+  "importantFactsEn": [
+    "The substances and energy sources obtained from nature that humans use for their needs such as water, air, forests and minerals.",
+    "The resources whose use is replenished by nature in a short period such as solar energy and wind energy.",
+    "The resources that get exhausted after use and take millions of years to form such as coal and petroleum.",
+    "Large scale cutting or destruction of forests leading to loss of biodiversity and climate change.",
+    "The process of restoring forest cover by planting new trees in cut or destroyed forests.",
+    "A protected area reserved for conservation of wildlife and natural habitats where human activities are restricted.",
+    "A reserved area for conservation of wildlife where limited controlled human activities are allowed.",
+    "The variety of plants, animals and microorganisms found in an area that is essential for balance of ecosystem.",
+    "Pollution of the water of the Ganga river due to industrial waste, sewage and garbage entering it.",
+    "Judicious use of natural resources keeping in mind the needs of future generations.",
+    "Active involvement of local people in conservation of natural resources that is necessary for success of plans.",
+    "The method of collecting and storing rainwater to raise groundwater level and reduce water shortage.",
+    "Coal, petroleum and minerals are non-renewable resources.",
+    "Deforestation harms both biodiversity and water conservation.",
+    "The Ganga Action Plan started in 1985 to reduce river pollution."
+  ],
+  "mcqs": [
+    {
+      "id": "biology10-ch6-m1",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "biology10-6-t1",
+      "subTopicId": "biology10-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 2,
+      "q": "पर्यावरण संरक्षण में 'पुनः उपयोग' (Reuse) को 'पुनः चक्रण' (Recycle) से बेहतर क्यों माना जाता है?",
+      "question": "पर्यावरण संरक्षण में 'पुनः उपयोग' (Reuse) को 'पुनः चक्रण' (Recycle) से बेहतर क्यों माना जाता है?",
+      "questionEn": "Why is 'Reuse' considered better than 'Recycle' for environmental conservation?",
+      "options": [
+        "पुनः उपयोग में अधिक बिजली खर्च होती है",
+        "दोनों बिल्कुल समान हैं",
+        "पुनः उपयोग से अधिक कचरा बनता है",
+        "पुनः चक्रण में अतिरिक्त ऊर्जा व्यय होती है, जबकि पुनः उपयोग में नहीं"
+      ],
+      "optionsEn": [
+        "Reuse consumes more electricity",
+        "Both are identical",
+        "Reuse generates more waste",
+        "Recycling requires energy whereas reuse does not"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "वस्तुओं को पुनः चक्रित (गलाने/बदलने) में ऊर्जा खर्च होती है, जबकि पुनः उपयोग बिना अतिरिक्त ऊर्जा खर्च किए सीधे होता है।",
+      "explanation": "वस्तुओं को पुनः चक्रित (गलाने/बदलने) में ऊर्जा खर्च होती है, जबकि पुनः उपयोग बिना अतिरिक्त ऊर्जा खर्च किए सीधे होता है।",
+      "explanationEn": "Recycling consumes energy to reprocess materials; reuse extends life with no extra energy input.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch6-m2",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "biology10-6-t2",
+      "subTopicId": "biology10-6-t2-s1",
+      "topicCode": "6.2.1",
+      "layer": 2,
+      "q": "बिहार राज्य में पारंपरिक जल संग्रहण की प्राचीन प्रणाली को क्या कहते हैं?",
+      "question": "बिहार राज्य में पारंपरिक जल संग्रहण की प्राचीन प्रणाली को क्या कहते हैं?",
+      "questionEn": "What is the traditional water harvesting system of Bihar called?",
+      "options": [
+        "खादीन",
+        "कुल्ह",
+        "आहर और पाइन",
+        "सुरंगम"
+      ],
+      "optionsEn": [
+        "Khadin",
+        "Kulh",
+        "Ahars and Pynes",
+        "Surangam"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "आहर और पाइन बिहार की पारंपरिक जल संग्रहण संरचनाएँ हैं; खादीन राजस्थान व कुल्ह हिमाचल प्रदेश से संबंधित हैं।",
+      "explanation": "आहर और पाइन बिहार की पारंपरिक जल संग्रहण संरचनाएँ हैं; खादीन राजस्थान व कुल्ह हिमाचल प्रदेश से संबंधित हैं।",
+      "explanationEn": "Ahars and Pynes are traditional to Bihar, while Khadins are in Rajasthan and Kulhs in Himachal Pradesh.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch6-m3",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "biology10-6-t1",
+      "subTopicId": "biology10-6-t1-s2",
+      "topicCode": "6.1.2",
+      "layer": 2,
+      "q": "गंगा नदी के जल में किस सूक्ष्मजीव की उपस्थिति मल-मूत्र संदूषण (जल प्रदूषण) का संकेत देती है?",
+      "question": "गंगा नदी के जल में किस सूक्ष्मजीव की उपस्थिति मल-मूत्र संदूषण (जल प्रदूषण) का संकेत देती है?",
+      "questionEn": "Presence of which microorganism indicates sewage contamination in river water?",
+      "options": [
+        "लैक्टोबैसिलस",
+        "यीस्ट",
+        "राइजोबियम",
+        "कोलीफॉर्म जीवाणु"
+      ],
+      "optionsEn": [
+        "Lactobacillus",
+        "Yeast",
+        "Rhizobium",
+        "Coliform bacteria"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "कोलीफॉर्म मानव आंत में पाया जाने वाला जीवाणु है; नदी जल में इसकी अधिकता प्रदूषण दर्शाती है।",
+      "explanation": "कोलीफॉर्म मानव आंत में पाया जाने वाला जीवाणु है; नदी जल में इसकी अधिकता प्रदूषण दर्शाती है।",
+      "explanationEn": "Coliform bacteria inhabit human intestines; their detection in rivers indicates faecal pollution.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch6-m4",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "biology10-6-t1",
+      "subTopicId": "biology10-6-t1-s2",
+      "topicCode": "6.1.2",
+      "layer": 2,
+      "q": "अमृता देवी बिश्नोई राष्ट्रीय पुरस्कार किस क्षेत्र में उत्कृष्ट योगदान के लिए दिया जाता है?",
+      "question": "अमृता देवी बिश्नोई राष्ट्रीय पुरस्कार किस क्षेत्र में उत्कृष्ट योगदान के लिए दिया जाता है?",
+      "questionEn": "The Amrita Devi Bishnoi National Award is given for outstanding contribution to:",
+      "options": [
+        "कंप्यूटर विज्ञान",
+        "चिकित्सा अनुसंधान",
+        "वन्यजीव एवं वन संरक्षण",
+        "कृषि यंत्र निर्माण"
+      ],
+      "optionsEn": [
+        "Computer science",
+        "Medical research",
+        "Wildlife and forest conservation",
+        "Farm machinery"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "1731 में खेजड़ी वृक्षों को बचाने हेतु अमृता देवी बिश्नोई के बलिदान की स्मृति में यह पुरस्कार दिया जाता है।",
+      "explanation": "1731 में खेजड़ी वृक्षों को बचाने हेतु अमृता देवी बिश्नोई के बलिदान की स्मृति में यह पुरस्कार दिया जाता है।",
+      "explanationEn": "It honours Amrita Devi Bishnoi's sacrifice to save Khejri trees in Rajasthan in 1731.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch6-m5",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "biology10-6-t1",
+      "subTopicId": "biology10-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 2,
+      "q": "आरेख आधारित: संसाधन संरक्षण के पाँच 'R' सिद्धांतों में अनावश्यक प्लास्टिक थैली लेने से मना करना किस 'R' के अंतर्गत आता है?",
+      "question": "आरेख आधारित: संसाधन संरक्षण के पाँच 'R' सिद्धांतों में अनावश्यक प्लास्टिक थैली लेने से मना करना किस 'R' के अंतर्गत आता है?",
+      "questionEn": "Diagram-based: Saying no to an unnecessary single-use plastic bag falls under which of the 5 'R' principles?",
+      "options": [
+        "Refuse (इंकार करें)",
+        "Recycle (पुनः चक्रण)",
+        "Repurpose (पुनः प्रयोजन)",
+        "Reduce (कम उपयोग)"
+      ],
+      "optionsEn": [
+        "Refuse",
+        "Recycle",
+        "Repurpose",
+        "Reduce"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "जिस वस्तु की हमें वास्तविक आवश्यकता नहीं है, उसे लेने से इंकार करना 'Refuse' कहलाता है।",
+      "explanation": "जिस वस्तु की हमें वास्तविक आवश्यकता नहीं है, उसे लेने से इंकार करना 'Refuse' कहलाता है।",
+      "explanationEn": "Declining products you do not truly need represents the 'Refuse' pillar.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch6-m6",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "biology10-6-t1",
+      "subTopicId": "biology10-6-t1-s2",
+      "topicCode": "6.1.2",
+      "layer": 2,
+      "q": "1970 के दशक में प्रारंभ हुआ प्रसिद्ध 'चिपको आंदोलन' किस स्थान से जुड़ा है?",
+      "question": "1970 के दशक में प्रारंभ हुआ प्रसिद्ध 'चिपको आंदोलन' किस स्थान से जुड़ा है?",
+      "questionEn": "The famous 'Chipko Andolan' of the 1970s originated in which region?",
+      "options": [
+        "राजस्थान का थार",
+        "केरल का मालाबार",
+        "बिहार का गया",
+        "उत्तराखंड के गढ़वाल (रेनी गाँव)"
+      ],
+      "optionsEn": [
+        "Thar, Rajasthan",
+        "Malabar, Kerala",
+        "Gaya, Bihar",
+        "Garhwal (Reni village), Uttarakhand"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "रेनी गाँव की महिलाओं ने पेड़ों से चिपककर उनकी व्यावसायिक कटाई को रोका था।",
+      "explanation": "रेनी गाँव की महिलाओं ने पेड़ों से चिपककर उनकी व्यावसायिक कटाई को रोका था।",
+      "explanationEn": "Villagers in Reni (Garhwal) hugged trees to prevent commercial timber contractors from cutting them.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch6-m7",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "biology10-6-t2",
+      "subTopicId": "biology10-6-t2-s2",
+      "topicCode": "6.2.2",
+      "layer": 2,
+      "q": "अभिकथन (A): बंद कमरे में कोयले या लकड़ी को जलाना खतरनाक हो सकता है।\nकारण (R): अपूर्ण दहन (कम ऑक्सीजन) में विषैली कार्बन मोनोऑक्साइड (CO) गैस बनती है।",
+      "question": "अभिकथन (A): बंद कमरे में कोयले या लकड़ी को जलाना खतरनाक हो सकता है।\nकारण (R): अपूर्ण दहन (कम ऑक्सीजन) में विषैली कार्बन मोनोऑक्साइड (CO) गैस बनती है।",
+      "questionEn": "Assertion (A): Burning coal or wood in a closed room can be fatal.\nReason (R): Incomplete combustion in limited oxygen releases poisonous carbon monoxide (CO).",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है",
+        "A सत्य है परंतु R असत्य है",
+        "A असत्य है परंतु R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "CO रक्त के हीमोग्लोबिन से जुड़कर ऑक्सीजन परिवहन को अवरुद्ध कर देती है, जिससे दम घुट सकता है।",
+      "explanation": "CO रक्त के हीमोग्लोबिन से जुड़कर ऑक्सीजन परिवहन को अवरुद्ध कर देती है, जिससे दम घुट सकता है।",
+      "explanationEn": "CO binds strongly to haemoglobin, blocking oxygen transport and risking suffocation.",
+      "questionType": "assertion-reason",
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar"
+    },
+    {
+      "id": "biology10-ch6-m8",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "biology10-6-t1",
+      "subTopicId": "biology10-6-t1-s3",
+      "topicCode": "6.1",
+      "layer": 2,
+      "q": "निम्नलिखित में से कौन-सा एक अनवीकरणीय (Non-renewable) प्राकृतिक संसाधन है?",
+      "question": "निम्नलिखित में से कौन-सा एक अनवीकरणीय (Non-renewable) प्राकृतिक संसाधन है?",
+      "questionEn": "Which of the following is a non-renewable natural resource?",
+      "options": [
+        "सौर ऊर्जा",
+        "पवन ऊर्जा",
+        "कोयला एवं पेट्रोलियम",
+        "वन"
+      ],
+      "optionsEn": [
+        "Solar energy",
+        "Wind energy",
+        "Coal and petroleum",
+        "Forests"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "कोयला व पेट्रोलियम सीमित मात्रा में हैं और इनके बनने में लाखों वर्ष लगते हैं।",
+      "explanation": "कोयला व पेट्रोलियम सीमित मात्रा में हैं और इनके बनने में लाखों वर्ष लगते हैं।",
+      "explanationEn": "Coal and petroleum exist in finite reserves and take millions of years to form.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch6-m9",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "biology10-6-t1",
+      "subTopicId": "biology10-6-t1-s2",
+      "topicCode": "6.1.2",
+      "layer": 2,
+      "q": "पश्चिम बंगाल के अराबाड़ी वन क्षेत्र में 1972 में किन वनों को ग्रामीणों की भागीदारी से पुनर्जीवित किया गया?",
+      "question": "पश्चिम बंगाल के अराबाड़ी वन क्षेत्र में 1972 में किन वनों को ग्रामीणों की भागीदारी से पुनर्जीवित किया गया?",
+      "questionEn": "Which type of forest was revived in Arabari (West Bengal, 1972) through villager participation?",
+      "options": [
+        "साल वन (Sal forest)",
+        "देवदार वन",
+        "मैंग्रोव वन",
+        "बाँस वन"
+      ],
+      "optionsEn": [
+        "Sal forest",
+        "Deodar forest",
+        "Mangrove forest",
+        "Bamboo forest"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "वन अधिकारी ए.के. बनर्जी ने स्थानीय लोगों की भागीदारी से नष्ट होते साल वन को पुनः हरा-भरा बनाया।",
+      "explanation": "वन अधिकारी ए.के. बनर्जी ने स्थानीय लोगों की भागीदारी से नष्ट होते साल वन को पुनः हरा-भरा बनाया।",
+      "explanationEn": "Officer A.K. Banerjee partnered with local villagers to regenerate degraded Sal forests.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch6-m10",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "biology10-6-t2",
+      "subTopicId": "biology10-6-t2-s1",
+      "topicCode": "6.2.1",
+      "layer": 2,
+      "q": "निम्नलिखित में से कौन-सा भूजल (Groundwater) संरक्षण का लाभ नहीं है?",
+      "question": "निम्नलिखित में से कौन-सा भूजल (Groundwater) संरक्षण का लाभ नहीं है?",
+      "questionEn": "Which of the following is NOT an advantage of storing water underground?",
+      "options": [
+        "यह वाष्पित नहीं होता",
+        "यह मच्छरों के प्रजनन का स्थान नहीं बनता",
+        "यह बड़े पैमाने पर मानव अपशिष्ट से प्रदूषित होता है",
+        "यह कुओं को रिचार्ज करता है"
+      ],
+      "optionsEn": [
+        "It does not evaporate",
+        "It does not breed mosquitoes",
+        "It gets heavily polluted by surface human waste",
+        "It recharges wells"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "भूजल सतह के नीचे होने के कारण मानव व जंतु अपशिष्ट से अपेक्षाकृत सुरक्षित रहता है।",
+      "explanation": "भूजल सतह के नीचे होने के कारण मानव व जंतु अपशिष्ट से अपेक्षाकृत सुरक्षित रहता है।",
+      "explanationEn": "Being underground shields water from direct contamination by human and animal waste.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch6-m11",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "biology10-6-t2",
+      "subTopicId": "biology10-6-t2-s1",
+      "topicCode": "6.2.1",
+      "layer": 2,
+      "q": "राजस्थान की पारंपरिक जल संग्रहण संरचना कौन-सी है?",
+      "question": "राजस्थान की पारंपरिक जल संग्रहण संरचना कौन-सी है?",
+      "questionEn": "Which is the traditional water harvesting structure of Rajasthan?",
+      "options": [
+        "आहर-पाइन",
+        "खादीन और नाड़ी",
+        "कुल्ह",
+        "एरिस"
+      ],
+      "optionsEn": [
+        "Ahar-Pyne",
+        "Khadin and Nadi",
+        "Kulh",
+        "Eris"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "राजस्थान के शुष्क क्षेत्रों में वर्षा जल संचयन हेतु खादीन, बड़े पात्र और नाड़ी प्रचलित हैं।",
+      "explanation": "राजस्थान के शुष्क क्षेत्रों में वर्षा जल संचयन हेतु खादीन, बड़े पात्र और नाड़ी प्रचलित हैं।",
+      "explanationEn": "Khadins, tanks, and nadis are traditional rainwater harvesting structures in Rajasthan.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch6-m12",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "biology10-6-t1",
+      "subTopicId": "biology10-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 2,
+      "q": "केस आधारित: टूटे हुए चीनी-मिट्टी के कप को फेंकने के बजाय उसमें छोटा पौधा लगाकर गमले के रूप में उपयोग करना किस 'R' का उदाहरण है?",
+      "question": "केस आधारित: टूटे हुए चीनी-मिट्टी के कप को फेंकने के बजाय उसमें छोटा पौधा लगाकर गमले के रूप में उपयोग करना किस 'R' का उदाहरण है?",
+      "questionEn": "Case-based: Instead of discarding a cracked ceramic cup, using it as a small flower pot is an example of:",
+      "options": [
+        "Refuse (इंकार)",
+        "Repurpose (पुनः प्रयोजन)",
+        "Recycle (पुनः चक्रण)",
+        "Reduce (कम उपयोग)"
+      ],
+      "optionsEn": [
+        "Refuse",
+        "Repurpose",
+        "Recycle",
+        "Reduce"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "किसी वस्तु के मूल उद्देश्य के समाप्त होने पर उसे किसी नए उपयोगी कार्य में लाना 'Repurpose' कहलाता है।",
+      "explanation": "किसी वस्तु के मूल उद्देश्य के समाप्त होने पर उसे किसी नए उपयोगी कार्य में लाना 'Repurpose' कहलाता है।",
+      "explanationEn": "Giving a damaged item a new functional purpose represents 'Repurpose'.",
+      "questionType": "case-based",
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice"
+    },
+    {
+      "id": "biology10-ch6-m13",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "biology10-6-t2",
+      "subTopicId": "biology10-6-t2-s1",
+      "topicCode": "6.2.1",
+      "layer": 2,
+      "q": "बड़े बाँधों के निर्माण से जुड़ी प्रमुख सामाजिक समस्या क्या है?",
+      "question": "बड़े बाँधों के निर्माण से जुड़ी प्रमुख सामाजिक समस्या क्या है?",
+      "questionEn": "What is the major social problem associated with constructing large dams?",
+      "options": [
+        "केवल वनों की वृद्धि",
+        "अधिक संख्या में किसानों व आदिवासियों का विस्थापन",
+        "भूजल स्तर में कमी",
+        "सूर्य प्रकाश की कमी"
+      ],
+      "optionsEn": [
+        "Excess forest growth",
+        "Displacement of large numbers of peasants and tribals",
+        "Drop in water table",
+        "Lack of sunlight"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "बड़े बाँधों से अनेक गाँव डूब जाते हैं और विस्थापितों को प्रायः उचित पुनर्वास व मुआवज़ा नहीं मिल पाता।",
+      "explanation": "बड़े बाँधों से अनेक गाँव डूब जाते हैं और विस्थापितों को प्रायः उचित पुनर्वास व मुआवज़ा नहीं मिल पाता।",
+      "explanationEn": "Large reservoirs submerge villages, displacing thousands without adequate compensation or rehabilitation.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch6-m14",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "biology10-6-t2",
+      "subTopicId": "biology10-6-t2-s2",
+      "topicCode": "6.2.2",
+      "layer": 2,
+      "q": "अभिकथन (A): पेट्रोलियम और कोयले के अत्यधिक दहन से वैश्विक तापन (Global Warming) बढ़ रहा है।\nकारण (R): इनका पूर्ण दहन मुख्यतः कार्बन डाइऑक्साइड (CO₂) जैसी हरितगृह गैस उत्पन्न करता है।",
+      "question": "अभिकथन (A): पेट्रोलियम और कोयले के अत्यधिक दहन से वैश्विक तापन (Global Warming) बढ़ रहा है।\nकारण (R): इनका पूर्ण दहन मुख्यतः कार्बन डाइऑक्साइड (CO₂) जैसी हरितगृह गैस उत्पन्न करता है।",
+      "questionEn": "Assertion (A): Excessive burning of coal and petroleum accelerates global warming.\nReason (R): Their complete combustion releases carbon dioxide (CO₂), a major greenhouse gas.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है",
+        "A सत्य है परंतु R असत्य है",
+        "A असत्य है परंतु R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "वायुमंडल में CO₂ की बढ़ती मात्रा ऊष्मा को रोककर पृथ्वी का औसत तापमान बढ़ाती है।",
+      "explanation": "वायुमंडल में CO₂ की बढ़ती मात्रा ऊष्मा को रोककर पृथ्वी का औसत तापमान बढ़ाती है।",
+      "explanationEn": "Elevated atmospheric CO₂ traps infrared heat, driving global temperature rise.",
+      "questionType": "assertion-reason",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch6-m15",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "biology10-6-t1",
+      "subTopicId": "biology10-6-t1-s2",
+      "topicCode": "6.1.2",
+      "layer": 2,
+      "q": "गंगा कार्य योजना (Ganga Action Plan) किस वर्ष प्रारंभ की गई थी?",
+      "question": "गंगा कार्य योजना (Ganga Action Plan) किस वर्ष प्रारंभ की गई थी?",
+      "questionEn": "In which year was the Ganga Action Plan launched?",
+      "options": [
+        "1972",
+        "1985",
+        "1995",
+        "2005"
+      ],
+      "optionsEn": [
+        "1972",
+        "1985",
+        "1995",
+        "2005"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "गंगा जल की गुणवत्ता सुधारने हेतु बहु-करोड़ परियोजना 'गंगा कार्य योजना' 1985 में शुरू हुई।",
+      "explanation": "गंगा जल की गुणवत्ता सुधारने हेतु बहु-करोड़ परियोजना 'गंगा कार्य योजना' 1985 में शुरू हुई।",
+      "explanationEn": "The multi-crore Ganga Action Plan began in 1985 to improve the river's water quality.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch6-m16",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "biology10-6-t2",
+      "subTopicId": "biology10-6-t2-s1",
+      "topicCode": "6.2.1",
+      "layer": 2,
+      "q": "हिमाचल प्रदेश में स्थानीय सिंचाई हेतु विकसित प्राचीन नहर प्रणाली को क्या कहते हैं?",
+      "question": "हिमाचल प्रदेश में स्थानीय सिंचाई हेतु विकसित प्राचीन नहर प्रणाली को क्या कहते हैं?",
+      "questionEn": "What is the ancient canal irrigation system of Himachal Pradesh called?",
+      "options": [
+        "कुल्ह (Kulhs)",
+        "खादीन",
+        "बंधारस",
+        "सुरंगम"
+      ],
+      "optionsEn": [
+        "Kulhs",
+        "Khadin",
+        "Bandharas",
+        "Surangam"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "लगभग 400 वर्ष पूर्व हिमाचल प्रदेश के पहाड़ी क्षेत्रों में 'कुल्ह' सिंचाई प्रणाली विकसित की गई थी।",
+      "explanation": "लगभग 400 वर्ष पूर्व हिमाचल प्रदेश के पहाड़ी क्षेत्रों में 'कुल्ह' सिंचाई प्रणाली विकसित की गई थी।",
+      "explanationEn": "Kulhs are centuries-old community-managed canal systems in Himachal Pradesh.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch6-m17",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "biology10-6-t1",
+      "subTopicId": "biology10-6-t1-s2",
+      "topicCode": "6.1",
+      "layer": 2,
+      "q": "वनों के प्रबंधन में निम्नलिखित में से किसे 'दावेदार' (Stakeholder) नहीं माना जाता?",
+      "question": "वनों के प्रबंधन में निम्नलिखित में से किसे 'दावेदार' (Stakeholder) नहीं माना जाता?",
+      "questionEn": "Which of the following is NOT considered a primary stakeholder in forest management?",
+      "options": [
+        "वन के समीप रहने वाले स्थानीय लोग",
+        "सरकार का वन विभाग",
+        "वन-उत्पाद उपयोग करने वाले उद्योगपति",
+        "केवल शहरी सॉफ्टवेयर कंपनियाँ"
+      ],
+      "optionsEn": [
+        "Local villagers near forests",
+        "Government Forest Department",
+        "Industries using forest produce",
+        "Urban software companies only"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "स्थानीय निवासी, वन विभाग, उद्योगपति और वन्यजीव प्रेमी वनों के चार मुख्य दावेदार हैं।",
+      "explanation": "स्थानीय निवासी, वन विभाग, उद्योगपति और वन्यजीव प्रेमी वनों के चार मुख्य दावेदार हैं।",
+      "explanationEn": "Local communities, Forest Department, industries, and conservationists are the four key stakeholders.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice"
+    },
+    {
+      "id": "biology10-ch6-m18",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "biology10-6-t2",
+      "subTopicId": "biology10-6-t2-s2",
+      "topicCode": "6.2.2",
+      "layer": 2,
+      "q": "कोयला व पेट्रोलियम में कार्बन के अतिरिक्त कौन-से अन्य तत्व उपस्थित रहते हैं जिनके दहन से प्रदूषणकारी ऑक्साइड बनते हैं?",
+      "question": "कोयला व पेट्रोलियम में कार्बन के अतिरिक्त कौन-से अन्य तत्व उपस्थित रहते हैं जिनके दहन से प्रदूषणकारी ऑक्साइड बनते हैं?",
+      "questionEn": "Apart from carbon, which elements in coal and petroleum form polluting oxides on combustion?",
+      "options": [
+        "हीलियम व आर्गन",
+        "नाइट्रोजन व सल्फर",
+        "सोडियम व पोटैशियम",
+        "सोना व चाँदी"
+      ],
+      "optionsEn": [
+        "Helium and argon",
+        "Nitrogen and sulphur",
+        "Sodium and potassium",
+        "Gold and silver"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "नाइट्रोजन व सल्फर के ऑक्साइड वायु में मिलकर अम्लीय वर्षा और श्वसन रोग उत्पन्न करते हैं।",
+      "explanation": "नाइट्रोजन व सल्फर के ऑक्साइड वायु में मिलकर अम्लीय वर्षा और श्वसन रोग उत्पन्न करते हैं।",
+      "explanationEn": "Oxides of nitrogen and sulphur contribute to acid rain and respiratory irritation.",
+      "questionType": "mcq",
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Expected 2027"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "biology10-ch6-sq1",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "पर्यावरण संरक्षण में 'पुनः उपयोग' (Reuse) का तरीका 'पुनः चक्रण' (Recycle) से बेहतर क्यों है?",
+      "questionEn": "Why is 'Reuse' better than 'Recycle'?",
+      "answerPoints": [
+        "पुनः चक्रण में वस्तुओं को गलाने या पुनः निर्मित करने में अतिरिक्त ऊर्जा खर्च होती है।",
+        "पुनः उपयोग में किसी वस्तु का बार-बार सीधा इस्तेमाल बिना ऊर्जा खर्च किए किया जाता है (जैसे जैम के डिब्बे/बोतलें)।"
+      ],
+      "answerPointsEn": [
+        "Recycling consumes additional energy to reprocess materials into new products.",
+        "Reuse utilises items repeatedly without extra energy input (e.g., glass jars and bottles)."
+      ]
+    },
+    {
+      "id": "biology10-ch6-sq2",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "जल संग्रहण के चार प्रमुख लाभ लिखिए, विशेषकर भूजल के रूप में।",
+      "questionEn": "Write four advantages of storing water as groundwater.",
+      "answerPoints": [
+        "(1) भूजल वाष्पित नहीं होता और कुओं को रिचार्ज करता है।",
+        "(2) यह मच्छरों के प्रजनन का स्थान नहीं बनता और मानव/जंतु अपशिष्ट से सुरक्षित रहता है।"
+      ],
+      "answerPointsEn": [
+        "(1) It does not evaporate and spreads out to recharge nearby wells.",
+        "(2) It avoids mosquito breeding and remains protected from surface human/animal waste."
+      ]
+    },
+    {
+      "id": "biology10-ch6-sq3",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "बड़े बाँधों के निर्माण से उत्पन्न होने वाली किन्हीं दो प्रमुख समस्याओं को स्पष्ट कीजिए।",
+      "questionEn": "State any two major problems arising from the construction of large dams.",
+      "answerPoints": [
+        "सामाजिक समस्या: बड़ी संख्या में किसान व आदिवासी विस्थापित होते हैं और प्रायः उन्हें उचित पुनर्वास नहीं मिलता।",
+        "पर्यावरणीय समस्या: विशाल क्षेत्र जलमग्न होने से वन एवं जैव विविधता का भारी नुकसान होता है।"
+      ],
+      "answerPointsEn": [
+        "Social: Massive displacement of peasants and tribals often without adequate rehabilitation.",
+        "Environmental: Deforestation and loss of rich biodiversity when reservoirs submerge forests."
+      ]
+    },
+    {
+      "id": "biology10-ch6-sq4",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "हम अपने दैनिक जीवन में जीवाश्म ईंधन (कोयला व पेट्रोलियम) की खपत को कम करने के लिए क्या कर सकते हैं?",
+      "questionEn": "What steps can we take in daily life to reduce consumption of fossil fuels (coal and petroleum)?",
+      "answerPoints": [
+        "कम दूरी के लिए पैदल चलें या साइकिल का उपयोग करें तथा लंबी दूरी हेतु सार्वजनिक परिवहन (बस/ट्रेन) चुनें।",
+        "घर में LED बल्ब/सौर उपकरण अपनाएँ और आवश्यकता न होने पर लाइट, पंखा व वाहन का इंजन बंद रखें।"
+      ],
+      "answerPointsEn": [
+        "Walk or cycle for short distances and use public transport (buses/trains) for longer trips.",
+        "Use LED bulbs or solar appliances, and switch off lights, fans, and vehicle engines when idle."
+      ]
+    },
+    {
+      "id": "biology10-ch6-sq5",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "संपोषित विकास (Sustainable development) से आप क्या समझते हैं?",
+      "questionEn": "What do you understand by sustainable development?",
+      "answerPoints": [
+        "ऐसी विकास प्रक्रिया जो वर्तमान पीढ़ी की मूल आवश्यकताओं को पूरा करे।",
+        "साथ ही भविष्य की पीढ़ियों के लिए प्राकृतिक संसाधनों और पर्यावरण को सुरक्षित बनाए रखे।"
+      ],
+      "answerPointsEn": [
+        "Development that meets the essential needs of the present generation.",
+        "Simultaneously preserves natural resources and ecological balance for future generations."
+      ],
+      "topicId": "biology10-6-t2",
+      "topicCode": "6.2",
+      "subTopicId": "biology10-6-t2-s4"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "biology10-ch6-lq1",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "पर्यावरण संरक्षण के 5 'R' सिद्धांतों की उदाहरण सहित विस्तृत व्याख्या कीजिए।",
+      "questionEn": "Explain the 5 'R' principles of environmental conservation with suitable examples.",
+      "answerPoints": [
+        "Refuse (1 अंक): अनावश्यक वस्तुओं (एकल-उपयोग प्लास्टिक बैग) को लेने से इंकार करें।",
+        "Reduce (1 अंक): जल, बिजली व कागज़ की बर्बादी कम करें (टपकते नल ठीक कराएँ)।",
+        "Reuse (1 अंक): वस्तुओं (बोतलें, डिब्बे, लिफाफे) का बार-बार उपयोग करें।",
+        "Repurpose (1 अंक): टूटी वस्तुओं से नए उपयोग बनाएँ (टूटा कप → गमला)।",
+        "Recycle (1 अंक): कागज़, काँच, धातु व प्लास्टिक को अलग कर पुनः चक्रण हेतु दें।"
+      ],
+      "answerPointsEn": [
+        "Refuse (1 mark): Say no to unnecessary items such as single-use plastic bags.",
+        "Reduce (1 mark): Minimise wastage of water, electricity, and paper.",
+        "Reuse (1 mark): Use jars, bottles, and bags repeatedly instead of discarding them.",
+        "Repurpose (1 mark): Give damaged items a new purpose (e.g., cracked mug as plant pot).",
+        "Recycle (1 mark): Segregate paper, glass, and metals for reprocessing into new goods."
+      ]
+    },
+    {
+      "id": "biology10-ch6-lq2",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "वनों के चार प्रमुख दावेदारों (Stakeholders) के नाम लिखिए तथा चिपको आंदोलन व अमृता देवी बिश्नोई बलिदान का वर्णन कीजिए।",
+      "questionEn": "Name the four major stakeholders of forests and describe the Chipko movement and Amrita Devi Bishnoi's sacrifice.",
+      "answerPoints": [
+        "चार दावेदार (2 अंक): स्थानीय निवासी, सरकार का वन विभाग, उद्योगपति तथा वन/वन्यजीव प्रेमी।",
+        "चिपको आंदोलन (1.5 अंक): 1970 के दशक में उत्तराखंड के रेनी (गढ़वाल) गाँव में महिलाओं ने पेड़ों से चिपककर उनकी कटाई रोकी।",
+        "अमृता देवी बिश्नोई (1.5 अंक): 1731 में राजस्थान के खेजड़ली गाँव में खेजड़ी वृक्षों को बचाने हेतु 363 लोगों ने बलिदान दिया; इनकी स्मृति में राष्ट्रीय पुरस्कार प्रदान किया जाता है।"
+      ],
+      "answerPointsEn": [
+        "Four stakeholders (2 marks): Local villagers, Forest Department, industrialists, and conservationists.",
+        "Chipko movement (1.5 marks): In the 1970s at Reni village (Garhwal), women hugged trees to stop commercial felling.",
+        "Amrita Devi Bishnoi (1.5 marks): In 1731, she and 363 others sacrificed their lives saving Khejri trees in Rajasthan; commemorated by a national award."
+      ]
+    },
+    {
+      "id": "biology10-ch6-lq3",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "पारंपरिक जल संचयन प्रणालियों का महत्व बताते हुए भारत के चार विभिन्न राज्यों की एक-एक प्रणाली का नाम लिखिए तथा बड़े बाँधों की तीन समस्याएँ स्पष्ट कीजिए।",
+      "questionEn": "Explain the importance of traditional water harvesting systems, name four state-wise examples, and state three problems of large dams.",
+      "answerPoints": [
+        "महत्व व भूजल लाभ (1.5 अंक): वाष्पन रहित, कुओं का पुनर्भरण, मच्छरों से सुरक्षा एवं मृदा नमी।",
+        "चार राज्य उदाहरण (2 अंक): बिहार (आहर-पाइन), राजस्थान (खादीन/नाड़ी), हिमाचल प्रदेश (कुल्ह), महाराष्ट्र (बंधारस)/केरल (सुरंगम)।",
+        "बड़े बाँधों की तीन समस्याएँ (1.5 अंक): सामाजिक (विस्थापन), आर्थिक (भारी खर्च व असमान लाभ), पर्यावरणीय (वन व जैव विविधता हानि)।"
+      ],
+      "answerPointsEn": [
+        "Importance (1.5 marks): Evaporation-free storage, well recharge, no mosquito breeding, soil moisture.",
+        "Four regional examples (2 marks): Bihar (Ahars-Pynes), Rajasthan (Khadins), Himachal (Kulhs), Kerala (Surangams)/Maharashtra (Bandharas).",
+        "Three dam problems (1.5 marks): Social (displacement), economic (high cost vs unequal benefit), environmental (deforestation & biodiversity loss)."
+      ],
+      "topicId": "biology10-6-t2",
+      "topicCode": "6.2",
+      "subTopicId": "biology10-6-t2-s6"
+    }
+  ],
+  "fullNotesHtml": "<article class=\"enriched-notes\" data-chapter=\"bio10-ch06\" data-lang=\"hi\">\n<section class=\"expected-2027-box\" style=\"padding:1rem 1.2rem;border-left:4px solid #10b981;background:rgba(16,185,129,0.08);border-radius:8px;margin-bottom:1.25rem;\">\n  <h2 style=\"margin-top:0;\">अध्याय 6: प्राकृतिक संसाधनों का प्रबंधन — Expected 2027 बोर्ड वेटेज</h2>\n  <p><strong>कुल संभावित अंक:</strong> 3–4 अंक</p>\n  <ul>\n    <li><strong>वस्तुनिष्ठ (1 अंक):</strong> 2 प्रश्न (5 R सिद्धांत, चिपको आंदोलन, पारंपरिक जल संचयन नाम — बिहार का आहर-पाइन, कोलीफॉर्म जीवाणु, जीवाश्म ईंधन)</li>\n    <li><strong>लघु उत्तरीय (2 अंक):</strong> 1 प्रश्न (पुनः उपयोग बनाम पुनः चक्रण, बड़े बाँधों की तीन समस्याएँ, जल संचयन के लाभ)</li>\n    <li><strong>दीर्घ उत्तरीय (5 अंक):</strong> संभावित प्रश्न (वन एवं वन्यजीव प्रबंधन के दावेदार तथा संपोषित विकास)</li>\n  </ul>\n</section>\n\n<section>\n  <h2>6.1 पर्यावरण संरक्षण के 5 'R' एवं संपोषित विकास</h2>\n  <p><strong>संपोषित विकास (Sustainable Development):</strong> ऐसी विकास प्रणाली जो वर्तमान पीढ़ी की आवश्यकताएँ पूरी करे और भावी पीढ़ियों के लिए संसाधन सुरक्षित रखे।</p>\n  <figure class=\"bio-diagram\" style=\"margin:1.25rem 0;padding:1rem;border:1px solid rgba(148,163,184,0.35);border-radius:12px;background:rgba(148,163,184,0.06);\">\n<svg viewBox=\"0 0 680 265\" width=\"100%\" role=\"img\" aria-labelledby=\"svg-c10b6-title-hi svg-c10b6-desc-hi\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:680px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <title id=\"svg-c10b6-title-hi\">पर्यावरण संरक्षण के 5 R एवं जल संभरण चक्र</title>\n  <desc id=\"svg-c10b6-desc-hi\">Refuse, Reduce, Reuse, Repurpose और Recycle के पाँच स्तंभ तथा वर्षा जल संचयन प्रवाह।</desc>\n  <text x=\"340\" y=\"28\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">संपोषित विकास एवं पर्यावरण संरक्षण के 5 'R'</text>\n  <!-- 5 R Cards -->\n  <rect x=\"20\" y=\"52\" width=\"118\" height=\"106\" rx=\"12\" fill=\"rgba(248,113,113,0.16)\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n  <text x=\"79\" y=\"80\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"#dc2626\">1. Refuse</text>\n  <text x=\"79\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">इंकार करें</text>\n  <text x=\"79\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">अनावश्यक प्लास्टिक</text>\n  <text x=\"79\" y=\"137\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">व थैलों को न कहें</text>\n  <rect x=\"150\" y=\"52\" width=\"118\" height=\"106\" rx=\"12\" fill=\"rgba(245,158,11,0.16)\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n  <text x=\"209\" y=\"80\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"#d97706\">2. Reduce</text>\n  <text x=\"209\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">कम उपयोग</text>\n  <text x=\"209\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">बिजली, जल व ईंधन</text>\n  <text x=\"209\" y=\"137\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">की बर्बादी रोकें</text>\n  <rect x=\"280\" y=\"52\" width=\"118\" height=\"106\" rx=\"12\" fill=\"rgba(16,185,129,0.16)\" stroke=\"#10b981\" stroke-width=\"2\"/>\n  <text x=\"339\" y=\"80\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"#059669\">3. Reuse</text>\n  <text x=\"339\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">पुनः उपयोग</text>\n  <text x=\"339\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">डिब्बे, बोतलें व</text>\n  <text x=\"339\" y=\"137\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">लिफाफे बार-बार उपयोग</text>\n  <rect x=\"410\" y=\"52\" width=\"122\" height=\"106\" rx=\"12\" fill=\"rgba(56,189,248,0.16)\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n  <text x=\"471\" y=\"80\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#0284c7\">4. Repurpose</text>\n  <text x=\"471\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">पुनः प्रयोजन</text>\n  <text x=\"471\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">टूटे कप से गमला</text>\n  <text x=\"471\" y=\"137\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">जैसे नए उपयोग</text>\n  <rect x=\"544\" y=\"52\" width=\"116\" height=\"106\" rx=\"12\" fill=\"rgba(167,139,250,0.18)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <text x=\"602\" y=\"80\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"800\" fill=\"#7c3aed\">5. Recycle</text>\n  <text x=\"602\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">पुनः चक्रण</text>\n  <text x=\"602\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">काँच, कागज़ व धातु</text>\n  <text x=\"602\" y=\"137\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">से नई वस्तुएँ</text>\n  <!-- Bottom bar: Watershed flow -->\n  <rect x=\"20\" y=\"182\" width=\"640\" height=\"64\" rx=\"12\" fill=\"rgba(14,165,233,0.10)\" stroke=\"#0284c7\" stroke-width=\"1.5\"/>\n  <text x=\"340\" y=\"205\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0284c7\">जल संभरण एवं पारंपरिक जल संग्रहण चक्र</text>\n  <text x=\"340\" y=\"229\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"currentColor\">वर्षा जल → चेक डैम / खादीन / आहर-पाइन → मृदा रिसाव (Percolation) → भूजल पुनर्भरण → कृषि व पेयजल सुरक्षा</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:0.88rem;margin-top:0.5rem;opacity:0.85;\"><strong>आरेख 6.1:</strong> प्राकृतिक संसाधन प्रबंधन के 5 'R' सिद्धांत एवं पारंपरिक जल संचयन प्रवाह।</figcaption>\n</figure>\n  <p><strong>पुनः उपयोग (Reuse) पुनः चक्रण (Recycle) से बेहतर क्यों है?</strong> क्योंकि पुनः चक्रण की प्रक्रिया में कुछ न कुछ <strong>ऊर्जा (बिजली/ईंधन) व्यय</strong> होती है, जबकि पुनः उपयोग में किसी अतिरिक्त ऊर्जा की आवश्यकता नहीं होती।</p>\n</section>\n\n<section>\n  <h2>6.2 गंगा सफाई एवं जल प्रदूषण सूचक</h2>\n  <p>गंगा नदी के जल की गुणवत्ता की जाँच <strong>कोलीफॉर्म (Coliform) जीवाणु</strong> की उपस्थिति से की जाती है। यह जीवाणु मानव आंत में पाया जाता है, अतः जल में इसकी उपस्थिति मल-मूत्र एवं सूक्ष्मजीव संदूषण का सीधा संकेत है। वर्ष 1985 में <strong>गंगा कार्य योजना (Ganga Action Plan)</strong> व बाद में <em>नमामि गंगे</em> प्रारंभ की गई।</p>\n</section>\n\n<section>\n  <h2>6.3 वन, वन्यजीव संरक्षण एवं जन-आंदोलन</h2>\n  <p>वनों के चार प्रमुख <strong>दावेदार (Stakeholders)</strong> हैं: (1) वनों के निकट रहने वाले स्थानीय निवासी, (2) सरकार का वन विभाग, (3) वन-उत्पाद पर निर्भर उद्योगपति, तथा (4) वन एवं वन्यजीव प्रेमी (संरक्षणवादी)।</p>\n  <ul>\n    <li><strong>चिपको आंदोलन (1970 का दशक):</strong> उत्तराखंड के रेनी (गढ़वाल) गाँव में सुंदरलाल बहुगुणा व महिलाओं ने पेड़ों से लिपटकर कटाई का विरोध किया।</li>\n    <li><strong>अमृता देवी बिश्नोई (1731):</strong> राजस्थान के खेजड़ली गाँव में खेजड़ी वृक्षों को बचाने हेतु 363 लोगों ने बलिदान दिया। उन्हीं की स्मृति में भारत सरकार <em>अमृता देवी बिश्नोई राष्ट्रीय पुरस्कार</em> प्रदान करती है।</li>\n    <li><strong>पश्चिम बंगाल के साल वन (1972):</strong> अराबाड़ी वन क्षेत्र में वन अधिकारी ए.के. बनर्जी ने स्थानीय ग्रामीणों को शामिल कर नष्ट होते साल वन को पुनर्जीवित किया।</li>\n  </ul>\n</section>\n\n<section>\n  <h2>6.4 जल प्रबंधन, बड़े बाँध एवं पारंपरिक जल संग्रहण</h2>\n  <p><strong>बड़े बाँधों की तीन प्रमुख समस्याएँ:</strong> (1) <em>सामाजिक:</em> बड़ी संख्या में किसानों व आदिवासियों का विस्थापन एवं अधूरा पुनर्वास; (2) <em>आर्थिक:</em> भारी धन व्यय की तुलना में असमान लाभ; (3) <em>पर्यावरणीय:</em> वनों व जैव विविधता का जलमग्न होकर नष्ट होना। (नर्मदा बचाओ आंदोलन व टिहरी बाँध इसके प्रमुख उदाहरण हैं।)</p>\n  <table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\">\n    <thead>\n      <tr style=\"background:rgba(148,163,184,0.18);\">\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">राज्य / क्षेत्र</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">पारंपरिक जल संचयन प्रणाली</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>बिहार</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>आहर और पाइन (Ahars and Pynes)</strong></td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>राजस्थान</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">खादीन, बड़े पात्र एवं नाड़ी</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>हिमाचल प्रदेश</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">कुल्ह (Kulhs)</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>महाराष्ट्र / तमिलनाडु</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">बंधारस व ताल / एरिस (Eris)</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>केरल / कर्नाटक</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">सुरंगम / कट्टा (Kattas)</td></tr>\n    </tbody>\n  </table>\n  <p><strong>भूजल (Groundwater) के लाभ:</strong> यह वाष्पित नहीं होता, कुओं को रिचार्ज करता है, मच्छरों के प्रजनन का स्थल नहीं बनता, मानव/जंतु अपशिष्ट से सुरक्षित रहता है और बड़े क्षेत्र की वनस्पति को नमी देता है।</p>\n</section>\n\n<section>\n  <h2>6.5 कोयला एवं पेट्रोलियम (जीवाश्म ईंधन)</h2>\n  <p>कोयला व पेट्रोलियम लाखों वर्षों के जैव द्रव्य के अपघटन से बने <strong>अनवीकरणीय संसाधन</strong> हैं। इनमें कार्बन के साथ हाइड्रोजन, नाइट्रोजन व सल्फर भी होते हैं। अपूर्ण दहन (कम हवा) से अत्यंत विषैली <strong>कार्बन मोनोऑक्साइड (CO)</strong> बनती है, जबकि पूर्ण दहन से <strong>CO₂</strong> (हरितगृह गैस / वैश्विक तापन) निकलती है।</p>\n</section>\n\n<section class=\"exam-traps\" style=\"padding:1rem 1.2rem;border-left:4px solid #f59e0b;background:rgba(245,158,11,0.08);border-radius:8px;margin-top:1.25rem;\">\n  <h2 style=\"margin-top:0;\">आम बोर्ड परीक्षा जाल (Common Exam Traps)</h2>\n  <ul>\n    <li><strong>जाल 1 (बिहार की जल प्रणाली):</strong> ❌ खादीन या कुल्ह। → ✅ बिहार की पारंपरिक जल संचयन प्रणाली <strong>आहर और पाइन</strong> है।</li>\n    <li><strong>जाल 2 (कोलीफॉर्म जीवाणु):</strong> यह रोगज़नक नहीं बल्कि <em>जल में मल-संदूषण का सूचक</em> है।</li>\n    <li><strong>जाल 3 (अमृता देवी पुरस्कार):</strong> यह खेल या साहित्य नहीं बल्कि <strong>वन्यजीव एवं वन संरक्षण</strong> हेतु दिया जाता है।</li>\n  </ul>\n</section>\n\n<section class=\"expected-checklist\" style=\"margin-top:1.1rem;padding:0.95rem 1.15rem;border-left:4px solid #6366f1;background:rgba(99,102,241,0.07);border-radius:8px;\"><h2 style=\"margin-top:0;\">Expected 2027 अंतिम चेकलिस्ट — अध्याय 6: प्राकृतिक संसाधनों का प्रबंधन</h2><ul><li><strong>2 अंक अभ्यास:</strong> पर्यावरण संरक्षण में 'पुनः उपयोग' (Reuse) का तरीका 'पुनः चक्रण' (Recycle) से बेहतर क्यों है?</li>\n<li><strong>2 अंक अभ्यास:</strong> जल संग्रहण के चार प्रमुख लाभ लिखिए, विशेषकर भूजल के रूप में।</li>\n<li><strong>2 अंक अभ्यास:</strong> बड़े बाँधों के निर्माण से उत्पन्न होने वाली किन्हीं दो प्रमुख समस्याओं को स्पष्ट कीजिए।</li>\n<li><strong>2 अंक अभ्यास:</strong> हम अपने दैनिक जीवन में जीवाश्म ईंधन (कोयला व पेट्रोलियम) की खपत को कम करने के लिए क्या कर सकते हैं?</li>\n<li><strong>5 अंक अभ्यास:</strong> पर्यावरण संरक्षण के 5 'R' सिद्धांतों की उदाहरण सहित विस्तृत व्याख्या कीजिए।</li>\n<li><strong>5 अंक अभ्यास:</strong> वनों के चार प्रमुख दावेदारों (Stakeholders) के नाम लिखिए तथा चिपको आंदोलन व अमृता देवी बिश्नोई बलिदान का वर्णन कीजिए।</li></ul></section>\n\n<section class=\"quick-revision\" style=\"margin-top:1.25rem;padding:1rem 1.2rem;border:1px solid rgba(148,163,184,0.35);border-radius:10px;background:rgba(148,163,184,0.05);\"><h2 style=\"margin-top:0;\">त्वरित पुनरावृत्ति: मुख्य तथ्य एवं परिभाषाएँ</h2>\n<h3>1. प्राकृतिक संसाधनों का प्रबंधन — मुख्य अवधारणाएँ</h3><ul>\n<li>प्राकृतिक संसाधन: प्रकृति से प्राप्त वे पदार्थ और ऊर्जा स्रोत जिनका मनुष्य अपनी आवश्यकताओं के लिए उपयोग करता है जैसे जल, वायु, वन और खनिज।</li>\n<li>नवीकरणीय संसाधन: वे संसाधन जिनका अपूर्ण उपयोग कम समय में प्रकृति द्वारा फिर से पूरा हो जाता है जैसे सौर ऊर्जा और वायु ऊर्जा।</li>\n<li>अनवीकरणीय संसाधन: वे संसाधन जो एक बार उपयोग के बाद समाप्त हो जाते हैं और जिन्हें बनने में लाखों वर्ष लगते हैं जैसे कोयला और पेट्रोलियम।</li>\n<li>वनोन्मूलन: वनों को बड़े पैमाने पर काटा जाना या नष्ट किया जाना जिससे जैव विविधता की हानि और जलवायु परिवर्तन होता है।</li>\n<li>पुनः वनरोपण: कटे या नष्ट हुए वनों में फिर से नए वृक्ष लगाकर वन क्षेत्र को पुनः विकसित करने की प्रक्रिया।</li>\n<li>राष्ट्रीय उद्यान: वन्यजीवों और उनके प्राकृतिक आवासों के संरक्षण के लिए आरक्षित ऐसा क्षेत्र जहाँ मानव गतिविधियाँ प्रतिबंधित रहती हैं।</li>\n</ul>\n<h3>2. प्राकृतिक संसाधनों का प्रबंधन — प्रमुख तथ्य</h3><ul>\n<li>अभयारण्य: वन्यजीवों के संरक्षण के लिए आरक्षित क्षेत्र जहाँ कुछ नियंत्रित मानव गतिविधियों की अनुमति रहती है।</li>\n<li>जैव विविधता: किसी क्षेत्र में पाए जाने वाले पादपों, जन्तुओं और सूक्ष्मजीवों की विविधता जो पारिस्थितिकी तंत्र के संतुलन के लिए आवश्यक है।</li>\n<li>गंगा नदी प्रदूषण: औद्योगिक अपशिष्ट, सीवेज और कूड़ा-कचरा मिलने से गंगा नदी के जल का प्रदूषित होना।</li>\n<li>सतत विकास: भविष्य की पीढ़ियों की आवश्यकताओं को ध्यान में रखते हुए प्राकृतिक संसाधनों का विवेकपूर्ण उपयोग।</li>\n<li>जन सहभागिता: प्राकृतिक संसाधनों के संरक्षण में स्थानीय लोगों की सक्रिय भागीदारी जो योजनाओं की सफलता के लिए आवश्यक है।</li>\n<li>वर्षा जल संचयन: वर्षा जल को रोककर संचित करने की विधि जिससे भूजल स्तर बढ़ता है और जल की कमी दूर होती है।</li>\n</ul>\n<h3>3. संसाधन संरक्षण एवं सतत विकास</h3><ul>\n<li>3R: Reduce, Reuse, Recycle - अपशिष्ट और संसाधन उपभोग घटाने के उपाय।</li>\n<li>नवीकरणीय संसाधन (सौर, वायु, जल) पुनः भरते हैं; अनवीकरणीय (कोयला, खनिज) सीमित हैं।</li>\n<li>वर्षा जल संचयन (टांका, जोहड़, तालाब) भूजल स्तर बढ़ाता है।</li>\n<li>चिपको आंदोलन वन संरक्षण में जन सहभागिता का उदाहरण है।</li>\n<li>सतत विकास: भविष्य की पीढ़ियों की आवश्यकताओं का ध्यान रखते हुए संसाधनों का उपयोग।</li></ul></section>\n</article>",
+  "fullNotesHtmlEn": "<article class=\"enriched-notes\" data-chapter=\"bio10-ch06\" data-lang=\"en\">\n<section class=\"expected-2027-box\" style=\"padding:1rem 1.2rem;border-left:4px solid #10b981;background:rgba(16,185,129,0.08);border-radius:8px;margin-bottom:1.25rem;\">\n  <h2 style=\"margin-top:0;\">Chapter 6: Management of Natural Resources — Expected 2027 Board Weightage</h2>\n  <p><strong>Total Expected Marks:</strong> 3–4 marks</p>\n  <ul>\n    <li><strong>Objective (1 mark):</strong> 2 MCQs (5 R's, Chipko movement, traditional water harvesting — Bihar's Ahar-Pyne, coliform bacteria, fossil fuels)</li>\n    <li><strong>Short Answer (2 marks):</strong> 1 question (reuse vs recycle, three problems of big dams, advantages of groundwater)</li>\n    <li><strong>Long Answer (5 marks):</strong> High-yield prompt (forest stakeholders &amp; sustainable management)</li>\n  </ul>\n</section>\n\n<section>\n  <h2>6.1 The 5 'R' Principles &amp; Sustainable Development</h2>\n  <p><strong>Sustainable development</strong> meets the needs of the present generation while preserving resources for future generations.</p>\n  <figure class=\"bio-diagram\" style=\"margin:1.25rem 0;padding:1rem;border:1px solid rgba(148,163,184,0.35);border-radius:12px;background:rgba(148,163,184,0.06);\">\n<svg viewBox=\"0 0 680 265\" width=\"100%\" role=\"img\" aria-labelledby=\"svg-c10b6-title-en svg-c10b6-desc-en\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:680px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <title id=\"svg-c10b6-title-en\">5 R's of Conservation &amp; Watershed Cycle</title>\n  <desc id=\"svg-c10b6-desc-en\">The five R pillars — Refuse, Reduce, Reuse, Repurpose, Recycle — and traditional rainwater harvesting flow.</desc>\n  <text x=\"340\" y=\"28\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">The 5 'R' Pillars of Sustainable Resource Management</text>\n  <rect x=\"20\" y=\"52\" width=\"118\" height=\"106\" rx=\"12\" fill=\"rgba(248,113,113,0.16)\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n  <text x=\"79\" y=\"80\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"#dc2626\">1. Refuse</text>\n  <text x=\"79\" y=\"102\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">Say No</text>\n  <text x=\"79\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">Decline single-use</text>\n  <text x=\"79\" y=\"137\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">plastic items</text>\n  <rect x=\"150\" y=\"52\" width=\"118\" height=\"106\" rx=\"12\" fill=\"rgba(245,158,11,0.16)\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n  <text x=\"209\" y=\"80\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"#d97706\">2. Reduce</text>\n  <text x=\"209\" y=\"102\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">Use Less</text>\n  <text x=\"209\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">Save water, power</text>\n  <text x=\"209\" y=\"137\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">&amp; fossil fuels</text>\n  <rect x=\"280\" y=\"52\" width=\"118\" height=\"106\" rx=\"12\" fill=\"rgba(16,185,129,0.16)\" stroke=\"#10b981\" stroke-width=\"2\"/>\n  <text x=\"339\" y=\"80\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"#059669\">3. Reuse</text>\n  <text x=\"339\" y=\"102\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">Use Again</text>\n  <text x=\"339\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">Jars, bottles &amp; bags</text>\n  <text x=\"339\" y=\"137\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">(best after Reduce)</text>\n  <rect x=\"410\" y=\"52\" width=\"122\" height=\"106\" rx=\"12\" fill=\"rgba(56,189,248,0.16)\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n  <text x=\"471\" y=\"80\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"#0284c7\">4. Repurpose</text>\n  <text x=\"471\" y=\"102\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">New Use</text>\n  <text x=\"471\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">Cracked mug →</text>\n  <text x=\"471\" y=\"137\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">small plant pot</text>\n  <rect x=\"544\" y=\"52\" width=\"116\" height=\"106\" rx=\"12\" fill=\"rgba(167,139,250,0.18)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <text x=\"602\" y=\"80\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"800\" fill=\"#7c3aed\">5. Recycle</text>\n  <text x=\"602\" y=\"102\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">Remake</text>\n  <text x=\"602\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">Paper, glass, metal</text>\n  <text x=\"602\" y=\"137\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.82\">(needs energy)</text>\n  <rect x=\"20\" y=\"182\" width=\"640\" height=\"64\" rx=\"12\" fill=\"rgba(14,165,233,0.10)\" stroke=\"#0284c7\" stroke-width=\"1.5\"/>\n  <text x=\"340\" y=\"205\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0284c7\">Watershed &amp; Traditional Water Harvesting Cycle</text>\n  <text x=\"340\" y=\"229\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"currentColor\">Rainwater → Check Dams / Khadin / Ahars-Pynes → Soil Percolation → Groundwater Recharge → Crops &amp; Wells</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:0.88rem;margin-top:0.5rem;opacity:0.85;\"><strong>Fig. 6.1:</strong> The 5 'R' pillars of conservation and traditional rainwater harvesting flow.</figcaption>\n</figure>\n  <p><strong>Why is Reuse better than Recycle?</strong> Because recycling always consumes <strong>some energy</strong> to melt or reprocess materials, whereas reusing items requires no extra energy input.</p>\n</section>\n\n<section>\n  <h2>6.2 Ganga Action Plan &amp; Water Quality Indicator</h2>\n  <p>Water contamination by untreated sewage is detected using <strong>coliform bacteria</strong> (a group naturally found in human intestines). Their presence indicates faecal pollution and possible disease-causing microbes. The <strong>Ganga Action Plan</strong> began in 1985 to restore river water quality.</p>\n</section>\n\n<section>\n  <h2>6.3 Forests, Wildlife &amp; Conservation Movements</h2>\n  <p>Four major <strong>stakeholders</strong> depend on forests: (1) local communities living in/around forests, (2) the Forest Department of the government, (3) industrialists using forest raw materials, and (4) wildlife and nature enthusiasts.</p>\n  <ul>\n    <li><strong>Chipko Andolan (1970s):</strong> Started in Reni village (Garhwal, Uttarakhand), where women hugged trees to prevent commercial felling.</li>\n    <li><strong>Amrita Devi Bishnoi (1731):</strong> Sacrificed her life along with 363 others protecting <em>Khejri</em> trees in Rajasthan; honoured by the <em>Amrita Devi Bishnoi National Award for Wildlife Conservation</em>.</li>\n    <li><strong>Arabari Sal Forest (1972):</strong> Forest officer A.K. Banerjee involved local villagers in West Bengal to successfully revive degraded Sal forests.</li>\n  </ul>\n</section>\n\n<section>\n  <h2>6.4 Water Management, Big Dams &amp; Traditional Harvesting</h2>\n  <p><strong>Three Problems of Large Dams:</strong> (1) <em>Social:</em> displaces large numbers of peasants and tribals without adequate rehabilitation; (2) <em>Economic:</em> swallows huge public funds without proportionate returns; (3) <em>Environmental:</em> causes deforestation and loss of biodiversity.</p>\n  <table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\">\n    <thead>\n      <tr style=\"background:rgba(148,163,184,0.18);\">\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">State / Region</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Traditional Water Harvesting System</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Bihar</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Ahars and Pynes</strong></td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Rajasthan</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Khadins, Tanks, and Nadis</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Himachal Pradesh</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Kulhs</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Maharashtra / Tamil Nadu</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Bandharas &amp; Tals / Eris</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Kerala / Karnataka</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Surangams / Kattas</td></tr>\n    </tbody>\n  </table>\n  <p><strong>Advantages of Groundwater:</strong> Does not evaporate, spreads out to recharge wells, provides moisture for vegetation, does not create mosquito breeding grounds, and stays protected from human/animal waste.</p>\n</section>\n\n<section>\n  <h2>6.5 Coal &amp; Petroleum (Fossil Fuels)</h2>\n  <p>Coal and petroleum are <strong>non-renewable</strong> resources formed over millions of years from buried biomass. Incomplete combustion (limited oxygen) releases poisonous <strong>carbon monoxide (CO)</strong>, while complete combustion yields <strong>CO₂</strong> (greenhouse gas driving global warming).</p>\n</section>\n\n<section class=\"exam-traps\" style=\"padding:1rem 1.2rem;border-left:4px solid #f59e0b;background:rgba(245,158,11,0.08);border-radius:8px;margin-top:1.25rem;\">\n  <h2 style=\"margin-top:0;\">Common Board Exam Traps</h2>\n  <ul>\n    <li><strong>Trap 1 (Bihar's harvesting system):</strong> ❌ Khadin or Kulh. → ✅ Bihar uses <strong>Ahars and Pynes</strong>.</li>\n    <li><strong>Trap 2 (Coliform bacteria):</strong> They are primarily an <em>indicator of faecal water contamination</em>.</li>\n    <li><strong>Trap 3 (Amrita Devi Award):</strong> Awarded for <strong>wildlife and forest conservation</strong>.</li>\n  </ul>\n</section>\n\n<section class=\"expected-checklist\" style=\"margin-top:1.1rem;padding:0.95rem 1.15rem;border-left:4px solid #6366f1;background:rgba(99,102,241,0.07);border-radius:8px;\"><h2 style=\"margin-top:0;\">Expected 2027 Final Checklist — Chapter 6: Management of Natural Resources</h2><ul><li><strong>2-Mark Practice:</strong> Why is 'Reuse' better than 'Recycle'?</li>\n<li><strong>2-Mark Practice:</strong> Write four advantages of storing water as groundwater.</li>\n<li><strong>2-Mark Practice:</strong> State any two major problems arising from the construction of large dams.</li>\n<li><strong>2-Mark Practice:</strong> What steps can we take in daily life to reduce consumption of fossil fuels (coal and petroleum)?</li>\n<li><strong>5-Mark Practice:</strong> Explain the 5 'R' principles of environmental conservation with suitable examples.</li>\n<li><strong>5-Mark Practice:</strong> Name the four major stakeholders of forests and describe the Chipko movement and Amrita Devi Bishnoi's sacrifice.</li></ul></section>\n\n<section class=\"quick-revision\" style=\"margin-top:1.25rem;padding:1rem 1.2rem;border:1px solid rgba(148,163,184,0.35);border-radius:10px;background:rgba(148,163,184,0.05);\"><h2 style=\"margin-top:0;\">Quick Revision: High-Yield Facts &amp; Key Terms</h2>\n<h3>1. Management of Natural Resources — Key Concepts</h3><ul>\n<li>Natural Resources: The substances and energy sources obtained from nature that humans use for their needs such as water, air, forests and minerals.</li>\n<li>Renewable Resources: The resources whose use is replenished by nature in a short period such as solar energy and wind energy.</li>\n<li>Non-Renewable Resources: The resources that get exhausted after use and take millions of years to form such as coal and petroleum.</li>\n<li>Deforestation: Large scale cutting or destruction of forests leading to loss of biodiversity and climate change.</li>\n<li>Reforestation: The process of restoring forest cover by planting new trees in cut or destroyed forests.</li>\n<li>National Park: A protected area reserved for conservation of wildlife and natural habitats where human activities are restricted.</li>\n</ul>\n<h3>2. Management of Natural Resources — Important Facts</h3><ul>\n<li>Wildlife Sanctuary: A reserved area for conservation of wildlife where limited controlled human activities are allowed.</li>\n<li>Biodiversity: The variety of plants, animals and microorganisms found in an area that is essential for balance of ecosystem.</li>\n<li>Ganga River Pollution: Pollution of the water of the Ganga river due to industrial waste, sewage and garbage entering it.</li>\n<li>Sustainable Development: Judicious use of natural resources keeping in mind the needs of future generations.</li>\n<li>Peoples Participation: Active involvement of local people in conservation of natural resources that is necessary for success of plans.</li>\n<li>Rainwater Harvesting: The method of collecting and storing rainwater to raise groundwater level and reduce water shortage.</li>\n</ul>\n<h3>3. Resource Conservation and Sustainable Development</h3><ul>\n<li>3R: Reduce, Reuse, Recycle - ways to cut waste and resource use.</li>\n<li>Renewable resources (solar, wind, water) refill; non-renewable ones (coal, minerals) are limited.</li>\n<li>Rainwater harvesting (tanka, johad, pond) raises groundwater levels.</li>\n<li>The Chipko movement is an example of people's participation in forest conservation.</li>\n<li>Sustainable development: using resources while caring for future generations' needs.</li></ul></section>\n</article>",
+  "unitLabelEn": "Unit III · Environment and Management of Natural Resources",
+  "ncertTopics": [
+    {
+      "id": "biology10-6-t1",
+      "code": "6.1",
+      "titleHi": "प्राकृतिक संसाधनों का प्रबंधन — मुख्य अवधारणाएँ",
+      "titleEn": "Management of Natural Resources — Key Concepts",
+      "subTopics": [
+        {
+          "id": "biology10-6-t1-s1",
+          "code": "6.1.1",
+          "titleHi": "प्राकृतिक संसाधन",
+          "titleEn": "Natural Resources"
+        },
+        {
+          "id": "biology10-6-t1-s2",
+          "code": "6.1.2",
+          "titleHi": "नवीकरणीय संसाधन",
+          "titleEn": "Renewable Resources"
+        },
+        {
+          "id": "biology10-6-t1-s3",
+          "code": "6.1.3",
+          "titleHi": "अनवीकरणीय संसाधन",
+          "titleEn": "Non-Renewable Resources"
+        },
+        {
+          "id": "biology10-6-t1-s4",
+          "code": "6.1.4",
+          "titleHi": "वनोन्मूलन",
+          "titleEn": "Deforestation"
+        },
+        {
+          "id": "biology10-6-t1-s5",
+          "code": "6.1.5",
+          "titleHi": "पुनः वनरोपण",
+          "titleEn": "Reforestation"
+        },
+        {
+          "id": "biology10-6-t1-s6",
+          "code": "6.1.6",
+          "titleHi": "राष्ट्रीय उद्यान",
+          "titleEn": "National Park"
+        }
+      ]
+    },
+    {
+      "id": "biology10-6-t2",
+      "code": "6.2",
+      "titleHi": "प्राकृतिक संसाधनों का प्रबंधन — प्रमुख तथ्य",
+      "titleEn": "Management of Natural Resources — Important Facts",
+      "subTopics": [
+        {
+          "id": "biology10-6-t2-s1",
+          "code": "6.2.1",
+          "titleHi": "अभयारण्य",
+          "titleEn": "Wildlife Sanctuary"
+        },
+        {
+          "id": "biology10-6-t2-s2",
+          "code": "6.2.2",
+          "titleHi": "जैव विविधता",
+          "titleEn": "Biodiversity"
+        },
+        {
+          "id": "biology10-6-t2-s3",
+          "code": "6.2.3",
+          "titleHi": "गंगा नदी प्रदूषण",
+          "titleEn": "Ganga River Pollution"
+        },
+        {
+          "id": "biology10-6-t2-s4",
+          "code": "6.2.4",
+          "titleHi": "सतत विकास",
+          "titleEn": "Sustainable Development"
+        },
+        {
+          "id": "biology10-6-t2-s5",
+          "code": "6.2.5",
+          "titleHi": "जन सहभागिता",
+          "titleEn": "Peoples Participation"
+        },
+        {
+          "id": "biology10-6-t2-s6",
+          "code": "6.2.6",
+          "titleHi": "वर्षा जल संचयन",
+          "titleEn": "Rainwater Harvesting"
+        }
+      ]
+    }
+  ],
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "biology10-ch6-e27-m1",
+        "chapterId": 6,
+        "chapterTitle": "अध्याय 6",
+        "chapterTitleEn": "Chapter 6",
+        "topicId": "biology10-6-t1",
+        "subTopicId": "biology10-6-t1-s2",
+        "topicCode": "6.1",
+        "layer": 2,
+        "q": "वनों के प्रबंधन में निम्नलिखित में से किसे 'दावेदार' (Stakeholder) नहीं माना जाता?",
+        "question": "वनों के प्रबंधन में निम्नलिखित में से किसे 'दावेदार' (Stakeholder) नहीं माना जाता?",
+        "questionEn": "Which of the following is NOT considered a primary stakeholder in forest management?",
+        "options": [
+          "वन के समीप रहने वाले स्थानीय लोग",
+          "सरकार का वन विभाग",
+          "वन-उत्पाद उपयोग करने वाले उद्योगपति",
+          "केवल शहरी सॉफ्टवेयर कंपनियाँ"
+        ],
+        "optionsEn": [
+          "Local villagers near forests",
+          "Government Forest Department",
+          "Industries using forest produce",
+          "Urban software companies only"
+        ],
+        "ans": 3,
+        "correctIndex": 3,
+        "exp": "स्थानीय निवासी, वन विभाग, उद्योगपति और वन्यजीव प्रेमी वनों के चार मुख्य दावेदार हैं।",
+        "explanation": "स्थानीय निवासी, वन विभाग, उद्योगपति और वन्यजीव प्रेमी वनों के चार मुख्य दावेदार हैं।",
+        "explanationEn": "Local communities, Forest Department, industries, and conservationists are the four key stakeholders.",
+        "questionType": "mcq",
+        "difficulty": "easy",
+        "source": "practice",
+        "year": "Expected 2027"
+      },
+      {
+        "id": "biology10-ch6-e27-m2",
+        "chapterId": 6,
+        "chapterTitle": "अध्याय 6",
+        "chapterTitleEn": "Chapter 6",
+        "topicId": "biology10-6-t2",
+        "subTopicId": "biology10-6-t2-s2",
+        "topicCode": "6.2.2",
+        "layer": 2,
+        "q": "कोयला व पेट्रोलियम में कार्बन के अतिरिक्त कौन-से अन्य तत्व उपस्थित रहते हैं जिनके दहन से प्रदूषणकारी ऑक्साइड बनते हैं?",
+        "question": "कोयला व पेट्रोलियम में कार्बन के अतिरिक्त कौन-से अन्य तत्व उपस्थित रहते हैं जिनके दहन से प्रदूषणकारी ऑक्साइड बनते हैं?",
+        "questionEn": "Apart from carbon, which elements in coal and petroleum form polluting oxides on combustion?",
+        "options": [
+          "हीलियम व आर्गन",
+          "नाइट्रोजन व सल्फर",
+          "सोडियम व पोटैशियम",
+          "सोना व चाँदी"
+        ],
+        "optionsEn": [
+          "Helium and argon",
+          "Nitrogen and sulphur",
+          "Sodium and potassium",
+          "Gold and silver"
+        ],
+        "ans": 1,
+        "correctIndex": 1,
+        "exp": "नाइट्रोजन व सल्फर के ऑक्साइड वायु में मिलकर अम्लीय वर्षा और श्वसन रोग उत्पन्न करते हैं।",
+        "explanation": "नाइट्रोजन व सल्फर के ऑक्साइड वायु में मिलकर अम्लीय वर्षा और श्वसन रोग उत्पन्न करते हैं।",
+        "explanationEn": "Oxides of nitrogen and sulphur contribute to acid rain and respiratory irritation.",
+        "questionType": "mcq",
+        "difficulty": "hard",
+        "source": "ncert-exemplar",
+        "year": "Expected 2027"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "biology10-ch6-e27-s1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "question": "संपोषित विकास (Sustainable development) से आप क्या समझते हैं?",
+        "questionEn": "What do you understand by sustainable development?",
+        "answerPoints": [
+          "ऐसी विकास प्रक्रिया जो वर्तमान पीढ़ी की मूल आवश्यकताओं को पूरा करे।",
+          "साथ ही भविष्य की पीढ़ियों के लिए प्राकृतिक संसाधनों और पर्यावरण को सुरक्षित बनाए रखे।"
+        ],
+        "answerPointsEn": [
+          "Development that meets the essential needs of the present generation.",
+          "Simultaneously preserves natural resources and ecological balance for future generations."
+        ],
+        "topicId": "biology10-6-t2",
+        "topicCode": "6.2",
+        "subTopicId": "biology10-6-t2-s4"
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "biology10-ch6-e27-l1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "question": "पर्यावरण संरक्षण के 5 'R' सिद्धांतों की उदाहरण सहित विस्तृत व्याख्या कीजिए।",
+        "questionEn": "Explain the 5 'R' principles of environmental conservation with suitable examples.",
+        "answerPoints": [
+          "Refuse (1 अंक): अनावश्यक वस्तुओं (एकल-उपयोग प्लास्टिक बैग) को लेने से इंकार करें।",
+          "Reduce (1 अंक): जल, बिजली व कागज़ की बर्बादी कम करें (टपकते नल ठीक कराएँ)।",
+          "Reuse (1 अंक): वस्तुओं (बोतलें, डिब्बे, लिफाफे) का बार-बार उपयोग करें।",
+          "Repurpose (1 अंक): टूटी वस्तुओं से नए उपयोग बनाएँ (टूटा कप → गमला)।",
+          "Recycle (1 अंक): कागज़, काँच, धातु व प्लास्टिक को अलग कर पुनः चक्रण हेतु दें।"
+        ],
+        "answerPointsEn": [
+          "Refuse (1 mark): Say no to unnecessary items such as single-use plastic bags.",
+          "Reduce (1 mark): Minimise wastage of water, electricity, and paper.",
+          "Reuse (1 mark): Use jars, bottles, and bags repeatedly instead of discarding them.",
+          "Repurpose (1 mark): Give damaged items a new purpose (e.g., cracked mug as plant pot).",
+          "Recycle (1 mark): Segregate paper, glass, and metals for reprocessing into new goods."
+        ]
+      }
+    ]
+  }
+}

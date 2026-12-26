@@ -1,0 +1,878 @@
+{
+  "id": 5,
+  "unitId": "chem-u1",
+  "unitLabel": "भौतिक रसायन — अध्याय 5",
+  "titleHindi": "पृष्ठ रसायन",
+  "titleEnglish": "Surface Chemistry",
+  "bsebMarksRange": "4 अंक",
+  "overview": "अधिशोषण (भौतिक व रासायनिक), फ्रेंडलिच समतापी, उत्प्रेरण (एंजाइम व जिओलाइट), कोलॉइडी अवस्था (द्रवरागी व द्रवविरागी), टिंडल प्रभाव, ब्राउनी गति, हार्डी-शुल्जे नियम, स्वर्ण संख्या तथा पायस (दूध)।",
+  "keyPointGroups": [
+    {
+      "heading": "1. अधिशोषण, कोलाइड एवं स्कंदन",
+      "points": [
+        "कोलाइडी कणों का आकार 1 nm से 1000 nm के बीच होता है।",
+        "टिंडल प्रभाव: कोलाइडी कणों द्वारा प्रकाश का प्रकीर्णन; ब्राउनी गति: कणों की टेढ़ी-मेढ़ी गति।",
+        "हार्डी-शुल्जे नियम: विपरीत आवेशित आयन की संयोजकता जितनी अधिक, स्कंदन शक्ति उतनी अधिक (Al³⁺ > Ba²⁺ > Na⁺)।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "अधिशोषण",
+      "englishTerm": "Adsorption",
+      "definition": "किसी पदार्थ के अणुओं का ठोस या द्रव की केवल सतह पर एकत्र होना (पृष्ठीय घटना)।"
+    },
+    {
+      "term": "पेप्टीकरण",
+      "englishTerm": "Peptization",
+      "definition": "ताजे अवक्षेप को उपयुक्त विद्युत-अपघट्य मिलाकर कोलाइडी सॉल में बदलना।"
+    }
+  ],
+  "table": {
+    "title": "भौतिक अधिशोषण बनाम रासायनिक अधिशोषण",
+    "headers": [
+      "गुण",
+      "भौतिक अधिशोषण",
+      "रासायनिक अधिशोषण"
+    ],
+    "rows": [
+      [
+        "बल प्रकार",
+        "दुर्बल वान्डरवाल्स बल",
+        "प्रबल रासायनिक बंध"
+      ],
+      [
+        "प्रकृति",
+        "उत्क्रमणीय व बहुपरतीय",
+        "अनुत्क्रमणीय व एकपरतीय"
+      ],
+      [
+        "एन्थैल्पी",
+        "कम (20–40 kJ/mol)",
+        "अधिक (80–240 kJ/mol)"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "दूध (जल में तेल) तथा मक्खन (तेल में जल) पायस (Emulsion) के प्रसिद्ध उदाहरण हैं।"
+  ],
+  "diagram": {
+    "title": "पृष्ठ रसायन — NCERT SVG आरेख",
+    "caption": "चित्र 5.1: पृष्ठ रसायन",
+    "svgMarkup": "<svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">फ्रॉयंडलिच अधिशोषण समतापी वक्र (x/m = k·P^(1/n)) एवं लॉग ग्राफ</text><line x1=\"65\" y1=\"168\" x2=\"290\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><text x=\"294\" y=\"172\" font-size=\"10.5\">P</text><line x1=\"80\" y1=\"176\" x2=\"80\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><text x=\"86\" y=\"56\" font-size=\"10.5\">x/m</text><path d=\"M80,168 Q125,85 275,78\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><text x=\"185\" y=\"192\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\">0 &lt; 1/n &lt; 1 (Saturation at High P)</text><line x1=\"355\" y1=\"168\" x2=\"580\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"370\" y1=\"176\" x2=\"370\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"370\" y1=\"138\" x2=\"560\" y2=\"68\" stroke=\"#059669\" stroke-width=\"2.4\"/><text x=\"485\" y=\"112\" font-size=\"10.5\" font-weight=\"700\" fill=\"#065f46\">Slope = 1/n | Intercept = log k</text><text x=\"475\" y=\"192\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\">log(x/m) = log k + (1/n) log P</text></svg>"
+  },
+  "mcqs": [
+    {
+      "id": "chem5-m1",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "chemistry-5-t2",
+      "subTopicId": "chemistry-5-t2-s2",
+      "topicCode": "5.2.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "question": "टिंडल प्रभाव (Tyndall Effect) निम्नलिखित में किसके द्वारा प्रदर्शित होता है?",
+      "questionEn": "Tyndall effect is exhibited by:",
+      "options": [
+        "कोलॉइडी विलयन (सॉल)",
+        "वास्तविक विलयन",
+        "अवक्षेप",
+        "वाष्प"
+      ],
+      "optionsEn": [
+        "Colloidal solution (Sol)",
+        "True solution",
+        "Precipitate",
+        "Vapour"
+      ],
+      "correctIndex": 0,
+      "explanation": "कोलॉइडी कणों (1–1000 nm) द्वारा प्रकाश का प्रकीर्णन टिंडल प्रभाव कहलाता है।",
+      "explanationEn": "Scattering of light by colloidal particles (1–1000 nm) is the Tyndall effect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem5-m2",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "chemistry-5-t4",
+      "subTopicId": "chemistry-5-t4-s1",
+      "topicCode": "5.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "question": "दूध (Milk) निम्नलिखित में किस प्रकार का कोलॉइडी तंत्र है?",
+      "questionEn": "Milk is an example of which type of colloidal system?",
+      "options": [
+        "पायस (Emulsion — जल में वसा परिक्षेपित)",
+        "जेल",
+        "सॉल",
+        "फोम"
+      ],
+      "optionsEn": [
+        "Emulsion (fat dispersed in water)",
+        "Gel",
+        "Sol",
+        "Foam"
+      ],
+      "correctIndex": 0,
+      "explanation": "दूध तेल-जल में (O/W) प्रकार का प्राकृतिक पायस है।",
+      "explanationEn": "Milk is a natural Oil-in-Water (O/W) emulsion.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem5-m3",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "chemistry-5-t1",
+      "subTopicId": "chemistry-5-t1-s1",
+      "topicCode": "5.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2014, 2018, 2022, 2026",
+      "question": "भौतिक अधिशोषण में लगभग कितनी ऊष्मा उत्सर्जित होती है?",
+      "questionEn": "Approximate enthalpy of physisorption is:",
+      "options": [
+        "20–40 kJ/mol",
+        "80–240 kJ/mol",
+        "400–600 kJ/mol",
+        "शून्य"
+      ],
+      "optionsEn": [
+        "20–40 kJ/mol",
+        "80–240 kJ/mol",
+        "400–600 kJ/mol",
+        "Zero"
+      ],
+      "correctIndex": 0,
+      "explanation": "दुर्बल वान डर वाल्स बल के कारण भौतिक अधिशोषण की एन्थैल्पी 20–40 kJ/mol होती है।",
+      "explanationEn": "Due to weak van der Waals forces, physisorption enthalpy is 20–40 kJ/mol.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem5-m4",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "chemistry-5-t1",
+      "subTopicId": "chemistry-5-t1-s1",
+      "topicCode": "5.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2019, 2023",
+      "question": "रासायनिक अधिशोषण अभिक्रिया होती है:",
+      "questionEn": "Chemisorption is:",
+      "options": [
+        "अनुत्क्रमणीय (Irreversible)",
+        "उत्क्रमणीय",
+        "बहु-परतीय",
+        "निम्न ताप पर अधिकतम"
+      ],
+      "optionsEn": [
+        "Irreversible",
+        "Reversible",
+        "Multilayer",
+        "Maximum at low temperature"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रबल रासायनिक बंध बनने के कारण रासायनिक अधिशोषण अनुत्क्रमणीय व एक-परतीय होता है।",
+      "explanationEn": "Strong chemical bonds make chemisorption irreversible and monolayer.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem5-m5",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "chemistry-5-t2",
+      "subTopicId": "chemistry-5-t2-s1",
+      "topicCode": "5.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2016, 2020, 2024",
+      "question": "एंजाइम (Enzymes) रासायनिक रूप से क्या होते हैं?",
+      "questionEn": "Chemically, enzymes are:",
+      "options": [
+        "प्रोटीन (गोलाकार प्रोटीन)",
+        "कार्बोहाइड्रेट",
+        "वसा",
+        "न्यूक्लिक अम्ल"
+      ],
+      "optionsEn": [
+        "Proteins (globular proteins)",
+        "Carbohydrates",
+        "Fats",
+        "Nucleic acids"
+      ],
+      "correctIndex": 0,
+      "explanation": "एंजाइम उच्च अणुभार वाले नाइट्रोजनयुक्त गोलाकार प्रोटीन हैं जो जैव-उत्प्रेरक का कार्य करते हैं।",
+      "explanationEn": "Enzymes are globular proteins acting as biological catalysts.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem5-u1",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "chemistry-5-t4",
+      "subTopicId": "chemistry-5-t4-s1",
+      "topicCode": "5.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2021",
+      "question": "कोलॉइडी कणों का आकार (व्यास) किस परास में होता है?",
+      "questionEn": "The diameter of colloidal particles lies in the range:",
+      "options": [
+        "1 nm से 1000 nm (10⁻⁹ से 10⁻⁶ m)",
+        "1 nm से कम",
+        "1000 nm से अधिक",
+        "1 cm से अधिक"
+      ],
+      "optionsEn": [
+        "1 nm to 1000 nm",
+        "Less than 1 nm",
+        "Greater than 1000 nm",
+        "Greater than 1 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "कोलॉइडी कणों का आकार 1 nm से 1000 nm के मध्य होता है।",
+      "explanationEn": "Colloidal particles range from 1 nm to 1000 nm.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem5-u2",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "chemistry-5-t2",
+      "subTopicId": "chemistry-5-t2-s2",
+      "topicCode": "5.2.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2023",
+      "question": "निम्न में से कौन-सा आयन ऋणात्मक सॉल (As₂S₃) के स्कंदन में सबसे अधिक प्रभावी है?",
+      "questionEn": "Which ion is most effective in coagulating a negatively charged As₂S₃ sol?",
+      "options": [
+        "Al³⁺",
+        "Ba²⁺",
+        "Na⁺",
+        "Cl⁻"
+      ],
+      "optionsEn": [
+        "Al³⁺",
+        "Ba²⁺",
+        "Na⁺",
+        "Cl⁻"
+      ],
+      "correctIndex": 0,
+      "explanation": "हार्डी-शुल्जे नियम के अनुसार सर्वाधिक धनावेश (+3) वाला Al³⁺ सबसे प्रबल स्कंदक है।",
+      "explanationEn": "By Hardy-Schulze rule, Al³⁺ with highest positive valence (+3) has maximum coagulating power.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem5-u3",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "chemistry-5-t1",
+      "subTopicId": "chemistry-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2025",
+      "question": "अल्कोहल को सीधे गैसोलीन (पेट्रोल) में बदलने वाला जिओलाइट उत्प्रेरक है:",
+      "questionEn": "The zeolite catalyst that converts alcohols directly into gasoline is:",
+      "options": [
+        "ZSM-5",
+        "Fe₂O₃",
+        "V₂O₅",
+        "Ni"
+      ],
+      "optionsEn": [
+        "ZSM-5",
+        "Fe₂O₃",
+        "V₂O₅",
+        "Ni"
+      ],
+      "correctIndex": 0,
+      "explanation": "ZSM-5 आकार-वरणात्मक जिओलाइट उत्प्रेरक अल्कोहल का निर्जलीकरण कर पेट्रोल बनाता है।",
+      "explanationEn": "Shape-selective zeolite ZSM-5 dehydrates alcohols directly into gasoline.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem5-m9",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "chemistry-5-t2",
+      "subTopicId": "chemistry-5-t2-s1",
+      "topicCode": "5.2.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2020, 2024",
+      "question": "निम्नलिखित में से कौन द्रवस्नेही (Lyophilic) कोलॉइड का उदाहरण है?",
+      "questionEn": "Which of the following is an example of a lyophilic colloid?",
+      "options": [
+        "दूध",
+        "गोंद (Gum)",
+        "कोहरा",
+        "रक्त"
+      ],
+      "optionsEn": [
+        "Milk",
+        "Gum",
+        "Fog",
+        "Blood"
+      ],
+      "correctIndex": 1,
+      "explanation": "गोंद, स्टार्च व जिलेटिन द्रवस्नेही (Lyophilic) कोलॉइड हैं।",
+      "explanationEn": "Gum, starch, and gelatin are lyophilic colloids.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem5-m10",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "chemistry-5-t1",
+      "subTopicId": "chemistry-5-t1-s1",
+      "topicCode": "5.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2016, 2021",
+      "question": "रासायनिक अधिशोषण अभिक्रिया होती है:",
+      "questionEn": "Chemisorption is:",
+      "options": [
+        "उत्क्रमणीय",
+        "अनुत्क्रमणीय",
+        "बहु-परतीय",
+        "कम अधिशोषण ऊष्मा वाली"
+      ],
+      "optionsEn": [
+        "Reversible",
+        "Irreversible",
+        "Multilayered",
+        "Low enthalpy"
+      ],
+      "correctIndex": 1,
+      "explanation": "रासायनिक अधिशोषण प्रबल रासायनिक बंध बनने के कारण अनुत्क्रमणीय व एक-परतीय होता है।",
+      "explanationEn": "Chemisorption forms chemical bonds, hence irreversible and unimolecular.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem5-m11",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "chemistry-5-t2",
+      "subTopicId": "chemistry-5-t2-s2",
+      "topicCode": "5.2.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2018, 2023",
+      "question": "टिंडल प्रभाव (Tyndall Effect) प्रदर्शित नहीं होता है:",
+      "questionEn": "Tyndall effect is NOT exhibited by:",
+      "options": [
+        "कोलॉइडी विलयन में",
+        "निलंबन में",
+        "वास्तविक विलयन (नमक/चीनी जल) में",
+        "पायस में"
+      ],
+      "optionsEn": [
+        "Colloidal solution",
+        "Suspension",
+        "True solution (salt/sugar water)",
+        "Emulsion"
+      ],
+      "correctIndex": 2,
+      "explanation": "वास्तविक विलयन के कण < 1 nm होने से प्रकाश का प्रकीर्णन नहीं करते।",
+      "explanationEn": "True solution particles (<1 nm) are too small to scatter light.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem5-m12",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "topicId": "chemistry-5-t4",
+      "subTopicId": "chemistry-5-t4-s1",
+      "topicCode": "5.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2019, 2025",
+      "question": "दूध (Milk) किस प्रकार का कोलॉइडी तंत्र है?",
+      "questionEn": "Milk is an example of which colloidal system?",
+      "options": [
+        "जेल",
+        "एयरोसॉल",
+        "पायस (जल में वसा का परिक्षेपण)",
+        "फोम"
+      ],
+      "optionsEn": [
+        "Gel",
+        "Aerosol",
+        "Emulsion (fat dispersed in water)",
+        "Foam"
+      ],
+      "correctIndex": 2,
+      "explanation": "दूध तेल-जल (O/W) प्रकार का पायस है।",
+      "explanationEn": "Milk is an oil-in-water (O/W) emulsion.",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "chem5-s1",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "variants": [],
+      "question": "भौतिक अधिशोषण एवं रासायनिक अधिशोषण में दो अंतर लिखें।",
+      "questionEn": "Write two differences between physisorption and chemisorption.",
+      "answerPoints": [
+        "1. भौतिक अधिशोषण दुर्बल वान डर वाल्स बल से होता है व उत्क्रमणीय है; रासायनिक अधिशोषण प्रबल बंध से होता है व अनुत्क्रमणीय है।",
+        "2. भौतिक में ऊष्मा कम (20–40 kJ/mol) व बहु-परतीय; रासायनिक में ऊष्मा अधिक (80–240 kJ/mol) व एक-परतीय।"
+      ],
+      "answerPointsEn": [
+        "1. Physisorption involves weak van der Waals forces and is reversible; chemisorption involves strong bonds and is irreversible.",
+        "2. Physisorption has low ΔH (20–40 kJ/mol) and is multilayer; chemisorption has high ΔH (80–240 kJ/mol) and is monolayer."
+      ],
+      "topicId": "chemistry-5-t1",
+      "topicCode": "5.1",
+      "subTopicId": "chemistry-5-t1-s1"
+    },
+    {
+      "id": "chem5-s2",
+      "year": "BSEB 2014, 2018, 2022, 2025",
+      "variants": [],
+      "question": "द्रवरागी (Lyophilic) तथा द्रवविरागी (Lyophobic) कोलॉइड में दो अंतर लिखें।",
+      "questionEn": "Write two differences between lyophilic and lyophobic colloids.",
+      "answerPoints": [
+        "1. द्रवरागी सीधे मिलाकर बन जाते हैं व उत्क्रमणीय होते हैं (स्टार्च, गोंद); द्रवविरागी विशेष विधियों से बनते हैं व अनुत्क्रमणीय होते हैं (गोल्ड सॉल, As₂S₃)।",
+        "2. द्रवरागी अधिक स्थायी होते हैं और आसानी से स्कंदित नहीं होते।"
+      ],
+      "answerPointsEn": [
+        "1. Lyophilic sols form easily on mixing and are reversible (starch, gum); lyophobic require special methods and are irreversible (gold sol, As₂S₃).",
+        "2. Lyophilic sols are highly stable and resist coagulation."
+      ],
+      "topicId": "chemistry-5-t3",
+      "topicCode": "5.3",
+      "subTopicId": "chemistry-5-t3-s1"
+    },
+    {
+      "id": "chem5-s3",
+      "year": "BSEB 2015, 2019, 2023",
+      "variants": [],
+      "question": "टिंडल प्रभाव एवं ब्राउनी गति को संक्षिप्त में समझाएँ।",
+      "questionEn": "Briefly explain Tyndall effect and Brownian movement.",
+      "answerPoints": [
+        "टिंडल प्रभाव: कोलॉइडी विलयन से प्रकाश पुंज गुजारने पर कणों द्वारा प्रकाश प्रकीर्णन से पथ का चमकना।",
+        "ब्राउनी गति: परिक्षेपण माध्यम के अणुओं की असमान टक्कर से कोलॉइडी कणों की निरंतर टेढ़ी-मेढ़ी गति।"
+      ],
+      "answerPointsEn": [
+        "Tyndall effect: Scattering of light beam by colloidal particles illuminating its path.",
+        "Brownian movement: Continuous zig-zag motion of colloidal particles caused by uneven bombardment by solvent molecules."
+      ]
+    },
+    {
+      "id": "chem5-su1",
+      "year": "BSEB 2022",
+      "variants": [],
+      "question": "हार्डी-शुल्जे नियम (Hardy-Schulze Rule) लिखें।",
+      "questionEn": "State the Hardy-Schulze rule.",
+      "answerPoints": [
+        "किसी विद्युत अपघट्य के स्कंदन करने वाले आयन की संयोजकता (आवेश) जितनी अधिक होती है, उसकी स्कंदन क्षमता उतनी ही अधिक होती है (जैसे Al³⁺ > Ba²⁺ > Na⁺)।"
+      ],
+      "answerPointsEn": [
+        "Higher the valence (charge) of the oppositely charged flocculating ion, greater is its coagulating power (e.g., Al³⁺ > Ba²⁺ > Na⁺)."
+      ]
+    },
+    {
+      "id": "chem5-s5",
+      "year": "BSEB 2017, 2022",
+      "marks": 2,
+      "question": "पेप्टीकरण (Peptisation) एवं अपोहन (Dialysis) को परिभाषित करें।",
+      "questionEn": "Define Peptisation and Dialysis.",
+      "answerPoints": [
+        "1. पेप्टीकरण: ताजे बने अवक्षेप को उपयुक्त विद्युत अपघट्य (पेप्टीकारक) के साथ हिलाकर कोलॉइडी सॉल में बदलने की प्रक्रिया।",
+        "2. अपोहन: चर्मपत्र झिल्ली द्वारा विसरण से कोलॉइडी सॉल की घुली हुई अशुद्धियाँ दूर करना (कृत्रिम गुर्दा मशीन का सिद्धांत)।"
+      ],
+      "answerPointsEn": [
+        "1. Peptisation: Converting a fresh precipitate into colloidal sol by shaking with small electrolyte.",
+        "2. Dialysis: Removing dissolved impurities from a sol by diffusion through a parchment membrane."
+      ],
+      "variants": []
+    },
+    {
+      "id": "chem5-s6",
+      "year": "BSEB 2019, 2025",
+      "marks": 2,
+      "question": "ब्राउनी गति (Brownian Movement) एवं टिंडल प्रभाव क्या हैं?",
+      "questionEn": "What are Brownian movement and Tyndall effect?",
+      "answerPoints": [
+        "1. ब्राउनी गति: कोलॉइडी कणों की निरंतर टेढ़ी-मेढ़ी (Zig-zag) गति जो उन्हें नीचे बैठने से रोककर स्थायित्व देती है।",
+        "2. टिंडल प्रभाव: कोलॉइडी कणों द्वारा प्रकाश पुंज के प्रकीर्णन से चमकीला शंकु दिखना।"
+      ],
+      "answerPointsEn": [
+        "1. Brownian movement: Continuous zig-zag motion of colloidal particles preventing sedimentation.",
+        "2. Tyndall effect: Scattering of light beam by colloidal particles illuminating its path."
+      ],
+      "variants": []
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "chem5-l1",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "variants": [],
+      "question": "कोलॉइडी विलयन क्या हैं? इनके निर्माण की विधियों (ब्रेडिंग आर्क, पेप्टीकरण) एवं शोधन (अपोहन) का वर्णन करें।",
+      "questionEn": "What are colloidal solutions? Describe their preparation (Bredig's arc, peptization) and purification (dialysis).",
+      "answerPoints": [
+        "कोलॉइड (1–1000 nm): ब्रेडिंग आर्क विधि से धातुओं (Au, Ag, Pt) के सॉल बनते हैं; पेप्टीकरण में ताजे अवक्षेप में उपयुक्त विद्युत अपघट्य मिलाकर कोलॉइड बनाया जाता है। अपोहन (Dialysis) में चर्मपत्र झिल्ली से अशुद्ध आयनों को अलग किया जाता है।"
+      ],
+      "answerPointsEn": [
+        "Colloids (1–1000 nm): Bredig's arc prepares metal sols (Au, Ag, Pt); peptization converts fresh precipitate to sol via electrolyte. Dialysis purifies sols by diffusing out ionic impurities through a semipermeable membrane."
+      ],
+      "topicId": "chemistry-5-t4",
+      "topicCode": "5.4",
+      "subTopicId": "chemistry-5-t4-s1"
+    },
+    {
+      "id": "chem5-l2",
+      "year": "BSEB 2015, 2019, 2024",
+      "variants": [],
+      "question": "अधिशोषण एवं अवशोषण में अंतर स्पष्ट करें तथा फ्रेंडलिच अधिशोषण समतापी की व्याख्या करें।",
+      "questionEn": "Distinguish between adsorption and absorption, and explain the Freundlich adsorption isotherm.",
+      "answerPoints": [
+        "अधिशोषण केवल पृष्ठ पर होने वाली घटना है जबकि अवशोषण संपूर्ण स्थूल में होता है। फ्रेंडलिच समतापी: x/m = k·P^(1/n) ⇒ log(x/m) = log k + (1/n) log P।"
+      ],
+      "answerPointsEn": [
+        "Adsorption is a surface phenomenon while absorption occurs throughout the bulk. Freundlich isotherm: x/m = k·P^(1/n) ⇒ log(x/m) = log k + (1/n) log P."
+      ],
+      "topicId": "chemistry-5-t1",
+      "topicCode": "5.1",
+      "subTopicId": "chemistry-5-t1-s1"
+    },
+    {
+      "id": "chem5-l3",
+      "year": "BSEB 2015, 2020, 2025",
+      "marks": 5,
+      "question": "भौतिक अधिशोषण तथा रासायनिक अधिशोषण में पाँच अंतर लिखें। फ्रॉयंडलिच अधिशोषण समतापी समीकरण की व्याख्या करें।",
+      "questionEn": "Give five differences between physisorption and chemisorption, and explain the Freundlich adsorption isotherm.",
+      "answerPoints": [
+        "1. अंतर: बल (वान्डरवाल्स बनाम रासायनिक बंध), प्रकृति (उत्क्रमणीय बनाम अनुत्क्रमणीय), ऊष्मा (20-40 बनाम 80-240 kJ/mol), परत (बहु-परतीय बनाम एक-परतीय), विशिष्टता (अविशिष्ट बनाम अति विशिष्ट)।",
+        "2. फ्रॉयंडलिच समतापी: x/m = k · P^(1/n) (n > 1); लॉग रूप: log(x/m) = log k + (1/n) log P (सरल रेखा, ढलान 1/n, अंतःखंड log k)।"
+      ],
+      "answerPointsEn": [
+        "1. Five differences: forces, reversibility, enthalpy (20-40 vs 80-240 kJ/mol), layer count, specificity.",
+        "2. Freundlich isotherm: x/m = kP^(1/n); linear form log(x/m) = log k + (1/n) log P."
+      ],
+      "variants": [],
+      "topicId": "chemistry-5-t1",
+      "topicCode": "5.1",
+      "subTopicId": "chemistry-5-t1-s1"
+    }
+  ],
+  "extras": null,
+  "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"5.1\" data-section=\"theory\"><h2>5.1 अधिशोषण (भौतिक एवं रासायनिक अधिशोषण) (Adsorption (Physisorption &amp; Chemisorption))</h2>\n<p class=\"ncert-overview-lead\"><strong>अध्याय परिचय:</strong> अधिशोषण (भौतिक व रासायनिक), फ्रेंडलिच समतापी, उत्प्रेरण (एंजाइम व जिओलाइट), कोलॉइडी अवस्था (द्रवरागी व द्रवविरागी), टिंडल प्रभाव, ब्राउनी गति, हार्डी-शुल्जे नियम, स्वर्ण संख्या तथा पायस (दूध)।</p>\n<div class=\"math-eq-callout\">Surface phenomenon (ΔH < 0, ΔS < 0); Freundlich isotherm: x/m = k P^(1/n)</div>\n<ul><li><b>अधिशोषण:</b> पृष्ठीय घटना (ΔH &lt; 0, ΔS &lt; 0, ΔG &lt; 0)। <b>भौतिक अधिशोषण:</b> दुर्बल वान डर वाल्स बल, उत्क्रमणीय, बहु-परतीय, निम्न ताप पर अधिक। <b>रासायनिक अधिशोषण:</b> प्रबल रासायनिक बंध, अनुत्क्रमणीय, एक-परतीय।</li><li><b>फ्रेंडलिच समतापी:</b> <b>x/m = k · P^(1/n)</b> (जहाँ 1/n का मान 0 से 1 के बीच)।</li><li><b>उत्प्रेरक:</b> एंजाइम जैव-उत्प्रेरक (प्रोटीन) हैं। <b>ZSM-5</b> जिओलाइट अल्कोहल को सीधे गैसोलीन (पेट्रोल) में बदलता है।</li></ul>\n<div class=\"notes-section\" data-section=\"theory\">\n<ul><li><b>हार्डी-शुल्जे नियम:</b> स्कंदन करने वाले आयन की संयोजकता जितनी अधिक होगी, उसकी स्कंदन क्षमता उतनी अधिक होगी! ऋणात्मक सॉल (As₂S₃) हेतु: <b>Al³⁺ &gt; Ba²⁺ &gt; Na⁺</b>; धनात्मक सॉल (Fe(OH)₃) हेतु: <b>[Fe(CN)₆]⁴⁻ &gt; PO₄³⁻ &gt; SO₄²⁻ &gt; Cl⁻</b>।</li><li><b>स्वर्ण संख्या (Gold Number):</b> जितनी कम स्वर्ण संख्या, उतनी अधिक रक्षण क्षमता (जिलेटिन सबसे उत्तम रक्षी कोलॉइड है)।</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 टीचर ट्रिक (Ch-05):</b> <b>कोलॉइड आकार = 1–1000 nm</b>, <b>दूध = पायस (O/W)</b>, <b>टिंडल प्रभाव = प्रकाश प्रकीर्णन</b>, और <b>हार्डी-शुल्जे नियम = अधिक संयोजकता ⇒ अधिक स्कंदन (Al³⁺ &gt; Mg²⁺ &gt; Na⁺)</b>!</div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT मानक मान, सूत्र एवं प्रमुख अभिक्रिया सिद्धांत</span><p>अधिशोषण सदैव ऊष्माक्षेपी (ΔH < 0) तथा ΔS < 0 होता है; स्वतः प्रक्रम हेतु ΔG = ΔH - TΔS < 0 | कोलॉइडी कण आकार = 1 nm से 1000 nm | क्रांतिक मिसेल सांद्रता (CMC) एवं क्राफ्ट ताप (Tk) के ऊपर ही मिसेल बनते हैं।</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n</div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 NCERT अपवाद एवं BSEB बोर्ड परीक्षा टिप</span><p>भौतिक बनाम रासायनिक अधिशोषण: भौतिक अधिशोषण दुर्बल वान्डरवाल्स बल, बहुआण्विक परत, उत्क्रमणीय व ताप बढ़ाने पर घटता है; रासायनिक अधिशोषण प्रबल रासायनिक बंध, एकआण्विक परत, अनुत्क्रमणीय व पहले ताप के साथ बढ़ता है।</p></div><div class=\"notes-section\" data-section=\"theory\"><h4>शिक्षक शैली गहन NCERT विश्लेषण: अधिशोषण, उत्प्रेरण, कोलॉइड एवं पायस</h4><p><b>भौतिक बनाम रासायनिक अधिशोषण:</b> अधिशोषण सदैव <b>ऊष्माक्षेपी (Δ H&lt; 0)</b>तथा एन्ट्रॉपी घटाने वाला (Δ S&lt; 0) प्रक्रम है। भौतिक अधिशोषण (दुर्बल वान्डरवाल्स बल, बहु-आण्विक परत, उत्क्रमणीय) ताप बढ़ाने पर घटता है, जबकि रासायनिक अधिशोषण (रासायनिक बंध, एक-आण्विक परत, अनुत्क्रमणीय) पहले बढ़ता है और फिर घटता है। <b>कोलॉइडी कणों का आकार 1 nm - 1000 nm</b> होता है जो टिंडल प्रभाव (प्रकाश प्रकीर्णन) व ब्राउनी गति (स्थायित्व का कारण) दर्शाते हैं।</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">🧪 महत्वपूर्ण NCERT कोलॉइड, एंजाइम एवं पायस तथ्य</span><ul><li><b>प्रमुख एंजाइम उत्प्रेरक:</b> इन्वर्टेज (सुक्रोज → ग्लूकोज+फ्रक्टोज), जाइमेज (ग्लूकोज → एथेनॉल), यूरिएज (यूरिया → NH₃+CO₂), माल्टेज (माल्टोज → ग्लूकोज)।</li><li><b>आकार-वरणात्मक उत्प्रेरक:</b> <b>जिओलाइट (ZSM-5)</b> ऐल्कोहॉल को सीधे गैसोलीन (पेट्रोल) में बदलता है।</li><li><b>पायस (Emulsion) के दो प्रकार:</b> (1) तेल का जल में (O/W — दूध, वैनिशिंग क्रीम), (2) जल का तेल में (W/O — मक्खन, कोल्ड क्रीम)।</li><li><b>हार्डी-शुल्जे नियम:</b> स्कंदक आयन की संयोजकता जितनी अधिक, स्कंदन शक्ति उतनी अधिक।</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<ul><li>कोलाइडी कणों का आकार 1 nm से 1000 nm के बीच होता है।</li><li>हार्डी-शुल्जे नियम: विपरीत आवेशित आयन की संयोजकता जितनी अधिक, स्कंदन शक्ति उतनी अधिक (Al³⁺ > Ba²⁺ > Na⁺)।</li></ul>\n<ul><li><strong>अधिशोषण (Adsorption):</strong> किसी पदार्थ के अणुओं का ठोस या द्रव की केवल सतह पर एकत्र होना (पृष्ठीय घटना)।</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">फ्रॉयंडलिच अधिशोषण समतापी वक्र (x/m = k·P^(1/n)) एवं लॉग ग्राफ</text><line x1=\"65\" y1=\"168\" x2=\"290\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><text x=\"294\" y=\"172\" font-size=\"10.5\">P</text><line x1=\"80\" y1=\"176\" x2=\"80\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><text x=\"86\" y=\"56\" font-size=\"10.5\">x/m</text><path d=\"M80,168 Q125,85 275,78\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><text x=\"185\" y=\"192\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\">0 &lt; 1/n &lt; 1 (Saturation at High P)</text><line x1=\"355\" y1=\"168\" x2=\"580\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"370\" y1=\"176\" x2=\"370\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"370\" y1=\"138\" x2=\"560\" y2=\"68\" stroke=\"#059669\" stroke-width=\"2.4\"/><text x=\"485\" y=\"112\" font-size=\"10.5\" font-weight=\"700\" fill=\"#065f46\">Slope = 1/n | Intercept = log k</text><text x=\"475\" y=\"192\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\">log(x/m) = log k + (1/n) log P</text></svg><div class=\"diagram-caption\">चित्र 5.1: फ्रॉयंडलिच अधिशोषण समतापी वक्र (x/m = k·P^(1/n)) एवं लॉग ग्राफ</div>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">भौतिक अधिशोषण बनाम रासायनिक अधिशोषण (BSEB VVI)</div><table class=\"bio-table\"><thead><tr><th>गुण</th><th>भौतिक अधिशोषण</th><th>रासायनिक अधिशोषण</th></tr></thead><tbody><tr><td>बल की प्रकृति</td><td>दुर्बल वान डर वाल्स बल</td><td>प्रबल रासायनिक बंध</td></tr><tr><td>उत्क्रमणीयता</td><td>उत्क्रमणीय (Reversible)</td><td>अनुत्क्रमणीय (Irreversible)</td></tr><tr><td>अधिशोषण ऊष्मा</td><td>कम (20–40 kJ/mol)</td><td>अधिक (80–240 kJ/mol)</td></tr><tr><td>परत संख्या</td><td>बहु-आण्विक परत</td><td>एक-आण्विक परत</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.2\" data-section=\"theory\"><h2>5.2 उत्प्रेरण (समांगी, विषमांगी, ज़ियोलाइट व एंज़ाइम) (Catalysis (Homogeneous, Heterogeneous &amp; Enzyme))</h2>\n<p class=\"ncert-concept-lead\">Catalyst lowers E_a without altering ΔG; ZSM-5 converts alcohols to gasoline; Lock-and-key enzymes.</p>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> उत्प्रेरण (समांगी, विषमांगी, ज़ियोलाइट व एंज़ाइम) अध्याय 5 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Catalyst lowers E_a without altering ΔG; ZSM-5 converts alcohols to gasoline; Lock-and-key enzymes.</li>\n            <li><strong>बोर्ड परीक्षा फोकस:</strong> इस NCERT उप-टॉपिक की परिभाषा, SI मात्रक, शर्तें एवं व्यंजक 1-अंक, 2-अंक तथा 5-अंक के प्रश्नों के लिए अत्यंत उपयोगी हैं।</li>\n          </ul>\n<ul><li><strong>पेप्टीकरण (Peptization):</strong> ताजे अवक्षेप को उपयुक्त विद्युत-अपघट्य मिलाकर कोलाइडी सॉल में बदलना।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 5.2)</div>\n    <div class=\"ncert-intext-q\">दूध (Milk) निम्नलिखित में किस प्रकार का कोलॉइडी तंत्र है?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">पायस (Emulsion — जल में वसा परिक्षेपित) — दूध तेल-जल में (O/W) प्रकार का प्राकृतिक पायस है।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.3\" data-section=\"theory\"><h2>5.3 कोलॉइड एवं कोलॉइडों का वर्गीकरण (Colloids &amp; Classification of Colloids)</h2>\n<p class=\"ncert-concept-lead\">Particle size 1–1000 nm; Lyophilic vs Lyophobic; Multimolecular, Macromolecular, Associated (Micelles, CMC).</p>\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB टॉपर NCERT अपवाद एवं स्कोरिंग मंत्र</span><p>स्वर्ण संख्या (Gold Number) <strong>जितनी कम होगी, रक्षी कोलॉइड की रक्षण शक्ति उतनी ही अधिक</strong> होगी! जिलेटिन की स्वर्ण संख्या न्यूनतम (0.005) है, अतः यह सर्वश्रेष्ठ रक्षी कोलॉइड है। तथा नदी-समुद्र संगम पर <strong>डेल्टा का निर्माण</strong> स्कंदन (Coagulation) के कारण होता है।</p></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>गुणधर्म</th><th>द्रवस्नेही (Lyophilic)</th><th>द्रवविरोधी (Lyophobic)</th></tr></thead><tbody><tr><td>निर्माण</td><td>सीधे परिक्षेपण माध्यम में मिलाकर</td><td>विशेष विधियों (ब्रेडिग आर्क, पेप्टीकरण) से</td></tr><tr><td>स्थायित्व व उत्क्रमणीयता</td><td>अत्यधिक स्थायी एवं उत्क्रमणीय</td><td>कम स्थायी एवं अनुत्क्रमणीय</td></tr><tr><td>स्कंदन</td><td>विद्युत अपघट्य से आसानी से स्कंदित नहीं</td><td>अल्प विद्युत अपघट्य से तुरंत स्कंदित</td></tr><tr><td>उदाहरण</td><td>स्टार्च, गोंद, जिलेटिन, प्रोटीन</td><td>गोल्ड सॉल, As₂S₃, Fe(OH)₃ सॉल</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.4\" data-section=\"theory\"><h2>5.4 कोलॉइड विलयनों का निर्माण एवं शोधन (Preparation &amp; Purification of Colloidal Solutions)</h2>\n<p class=\"ncert-concept-lead\">Bredig arc, Peptisation; Purification: Dialysis, Electrodialysis, Ultrafiltration.</p>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> कोलॉइड विलयनों का निर्माण एवं शोधन अध्याय 5 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Bredig arc, Peptisation; Purification: Dialysis, Electrodialysis, Ultrafiltration.</li>\n            \n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 5.4)</div>\n    <div class=\"ncert-intext-q\">पेप्टीकरण (Peptisation) एवं अपोहन (Dialysis) को परिभाषित करें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">1. पेप्टीकरण: ताजे बने अवक्षेप को उपयुक्त विद्युत अपघट्य (पेप्टीकारक) के साथ हिलाकर कोलॉइडी सॉल में बदलने की प्रक्रिया। 2. अपोहन: चर्मपत्र झिल्ली द्वारा विसरण से कोलॉइडी सॉल की घुली हुई अशुद्धियाँ दूर करना (कृत्रिम गुर्दा मशीन का सिद्धांत)।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.5\" data-section=\"theory\"><h2>5.5 कोलॉइडों के गुण (टिंडल प्रभाव, ब्राउनी गति, स्कंदन) (Properties of Colloidal Solutions)</h2>\n<div class=\"math-eq-callout\">Tyndall effect, Brownian motion, Electrophoresis, Hardy-Schulze rule (Coagulating power ∝ valency⁴).</div>\n<ul><li><b>कणों का आकार:</b> वास्तविक विलयन (&lt;1 nm) | <b>कोलॉइड (1 nm – 1000 nm)</b> | निलंबन (&gt;1000 nm)।</li><li><b>टिंडल प्रभाव:</b> कोलॉइडी कणों द्वारा प्रकाश का प्रकीर्णन (अंधेरे कमरे में प्रकाश पुंज चमकना)। <b>ब्राउनी गति:</b> कोलॉइडी कणों की निरंतर टेढ़ी-मेढ़ी (Zig-zag) गति।</li><li><b>पायस (Emulsion):</b> द्रव में द्रव का कोलॉइड। उदाहरण: <b>दूध (तेल-जल में, O/W)</b> तथा मक्खन (जल-तेल में, W/O)।</li></ul></div>\n<div class=\"notes-section\" data-section=\"theory\">\n<ul><li>टिंडल प्रभाव: कोलाइडी कणों द्वारा प्रकाश का प्रकीर्णन; ब्राउनी गति: कणों की टेढ़ी-मेढ़ी गति।</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">टिंडल प्रभाव (Tyndall Effect), मिसेल निर्माण व हार्डी-शुल्जे नियम</text><polygon points=\"60,110 230,75 230,145\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><rect x=\"130\" y=\"65\" width=\"90\" height=\"90\" fill=\"#dbeafe\" fill-opacity=\"0.45\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/><circle cx=\"155\" cy=\"105\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"185\" cy=\"118\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"170\" cy=\"95\" r=\"3\" fill=\"#dc2626\"/><text x=\"175\" y=\"180\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">Colloid (1 nm – 1000 nm)</text><rect x=\"280\" y=\"52\" width=\"330\" height=\"132\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"445\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">कोलॉइड के प्रमुख बोर्ड नियम</text><text x=\"294\" y=\"102\" font-size=\"10.5\">• Hardy-Schulze: Al³⁺ &gt; Ba²⁺ &gt; Na⁺ (for -ve sol)</text><text x=\"294\" y=\"126\" font-size=\"10.5\">• [Fe(CN)₆]⁴⁻ &gt; PO₄³⁻ &gt; SO₄²⁻ &gt; Cl⁻ (for +ve sol)</text><text x=\"294\" y=\"150\" font-size=\"10.5\">• Emulsion: Milk (O/W) vs Butter (W/O)</text><text x=\"294\" y=\"172\" font-size=\"10.5\" fill=\"#991b1b\">• Gold Number ↓ ⇒ Protective Power ↑ (Gelatin best)</text></svg><div class=\"diagram-caption\">चित्र 5.2: टिंडल प्रभाव (Tyndall Effect), मिसेल निर्माण व हार्डी-शुल्जे नियम</div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>गुण</th><th>द्रवस्नेही सॉल (स्टार्च, गोंद)</th><th>द्रवविरोधी सॉल (Au, Fe(OH)₃, As₂S₃)</th></tr></thead><tbody><tr><td>निर्माण</td><td>सीधे मिलाने से स्वतः बनता है</td><td>विशेष विधियों (पेप्टीकरण, ब्रेडिंग आर्क) से</td></tr><tr><td>स्थायित्व</td><td>अत्यधिक स्थायी व उत्क्रमणीय</td><td>कम स्थायी व अनुत्क्रमणीय</td></tr><tr><td>स्कंदन</td><td>विद्युत अपघट्य की थोड़ी मात्रा से नहीं फटता</td><td>अल्प विद्युत अपघट्य से तुरंत स्कंदित</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.6\" data-section=\"theory\"><h2>5.6 पायस (Emulsions) एवं दैनिक उपयोग (Emulsions &amp; Colloids Around Us)</h2>\n<p class=\"ncert-concept-lead\">O/W (milk) & W/O (butter); Sky colour, delta formation, Cottrell smoke precipitator.</p>\n<ul><li>दूध (जल में तेल) तथा मक्खन (तेल में जल) पायस (Emulsion) के प्रसिद्ध उदाहरण हैं।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 5.6)</div>\n    <div class=\"ncert-intext-q\">कोलॉइडी कणों का आकार (व्यास) किस परास में होता है?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">1 nm से 1000 nm (10⁻⁹ से 10⁻⁶ m) — कोलॉइडी कणों का आकार 1 nm से 1000 nm के मध्य होता है।</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>परीक्षा-उपयोगी मुख्य तथ्य (Board VVI One-Liners)</h3></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"5.EX\" data-section=\"theory\">\n    <h2>📘 NCERT हल किए गए उदाहरण (Solved Examples — अध्याय 5)</h2>\n    <p class=\"ncert-sec-intro\">बोर्ड परीक्षा में पूरे अंक पाने हेतु चरण-दर-चरण हल, सूत्र एवं व्यंजक:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 5.1</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">कोलॉइडी विलयन क्या हैं? इनके निर्माण की विधियों (ब्रेडिंग आर्क, पेप्टीकरण) एवं शोधन (अपोहन) का वर्णन करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>कोलॉइड (1–1000 nm): ब्रेडिंग आर्क विधि से धातुओं (Au, Ag, Pt) के सॉल बनते हैं; पेप्टीकरण में ताजे अवक्षेप में उपयुक्त विद्युत अपघट्य मिलाकर कोलॉइड बनाया जाता है। अपोहन (Dialysis) में चर्मपत्र झिल्ली से अशुद्ध आयनों को अलग किया जाता है।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 5.2</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">अधिशोषण एवं अवशोषण में अंतर स्पष्ट करें तथा फ्रेंडलिच अधिशोषण समतापी की व्याख्या करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>अधिशोषण केवल पृष्ठ पर होने वाली घटना है जबकि अवशोषण संपूर्ण स्थूल में होता है। फ्रेंडलिच समतापी: x/m = k·P^(1/n) ⇒ log(x/m) = log k + (1/n) log P।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 5.3</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">भौतिक अधिशोषण एवं रासायनिक अधिशोषण में दो अंतर लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>1. भौतिक अधिशोषण दुर्बल वान डर वाल्स बल से होता है व उत्क्रमणीय है; रासायनिक अधिशोषण प्रबल बंध से होता है व अनुत्क्रमणीय है।</li><li>2. भौतिक में ऊष्मा कम (20–40 kJ/mol) व बहु-परतीय; रासायनिक में ऊष्मा अधिक (80–240 kJ/mol) व एक-परतीय।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 5.4</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">द्रवरागी (Lyophilic) तथा द्रवविरागी (Lyophobic) कोलॉइड में दो अंतर लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>1. द्रवरागी सीधे मिलाकर बन जाते हैं व उत्क्रमणीय होते हैं (स्टार्च, गोंद); द्रवविरागी विशेष विधियों से बनते हैं व अनुत्क्रमणीय होते हैं (गोल्ड सॉल, As₂S₃)।</li><li>2. द्रवरागी अधिक स्थायी होते हैं और आसानी से स्कंदित नहीं होते।</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"5.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT अंतिम अभ्यास प्रश्नोत्तर (Final Chapter-End Exercise — अध्याय 5)</h2>\n    <p class=\"ncert-sec-intro\">संपूर्ण बोर्ड-स्तरीय उत्तर देखने के लिए किसी भी NCERT अभ्यास प्रश्न पर टैप करें:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.1</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">भौतिक अधिशोषण एवं रासायनिक अधिशोषण में दो अंतर लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. भौतिक अधिशोषण दुर्बल वान डर वाल्स बल से होता है व उत्क्रमणीय है; रासायनिक अधिशोषण प्रबल बंध से होता है व अनुत्क्रमणीय है।</li><li>2. भौतिक में ऊष्मा कम (20–40 kJ/mol) व बहु-परतीय; रासायनिक में ऊष्मा अधिक (80–240 kJ/mol) व एक-परतीय।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.2</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">द्रवरागी (Lyophilic) तथा द्रवविरागी (Lyophobic) कोलॉइड में दो अंतर लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. द्रवरागी सीधे मिलाकर बन जाते हैं व उत्क्रमणीय होते हैं (स्टार्च, गोंद); द्रवविरागी विशेष विधियों से बनते हैं व अनुत्क्रमणीय होते हैं (गोल्ड सॉल, As₂S₃)।</li><li>2. द्रवरागी अधिक स्थायी होते हैं और आसानी से स्कंदित नहीं होते।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.3</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">टिंडल प्रभाव एवं ब्राउनी गति को संक्षिप्त में समझाएँ।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>टिंडल प्रभाव: कोलॉइडी विलयन से प्रकाश पुंज गुजारने पर कणों द्वारा प्रकाश प्रकीर्णन से पथ का चमकना।</li><li>ब्राउनी गति: परिक्षेपण माध्यम के अणुओं की असमान टक्कर से कोलॉइडी कणों की निरंतर टेढ़ी-मेढ़ी गति।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.4</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">हार्डी-शुल्जे नियम (Hardy-Schulze Rule) लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>किसी विद्युत अपघट्य के स्कंदन करने वाले आयन की संयोजकता (आवेश) जितनी अधिक होती है, उसकी स्कंदन क्षमता उतनी ही अधिक होती है (जैसे Al³⁺ > Ba²⁺ > Na⁺)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.5</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">पेप्टीकरण (Peptisation) एवं अपोहन (Dialysis) को परिभाषित करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. पेप्टीकरण: ताजे बने अवक्षेप को उपयुक्त विद्युत अपघट्य (पेप्टीकारक) के साथ हिलाकर कोलॉइडी सॉल में बदलने की प्रक्रिया।</li><li>2. अपोहन: चर्मपत्र झिल्ली द्वारा विसरण से कोलॉइडी सॉल की घुली हुई अशुद्धियाँ दूर करना (कृत्रिम गुर्दा मशीन का सिद्धांत)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.6</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">ब्राउनी गति (Brownian Movement) एवं टिंडल प्रभाव क्या हैं?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. ब्राउनी गति: कोलॉइडी कणों की निरंतर टेढ़ी-मेढ़ी (Zig-zag) गति जो उन्हें नीचे बैठने से रोककर स्थायित्व देती है।</li><li>2. टिंडल प्रभाव: कोलॉइडी कणों द्वारा प्रकाश पुंज के प्रकीर्णन से चमकीला शंकु दिखना।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.7</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">कोलॉइडी विलयन क्या हैं? इनके निर्माण की विधियों (ब्रेडिंग आर्क, पेप्टीकरण) एवं शोधन (अपोहन) का वर्णन करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>कोलॉइड (1–1000 nm): ब्रेडिंग आर्क विधि से धातुओं (Au, Ag, Pt) के सॉल बनते हैं; पेप्टीकरण में ताजे अवक्षेप में उपयुक्त विद्युत अपघट्य मिलाकर कोलॉइड बनाया जाता है। अपोहन (Dialysis) में चर्मपत्र झिल्ली से अशुद्ध आयनों को अलग किया जाता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.8</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">अधिशोषण एवं अवशोषण में अंतर स्पष्ट करें तथा फ्रेंडलिच अधिशोषण समतापी की व्याख्या करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>अधिशोषण केवल पृष्ठ पर होने वाली घटना है जबकि अवशोषण संपूर्ण स्थूल में होता है। फ्रेंडलिच समतापी: x/m = k·P^(1/n) ⇒ log(x/m) = log k + (1/n) log P।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.9</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">भौतिक अधिशोषण तथा रासायनिक अधिशोषण में पाँच अंतर लिखें। फ्रॉयंडलिच अधिशोषण समतापी समीकरण की व्याख्या करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. अंतर: बल (वान्डरवाल्स बनाम रासायनिक बंध), प्रकृति (उत्क्रमणीय बनाम अनुत्क्रमणीय), ऊष्मा (20-40 बनाम 80-240 kJ/mol), परत (बहु-परतीय बनाम एक-परतीय), विशिष्टता (अविशिष्ट बनाम अति विशिष्ट)।</li><li>2. फ्रॉयंडलिच समतापी: x/m = k · P^(1/n) (n > 1); लॉग रूप: log(x/m) = log k + (1/n) log P (सरल रेखा, ढलान 1/n, अंतःखंड log k)।</li></ul>\n        </details>\n      </div>\n  </section></div></div>",
+  "unitLabelEn": "Physical Chemistry — Chapter 5",
+  "overviewEn": "Adsorption (physisorption & chemisorption), Freundlich isotherm, catalysis (enzymes & zeolites), colloidal state (lyophilic & lyophobic), Tyndall effect, Brownian motion, Hardy-Schulze rule, gold number, and emulsions.",
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Adsorption & Colloidal State",
+      "points": [
+        "Physisorption: Weak van der Waals forces, reversible, multi-layered, low ΔH (20–40 kJ/mol). Chemisorption: Chemical bonds, irreversible, unimolecular, high ΔH (80–240 kJ/mol).",
+        "Colloid particle size: 1 nm to 1000 nm. Tyndall effect (scattering of light), Brownian motion (zig-zag motion stabilizing sols).",
+        "Hardy-Schulze Rule: Greater the valency of the flocculating ion, greater is its coagulating power (Al³⁺ > Ba²⁺ > Na⁺ for negative sol)."
+      ]
+    }
+  ],
+  "tableEn": {
+    "title": "Physisorption vs Chemisorption",
+    "headers": [
+      "Property",
+      "Physisorption",
+      "Chemisorption"
+    ],
+    "rows": [
+      [
+        "Forces",
+        "Weak van der Waals",
+        "Strong chemical bonds"
+      ],
+      [
+        "Layers & Specificity",
+        "Multi-layered, non-specific",
+        "Unimolecular, highly specific"
+      ]
+    ]
+  },
+  "importantFactsEn": [
+    "Tyndall effect is observed when colloidal particles scatter light.",
+    "Milk is an oil-in-water (O/W) emulsion; Butter is a water-in-oil (W/O) emulsion.",
+    "Enzymes are highly specific biochemical catalysts (proteinaceous)."
+  ],
+  "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"5.1\" data-section=\"theory\"><h2>5.1 Adsorption (Physisorption &amp; Chemisorption)</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Adsorption (physisorption & chemisorption), Freundlich isotherm, catalysis (enzymes & zeolites), colloidal state (lyophilic & lyophobic), Tyndall effect, Brownian motion, Hardy-Schulze rule, gold number, and emulsions.</p>\n<div class=\"math-eq-callout\">Surface phenomenon (ΔH < 0, ΔS < 0); Freundlich isotherm: x/m = k P^(1/n)</div>\n<ul><li><b>Adsorption:</b> Surface phenomenon (exothermic: ΔH &lt; 0, ΔS &lt; 0, ΔG &lt; 0). <b>Physisorption:</b> Weak van der Waals, reversible, multilayer, favoured at low T. <b>Chemisorption:</b> Strong chemical bond, irreversible, monolayer.</li><li><b>Freundlich Isotherm:</b> <b>x/m = k · P^(1/n)</b> (0 ≤ 1/n ≤ 1).</li><li><b>Catalysis:</b> Enzymes are globular protein biocatalysts. <b>ZSM-5</b> zeolite converts alcohols directly into gasoline.</li></ul>\n<div class=\"notes-section\" data-section=\"theory\">\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Freundlich Adsorption Isotherm (x/m = k·P^(1/n)) & Log-Log Plot</text><line x1=\"65\" y1=\"168\" x2=\"290\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><text x=\"294\" y=\"172\" font-size=\"10.5\">P</text><line x1=\"80\" y1=\"176\" x2=\"80\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><text x=\"86\" y=\"56\" font-size=\"10.5\">x/m</text><path d=\"M80,168 Q125,85 275,78\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><text x=\"185\" y=\"192\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\">0 &lt; 1/n &lt; 1 (Saturation at High P)</text><line x1=\"355\" y1=\"168\" x2=\"580\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"370\" y1=\"176\" x2=\"370\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#cArrK)\"/><line x1=\"370\" y1=\"138\" x2=\"560\" y2=\"68\" stroke=\"#059669\" stroke-width=\"2.4\"/><text x=\"485\" y=\"112\" font-size=\"10.5\" font-weight=\"700\" fill=\"#065f46\">Slope = 1/n | Intercept = log k</text><text x=\"475\" y=\"192\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\">log(x/m) = log k + (1/n) log P</text></svg><div class=\"diagram-caption\">Figure 5.1: Freundlich Adsorption Isotherm (x/m = k·P^(1/n)) & Log-Log Plot</div>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">Physisorption vs Chemisorption (BSEB VVI)</div><table class=\"bio-table\"><thead><tr><th>Property</th><th>Physisorption</th><th>Chemisorption</th></tr></thead><tbody><tr><td>Nature of Force</td><td>Weak van der Waals forces</td><td>Strong chemical bonds</td></tr><tr><td>Reversibility</td><td>Reversible</td><td>Irreversible</td></tr><tr><td>Enthalpy (ΔH)</td><td>Low (20–40 kJ/mol)</td><td>High (80–240 kJ/mol)</td></tr><tr><td>Layers</td><td>Multimolecular layer</td><td>Unimolecular layer</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.2\" data-section=\"theory\"><h2>5.2 Catalysis (Homogeneous, Heterogeneous &amp; Enzyme)</h2>\n<p class=\"ncert-concept-lead\">Catalyst lowers E_a without altering ΔG; ZSM-5 converts alcohols to gasoline; Lock-and-key enzymes.</p>\n<ul><li>Enzymes are highly specific biochemical catalysts (proteinaceous).</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (5.2)</div>\n    <div class=\"ncert-intext-q\">Milk is an example of which type of colloidal system?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Emulsion (fat dispersed in water) — Milk is a natural Oil-in-Water (O/W) emulsion.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.3\" data-section=\"theory\"><h2>5.3 Colloids &amp; Classification of Colloids</h2>\n<p class=\"ncert-concept-lead\">Particle size 1–1000 nm; Lyophilic vs Lyophobic; Multimolecular, Macromolecular, Associated (Micelles, CMC).</p>\n<ul><li><b>Particle Size:</b> True solution (&lt;1 nm) | <b>Colloid (1 nm – 1000 nm)</b> | Suspension (&gt;1000 nm).</li><li><b>Tyndall Effect:</b> Scattering of light beam by colloidal particles. <b>Brownian Motion:</b> Continuous zig-zag motion stabilizing colloids.</li><li><b>Emulsion:</b> Liquid dispersed in liquid. Examples: <b>Milk (Oil-in-Water, O/W)</b> and Butter (Water-in-Oil, W/O).</li></ul></div>\n<div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB Topper NCERT Exception &amp; Scoring Tip</span><p>Smaller the <strong>Gold Number</strong>, GREATER the protective power of a lyophilic colloid! Gelatin has the lowest gold number (0.005), making it the strongest protective colloid. River deltas form by coagulation of clay colloids by seawater electrolytes.</p></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.4\" data-section=\"theory\"><h2>5.4 Preparation &amp; Purification of Colloidal Solutions</h2>\n<p class=\"ncert-concept-lead\">Bredig arc, Peptisation; Purification: Dialysis, Electrodialysis, Ultrafiltration.</p>\n<ul><li>Tyndall effect is observed when colloidal particles scatter light.</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Property</th><th>Lyophilic Sol (Starch, Gum)</th><th>Lyophobic Sol (Au, Fe(OH)₃, As₂S₃)</th></tr></thead><tbody><tr><td>Preparation</td><td>Formed directly by mixing</td><td>Needs special methods (Peptization, Bredig arc)</td></tr><tr><td>Stability</td><td>Highly stable & reversible</td><td>Less stable & irreversible</td></tr><tr><td>Coagulation</td><td>Not easily precipitated by electrolytes</td><td>Readily coagulated by small electrolyte</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Property</th><th>Lyophilic Sol</th><th>Lyophobic Sol</th></tr></thead><tbody><tr><td>Preparation</td><td>Direct mixing with dispersion medium</td><td>Special methods (Bredig's arc, peptisation)</td></tr><tr><td>Stability &amp; Nature</td><td>Highly stable &amp; reversible</td><td>Less stable &amp; irreversible</td></tr><tr><td>Coagulation</td><td>Not easily coagulated by electrolytes</td><td>Easily coagulated by trace electrolytes</td></tr><tr><td>Examples</td><td>Starch, gum, gelatin, egg albumin</td><td>Gold sol, As₂S₃, Fe(OH)₃ sol</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (5.4)</div>\n    <div class=\"ncert-intext-q\">Define Peptisation and Dialysis.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">1. Peptisation: Converting a fresh precipitate into colloidal sol by shaking with small electrolyte. 2. Dialysis: Removing dissolved impurities from a sol by diffusion through a parchment membrane.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.5\" data-section=\"theory\"><h2>5.5 Properties of Colloidal Solutions</h2>\n<div class=\"math-eq-callout\">Tyndall effect, Brownian motion, Electrophoresis, Hardy-Schulze rule (Coagulating power ∝ valency⁴).</div>\n<ul><li><b>Hardy-Schulze Rule:</b> Greater the valence of the flocculating ion, greater its coagulating power! For negative sol (As₂S₃): <b>Al³⁺ &gt; Ba²⁺ &gt; Na⁺</b>; For positive sol (Fe(OH)₃): <b>[Fe(CN)₆]⁴⁻ &gt; PO₄³⁻ &gt; SO₄²⁻ &gt; Cl⁻</b>.</li><li><b>Gold Number:</b> Smaller gold number means greater protective power (Gelatin is best).</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 Teacher Trick (Ch-05):</b> <b>Colloid size = 1–1000 nm</b>, <b>Milk = Emulsion (O/W)</b>, <b>Tyndall effect = light scattering</b>, and <b>Hardy-Schulze = Higher valence ⇒ Higher coagulation (Al³⁺ &gt; Mg²⁺ &gt; Na⁺)</b>!</div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT Exact Values, Formulas & Key Chemical Principles</span><p>Adsorption is always exothermic (ΔH < 0) with ΔS < 0; spontaneity requires ΔG = ΔH - TΔS < 0 | Colloidal particle size = 1 nm to 1000 nm | Micelles form only above CMC and Kraft temperature (Tk).</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n</div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 NCERT Exceptions & BSEB Board Exam Tip</span><p>Physisorption vs Chemisorption: Physisorption involves weak van der Waals forces, multilayers, is reversible and decreases with T; Chemisorption forms strong chemical bonds, monolayers, is irreversible and rises initially with T.</p></div><div class=\"notes-section\" data-section=\"theory\"><h4>Teacher-Style In-Depth NCERT Analysis: Adsorption, Catalysis, Colloids &amp; Emulsions</h4><p><b>Physisorption vs Chemisorption:</b> Adsorption is always <b>exothermic (Δ H&lt; 0)</b> with decreasing entropy (Δ S&lt; 0). Physisorption (weak van der Waals forces, multilayer, reversible) decreases with temperature, whereas chemisorption (chemical bonds, unimolecular layer, irreversible) first rises then drops. <b>Colloidal particles (1-1000 nm)</b> show Tyndall effect and Brownian motion.</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">🧪 Key NCERT Colloid, Enzyme &amp; Emulsion Facts</span><ul><li><b>Enzyme Catalysts:</b> Invertase (sucrose → glucose+fructose), Zymase (glucose → ethanol), Urease (urea → NH₃+CO₂), Maltase (maltose → glucose).</li><li><b>Shape-Selective Catalyst:</b> <b>Zeolite (ZSM-5)</b> converts alcohols directly into gasoline.</li><li><b>Emulsion Types:</b> (1) Oil-in-Water (O/W — milk, vanishing cream), (2) Water-in-Oil (W/O — butter, cold cream).</li><li><b>Hardy-Schulze Rule:</b> Higher valency of oppositely charged ion gives greater coagulating power.</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<ul><li>Colloid particle size: 1 nm to 1000 nm. Tyndall effect (scattering of light), Brownian motion (zig-zag motion stabilizing sols).</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Tyndall Effect Cone, Micelle Formation & Hardy-Schulze Rule</text><polygon points=\"60,110 230,75 230,145\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><rect x=\"130\" y=\"65\" width=\"90\" height=\"90\" fill=\"#dbeafe\" fill-opacity=\"0.45\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/><circle cx=\"155\" cy=\"105\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"185\" cy=\"118\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"170\" cy=\"95\" r=\"3\" fill=\"#dc2626\"/><text x=\"175\" y=\"180\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">Colloid (1 nm – 1000 nm)</text><rect x=\"280\" y=\"52\" width=\"330\" height=\"132\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"445\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">Colloid Key Board Rules</text><text x=\"294\" y=\"102\" font-size=\"10.5\">• Hardy-Schulze: Al³⁺ &gt; Ba²⁺ &gt; Na⁺ (for -ve sol)</text><text x=\"294\" y=\"126\" font-size=\"10.5\">• [Fe(CN)₆]⁴⁻ &gt; PO₄³⁻ &gt; SO₄²⁻ &gt; Cl⁻ (for +ve sol)</text><text x=\"294\" y=\"150\" font-size=\"10.5\">• Emulsion: Milk (O/W) vs Butter (W/O)</text><text x=\"294\" y=\"172\" font-size=\"10.5\" fill=\"#991b1b\">• Gold Number ↓ ⇒ Protective Power ↑ (Gelatin best)</text></svg><div class=\"diagram-caption\">Figure 5.2: Tyndall Effect Cone, Micelle Formation & Hardy-Schulze Rule</div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.6\" data-section=\"theory\"><h2>5.6 Emulsions &amp; Colloids Around Us</h2>\n<p class=\"ncert-concept-lead\">O/W (milk) & W/O (butter); Sky colour, delta formation, Cottrell smoke precipitator.</p>\n<ul><li>Milk is an oil-in-water (O/W) emulsion; Butter is a water-in-oil (W/O) emulsion.</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (5.6)</div>\n    <div class=\"ncert-intext-q\">The diameter of colloidal particles lies in the range:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">1 nm to 1000 nm — Colloidal particles range from 1 nm to 1000 nm.</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"5.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 5)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">What are colloidal solutions? Describe their preparation (Bredig's arc, peptization) and purification (dialysis).</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Colloids (1–1000 nm): Bredig's arc prepares metal sols (Au, Ag, Pt); peptization converts fresh precipitate to sol via electrolyte. Dialysis purifies sols by diffusing out ionic impurities through a semipermeable membrane.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Distinguish between adsorption and absorption, and explain the Freundlich adsorption isotherm.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Adsorption is a surface phenomenon while absorption occurs throughout the bulk. Freundlich isotherm: x/m = k·P^(1/n) ⇒ log(x/m) = log k + (1/n) log P.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write two differences between physisorption and chemisorption.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>1. Physisorption involves weak van der Waals forces and is reversible; chemisorption involves strong bonds and is irreversible.</li><li>2. Physisorption has low ΔH (20–40 kJ/mol) and is multilayer; chemisorption has high ΔH (80–240 kJ/mol) and is monolayer.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write two differences between lyophilic and lyophobic colloids.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>1. Lyophilic sols form easily on mixing and are reversible (starch, gum); lyophobic require special methods and are irreversible (gold sol, As₂S₃).</li><li>2. Lyophilic sols are highly stable and resist coagulation.</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"5.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 5)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write two differences between physisorption and chemisorption.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Physisorption involves weak van der Waals forces and is reversible; chemisorption involves strong bonds and is irreversible.</li><li>2. Physisorption has low ΔH (20–40 kJ/mol) and is multilayer; chemisorption has high ΔH (80–240 kJ/mol) and is monolayer.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write two differences between lyophilic and lyophobic colloids.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Lyophilic sols form easily on mixing and are reversible (starch, gum); lyophobic require special methods and are irreversible (gold sol, As₂S₃).</li><li>2. Lyophilic sols are highly stable and resist coagulation.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Briefly explain Tyndall effect and Brownian movement.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Tyndall effect: Scattering of light beam by colloidal particles illuminating its path.</li><li>Brownian movement: Continuous zig-zag motion of colloidal particles caused by uneven bombardment by solvent molecules.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">State the Hardy-Schulze rule.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Higher the valence (charge) of the oppositely charged flocculating ion, greater is its coagulating power (e.g., Al³⁺ > Ba²⁺ > Na⁺).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Define Peptisation and Dialysis.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Peptisation: Converting a fresh precipitate into colloidal sol by shaking with small electrolyte.</li><li>2. Dialysis: Removing dissolved impurities from a sol by diffusion through a parchment membrane.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What are Brownian movement and Tyndall effect?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Brownian movement: Continuous zig-zag motion of colloidal particles preventing sedimentation.</li><li>2. Tyndall effect: Scattering of light beam by colloidal particles illuminating its path.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What are colloidal solutions? Describe their preparation (Bredig's arc, peptization) and purification (dialysis).</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Colloids (1–1000 nm): Bredig's arc prepares metal sols (Au, Ag, Pt); peptization converts fresh precipitate to sol via electrolyte. Dialysis purifies sols by diffusing out ionic impurities through a semipermeable membrane.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Distinguish between adsorption and absorption, and explain the Freundlich adsorption isotherm.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Adsorption is a surface phenomenon while absorption occurs throughout the bulk. Freundlich isotherm: x/m = k·P^(1/n) ⇒ log(x/m) = log k + (1/n) log P.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Give five differences between physisorption and chemisorption, and explain the Freundlich adsorption isotherm.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Five differences: forces, reversibility, enthalpy (20-40 vs 80-240 kJ/mol), layer count, specificity.</li><li>2. Freundlich isotherm: x/m = kP^(1/n); linear form log(x/m) = log k + (1/n) log P.</li></ul>\n        </details>\n      </div>\n  </section></div></div>",
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "chem5-27m1",
+        "chapterId": 5,
+        "chapterTitle": "अध्याय 5",
+        "chapterTitleEn": "Chapter 5",
+        "topicId": "chemistry-5-t2",
+        "subTopicId": "chemistry-5-t2-s1",
+        "topicCode": "5.2.1",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "पेप्टीकरण (Peptization) प्रक्रिया में होता है:",
+        "questionEn": "The process of peptization involves:",
+        "options": [
+          "ताजे अवक्षेप का कोलॉइडी सॉल में परिवर्तन",
+          "कोलॉइड का अवक्षेपण",
+          "कोलॉइड का शोधन",
+          "गैस का अधिशोषण"
+        ],
+        "optionsEn": [
+          "Conversion of fresh precipitate into colloidal sol",
+          "Precipitation of colloid",
+          "Purification of colloid",
+          "Adsorption of gas"
+        ],
+        "correctIndex": 0,
+        "explanation": "ताजे अवक्षेप में विद्युत अपघट्य मिलाकर कोलॉइड बनाना पेप्टीकरण कहलाता है।",
+        "explanationEn": "Converting a freshly formed precipitate into colloidal sol using electrolyte is peptization.",
+        "questionType": "mcq"
+      },
+      {
+        "id": "chem5-27m2",
+        "chapterId": 5,
+        "chapterTitle": "अध्याय 5",
+        "chapterTitleEn": "Chapter 5",
+        "topicId": "chemistry-5-t2",
+        "subTopicId": "chemistry-5-t2-s1",
+        "topicCode": "5.2.1",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "रक्त (Blood) पर कैसा आवेश होता है (अतः फिटकरी लगाने से रक्तस्राव रुकता है)?",
+        "questionEn": "What charge does blood carry (explaining why alum stops bleeding)?",
+        "options": [
+          "ऋणावेशित कोलॉइड",
+          "धनावेशित कोलॉइड",
+          "उदासीन",
+          "गैसीय"
+        ],
+        "optionsEn": [
+          "Negatively charged colloid",
+          "Positively charged colloid",
+          "Neutral",
+          "Gaseous"
+        ],
+        "correctIndex": 0,
+        "explanation": "रक्त ऋणावेशित कोलॉइड है जिसे फिटकरी का Al³⁺ आयन तुरंत स्कंदित कर थक्का बना देता है।",
+        "explanationEn": "Blood is negatively charged; Al³⁺ ions from alum rapidly coagulate it.",
+        "questionType": "mcq"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "chem5-27s1",
+        "year": "Expected 2027",
+        "variants": [],
+        "question": "पायस (Emulsion) क्या है? इसके दोनों प्रकार उदाहरण सहित लिखें।",
+        "questionEn": "What is an emulsion? Give its two types with examples.",
+        "answerPoints": [
+          "दो अमिश्रणीय द्रवों का कोलॉइडी तंत्र पायस है। (1) जल में तेल (O/W): दूध, वैनिशिंग क्रीम; (2) तेल में जल (W/O): मक्खन, कोल्ड क्रीम।"
+        ],
+        "answerPointsEn": [
+          "Colloid of two immiscible liquids. (1) Oil-in-Water (O/W): milk, vanishing cream; (2) Water-in-Oil (W/O): butter, cold cream."
+        ]
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "chem5-27l1",
+        "year": "Expected 2027",
+        "variants": [],
+        "question": "उत्प्रेरण क्या है? समांगी व विषमांगी उत्प्रेरण तथा एंजाइम उत्प्रेरण की विशेषताओं का वर्णन करें।",
+        "questionEn": "What is catalysis? Explain homogeneous, heterogeneous, and enzyme catalysis with characteristics.",
+        "answerPoints": [
+          "समांगी उत्प्रेरण में अभिकारक व उत्प्रेरक समान प्रावस्था में (NO द्वारा SO₂ ऑक्सीकरण); विषमांगी में भिन्न प्रावस्था (हैबर विधि में ठोस Fe)। एंजाइम अत्यंत विशिष्ट, अति सक्रिय तथा 298–310 K व pH 5–7 पर सर्वोत्तम कार्य करते हैं।"
+        ],
+        "answerPointsEn": [
+          "Homogeneous: catalyst & reactants in same phase (NO in lead chamber); Heterogeneous: different phases (solid Fe in Haber process). Enzymes are highly specific, efficient, active at 298–310 K & pH 5–7."
+        ],
+        "topicId": "chemistry-5-t2",
+        "topicCode": "5.2",
+        "subTopicId": "chemistry-5-t2-s1"
+      }
+    ]
+  },
+  "secondaryTable": {
+    "title": "द्रवस्नेही (Lyophilic) बनाम द्रवविरोधी (Lyophobic) कोलॉइड",
+    "headers": [
+      "गुण",
+      "द्रवस्नेही सॉल (स्टार्च, गोंद)",
+      "द्रवविरोधी सॉल (Au, Fe(OH)₃, As₂S₃)"
+    ],
+    "rows": [
+      [
+        "निर्माण",
+        "सीधे मिलाने से स्वतः बनता है",
+        "विशेष विधियों (पेप्टीकरण, ब्रेडिंग आर्क) से"
+      ],
+      [
+        "स्थायित्व",
+        "अत्यधिक स्थायी व उत्क्रमणीय",
+        "कम स्थायी व अनुत्क्रमणीय"
+      ],
+      [
+        "स्कंदन",
+        "विद्युत अपघट्य की थोड़ी मात्रा से नहीं फटता",
+        "अल्प विद्युत अपघट्य से तुरंत स्कंदित"
+      ]
+    ]
+  },
+  "secondaryTableEn": {
+    "title": "Lyophilic vs Lyophobic Colloids Comparison",
+    "headers": [
+      "Property",
+      "Lyophilic Sol (Starch, Gum)",
+      "Lyophobic Sol (Au, Fe(OH)₃, As₂S₃)"
+    ],
+    "rows": [
+      [
+        "Preparation",
+        "Formed directly by mixing",
+        "Needs special methods (Peptization, Bredig arc)"
+      ],
+      [
+        "Stability",
+        "Highly stable & reversible",
+        "Less stable & irreversible"
+      ],
+      [
+        "Coagulation",
+        "Not easily precipitated by electrolytes",
+        "Readily coagulated by small electrolyte"
+      ]
+    ]
+  },
+  "ncertTopics": [
+    {
+      "id": "chemistry-5-t1",
+      "code": "5.1",
+      "titleEn": "Adsorption (Physisorption & Chemisorption)",
+      "titleHi": "अधिशोषण (भौतिक एवं रासायनिक अधिशोषण)",
+      "subTopics": [
+        {
+          "id": "chemistry-5-t1-s1",
+          "code": "5.1.1",
+          "titleEn": "Adsorption (Physisorption & Chemisorption)",
+          "titleHi": "अधिशोषण (भौतिक एवं रासायनिक अधिशोषण)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-5-t2",
+      "code": "5.2",
+      "titleEn": "Catalysis (Homogeneous, Heterogeneous & Enzyme)",
+      "titleHi": "उत्प्रेरण (समांगी, विषमांगी, ज़ियोलाइट व एंज़ाइम)",
+      "subTopics": [
+        {
+          "id": "chemistry-5-t2-s1",
+          "code": "5.2.1",
+          "titleEn": "Catalysis (Homogeneous, Heterogeneous & Enzyme)",
+          "titleHi": "उत्प्रेरण (समांगी, विषमांगी, ज़ियोलाइट व एंज़ाइम)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-5-t3",
+      "code": "5.3",
+      "titleEn": "Colloids & Classification of Colloids",
+      "titleHi": "कोलॉइड एवं कोलॉइडों का वर्गीकरण",
+      "subTopics": [
+        {
+          "id": "chemistry-5-t3-s1",
+          "code": "5.3.1",
+          "titleEn": "Colloids & Classification of Colloids",
+          "titleHi": "कोलॉइड एवं कोलॉइडों का वर्गीकरण"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-5-t4",
+      "code": "5.4",
+      "titleEn": "Preparation & Purification of Colloidal Solutions",
+      "titleHi": "कोलॉइड विलयनों का निर्माण एवं शोधन",
+      "subTopics": [
+        {
+          "id": "chemistry-5-t4-s1",
+          "code": "5.4.1",
+          "titleEn": "Preparation & Purification of Colloidal Solutions",
+          "titleHi": "कोलॉइड विलयनों का निर्माण एवं शोधन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-5-t5",
+      "code": "5.5",
+      "titleEn": "Properties of Colloidal Solutions",
+      "titleHi": "कोलॉइडों के गुण (टिंडल प्रभाव, ब्राउनी गति, स्कंदन)",
+      "subTopics": [
+        {
+          "id": "chemistry-5-t5-s1",
+          "code": "5.5.1",
+          "titleEn": "Properties of Colloidal Solutions",
+          "titleHi": "कोलॉइडों के गुण (टिंडल प्रभाव, ब्राउनी गति, स्कंदन)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-5-t6",
+      "code": "5.6",
+      "titleEn": "Emulsions & Colloids Around Us",
+      "titleHi": "पायस (Emulsions) एवं दैनिक उपयोग",
+      "subTopics": [
+        {
+          "id": "chemistry-5-t6-s1",
+          "code": "5.6.1",
+          "titleEn": "Emulsions & Colloids Around Us",
+          "titleHi": "पायस (Emulsions) एवं दैनिक उपयोग"
+        }
+      ]
+    }
+  ]
+}

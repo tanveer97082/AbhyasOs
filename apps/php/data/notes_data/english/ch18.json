@@ -1,0 +1,519 @@
+{
+  "id": 18,
+  "unitId": "eng-u2",
+  "unitLabel": "Poetry (Rainbow Part II)",
+  "titleHindi": "18. Macavity: The Mystery Cat (मैकैविटी: रहस्यमयी बिल्ली) — T. S. Eliot",
+  "titleEnglish": "Macavity: The Mystery Cat — T. S. Eliot",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "T. S. Eliot’s humorous mock-heroic poem describes Macavity, a master criminal cat (\"the Hidden Paw\") who commits every crime—from looting the larder to stealing treaties—and always vanishes before Scotland Yard arrives.",
+  "keyPointGroups": [
+    {
+      "heading": "Poet & Cat’s Traits",
+      "points": [
+        "Poet: T. S. Eliot (1888–1965), Nobel Prize in Literature (1948).",
+        "Nickname: The Hidden Paw; \"Napoleon of Crime\".",
+        "Appearance: Ginger cat, tall and thin, sunken eyes, dusty coat, uncombed whiskers."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Hidden Paw",
+      "def": "Macavity’s nickname because he leaves no trace at the crime scene."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Trait",
+      "Description"
+    ],
+    "rows": [
+      [
+        "Colour",
+        "Ginger cat"
+      ],
+      [
+        "Nicknames",
+        "Hidden Paw, Napoleon of Crime"
+      ],
+      [
+        "Police",
+        "Scotland Yard & Flying Squad are baffled"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "T. S. Eliot won the Nobel Prize in 1948.",
+    "Macavity is compared to a fiend in feline shape and a monster of depravity."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch18-mcq-1",
+      "q": "\"Macavity: The Mystery Cat\" is written by:",
+      "options": [
+        "T. S. Eliot",
+        "D. H. Lawrence",
+        "Kamala Das",
+        "Keki N. Daruwalla"
+      ],
+      "ans": 0,
+      "exp": "T. S. Eliot wrote this poem.",
+      "explanation": "T. S. Eliot wrote this poem.",
+      "question": "\"Macavity: The Mystery Cat\" is written by:",
+      "correctIndex": 0,
+      "questionEn": "\"Macavity: The Mystery Cat\" is written by:",
+      "optionsEn": [
+        "T. S. Eliot",
+        "D. H. Lawrence",
+        "Kamala Das",
+        "Keki N. Daruwalla"
+      ],
+      "explanationEn": "T. S. Eliot wrote this poem.",
+      "questionType": "mcq",
+      "topicId": "eng-18-t1",
+      "topicCode": "18.1",
+      "subTopicId": "eng-18-t1-s2"
+    },
+    {
+      "id": "eng-ch18-mcq-2",
+      "q": "Macavity is called:",
+      "options": [
+        "The Hidden Paw",
+        "The Red Paw",
+        "The Fast Cat",
+        "The Jungle King"
+      ],
+      "ans": 0,
+      "exp": "He is called the Hidden Paw.",
+      "explanation": "He is called the Hidden Paw.",
+      "question": "Macavity is called:",
+      "correctIndex": 0,
+      "questionEn": "Macavity is called:",
+      "optionsEn": [
+        "The Hidden Paw",
+        "The Red Paw",
+        "The Fast Cat",
+        "The Jungle King"
+      ],
+      "explanationEn": "He is called the Hidden Paw.",
+      "questionType": "mcq",
+      "topicId": "eng-18-t1",
+      "topicCode": "18.1",
+      "subTopicId": "eng-18-t1-s2"
+    },
+    {
+      "id": "eng-ch18-mcq-3",
+      "q": "T. S. Eliot (1888-1965) won the Nobel Prize in Literature in:",
+      "question": "T. S. Eliot (1888-1965) won the Nobel Prize in Literature in:",
+      "options": [
+        "1953",
+        "1915",
+        "1948",
+        "1938"
+      ],
+      "optionsEn": [
+        "1953",
+        "1915",
+        "1948",
+        "1938"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "T. S. Eliot won the Nobel Prize in Literature in 1948.",
+      "explanation": "T. S. Eliot won the Nobel Prize in Literature in 1948.",
+      "explanationEn": "T. S. Eliot won the Nobel Prize in Literature in 1948.",
+      "questionEn": "T. S. Eliot (1888-1965) won the Nobel Prize in Literature in:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch18-mcq-4",
+      "q": "Macavity is also nicknamed the ___ of Crime.",
+      "question": "Macavity is also nicknamed the ___ of Crime.",
+      "options": [
+        "King",
+        "Hidden",
+        "Mystery",
+        "Napoleon"
+      ],
+      "optionsEn": [
+        "King",
+        "Hidden",
+        "Mystery",
+        "Napoleon"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Macavity is called the Napoleon of Crime.",
+      "explanation": "Macavity is called the Napoleon of Crime.",
+      "explanationEn": "Macavity is called the Napoleon of Crime.",
+      "questionEn": "Macavity is also nicknamed the ___ of Crime.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-18-t1",
+      "topicCode": "18.1",
+      "subTopicId": "eng-18-t1-s2"
+    },
+    {
+      "id": "eng-ch18-mcq-5",
+      "q": "The table describes Macavity's colour as:",
+      "question": "The table describes Macavity's colour as:",
+      "options": [
+        "ginger",
+        "black",
+        "white",
+        "grey"
+      ],
+      "optionsEn": [
+        "ginger",
+        "black",
+        "white",
+        "grey"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Macavity is a ginger cat — tall and thin, with sunken eyes and a dusty coat.",
+      "explanation": "Macavity is a ginger cat — tall and thin, with sunken eyes and a dusty coat.",
+      "explanationEn": "Macavity is a ginger cat — tall and thin, with sunken eyes and a dusty coat.",
+      "questionEn": "The table describes Macavity's colour as:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-18-t1",
+      "topicCode": "18.1",
+      "subTopicId": "eng-18-t1-s2"
+    },
+    {
+      "id": "eng-ch18-mcq-6",
+      "q": "Scotland Yard and the Flying Squad are ___ by Macavity.",
+      "question": "Scotland Yard and the Flying Squad are ___ by Macavity.",
+      "options": [
+        "helped",
+        "baffled",
+        "pleased",
+        "ignored in the poem"
+      ],
+      "optionsEn": [
+        "helped",
+        "baffled",
+        "pleased",
+        "ignored in the poem"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Scotland Yard and the Flying Squad are baffled; he is never found at the scene.",
+      "explanation": "Scotland Yard and the Flying Squad are baffled; he is never found at the scene.",
+      "explanationEn": "Scotland Yard and the Flying Squad are baffled; he is never found at the scene.",
+      "questionEn": "Scotland Yard and the Flying Squad are ___ by Macavity.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-18-t1",
+      "topicCode": "18.1",
+      "subTopicId": "eng-18-t1-s2"
+    },
+    {
+      "id": "eng-ch18-mcq-7",
+      "q": "Macavity is compared to a fiend in ___ shape and a monster of depravity.",
+      "question": "Macavity is compared to a fiend in ___ shape and a monster of depravity.",
+      "options": [
+        "human",
+        "royal",
+        "feline (cat)",
+        "wild-beast"
+      ],
+      "optionsEn": [
+        "human",
+        "royal",
+        "feline (cat)",
+        "wild-beast"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "He is compared to a fiend in feline shape and a monster of depravity.",
+      "explanation": "He is compared to a fiend in feline shape and a monster of depravity.",
+      "explanationEn": "He is compared to a fiend in feline shape and a monster of depravity.",
+      "questionEn": "Macavity is compared to a fiend in ___ shape and a monster of depravity.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-18-t1",
+      "topicCode": "18.1",
+      "subTopicId": "eng-18-t1-s2"
+    },
+    {
+      "id": "eng-ch18-mcq-8",
+      "q": "Macavity always vanishes before ___ arrives.",
+      "question": "Macavity always vanishes before ___ arrives.",
+      "options": [
+        "his owner",
+        "the mice",
+        "the milkman",
+        "Scotland Yard"
+      ],
+      "optionsEn": [
+        "his owner",
+        "the mice",
+        "the milkman",
+        "Scotland Yard"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "He always vanishes before Scotland Yard arrives.",
+      "explanation": "He always vanishes before Scotland Yard arrives.",
+      "explanationEn": "He always vanishes before Scotland Yard arrives.",
+      "questionEn": "Macavity always vanishes before ___ arrives.",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-18-t1",
+      "topicCode": "18.1",
+      "subTopicId": "eng-18-t1-s2"
+    },
+    {
+      "id": "eng-ch18-mcq-9",
+      "q": "His crimes range from looting the larder to stealing:",
+      "question": "His crimes range from looting the larder to stealing:",
+      "options": [
+        "treaties",
+        "books only",
+        "milk only",
+        "toys"
+      ],
+      "optionsEn": [
+        "treaties",
+        "books only",
+        "milk only",
+        "toys"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "He commits every crime, from looting the larder to stealing treaties.",
+      "explanation": "He commits every crime, from looting the larder to stealing treaties.",
+      "explanationEn": "He commits every crime, from looting the larder to stealing treaties.",
+      "questionEn": "His crimes range from looting the larder to stealing:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-18-t2",
+      "topicCode": "18.2",
+      "subTopicId": "eng-18-t2-s2"
+    },
+    {
+      "id": "eng-ch18-mcq-10",
+      "q": "\"Macavity: The Mystery Cat\" is a humorous ___ poem.",
+      "question": "\"Macavity: The Mystery Cat\" is a humorous ___ poem.",
+      "options": [
+        "patriotic sonnet",
+        "mock-heroic",
+        "ode",
+        "elegy"
+      ],
+      "optionsEn": [
+        "patriotic sonnet",
+        "mock-heroic",
+        "ode",
+        "elegy"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "It is a humorous mock-heroic poem about a master criminal cat.",
+      "explanation": "It is a humorous mock-heroic poem about a master criminal cat.",
+      "explanationEn": "It is a humorous mock-heroic poem about a master criminal cat.",
+      "questionEn": "\"Macavity: The Mystery Cat\" is a humorous ___ poem.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-18-t1",
+      "topicCode": "18.1",
+      "subTopicId": "eng-18-t1-s2"
+    },
+    {
+      "id": "eng-ch18-mcq-11",
+      "q": "Macavity is called the Hidden Paw because he leaves ___ at the crime scene.",
+      "question": "Macavity is called the Hidden Paw because he leaves ___ at the crime scene.",
+      "options": [
+        "paw-prints everywhere",
+        "clues for police",
+        "no trace",
+        "gifts"
+      ],
+      "optionsEn": [
+        "paw-prints everywhere",
+        "clues for police",
+        "no trace",
+        "gifts"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Hidden Paw: he leaves no trace at the crime scene.",
+      "explanation": "Hidden Paw: he leaves no trace at the crime scene.",
+      "explanationEn": "Hidden Paw: he leaves no trace at the crime scene.",
+      "questionEn": "Macavity is called the Hidden Paw because he leaves ___ at the crime scene.",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-18-t1",
+      "topicCode": "18.1",
+      "subTopicId": "eng-18-t1-s3"
+    },
+    {
+      "id": "eng-ch18-mcq-12",
+      "q": "Macavity defies every human ___ and is never found at the scene of the crime.",
+      "question": "Macavity defies every human ___ and is never found at the scene of the crime.",
+      "options": [
+        "custom only",
+        "meal",
+        "lawyer",
+        "law"
+      ],
+      "optionsEn": [
+        "custom only",
+        "meal",
+        "lawyer",
+        "law"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "He is a master criminal who defies every human law.",
+      "explanation": "He is a master criminal who defies every human law.",
+      "explanationEn": "He is a master criminal who defies every human law.",
+      "questionEn": "Macavity defies every human ___ and is never found at the scene of the crime.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-18-t1",
+      "topicCode": "18.1",
+      "subTopicId": "eng-18-t1-s2"
+    },
+    {
+      "id": "eng-ch18-mcq-13",
+      "q": "Which appearance detail belongs to Macavity?",
+      "question": "Which appearance detail belongs to Macavity?",
+      "options": [
+        "sunken eyes and uncombed whiskers",
+        "round shining eyes and clean glossy coat",
+        "short tail and loud voice",
+        "blue eyes and white fur"
+      ],
+      "optionsEn": [
+        "sunken eyes and uncombed whiskers",
+        "round shining eyes and clean glossy coat",
+        "short tail and loud voice",
+        "blue eyes and white fur"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Tall and thin ginger cat with sunken eyes, dusty coat and uncombed whiskers.",
+      "explanation": "Tall and thin ginger cat with sunken eyes, dusty coat and uncombed whiskers.",
+      "explanationEn": "Tall and thin ginger cat with sunken eyes, dusty coat and uncombed whiskers.",
+      "questionEn": "Which appearance detail belongs to Macavity?",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-18-t1",
+      "topicCode": "18.1",
+      "subTopicId": "eng-18-t1-s2"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch18-sq-1",
+      "q": "Why is Macavity called \"the Hidden Paw\"?",
+      "a": "Because he is a master criminal who defies every human law and is never found at the scene of the crime.",
+      "marks": 2,
+      "answerPoints": [
+        "Because he is a master criminal who defies every human law and is never found at the scene of the crime."
+      ],
+      "questionEn": "Why is Macavity called \"the Hidden Paw\"?",
+      "answerPointsEn": [
+        "Because he is a master criminal who defies every human law and is never found at the scene of the crime."
+      ],
+      "topicId": "eng-18-t1",
+      "topicCode": "18.1",
+      "subTopicId": "eng-18-t1-s3"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch18-lq-1",
+      "q": "Write a character sketch of Macavity.",
+      "a": "Macavity is a tall, thin ginger cat with sunken eyes and a dusty coat. Known as the \"Hidden Paw\" and \"Napoleon of Crime,\" he commits thefts and political crimes while baffling Scotland Yard by never being at the scene.",
+      "marks": 5,
+      "answerPoints": [
+        "Macavity is a tall, thin ginger cat with sunken eyes and a dusty coat. Known as the \"Hidden Paw\" and \"Napoleon of Crime,\" he commits thefts and political crimes while baffling Scotland Yard by never being at the scene."
+      ],
+      "questionEn": "Write a character sketch of Macavity.",
+      "answerPointsEn": [
+        "Macavity is a tall, thin ginger cat with sunken eyes and a dusty coat. Known as the \"Hidden Paw\" and \"Napoleon of Crime,\" he commits thefts and political crimes while baffling Scotland Yard by never being at the scene."
+      ],
+      "topicId": "eng-18-t1",
+      "topicCode": "18.1",
+      "subTopicId": "eng-18-t1-s2"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Character of Macavity"
+  ],
+  "fullNotesHtml": "<h2>18. Macavity: The Mystery Cat (मैकैविटी: रहस्यमयी बिल्ली) — T. S. Eliot</h2><p>“Macavity: The Mystery Cat” T. S. Eliot की हास्यपूर्ण mock-heroic कविता है। Macavity एक मास्टर अपराधी बिल्ली है — “the Hidden Paw” — जो pantry लूटने से treaty चुराने तक हर अपराध करती है और Scotland Yard के पहुँचने से पहले गायब हो जाती है।</p><h3>कवि परिचय</h3><p>T. S. Eliot (1888–1965) को 1948 में Nobel Prize in Literature मिला। इस कविता में वे गंभीर mock-heroic शैली को एक बिल्ली पर लगाकर हास्य उत्पन्न करते हैं। Macavity के दो उपनाम — Hidden Paw और Napoleon of Crime — इसी mock-heroic अतिशयोक्ति के प्रमाण हैं।</p><h3>केंद्रीय भाव</h3><p>केंद्रीय भाव हास्य है, परंतु उसकी संरचना गंभीर है: एक बिल्ली को अपराध-जगत का सम्राट बनाकर कवि मानव-अपराध और पुलिस की असहायता दोनों का उपहास उड़ाता है। Macavity हर मानव-नियम को चुनौती देता है, हर अपराध करता है, और कभी घटना-स्थल पर नहीं मिलता। “Napoleon of Crime” उपनाम उसकी रणनीतिक प्रतिभा का व्यंग्य-चित्र है; fiend in feline shape और monster of depravity कहकर कवि उसे दानवी आकार देता है। स्वर हास्यपूर्ण है, परंतु चित्रण अत्यंत सटीक है।</p><h3>कविता का सारांश — चरणबद्ध ढंग से</h3><p>पहला चरण पहचान का है: Macavity ginger रंग की, लंबी और पतली बिल्ली है — sunken eyes, dusty coat, uncombed whiskers। ये विवरण तालिका और कवि-विवरण दोनों में दिए हैं, इसलिए चरित्र-प्रश्न में appearance से ही आरंभ कीजिए। दो उपनाम साथ लिखिए: Hidden Paw और Napoleon of Crime।</p><p>दूसरा चरण अपराधों का है: pantry (larder) लूटने से लेकर treaty चुराने तक — अर्थात् घरेलू चोरी से राजनीतिक अपराध तक। वह master criminal है जो हर मानव-नियम को चुनौती देता है, परंतु घटना-स्थल पर कभी नहीं मिलता; अपराध-स्थल पर कोई चिह्न (trace) नहीं छोड़ता — इसी से वह Hidden Paw है।</p><p>तीसरा चरण पुलिस-विडंबना का है: Scotland Yard और Flying Squad baffled (हैरान) रह जाते हैं, क्योंकि Macavity उनके पहुँचने से पहले गायब हो जाती है। LQ चरित्र-चित्रण का क्रम यही है — appearance (ginger, tall-thin, sunken eyes, dusty coat), उपनाम (Hidden Paw, Napoleon of Crime), अपराध-विस्तार (larder से treaty तक), और पुलिस को चकमा। अंत में हास्य-निष्कर्ष: बिल्ली अपराधी है, परंतु पुलिस से अधिक चतुर।</p><h3>मुख्य बिंदु</h3><h3>Poet &amp; Cat’s Traits</h3><ul><li>Poet: T. S. Eliot (1888–1965), Nobel Prize in Literature (1948).</li><li>Nickname: The Hidden Paw; &quot;Napoleon of Crime&quot;.</li><li>Appearance: Ginger cat, tall and thin, sunken eyes, dusty coat, uncombed whiskers.</li></ul><h3>कठिन शब्द और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>Hidden Paw</strong></td><td>Macavity’s nickname because he leaves no trace at the crime scene.</td></tr></table><h3>साहित्यिक उपकरण</h3><table><tr><th>उपकरण / Device</th><th>प्रमाण / Evidence</th></tr><tr><td><strong>Mock-Heroic (उपहास-वीरतापूर्ण)</strong></td><td>गंभीर वीर-शैली एक बिल्ली पर — हास्य का मुख्य यंत्र; overview में ‘humorous mock-heroic’।</td></tr><tr><td><strong>उपनाम-रूपक (Nickname Metaphor)</strong></td><td>Hidden Paw (चिह्नहीन अपराध) और Napoleon of Crime (रणनीतिक अतिशयोक्ति)।</td></tr><tr><td><strong>चित्रण (Imagery)</strong></td><td>Ginger, tall-thin, sunken eyes, dusty coat, uncombed whiskers — सटीक दृश्य-विवरण।</td></tr><tr><td><strong>स्वर (Tone)</strong></td><td>Humorous — अपराध की गंभीरता और बिल्ली की तुच्छता का टकराव।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Trait</th><th>Description</th></tr><tr><td>Colour</td><td>Ginger cat</td></tr><tr><td>Nicknames</td><td>Hidden Paw, Napoleon of Crime</td></tr><tr><td>Police</td><td>Scotland Yard &amp; Flying Squad are baffled</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>T. S. Eliot won the Nobel Prize in 1948.</li><li>Macavity is compared to a fiend in feline shape and a monster of depravity.</li><li>ट्रैप: उपनाम Hidden Paw है — Red Paw, Fast Cat या Jungle King नहीं; दूसरा उपनाम Napoleon of Crime है।</li><li>ट्रैप: रंग ginger है, काला/सफ़ेद नहीं; आँखें sunken, कोट dusty, whiskers uncombed — तीनों विवरण साथ लिखिए।</li><li>ट्रैप: Scotland Yard और Flying Squad baffled हैं; वे Macavity को पकड़ नहीं पाते — ‘never found at the scene’ अवश्य लिखिए।</li><li>ट्रैप: अपराध larder-लूट से treaty-चोरी तक हैं; केवल pantry तक सीमित नहीं।</li><li>ट्रैप: Eliot को Nobel 1948 में मिला — Brooke (1915) या Auden (1948 Pulitzer) से भ्रम न करें; Eliot का पुरस्कार Literature का है।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>प्रश्न-लेखन विस्तार: “Why is Macavity called the Hidden Paw?” (SQ, 2 अंक) के उत्तर में परिभाषा (no trace) और कारण (master criminal, never found at scene) दोनों लिखिए। LQ चरित्र-चित्रण में appearance → उपनाम → अपराध → पुलिस-चकमा का क्रम रखिए और fiend in feline shape / monster of depravity वाली तुलनाएँ अंत में जोड़िए।</p><p>संदर्भ-प्रश्नों में mock-heroic को पहचानिए: जहाँ बिल्ली को Napoleon कहा जाए, वहाँ गंभीर शैली का हास्य प्रयोग है। MCQ में रंग (ginger), उपनाम (Hidden Paw) और पुलिस (baffled) — ये तीन तथ्य सबसे अधिक पूछे जाते हैं; इन्हें तालिका-क्रम से रटिए।</p><p>त्वरित स्मरण: Eliot Nobel 1948, Macavity ginger tall-thin sunken eyes dusty coat uncombed whiskers, Hidden Paw = no trace, Napoleon of Crime, larder से treaty तक अपराध, Scotland Yard/Flying Squad baffled।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Character of Macavity</li></ul><p>संभाव्य प्रश्न-2027: चरित्र-चित्रण (LQ), Hidden Paw का कारण (SQ), appearance-विवरण, mock-heroic स्वर। तैयारी क्रम: appearance → उपनाम → अपराध-विस्तार → पुलिस-चकमा।</p>",
+  "fullNotesHtmlEn": "<h2>Macavity: The Mystery Cat — T. S. Eliot</h2><p>&quot;Macavity: The Mystery Cat&quot; is T. S. Eliot's humorous mock-heroic poem. Macavity is a master criminal cat — &quot;the Hidden Paw&quot; — who commits every crime from looting the larder to stealing treaties and vanishes before Scotland Yard arrives.</p><h3>Poet Introduction</h3><p>T. S. Eliot (1888-1965) won the Nobel Prize in Literature in 1948. Here he applies a serious mock-heroic style to a cat to create humour. Macavity's two nicknames — Hidden Paw and Napoleon of Crime — are proofs of that mock-heroic exaggeration.</p><h3>Central Idea</h3><p>The central feeling is humour, but its structure is serious: making a cat the emperor of the crime world, the poet mocks both human crime and the helplessness of police. Macavity defies every human law, commits every crime, and is never found at the scene. The nickname Napoleon of Crime is a satirical picture of his strategic genius; called a fiend in feline shape and a monster of depravity, he is given a demonic form. The tone is humorous, yet the picturing is exact.</p><h3>Summary of the Poem — Movement by Movement</h3><p>The first movement is identification: Macavity is a ginger cat, tall and thin — sunken eyes, dusty coat, uncombed whiskers. These details appear in both table and poet notes, so begin a character answer with appearance itself. Write both nicknames together: Hidden Paw and Napoleon of Crime.</p><p>The second movement is the crimes: from looting the larder to stealing treaties — that is, from domestic theft to political crime. He is a master criminal defying every human law, yet never found at the scene; he leaves no trace at the crime scene — hence Hidden Paw.</p><p>The third movement is police irony: Scotland Yard and the Flying Squad stand baffled, because Macavity vanishes before they arrive. The long character answer runs in this order — appearance (ginger, tall-thin, sunken eyes, dusty coat), nicknames (Hidden Paw, Napoleon of Crime), range of crimes (larder to treaties), and baffling of police. End with the comic conclusion: the cat is the criminal, yet cleverer than the police.</p><h3>Key Points</h3><h3>Poet &amp; Cat’s Traits</h3><ul><li>Poet: T. S. Eliot (1888–1965), Nobel Prize in Literature (1948).</li><li>Nickname: The Hidden Paw; &quot;Napoleon of Crime&quot;.</li><li>Appearance: Ginger cat, tall and thin, sunken eyes, dusty coat, uncombed whiskers.</li></ul><h3>Difficult Words and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>Hidden Paw</strong></td><td>Macavity’s nickname because he leaves no trace at the crime scene.</td></tr></table><h3>Literary Devices</h3><table><tr><th>उपकरण / Device</th><th>प्रमाण / Evidence</th></tr><tr><td><strong>Mock-heroic</strong></td><td>A serious heroic style applied to a cat — the chief engine of humour; humorous mock-heroic per overview.</td></tr><tr><td><strong>Nickname metaphor</strong></td><td>Hidden Paw (traceless crime) and Napoleon of Crime (strategic exaggeration).</td></tr><tr><td><strong>Imagery</strong></td><td>Ginger, tall-thin, sunken eyes, dusty coat, uncombed whiskers — exact visual detail.</td></tr><tr><td><strong>Tone</strong></td><td>Humorous — collision of grave crime with a mere cat.</td></tr></table><h3>Fact Table</h3><table><tr><th>Trait</th><th>Description</th></tr><tr><td>Colour</td><td>Ginger cat</td></tr><tr><td>Nicknames</td><td>Hidden Paw, Napoleon of Crime</td></tr><tr><td>Police</td><td>Scotland Yard &amp; Flying Squad are baffled</td></tr></table><h3>Important Facts and Examination Traps</h3><ul><li>T. S. Eliot won the Nobel Prize in 1948.</li><li>Macavity is compared to a fiend in feline shape and a monster of depravity.</li><li>Trap: the nickname is Hidden Paw — not Red Paw, Fast Cat or Jungle King; the second is Napoleon of Crime.</li><li>Trap: colour is ginger, not black/white; eyes sunken, coat dusty, whiskers uncombed — write all three details.</li><li>Trap: Scotland Yard and the Flying Squad are baffled; they cannot catch Macavity — always write never found at the scene.</li><li>Trap: crimes run from larder-looting to treaty-stealing; not confined to the pantry.</li><li>Trap: Eliot's Nobel (1948) is in Literature — do not confuse with Brooke (1915) or Auden's 1948 Pulitzer.</li></ul><h3>Answer-Writing Expansion</h3><p>Answer-writing expansion: for &quot;Why is Macavity called the Hidden Paw?&quot; (SQ, 2 marks) write both definition (no trace) and reason (master criminal, never found at the scene). In the long character sketch keep the order appearance, nicknames, crimes, baffling of police, and add the comparisons fiend in feline shape and monster of depravity at the end.</p><p>In reference questions identify mock-heroic: where a cat is called Napoleon, a serious style is used comically. In MCQs colour (ginger), nickname (Hidden Paw) and police (baffled) are the most tested facts; learn them in table order.</p><p>Quick recall: Eliot Nobel 1948, Macavity ginger tall-thin sunken eyes dusty coat uncombed whiskers, Hidden Paw equals no trace, Napoleon of Crime, crimes from larder to treaties, Scotland Yard and Flying Squad baffled.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Character of Macavity</li></ul><p>Probable 2027 questions: character sketch (LQ), reason for Hidden Paw (SQ), appearance details, mock-heroic tone. Prepare in order: appearance, nicknames, range of crimes, baffling of police.</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-18-t1",
+      "code": "18.1",
+      "titleHi": "मैकैविटी: रहस्यमय बिल्ली — मुख्य अवधारणाएँ",
+      "titleEn": "Macavity: The Mystery Cat — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-18-t1-s1",
+          "code": "18.1.1",
+          "titleHi": "कवि T. S. Eliot परिचय",
+          "titleEn": "T. S. Eliot"
+        },
+        {
+          "id": "eng-18-t1-s2",
+          "code": "18.1.2",
+          "titleHi": "Macavity: Appearance",
+          "titleEn": "Macavity Appearance"
+        },
+        {
+          "id": "eng-18-t1-s3",
+          "code": "18.1.3",
+          "titleHi": "Hidden Paw उपनाम",
+          "titleEn": "Hidden Paw"
+        },
+        {
+          "id": "eng-18-t1-s4",
+          "code": "18.1.4",
+          "titleHi": "Napoleon of Crime",
+          "titleEn": "Napoleon of Crime"
+        }
+      ]
+    },
+    {
+      "id": "eng-18-t2",
+      "code": "18.2",
+      "titleHi": "मैकैविटी: रहस्यमय बिल्ली — प्रमुख तथ्य",
+      "titleEn": "Macavity: The Mystery Cat — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-18-t2-s1",
+          "code": "18.2.1",
+          "titleHi": "Mock-Heroic हास्य",
+          "titleEn": "Mock-Heroic Humour"
+        },
+        {
+          "id": "eng-18-t2-s2",
+          "code": "18.2.2",
+          "titleHi": "Larder से Treaty तक अपराध",
+          "titleEn": "Crimes Larder to Treaties"
+        },
+        {
+          "id": "eng-18-t2-s3",
+          "code": "18.2.3",
+          "titleHi": "Scotland Yard baffled",
+          "titleEn": "Scotland Yard Baffled"
+        },
+        {
+          "id": "eng-18-t2-s4",
+          "code": "18.2.4",
+          "titleHi": "Fiend in Feline Shape",
+          "titleEn": "Fiend in Feline Shape"
+        }
+      ]
+    }
+  ]
+}

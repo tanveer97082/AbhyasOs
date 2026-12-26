@@ -1,0 +1,459 @@
+{
+  "id": 10,
+  "unitId": "hin-u1",
+  "unitLabel": "गद्य खंड (दिगंत भाग 2)",
+  "titleHindi": "10. जूठन (ओमप्रकाश वाल्मीकि)",
+  "titleEnglish": "Joothan (Omprakash Valmiki)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "दलित आत्मकथा का मार्मिक अंश जिसमें ओमप्रकाश वाल्मीकि ने जातिगत भेदभाव और शिक्षा के लिए अपने संघर्ष का वर्णन किया है।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "दलित आत्मकथा का मार्मिक अंश जिसमें ओमप्रकाश वाल्मीकि ने जातिगत भेदभाव और शिक्षा के लिए अपने संघर्ष का वर्णन किया है।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "दलित आत्मकथा का मार्मिक अंश जिसमें ओमप्रकाश वाल्मीकि ने जातिगत भेदभाव और शिक्षा के लिए अपने संघर्ष का वर्णन किया है।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "10. जूठन (ओमप्रकाश वाल्मीकि)"
+      ],
+      [
+        "खंड",
+        "गद्य खंड (दिगंत भाग 2)"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "दलित आत्मकथा का मार्मिक अंश जिसमें ओमप्रकाश वाल्मीकि ने जातिगत भेदभाव और शिक्षा के लिए अपने संघर्ष का वर्णन किया है।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch10-mcq-1",
+      "q": "\"जूठन\" किस विधा की रचना है?",
+      "options": [
+        "कहानी",
+        "आत्मकथा",
+        "निबंध",
+        "एकांकी"
+      ],
+      "ans": 1,
+      "exp": "जूठन ओमप्रकाश वाल्मीकि की आत्मकथा है।",
+      "explanation": "जूठन ओमप्रकाश वाल्मीकि की आत्मकथा है।",
+      "question": "\"जूठन\" किस विधा की रचना है?",
+      "correctIndex": 1,
+      "questionEn": "“Joothan” is a work of which genre?",
+      "optionsEn": [
+        "Story",
+        "Autobiography",
+        "Essay",
+        "Ekanki"
+      ],
+      "explanationEn": "Joothan is the autobiography of Omprakash Valmiki.",
+      "questionType": "mcq",
+      "topicId": "hin-10-t1",
+      "topicCode": "10.1"
+    },
+    {
+      "id": "hin-ch10-mcq-2",
+      "q": "“जूठन” के लेखक कौन हैं?",
+      "question": "“जूठन” के लेखक कौन हैं?",
+      "questionEn": "Who is the author of “Joothan”?",
+      "options": [
+        "प्रेमचंद",
+        "जयशंकर प्रसाद",
+        "ओमप्रकाश वाल्मीकि",
+        "फणीश्वरनाथ रेणु"
+      ],
+      "optionsEn": [
+        "Premchand",
+        "Jaishankar Prasad",
+        "Omprakash Valmiki",
+        "Phanishwarnath Renu"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "जूठन ओमप्रकाश वाल्मीकि की आत्मकथा है।",
+      "explanation": "जूठन ओमप्रकाश वाल्मीकि की आत्मकथा है।",
+      "explanationEn": "Joothan is Omprakash Valmiki's autobiography.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-10-t1",
+      "topicCode": "10.1",
+      "subTopicId": "hin-10-t1-s1"
+    },
+    {
+      "id": "hin-ch10-mcq-3",
+      "q": "हेडमास्टर कलीराम ने लेखक से क्या करवाया?",
+      "question": "हेडमास्टर कलीराम ने लेखक से क्या करवाया?",
+      "questionEn": "What did Headmaster Kaleeram make the author do?",
+      "options": [
+        "कक्षा में बैठकर पढ़ाया",
+        "केवल एक कमरा साफ़ करवाया",
+        "पुस्तकें बँटवाईं",
+        "पूरे स्कूल के मैदान में झाड़ू लगवाई"
+      ],
+      "optionsEn": [
+        "Made him study sitting in class",
+        "Made him clean only one room",
+        "Made him distribute books",
+        "Sweep the entire school ground"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "पढ़ने के बजाय पूरे स्कूल के मैदान में झाड़ू लगवाई गई।",
+      "explanation": "पढ़ने के बजाय पूरे स्कूल के मैदान में झाड़ू लगवाई गई।",
+      "explanationEn": "Instead of studying, sweeping of the entire school ground was made to be done.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch10-mcq-4",
+      "q": "आत्मकथा में लेखक ने किसके लिए संघर्ष का वर्णन किया है?",
+      "question": "आत्मकथा में लेखक ने किसके लिए संघर्ष का वर्णन किया है?",
+      "questionEn": "For what does the author describe his struggle in the autobiography?",
+      "options": [
+        "शिक्षा के लिए",
+        "केवल धन के लिए",
+        "केवल पद के लिए",
+        "केवल भूमि के लिए"
+      ],
+      "optionsEn": [
+        "For education",
+        "Only for money",
+        "Only for a post",
+        "Only for land"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "जातिगत भेदभाव के बीच शिक्षा के लिए अपने संघर्ष का वर्णन है।",
+      "explanation": "जातिगत भेदभाव के बीच शिक्षा के लिए अपने संघर्ष का वर्णन है।",
+      "explanationEn": "The struggle for education amid caste discrimination is described.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch10-mcq-5",
+      "q": "बचपन में लेखक को किन-किन का सामना करना पड़ा?",
+      "question": "बचपन में लेखक को किन-किन का सामना करना पड़ा?",
+      "questionEn": "What did the author have to face in childhood?",
+      "options": [
+        "केवल गरीबी",
+        "गरीबी, अपमान और जातिगत शोषण",
+        "केवल बीमारी",
+        "केवल युद्ध"
+      ],
+      "optionsEn": [
+        "Only poverty",
+        "Poverty, humiliation and caste exploitation",
+        "Only illness",
+        "Only war"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "बचपन की गरीबी, अपमान और जातिगत शोषण याद किए गए हैं।",
+      "explanation": "बचपन की गरीबी, अपमान और जातिगत शोषण याद किए गए हैं।",
+      "explanationEn": "The poverty, humiliation and caste exploitation of childhood are recalled.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch10-mcq-6",
+      "q": "शिक्षा ने लेखक को क्या दिया (पाठ के अनुसार)?",
+      "question": "शिक्षा ने लेखक को क्या दिया (पाठ के अनुसार)?",
+      "questionEn": "What did education give the author (according to the lesson)?",
+      "options": [
+        "केवल नौकरी",
+        "केवल धन",
+        "आत्मसम्मान और संघर्ष की शक्ति",
+        "केवल प्रसिद्धि"
+      ],
+      "optionsEn": [
+        "Only a job",
+        "Only wealth",
+        "Self-respect and the strength to struggle",
+        "Only fame"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "शिक्षा ने आत्मसम्मान और संघर्ष की शक्ति दी।",
+      "explanation": "शिक्षा ने आत्मसम्मान और संघर्ष की शक्ति दी।",
+      "explanationEn": "Education gave self-respect and strength to struggle.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch10-mcq-7",
+      "q": "यह आत्मकथा किस समुदाय के अनुभवों से जुड़ी बताई गई है?",
+      "question": "यह आत्मकथा किस समुदाय के अनुभवों से जुड़ी बताई गई है?",
+      "questionEn": "With whose experiences is this autobiography stated to be joined?",
+      "options": [
+        "केवल ब्राह्मण समुदाय",
+        "केवल व्यापारी समुदाय",
+        "केवल राजपरिवार",
+        "दलित समुदाय"
+      ],
+      "optionsEn": [
+        "Only of the Brahmin community",
+        "Only of the merchant community",
+        "Only of the royal family",
+        "Of the Dalit community"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "यह दलित आत्मकथा का अंश है।",
+      "explanation": "यह दलित आत्मकथा का अंश है।",
+      "explanationEn": "This is an excerpt of a Dalit autobiography.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch10-mcq-8",
+      "q": "निम्न में से कौन-सा कथन सही नहीं है?",
+      "question": "निम्न में से कौन-सा कथन सही नहीं है?",
+      "questionEn": "Which of the following statements is NOT correct?",
+      "options": [
+        "लेखक को विद्यालय में सदा सम्मान मिला",
+        "कलीराम ने झाड़ू लगवाई",
+        "शिक्षा ने आत्मसम्मान दिया",
+        "लेखक ने भेदभाव का वर्णन किया"
+      ],
+      "optionsEn": [
+        "The author always received honour at school",
+        "Kaleeram made him sweep",
+        "Education gave self-respect",
+        "The author described discrimination"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "सम्मान वाला कथन पाठ के विरुद्ध है — अपमान का वर्णन है।",
+      "explanation": "सम्मान वाला कथन पाठ के विरुद्ध है — अपमान का वर्णन है।",
+      "explanationEn": "The honour statement is against the lesson - humiliation is described.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch10-mcq-9",
+      "q": "‘जूठन’ पाठ में केंद्र में कौन-सा अधिकार/साधन है?",
+      "question": "‘जूठन’ पाठ में केंद्र में कौन-सा अधिकार/साधन है?",
+      "questionEn": "What right/means is at the centre in ‘Joothan’?",
+      "options": [
+        "केवल भूमि का अधिकार",
+        "शिक्षा का अधिकार",
+        "केवल मतदान का अधिकार",
+        "केवल व्यापार का अधिकार"
+      ],
+      "optionsEn": [
+        "Only the right to land",
+        "The right to education",
+        "Only the right to vote",
+        "Only the right to trade"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "शिक्षा के लिए संघर्ष आत्मकथा का केंद्र है।",
+      "explanation": "शिक्षा के लिए संघर्ष आत्मकथा का केंद्र है।",
+      "explanationEn": "The struggle for education is the centre of the autobiography.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-10-t1",
+      "topicCode": "10.1"
+    },
+    {
+      "id": "hin-ch10-mcq-10",
+      "q": "लेखक के बचपन की स्थिति कैसी बताई गई है?",
+      "question": "लेखक के बचपन की स्थिति कैसी बताई गई है?",
+      "questionEn": "How is the author's childhood stated to be?",
+      "options": [
+        "संपन्न और सम्मानित",
+        "राजसी",
+        "गरीबी और अपमान से भरी",
+        "केवल सुखमय"
+      ],
+      "optionsEn": [
+        "Rich and honoured",
+        "Royal",
+        "Full of poverty and humiliation",
+        "Only joyful"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "गरीबी, अपमान और शोषण से भरा बचपन वर्णित है।",
+      "explanation": "गरीबी, अपमान और शोषण से भरा बचपन वर्णित है।",
+      "explanationEn": "A childhood full of poverty, humiliation and exploitation is described.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch10-mcq-11",
+      "q": "आत्मकथा का निष्कर्ष किस भाव में मिलता है?",
+      "question": "आत्मकथा का निष्कर्ष किस भाव में मिलता है?",
+      "questionEn": "In what feeling does the conclusion of the autobiography lie?",
+      "options": [
+        "निराशा और पराजय",
+        "प्रतिशोध की भावना",
+        "उदासीनता",
+        "शिक्षा से आत्मसम्मान की प्राप्ति"
+      ],
+      "optionsEn": [
+        "Despair and defeat",
+        "Feeling of revenge",
+        "Indifference",
+        "Attainment of self-respect through education"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "अंत शिक्षा से प्राप्त आत्मसम्मान और संघर्ष-शक्ति में है।",
+      "explanation": "अंत शिक्षा से प्राप्त आत्मसम्मान और संघर्ष-शक्ति में है।",
+      "explanationEn": "The end is in self-respect and strength to struggle gained through education.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch10-mcq-12",
+      "q": "कलीराम कौन था?",
+      "question": "कलीराम कौन था?",
+      "questionEn": "Who was Kaleeram?",
+      "options": [
+        "विद्यालय का हेडमास्टर",
+        "गाँव का सरपंच",
+        "लेखक का चाचा",
+        "ज़मींदार"
+      ],
+      "optionsEn": [
+        "The headmaster of the school",
+        "The village sarpanch",
+        "The author's uncle",
+        "A zamindar"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "हेडमास्टर कलीराम ने लेखक से झाड़ू लगवाई थी।",
+      "explanation": "हेडमास्टर कलीराम ने लेखक से झाड़ू लगवाई थी।",
+      "explanationEn": "Headmaster Kaleeram made the author sweep.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch10-sq-1",
+      "q": "हेडमास्टर कलीराम ने लेखक से क्या करवाया?",
+      "a": "उसने लेखक से कक्षा में पढ़ने के बजाय पूरे स्कूल के मैदान में झाड़ू लगवाया।",
+      "marks": 2,
+      "answerPoints": [
+        "उसने लेखक से कक्षा में पढ़ने के बजाय पूरे स्कूल के मैदान में झाड़ू लगवाया।"
+      ],
+      "questionEn": "What did Headmaster Kaleeram make the author do?",
+      "answerPointsEn": [
+        "Instead of studying in class, he made the author sweep the entire school ground."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch10-lq-1",
+      "q": "\"जूठन\" आत्मकथा का सारांश लिखें।",
+      "a": "लेखक अपने बचपन की गरीबी, अपमान और जातिगत शोषण को याद करते हुए बताते हैं कि कैसे शिक्षा ने उन्हें आत्मसम्मान और संघर्ष की शक्ति दी।",
+      "marks": 5,
+      "answerPoints": [
+        "लेखक अपने बचपन की गरीबी, अपमान और जातिगत शोषण को याद करते हुए बताते हैं कि कैसे शिक्षा ने उन्हें आत्मसम्मान और संघर्ष की शक्ति दी।"
+      ],
+      "questionEn": "Write the summary of the autobiography “Joothan”.",
+      "answerPointsEn": [
+        "Recalling the poverty, humiliation and caste exploitation of his childhood, the author tells how education gave him self-respect and the strength to struggle."
+      ],
+      "topicId": "hin-10-t1",
+      "topicCode": "10.1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Joothan (Omprakash Valmiki) का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>10. जूठन (ओमप्रकाश वाल्मीकि)</h2><p>“जूठन” ओमप्रकाश वाल्मीकि की दलित आत्मकथा का मार्मिक अंश है, जिसमें उन्होंने जातिगत भेदभाव और शिक्षा के लिए अपने संघर्ष का वर्णन किया है। आत्मकथा यहाँ केवल व्यक्तिगत कथा नहीं, बल्कि एक समुदाय के अपमान और उससे निकलने की यात्रा का दस्तावेज़ है। शिक्षा ही इस यात्रा का केंद्र है।</p><h3>परिचय (Overview)</h3><p>दलित आत्मकथा का मार्मिक अंश जिसमें ओमप्रकाश वाल्मीकि ने जातिगत भेदभाव और शिक्षा के लिए अपने संघर्ष का वर्णन किया है।</p><h3>लेखक और विधा</h3><p>ओमप्रकाश वाल्मीकि की “जूठन” आत्मकथा है — कहानी या निबंध नहीं। आत्मकथा होने के कारण इसमें लेखक अपने ही जीवन के प्रसंगों को प्रमाण के रूप में प्रस्तुत करता है। विधा संबंधी प्रश्न का उत्तर ‘आत्मकथा’ ही है।</p><h3>भेदभाव का प्रसंग</h3><p>हेडमास्टर कलीराम ने लेखक से कक्षा में पढ़ने के बजाय पूरे स्कूल के मैदान में झाड़ू लगवाया। यह प्रसंग जातिगत भेदभाव का प्रत्यक्ष उदाहरण है — शिक्षा के स्थान पर श्रम, सम्मान के स्थान पर अपमान। Short Question इसी प्रसंग पर आधारित है।</p><h3>गरीबी, अपमान और शिक्षा</h3><p>लेखक अपने बचपन की गरीबी, अपमान और जातिगत शोषण को याद करते हुए बताते हैं कि कैसे शिक्षा ने उन्हें आत्मसम्मान और संघर्ष की शक्ति दी। अर्थात् आत्मकथा का अंत निराशा में नहीं, शिक्षा से प्राप्त आत्मसम्मान में होता है।</p><h3>परीक्षा-योग्य बिंदु</h3><ul><li>विधा-पात्र युग्म: आत्मकथा — ओमप्रकाश वाल्मीकि; प्रसंग-पुरुष: हेडमास्टर कलीराम।</li><li>क्रम याद रखें: गरीबी/अपमान → भेदभाव → शिक्षा → आत्मसम्मान और संघर्ष-शक्ति।</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>दलित आत्मकथा का मार्मिक अंश जिसमें ओमप्रकाश वाल्मीकि ने जातिगत भेदभाव और शिक्षा के लिए अपने संघर्ष का वर्णन किया है।</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>दलित आत्मकथा का मार्मिक अंश जिसमें ओमप्रकाश वाल्मीकि ने जातिगत भेदभाव और शिक्षा के लिए अपने संघर्ष का वर्णन किया है।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>10. जूठन (ओमप्रकाश वाल्मीकि)</td></tr><tr><td>खंड</td><td>गद्य खंड (दिगंत भाग 2)</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>उसने लेखक से कक्षा में पढ़ने के बजाय पूरे स्कूल के मैदान में झाड़ू लगवाया।</li><li>लेखक अपने बचपन की गरीबी, अपमान और जातिगत शोषण को याद करते हुए बताते हैं कि कैसे शिक्षा ने उन्हें आत्मसम्मान और संघर्ष की शक्ति दी।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>आत्मकथा — अपने जीवन की स्वयं लिखी कथा</li><li>दलित — शोषित और वंचित वर्ग</li><li>जातिगत भेदभाव — जाति के आधार पर भेद</li><li>आत्मसम्मान — स्वयं के प्रति सम्मान की भावना</li><li>शोषण — अन्यायपूर्वक लाभ उठाना</li><li>संघर्ष — कठिनाइयों से लड़ना</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>‘जूठन’ किस विधा की रचना है? — आत्मकथा लिखें।</li><li>हेडमास्टर कलीराम ने क्या करवाया? — पूरे मैदान में झाड़ू लिखें।</li><li>शिक्षा ने लेखक को क्या दिया? — आत्मसम्मान और संघर्ष-शक्ति लिखें।</li><li>बचपन में किनका सामना करना पड़ा? — गरीबी, अपमान, शोषण लिखें।</li><li>आत्मकथा का सारांश लिखें — विधा, प्रसंग, गरीबी, शिक्षा-परिणाम लिखें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>विधा आत्मकथा है — कहानी नहीं।</li><li>झाड़ू पूरे स्कूल के मैदान में लगवाई गई — कक्षा में नहीं।</li><li>शिक्षा ने आत्मसम्मान दिया — यही आत्मकथा का निष्कर्ष है।</li><li>दलित आत्मकथा का मार्मिक अंश जिसमें ओमप्रकाश वाल्मीकि ने जातिगत भेदभाव और शिक्षा के लिए अपने संघर्ष का वर्णन किया है।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>इस पाठ से सारांश (3–5 अंक) अपेक्षित है। उत्तर में विधा, भेदभाव-प्रसंग (कलीराम), बचपन की गरीबी-अपमान और शिक्षा का परिणाम अवश्य लिखें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में लेखक और विधा लिखें; (2) केंद्रीय भाव/घटना को क्रम से तीन-चार बिंदुओं में विकसित करें — तथ्य-तालिका और मुख्य बिंदुओं का क्रम ही उत्तर की रूपरेखा है; (3) अंत में एक निष्कर्षात्मक पंक्ति लिखें। लंबी भूमिका से बचें — इस खंड में अंक तथ्यों के क्रम से मिलते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Joothan (Omprakash Valmiki) का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Joothan (Omprakash Valmiki)</h2><p>“Joothan” is a poignant excerpt from the Dalit autobiography of Omprakash Valmiki, in which he describes caste discrimination and his struggle for education. Here autobiography is not merely a personal tale but a document of a community's humiliation and its journey out of it. Education is the centre of this journey.</p><h3>Introduction (Overview)</h3><p>A poignant excerpt of the Dalit autobiography in which Omprakash Valmiki describes caste discrimination and his struggle for education.</p><h3>Author and genre</h3><p>Omprakash Valmiki's “Joothan” is an autobiography - not a story or essay. Being an autobiography, in it the author presents episodes of his own life as evidence. The answer to a genre question is ‘autobiography’ alone.</p><h3>Episode of discrimination</h3><p>Headmaster Kaleeram made the author sweep the entire school ground instead of studying in class. This episode is a direct example of caste discrimination - labour in place of education, humiliation in place of respect. The short question is based on this very episode.</p><h3>Poverty, humiliation and education</h3><p>Recalling the poverty, humiliation and caste exploitation of his childhood, the author tells how education gave him self-respect and the strength to struggle. That is, the autobiography does not end in despair but in the self-respect gained through education.</p><h3>Examination-worthy points</h3><ul><li>Genre-author pair: autobiography - Omprakash Valmiki; episode-man: Headmaster Kaleeram.</li><li>Remember the order: poverty/humiliation to discrimination to education to self-respect and strength to struggle.</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Atmakatha — one's own life-story written by oneself</li><li>Dalit — the exploited and deprived class</li><li>Jatigat bhedbhav — discrimination on caste basis</li><li>Atmasamman — feeling of self-respect</li><li>Shoshan — taking undue advantage unjustly</li><li>Sangharsh — fighting against difficulties</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>Of which genre is ‘Joothan’? - write autobiography.</li><li>What did Headmaster Kaleeram make him do? - write sweeping the entire ground.</li><li>What did education give the author? - write self-respect and strength to struggle.</li><li>What had to be faced in childhood? - write poverty, humiliation, exploitation.</li><li>Write the summary of the autobiography - write genre, episode, poverty, result of education.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>The genre is autobiography - not a story.</li><li>The broom was made to be used in the entire school ground - not in the class.</li><li>Education gave self-respect - this itself is the conclusion of the autobiography.</li></ul><h3>Exam Writing Expansion</h3><p>A summary (3-5 marks) is expected from this lesson. In the answer definitely write the genre, the discrimination episode (Kaleeram), the poverty-humiliation of childhood and the result of education.</p><p>Answer-writing method: (1) write the author and genre in the first line; (2) develop the central idea/event in three-four points in order - the order of the fact table and key points is itself the outline of the answer; (3) end with one concluding line. Avoid a long introduction - in this section marks come from the order of facts.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Joothan (Omprakash Valmiki) का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — A summary (3-5 marks) is expected from this lesson. In the answer definitely write the genre, the discrimination episode (Kaleeram), the poverty-humiliation of childhood and the result of education.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-10-t1",
+      "code": "10.1",
+      "titleHi": "10. जूठन (ओमप्रकाश वाल्मीकि) — मुख्य अवधारणाएँ",
+      "titleEn": "Joothan (Omprakash Valmiki) — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-10-t1-s1",
+          "code": "10.1.1",
+          "titleHi": "लेखक/कवि परिचय",
+          "titleEn": "Author introduction"
+        },
+        {
+          "id": "hin-10-t1-s2",
+          "code": "10.1.2",
+          "titleHi": "केंद्रीय भाव/विषय",
+          "titleEn": "Central idea"
+        },
+        {
+          "id": "hin-10-t1-s3",
+          "code": "10.1.3",
+          "titleHi": "पाठ का सारांश",
+          "titleEn": "Summary of the lesson"
+        },
+        {
+          "id": "hin-10-t1-s4",
+          "code": "10.1.4",
+          "titleHi": "शब्दावली और परिभाषाएँ",
+          "titleEn": "Vocabulary and definitions"
+        }
+      ]
+    },
+    {
+      "id": "hin-10-t2",
+      "code": "10.2",
+      "titleHi": "10. जूठन (ओमप्रकाश वाल्मीकि) — प्रमुख तथ्य",
+      "titleEn": "Joothan (Omprakash Valmiki) — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-10-t2-s1",
+          "code": "10.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-10-t2-s2",
+          "code": "10.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-10-t2-s3",
+          "code": "10.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-10-t2-s4",
+          "code": "10.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

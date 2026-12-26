@@ -1,0 +1,521 @@
+{
+  "id": 4,
+  "unitId": "eng-u1",
+  "unitLabel": "Prose (Rainbow Part II)",
+  "titleHindi": "4. I Have a Dream (मेरा एक सपना है) — Martin Luther King, Jr.",
+  "titleEnglish": "I Have a Dream — Martin Luther King, Jr.",
+  "bsebMarksRange": "5–7 Marks",
+  "overview": "\"I Have a Dream\" is the historic speech delivered by Martin Luther King, Jr. on August 28, 1963, at the Lincoln Memorial in Washington, D.C. He fought against racial segregation and discrimination against African Americans (Negroes), dreaming of a future where people are judged by the content of their character rather than the colour of their skin.",
+  "keyPointGroups": [
+    {
+      "heading": "Speaker & Historical Context",
+      "points": [
+        "Speaker: Martin Luther King, Jr. (1929–1968), American Civil Rights leader.",
+        "Nobel Peace Prize: Awarded in 1964 (youngest recipient at that time).",
+        "Date & Place: August 28, 1963, at the steps of the Lincoln Memorial, Washington, D.C.",
+        "Inspiration: Influenced by Mahatma Gandhi’s non-violent resistance."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Emancipation Proclamation",
+      "def": "The 1863 decree by Abraham Lincoln that promised freedom to enslaved people, though 100 years later Negroes were still not free."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Key Phrase",
+      "Meaning in the Speech"
+    ],
+    "rows": [
+      [
+        "Bad Check",
+        "America’s broken promise of equality to Black citizens"
+      ],
+      [
+        "Bank of Justice",
+        "American democratic system, which King refuses to believe is bankrupt"
+      ],
+      [
+        "Mississippi",
+        "A state sweltering with the heat of injustice and oppression"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Martin Luther King, Jr. was a Baptist minister and civil rights activist.",
+    "He refers to \"five score years ago\" (100 years after Lincoln’s Emancipation Proclamation).",
+    "He urges his followers to never be satisfied until justice rolls down like waters."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch4-mcq-1",
+      "q": "\"I Have a Dream\" was delivered by:",
+      "options": [
+        "Abraham Lincoln",
+        "Martin Luther King, Jr.",
+        "Mahatma Gandhi",
+        "Nelson Mandela"
+      ],
+      "ans": 1,
+      "exp": "Martin Luther King, Jr. delivered this speech.",
+      "explanation": "Martin Luther King, Jr. delivered this speech.",
+      "question": "\"I Have a Dream\" was delivered by:",
+      "correctIndex": 1,
+      "questionEn": "\"I Have a Dream\" was delivered by:",
+      "optionsEn": [
+        "Abraham Lincoln",
+        "Martin Luther King, Jr.",
+        "Mahatma Gandhi",
+        "Nelson Mandela"
+      ],
+      "explanationEn": "Martin Luther King, Jr. delivered this speech.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch4-mcq-2",
+      "q": "Martin Luther King, Jr. delivered this speech on:",
+      "options": [
+        "August 28, 1963",
+        "August 15, 1947",
+        "January 26, 1950",
+        "July 4, 1960"
+      ],
+      "ans": 0,
+      "exp": "Delivered on August 28, 1963.",
+      "explanation": "Delivered on August 28, 1963.",
+      "question": "Martin Luther King, Jr. delivered this speech on:",
+      "correctIndex": 0,
+      "questionEn": "Martin Luther King, Jr. delivered this speech on:",
+      "optionsEn": [
+        "August 28, 1963",
+        "August 15, 1947",
+        "January 26, 1950",
+        "July 4, 1960"
+      ],
+      "explanationEn": "Delivered on August 28, 1963.",
+      "questionType": "mcq",
+      "topicId": "eng-4-t1",
+      "topicCode": "4.1",
+      "subTopicId": "eng-4-t1-s1"
+    },
+    {
+      "id": "eng-ch4-mcq-3",
+      "q": "Martin Luther King, Jr. won the Nobel Peace Prize in:",
+      "options": [
+        "1963",
+        "1964",
+        "1965",
+        "1968"
+      ],
+      "ans": 1,
+      "exp": "He received the Nobel Peace Prize in 1964.",
+      "explanation": "He received the Nobel Peace Prize in 1964.",
+      "question": "Martin Luther King, Jr. won the Nobel Peace Prize in:",
+      "correctIndex": 1,
+      "questionEn": "Martin Luther King, Jr. won the Nobel Peace Prize in:",
+      "optionsEn": [
+        "1963",
+        "1964",
+        "1965",
+        "1968"
+      ],
+      "explanationEn": "He received the Nobel Peace Prize in 1964.",
+      "questionType": "mcq",
+      "topicId": "eng-4-t1",
+      "topicCode": "4.1",
+      "subTopicId": "eng-4-t1-s1"
+    },
+    {
+      "id": "eng-ch4-mcq-4",
+      "q": "The speech was delivered at the:",
+      "options": [
+        "White House",
+        "Lincoln Memorial",
+        "Capitol Hill",
+        "Statue of Liberty"
+      ],
+      "ans": 1,
+      "exp": "Delivered at the Lincoln Memorial in Washington, D.C.",
+      "explanation": "Delivered at the Lincoln Memorial in Washington, D.C.",
+      "question": "The speech was delivered at the:",
+      "correctIndex": 1,
+      "questionEn": "The speech was delivered at the:",
+      "optionsEn": [
+        "White House",
+        "Lincoln Memorial",
+        "Capitol Hill",
+        "Statue of Liberty"
+      ],
+      "explanationEn": "Delivered at the Lincoln Memorial in Washington, D.C.",
+      "questionType": "mcq",
+      "topicId": "eng-4-t1",
+      "topicCode": "4.1",
+      "subTopicId": "eng-4-t1-s2"
+    },
+    {
+      "id": "eng-ch4-mcq-5",
+      "q": "King dreams that his four little children will be judged by the content of their:",
+      "options": [
+        "wealth",
+        "character",
+        "skin colour",
+        "clothes"
+      ],
+      "ans": 1,
+      "exp": "Judged not by the colour of their skin, but by the content of their character.",
+      "explanation": "Judged not by the colour of their skin, but by the content of their character.",
+      "question": "King dreams that his four little children will be judged by the content of their:",
+      "correctIndex": 1,
+      "questionEn": "King dreams that his four little children will be judged by the content of their:",
+      "optionsEn": [
+        "wealth",
+        "character",
+        "skin colour",
+        "clothes"
+      ],
+      "explanationEn": "Judged not by the colour of their skin, but by the content of their character.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch4-mcq-6",
+      "q": "The Negro is still languishing in the corners of American society and finds himself an ___ in his own land:",
+      "options": [
+        "exile",
+        "king",
+        "hero",
+        "owner"
+      ],
+      "ans": 0,
+      "exp": "Finds himself an exile in his own land.",
+      "explanation": "Finds himself an exile in his own land.",
+      "question": "The Negro is still languishing in the corners of American society and finds himself an ___ in his own land:",
+      "correctIndex": 0,
+      "questionEn": "The Negro is still languishing in the corners of American society and finds himself an ___ in his own land:",
+      "optionsEn": [
+        "exile",
+        "king",
+        "hero",
+        "owner"
+      ],
+      "explanationEn": "Finds himself an exile in his own land.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch4-mcq-7",
+      "q": "Martin Luther King, Jr. was a:",
+      "question": "Martin Luther King, Jr. was a:",
+      "options": [
+        "Baptist minister and civil rights activist",
+        "Senator from Washington",
+        "Lawyer for the government",
+        "Newspaper proprietor"
+      ],
+      "optionsEn": [
+        "Baptist minister and civil rights activist",
+        "Senator from Washington",
+        "Lawyer for the government",
+        "Newspaper proprietor"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Martin Luther King, Jr. was a Baptist minister and civil rights activist.",
+      "explanation": "Martin Luther King, Jr. was a Baptist minister and civil rights activist.",
+      "explanationEn": "Martin Luther King, Jr. was a Baptist minister and civil rights activist.",
+      "questionEn": "Martin Luther King, Jr. was a:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-4-t1",
+      "topicCode": "4.1",
+      "subTopicId": "eng-4-t1-s1"
+    },
+    {
+      "id": "eng-ch4-mcq-8",
+      "q": "King speaks of 'five score years ago', referring to:",
+      "question": "King speaks of 'five score years ago', referring to:",
+      "options": [
+        "50 years after independence",
+        "100 years after Lincoln's Emancipation Proclamation",
+        "60 years after the Civil War began",
+        "100 years after the founding of America"
+      ],
+      "optionsEn": [
+        "50 years after independence",
+        "100 years after Lincoln's Emancipation Proclamation",
+        "60 years after the Civil War began",
+        "100 years after the founding of America"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "'Five score years' means one hundred years after Lincoln's 1863 Emancipation Proclamation.",
+      "explanation": "'Five score years' means one hundred years after Lincoln's 1863 Emancipation Proclamation.",
+      "explanationEn": "'Five score years' means one hundred years after Lincoln's 1863 Emancipation Proclamation.",
+      "questionEn": "King speaks of 'five score years ago', referring to:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch4-mcq-9",
+      "q": "In King's metaphor, the 'bad check' stands for:",
+      "question": "In King's metaphor, the 'bad check' stands for:",
+      "options": [
+        "A bank cheque returned unpaid",
+        "A cheque signed at the Lincoln Memorial",
+        "America's broken promise of equality to Black citizens",
+        "A promise made by landlords"
+      ],
+      "optionsEn": [
+        "A bank cheque returned unpaid",
+        "A cheque signed at the Lincoln Memorial",
+        "America's broken promise of equality to Black citizens",
+        "A promise made by landlords"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "The bad check is America's broken promise of equality to Black citizens.",
+      "explanation": "The bad check is America's broken promise of equality to Black citizens.",
+      "explanationEn": "The bad check is America's broken promise of equality to Black citizens.",
+      "questionEn": "In King's metaphor, the 'bad check' stands for:",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-4-t1",
+      "topicCode": "4.1",
+      "subTopicId": "eng-4-t1-s3"
+    },
+    {
+      "id": "eng-ch4-mcq-10",
+      "q": "The 'Bank of Justice' in the speech refers to:",
+      "question": "The 'Bank of Justice' in the speech refers to:",
+      "options": [
+        "A bank in Washington",
+        "The Treasury department",
+        "A fund for civil rights workers",
+        "American democracy, which King refuses to believe is bankrupt"
+      ],
+      "optionsEn": [
+        "A bank in Washington",
+        "The Treasury department",
+        "A fund for civil rights workers",
+        "American democracy, which King refuses to believe is bankrupt"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "The Bank of Justice is the American democratic system, which King refuses to believe is bankrupt.",
+      "explanation": "The Bank of Justice is the American democratic system, which King refuses to believe is bankrupt.",
+      "explanationEn": "The Bank of Justice is the American democratic system, which King refuses to believe is bankrupt.",
+      "questionEn": "The 'Bank of Justice' in the speech refers to:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-4-t1",
+      "topicCode": "4.1",
+      "subTopicId": "eng-4-t1-s3"
+    },
+    {
+      "id": "eng-ch4-mcq-11",
+      "q": "Mississippi is described in the table as a state:",
+      "question": "Mississippi is described in the table as a state:",
+      "options": [
+        "Sweltering with the heat of injustice and oppression",
+        "Leading the freedom march",
+        "Free from discrimination",
+        "Welcoming all races equally"
+      ],
+      "optionsEn": [
+        "Sweltering with the heat of injustice and oppression",
+        "Leading the freedom march",
+        "Free from discrimination",
+        "Welcoming all races equally"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Mississippi is a state sweltering with the heat of injustice and oppression.",
+      "explanation": "Mississippi is a state sweltering with the heat of injustice and oppression.",
+      "explanationEn": "Mississippi is a state sweltering with the heat of injustice and oppression.",
+      "questionEn": "Mississippi is described in the table as a state:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-4-t2",
+      "topicCode": "4.2",
+      "subTopicId": "eng-4-t2-s2"
+    },
+    {
+      "id": "eng-ch4-mcq-12",
+      "q": "King says his followers should never be satisfied until:",
+      "question": "King says his followers should never be satisfied until:",
+      "options": [
+        "They win an election",
+        "Justice rolls down like waters",
+        "They reach Washington",
+        "Segregation laws are copied"
+      ],
+      "optionsEn": [
+        "They win an election",
+        "Justice rolls down like waters",
+        "They reach Washington",
+        "Segregation laws are copied"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "King urges his followers never to be satisfied until justice rolls down like waters.",
+      "explanation": "King urges his followers never to be satisfied until justice rolls down like waters.",
+      "explanationEn": "King urges his followers never to be satisfied until justice rolls down like waters.",
+      "questionEn": "King says his followers should never be satisfied until:",
+      "difficulty": "vvi",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch4-mcq-13",
+      "q": "King's non-violent struggle was influenced by:",
+      "question": "King's non-violent struggle was influenced by:",
+      "options": [
+        "Abraham Lincoln's warfare",
+        "British parliamentary debate",
+        "Mahatma Gandhi's non-violent resistance",
+        "The Emancipation Proclamation's author as a soldier"
+      ],
+      "optionsEn": [
+        "Abraham Lincoln's warfare",
+        "British parliamentary debate",
+        "Mahatma Gandhi's non-violent resistance",
+        "The Emancipation Proclamation's author as a soldier"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "King was influenced by Mahatma Gandhi's non-violent resistance.",
+      "explanation": "King was influenced by Mahatma Gandhi's non-violent resistance.",
+      "explanationEn": "King was influenced by Mahatma Gandhi's non-violent resistance.",
+      "questionEn": "King's non-violent struggle was influenced by:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-4-t2",
+      "topicCode": "4.2",
+      "subTopicId": "eng-4-t2-s3"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch4-sq-1",
+      "q": "What is Martin Luther King, Jr.’s dream?",
+      "a": "He dreams that one day America will rise up and live out the true meaning of its creed that all men are created equal, and his children will be judged by their character, not skin colour.",
+      "marks": 2,
+      "answerPoints": [
+        "He dreams that one day America will rise up and live out the true meaning of its creed that all men are created equal, and his children will be judged by their character, not skin colour."
+      ],
+      "questionEn": "What is Martin Luther King, Jr.’s dream?",
+      "answerPointsEn": [
+        "He dreams that one day America will rise up and live out the true meaning of its creed that all men are created equal, and his children will be judged by their character, not skin colour."
+      ],
+      "topicId": "eng-4-t1",
+      "topicCode": "4.1",
+      "subTopicId": "eng-4-t1-s1"
+    },
+    {
+      "id": "eng-ch4-sq-2",
+      "q": "What does he mean by \"bad check\"?",
+      "a": "He compares America’s unfulfilled promise of equality and freedom for Black citizens to a check marked \"insufficient funds\".",
+      "marks": 2,
+      "answerPoints": [
+        "He compares America’s unfulfilled promise of equality and freedom for Black citizens to a check marked \"insufficient funds\"."
+      ],
+      "questionEn": "What does he mean by \"bad check\"?",
+      "answerPointsEn": [
+        "He compares America’s unfulfilled promise of equality and freedom for Black citizens to a check marked \"insufficient funds\"."
+      ],
+      "topicId": "eng-4-t1",
+      "topicCode": "4.1",
+      "subTopicId": "eng-4-t1-s3"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch4-lq-1",
+      "q": "Summarize \"I Have a Dream\" by Martin Luther King, Jr.",
+      "a": "In his 1963 speech, Martin Luther King, Jr. highlights the ongoing racial injustice faced by African Americans 100 years after the Emancipation Proclamation. He demands equal rights through non-violent struggle and shares his famous dream of brotherhood, freedom, and a society where people are judged by their character.",
+      "marks": 5,
+      "answerPoints": [
+        "In his 1963 speech, Martin Luther King, Jr. highlights the ongoing racial injustice faced by African Americans 100 years after the Emancipation Proclamation. He demands equal rights through non-violent struggle and shares his famous dream of brotherhood, freedom, and a society where people are judged by their character."
+      ],
+      "questionEn": "Summarize \"I Have a Dream\" by Martin Luther King, Jr.",
+      "answerPointsEn": [
+        "In his 1963 speech, Martin Luther King, Jr. highlights the ongoing racial injustice faced by African Americans 100 years after the Emancipation Proclamation. He demands equal rights through non-violent struggle and shares his famous dream of brotherhood, freedom, and a society where people are judged by their character."
+      ],
+      "topicId": "eng-4-t1",
+      "topicCode": "4.1",
+      "subTopicId": "eng-4-t1-s1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Summary of I Have a Dream"
+  ],
+  "fullNotesHtml": "<h2>4. I Have a Dream (मेरा एक सपना है) — Martin Luther King, Jr.</h2><p>“I Have a Dream” मार्टिन लूथर किंग जूनियर का 28 अगस्त 1963 को Washington D.C. स्थित Lincoln Memorial की सीढ़ियों से दिया गया ऐतिहासिक भाषण है। यह नस्लीय भेदभाव के विरुद्ध समानता का स्वप्न है।</p><h3>लेखक परिचय</h3><p>मार्टिन लूथर किंग जूनियर (1929–1968) अमेरिकी नागरिक-अधिकार नेता और Baptist मंत्री थे। उन्हें 1964 में Nobel Peace Prize मिला — उस समय के सबसे युवा प्राप्तकर्ता। उनका अहिंसक संघर्ष महात्मा गांधी के अहिंसा-प्रतिरोध से प्रेरित था। इस भाषण में वे Lincoln के वादे और वर्तमान अन्याय के बीच की खाई को स्वप्न-भाषा में पाटते हैं।</p><h3>केंद्रीय विषय</h3><p>केंद्रीय विषय समानता का वादा है जो 100 वर्ष बाद भी अधूरा है। King कहते हैं कि America ने Black नागरिकों के साथ “bad check” जैसा व्यवहार किया — समानता का वादा किया, भुगतान नहीं किया। फिर भी वे मानते हैं कि न्याय की Bank दिवालिया नहीं है। उनका सपना है कि उनके बच्चे त्वचा के रंग से नहीं, चरित्र की गुणवत्ता से परखे जाएँ, और न्याय तब तक संतोष न मिले जब तक वह “waters” की भाँति बह न जाए। Mississippi जैसे राज्य अन्याय की गर्मी में तड़प रहे हैं — सपना इन स्थानों को भी बदलने का है।</p><h3>पाठ का सारांश</h3><p>भाषण का आरंभ “five score years ago” से होता है — Lincoln की Emancipation Proclamation (1863) के 100 वर्ष बाद भी Negro स्वतंत्र नहीं हैं। वे अपने देश में निर्वासित-सा (exile) जीवन जी रहे हैं, American society के कोनों में तड़प रहे हैं। यह ऐतिहासिक विरोधाभास पूरे भाषण की नींव है।</p><p>फिर King bad check और Bank of Justice के रूपक लाते हैं: अमेरिका का लोकतंत्र दिवालिया नहीं है, इसलिए समानता का चेक भुनाया जा सकता है। वे अहिंसक संघर्ष का आग्रह करते हैं — असंतोष न्याय तक साथ रहेगा, परंतु हिंसा से नहीं।</p><p>अंत में प्रसिद्ध Dream आता है: एक दिन America अपने मूल सिद्धांत — “all men are created equal” — को जी उठेगा; King के छोटे बच्चे त्वचा के रंग से नहीं, चरित्र से परखे जाएँगे। सारांश में तिथि-स्थान (28 अगस्त 1963, Lincoln Memorial), 100-वर्षीय वादा, रूपक और सपना — ये चार बिंदु अवश्य लिखिए।</p><h3>मुख्य बिंदु</h3><h3>Speaker &amp; Historical Context</h3><ul><li>Speaker: Martin Luther King, Jr. (1929–1968), American Civil Rights leader.</li><li>Nobel Peace Prize: Awarded in 1964 (youngest recipient at that time).</li><li>Date &amp; Place: August 28, 1963, at the steps of the Lincoln Memorial, Washington, D.C.</li><li>Inspiration: Influenced by Mahatma Gandhi’s non-violent resistance.</li></ul><h3>शब्दार्थ — मुख्य पद और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>Emancipation Proclamation</strong></td><td>The 1863 decree by Abraham Lincoln that promised freedom to enslaved people, though 100 years later Negroes were still not free.</td></tr></table><h3>तुलना / तथ्य-तालिका</h3><table><tr><th>Key Phrase</th><th>Meaning in the Speech</th></tr><tr><td>Bad Check</td><td>America’s broken promise of equality to Black citizens</td></tr><tr><td>Bank of Justice</td><td>American democratic system, which King refuses to believe is bankrupt</td></tr><tr><td>Mississippi</td><td>A state sweltering with the heat of injustice and oppression</td></tr></table><h3>शैली और साहित्यिक विशेषताएँ</h3><ul><li>पुनरावृत्ति (anaphora): “I have a dream” की बारंबार लय भाषण की धड़कन है।</li><li>रूपक-युग्म: bad check (टूटा वादा) और Bank of Justice (अटूट लोकतांत्रिक पूँजी)।</li><li>बाइबिल-ध्वनि: “justice rolls down like waters” — न्याय की अविरल धारा।</li><li>ऐतिहासिक संदर्भ: Lincoln, Emancipation Proclamation और 100 वर्ष का अंतर।</li><li>अहिंसक दृढ़ता: असंतोष बना रहे, परंतु हिंसा नहीं — गांधी-प्रभाव स्पष्ट।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Martin Luther King, Jr. was a Baptist minister and civil rights activist.</li><li>He refers to &quot;five score years ago&quot; (100 years after Lincoln’s Emancipation Proclamation).</li><li>He urges his followers to never be satisfied until justice rolls down like waters.</li><li>ट्रैप: तिथि 28 अगस्त 1963, स्थान Lincoln Memorial (Washington, D.C.) — White House या Statue of Liberty नहीं।</li><li>ट्रैप: Nobel Peace Prize 1964 में मिला, भाषण के वर्ष 1963 में नहीं; उस समय सबसे युवा प्राप्तकर्ता थे।</li><li>ट्रैप: “five score years” = 100 वर्ष, Lincoln की घोषणा के बाद — 50 वर्ष नहीं।</li><li>ट्रैप: सपना चरित्र से परखने का है, त्वचा के रंग से नहीं — क्रम उलटना सबसे सामान्य भूल है।</li><li>ट्रैप: King Baptist मंत्री थे और गांधी की अहिंसा से प्रेरित थे — Abraham Lincoln भाषणकर्ता नहीं हैं, वे संदर्भ हैं।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>सारांश की शुरुआत ऐतिहासिक विरोधाभास से कीजिए: “five score years ago” अर्थात् Emancipation Proclamation के 100 वर्ष बाद भी स्वतंत्रता अधूरी है। फिर bad check (टूटा वादा) और Bank of Justice (दिवालिया नहीं लोकतंत्र) रूपकों को क्रम से रखिए।</p><p>मध्य में अहिंसक असंतोष का सिद्धांत रखिए — गांधी-प्रभाव — और अंत में Dream: बच्चे चरित्र से परखे जाएँगे, त्वचा के रंग से नहीं। Mississippi जैसे अन्याय-ग्रस्त स्थानों का उल्लेख उत्तर को ठोस बनाता है; अंतिम पंक्ति न्याय के “waters” की भाँति बहने तक असंतोष पर रखिए।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Summary of I Have a Dream</li></ul><p>सारांश (5 अंक) के चार स्तंभ: (1) 1863→1963 सौ वर्ष और अधूरा वादा, (2) bad check / Bank of Justice रूपक, (3) अहिंसक असंतोष, (4) Dream — चरित्र से मूल्यांकन। अंत में एक पंक्ति: न्याय “waters” की तरह बहने तक संतोष नहीं।</p>",
+  "fullNotesHtmlEn": "<h2>I Have a Dream — Martin Luther King, Jr.</h2><p>&quot;I Have a Dream&quot; is the historic speech delivered by Martin Luther King, Jr. on August 28, 1963, at the steps of the Lincoln Memorial in Washington, D.C. It is a dream of equality against racial discrimination.</p><h3>Author Introduction</h3><p>Martin Luther King, Jr. (1929-1968) was an American civil-rights leader and a Baptist minister. He received the Nobel Peace Prize in 1964, the youngest recipient at that time. His non-violent struggle was influenced by Mahatma Gandhi's non-violent resistance. In this speech he bridges, in dream language, the gap between Lincoln's promise and present injustice.</p><h3>Central Theme</h3><p>The central subject is the unkept promise of equality, still incomplete 100 years later. King says America has dealt with Black citizens with a &quot;bad check&quot; — equality promised, payment refused. Yet he insists the Bank of Justice is not bankrupt. His dream is that his children be judged by the content of their character, not skin colour, and that followers never be satisfied until justice rolls down like waters. States like Mississippi still swelter with injustice; the dream seeks to transform them too.</p><h3>Summary of the Chapter</h3><p>The speech opens with &quot;five score years ago&quot; — a hundred years after Lincoln's Emancipation Proclamation (1863), Negroes are still not free. They languish in the corners of American society, exiles in their own land. This historical contradiction founds the whole speech.</p><p>King then brings the metaphors of the bad check and the Bank of Justice: American democracy is not bankrupt, so the cheque of equality can be cashed. He urges a non-violent struggle — discontent will remain until justice comes, but never through violence.</p><p>Finally comes the famous Dream: one day America will live out its creed that all men are created equal, and King's little children will be judged by character, not skin colour. In a summary include date-place (August 28, 1963, Lincoln Memorial), the hundred-year promise, the metaphors, and the dream.</p><h3>Key Points</h3><h3>Speaker &amp; Historical Context</h3><ul><li>Speaker: Martin Luther King, Jr. (1929–1968), American Civil Rights leader.</li><li>Nobel Peace Prize: Awarded in 1964 (youngest recipient at that time).</li><li>Date &amp; Place: August 28, 1963, at the steps of the Lincoln Memorial, Washington, D.C.</li><li>Inspiration: Influenced by Mahatma Gandhi’s non-violent resistance.</li></ul><h3>Vocabulary — Key Terms and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>Emancipation Proclamation</strong></td><td>The 1863 decree by Abraham Lincoln that promised freedom to enslaved people, though 100 years later Negroes were still not free.</td></tr></table><h3>Comparison / Fact Table</h3><table><tr><th>Key Phrase</th><th>Meaning in the Speech</th></tr><tr><td>Bad Check</td><td>America’s broken promise of equality to Black citizens</td></tr><tr><td>Bank of Justice</td><td>American democratic system, which King refuses to believe is bankrupt</td></tr><tr><td>Mississippi</td><td>A state sweltering with the heat of injustice and oppression</td></tr></table><h3>Style and Literary Features</h3><ul><li>Anaphora: the recurring &quot;I have a dream&quot; refrain is the speech's heartbeat.</li><li>Metaphor pair: bad check (broken promise) and Bank of Justice (unbankrupt democratic capital).</li><li>Biblical echo: &quot;justice rolls down like waters&quot; — an unceasing stream of justice.</li><li>Historical frame: Lincoln, the Emancipation Proclamation, and the hundred-year gap.</li><li>Non-violent firmness: discontent must remain, but never through violence — the Gandhian influence is clear.</li></ul><h3>Important Facts and Examination Traps</h3><ul><li>Martin Luther King, Jr. was a Baptist minister and civil rights activist.</li><li>He refers to &quot;five score years ago&quot; (100 years after Lincoln’s Emancipation Proclamation).</li><li>He urges his followers to never be satisfied until justice rolls down like waters.</li><li>Trap: date August 28, 1963, place Lincoln Memorial (Washington, D.C.) — not the White House or Statue of Liberty.</li><li>Trap: the Nobel Peace Prize came in 1964, not in the speech year 1963; he was then the youngest recipient.</li><li>Trap: &quot;five score years&quot; means 100 years after Lincoln's Proclamation — not 50.</li><li>Trap: the dream is judgment by character, not skin colour — reversing the order is the commonest error.</li><li>Trap: King was a Baptist minister inspired by Gandhi's non-violence; Lincoln is the reference, not the speaker.</li></ul><h3>Answer-Writing Expansion</h3><p>Begin a summary with the historical contradiction: &quot;five score years ago&quot; — a hundred years after the Emancipation Proclamation freedom is still incomplete. Then place the bad check (broken promise) and Bank of Justice (democracy not bankrupt) metaphors in order.</p><p>In the middle keep the principle of non-violent discontent — the Gandhian influence — and end with the Dream: children judged by character, not skin colour. Mentioning injustice-sweltering places like Mississippi grounds the answer; close with discontent until justice rolls down like waters.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Summary of I Have a Dream</li></ul><p>Build the 5-mark summary on four pillars: (1) 1863 to 1963, a hundred years and an unkept promise; (2) bad check / Bank of Justice metaphors; (3) non-violent discontent; (4) the Dream of judgment by character. Close with: no satisfaction until justice rolls down like waters.</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-4-t1",
+      "code": "4.1",
+      "titleHi": "मेरा एक सपना है — मुख्य अवधारणाएँ",
+      "titleEn": "I Have a Dream — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-4-t1-s1",
+          "code": "4.1.1",
+          "titleHi": "किंग जूनियर परिचय",
+          "titleEn": "Martin Luther King, Jr."
+        },
+        {
+          "id": "eng-4-t1-s2",
+          "code": "4.1.2",
+          "titleHi": "1963 Lincoln Memorial भाषण",
+          "titleEn": "1963 Lincoln Memorial Speech"
+        },
+        {
+          "id": "eng-4-t1-s3",
+          "code": "4.1.3",
+          "titleHi": "Bad Check और Bank of Justice",
+          "titleEn": "Bad Check and Bank of Justice"
+        },
+        {
+          "id": "eng-4-t1-s4",
+          "code": "4.1.4",
+          "titleHi": "स्वप्न: चरित्र से मूल्यांकन",
+          "titleEn": "Dream of Character"
+        }
+      ]
+    },
+    {
+      "id": "eng-4-t2",
+      "code": "4.2",
+      "titleHi": "मेरा एक सपना है — प्रमुख तथ्य",
+      "titleEn": "I Have a Dream — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-4-t2-s1",
+          "code": "4.2.1",
+          "titleHi": "Emancipation Proclamation संदर्भ",
+          "titleEn": "Emancipation Proclamation Context"
+        },
+        {
+          "id": "eng-4-t2-s2",
+          "code": "4.2.2",
+          "titleHi": "Mississippi: अन्याय की गर्मी",
+          "titleEn": "Mississippi: Heat of Injustice"
+        },
+        {
+          "id": "eng-4-t2-s3",
+          "code": "4.2.3",
+          "titleHi": "अहिंसा और गांधी प्रभाव",
+          "titleEn": "Non-violence and Gandhi Influence"
+        },
+        {
+          "id": "eng-4-t2-s4",
+          "code": "4.2.4",
+          "titleHi": "Nobel Peace Prize 1964",
+          "titleEn": "Nobel Peace Prize 1964"
+        }
+      ]
+    }
+  ]
+}

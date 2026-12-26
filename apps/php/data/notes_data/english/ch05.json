@@ -1,0 +1,522 @@
+{
+  "id": 5,
+  "unitId": "eng-u1",
+  "unitLabel": "Prose (Rainbow Part II)",
+  "titleHindi": "5. Ideas That Have Helped Mankind (मानवता की मदद करने वाले विचार) — Bertrand Russell",
+  "titleEnglish": "Ideas That Have Helped Mankind — Bertrand Russell",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "Bertrand Russell traces the major ideas—both technical and moral—that helped humanity progress from prehistoric survival to civilization. Technical ideas include the use of fire, taming of animals, agriculture, and writing; moral ideas include brotherhood, justice, and tolerance.",
+  "keyPointGroups": [
+    {
+      "heading": "Author & Core Ideas",
+      "points": [
+        "Author: Bertrand Russell (1872–1970), British philosopher, mathematician, and Nobel laureate (1950).",
+        "Two categories of ideas: (1) Knowledge & Technique, (2) Morals & Politics.",
+        "Numbers & Language: Crucial early inventions.",
+        "Fire: First used to keep away wild beasts, later for cooking.",
+        "Domestication of animals & Agriculture: Made settled life possible."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Technical Ideas",
+      "def": "Inventions like fire, language, writing, and agriculture that increased human survival and comfort."
+    },
+    {
+      "term": "Moral Ideas",
+      "def": "Concepts of justice, equality, and kindness that help humans live peacefully together."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Category",
+      "Examples"
+    ],
+    "rows": [
+      [
+        "Knowledge & Technique",
+        "Fire, Language, Writing, Agriculture, Domestication of animals"
+      ],
+      [
+        "Morals & Politics",
+        "Brotherhood, Tolerance, Justice, Freedom"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Bertrand Russell won the Nobel Prize in Literature in 1950.",
+    "Writing was invented after language and was crucial for recording history."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch5-mcq-1",
+      "q": "Who wrote \"Ideas That Have Helped Mankind\"?",
+      "options": [
+        "Bertrand Russell",
+        "H. E. Bates",
+        "Pearl S. Buck",
+        "Mahatma Gandhi"
+      ],
+      "ans": 0,
+      "exp": "Bertrand Russell wrote this essay.",
+      "explanation": "Bertrand Russell wrote this essay.",
+      "question": "Who wrote \"Ideas That Have Helped Mankind\"?",
+      "correctIndex": 0,
+      "questionEn": "Who wrote \"Ideas That Have Helped Mankind\"?",
+      "optionsEn": [
+        "Bertrand Russell",
+        "H. E. Bates",
+        "Pearl S. Buck",
+        "Mahatma Gandhi"
+      ],
+      "explanationEn": "Bertrand Russell wrote this essay.",
+      "questionType": "mcq",
+      "topicId": "eng-5-t1",
+      "topicCode": "5.1"
+    },
+    {
+      "id": "eng-ch5-mcq-2",
+      "q": "Bertrand Russell won the Nobel Prize in Literature in:",
+      "options": [
+        "1948",
+        "1950",
+        "1952",
+        "1955"
+      ],
+      "ans": 1,
+      "exp": "He won it in 1950.",
+      "explanation": "He won it in 1950.",
+      "question": "Bertrand Russell won the Nobel Prize in Literature in:",
+      "correctIndex": 1,
+      "questionEn": "Bertrand Russell won the Nobel Prize in Literature in:",
+      "optionsEn": [
+        "1948",
+        "1950",
+        "1952",
+        "1955"
+      ],
+      "explanationEn": "He won it in 1950.",
+      "questionType": "mcq",
+      "topicId": "eng-5-t1",
+      "topicCode": "5.1",
+      "subTopicId": "eng-5-t1-s1"
+    },
+    {
+      "id": "eng-ch5-mcq-3",
+      "q": "The taming of domestic animals made life much:",
+      "options": [
+        "harder",
+        "pleasanter",
+        "shorter",
+        "dangerous"
+      ],
+      "ans": 1,
+      "exp": "It made human life much pleasanter and more secure.",
+      "explanation": "It made human life much pleasanter and more secure.",
+      "question": "The taming of domestic animals made life much:",
+      "correctIndex": 1,
+      "questionEn": "The taming of domestic animals made life much:",
+      "optionsEn": [
+        "harder",
+        "pleasanter",
+        "shorter",
+        "dangerous"
+      ],
+      "explanationEn": "It made human life much pleasanter and more secure.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch5-mcq-4",
+      "q": "Fire was first used by early man to:",
+      "options": [
+        "cook food",
+        "keep away wild beasts",
+        "melt iron",
+        "burn forests"
+      ],
+      "ans": 1,
+      "exp": "Initially used to ward off wild animals.",
+      "explanation": "Initially used to ward off wild animals.",
+      "question": "Fire was first used by early man to:",
+      "correctIndex": 1,
+      "questionEn": "Fire was first used by early man to:",
+      "optionsEn": [
+        "cook food",
+        "keep away wild beasts",
+        "melt iron",
+        "burn forests"
+      ],
+      "explanationEn": "Initially used to ward off wild animals.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch5-mcq-5",
+      "q": "Bertrand Russell describes himself in the essay's categories as ideas of (1) Knowledge & Technique and (2):",
+      "question": "Bertrand Russell describes himself in the essay's categories as ideas of (1) Knowledge & Technique and (2):",
+      "options": [
+        "War and conquest",
+        "Morals & Politics",
+        "Trade and commerce",
+        "Religion and ritual only"
+      ],
+      "optionsEn": [
+        "War and conquest",
+        "Morals & Politics",
+        "Trade and commerce",
+        "Religion and ritual only"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Russell divides helpful ideas into Knowledge & Technique and Morals & Politics.",
+      "explanation": "Russell divides helpful ideas into Knowledge & Technique and Morals & Politics.",
+      "explanationEn": "Russell divides helpful ideas into Knowledge & Technique and Morals & Politics.",
+      "questionEn": "Bertrand Russell describes himself in the essay's categories as ideas of (1) Knowledge & Technique and (2):",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-5-t1",
+      "topicCode": "5.1",
+      "subTopicId": "eng-5-t1-s2"
+    },
+    {
+      "id": "eng-ch5-mcq-6",
+      "q": "Fire, after keeping away wild beasts, was later used mainly for:",
+      "question": "Fire, after keeping away wild beasts, was later used mainly for:",
+      "options": [
+        "Melting metals",
+        "Signalling ships",
+        "Cooking",
+        "Burning forests"
+      ],
+      "optionsEn": [
+        "Melting metals",
+        "Signalling ships",
+        "Cooking",
+        "Burning forests"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Fire was first used to keep away wild beasts, and later for cooking.",
+      "explanation": "Fire was first used to keep away wild beasts, and later for cooking.",
+      "explanationEn": "Fire was first used to keep away wild beasts, and later for cooking.",
+      "questionEn": "Fire, after keeping away wild beasts, was later used mainly for:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch5-mcq-7",
+      "q": "Numbers and language are presented as crucial early:",
+      "question": "Numbers and language are presented as crucial early:",
+      "options": [
+        "Moral ideas",
+        "Religious beliefs",
+        "Forms of government",
+        "Inventions"
+      ],
+      "optionsEn": [
+        "Moral ideas",
+        "Religious beliefs",
+        "Forms of government",
+        "Inventions"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Numbers and language were crucial early inventions.",
+      "explanation": "Numbers and language were crucial early inventions.",
+      "explanationEn": "Numbers and language were crucial early inventions.",
+      "questionEn": "Numbers and language are presented as crucial early:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch5-mcq-8",
+      "q": "Writing was invented:",
+      "question": "Writing was invented:",
+      "options": [
+        "After language, and was crucial for recording history",
+        "Before language",
+        "Before numbers",
+        "At the same time as fire"
+      ],
+      "optionsEn": [
+        "After language, and was crucial for recording history",
+        "Before language",
+        "Before numbers",
+        "At the same time as fire"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Writing was invented after language and was crucial for recording history.",
+      "explanation": "Writing was invented after language and was crucial for recording history.",
+      "explanationEn": "Writing was invented after language and was crucial for recording history.",
+      "questionEn": "Writing was invented:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-5-t1",
+      "topicCode": "5.1",
+      "subTopicId": "eng-5-t1-s4"
+    },
+    {
+      "id": "eng-ch5-mcq-9",
+      "q": "Domestication of animals and agriculture made what possible?",
+      "question": "Domestication of animals and agriculture made what possible?",
+      "options": [
+        "Nomadic hunting",
+        "Settled life",
+        "World wars",
+        "Industrial machinery"
+      ],
+      "optionsEn": [
+        "Nomadic hunting",
+        "Settled life",
+        "World wars",
+        "Industrial machinery"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Domestication of animals and agriculture made settled life possible.",
+      "explanation": "Domestication of animals and agriculture made settled life possible.",
+      "explanationEn": "Domestication of animals and agriculture made settled life possible.",
+      "questionEn": "Domestication of animals and agriculture made what possible?",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-5-t2",
+      "topicCode": "5.2",
+      "subTopicId": "eng-5-t2-s1"
+    },
+    {
+      "id": "eng-ch5-mcq-10",
+      "q": "Which set belongs to Russell's moral ideas?",
+      "question": "Which set belongs to Russell's moral ideas?",
+      "options": [
+        "Fire, writing, agriculture",
+        "Numbers, language, cooking",
+        "Brotherhood, tolerance, justice, freedom",
+        "Wheels, metals, ships"
+      ],
+      "optionsEn": [
+        "Fire, writing, agriculture",
+        "Numbers, language, cooking",
+        "Brotherhood, tolerance, justice, freedom",
+        "Wheels, metals, ships"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Moral ideas include brotherhood, tolerance, justice and freedom.",
+      "explanation": "Moral ideas include brotherhood, tolerance, justice and freedom.",
+      "explanationEn": "Moral ideas include brotherhood, tolerance, justice and freedom.",
+      "questionEn": "Which set belongs to Russell's moral ideas?",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-5-t1",
+      "topicCode": "5.1",
+      "subTopicId": "eng-5-t1-s1"
+    },
+    {
+      "id": "eng-ch5-mcq-11",
+      "q": "Technical ideas, in Russell's sense, are those that:",
+      "question": "Technical ideas, in Russell's sense, are those that:",
+      "options": [
+        "Teach kindness",
+        "Decide elections",
+        "Record history only",
+        "Increased human survival and comfort, like fire, language and agriculture"
+      ],
+      "optionsEn": [
+        "Teach kindness",
+        "Decide elections",
+        "Record history only",
+        "Increased human survival and comfort, like fire, language and agriculture"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Technical ideas such as fire, language, writing and agriculture increased human survival and comfort.",
+      "explanation": "Technical ideas such as fire, language, writing and agriculture increased human survival and comfort.",
+      "explanationEn": "Technical ideas such as fire, language, writing and agriculture increased human survival and comfort.",
+      "questionEn": "Technical ideas, in Russell's sense, are those that:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-5-t1",
+      "topicCode": "5.1",
+      "subTopicId": "eng-5-t1-s1"
+    },
+    {
+      "id": "eng-ch5-mcq-12",
+      "q": "Bertrand Russell (1872-1970) is described as a British:",
+      "question": "Bertrand Russell (1872-1970) is described as a British:",
+      "options": [
+        "Philosopher and mathematician",
+        "Poet and novelist",
+        "Statesman",
+        "Scientist of nature only"
+      ],
+      "optionsEn": [
+        "Philosopher and mathematician",
+        "Poet and novelist",
+        "Statesman",
+        "Scientist of nature only"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Bertrand Russell (1872-1970), British philosopher and mathematician, won the Nobel Prize in Literature in 1950.",
+      "explanation": "Bertrand Russell (1872-1970), British philosopher and mathematician, won the Nobel Prize in Literature in 1950.",
+      "explanationEn": "Bertrand Russell (1872-1970), British philosopher and mathematician, won the Nobel Prize in Literature in 1950.",
+      "questionEn": "Bertrand Russell (1872-1970) is described as a British:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-5-t1",
+      "topicCode": "5.1",
+      "subTopicId": "eng-5-t1-s1"
+    },
+    {
+      "id": "eng-ch5-mcq-13",
+      "q": "The taming of domestic animals is listed by Russell under:",
+      "question": "The taming of domestic animals is listed by Russell under:",
+      "options": [
+        "Morals & Politics",
+        "Knowledge & Technique",
+        "Religion",
+        "Poetry"
+      ],
+      "optionsEn": [
+        "Morals & Politics",
+        "Knowledge & Technique",
+        "Religion",
+        "Poetry"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Domestication of animals is listed under Knowledge & Technique.",
+      "explanation": "Domestication of animals is listed under Knowledge & Technique.",
+      "explanationEn": "Domestication of animals is listed under Knowledge & Technique.",
+      "questionEn": "The taming of domestic animals is listed by Russell under:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch5-sq-1",
+      "q": "What are the two broad categories of ideas that have helped mankind?",
+      "a": "First, those that contribute to knowledge and technique (fire, language, agriculture); second, those concerned with morals and politics.",
+      "marks": 2,
+      "answerPoints": [
+        "First, those that contribute to knowledge and technique (fire, language, agriculture); second, those concerned with morals and politics."
+      ],
+      "questionEn": "What are the two broad categories of ideas that have helped mankind?",
+      "answerPointsEn": [
+        "First, those that contribute to knowledge and technique (fire, language, agriculture); second, those concerned with morals and politics."
+      ],
+      "topicId": "eng-5-t1",
+      "topicCode": "5.1",
+      "subTopicId": "eng-5-t1-s2"
+    },
+    {
+      "id": "eng-ch5-sq-2",
+      "q": "How did the domestication of animals help mankind?",
+      "a": "It provided steady food, milk, and labour, making human life safer and more comfortable.",
+      "marks": 2,
+      "answerPoints": [
+        "It provided steady food, milk, and labour, making human life safer and more comfortable."
+      ],
+      "questionEn": "How did the domestication of animals help mankind?",
+      "answerPointsEn": [
+        "It provided steady food, milk, and labour, making human life safer and more comfortable."
+      ],
+      "topicId": "eng-5-t2",
+      "topicCode": "5.2",
+      "subTopicId": "eng-5-t2-s1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch5-lq-1",
+      "q": "Summarize Bertrand Russell’s \"Ideas That Have Helped Mankind\".",
+      "a": "Bertrand Russell explains how humanity progressed through both technical inventions (fire, language, writing, agriculture, domestication of animals) and moral ideas (justice, brotherhood). He notes that while technology gave us power, moral wisdom is essential to use that power for human welfare.",
+      "marks": 5,
+      "answerPoints": [
+        "Bertrand Russell explains how humanity progressed through both technical inventions (fire, language, writing, agriculture, domestication of animals) and moral ideas (justice, brotherhood). He notes that while technology gave us power, moral wisdom is essential to use that power for human welfare."
+      ],
+      "questionEn": "Summarize Bertrand Russell’s \"Ideas That Have Helped Mankind\".",
+      "answerPointsEn": [
+        "Bertrand Russell explains how humanity progressed through both technical inventions (fire, language, writing, agriculture, domestication of animals) and moral ideas (justice, brotherhood). He notes that while technology gave us power, moral wisdom is essential to use that power for human welfare."
+      ],
+      "topicId": "eng-5-t1",
+      "topicCode": "5.1",
+      "subTopicId": "eng-5-t1-s1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Two categories of ideas that helped mankind"
+  ],
+  "fullNotesHtml": "<h2>5. Ideas That Have Helped Mankind (मानवता की मदद करने वाले विचार) — Bertrand Russell</h2><p>Bertrand Russell का निबंध “Ideas That Have Helped Mankind” मानवता की प्रगति के तकनीकी और नैतिक विचारों का ऐतिहासिक सर्वेक्षण है — आदिम अस्तित्व से सभ्यता तक।</p><h3>लेखक परिचय</h3><p>Bertrand Russell (1872–1970) ब्रिटिश दार्शनिक और गणितज्ञ थे; उन्हें 1950 में साहित्य का Nobel Prize मिला। इस निबंध में वे इतिहासकार नहीं, तर्कशील दार्शनिक हैं — वे विचारों को दो श्रेणियों में बाँटकर मानव-प्रगति की व्याख्या करते हैं।</p><h3>केंद्रीय विषय</h3><p>केंद्रीय विचार है कि मानवता दो प्रकार के विचारों से आगे बढ़ी: (1) ज्ञान और तकनीक (Knowledge &amp; Technique) और (2) नैतिकता और राजनीति (Morals &amp; Politics)। आग, भाषा, संख्या, लेखन, कृषि और पशु-पालन ने अस्तित्व और आराम बढ़ाया; भाईचारा, न्याय, सहिष्णुता और स्वतंत्रता ने साथ जीना सिखाया। तकनीक ने शक्ति दी, परंतु उस शक्ति के सही प्रयोग के लिए नैतिक बुद्धि अनिवार्य है।</p><h3>पाठ का सारांश</h3><p>Russell का क्रम ऐतिहासिक है: आग का पहला प्रयोग जंगली जानवरों को दूर रखने में हुआ, बाद में खाना पकाने में। संख्या और भाषा प्रारंभिक निर्णायक आविष्कार थे। पालतू जानवरों का पालन और कृषि ने बसकर रहने (settled life) को संभव बनाया।</p><p>लेखन भाषा के बाद आया और इतिहास को दर्ज करने के लिए निर्णायक सिद्ध हुआ — स्मृति से अभिलेख तक का यही कदम सभ्यता की पहचान है। तकनीकी विचार अस्तित्व की लड़ाई जीतते हैं; वे जीवन को सुखद और सुरक्षित बनाते हैं।</p><p>दूसरी श्रेणी — नैतिक और राजनीतिक विचार — भाईचारा, न्याय, सहिष्णुता और स्वतंत्रता है। Russell चेताते हैं कि तकनीकी शक्ति नैतिक बुद्धि के बिना कल्याण के बजाय विनाश भी ला सकती है। सारांश में दो श्रेणियाँ, प्रत्येक के 3–4 उदाहरण और अंतिम नैतिक संतुलन — यही त्रिआधार है।</p><h3>मुख्य बिंदु</h3><h3>Author &amp; Core Ideas</h3><ul><li>Author: Bertrand Russell (1872–1970), British philosopher, mathematician, and Nobel laureate (1950).</li><li>Two categories of ideas: (1) Knowledge &amp; Technique, (2) Morals &amp; Politics.</li><li>Numbers &amp; Language: Crucial early inventions.</li><li>Fire: First used to keep away wild beasts, later for cooking.</li><li>Domestication of animals &amp; Agriculture: Made settled life possible.</li></ul><h3>शब्दार्थ — मुख्य पद और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>Technical Ideas</strong></td><td>Inventions like fire, language, writing, and agriculture that increased human survival and comfort.</td></tr><tr><td><strong>Moral Ideas</strong></td><td>Concepts of justice, equality, and kindness that help humans live peacefully together.</td></tr></table><h3>तुलना / तथ्य-तालिका</h3><table><tr><th>Category</th><th>Examples</th></tr><tr><td>Knowledge &amp; Technique</td><td>Fire, Language, Writing, Agriculture, Domestication of animals</td></tr><tr><td>Morals &amp; Politics</td><td>Brotherhood, Tolerance, Justice, Freedom</td></tr></table><h3>शैली और साहित्यिक विशेषताएँ</h3><ul><li>वर्गीकरण-तर्क: दो श्रेणियों की स्पष्ट सूची पूरे निबंध की रीढ़ है।</li><li>ऐतिहासिक क्रम: आग → भाषा/संख्या → लेखन → कृषि व पशुपालन का विकास-क्रम।</li><li>सटीक परिभाषाएँ: Technical Ideas बनाम Moral Ideas — परीक्षा की कसौटी।</li><li>दार्शनिक संयम: तथ्यों की सूची नहीं, उनके मानव-महत्व का मूल्यांकन।</li><li>संतुलन-चेतावनी: शक्ति (तकनीक) के साथ बुद्धि (नैतिकता) आवश्यक।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Bertrand Russell won the Nobel Prize in Literature in 1950.</li><li>Writing was invented after language and was crucial for recording history.</li><li>ट्रैप: Russell ब्रिटिश दार्शनिक-गणितज्ञ थे; Nobel Prize साहित्य में 1950 में मिला — भौतिकी में नहीं।</li><li>ट्रैप: आग का पहला प्रयोग जानवर दूर रखना था, खाना पकाना बाद में — क्रम उलटना गलत है।</li><li>ट्रैप: लेखन भाषा के बाद आया, पहले नहीं; और वह इतिहास दर्ज करने के लिए निर्णायक था।</li><li>ट्रैप: भाईचारा/न्याय/सहिष्णुता नैतिक श्रेणी में हैं, आग/लेखन तकनीकी में — श्रेणियाँ न मिलाएँ।</li><li>ट्रैप: दो श्रेणियाँ Knowledge &amp; Technique और Morals &amp; Politics हैं — केवल तकनीक लिखना अधूरा उत्तर है।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>इस निबंध का उत्तर दो उपशीर्षकों में लिखिए: (1) Knowledge &amp; Technique — आग (पहले जानवर दूर रखने, फिर खाना पकाने), संख्या और भाषा, लेखन (भाषा के बाद, इतिहास-अभिलेख हेतु), कृषि और पशुपालन; (2) Morals &amp; Politics — भाईचारा, न्याय, सहिष्णुता, स्वतंत्रता।</p><p>अंतिम अनुच्छेद में Russell का संतुलन रखिए: तकनीक शक्ति देती है, परंतु नैतिक बुद्धि के बिना वह कल्याण की गारंटी नहीं है। केवल आविष्कारों की सूची लिखना अधूरा उत्तर है; प्रत्येक उदाहरण के साथ “मानवता की मदद कैसे हुई” एक पंक्ति जोड़िए।</p><p>आम भूलों से बचिए: आग के प्रयोगों का क्रम (पहले जानवर, फिर खाना), लेखन का क्रम (भाषा के बाद) और दो श्रेणियों के उदाहरणों का सही वर्गीकरण — यही तीन बिंदु MCQ और लंबे उत्तर दोनों में सबसे अधिक परखे जाते हैं। उत्तर लिखते समय प्रत्येक तकनीकी उदाहरण के साथ उसका मानव-लाभ और प्रत्येक नैतिक उदाहरण के साथ उसका सामाजिक परिणाम एक पंक्ति में जोड़िए।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Two categories of ideas that helped mankind</li></ul><p>दो श्रेणियों पर 4–5 अंक का उत्तर: शीर्षक के नीचे दो उपशीर्षक, प्रत्येक में 3–4 उदाहरण (आग/भाषा/लेखन/कृषि; भाईचारा/न्याय/सहिष्णुता/स्वतंत्रता) और अंत में शक्ति-बुद्धि संतुलन की एक पंक्ति।</p>",
+  "fullNotesHtmlEn": "<h2>Ideas That Have Helped Mankind — Bertrand Russell</h2><p>Bertrand Russell's essay &quot;Ideas That Have Helped Mankind&quot; surveys the technical and moral ideas that carried humanity from prehistoric survival to civilization.</p><h3>Author Introduction</h3><p>Bertrand Russell (1872-1970) was a British philosopher and mathematician; he won the Nobel Prize in Literature in 1950. In this essay he writes not as a chronicler but as a reasoning philosopher, dividing helpful ideas into two categories to explain human progress.</p><h3>Central Theme</h3><p>The central idea is that mankind advanced through two kinds of ideas: (1) Knowledge &amp; Technique and (2) Morals &amp; Politics. Fire, language, numbers, writing, agriculture and domestication of animals increased survival and comfort; brotherhood, justice, tolerance and freedom taught humans to live together. Technique gave power, but moral wisdom is essential to use that power rightly.</p><h3>Summary of the Chapter</h3><p>Russell's order is historical: fire was first used to keep away wild beasts and later for cooking. Numbers and language were crucial early inventions. Domestication of animals and agriculture made settled life possible.</p><p>Writing came after language and proved crucial for recording history — the step from memory to record is the mark of civilization. Technical ideas win the struggle for survival and make life pleasanter and safer.</p><p>The second category — moral and political ideas — is brotherhood, justice, tolerance and freedom. Russell warns that technical power without moral wisdom can bring destruction instead of welfare. A summary needs the two categories, three or four examples of each, and the closing moral balance.</p><h3>Key Points</h3><h3>Author &amp; Core Ideas</h3><ul><li>Author: Bertrand Russell (1872–1970), British philosopher, mathematician, and Nobel laureate (1950).</li><li>Two categories of ideas: (1) Knowledge &amp; Technique, (2) Morals &amp; Politics.</li><li>Numbers &amp; Language: Crucial early inventions.</li><li>Fire: First used to keep away wild beasts, later for cooking.</li><li>Domestication of animals &amp; Agriculture: Made settled life possible.</li></ul><h3>Vocabulary — Key Terms and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>Technical Ideas</strong></td><td>Inventions like fire, language, writing, and agriculture that increased human survival and comfort.</td></tr><tr><td><strong>Moral Ideas</strong></td><td>Concepts of justice, equality, and kindness that help humans live peacefully together.</td></tr></table><h3>Comparison / Fact Table</h3><table><tr><th>Category</th><th>Examples</th></tr><tr><td>Knowledge &amp; Technique</td><td>Fire, Language, Writing, Agriculture, Domestication of animals</td></tr><tr><td>Morals &amp; Politics</td><td>Brotherhood, Tolerance, Justice, Freedom</td></tr></table><h3>Style and Literary Features</h3><ul><li>Classificatory argument: the clear two-category list is the essay's spine.</li><li>Historical sequence: fire, then language/numbers, then writing, with agriculture and domestication.</li><li>Precise definitions: Technical Ideas versus Moral Ideas — the exam's test.</li><li>Philosophical restraint: not a list of facts but an estimate of their human value.</li><li>Balancing warning: power (technique) needs wisdom (morals).</li></ul><h3>Important Facts and Examination Traps</h3><ul><li>Bertrand Russell won the Nobel Prize in Literature in 1950.</li><li>Writing was invented after language and was crucial for recording history.</li><li>Trap: Russell was a British philosopher-mathematician; his 1950 Nobel was in Literature — not Physics.</li><li>Trap: fire was first used against wild beasts; cooking came later — reversing the order is wrong.</li><li>Trap: writing came after language, not before; it was crucial for recording history.</li><li>Trap: brotherhood/justice/tolerance are moral ideas, fire/writing technical — do not mix categories.</li><li>Trap: the two categories are Knowledge &amp; Technique and Morals &amp; Politics — technique alone is an incomplete answer.</li></ul><h3>Answer-Writing Expansion</h3><p>Write this answer under two sub-headings: (1) Knowledge &amp; Technique — fire (first against wild beasts, later cooking), numbers and language, writing (after language, for recording history), agriculture and domestication; (2) Morals &amp; Politics — brotherhood, justice, tolerance, freedom.</p><p>In the concluding paragraph keep Russell's balance: technique gives power, but without moral wisdom it does not guarantee welfare. A mere list of inventions is incomplete; add under each example one line on how it helped mankind.</p><p>Avoid the common errors: the order of fire's uses (beasts first, cooking later), the order of writing (after language), and the correct classification of the two categories' examples — these three points are tested most in both MCQs and long answers. While writing, add under each technical example its human benefit and under each moral example its social result, in one line each.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Two categories of ideas that helped mankind</li></ul><p>For the two-categories answer (4-5 marks) use two sub-headings, three or four examples under each (fire/language/writing/agriculture; brotherhood/justice/tolerance/freedom), and end with one line on the balance of power and wisdom.</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-5-t1",
+      "code": "5.1",
+      "titleHi": "मानवता की मदद करने वाले विचार — मुख्य अवधारणाएँ",
+      "titleEn": "Ideas That Have Helped Mankind — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-5-t1-s1",
+          "code": "5.1.1",
+          "titleHi": "रसेल परिचय",
+          "titleEn": "Bertrand Russell"
+        },
+        {
+          "id": "eng-5-t1-s2",
+          "code": "5.1.2",
+          "titleHi": "ज्ञान और तकनीक विचार",
+          "titleEn": "Knowledge and Technique Ideas"
+        },
+        {
+          "id": "eng-5-t1-s3",
+          "code": "5.1.3",
+          "titleHi": "नैतिकता और राजनीति विचार",
+          "titleEn": "Morals and Politics Ideas"
+        },
+        {
+          "id": "eng-5-t1-s4",
+          "code": "5.1.4",
+          "titleHi": "आग, भाषा, लेखन: आविष्कार",
+          "titleEn": "Fire, Language, Writing"
+        }
+      ]
+    },
+    {
+      "id": "eng-5-t2",
+      "code": "5.2",
+      "titleHi": "मानवता की मदद करने वाले विचार — प्रमुख तथ्य",
+      "titleEn": "Ideas That Have Helped Mankind — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-5-t2-s1",
+          "code": "5.2.1",
+          "titleHi": "कृषि और पशुपालन",
+          "titleEn": "Agriculture and Domestication"
+        },
+        {
+          "id": "eng-5-t2-s2",
+          "code": "5.2.2",
+          "titleHi": "Nobel Prize 1950",
+          "titleEn": "Nobel Prize 1950"
+        },
+        {
+          "id": "eng-5-t2-s3",
+          "code": "5.2.3",
+          "titleHi": "लेखन और इतिहास अभिलेख",
+          "titleEn": "Writing and Historical Record"
+        },
+        {
+          "id": "eng-5-t2-s4",
+          "code": "5.2.4",
+          "titleHi": "शक्ति और नैतिक बुद्धि",
+          "titleEn": "Power and Moral Wisdom"
+        }
+      ]
+    }
+  ]
+}

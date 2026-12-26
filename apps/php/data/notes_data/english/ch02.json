@@ -1,0 +1,582 @@
+{
+  "id": 2,
+  "unitId": "eng-u1",
+  "unitLabel": "Prose (Rainbow Part II)",
+  "titleHindi": "2. Bharat is My Home (भारत मेरा घर है) — Dr. Zakir Hussain",
+  "titleEnglish": "Bharat is My Home — Dr. Zakir Hussain",
+  "bsebMarksRange": "5–7 Marks",
+  "overview": "\"Bharat is My Home\" is an extract from the speech delivered by Dr. Zakir Hussain in 1967 after taking the oath as the 3rd President of India. He pledges loyalty to the Constitution, emphasizes education as the prime instrument of national purpose, and defines India as his home where all citizens are his family.",
+  "keyPointGroups": [
+    {
+      "heading": "Author & Speech Context",
+      "points": [
+        "Author: Dr. Zakir Hussain (1897–1969), born in Hyderabad.",
+        "Role: 3rd President of India (1967–1969); previously Governor of Bihar.",
+        "Occasion: Presidential Oath-taking speech delivered in 1967.",
+        "Role Model: Dr. S. Radhakrishnan, whom he praises for bringing mental equipment and rare degree of erudition."
+      ]
+    },
+    {
+      "heading": "Key Themes",
+      "points": [
+        "The Past is not dead and static; it is alive and dynamic.",
+        "Education is the prime instrument of national purpose.",
+        "Two aspects of work: Work on oneself (moral development) and Work for society (social welfare).",
+        "Power should be used only for moral purposes."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Dual Aspect of Work",
+      "def": "Individual work (self-discipline/moral growth) and Social work (service to the nation), both interdependent."
+    },
+    {
+      "term": "Dynamic Past",
+      "def": "Indian culture is not dead; it shapes the quality of our present and future."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Key Concept",
+      "Dr. Zakir Hussain’s View"
+    ],
+    "rows": [
+      [
+        "Bharat",
+        "My home, and its people are my family"
+      ],
+      [
+        "Education",
+        "Prime instrument of national purpose"
+      ],
+      [
+        "Past",
+        "Alive and dynamic, not dead and static"
+      ],
+      [
+        "Power",
+        "Must be used only for moral purposes"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Dr. Zakir Hussain took the oath as President of India in 1967.",
+    "He entered the office in a spirit of prayerful humility and total dedication.",
+    "He was also the Governor of Bihar before becoming Vice-President and President."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch2-mcq-1",
+      "q": "\"Bharat is My Home\" is written by:",
+      "options": [
+        "Mahatma Gandhi",
+        "Dr. Zakir Hussain",
+        "Dr. S. Radhakrishnan",
+        "Anton Chekhov"
+      ],
+      "ans": 1,
+      "exp": "Dr. Zakir Hussain delivered this speech.",
+      "explanation": "Dr. Zakir Hussain delivered this speech.",
+      "question": "\"Bharat is My Home\" is written by:",
+      "correctIndex": 1,
+      "questionEn": "\"Bharat is My Home\" is written by:",
+      "optionsEn": [
+        "Mahatma Gandhi",
+        "Dr. Zakir Hussain",
+        "Dr. S. Radhakrishnan",
+        "Anton Chekhov"
+      ],
+      "explanationEn": "Dr. Zakir Hussain delivered this speech.",
+      "questionType": "mcq",
+      "topicId": "eng-2-t1",
+      "topicCode": "2.1",
+      "subTopicId": "eng-2-t1-s4"
+    },
+    {
+      "id": "eng-ch2-mcq-2",
+      "q": "Dr. Zakir Hussain took the oath as the President of India in:",
+      "options": [
+        "1965",
+        "1967",
+        "1969",
+        "1971"
+      ],
+      "ans": 1,
+      "exp": "He became President in 1967.",
+      "explanation": "He became President in 1967.",
+      "question": "Dr. Zakir Hussain took the oath as the President of India in:",
+      "correctIndex": 1,
+      "questionEn": "Dr. Zakir Hussain took the oath as the President of India in:",
+      "optionsEn": [
+        "1965",
+        "1967",
+        "1969",
+        "1971"
+      ],
+      "explanationEn": "He became President in 1967.",
+      "questionType": "mcq",
+      "topicId": "eng-2-t1",
+      "topicCode": "2.1",
+      "subTopicId": "eng-2-t1-s1"
+    },
+    {
+      "id": "eng-ch2-mcq-3",
+      "q": "Dr. Zakir Hussain was born in:",
+      "options": [
+        "Delhi",
+        "Hyderabad",
+        "Patna",
+        "Lucknow"
+      ],
+      "ans": 1,
+      "exp": "He was born in Hyderabad in 1897.",
+      "explanation": "He was born in Hyderabad in 1897.",
+      "question": "Dr. Zakir Hussain was born in:",
+      "correctIndex": 1,
+      "questionEn": "Dr. Zakir Hussain was born in:",
+      "optionsEn": [
+        "Delhi",
+        "Hyderabad",
+        "Patna",
+        "Lucknow"
+      ],
+      "explanationEn": "He was born in Hyderabad in 1897.",
+      "questionType": "mcq",
+      "topicId": "eng-2-t1",
+      "topicCode": "2.1",
+      "subTopicId": "eng-2-t1-s1"
+    },
+    {
+      "id": "eng-ch2-mcq-4",
+      "q": "According to Dr. Zakir Hussain, what is the prime instrument of national purpose?",
+      "options": [
+        "Industry",
+        "Education",
+        "Military",
+        "Trade"
+      ],
+      "ans": 1,
+      "exp": "He calls education the prime instrument of national purpose.",
+      "explanation": "He calls education the prime instrument of national purpose.",
+      "question": "According to Dr. Zakir Hussain, what is the prime instrument of national purpose?",
+      "correctIndex": 1,
+      "questionEn": "According to Dr. Zakir Hussain, what is the prime instrument of national purpose?",
+      "optionsEn": [
+        "Industry",
+        "Education",
+        "Military",
+        "Trade"
+      ],
+      "explanationEn": "He calls education the prime instrument of national purpose.",
+      "questionType": "mcq",
+      "topicId": "eng-2-t1",
+      "topicCode": "2.1",
+      "subTopicId": "eng-2-t1-s3"
+    },
+    {
+      "id": "eng-ch2-mcq-5",
+      "q": "The past is not dead and static, it is:",
+      "options": [
+        "boring",
+        "alive and dynamic",
+        "useless",
+        "forgotten"
+      ],
+      "ans": 1,
+      "exp": "He describes the past as alive and dynamic.",
+      "explanation": "He describes the past as alive and dynamic.",
+      "question": "The past is not dead and static, it is:",
+      "correctIndex": 1,
+      "questionEn": "The past is not dead and static, it is:",
+      "optionsEn": [
+        "boring",
+        "alive and dynamic",
+        "useless",
+        "forgotten"
+      ],
+      "explanationEn": "He describes the past as alive and dynamic.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch2-mcq-6",
+      "q": "Who brought a rare degree of erudition and wealth of experience to the Presidency?",
+      "options": [
+        "Dr. Rajendra Prasad",
+        "Dr. S. Radhakrishnan",
+        "V. V. Giri",
+        "Mahatma Gandhi"
+      ],
+      "ans": 1,
+      "exp": "Dr. Zakir Hussain praises his predecessor Dr. S. Radhakrishnan.",
+      "explanation": "Dr. Zakir Hussain praises his predecessor Dr. S. Radhakrishnan.",
+      "question": "Who brought a rare degree of erudition and wealth of experience to the Presidency?",
+      "correctIndex": 1,
+      "questionEn": "Who brought a rare degree of erudition and wealth of experience to the Presidency?",
+      "optionsEn": [
+        "Dr. Rajendra Prasad",
+        "Dr. S. Radhakrishnan",
+        "V. V. Giri",
+        "Mahatma Gandhi"
+      ],
+      "explanationEn": "Dr. Zakir Hussain praises his predecessor Dr. S. Radhakrishnan.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch2-mcq-7",
+      "q": "Dr. Zakir Hussain had earlier served as the Governor of:",
+      "options": [
+        "Uttar Pradesh",
+        "Bihar",
+        "Maharashtra",
+        "Punjab"
+      ],
+      "ans": 1,
+      "exp": "He served as the Governor of Bihar.",
+      "explanation": "He served as the Governor of Bihar.",
+      "question": "Dr. Zakir Hussain had earlier served as the Governor of:",
+      "correctIndex": 1,
+      "questionEn": "Dr. Zakir Hussain had earlier served as the Governor of:",
+      "optionsEn": [
+        "Uttar Pradesh",
+        "Bihar",
+        "Maharashtra",
+        "Punjab"
+      ],
+      "explanationEn": "He served as the Governor of Bihar.",
+      "questionType": "mcq",
+      "topicId": "eng-2-t1",
+      "topicCode": "2.1",
+      "subTopicId": "eng-2-t1-s1"
+    },
+    {
+      "id": "eng-ch2-mcq-8",
+      "q": "Power should be used only for:",
+      "options": [
+        "personal gain",
+        "moral purposes",
+        "political dominance",
+        "wealth"
+      ],
+      "ans": 1,
+      "exp": "He quotes Gandhi’s view that power must be used only for moral purposes.",
+      "explanation": "He quotes Gandhi’s view that power must be used only for moral purposes.",
+      "question": "Power should be used only for:",
+      "correctIndex": 1,
+      "questionEn": "Power should be used only for:",
+      "optionsEn": [
+        "personal gain",
+        "moral purposes",
+        "political dominance",
+        "wealth"
+      ],
+      "explanationEn": "He quotes Gandhi’s view that power must be used only for moral purposes.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch2-mcq-9",
+      "q": "The two aspects of work are work on oneself and work for:",
+      "options": [
+        "family only",
+        "the society around",
+        "foreigners",
+        "wealth"
+      ],
+      "ans": 1,
+      "exp": "Individual and social work go hand in hand.",
+      "explanation": "Individual and social work go hand in hand.",
+      "question": "The two aspects of work are work on oneself and work for:",
+      "correctIndex": 1,
+      "questionEn": "The two aspects of work are work on oneself and work for:",
+      "optionsEn": [
+        "family only",
+        "the society around",
+        "foreigners",
+        "wealth"
+      ],
+      "explanationEn": "Individual and social work go hand in hand.",
+      "questionType": "mcq",
+      "topicId": "eng-2-t2",
+      "topicCode": "2.2",
+      "subTopicId": "eng-2-t2-s2"
+    },
+    {
+      "id": "eng-ch2-mcq-10",
+      "q": "Dr. Zakir Hussain died in:",
+      "options": [
+        "1967",
+        "1968",
+        "1969",
+        "1970"
+      ],
+      "ans": 2,
+      "exp": "He died in office in 1969.",
+      "explanation": "He died in office in 1969.",
+      "question": "Dr. Zakir Hussain died in:",
+      "correctIndex": 2,
+      "questionEn": "Dr. Zakir Hussain died in:",
+      "optionsEn": [
+        "1967",
+        "1968",
+        "1969",
+        "1970"
+      ],
+      "explanationEn": "He died in office in 1969.",
+      "questionType": "mcq",
+      "topicId": "eng-2-t1",
+      "topicCode": "2.1",
+      "subTopicId": "eng-2-t1-s1"
+    },
+    {
+      "id": "eng-ch2-mcq-11",
+      "q": "Dr. Zakir Hussain served as the ___ President of India.",
+      "question": "Dr. Zakir Hussain served as the ___ President of India.",
+      "options": [
+        "First",
+        "Fourth",
+        "Third",
+        "Second"
+      ],
+      "optionsEn": [
+        "First",
+        "Fourth",
+        "Third",
+        "Second"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Dr. Zakir Hussain was the 3rd President of India (1967-1969).",
+      "explanation": "Dr. Zakir Hussain was the 3rd President of India (1967-1969).",
+      "explanationEn": "Dr. Zakir Hussain was the 3rd President of India (1967-1969).",
+      "questionEn": "Dr. Zakir Hussain served as the ___ President of India.",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-2-t1",
+      "topicCode": "2.1",
+      "subTopicId": "eng-2-t1-s1"
+    },
+    {
+      "id": "eng-ch2-mcq-12",
+      "q": "He entered office in a spirit of:",
+      "question": "He entered office in a spirit of:",
+      "options": [
+        "Political ambition",
+        "Celebration of personal power",
+        "Military pride",
+        "Prayerful humility and total dedication"
+      ],
+      "optionsEn": [
+        "Political ambition",
+        "Celebration of personal power",
+        "Military pride",
+        "Prayerful humility and total dedication"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "He entered the office in a spirit of prayerful humility and total dedication.",
+      "explanation": "He entered the office in a spirit of prayerful humility and total dedication.",
+      "explanationEn": "He entered the office in a spirit of prayerful humility and total dedication.",
+      "questionEn": "He entered office in a spirit of:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch2-mcq-13",
+      "q": "For Dr. Zakir Hussain, Bharat is his home and its people are his:",
+      "question": "For Dr. Zakir Hussain, Bharat is his home and its people are his:",
+      "options": [
+        "Family",
+        "Subjects",
+        "Rivals",
+        "Guests"
+      ],
+      "optionsEn": [
+        "Family",
+        "Subjects",
+        "Rivals",
+        "Guests"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "He declares Bharat is his home and its people are his family.",
+      "explanation": "He declares Bharat is his home and its people are his family.",
+      "explanationEn": "He declares Bharat is his home and its people are his family.",
+      "questionEn": "For Dr. Zakir Hussain, Bharat is his home and its people are his:",
+      "difficulty": "vvi",
+      "questionType": "mcq",
+      "topicId": "eng-2-t1",
+      "topicCode": "2.1",
+      "subTopicId": "eng-2-t1-s4"
+    },
+    {
+      "id": "eng-ch2-mcq-14",
+      "q": "The dual aspect of work means work on oneself and work for:",
+      "question": "The dual aspect of work means work on oneself and work for:",
+      "options": [
+        "Wealth and fame",
+        "The society around (social welfare)",
+        "Family only",
+        "Foreign nations"
+      ],
+      "optionsEn": [
+        "Wealth and fame",
+        "The society around (social welfare)",
+        "Family only",
+        "Foreign nations"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Work has two aspects: work on oneself (moral development) and work for society (social welfare), both interdependent.",
+      "explanation": "Work has two aspects: work on oneself (moral development) and work for society (social welfare), both interdependent.",
+      "explanationEn": "Work has two aspects: work on oneself (moral development) and work for society (social welfare), both interdependent.",
+      "questionEn": "The dual aspect of work means work on oneself and work for:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-2-t2",
+      "topicCode": "2.2",
+      "subTopicId": "eng-2-t2-s2"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch2-sq-1",
+      "q": "On what occasion did Dr. Zakir Hussain deliver this speech?",
+      "a": "He delivered this speech in 1967 after taking the oath as the President of India.",
+      "marks": 2,
+      "answerPoints": [
+        "He delivered this speech in 1967 after taking the oath as the President of India."
+      ],
+      "questionEn": "On what occasion did Dr. Zakir Hussain deliver this speech?",
+      "answerPointsEn": [
+        "He delivered this speech in 1967 after taking the oath as the President of India."
+      ],
+      "topicId": "eng-2-t1",
+      "topicCode": "2.1",
+      "subTopicId": "eng-2-t1-s2"
+    },
+    {
+      "id": "eng-ch2-sq-2",
+      "q": "Why does Dr. Zakir Hussain call India \"the young state of an ancient people\"?",
+      "a": "Because India achieved independence recently as a modern state, yet its people carry thousands of years of ancient cultural heritage.",
+      "marks": 2,
+      "answerPoints": [
+        "Because India achieved independence recently as a modern state, yet its people carry thousands of years of ancient cultural heritage."
+      ],
+      "questionEn": "Why does Dr. Zakir Hussain call India \"the young state of an ancient people\"?",
+      "answerPointsEn": [
+        "Because India achieved independence recently as a modern state, yet its people carry thousands of years of ancient cultural heritage."
+      ],
+      "topicId": "eng-2-t1",
+      "topicCode": "2.1",
+      "subTopicId": "eng-2-t1-s1"
+    },
+    {
+      "id": "eng-ch2-sq-3",
+      "q": "What are the two aspects of work according to Dr. Zakir Hussain?",
+      "a": "Work on oneself (moral self-development) and work for the society around (social service).",
+      "marks": 2,
+      "answerPoints": [
+        "Work on oneself (moral self-development) and work for the society around (social service)."
+      ],
+      "questionEn": "What are the two aspects of work according to Dr. Zakir Hussain?",
+      "answerPointsEn": [
+        "Work on oneself (moral self-development) and work for the society around (social service)."
+      ],
+      "topicId": "eng-2-t1",
+      "topicCode": "2.1",
+      "subTopicId": "eng-2-t1-s1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch2-lq-1",
+      "q": "Write the summary of \"Bharat is My Home\".",
+      "a": "In his 1967 Presidential oath speech, Dr. Zakir Hussain pledges total dedication to India’s Constitution and culture. He praises Dr. Radhakrishnan, calls education the prime instrument of national purpose, and declares that the whole of Bharat is his home and its people are his family. He urges citizens to combine individual moral growth with social service.",
+      "marks": 5,
+      "answerPoints": [
+        "In his 1967 Presidential oath speech, Dr. Zakir Hussain pledges total dedication to India’s Constitution and culture. He praises Dr. Radhakrishnan, calls education the prime instrument of national purpose, and declares that the whole of Bharat is his home and its people are his family. He urges citizens to combine individual moral growth with social service."
+      ],
+      "questionEn": "Write the summary of \"Bharat is My Home\".",
+      "answerPointsEn": [
+        "In his 1967 Presidential oath speech, Dr. Zakir Hussain pledges total dedication to India’s Constitution and culture. He praises Dr. Radhakrishnan, calls education the prime instrument of national purpose, and declares that the whole of Bharat is his home and its people are his family. He urges citizens to combine individual moral growth with social service."
+      ],
+      "topicId": "eng-2-t1",
+      "topicCode": "2.1",
+      "subTopicId": "eng-2-t1-s4"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Summary of Bharat is My Home",
+    "Role of education in national purpose"
+  ],
+  "fullNotesHtml": "<h2>2. Bharat is My Home (भारत मेरा घर है) — Dr. Zakir Hussain</h2><p>“Bharat is My Home” डॉ. ज़ाकिर हुसैन का 1967 का राष्ट्रपति पद की शपथ के बाद दिया गया भाषण है। इसमें संविधान के प्रति निष्ठा और शिक्षा को राष्ट्रीय उद्देश्य का मुख्य साधन घोषित किया गया है।</p><h3>लेखक परिचय</h3><p>डॉ. ज़ाकिर हुसैन (1897–1969) का जन्म हैदराबाद में हुआ। वे बिहार के राज्यपाल भी रहे और 1967–1969 तक भारत के तीसरे राष्ट्रपति बने। उन्होंने कार्यालय में प्रार्थनामयी विनम्रता और पूर्ण समर्पण की भावना से प्रवेश किया। अपने पूर्ववर्ती डॉ. एस. राधाकृष्णन की वे मानसिक उपकरण और दुर्लभ विद्वत्ता के लिए प्रशंसा करते हैं, जिन्हें उन्होंने राष्ट्रपति पद पर लाकर अनुभव की संपदा मानी।</p><h3>केंद्रीय विषय</h3><p>केंद्रीय भाव यह है कि भारत केवल भूमि नहीं, घर है और उसके लोग परिवार हैं। अतीत मृत और स्थिर नहीं है; वह जीवंत और गतिशील है और वर्तमान की गुणवत्ता तय करता है। शिक्षा राष्ट्रीय उद्देश्य का प्रधान साधन है। कार्य के दो पक्ष हैं — स्वयं पर कार्य (नैतिक विकास) और समाज के लिए कार्य (समाज-कल्याण) — दोनों परस्पर निर्भर हैं। शक्ति का प्रयोग केवल नैतिक उद्देश्यों के लिए होना चाहिए।</p><h3>पाठ का सारांश</h3><p>भाषण की शुरुआत शपथ और समर्पण से होती है: राष्ट्रपति संविधान और भारतीय संस्कृति के प्रति पूर्ण निष्ठा की प्रतिज्ञा करते हैं। वे विनम्रता से स्वीकार करते हैं कि वे इस पद पर प्रार्थना और समर्पण के भाव से आए हैं। राधाकृष्णन की प्रशंसा के माध्यम से वे बताते हैं कि पद की शोभा विद्वत्ता और अनुभव से आती है, दिखावे से नहीं।</p><p>मुख्य संदेश शिक्षा पर केंद्रित है — शिक्षा ही राष्ट्रीय उद्देश्य का प्रधान साधन है। अतीत को वे मृत अवशेष नहीं, जीवंत शक्ति मानते हैं; वही वर्तमान और भविष्य की गुणवत्ता बनाता है। इसलिए नागरिक को अतीत से सीखकर आगे बढ़ना है, पीछे नहीं लौटना है।</p><p>अंत में कार्य के दो पक्षों का सिद्धांत दिया गया है: आत्म-विकास और समाज-सेवा साथ चलें। शक्ति को नैतिक उद्देश्यों तक सीमित रखना ही भाषण की कसौटी है। सार-लेखन में क्रम रखिए — शपथ (1967), राधाकृष्णन-प्रशंसा, शिक्षा-प्रधानता, जीवंत अतीत, दोहरा कार्य, नैतिक शक्ति, और “भारत मेरा घर है, उसके लोग मेरा परिवार हैं”।</p><h3>मुख्य बिंदु</h3><h3>Author &amp; Speech Context</h3><ul><li>Author: Dr. Zakir Hussain (1897–1969), born in Hyderabad.</li><li>Role: 3rd President of India (1967–1969); previously Governor of Bihar.</li><li>Occasion: Presidential Oath-taking speech delivered in 1967.</li><li>Role Model: Dr. S. Radhakrishnan, whom he praises for bringing mental equipment and rare degree of erudition.</li></ul><h3>Key Themes</h3><ul><li>The Past is not dead and static; it is alive and dynamic.</li><li>Education is the prime instrument of national purpose.</li><li>Two aspects of work: Work on oneself (moral development) and Work for society (social welfare).</li><li>Power should be used only for moral purposes.</li></ul><h3>शब्दार्थ — मुख्य पद और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>Dual Aspect of Work</strong></td><td>Individual work (self-discipline/moral growth) and Social work (service to the nation), both interdependent.</td></tr><tr><td><strong>Dynamic Past</strong></td><td>Indian culture is not dead; it shapes the quality of our present and future.</td></tr></table><h3>तुलना / तथ्य-तालिका</h3><table><tr><th>Key Concept</th><th>Dr. Zakir Hussain’s View</th></tr><tr><td>Bharat</td><td>My home, and its people are my family</td></tr><tr><td>Education</td><td>Prime instrument of national purpose</td></tr><tr><td>Past</td><td>Alive and dynamic, not dead and static</td></tr><tr><td>Power</td><td>Must be used only for moral purposes</td></tr></table><h3>शैली और साहित्यिक विशेषताएँ</h3><ul><li>शपथ-भाषण की प्रथम-पुरुष विनम्रता: “मैं” का प्रयोग प्रतिज्ञा और कृतज्ञता में।</li><li>परिभाषा-वाक्य: शिक्षा = राष्ट्रीय उद्देश्य का प्रधान साधन — परीक्षा-योग्य सूत्र।</li><li>रूपक: भारत = घर, लोग = परिवार; अतीत = जीवंत, गतिशील शक्ति।</li><li>द्वैत-ढांचा: स्वयं पर कार्य बनाम समाज के लिए कार्य।</li><li>शांत, औपचारिक और नैतिक स्वर — भाषण में उत्तेजना नहीं, संकल्प है।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Dr. Zakir Hussain took the oath as President of India in 1967.</li><li>He entered the office in a spirit of prayerful humility and total dedication.</li><li>He was also the Governor of Bihar before becoming Vice-President and President.</li><li>ट्रैप: वर्ष 1967 और तीसरा राष्ट्रपति — क्रम और वर्ष दोनों रटिए; जन्म हैदराबाद है।</li><li>ट्रैप: शिक्षा को “prime instrument of national purpose” कहा गया है, उद्योग या सेना को नहीं।</li><li>ट्रैप: अतीत “dead and static” नहीं, “alive and dynamic” है — शब्दशः उलटा न लिखें।</li><li>ट्रैप: राज्यपाल पद बिहार का था; राष्ट्रपति से पहले का क्रम इसी क्रम में लिखिए।</li><li>ट्रैप: शक्ति केवल नैतिक उद्देश्यों के लिए — व्यक्तिगत लाभ के लिए नहीं।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>लंबे उत्तर की शुरुआत शपथ-प्रसंग से कीजिए: 1967 में तीसरे राष्ट्रपति के रूप में पदग्रहण, उसी भाव से किया गया वादा कि भारत उनका घर है और उसके लोग उनका परिवार हैं। फिर शिक्षा को राष्ट्रीय उद्देश्य का प्रधान साधन बताइए और अतीत को जीवंत-गतिशील कहकर वर्तमान से जोड़िए।</p><p>मध्य भाग में कार्य के दो पक्षों को अवश्य रखिए — स्वयं का नैतिक विकास और समाज की सेवा — और शक्ति के केवल नैतिक प्रयोग की शर्त जोड़िए। निष्कर्ष में राधाकृष्णन की विद्वत्ता का उल्लेख संतुलन देता है; उत्तर का अंतिम वाक्य घर-परिवार भाव पर समाप्त कीजिए।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Summary of Bharat is My Home</li><li>Role of education in national purpose</li></ul><p>सारांश (5 अंक) के लिए बिंदु-क्रम: शपथ-प्रतिज्ञा → राधाकृष्णन-प्रशंसा → शिक्षा की प्रधानता → जीवंत अतीत → कार्य के दो पक्ष → नैतिक शक्ति → भारत-घर/परिवार निष्कर्ष। प्रत्येक बिंदु को एक पंक्ति में उदाहरण सहित लिखिए।</p>",
+  "fullNotesHtmlEn": "<h2>Bharat is My Home — Dr. Zakir Hussain</h2><p>&quot;Bharat is My Home&quot; is the speech delivered by Dr. Zakir Hussain in 1967 after taking the oath as the 3rd President of India. It pledges loyalty to the Constitution and declares education the prime instrument of national purpose.</p><h3>Author Introduction</h3><p>Dr. Zakir Hussain (1897-1969) was born in Hyderabad. He served as Governor of Bihar and was the 3rd President of India (1967-1969). He entered office in a spirit of prayerful humility and total dedication. He praises his predecessor Dr. S. Radhakrishnan for bringing mental equipment and a rare degree of erudition to the Presidency.</p><h3>Central Theme</h3><p>The central feeling is that Bharat is not mere territory but home, and its people are family. The past is not dead and static; it is alive and dynamic and shapes the quality of the present. Education is the prime instrument of national purpose. Work has two aspects — work on oneself (moral development) and work for society (social welfare) — interdependent. Power must be used only for moral purposes.</p><h3>Summary of the Chapter</h3><p>The speech opens with the oath and a pledge of total dedication to India's Constitution and culture. The President enters office in prayerful humility, and praises Dr. Radhakrishnan, whose mental equipment and rare erudition enriched the Presidency — dignity comes from learning and experience, not display.</p><p>Its main message centres on education, declared the prime instrument of national purpose. The past, for Zakir Hussain, is not dead and static but alive and dynamic; it shapes the quality of our present and future. Citizens must therefore learn from the past and move forward, not turn backward.</p><p>It closes with the dual aspect of work: individual moral growth together with social service, and the rule that power be used only for moral purposes. For a summary follow the order — oath (1967), praise of Radhakrishnan, primacy of education, living past, dual work, moral use of power, and &quot;Bharat is my home, its people are my family&quot;.</p><h3>Key Points</h3><h3>Author &amp; Speech Context</h3><ul><li>Author: Dr. Zakir Hussain (1897–1969), born in Hyderabad.</li><li>Role: 3rd President of India (1967–1969); previously Governor of Bihar.</li><li>Occasion: Presidential Oath-taking speech delivered in 1967.</li><li>Role Model: Dr. S. Radhakrishnan, whom he praises for bringing mental equipment and rare degree of erudition.</li></ul><h3>Key Themes</h3><ul><li>The Past is not dead and static; it is alive and dynamic.</li><li>Education is the prime instrument of national purpose.</li><li>Two aspects of work: Work on oneself (moral development) and Work for society (social welfare).</li><li>Power should be used only for moral purposes.</li></ul><h3>Vocabulary — Key Terms and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>Dual Aspect of Work</strong></td><td>Individual work (self-discipline/moral growth) and Social work (service to the nation), both interdependent.</td></tr><tr><td><strong>Dynamic Past</strong></td><td>Indian culture is not dead; it shapes the quality of our present and future.</td></tr></table><h3>Comparison / Fact Table</h3><table><tr><th>Key Concept</th><th>Dr. Zakir Hussain’s View</th></tr><tr><td>Bharat</td><td>My home, and its people are my family</td></tr><tr><td>Education</td><td>Prime instrument of national purpose</td></tr><tr><td>Past</td><td>Alive and dynamic, not dead and static</td></tr><tr><td>Power</td><td>Must be used only for moral purposes</td></tr></table><h3>Style and Literary Features</h3><ul><li>First-person humility of an oath speech: &quot;I&quot; serves pledge and gratitude.</li><li>Definitional sentence: education = prime instrument of national purpose — an exam-ready formula.</li><li>Metaphor: Bharat as home, its people as family; the past as a living, dynamic force.</li><li>Dual framework: work on oneself versus work for society.</li><li>Calm, formal, moral tone — resolve rather than excitement.</li></ul><h3>Important Facts and Examination Traps</h3><ul><li>Dr. Zakir Hussain took the oath as President of India in 1967.</li><li>He entered the office in a spirit of prayerful humility and total dedication.</li><li>He was also the Governor of Bihar before becoming Vice-President and President.</li><li>Trap: the year 1967 and third President — learn both; his birthplace was Hyderabad.</li><li>Trap: education is called the &quot;prime instrument of national purpose&quot;, not industry or the military.</li><li>Trap: the past is &quot;alive and dynamic&quot;, not &quot;dead and static&quot; — do not reverse the words.</li><li>Trap: he was Governor of Bihar before the Presidency — keep the order correct.</li><li>Trap: power only for moral purposes, never for personal gain.</li></ul><h3>Answer-Writing Expansion</h3><p>Open a long answer with the oath occasion: taking office in 1967 as the third President, with the pledge that Bharat is his home and its people his family. Then name education the prime instrument of national purpose and call the past alive and dynamic, linking it to the present.</p><p>In the middle keep the two aspects of work — moral growth of oneself and service of society — and add the condition that power be used only morally. A closing mention of Radhakrishnan's erudition balances the answer; end on the home-family feeling.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Summary of Bharat is My Home</li><li>Role of education in national purpose</li></ul><p>For the 5-mark summary use this order: oath-pledge, praise of Radhakrishnan, primacy of education, living past, two aspects of work, moral use of power, and the home-family conclusion. Give one line of evidence under each point.</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-2-t1",
+      "code": "2.1",
+      "titleHi": "भारत मेरा घर है — मुख्य अवधारणाएँ",
+      "titleEn": "Bharat is My Home — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-2-t1-s1",
+          "code": "2.1.1",
+          "titleHi": "डॉ. ज़ाकिर हुसैन परिचय",
+          "titleEn": "Dr. Zakir Hussain"
+        },
+        {
+          "id": "eng-2-t1-s2",
+          "code": "2.1.2",
+          "titleHi": "1967 राष्ट्रपति शपथ भाषण",
+          "titleEn": "1967 Presidential Oath Speech"
+        },
+        {
+          "id": "eng-2-t1-s3",
+          "code": "2.1.3",
+          "titleHi": "शिक्षा: राष्ट्रीय उद्देश्य का साधन",
+          "titleEn": "Education as National Instrument"
+        },
+        {
+          "id": "eng-2-t1-s4",
+          "code": "2.1.4",
+          "titleHi": "भारत: घर और परिवार",
+          "titleEn": "Bharat as Home and Family"
+        }
+      ]
+    },
+    {
+      "id": "eng-2-t2",
+      "code": "2.2",
+      "titleHi": "भारत मेरा घर है — प्रमुख तथ्य",
+      "titleEn": "Bharat is My Home — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-2-t2-s1",
+          "code": "2.2.1",
+          "titleHi": "जीवंत और गतिशील अतीत",
+          "titleEn": "Alive and Dynamic Past"
+        },
+        {
+          "id": "eng-2-t2-s2",
+          "code": "2.2.2",
+          "titleHi": "कार्य के दो पक्ष",
+          "titleEn": "Dual Aspect of Work"
+        },
+        {
+          "id": "eng-2-t2-s3",
+          "code": "2.2.3",
+          "titleHi": "शक्ति का नैतिक प्रयोग",
+          "titleEn": "Moral Use of Power"
+        },
+        {
+          "id": "eng-2-t2-s4",
+          "code": "2.2.4",
+          "titleHi": "राधाकृष्णन की विद्वत्ता",
+          "titleEn": "Radhakrishnan's Erudition"
+        }
+      ]
+    }
+  ]
+}

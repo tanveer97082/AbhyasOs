@@ -1,0 +1,458 @@
+{
+  "id": 11,
+  "unitId": "hin-u1",
+  "unitLabel": "गद्य खंड (दिगंत भाग 2)",
+  "titleHindi": "11. हँसते हुए मेरा अकेलापन (मलयज)",
+  "titleEnglish": "Hanste Hue Mera Akelapan (Malyaj)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "मलयज की डायरी के अंश जो रचनात्मकता, जीवन के संघर्ष और मनुष्य के आंतरिक अकेलेपन को दर्शाते हैं।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "मलयज की डायरी के अंश जो रचनात्मकता, जीवन के संघर्ष और मनुष्य के आंतरिक अकेलेपन को दर्शाते हैं।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "मलयज की डायरी के अंश जो रचनात्मकता, जीवन के संघर्ष और मनुष्य के आंतरिक अकेलेपन को दर्शाते हैं।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "11. हँसते हुए मेरा अकेलापन (मलयज)"
+      ],
+      [
+        "खंड",
+        "गद्य खंड (दिगंत भाग 2)"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "मलयज की डायरी के अंश जो रचनात्मकता, जीवन के संघर्ष और मनुष्य के आंतरिक अकेलेपन को दर्शाते हैं।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch11-mcq-1",
+      "q": "\"हँसते हुए मेरा अकेलापन\" किस विधा की रचना है?",
+      "options": [
+        "डायरी",
+        "कहानी",
+        "यात्रा वृत्तांत",
+        "निबंध"
+      ],
+      "ans": 0,
+      "exp": "यह मलयज की डायरी है।",
+      "explanation": "यह मलयज की डायरी है।",
+      "question": "\"हँसते हुए मेरा अकेलापन\" किस विधा की रचना है?",
+      "correctIndex": 0,
+      "questionEn": "“Hanste Hue Mera Akelapan” is a work of which genre?",
+      "optionsEn": [
+        "Diary",
+        "Story",
+        "Travelogue",
+        "Essay"
+      ],
+      "explanationEn": "This is Malyaj's diary.",
+      "questionType": "mcq",
+      "topicId": "hin-11-t1",
+      "topicCode": "11.1"
+    },
+    {
+      "id": "hin-ch11-mcq-2",
+      "q": "“हँसते हुए मेरा अकेलापन” के लेखक कौन हैं?",
+      "question": "“हँसते हुए मेरा अकेलापन” के लेखक कौन हैं?",
+      "questionEn": "Who is the author of “Hanste Hue Mera Akelapan”?",
+      "options": [
+        "अज्ञेय",
+        "मलयज",
+        "मुक्तिबोध",
+        "रघुवीर सहाय"
+      ],
+      "optionsEn": [
+        "Agyeya",
+        "Malyaj",
+        "Muktibodh",
+        "Raghuvir Sahay"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "यह मलयज की डायरी के अंश हैं।",
+      "explanation": "यह मलयज की डायरी के अंश हैं।",
+      "explanationEn": "These are excerpts of Malyaj's diary.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-11-t1",
+      "topicCode": "11.1",
+      "subTopicId": "hin-11-t1-s1"
+    },
+    {
+      "id": "hin-ch11-mcq-3",
+      "q": "डायरी लिखना क्यों मुश्किल है?",
+      "question": "डायरी लिखना क्यों मुश्किल है?",
+      "questionEn": "Why is diary-writing difficult?",
+      "options": [
+        "क्योंकि शब्द कम पड़ जाते हैं",
+        "क्योंकि समय नहीं मिलता",
+        "क्योंकि अपने ही सच का सामना बिना बनावट के करना पड़ता है",
+        "क्योंकि पाठक नहीं मिलते"
+      ],
+      "optionsEn": [
+        "Because words fall short",
+        "Because time is not found",
+        "Because one has to face one's own truth without artifice",
+        "Because readers are not found"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "डायरी में व्यक्ति को अपने ही सच का सामना बिना किसी बनावट के करना पड़ता है।",
+      "explanation": "डायरी में व्यक्ति को अपने ही सच का सामना बिना किसी बनावट के करना पड़ता है।",
+      "explanationEn": "In a diary one has to face one's own truth without any artifice.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch11-mcq-4",
+      "q": "डायरी के अंश किन विषयों को दर्शाते हैं?",
+      "question": "डायरी के अंश किन विषयों को दर्शाते हैं?",
+      "questionEn": "Which subjects do the diary excerpts show?",
+      "options": [
+        "केवल राजनीति",
+        "केवल प्रकृति",
+        "केवल इतिहास",
+        "रचनात्मकता, जीवन-संघर्ष और आंतरिक अकेलापन"
+      ],
+      "optionsEn": [
+        "Only politics",
+        "Only nature",
+        "Only history",
+        "Creativity, the struggle of life and inner loneliness"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "रचनात्मकता, जीवन के संघर्ष और मनुष्य के आंतरिक अकेलेपन का वर्णन है।",
+      "explanation": "रचनात्मकता, जीवन के संघर्ष और मनुष्य के आंतरिक अकेलेपन का वर्णन है।",
+      "explanationEn": "Creativity, the struggle of life and man's inner loneliness are described.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch11-mcq-5",
+      "q": "रचा हुआ यथार्थ और भोगा हुआ यथार्थ — संबंध क्या बताया गया है?",
+      "question": "रचा हुआ यथार्थ और भोगा हुआ यथार्थ — संबंध क्या बताया गया है?",
+      "questionEn": "What is the relation of created reality and experienced reality?",
+      "options": [
+        "दोनों अलग होते हैं",
+        "दोनों एक समान होते हैं",
+        "रचा यथार्थ अधिक सत्य है",
+        "भोगा यथार्थ मिथ्या है"
+      ],
+      "optionsEn": [
+        "The two differ",
+        "The two are the same",
+        "Created reality is truer",
+        "Experienced reality is false"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "रचा हुआ यथार्थ भोगे हुए यथार्थ से अलग होता है।",
+      "explanation": "रचा हुआ यथार्थ भोगे हुए यथार्थ से अलग होता है।",
+      "explanationEn": "Created reality differs from experienced reality.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch11-mcq-6",
+      "q": "शीर्षक में कौन-सा भाव-विरोधाभास है?",
+      "question": "शीर्षक में कौन-सा भाव-विरोधाभास है?",
+      "questionEn": "Which emotional paradox is in the title?",
+      "options": [
+        "हँसी के साथ क्रोध",
+        "हँसी के साथ अकेलापन",
+        "अकेलापन के साथ भीड़ मात्र",
+        "शांति के साथ युद्ध"
+      ],
+      "optionsEn": [
+        "Anger with laughter",
+        "Loneliness with laughter",
+        "Merely a crowd with loneliness",
+        "War with peace"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "‘हँसते हुए मेरा अकेलापन’ में हँसी और अकेलापन साथ हैं।",
+      "explanation": "‘हँसते हुए मेरा अकेलापन’ में हँसी और अकेलापन साथ हैं।",
+      "explanationEn": "In ‘Hanste Hue Mera Akelapan’ laughter and loneliness are together.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch11-mcq-7",
+      "q": "डायरी में किसका सामना करना पड़ता है?",
+      "question": "डायरी में किसका सामना करना पड़ता है?",
+      "questionEn": "What has to be faced in a diary?",
+      "options": [
+        "दूसरों के झूठ का",
+        "समाज के नियमों का",
+        "अपने ही सच का",
+        "केवल स्मृतियों का"
+      ],
+      "optionsEn": [
+        "Others' lies",
+        "Rules of society",
+        "One's own truth",
+        "Only memories"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "बिना बनावट अपने ही सच का सामना करना पड़ता है।",
+      "explanation": "बिना बनावट अपने ही सच का सामना करना पड़ता है।",
+      "explanationEn": "One's own truth has to be faced without artifice.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch11-mcq-8",
+      "q": "कठिनाई में भी मनुष्य के पास क्या बना रहता है (पाठ के अनुसार)?",
+      "question": "कठिनाई में भी मनुष्य के पास क्या बना रहता है (पाठ के अनुसार)?",
+      "questionEn": "What remains with man even in difficulty (according to the lesson)?",
+      "options": [
+        "केवल धन",
+        "केवल पद",
+        "केवल प्रतिशोध",
+        "आशा"
+      ],
+      "optionsEn": [
+        "Only wealth",
+        "Only a post",
+        "Only revenge",
+        "Hope"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "जीवन की हर कठिनाई में भी आशा बनी रहती है।",
+      "explanation": "जीवन की हर कठिनाई में भी आशा बनी रहती है।",
+      "explanationEn": "Hope remains even in every difficulty of life.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch11-mcq-9",
+      "q": "निम्न में से कौन-सा कथन सही नहीं है?",
+      "question": "निम्न में से कौन-सा कथन सही नहीं है?",
+      "questionEn": "Which of the following statements is NOT correct?",
+      "options": [
+        "डायरी में लेखक बनावटी बातें लिख सकता है",
+        "डायरी निजी लेखन है",
+        "डायरी में सच का सामना होता है",
+        "रचा यथार्थ भोगे से अलग है"
+      ],
+      "optionsEn": [
+        "In a diary the writer can write artificial things",
+        "A diary is private writing",
+        "In a diary one's truth is faced",
+        "Created reality differs from experienced"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "बनावटी बातों वाला कथन पाठ के विरुद्ध है।",
+      "explanation": "बनावटी बातों वाला कथन पाठ के विरुद्ध है।",
+      "explanationEn": "The artificial-things statement is against the lesson.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch11-mcq-10",
+      "q": "यह रचना किस विधा का उदाहरण है?",
+      "question": "यह रचना किस विधा का उदाहरण है?",
+      "questionEn": "Of which genre is this work an example?",
+      "options": [
+        "आत्मकथा",
+        "डायरी",
+        "यात्रा-वृत्तांत",
+        "रेखाचित्र"
+      ],
+      "optionsEn": [
+        "Autobiography",
+        "Diary",
+        "Travelogue",
+        "Sketch"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "यह मलयज की डायरी है।",
+      "explanation": "यह मलयज की डायरी है।",
+      "explanationEn": "This is Malyaj's diary.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch11-mcq-11",
+      "q": "‘आंतरिक अकेलापन’ किसे कहा गया है?",
+      "question": "‘आंतरिक अकेलापन’ किसे कहा गया है?",
+      "questionEn": "What is meant by ‘inner loneliness’?",
+      "options": [
+        "केवल घर का खालीपन",
+        "केवल मित्रों की अनुपस्थिति",
+        "मनुष्य के भीतर का अकेलापन",
+        "केवल यात्रा की थकान"
+      ],
+      "optionsEn": [
+        "Only emptiness of the house",
+        "Only absence of friends",
+        "The loneliness inside man",
+        "Only tiredness of travel"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "डायरी मनुष्य के आंतरिक अकेलेपन को दर्शाती है।",
+      "explanation": "डायरी मनुष्य के आंतरिक अकेलेपन को दर्शाती है।",
+      "explanationEn": "The diary shows man's inner loneliness.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch11-mcq-12",
+      "q": "रचनात्मकता के संदर्भ में डायरी क्या बताती है?",
+      "question": "रचनात्मकता के संदर्भ में डायरी क्या बताती है?",
+      "questionEn": "What does the diary tell in the context of creativity?",
+      "options": [
+        "रचना सत्य की पूर्ण अभिव्यक्ति है",
+        "रचना और जीवन एक हैं",
+        "रचना केवल कल्पना है",
+        "रचना सत्य को पूरी तरह नहीं पकड़ पाती"
+      ],
+      "optionsEn": [
+        "Creation is complete expression of truth",
+        "Creation and life are one",
+        "Creation is mere imagination",
+        "Creation cannot fully grasp truth"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "रचा हुआ यथार्थ भोगे हुए से अलग बताया गया है।",
+      "explanation": "रचा हुआ यथार्थ भोगे हुए से अलग बताया गया है।",
+      "explanationEn": "Created reality is stated to differ from experienced reality.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch11-sq-1",
+      "q": "डायरी का लिखा जाना क्यों मुश्किल है?",
+      "a": "क्योंकि डायरी में व्यक्ति को अपने ही सच का सामना बिना किसी बनावट के करना पड़ता है।",
+      "marks": 2,
+      "answerPoints": [
+        "क्योंकि डायरी में व्यक्ति को अपने ही सच का सामना बिना किसी बनावट के करना पड़ता है।"
+      ],
+      "questionEn": "Why is diary-writing difficult?",
+      "answerPointsEn": [
+        "Because in a diary a person has to face his own truth without any artifice."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch11-lq-1",
+      "q": "\"हँसते हुए मेरा अकेलापन\" का केंद्रीय भाव लिखें।",
+      "a": "मलयज की डायरी बताती है कि रचा हुआ यथार्थ भोगे हुए यथार्थ से अलग होता है और जीवन की हर कठिनाई में भी आशा बनी रहती है।",
+      "marks": 5,
+      "answerPoints": [
+        "मलयज की डायरी बताती है कि रचा हुआ यथार्थ भोगे हुए यथार्थ से अलग होता है और जीवन की हर कठिनाई में भी आशा बनी रहती है।"
+      ],
+      "questionEn": "Write the central idea of “Hanste Hue Mera Akelapan”.",
+      "answerPointsEn": [
+        "Malyaj's diary tells that created reality differs from experienced reality and hope remains even in every difficulty of life."
+      ],
+      "topicId": "hin-11-t1",
+      "topicCode": "11.1",
+      "subTopicId": "hin-11-t1-s2"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Hanste Hue Mera Akelapan (Malyaj) का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>11. हँसते हुए मेरा अकेलापन (मलयज)</h2><p>“हँसते हुए मेरा अकेलापन” मलयज की डायरी के अंश हैं, जो रचनात्मकता, जीवन के संघर्ष और मनुष्य के आंतरिक अकेलेपन को दर्शाते हैं। शीर्षक में ही विरोधाभास है — हँसी के पीछे अकेलापन — और डायरी इसी विरोधाभास की गवाही है।</p><h3>परिचय (Overview)</h3><p>मलयज की डायरी के अंश जो रचनात्मकता, जीवन के संघर्ष और मनुष्य के आंतरिक अकेलेपन को दर्शाते हैं।</p><h3>लेखक और विधा</h3><p>मलयज की डायरी के अंश प्रस्तुत पाठ में दिए गए हैं — विधा डायरी है, कहानी या निबंध नहीं। डायरी निजी लेखन होती है, इसलिए इसमें बनावट की जगह ईमानदारी अपेक्षित होती है। शीर्षक ‘हँसते हुए मेरा अकेलापन’ इसी निजी स्वर को दर्शाता है।</p><h3>डायरी लिखना क्यों कठिन है</h3><p>डायरी में व्यक्ति को अपने ही सच का सामना बिना किसी बनावट के करना पड़ता है — यही कारण है कि डायरी लिखना कठिन है। अन्य विधाओं में लेखक पात्रों के पीछे छिप सकता है, डायरी में छिपने का स्थान नहीं होता।</p><h3>केंद्रीय भाव</h3><p>मलयज की डायरी बताती है कि रचा हुआ यथार्थ भोगे हुए यथार्थ से अलग होता है और जीवन की हर कठिनाई में भी आशा बनी रहती है। अर्थात् रचना सत्य को पूरी तरह नहीं पकड़ पाती, परंतु कठिनाई में भी आशा का बना रहना मनुष्य की शक्ति है।</p><h3>परीक्षा-योग्य बिंदु</h3><ul><li>विधा-विषय युग्म: डायरी — रचनात्मकता, संघर्ष, आंतरिक अकेलापन।</li><li>दो कथन रटें: रचा यथार्थ ≠ भोगा यथार्थ; कठिनाई में भी आशा।</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>मलयज की डायरी के अंश जो रचनात्मकता, जीवन के संघर्ष और मनुष्य के आंतरिक अकेलेपन को दर्शाते हैं।</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>मलयज की डायरी के अंश जो रचनात्मकता, जीवन के संघर्ष और मनुष्य के आंतरिक अकेलेपन को दर्शाते हैं।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>11. हँसते हुए मेरा अकेलापन (मलयज)</td></tr><tr><td>खंड</td><td>गद्य खंड (दिगंत भाग 2)</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>क्योंकि डायरी में व्यक्ति को अपने ही सच का सामना बिना किसी बनावट के करना पड़ता है।</li><li>मलयज की डायरी बताती है कि रचा हुआ यथार्थ भोगे हुए यथार्थ से अलग होता है और जीवन की हर कठिनाई में भी आशा बनी रहती है।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>डायरी — दिनांकवार निजी लेखन</li><li>आंतरिक अकेलापन — भीतर का अकेलापन</li><li>रचनात्मकता — रचना करने की क्षमता</li><li>भोगा हुआ यथार्थ — अनुभव किया गया सच</li><li>रचा हुआ यथार्थ — रचना में निर्मित सच</li><li>बनावट — कृत्रिमता, दिखावा</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>‘हँसते हुए मेरा अकेलापन’ किस विधा की है? — डायरी लिखें।</li><li>डायरी लिखना क्यों कठिन है? — अपने सच का सामना बिना बनावट लिखें।</li><li>रचा यथार्थ और भोगा यथार्थ का संबंध क्या है? — दोनों अलग लिखें।</li><li>कठिनाई में भी क्या बना रहता है? — आशा लिखें।</li><li>केंद्रीय भाव लिखें — विधा, त्रिकोण, दो कथन लिखें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>विधा डायरी है — आत्मकथा या निबंध नहीं।</li><li>डायरी में बनावट नहीं चलती — अपने सच का सामना करना पड़ता है।</li><li>रचा हुआ यथार्थ भोगे हुए से अलग है — दोनों को एक न मानें।</li><li>मलयज की डायरी के अंश जो रचनात्मकता, जीवन के संघर्ष और मनुष्य के आंतरिक अकेलेपन को दर्शाते हैं।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>इस पाठ से केंद्रीय भाव (3–5 अंक) अपेक्षित है। उत्तर में विधा, अकेलापन-संघर्ष-रचनात्मकता का त्रिकोण और दोनों केंद्रीय कथन अवश्य लिखें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में लेखक और विधा लिखें; (2) केंद्रीय भाव/घटना को क्रम से तीन-चार बिंदुओं में विकसित करें — तथ्य-तालिका और मुख्य बिंदुओं का क्रम ही उत्तर की रूपरेखा है; (3) अंत में एक निष्कर्षात्मक पंक्ति लिखें। लंबी भूमिका से बचें — इस खंड में अंक तथ्यों के क्रम से मिलते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Hanste Hue Mera Akelapan (Malyaj) का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Hanste Hue Mera Akelapan (Malyaj)</h2><p>“Hanste Hue Mera Akelapan” are excerpts from Malyaj's diary, which show creativity, the struggle of life and man's inner loneliness. The title itself contains a paradox - loneliness behind laughter - and the diary is the witness to this very paradox.</p><h3>Introduction (Overview)</h3><p>Excerpts of Malyaj's diary showing creativity, the struggle of life and man's inner loneliness.</p><h3>Author and genre</h3><p>Excerpts of Malyaj's diary are given in the present lesson - the genre is diary, not story or essay. A diary is private writing, so honesty is expected in it rather than artifice. The title ‘Hanste Hue Mera Akelapan’ shows this very personal tone.</p><h3>Why diary-writing is difficult</h3><p>In a diary a person has to face his own truth without any artifice - this is why diary-writing is difficult. In other genres the writer can hide behind characters; in a diary there is no place to hide.</p><h3>Central idea</h3><p>Malyaj's diary tells that created reality differs from experienced reality, and hope remains even in every difficulty of life. That is, creation cannot fully grasp truth, but the survival of hope in difficulty is man's strength.</p><h3>Examination-worthy points</h3><ul><li>Genre-subject pair: diary - creativity, struggle, inner loneliness.</li><li>Memorise two statements: created reality is not experienced reality; hope even in difficulty.</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Diary — date-wise private writing</li><li>Aantarik akelapan — inner loneliness</li><li>Rachnatmakta — capacity to create</li><li>Bhoga hua yatharth — experienced truth</li><li>Racha hua yatharth — truth created in a work</li><li>Banavat — artifice, show</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>Of which genre is ‘Hanste Hue Mera Akelapan’? - write diary.</li><li>Why is diary-writing difficult? - write facing one's own truth without artifice.</li><li>What is the relation of created and experienced reality? - write the two differ.</li><li>What remains even in difficulty? - write hope.</li><li>Write the central idea - write genre, triangle, two statements.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>The genre is diary - not autobiography or essay.</li><li>Artifice does not work in a diary - one has to face one's own truth.</li><li>Created reality differs from experienced reality - do not take the two as one.</li></ul><h3>Exam Writing Expansion</h3><p>The central idea (3-5 marks) is expected from this lesson. In the answer definitely write the genre, the triangle of loneliness-struggle-creativity and both central statements.</p><p>Answer-writing method: (1) write the author and genre in the first line; (2) develop the central idea/event in three-four points in order - the order of the fact table and key points is itself the outline of the answer; (3) end with one concluding line. Avoid a long introduction - in this section marks come from the order of facts.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Hanste Hue Mera Akelapan (Malyaj) का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — The central idea (3-5 marks) is expected from this lesson. In the answer definitely write the genre, the triangle of loneliness-struggle-creativity and both central statements.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-11-t1",
+      "code": "11.1",
+      "titleHi": "11. हँसते हुए मेरा अकेलापन (मलयज) — मुख्य अवधारणाएँ",
+      "titleEn": "Hanste Hue Mera Akelapan (Malyaj) — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-11-t1-s1",
+          "code": "11.1.1",
+          "titleHi": "लेखक/कवि परिचय",
+          "titleEn": "Author introduction"
+        },
+        {
+          "id": "hin-11-t1-s2",
+          "code": "11.1.2",
+          "titleHi": "केंद्रीय भाव/विषय",
+          "titleEn": "Central idea"
+        },
+        {
+          "id": "hin-11-t1-s3",
+          "code": "11.1.3",
+          "titleHi": "पाठ का सारांश",
+          "titleEn": "Summary of the lesson"
+        },
+        {
+          "id": "hin-11-t1-s4",
+          "code": "11.1.4",
+          "titleHi": "शब्दावली और परिभाषाएँ",
+          "titleEn": "Vocabulary and definitions"
+        }
+      ]
+    },
+    {
+      "id": "hin-11-t2",
+      "code": "11.2",
+      "titleHi": "11. हँसते हुए मेरा अकेलापन (मलयज) — प्रमुख तथ्य",
+      "titleEn": "Hanste Hue Mera Akelapan (Malyaj) — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-11-t2-s1",
+          "code": "11.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-11-t2-s2",
+          "code": "11.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-11-t2-s3",
+          "code": "11.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-11-t2-s4",
+          "code": "11.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

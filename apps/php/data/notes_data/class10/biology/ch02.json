@@ -1,0 +1,1243 @@
+{
+  "id": 2,
+  "unitId": "bio10-u1",
+  "unitLabel": "इकाई I · जैव प्रक्रम एवं नियंत्रण",
+  "titleHindi": "नियंत्रण एवं समन्वय",
+  "titleEnglish": "Control and Coordination",
+  "bsebMarksRange": "5–6 अंक",
+  "overview": "इस अध्याय में जन्तुओं के तंत्रिका तंत्र और पादपों में हार्मोन द्वारा नियंत्रण का वर्णन किया गया है। न्यूरॉन, प्रतिवर्ती क्रिया, मस्तिष्क के भागों तथा अंतःस्रावी ग्रंथियों के कार्यों को समझाया गया है।",
+  "overviewEn": "This chapter describes control by the nervous system in animals and by hormones in plants. The neuron, reflex action, parts of the brain and functions of endocrine glands are explained.",
+  "keyPointGroups": [
+    {
+      "heading": "1. नियंत्रण एवं समन्वय — मुख्य अवधारणाएँ",
+      "points": [
+        "तंत्रिका कोशिका (न्यूरॉन): तंत्रिका तंत्र की वह विशेष कोशिका जो संवेदी अंगों से संकेत ग्रहण करके मस्तिष्क या प्रभावी अंग तक पहुँचाती है।",
+        "प्रतिवर्ती क्रिया: उद्दीपन मिलने पर बिना सोचे समझे तुरंत होने वाली अनैच्छिक प्रतिक्रिया जैसे गर्म वस्तु छूने पर हाथ पीछे खींचना।",
+        "प्रतिवर्ती चाप: प्रतिवर्ती क्रिया के मार्ग जिसमें संदेश संवेदी अंग से मेरु रज्जु होकर पेशी तक पहुँचता है।",
+        "मेरु रज्जु: रीढ़ की हड्डी के भीतर स्थित तंत्रिका रज्जु जो मस्तिष्क और शरीर के भागों के बीच संदेशों का संवहन करती है।",
+        "अनुमस्तिष्क: मस्तिष्क का भाग जो शरीर का संतुलन बनाए रखने और ऐच्छिक गतियों का समन्वय करने में सहायता करता है।",
+        "इंसुलिन: अग्न्याशय से स्रावित हार्मोन जो रक्त में ग्लूकोज की मात्रा को नियंत्रित करता है।",
+        "थाइरॉक्सिन: थायरॉयड ग्रंथि से स्रावित हार्मोन जो शरीर की उपापचय क्रियाओं की दर को नियंत्रित करता है।"
+      ]
+    },
+    {
+      "heading": "2. नियंत्रण एवं समन्वय — प्रमुख तथ्य",
+      "points": [
+        "एड्रेनलिन: अधिवृक्क ग्रंथि से स्रावित हार्मोन जो आपातकालीन स्थिति में हृदय धड़कन और श्वसन दर बढ़ा देता है।",
+        "वृद्धि हार्मोन: पीयूष ग्रंथि से स्रावित हार्मोन जो शरीर की वृद्धि और विकास को नियंत्रित करता है।",
+        "ऑक्सिन: पादप हार्मोन जो तने की लंबाई में वृद्धि को बढ़ावा देता है और प्रकाश की ओर मुड़ने में सहायता करता है।",
+        "जिबरेलिन: पादप हार्मोन जो तने के दीर्घीकरण और बीजों के अंकुरण को प्रेरित करता है।",
+        "साइटोकाइनिन: पादप हार्मोन जो कोशिका विभाजन को बढ़ावा देता है और पत्तियों की आयु बढ़ाने में सहायक है।",
+        "एब्सिसिक अम्ल: वृद्धि को रोकने वाला पादप हार्मोन जो सूखे की स्थिति में पत्तियों के रंध्र बंद करवाता है।",
+        "एथीन: गैसीय पादप हार्मोन जो फलों के पकने को प्रेरित करता है।"
+      ]
+    },
+    {
+      "heading": "3. तंत्रिका तंत्र एवं हार्मोन",
+      "points": [
+        "प्रतिवर्ती चाप: ग्राही → संवेदी न्यूरॉन → मेरु रज्जु → प्रेरक न्यूरॉन → पेशी।",
+        "प्रमस्तिष्क सोच व ऐच्छिक क्रियाएँ, अनुमस्तिष्क संतुलन और मेडुला श्वसन-हृदय स्पंदन नियंत्रित करता है।",
+        "पीयूष से वृद्धि हार्मोन, थायरॉयड से थाइरॉक्सिन, अग्न्याशय से इंसुलिन व ग्लूकागन निकलते हैं।",
+        "इंसुलिन रक्त-ग्लूकोज घटाता है और ग्लूकागन बढ़ाता है - ऋणात्मक पुनर्निवेश।",
+        "पादप हार्मोन: ऑक्सिन वृद्धि, जिबरेलिन अंकुरण, एब्सिसिक अम्ल रंध्र बंद, एथीन पकना।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Control and Coordination — Key Concepts",
+      "points": [
+        "Neuron: The specialised cell of the nervous system that receives signals from sense organs and carries them to the brain or effector organs.",
+        "Reflex Action: An involuntary immediate response to a stimulus without thinking such as pulling the hand back on touching a hot object.",
+        "Reflex Arc: The pathway of a reflex action in which the message travels from a sense organ through the spinal cord to a muscle.",
+        "Spinal Cord: The nerve cord inside the backbone that conveys messages between the brain and parts of the body.",
+        "Cerebellum: The part of the brain that helps in maintaining balance of the body and coordination of voluntary movements.",
+        "Insulin: The hormone secreted by the pancreas that controls the amount of glucose in the blood.",
+        "Thyroxine: The hormone secreted by the thyroid gland that regulates the rate of metabolic activities in the body."
+      ]
+    },
+    {
+      "heading": "2. Control and Coordination — Important Facts",
+      "points": [
+        "Adrenaline: The hormone secreted by the adrenal gland that increases heart beat and breathing rate in emergency situations.",
+        "Growth Hormone: The hormone secreted by the pituitary gland that controls growth and development of the body.",
+        "Auxin: The plant hormone that promotes increase in stem length and helps in bending towards light.",
+        "Gibberellin: The plant hormone that induces elongation of the stem and germination of seeds.",
+        "Cytokinin: The plant hormone that promotes cell division and helps in delaying ageing of leaves.",
+        "Abscisic Acid: The growth inhibiting plant hormone that closes leaf pores under drought conditions.",
+        "Ethene: The gaseous plant hormone that induces ripening of fruits."
+      ]
+    },
+    {
+      "heading": "3. Nervous System and Hormones",
+      "points": [
+        "Reflex arc: receptor → sensory neuron → spinal cord → motor neuron → muscle.",
+        "Cerebrum handles thinking and voluntary actions, cerebellum balance, medulla breathing and heartbeat.",
+        "Pituitary gives growth hormone, thyroid thyroxine, pancreas insulin and glucagon.",
+        "Insulin lowers blood glucose and glucagon raises it - negative feedback.",
+        "Plant hormones: auxin for growth, gibberellin for germination, abscisic acid closes stomata, ethylene ripens fruit."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "तंत्रिका कोशिका (न्यूरॉन)",
+      "englishTerm": "Neuron",
+      "definition": "तंत्रिका तंत्र की वह विशेष कोशिका जो संवेदी अंगों से संकेत ग्रहण करके मस्तिष्क या प्रभावी अंग तक पहुँचाती है।"
+    },
+    {
+      "term": "प्रतिवर्ती क्रिया",
+      "englishTerm": "Reflex Action",
+      "definition": "उद्दीपन मिलने पर बिना सोचे समझे तुरंत होने वाली अनैच्छिक प्रतिक्रिया जैसे गर्म वस्तु छूने पर हाथ पीछे खींचना।"
+    },
+    {
+      "term": "प्रतिवर्ती चाप",
+      "englishTerm": "Reflex Arc",
+      "definition": "प्रतिवर्ती क्रिया के मार्ग जिसमें संदेश संवेदी अंग से मेरु रज्जु होकर पेशी तक पहुँचता है।"
+    },
+    {
+      "term": "मेरु रज्जु",
+      "englishTerm": "Spinal Cord",
+      "definition": "रीढ़ की हड्डी के भीतर स्थित तंत्रिका रज्जु जो मस्तिष्क और शरीर के भागों के बीच संदेशों का संवहन करती है।"
+    }
+  ],
+  "table": {
+    "title": "नियंत्रण एवं समन्वय — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "तंत्रिका कोशिका (न्यूरॉन)",
+        "तंत्रिका तंत्र की वह विशेष कोशिका जो संवेदी अंगों से संकेत ग्रहण करके मस्तिष्क या प्रभावी अंग तक पहुँचाती है।"
+      ],
+      [
+        "प्रतिवर्ती क्रिया",
+        "उद्दीपन मिलने पर बिना सोचे समझे तुरंत होने वाली अनैच्छिक प्रतिक्रिया जैसे गर्म वस्तु छूने पर हाथ पीछे खींचना।"
+      ],
+      [
+        "प्रतिवर्ती चाप",
+        "प्रतिवर्ती क्रिया के मार्ग जिसमें संदेश संवेदी अंग से मेरु रज्जु होकर पेशी तक पहुँचता है।"
+      ],
+      [
+        "मेरु रज्जु",
+        "रीढ़ की हड्डी के भीतर स्थित तंत्रिका रज्जु जो मस्तिष्क और शरीर के भागों के बीच संदेशों का संवहन करती है।"
+      ],
+      [
+        "अनुमस्तिष्क",
+        "मस्तिष्क का भाग जो शरीर का संतुलन बनाए रखने और ऐच्छिक गतियों का समन्वय करने में सहायता करता है।"
+      ],
+      [
+        "इंसुलिन",
+        "अग्न्याशय से स्रावित हार्मोन जो रक्त में ग्लूकोज की मात्रा को नियंत्रित करता है।"
+      ],
+      [
+        "थाइरॉक्सिन",
+        "थायरॉयड ग्रंथि से स्रावित हार्मोन जो शरीर की उपापचय क्रियाओं की दर को नियंत्रित करता है।"
+      ],
+      [
+        "एड्रेनलिन",
+        "अधिवृक्क ग्रंथि से स्रावित हार्मोन जो आपातकालीन स्थिति में हृदय धड़कन और श्वसन दर बढ़ा देता है।"
+      ],
+      [
+        "वृद्धि हार्मोन",
+        "पीयूष ग्रंथि से स्रावित हार्मोन जो शरीर की वृद्धि और विकास को नियंत्रित करता है।"
+      ],
+      [
+        "ऑक्सिन",
+        "पादप हार्मोन जो तने की लंबाई में वृद्धि को बढ़ावा देता है और प्रकाश की ओर मुड़ने में सहायता करता है।"
+      ],
+      [
+        "जिबरेलिन",
+        "पादप हार्मोन जो तने के दीर्घीकरण और बीजों के अंकुरण को प्रेरित करता है।"
+      ],
+      [
+        "साइटोकाइनिन",
+        "पादप हार्मोन जो कोशिका विभाजन को बढ़ावा देता है और पत्तियों की आयु बढ़ाने में सहायक है।"
+      ],
+      [
+        "एब्सिसिक अम्ल",
+        "वृद्धि को रोकने वाला पादप हार्मोन जो सूखे की स्थिति में पत्तियों के रंध्र बंद करवाता है।"
+      ],
+      [
+        "एथीन",
+        "गैसीय पादप हार्मोन जो फलों के पकने को प्रेरित करता है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Control and Coordination — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Neuron",
+        "The specialised cell of the nervous system that receives signals from sense organs and carries them to the brain or effector organs."
+      ],
+      [
+        "Reflex Action",
+        "An involuntary immediate response to a stimulus without thinking such as pulling the hand back on touching a hot object."
+      ],
+      [
+        "Reflex Arc",
+        "The pathway of a reflex action in which the message travels from a sense organ through the spinal cord to a muscle."
+      ],
+      [
+        "Spinal Cord",
+        "The nerve cord inside the backbone that conveys messages between the brain and parts of the body."
+      ],
+      [
+        "Cerebellum",
+        "The part of the brain that helps in maintaining balance of the body and coordination of voluntary movements."
+      ],
+      [
+        "Insulin",
+        "The hormone secreted by the pancreas that controls the amount of glucose in the blood."
+      ],
+      [
+        "Thyroxine",
+        "The hormone secreted by the thyroid gland that regulates the rate of metabolic activities in the body."
+      ],
+      [
+        "Adrenaline",
+        "The hormone secreted by the adrenal gland that increases heart beat and breathing rate in emergency situations."
+      ],
+      [
+        "Growth Hormone",
+        "The hormone secreted by the pituitary gland that controls growth and development of the body."
+      ],
+      [
+        "Auxin",
+        "The plant hormone that promotes increase in stem length and helps in bending towards light."
+      ],
+      [
+        "Gibberellin",
+        "The plant hormone that induces elongation of the stem and germination of seeds."
+      ],
+      [
+        "Cytokinin",
+        "The plant hormone that promotes cell division and helps in delaying ageing of leaves."
+      ],
+      [
+        "Abscisic Acid",
+        "The growth inhibiting plant hormone that closes leaf pores under drought conditions."
+      ],
+      [
+        "Ethene",
+        "The gaseous plant hormone that induces ripening of fruits."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "तंत्रिका तंत्र की वह विशेष कोशिका जो संवेदी अंगों से संकेत ग्रहण करके मस्तिष्क या प्रभावी अंग तक पहुँचाती है।",
+    "उद्दीपन मिलने पर बिना सोचे समझे तुरंत होने वाली अनैच्छिक प्रतिक्रिया जैसे गर्म वस्तु छूने पर हाथ पीछे खींचना।",
+    "प्रतिवर्ती क्रिया के मार्ग जिसमें संदेश संवेदी अंग से मेरु रज्जु होकर पेशी तक पहुँचता है।",
+    "रीढ़ की हड्डी के भीतर स्थित तंत्रिका रज्जु जो मस्तिष्क और शरीर के भागों के बीच संदेशों का संवहन करती है।",
+    "मस्तिष्क का भाग जो शरीर का संतुलन बनाए रखने और ऐच्छिक गतियों का समन्वय करने में सहायता करता है।",
+    "अग्न्याशय से स्रावित हार्मोन जो रक्त में ग्लूकोज की मात्रा को नियंत्रित करता है।",
+    "थायरॉयड ग्रंथि से स्रावित हार्मोन जो शरीर की उपापचय क्रियाओं की दर को नियंत्रित करता है।",
+    "अधिवृक्क ग्रंथि से स्रावित हार्मोन जो आपातकालीन स्थिति में हृदय धड़कन और श्वसन दर बढ़ा देता है।",
+    "पीयूष ग्रंथि से स्रावित हार्मोन जो शरीर की वृद्धि और विकास को नियंत्रित करता है।",
+    "पादप हार्मोन जो तने की लंबाई में वृद्धि को बढ़ावा देता है और प्रकाश की ओर मुड़ने में सहायता करता है।",
+    "पादप हार्मोन जो तने के दीर्घीकरण और बीजों के अंकुरण को प्रेरित करता है।",
+    "पादप हार्मोन जो कोशिका विभाजन को बढ़ावा देता है और पत्तियों की आयु बढ़ाने में सहायक है।",
+    "वृद्धि को रोकने वाला पादप हार्मोन जो सूखे की स्थिति में पत्तियों के रंध्र बंद करवाता है।",
+    "गैसीय पादप हार्मोन जो फलों के पकने को प्रेरित करता है।",
+    "एड्रेनलिन आपातकालीन हार्मोन है जो हृदय गति और श्वसन दर बढ़ाता है।",
+    "प्रतिवर्ती क्रिया मस्तिष्क से पहले मेरु रज्जु द्वारा नियंत्रित होती है, इससे प्रतिक्रिया तेज होती है।",
+    "अंतःस्रावी ग्रंथियाँ वाहिनीहीन होती हैं और हार्मोन सीधे रक्त में स्रावित करती हैं।"
+  ],
+  "importantFactsEn": [
+    "The specialised cell of the nervous system that receives signals from sense organs and carries them to the brain or effector organs.",
+    "An involuntary immediate response to a stimulus without thinking such as pulling the hand back on touching a hot object.",
+    "The pathway of a reflex action in which the message travels from a sense organ through the spinal cord to a muscle.",
+    "The nerve cord inside the backbone that conveys messages between the brain and parts of the body.",
+    "The part of the brain that helps in maintaining balance of the body and coordination of voluntary movements.",
+    "The hormone secreted by the pancreas that controls the amount of glucose in the blood.",
+    "The hormone secreted by the thyroid gland that regulates the rate of metabolic activities in the body.",
+    "The hormone secreted by the adrenal gland that increases heart beat and breathing rate in emergency situations.",
+    "The hormone secreted by the pituitary gland that controls growth and development of the body.",
+    "The plant hormone that promotes increase in stem length and helps in bending towards light.",
+    "The plant hormone that induces elongation of the stem and germination of seeds.",
+    "The plant hormone that promotes cell division and helps in delaying ageing of leaves.",
+    "The growth inhibiting plant hormone that closes leaf pores under drought conditions.",
+    "The gaseous plant hormone that induces ripening of fruits.",
+    "Adrenaline is the emergency hormone; it raises heart rate and breathing rate.",
+    "A reflex action is controlled by the spinal cord before the brain, so the response is fast.",
+    "Endocrine glands are ductless and pour hormones directly into the blood."
+  ],
+  "mcqs": [
+    {
+      "id": "biology10-ch2-m1",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "biology10-2-t1",
+      "subTopicId": "biology10-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 2,
+      "q": "दो तंत्रिका कोशिकाओं (न्यूरॉन) के मध्य स्थित सूक्ष्म खाली स्थान को क्या कहते हैं?",
+      "question": "दो तंत्रिका कोशिकाओं (न्यूरॉन) के मध्य स्थित सूक्ष्म खाली स्थान को क्या कहते हैं?",
+      "questionEn": "The microscopic gap between two adjacent neurons is called:",
+      "options": [
+        "द्रुमिका",
+        "आवेग",
+        "एक्सॉन",
+        "सिनेप्स (Synapse)"
+      ],
+      "optionsEn": [
+        "Dendrite",
+        "Impulse",
+        "Axon",
+        "Synapse"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "सिनेप्स पर विद्युत आवेग रासायनिक संकेतों (न्यूरोट्रांसमीटर) के रूप में अगले न्यूरॉन तक पहुँचता है।",
+      "explanation": "सिनेप्स पर विद्युत आवेग रासायनिक संकेतों (न्यूरोट्रांसमीटर) के रूप में अगले न्यूरॉन तक पहुँचता है।",
+      "explanationEn": "At the synapse, electrical impulses convert into chemical neurotransmitters to cross to the next neuron.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch2-m2",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "biology10-2-t2",
+      "subTopicId": "biology10-2-t2-s2",
+      "topicCode": "2.2",
+      "layer": 2,
+      "q": "निम्नलिखित में से कौन-सा पादप हार्मोन वृद्धि को रोकने (संदमन) और पत्तियों के मुरझाने का कारण बनता है?",
+      "question": "निम्नलिखित में से कौन-सा पादप हार्मोन वृद्धि को रोकने (संदमन) और पत्तियों के मुरझाने का कारण बनता है?",
+      "questionEn": "Which plant hormone inhibits growth and causes wilting of leaves?",
+      "options": [
+        "ऑक्सिन",
+        "जिबरेलिन",
+        "साइटोकाइनिन",
+        "एब्सिसिक अम्ल (ABA)"
+      ],
+      "optionsEn": [
+        "Auxin",
+        "Gibberellin",
+        "Cytokinin",
+        "Abscisic acid (ABA)"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "एब्सिसिक अम्ल (ABA) एक वृद्धि-संदमक हार्मोन है जो पत्तियों को मुरझाने व रंध्र बंद करने के लिए प्रेरित करता है।",
+      "explanation": "एब्सिसिक अम्ल (ABA) एक वृद्धि-संदमक हार्मोन है जो पत्तियों को मुरझाने व रंध्र बंद करने के लिए प्रेरित करता है।",
+      "explanationEn": "Abscisic acid (ABA) is a growth inhibitor responsible for wilting of leaves and stomatal closure.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch2-m3",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "biology10-2-t1",
+      "subTopicId": "biology10-2-t1-s2",
+      "topicCode": "2.1.2",
+      "layer": 2,
+      "q": "मस्तिष्क का कौन-सा भाग शरीर की स्थिति तथा संतुलन बनाए रखने के लिए उत्तरदायी है?",
+      "question": "मस्तिष्क का कौन-सा भाग शरीर की स्थिति तथा संतुलन बनाए रखने के लिए उत्तरदायी है?",
+      "questionEn": "Which part of the brain is responsible for maintaining posture and balance of the body?",
+      "options": [
+        "प्रमस्तिष्क (Cerebrum)",
+        "मेडुला",
+        "अनुमस्तिष्क (Cerebellum)",
+        "पॉन्स"
+      ],
+      "optionsEn": [
+        "Cerebrum",
+        "Medulla",
+        "Cerebellum",
+        "Pons"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "पश्चमस्तिष्क का अनुमस्तिष्क (Cerebellum) ऐच्छिक क्रियाओं की परिशुद्धता व शरीर का संतुलन नियंत्रित करता है।",
+      "explanation": "पश्चमस्तिष्क का अनुमस्तिष्क (Cerebellum) ऐच्छिक क्रियाओं की परिशुद्धता व शरीर का संतुलन नियंत्रित करता है।",
+      "explanationEn": "The cerebellum in the hindbrain regulates posture, balance, and precision of voluntary movements.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch2-m4",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "biology10-2-t1",
+      "subTopicId": "biology10-2-t1-s3",
+      "topicCode": "2.1",
+      "layer": 2,
+      "q": "आरेख आधारित: प्रतिवर्ती चाप में सही संकेत क्रम कौन-सा है?",
+      "question": "आरेख आधारित: प्रतिवर्ती चाप में सही संकेत क्रम कौन-सा है?",
+      "questionEn": "Diagram-based: Which is the correct sequence of signal flow in a reflex arc?",
+      "options": [
+        "मेरुरज्जु → ग्राही → संवेदी तंत्रिका → कार्यकर",
+        "कार्यकर → संवेदी तंत्रिका → मस्तिष्क → प्रेरक तंत्रिका → ग्राही",
+        "ग्राही → प्रेरक तंत्रिका → मेरुरज्जु → संवेदी तंत्रिका → कार्यकर",
+        "ग्राही → संवेदी तंत्रिका → मेरुरज्जु → प्रेरक तंत्रिका → कार्यकर"
+      ],
+      "optionsEn": [
+        "Spinal cord → Receptor → Sensory neuron → Effector",
+        "Effector → Sensory neuron → Brain → Motor neuron → Receptor",
+        "Receptor → Motor neuron → Spinal cord → Sensory neuron → Effector",
+        "Receptor → Sensory neuron → Spinal cord → Motor neuron → Effector"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "प्रतिवर्ती चाप हमेशा ग्राही से शुरू होकर संवेदी → मेरुरज्जु → प्रेरक → कार्यकर पेशी पर समाप्त होता है।",
+      "explanation": "प्रतिवर्ती चाप हमेशा ग्राही से शुरू होकर संवेदी → मेरुरज्जु → प्रेरक → कार्यकर पेशी पर समाप्त होता है।",
+      "explanationEn": "A reflex arc always proceeds from receptor → sensory neuron → spinal cord → motor neuron → effector.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch2-m5",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "biology10-2-t2",
+      "subTopicId": "biology10-2-t2-s1",
+      "topicCode": "2.2.1",
+      "layer": 2,
+      "q": "पराग नलिका का बीजांड की ओर वृद्धि करना किस अनुवर्तन का उदाहरण है?",
+      "question": "पराग नलिका का बीजांड की ओर वृद्धि करना किस अनुवर्तन का उदाहरण है?",
+      "questionEn": "Growth of the pollen tube toward the ovule is an example of:",
+      "options": [
+        "प्रकाशानुवर्तन",
+        "गुरुत्वानुवर्तन",
+        "जलानुवर्तन",
+        "रसायनानुवर्तन (Chemotropism)"
+      ],
+      "optionsEn": [
+        "Phototropism",
+        "Geotropism",
+        "Hydrotropism",
+        "Chemotropism"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "अंडाशय से स्रावित रसायनों की दिशा में पराग नलिका की वृद्धि रसायनानुवर्तन है।",
+      "explanation": "अंडाशय से स्रावित रसायनों की दिशा में पराग नलिका की वृद्धि रसायनानुवर्तन है।",
+      "explanationEn": "Pollen tubes grow toward chemical signals released by the ovule, demonstrating chemotropism.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch2-m6",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "biology10-2-t2",
+      "subTopicId": "biology10-2-t2-s2",
+      "topicCode": "2.2.2",
+      "layer": 2,
+      "q": "आहार में आयोडीन की कमी से थायरॉक्सिन हार्मोन के निर्माण में बाधा आती है और कौन-सा रोग होता है?",
+      "question": "आहार में आयोडीन की कमी से थायरॉक्सिन हार्मोन के निर्माण में बाधा आती है और कौन-सा रोग होता है?",
+      "questionEn": "Deficiency of iodine in diet hampers thyroxin synthesis and leads to:",
+      "options": [
+        "मधुमेह",
+        "घेंघा (Goitre)",
+        "बौनापन",
+        "रतौंधी"
+      ],
+      "optionsEn": [
+        "Diabetes",
+        "Goitre",
+        "Dwarfism",
+        "Night blindness"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "आयोडीन थायरॉक्सिन के लिए आवश्यक है; इसकी कमी से थायरॉइड ग्रंथि सूज जाती है जिसे घेंघा कहते हैं।",
+      "explanation": "आयोडीन थायरॉक्सिन के लिए आवश्यक है; इसकी कमी से थायरॉइड ग्रंथि सूज जाती है जिसे घेंघा कहते हैं।",
+      "explanationEn": "Iodine is essential for thyroxin synthesis; its deficiency enlarges the thyroid gland (goitre).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch2-m7",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "biology10-2-t1",
+      "subTopicId": "biology10-2-t1-s2",
+      "topicCode": "2.1",
+      "layer": 2,
+      "q": "रक्तदाब, लार आना और वमन (उल्टी) जैसी अनैच्छिक क्रियाएँ किसके द्वारा नियंत्रित होती हैं?",
+      "question": "रक्तदाब, लार आना और वमन (उल्टी) जैसी अनैच्छिक क्रियाएँ किसके द्वारा नियंत्रित होती हैं?",
+      "questionEn": "Involuntary actions such as blood pressure, salivation, and vomiting are controlled by the:",
+      "options": [
+        "प्रमस्तिष्क",
+        "अनुमस्तिष्क",
+        "मेडुला (Medulla)",
+        "मेरुरज्जु"
+      ],
+      "optionsEn": [
+        "Cerebrum",
+        "Cerebellum",
+        "Medulla",
+        "Spinal cord"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "पश्चमस्तिष्क का मेडुला ऑब्लांगेटा इन सभी प्रमुख अनैच्छिक क्रियाओं का नियंत्रण केंद्र है।",
+      "explanation": "पश्चमस्तिष्क का मेडुला ऑब्लांगेटा इन सभी प्रमुख अनैच्छिक क्रियाओं का नियंत्रण केंद्र है।",
+      "explanationEn": "The medulla in the hindbrain controls involuntary actions including BP, salivation, and vomiting.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch2-m8",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "biology10-2-t2",
+      "subTopicId": "biology10-2-t2-s1",
+      "topicCode": "2.2.1",
+      "layer": 2,
+      "q": "अभिकथन (A): छुई-मुई (Mimosa pudica) की पत्तियाँ छूते ही तुरंत सिकुड़ जाती हैं।\nकारण (R): यह गति वृद्धि पर निर्भर न होकर कोशिकाओं में जल की मात्रा (स्फीति) परिवर्तन से होती है।",
+      "question": "अभिकथन (A): छुई-मुई (Mimosa pudica) की पत्तियाँ छूते ही तुरंत सिकुड़ जाती हैं।\nकारण (R): यह गति वृद्धि पर निर्भर न होकर कोशिकाओं में जल की मात्रा (स्फीति) परिवर्तन से होती है।",
+      "questionEn": "Assertion (A): Leaves of Mimosa pudica fold immediately when touched.\nReason (R): This movement is independent of growth and occurs due to changes in water content of cells.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है",
+        "A सत्य है परंतु R असत्य है",
+        "A असत्य है परंतु R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "छुई-मुई में विद्युत-रासायनिक संकेत के बाद पत्तियों की आधार कोशिकाओं से जल निकल जाने पर वे झुक जाती हैं।",
+      "explanation": "छुई-मुई में विद्युत-रासायनिक संकेत के बाद पत्तियों की आधार कोशिकाओं से जल निकल जाने पर वे झुक जाती हैं।",
+      "explanationEn": "Electrical-chemical signals trigger water loss from pulvinus cells, causing immediate folding without growth.",
+      "questionType": "assertion-reason",
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar"
+    },
+    {
+      "id": "biology10-ch2-m9",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "biology10-2-t2",
+      "subTopicId": "biology10-2-t2-s1",
+      "topicCode": "2.2.1",
+      "layer": 2,
+      "q": "निम्नलिखित में से किस पादप हार्मोन का उपयोग कोशिका विभाजन को तीव्र करने हेतु किया जाता है?",
+      "question": "निम्नलिखित में से किस पादप हार्मोन का उपयोग कोशिका विभाजन को तीव्र करने हेतु किया जाता है?",
+      "questionEn": "Which plant hormone promotes rapid cell division?",
+      "options": [
+        "साइटोकाइनिन",
+        "एब्सिसिक अम्ल",
+        "इंसुलिन",
+        "थायरॉक्सिन"
+      ],
+      "optionsEn": [
+        "Cytokinin",
+        "Abscisic acid",
+        "Insulin",
+        "Thyroxin"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "साइटोकाइनिन कोशिका विभाजन को प्रेरित करता है और फलों व बीजों जैसे तेज़ी से बढ़ते भागों में अधिक पाया जाता है।",
+      "explanation": "साइटोकाइनिन कोशिका विभाजन को प्रेरित करता है और फलों व बीजों जैसे तेज़ी से बढ़ते भागों में अधिक पाया जाता है।",
+      "explanationEn": "Cytokinins promote rapid cell division and are abundant in fruits and seeds.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch2-m10",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "biology10-2-t2",
+      "subTopicId": "biology10-2-t2-s2",
+      "topicCode": "2.2.2",
+      "layer": 2,
+      "q": "आपातकालीन स्थिति में ('लड़ो या भागो') हृदय गति व श्वसन बढ़ाने वाला हार्मोन कौन-सा है?",
+      "question": "आपातकालीन स्थिति में ('लड़ो या भागो') हृदय गति व श्वसन बढ़ाने वाला हार्मोन कौन-सा है?",
+      "questionEn": "Which emergency ('fight-or-flight') hormone increases heart rate and breathing?",
+      "options": [
+        "इंसुलिन",
+        "थायरॉक्सिन",
+        "एड्रिनेलिन",
+        "एस्ट्रोजेन"
+      ],
+      "optionsEn": [
+        "Insulin",
+        "Thyroxin",
+        "Adrenaline",
+        "Oestrogen"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "अधिवृक्क (एड्रिनल) ग्रंथि से स्रावित एड्रिनेलिन आपातकाल में शरीर को त्वरित ऊर्जा व रक्त प्रवाह प्रदान करता है।",
+      "explanation": "अधिवृक्क (एड्रिनल) ग्रंथि से स्रावित एड्रिनेलिन आपातकाल में शरीर को त्वरित ऊर्जा व रक्त प्रवाह प्रदान करता है।",
+      "explanationEn": "Adrenaline secreted by adrenal glands prepares the body for emergencies by raising heart and breathing rates.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch2-m11",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "biology10-2-t2",
+      "subTopicId": "biology10-2-t2-s1",
+      "topicCode": "2.2.1",
+      "layer": 2,
+      "q": "केस आधारित: एक पौधे को अंधेरे कमरे में रखा गया है और केवल एक तरफ की खिड़की से धूप आती है। कुछ दिनों बाद तना खिड़की की ओर मुड़ जाता है। इसका सही कारण है:",
+      "question": "केस आधारित: एक पौधे को अंधेरे कमरे में रखा गया है और केवल एक तरफ की खिड़की से धूप आती है। कुछ दिनों बाद तना खिड़की की ओर मुड़ जाता है। इसका सही कारण है:",
+      "questionEn": "Case-based: A potted plant kept in a dark room receives sunlight from only one side. After a few days, the shoot bends toward the window. The correct reason is:",
+      "options": [
+        "ऑक्सिन धूप वाले भाग में जमा होता है",
+        "ऑक्सिन छायादार भाग में जमा होकर वहाँ कोशिका दीर्घीकरण करता है",
+        "जिबरेलिन प्रकाश को नष्ट करता है",
+        "पौधे में गुरुत्वाकर्षण समाप्त हो जाता है"
+      ],
+      "optionsEn": [
+        "Auxin accumulates on the sunlit side",
+        "Auxin accumulates on the shaded side and elongates those cells",
+        "Gibberellin destroys light",
+        "Gravity disappears"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "ऑक्सिन तने के छायादार भाग में विसरित होकर कोशिकाओं की लंबाई अधिक बढ़ा देता है, जिससे तना प्रकाश की ओर मुड़ जाता है।",
+      "explanation": "ऑक्सिन तने के छायादार भाग में विसरित होकर कोशिकाओं की लंबाई अधिक बढ़ा देता है, जिससे तना प्रकाश की ओर मुड़ जाता है।",
+      "explanationEn": "Auxin diffuses to the shaded side and stimulates greater cell elongation there, bending the shoot toward light.",
+      "questionType": "case-based",
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar"
+    },
+    {
+      "id": "biology10-ch2-m12",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "biology10-2-t2",
+      "subTopicId": "biology10-2-t2-s2",
+      "topicCode": "2.2.2",
+      "layer": 2,
+      "q": "मधुमेह (Diabetes) से पीड़ित व्यक्ति में किस हार्मोन के स्रावण की कमी होती है?",
+      "question": "मधुमेह (Diabetes) से पीड़ित व्यक्ति में किस हार्मोन के स्रावण की कमी होती है?",
+      "questionEn": "A person suffering from diabetes has a deficiency of which hormone?",
+      "options": [
+        "इंसुलिन",
+        "एड्रिनेलिन",
+        "टेस्टोस्टेरॉन",
+        "वृद्धि हार्मोन"
+      ],
+      "optionsEn": [
+        "Insulin",
+        "Adrenaline",
+        "Testosterone",
+        "Growth hormone"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "अग्न्याशय से स्रावित इंसुलिन रक्त में ग्लूकोज़ स्तर को नियंत्रित करता है; इसकी कमी से मधुमेह होता है।",
+      "explanation": "अग्न्याशय से स्रावित इंसुलिन रक्त में ग्लूकोज़ स्तर को नियंत्रित करता है; इसकी कमी से मधुमेह होता है।",
+      "explanationEn": "Insulin secreted by the pancreas lowers blood sugar; insufficient insulin leads to diabetes.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch2-m13",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "biology10-2-t2",
+      "subTopicId": "biology10-2-t2-s2",
+      "topicCode": "2.2.2",
+      "layer": 2,
+      "q": "रक्त में शर्करा बढ़ने पर इंसुलिन का अधिक स्राव और सामान्य होने पर कम स्राव किस प्रक्रिया का उदाहरण है?",
+      "question": "रक्त में शर्करा बढ़ने पर इंसुलिन का अधिक स्राव और सामान्य होने पर कम स्राव किस प्रक्रिया का उदाहरण है?",
+      "questionEn": "Increased insulin release when blood sugar rises and decreased release when it normalises is an example of:",
+      "options": [
+        "प्रतिवर्ती चाप",
+        "पुनर्भरण क्रियाविधि (Feedback mechanism)",
+        "प्रकाशानुवर्तन",
+        "द्विविखंडन"
+      ],
+      "optionsEn": [
+        "Reflex arc",
+        "Feedback mechanism",
+        "Phototropism",
+        "Binary fission"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "पुनर्भरण क्रियाविधि सुनिश्चित करती है कि हार्मोन सही समय पर और सही मात्रा में ही स्रावित हों।",
+      "explanation": "पुनर्भरण क्रियाविधि सुनिश्चित करती है कि हार्मोन सही समय पर और सही मात्रा में ही स्रावित हों।",
+      "explanationEn": "Feedback mechanisms regulate the exact timing and amount of hormone secretion.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch2-m14",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "biology10-2-t2",
+      "subTopicId": "biology10-2-t2-s2",
+      "topicCode": "2.2",
+      "layer": 2,
+      "q": "बाल्यावस्था में पीयूष ग्रंथि से वृद्धि हार्मोन की कमी के कारण कौन-सी स्थिति उत्पन्न होती है?",
+      "question": "बाल्यावस्था में पीयूष ग्रंथि से वृद्धि हार्मोन की कमी के कारण कौन-सी स्थिति उत्पन्न होती है?",
+      "questionEn": "Deficiency of growth hormone from the pituitary gland in childhood causes:",
+      "options": [
+        "घेंघा",
+        "बौनापन (Dwarfism)",
+        "विशालकायता",
+        "मधुमेह"
+      ],
+      "optionsEn": [
+        "Goitre",
+        "Dwarfism",
+        "Gigantism",
+        "Diabetes"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "बाल्यावस्था में वृद्धि हार्मोन कम होने पर लंबाई अवरुद्ध हो जाती है (बौनापन)।",
+      "explanation": "बाल्यावस्था में वृद्धि हार्मोन कम होने पर लंबाई अवरुद्ध हो जाती है (बौनापन)।",
+      "explanationEn": "Low growth hormone during childhood stunts growth, causing dwarfism.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch2-m15",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "biology10-2-t1",
+      "subTopicId": "biology10-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 2,
+      "q": "मनुष्य में स्वाद का पता लगाने वाले ग्राही अंग (स्वाद-ग्राही) कहाँ स्थित होते हैं?",
+      "question": "मनुष्य में स्वाद का पता लगाने वाले ग्राही अंग (स्वाद-ग्राही) कहाँ स्थित होते हैं?",
+      "questionEn": "Gustatory receptors responsible for detecting taste are located on the:",
+      "options": [
+        "नाक",
+        "जीभ",
+        "आँख",
+        "कान"
+      ],
+      "optionsEn": [
+        "Nose",
+        "Tongue",
+        "Eyes",
+        "Ears"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "जीभ पर स्थित स्वाद-ग्राही स्वाद का तथा नाक में स्थित घ्राण-ग्राही गंध का अनुभव करते हैं।",
+      "explanation": "जीभ पर स्थित स्वाद-ग्राही स्वाद का तथा नाक में स्थित घ्राण-ग्राही गंध का अनुभव करते हैं।",
+      "explanationEn": "Gustatory receptors lie on the tongue (taste), while olfactory receptors lie in the nose (smell).",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch2-m16",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "biology10-2-t2",
+      "subTopicId": "biology10-2-t2-s1",
+      "topicCode": "2.2.1",
+      "layer": 2,
+      "q": "अभिकथन (A): जड़ें धनात्मक गुरुत्वानुवर्तन दर्शाती हैं।\nकारण (R): जड़ें गुरुत्वाकर्षण बल की दिशा में नीचे की ओर वृद्धि करती हैं।",
+      "question": "अभिकथन (A): जड़ें धनात्मक गुरुत्वानुवर्तन दर्शाती हैं।\nकारण (R): जड़ें गुरुत्वाकर्षण बल की दिशा में नीचे की ओर वृद्धि करती हैं।",
+      "questionEn": "Assertion (A): Roots show positive geotropism.\nReason (R): Roots grow downward in the direction of gravity.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है",
+        "A सत्य है परंतु R असत्य है",
+        "A असत्य है परंतु R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "पृथ्वी के गुरुत्व की दिशा में नीचे वृद्धि करने के कारण जड़ें धनात्मक गुरुत्वानुवर्तन दर्शाती हैं।",
+      "explanation": "पृथ्वी के गुरुत्व की दिशा में नीचे वृद्धि करने के कारण जड़ें धनात्मक गुरुत्वानुवर्तन दर्शाती हैं।",
+      "explanationEn": "Because roots grow downward toward Earth's gravity, they exhibit positive geotropism.",
+      "questionType": "assertion-reason",
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice"
+    },
+    {
+      "id": "biology10-ch2-m17",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "biology10-2-t1",
+      "subTopicId": "biology10-2-t1-s4",
+      "topicCode": "2.1",
+      "layer": 2,
+      "q": "मेरुरज्जु की रक्षा किस अस्थि संरचना द्वारा होती है?",
+      "question": "मेरुरज्जु की रक्षा किस अस्थि संरचना द्वारा होती है?",
+      "questionEn": "The spinal cord is protected by which bony structure?",
+      "options": [
+        "कपाल (Cranium)",
+        "पसलियाँ",
+        "कशेरुकदंड (Vertebral column)",
+        "उरोस्थि"
+      ],
+      "optionsEn": [
+        "Cranium",
+        "Ribs",
+        "Vertebral column",
+        "Sternum"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "मस्तिष्क की रक्षा कपाल (खोपड़ी) और मेरुरज्जु की रक्षा कशेरुकदंड (रीढ़ की हड्डी) करता है।",
+      "explanation": "मस्तिष्क की रक्षा कपाल (खोपड़ी) और मेरुरज्जु की रक्षा कशेरुकदंड (रीढ़ की हड्डी) करता है।",
+      "explanationEn": "The cranium protects the brain, while the vertebral column (backbone) protects the spinal cord.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch2-m18",
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "topicId": "biology10-2-t2",
+      "subTopicId": "biology10-2-t2-s1",
+      "topicCode": "2.2.1",
+      "layer": 2,
+      "q": "मटर के पौधे के प्रतान (Tendril) का सहारे के चारों ओर लिपटना किसके कारण होता है?",
+      "question": "मटर के पौधे के प्रतान (Tendril) का सहारे के चारों ओर लिपटना किसके कारण होता है?",
+      "questionEn": "Coiling of a pea tendril around a support is caused by:",
+      "options": [
+        "ऑक्सिन द्वारा असमान वृद्धि",
+        "एब्सिसिक अम्ल द्वारा पत्तियों का झड़ना",
+        "इंसुलिन स्राव",
+        "केवल जल हानि"
+      ],
+      "optionsEn": [
+        "Differential growth regulated by auxin",
+        "Leaf fall by ABA",
+        "Insulin secretion",
+        "Only water loss"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "सहारे के संपर्क वाले भाग में ऑक्सिन कम व विपरीत भाग में अधिक होता है, जिससे विपरीत भाग तेज़ी से बढ़कर प्रतान को घुमा देता है।",
+      "explanation": "सहारे के संपर्क वाले भाग में ऑक्सिन कम व विपरीत भाग में अधिक होता है, जिससे विपरीत भाग तेज़ी से बढ़कर प्रतान को घुमा देता है।",
+      "explanationEn": "Auxin promotes faster growth on the side away from the support, causing the tendril to coil around it.",
+      "questionType": "mcq",
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Expected 2027"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "biology10-ch2-sq1",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "प्रतिवर्ती क्रिया और टहलने के बीच क्या अंतर है?",
+      "questionEn": "What is the difference between a reflex action and walking?",
+      "answerPoints": [
+        "प्रतिवर्ती क्रिया अनैच्छिक, त्वरित और मेरुरज्जु द्वारा नियंत्रित होती है (जैसे गर्म वस्तु से हाथ खींचना)।",
+        "टहलना एक ऐच्छिक क्रिया है जिसे मस्तिष्क (प्रमस्तिष्क व अनुमस्तिष्क) सोच-समझकर नियंत्रित करता है।"
+      ],
+      "answerPointsEn": [
+        "A reflex action is involuntary, instantaneous, and controlled by the spinal cord.",
+        "Walking is a voluntary action consciously planned and coordinated by the brain (cerebrum & cerebellum)."
+      ],
+      "topicId": "biology10-2-t1",
+      "topicCode": "2.1",
+      "subTopicId": "biology10-2-t1-s2"
+    },
+    {
+      "id": "biology10-ch2-sq2",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "आयोडीनयुक्त नमक के उपयोग की सलाह क्यों दी जाती है?",
+      "questionEn": "Why is the use of iodised salt advised?",
+      "answerPoints": [
+        "थायरॉइड ग्रंथि को थायरॉक्सिन हार्मोन बनाने के लिए आयोडीन आवश्यक है।",
+        "थायरॉक्सिन कार्बोहाइड्रेट, प्रोटीन व वसा उपापचय को नियंत्रित करता है; आयोडीन की कमी से घेंघा (Goitre) रोग होता है।"
+      ],
+      "answerPointsEn": [
+        "Iodine is required by the thyroid gland to synthesise thyroxin hormone.",
+        "Thyroxin regulates carb, protein, and fat metabolism; iodine deficiency causes goitre (swollen neck)."
+      ]
+    },
+    {
+      "id": "biology10-ch2-sq3",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "सिनेप्स (Synapse) पर तंत्रिका आवेग एक न्यूरॉन से दूसरे न्यूरॉन तक कैसे पहुँचता है?",
+      "questionEn": "How does a nerve impulse pass across a synapse from one neuron to the next?",
+      "answerPoints": [
+        "तंत्रिकाक्ष (Axon) के अंत पर विद्युत आवेग कुछ रासायनिक पदार्थों (न्यूरोट्रांसमीटर) को मुक्त करता है।",
+        "ये रसायन सिनेप्स के सूक्ष्म अंतराल को पार कर अगले न्यूरॉन की द्रुमिका में नया विद्युत आवेग प्रारंभ करते हैं।"
+      ],
+      "answerPointsEn": [
+        "At the axon terminal, the electrical impulse triggers release of chemical neurotransmitters.",
+        "These chemicals cross the synapse gap and initiate a similar electrical impulse in the next neuron's dendrite."
+      ]
+    },
+    {
+      "id": "biology10-ch2-sq4",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "छुई-मुई के पौधे में गति तथा हमारी टाँगों में होने वाली गति में दो अंतर लिखिए।",
+      "questionEn": "State two differences between movement in a sensitive plant (Mimosa) and movement in our legs.",
+      "answerPoints": [
+        "छुई-मुई की गति बिना तंत्रिका/पेशी के विद्युत-रासायनिक संकेत व जल-मात्रा (स्फीति) परिवर्तन से होती है।",
+        "हमारी टाँगों की गति तंत्रिका तंत्र द्वारा निर्देशित ऐच्छिक पेशियों में विशेष प्रोटीन की आकृति बदलने से होती है।"
+      ],
+      "answerPointsEn": [
+        "Sensitive plant movement lacks nerves/muscles and works via electrical-chemical signals altering cell water content.",
+        "Leg movement is voluntary, triggered by nerves causing specialised proteins in muscle cells to contract."
+      ]
+    },
+    {
+      "id": "biology10-ch2-sq5",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "पादप हार्मोन ऑक्सिन प्ररोह (तने) के प्रकाश की ओर मुड़ने में किस प्रकार सहायक है?",
+      "questionEn": "How does auxin promote bending of a shoot toward light (phototropism)?",
+      "answerPoints": [
+        "जब एक तरफ से प्रकाश आता है, तो ऑक्सिन प्ररोह के छायादार (अंधेरे) भाग की ओर विसरित हो जाता है।",
+        "ऑक्सिन छायादार भाग की कोशिकाओं को अधिक लंबा करता है, जिससे तना प्रकाश की ओर मुड़ जाता है।"
+      ],
+      "answerPointsEn": [
+        "When light strikes one side, auxin diffuses toward the shaded side of the shoot tip.",
+        "It stimulates cells on the shaded side to elongate more, bending the shoot toward light."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "biology10-ch2-lq1",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "मानव मस्तिष्क के तीनों मुख्य भागों के नाम लिखकर उनके प्रमुख कार्यों का वर्णन कीजिए।",
+      "questionEn": "Name the three major parts of the human brain and describe their main functions.",
+      "answerPoints": [
+        "सुरक्षा (1 अंक): मस्तिष्क कपाल में सुरक्षित रहता है तथा CSF द्रव से भरे आवरण द्वारा झटकों से बचता है।",
+        "अग्रमस्तिष्क/प्रमस्तिष्क (1.5 अंक): सोचने, तर्क, स्मृति, दृष्टि, श्रवण, भूख व ऐच्छिक क्रियाओं का प्रमुख केंद्र।",
+        "मध्यमस्तिष्क (1 अंक): सिर, गर्दन व आँख की पुतली से जुड़ी अनैच्छिक प्रतिवर्ती क्रियाओं का समन्वय।",
+        "पश्चमस्तिष्क (1.5 अंक): अनुमस्तिष्क शारीरिक संतुलन व मुद्रा नियंत्रित करता है; मेडुला व पॉन्स रक्तदाब, लार, वमन व श्वसन नियंत्रित करते हैं।"
+      ],
+      "answerPointsEn": [
+        "Protection (1 mark): Enclosed in the cranium and cushioned by cerebrospinal fluid (CSF).",
+        "Forebrain/Cerebrum (1.5 marks): Centre for thinking, memory, sensory interpretation, hunger, and voluntary actions.",
+        "Midbrain (1 mark): Coordinates involuntary reflexes involving head, neck, and pupil size.",
+        "Hindbrain (1.5 marks): Cerebellum controls posture/balance; medulla and pons control BP, salivation, vomiting, and respiration."
+      ]
+    },
+    {
+      "id": "biology10-ch2-lq2",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "मानव शरीर में प्रमुख पाँच अंतःस्रावी ग्रंथियों, उनके हार्मोन तथा एक-एक कार्य/कमी रोग का वर्णन कीजिए।",
+      "questionEn": "Describe five major human endocrine glands, their hormones, and one function or deficiency disorder for each.",
+      "answerPoints": [
+        "पीयूष ग्रंथि (1 अंक): वृद्धि हार्मोन (GH) — शारीरिक वृद्धि; कमी से बौनापन, अधिकता से विशालकायता।",
+        "थायरॉइड (1 अंक): थायरॉक्सिन — उपापचय नियंत्रण; आयोडीन की कमी से घेंघा।",
+        "अधिवृक्क (1 अंक): एड्रिनेलिन — आपातकालीन स्थिति में हृदय गति व श्वसन दर बढ़ाना।",
+        "अग्न्याशय (1 अंक): इंसुलिन — रक्त शर्करा स्तर घटाना; कमी से मधुमेह।",
+        "वृषण/अंडाशय (1 अंक): टेस्टोस्टेरॉन / एस्ट्रोजेन — यौवनारंभ में लैंगिक लक्षणों का विकास।"
+      ],
+      "answerPointsEn": [
+        "Pituitary (1 mark): Growth hormone — body growth; deficiency causes dwarfism.",
+        "Thyroid (1 mark): Thyroxin — regulates metabolism; iodine deficiency causes goitre.",
+        "Adrenal (1 mark): Adrenaline — emergency response raising heart rate & breathing.",
+        "Pancreas (1 mark): Insulin — lowers blood glucose; deficiency causes diabetes.",
+        "Testes/Ovaries (1 mark): Testosterone / Oestrogen — secondary sexual characters at puberty."
+      ]
+    },
+    {
+      "id": "biology10-ch2-lq3",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "तंत्रिका कोशिका (न्यूरॉन) की संरचना समझाइए तथा बताइए कि प्रतिवर्ती चाप किस प्रकार जीव की सुरक्षा करता है।",
+      "questionEn": "Explain the structure of a neuron and how a reflex arc protects the organism.",
+      "answerPoints": [
+        "न्यूरॉन भाग (2 अंक): द्रुमिका (सूचना ग्रहण), कोशिका काय (केंद्रक युक्त), तंत्रिकाक्ष/एक्सॉन (आवेग संचरण) तथा तंत्रिका अंतिम सिरा।",
+        "सिनेप्स संचरण (1 अंक): विद्युत आवेग रासायनिक न्यूरोट्रांसमीटर द्वारा सिनेप्स पार कर अगले न्यूरॉन में पहुँचता है।",
+        "प्रतिवर्ती चाप मार्ग (2 अंक): उद्दीपन → ग्राही → संवेदी तंत्रिका → मेरुरज्जु → प्रेरक तंत्रिका → कार्यकर पेशी। यह मस्तिष्क की प्रतीक्षा किए बिना त्वरित प्रतिक्रिया देकर अंगों को क्षति से बचाता है।"
+      ],
+      "answerPointsEn": [
+        "Neuron parts (2 marks): Dendrite (input), cell body (nucleus), axon (long impulse conductor), nerve endings.",
+        "Synaptic transmission (1 mark): Electrical impulse triggers chemicals crossing synapse to excite next neuron.",
+        "Reflex arc pathway (2 marks): Stimulus → receptor → sensory neuron → spinal cord → motor neuron → effector. Bypasses slow conscious thinking to protect tissues immediately."
+      ],
+      "topicId": "biology10-2-t1",
+      "topicCode": "2.1",
+      "subTopicId": "biology10-2-t1-s3"
+    }
+  ],
+  "fullNotesHtml": "<article class=\"enriched-notes\" data-chapter=\"bio10-ch02\" data-lang=\"hi\">\n<section class=\"expected-2027-box\" style=\"padding:1rem 1.2rem;border-left:4px solid #10b981;background:rgba(16,185,129,0.08);border-radius:8px;margin-bottom:1.25rem;\">\n  <h2 style=\"margin-top:0;\">अध्याय 2: नियंत्रण एवं समन्वय — Expected 2027 बोर्ड वेटेज</h2>\n  <p><strong>कुल संभावित अंक:</strong> 5–6 अंक</p>\n  <ul>\n    <li><strong>वस्तुनिष्ठ (1 अंक):</strong> 2–3 प्रश्न (पादप हार्मोन, मस्तिष्क भाग, अंतःस्रावी ग्रंथियाँ, सिनेप्स, प्रतिवर्ती क्रिया)</li>\n    <li><strong>लघु उत्तरीय (2 अंक):</strong> 1 प्रश्न (ऑक्सिन व जिबरेलिन, आयोडीनयुक्त नमक की आवश्यकता, प्रतिवर्ती क्रिया बनाम टहलना)</li>\n    <li><strong>दीर्घ उत्तरीय (5 अंक):</strong> संभावित प्रश्न (न्यूरॉन की संरचना व आवेग संचरण / मानव मस्तिष्क के भाग एवं कार्य)</li>\n  </ul>\n</section>\n\n<section>\n  <h2>2.1 तंत्रिका तंत्र, न्यूरॉन एवं सिनेप्स (Synapse)</h2>\n  <p>बहुकोशिकीय जंतुओं में तीव्र समन्वय <strong>तंत्रिका तंत्र</strong> द्वारा तथा धीमा, दीर्घकालिक समन्वय <strong>अंतःस्रावी (हार्मोन) तंत्र</strong> द्वारा होता है। तंत्रिका तंत्र की संरचनात्मक व कार्यात्मक इकाई <strong>तंत्रिका कोशिका (न्यूरॉन)</strong> है।</p>\n  <ol>\n    <li><strong>द्रुमिका (Dendrite):</strong> ग्राही से सूचना रासायनिक/विद्युत आवेग के रूप में प्राप्त करती है।</li>\n    <li><strong>कोशिका काय (Cyton / Cell Body):</strong> केंद्रक युक्त भाग जहाँ से आवेग तंत्रिकाक्ष में जाता है।</li>\n    <li><strong>तंत्रिकाक्ष (Axon):</strong> विद्युत आवेग को दूर तंत्रिका अंतिम सिरे तक ले जाने वाला लंबा तंतु।</li>\n    <li><strong>सिनेप्स (Synapse):</strong> दो न्यूरॉन के बीच का सूक्ष्म अंतराल। यहाँ विद्युत आवेग <strong>न्यूरोट्रांसमीटर</strong> (रासायनिक पदार्थ) में बदलकर अगले न्यूरॉन की द्रुमिका में नया विद्युत आवेग पैदा करता है।</li>\n  </ol>\n  <p><strong>ग्राही अंग:</strong> स्वाद-ग्राही (जीभ), घ्राण-ग्राही (नाक), प्रकाश-ग्राही (आँख), श्रवण-ग्राही (कान), स्पर्श/ताप-ग्राही (त्वचा)।</p>\n  <h3>प्रतिवर्ती क्रिया एवं प्रतिवर्ती चाप</h3>\n  <p>गर्म वस्तु छूने पर बिना सोचे तुरंत हाथ खींच लेना <strong>प्रतिवर्ती क्रिया (Reflex Action)</strong> है। यह मस्तिष्क की प्रतीक्षा किए बिना <strong>मेरुरज्जु (Spinal Cord)</strong> में पूर्ण होती है ताकि क्षति न्यूनतम हो। इसके मार्ग को <strong>प्रतिवर्ती चाप</strong> कहते हैं।</p>\n  <figure class=\"bio-diagram\" style=\"margin:1.25rem 0;padding:1rem;border:1px solid rgba(148,163,184,0.35);border-radius:12px;background:rgba(148,163,184,0.06);\">\n<svg viewBox=\"0 0 680 250\" width=\"100%\" role=\"img\" aria-labelledby=\"svg-c10b2-title-hi svg-c10b2-desc-hi\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:680px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <title id=\"svg-c10b2-title-hi\">प्रतिवर्ती चाप (Reflex Arc)</title>\n  <desc id=\"svg-c10b2-desc-hi\">ग्राही से संवेदी तंत्रिका, मेरुरज्जु, प्रेरक तंत्रिका और कार्यकर अंग तक प्रतिवर्ती चाप का मार्ग।</desc>\n  <defs>\n    <marker id=\"arr2h\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\">\n      <path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#10b981\"/>\n    </marker>\n    <marker id=\"arr2hR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\">\n      <path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#f59e0b\"/>\n    </marker>\n  </defs>\n  <!-- Stimulus -->\n  <rect x=\"16\" y=\"96\" width=\"90\" height=\"58\" rx=\"10\" fill=\"rgba(248,113,113,0.18)\" stroke=\"#f87171\" stroke-width=\"2\"/>\n  <text x=\"61\" y=\"121\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">उद्दीपन</text>\n  <text x=\"61\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">(गर्म वस्तु)</text>\n  <!-- Receptor -->\n  <rect x=\"134\" y=\"34\" width=\"120\" height=\"54\" rx=\"10\" fill=\"rgba(56,189,248,0.16)\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n  <text x=\"194\" y=\"58\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">ग्राही (त्वचा)</text>\n  <text x=\"194\" y=\"74\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">ऊष्मा/पीड़ा ग्रहण</text>\n  <!-- Spinal cord -->\n  <rect x=\"440\" y=\"64\" width=\"218\" height=\"122\" rx=\"20\" fill=\"rgba(167,139,250,0.18)\" stroke=\"#8b5cf6\" stroke-width=\"2.2\"/>\n  <text x=\"549\" y=\"88\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">मेरुरज्जु (Spinal Cord)</text>\n  <rect x=\"466\" y=\"102\" width=\"166\" height=\"44\" rx=\"10\" fill=\"rgba(16,185,129,0.20)\" stroke=\"#10b981\" stroke-width=\"1.5\"/>\n  <text x=\"549\" y=\"122\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">प्रतिसारण तंत्रिका (Relay)</text>\n  <text x=\"549\" y=\"137\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">त्वरित निर्णय व समन्वय</text>\n  <text x=\"549\" y=\"168\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">(मस्तिष्क को सूचना बाद में)</text>\n  <!-- Effector -->\n  <rect x=\"134\" y=\"162\" width=\"120\" height=\"54\" rx=\"10\" fill=\"rgba(245,158,11,0.18)\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n  <text x=\"194\" y=\"186\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">कार्यकर (पेशी)</text>\n  <text x=\"194\" y=\"202\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">हाथ तुरंत पीछे हटना</text>\n  <!-- Arrows -->\n  <path d=\"M106,112 L132,74\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.2\" marker-end=\"url(#arr2h)\"/>\n  <path d=\"M254,61 L460,112\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.5\" marker-end=\"url(#arr2h)\"/>\n  <text x=\"355\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#059669\">संवेदी तंत्रिका (Sensory Neuron)</text>\n  <path d=\"M460,138 L258,188\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2.5\" marker-end=\"url(#arr2hR)\"/>\n  <text x=\"362\" y=\"186\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#d97706\">प्रेरक तंत्रिका (Motor Neuron)</text>\n  <path d=\"M134,189 L68,189 L68,158\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2\" stroke-dasharray=\"4,3\" marker-end=\"url(#arr2hR)\"/>\n  <text x=\"100\" y=\"232\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.8\">अनुक्रिया: तीव्र बचाव</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:0.88rem;margin-top:0.5rem;opacity:0.85;\"><strong>आरेख 2.1:</strong> प्रतिवर्ती चाप (Reflex Arc) — उद्दीपन → ग्राही → संवेदी तंत्रिका → मेरुरज्जु → प्रेरक तंत्रिका → कार्यकर पेशी।</figcaption>\n</figure>\n</section>\n\n<section>\n  <h2>2.2 मानव मस्तिष्क (Human Brain)</h2>\n  <p>मस्तिष्क खोपड़ी (कपाल/Cranium) में सुरक्षित रहता है तथा तीन झिल्लियों (मेनिन्जेज़) के बीच <strong>प्रमस्तिष्कमेरु द्रव (CSF)</strong> से घिरा होता है जो झटकों को अवशोषित करता है। मेरुरज्जु कशेरुकदंड (रीढ़ की हड्डी) में सुरक्षित रहता है।</p>\n  <table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\">\n    <thead>\n      <tr style=\"background:rgba(148,163,184,0.18);\">\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">मस्तिष्क का भाग</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">उप-भाग</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">प्रमुख कार्य</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>अग्रमस्तिष्क (Forebrain)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">प्रमस्तिष्क (Cerebrum)</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">सोचने, स्मृति, तर्क, दृष्टि, श्रवण, ऐच्छिक पेशी नियंत्रण व भूख का केंद्र।</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>मध्यमस्तिष्क (Midbrain)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">मध्यमस्तिष्क</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">सिर, गर्दन व आँखों की पुतली से जुड़ी अनैच्छिक प्रतिवर्ती क्रियाएँ।</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\" rowspan=\"2\"><strong>पश्चमस्तिष्क (Hindbrain)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">अनुमस्तिष्क (Cerebellum)</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">शरीर की स्थिति व संतुलन (चलना, साइकिल चलाना, सीधी रेखा में चलना)।</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">मेडुला व पॉन्स</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">रक्तदाब, लार आना, वमन (उल्टी) तथा श्वसन नियमन जैसी अनैच्छिक क्रियाएँ।</td></tr>\n    </tbody>\n  </table>\n</section>\n\n<section>\n  <h2>2.3 पादपों में समन्वय एवं पादप हार्मोन</h2>\n  <p>पौधों में तंत्रिका तंत्र नहीं होता; वे दो प्रकार की गतियाँ दर्शाते हैं:</p>\n  <ul>\n    <li><strong>वृद्धि से स्वतंत्र गति (अनुकुंचन / Nastic):</strong> जैसे <strong>छुई-मुई (Mimosa pudica)</strong> की पत्तियों को छूने पर वे जल की मात्रा बदलकर (स्फीति परिवर्तन) तुरंत सिकुड़ जाती हैं।</li>\n    <li><strong>वृद्धि पर निर्भर गति (अनुवर्तन / Tropic):</strong>\n      <ul>\n        <li><strong>प्रकाशानुवर्तन (Phototropism):</strong> तना प्रकाश की ओर (+), जड़ विपरीत (−)।</li>\n        <li><strong>गुरुत्वानुवर्तन (Geotropism):</strong> जड़ गुरुत्व की ओर (+), तना विपरीत (−)।</li>\n        <li><strong>जलानुवर्तन (Hydrotropism):</strong> जड़ें जल की दिशा में बढ़ती हैं।</li>\n        <li><strong>रसायनानुवर्तन (Chemotropism):</strong> पराग नलिका का बीजांड की ओर बढ़ना।</li>\n      </ul>\n    </li>\n  </ul>\n  <table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\">\n    <thead>\n      <tr style=\"background:rgba(148,163,184,0.18);\">\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">पादप हार्मोन</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">प्रकृति</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">मुख्य कार्य</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>ऑक्सिन (Auxin)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">वृद्धि प्रवर्धक</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">प्ररोह अग्रभाग पर कोशिका दीर्घीकरण; प्रकाशानुवर्तन व प्रतान का लिपटना।</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>जिबरेलिन (Gibberellin)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">वृद्धि प्रवर्धक</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">तने की लंबाई में वृद्धि, बीज अंकुरण।</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>साइटोकाइनिन (Cytokinin)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">वृद्धि प्रवर्धक</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">तीव्र कोशिका विभाजन (फलों व बीजों में अधिक मात्रा)।</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>एब्सिसिक अम्ल (ABA)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">वृद्धि संदमक</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">वृद्धि रोकना, पत्तियों का मुरझाना व झड़ना, रंध्र बंद करना।</td></tr>\n    </tbody>\n  </table>\n</section>\n\n<section>\n  <h2>2.4 मानव अंतःस्रावी ग्रंथियाँ एवं हार्मोन</h2>\n  <p>अंतःस्रावी ग्रंथियाँ नलिकाविहीन होती हैं और हार्मोन सीधे रक्त में छोड़ती हैं। हार्मोन की मात्रा का नियंत्रण <strong>पुनर्भरण क्रियाविधि (Feedback Mechanism)</strong> द्वारा होता है (जैसे रक्त में शर्करा बढ़ने पर अग्न्याशय से अधिक इंसुलिन स्रावित होना)।</p>\n  <table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\">\n    <thead>\n      <tr style=\"background:rgba(148,163,184,0.18);\">\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">ग्रंथि</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">हार्मोन</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">कार्य एवं कमी/अधिकता का रोग</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>पीयूष ग्रंथि (Pituitary)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">वृद्धि हार्मोन (GH)</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">शरीर वृद्धि नियंत्रण। बाल्यावस्था में कमी → बौनापन; अधिकता → विशालकायता।</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>थायरॉइड (Thyroid)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">थायरॉक्सिन</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">कार्बोहाइड्रेट, प्रोटीन व वसा उपापचय। आयोडीन की कमी → <strong>घेंघा (Goitre)</strong>।</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>अधिवृक्क (Adrenal)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">एड्रिनेलिन</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">आपातकालीन ('लड़ो या भागो') हार्मोन; हृदय गति व श्वसन बढ़ाता है।</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>अग्न्याशय (Pancreas)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">इंसुलिन</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">रक्त शर्करा स्तर घटाता है। कमी → <strong>मधुमेह (Diabetes)</strong>।</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>वृषण / अंडाशय</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">टेस्टोस्टेरॉन / एस्ट्रोजेन</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">यौवनारंभ में द्वितीयक लैंगिक लक्षणों का विकास।</td></tr>\n    </tbody>\n  </table>\n</section>\n\n<section class=\"exam-traps\" style=\"padding:1rem 1.2rem;border-left:4px solid #f59e0b;background:rgba(245,158,11,0.08);border-radius:8px;margin-top:1.25rem;\">\n  <h2 style=\"margin-top:0;\">आम बोर्ड परीक्षा जाल (Common Exam Traps)</h2>\n  <ul>\n    <li><strong>जाल 1 (ऑक्सिन का जमाव):</strong> ❌ \"पौधा जिस दिशा में मुड़ता है, ऑक्सिन उधर अधिक होता है।\" → ✅ ऑक्सिन तने के <strong>छायादार (अंधेरे) भाग</strong> में अधिक जमा होकर वहाँ कोशिकाएँ लंबी करता है, जिससे तना प्रकाश की ओर मुड़ जाता है।</li>\n    <li><strong>जाल 2 (प्रमस्तिष्क बनाम अनुमस्तिष्क):</strong> ❌ \"संतुलन प्रमस्तिष्क बनाता है।\" → ✅ <strong>अनुमस्तिष्क (Cerebellum)</strong> शारीरिक संतुलन व मुद्रा नियंत्रित करता है; प्रमस्तिष्क सोचने-समझने का केंद्र है।</li>\n    <li><strong>जाल 3 (अनैच्छिक बनाम प्रतिवर्ती क्रिया):</strong> ❌ \"हृदय धड़कना प्रतिवर्ती क्रिया है।\" → ✅ हृदय धड़कन व श्वसन मेडुला नियंत्रित अनैच्छिक क्रियाएँ हैं; प्रतिवर्ती क्रिया मेरुरज्जु द्वारा त्वरित सुरक्षात्मक अनुक्रिया है।</li>\n    <li><strong>जाल 4 (आयोडीन):</strong> ❌ \"आयोडीन की कमी से मधुमेह होता है।\" → ✅ आयोडीन थायरॉक्सिन बनाने के लिए चाहिए (कमी → घेंघा); मधुमेह इंसुलिन की कमी से होता है।</li>\n  </ul>\n</section>\n\n<section class=\"expected-checklist\" style=\"margin-top:1.1rem;padding:0.95rem 1.15rem;border-left:4px solid #6366f1;background:rgba(99,102,241,0.07);border-radius:8px;\"><h2 style=\"margin-top:0;\">Expected 2027 अंतिम चेकलिस्ट — अध्याय 2: नियंत्रण एवं समन्वय</h2><ul><li><strong>2 अंक अभ्यास:</strong> प्रतिवर्ती क्रिया और टहलने के बीच क्या अंतर है?</li>\n<li><strong>2 अंक अभ्यास:</strong> आयोडीनयुक्त नमक के उपयोग की सलाह क्यों दी जाती है?</li>\n<li><strong>2 अंक अभ्यास:</strong> सिनेप्स (Synapse) पर तंत्रिका आवेग एक न्यूरॉन से दूसरे न्यूरॉन तक कैसे पहुँचता है?</li>\n<li><strong>2 अंक अभ्यास:</strong> छुई-मुई के पौधे में गति तथा हमारी टाँगों में होने वाली गति में दो अंतर लिखिए।</li>\n<li><strong>5 अंक अभ्यास:</strong> मानव मस्तिष्क के तीनों मुख्य भागों के नाम लिखकर उनके प्रमुख कार्यों का वर्णन कीजिए।</li>\n<li><strong>5 अंक अभ्यास:</strong> मानव शरीर में प्रमुख पाँच अंतःस्रावी ग्रंथियों, उनके हार्मोन तथा एक-एक कार्य/कमी रोग का वर्णन कीजिए।</li></ul></section>\n</article>",
+  "fullNotesHtmlEn": "<article class=\"enriched-notes\" data-chapter=\"bio10-ch02\" data-lang=\"en\">\n<section class=\"expected-2027-box\" style=\"padding:1rem 1.2rem;border-left:4px solid #10b981;background:rgba(16,185,129,0.08);border-radius:8px;margin-bottom:1.25rem;\">\n  <h2 style=\"margin-top:0;\">Chapter 2: Control and Coordination — Expected 2027 Board Weightage</h2>\n  <p><strong>Total Expected Marks:</strong> 5–6 marks</p>\n  <ul>\n    <li><strong>Objective (1 mark):</strong> 2–3 MCQs (plant hormones, brain parts, endocrine glands, synapse, reflex action)</li>\n    <li><strong>Short Answer (2 marks):</strong> 1 question (auxin/gibberellin, importance of iodised salt, reflex action vs walking)</li>\n    <li><strong>Long Answer (5 marks):</strong> High-yield prompt (neuron structure &amp; impulse transmission / human brain parts &amp; functions)</li>\n  </ul>\n</section>\n\n<section>\n  <h2>2.1 Nervous System, Neuron &amp; Synapse</h2>\n  <p>Multicellular animals use the <strong>nervous system</strong> for fast, targeted coordination and the <strong>endocrine (hormonal) system</strong> for slower, widespread, lasting control. The structural and functional unit of the nervous system is the <strong>neuron</strong>.</p>\n  <ol>\n    <li><strong>Dendrite:</strong> Receives information from receptors and initiates an electrical impulse.</li>\n    <li><strong>Cell Body (Cyton):</strong> Contains the nucleus; conducts the impulse toward the axon.</li>\n    <li><strong>Axon:</strong> Long fibre conducting the electrical impulse to the nerve ending.</li>\n    <li><strong>Synapse:</strong> Microscopic gap between two neurons. The electrical impulse triggers release of chemical <strong>neurotransmitters</strong>, which cross the gap to start a fresh electrical impulse in the next dendrite.</li>\n  </ol>\n  <p><strong>Receptors:</strong> Gustatory (taste — tongue), olfactory (smell — nose), photoreceptors (light — eyes), phonoreceptors (sound — ears), thermoreceptors/touch (skin).</p>\n  <h3>Reflex Action &amp; Reflex Arc</h3>\n  <p>Pulling your hand away instantaneously from a hot object is a <strong>reflex action</strong>. It is processed in the <strong>spinal cord</strong> without waiting for conscious brain thought, minimising tissue injury. The pathway taken by the impulse is the <strong>reflex arc</strong>.</p>\n  <figure class=\"bio-diagram\" style=\"margin:1.25rem 0;padding:1rem;border:1px solid rgba(148,163,184,0.35);border-radius:12px;background:rgba(148,163,184,0.06);\">\n<svg viewBox=\"0 0 680 250\" width=\"100%\" role=\"img\" aria-labelledby=\"svg-c10b2-title-en svg-c10b2-desc-en\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:680px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <title id=\"svg-c10b2-title-en\">Reflex Arc Pathway</title>\n  <desc id=\"svg-c10b2-desc-en\">Neural pathway of a reflex arc from receptor through spinal cord to effector muscle.</desc>\n  <defs>\n    <marker id=\"arr2e\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\">\n      <path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#10b981\"/>\n    </marker>\n    <marker id=\"arr2eR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"4\" orient=\"auto\">\n      <path d=\"M0,1 L7,4 L0,7 Z\" fill=\"#f59e0b\"/>\n    </marker>\n  </defs>\n  <rect x=\"16\" y=\"96\" width=\"90\" height=\"58\" rx=\"10\" fill=\"rgba(248,113,113,0.18)\" stroke=\"#f87171\" stroke-width=\"2\"/>\n  <text x=\"61\" y=\"121\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Stimulus</text>\n  <text x=\"61\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">(Hot object)</text>\n  <rect x=\"134\" y=\"34\" width=\"120\" height=\"54\" rx=\"10\" fill=\"rgba(56,189,248,0.16)\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n  <text x=\"194\" y=\"58\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Receptor (Skin)</text>\n  <text x=\"194\" y=\"74\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">Detects heat/pain</text>\n  <rect x=\"440\" y=\"64\" width=\"218\" height=\"122\" rx=\"20\" fill=\"rgba(167,139,250,0.18)\" stroke=\"#8b5cf6\" stroke-width=\"2.2\"/>\n  <text x=\"549\" y=\"88\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Spinal Cord (CNS)</text>\n  <rect x=\"466\" y=\"102\" width=\"166\" height=\"44\" rx=\"10\" fill=\"rgba(16,185,129,0.20)\" stroke=\"#10b981\" stroke-width=\"1.5\"/>\n  <text x=\"549\" y=\"122\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">Relay Neuron</text>\n  <text x=\"549\" y=\"137\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">Rapid integration</text>\n  <text x=\"549\" y=\"168\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">(Signal reaches brain later)</text>\n  <rect x=\"134\" y=\"162\" width=\"120\" height=\"54\" rx=\"10\" fill=\"rgba(245,158,11,0.18)\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n  <text x=\"194\" y=\"186\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Effector (Muscle)</text>\n  <text x=\"194\" y=\"202\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">Hand pulls away</text>\n  <path d=\"M106,112 L132,74\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.2\" marker-end=\"url(#arr2e)\"/>\n  <path d=\"M254,61 L460,112\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2.5\" marker-end=\"url(#arr2e)\"/>\n  <text x=\"355\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#059669\">Sensory Neuron</text>\n  <path d=\"M460,138 L258,188\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2.5\" marker-end=\"url(#arr2eR)\"/>\n  <text x=\"362\" y=\"186\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#d97706\">Motor Neuron</text>\n  <path d=\"M134,189 L68,189 L68,158\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2\" stroke-dasharray=\"4,3\" marker-end=\"url(#arr2eR)\"/>\n  <text x=\"100\" y=\"232\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\" opacity=\"0.8\">Response: Instant protection</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:0.88rem;margin-top:0.5rem;opacity:0.85;\"><strong>Fig. 2.1:</strong> Reflex Arc — Stimulus → Receptor → Sensory Neuron → Spinal Cord → Motor Neuron → Effector Muscle.</figcaption>\n</figure>\n</section>\n\n<section>\n  <h2>2.2 Human Brain</h2>\n  <p>The brain sits inside a bony box (cranium) cushioned by <strong>cerebrospinal fluid (CSF)</strong> between protective membranes (meninges). The spinal cord is protected inside the vertebral column (backbone).</p>\n  <table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\">\n    <thead>\n      <tr style=\"background:rgba(148,163,184,0.18);\">\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Brain Region</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Sub-part</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Major Functions</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Forebrain</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Cerebrum</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Main thinking part: memory, reasoning, vision, hearing, voluntary muscle control, hunger sensation.</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Midbrain</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Midbrain</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Involuntary reflexes related to head, neck, and pupil size adjustment.</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\" rowspan=\"2\"><strong>Hindbrain</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Cerebellum</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Posture, balance, and precision of voluntary movements (walking straight, cycling).</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Medulla &amp; Pons</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Involuntary actions such as blood pressure, salivation, vomiting, and breathing regulation.</td></tr>\n    </tbody>\n  </table>\n</section>\n\n<section>\n  <h2>2.3 Coordination in Plants &amp; Phytohormones</h2>\n  <p>Plants lack a nervous system and muscles; they show two kinds of movement:</p>\n  <ul>\n    <li><strong>Growth-independent (Nastic):</strong> <em>Mimosa pudica</em> (touch-me-not) folds its leaflets quickly upon touch by changing water content (turgor pressure) in cells.</li>\n    <li><strong>Growth-dependent (Tropic):</strong>\n      <ul>\n        <li><strong>Phototropism:</strong> Shoot bends toward light (+); root bends away (−).</li>\n        <li><strong>Geotropism:</strong> Root grows toward gravity (+); shoot grows away (−).</li>\n        <li><strong>Hydrotropism:</strong> Roots grow toward water.</li>\n        <li><strong>Chemotropism:</strong> Growth of the pollen tube toward the ovule.</li>\n      </ul>\n    </li>\n  </ul>\n  <table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\">\n    <thead>\n      <tr style=\"background:rgba(148,163,184,0.18);\">\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Plant Hormone</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Type</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Primary Role</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Auxin</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Growth promoter</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Cell elongation at shoot tip; phototropism and tendril coiling around support.</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Gibberellin</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Growth promoter</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Stem elongation and seed germination.</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Cytokinin</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Growth promoter</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Rapid cell division (concentrated in fruits and seeds).</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Abscisic Acid (ABA)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Growth inhibitor</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Inhibits growth; promotes leaf wilting/fall and closes stomata.</td></tr>\n    </tbody>\n  </table>\n</section>\n\n<section>\n  <h2>2.4 Human Endocrine Glands &amp; Hormones</h2>\n  <p>Endocrine glands are ductless and secrete hormones directly into the bloodstream. Hormone timing and dosage are tightly regulated by <strong>feedback mechanisms</strong> (e.g., high blood sugar stimulates the pancreas to release more insulin; falling sugar slows secretion).</p>\n  <table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\">\n    <thead>\n      <tr style=\"background:rgba(148,163,184,0.18);\">\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Gland</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Hormone</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Function &amp; Disorder</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Pituitary</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Growth Hormone (GH)</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Regulates overall body growth. Childhood deficiency → dwarfism; excess → gigantism.</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Thyroid</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Thyroxin</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Regulates carb, protein &amp; fat metabolism. Iodine deficiency → <strong>Goitre</strong>.</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Adrenal</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Adrenaline</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Emergency ('fight-or-flight') hormone; boosts heart rate &amp; breathing.</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Pancreas</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Insulin</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Lowers blood glucose level. Deficiency → <strong>Diabetes</strong>.</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Testes / Ovaries</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Testosterone / Oestrogen</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Development of secondary sexual characters at puberty.</td></tr>\n    </tbody>\n  </table>\n</section>\n\n<section class=\"exam-traps\" style=\"padding:1rem 1.2rem;border-left:4px solid #f59e0b;background:rgba(245,158,11,0.08);border-radius:8px;margin-top:1.25rem;\">\n  <h2 style=\"margin-top:0;\">Common Board Exam Traps</h2>\n  <ul>\n    <li><strong>Trap 1 (Auxin accumulation):</strong> ❌ \"Auxin concentrates on the lighted side of a shoot.\" → ✅ Auxin diffuses to the <strong>shaded side</strong>, elongating those cells so the shoot bends toward light.</li>\n    <li><strong>Trap 2 (Cerebrum vs Cerebellum):</strong> ❌ \"Cerebrum maintains posture.\" → ✅ <strong>Cerebellum</strong> controls balance and posture; cerebrum is for thinking and memory.</li>\n    <li><strong>Trap 3 (Involuntary vs Reflex):</strong> ❌ \"Heartbeat is a reflex action.\" → ✅ Heartbeat and breathing are medulla-regulated involuntary actions; reflexes are rapid spinal-cord protective responses.</li>\n    <li><strong>Trap 4 (Iodine deficiency):</strong> ❌ \"Iodine deficiency causes diabetes.\" → ✅ Iodine builds thyroxin (deficiency → goitre); diabetes results from insulin deficiency.</li>\n  </ul>\n</section>\n\n<section class=\"expected-checklist\" style=\"margin-top:1.1rem;padding:0.95rem 1.15rem;border-left:4px solid #6366f1;background:rgba(99,102,241,0.07);border-radius:8px;\"><h2 style=\"margin-top:0;\">Expected 2027 Final Checklist — Chapter 2: Control and Coordination</h2><ul><li><strong>2-Mark Practice:</strong> What is the difference between a reflex action and walking?</li>\n<li><strong>2-Mark Practice:</strong> Why is the use of iodised salt advised?</li>\n<li><strong>2-Mark Practice:</strong> How does a nerve impulse pass across a synapse from one neuron to the next?</li>\n<li><strong>2-Mark Practice:</strong> State two differences between movement in a sensitive plant (Mimosa) and movement in our legs.</li>\n<li><strong>5-Mark Practice:</strong> Name the three major parts of the human brain and describe their main functions.</li>\n<li><strong>5-Mark Practice:</strong> Describe five major human endocrine glands, their hormones, and one function or deficiency disorder for each.</li></ul></section>\n</article>",
+  "unitLabelEn": "Unit I · Life Processes and Control and Coordination",
+  "ncertTopics": [
+    {
+      "id": "biology10-2-t1",
+      "code": "2.1",
+      "titleHi": "नियंत्रण एवं समन्वय — मुख्य अवधारणाएँ",
+      "titleEn": "Control and Coordination — Key Concepts",
+      "subTopics": [
+        {
+          "id": "biology10-2-t1-s1",
+          "code": "2.1.1",
+          "titleHi": "तंत्रिका कोशिका (न्यूरॉन)",
+          "titleEn": "Neuron"
+        },
+        {
+          "id": "biology10-2-t1-s2",
+          "code": "2.1.2",
+          "titleHi": "प्रतिवर्ती क्रिया",
+          "titleEn": "Reflex Action"
+        },
+        {
+          "id": "biology10-2-t1-s3",
+          "code": "2.1.3",
+          "titleHi": "प्रतिवर्ती चाप",
+          "titleEn": "Reflex Arc"
+        },
+        {
+          "id": "biology10-2-t1-s4",
+          "code": "2.1.4",
+          "titleHi": "मेरु रज्जु",
+          "titleEn": "Spinal Cord"
+        },
+        {
+          "id": "biology10-2-t1-s5",
+          "code": "2.1.5",
+          "titleHi": "अनुमस्तिष्क",
+          "titleEn": "Cerebellum"
+        },
+        {
+          "id": "biology10-2-t1-s6",
+          "code": "2.1.6",
+          "titleHi": "इंसुलिन",
+          "titleEn": "Insulin"
+        },
+        {
+          "id": "biology10-2-t1-s7",
+          "code": "2.1.7",
+          "titleHi": "थाइरॉक्सिन",
+          "titleEn": "Thyroxine"
+        }
+      ]
+    },
+    {
+      "id": "biology10-2-t2",
+      "code": "2.2",
+      "titleHi": "नियंत्रण एवं समन्वय — प्रमुख तथ्य",
+      "titleEn": "Control and Coordination — Important Facts",
+      "subTopics": [
+        {
+          "id": "biology10-2-t2-s1",
+          "code": "2.2.1",
+          "titleHi": "एड्रेनलिन",
+          "titleEn": "Adrenaline"
+        },
+        {
+          "id": "biology10-2-t2-s2",
+          "code": "2.2.2",
+          "titleHi": "वृद्धि हार्मोन",
+          "titleEn": "Growth Hormone"
+        },
+        {
+          "id": "biology10-2-t2-s3",
+          "code": "2.2.3",
+          "titleHi": "ऑक्सिन",
+          "titleEn": "Auxin"
+        },
+        {
+          "id": "biology10-2-t2-s4",
+          "code": "2.2.4",
+          "titleHi": "जिबरेलिन",
+          "titleEn": "Gibberellin"
+        },
+        {
+          "id": "biology10-2-t2-s5",
+          "code": "2.2.5",
+          "titleHi": "साइटोकाइनिन",
+          "titleEn": "Cytokinin"
+        },
+        {
+          "id": "biology10-2-t2-s6",
+          "code": "2.2.6",
+          "titleHi": "एब्सिसिक अम्ल",
+          "titleEn": "Abscisic Acid"
+        },
+        {
+          "id": "biology10-2-t2-s7",
+          "code": "2.2.7",
+          "titleHi": "एथीन",
+          "titleEn": "Ethene"
+        }
+      ]
+    }
+  ],
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "biology10-ch2-e27-m1",
+        "chapterId": 2,
+        "chapterTitle": "अध्याय 2",
+        "chapterTitleEn": "Chapter 2",
+        "topicId": "biology10-2-t1",
+        "subTopicId": "biology10-2-t1-s4",
+        "topicCode": "2.1",
+        "layer": 2,
+        "q": "मेरुरज्जु की रक्षा किस अस्थि संरचना द्वारा होती है?",
+        "question": "मेरुरज्जु की रक्षा किस अस्थि संरचना द्वारा होती है?",
+        "questionEn": "The spinal cord is protected by which bony structure?",
+        "options": [
+          "कपाल (Cranium)",
+          "पसलियाँ",
+          "कशेरुकदंड (Vertebral column)",
+          "उरोस्थि"
+        ],
+        "optionsEn": [
+          "Cranium",
+          "Ribs",
+          "Vertebral column",
+          "Sternum"
+        ],
+        "ans": 2,
+        "correctIndex": 2,
+        "exp": "मस्तिष्क की रक्षा कपाल (खोपड़ी) और मेरुरज्जु की रक्षा कशेरुकदंड (रीढ़ की हड्डी) करता है।",
+        "explanation": "मस्तिष्क की रक्षा कपाल (खोपड़ी) और मेरुरज्जु की रक्षा कशेरुकदंड (रीढ़ की हड्डी) करता है।",
+        "explanationEn": "The cranium protects the brain, while the vertebral column (backbone) protects the spinal cord.",
+        "questionType": "mcq",
+        "difficulty": "medium",
+        "source": "ncert",
+        "year": "Expected 2027"
+      },
+      {
+        "id": "biology10-ch2-e27-m2",
+        "chapterId": 2,
+        "chapterTitle": "अध्याय 2",
+        "chapterTitleEn": "Chapter 2",
+        "topicId": "biology10-2-t2",
+        "subTopicId": "biology10-2-t2-s1",
+        "topicCode": "2.2.1",
+        "layer": 2,
+        "q": "मटर के पौधे के प्रतान (Tendril) का सहारे के चारों ओर लिपटना किसके कारण होता है?",
+        "question": "मटर के पौधे के प्रतान (Tendril) का सहारे के चारों ओर लिपटना किसके कारण होता है?",
+        "questionEn": "Coiling of a pea tendril around a support is caused by:",
+        "options": [
+          "ऑक्सिन द्वारा असमान वृद्धि",
+          "एब्सिसिक अम्ल द्वारा पत्तियों का झड़ना",
+          "इंसुलिन स्राव",
+          "केवल जल हानि"
+        ],
+        "optionsEn": [
+          "Differential growth regulated by auxin",
+          "Leaf fall by ABA",
+          "Insulin secretion",
+          "Only water loss"
+        ],
+        "ans": 0,
+        "correctIndex": 0,
+        "exp": "सहारे के संपर्क वाले भाग में ऑक्सिन कम व विपरीत भाग में अधिक होता है, जिससे विपरीत भाग तेज़ी से बढ़कर प्रतान को घुमा देता है।",
+        "explanation": "सहारे के संपर्क वाले भाग में ऑक्सिन कम व विपरीत भाग में अधिक होता है, जिससे विपरीत भाग तेज़ी से बढ़कर प्रतान को घुमा देता है।",
+        "explanationEn": "Auxin promotes faster growth on the side away from the support, causing the tendril to coil around it.",
+        "questionType": "mcq",
+        "difficulty": "hard",
+        "source": "ncert-exemplar",
+        "year": "Expected 2027"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "biology10-ch2-e27-s1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "question": "पादप हार्मोन ऑक्सिन प्ररोह (तने) के प्रकाश की ओर मुड़ने में किस प्रकार सहायक है?",
+        "questionEn": "How does auxin promote bending of a shoot toward light (phototropism)?",
+        "answerPoints": [
+          "जब एक तरफ से प्रकाश आता है, तो ऑक्सिन प्ररोह के छायादार (अंधेरे) भाग की ओर विसरित हो जाता है।",
+          "ऑक्सिन छायादार भाग की कोशिकाओं को अधिक लंबा करता है, जिससे तना प्रकाश की ओर मुड़ जाता है।"
+        ],
+        "answerPointsEn": [
+          "When light strikes one side, auxin diffuses toward the shaded side of the shoot tip.",
+          "It stimulates cells on the shaded side to elongate more, bending the shoot toward light."
+        ]
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "biology10-ch2-e27-l1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "question": "मानव मस्तिष्क के तीनों मुख्य भागों के नाम लिखकर उनके प्रमुख कार्यों का वर्णन कीजिए।",
+        "questionEn": "Name the three major parts of the human brain and describe their main functions.",
+        "answerPoints": [
+          "सुरक्षा (1 अंक): मस्तिष्क कपाल में सुरक्षित रहता है तथा CSF द्रव से भरे आवरण द्वारा झटकों से बचता है।",
+          "अग्रमस्तिष्क/प्रमस्तिष्क (1.5 अंक): सोचने, तर्क, स्मृति, दृष्टि, श्रवण, भूख व ऐच्छिक क्रियाओं का प्रमुख केंद्र।",
+          "मध्यमस्तिष्क (1 अंक): सिर, गर्दन व आँख की पुतली से जुड़ी अनैच्छिक प्रतिवर्ती क्रियाओं का समन्वय।",
+          "पश्चमस्तिष्क (1.5 अंक): अनुमस्तिष्क शारीरिक संतुलन व मुद्रा नियंत्रित करता है; मेडुला व पॉन्स रक्तदाब, लार, वमन व श्वसन नियंत्रित करते हैं।"
+        ],
+        "answerPointsEn": [
+          "Protection (1 mark): Enclosed in the cranium and cushioned by cerebrospinal fluid (CSF).",
+          "Forebrain/Cerebrum (1.5 marks): Centre for thinking, memory, sensory interpretation, hunger, and voluntary actions.",
+          "Midbrain (1 mark): Coordinates involuntary reflexes involving head, neck, and pupil size.",
+          "Hindbrain (1.5 marks): Cerebellum controls posture/balance; medulla and pons control BP, salivation, vomiting, and respiration."
+        ]
+      }
+    ]
+  }
+}

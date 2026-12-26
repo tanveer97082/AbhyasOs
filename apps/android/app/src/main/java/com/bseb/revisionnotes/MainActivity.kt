@@ -165,6 +165,7 @@ class MainActivity : AppCompatActivity() {
     internal val webViewAssetLoader: WebViewAssetLoader by lazy {
         WebViewAssetLoader.Builder()
             .addPathHandler("/assets/", WebViewAssetLoader.AssetsPathHandler(this))
+            .addPathHandler("/${APP_ASSETS_HOST}/", WebViewAssetLoader.NetworkPathHandler(APP_ASSETS_HOST))
             .build()
     }
 
@@ -318,13 +319,12 @@ class MainActivity : AppCompatActivity() {
         SystemBarInsets.enableEdgeToEdgeForTheme(this)
         // Firebase App Check: install the build-type-specific provider factory via
         // AppCheckInstaller before any Firebase Auth/Firestore call in this
-        // activity. Release builds (src/release/.../AppCheckInstaller.kt)
-        // install PlayIntegrityAppCheckProviderFactory; debug builds
-        // (src/debug/.../AppCheckInstaller.kt + debugImplementation) install
+        // activity. Release builds use Play Integrity App Check via
+        // AppCheckInstaller.install(FirebaseAppCheck.getInstance()) with
+        // PlayIntegrityAppCheckProviderFactory; debug builds install
         // DebugAppCheckProviderFactory so debug tokens never ship in release
-        // APKs. Enforcement stays configured per-service in Firebase Console
-        // once release keystore SHA-256 fingerprints are registered. Failures
-        // are swallowed so App Check setup never blocks app startup.
+        // APKs. Enforcement stays configured per-service in Firebase Console.
+        // Failures are swallowed so App Check setup never blocks app startup.
         runCatching {
             AppCheckInstaller.install(FirebaseAppCheck.getInstance())
         }

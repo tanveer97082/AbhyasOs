@@ -1,0 +1,479 @@
+{
+  "id": 26,
+  "unitId": "hin-u2",
+  "unitLabel": "काव्य खंड (दिगंत भाग 2)",
+  "titleHindi": "26. गाँव का घर (ज्ञानेंद्रपति)",
+  "titleEnglish": "Gaanv Ka Ghar (Gyanendrapati)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "ज्ञानेंद्रपति ने आधुनिक शहरीकरण के कारण गाँव के बदलते स्वरूप, लुप्त होती लोक-संस्कृति और पंचायती राज की याद को संवेदनशीलता से चित्रित किया है।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "ज्ञानेंद्रपति ने आधुनिक शहरीकरण के कारण गाँव के बदलते स्वरूप, लुप्त होती लोक-संस्कृति और पंचायती राज की याद को संवेदनशीलता से चित्रित किया है।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "ज्ञानेंद्रपति ने आधुनिक शहरीकरण के कारण गाँव के बदलते स्वरूप, लुप्त होती लोक-संस्कृति और पंचायती राज की याद को संवेदनशीलता से चित्रित किया है।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "26. गाँव का घर (ज्ञानेंद्रपति)"
+      ],
+      [
+        "खंड",
+        "काव्य खंड (दिगंत भाग 2)"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "ज्ञानेंद्रपति ने आधुनिक शहरीकरण के कारण गाँव के बदलते स्वरूप, लुप्त होती लोक-संस्कृति और पंचायती राज की याद को संवेदनशीलता से चित्रित किया है।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch26-mcq-1",
+      "q": "\"गाँव का घर\" कविता किस संग्रह से ली गई है?",
+      "options": [
+        "संशयात्मा",
+        "गंगातट",
+        "पढ़ते गढ़ते",
+        "आँख हाथ बनते हुए"
+      ],
+      "ans": 0,
+      "exp": "यह संशयात्मा से ली गई है।",
+      "explanation": "यह संशयात्मा से ली गई है।",
+      "question": "\"गाँव का घर\" कविता किस संग्रह से ली गई है?",
+      "correctIndex": 0,
+      "questionEn": "From which collection is the poem “Gaanv Ka Ghar” taken?",
+      "optionsEn": [
+        "Sanshayatma",
+        "Ganga Tat",
+        "Padhte Gadhte",
+        "Aankh Haath Bante Hue"
+      ],
+      "explanationEn": "It is taken from Sanshayatma.",
+      "questionType": "mcq",
+      "topicId": "hin-26-t1",
+      "topicCode": "26.1"
+    },
+    {
+      "id": "hin-ch26-mcq-2",
+      "q": "कविता में गाँव के बदलते स्वरूप का कारण क्या बताया गया है?",
+      "question": "कविता में गाँव के बदलते स्वरूप का कारण क्या बताया गया है?",
+      "questionEn": "What is stated as the cause of the village's changing form in the poem?",
+      "options": [
+        "आधुनिक शहरीकरण",
+        "केवल वर्षा की कमी",
+        "केवल जनसंख्या वृद्धि मात्र",
+        "केवल युद्ध"
+      ],
+      "optionsEn": [
+        "Modern urbanisation",
+        "Only lack of rain",
+        "Only increase of population",
+        "Only war"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "आधुनिक शहरीकरण से गाँव का स्वरूप बदल रहा है।",
+      "explanation": "आधुनिक शहरीकरण से गाँव का स्वरूप बदल रहा है।",
+      "explanationEn": "With modern urbanisation the village's form is changing.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch26-mcq-3",
+      "q": "किसके लुप्त होने का चित्रण है?",
+      "question": "किसके लुप्त होने का चित्रण है?",
+      "questionEn": "Of what is the disappearance portrayed?",
+      "options": [
+        "केवल सड़कों के",
+        "लोक-संस्कृति के",
+        "केवल खेतों के",
+        "केवल घरों के"
+      ],
+      "optionsEn": [
+        "Only of roads",
+        "Of folk culture",
+        "Only of fields",
+        "Only of houses"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "लुप्त होती लोक-संस्कृति का चित्रण है।",
+      "explanation": "लुप्त होती लोक-संस्कृति का चित्रण है।",
+      "explanationEn": "The disappearance of folk culture is portrayed.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch26-mcq-4",
+      "q": "कवि को किसकी याद आती है?",
+      "question": "कवि को किसकी याद आती है?",
+      "questionEn": "Whose memory comes to the poet?",
+      "options": [
+        "केवल शहर की",
+        "केवल रेलगाड़ी की",
+        "पंचायती राज की",
+        "केवल बाज़ार की"
+      ],
+      "optionsEn": [
+        "Only of the city",
+        "Only of the train",
+        "Of Panchayati Raj",
+        "Only of the market"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "पंचायती राज की याद का उल्लेख है।",
+      "explanation": "पंचायती राज की याद का उल्लेख है।",
+      "explanationEn": "The memory of Panchayati Raj is mentioned.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch26-mcq-5",
+      "q": "चौखट पर क्या परंपरा थी?",
+      "question": "चौखट पर क्या परंपरा थी?",
+      "questionEn": "What tradition was there at the threshold (chaukhat)?",
+      "options": [
+        "दरवाज़ा खुला रहता था",
+        "सब दौड़कर अंदर आते थे",
+        "ताला कभी नहीं लगता था",
+        "बिना आवाज़ दिए कोई अंदर नहीं आता था"
+      ],
+      "optionsEn": [
+        "The door stayed open",
+        "Everyone rushed inside",
+        "A lock was never used",
+        "No one entered without making a sound"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "बिना आवाज़ दिए कोई अंदर नहीं आता था।",
+      "explanation": "बिना आवाज़ दिए कोई अंदर नहीं आता था।",
+      "explanationEn": "No one entered without making a sound.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch26-mcq-6",
+      "q": "चौखट-प्रसंग में किसका सम्मान बताया गया है?",
+      "question": "चौखट-प्रसंग में किसका सम्मान बताया गया है?",
+      "questionEn": "Whose respect's tradition is told in the threshold episode?",
+      "options": [
+        "बुजुर्गों के सम्मान की परंपरा",
+        "केवल बच्चों का",
+        "केवल अतिथियों का मात्र",
+        "केवल व्यापारियों का"
+      ],
+      "optionsEn": [
+        "Of the elders",
+        "Only of children",
+        "Only of guests",
+        "Only of traders"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "बुजुर्गों के सम्मान की परंपरा थी।",
+      "explanation": "बुजुर्गों के सम्मान की परंपरा थी।",
+      "explanationEn": "There was the tradition of respecting elders.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch26-mcq-7",
+      "q": "बिजली और आधुनिकता के आने से क्या गायब हो रहा है?",
+      "question": "बिजली और आधुनिकता के आने से क्या गायब हो रहा है?",
+      "questionEn": "With electricity and modernity coming, what is disappearing?",
+      "options": [
+        "केवल सड़कें",
+        "सादगी, चौपाल और लोकगीत",
+        "केवल घर",
+        "केवल खेत"
+      ],
+      "optionsEn": [
+        "Only roads",
+        "Simplicity, chaupal and folk songs",
+        "Only houses",
+        "Only fields"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "सादगी, चौपाल और लोकगीत धीरे-धीरे गायब हो रहे हैं।",
+      "explanation": "सादगी, चौपाल और लोकगीत धीरे-धीरे गायब हो रहे हैं।",
+      "explanationEn": "Simplicity, chaupal and folk songs are gradually disappearing.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch26-mcq-8",
+      "q": "‘चौपाल’ का अर्थ क्या है?",
+      "question": "‘चौपाल’ का अर्थ क्या है?",
+      "questionEn": "What is the meaning of ‘chaupal’?",
+      "options": [
+        "केवल खेत",
+        "केवल तालाब",
+        "गाँव की सामूहिक बैठक का स्थान",
+        "केवल बाज़ार"
+      ],
+      "optionsEn": [
+        "Only a field",
+        "Only a pond",
+        "The place of the village's collective meeting",
+        "Only a market"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "चौपाल गाँव की बैठक-स्थल है।",
+      "explanation": "चौपाल गाँव की बैठक-स्थल है।",
+      "explanationEn": "Chaupal is the village's meeting place.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch26-mcq-9",
+      "q": "‘लोकगीत’ का अर्थ क्या है?",
+      "question": "‘लोकगीत’ का अर्थ क्या है?",
+      "questionEn": "What is the meaning of ‘lokgeet’?",
+      "options": [
+        "केवल फिल्मी गीत",
+        "केवल शास्त्रीय संगीत",
+        "केवल युद्ध-गीत",
+        "लोक-परंपरा के गीत"
+      ],
+      "optionsEn": [
+        "Only film songs",
+        "Only classical music",
+        "Only war songs",
+        "Songs of folk tradition"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "लोकगीत लोक-परंपरा के गीत हैं।",
+      "explanation": "लोकगीत लोक-परंपरा के गीत हैं।",
+      "explanationEn": "Lokgeet are songs of folk tradition.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch26-mcq-10",
+      "q": "कविता का केंद्रीय भाव क्या है?",
+      "question": "कविता का केंद्रीय भाव क्या है?",
+      "questionEn": "What is the central feeling of the poem?",
+      "options": [
+        "शहरीकरण से गाँव की सादगी-संस्कृति का लुप्त होना",
+        "केवल शहर का गुणगान",
+        "केवल युद्ध-वर्णन",
+        "केवल प्रेम-कथा"
+      ],
+      "optionsEn": [
+        "Disappearance of the village's simplicity and culture due to urbanisation",
+        "Only praise of the city",
+        "Only description of war",
+        "Only a love-story"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "केंद्रीय भाव गाँव के बदलते स्वरूप की चिंता है।",
+      "explanation": "केंद्रीय भाव गाँव के बदलते स्वरूप की चिंता है।",
+      "explanationEn": "The central feeling is concern over the village's changing form.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch26-mcq-11",
+      "q": "निम्न में कौन-सा कथन सही नहीं है?",
+      "question": "निम्न में कौन-सा कथन सही नहीं है?",
+      "questionEn": "Which of the following statements is NOT correct?",
+      "options": [
+        "बिजली-आधुनिकता से सादगी गायब हो रही है",
+        "बिजली आने से चौपाल और लोकगीत बढ़ गए",
+        "लोक-संस्कृति लुप्त हो रही है",
+        "बुजुर्गों के सम्मान की परंपरा थी"
+      ],
+      "optionsEn": [
+        "With electricity-modernity simplicity is disappearing",
+        "With electricity's coming, chaupal and folk songs increased",
+        "Folk culture is disappearing",
+        "There was the tradition of elders' respect"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "बढ़ गए वाला कथन पाठ के विरुद्ध है।",
+      "explanation": "बढ़ गए वाला कथन पाठ के विरुद्ध है।",
+      "explanationEn": "The increased statement is against the lesson.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch26-mcq-12",
+      "q": "‘शहरीकरण’ का अर्थ क्या है?",
+      "question": "‘शहरीकरण’ का अर्थ क्या है?",
+      "questionEn": "What is the meaning of ‘shahre ekaran’ (urbanisation)?",
+      "options": [
+        "केवल शहर जाना",
+        "केवल घर बनाना",
+        "शहरों जैसी जीवन-शैली/सुविधाओं का गाँव में आना",
+        "केवल रोज़गार"
+      ],
+      "optionsEn": [
+        "Only going to the city",
+        "Only building a house",
+        "City-like lifestyle/facilities coming to the village",
+        "Only employment"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "शहरीकरण अर्थात् शहरी जीवन-शैली का प्रसार।",
+      "explanation": "शहरीकरण अर्थात् शहरी जीवन-शैली का प्रसार।",
+      "explanationEn": "Urbanisation means the spread of urban lifestyle.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch26-mcq-13",
+      "q": "‘सादगी’ का अर्थ क्या है?",
+      "question": "‘सादगी’ का अर्थ क्या है?",
+      "questionEn": "What is the meaning of ‘saadgi’?",
+      "options": [
+        "केवल सजावट",
+        "केवल धन",
+        "केवल तड़क-भड़क",
+        "सरलता"
+      ],
+      "optionsEn": [
+        "Only decoration",
+        "Only wealth",
+        "Only showiness",
+        "Simplicity"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "सादगी अर्थात् सरलता — जो गायब हो रही बताई गई है।",
+      "explanation": "सादगी अर्थात् सरलता — जो गायब हो रही बताई गई है।",
+      "explanationEn": "Saadgi means simplicity - which is said to be disappearing.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch26-sq-1",
+      "q": "गाँव के घर की चौखट पर क्या होता था?",
+      "a": "पहले बिना आवाज़ दिए कोई अंदर नहीं आता था, और बुजुर्गों के सम्मान की परंपरा थी।",
+      "marks": 2,
+      "answerPoints": [
+        "पहले बिना आवाज़ दिए कोई अंदर नहीं आता था, और बुजुर्गों के सम्मान की परंपरा थी।"
+      ],
+      "questionEn": "What used to happen at the threshold of the village house?",
+      "answerPointsEn": [
+        "Earlier no one entered without making a sound, and there was the tradition of respecting elders."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch26-lq-1",
+      "q": "\"गाँव का घर\" कविता का सारांश लिखें।",
+      "a": "कवि बताता है कि बिजली और आधुनिकता के आने से गाँव की पुरानी सादगी, चौपाल और लोकगीत धीरे-धीरे गायब हो रहे हैं।",
+      "marks": 5,
+      "answerPoints": [
+        "कवि बताता है कि बिजली और आधुनिकता के आने से गाँव की पुरानी सादगी, चौपाल और लोकगीत धीरे-धीरे गायब हो रहे हैं।"
+      ],
+      "questionEn": "Write the summary of the poem “Gaanv Ka Ghar”.",
+      "answerPointsEn": [
+        "The poet tells that with electricity and modernity coming, the village's old simplicity, chaupal and folk songs are gradually disappearing."
+      ],
+      "topicId": "hin-26-t1",
+      "topicCode": "26.1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Gaanv Ka Ghar (Gyanendrapati) का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>26. गाँव का घर (ज्ञानेंद्रपति)</h2><p>“गाँव का घर” ज्ञानेंद्रपति की कविता है, जो ‘संशयात्मा’ संग्रह से ली गई है। इसमें आधुनिक शहरीकरण के कारण गाँव के बदलते स्वरूप, लुप्त होती लोक-संस्कृति और पंचायती राज की याद को संवेदनशीलता से चित्रित किया गया है। बिजली और आधुनिकता के आने से गाँव की पुरानी सादगी, चौपाल और लोकगीत धीरे-धीरे गायब हो रहे हैं।</p><h3>परिचय (Overview)</h3><p>ज्ञानेंद्रपति ने आधुनिक शहरीकरण के कारण गाँव के बदलते स्वरूप, लुप्त होती लोक-संस्कृति और पंचायती राज की याद को संवेदनशीलता से चित्रित किया है।</p><h3>कवि और संग्रह — ज्ञानेंद्रपति, संशयात्मा</h3><p>कवि ज्ञानेंद्रपति हैं और यह कविता ‘संशयात्मा’ संग्रह से ली गई है — संग्रह MCQ में पूछा गया है। कवि ने आधुनिक शहरीकरण के कारण गाँव के बदलते स्वरूप को संवेदनशीलता से चित्रित किया है। परीक्षा में कवि-नाम और संग्रह-नाम दोनों साथ लिखें, क्योंकि यही पाठ की पहचान है।</p><ul><li>पहचान-युग्म: ज्ञानेंद्रपति — संशयात्मा (संग्रह)।</li></ul><h3>केंद्रीय भाव — बदलता गाँव और लुप्त संस्कृति</h3><p>कविता का केंद्रीय भाव चिंता का है: आधुनिक शहरीकरण के कारण गाँव का स्वरूप बदल रहा है, लोक-संस्कृति लुप्त हो रही है और पंचायती राज की याद आती है। अर्थात् जो गाँव पहले सादगी, सामूहिकता और लोक-परंपरा से पहचाना जाता था, वह अब बदल रहा है। Long उत्तर में कारण (शहरीकरण), परिणाम (लुप्त लोक-संस्कृति) और स्मृति (पंचायती राज) — तीनों क्रम से लिखें।</p><ul><li>भाव-सूत्र: शहरीकरण → बदलता स्वरूप → लुप्त संस्कृति, यादें।</li></ul><h3>कविता का सारांश — चौखट-परंपरा से चौपाल तक</h3><p>सारांश के दो चित्र सामने आते हैं। पहला चित्र पुरानी परंपरा का है: पहले बिना आवाज़ दिए कोई घर के अंदर नहीं आता था, और बुजुर्गों के सम्मान की परंपरा थी — Short प्रश्न ठीक इसी चौखट-प्रसंग पर है। दूसरा चित्र वर्तमान परिवर्तन का है: बिजली और आधुनिकता के आने से गाँव की पुरानी सादगी, चौपाल और लोकगीत धीरे-धीरे गायब हो रहे हैं। Long उत्तर में पुरानी परंपरा और वर्तमान हानि — दोनों पक्ष क्रम से लिखें।</p><ul><li>दो चित्र याद रखें: चौखट की परंपरा (अतीत) — गायब चौपाल-लोकगीत (वर्तमान परिवर्तन)।</li></ul><h3>परीक्षा-योग्य बिंदु</h3><ul><li>संग्रह-पहचान: ‘गाँव का घर’ — संशयात्मा से लिया गया।</li><li>हानि-सूची: सादगी, चौपाल, लोकगीत — बिजली-आधुनिकता से गायब।</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>ज्ञानेंद्रपति ने आधुनिक शहरीकरण के कारण गाँव के बदलते स्वरूप, लुप्त होती लोक-संस्कृति और पंचायती राज की याद को संवेदनशीलता से चित्रित किया है।</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>ज्ञानेंद्रपति ने आधुनिक शहरीकरण के कारण गाँव के बदलते स्वरूप, लुप्त होती लोक-संस्कृति और पंचायती राज की याद को संवेदनशीलता से चित्रित किया है।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>26. गाँव का घर (ज्ञानेंद्रपति)</td></tr><tr><td>खंड</td><td>काव्य खंड (दिगंत भाग 2)</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>पहले बिना आवाज़ दिए कोई अंदर नहीं आता था, और बुजुर्गों के सम्मान की परंपरा थी।</li><li>कवि बताता है कि बिजली और आधुनिकता के आने से गाँव की पुरानी सादगी, चौपाल और लोकगीत धीरे-धीरे गायब हो रहे हैं।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>चौखट — घर के द्वार की देहरी</li><li>चौपाल — गाँव की सामूहिक बैठक का स्थान</li><li>लोकगीत — लोक-परंपरा के गीत</li><li>सादगी — सरलता</li><li>शहरीकरण — शहरी जीवन-शैली का प्रसार</li><li>पंचायती राज — गाँव की पंचायत-व्यवस्था</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>“गाँव का घर” किस संग्रह से लिया गया है? — संशयात्मा लिखें।</li><li>चौखट पर क्या परंपरा थी? — बिना आवाज़ अंदर नहीं, बुजुर्ग-सम्मान लिखें।</li><li>बदलाव का कारण क्या है? — आधुनिक शहरीकरण लिखें।</li><li>क्या-क्या गायब हो रहा है? — सादगी, चौपाल, लोकगीत लिखें।</li><li>कविता का सारांश लिखें — संग्रह, कारण, पुरानी परंपरा, हानि-सूची क्रम से लिखें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>संग्रह ‘संशयात्मा’ है — गंगातट या अन्य संग्रह नहीं।</li><li>चौखट पर बिना आवाज़ अंदर आना वर्जित था — खुला-दौड़ वाला विकल्प न लिखें।</li><li>बिजली से चौपाल-लोकगीत बढ़े नहीं, गायब हो रहे हैं।</li><li>ज्ञानेंद्रपति ने आधुनिक शहरीकरण के कारण गाँव के बदलते स्वरूप, लुप्त होती लोक-संस्कृति और पंचायती राज की याद को संवेदनशीलता से चित्रित किया है।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>इस कविता से सारांश (3–5 अंक) अपेक्षित है। उत्तर में कवि-संग्रह परिचय, शहरीकरण-कारण, चौखट-परंपरा चित्र और गायब होती सादगी-चौपाल-लोकगीत सूची क्रम से लिखें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में कवि और काव्य-रूप/रस/विधा लिखें; (2) केंद्रीय भाव को क्रम से तीन-चार बिंदुओं में विकसित करें — तथ्य-तालिका और मुख्य बिंदुओं का क्रम ही उत्तर की रूपरेखा है; (3) अंत में एक निष्कर्षात्मक पंक्ति लिखें। लंबी भूमिका से बचें — इस खंड में अंक तथ्यों के क्रम से मिलते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Gaanv Ka Ghar (Gyanendrapati) का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Gaanv Ka Ghar (Gyanendrapati)</h2><p>“Gaanv Ka Ghar” is a poem of Gyanendrapati, taken from the collection ‘Sanshayatma’. In it, due to modern urbanisation, the changing form of the village, disappearing folk culture and the memory of Panchayati Raj have been portrayed sensitively. With the coming of electricity and modernity, the village's old simplicity, chaupal and folk songs are gradually disappearing.</p><h3>Introduction (Overview)</h3><p>Gyanendrapati has sensitively portrayed the village's changing form due to modern urbanisation, disappearing folk culture and the memory of Panchayati Raj.</p><h3>Poet and collection — Gyanendrapati, Sanshayatma</h3><p>The poet is Gyanendrapati and this poem is taken from the collection ‘Sanshayatma’ - the collection has been asked in the MCQ. The poet has sensitively portrayed the village's changing form due to modern urbanisation. In the examination write both poet-name and collection-name together, because this itself is the lesson's identity.</p><ul><li>Identity-pair: Gyanendrapati - Sanshayatma (collection).</li></ul><h3>Central idea — the changing village and disappearing culture</h3><p>The central feeling of the poem is of concern: due to modern urbanisation the village's form is changing, folk culture is disappearing and Panchayati Raj is remembered. That is, the village which was earlier recognised by simplicity, collectivity and folk tradition is now changing. In the long answer write in order the cause (urbanisation), the result (disappearing folk culture) and the memory (Panchayati Raj).</p><ul><li>Feeling-formula: urbanisation → changing form → disappearing culture, memories.</li></ul><h3>Summary of the poem — from threshold-tradition to chaupal</h3><p>Two pictures come forth in the summary. The first picture is of the old tradition: earlier no one entered the house without making a sound, and there was the tradition of respecting elders - the short question is precisely on this threshold episode. The second picture is of the present change: with the coming of electricity and modernity, the village's old simplicity, chaupal and folk songs are gradually disappearing. In the long answer write in order both the old tradition and the present loss.</p><ul><li>Remember two pictures: threshold tradition (past) - disappearing chaupal-folk songs (present change).</li></ul><h3>Examination-worthy points</h3><ul><li>Collection-identification: ‘Gaanv Ka Ghar’ - taken from Sanshayatma.</li><li>Loss-list: simplicity, chaupal, folk songs - disappearing with electricity-modernity.</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Chaukhat — the threshold of a house's door</li><li>Chaupal — the place of the village's collective meeting</li><li>Lokgeet — songs of folk tradition</li><li>Saadgi — simplicity</li><li>Shaharikaran — spread of urban lifestyle</li><li>Panchayati Raj — the village panchayat system</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>From which collection is “Gaanv Ka Ghar” taken? - write Sanshayatma.</li><li>What tradition was at the threshold? - write no entry without sound, elders' respect.</li><li>What is the cause of change? - write modern urbanisation.</li><li>What all is disappearing? - write simplicity, chaupal, folk songs.</li><li>Write the summary of the poem - write collection, cause, old tradition, loss-list in order.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>The collection is ‘Sanshayatma’ - not Ganga Tat or another collection.</li><li>Entering without sound at the threshold was forbidden - do not write the open-rushing option.</li><li>With electricity chaupal-folk songs did not increase; they are disappearing.</li></ul><h3>Exam Writing Expansion</h3><p>A summary (3-5 marks) is expected from this poem. In the answer write in order the poet-collection introduction, the urbanisation cause, the threshold-tradition picture and the list of disappearing simplicity-chaupal-folk songs.</p><p>Answer-writing method: (1) write the poet and the poetic form/ras/genre in the first line; (2) develop the central idea in three-four points in order - the order of the fact table and key points is itself the outline of the answer; (3) end with one concluding line. Avoid a long introduction - in this section marks come from the order of facts.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Gaanv Ka Ghar (Gyanendrapati) का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — A summary (3-5 marks) is expected from this poem. In the answer write in order the poet-collection introduction, the urbanisation cause, the threshold-tradition picture and the list of disappearing simplicity-chaupal-folk songs.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-26-t1",
+      "code": "26.1",
+      "titleHi": "26. गाँव का घर (ज्ञानेंद्रपति) — मुख्य अवधारणाएँ",
+      "titleEn": "Gaanv Ka Ghar (Gyanendrapati) — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-26-t1-s1",
+          "code": "26.1.1",
+          "titleHi": "लेखक/कवि परिचय",
+          "titleEn": "Author introduction"
+        },
+        {
+          "id": "hin-26-t1-s2",
+          "code": "26.1.2",
+          "titleHi": "केंद्रीय भाव/विषय",
+          "titleEn": "Central idea"
+        },
+        {
+          "id": "hin-26-t1-s3",
+          "code": "26.1.3",
+          "titleHi": "पाठ का सारांश",
+          "titleEn": "Summary of the lesson"
+        },
+        {
+          "id": "hin-26-t1-s4",
+          "code": "26.1.4",
+          "titleHi": "शब्दावली और परिभाषाएँ",
+          "titleEn": "Vocabulary and definitions"
+        }
+      ]
+    },
+    {
+      "id": "hin-26-t2",
+      "code": "26.2",
+      "titleHi": "26. गाँव का घर (ज्ञानेंद्रपति) — प्रमुख तथ्य",
+      "titleEn": "Gaanv Ka Ghar (Gyanendrapati) — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-26-t2-s1",
+          "code": "26.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-26-t2-s2",
+          "code": "26.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-26-t2-s3",
+          "code": "26.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-26-t2-s4",
+          "code": "26.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

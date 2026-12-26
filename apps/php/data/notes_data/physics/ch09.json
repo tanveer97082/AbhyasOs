@@ -1,0 +1,2434 @@
+{
+  "id": 9,
+  "unitId": "phy-u6",
+  "unitLabel": "इकाई VI: प्रकाशिकी (Optics)",
+  "titleHindi": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+  "titleEnglish": "Ray Optics and Optical Instruments",
+  "bsebMarksRange": "8 अंक",
+  "overview": "प्रकाश एवं परावर्तन के नियम: प्रकाश एक अनुप्रस्थ वैद्युत चुम्बकीय तरंग है (दृश्य तरंगदैर्ध्य 4000 Å – 7800 Å, निर्वात में चाल c = 3 × 10⁸ m/s)। परावर्तन के 2 नियम: (1) आपतित किरण, परावर्तित किरण एवं अभिलंब तीनों एक ही तल में होते हैं। (2) आपतन कोण (∠i) = परावर्तन कोण (∠r)। प्रकाश का अपवर्तन एवं स्नेल का नियम (Snell's Law): जब प्रकाश एक पारदर्शी माध्यम से दूसरे माध्यम में जाता है, तो अपने मार्ग से विचलित हो जाता है। अ",
+  "keyPointGroups": [
+    {
+      "heading": "प्रकाश, गोलीय दर्पण एवं दर्पण सूत्र",
+      "points": [
+        "प्रकाश विद्युतचुम्बकीय तरंग है ($E = h\\nu$, $\\lambda = 4000\\text{ \\AA} - 7800\\text{ \\AA}$), निर्वात में चलता है और अत्यल्प तरंगदैर्ध्य के कारण सीधी रेखा में गमन करता है।",
+        "गोलीय दर्पण के दो प्रकार हैं: अवतल दर्पण (हेडलाइट, टॉर्च, दाढ़ी बनाने, डॉक्टर द्वारा जाँच, परावर्ती दूरदर्शी में उपयोगी) तथा उत्तल दर्पण (वाहनों के साइड मिरर में उपयोगी)।",
+        "दर्पण सूत्र: $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$ (अवतल व उत्तल दोनों के लिए सिद्ध) तथा रेखीय आवर्धन $m = \\frac{I}{O} = -\\frac{v}{u}$ (मात्रकहीन, विमाहीन)।",
+        "न्यूटन का सूत्र केवल वास्तविक प्रतिबिम्ब (अवतल दर्पण) के लिए लागू होता है, आभासी प्रतिबिम्ब या उत्तल दर्पण के लिए नहीं।"
+      ]
+    },
+    {
+      "heading": "परावर्तन, अपवर्तन एवं अपवर्तनांक",
+      "points": [
+        "परावर्तन के नियम: आपतित किरण, परावर्तित किरण व अभिलम्ब एक ही तल में तथा $\\angle i = \\angle r$।",
+        "अपवर्तन का कारण भिन्न माध्यमों में प्रकाश की चाल भिन्न होना है। विरल → सघन: चाल घटती है, अभिलम्ब की ओर झुकती है; सघन → विरल: चाल बढ़ती है, अभिलम्ब से दूर भागती है।",
+        "अपवर्तन में चाल, तरंगदैर्ध्य, तीव्रता, आयाम व ऊर्जा बदलते हैं, जबकि आवृत्ति, कला व रंग नहीं बदलते।",
+        "स्नेल का नियम: $\\frac{\\sin i}{\\sin r} = {}_1n_2$। उत्क्रमणीयता: ${}_1n_2 \\times {}_2n_1 = 1 \\implies {}_1n_2 = \\frac{1}{{}_2n_1}$।",
+        "अपवर्तन न होने की शर्तें: (1) लम्बवत् आपतन ($i = 0^\\circ$), (2) समान अपवर्तनांक ($n_1 = n_2$)।"
+      ]
+    },
+    {
+      "heading": "क्रांतिक कोण, पूर्ण आंतरिक परावर्तन एवं गोलीय पृष्ठ से अपवर्तन",
+      "points": [
+        "क्रांतिक कोण ($C$): सघन माध्यम में वह आपतन कोण जिसके लिए विरल माध्यम में अपवर्तन कोण $90^\\circ$ हो। $i > C$ होने पर पूर्ण आंतरिक परावर्तन (TIR) होता है।",
+        "हीरे का क्रांतिक कोण $\\approx 24^\\circ$ होने से बार-बार TIR होकर वह चमकता है।",
+        "प्रकाशीय तन्तु ($\\sim 1\\text{ micron}$ क्वार्ट्ज नली + कम अपवर्तनांक अर्द्धपट्टन) TIR से बिना ऊर्जा ह्रास के प्रकाश भेजता है (सजावट व चिकित्सा एण्डोस्कोपी)।",
+        "अवतल तथा उत्तल गोलीय पृष्ठ से अपवर्तन का सूत्र: $\\frac{n_2 - n_1}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$; यदि $n_1 = 1, n_2 = n$ तो $\\frac{n - 1}{R} = \\frac{n}{v} - \\frac{1}{u}$।"
+      ]
+    },
+    {
+      "heading": "मानव नेत्र के दृष्टि दोष एवं निवारण",
+      "points": [
+        "निकट दृष्टि दोष (Myopia): दूर बिन्दु अनन्त से आँख की ओर खिसक जाता है; प्रतिबिम्ब रेटिना से पहले बनता है। निवारण: अवतल लेन्स।",
+        "दूर दृष्टि दोष (Hypermetropia): निकट बिन्दु $25\\text{ cm}$ से दूर खिसक जाता है; प्रतिबिम्ब रेटिना के पीछे बनता है। निवारण: उत्तल लेन्स।",
+        "जरा दृष्टि दोष (Presbyopia): ~60 वर्ष की आयु में समंजन क्षमता घटने से निकट बिन्दु ~200 cm तक पहुँच जाता है। निवारण: उत्तल या द्वि-फोकस (bifocal) लेन्स।",
+        "अबिन्दुकता (Astigmatism): कॉर्निया गोलीय न रहने से क्षैतिज व ऊर्ध्वाधर रेखाएँ एक साथ स्पष्ट नहीं दिखतीं। निवारण: बेलनाकार लेन्स।"
+      ]
+    },
+    {
+      "heading": "1. प्रकाश का परावर्तन, गोलीय दर्पण सूत्र एवं रेखीय आवर्धन",
+      "points": [
+        "प्रकाश एवं परावर्तन के नियम: प्रकाश एक अनुप्रस्थ वैद्युत चुम्बकीय तरंग है (दृश्य तरंगदैर्ध्य 4000 Å – 7800 Å, निर्वात में चाल c = 3 × 10⁸ m/s)। परावर्तन के 2 नियम: (1) आपतित किरण, परावर्तित किरण एवं अभिलंब तीनों एक ही तल में होते हैं। (2) आपतन कोण (∠i) = परावर्तन कोण (∠r)।",
+        "गोलीय दर्पण के सूत्र (5-अंक VVI): फोकस दूरी (f) तथा वक्रता त्रिज्या (R) में संबंध: f = R / 2। दर्पण सूत्र: 1 / f = 1 / v + 1 / u। रेखीय आवर्धन: m = I / O = -v / u = f / (f - u) = (f - v) / f।",
+        "अवतल एवं उत्तल दर्पण के उपयोग: (1) अवतल दर्पण (Concave Mirror): दाढ़ी बनाने में (P व F के बीच वस्तु रखने पर सीधा व बड़ा आभासी प्रतिबिंब), डॉक्टरों द्वारा आँख/कान/नाक जाँच में, वाहनों की हेडलाइट व सर्चलाइट में, परावर्ती दूरदर्शी में। (2) उत्तल दर्पण (Convex Mirror): वाहनों में पश्च-दृश्य दर्पण (Rear-view mirror) के रूप में क्योंकि इसका दृष्टि क्षेत्र बहुत विशाल होता है और सदैव सीधा व छोटा प्रतिबिंब बनता है।",
+        "समतल दर्पण की फोकस दूरी अनंत (f = ∞) तथा क्षमता शून्य (P = 0) होती है। यदि कोई व्यक्ति v चाल से दर्पण की ओर दौड़े तो प्रतिबिंब 2v सापेक्ष चाल से आता प्रतीत होता है।"
+      ]
+    },
+    {
+      "heading": "2. प्रकाश का अपवर्तन, स्नेल का नियम, क्रांतिक कोण (Critical Angle) एवं पूर्ण आंतरिक परावर्तन (TIR)",
+      "points": [
+        "प्रकाश का अपवर्तन एवं स्नेल का नियम (Snell's Law): जब प्रकाश एक पारदर्शी माध्यम से दूसरे माध्यम में जाता है, तो अपने मार्ग से विचलित हो जाता है। अपवर्तन में प्रकाश की चाल (v) व तरंगदैर्ध्य (λ) बदल जाती है, परंतु आवृत्ति (f) अपरिवर्तित रहती है। स्नेल नियम: sin i / sin r = ₁μ₂ = μ₂ / μ₁ = v₁ / v₂ = λ₁ / λ₂। उत्क्रमणीयता सिद्धांत: ₁μ₂ × ₂μ₁ = 1।",
+        "क्रांतिक कोण (Critical Angle, ic) एवं पूर्ण आंतरिक परावर्तन (TIR - 5-अंक VVI): सघन माध्यम में बना वह आपतन कोण जिसके लिए विरल माध्यम में अपवर्तन कोण 90° हो जाए, क्रांतिक कोण (ic) कहलाता है: μ = 1 / sin(ic) (काँच के लिए ic ≈ 42°, जल के लिए ≈ 49°, हीरे के लिए ≈ 24.4°)। जब सघन माध्यम में आपतन कोण क्रांतिक कोण से अधिक (i > ic) हो जाता है, तो संपूर्ण प्रकाश उसी सघन माध्यम में परावर्तित हो जाता है—इसे पूर्ण आंतरिक परावर्तन (TIR) कहते हैं।",
+        "TIR के प्रमुख अनुप्रयोग: (1) हीरे का अत्यधिक चमकना (μ = 2.42, ic = 24.4°), (2) मरीचिका (Mirage) का बनना, (3) प्रकाशिक तंतु (Optical Fiber — क्वार्ट्ज क्रोड μ₁ ≈ 1.7 पर कम अपवर्तनांक μ₂ ≈ 1.5 का क्लैडिंग लेप; उपयोग: दूरसंचार व चिकित्सा एंडोस्कोपी में)।",
+        "पूर्ण आंतरिक परावर्तन (TIR) के लिए दो शर्तें अनिवार्य हैं: (1) प्रकाश किरण सघन माध्यम से विरल माध्यम की ओर जा रही हो, तथा (2) सघन माध्यम में आपतन कोण क्रांतिक कोण से बड़ा (i > ic) हो।"
+      ]
+    },
+    {
+      "heading": "3. गोलीय पृष्ठ से अपवर्तन, लेंस मेकर सूत्र, प्रिज्म एवं सूक्ष्मदर्शी/दूरदर्शी",
+      "points": [
+        "गोलीय पृष्ठ से अपवर्तन का सूत्र (5-अंक VVI): अवतल या उत्तल गोलीय पृष्ठ (वक्रता त्रिज्या R) के लिए: (μ₂ / v) - (μ₁ / u) = (μ₂ - μ₁) / R (यदि पहला माध्यम वायु μ₁ = 1 हो, तो μ / v - 1 / u = (μ - 1) / R)।",
+        "लेंस मेकर सूत्र (Lens Maker's Formula - 5-अंक VVI): 1 / f = (μ - 1) · (1 / R₁ - 1 / R₂)। पतले लेंस का सूत्र: 1 / f = 1 / v - 1 / u; आवर्धन m = v / u। लेंस की क्षमता (Power): P = 1 / f (मीटर में) = 100 / f (cm में) (मात्रक: डायोप्टर D)। संपर्क में रखे दो लेंसों की तुल्य फोकस दूरी: 1 / F = 1 / f₁ + 1 / f₂ तथा क्षमता P = P₁ + P₂।",
+        "प्रिज्म का अपवर्तनांक सूत्र (5-अंक VVI): विचलन कोण δ = (i + e) - A। न्यूनतम विचलन (δ_m) की स्थिति में i = e तथा r₁ = r₂ = A / 2 होता है। प्रिज्म के पदार्थ का अपवर्तनांक: μ = sin[(A + δ_m) / 2] / sin(A / 2)। पतले प्रिज्म के लिए δ_m = (μ - 1)A।",
+        "प्रकाशिक यंत्रों की आवर्धन क्षमता (Magnifying Power): (1) सरल सूक्ष्मदर्शी: स्पष्ट दर्शन की न्यूनतम दूरी (D = 25 cm) पर प्रतिबिंब बनने पर M = 1 + D / f; अनंत पर प्रतिबिंब बनने पर M = D / f। (2) संयुक्त सूक्ष्मदर्शी (Compound Microscope): M = (v₀ / u₀) · (1 + D / fₑ) (अनंत पर: M = (v₀ / u₀)·(D / fₑ))। (3) खगोलीय दूरदर्शी (Astronomical Telescope): सामान्य समायोजन (अनंत पर प्रतिबिंब) में M = f₀ / fₑ तथा नली की लंबाई L = f₀ + fₑ (स्पष्ट दृष्टि D पर: M = (f₀ / fₑ)·(1 + fₑ / D))।",
+        "किसी उत्तल लेंस को उसके अपवर्तनांक से अधिक अपवर्तनांक वाले द्रव में डुबोने पर उसकी प्रकृति बदल जाती है (उत्तल लेंस अवतल लेंस की भाँति व्यवहार करने लगता है)।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "प्रकाश (Light)",
+      "definition": "प्रकाश एक ऊर्जा है जो हमारी आँख की रेटिना को उत्तेजित करके वस्तु का आभास कराती है ($\\lambda = 4000\\text{ \\AA} - 7800\\text{ \\AA}$, $E = h\\nu$)।",
+      "definitionEn": "A form of electromagnetic energy ($\\lambda = 4000\\text{ \\AA} - 7800\\text{ \\AA}$, $E = h\\nu$) that stimulates the retina to produce the sensation of vision."
+    },
+    {
+      "term": "गोलीय दर्पण के ध्रुव, वक्रता केन्द्र व फोकस",
+      "definition": "दर्पण के मध्यबिन्दु को ध्रुव ($P$), जिस गोले से दर्पण काटा गया उसके केन्द्र को वक्रता केन्द्र ($C$), तथा $P$ व $C$ के मध्यबिन्दु को फोकस ($F$) कहते हैं।",
+      "definitionEn": "The midpoint of the mirror is Pole ($P$), the center of the parent sphere is Center of Curvature ($C$), and the midpoint of $P$ and $C$ is Focus ($F$)."
+    },
+    {
+      "term": "प्रकाश का परावर्तन (Reflection of Light)",
+      "definition": "वह प्रक्रिया जिसमें प्रकाश किसी सतह से टकराकर उसी माध्यम में वापस लौट जाता है, प्रकाश का परावर्तन कहलाती है ($\\angle i = \\angle r$)।",
+      "definitionEn": "The phenomenon in which light strikes a surface and bounces back into the same medium ($\\angle i = \\angle r$)."
+    },
+    {
+      "term": "प्रकाश का अपवर्तन (Refraction of Light)",
+      "definition": "जब प्रकाश की किरण एक माध्यम से दूसरे माध्यम में प्रवेश करती है, तो चाल बदलने के कारण अपने पथ से विचलित हो जाती है; इस घटना को अपवर्तन कहते हैं।",
+      "definitionEn": "The bending of a light ray from its path when it enters from one medium to another due to change in speed."
+    },
+    {
+      "term": "क्रांतिक कोण (Critical Angle, C)",
+      "definition": "सघन माध्यम में बना वह आपतन कोण जिसके लिए विरल माध्यम में अपवर्तन कोण $90^\\circ$ हो जाए, क्रांतिक कोण कहलाता है।",
+      "definitionEn": "The angle of incidence in the denser medium for which the angle of refraction in the rarer medium becomes $90^\\circ$."
+    },
+    {
+      "term": "पूर्ण आंतरिक परावर्तन (Total Internal Reflection)",
+      "definition": "जब प्रकाश किरण सघन माध्यम में क्रांतिक कोण से अधिक कोण ($i > C$) पर आपतित होती है, तो वह परावर्तित होकर उसी माध्यम में लौट आती है।",
+      "definitionEn": "The complete reflection of a light ray back into the denser medium when incident at an angle greater than the critical angle ($i > C$)."
+    },
+    {
+      "term": "निरपेक्ष अपवर्तनांक (Absolute Refractive Index)",
+      "definition": "जब किसी माध्यम का अपवर्तनांक निर्वात के सापेक्ष ज्ञात किया जाता है, तो इसे निरपेक्ष या परम अपवर्तनांक ($n$) कहते हैं। यह मात्रकहीन होता है।",
+      "definitionEn": "The refractive index of a medium measured with respect to vacuum ($n$). It is a unitless ratio."
+    }
+  ],
+  "table": {
+    "title": "प्रकाशिक यंत्र तुलना (सूक्ष्मदर्शी बनाम दूरदर्शी)",
+    "headers": [
+      "यंत्र",
+      "अभिदृश्यक लेंस",
+      "आवर्धन क्षमता (सामान्य समायोजन)",
+      "नली की लंबाई L"
+    ],
+    "rows": [
+      [
+        "सरल सूक्ष्मदर्शी",
+        "एकल उत्तल लेंस",
+        "M = D/f (D पर: 1 + D/f)",
+        "—"
+      ],
+      [
+        "संयुक्त सूक्ष्मदर्शी",
+        "छोटा द्वारक व छोटी fₒ",
+        "M = (vₒ/uₒ)(D/fₑ)",
+        "vₒ + fₑ"
+      ],
+      [
+        "खगोलीय दूरदर्शी",
+        "बड़ा द्वारक व बड़ी fₒ",
+        "M = fₒ / fₑ",
+        "fₒ + fₑ"
+      ],
+      [
+        "परावर्ती दूरदर्शी (Cassegrain)",
+        "परवलयाकार अवतल दर्पण",
+        "M = fₒ / fₑ (वर्ण विपथन मुक्त)",
+        "—"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "प्रकाश की तरंगदैर्ध्य $4000\\text{ \\AA}$ से $7800\\text{ \\AA}$ होती है तथा एक फोटॉन की ऊर्जा $E = h\\nu$ होती है।",
+    "अपवर्तन की घटना में आवृत्ति, कला और रंग कभी नहीं बदलते।",
+    "रेखीय आवर्धन ($m$) तथा अपवर्तनांक ($n$) दोनों मात्रकहीन एवं विमाहीन राशियाँ हैं।",
+    "हीरे का क्रांतिक कोण लगभग $24^\\circ$ होता है, जिससे बार-बार पूर्ण आंतरिक परावर्तन होकर हीरा चमकता है।",
+    "प्रकाशीय तन्तु की मोटाई लगभग $1\\text{ micron}$ होती है और इसका उपयोग चिकित्सा में एण्डोस्कोपी हेतु किया जाता है।",
+    "अवतल तथा उत्तल दोनों गोलीय पृष्ठों के लिए अपवर्तन का सूत्र $\\frac{n_2 - n_1}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$ समान होता है।",
+    "समतल दर्पण की फोकस दूरी अनंत (f = ∞) तथा क्षमता शून्य (P = 0) होती है। यदि कोई व्यक्ति v चाल से दर्पण की ओर दौड़े तो प्रतिबिंब 2v सापेक्ष चाल से आता प्रतीत होता है।",
+    "पूर्ण आंतरिक परावर्तन (TIR) के लिए दो शर्तें अनिवार्य हैं: (1) प्रकाश किरण सघन माध्यम से विरल माध्यम की ओर जा रही हो, तथा (2) सघन माध्यम में आपतन कोण क्रांतिक कोण से बड़ा (i > ic) हो।",
+    "किसी उत्तल लेंस को उसके अपवर्तनांक से अधिक अपवर्तनांक वाले द्रव में डुबोने पर उसकी प्रकृति बदल जाती है (उत्तल लेंस अवतल लेंस की भाँति व्यवहार करने लगता है)।"
+  ],
+  "diagram": {
+    "title": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र — NCERT SVG आरेख",
+    "caption": "चित्र 9.1: किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+    "svgMarkup": "<svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"arrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"arrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"arrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">प्रिज्म द्वारा अपवर्तन (A = r₁ + r₂) एवं न्यूनतम विचलन (δ vs i) ग्राफ</text><polygon points=\"155,48 75,172 235,172\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/><line x1=\"45\" y1=\"138\" x2=\"115\" y2=\"112\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrR)\"/><line x1=\"115\" y1=\"112\" x2=\"195\" y2=\"112\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"195\" y1=\"112\" x2=\"265\" y2=\"142\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrR)\"/><text x=\"155\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e3a8a\">A</text><text x=\"155\" y=\"195\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"700\">μ = sin[(A+δm)/2] / sin(A/2)</text><line x1=\"345\" y1=\"172\" x2=\"595\" y2=\"172\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#arrK)\"/><line x1=\"360\" y1=\"180\" x2=\"360\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#arrK)\"/><path d=\"M385,62 Q455,172 565,80\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><circle cx=\"465\" cy=\"128\" r=\"4\" fill=\"#059669\"/><line x1=\"360\" y1=\"128\" x2=\"465\" y2=\"128\" stroke=\"#059669\" stroke-dasharray=\"4,3\"/><text x=\"338\" y=\"132\" font-size=\"11\" font-weight=\"700\" fill=\"#059669\">δm</text><text x=\"485\" y=\"194\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"700\" fill=\"#065f46\">At δm: i = e, r₁ = r₂ = A/2</text></svg>"
+  },
+  "mcqs": [
+    {
+      "id": "phy9-m1",
+      "chapterId": 9,
+      "chapterTitle": "अध्याय 9",
+      "chapterTitleEn": "Chapter 9",
+      "topicId": "physics-9-t1",
+      "subTopicId": "physics-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2011, 2015, 2019, 2023, 2026",
+      "question": "प्रकाश के एक माध्यम से दूसरे माध्यम में जाने पर निम्नलिखित में से कौन-सी भौतिक राशि अपरिवर्तित रहती है?",
+      "questionEn": "Which physical quantity remains unchanged when light passes from one medium into another?",
+      "options": [
+        "आवृत्ति (Frequency)",
+        "तरंगदैर्ध्य (Wavelength)",
+        "चाल (Speed)",
+        "आयाम (Amplitude)"
+      ],
+      "optionsEn": [
+        "Frequency",
+        "Wavelength",
+        "Speed",
+        "Amplitude"
+      ],
+      "correctIndex": 0,
+      "explanation": "अपवर्तन में माध्यम बदलने पर प्रकाश की चाल व तरंगदैर्ध्य बदल जाते हैं, परंतु आवृत्ति (f) स्रोत पर निर्भर होने के कारण स्थिर रहती है।",
+      "explanationEn": "Speed and wavelength change on refraction, while frequency depends only on the source and stays constant.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy9-m2",
+      "chapterId": 9,
+      "chapterTitle": "अध्याय 9",
+      "chapterTitleEn": "Chapter 9",
+      "topicId": "physics-9-t1",
+      "subTopicId": "physics-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "question": "हीरे (Diamond) का अपवर्तनांक तथा क्रांतिक कोण क्रमशः लगभग होता है:",
+      "questionEn": "The refractive index and critical angle of diamond are approximately:",
+      "options": [
+        "2.42 तथा 24.4°",
+        "1.5 तथा 42°",
+        "1.33 तथा 49°",
+        "1.7 तथा 35°"
+      ],
+      "optionsEn": [
+        "2.42 and 24.4°",
+        "1.5 and 42°",
+        "1.33 and 49°",
+        "1.7 and 35°"
+      ],
+      "correctIndex": 0,
+      "explanation": "हीरे का अपवर्तनांक सर्वाधिक (μ = 2.42) व क्रांतिक कोण सबसे कम (24.4°) होने से इसमें बार-बार पूर्ण आंतरिक परावर्तन होता है।",
+      "explanationEn": "Diamond has high refractive index (2.42) and very small critical angle (24.4°), causing repeated TIR.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy9-m3",
+      "chapterId": 9,
+      "chapterTitle": "अध्याय 9",
+      "chapterTitleEn": "Chapter 9",
+      "topicId": "physics-9-t2",
+      "subTopicId": "physics-9-t2-s1",
+      "topicCode": "9.2.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "question": "लेंस की क्षमता (Power of Lens) का SI मात्रक क्या है?",
+      "questionEn": "What is the SI unit of power of a lens?",
+      "options": [
+        "डायोप्टर (Dioptre, D = m⁻¹)",
+        "मीटर (m)",
+        "ल्यूमेन",
+        "वॉट"
+      ],
+      "optionsEn": [
+        "Dioptre (D = m⁻¹)",
+        "Meter (m)",
+        "Lumen",
+        "Watt"
+      ],
+      "correctIndex": 0,
+      "explanation": "P = 1 / f (मीटर में), अतः SI मात्रक m⁻¹ या डायोप्टर (D) है।",
+      "explanationEn": "P = 1/f (in meters), so SI unit is m⁻¹ or Dioptre (D).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy9-m4",
+      "chapterId": 9,
+      "chapterTitle": "अध्याय 9",
+      "chapterTitleEn": "Chapter 9",
+      "topicId": "physics-9-t2",
+      "subTopicId": "physics-9-t2-s1",
+      "topicCode": "9.2.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2014, 2018, 2022, 2026",
+      "question": "सामान्य समायोजन (अनंत पर प्रतिबिंब) में खगोलीय दूरदर्शी की आवर्धन क्षमता तथा नली की लंबाई क्रमशः होती है:",
+      "questionEn": "In normal adjustment (image at infinity), magnifying power and tube length of an astronomical telescope are:",
+      "options": [
+        "f₀ / fₑ तथा f₀ + fₑ",
+        "fₑ / f₀ तथा f₀ - fₑ",
+        "f₀ × fₑ तथा f₀ + fₑ",
+        "1 + D/fₑ तथा f₀"
+      ],
+      "optionsEn": [
+        "f₀ / fₑ and f₀ + fₑ",
+        "fₑ / f₀ and f₀ - fₑ",
+        "f₀ × fₑ and f₀ + fₑ",
+        "1 + D/fₑ and f₀"
+      ],
+      "correctIndex": 0,
+      "explanation": "सामान्य समायोजन में खगोलीय दूरदर्शी का आवर्धन M = f₀ / fₑ तथा नली की लंबाई L = f₀ + fₑ होती है।",
+      "explanationEn": "In normal adjustment, astronomical telescope has M = f₀/fₑ and length L = f₀ + fₑ.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy9-m5",
+      "chapterId": 9,
+      "chapterTitle": "अध्याय 9",
+      "chapterTitleEn": "Chapter 9",
+      "topicId": "physics-9-t4",
+      "subTopicId": "physics-9-t4-s1",
+      "topicCode": "9.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2017, 2021, 2024",
+      "question": "प्रकाशिक तंतु (Optical Fiber) किस सिद्धांत पर कार्य करता है?",
+      "questionEn": "On which principle does an optical fiber work?",
+      "options": [
+        "पूर्ण आंतरिक परावर्तन (Total Internal Reflection)",
+        "प्रकाश का विवर्तन",
+        "प्रकाश का ध्रुवण",
+        "प्रकाश का प्रकीर्णन"
+      ],
+      "optionsEn": [
+        "Total Internal Reflection (TIR)",
+        "Diffraction of light",
+        "Polarisation of light",
+        "Scattering of light"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रकाशिक तंतु में उच्च अपवर्तनांक वाले क्रोड के भीतर प्रकाश किरण का बार-बार पूर्ण आंतरिक परावर्तन होता है।",
+      "explanationEn": "Light undergoes repeated total internal reflection inside the higher refractive index core.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy9-u1",
+      "chapterId": 9,
+      "chapterTitle": "अध्याय 9",
+      "chapterTitleEn": "Chapter 9",
+      "topicId": "physics-9-t2",
+      "subTopicId": "physics-9-t2-s1",
+      "topicCode": "9.2.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2021",
+      "question": "जब काँच के उत्तल लेंस (μ = 1.5) को जल (μ = 1.33) में डुबोया जाता है, तो उसकी फोकस दूरी:",
+      "questionEn": "When a glass convex lens (μ = 1.5) is immersed in water (μ = 1.33), its focal length:",
+      "options": [
+        "बढ़ जाती है (क्षमता घटती है)",
+        "घट जाती है",
+        "अपरिवर्तित रहती है",
+        "शून्य हो जाती है"
+      ],
+      "optionsEn": [
+        "Increases (power decreases)",
+        "Decreases",
+        "Remains unchanged",
+        "Becomes zero"
+      ],
+      "correctIndex": 0,
+      "explanation": "सापेक्ष अपवर्तनांक (1.5/1.33 ≈ 1.125) घटने से लेंस मेकर सूत्र अनुसार f लगभग 4 गुना बढ़ जाती है।",
+      "explanationEn": "Relative refractive index decreases (1.5/1.33), so by lens maker's formula f increases (~4×).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy9-u2",
+      "chapterId": 9,
+      "chapterTitle": "अध्याय 9",
+      "chapterTitleEn": "Chapter 9",
+      "topicId": "physics-9-t5",
+      "subTopicId": "physics-9-t5-s1",
+      "topicCode": "9.5",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2023",
+      "question": "संपर्क में रखे दो लेंसों (क्षमता P₁ तथा P₂) की समतुल्य क्षमता होती है:",
+      "questionEn": "Equivalent power of two thin lenses of powers P₁ and P₂ kept in contact is:",
+      "options": [
+        "P₁ + P₂",
+        "P₁ - P₂",
+        "P₁ × P₂",
+        "P₁ / P₂"
+      ],
+      "optionsEn": [
+        "P₁ + P₂",
+        "P₁ - P₂",
+        "P₁ × P₂",
+        "P₁ / P₂"
+      ],
+      "correctIndex": 0,
+      "explanation": "1/F = 1/f₁ + 1/f₂ ⇒ P = P₁ + P₂।",
+      "explanationEn": "1/F = 1/f₁ + 1/f₂ ⇒ P = P₁ + P₂.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy9-u3",
+      "chapterId": 9,
+      "chapterTitle": "अध्याय 9",
+      "chapterTitleEn": "Chapter 9",
+      "topicId": "physics-9-t2",
+      "subTopicId": "physics-9-t2-s1",
+      "topicCode": "9.2.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2025",
+      "question": "वायु का बुलबुला जल के भीतर किस लेंस की भाँति व्यवहार करता है?",
+      "questionEn": "An air bubble inside water behaves like which type of lens?",
+      "options": [
+        "अवतल लेंस (अपसारी)",
+        "उत्तल लेंस (अभिसारी)",
+        "समतल प्लेट",
+        "बेलनाकार लेंस"
+      ],
+      "optionsEn": [
+        "Concave lens (diverging)",
+        "Convex lens (converging)",
+        "Plane glass plate",
+        "Cylindrical lens"
+      ],
+      "correctIndex": 0,
+      "explanation": "वायु का अपवर्तनांक (1.0) जल (1.33) से कम होने के कारण बुलबुला अपसारी (अवतल) लेंस जैसा कार्य करता है।",
+      "explanationEn": "Since refractive index of air (1.0) is less than water (1.33), it behaves as a diverging (concave) lens.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy9-m9",
+      "chapterId": 9,
+      "chapterTitle": "अध्याय 9",
+      "chapterTitleEn": "Chapter 9",
+      "topicId": "physics-9-t4",
+      "subTopicId": "physics-9-t4-s1",
+      "topicCode": "9.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2020, 2024",
+      "question": "ऑप्टिकल फाइबर (Optical Fibre) किस सिद्धांत पर कार्य करता है?",
+      "questionEn": "Optical fibre works on the principle of:",
+      "options": [
+        "विवर्तन",
+        "ध्रुवण",
+        "पूर्ण आंतरिक परावर्तन (TIR)",
+        "प्रकीर्णन"
+      ],
+      "optionsEn": [
+        "Diffraction",
+        "Polarisation",
+        "Total Internal Reflection (TIR)",
+        "Scattering"
+      ],
+      "correctIndex": 2,
+      "explanation": "ऑप्टिकल फाइबर पूर्ण आंतरिक परावर्तन (TIR) पर कार्य करता है।",
+      "explanationEn": "Optical fibres transmit signals via Total Internal Reflection.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy9-m10",
+      "chapterId": 9,
+      "chapterTitle": "अध्याय 9",
+      "chapterTitleEn": "Chapter 9",
+      "topicId": "physics-9-t3",
+      "subTopicId": "physics-9-t3-s1",
+      "topicCode": "9.3.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2016, 2021",
+      "question": "खगोलीय दूरदर्शी के सामान्य समायोजन में नली की लंबाई होती है:",
+      "questionEn": "Tube length of an astronomical telescope in normal adjustment is:",
+      "options": [
+        "fₒ - fₑ",
+        "fₒ + fₑ",
+        "fₒ / fₑ",
+        "fₒ × fₑ"
+      ],
+      "optionsEn": [
+        "fₒ - fₑ",
+        "fₒ + fₑ",
+        "fₒ / fₑ",
+        "fₒ × fₑ"
+      ],
+      "correctIndex": 1,
+      "explanation": "सामान्य समायोजन में L = fₒ + fₑ होती है।",
+      "explanationEn": "In normal adjustment, tube length L = fₒ + fₑ.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy9-m11",
+      "chapterId": 9,
+      "chapterTitle": "अध्याय 9",
+      "chapterTitleEn": "Chapter 9",
+      "topicId": "physics-9-t1",
+      "subTopicId": "physics-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2018, 2023",
+      "question": "हीरे (μ = 2.42) के लिए क्रांतिक कोण लगभग कितना होता है?",
+      "questionEn": "Critical angle for diamond (μ = 2.42) is approximately:",
+      "options": [
+        "48.7°",
+        "41.1°",
+        "24.4°",
+        "60°"
+      ],
+      "optionsEn": [
+        "48.7°",
+        "41.1°",
+        "24.4°",
+        "60°"
+      ],
+      "correctIndex": 2,
+      "explanation": "sin ic = 1/2.42 ≈ 0.413 ⇒ ic ≈ 24.4°।",
+      "explanationEn": "sin ic = 1/2.42 ⇒ ic ≈ 24.4°.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy9-m12",
+      "chapterId": 9,
+      "chapterTitle": "अध्याय 9",
+      "chapterTitleEn": "Chapter 9",
+      "topicId": "physics-9-t5",
+      "subTopicId": "physics-9-t5-s1",
+      "topicCode": "9.5",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2019, 2025",
+      "question": "संपर्क में रखे दो पतले लेंसों (P₁ व P₂) की समतुल्य शक्ति होती है:",
+      "questionEn": "Equivalent power of two thin lenses (P₁ and P₂) in contact is:",
+      "options": [
+        "P₁ - P₂",
+        "P₁ + P₂",
+        "P₁P₂",
+        "P₁/P₂"
+      ],
+      "optionsEn": [
+        "P₁ - P₂",
+        "P₁ + P₂",
+        "P₁P₂",
+        "P₁/P₂"
+      ],
+      "correctIndex": 1,
+      "explanation": "संपर्क में रखे लेंसों की शक्ति जुड़ती है: P = P₁ + P₂।",
+      "explanationEn": "Powers add directly: P = P₁ + P₂.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_01",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "दृश्य प्रकाश की तरंगदैर्ध्य सीमा लगभग कितनी होती है?",
+      "questionEn": "What is the approximate wavelength range of visible light?",
+      "options": [
+        "$1000\\text{ \\AA}$ से $3000\\text{ \\AA}$",
+        "$4000\\text{ \\AA}$ से $7800\\text{ \\AA}$",
+        "$8000\\text{ \\AA}$ से $12000\\text{ \\AA}$",
+        "$100\\text{ \\AA}$ से $400\\text{ \\AA}$"
+      ],
+      "optionsEn": [
+        "$1000\\text{ \\AA}$ to $3000\\text{ \\AA}$",
+        "$4000\\text{ \\AA}$ to $7800\\text{ \\AA}$",
+        "$8000\\text{ \\AA}$ to $12000\\text{ \\AA}$",
+        "$100\\text{ \\AA}$ to $400\\text{ \\AA}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रकाश की तरंगदैर्ध्य $4000\\text{ \\AA}$ से $7800\\text{ \\AA}$ ($4\\times 10^{-7}\\text{ m}$ से $7.8\\times 10^{-7}\\text{ m}$) तक होती है।",
+      "explanationEn": "The wavelength of visible light ranges from $4000\\text{ \\AA}$ to $7800\\text{ \\AA}$ ($4\\times 10^{-7}\\text{ m}$ to $7.8\\times 10^{-7}\\text{ m}$).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_02",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "प्रकाश सदैव सीधी रेखा में चलता प्रतीत होता है, इसका मुख्य कारण क्या है?",
+      "questionEn": "Light appears to travel in a straight line mainly because:",
+      "options": [
+        "इसका वेग बहुत कम होता है",
+        "इसकी तरंगदैर्ध्य बहुत कम होती है",
+        "यह यान्त्रिक तरंग है",
+        "यह माध्यम पर निर्भर नहीं करता"
+      ],
+      "optionsEn": [
+        "Its speed is very small",
+        "Its wavelength is very small",
+        "It is a mechanical wave",
+        "It does not depend on medium"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रकाश की तरंगदैर्ध्य बहुत कम ($4000-7800\\text{ \\AA}$) होने के कारण यह सीधी रेखा में चलता है।",
+      "explanationEn": "Because the wavelength of light is extremely small, diffraction is negligible and it travels in straight lines.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_03",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "physics-9-t2",
+      "subTopicId": "physics-9-t2-s1",
+      "topicCode": "9.2",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "गोलीय दर्पण के ध्रुव ($P$) तथा वक्रता केन्द्र ($C$) के मध्यबिन्दु को क्या कहते हैं?",
+      "questionEn": "What is the midpoint between the pole ($P$) and center of curvature ($C$) of a spherical mirror called?",
+      "options": [
+        "वक्रता त्रिज्या",
+        "मुख्य फोकस ($F$)",
+        "द्वारक",
+        "मुख्य अक्ष"
+      ],
+      "optionsEn": [
+        "Radius of curvature",
+        "Principal focus ($F$)",
+        "Aperture",
+        "Principal axis"
+      ],
+      "correctIndex": 1,
+      "explanation": "ध्रुव और वक्रता केन्द्र के मध्यबिन्दु को दर्पण का मुख्य फोकस ($F$) कहते हैं ($f = R/2$)।",
+      "explanationEn": "The midpoint between the pole and center of curvature is the principal focus ($F$), so $f = R/2$.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_04",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "physics-9-t2",
+      "subTopicId": "physics-9-t2-s1",
+      "topicCode": "9.2",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "गोलीय दर्पण के लिए फोकस दूरी ($f$), वस्तु दूरी ($u$) तथा प्रतिबिम्ब दूरी ($v$) में सही सम्बन्ध है:",
+      "questionEn": "The correct relation among focal length ($f$), object distance ($u$), and image distance ($v$) for a spherical mirror is:",
+      "options": [
+        "$\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u}$",
+        "$\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$",
+        "$f = u + v$",
+        "$\\frac{1}{f} = \\frac{1}{u} - \\frac{1}{v}$"
+      ],
+      "optionsEn": [
+        "$\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u}$",
+        "$\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$",
+        "$f = u + v$",
+        "$\\frac{1}{f} = \\frac{1}{u} - \\frac{1}{v}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "दर्पण का सूत्र $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$ होता है।",
+      "explanationEn": "The mirror formula is $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_05",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "रेखीय आवर्धन ($m$) का SI मात्रक क्या होता है?",
+      "questionEn": "What is the SI unit of linear magnification ($m$)?",
+      "options": [
+        "मीटर",
+        "डायोप्टर",
+        "मात्रकहीन (कोई मात्रक नहीं)",
+        "मीटर$^{-1}$"
+      ],
+      "optionsEn": [
+        "Meter",
+        "Dioptre",
+        "Unitless (No unit)",
+        "Meter$^{-1}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "रेखीय आवर्धन $m = \\frac{\\text{प्रतिबिम्ब की लम्बाई}}{\\text{वस्तु की लम्बाई}}$ एक अनुपात है, अतः यह मात्रकहीन एवं विमाहीन राशि है।",
+      "explanationEn": "Linear magnification is the ratio of image height to object height, so it is unitless and dimensionless.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_06",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "वाहनों में ड्राइवर के बगल में पीछे का दृश्य देखने के लिए किस दर्पण का उपयोग किया जाता है?",
+      "questionEn": "Which mirror is used as a rear-view mirror beside the driver in vehicles?",
+      "options": [
+        "अवतल दर्पण",
+        "उत्तल दर्पण",
+        "समतल दर्पण",
+        "परवलयाकार दर्पण"
+      ],
+      "optionsEn": [
+        "Concave mirror",
+        "Convex mirror",
+        "Plane mirror",
+        "Parabolic mirror"
+      ],
+      "correctIndex": 1,
+      "explanation": "उत्तल दर्पण का दृष्टिक्षेत्र बहुत अधिक होता है और यह पीछे से आने वाले वाहनों का आभासी, सीधा व छोटा प्रतिबिम्ब बनाता है।",
+      "explanationEn": "A convex mirror has a wide field of view and forms a virtual, erect, and diminished image of traffic behind.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_07",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "गाड़ियों के हेडलाइट, टॉर्च तथा सर्चलाइट में किस दर्पण का प्रयोग किया जाता है?",
+      "questionEn": "Which mirror is used in vehicle headlights, torches, and searchlights?",
+      "options": [
+        "उत्तल दर्पण",
+        "अवतल दर्पण",
+        "समतल दर्पण",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "Convex mirror",
+        "Concave mirror",
+        "Plane mirror",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "explanation": "अवतल दर्पण के फोकस पर बल्ब रखने से परावर्तन के बाद समान्तर प्रकाश किरणें दूर तक जाती हैं।",
+      "explanationEn": "Placing the bulb at the focus of a concave mirror produces a parallel beam of light reaching far distances.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_08",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "दाढ़ी बनाने के लिए अवतल दर्पण का उपयोग करते समय चेहरे को कहाँ रखा जाता है?",
+      "questionEn": "While using a concave mirror for shaving, where is the face placed?",
+      "options": [
+        "वक्रता केन्द्र $C$ पर",
+        "अनन्त पर",
+        "ध्रुव $P$ तथा फोकस $F$ के बीच",
+        "$C$ और $F$ के बीच"
+      ],
+      "optionsEn": [
+        "At center of curvature $C$",
+        "At infinity",
+        "Between pole $P$ and focus $F$",
+        "Between $C$ and $F$"
+      ],
+      "correctIndex": 2,
+      "explanation": "चेहरे को $P$ और $F$ के बीच रखने पर अवतल दर्पण आभासी, सीधा तथा बड़ा प्रतिबिम्ब बनाता है।",
+      "explanationEn": "Placing the face between $P$ and $F$ produces a virtual, erect, and magnified image.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_09",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "physics-9-t2",
+      "subTopicId": "physics-9-t2-s1",
+      "topicCode": "9.2",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "दर्पण के लिए न्यूटन का सूत्र निम्नलिखित में से किसके लिए लागू होता है?",
+      "questionEn": "Newton's formula for mirrors is applicable only for:",
+      "options": [
+        "केवल आभासी प्रतिबिम्ब के लिए",
+        "केवल वास्तविक प्रतिबिम्ब के लिए",
+        "उत्तल दर्पण के लिए",
+        "सभी दर्पणों के लिए"
+      ],
+      "optionsEn": [
+        "Only virtual images",
+        "Only real images",
+        "Convex mirror",
+        "All mirrors"
+      ],
+      "correctIndex": 1,
+      "explanation": "न्यूटन का सूत्र केवल वास्तविक प्रतिबिम्ब के लिए लागू होता है, आभासी प्रतिबिम्ब या उत्तल दर्पण के लिए नहीं।",
+      "explanationEn": "Newton's formula applies only to real images and not to virtual images or convex mirrors.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_10",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "physics-9-t3",
+      "subTopicId": "physics-9-t3-s1",
+      "topicCode": "9.3",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "प्रकाश के अपवर्तन की घटना में निम्नलिखित में से कौन-सी भौतिक राशि नहीं बदलती है?",
+      "questionEn": "Which of the following physical quantities does NOT change during refraction of light?",
+      "options": [
+        "चाल",
+        "तरंगदैर्ध्य",
+        "आवृत्ति",
+        "तीव्रता"
+      ],
+      "optionsEn": [
+        "Speed",
+        "Wavelength",
+        "Frequency",
+        "Intensity"
+      ],
+      "correctIndex": 2,
+      "explanation": "अपवर्तन में प्रकाश की चाल और तरंगदैर्ध्य एक ही अनुपात में बदलते हैं जिससे आवृत्ति ($\\nu = v/\\lambda$), कला और रंग नियत रहते हैं।",
+      "explanationEn": "During refraction, speed and wavelength change in the same ratio, keeping frequency ($\\nu = v/\\lambda$), phase, and colour unchanged.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_11",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "जब प्रकाश की किरण विरल माध्यम से सघन माध्यम में प्रवेश करती है, तो:",
+      "questionEn": "When a ray of light enters from a rarer medium to a denser medium:",
+      "options": [
+        "चाल बढ़ती है व अभिलम्ब से दूर हटती है",
+        "चाल घटती है व अभिलम्ब की ओर झुकती है",
+        "चाल नियत रहती है",
+        "किरण सीधी निकल जाती है"
+      ],
+      "optionsEn": [
+        "Speed increases and bends away from normal",
+        "Speed decreases and bends towards normal",
+        "Speed remains constant",
+        "Ray goes straight undeviated"
+      ],
+      "correctIndex": 1,
+      "explanation": "विरल से सघन माध्यम में जाने पर प्रकाश की चाल घट जाती है और किरण अभिलम्ब की ओर झुक जाती है।",
+      "explanationEn": "Going from rarer to denser medium, speed of light decreases and the ray bends towards the normal.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_12",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "physics-9-t3",
+      "subTopicId": "physics-9-t3-s1",
+      "topicCode": "9.3",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "क्रांतिक कोण ($C$) के लिए विरल माध्यम में अपवर्तन कोण ($r$) का मान कितना होता है?",
+      "questionEn": "For the critical angle ($C$), what is the value of the angle of refraction ($r$) in the rarer medium?",
+      "options": [
+        "$0^\\circ$",
+        "$45^\\circ$",
+        "$90^\\circ$",
+        "$180^\\circ$"
+      ],
+      "optionsEn": [
+        "$0^\\circ$",
+        "$45^\\circ$",
+        "$90^\\circ$",
+        "$180^\\circ$"
+      ],
+      "correctIndex": 2,
+      "explanation": "सघन माध्यम में बना वह आपतन कोण जिसके लिए विरल माध्यम में अपवर्तन कोण $90^\\circ$ हो जाए, क्रांतिक कोण कहलाता है।",
+      "explanationEn": "The critical angle is the angle of incidence in the denser medium for which the angle of refraction in the rarer medium is $90^\\circ$.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_13",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "हीरे (Diamond) के लिए क्रांतिक कोण का मान लगभग कितना होता है?",
+      "questionEn": "What is the approximate value of the critical angle for diamond?",
+      "options": [
+        "$42^\\circ$",
+        "$48.5^\\circ$",
+        "$24^\\circ$",
+        "$60^\\circ$"
+      ],
+      "optionsEn": [
+        "$42^\\circ$",
+        "$48.5^\\circ$",
+        "$24^\\circ$",
+        "$60^\\circ$"
+      ],
+      "correctIndex": 2,
+      "explanation": "हीरे का अपवर्तनांक बहुत अधिक होने से उसका क्रांतिक कोण बहुत कम (लगभग $24^\\circ$) होता है, जिससे बार-बार TIR होता है।",
+      "explanationEn": "Due to its high refractive index, diamond has a very small critical angle of about $24^\\circ$, causing repeated TIR.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_14",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "physics-9-t4",
+      "subTopicId": "physics-9-t4-s1",
+      "topicCode": "9.4",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "प्रकाशीय तन्तु (Optical Fibre) किस भौतिक घटना के सिद्धान्त पर कार्य करता है?",
+      "questionEn": "Optical fibre works on the principle of which optical phenomenon?",
+      "options": [
+        "प्रकाश का व्यतिकरण",
+        "प्रकाश का विवर्तन",
+        "पूर्ण आंतरिक परावर्तन (TIR)",
+        "प्रकाश का ध्रुवण"
+      ],
+      "optionsEn": [
+        "Interference of light",
+        "Diffraction of light",
+        "Total Internal Reflection (TIR)",
+        "Polarization of light"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्रकाशीय तन्तु के भीतर पूर्ण आंतरिक परावर्तन द्वारा बिना ऊर्जा ह्रास के प्रकाश को दूर तक भेजा जाता है।",
+      "explanationEn": "Optical fibres transmit light over long distances without energy loss using Total Internal Reflection (TIR).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_15",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "physics-9-t4",
+      "subTopicId": "physics-9-t4-s1",
+      "topicCode": "9.4",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "चिकित्सा क्षेत्र में पेट के आंतरिक भागों को देखने के लिए प्रकाशीय तन्तु के उपयोग को क्या कहते हैं?",
+      "questionEn": "What is the medical technique of viewing internal organs of the stomach using optical fibres called?",
+      "options": [
+        "रेडियोग्राफी",
+        "एण्डोस्कोपी (Endoscopy)",
+        "सोनोग्राफी",
+        "एंजियोग्राफी"
+      ],
+      "optionsEn": [
+        "Radiography",
+        "Endoscopy",
+        "Sonography",
+        "Angiography"
+      ],
+      "correctIndex": 1,
+      "explanation": "चिकित्सा में प्रकाशीय तन्तु द्वारा पेट के आंतरिक भागों को देखकर इलाज करने की प्रक्रिया को एण्डोस्कोपी कहते हैं।",
+      "explanationEn": "Using optical fibres to inspect internal parts of the stomach in medicine is called Endoscopy.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_16",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "physics-9-t5",
+      "subTopicId": "physics-9-t5-s1",
+      "topicCode": "9.5",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "गोलीय पृष्ठ (अवतल या उत्तल) से अपवर्तन का सही सूत्र है:",
+      "questionEn": "The correct formula for refraction at a spherical surface (concave or convex) is:",
+      "options": [
+        "$\\frac{n_2 - n_1}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$",
+        "$\\frac{n_2 + n_1}{R} = \\frac{n_2}{v} + \\frac{n_1}{u}$",
+        "$\\frac{n_1 - n_2}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$",
+        "$\\frac{n_2 - n_1}{R} = \\frac{n_1}{v} - \\frac{n_2}{u}$"
+      ],
+      "optionsEn": [
+        "$\\frac{n_2 - n_1}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$",
+        "$\\frac{n_2 + n_1}{R} = \\frac{n_2}{v} + \\frac{n_1}{u}$",
+        "$\\frac{n_1 - n_2}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$",
+        "$\\frac{n_2 - n_1}{R} = \\frac{n_1}{v} - \\frac{n_2}{u}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "दोनों (अवतल व उत्तल) गोलीय पृष्ठों के लिए अपवर्तन का सूत्र $\\frac{n_2 - n_1}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$ होता है।",
+      "explanationEn": "For both concave and convex spherical refracting surfaces, $\\frac{n_2 - n_1}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_17",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "स्नेल का नियम (Snell's Law) निम्नलिखित में से कौन-सा है?",
+      "questionEn": "Which of the following represents Snell's Law?",
+      "options": [
+        "$\\frac{\\sin i}{\\sin r} = {}_1n_2$",
+        "$\\sin i \\cdot \\sin r = {}_1n_2$",
+        "$\\frac{\\cos i}{\\cos r} = {}_1n_2$",
+        "$\\angle i = \\angle r$"
+      ],
+      "optionsEn": [
+        "$\\frac{\\sin i}{\\sin r} = {}_1n_2$",
+        "$\\sin i \\cdot \\sin r = {}_1n_2$",
+        "$\\frac{\\cos i}{\\cos r} = {}_1n_2$",
+        "$\\angle i = \\angle r$"
+      ],
+      "correctIndex": 0,
+      "explanation": "आपतन कोण की ज्या तथा अपवर्तन कोण की ज्या का अनुपात नियतांक होता है: $\\frac{\\sin i}{\\sin r} = {}_1n_2$।",
+      "explanationEn": "The ratio of sine of angle of incidence to sine of angle of refraction is constant: $\\frac{\\sin i}{\\sin r} = {}_1n_2$.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_18",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "प्रकाश की उत्क्रमणीयता के सिद्धान्त के अनुसार ${}_1n_2 \\times {}_2n_1$ का मान होता है:",
+      "questionEn": "According to the principle of reversibility of light, the value of ${}_1n_2 \\times {}_2n_1$ is:",
+      "options": [
+        "$0$",
+        "$1$",
+        "$\\infty$",
+        "$-1$"
+      ],
+      "optionsEn": [
+        "$0$",
+        "$1$",
+        "$\\infty$",
+        "$-1$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{\\sin i}{\\sin r} \\times \\frac{\\sin r}{\\sin i} = {}_1n_2 \\times {}_2n_1 = 1 \\implies {}_1n_2 = \\frac{1}{{}_2n_1}$।",
+      "explanationEn": "Multiplying $\\frac{\\sin i}{\\sin r} = {}_1n_2$ and $\\frac{\\sin r}{\\sin i} = {}_2n_1$ gives ${}_1n_2 \\times {}_2n_1 = 1$.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_19",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "physics-9-t3",
+      "subTopicId": "physics-9-t3-s1",
+      "topicCode": "9.3",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "निम्नलिखित में से किस स्थिति में प्रकाश की किरण का अपवर्तन (विचलन) नहीं होता है?",
+      "questionEn": "In which of the following cases does a light ray NOT undergo refraction (deviation)?",
+      "options": [
+        "जब किरण लम्बवत् आपतित हो ($i = 0^\\circ$)",
+        "जब दोनों माध्यमों के अपवर्तनांक समान हों ($n_1 = n_2$)",
+        "उपरोक्त दोनों स्थितियों में",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "When the ray is incident normally ($i = 0^\\circ$)",
+        "When both media have equal refractive indices ($n_1 = n_2$)",
+        "In both of the above cases",
+        "None of these"
+      ],
+      "correctIndex": 2,
+      "explanation": "लम्बवत् आपतन ($i = 0^\\circ$) तथा समान अपवर्तनांक ($n_1 = n_2$) दोनों ही स्थितियों में किरण बिना विचलित हुए सीधी निकल जाती है।",
+      "explanationEn": "In both normal incidence ($i = 0^\\circ$) and equal refractive indices ($n_1 = n_2$), the ray passes straight without deviation.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_20",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "जब किसी माध्यम का अपवर्तनांक निर्वात के सापेक्ष ज्ञात किया जाता है, तो उसे क्या कहते हैं?",
+      "questionEn": "When the refractive index of a medium is measured with respect to vacuum, it is called:",
+      "options": [
+        "सापेक्ष अपवर्तनांक",
+        "निरपेक्ष (परम) अपवर्तनांक",
+        "क्रांतिक अपवर्तनांक",
+        "आवर्धन"
+      ],
+      "optionsEn": [
+        "Relative refractive index",
+        "Absolute refractive index",
+        "Critical refractive index",
+        "Magnification"
+      ],
+      "correctIndex": 1,
+      "explanation": "निर्वात के सापेक्ष माध्यम का अपवर्तनांक निरपेक्ष या परम अपवर्तनांक ($n$) कहलाता है।",
+      "explanationEn": "Refractive index of a medium with respect to vacuum is called its absolute refractive index ($n$).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_21",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "physics-9-t9",
+      "subTopicId": "physics-9-t9-s1",
+      "topicCode": "9.9",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "प्रकाशीय तन्तु में क्वार्ट्ज नली के ऊपर कम अपवर्तनांक वाले पदार्थ का लेप क्या कहलाता है?",
+      "questionEn": "What is the lower refractive index coating over the quartz tube in an optical fibre called?",
+      "options": [
+        "क्रोड (Core)",
+        "अर्द्धपट्टन (Cladding)",
+        "द्वारक (Aperture)",
+        "फोकस (Focus)"
+      ],
+      "optionsEn": [
+        "Core",
+        "Cladding",
+        "Aperture",
+        "Focus"
+      ],
+      "correctIndex": 1,
+      "explanation": "क्वार्ट्ज नली के ऊपर कम अपवर्तनांक वाले पदार्थ का लेप अर्द्धपट्टन (cladding) कहलाता है।",
+      "explanationEn": "The lower refractive index coating over the quartz core is called cladding.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_22",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "entrance",
+      "source": "NCERT / PYQ",
+      "year": 2025,
+      "question": "यदि किसी अवतल दर्पण की वक्रता त्रिज्या $R = 20\\text{ cm}$ है, तो उसकी फोकस दूरी ($f$) कितनी होगी?",
+      "questionEn": "If the radius of curvature of a concave mirror is $R = 20\\text{ cm}$, what is its focal length ($f$)?",
+      "options": [
+        "$-10\\text{ cm}$",
+        "$+10\\text{ cm}$",
+        "$-40\\text{ cm}$",
+        "$+40\\text{ cm}$"
+      ],
+      "optionsEn": [
+        "$-10\\text{ cm}$",
+        "$+10\\text{ cm}$",
+        "$-40\\text{ cm}$",
+        "$+40\\text{ cm}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "अवतल दर्पण की फोकस दूरी ऋणात्मक होती है: $f = -\\frac{R}{2} = -\\frac{20}{2} = -10\\text{ cm}$।",
+      "explanationEn": "For a concave mirror, focal length is negative: $f = -\\frac{R}{2} = -10\\text{ cm}$.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_23",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "entrance",
+      "source": "NCERT / PYQ",
+      "year": 2025,
+      "question": "यदि वायु के सापेक्ष काँच का अपवर्तनांक ${}_a n_g = \\frac{3}{2}$ है, तो काँच के सापेक्ष वायु का अपवर्तनांक ${}_g n_a$ होगा:",
+      "questionEn": "If the refractive index of glass with respect to air is ${}_a n_g = \\frac{3}{2}$, then the refractive index of air with respect to glass ${}_g n_a$ is:",
+      "options": [
+        "$\\frac{3}{2}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{4}{9}$",
+        "$1.5$"
+      ],
+      "optionsEn": [
+        "$\\frac{3}{2}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{4}{9}$",
+        "$1.5$"
+      ],
+      "correctIndex": 1,
+      "explanation": "उत्क्रमणीयता के नियम से ${}_g n_a = \\frac{1}{{}_a n_g} = \\frac{2}{3}$।",
+      "explanationEn": "By reversibility of light, ${}_g n_a = \\frac{1}{{}_a n_g} = \\frac{2}{3}$.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_24",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "entrance",
+      "source": "NCERT / PYQ",
+      "year": 2025,
+      "question": "एक वस्तु को $15\\text{ cm}$ फोकस दूरी वाले अवतल दर्पण के सामने $30\\text{ cm}$ दूरी पर रखा गया है। प्रतिबिम्ब कहाँ बनेगा?",
+      "questionEn": "An object is placed $30\\text{ cm}$ in front of a concave mirror of focal length $15\\text{ cm}$. Where is the image formed?",
+      "options": [
+        "$-15\\text{ cm}$",
+        "$-30\\text{ cm}$",
+        "$+30\\text{ cm}$",
+        "$-60\\text{ cm}$"
+      ],
+      "optionsEn": [
+        "$-15\\text{ cm}$",
+        "$-30\\text{ cm}$",
+        "$+30\\text{ cm}$",
+        "$-60\\text{ cm}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{1}{v} = \\frac{1}{f} - \\frac{1}{u} = \\frac{1}{-15} - \\frac{1}{-30} = -\\frac{1}{30} \\implies v = -30\\text{ cm}$ (वक्रता केन्द्र पर)।",
+      "explanationEn": "$\\frac{1}{v} = \\frac{1}{f} - \\frac{1}{u} = \\frac{1}{-15} - \\frac{1}{-30} = -\\frac{1}{30} \\implies v = -30\\text{ cm}$ (at center of curvature).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_25",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "physics-9-t2",
+      "subTopicId": "physics-9-t2-s1",
+      "topicCode": "9.2",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "गोलीय दर्पण के वक्रता केन्द्र से होकर जाने वाली प्रकाश किरण परावर्तन के पश्चात्:",
+      "questionEn": "A light ray passing through the center of curvature of a spherical mirror after reflection:",
+      "options": [
+        "मुख्य अक्ष के समान्तर हो जाती है",
+        "फोकस से होकर जाती है",
+        "उसी मार्ग में वापस लौट आती है",
+        "ध्रुव से होकर जाती है"
+      ],
+      "optionsEn": [
+        "Becomes parallel to the principal axis",
+        "Passes through the focus",
+        "Retraces its own path",
+        "Passes through the pole"
+      ],
+      "correctIndex": 2,
+      "explanation": "वक्रता केन्द्र से जाने वाली किरण दर्पण पर लम्बवत् आपतित होती है, अतः परावर्तन के बाद उसी मार्ग में लौट आती है।",
+      "explanationEn": "A ray through the center of curvature strikes the mirror normally and retraces its own path.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_26",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "entrance",
+      "source": "NCERT / PYQ",
+      "year": 2025,
+      "question": "यदि किसी माध्यम का क्रांतिक कोण $30^\\circ$ है, तो उस माध्यम का अपवर्तनांक कितना होगा?",
+      "questionEn": "If the critical angle of a medium is $30^\\circ$, what is its refractive index?",
+      "options": [
+        "$1.5$",
+        "$2$",
+        "$\\sqrt{2}$",
+        "$0.5$"
+      ],
+      "optionsEn": [
+        "$1.5$",
+        "$2$",
+        "$\\sqrt{2}$",
+        "$0.5$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$n = \\frac{1}{\\sin C} = \\frac{1}{\\sin 30^\\circ} = \\frac{1}{1/2} = 2$।",
+      "explanationEn": "$n = \\frac{1}{\\sin C} = \\frac{1}{\\sin 30^\\circ} = 2$.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_27",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "निकट दृष्टि दोष (Myopia) के निवारण के लिए चश्मे में किस लेन्स का प्रयोग किया जाता है?",
+      "questionEn": "Which lens is used in spectacles to correct myopia (nearsightedness)?",
+      "options": [
+        "उत्तल लेन्स",
+        "अवतल लेन्स",
+        "बेलनाकार लेन्स",
+        "समतल काँच"
+      ],
+      "optionsEn": [
+        "Convex lens",
+        "Concave lens",
+        "Cylindrical lens",
+        "Plane glass"
+      ],
+      "correctIndex": 1,
+      "explanation": "निकट दृष्टि दोष में अनन्त से आने वाली किरणें रेटिना से पहले फोकस हो जाती हैं; इसे दूर करने के लिए उचित फोकस दूरी का अवतल लेन्स लगाते हैं।",
+      "explanationEn": "In myopia, rays from infinity focus before the retina; a concave lens of suitable focal length diverges them to focus on the retina.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_28",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "दूर दृष्टि दोष (Hypermetropia) के निवारण हेतु किस लेन्स का उपयोग किया जाता है?",
+      "questionEn": "Which lens is used to correct hypermetropia (farsightedness)?",
+      "options": [
+        "अवतल लेन्स",
+        "उत्तल लेन्स",
+        "बेलनाकार लेन्स",
+        "प्रिज्म"
+      ],
+      "optionsEn": [
+        "Concave lens",
+        "Convex lens",
+        "Cylindrical lens",
+        "Prism"
+      ],
+      "correctIndex": 1,
+      "explanation": "दूर दृष्टि दोष में निकट की वस्तु का प्रतिबिम्ब रेटिना के पीछे बनता है, अतः निवारण हेतु उत्तल लेन्स का प्रयोग किया जाता है।",
+      "explanationEn": "In hypermetropia, the image of a near object forms behind the retina, so a converging (convex) lens is used.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_29",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "अबिन्दुकता (Astigmatism) दृष्टि दोष को दूर करने के लिए किस लेन्स का प्रयोग किया जाता है?",
+      "questionEn": "Which type of lens is used to correct astigmatism?",
+      "options": [
+        "अवतल लेन्स",
+        "उत्तल लेन्स",
+        "बेलनाकार लेन्स (Cylindrical lens)",
+        "द्वि-फोकस लेन्स"
+      ],
+      "optionsEn": [
+        "Concave lens",
+        "Convex lens",
+        "Cylindrical lens",
+        "Bifocal lens"
+      ],
+      "correctIndex": 2,
+      "explanation": "कॉर्निया के गोलीय न होने से अबिन्दुकता होती है, जिसे बेलनाकार लेन्स युक्त चश्मे से दूर किया जाता है।",
+      "explanationEn": "Astigmatism arises due to non-spherical cornea and is corrected using cylindrical lenses.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "phy_hw9_ch09_mcq_30",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "t1",
+      "subTopicId": "st1",
+      "topicCode": "9.1",
+      "layer": "board",
+      "level": "medium",
+      "difficulty": "board",
+      "source": "Handwritten Notes",
+      "year": 2025,
+      "question": "जरा दृष्टि दोष (Presbyopia) तथा निकट दृष्टि दोष दोनों से पीड़ित व्यक्ति किस प्रकार के लेन्स का उपयोग करता है?",
+      "questionEn": "A person suffering from both presbyopia and myopia uses which type of lens?",
+      "options": [
+        "केवल अवतल लेन्स",
+        "केवल उत्तल लेन्स",
+        "द्वि-फोकस (Bifocal) लेन्स",
+        "बेलनाकार लेन्स"
+      ],
+      "optionsEn": [
+        "Only concave lens",
+        "Only convex lens",
+        "Bifocal lens",
+        "Cylindrical lens"
+      ],
+      "correctIndex": 2,
+      "explanation": "द्वि-फोकस लेन्स का ऊपरी भाग अवतल (दूर देखने हेतु) तथा निचला भाग उत्तल (निकट देखने हेतु) होता है।",
+      "explanationEn": "A bifocal lens has a concave upper part for distant vision and a convex lower part for near vision.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch9-pb3",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "physics-9-t9",
+      "subTopicId": "physics-9-t9-s1",
+      "topicCode": "9.9",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "2027 High-Probability",
+      "question": "प्रकाशिक तंतु (Optical Fibre) किस प्रकाशिक घटना के सिद्धांत पर कार्य करता है?",
+      "questionEn": "An optical fibre works on the principle of which optical phenomenon?",
+      "options": [
+        "विवर्तन (Diffraction)",
+        "व्यतिकरण (Interference)",
+        "पूर्ण आंतरिक परावर्तन (Total Internal Reflection)",
+        "ध्रुवण (Polarization)"
+      ],
+      "optionsEn": [
+        "Diffraction",
+        "Interference",
+        "Total Internal Reflection",
+        "Polarization"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्रकाशिक तंतु में कोर का अपवर्तनांक क्लैडिंग से अधिक होता है जिससे प्रकाश बिना ऊर्जा ह्रास के पूर्ण आंतरिक परावर्तन द्वारा संचरित होता है।",
+      "explanationEn": "The core has a higher refractive index than cladding, transmitting light signals via repeated total internal reflection.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch9-pb46",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "physics-9-t2",
+      "subTopicId": "physics-9-t2-s1",
+      "topicCode": "9.2.1",
+      "layer": 1,
+      "level": "L1",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": 2024,
+      "question": "लेंस की क्षमता (Power of a Lens P) का SI मात्रक क्या होता है?",
+      "questionEn": "What is the SI unit of Power of a lens (P)?",
+      "options": [
+        "वाट (W)",
+        "रेडियन (rad)",
+        "डायोप्टर (D = m<sup>−1</sup>)",
+        "मीटर (m)"
+      ],
+      "optionsEn": [
+        "Watt (W)",
+        "Radian (rad)",
+        "Dioptre (D = m<sup>−1</sup>)",
+        "Metre (m)"
+      ],
+      "correctIndex": 2,
+      "explanation": "लेंस की क्षमता (Power of a Lens P) का मानक SI मात्रक डायोप्टर (D = m<sup>−1</sup>) होता है।",
+      "explanationEn": "The standard SI unit of Power of a lens (P) is Dioptre (D = m<sup>−1</sup>).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics-ch9-pb47",
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "topicId": "physics-9-t2",
+      "subTopicId": "physics-9-t2-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "L3",
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": 2024,
+      "question": "लेंस की क्षमता (Power of a Lens P) का विमीय सूत्र (Dimensional formula) क्या है?",
+      "questionEn": "What is the dimensional formula of Power of a lens (P)?",
+      "options": [
+        "[L]",
+        "[L<sup>−1</sup>]",
+        "[M<sup>0</sup>L<sup>0</sup>T<sup>0</sup>]",
+        "[ML<sup>2</sup>T<sup>−3</sup>]"
+      ],
+      "optionsEn": [
+        "[L]",
+        "[L<sup>−1</sup>]",
+        "[M<sup>0</sup>L<sup>0</sup>T<sup>0</sup>]",
+        "[ML<sup>2</sup>T<sup>−3</sup>]"
+      ],
+      "correctIndex": 1,
+      "explanation": "SI मात्रक Dioptre (D = m<sup>−1</sup>) से लेंस की क्षमता (Power of a Lens P) का विमीय सूत्र [L<sup>−1</sup>] प्राप्त होता है।",
+      "explanationEn": "From its SI unit Dioptre (D = m<sup>−1</sup>), the dimensional formula of Power of a lens (P) is [L<sup>−1</sup>].",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "phy9-s1",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "marks": 2,
+      "question": "क्रांतिक कोण (Critical Angle) तथा पूर्ण आंतरिक परावर्तन (TIR) की आवश्यक शर्तें लिखें।",
+      "answerPoints": [
+        "क्रांतिक कोण: सघन माध्यम में बना वह आपतन कोण जिसके लिए विरल माध्यम में अपवर्तन कोण 90° हो जाए (μ = 1/sin ic)।",
+        "शर्तें: (1) प्रकाश किरण सघन माध्यम से विरल माध्यम में जानी चाहिए। (2) आपतन कोण का मान क्रांतिक कोण से अधिक (i > ic) होना चाहिए।"
+      ],
+      "questionEn": "Define critical angle and write the necessary conditions for Total Internal Reflection (TIR).",
+      "answerPointsEn": [
+        "Critical angle: Angle of incidence in denser medium for which angle of refraction in rarer medium is 90° (μ = 1/sin ic).",
+        "Conditions: (1) Light must travel from denser to rarer medium. (2) Angle of incidence must exceed critical angle (i > ic)."
+      ],
+      "variants": [],
+      "topicId": "physics-9-t4",
+      "topicCode": "9.4",
+      "subTopicId": "physics-9-t4-s1"
+    },
+    {
+      "id": "phy9-s2",
+      "year": "BSEB 2014, 2018, 2022, 2025",
+      "marks": 2,
+      "question": "प्रकाशिक तंतु (Optical Fiber) क्या है? इसके दो प्रमुख उपयोग लिखें।",
+      "answerPoints": [
+        "प्रकाशिक तंतु उच्च गुणवत्ता वाले क्वार्ट्ज काँच का बना अत्यंत पतला रेशा है जो पूर्ण आंतरिक परावर्तन के सिद्धांत पर बिना ऊर्जा क्षय के प्रकाश संकेतों को दूर तक भेजता है।",
+        "उपयोग: (1) दूरसंचार व इंटरनेट डेटा संचरण में, (2) चिकित्सा में एंडोस्कोपी द्वारा शरीर के आंतरिक अंगों की जाँच में।"
+      ],
+      "questionEn": "What is an optical fiber? Write its two main applications.",
+      "answerPointsEn": [
+        "An optical fiber is a hair-thin strand of high-grade quartz glass transmitting light signals long distances via TIR without energy loss.",
+        "Uses: (1) High-speed telecom and internet, (2) Medical endoscopy."
+      ],
+      "variants": [],
+      "topicId": "physics-9-t9",
+      "topicCode": "9.9",
+      "subTopicId": "physics-9-t9-s1"
+    },
+    {
+      "id": "phy9-su1",
+      "year": "BSEB 2022",
+      "variants": [],
+      "question": "वर्ण विक्षेपण (Dispersion of Light) तथा कोणीय विक्षेपण से आप क्या समझते हैं?",
+      "questionEn": "What do you understand by dispersion of light and angular dispersion?",
+      "answerPoints": [
+        "श्वेत प्रकाश के प्रिज्म से गुजरकर अपने सात अवयवी रंगों (VIBGYOR) में विभाजित होने की घटना वर्ण विक्षेपण कहलाती है। बैंगनी व लाल किरणों के विचलन कोणों का अंतर θ = δ_v - δ_r = (μᵥ - μᵣ)A कोणीय विक्षेपण है।"
+      ],
+      "answerPointsEn": [
+        "Splitting of white light into seven constituent colours (VIBGYOR) through a prism is dispersion. Difference in deviation of violet and red rays θ = δ_v - δ_r = (μᵥ - μᵣ)A is angular dispersion."
+      ],
+      "topicId": "physics-9-t7",
+      "topicCode": "9.7",
+      "subTopicId": "physics-9-t7-s1"
+    },
+    {
+      "id": "phy9-s4",
+      "year": "BSEB 2016, 2021",
+      "marks": 2,
+      "question": "पूर्ण आंतरिक परावर्तन (TIR) की दो आवश्यक शर्तें लिखें।",
+      "questionEn": "Write the two essential conditions for Total Internal Reflection (TIR).",
+      "answerPoints": [
+        "1. प्रकाश किरण सघन माध्यम से विरल माध्यम में प्रवेश करनी चाहिए।",
+        "2. सघन माध्यम में आपतन कोण (i) क्रांतिक कोण (ic) से बड़ा होना चाहिए (i > ic)।"
+      ],
+      "answerPointsEn": [
+        "1. Light ray must travel from optically denser to rarer medium.",
+        "2. Angle of incidence in denser medium must exceed critical angle (i > ic)."
+      ],
+      "variants": [],
+      "topicId": "physics-9-t4",
+      "topicCode": "9.4",
+      "subTopicId": "physics-9-t4-s1"
+    },
+    {
+      "id": "phy9-s5",
+      "year": "BSEB 2018, 2023",
+      "marks": 2,
+      "question": "आकाश का रंग नीला तथा सूर्योदय/सूर्यास्त के समय सूर्य लाल क्यों दिखता है?",
+      "questionEn": "Why does the sky appear blue and the sun reddish at sunrise/sunset?",
+      "answerPoints": [
+        "रैले प्रकीर्णन नियम के अनुसार प्रकीर्णित तीव्रता I ∝ 1/λ⁴। नीले रंग की तरंगदैर्ध्य कम होने से सर्वाधिक प्रकीर्णन होता है (नीला आकाश), जबकि सूर्यास्त पर लंबी दूरी के कारण नीला प्रकीर्णित हो जाता है और लाल रंग आँख तक पहुँचता है।"
+      ],
+      "answerPointsEn": [
+        "By Rayleigh scattering I ∝ 1/λ⁴. Shorter-wavelength blue scatters most (blue sky), while at sunrise/sunset longer atmospheric path scatters away blue leaving longer-wavelength red."
+      ],
+      "variants": []
+    },
+    {
+      "id": "phy9-s6",
+      "year": "BSEB 2019, 2025",
+      "marks": 2,
+      "question": "परावर्ती दूरदर्शी की अपवर्ती दूरदर्शी की तुलना में दो विशेषताएँ लिखें।",
+      "questionEn": "Write two advantages of a reflecting telescope over a refracting telescope.",
+      "answerPoints": [
+        "1. परवलयाकार दर्पण के कारण वर्ण-विपथन (Chromatic aberration) व गोलीय विपथन नहीं होता। 2. बड़े द्वारक का दर्पण बनाना सस्ता व हल्का है जिससे अधिक चमकीला प्रतिबिंब मिलता है।"
+      ],
+      "answerPointsEn": [
+        "1. Free from chromatic and spherical aberrations (parabolic mirror). 2. Large aperture mirrors are lighter, cheaper, and yield brighter high-resolution images."
+      ],
+      "variants": [],
+      "topicId": "physics-9-t5",
+      "topicCode": "9.5"
+    },
+    {
+      "id": "phy_hw9_ch09_sq_01",
+      "year": 2025,
+      "marks": 2,
+      "question": "प्रकाश क्या है? इसके चार प्रमुख गुण लिखिए।",
+      "answerPoints": [
+        "प्रकाश एक ऊर्जा है जो हमारी आँख की रेटिना को उत्तेजित कर वस्तु का आभास कराती है; यह विद्युतचुम्बकीय तरंग है ($E = h\\nu$, $\\lambda = 4000\\text{ \\AA} - 7800\\text{ \\AA}$)।",
+        "गुण: (1) निर्वात में चल सकता है, (2) कम तरंगदैर्ध्य के कारण सीधी रेखा में चलता है, (3) भिन्न माध्यमों में चाल भिन्न होती है, (4) परावर्तन, अपवर्तन, व्यतिकरण, विवर्तन व ध्रुवण दर्शाता है।"
+      ],
+      "questionEn": "What is light? Write four of its main properties.",
+      "answerPointsEn": [
+        "Light is a form of energy that stimulates the retina to produce vision; it is an EM wave ($E = h\\nu$, $\\lambda = 4000\\text{ \\AA} - 7800\\text{ \\AA}$).",
+        "Properties: (1) Can travel in vacuum, (2) Travels in straight lines due to small wavelength, (3) Different speeds in different media, (4) Exhibits reflection, refraction, interference, diffraction, and polarization."
+      ],
+      "variants": [],
+      "topicId": "physics-9-t3",
+      "topicCode": "9.3",
+      "subTopicId": "physics-9-t3-s1"
+    },
+    {
+      "id": "phy_hw9_ch09_sq_02",
+      "year": 2025,
+      "marks": 2,
+      "question": "वास्तविक प्रतिबिम्ब तथा आभासी प्रतिबिम्ब में तीन अन्तर लिखिए।",
+      "answerPoints": [
+        "1. वास्तविक प्रतिबिम्ब प्रकाश किरणों के वास्तव में मिलने से बनता है, जबकि आभासी प्रतिबिम्ब किरणों के मिलती प्रतीत होने से बनता है।",
+        "2. वास्तविक प्रतिबिम्ब पर्दे पर प्राप्त किया जा सकता है व सदैव उल्टा होता है; आभासी प्रतिबिम्ब पर्दे पर प्राप्त नहीं होता व सदैव सीधा होता है।",
+        "3. दर्पण में वास्तविक प्रतिबिम्ब वस्तु की ओर तथा आभासी प्रतिबिम्ब वस्तु की दूसरी ओर बनता है।"
+      ],
+      "questionEn": "Write three differences between a real image and a virtual image.",
+      "answerPointsEn": [
+        "1. Real image is formed by actual intersection of rays; virtual image is formed when rays appear to meet.",
+        "2. Real image can be obtained on a screen and is always inverted; virtual image cannot be caught on a screen and is always erect.",
+        "3. In a mirror, a real image forms on the same side as the object, while a virtual image forms on the opposite side."
+      ],
+      "variants": []
+    },
+    {
+      "id": "phy_hw9_ch09_sq_03",
+      "year": 2025,
+      "marks": 2,
+      "question": "अवतल दर्पण तथा उत्तल दर्पण के दो-दो प्रमुख उपयोग लिखिए।",
+      "answerPoints": [
+        "अवतल दर्पण: (1) गाड़ियों के हेडलाइट, टॉर्च व सर्चलाइट में (बल्ब फोकस पर), (2) दाढ़ी बनाने में तथा डॉक्टर द्वारा आँख, नाक, कान व गले की जाँच में।",
+        "उत्तल दर्पण: (1) वाहनों में ड्राइवर के बगल में (साइड मिरर) क्योंकि इसका दृष्टिक्षेत्र अधिक होता है व यह सीधा-छोटा प्रतिबिम्ब बनाता है।"
+      ],
+      "questionEn": "Write two main uses each of concave mirror and convex mirror.",
+      "answerPointsEn": [
+        "Concave mirror: (1) In vehicle headlights, torches, and searchlights (bulb at focus), (2) Shaving mirrors and by doctors to inspect eyes, nose, ears, and throat.",
+        "Convex mirror: (1) As rear-view side mirror in vehicles due to its wide field of view and erect, diminished image."
+      ],
+      "variants": []
+    },
+    {
+      "id": "phy_hw9_ch09_sq_04",
+      "year": 2025,
+      "marks": 2,
+      "question": "प्रकाश के परावर्तन के दोनों नियम लिखिए।",
+      "answerPoints": [
+        "प्रथम नियम: आपतित किरण, परावर्तित किरण तथा आपतन बिन्दु पर अभिलम्ब तीनों एक ही तल में होते हैं।",
+        "द्वितीय नियम: आपतन कोण का मान सदैव परावर्तन कोण के बराबर होता है ($\\angle i = \\angle r$)।"
+      ],
+      "questionEn": "State the two laws of reflection of light.",
+      "answerPointsEn": [
+        "First law: The incident ray, the reflected ray, and the normal at the point of incidence all lie in the same plane.",
+        "Second law: The angle of incidence is always equal to the angle of reflection ($\\angle i = \\angle r$)."
+      ],
+      "variants": [],
+      "topicId": "physics-9-t2",
+      "topicCode": "9.2",
+      "subTopicId": "physics-9-t2-s1"
+    },
+    {
+      "id": "phy_hw9_ch09_sq_05",
+      "year": 2025,
+      "marks": 2,
+      "question": "प्रकाश का अपवर्तन क्या है? इसका मुख्य कारण बताइए तथा लिखिए कि अपवर्तन में कौन-सी राशियाँ बदलती हैं और कौन-सी नहीं।",
+      "answerPoints": [
+        "अपवर्तन: जब प्रकाश किरण एक माध्यम से दूसरे माध्यम में प्रवेश करती है, तो अपने पथ से विचलित हो जाती है। कारण: भिन्न माध्यमों में प्रकाश की चाल भिन्न होना।",
+        "बदलती हैं: चाल, तरंगदैर्ध्य, तीव्रता, आयाम व ऊर्जा। नहीं बदलतीं: आवृत्ति, कला व रंग।"
+      ],
+      "questionEn": "What is refraction of light? State its cause and list which quantities change and which remain unchanged.",
+      "answerPointsEn": [
+        "Refraction: Bending of a light ray when it passes from one medium to another due to different speeds of light in different media.",
+        "Change: speed, wavelength, intensity, amplitude, energy. Unchanged: frequency, phase, colour."
+      ],
+      "variants": [],
+      "topicId": "physics-9-t3",
+      "topicCode": "9.3",
+      "subTopicId": "physics-9-t3-s1"
+    },
+    {
+      "id": "phy_hw9_ch09_sq_06",
+      "year": 2025,
+      "marks": 2,
+      "question": "क्रांतिक कोण ($C$) तथा पूर्ण आंतरिक परावर्तन (TIR) को परिभाषित कीजिए।",
+      "answerPoints": [
+        "क्रांतिक कोण: सघन माध्यम में बना वह आपतन कोण जिसके लिए विरल माध्यम में अपवर्तन कोण $90^\\circ$ हो जाए।",
+        "पूर्ण आंतरिक परावर्तन: जब सघन माध्यम में आपतन कोण क्रांतिक कोण से अधिक ($i > C$) हो, तो किरण परावर्तित होकर उसी सघन माध्यम में लौट आती है।"
+      ],
+      "questionEn": "Define critical angle ($C$) and total internal reflection (TIR).",
+      "answerPointsEn": [
+        "Critical angle: The angle of incidence in the denser medium for which the angle of refraction in the rarer medium is $90^\\circ$.",
+        "Total internal reflection: When the angle of incidence in the denser medium exceeds the critical angle ($i > C$), the ray reflects completely back into the denser medium."
+      ],
+      "variants": [],
+      "topicId": "physics-9-t4",
+      "topicCode": "9.4",
+      "subTopicId": "physics-9-t4-s1"
+    },
+    {
+      "id": "phy_hw9_ch09_sq_07",
+      "year": 2025,
+      "marks": 2,
+      "question": "हीरा क्यों चमकता है?",
+      "answerPoints": [
+        "हीरे का अपवर्तनांक बहुत अधिक होने के कारण उसका क्रांतिक कोण बहुत कम (लगभग $24^\\circ$) होता है।",
+        "जब प्रकाश की किरण हीरे में प्रवेश करती है, तो आपतन कोण सामान्यतः $24^\\circ$ से अधिक हो जाता है जिससे भीतर बार-बार पूर्ण आंतरिक परावर्तन (बिना ऊर्जा ह्रास के) होता है और हीरा चमकता प्रतीत होता है।"
+      ],
+      "questionEn": "Why does a diamond sparkle?",
+      "answerPointsEn": [
+        "Because of diamond's very high refractive index, its critical angle is very small (about $24^\\circ$).",
+        "Light entering a diamond strikes its internal faces at angles greater than $24^\\circ$, undergoing repeated total internal reflections without energy loss, making it sparkle."
+      ],
+      "variants": []
+    },
+    {
+      "id": "phy_hw9_ch09_sq_08",
+      "year": 2025,
+      "marks": 2,
+      "question": "प्रकाशीय तन्तु (Optical Fibre) क्या है? इसके दो प्रमुख उपयोग लिखिए।",
+      "answerPoints": [
+        "प्रकाशीय तन्तु क्वार्ट्ज की पतली नली ($\\sim 1\\text{ micron}$) पर कम अपवर्तनांक के अर्द्धपट्टन (cladding) से बनी युक्ति है जो पूर्ण आंतरिक परावर्तन द्वारा बिना ऊर्जा ह्रास के प्रकाश संचरित करती है।",
+        "उपयोग: (1) चिकित्सा में एण्डोस्कोपी द्वारा पेट के आंतरिक भागों को देखने में, (2) सजावट एवं प्रकाश संचरण में।"
+      ],
+      "questionEn": "What is an optical fibre? Write two of its main uses.",
+      "answerPointsEn": [
+        "An optical fibre is a thin quartz tube ($\\sim 1\\text{ micron}$) coated with lower refractive index cladding that transmits light without energy loss via TIR.",
+        "Uses: (1) Medical endoscopy to inspect internal organs of the stomach, (2) Decorative lighting and light transmission."
+      ],
+      "variants": [],
+      "topicId": "physics-9-t9",
+      "topicCode": "9.9",
+      "subTopicId": "physics-9-t9-s1"
+    },
+    {
+      "id": "phy_hw9_ch09_sq_09",
+      "year": 2025,
+      "marks": 2,
+      "question": "प्रकाश के अपवर्तन के दोनों नियम (स्नेल का नियम सहित) लिखिए।",
+      "answerPoints": [
+        "प्रथम नियम: आपतित किरण, अपवर्तित किरण, अभिलम्ब तथा आपतन बिन्दु चारों एक ही तल में होते हैं।",
+        "द्वितीय नियम (स्नेल का नियम): आपतन कोण की ज्या तथा अपवर्तन कोण की ज्या का अनुपात एक नियतांक होता है जो दूसरे माध्यम का पहले के सापेक्ष अपवर्तनांक है: $\\frac{\\sin i}{\\sin r} = {}_1n_2$।"
+      ],
+      "questionEn": "State the two laws of refraction of light (including Snell's law).",
+      "answerPointsEn": [
+        "First law: Incident ray, refracted ray, normal, and point of incidence all lie in the same plane.",
+        "Second law (Snell's law): The ratio of sine of angle of incidence to sine of angle of refraction is constant and equals the relative refractive index: $\\frac{\\sin i}{\\sin r} = {}_1n_2$."
+      ],
+      "variants": [],
+      "topicId": "physics-9-t3",
+      "topicCode": "9.3",
+      "subTopicId": "physics-9-t3-s1"
+    },
+    {
+      "id": "phy_hw9_ch09_sq_10",
+      "year": 2025,
+      "marks": 2,
+      "question": "वे दो शर्तें लिखिए जिनमें प्रकाश की किरण का अपवर्तन नहीं होता।",
+      "answerPoints": [
+        "1. जब प्रकाश की किरण किसी तल पर लम्बवत् आपतित होती है ($i = 0^\\circ$), तो वह बिना विचलित हुए सीधी निकल जाती है।",
+        "2. जब दोनों माध्यमों के अपवर्तनांक आपस में बराबर हों ($n_1 = n_2$), तो प्रकाश किरण अपने पथ से विचलित नहीं होती।"
+      ],
+      "questionEn": "State the two conditions under which a light ray does not undergo refraction.",
+      "answerPointsEn": [
+        "1. When light is incident normally on the boundary ($i = 0^\\circ$), it passes straight undeviated.",
+        "2. When both media have equal refractive indices ($n_1 = n_2$), the ray does not deviate from its path."
+      ],
+      "variants": [],
+      "topicId": "physics-9-t3",
+      "topicCode": "9.3",
+      "subTopicId": "physics-9-t3-s1"
+    },
+    {
+      "id": "phy_hw9_ch09_sq_11",
+      "year": 2025,
+      "marks": 2,
+      "question": "सिद्ध कीजिए कि ${}_1n_2 = \\frac{1}{{}_2n_1}$।",
+      "answerPoints": [
+        "माध्यम 1 से माध्यम 2 में जाने पर स्नेल के नियम से $\\frac{\\sin i}{\\sin r} = {}_1n_2$।",
+        "किरण का मार्ग उत्क्रमित करने (2 से 1 में जाने) पर $\\frac{\\sin r}{\\sin i} = {}_2n_1$। दोनों का गुणन करने पर ${}_1n_2 \\times {}_2n_1 = 1 \\implies {}_1n_2 = \\frac{1}{{}_2n_1}$।"
+      ],
+      "questionEn": "Prove that ${}_1n_2 = \\frac{1}{{}_2n_1}$.",
+      "answerPointsEn": [
+        "When light goes from medium 1 to 2, by Snell's law $\\frac{\\sin i}{\\sin r} = {}_1n_2$.",
+        "Reversing the ray (medium 2 to 1) gives $\\frac{\\sin r}{\\sin i} = {}_2n_1$. Multiplying both equations gives ${}_1n_2 \\times {}_2n_1 = 1 \\implies {}_1n_2 = \\frac{1}{{}_2n_1}$."
+      ],
+      "variants": []
+    },
+    {
+      "id": "phy_hw9_ch09_sq_12",
+      "year": 2025,
+      "marks": 2,
+      "question": "निकट दृष्टि दोष तथा दूर दृष्टि दोष में क्या अन्तर है? इनके निवारण हेतु प्रयुक्त लेन्सों के नाम लिखिए।",
+      "answerPoints": [
+        "निकट दृष्टि दोष: निकट की वस्तु स्पष्ट व दूर की अस्पष्ट दिखती है; प्रतिबिम्ब रेटिना से पहले बनता है। निवारण: अवतल लेन्स।",
+        "दूर दृष्टि दोष: दूर की वस्तु स्पष्ट व निकट ($25\\text{ cm}$) की अस्पष्ट दिखती है; प्रतिबिम्ब रेटिना के पीछे बनता है। निवारण: उत्तल लेन्स।"
+      ],
+      "questionEn": "Distinguish between myopia and hypermetropia and name the corrective lenses used.",
+      "answerPointsEn": [
+        "Myopia: Near objects are clear, distant objects blurred; image forms in front of retina. Remedy: Concave lens.",
+        "Hypermetropia: Distant objects are clear, near objects ($25\\text{ cm}$) blurred; image forms behind retina. Remedy: Convex lens."
+      ],
+      "variants": [],
+      "topicId": "physics-9-t5",
+      "topicCode": "9.5",
+      "subTopicId": "physics-9-t5-s1"
+    },
+    {
+      "id": "phy_hw9_ch09_sq_13",
+      "year": 2025,
+      "marks": 2,
+      "question": "जरा दृष्टि दोष तथा अबिन्दुकता के कारण एवं निवारण लिखिए।",
+      "answerPoints": [
+        "जरा दृष्टि दोष: वृद्धावस्था (~60 वर्ष) में आँख की समंजन क्षमता घटने से होता है। निवारण: उत्तल या द्वि-फोकस (bifocal) लेन्स।",
+        "अबिन्दुकता: कॉर्निया की आकृति पूर्णतः गोलीय न रहने से क्षैतिज व ऊर्ध्वाधर रेखाएँ एक साथ स्पष्ट नहीं दिखतीं। निवारण: बेलनाकार (cylindrical) लेन्स।"
+      ],
+      "questionEn": "State the causes and remedies of presbyopia and astigmatism.",
+      "answerPointsEn": [
+        "Presbyopia: Caused by weakening of ciliary muscles and loss of accommodation in old age (~60 years). Remedy: Convex or bifocal lens.",
+        "Astigmatism: Caused by non-spherical cornea so horizontal and vertical lines cannot be focused simultaneously. Remedy: Cylindrical lens."
+      ],
+      "variants": []
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "phy9-l1",
+      "year": "BSEB 2011, 2015, 2019, 2023, 2026",
+      "marks": 5,
+      "question": "किसी गोलीय अपवर्तक पृष्ठ के लिए सूत्र (μ₂/v) - (μ₁/u) = (μ₂ - μ₁)/R सिद्ध करें तथा इसकी सहायता से लेंस मेकर सूत्र 1/f = (μ - 1)(1/R₁ - 1/R₂) प्राप्त करें।",
+      "answerPoints": [
+        "गोलीय पृष्ठ पर स्नेल नियम (μ₁ sin i = μ₂ sin r ⇒ μ₁i ≈ μ₂r) तथा बहिष्कोण प्रमेय (i = α + γ, γ = r + β) से μ₁(α + γ) = μ₂(γ - β) रखने पर (μ₂ / v) - (μ₁ / u) = (μ₂ - μ₁) / R प्राप्त होता है।",
+        "दोनों पृष्ठों (R₁ व R₂) के लिए समीकरण जोड़ने पर: (1 / v) - (1 / u) = (μ - 1)(1 / R₁ - 1 / R₂) ⇒ 1 / f = (μ - 1)(1 / R₁ - 1 / R₂)।"
+      ],
+      "questionEn": "Derive (μ₂/v) - (μ₁/u) = (μ₂ - μ₁)/R for a spherical refracting surface and deduce the Lens Maker's Formula 1/f = (μ - 1)(1/R₁ - 1/R₂).",
+      "answerPointsEn": [
+        "Using Snell's law for small angles (μ₁i = μ₂r) and exterior angle relations (i = α + γ, γ = r + β), μ₁(α+γ) = μ₂(γ-β) yields (μ₂/v) - (μ₁/u) = (μ₂-μ₁)/R.",
+        "Applying sequentially to surfaces R₁ and R₂ and adding gives (1/v) - (1/u) = (μ-1)(1/R₁ - 1/R₂) ⇒ 1/f = (μ-1)(1/R₁ - 1/R₂)."
+      ],
+      "variants": [],
+      "topicId": "physics-9-t5",
+      "topicCode": "9.5",
+      "subTopicId": "physics-9-t5-s1"
+    },
+    {
+      "id": "phy9-l2",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "marks": 5,
+      "question": "प्रिज्म के पदार्थ के अपवर्तनांक के लिए सूत्र μ = sin[(A + δ_m)/2] / sin(A/2) स्थापित करें।",
+      "answerPoints": [
+        "प्रिज्म कोण A = r₁ + r₂ तथा कुल विचलन कोण δ = (i + e) - (r₁ + r₂) = i + e - A। न्यूनतम विचलन (δ = δ_m) की अवस्था में i = e तथा r₁ = r₂ = r होने से 2r = A ⇒ r = A/2 तथा i = (A + δ_m)/2। स्नेल नियम μ = sin i / sin r से μ = sin[(A + δ_m)/2] / sin(A/2) सिद्ध होता है।"
+      ],
+      "questionEn": "Derive the prism refractive index formula μ = sin[(A + δ_m)/2] / sin(A/2).",
+      "answerPointsEn": [
+        "Prism angle A = r₁ + r₂ and deviation δ = i + e - A. At minimum deviation (δ = δ_m), i = e and r₁ = r₂ = r ⇒ r = A/2 and i = (A + δ_m)/2. By Snell's law μ = sin i / sin r = sin[(A + δ_m)/2] / sin(A/2)."
+      ],
+      "variants": [],
+      "topicId": "physics-9-t6",
+      "topicCode": "9.6",
+      "subTopicId": "physics-9-t6-s1"
+    },
+    {
+      "id": "phy_hw9_ch09_lq_01",
+      "year": 2025,
+      "marks": 5,
+      "question": "अवतल गोलीय पृष्ठ से प्रकाश के अपवर्तन का सूत्र $\\frac{n_2 - n_1}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$ निगमित कीजिए।",
+      "answerPoints": [
+        "माना $n_1$ व $n_2$ अपवर्तनांक के दो माध्यमों को अलग करने वाला अवतल गोलीय पृष्ठ है जिसका ध्रुव $P$, वक्रता केन्द्र $C$ तथा वक्रता त्रिज्या $R$ है। मुख्य अक्ष पर बिन्दु वस्तु $O$ का आभासी प्रतिबिम्ब $I$ पर बनता है।",
+        "$\\Delta MOC$ में बहिष्कोण $\\delta = i + \\alpha \\implies i = \\delta - \\alpha$, तथा $\\Delta MIC$ में $\\delta = r + \\beta \\implies r = \\delta - \\beta$।",
+        "स्नेल के नियम से $\\frac{\\sin i}{\\sin r} = \\frac{n_2}{n_1}$। छोटे कोणों के लिए $\\frac{i}{r} = \\frac{n_2}{n_1} \\implies \\frac{\\delta - \\alpha}{\\delta - \\beta} = \\frac{n_2}{n_1} \\implies \\delta(n_1 - n_2) = \\alpha n_1 - \\beta n_2$।",
+        "कोण $=$ चाप/त्रिज्या से $\\alpha = \\frac{MP}{-u}$, $\\beta = \\frac{MP}{-v}$ तथा $\\delta = \\frac{MP}{-R}$ रखने पर: $\\frac{MP(n_1 - n_2)}{-R} = \\frac{MP \\cdot n_1}{-u} - \\frac{MP \\cdot n_2}{-v}$।",
+        "सरल करने पर $\\frac{n_2 - n_1}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$ प्राप्त होता है। यदि $n_1 = 1$ तथा $n_2 = n$ हो, तो $\\frac{n - 1}{R} = \\frac{n}{v} - \\frac{1}{u}$।"
+      ],
+      "questionEn": "Derive the refraction formula $\\frac{n_2 - n_1}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$ for a concave spherical refracting surface.",
+      "answerPointsEn": [
+        "Consider a concave spherical surface of pole $P$, center of curvature $C$, and radius $R$ separating media of indices $n_1$ and $n_2$. A point object $O$ forms a virtual image at $I$.",
+        "In $\\Delta MOC$, exterior angle $\\delta = i + \\alpha \\implies i = \\delta - \\alpha$; in $\\Delta MIC$, $\\delta = r + \\beta \\implies r = \\delta - \\beta$.",
+        "By Snell's law for small angles, $\\frac{i}{r} = \\frac{n_2}{n_1} \\implies \\frac{\\delta - \\alpha}{\\delta - \\beta} = \\frac{n_2}{n_1} \\implies \\delta(n_1 - n_2) = \\alpha n_1 - \\beta n_2$.",
+        "Using small-angle approximations $\\alpha = \\frac{MP}{-u}$, $\\beta = \\frac{MP}{-v}$, and $\\delta = \\frac{MP}{-R}$: $\\frac{MP(n_1 - n_2)}{-R} = \\frac{MP \\cdot n_1}{-u} + \\frac{MP \\cdot n_2}{v}$.",
+        "Simplifying yields $\\frac{n_2 - n_1}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$. For $n_1 = 1$ and $n_2 = n$, $\\frac{n - 1}{R} = \\frac{n}{v} - \\frac{1}{u}$."
+      ],
+      "variants": [],
+      "topicId": "physics-9-t5",
+      "topicCode": "9.5",
+      "subTopicId": "physics-9-t5-s1"
+    },
+    {
+      "id": "phy_hw9_ch09_lq_02",
+      "year": 2025,
+      "marks": 5,
+      "question": "उत्तल गोलीय पृष्ठ से प्रकाश के अपवर्तन का सूत्र $\\frac{n_2 - n_1}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$ स्थापित कीजिए।",
+      "answerPoints": [
+        "माना $n_1$ व $n_2$ अपवर्तनांक के माध्यमों के बीच उत्तल गोलीय पृष्ठ है जिसकी वक्रता त्रिज्या $+R$ है। मुख्य अक्ष पर वस्तु $O$ (दूरी $-u$) का प्रतिबिम्ब $I$ (दूरी $v$) पर बनता है।",
+        "$\\Delta MOC$ में $i = \\beta + \\delta$ तथा $\\Delta MIC$ में $r = \\alpha + \\delta$ (छोटे कोणों हेतु)।",
+        "स्नेल के नियम $\\frac{\\sin i}{\\sin r} = \\frac{n_2}{n_1} \\approx \\frac{i}{r}$ से $\\frac{\\beta + \\delta}{\\alpha + \\delta} = \\frac{n_2}{n_1} \\implies \\beta n_1 - \\alpha n_2 = \\delta(n_2 - n_1)$।",
+        "चिह्न परिपाटी सहित $\\beta = \\frac{MP}{-u}$, $\\alpha = \\frac{MP}{-v}$ (आभासी) या $+v$ (वास्तविक) तथा $\\delta = \\frac{MP}{+R}$ का मान रखने पर $MP$ निरस्त हो जाता है।",
+        "अन्तिम व्यंजक $\\frac{n_2 - n_1}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$ प्राप्त होता है।"
+      ],
+      "questionEn": "Derive the refraction formula $\\frac{n_2 - n_1}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$ for a convex spherical refracting surface.",
+      "answerPointsEn": [
+        "Consider a convex spherical surface of radius $+R$ separating media $n_1$ and $n_2$, with object $O$ at $-u$ forming image $I$ at $v$.",
+        "From geometry of $\\Delta MOC$ and $\\Delta MIC$, $i = \\beta + \\delta$ and $r = \\alpha + \\delta$.",
+        "Applying Snell's law for small angles: $\\frac{i}{r} = \\frac{n_2}{n_1} \\implies \\frac{\\beta + \\delta}{\\alpha + \\delta} = \\frac{n_2}{n_1} \\implies \\beta n_1 - \\alpha n_2 = \\delta(n_2 - n_1)$.",
+        "Substituting $\\beta = \\frac{MP}{-u}$, $\\alpha = \\frac{MP}{-v}$ (with proper sign convention), and $\\delta = \\frac{MP}{R}$, $MP$ cancels out.",
+        "Simplifying gives $\\frac{n_2 - n_1}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$."
+      ],
+      "variants": [],
+      "topicId": "physics-9-t5",
+      "topicCode": "9.5",
+      "subTopicId": "physics-9-t5-s1"
+    },
+    {
+      "id": "phy_hw9_ch09_lq_03",
+      "year": 2025,
+      "marks": 5,
+      "question": "अवतल दर्पण के लिए दर्पण सूत्र $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$ का निगमन कीजिए।",
+      "answerPoints": [
+        "माना अवतल दर्पण (ध्रुव $P$, फोकस $F$, वक्रता केन्द्र $C$) के सामने मुख्य अक्ष पर वस्तु $AB$ ($PA = -u$) रखी है जिसका वास्तविक व उल्टा प्रतिबिम्ब $A'B'$ ($PA' = -v$) बनता है।",
+        "समरूप त्रिभुजों $\\Delta ABC$ तथा $\\Delta A'B'C$ से: $\\frac{AB}{A'B'} = \\frac{CA}{CA'}$ (समी० 1)।",
+        "इसी प्रकार $\\Delta DNF$ तथा $\\Delta A'B'F$ समरूप हैं ($DN = AB$ तथा छोटे द्वारक के लिए $FN \\approx FP$): $\\frac{AB}{A'B'} = \\frac{FP}{FA'}$ (समी० 2)।",
+        "समी० (1) व (2) से: $\\frac{CA}{CA'} = \\frac{FP}{FA'} \\implies \\frac{PA - PC}{PC - PA'} = \\frac{PF}{PA' - PF} \\implies \\frac{-u - (-2f)}{-2f - (-v)} = \\frac{-f}{-v - (-f)}$।",
+        "वज्रगुणन करने पर $uv - uf = vf$; दोनों पक्षों में $uvf$ से भाग देने पर $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$ सिद्ध होता है।"
+      ],
+      "questionEn": "Derive the mirror formula $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$ for a concave mirror.",
+      "answerPointsEn": [
+        "Consider an object $AB$ at distance $PA = -u$ in front of a concave mirror forming a real inverted image $A'B'$ at $PA' = -v$.",
+        "From similar triangles $\\Delta ABC$ and $\\Delta A'B'C$: $\\frac{AB}{A'B'} = \\frac{CA}{CA'}$ (Eq. 1).",
+        "From similar triangles $\\Delta DNF$ and $\\Delta A'B'F$ (with $DN = AB$ and $FN \\approx FP$ for small aperture): $\\frac{AB}{A'B'} = \\frac{FP}{FA'}$ (Eq. 2).",
+        "Equating (1) and (2): $\\frac{PA - PC}{PC - PA'} = \\frac{PF}{PA' - PF} \\implies \\frac{-u + 2f}{-2f + v} = \\frac{-f}{-v + f}$.",
+        "Cross-multiplying gives $uv - uf = vf$. Dividing both sides by $uvf$ yields $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$."
+      ],
+      "variants": []
+    },
+    {
+      "id": "phy_hw9_ch09_lq_04",
+      "year": 2025,
+      "marks": 5,
+      "question": "उत्तल दर्पण के लिए दर्पण सूत्र $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$ निगमित कीजिए।",
+      "answerPoints": [
+        "माना उत्तल दर्पण के सामने वस्तु $AB$ ($PA = -u$) रखी है जिसका आभासी, सीधा व छोटा प्रतिबिम्ब $A'B'$ ($PA' = +v$) दर्पण के पीछे बनता है। $PF = +f$, $PC = +R = +2f$।",
+        "समरूप त्रिभुजों $\\Delta ABC$ व $\\Delta A'B'C$ से: $\\frac{AB}{A'B'} = \\frac{AC}{A'C}$ (समी० 1)।",
+        "समरूप त्रिभुजों $\\Delta A'B'F$ व $\\Delta NDF$ से ($DN = AB, NF \\approx PF$): $\\frac{AB}{A'B'} = \\frac{PF}{A'F}$ (समी० 2)।",
+        "समी० (1) व (2) से: $\\frac{AP + PC}{PC - PA'} = \\frac{PF}{PF - PA'} \\implies \\frac{-u + 2f}{2f - v} = \\frac{f}{f - v}$।",
+        "सरल करने पर $(2f - u)(f - v) = (2f - v)f \\implies uv = vf + uf$; $uvf$ से भाग देने पर $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$।"
+      ],
+      "questionEn": "Derive the mirror formula $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$ for a convex mirror.",
+      "answerPointsEn": [
+        "Consider an object $AB$ at $PA = -u$ in front of a convex mirror forming a virtual, erect image $A'B'$ at $PA' = +v$, with $PF = +f$ and $PC = +2f$.",
+        "From similar triangles $\\Delta ABC$ and $\\Delta A'B'C$: $\\frac{AB}{A'B'} = \\frac{AC}{A'C}$ (Eq. 1).",
+        "From similar triangles $\\Delta A'B'F$ and $\\Delta NDF$ ($DN = AB, NF \\approx PF$): $\\frac{AB}{A'B'} = \\frac{PF}{A'F}$ (Eq. 2).",
+        "Equating (1) and (2): $\\frac{AP + PC}{PC - PA'} = \\frac{PF}{PF - PA'} \\implies \\frac{-u + 2f}{2f - v} = \\frac{f}{f - v}$.",
+        "Simplifying gives $(2f - u)(f - v) = (2f - v)f \\implies uv = vf + uf$. Dividing by $uvf$ yields $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$."
+      ],
+      "variants": []
+    },
+    {
+      "id": "phy_hw9_ch09_lq_05",
+      "year": 2025,
+      "marks": 5,
+      "question": "पूर्ण आंतरिक परावर्तन (TIR) की शर्तें लिखिए तथा इसके दो प्रमुख अनुप्रयोगों—(i) हीरे का चमकना तथा (ii) प्रकाशीय तन्तु (रचना, कार्यविधि व उपयोग)—का वर्णन कीजिए।",
+      "answerPoints": [
+        "शर्तें: (1) प्रकाश किरण सघन माध्यम से विरल माध्यम में जानी चाहिए, (2) सघन माध्यम में आपतन कोण क्रांतिक कोण से अधिक ($i > C$) होना चाहिए।",
+        "(i) हीरे का चमकना: हीरे का अपवर्तनांक बहुत अधिक होने से क्रांतिक कोण बहुत कम ($\\approx 24^\\circ$) होता है। प्रवेश करने वाली किरण का बार-बार पूर्ण आंतरिक परावर्तन (बिना ऊर्जा ह्रास के) होता है जिससे हीरा चमकता है।",
+        "(ii) प्रकाशीय तन्तु की रचना: इसमें क्वार्ट्ज की लगभग $1\\text{ micron}$ मोटी पतली नली होती है जिसके ऊपर कम अपवर्तनांक वाले पदार्थ का लेप (अर्द्धपट्टन/cladding) चढ़ा होता है।",
+        "कार्यविधि: नली के भीतर प्रकाश किरण क्रांतिक कोण से अधिक कोण पर आपतित होती है, जिससे बार-बार पूर्ण आंतरिक परावर्तन होता है और बिना ऊर्जा ह्रास के प्रकाश दूर तक पहुँचता है।",
+        "उपयोग: (1) सजावट में प्रकाश संचरण हेतु, (2) चिकित्सा में एण्डोस्कोपी द्वारा मनुष्य के पेट के आंतरिक भागों को देखकर इलाज करने में।"
+      ],
+      "questionEn": "State the conditions for Total Internal Reflection (TIR) and explain its two major applications: (i) Sparkling of diamond and (ii) Optical fibre (construction, working, and uses).",
+      "answerPointsEn": [
+        "Conditions: (1) Light must travel from a denser to a rarer medium, (2) Angle of incidence in the denser medium must exceed the critical angle ($i > C$).",
+        "(i) Sparkling of diamond: High refractive index gives a small critical angle ($\\approx 24^\\circ$), causing light inside to undergo repeated TIR without energy loss.",
+        "(ii) Optical fibre construction: A thin quartz tube ($\\sim 1\\text{ micron}$ thick) coated with a lower refractive index material called cladding.",
+        "Working: Light entering the core strikes the core-cladding interface at angles greater than the critical angle, undergoing repeated TIR and travelling long distances without energy loss.",
+        "Uses: (1) Decorative lighting, (2) Medical endoscopy to view internal organs of the stomach."
+      ],
+      "variants": [],
+      "topicId": "physics-9-t4",
+      "topicCode": "9.4",
+      "subTopicId": "physics-9-t4-s1"
+    }
+  ],
+  "fullNotesHtml": "<section class=\"hw-notes-block\" data-hw=\"hw9\"><h3>✍️ हस्तलिखित नोट्स + NCERT इन्फोग्राफिक्स</h3><h3>1. प्रकाश एवं गोलीय दर्पण (Light &amp; Spherical Mirrors)</h3><p><b>प्रकाश</b> एक ऊर्जा है जो आँख की रेटिना को उत्तेजित कर वस्तु का आभास कराती है। यह विद्युतचुम्बकीय तरंग है जिसकी ऊर्जा $E = h\\nu$ तथा दृश्य तरंगदैर्ध्य $4000\\text{ \\AA}$ से $7800\\text{ \\AA}$ ($4\\times 10^{-7}\\text{ m}$ से $7.8\\times 10^{-7}\\text{ m}$) होती है। तरंगदैर्ध्य अत्यल्प होने से प्रकाश सदैव सीधी रेखा में चलता है।</p><p><b>गोलीय दर्पण:</b> अवतल दर्पण (भीतरी सतह से परावर्तन) व उत्तल दर्पण (उभरी सतह से परावर्तन)। दर्पण का सूत्र: $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$ तथा रेखीय आवर्धन $m = \\frac{I}{O} = -\\frac{v}{u}$ (विमाहीन व मात्रकहीन)। न्यूटन का सूत्र केवल वास्तविक प्रतिबिम्ब (अवतल दर्पण) के लिए लागू होता है, उत्तल दर्पण के लिए नहीं।</p><h3>2. परावर्तन, अपवर्तन एवं अपवर्तनांक</h3><p><b>परावर्तन के नियम:</b> (1) आपतित किरण, परावर्तित किरण व अभिलम्ब एक ही तल में, (2) $\\angle i = \\angle r$। <b>अपवर्तन</b> अलग-अलग माध्यमों में प्रकाश की चाल भिन्न होने के कारण होता है। विरल से सघन में जाने पर चाल घटती है व किरण अभिलम्ब की ओर झुकती है; सघन से विरल में चाल बढ़ती है व अभिलम्ब से दूर हटती है। अपवर्तन में <b>आवृत्ति, कला व रंग नहीं बदलते</b> जबकि चाल, तरंगदैर्ध्य, तीव्रता, आयाम व ऊर्जा बदल जाते हैं।</p><div style=\"background:#f1f5f9;border-left:4px solid #2563eb;padding:10px 14px;margin:10px 0;border-radius:6px;\"><b>त्वरित सूत्र सारणी (Quick Formula Card):</b><br/>• दर्पण सूत्र: $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$ | रेखीय आवर्धन: $m = \\frac{I}{O} = -\\frac{v}{u}$<br/>• स्नेल का नियम: $\\frac{\\sin i}{\\sin r} = {}_1n_2 = \\frac{n_2}{n_1}$ | उत्क्रमणीयता: ${}_1n_2 \\times {}_2n_1 = 1 \\implies {}_1n_2 = \\frac{1}{{}_2n_1}$<br/>• गोलीय पृष्ठ (अवतल व उत्तल) से अपवर्तन: $\\frac{n_2 - n_1}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$ ($n_1=1, n_2=n$ पर $\\frac{n-1}{R} = \\frac{n}{v} - \\frac{1}{u}$)<br/>• अपवर्तन न होने की शर्तें: (1) लम्बवत् आपतन ($i = 0^\\circ$), (2) दोनों माध्यमों का अपवर्तनांक समान ($n_1 = n_2$)</div><h3>3. क्रांतिक कोण, पूर्ण आंतरिक परावर्तन (TIR) एवं प्रकाशीय तन्तु</h3><p>सघन माध्यम में वह आपतन कोण जिसके लिए विरल माध्यम में अपवर्तन कोण $90^\\circ$ हो, <b>क्रांतिक कोण ($C$)</b> कहलाता है। आपतन कोण $i > C$ होने पर किरण उसी सघन माध्यम में लौट आती है, इसे <b>पूर्ण आंतरिक परावर्तन (TIR)</b> कहते हैं। हीरे का क्रांतिक कोण $\\approx 24^\\circ$ होने से बार-बार TIR होकर वह चमकता है। <b>प्रकाशीय तन्तु</b> (क्वार्ट्ज की $\\sim 1\\text{ micron}$ पतली नली + कम अपवर्तनांक का अर्द्धपट्टन/cladding) TIR द्वारा बिना ऊर्जा ह्रास के प्रकाश संचरित करता है (उपयोग: सजावट व चिकित्सा में एण्डोस्कोपी)।</p><div class=\"diagram-card\"><h4>📐 अपवर्तन, क्रांतिक कोण एवं पूर्ण आंतरिक परावर्तन (Refraction, Critical Angle & TIR)</h4><svg viewBox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"320\" fill=\"#f8fafc\" rx=\"10\"/><text x=\"300\" y=\"25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">Refraction, Critical Angle &amp; Total Internal Reflection (अपवर्तन, क्रांतिक कोण एवं पूर्ण आंतरिक परावर्तन)</text><defs><marker id=\"arrRed\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#dc2626\"/></marker><marker id=\"arrBlue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#2563eb\"/></marker><marker id=\"arrGreen\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#16a34a\"/></marker></defs><rect x=\"25\" y=\"42\" width=\"550\" height=\"98\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><rect x=\"25\" y=\"140\" width=\"550\" height=\"118\" fill=\"#dbeafe\" stroke=\"#93c5fd\" stroke-width=\"1\"/><line x1=\"25\" y1=\"140\" x2=\"575\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"565\" y=\"60\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">Rarer Medium (विरल, n₁)</text><text x=\"565\" y=\"248\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e40af\">Denser Medium (सघन, n₂ &gt; n₁)</text><line x1=\"120\" y1=\"55\" x2=\"120\" y2=\"235\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"80\" y1=\"225\" x2=\"120\" y2=\"140\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#arrBlue)\"/><line x1=\"120\" y1=\"140\" x2=\"178\" y2=\"75\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#arrBlue)\"/><text x=\"108\" y=\"178\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#1e40af\">i &lt; C</text><text x=\"142\" y=\"120\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#1e40af\">r</text><text x=\"120\" y=\"250\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0f172a\">1. Refraction</text><line x1=\"300\" y1=\"55\" x2=\"300\" y2=\"235\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"238\" y1=\"225\" x2=\"300\" y2=\"140\" stroke=\"#16a34a\" stroke-width=\"2.4\" marker-end=\"url(#arrGreen)\"/><line x1=\"300\" y1=\"140\" x2=\"388\" y2=\"140\" stroke=\"#16a34a\" stroke-width=\"2.6\" marker-end=\"url(#arrGreen)\"/><text x=\"282\" y=\"182\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#15803d\">i = C</text><text x=\"342\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#15803d\">r = 90°</text><text x=\"300\" y=\"250\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#15803d\">2. Critical Angle</text><line x1=\"475\" y1=\"55\" x2=\"475\" y2=\"235\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"405\" y1=\"215\" x2=\"475\" y2=\"140\" stroke=\"#dc2626\" stroke-width=\"2.4\" marker-end=\"url(#arrRed)\"/><line x1=\"475\" y1=\"140\" x2=\"545\" y2=\"215\" stroke=\"#dc2626\" stroke-width=\"2.4\" marker-end=\"url(#arrRed)\"/><text x=\"454\" y=\"182\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#b91c1c\">i &gt; C</text><text x=\"515\" y=\"182\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#b91c1c\">TIR</text><text x=\"475\" y=\"250\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#b91c1c\">3. Total Internal Reflection</text><rect x=\"25\" y=\"268\" width=\"550\" height=\"40\" fill=\"#eff6ff\" stroke=\"#93c5fd\" rx=\"6\"/><text x=\"300\" y=\"285\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">Snell's Law: sin i / sin r = ₁n₂ = n₂ / n₁   |   Mirror: 1/f = 1/v + 1/u   |   Spherical Surface: (n₂−n₁)/R = n₂/v − n₁/u</text><text x=\"300\" y=\"302\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Diamond C ≈ 24° (Sparkling)  •  Optical Fibre (Endoscopy &amp; Decoration)  •  No Refraction when i = 0° or n₁ = n₂</text></svg><p>सघन माध्यम से विरल माध्यम में जाने पर (1) i < C पर सामान्य अपवर्तन, (2) i = C पर r = 90°, तथा (3) i > C पर पूर्ण आंतरिक परावर्तन (TIR) होता है।</p></div></section><section class=\"ncert-subtopic\" data-topic-code=\"9.1\" data-section=\"theory\"><h2>9.1 भूमिका (किरण प्रकाशिकी) (Introduction)</h2>\n<p class=\"ncert-overview-lead\"><strong>अध्याय परिचय:</strong> प्रकाश एवं परावर्तन के नियम: प्रकाश एक अनुप्रस्थ वैद्युत चुम्बकीय तरंग है (दृश्य तरंगदैर्ध्य 4000 Å – 7800 Å, निर्वात में चाल c = 3 × 10⁸ m/s)। परावर्तन के 2 नियम: (1) आपतित किरण, परावर्तित किरण एवं अभिलंब तीनों एक ही तल में होते हैं। (2) आपतन कोण (∠i) = परावर्तन कोण (∠r)। प्रकाश का अपवर्तन एवं स्नेल का नियम (Snell's Law): जब प्रकाश एक पारदर्शी माध्यम से दूसरे माध्यम में जाता है, तो अपने मार्ग से विचलित हो जाता है। अ</p>\n<p class=\"ncert-concept-lead\">Rectilinear propagation of light and laws of reflection & refraction.</p>\n<ul><li>पूर्ण आंतरिक परावर्तन (TIR) के लिए दो शर्तें अनिवार्य हैं: (1) प्रकाश किरण सघन माध्यम से विरल माध्यम की ओर जा रही हो, तथा (2) सघन माध्यम में आपतन कोण क्रांतिक कोण से बड़ा (i > ic) हो।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"9.2\" data-section=\"theory\"><h2>9.2 गोलीय दर्पणों द्वारा प्रकाश का परावर्तन (Reflection of Light by Spherical Mirrors)</h2>\n<div class=\"math-eq-callout\">f = R/2; Mirror formula: 1/v + 1/u = 1/f; Magnification m = -v/u</div>\n<ul><li>प्रकाश एवं परावर्तन के नियम: प्रकाश एक अनुप्रस्थ वैद्युत चुम्बकीय तरंग है (दृश्य तरंगदैर्ध्य 4000 Å – 7800 Å, निर्वात में चाल c = 3 × 10⁸ m/s)। परावर्तन के 2 नियम: (1) आपतित किरण, परावर्तित किरण एवं अभिलंब तीनों एक ही तल में होते हैं। (2) आपतन कोण (∠i) = परावर्तन कोण (∠r)।</li><li>गोलीय दर्पण के सूत्र (5-अंक VVI): फोकस दूरी (f) तथा वक्रता त्रिज्या (R) में संबंध: f = R / 2। दर्पण सूत्र: 1 / f = 1 / v + 1 / u। रेखीय आवर्धन: m = I / O = -v / u = f / (f - u) = (f - v) / f।</li><li>अवतल एवं उत्तल दर्पण के उपयोग: (1) अवतल दर्पण (Concave Mirror): दाढ़ी बनाने में (P व F के बीच वस्तु रखने पर सीधा व बड़ा आभासी प्रतिबिंब), डॉक्टरों द्वारा आँख/कान/नाक जाँच में, वाहनों की हेडलाइट व सर्चलाइट में, परावर्ती दूरदर्शी में। (2) उत्तल दर्पण (Convex Mirror): वाहनों में पश्च-दृश्य दर्पण (Rear-view mirror) के रूप में क्योंकि इसका दृष्टि क्षेत्र बहुत विशाल होता है और सदैव सीधा व छोटा प्रतिबिंब बनता है।</li></ul>\n<div class=\"ncert-box\"><strong>NCERT प्रमुख तथ्य:</strong><ul><li>समतल दर्पण की फोकस दूरी अनंत (f = ∞) तथा क्षमता शून्य (P = 0) होती है। यदि कोई व्यक्ति v चाल से दर्पण की ओर दौड़े तो प्रतिबिंब 2v सापेक्ष चाल से आता प्रतीत होता है।</li></ul></div>\n\n<div class=\"notes-section\" data-section=\"theory\">\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 9.2)</div>\n    <div class=\"ncert-intext-q\">क्रांतिक कोण (Critical Angle) तथा पूर्ण आंतरिक परावर्तन (TIR) की आवश्यक शर्तें लिखें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">क्रांतिक कोण: सघन माध्यम में बना वह आपतन कोण जिसके लिए विरल माध्यम में अपवर्तन कोण 90° हो जाए (μ = 1/sin ic)। शर्तें: (1) प्रकाश किरण सघन माध्यम से विरल माध्यम में जानी चाहिए। (2) आपतन कोण का मान क्रांतिक कोण से अधिक (i > ic) होना चाहिए।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"9.3\" data-section=\"theory\"><h2>9.3 प्रकाश का अपवर्तन (स्नेल का नियम) (Refraction of Light)</h2>\n<div class=\"math-eq-callout\">n₁ sin i = n₂ sin r; Real depth / Apparent depth = n</div>\n<ul><li>प्रकाश का अपवर्तन एवं स्नेल का नियम (Snell's Law): जब प्रकाश एक पारदर्शी माध्यम से दूसरे माध्यम में जाता है, तो अपने मार्ग से विचलित हो जाता है। अपवर्तन में प्रकाश की चाल (v) व तरंगदैर्ध्य (λ) बदल जाती है, परंतु आवृत्ति (f) अपरिवर्तित रहती है। स्नेल नियम: sin i / sin r = ₁μ₂ = μ₂ / μ₁ = v₁ / v₂ = λ₁ / λ₂। उत्क्रमणीयता सिद्धांत: ₁μ₂ × ₂μ₁ = 1।</li><li>क्रांतिक कोण (Critical Angle, ic) एवं पूर्ण आंतरिक परावर्तन (TIR - 5-अंक VVI): सघन माध्यम में बना वह आपतन कोण जिसके लिए विरल माध्यम में अपवर्तन कोण 90° हो जाए, क्रांतिक कोण (ic) कहलाता है: μ = 1 / sin(ic) (काँच के लिए ic ≈ 42°, जल के लिए ≈ 49°, हीरे के लिए ≈ 24.4°)। जब सघन माध्यम में आपतन कोण क्रांतिक कोण से अधिक (i > ic) हो जाता है, तो संपूर्ण प्रकाश उसी सघन माध्यम में परावर्तित हो जाता है—इसे पूर्ण आंतरिक परावर्तन (TIR) कहते हैं।</li></ul>\n<div class=\"diagram-card\" data-section=\"diagrams\"><div class=\"svg-box\"><svg viewBox='0 0 360 120' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='360' height='120' fill='#ffffff'/><rect x='20' y='60' width='165' height='48' fill='#e0f2fe'/><line x1='20' y1='60' x2='185' y2='60' stroke='#0f172a' stroke-width='1.5'/><line x1='85' y1='15' x2='85' y2='105' stroke='#64748b' stroke-width='1' stroke-dasharray='3,2'/><line x1='45' y1='102' x2='85' y2='60' stroke='#dc2626' stroke-width='1.8'/><line x1='85' y1='60' x2='145' y2='60' stroke='#dc2626' stroke-width='2'/><text x='64' y='88' font-size='9.5' font-weight='bold'>ic</text><text x='90' y='45' font-size='9'>r = 90°</text><line x1='115' y1='102' x2='145' y2='60' stroke='#16a34a' stroke-width='1.8'/><line x1='145' y1='60' x2='175' y2='102' stroke='#16a34a' stroke-width='1.8'/><text x='132' y='96' font-size='9' font-weight='bold' fill='#15803d'>TIR (i &gt; ic)</text><text x='200' y='32' font-size='10.5' font-weight='bold'>स्नेल नियम: sin i / sin r = μ₂ / μ₁</text><text x='200' y='52' font-size='10.5' font-weight='bold'>क्रांतिक कोण: μ = 1 / sin(ic)</text><text x='200' y='72' font-size='9.5'>हीरा: μ = 2.42, ic = 24.4°</text><text x='200' y='90' font-size='9.5' fill='#0369a1'>आवृत्ति (f) अपरिवर्तित रहती है</text></svg></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"9.4\" data-section=\"theory\"><h2>9.4 पूर्ण आंतरिक परावर्तन एवं प्रकाशिक तंतु (Total Internal Reflection (TIR))</h2>\n<div class=\"math-eq-callout\">sin i_c = 1/n; Applications: mirage, diamond brilliance, optical fibres, Porro prisms</div>\n<ul><li>प्रकाश का अपवर्तन एवं स्नेल का नियम (Snell&#x27;s Law): जब प्रकाश एक पारदर्शी माध्यम से दूसरे माध्यम में जाता है, तो अपने मार्ग से विचलित हो जाता है। अपवर्तन में प्रकाश की चाल (v) व तरंगदैर्ध्य (λ) बदल जाती है, परंतु आवृत्ति (f) अपरिवर्तित रहती है। स्नेल नियम: sin i / sin r = ₁μ₂ = μ₂ / μ₁ = v₁ / v₂ = λ₁ / λ₂। उत्क्रमणीयता सिद्धांत: ₁μ₂ × ₂μ₁ = 1।</li><li>क्रांतिक कोण (Critical Angle, i<sub>c</sub>) एवं पूर्ण आंतरिक परावर्तन (TIR - 5-अंक VVI): सघन माध्यम में बना वह आपतन कोण जिसके लिए विरल माध्यम में अपवर्तन कोण 90° हो जाए, क्रांतिक कोण (i<sub>c</sub>) कहलाता है: μ = 1 / sin(i<sub>c</sub>) (काँच के लिए i<sub>c</sub> ≈ 42°, जल के लिए ≈ 49°, हीरे के लिए ≈ 24.4°)। जब सघन माध्यम में आपतन कोण क्रांतिक कोण से अधिक (i &gt; i<sub>c</sub>) हो जाता है, तो संपूर्ण प्रकाश उसी सघन माध्यम में परावर्तित हो जाता है—इसे पूर्ण आंतरिक परावर्तन (TIR) कहते हैं।</li><li>TIR के प्रमुख अनुप्रयोग: (1) हीरे का अत्यधिक चमकना (μ = 2.42, i<sub>c</sub> = 24.4°), (2) मरीचिका (Mirage) का बनना, (3) प्रकाशिक तंतु (Optical Fiber — क्वार्ट्ज क्रोड μ₁ ≈ 1.7 पर कम अपवर्तनांक μ₂ ≈ 1.5 का क्लैडिंग लेप; उपयोग: दूरसंचार व चिकित्सा एंडोस्कोपी में)।</li></ul>\n\n</div>\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB टॉपर NCERT अपवाद एवं स्कोरिंग मंत्र</span><p>लेंस की शक्ति P = 1/f(m) (डायोप्टर D)। यदि उत्तल लेंस को मुख्य अक्ष के लंबवत दो समान भागों में काटें तो प्रत्येक भाग की फोकस दूरी 2f हो जाती है, जबकि मुख्य अक्ष के अनुदिश काटने पर f अपरिवर्तित रहती है (केवल तीव्रता आधी होती है)।</p></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 9.4)</div>\n    <div class=\"ncert-intext-q\">क्रांतिक कोण (Critical Angle) तथा पूर्ण आंतरिक परावर्तन (TIR) की आवश्यक शर्तें लिखें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">क्रांतिक कोण: सघन माध्यम में बना वह आपतन कोण जिसके लिए विरल माध्यम में अपवर्तन कोण 90° हो जाए (μ = 1/sin ic)। शर्तें: (1) प्रकाश किरण सघन माध्यम से विरल माध्यम में जानी चाहिए। (2) आपतन कोण का मान क्रांतिक कोण से अधिक (i > ic) होना चाहिए।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"9.5\" data-section=\"theory\"><h2>9.5 गोलीय पृष्ठों व लेंसों द्वारा अपवर्तन (लेंस मेकर सूत्र) (Refraction at Spherical Surfaces and by Lenses)</h2>\n<div class=\"math-eq-callout\">n₂/v - n₁/u = (n₂-n₁)/R; 1/f = (n-1)(1/R₁ - 1/R₂); Power P = 1/f (Dioptre)</div>\n<ul><li>गोलीय पृष्ठ से अपवर्तन का सूत्र (5-अंक VVI): अवतल या उत्तल गोलीय पृष्ठ (वक्रता त्रिज्या R) के लिए: (μ₂ / v) - (μ₁ / u) = (μ₂ - μ₁) / R (यदि पहला माध्यम वायु μ₁ = 1 हो, तो μ / v - 1 / u = (μ - 1) / R)।</li><li>लेंस मेकर सूत्र (Lens Maker's Formula - 5-अंक VVI): 1 / f = (μ - 1) · (1 / R₁ - 1 / R₂)। पतले लेंस का सूत्र: 1 / f = 1 / v - 1 / u; आवर्धन m = v / u। लेंस की क्षमता (Power): P = 1 / f (मीटर में) = 100 / f (cm में) (मात्रक: डायोप्टर D)। संपर्क में रखे दो लेंसों की तुल्य फोकस दूरी: 1 / F = 1 / f₁ + 1 / f₂ तथा क्षमता P = P₁ + P₂।</li><li>प्रिज्म का अपवर्तनांक सूत्र (5-अंक VVI): विचलन कोण δ = (i + e) - A। न्यूनतम विचलन (δ_m) की स्थिति में i = e तथा r₁ = r₂ = A / 2 होता है। प्रिज्म के पदार्थ का अपवर्तनांक: μ = sin[(A + δ_m) / 2] / sin(A / 2)। पतले प्रिज्म के लिए δ_m = (μ - 1)A।</li><li>किसी उत्तल लेंस को उसके अपवर्तनांक से अधिक अपवर्तनांक वाले द्रव में डुबोने पर उसकी प्रकृति बदल जाती है (उत्तल लेंस अवतल लेंस की भाँति व्यवहार करने लगता है)।</li></ul>\n<div class=\"diagram-caption\">चित्र 9.2: प्रिज्म से अपवर्तन [μ = sin((A + δ_m)/2) / sin(A/2)] एवं लेंस मेकर सूत्र [1/f = (μ-1)(1/R₁ - 1/R₂)]</div>\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 टीचर का गोल्डन ट्रिक (Ch-09):</b> अपवर्तन में <b>आवृत्ति (f) कभी नहीं बदलती</b>! हीरा (μ = 2.42, i<sub>c</sub> = 24.4°) और ऑप्टिकल फाइबर दोनों <b>पूर्ण आंतरिक परावर्तन (TIR)</b> पर आधारित हैं। खगोलीय दूरदर्शी: <b>M = f₀/fₑ, L = f₀ + fₑ</b>।</div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT मानक नियतांक, सूत्र एवं व्युत्पत्ति</span><p><b>प्रमुख मान व सूत्र:</b> दर्पण सूत्र: 1/f = 1/v + 1/u | लेंस सूत्र: 1/f = 1/v - 1/u | गोलीय पृष्ठ अपवर्तन: μ₂/v - μ₁/u = (μ₂-μ₁)/R | क्रांतिक कोण: sin(ic) = 1/μ (हीरा: μ=2.42, ic=24.4°) | स्पष्ट दृष्टि दूरी D = 25 cm</p><p><b>बोर्ड व्युत्पत्ति:</b> लेंस मेकर सूत्र व्युत्पत्ति: प्रथम पृष्ठ μ/v' - 1/u = (μ-1)/R₁ तथा द्वितीय पृष्ठ 1/v - μ/v' = (1-μ)/R₂। जोड़ने पर 1/v - 1/u = (μ-1)(1/R₁ - 1/R₂) = 1/f। खगोलीय दूरदर्शी आवर्धन: M = fₒ / fₑ (सामान्य समायोजन)।</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\"><h3 class=\"sub-heading print-heading\">📊 प्रकाशिक यंत्र तुलना (सूक्ष्मदर्शी बनाम दूरदर्शी)</h3><table class=\"bio-table\"><thead><tr><th>यंत्र</th><th>अभिदृश्यक लेंस</th><th>आवर्धन क्षमता (सामान्य समायोजन)</th><th>नली की लंबाई L</th></tr></thead><tbody><tr><td>सरल सूक्ष्मदर्शी</td><td>एकल उत्तल लेंस</td><td>M = D/f (D पर: 1 + D/f)</td><td>—</td></tr><tr><td>संयुक्त सूक्ष्मदर्शी</td><td>छोटा द्वारक व छोटी fₒ</td><td>M = (vₒ/u<sub>o</sub>)(D/fₑ)</td><td>vₒ + fₑ</td></tr><tr><td>खगोलीय दूरदर्शी</td><td>बड़ा द्वारक व बड़ी fₒ</td><td>M = fₒ / fₑ</td><td>fₒ + fₑ</td></tr><tr><td>परावर्ती दूरदर्शी (Cassegrain)</td><td>परवलयाकार अवतल दर्पण</td><td>M = fₒ / fₑ (वर्ण विपथन मुक्त)</td><td>—</td></tr></tbody></table></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB बोर्ड परीक्षा लेखन टिप एवं अपवाद</span><p>5-अंक VVI टिप: संयुक्त सूक्ष्मदर्शी M = (L/fₒ)(1 + D/fₑ) तथा दूरदर्शी M = fₒ/fₑ में किरणों पर तीर (Arrows) अनिवार्य हैं। यदि लेंस को μ<sub>liquid</sub> > μ<sub>lens</sub> वाले द्रव में डुबोएँ तो उत्तल लेंस अवतल जैसा व्यवहार करेगा।</p></div></div><div class=\"notes-section\" data-section=\"theory\"><h4>शिक्षक शैली NCERT व्याख्या: लेंस मेकर सूत्र, प्रिज्म एवं प्रकाशीय यंत्र</h4><p><b>लेंस मेकर सूत्र का सार:</b> दो गोलीय पृष्ठों (त्रिज्याएँ R₁, R₂) पर अपवर्तन सूत्र μ₂/v - μ₁/u = (μ₂ - μ₁)/R लगाने पर 1/f = (μ - 1)(1/R₁ - 1/R₂) प्राप्त होता है। यदि लेंस को ऐसे द्रव में डुबोया जाए जिसका अपवर्तनांक लेंस के बराबर हो (μₗ = μ<sub>g</sub>), तो f = ∞ (लेंस अदृश्य व समतल काँच जैसा)। यदि μₗ > μ<sub>g</sub>, तो उत्तल लेंस अवतल की तरह व्यवहार करता है!</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">📐 5M बोर्ड व्युत्पत्ति सूत्र (किरण प्रकाशिकी)</span><ul><li><b>पूर्ण आंतरिक परावर्तन (TIR):</b> sin i<sub>c</sub> = 1/μ (शर्त: सघन से विरल + i &gt; i<sub>c</sub>; उपयोग: ऑप्टिकल फाइबर, हीरे की चमक, मरीचिका)।</li><li><b>प्रिज्म सूत्र:</b> μ = (sin((A + δₘ)/2))/(sin(A/2)); पतले प्रिज्म हेतु δ = (μ - 1)A।</li><li><b>संयुक्त सूक्ष्मदर्शी की आवर्धन क्षमता:</b> M = vₒ/uₒ(1 + D/fₑ) (स्पष्ट दृष्टि D=25 cm पर)।</li><li><b>खगोलीय दूरदर्शी:</b> सामान्य समायोजन में M = fₒ/fₑ तथा नली की लंबाई L = fₒ + fₑ।</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\"><h3>संयुक्त सूक्ष्मदर्शी बनाम खगोलीय दूरदर्शी (VVI BSEB तुलना)</h3><table class=\"bio-table\"><thead><tr><th>आधार</th><th>संयुक्त सूक्ष्मदर्शी</th><th>खगोलीय दूरदर्शी</th></tr></thead><tbody><tr><td>अभिदृश्यक लेंस (fₒ)</td><td>छोटी फोकस दूरी एवं छोटा द्वारक</td><td>बड़ी फोकस दूरी एवं बड़ा द्वारक</td></tr><tr><td>नेत्रिका (fₑ)</td><td>अपेक्षाकृत बड़ी फोकस दूरी (fₑ > fₒ)</td><td>छोटी फोकस दूरी (fₑ &lt; fₒ)</td></tr><tr><td>सामान्य समायोजन आवर्धन</td><td>M = L/fₒ · D/fₑ</td><td>M = fₒ/fₑ</td></tr><tr><td>अंतिम प्रतिबिंब</td><td>आभासी, उल्टा एवं अत्यधिक आवर्धित</td><td>आभासी, उल्टा (परावर्ती दूरदर्शी वर्ण-विपथन से मुक्त)</td></tr></tbody></table></div><div class=\"diagram-figure print-avoid-break\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Prism Deviation vs Incidence Curve\"><defs><marker id=\"pArrB\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"pArrR\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 Z\" fill=\"#dc2626\"/></marker><marker id=\"pArrG\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 Z\" fill=\"#059669\"/></marker><marker id=\"pArrK\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n      <text x=\"320\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Prism Refraction: δ vs i Curve &amp; μ = sin[(A + δ_m)/2] / sin(A/2)</text>\n      <polygon points=\"145,52 68,175 222,175\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/>\n      <line x1=\"42\" y1=\"138\" x2=\"108\" y2=\"112\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#pArrR)\"/>\n      <line x1=\"108\" y1=\"112\" x2=\"182\" y2=\"112\" stroke=\"#059669\" stroke-width=\"2\"/>\n      <line x1=\"182\" y1=\"112\" x2=\"248\" y2=\"138\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#pArrR)\"/>\n      <text x=\"145\" y=\"75\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">A</text>\n      <text x=\"145\" y=\"196\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">At δ_m: i = e, r₁ = r₂ = A/2</text>\n      <line x1=\"315\" y1=\"182\" x2=\"595\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.6\" marker-end=\"url(#pArrK)\"/>\n      <line x1=\"315\" y1=\"182\" x2=\"315\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"1.6\" marker-end=\"url(#pArrK)\"/>\n      <path d=\"M348,60 Q395,156 445,144 Q505,130 572,72\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.8\"/>\n      <circle cx=\"436\" cy=\"145\" r=\"4\" fill=\"#dc2626\"/>\n      <line x1=\"315\" y1=\"145\" x2=\"436\" y2=\"145\" stroke=\"#dc2626\" stroke-dasharray=\"4,3\"/>\n      <line x1=\"436\" y1=\"145\" x2=\"436\" y2=\"182\" stroke=\"#dc2626\" stroke-dasharray=\"4,3\"/>\n      <text x=\"300\" y=\"149\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">δ_m</text>\n      <text x=\"436\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">i = e</text>\n      <text x=\"305\" y=\"48\" font-size=\"11\" font-weight=\"700\">δ</text>\n      <text x=\"602\" y=\"186\" font-size=\"11\" font-weight=\"700\">i</text>\n      <text x=\"515\" y=\"64\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#059669\">Thin Prism: δ = (μ-1)A</text>\n    </svg><div class=\"diagram-caption\">चित्र 9.3: प्रिज्म द्वारा विचलन कोण δ बनाम आपतन कोण i वक्र एवं न्यूनतम विचलन सूत्र</div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"9.6\" data-section=\"theory\"><h2>9.6 प्रिज़्म में अपवर्तन (Refraction through a Prism)</h2>\n<div class=\"math-eq-callout\">δ = i + e - A; Minimum deviation: n = sin[(A + D_m)/2] / sin(A/2)</div>\n\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 9.6)</div>\n    <div class=\"ncert-intext-q\">जब काँच के उत्तल लेंस (μ = 1.5) को जल (μ = 1.33) में डुबोया जाता है, तो उसकी फोकस दूरी:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">बढ़ जाती है (क्षमता घटती है) — सापेक्ष अपवर्तनांक (1.5/1.33 ≈ 1.125) घटने से लेंस मेकर सूत्र अनुसार f लगभग 4 गुना बढ़ जाती है।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"9.7\" data-section=\"theory\"><h2>9.7 प्रिज़्म द्वारा वर्ण विक्षेपण (Dispersion by a Prism)</h2>\n<div class=\"math-eq-callout\">Splitting of white light into VIBGYOR; Angular dispersion = (n_v - n_r)A</div>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> प्रिज़्म द्वारा वर्ण विक्षेपण अध्याय 9 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Splitting of white light into VIBGYOR; Angular dispersion = (n_v - n_r)A</li>\n            <li><strong>बोर्ड परीक्षा फोकस:</strong> इस NCERT उप-टॉपिक की परिभाषा, SI मात्रक, शर्तें एवं व्यंजक 1-अंक, 2-अंक तथा 5-अंक के प्रश्नों के लिए अत्यंत उपयोगी हैं।</li>\n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"9.8\" data-section=\"theory\"><h2>9.8 सूर्य के प्रकाश के कारण प्राकृतिक परिघटनाएँ (Some Natural Phenomena due to Sunlight)</h2>\n<div class=\"math-eq-callout\">Rainbow (dispersion + TIR + refraction) & Rayleigh scattering (I ∝ 1/λ⁴: blue sky, red sunset)</div>\n\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 9.8)</div>\n    <div class=\"ncert-intext-q\">आकाश का रंग नीला तथा सूर्योदय/सूर्यास्त के समय सूर्य लाल क्यों दिखता है?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">रैले प्रकीर्णन नियम के अनुसार प्रकीर्णित तीव्रता I ∝ 1/λ⁴। नीले रंग की तरंगदैर्ध्य कम होने से सर्वाधिक प्रकीर्णन होता है (नीला आकाश), जबकि सूर्यास्त पर लंबी दूरी के कारण नीला प्रकीर्णित हो जाता है और लाल रंग आँख तक पहुँचता है।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"9.9\" data-section=\"theory\"><h2>9.9 प्रकाशिक यंत्र (सूक्ष्मदर्शी एवं दूरदर्शी) (Optical Instruments)</h2>\n<div class=\"math-eq-callout\">Compound Microscope: M = (L/f₀)(1 + D/fₑ); Astronomical Telescope: M = f₀ / fₑ</div>\n<ul><li>प्रकाशिक यंत्रों की आवर्धन क्षमता (Magnifying Power): (1) सरल सूक्ष्मदर्शी: स्पष्ट दर्शन की न्यूनतम दूरी (D = 25 cm) पर प्रतिबिंब बनने पर M = 1 + D / f; अनंत पर प्रतिबिंब बनने पर M = D / f। (2) संयुक्त सूक्ष्मदर्शी (Compound Microscope): M = (v₀ / u₀) · (1 + D / fₑ) (अनंत पर: M = (v₀ / u₀)·(D / fₑ))। (3) खगोलीय दूरदर्शी (Astronomical Telescope): सामान्य समायोजन (अनंत पर प्रतिबिंब) में M = f₀ / fₑ तथा नली की लंबाई L = f₀ + fₑ (स्पष्ट दृष्टि D पर: M = (f₀ / fₑ)·(1 + fₑ / D))।</li></ul>\n<div class=\"diagram-caption\">चित्र 9.1: क्रांतिक कोण (i = ic ⇒ r = 90°) एवं पूर्ण आंतरिक परावर्तन (i &gt; ic ⇒ μ = 1 / sin ic)</div></div>\n\n<div class=\"diagram-card\" data-section=\"diagrams\"><div class=\"svg-box\"><svg viewBox='0 0 360 120' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='360' height='120' fill='#ffffff'/><polygon points='85,18 35,98 135,98' fill='#f8fafc' stroke='#0f172a' stroke-width='1.8'/><text x='81' y='34' font-size='9.5' font-weight='bold'>A</text><line x1='22' y1='72' x2='60' y2='58' stroke='#dc2626' stroke-width='1.8'/><line x1='60' y1='58' x2='110' y2='58' stroke='#dc2626' stroke-width='1.8'/><line x1='110' y1='58' x2='148' y2='76' stroke='#dc2626' stroke-width='1.8'/><line x1='60' y1='58' x2='115' y2='38' stroke='#64748b' stroke-width='1' stroke-dasharray='3,2'/><text x='116' y='44' font-size='9.5' font-weight='bold'>δ_m</text><text x='162' y='32' font-size='10' font-weight='bold'>प्रिज्म: μ = sin[(A + δ_m)/2] / sin(A/2)</text><text x='162' y='52' font-size='10' font-weight='bold'>लेंस मेकर: 1/f = (μ - 1)(1/R₁ - 1/R₂)</text><text x='162' y='72' font-size='9.5'>सरल सूक्ष्मदर्शी: M = 1 + D / f</text><text x='162' y='90' font-size='9.5' fill='#0369a1'>खगोलीय दूरदर्शी: M = f₀ / fₑ, L = f₀ + fₑ</text></svg></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 9.9)</div>\n    <div class=\"ncert-intext-q\">परावर्ती दूरदर्शी की अपवर्ती दूरदर्शी की तुलना में दो विशेषताएँ लिखें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">1. परवलयाकार दर्पण के कारण वर्ण-विपथन (Chromatic aberration) व गोलीय विपथन नहीं होता। 2. बड़े द्वारक का दर्पण बनाना सस्ता व हल्का है जिससे अधिक चमकीला प्रतिबिंब मिलता है।</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>परीक्षा-उपयोगी मुख्य तथ्य (Board VVI One-Liners)</h3></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"9.EX\" data-section=\"theory\">\n    <h2>📘 NCERT हल किए गए उदाहरण (Solved Examples — अध्याय 9)</h2>\n    <p class=\"ncert-sec-intro\">बोर्ड परीक्षा में पूरे अंक पाने हेतु चरण-दर-चरण हल, सूत्र एवं व्यंजक:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 9.1</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">किसी गोलीय अपवर्तक पृष्ठ के लिए सूत्र (μ₂/v) - (μ₁/u) = (μ₂ - μ₁)/R सिद्ध करें तथा इसकी सहायता से लेंस मेकर सूत्र 1/f = (μ - 1)(1/R₁ - 1/R₂) प्राप्त करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>गोलीय पृष्ठ पर स्नेल नियम (μ₁ sin i = μ₂ sin r ⇒ μ₁i ≈ μ₂r) तथा बहिष्कोण प्रमेय (i = α + γ, γ = r + β) से μ₁(α + γ) = μ₂(γ - β) रखने पर (μ₂ / v) - (μ₁ / u) = (μ₂ - μ₁) / R प्राप्त होता है।</li><li>दोनों पृष्ठों (R₁ व R₂) के लिए समीकरण जोड़ने पर: (1 / v) - (1 / u) = (μ - 1)(1 / R₁ - 1 / R₂) ⇒ 1 / f = (μ - 1)(1 / R₁ - 1 / R₂)।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 9.2</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">प्रिज्म के पदार्थ के अपवर्तनांक के लिए सूत्र μ = sin[(A + δ_m)/2] / sin(A/2) स्थापित करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>प्रिज्म कोण A = r₁ + r₂ तथा कुल विचलन कोण δ = (i + e) - (r₁ + r₂) = i + e - A। न्यूनतम विचलन (δ = δ_m) की अवस्था में i = e तथा r₁ = r₂ = r होने से 2r = A ⇒ r = A/2 तथा i = (A + δ_m)/2। स्नेल नियम μ = sin i / sin r से μ = sin[(A + δ_m)/2] / sin(A/2) सिद्ध होता है।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 9.3</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">क्रांतिक कोण (Critical Angle) तथा पूर्ण आंतरिक परावर्तन (TIR) की आवश्यक शर्तें लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>क्रांतिक कोण: सघन माध्यम में बना वह आपतन कोण जिसके लिए विरल माध्यम में अपवर्तन कोण 90° हो जाए (μ = 1/sin ic)।</li><li>शर्तें: (1) प्रकाश किरण सघन माध्यम से विरल माध्यम में जानी चाहिए। (2) आपतन कोण का मान क्रांतिक कोण से अधिक (i > ic) होना चाहिए।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 9.4</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">प्रकाशिक तंतु (Optical Fiber) क्या है? इसके दो प्रमुख उपयोग लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>प्रकाशिक तंतु उच्च गुणवत्ता वाले क्वार्ट्ज काँच का बना अत्यंत पतला रेशा है जो पूर्ण आंतरिक परावर्तन के सिद्धांत पर बिना ऊर्जा क्षय के प्रकाश संकेतों को दूर तक भेजता है।</li><li>उपयोग: (1) दूरसंचार व इंटरनेट डेटा संचरण में, (2) चिकित्सा में एंडोस्कोपी द्वारा शरीर के आंतरिक अंगों की जाँच में।</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"9.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT अंतिम अभ्यास प्रश्नोत्तर (Final Chapter-End Exercise — अध्याय 9)</h2>\n    <p class=\"ncert-sec-intro\">संपूर्ण बोर्ड-स्तरीय उत्तर देखने के लिए किसी भी NCERT अभ्यास प्रश्न पर टैप करें:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 9.1</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">क्रांतिक कोण (Critical Angle) तथा पूर्ण आंतरिक परावर्तन (TIR) की आवश्यक शर्तें लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>क्रांतिक कोण: सघन माध्यम में बना वह आपतन कोण जिसके लिए विरल माध्यम में अपवर्तन कोण 90° हो जाए (μ = 1/sin ic)।</li><li>शर्तें: (1) प्रकाश किरण सघन माध्यम से विरल माध्यम में जानी चाहिए। (2) आपतन कोण का मान क्रांतिक कोण से अधिक (i > ic) होना चाहिए।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 9.2</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">प्रकाशिक तंतु (Optical Fiber) क्या है? इसके दो प्रमुख उपयोग लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>प्रकाशिक तंतु उच्च गुणवत्ता वाले क्वार्ट्ज काँच का बना अत्यंत पतला रेशा है जो पूर्ण आंतरिक परावर्तन के सिद्धांत पर बिना ऊर्जा क्षय के प्रकाश संकेतों को दूर तक भेजता है।</li><li>उपयोग: (1) दूरसंचार व इंटरनेट डेटा संचरण में, (2) चिकित्सा में एंडोस्कोपी द्वारा शरीर के आंतरिक अंगों की जाँच में।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 9.3</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">वर्ण विक्षेपण (Dispersion of Light) तथा कोणीय विक्षेपण से आप क्या समझते हैं?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>श्वेत प्रकाश के प्रिज्म से गुजरकर अपने सात अवयवी रंगों (VIBGYOR) में विभाजित होने की घटना वर्ण विक्षेपण कहलाती है। बैंगनी व लाल किरणों के विचलन कोणों का अंतर θ = δ_v - δ_r = (μᵥ - μᵣ)A कोणीय विक्षेपण है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 9.4</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">पूर्ण आंतरिक परावर्तन (TIR) की दो आवश्यक शर्तें लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. प्रकाश किरण सघन माध्यम से विरल माध्यम में प्रवेश करनी चाहिए।</li><li>2. सघन माध्यम में आपतन कोण (i) क्रांतिक कोण (ic) से बड़ा होना चाहिए (i > ic)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 9.5</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">आकाश का रंग नीला तथा सूर्योदय/सूर्यास्त के समय सूर्य लाल क्यों दिखता है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>रैले प्रकीर्णन नियम के अनुसार प्रकीर्णित तीव्रता I ∝ 1/λ⁴। नीले रंग की तरंगदैर्ध्य कम होने से सर्वाधिक प्रकीर्णन होता है (नीला आकाश), जबकि सूर्यास्त पर लंबी दूरी के कारण नीला प्रकीर्णित हो जाता है और लाल रंग आँख तक पहुँचता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 9.6</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">परावर्ती दूरदर्शी की अपवर्ती दूरदर्शी की तुलना में दो विशेषताएँ लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. परवलयाकार दर्पण के कारण वर्ण-विपथन (Chromatic aberration) व गोलीय विपथन नहीं होता। 2. बड़े द्वारक का दर्पण बनाना सस्ता व हल्का है जिससे अधिक चमकीला प्रतिबिंब मिलता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 9.7</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">किसी गोलीय अपवर्तक पृष्ठ के लिए सूत्र (μ₂/v) - (μ₁/u) = (μ₂ - μ₁)/R सिद्ध करें तथा इसकी सहायता से लेंस मेकर सूत्र 1/f = (μ - 1)(1/R₁ - 1/R₂) प्राप्त करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>गोलीय पृष्ठ पर स्नेल नियम (μ₁ sin i = μ₂ sin r ⇒ μ₁i ≈ μ₂r) तथा बहिष्कोण प्रमेय (i = α + γ, γ = r + β) से μ₁(α + γ) = μ₂(γ - β) रखने पर (μ₂ / v) - (μ₁ / u) = (μ₂ - μ₁) / R प्राप्त होता है।</li><li>दोनों पृष्ठों (R₁ व R₂) के लिए समीकरण जोड़ने पर: (1 / v) - (1 / u) = (μ - 1)(1 / R₁ - 1 / R₂) ⇒ 1 / f = (μ - 1)(1 / R₁ - 1 / R₂)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 9.8</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">प्रिज्म के पदार्थ के अपवर्तनांक के लिए सूत्र μ = sin[(A + δ_m)/2] / sin(A/2) स्थापित करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>प्रिज्म कोण A = r₁ + r₂ तथा कुल विचलन कोण δ = (i + e) - (r₁ + r₂) = i + e - A। न्यूनतम विचलन (δ = δ_m) की अवस्था में i = e तथा r₁ = r₂ = r होने से 2r = A ⇒ r = A/2 तथा i = (A + δ_m)/2। स्नेल नियम μ = sin i / sin r से μ = sin[(A + δ_m)/2] / sin(A/2) सिद्ध होता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 9.9</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">प्रिज्म के पदार्थ के अपवर्तनांक का सूत्र μ = sin[(A + δ_m)/2] / sin(A/2) स्थापित करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. ज्यामिति से: चतुर्भुज AQNR में A + ∠QNR = 180° तथा ΔQNR में r₁ + r₂ + ∠QNR = 180° ⇒ r₁ + r₂ = A।</li><li>2. विचलन कोण: δ = (i - r₁) + (e - r₂) = i + e - A।</li><li>3. न्यूनतम विचलन (δ = δ_m) पर: i = e तथा r₁ = r₂ = r ⇒ 2r = A (r = A/2) एवं δ_m = 2i - A ⇒ i = (A + δ_m)/2।</li><li>4. स्नेल नियम से: μ = sin i / sin r = sin[(A + δ_m)/2] / sin(A/2)।</li></ul>\n        </details>\n      </div>\n  </section></div>",
+  "unitLabelEn": "Unit VI: Optics",
+  "overviewEn": "Reflection, spherical mirrors, refraction, Snell's law, critical angle & TIR, optical fibers, spherical refracting surface, lens maker's formula, prism dispersion, compound microscope, and astronomical telescope.",
+  "keyPointGroupsEn": [
+    {
+      "heading": "Light, Spherical Mirrors & Mirror Formula",
+      "points": [
+        "Light is an EM wave ($E = h\\nu$, $\\lambda = 4000\\text{ \\AA} - 7800\\text{ \\AA}$), travels in vacuum, and moves in straight lines due to its very small wavelength.",
+        "Two types of spherical mirrors: Concave (headlights, torches, shaving, doctors' inspection, reflecting telescopes) and Convex (vehicle rear-view mirrors due to wide field of view).",
+        "Mirror formula: $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$ (derived for both concave & convex) and linear magnification $m = \\frac{I}{O} = -\\frac{v}{u}$ (unitless, dimensionless).",
+        "Newton's formula applies only to real images (concave mirror), not to virtual images or convex mirrors."
+      ]
+    },
+    {
+      "heading": "Reflection, Refraction & Refractive Index",
+      "points": [
+        "Laws of reflection: Incident ray, reflected ray, and normal lie in the same plane, and $\\angle i = \\angle r$.",
+        "Refraction occurs because speed of light differs in different media. Rarer → Denser: slows down, bends towards normal; Denser → Rarer: speeds up, bends away from normal.",
+        "During refraction, speed, wavelength, intensity, amplitude, and energy change, while frequency, phase, and colour remain unchanged.",
+        "Snell's law: $\\frac{\\sin i}{\\sin r} = {}_1n_2$. Reversibility: ${}_1n_2 \\times {}_2n_1 = 1 \\implies {}_1n_2 = \\frac{1}{{}_2n_1}$.",
+        "Conditions for no refraction: (1) Normal incidence ($i = 0^\\circ$), (2) Equal refractive indices ($n_1 = n_2$)."
+      ]
+    },
+    {
+      "heading": "Critical Angle, TIR & Refraction at Spherical Surfaces",
+      "points": [
+        "Critical angle ($C$): Angle of incidence in denser medium for which angle of refraction in rarer medium is $90^\\circ$. For $i > C$, Total Internal Reflection (TIR) occurs.",
+        "Diamond sparkles due to repeated TIR arising from its small critical angle ($\\approx 24^\\circ$).",
+        "Optical fibre ($\\sim 1\\text{ micron}$ quartz core + lower-index cladding) transmits light without energy loss via TIR (used in decoration and medical endoscopy).",
+        "Refraction at concave and convex spherical surfaces: $\\frac{n_2 - n_1}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$; for $n_1 = 1, n_2 = n$: $\\frac{n - 1}{R} = \\frac{n}{v} - \\frac{1}{u}$."
+      ]
+    },
+    {
+      "heading": "Defects of Vision & Their Remedies",
+      "points": [
+        "Myopia: Far point shifts closer from infinity; image forms before retina. Remedy: Concave lens.",
+        "Hypermetropia: Near point shifts beyond $25\\text{ cm}$; image forms behind retina. Remedy: Convex lens.",
+        "Presbyopia: Loss of accommodation around age 60 shifts near point up to ~200 cm. Remedy: Convex or bifocal lens.",
+        "Astigmatism: Non-spherical cornea prevents simultaneous sharp focus of horizontal & vertical lines. Remedy: Cylindrical lens."
+      ]
+    },
+    {
+      "heading": "1. Reflection, Refraction, TIR & Lenses",
+      "points": [
+        "Mirror formula: 1/f = 1/v + 1/u (f = R/2). Snell's law: n₁ sin i = n₂ sin r; critical angle sin ic = 1/n.",
+        "Total Internal Reflection (TIR): Light goes denser → rarer with i > ic. Applications: Diamond brilliance, Mirage, Optical fibers.",
+        "Lens Maker's Formula: 1/f = (n - 1)(1/R₁ - 1/R₂). Power of lens P = 1/f(m) (SI unit: Dioptre, D). Combined power P = P₁ + P₂."
+      ]
+    },
+    {
+      "heading": "2. Prism & Optical Instruments",
+      "points": [
+        "Prism refractive index: n = sin[(A + δ_m)/2] / sin(A/2). For thin prism: δ = (n - 1)A.",
+        "Compound Microscope: M = (L/fₒ)(1 + D/fₑ) at near point (D = 25 cm). Astronomical Telescope: M = fₒ/fₑ (normal adjustment), tube length L = fₒ + fₑ."
+      ]
+    }
+  ],
+  "tableEn": {
+    "title": "Optical Instruments Summary (Microscope vs Telescope)",
+    "headers": [
+      "Instrument",
+      "Objective",
+      "Magnifying Power (Normal Adj.)",
+      "Tube Length L"
+    ],
+    "rows": [
+      [
+        "Simple Microscope",
+        "Single convex lens",
+        "M = D/f (at D: 1 + D/f)",
+        "—"
+      ],
+      [
+        "Compound Microscope",
+        "Small aperture, short fₒ",
+        "M = (vₒ/uₒ)(D/fₑ)",
+        "vₒ + fₑ"
+      ],
+      [
+        "Astronomical Telescope",
+        "Large aperture, large fₒ",
+        "M = fₒ / fₑ",
+        "fₒ + fₑ"
+      ],
+      [
+        "Reflecting Telescope",
+        "Parabolic concave mirror",
+        "M = fₒ / fₑ (No chromatic aberration)",
+        "—"
+      ]
+    ]
+  },
+  "importantFactsEn": [
+    "Visible light has wavelength $4000\\text{ \\AA}$ to $7800\\text{ \\AA}$ and photon energy $E = h\\nu$.",
+    "Frequency, phase, and colour never change during refraction of light.",
+    "Both linear magnification ($m$) and refractive index ($n$) are unitless and dimensionless quantities.",
+    "Diamond's critical angle is about $24^\\circ$, causing repeated TIR and brilliant sparkling.",
+    "An optical fibre is about $1\\text{ micron}$ thick and is widely used in medical endoscopy.",
+    "The spherical refraction formula $\\frac{n_2 - n_1}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$ is identical for both concave and convex surfaces.",
+    "Optical fibers work on the principle of Total Internal Reflection (TIR).",
+    "SI unit of power of a lens is Dioptre (D = m⁻¹); convex lens has +ve power, concave has -ve.",
+    "Critical angle for diamond is ~24.4° (n = 2.42)."
+  ],
+  "fullNotesHtmlEn": "<section class=\"hw-notes-block\" data-hw=\"hw9\"><h3>✍️ Handwritten Notes + NCERT Infographics</h3><h3>1. Light &amp; Spherical Mirrors</h3><p><b>Light</b> is a form of energy that stimulates the retina to produce vision. It is an electromagnetic wave of energy $E = h\\nu$ and visible wavelength $4000\\text{ \\AA}$ to $7800\\text{ \\AA}$ ($4\\times 10^{-7}\\text{ m}$ to $7.8\\times 10^{-7}\\text{ m}$). Due to its very small wavelength, light travels in straight lines.</p><p><b>Spherical Mirrors:</b> Concave mirror and Convex mirror (reflection from bulging surface). Mirror formula: $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$ and linear magnification $m = \\frac{I}{O} = -\\frac{v}{u}$ (dimensionless and unitless). Newton's formula applies only to real images (concave mirror), not to virtual images or convex mirrors.</p><h3>2. Reflection, Refraction &amp; Refractive Index</h3><p><b>Laws of Reflection:</b> (1) Incident ray, reflected ray, and normal lie in the same plane, (2) $\\angle i = \\angle r$. <b>Refraction</b> occurs because light has different speeds in different media. Rarer → Denser: speed decreases, bends towards normal; Denser → Rarer: speed increases, bends away from normal. During refraction, <b>frequency, phase, and colour do not change</b>, whereas speed, wavelength, intensity, amplitude, and energy change.</p><div style=\"background:#f1f5f9;border-left:4px solid #2563eb;padding:10px 14px;margin:10px 0;border-radius:6px;\"><b>Quick Formula Card:</b><br/>• Mirror Formula: $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$ | Linear Magnification: $m = \\frac{I}{O} = -\\frac{v}{u}$<br/>• Snell's Law: $\\frac{\\sin i}{\\sin r} = {}_1n_2 = \\frac{n_2}{n_1}$ | Reversibility: ${}_1n_2 \\times {}_2n_1 = 1 \\implies {}_1n_2 = \\frac{1}{{}_2n_1}$<br/>• Refraction at Spherical Surface: $\\frac{n_2 - n_1}{R} = \\frac{n_2}{v} - \\frac{n_1}{u}$ (for $n_1=1, n_2=n$: $\\frac{n-1}{R} = \\frac{n}{v} - \\frac{1}{u}$)<br/>• Conditions for No Refraction: (1) Normal incidence ($i = 0^\\circ$), (2) Equal refractive indices ($n_1 = n_2$)</div><h3>3. Critical Angle, Total Internal Reflection (TIR) &amp; Optical Fibre</h3><p>The angle of incidence in the denser medium for which the angle of refraction in the rarer medium is $90^\\circ$ is the <b>Critical Angle ($C$)</b>. When $i > C$, light reflects completely back into the denser medium (<b>TIR</b>). Diamond has a small critical angle ($\\approx 24^\\circ$), causing repeated TIR and sparkling. An <b>Optical Fibre</b> (thin quartz tube of $\\sim 1\\text{ micron}$ coated with lower-index cladding) transmits light without energy loss via TIR (used in decoration and medical endoscopy).</p><div class=\"diagram-card\"><h4>📐 अपवर्तन, क्रांतिक कोण एवं पूर्ण आंतरिक परावर्तन (Refraction, Critical Angle & TIR)</h4><svg viewBox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"320\" fill=\"#f8fafc\" rx=\"10\"/><text x=\"300\" y=\"25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0f172a\">Refraction, Critical Angle &amp; Total Internal Reflection (अपवर्तन, क्रांतिक कोण एवं पूर्ण आंतरिक परावर्तन)</text><defs><marker id=\"arrRed\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#dc2626\"/></marker><marker id=\"arrBlue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#2563eb\"/></marker><marker id=\"arrGreen\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#16a34a\"/></marker></defs><rect x=\"25\" y=\"42\" width=\"550\" height=\"98\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><rect x=\"25\" y=\"140\" width=\"550\" height=\"118\" fill=\"#dbeafe\" stroke=\"#93c5fd\" stroke-width=\"1\"/><line x1=\"25\" y1=\"140\" x2=\"575\" y2=\"140\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"565\" y=\"60\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">Rarer Medium (विरल, n₁)</text><text x=\"565\" y=\"248\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e40af\">Denser Medium (सघन, n₂ &gt; n₁)</text><line x1=\"120\" y1=\"55\" x2=\"120\" y2=\"235\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"80\" y1=\"225\" x2=\"120\" y2=\"140\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#arrBlue)\"/><line x1=\"120\" y1=\"140\" x2=\"178\" y2=\"75\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#arrBlue)\"/><text x=\"108\" y=\"178\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#1e40af\">i &lt; C</text><text x=\"142\" y=\"120\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#1e40af\">r</text><text x=\"120\" y=\"250\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0f172a\">1. Refraction</text><line x1=\"300\" y1=\"55\" x2=\"300\" y2=\"235\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"238\" y1=\"225\" x2=\"300\" y2=\"140\" stroke=\"#16a34a\" stroke-width=\"2.4\" marker-end=\"url(#arrGreen)\"/><line x1=\"300\" y1=\"140\" x2=\"388\" y2=\"140\" stroke=\"#16a34a\" stroke-width=\"2.6\" marker-end=\"url(#arrGreen)\"/><text x=\"282\" y=\"182\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#15803d\">i = C</text><text x=\"342\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#15803d\">r = 90°</text><text x=\"300\" y=\"250\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#15803d\">2. Critical Angle</text><line x1=\"475\" y1=\"55\" x2=\"475\" y2=\"235\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"405\" y1=\"215\" x2=\"475\" y2=\"140\" stroke=\"#dc2626\" stroke-width=\"2.4\" marker-end=\"url(#arrRed)\"/><line x1=\"475\" y1=\"140\" x2=\"545\" y2=\"215\" stroke=\"#dc2626\" stroke-width=\"2.4\" marker-end=\"url(#arrRed)\"/><text x=\"454\" y=\"182\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#b91c1c\">i &gt; C</text><text x=\"515\" y=\"182\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#b91c1c\">TIR</text><text x=\"475\" y=\"250\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#b91c1c\">3. Total Internal Reflection</text><rect x=\"25\" y=\"268\" width=\"550\" height=\"40\" fill=\"#eff6ff\" stroke=\"#93c5fd\" rx=\"6\"/><text x=\"300\" y=\"285\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">Snell's Law: sin i / sin r = ₁n₂ = n₂ / n₁   |   Mirror: 1/f = 1/v + 1/u   |   Spherical Surface: (n₂−n₁)/R = n₂/v − n₁/u</text><text x=\"300\" y=\"302\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Diamond C ≈ 24° (Sparkling)  •  Optical Fibre (Endoscopy &amp; Decoration)  •  No Refraction when i = 0° or n₁ = n₂</text></svg><p>सघन माध्यम से विरल माध्यम में जाने पर (1) i < C पर सामान्य अपवर्तन, (2) i = C पर r = 90°, तथा (3) i > C पर पूर्ण आंतरिक परावर्तन (TIR) होता है।</p></div></section><section class=\"ncert-subtopic\" data-topic-code=\"9.1\" data-section=\"theory\"><h2>9.1 Introduction</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Reflection, spherical mirrors, refraction, Snell's law, critical angle & TIR, optical fibers, spherical refracting surface, lens maker's formula, prism dispersion, compound microscope, and astronomical telescope.</p>\n<p class=\"ncert-concept-lead\">Rectilinear propagation of light and laws of reflection & refraction.</p>\n<ul><li>Optical fibers work on the principle of Total Internal Reflection (TIR).</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"9.2\" data-section=\"theory\"><h2>9.2 Reflection of Light by Spherical Mirrors</h2>\n<div class=\"math-eq-callout\">f = R/2; Mirror formula: 1/v + 1/u = 1/f; Magnification m = -v/u</div>\n<ul>\n<li><b>Mirror Formula:</b> <b>1/v + 1/u = 1/f</b> (where f = R/2). Magnification <b>m = -v/u = h₂/h₁</b>.</li>\n<li><b>Sign Convention:</b> Focal length of concave mirror is negative (-); convex mirror is positive (+).</li>\n</ul>\n<div class=\"notes-section\" data-section=\"theory\">\n<ul><li>Mirror formula: 1/f = 1/v + 1/u (f = R/2). Snell's law: n₁ sin i = n₂ sin r; critical angle sin ic = 1/n.</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (9.2)</div>\n    <div class=\"ncert-intext-q\">Define critical angle and write the necessary conditions for Total Internal Reflection (TIR).</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Critical angle: Angle of incidence in denser medium for which angle of refraction in rarer medium is 90° (μ = 1/sin ic). Conditions: (1) Light must travel from denser to rarer medium. (2) Angle of incidence must exceed critical angle (i > ic).</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"9.3\" data-section=\"theory\"><h2>9.3 Refraction of Light</h2>\n<div class=\"math-eq-callout\">n₁ sin i = n₂ sin r; Real depth / Apparent depth = n</div>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Refraction of Light forms a foundational board topic under Chapter 9. Key relation: n₁ sin i = n₂ sin r; Real depth / Apparent depth = n</li>\n            <li><strong>Board Exam Focus:</strong> Memorize the exact definitions, SI units, boundary conditions, and formula derivations from this NCERT section for 1M, 2M, and 5M BSEB questions.</li>\n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"9.4\" data-section=\"theory\"><h2>9.4 Total Internal Reflection (TIR)</h2>\n<div class=\"math-eq-callout\">sin i_c = 1/n; Applications: mirage, diamond brilliance, optical fibres, Porro prisms</div>\n<ul>\n<li><b>Snell's Law:</b> <b>sin i / sin r = μ₂ / μ₁ = v₁ / v₂ = λ₁ / λ₂</b>. During refraction, speed and wavelength change, but <b>frequency (f) remains unchanged</b>.</li>\n<li><b>Critical Angle (i<sub>c</sub>):</b> Angle of incidence in denser medium for which angle of refraction in rarer medium is 90°: <b>μ = 1 / sin(i<sub>c</sub>)</b>.</li>\n<li><b>TIR Conditions:</b> (1) Light travels from denser to rarer medium; (2) i &gt; i<sub>c</sub>. Applications: sparkling of <b>Diamond (μ = 2.42, i<sub>c</sub> = 24.4°)</b>, mirage, <b>Optical Fiber</b> (telecommunication &amp; endoscopy).</li>\n</ul></div>\n<div class=\"notes-section\" data-section=\"theory\">\n<ul>\n<li><b>Spherical Refracting Surface:</b> <b>(μ₂/v) - (μ₁/u) = (μ₂ - μ₁)/R</b>.</li>\n<li><b>Lens Maker's Formula:</b> <b>1/f = (μ - 1)(1/R₁ - 1/R₂)</b>. Power of lens <b>P = 1/f (in m)</b>; SI unit: <b>Dioptre (D = m⁻¹)</b>. Lenses in contact: P = P₁ + P₂.</li>\n<li><b>Prism Formula:</b> <b>μ = sin[(A + δ_m)/2] / sin(A/2)</b>. For thin prism: δ = (μ - 1)A.</li>\n<li><b>Optical Instruments:</b> Simple Microscope: M = 1 + D/f. Compound Microscope: M ≈ -(L/f₀)(1 + D/fₑ). <b>Astronomical Telescope (normal adjustment): M = f₀/fₑ, tube length L = f₀ + fₑ</b>.</li>\n</ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 Teacher's Golden Board Trick (Ch-09):</b> Frequency NEVER changes during refraction! Diamond (μ=2.42, i<sub>c</sub>=24.4°) &amp; Optical Fiber = TIR; Lens Power unit = Dioptre (m⁻¹); Telescope = f₀/fₑ.</div>\n<div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB Board Exam Writing Tip & Key Exceptions</span><p>5-Mark VVI Tip: Always draw directional arrows on every ray in microscope M=(L/fₒ)(1+D/fₑ) and telescope M=fₒ/fₑ diagrams. Immersing a convex lens in liquid with μ<sub>liq</sub> > μ<sub>lens</sub> reverses its nature to diverging.</p></div><div class=\"notes-section\" data-section=\"theory\"><h4>Teacher-Style NCERT Analysis: Lens Maker's Formula, Prism &amp; Optical Instruments</h4><p><b>Essence of Lens Maker's Formula:</b> Applying spherical refraction formula μ₂/v - μ₁/u = (μ₂ - μ₁)/R successively at two surfaces yields 1/f = (μ - 1)(1/R₁ - 1/R₂). Immersing a lens in a liquid with μₗ = μ<sub>g</sub> makes f = ∞ (invisible plane slab); if μₗ > μ<sub>g</sub>, a convex lens behaves like a diverging (concave) lens!</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">📐 5M Board Derivation Formulas (Ray Optics)</span><ul><li><b>Total Internal Reflection (TIR):</b> sin i<sub>c</sub> = 1/μ (denser → rarer &amp; i &gt; i<sub>c</sub>; optical fibres, diamond brilliance, mirage).</li><li><b>Prism Formula:</b> μ = (sin[(A+δₘ)/2])/(sin(A/2)); thin prism δ = (μ - 1)A.</li><li><b>Compound Microscope Magnification:</b> M = vₒ/uₒ(1 + D/fₑ) at least distance D = 25 cm.</li><li><b>Astronomical Telescope:</b> Normal adjustment M = fₒ/fₑ, tube length L = fₒ + fₑ.</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<div class=\"diagram-card\" data-section=\"diagrams\"><div class=\"svg-box\"><svg viewBox='0 0 360 120' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='360' height='120' fill='#ffffff'/><rect x='20' y='60' width='165' height='48' fill='#e0f2fe'/><line x1='20' y1='60' x2='185' y2='60' stroke='#0f172a' stroke-width='1.5'/><line x1='85' y1='15' x2='85' y2='105' stroke='#64748b' stroke-width='1' stroke-dasharray='3,2'/><line x1='45' y1='102' x2='85' y2='60' stroke='#dc2626' stroke-width='1.8'/><line x1='85' y1='60' x2='145' y2='60' stroke='#dc2626' stroke-width='2'/><text x='64' y='88' font-size='9.5' font-weight='bold'>ic</text><text x='90' y='45' font-size='9'>r = 90°</text><line x1='115' y1='102' x2='145' y2='60' stroke='#16a34a' stroke-width='1.8'/><line x1='145' y1='60' x2='175' y2='102' stroke='#16a34a' stroke-width='1.8'/><text x='132' y='96' font-size='9' font-weight='bold' fill='#15803d'>TIR (i &gt; ic)</text><text x='200' y='32' font-size='10.5' font-weight='bold'>Snell's Law: sin i / sin r = μ₂ / μ₁</text><text x='200' y='52' font-size='10.5' font-weight='bold'>Critical Angle: μ = 1 / sin(ic)</text><text x='200' y='72' font-size='9.5'>Diamond: μ = 2.42, ic = 24.4°</text><text x='200' y='90' font-size='9.5' fill='#0369a1'>Frequency (f) remains unchanged</text></svg></div>\n<div class=\"diagram-caption\">Figure 9.1: Critical Angle (i = iᶜ ⇒ r = 90°) & Total Internal Reflection (i > iᶜ ⇒ μ = 1 / sin iᶜ)</div></div><div class=\"diagram-card\" data-section=\"diagrams\"><div class=\"svg-box\"><svg viewBox='0 0 360 120' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='360' height='120' fill='#ffffff'/><polygon points='85,18 35,98 135,98' fill='#f8fafc' stroke='#0f172a' stroke-width='1.8'/><text x='81' y='34' font-size='9.5' font-weight='bold'>A</text><line x1='22' y1='72' x2='60' y2='58' stroke='#dc2626' stroke-width='1.8'/><line x1='60' y1='58' x2='110' y2='58' stroke='#dc2626' stroke-width='1.8'/><line x1='110' y1='58' x2='148' y2='76' stroke='#dc2626' stroke-width='1.8'/><line x1='60' y1='58' x2='115' y2='38' stroke='#64748b' stroke-width='1' stroke-dasharray='3,2'/><text x='116' y='44' font-size='9.5' font-weight='bold'>δ_m</text><text x='162' y='32' font-size='10' font-weight='bold'>Prism: μ = sin[(A + δ_m)/2] / sin(A/2)</text><text x='162' y='52' font-size='10' font-weight='bold'>Lens Maker: 1/f = (μ - 1)(1/R₁ - 1/R₂)</text><text x='162' y='72' font-size='9.5'>Simple Microscope: M = 1 + D / f</text><text x='162' y='90' font-size='9.5' fill='#0369a1'>Astronomical Telescope: M = f₀ / fₑ, L = f₀ + fₑ</text></svg></div>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">Key Optical Instruments & Eye Defects Quick Sheet</div>\n<table class=\"bio-table\"><thead><tr><th>Device / Defect</th><th>Formula / Correction</th><th>Board Exam Note</th></tr></thead><tbody>\n<tr><td>Optical Fiber</td><td>Total Internal Reflection (TIR)</td><td>High μ core, low μ cladding</td></tr>\n<tr><td>Lens Maker Formula</td><td>1/f = (μ - 1)(1/R₁ - 1/R₂)</td><td>Water immersion increases f</td></tr>\n<tr><td>Astronomical Telescope</td><td>M = f₀/fₑ, L = f₀ + fₑ</td><td>Objective has large f₀ &amp; aperture</td></tr>\n<tr><td>Myopia / Hypermetropia</td><td>Concave / Convex lens</td><td>Astigmatism → Cylindrical lens</td></tr>\n</tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (9.4)</div>\n    <div class=\"ncert-intext-q\">Define critical angle and write the necessary conditions for Total Internal Reflection (TIR).</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Critical angle: Angle of incidence in denser medium for which angle of refraction in rarer medium is 90° (μ = 1/sin ic). Conditions: (1) Light must travel from denser to rarer medium. (2) Angle of incidence must exceed critical angle (i > ic).</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"9.5\" data-section=\"theory\"><h2>9.5 Refraction at Spherical Surfaces and by Lenses</h2>\n<div class=\"math-eq-callout\">n₂/v - n₁/u = (n₂-n₁)/R; 1/f = (n-1)(1/R₁ - 1/R₂); Power P = 1/f (Dioptre)</div>\n<ul><li>Lens Maker's Formula: 1/f = (n - 1)(1/R₁ - 1/R₂). Power of lens P = 1/f(m) (SI unit: Dioptre, D). Combined power P = P₁ + P₂.</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"9.6\" data-section=\"theory\"><h2>9.6 Refraction through a Prism</h2>\n<div class=\"math-eq-callout\">δ = i + e - A; Minimum deviation: n = sin[(A + D_m)/2] / sin(A/2)</div>\n<ul><li>Prism refractive index: n = sin[(A + δ_m)/2] / sin(A/2). For thin prism: δ = (n - 1)A.</li></ul>\n<div class=\"diagram-caption\">Figure 9.2: Refraction Through Prism [μ = sin((A + δₘ)/2) / sin(A/2)] & Lens Maker's Formula [1/f = (μ − 1)(1/R₁ − 1/R₂)]</div></div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT Exact Constants, Formulas & Step-by-Step Derivation</span><p><b>Key Constants & Formulas:</b> Mirror formula: 1/f = 1/v + 1/u | Lens formula: 1/f = 1/v - 1/u | Spherical refraction: μ₂/v - μ₁/u = (μ₂-μ₁)/R | Critical angle: sin(ic) = 1/μ (Diamond: μ=2.42, ic=24.4°) | Near point D = 25 cm</p><p><b>Board Derivation Steps:</b> Lens Maker derivation: First surface μ/v' - 1/u = (μ-1)/R₁; second surface 1/v - μ/v' = (1-μ)/R₂. Adding gives 1/v - 1/u = (μ-1)(1/R₁ - 1/R₂) = 1/f. Astronomical telescope magnification: M = fₒ / fₑ (normal adjustment).</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\"><h3 class=\"sub-heading print-heading\">📊 Optical Instruments Summary (Microscope vs Telescope)</h3><table class=\"bio-table\"><thead><tr><th>Instrument</th><th>Objective</th><th>Magnifying Power (Normal Adj.)</th><th>Tube Length L</th></tr></thead><tbody><tr><td>Simple Microscope</td><td>Single convex lens</td><td>M = D/f (at D: 1 + D/f)</td><td>—</td></tr><tr><td>Compound Microscope</td><td>Small aperture, short fₒ</td><td>M = (vₒ/u<sub>o</sub>)(D/fₑ)</td><td>vₒ + fₑ</td></tr><tr><td>Astronomical Telescope</td><td>Large aperture, large fₒ</td><td>M = fₒ / fₑ</td><td>fₒ + fₑ</td></tr><tr><td>Reflecting Telescope</td><td>Parabolic concave mirror</td><td>M = fₒ / fₑ (No chromatic aberration)</td><td>—</td></tr></tbody></table></div><div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"arrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"arrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"arrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Prism Refraction (A = r₁ + r₂) & Deviation vs Incidence (δ vs i) Curve</text><polygon points=\"155,48 75,172 235,172\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/><line x1=\"45\" y1=\"138\" x2=\"115\" y2=\"112\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrR)\"/><line x1=\"115\" y1=\"112\" x2=\"195\" y2=\"112\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"195\" y1=\"112\" x2=\"265\" y2=\"142\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrR)\"/><text x=\"155\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1e3a8a\">A</text><text x=\"155\" y=\"195\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"700\">μ = sin[(A+δm)/2] / sin(A/2)</text><line x1=\"345\" y1=\"172\" x2=\"595\" y2=\"172\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#arrK)\"/><line x1=\"360\" y1=\"180\" x2=\"360\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#arrK)\"/><path d=\"M385,62 Q455,172 565,80\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><circle cx=\"465\" cy=\"128\" r=\"4\" fill=\"#059669\"/><line x1=\"360\" y1=\"128\" x2=\"465\" y2=\"128\" stroke=\"#059669\" stroke-dasharray=\"4,3\"/><text x=\"338\" y=\"132\" font-size=\"11\" font-weight=\"700\" fill=\"#059669\">δm</text><text x=\"485\" y=\"194\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"700\" fill=\"#065f46\">At δm: i = e, r₁ = r₂ = A/2</text></svg><div class=\"diagram-caption\">Figure 9.3: Prism Refraction (A = r₁ + r₂) & Deviation vs Incidence (δ vs i) Curve</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (9.6)</div>\n    <div class=\"ncert-intext-q\">When a glass convex lens (μ = 1.5) is immersed in water (μ = 1.33), its focal length:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Increases (power decreases) — Relative refractive index decreases (1.5/1.33), so by lens maker's formula f increases (~4×).</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"9.7\" data-section=\"theory\"><h2>9.7 Dispersion by a Prism</h2>\n<div class=\"math-eq-callout\">Splitting of white light into VIBGYOR; Angular dispersion = (n_v - n_r)A</div>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Dispersion by a Prism forms a foundational board topic under Chapter 9. Key relation: Splitting of white light into VIBGYOR; Angular dispersion = (n_v - n_r)A</li>\n            \n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"9.8\" data-section=\"theory\"><h2>9.8 Some Natural Phenomena due to Sunlight</h2>\n<div class=\"math-eq-callout\">Rainbow (dispersion + TIR + refraction) & Rayleigh scattering (I ∝ 1/λ⁴: blue sky, red sunset)</div>\n\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (9.8)</div>\n    <div class=\"ncert-intext-q\">Why does the sky appear blue and the sun reddish at sunrise/sunset?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">By Rayleigh scattering I ∝ 1/λ⁴. Shorter-wavelength blue scatters most (blue sky), while at sunrise/sunset longer atmospheric path scatters away blue leaving longer-wavelength red.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"9.9\" data-section=\"theory\"><h2>9.9 Optical Instruments</h2>\n<div class=\"math-eq-callout\">Compound Microscope: M = (L/f₀)(1 + D/fₑ); Astronomical Telescope: M = f₀ / fₑ</div>\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB Topper NCERT Exception &amp; Scoring Tip</span><p>Lens power P = 1/f(m) (Dioptre D). Cutting a symmetric biconvex lens perpendicular to the principal axis doubles focal length (2f), whereas cutting along the principal axis leaves f unchanged (only image brightness halves).</p></div>\n<ul><li>Compound Microscope: M = (L/fₒ)(1 + D/fₑ) at near point (D = 25 cm). Astronomical Telescope: M = fₒ/fₑ (normal adjustment), tube length L = fₒ + fₑ.</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Feature</th><th>Compound Microscope</th><th>Astronomical Telescope</th></tr></thead><tbody><tr><td>Objective Lens (fₒ)</td><td>Small focal length &amp; small aperture</td><td>Large focal length &amp; large aperture</td></tr><tr><td>Eyepiece (fₑ)</td><td>Larger than objective (fₑ > fₒ)</td><td>Smaller focal length (fₑ &lt; fₒ)</td></tr><tr><td>Normal Adjustment M</td><td>M = (L/fₒ)(D/fₑ)</td><td>M = fₒ / fₑ</td></tr><tr><td>Final Image</td><td>Virtual, inverted, highly magnified</td><td>Virtual, inverted (reflecting telescopes avoid chromatic aberration)</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (9.9)</div>\n    <div class=\"ncert-intext-q\">Write two advantages of a reflecting telescope over a refracting telescope.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">1. Free from chromatic and spherical aberrations (parabolic mirror). 2. Large aperture mirrors are lighter, cheaper, and yield brighter high-resolution images.</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3><ul><li>SI unit of power of a lens is Dioptre (D = m⁻¹); convex lens has +ve power, concave has -ve.</li><li>Critical angle for diamond is ~24.4° (n = 2.42).</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"9.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 9)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 9.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Derive (μ₂/v) - (μ₁/u) = (μ₂ - μ₁)/R for a spherical refracting surface and deduce the Lens Maker's Formula 1/f = (μ - 1)(1/R₁ - 1/R₂).</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Using Snell's law for small angles (μ₁i = μ₂r) and exterior angle relations (i = α + γ, γ = r + β), μ₁(α+γ) = μ₂(γ-β) yields (μ₂/v) - (μ₁/u) = (μ₂-μ₁)/R.</li><li>Applying sequentially to surfaces R₁ and R₂ and adding gives (1/v) - (1/u) = (μ-1)(1/R₁ - 1/R₂) ⇒ 1/f = (μ-1)(1/R₁ - 1/R₂).</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 9.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Derive the prism refractive index formula μ = sin[(A + δ_m)/2] / sin(A/2).</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Prism angle A = r₁ + r₂ and deviation δ = i + e - A. At minimum deviation (δ = δ_m), i = e and r₁ = r₂ = r ⇒ r = A/2 and i = (A + δ_m)/2. By Snell's law μ = sin i / sin r = sin[(A + δ_m)/2] / sin(A/2).</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 9.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Define critical angle and write the necessary conditions for Total Internal Reflection (TIR).</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Critical angle: Angle of incidence in denser medium for which angle of refraction in rarer medium is 90° (μ = 1/sin ic).</li><li>Conditions: (1) Light must travel from denser to rarer medium. (2) Angle of incidence must exceed critical angle (i > ic).</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 9.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">What is an optical fiber? Write its two main applications.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>An optical fiber is a hair-thin strand of high-grade quartz glass transmitting light signals long distances via TIR without energy loss.</li><li>Uses: (1) High-speed telecom and internet, (2) Medical endoscopy.</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"9.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 9)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 9.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Define critical angle and write the necessary conditions for Total Internal Reflection (TIR).</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Critical angle: Angle of incidence in denser medium for which angle of refraction in rarer medium is 90° (μ = 1/sin ic).</li><li>Conditions: (1) Light must travel from denser to rarer medium. (2) Angle of incidence must exceed critical angle (i > ic).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 9.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is an optical fiber? Write its two main applications.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>An optical fiber is a hair-thin strand of high-grade quartz glass transmitting light signals long distances via TIR without energy loss.</li><li>Uses: (1) High-speed telecom and internet, (2) Medical endoscopy.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 9.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What do you understand by dispersion of light and angular dispersion?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Splitting of white light into seven constituent colours (VIBGYOR) through a prism is dispersion. Difference in deviation of violet and red rays θ = δ_v - δ_r = (μᵥ - μᵣ)A is angular dispersion.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 9.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write the two essential conditions for Total Internal Reflection (TIR).</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Light ray must travel from optically denser to rarer medium.</li><li>2. Angle of incidence in denser medium must exceed critical angle (i > ic).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 9.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why does the sky appear blue and the sun reddish at sunrise/sunset?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>By Rayleigh scattering I ∝ 1/λ⁴. Shorter-wavelength blue scatters most (blue sky), while at sunrise/sunset longer atmospheric path scatters away blue leaving longer-wavelength red.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 9.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write two advantages of a reflecting telescope over a refracting telescope.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Free from chromatic and spherical aberrations (parabolic mirror). 2. Large aperture mirrors are lighter, cheaper, and yield brighter high-resolution images.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 9.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Derive (μ₂/v) - (μ₁/u) = (μ₂ - μ₁)/R for a spherical refracting surface and deduce the Lens Maker's Formula 1/f = (μ - 1)(1/R₁ - 1/R₂).</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Using Snell's law for small angles (μ₁i = μ₂r) and exterior angle relations (i = α + γ, γ = r + β), μ₁(α+γ) = μ₂(γ-β) yields (μ₂/v) - (μ₁/u) = (μ₂-μ₁)/R.</li><li>Applying sequentially to surfaces R₁ and R₂ and adding gives (1/v) - (1/u) = (μ-1)(1/R₁ - 1/R₂) ⇒ 1/f = (μ-1)(1/R₁ - 1/R₂).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 9.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Derive the prism refractive index formula μ = sin[(A + δ_m)/2] / sin(A/2).</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Prism angle A = r₁ + r₂ and deviation δ = i + e - A. At minimum deviation (δ = δ_m), i = e and r₁ = r₂ = r ⇒ r = A/2 and i = (A + δ_m)/2. By Snell's law μ = sin i / sin r = sin[(A + δ_m)/2] / sin(A/2).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 9.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Derive the prism refractive index formula μ = sin[(A + δ_m)/2] / sin(A/2).</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Geometry: r₁ + r₂ = A.</li><li>2. Total deviation: δ = i + e - A.</li><li>3. At minimum deviation δ = δ_m: i = e and r₁ = r₂ = r ⇒ r = A/2 and i = (A + δ_m)/2.</li><li>4. By Snell's law: μ = sin i / sin r = sin[(A+δ_m)/2] / sin(A/2).</li></ul>\n        </details>\n      </div>\n  </section></div></div>",
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "phy9-27m1",
+        "chapterId": 9,
+        "chapterTitle": "अध्याय 9",
+        "chapterTitleEn": "Chapter 9",
+        "topicId": "physics-9-t2",
+        "subTopicId": "physics-9-t2-s1",
+        "topicCode": "9.2.1",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "यदि किसी लेंस की क्षमता +2 D हो, तो उसकी फोकस दूरी होगी:",
+        "questionEn": "If the power of a lens is +2 D, its focal length is:",
+        "options": [
+          "+50 cm",
+          "-50 cm",
+          "+20 cm",
+          "+2 m"
+        ],
+        "optionsEn": [
+          "+50 cm",
+          "-50 cm",
+          "+20 cm",
+          "+2 m"
+        ],
+        "correctIndex": 0,
+        "explanation": "f = 1/P = 1/2 m = 0.5 m = +50 cm (उत्तल लेंस)।",
+        "explanationEn": "f = 1/P = 1/2 m = +50 cm (convex lens).",
+        "questionType": "mcq"
+      },
+      {
+        "id": "phy9-27m2",
+        "chapterId": 9,
+        "chapterTitle": "अध्याय 9",
+        "chapterTitleEn": "Chapter 9",
+        "topicId": "physics-9-t1",
+        "subTopicId": "physics-9-t1-s2",
+        "topicCode": "9.1.2",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "आकाश का रंग नीला दिखाई देने का मुख्य कारण है:",
+        "questionEn": "The blue colour of the sky is primarily due to:",
+        "options": [
+          "प्रकाश का प्रकीर्णन (Rayleigh Scattering)",
+          "प्रकाश का परावर्तन",
+          "प्रकाश का व्यतिकरण",
+          "प्रकाश का ध्रुवण"
+        ],
+        "optionsEn": [
+          "Scattering of light (Rayleigh Scattering)",
+          "Reflection of light",
+          "Interference of light",
+          "Polarisation of light"
+        ],
+        "correctIndex": 0,
+        "explanation": "रैले नियम (I ∝ 1/λ⁴) के अनुसार कम तरंगदैर्ध्य वाले नीले प्रकाश का प्रकीर्णन सर्वाधिक होता है।",
+        "explanationEn": "By Rayleigh's law (I ∝ 1/λ⁴), shorter-wavelength blue light scatters most strongly.",
+        "questionType": "mcq"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "phy9-27s1",
+        "year": "Expected 2027",
+        "variants": [],
+        "question": "प्राथमिक तथा द्वितीयक इंद्रधनुष (Rainbow) में दो अंतर लिखें।",
+        "questionEn": "Write two differences between primary and secondary rainbow.",
+        "answerPoints": [
+          "1. प्राथमिक इंद्रधनुष में दो अपवर्तन व एक पूर्ण आंतरिक परावर्तन (TIR) होता है; द्वितीयक में दो अपवर्तन व दो TIR होते हैं।",
+          "2. प्राथमिक में लाल रंग बाहर व बैंगनी अंदर होता है; द्वितीयक में क्रम उल्टा (बैंगनी बाहर, लाल अंदर) होता है।"
+        ],
+        "answerPointsEn": [
+          "1. Primary rainbow involves two refractions and one TIR; secondary involves two refractions and two TIRs.",
+          "2. Primary has red on outside and violet inside; secondary has reversed colours (violet outside, red inside)."
+        ]
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "phy9-27l1",
+        "year": "Expected 2027",
+        "variants": [],
+        "question": "संयुक्त सूक्ष्मदर्शी (Compound Microscope) का किरण आरेख खींचें तथा इसकी आवर्धन क्षमता का व्यंजक प्राप्त करें।",
+        "questionEn": "Draw a ray diagram of a compound microscope and derive its magnifying power.",
+        "answerPoints": [
+          "अभिदृश्यक (छोटी फोकस दूरी f₀) वस्तु का वास्तविक, उल्टा व बड़ा प्रतिबिंब बनाता है जो नेत्रिका (fₑ) के लिए वस्तु का कार्य करता है। स्पष्ट दृष्टि की न्यूनतम दूरी D पर: M = -(v₀/u₀)(1 + D/fₑ) ≈ -(L/f₀)(1 + D/fₑ)।"
+        ],
+        "answerPointsEn": [
+          "Objective (small f₀) forms a real, inverted, magnified image acting as object for eyepiece (fₑ). For final image at least distance D: M = -(v₀/u₀)(1 + D/fₑ) ≈ -(L/f₀)(1 + D/fₑ)."
+        ]
+      }
+    ]
+  },
+  "ncertTopics": [
+    {
+      "id": "physics-9-t1",
+      "code": "9.1",
+      "titleEn": "Introduction",
+      "titleHi": "भूमिका (किरण प्रकाशिकी)",
+      "subTopics": [
+        {
+          "id": "physics-9-t1-s1",
+          "code": "9.1.1",
+          "titleEn": "Introduction",
+          "titleHi": "भूमिका (किरण प्रकाशिकी)"
+        }
+      ]
+    },
+    {
+      "id": "physics-9-t2",
+      "code": "9.2",
+      "titleEn": "Reflection of Light by Spherical Mirrors",
+      "titleHi": "गोलीय दर्पणों द्वारा प्रकाश का परावर्तन",
+      "subTopics": [
+        {
+          "id": "physics-9-t2-s1",
+          "code": "9.2.1",
+          "titleEn": "Reflection of Light by Spherical Mirrors",
+          "titleHi": "गोलीय दर्पणों द्वारा प्रकाश का परावर्तन"
+        }
+      ]
+    },
+    {
+      "id": "physics-9-t3",
+      "code": "9.3",
+      "titleEn": "Refraction of Light",
+      "titleHi": "प्रकाश का अपवर्तन (स्नेल का नियम)",
+      "subTopics": [
+        {
+          "id": "physics-9-t3-s1",
+          "code": "9.3.1",
+          "titleEn": "Refraction of Light",
+          "titleHi": "प्रकाश का अपवर्तन (स्नेल का नियम)"
+        }
+      ]
+    },
+    {
+      "id": "physics-9-t4",
+      "code": "9.4",
+      "titleEn": "Total Internal Reflection (TIR)",
+      "titleHi": "पूर्ण आंतरिक परावर्तन एवं प्रकाशिक तंतु",
+      "subTopics": [
+        {
+          "id": "physics-9-t4-s1",
+          "code": "9.4.1",
+          "titleEn": "Total Internal Reflection (TIR)",
+          "titleHi": "पूर्ण आंतरिक परावर्तन एवं प्रकाशिक तंतु"
+        }
+      ]
+    },
+    {
+      "id": "physics-9-t5",
+      "code": "9.5",
+      "titleEn": "Refraction at Spherical Surfaces and by Lenses",
+      "titleHi": "गोलीय पृष्ठों व लेंसों द्वारा अपवर्तन (लेंस मेकर सूत्र)",
+      "subTopics": [
+        {
+          "id": "physics-9-t5-s1",
+          "code": "9.5.1",
+          "titleEn": "Refraction at Spherical Surfaces and by Lenses",
+          "titleHi": "गोलीय पृष्ठों व लेंसों द्वारा अपवर्तन (लेंस मेकर सूत्र)"
+        }
+      ]
+    },
+    {
+      "id": "physics-9-t6",
+      "code": "9.6",
+      "titleEn": "Refraction through a Prism",
+      "titleHi": "प्रिज़्म में अपवर्तन",
+      "subTopics": [
+        {
+          "id": "physics-9-t6-s1",
+          "code": "9.6.1",
+          "titleEn": "Refraction through a Prism",
+          "titleHi": "प्रिज़्म में अपवर्तन"
+        }
+      ]
+    },
+    {
+      "id": "physics-9-t7",
+      "code": "9.7",
+      "titleEn": "Dispersion by a Prism",
+      "titleHi": "प्रिज़्म द्वारा वर्ण विक्षेपण",
+      "subTopics": [
+        {
+          "id": "physics-9-t7-s1",
+          "code": "9.7.1",
+          "titleEn": "Dispersion by a Prism",
+          "titleHi": "प्रिज़्म द्वारा वर्ण विक्षेपण"
+        }
+      ]
+    },
+    {
+      "id": "physics-9-t8",
+      "code": "9.8",
+      "titleEn": "Some Natural Phenomena due to Sunlight",
+      "titleHi": "सूर्य के प्रकाश के कारण प्राकृतिक परिघटनाएँ",
+      "subTopics": [
+        {
+          "id": "physics-9-t8-s1",
+          "code": "9.8.1",
+          "titleEn": "Some Natural Phenomena due to Sunlight",
+          "titleHi": "सूर्य के प्रकाश के कारण प्राकृतिक परिघटनाएँ"
+        }
+      ]
+    },
+    {
+      "id": "physics-9-t9",
+      "code": "9.9",
+      "titleEn": "Optical Instruments",
+      "titleHi": "प्रकाशिक यंत्र (सूक्ष्मदर्शी एवं दूरदर्शी)",
+      "subTopics": [
+        {
+          "id": "physics-9-t9-s1",
+          "code": "9.9.1",
+          "titleEn": "Optical Instruments",
+          "titleHi": "प्रकाशिक यंत्र (सूक्ष्मदर्शी एवं दूरदर्शी)"
+        }
+      ]
+    }
+  ]
+}

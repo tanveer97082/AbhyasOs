@@ -1,0 +1,1064 @@
+{
+  "id": 10,
+  "unitId": "math10-u3",
+  "unitLabel": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+  "titleHindi": "वृत्त",
+  "titleEnglish": "Circles",
+  "bsebMarksRange": "4 अंक",
+  "overview": "इस अध्याय में वृत्त, उसकी जीवा, चाप और व्यास जैसी मूल अवधारणाओं का वर्णन है। किसी बिंदु पर स्पर्श रेखा की लंबाई और त्रिज्या के साथ उसके गुण भी शामिल हैं।",
+  "overviewEn": "This chapter describes basic concepts of a circle such as chord, arc and diameter. Length of a tangent from a point and its properties with the radius are also included.",
+  "keyPointGroups": [
+    {
+      "heading": "1. वृत्त — मुख्य अवधारणाएँ",
+      "points": [
+        "वृत्त: उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।",
+        "केंद्र: वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।",
+        "त्रिज्या: केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।",
+        "जीवा: वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।"
+      ]
+    },
+    {
+      "heading": "2. वृत्त — प्रमुख तथ्य",
+      "points": [
+        "व्यास: केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।",
+        "चाप: वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।",
+        "स्पर्श रेखा: वह रेखा जो वृत्त को केवल एक बिंदु पर छूती है और उस बिंदु पर त्रिज्या के लंबवत होती है।"
+      ]
+    },
+    {
+      "heading": "3. स्पर्श रेखा की प्रमेय एवं सूत्र",
+      "points": [
+        "स्पर्श बिंदु पर त्रिज्या और स्पर्श रेखा के बीच 90° का कोण होता है।",
+        "बाह्य बिंदु से खींची गई दोनों स्पर्श रेखाएँ बराबर होती हैं और केंद्र से जोड़ने वाली रेखा उस कोण को समद्विभाजित करती है।",
+        "स्पर्श रेखा की लंबाई = √(d² − r²), जहाँ d केंद्र से बाह्य बिंदु की दूरी है।",
+        "परिगत चतुर्भुज में सम्मुख भुजाओं के योग बराबर होते हैं: AB + CD = BC + AD।",
+        "केंद्र से जीवा पर डाला गया लंब जीवा को समद्विभाजित करता है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Circles — Key Concepts",
+      "points": [
+        "Circle: The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius.",
+        "Centre: The fixed point of a circle from which all points of the circle are at equal distance.",
+        "Radius: The segment joining the centre to any point of the circle, or its length, which is the same for all points.",
+        "Chord: A segment joining two points of the circle, which may or may not pass through the centre."
+      ]
+    },
+    {
+      "heading": "2. Circles — Important Facts",
+      "points": [
+        "Diameter: The longest chord passing through the centre, whose length is twice the radius.",
+        "Arc: The part of the circumference of a circle lying between two points of the circle.",
+        "Tangent: A line which touches the circle at exactly one point and is perpendicular to the radius at that point."
+      ]
+    },
+    {
+      "heading": "3. Tangent Theorems and Formulae",
+      "points": [
+        "At the point of contact the radius and the tangent make a 90° angle.",
+        "Two tangents drawn from an external point are equal and the line joining the point to the centre bisects the angle between them.",
+        "Tangent length = √(d² − r²), where d is the distance from the centre to the external point.",
+        "In a circumscribed quadrilateral the sums of opposite sides are equal: AB + CD = BC + AD.",
+        "The perpendicular from the centre to a chord bisects the chord."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "वृत्त",
+      "englishTerm": "Circle",
+      "definition": "उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।"
+    },
+    {
+      "term": "केंद्र",
+      "englishTerm": "Centre",
+      "definition": "वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।"
+    },
+    {
+      "term": "त्रिज्या",
+      "englishTerm": "Radius",
+      "definition": "केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।"
+    },
+    {
+      "term": "जीवा",
+      "englishTerm": "Chord",
+      "definition": "वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।"
+    }
+  ],
+  "table": {
+    "title": "वृत्त — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "वृत्त",
+        "उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।"
+      ],
+      [
+        "केंद्र",
+        "वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।"
+      ],
+      [
+        "त्रिज्या",
+        "केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।"
+      ],
+      [
+        "जीवा",
+        "वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।"
+      ],
+      [
+        "व्यास",
+        "केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।"
+      ],
+      [
+        "चाप",
+        "वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।"
+      ],
+      [
+        "स्पर्श रेखा",
+        "वह रेखा जो वृत्त को केवल एक बिंदु पर छूती है और उस बिंदु पर त्रिज्या के लंबवत होती है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Circles — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Circle",
+        "The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius."
+      ],
+      [
+        "Centre",
+        "The fixed point of a circle from which all points of the circle are at equal distance."
+      ],
+      [
+        "Radius",
+        "The segment joining the centre to any point of the circle, or its length, which is the same for all points."
+      ],
+      [
+        "Chord",
+        "A segment joining two points of the circle, which may or may not pass through the centre."
+      ],
+      [
+        "Diameter",
+        "The longest chord passing through the centre, whose length is twice the radius."
+      ],
+      [
+        "Arc",
+        "The part of the circumference of a circle lying between two points of the circle."
+      ],
+      [
+        "Tangent",
+        "A line which touches the circle at exactly one point and is perpendicular to the radius at that point."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।",
+    "वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।",
+    "केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।",
+    "वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।",
+    "केंद्र से होकर जाने वाली सबसे लंबी जीवा, जिसकी लंबाई त्रिज्या की दोगुनी होती है।",
+    "वृत्त की परिधि का वह भाग जो वृत्त के दो बिंदुओं के बीच स्थित होता है।",
+    "वह रेखा जो वृत्त को केवल एक बिंदु पर छूती है और उस बिंदु पर त्रिज्या के लंबवत होती है।",
+    "वृत्त के केंद्र से स्पर्श रेखा पर डाला गया लंब स्पर्श बिंदु पर ही मिलता है, इसलिए त्रिज्या और स्पर्श रेखा परस्पर लंब होती हैं।",
+    "बाह्य बिंदु P से वृत्त पर दो स्पर्श रेखाएँ PA और PB खींची जा सकती हैं तथा PA = PB होता है।",
+    "यदि OP = 13 cm और त्रिज्या 5 cm हो तो स्पर्श रेखा की लंबाई √(169 − 25) = 12 cm होती है।"
+  ],
+  "importantFactsEn": [
+    "The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius.",
+    "The fixed point of a circle from which all points of the circle are at equal distance.",
+    "The segment joining the centre to any point of the circle, or its length, which is the same for all points.",
+    "A segment joining two points of the circle, which may or may not pass through the centre.",
+    "The longest chord passing through the centre, whose length is twice the radius.",
+    "The part of the circumference of a circle lying between two points of the circle.",
+    "A line which touches the circle at exactly one point and is perpendicular to the radius at that point.",
+    "The perpendicular from the centre to a tangent meets it at the point of contact, so the radius and the tangent are perpendicular to each other.",
+    "From an external point P two tangents PA and PB can be drawn to a circle and PA = PB.",
+    "If OP = 13 cm and the radius is 5 cm, the tangent length is √(169 − 25) = 12 cm."
+  ],
+  "mcqs": [
+    {
+      "id": "mathematics10-ch10-m1",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s1",
+      "topicCode": "10.1.1",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "किसी वृत्त के बाह्य बिंदु से उस पर अधिकतम कितनी स्पर्श रेखाएँ खींची जा सकती हैं?",
+      "question": "किसी वृत्त के बाह्य बिंदु से उस पर अधिकतम कितनी स्पर्श रेखाएँ खींची जा सकती हैं?",
+      "questionEn": "How many tangents at most can be drawn to a circle from an external point?",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "अपरिमित"
+      ],
+      "optionsEn": [
+        "2",
+        "1",
+        "0",
+        "Infinite"
+      ],
+      "ans": "2",
+      "correctIndex": 0,
+      "exp": "किसी भी बाह्य बिंदु से वृत्त पर केवल 2 स्पर्श रेखाएँ खींची जा सकती हैं और वे बराबर होती हैं।",
+      "explanation": "किसी भी बाह्य बिंदु से वृत्त पर केवल 2 स्पर्श रेखाएँ खींची जा सकती हैं और वे बराबर होती हैं।",
+      "explanationEn": "Exactly 2 tangents can be drawn from an external point to a circle, and both have equal length."
+    },
+    {
+      "id": "mathematics10-ch10-m2",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s1",
+      "topicCode": "10.1.2",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "एक बिंदु Q से वृत्त पर स्पर्श रेखा की लंबाई 24 cm और केंद्र से Q की दूरी 25 cm है। वृत्त की त्रिज्या है:",
+      "question": "एक बिंदु Q से वृत्त पर स्पर्श रेखा की लंबाई 24 cm और केंद्र से Q की दूरी 25 cm है। वृत्त की त्रिज्या है:",
+      "questionEn": "From a point Q, the tangent length is 24 cm and the distance from the center is 25 cm. The radius of the circle is:",
+      "options": [
+        "12 cm",
+        "7 cm",
+        "15 cm",
+        "24.5 cm"
+      ],
+      "optionsEn": [
+        "12 cm",
+        "7 cm",
+        "15 cm",
+        "24.5 cm"
+      ],
+      "ans": "7 cm",
+      "correctIndex": 1,
+      "exp": "r = √(25² − 24²) = √(625 − 576) = √49 = 7 cm।",
+      "explanation": "r = √(25² − 24²) = √(625 − 576) = √49 = 7 cm।",
+      "explanationEn": "r = √(25² − 24²) = √(625 − 576) = √49 = 7 cm."
+    },
+    {
+      "id": "mathematics10-ch10-m3",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s1",
+      "topicCode": "10.1.3",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "एक वृत्त की कितनी समानांतर स्पर्श रेखाएँ हो सकती हैं?",
+      "question": "एक वृत्त की कितनी समानांतर स्पर्श रेखाएँ हो सकती हैं?",
+      "questionEn": "How many parallel tangents can a circle have?",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "optionsEn": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "ans": "2",
+      "correctIndex": 2,
+      "exp": "एक वृत्त में किसी दी गई दिशा में अधिकतम 2 समानांतर स्पर्श रेखाएँ होती हैं, जो व्यास के दोनों सिरों पर होती हैं।",
+      "explanation": "एक वृत्त में किसी दी गई दिशा में अधिकतम 2 समानांतर स्पर्श रेखाएँ होती हैं, जो व्यास के दोनों सिरों पर होती हैं।",
+      "explanationEn": "A circle can have at most 2 parallel tangents, located at the opposite endpoints of a diameter."
+    },
+    {
+      "id": "mathematics10-ch10-m4",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s1",
+      "topicCode": "10.1.4",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "वृत्त के किसी बिंदु पर स्पर्श रेखा और स्पर्श बिंदु से जाने वाली त्रिज्या के बीच कितना कोण होता है?",
+      "question": "वृत्त के किसी बिंदु पर स्पर्श रेखा और स्पर्श बिंदु से जाने वाली त्रिज्या के बीच कितना कोण होता है?",
+      "questionEn": "What is the angle between a tangent to a circle and the radius through the point of contact?",
+      "options": [
+        "45°",
+        "60°",
+        "180°",
+        "90°"
+      ],
+      "optionsEn": [
+        "45°",
+        "60°",
+        "180°",
+        "90°"
+      ],
+      "ans": "90°",
+      "correctIndex": 3,
+      "exp": "प्रमेय 10.1 के अनुसार स्पर्श रेखा त्रिज्या पर सदैव लंब (90°) होती है।",
+      "explanation": "प्रमेय 10.1 के अनुसार स्पर्श रेखा त्रिज्या पर सदैव लंब (90°) होती है।",
+      "explanationEn": "By Theorem 10.1, a tangent is always perpendicular (90°) to the radius at the point of contact."
+    },
+    {
+      "id": "mathematics10-ch10-m5",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s1",
+      "topicCode": "10.1.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "numerical",
+      "q": "यदि केंद्र O वाले वृत्त पर बिंदु P से खींची गई स्पर्श रेखाएँ PA और PB परस्पर 80° पर झुकी हों, तो ∠POA बराबर है:",
+      "question": "यदि केंद्र O वाले वृत्त पर बिंदु P से खींची गई स्पर्श रेखाएँ PA और PB परस्पर 80° पर झुकी हों, तो ∠POA बराबर है:",
+      "questionEn": "If tangents PA and PB from point P to a circle with center O are inclined at 80° to each other, then ∠POA equals:",
+      "options": [
+        "50°",
+        "60°",
+        "70°",
+        "80°"
+      ],
+      "optionsEn": [
+        "50°",
+        "60°",
+        "70°",
+        "80°"
+      ],
+      "ans": "50°",
+      "correctIndex": 0,
+      "exp": "∠AOB = 180° − 80° = 100°। OP इसे समद्विभाजित करता है, अतः ∠POA = 50°।",
+      "explanation": "∠AOB = 180° − 80° = 100°। OP इसे समद्विभाजित करता है, अतः ∠POA = 50°।",
+      "explanationEn": "∠AOB = 180° − 80° = 100°. Since OP bisects ∠AOB, ∠POA = 50°."
+    },
+    {
+      "id": "mathematics10-ch10-m6",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s1",
+      "topicCode": "10.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "numerical",
+      "q": "दो संकेंद्री वृत्तों की त्रिज्याएँ 5 cm और 3 cm हैं। छोटे वृत्त को स्पर्श करने वाली बड़े वृत्त की जीवा की लंबाई होगी:",
+      "question": "दो संकेंद्री वृत्तों की त्रिज्याएँ 5 cm और 3 cm हैं। छोटे वृत्त को स्पर्श करने वाली बड़े वृत्त की जीवा की लंबाई होगी:",
+      "questionEn": "Two concentric circles have radii 5 cm and 3 cm. Find the length of the chord of the larger circle that touches the smaller circle.",
+      "options": [
+        "4 cm",
+        "8 cm",
+        "6 cm",
+        "10 cm"
+      ],
+      "optionsEn": [
+        "4 cm",
+        "8 cm",
+        "6 cm",
+        "10 cm"
+      ],
+      "ans": "8 cm",
+      "correctIndex": 1,
+      "exp": "जीवा की लंबाई = 2√(R² − r²) = 2√(25 − 9) = 2 × 4 = 8 cm।",
+      "explanation": "जीवा की लंबाई = 2√(R² − r²) = 2√(25 − 9) = 2 × 4 = 8 cm।",
+      "explanationEn": "Chord length = 2√(R² − r²) = 2√(25 − 9) = 2 × 4 = 8 cm."
+    },
+    {
+      "id": "mathematics10-ch10-m7",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s1",
+      "topicCode": "10.1.3",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "वृत्त के अंदर स्थित किसी बिंदु से उस वृत्त पर कितनी स्पर्श रेखाएँ खींची जा सकती हैं?",
+      "question": "वृत्त के अंदर स्थित किसी बिंदु से उस वृत्त पर कितनी स्पर्श रेखाएँ खींची जा सकती हैं?",
+      "questionEn": "How many tangents can be drawn to a circle from a point lying inside the circle?",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "अपरिमित"
+      ],
+      "optionsEn": [
+        "2",
+        "1",
+        "0",
+        "Infinite"
+      ],
+      "ans": "0",
+      "correctIndex": 2,
+      "exp": "वृत्त के अंदर से जाने वाली हर रेखा उसे दो बिंदुओं पर काटती है, इसलिए कोई स्पर्श रेखा नहीं बनती।",
+      "explanation": "वृत्त के अंदर से जाने वाली हर रेखा उसे दो बिंदुओं पर काटती है, इसलिए कोई स्पर्श रेखा नहीं बनती।",
+      "explanationEn": "Every line through an interior point intersects the circle at two points, so 0 tangents exist."
+    },
+    {
+      "id": "mathematics10-ch10-m8",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s1",
+      "topicCode": "10.1.4",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "एक वृत्त के परिगत चतुर्भुज ABCD में यदि AB = 6 cm, BC = 7 cm, CD = 4 cm हो, तो AD की लंबाई होगी:",
+      "question": "एक वृत्त के परिगत चतुर्भुज ABCD में यदि AB = 6 cm, BC = 7 cm, CD = 4 cm हो, तो AD की लंबाई होगी:",
+      "questionEn": "In a quadrilateral ABCD circumscribing a circle, if AB = 6 cm, BC = 7 cm, CD = 4 cm, find AD.",
+      "options": [
+        "5 cm",
+        "4 cm",
+        "2 cm",
+        "3 cm"
+      ],
+      "optionsEn": [
+        "5 cm",
+        "4 cm",
+        "2 cm",
+        "3 cm"
+      ],
+      "ans": "3 cm",
+      "correctIndex": 3,
+      "exp": "AB + CD = BC + AD ⇒ 6 + 4 = 7 + AD ⇒ AD = 3 cm।",
+      "explanation": "AB + CD = BC + AD ⇒ 6 + 4 = 7 + AD ⇒ AD = 3 cm।",
+      "explanationEn": "AB + CD = BC + AD ⇒ 6 + 4 = 7 + AD ⇒ AD = 3 cm."
+    },
+    {
+      "id": "mathematics10-ch10-m9",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t2",
+      "subTopicId": "mathematics10-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "एक वृत्त की दो समानांतर स्पर्श रेखाओं के बीच की दूरी 14 cm है। वृत्त की त्रिज्या क्या है?",
+      "question": "एक वृत्त की दो समानांतर स्पर्श रेखाओं के बीच की दूरी 14 cm है। वृत्त की त्रिज्या क्या है?",
+      "questionEn": "The distance between two parallel tangents of a circle is 14 cm. What is the radius of the circle?",
+      "options": [
+        "7 cm",
+        "14 cm",
+        "28 cm",
+        "3.5 cm"
+      ],
+      "optionsEn": [
+        "7 cm",
+        "14 cm",
+        "28 cm",
+        "3.5 cm"
+      ],
+      "ans": "7 cm",
+      "correctIndex": 0,
+      "exp": "समानांतर स्पर्श रेखाओं के बीच की दूरी = व्यास = 2r = 14 ⇒ r = 7 cm।",
+      "explanation": "समानांतर स्पर्श रेखाओं के बीच की दूरी = व्यास = 2r = 14 ⇒ r = 7 cm।",
+      "explanationEn": "Distance between parallel tangents = diameter = 2r = 14 ⇒ r = 7 cm."
+    },
+    {
+      "id": "mathematics10-ch10-m10",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t2",
+      "subTopicId": "mathematics10-10-t2-s1",
+      "topicCode": "10.2.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): बाह्य बिंदु P से वृत्त पर खींची गई स्पर्श रेखाएँ PA और PB परस्पर समान होती हैं।\nकारण (R): समकोण ΔOAP और ΔOBP में OA = OB (त्रिज्या) और OP उभयनिष्ठ कर्ण है, अतः RHS से ΔOAP ≅ ΔOBP।",
+      "question": "अभिकथन (A): बाह्य बिंदु P से वृत्त पर खींची गई स्पर्श रेखाएँ PA और PB परस्पर समान होती हैं।\nकारण (R): समकोण ΔOAP और ΔOBP में OA = OB (त्रिज्या) और OP उभयनिष्ठ कर्ण है, अतः RHS से ΔOAP ≅ ΔOBP।",
+      "questionEn": "Assertion (A): Tangents PA and PB drawn from an external point P to a circle are equal.\nReason (R): In right triangles OAP and OBP, OA = OB (radii) and OP is the common hypotenuse, so ΔOAP ≅ ΔOBP by RHS.",
+      "options": [
+        "A और R दोनों सत्य हैं, पर R सही व्याख्या नहीं है",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, but R is not the correct explanation",
+        "Both A and R are true and R is the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "ans": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+      "correctIndex": 1,
+      "exp": "RHS सर्वांगसमता से CPCT द्वारा PA = PB सिद्ध होता है।",
+      "explanation": "RHS सर्वांगसमता से CPCT द्वारा PA = PB सिद्ध होता है।",
+      "explanationEn": "By RHS congruence, CPCT directly yields PA = PB."
+    },
+    {
+      "id": "mathematics10-ch10-m11",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t2",
+      "subTopicId": "mathematics10-10-t2-s1",
+      "topicCode": "10.2.3",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "5 cm त्रिज्या वाले एक वृत्त के बिंदु P पर स्पर्श रेखा PQ केंद्र O से जाने वाली रेखा को Q पर इस प्रकार काटती है कि OQ = 12 cm। PQ की लंबाई है:",
+      "question": "5 cm त्रिज्या वाले एक वृत्त के बिंदु P पर स्पर्श रेखा PQ केंद्र O से जाने वाली रेखा को Q पर इस प्रकार काटती है कि OQ = 12 cm। PQ की लंबाई है:",
+      "questionEn": "A tangent PQ at a point P of a circle of radius 5 cm meets a line through center O at Q such that OQ = 12 cm. Length PQ is:",
+      "options": [
+        "12 cm",
+        "13 cm",
+        "√119 cm",
+        "8.5 cm"
+      ],
+      "optionsEn": [
+        "12 cm",
+        "13 cm",
+        "√119 cm",
+        "8.5 cm"
+      ],
+      "ans": "√119 cm",
+      "correctIndex": 2,
+      "exp": "समकोण ΔOPQ में PQ = √(OQ² − OP²) = √(144 − 25) = √119 cm।",
+      "explanation": "समकोण ΔOPQ में PQ = √(OQ² − OP²) = √(144 − 25) = √119 cm।",
+      "explanationEn": "In right ΔOPQ, PQ = √(OQ² − OP²) = √(144 − 25) = √119 cm."
+    },
+    {
+      "id": "mathematics10-ch10-m12",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t2",
+      "subTopicId": "mathematics10-10-t2-s1",
+      "topicCode": "10.2.4",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "case-based",
+      "q": "केस आधारित: केंद्र O वाले एक पार्क के चारों ओर वृत्ताकार पथ की त्रिज्या 5 cm (मानचित्र पैमाना) है। बाह्य द्वार P से केंद्र की दूरी 13 cm है। द्वार P से स्पर्श रेखा मार्ग की लंबाई क्या होगी?",
+      "question": "केस आधारित: केंद्र O वाले एक पार्क के चारों ओर वृत्ताकार पथ की त्रिज्या 5 cm (मानचित्र पैमाना) है। बाह्य द्वार P से केंद्र की दूरी 13 cm है। द्वार P से स्पर्श रेखा मार्ग की लंबाई क्या होगी?",
+      "questionEn": "Case-based: A circular park path has radius 5 cm on a scale map. An external gate P is 13 cm from center O. What is the length of the tangent path from P to the circle?",
+      "options": [
+        "8 cm",
+        "18 cm",
+        "10 cm",
+        "12 cm"
+      ],
+      "optionsEn": [
+        "8 cm",
+        "18 cm",
+        "10 cm",
+        "12 cm"
+      ],
+      "ans": "12 cm",
+      "correctIndex": 3,
+      "exp": "PA = √(13² − 5²) = √(169 − 25) = √144 = 12 cm।",
+      "explanation": "PA = √(13² − 5²) = √(169 − 25) = √144 = 12 cm।",
+      "explanationEn": "PA = √(13² − 5²) = √(169 − 25) = √144 = 12 cm."
+    },
+    {
+      "id": "mathematics10-ch10-m13",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t2",
+      "subTopicId": "mathematics10-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "वह रेखा जो वृत्त को दो अलग-अलग बिंदुओं पर प्रतिच्छेद करती है, कहलाती है:",
+      "question": "वह रेखा जो वृत्त को दो अलग-अलग बिंदुओं पर प्रतिच्छेद करती है, कहलाती है:",
+      "questionEn": "A line that intersects a circle at two distinct points is called a:",
+      "options": [
+        "छेदक रेखा",
+        "स्पर्श रेखा",
+        "त्रिज्या",
+        "स्पर्श बिंदु"
+      ],
+      "optionsEn": [
+        "Secant",
+        "Tangent",
+        "Radius",
+        "Point of contact"
+      ],
+      "ans": "छेदक रेखा",
+      "correctIndex": 0,
+      "exp": "वृत्त को दो बिंदुओं पर काटने वाली रेखा छेदक रेखा (Secant) कहलाती है।",
+      "explanation": "वृत्त को दो बिंदुओं पर काटने वाली रेखा छेदक रेखा (Secant) कहलाती है।",
+      "explanationEn": "A line intersecting a circle at two distinct points is called a secant."
+    },
+    {
+      "id": "mathematics10-ch10-m14",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t2",
+      "subTopicId": "mathematics10-10-t2-s1",
+      "topicCode": "10.2.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "यदि PA और PB किसी वृत्त पर दो स्पर्श रेखाएँ हैं तथा ∠AOB = 110°, तो ∠APB का मान होगा:",
+      "question": "यदि PA और PB किसी वृत्त पर दो स्पर्श रेखाएँ हैं तथा ∠AOB = 110°, तो ∠APB का मान होगा:",
+      "questionEn": "If PA and PB are two tangents to a circle with ∠AOB = 110°, then ∠APB equals:",
+      "options": [
+        "110°",
+        "70°",
+        "55°",
+        "90°"
+      ],
+      "optionsEn": [
+        "110°",
+        "70°",
+        "55°",
+        "90°"
+      ],
+      "ans": "70°",
+      "correctIndex": 1,
+      "exp": "∠AOB + ∠APB = 180° ⇒ ∠APB = 180° − 110° = 70°।",
+      "explanation": "∠AOB + ∠APB = 180° ⇒ ∠APB = 180° − 110° = 70°।",
+      "explanationEn": "∠AOB + ∠APB = 180° ⇒ ∠APB = 180° − 110° = 70°."
+    },
+    {
+      "id": "mathematics10-ch10-m15",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t2",
+      "subTopicId": "mathematics10-10-t2-s1",
+      "topicCode": "10.2.3",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "यदि दो स्पर्श रेखाएँ परस्पर 60° पर झुकी हों और वृत्त की त्रिज्या 3 cm हो, तो प्रत्येक स्पर्श रेखा की लंबाई होगी:",
+      "question": "यदि दो स्पर्श रेखाएँ परस्पर 60° पर झुकी हों और वृत्त की त्रिज्या 3 cm हो, तो प्रत्येक स्पर्श रेखा की लंबाई होगी:",
+      "questionEn": "If two tangents to a circle of radius 3 cm are inclined at 60° to each other, the length of each tangent is:",
+      "options": [
+        "3 cm",
+        "6 cm",
+        "3√3 cm",
+        "√3 cm"
+      ],
+      "optionsEn": [
+        "3 cm",
+        "6 cm",
+        "3√3 cm",
+        "√3 cm"
+      ],
+      "ans": "3√3 cm",
+      "correctIndex": 2,
+      "exp": "∠APO = 60°/2 = 30°। tan 30° = OA/PA = 3/PA ⇒ 1/√3 = 3/PA ⇒ PA = 3√3 cm।",
+      "explanation": "∠APO = 60°/2 = 30°। tan 30° = OA/PA = 3/PA ⇒ 1/√3 = 3/PA ⇒ PA = 3√3 cm।",
+      "explanationEn": "∠APO = 30°. tan 30° = OA/PA = 3/PA ⇒ PA = 3√3 cm."
+    },
+    {
+      "id": "mathematics10-ch10-m16",
+      "chapterId": 10,
+      "chapterTitle": "वृत्त",
+      "chapterTitleEn": "Circles",
+      "topicId": "mathematics10-10-t1",
+      "subTopicId": "mathematics10-10-t1-s1",
+      "topicCode": "10.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "दो संकेंद्री वृत्तों की त्रिज्याएँ 10 cm और 6 cm हैं। छोटे वृत्त को स्पर्श करने वाली बड़े वृत्त की जीवा की लंबाई होगी:",
+      "question": "दो संकेंद्री वृत्तों की त्रिज्याएँ 10 cm और 6 cm हैं। छोटे वृत्त को स्पर्श करने वाली बड़े वृत्त की जीवा की लंबाई होगी:",
+      "questionEn": "Two concentric circles have radii 10 cm and 6 cm. The length of the chord of the larger circle touching the smaller circle is:",
+      "options": [
+        "8 cm",
+        "12 cm",
+        "14 cm",
+        "16 cm"
+      ],
+      "optionsEn": [
+        "8 cm",
+        "12 cm",
+        "14 cm",
+        "16 cm"
+      ],
+      "ans": "16 cm",
+      "correctIndex": 3,
+      "exp": "AB = 2√(10² − 6²) = 2√(100 − 36) = 2√64 = 2 × 8 = 16 cm।",
+      "explanation": "AB = 2√(10² − 6²) = 2√(100 − 36) = 2√64 = 2 × 8 = 16 cm।",
+      "explanationEn": "AB = 2√(10² − 6²) = 2√(100 − 36) = 2 × 8 = 16 cm."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "mathematics10-ch10-sq1",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "एक वृत्त के व्यास के दोनों सिरों पर खींची गई स्पर्श रेखाएँ समानांतर होती हैं। सिद्ध कीजिए।",
+      "questionEn": "Prove that the tangents drawn at the ends of a diameter of a circle are parallel.",
+      "answerPoints": [
+        "माना AB वृत्त का व्यास है और P, Q क्रमशः A और B पर खींची गई स्पर्श रेखाएँ हैं।",
+        "प्रमेय 10.1 से OA ⊥ P ⇒ ∠OAP = 90° और OB ⊥ Q ⇒ ∠OBQ = 90°।",
+        "चूँकि एकांतर अंतः कोण ∠OAP = ∠OBQ = 90°, इसलिए दोनों स्पर्श रेखाएँ समानांतर हैं।"
+      ],
+      "answerPointsEn": [
+        "Let AB be a diameter of a circle with center O, and let tangents be drawn at A and B.",
+        "By Theorem 10.1, OA is perpendicular to tangent at A (∠OAP = 90°) and OB to tangent at B (∠OBQ = 90°).",
+        "Since these alternate interior angles are equal (both 90°), the two tangents are parallel."
+      ]
+    },
+    {
+      "id": "mathematics10-ch10-sq2",
+      "year": "Practice",
+      "marks": 2,
+      "question": "स्पर्श रेखा और छेदक रेखा में दो स्पष्ट अंतर लिखिए।",
+      "questionEn": "Write two clear differences between a tangent and a secant of a circle.",
+      "answerPoints": [
+        "स्पर्श रेखा वृत्त को केवल एक बिंदु (स्पर्श बिंदु) पर छूती है, जबकि छेदक रेखा दो अलग बिंदुओं पर काटती है।",
+        "स्पर्श रेखा की केंद्र से लंब दूरी त्रिज्या के बराबर (d = r) होती है, जबकि छेदक रेखा की दूरी त्रिज्या से कम (d < r) होती है।"
+      ],
+      "answerPointsEn": [
+        "A tangent touches the circle at exactly one point, while a secant intersects it at two distinct points.",
+        "For a tangent, distance from center d = r; for a secant, d < r."
+      ]
+    },
+    {
+      "id": "mathematics10-ch10-sq3",
+      "year": "Practice",
+      "marks": 2,
+      "question": "एक बिंदु A से, जो वृत्त के केंद्र से 5 cm दूरी पर है, स्पर्श रेखा की लंबाई 4 cm है। वृत्त की त्रिज्या ज्ञात कीजिए।",
+      "questionEn": "From a point A at distance 5 cm from the center of a circle, the length of the tangent is 4 cm. Find the radius of the circle.",
+      "answerPoints": [
+        "समकोण ΔOBA में OB ⊥ AB, जहाँ OA = 5 cm और AB = 4 cm।",
+        "पाइथागोरस प्रमेय से: r² = OA² − AB² = 25 − 16 = 9।",
+        "अतः त्रिज्या r = 3 cm।"
+      ],
+      "answerPointsEn": [
+        "In right ΔOBA, OB ⊥ AB with OA = 5 cm and AB = 4 cm.",
+        "By Pythagoras: r² = OA² − AB² = 25 − 16 = 9.",
+        "Hence radius r = 3 cm."
+      ]
+    },
+    {
+      "id": "mathematics10-ch10-sq4",
+      "year": "Practice",
+      "marks": 2,
+      "question": "दो संकेंद्री वृत्तों की त्रिज्याएँ 5 cm और 3 cm हैं। बड़े वृत्त की उस जीवा की लंबाई ज्ञात कीजिए जो छोटे वृत्त को स्पर्श करती है।",
+      "questionEn": "Two concentric circles are of radii 5 cm and 3 cm. Find the length of the chord of the larger circle which touches the smaller circle.",
+      "answerPoints": [
+        "माना जीवा AB छोटे वृत्त को P पर स्पर्श करती है, अतः OP ⊥ AB और AP = PB।",
+        "समकोण ΔOAP में AP = √(5² − 3²) = √16 = 4 cm।",
+        "पूरी जीवा AB = 2 × AP = 8 cm।"
+      ],
+      "answerPointsEn": [
+        "Let chord AB touch the smaller circle at P, so OP ⊥ AB and AP = PB.",
+        "In right ΔOAP, AP = √(5² − 3²) = √16 = 4 cm.",
+        "Therefore chord AB = 2 × 4 = 8 cm."
+      ],
+      "topicId": "mathematics10-10-t1",
+      "topicCode": "10.1",
+      "subTopicId": "mathematics10-10-t1-s1"
+    },
+    {
+      "id": "mathematics10-ch10-sq5",
+      "year": "Practice",
+      "marks": 2,
+      "question": "सिद्ध कीजिए कि किसी वृत्त के परिगत समांतर चतुर्भुज एक समचतुर्भुज होता है।",
+      "questionEn": "Prove that a parallelogram circumscribing a circle is a rhombus.",
+      "answerPoints": [
+        "परिगत चतुर्भुज ABCD में AB + CD = BC + AD।",
+        "समांतर चतुर्भुज होने से AB = CD और BC = AD ⇒ 2AB = 2BC ⇒ AB = BC।",
+        "अतः चारों भुजाएँ बराबर (AB = BC = CD = DA) हैं, इसलिए ABCD एक समचतुर्भुज है।"
+      ],
+      "answerPointsEn": [
+        "For any circumscribed quadrilateral ABCD, AB + CD = BC + AD.",
+        "Since ABCD is a parallelogram, AB = CD and BC = AD, giving 2AB = 2BC ⇒ AB = BC.",
+        "Hence all four sides are equal, so ABCD is a rhombus."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "mathematics10-ch10-lq1",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "प्रमेय 10.2 सिद्ध कीजिए: बाह्य बिंदु से वृत्त पर खींची गई दो स्पर्श रेखाओं की लंबाइयाँ बराबर होती हैं। (5 अंक)",
+      "questionEn": "Prove Theorem 10.2: The lengths of tangents drawn from an external point to a circle are equal. (5 marks)",
+      "answerPoints": [
+        "[1 अंक] दिया है एवं सिद्ध करना है: केंद्र O वाले वृत्त पर बाह्य बिंदु P से दो स्पर्श रेखाएँ PA और PB। सिद्ध करना है: PA = PB।",
+        "[1 अंक] रचना: OA, OB और OP को मिलाइए।",
+        "[1 अंक] प्रमेय 10.1 से: ∠OAP = 90° और ∠OBP = 90°।",
+        "[1 अंक] ΔOAP और ΔOBP में: ∠OAP = ∠OBP (90°), OA = OB (एक ही वृत्त की त्रिज्याएँ), OP = OP (उभयनिष्ठ कर्ण)।",
+        "[1 अंक] अतः RHS सर्वांगसमता से ΔOAP ≅ ΔOBP ⇒ CPCT से PA = PB। इति सिद्धम्।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Given & To prove: Circle with center O, external point P, tangents PA and PB. To prove: PA = PB.",
+        "[1 mark] Construction: Join OA, OB and OP.",
+        "[1 mark] By Theorem 10.1: ∠OAP = ∠OBP = 90°.",
+        "[1 mark] In ΔOAP and ΔOBP: ∠OAP = ∠OBP = 90°, OA = OB (radii), OP = OP (common hypotenuse).",
+        "[1 mark] By RHS congruence, ΔOAP ≅ ΔOBP ⇒ PA = PB (CPCT). Hence proved."
+      ]
+    },
+    {
+      "id": "mathematics10-ch10-lq2",
+      "year": "Practice",
+      "marks": 5,
+      "question": "सिद्ध कीजिए कि एक वृत्त के परिगत खींचे गए चतुर्भुज ABCD में सम्मुख भुजाओं का योग बराबर होता है: AB + CD = AD + BC। (5 अंक)",
+      "questionEn": "Prove that in a quadrilateral ABCD circumscribing a circle, opposite sides have equal sums: AB + CD = AD + BC. (5 marks)",
+      "answerPoints": [
+        "[1 अंक] आरेख: माना वृत्त भुजाओं AB, BC, CD, DA को क्रमशः P, Q, R, S पर स्पर्श करता है।",
+        "[1 अंक] प्रमेय 10.2 से प्रत्येक शीर्ष से स्पर्श रेखाएँ बराबर: AP = AS ...(1), BP = BQ ...(2)।",
+        "[1 अंक] इसी प्रकार CR = CQ ...(3), DR = DS ...(4)।",
+        "[1 अंक] चारों समीकरणों को जोड़ने पर: (AP + BP) + (CR + DR) = (AS + DS) + (BQ + CQ)।",
+        "[1 अंक] सरल करने पर: AB + CD = AD + BC। इति सिद्धम्।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Setup: Let the circle touch AB, BC, CD, DA at P, Q, R, S respectively.",
+        "[1 mark] By Theorem 10.2: AP = AS ...(1) and BP = BQ ...(2).",
+        "[1 mark] Similarly: CR = CQ ...(3) and DR = DS ...(4).",
+        "[1 mark] Adding (1)–(4): (AP + BP) + (CR + DR) = (AS + DS) + (BQ + CQ).",
+        "[1 mark] Simplifying gives AB + CD = AD + BC. Hence proved."
+      ]
+    },
+    {
+      "id": "mathematics10-ch10-lq3",
+      "year": "Practice",
+      "marks": 5,
+      "question": "सिद्ध कीजिए कि दो स्पर्श रेखाओं के बीच का कोण और दोनों स्पर्श बिंदुओं को केंद्र से मिलाने वाली त्रिज्याओं के बीच का कोण संपूरक (180°) होता है। (5 अंक)",
+      "questionEn": "Prove that the angle between two tangents drawn from an external point to a circle is supplementary to the angle subtended by the line segment joining the points of contact at the center. (5 marks)",
+      "answerPoints": [
+        "[1 अंक] आरेख एवं दिया है: बाह्य बिंदु P से केंद्र O वाले वृत्त पर स्पर्श रेखाएँ PA और PB।",
+        "[1 अंक] सिद्ध करना है: ∠APB + ∠AOB = 180°।",
+        "[1 अंक] प्रमेय 10.1 से: ∠OAP = 90° तथा ∠OBP = 90°।",
+        "[1 अंक] चतुर्भुज OAPB के अंतः कोणों का योग 360°: ∠OAP + ∠APB + ∠OBP + ∠AOB = 360°।",
+        "[1 अंक] मान रखने पर: 90° + ∠APB + 90° + ∠AOB = 360° ⇒ ∠APB + ∠AOB = 180°। इति सिद्धम्।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Diagram & given: Tangents PA and PB from external point P to circle with center O.",
+        "[1 mark] To prove: ∠APB + ∠AOB = 180°.",
+        "[1 mark] By Theorem 10.1: ∠OAP = 90° and ∠OBP = 90°.",
+        "[1 mark] Angle sum of quadrilateral OAPB: ∠OAP + ∠APB + ∠OBP + ∠AOB = 360°.",
+        "[1 mark] Substituting 90° values: 180° + ∠APB + ∠AOB = 360° ⇒ ∠APB + ∠AOB = 180°. Hence proved."
+      ]
+    }
+  ],
+  "fullNotesHtml": "<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>अध्याय 10: वृत्त (Circles — स्पर्श रेखाएँ एवं प्रमेय)</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB बोर्ड भार (Expected 2027):</strong> कुल <strong>4 अंक</strong> (1–2 वस्तुनिष्ठ MCQ + 1 लघु उत्तरीय या प्रमेय-आधारित प्रश्न)। <strong>प्रमेय 10.2</strong> (बाह्य बिंदु से खींची गई दो स्पर्श रेखाएँ बराबर होती हैं) और पाइथागोरस-आधारित संख्यात्मक बोर्ड परीक्षा के सबसे विश्वसनीय प्रश्न हैं।\n</div>\n\n<h3>10.1 वृत्त, छेदक रेखा और स्पर्श रेखा</h3>\n<p>एक ही समतल में स्थित किसी स्थिर बिंदु (<strong>केंद्र O</strong>) से समान दूरी (<strong>त्रिज्या r</strong>) पर स्थित बिंदुओं का समूह वृत्त कहलाता है। किसी रेखा और वृत्त के बीच तीन संभावित स्थितियाँ होती हैं:</p>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">रेखा का प्रकार</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">उभयनिष्ठ बिंदुओं की संख्या</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">केंद्र से दूरी (d) और त्रिज्या (r)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">मुख्य गुण</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>अप्रतिच्छेदी रेखा</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">0</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">d &gt; r</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">वृत्त को न छूती है न काटती है</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>छेदक रेखा (Secant)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">2</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">d &lt; r</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">वृत्त को दो अलग बिंदुओं पर काटती है</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>स्पर्श रेखा (Tangent)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1 (स्पर्श बिंदु)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">d = r</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">स्पर्श बिंदु पर त्रिज्या के लंबवत् होती है</td>\n    </tr>\n  </tbody>\n</table>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(5,150,105,0.04);\">\n<svg viewBox=\"0 0 560 270\" role=\"img\" aria-label=\"वृत्त की स्पर्श रेखाएं PA और PB तथा त्रिज्या लंब आरेख\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <circle cx=\"195\" cy=\"140\" r=\"82\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <line x1=\"195\" y1=\"140\" x2=\"435\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"6,4\"/>\n  <line x1=\"195\" y1=\"140\" x2=\"223\" y2=\"63\" stroke=\"#d97706\" stroke-width=\"2.2\"/>\n  <line x1=\"195\" y1=\"140\" x2=\"223\" y2=\"217\" stroke=\"#d97706\" stroke-width=\"2.2\"/>\n  <line x1=\"435\" y1=\"140\" x2=\"223\" y2=\"63\" stroke=\"#059669\" stroke-width=\"2.5\"/>\n  <line x1=\"435\" y1=\"140\" x2=\"223\" y2=\"217\" stroke=\"#059669\" stroke-width=\"2.5\"/>\n  <path d=\"M223,63 l-11,4 l4,11 l11,-4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <path d=\"M223,217 l-11,-4 l4,-11 l11,4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <circle cx=\"195\" cy=\"140\" r=\"4\" fill=\"#2563eb\"/>\n  <circle cx=\"223\" cy=\"63\" r=\"4.5\" fill=\"#dc2626\"/>\n  <circle cx=\"223\" cy=\"217\" r=\"4.5\" fill=\"#dc2626\"/>\n  <circle cx=\"435\" cy=\"140\" r=\"4.5\" fill=\"#059669\"/>\n  <text x=\"174\" y=\"137\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">O</text>\n  <text x=\"218\" y=\"48\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">A (स्पर्श बिंदु)</text>\n  <text x=\"218\" y=\"238\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">B (स्पर्श बिंदु)</text>\n  <text x=\"444\" y=\"144\" font-size=\"13\" font-weight=\"700\" fill=\"#059669\">P (बाह्य बिंदु)</text>\n  <text x=\"188\" y=\"102\" font-size=\"12\" font-weight=\"600\" fill=\"#d97706\">r</text>\n  <text x=\"188\" y=\"186\" font-size=\"12\" font-weight=\"600\" fill=\"#d97706\">r</text>\n  <text x=\"330\" y=\"92\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">स्पर्श रेखा PA</text>\n  <text x=\"330\" y=\"198\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">स्पर्श रेखा PB</text>\n  <text x=\"315\" y=\"134\" font-size=\"12\" fill=\"currentColor\">d = OP</text>\n  <text x=\"24\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">प्रमेय: OA ⊥ PA, OB ⊥ PB | PA = PB = √(OP² − r²) | ∠AOB + ∠APB = 180°</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">चित्र 10.1: बाह्य बिंदु P से वृत्त पर खींची गई दो बराबर स्पर्श रेखाएँ PA और PB (∠OAP = ∠OBP = 90°)।</figcaption>\n</figure>\n\n<h3>10.2 प्रमुख प्रमेय और उनके महत्वपूर्ण परिणाम</h3>\n<ul>\n  <li><strong>प्रमेय 10.1:</strong> वृत्त के किसी बिंदु पर खींची गई स्पर्श रेखा, स्पर्श बिंदु से जाने वाली त्रिज्या पर <strong>लंब</strong> होती है (<code>OA ⊥ PA</code>, अर्थात् <code>∠OAP = 90°</code>)।</li>\n  <li><strong>प्रमेय 10.2:</strong> बाह्य बिंदु <code>P</code> से वृत्त पर खींची गई दो स्पर्श रेखाओं की लंबाइयाँ <strong>बराबर</strong> होती हैं: <code>PA = PB</code>।</li>\n  <li><strong>स्पर्श रेखा की लंबाई का सूत्र:</strong> समकोण <code>ΔOAP</code> में पाइथागोरस प्रमेय से: <code>PA = PB = √(OP² − r²)</code>, जहाँ <code>OP = d</code> केंद्र से बाह्य बिंदु की दूरी है।</li>\n  <li><strong>संपूरक कोण संबंध:</strong> चतुर्भुज <code>OAPB</code> में <code>∠OAP = ∠OBP = 90°</code> होने से, <strong><code>∠AOB + ∠APB = 180°</code></strong>।</li>\n  <li><strong>सममितता गुण:</strong> <code>OP</code> रेखा <code>∠APB</code> तथा <code>∠AOB</code> दोनों को समद्विभाजित करती है (<code>∠APO = ∠BPO</code> और <code>∠AOP = ∠BOP</code>)।</li>\n  <li><strong>परिगत चतुर्भुज प्रमेय (ABCD):</strong> यदि कोई चतुर्भुज किसी वृत्त के परिगत है, तो उसकी सम्मुख भुजाओं का योग बराबर होता है: <code>AB + CD = BC + AD</code>।</li>\n  <li><strong>संकेंद्री वृत्तों की जीवा:</strong> यदि बाह्य वृत्त की त्रिज्या <code>R</code> और अंतः वृत्त की त्रिज्या <code>r</code> हो, तो छोटे वृत्त को स्पर्श करने वाली बड़े वृत्त की जीवा की लंबाई = <code>2√(R² − r²)</code>।</li>\n</ul>\n\n<h3>10.3 स्पर्श रेखाओं की संख्या का तुलनात्मक चार्ट</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(5,150,105,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">बिंदु की स्थिति</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">स्पर्श रेखाओं की संख्या</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">विशेष टिप्पणी</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">वृत्त के <strong>अंदर</strong> स्थित बिंदु</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>0</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">अंदर से जाने वाली हर रेखा वृत्त को 2 बिंदुओं पर काटती है (छेदक)</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">वृत्त की <strong>परिधि पर</strong> स्थित बिंदु</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>1</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">अद्वितीय स्पर्श रेखा; त्रिज्या से 90° का कोण</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">वृत्त के <strong>बाहर</strong> स्थित बिंदु</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>2</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">दोनों स्पर्श रेखाएँ लंबाई में बराबर (<code>PA = PB</code>)</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">एक वृत्त की <strong>समानांतर</strong> स्पर्श रेखाएँ</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>अधिकतम 2</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">ये व्यास के दोनों सिरों पर स्थित होती हैं; इनके बीच दूरी = <code>2r</code></td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>10.4 चरणबद्ध हल किए गए संख्यात्मक उदाहरण (Worked Examples)</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 1 (स्पर्श रेखा की लंबाई):</strong> एक बिंदु Q से एक वृत्त पर स्पर्श रेखा की लंबाई 24 cm तथा Q की केंद्र से दूरी 25 cm है। वृत्त की त्रिज्या ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> प्रमेय 10.1 से स्पर्श बिंदु P पर <code>∠OPQ = 90°</code>। समकोण <code>ΔOPQ</code> में पाइथागोरस प्रमेय लगाने पर:</p>\n<p><code>OQ² = OP² + PQ²</code> ⇒ <code>25² = r² + 24²</code> ⇒ <code>625 = r² + 576</code> ⇒ <code>r² = 49</code> ⇒ <code>r = 7 cm</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 2 (केंद्र और स्पर्श रेखाओं के बीच कोण):</strong> यदि एक बिंदु P से O केंद्र वाले किसी वृत्त पर PA और PB स्पर्श रेखाएँ परस्पर 80° के कोण पर झुकी हों, तो <code>∠POA</code> ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> दिया है <code>∠APB = 80°</code>। प्रमेय से <code>∠AOB + ∠APB = 180°</code> ⇒ <code>∠AOB = 180° − 80° = 100°</code>।</p>\n<p>चूँकि <code>ΔOAP ≅ ΔOBP</code> (RHS), इसलिए OP रेखा <code>∠AOB</code> को समद्विभाजित करती है। अतः <code>∠POA = 100° / 2 = 50°</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 3 (संकेंद्री वृत्तों की जीवा):</strong> दो संकेंद्री वृत्तों की त्रिज्याएँ 5 cm और 3 cm हैं। बड़े वृत्त की उस जीवा की लंबाई ज्ञात कीजिए जो छोटे वृत्त को स्पर्श करती है।</p>\n<p><strong>हल:</strong> माना जीवा AB छोटे वृत्त को बिंदु P पर स्पर्श करती है, तो <code>OP ⊥ AB</code> और OP जीवा AB को समद्विभाजित करता है (<code>AP = PB</code>)।</p>\n<p>समकोण <code>ΔOAP</code> में: <code>OA = 5 cm</code>, <code>OP = 3 cm</code> ⇒ <code>AP = √(5² − 3²) = √(25 − 9) = √16 = 4 cm</code>।</p>\n<p>अतः पूरी जीवा की लंबाई <code>AB = 2 × AP = 2 × 4 = 8 cm</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 4 (परिगत चतुर्भुज):</strong> एक वृत्त के परिगत एक चतुर्भुज ABCD है। यदि AB = 6 cm, BC = 7 cm और CD = 4 cm हो, तो AD ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> परिगत चतुर्भुज के गुणानुसार: <code>AB + CD = BC + AD</code> ⇒ <code>6 + 4 = 7 + AD</code> ⇒ <code>10 = 7 + AD</code> ⇒ <code>AD = 3 cm</code>।</p>\n</div>\n\n<h3>10.5 सामान्य गलतियाँ और परीक्षा सावधानियाँ (Common Traps)</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>समकोण की गलत स्थिति:</strong> 90° का कोण हमेशा <em>स्पर्श बिंदु</em> (A या B) पर बनता है, न कि केंद्र O या बाह्य बिंदु P पर। इसलिए <code>OP</code> सदैव कर्ण होता है।</li>\n  <li><strong>संकेंद्री वृत्तों की जीवा को आधा छोड़ना:</strong> बच्चे <code>AP = 4 cm</code> निकालकर रुक जाते हैं; पूरी जीवा <code>AB = 2 × AP = 8 cm</code> लिखना न भूलें।</li>\n  <li><strong>∠AOB और ∠POA का भ्रम:</strong> यदि <code>∠APB = 80°</code> हो, तो पूरा <code>∠AOB = 100°</code> है, पर आधा कोण <code>∠POA = 50°</code> होता है।</li>\n  <li><strong>समानांतर स्पर्श रेखाओं की दूरी:</strong> दो समानांतर स्पर्श रेखाओं के बीच की दूरी त्रिज्या <code>r</code> नहीं, बल्कि <strong>व्यास <code>2r</code></strong> होती है।</li>\n  <li><strong>परिगत चतुर्भुज का योग क्रम:</strong> संलग्न भुजाएँ नहीं, बल्कि <strong>सम्मुख भुजाएँ</strong> (<code>AB + CD = BC + AD</code>) बराबर योग देती हैं।</li>\n</ul>\n</div>\n\n<h3>10.6 Expected 2027 बोर्ड रणनीति</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>अपेक्षित प्रश्न पैटर्न (कुल ~4 अंक):</strong></p>\n<ul>\n  <li><strong>2 MCQ (1 अंक प्रत्येक):</strong> स्पर्श रेखाओं की संख्या, पाइथागोरस त्रिक (3-4-5, 5-12-13, 7-24-25), या <code>∠AOB + ∠APB = 180°</code>।</li>\n  <li><strong>1 लघु उत्तरीय (2 अंक) या दीर्घ सिद्ध प्रश्न:</strong> प्रमेय 10.2 (<code>PA = PB</code>) का RHS सर्वांगसमता द्वारा प्रमाण, संकेंद्री वृत्त की जीवा, या <code>AB + CD = BC + AD</code> की सिद्धि।</li>\n  <li><strong>स्मृति सूत्र:</strong> <code>OP = कर्ण</code> | <code>PA = PB</code> | <code>∠O + ∠P = 180°</code> | <code>समानांतर दूरी = 2r</code>।</li>\n</ul>\n</div>\n</section>",
+  "fullNotesHtmlEn": "<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>Chapter 10: Circles (Tangents, Secants &amp; Core Theorems)</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB Board Weightage (Expected 2027):</strong> Approximately <strong>4 Marks</strong> (1–2 MCQs plus a 2-mark numerical or proof). <strong>Theorem 10.2</strong> (tangents from an external point are equal) and right-triangle Pythagoras questions appear almost every year.\n</div>\n\n<h3>10.1 Circle, Secant and Tangent Classifications</h3>\n<p>A circle is the set of all points in a plane at a fixed distance (<strong>radius r</strong>) from a fixed point (<strong>center O</strong>). A straight line and a circle in the same plane can relate in three ways:</p>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Type of Line</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Common Points</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Distance d vs. Radius r</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Key Property</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Non-intersecting line</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">0</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">d &gt; r</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Does not meet the circle</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Secant</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">2</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">d &lt; r</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Cuts the circle at two distinct points</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Tangent</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">1 (Point of contact)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">d = r</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Perpendicular to radius at the point of contact</td>\n    </tr>\n  </tbody>\n</table>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(5,150,105,0.04);\">\n<svg viewBox=\"0 0 560 270\" role=\"img\" aria-label=\"Two tangents PA and PB to a circle from external point P\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <circle cx=\"195\" cy=\"140\" r=\"82\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <line x1=\"195\" y1=\"140\" x2=\"435\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"6,4\"/>\n  <line x1=\"195\" y1=\"140\" x2=\"223\" y2=\"63\" stroke=\"#d97706\" stroke-width=\"2.2\"/>\n  <line x1=\"195\" y1=\"140\" x2=\"223\" y2=\"217\" stroke=\"#d97706\" stroke-width=\"2.2\"/>\n  <line x1=\"435\" y1=\"140\" x2=\"223\" y2=\"63\" stroke=\"#059669\" stroke-width=\"2.5\"/>\n  <line x1=\"435\" y1=\"140\" x2=\"223\" y2=\"217\" stroke=\"#059669\" stroke-width=\"2.5\"/>\n  <path d=\"M223,63 l-11,4 l4,11 l11,-4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <path d=\"M223,217 l-11,-4 l4,-11 l11,4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <circle cx=\"195\" cy=\"140\" r=\"4\" fill=\"#2563eb\"/>\n  <circle cx=\"223\" cy=\"63\" r=\"4.5\" fill=\"#dc2626\"/>\n  <circle cx=\"223\" cy=\"217\" r=\"4.5\" fill=\"#dc2626\"/>\n  <circle cx=\"435\" cy=\"140\" r=\"4.5\" fill=\"#059669\"/>\n  <text x=\"174\" y=\"137\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">O</text>\n  <text x=\"208\" y=\"48\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">A (Point of contact)</text>\n  <text x=\"208\" y=\"238\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">B (Point of contact)</text>\n  <text x=\"444\" y=\"144\" font-size=\"13\" font-weight=\"700\" fill=\"#059669\">P (External)</text>\n  <text x=\"188\" y=\"102\" font-size=\"12\" font-weight=\"600\" fill=\"#d97706\">r</text>\n  <text x=\"188\" y=\"186\" font-size=\"12\" font-weight=\"600\" fill=\"#d97706\">r</text>\n  <text x=\"330\" y=\"92\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">Tangent PA</text>\n  <text x=\"330\" y=\"198\" font-size=\"12\" font-weight=\"600\" fill=\"#059669\">Tangent PB</text>\n  <text x=\"315\" y=\"134\" font-size=\"12\" fill=\"currentColor\">d = OP</text>\n  <text x=\"24\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Theorems: OA ⊥ PA, OB ⊥ PB | PA = PB = √(OP² − r²) | ∠AOB + ∠APB = 180°</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">Fig. 10.1: Equal tangents PA and PB drawn from external point P to a circle centered at O (∠OAP = ∠OBP = 90°).</figcaption>\n</figure>\n\n<h3>10.2 Key Theorems and Direct Corollaries</h3>\n<ul>\n  <li><strong>Theorem 10.1:</strong> A tangent at any point of a circle is <strong>perpendicular</strong> to the radius through the point of contact (<code>OA ⊥ PA</code>, so <code>∠OAP = 90°</code>).</li>\n  <li><strong>Theorem 10.2:</strong> The lengths of two tangents drawn from an external point <code>P</code> to a circle are <strong>equal</strong>: <code>PA = PB</code>.</li>\n  <li><strong>Tangent Length Formula:</strong> By Pythagoras in right <code>ΔOAP</code>, <code>PA = PB = √(OP² − r²)</code>, where <code>OP</code> is always the hypotenuse.</li>\n  <li><strong>Supplementary Angle Relation:</strong> In quadrilateral <code>OAPB</code>, since <code>∠OAP = ∠OBP = 90°</code>, we have <strong><code>∠AOB + ∠APB = 180°</code></strong>.</li>\n  <li><strong>Symmetry Property:</strong> Line segment <code>OP</code> bisects both <code>∠APB</code> and <code>∠AOB</code> (<code>∠APO = ∠BPO</code> and <code>∠AOP = ∠BOP</code>).</li>\n  <li><strong>Circumscribed Quadrilateral (ABCD):</strong> Opposite sides sum equally: <code>AB + CD = BC + AD</code>.</li>\n  <li><strong>Chord of Concentric Circles:</strong> For radii <code>R &gt; r</code>, the chord of the larger circle touching the smaller circle has length <code>2√(R² − r²)</code>.</li>\n</ul>\n\n<h3>10.3 Number of Tangents Based on Point Position</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(5,150,105,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Position / Case</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Max Tangents</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Important Note</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Point <strong>inside</strong> the circle</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>0</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Every line through an interior point is a secant</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Point <strong>on</strong> the circle</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>1</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Unique tangent perpendicular to the radius</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Point <strong>outside</strong> the circle</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>2</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Both tangents have equal lengths (<code>PA = PB</code>)</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Parallel</strong> tangents to a circle</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>At most 2</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Lie at opposite ends of a diameter; distance = <code>2r</code></td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>10.4 Step-by-Step Worked Numericals</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 1 (Radius from Tangent Length):</strong> From a point Q, the length of the tangent to a circle is 24 cm and the distance of Q from the center is 25 cm. Find the radius of the circle.</p>\n<p><strong>Solution:</strong> By Theorem 10.1, <code>∠OPQ = 90°</code> at the point of contact P. Applying Pythagoras in <code>ΔOPQ</code>:</p>\n<p><code>OQ² = OP² + PQ²</code> ⇒ <code>25² = r² + 24²</code> ⇒ <code>625 = r² + 576</code> ⇒ <code>r² = 49</code> ⇒ <code>r = 7 cm</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 2 (Angle Between Tangents &amp; Radius):</strong> If tangents PA and PB from a point P to a circle with center O are inclined to each other at an angle of 80°, find <code>∠POA</code>.</p>\n<p><strong>Solution:</strong> Since <code>∠AOB + ∠APB = 180°</code>, we get <code>∠AOB = 180° − 80° = 100°</code>.</p>\n<p>By RHS congruence (<code>ΔOAP ≅ ΔOBP</code>), OP bisects <code>∠AOB</code>. Therefore, <code>∠POA = 100° / 2 = 50°</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 3 (Chord of Concentric Circles):</strong> Two concentric circles have radii 5 cm and 3 cm. Find the length of the chord of the larger circle that touches the smaller circle.</p>\n<p><strong>Solution:</strong> Let chord AB touch the smaller circle at P. Then <code>OP ⊥ AB</code> and P is the midpoint of AB (<code>AP = PB</code>).</p>\n<p>In right <code>ΔOAP</code>: <code>AP = √(5² − 3²) = √(25 − 9) = √16 = 4 cm</code>.</p>\n<p>Total chord length <code>AB = 2 × AP = 2 × 4 = 8 cm</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 4 (Circumscribed Quadrilateral):</strong> A quadrilateral ABCD is drawn to circumscribe a circle. If AB = 6 cm, BC = 7 cm and CD = 4 cm, find AD.</p>\n<p><strong>Solution:</strong> Using the tangent equality theorem: <code>AB + CD = BC + AD</code> ⇒ <code>6 + 4 = 7 + AD</code> ⇒ <code>AD = 3 cm</code>.</p>\n</div>\n\n<h3>10.5 Common Exam Traps &amp; Mistakes</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>Placing the 90° angle wrongly:</strong> The right angle is always at the <em>point of contact</em> (A or B), never at O or P. So <code>OP</code> is always the hypotenuse.</li>\n  <li><strong>Forgetting to double AP in concentric chords:</strong> Students often stop at <code>AP = 4 cm</code> instead of reporting full chord <code>AB = 8 cm</code>.</li>\n  <li><strong>Confusing ∠AOB with ∠POA:</strong> When <code>∠APB = 80°</code>, the full central angle is <code>100°</code>, while half-angle <code>∠POA = 50°</code>.</li>\n  <li><strong>Distance between parallel tangents:</strong> It equals the <strong>diameter (<code>2r</code>)</strong>, not the radius (<code>r</code>).</li>\n  <li><strong>Wrong side pairing in circumscribed quadrilateral:</strong> Always add <strong>opposite</strong> sides (<code>AB + CD = BC + AD</code>), not adjacent sides.</li>\n</ul>\n</div>\n\n<h3>10.6 Expected 2027 Board Exam Strategy</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>Expected Paper Pattern (~4 Marks):</strong></p>\n<ul>\n  <li><strong>2 MCQs (1 mark each):</strong> Number of tangents, Pythagorean triples (3-4-5, 5-12-13, 7-24-25), or <code>∠AOB + ∠APB = 180°</code>.</li>\n  <li><strong>1 Short Question (2 marks) or Proof:</strong> Proving Theorem 10.2 (<code>PA = PB</code>) via RHS congruence, concentric-circle chord numerical, or <code>AB + CD = BC + AD</code> proof.</li>\n  <li><strong>Quick Recall:</strong> <code>OP = Hypotenuse</code> | <code>PA = PB</code> | <code>∠O + ∠P = 180°</code> | <code>Parallel tangent gap = 2r</code>.</li>\n</ul>\n</div>\n</section>",
+  "unitLabelEn": "Unit III · Geometry & Coordinate Geometry",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-10-t1",
+      "code": "10.1",
+      "titleHi": "वृत्त — मुख्य अवधारणाएँ",
+      "titleEn": "Circles — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-10-t1-s1",
+          "code": "10.1.1",
+          "titleHi": "वृत्त",
+          "titleEn": "Circle"
+        },
+        {
+          "id": "mathematics10-10-t1-s2",
+          "code": "10.1.2",
+          "titleHi": "केंद्र",
+          "titleEn": "Centre"
+        },
+        {
+          "id": "mathematics10-10-t1-s3",
+          "code": "10.1.3",
+          "titleHi": "त्रिज्या",
+          "titleEn": "Radius"
+        },
+        {
+          "id": "mathematics10-10-t1-s4",
+          "code": "10.1.4",
+          "titleHi": "जीवा",
+          "titleEn": "Chord"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-10-t2",
+      "code": "10.2",
+      "titleHi": "वृत्त — प्रमुख तथ्य",
+      "titleEn": "Circles — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-10-t2-s1",
+          "code": "10.2.1",
+          "titleHi": "व्यास",
+          "titleEn": "Diameter"
+        },
+        {
+          "id": "mathematics10-10-t2-s2",
+          "code": "10.2.2",
+          "titleHi": "चाप",
+          "titleEn": "Arc"
+        },
+        {
+          "id": "mathematics10-10-t2-s3",
+          "code": "10.2.3",
+          "titleHi": "स्पर्श रेखा",
+          "titleEn": "Tangent"
+        }
+      ]
+    }
+  ],
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "mathematics10-10-27m1",
+        "chapterId": 10,
+        "chapterTitle": "वृत्त",
+        "chapterTitleEn": "Circles",
+        "topicId": "mathematics10-10-t1",
+        "subTopicId": "mathematics10-10-t1-s1",
+        "topicCode": "10.1.1",
+        "layer": 1,
+        "difficulty": "vvi",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "questionType": "mcq",
+        "q": "किसी वृत्त के बाह्य बिंदु से उस पर अधिकतम कितनी स्पर्श रेखाएँ खींची जा सकती हैं?",
+        "question": "किसी वृत्त के बाह्य बिंदु से उस पर अधिकतम कितनी स्पर्श रेखाएँ खींची जा सकती हैं?",
+        "questionEn": "How many tangents at most can be drawn to a circle from an external point?",
+        "options": [
+          "2",
+          "1",
+          "0",
+          "अपरिमित"
+        ],
+        "optionsEn": [
+          "2",
+          "1",
+          "0",
+          "Infinite"
+        ],
+        "ans": "2",
+        "correctIndex": 0,
+        "exp": "किसी भी बाह्य बिंदु से वृत्त पर केवल 2 स्पर्श रेखाएँ खींची जा सकती हैं और वे बराबर होती हैं।",
+        "explanation": "किसी भी बाह्य बिंदु से वृत्त पर केवल 2 स्पर्श रेखाएँ खींची जा सकती हैं और वे बराबर होती हैं।",
+        "explanationEn": "Exactly 2 tangents can be drawn from an external point to a circle, and both have equal length."
+      },
+      {
+        "id": "mathematics10-10-27m2",
+        "chapterId": 10,
+        "chapterTitle": "वृत्त",
+        "chapterTitleEn": "Circles",
+        "topicId": "mathematics10-10-t1",
+        "subTopicId": "mathematics10-10-t1-s1",
+        "topicCode": "10.1.2",
+        "layer": 1,
+        "difficulty": "vvi",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "एक बिंदु Q से वृत्त पर स्पर्श रेखा की लंबाई 24 cm और केंद्र से Q की दूरी 25 cm है। वृत्त की त्रिज्या है:",
+        "question": "एक बिंदु Q से वृत्त पर स्पर्श रेखा की लंबाई 24 cm और केंद्र से Q की दूरी 25 cm है। वृत्त की त्रिज्या है:",
+        "questionEn": "From a point Q, the tangent length is 24 cm and the distance from the center is 25 cm. The radius of the circle is:",
+        "options": [
+          "12 cm",
+          "7 cm",
+          "15 cm",
+          "24.5 cm"
+        ],
+        "optionsEn": [
+          "12 cm",
+          "7 cm",
+          "15 cm",
+          "24.5 cm"
+        ],
+        "ans": "7 cm",
+        "correctIndex": 1,
+        "exp": "r = √(25² − 24²) = √(625 − 576) = √49 = 7 cm।",
+        "explanation": "r = √(25² − 24²) = √(625 − 576) = √49 = 7 cm।",
+        "explanationEn": "r = √(25² − 24²) = √(625 − 576) = √49 = 7 cm."
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "mathematics10-10-27sq1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "question": "एक वृत्त के व्यास के दोनों सिरों पर खींची गई स्पर्श रेखाएँ समानांतर होती हैं। सिद्ध कीजिए।",
+        "questionEn": "Prove that the tangents drawn at the ends of a diameter of a circle are parallel.",
+        "answerPoints": [
+          "माना AB वृत्त का व्यास है और P, Q क्रमशः A और B पर खींची गई स्पर्श रेखाएँ हैं।",
+          "प्रमेय 10.1 से OA ⊥ P ⇒ ∠OAP = 90° और OB ⊥ Q ⇒ ∠OBQ = 90°।",
+          "चूँकि एकांतर अंतः कोण ∠OAP = ∠OBQ = 90°, इसलिए दोनों स्पर्श रेखाएँ समानांतर हैं।"
+        ],
+        "answerPointsEn": [
+          "Let AB be a diameter of a circle with center O, and let tangents be drawn at A and B.",
+          "By Theorem 10.1, OA is perpendicular to tangent at A (∠OAP = 90°) and OB to tangent at B (∠OBQ = 90°).",
+          "Since these alternate interior angles are equal (both 90°), the two tangents are parallel."
+        ]
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "mathematics10-10-27lq1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "question": "प्रमेय 10.2 सिद्ध कीजिए: बाह्य बिंदु से वृत्त पर खींची गई दो स्पर्श रेखाओं की लंबाइयाँ बराबर होती हैं। (5 अंक)",
+        "questionEn": "Prove Theorem 10.2: The lengths of tangents drawn from an external point to a circle are equal. (5 marks)",
+        "answerPoints": [
+          "[1 अंक] दिया है एवं सिद्ध करना है: केंद्र O वाले वृत्त पर बाह्य बिंदु P से दो स्पर्श रेखाएँ PA और PB। सिद्ध करना है: PA = PB।",
+          "[1 अंक] रचना: OA, OB और OP को मिलाइए।",
+          "[1 अंक] प्रमेय 10.1 से: ∠OAP = 90° और ∠OBP = 90°।",
+          "[1 अंक] ΔOAP और ΔOBP में: ∠OAP = ∠OBP (90°), OA = OB (एक ही वृत्त की त्रिज्याएँ), OP = OP (उभयनिष्ठ कर्ण)।",
+          "[1 अंक] अतः RHS सर्वांगसमता से ΔOAP ≅ ΔOBP ⇒ CPCT से PA = PB। इति सिद्धम्।"
+        ],
+        "answerPointsEn": [
+          "[1 mark] Given & To prove: Circle with center O, external point P, tangents PA and PB. To prove: PA = PB.",
+          "[1 mark] Construction: Join OA, OB and OP.",
+          "[1 mark] By Theorem 10.1: ∠OAP = ∠OBP = 90°.",
+          "[1 mark] In ΔOAP and ΔOBP: ∠OAP = ∠OBP = 90°, OA = OB (radii), OP = OP (common hypotenuse).",
+          "[1 mark] By RHS congruence, ΔOAP ≅ ΔOBP ⇒ PA = PB (CPCT). Hence proved."
+        ]
+      }
+    ]
+  }
+}

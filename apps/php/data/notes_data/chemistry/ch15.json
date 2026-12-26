@@ -1,0 +1,888 @@
+{
+  "id": 15,
+  "unitId": "chem-u3",
+  "unitLabel": "कार्बनिक रसायन — अध्याय 15",
+  "titleHindi": "बहुलक",
+  "titleEnglish": "Polymers",
+  "bsebMarksRange": "3 अंक",
+  "overview": "योगात्मक व संघनन बहुलक, थर्मोप्लास्टिक बनाम थर्मोसेटिंग, प्राकृतिक रबड़ (आइसोप्रीन) व वल्कनीकरण, संश्लेषित रबड़ (नियोप्रीन, ब्यूना-S, ब्यूना-N), नायलॉन-6,6, बैकेलाइट, टेफ्लॉन तथा जैव-निम्नीकरणीय बहुलक (PHBV, नायलॉन-2-नायलॉन-6)।",
+  "keyPointGroups": [
+    {
+      "heading": "1. प्रमुख बहुलक एवं उनके एकलक (BSEB 100% VVI)",
+      "points": [
+        "प्राकृतिक रबड़ का एकलक = आइसोप्रीन (2-मेथिल-1,3-ब्यूटाडाइईन); संश्लेषित रबड़ नियोप्रीन = क्लोरोप्रीन।",
+        "नायलॉन-6,6 = हेक्सामेथिलीन डाइऐमीन + ऐडिपिक अम्ल; नायलॉन-6 = कैप्रोलैक्टम।",
+        "बैकेलाइट = फीनॉल + फॉर्मैल्डिहाइड (ताप-दृढ़ प्लास्टिक); टेफ्लॉन = टेट्राफ्लुओरोएथीन (CF₂=CF₂)।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "वल्कनीकरण",
+      "englishTerm": "Vulcanisation",
+      "definition": "प्राकृतिक रबड़ की प्रत्यास्थता व मजबूती बढ़ाने हेतु उसे 3–5% सल्फर के साथ गर्म करना।"
+    }
+  ],
+  "table": {
+    "title": "बहुलक एवं उनके एकलक (Monomers — VVI सारणी)",
+    "headers": [
+      "बहुलक",
+      "एकलक (Monomer)",
+      "प्रकार व उपयोग"
+    ],
+    "rows": [
+      [
+        "प्राकृतिक रबड़",
+        "आइसोप्रीन",
+        "प्रत्यास्थक (टायर, ट्यूब)"
+      ],
+      [
+        "ब्यूना-S (SBR)",
+        "1,3-ब्यूटाडाइईन + स्टाइरीन",
+        "संश्लेषित रबड़"
+      ],
+      [
+        "नायलॉन-6,6",
+        "हेक्सामेथिलीन डाइऐमीन + ऐडिपिक अम्ल",
+        "संघनन बहुलक (रेशे, ब्रश)"
+      ],
+      [
+        "बैकेलाइट",
+        "फीनॉल + फॉर्मैल्डिहाइड",
+        "ताप-दृढ़ (बिजली स्विच)"
+      ],
+      [
+        "टेफ्लॉन (PTFE)",
+        "टेट्राफ्लुओरोएथीन",
+        "नॉन-स्टिक बर्तन"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "PHBV तथा नायलॉन-2-नायलॉन-6 जैव-निम्नीकरणीय (Biodegradable) बहुलक हैं।"
+  ],
+  "diagram": {
+    "title": "बहुलक — NCERT SVG आरेख",
+    "caption": "चित्र 15.1: बहुलक",
+    "svgMarkup": "<svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">योगज बहुलक (Polythene, PVC, Teflon) बनाम संघनन बहुलक (Nylon-6,6, Bakelite)</text><rect x=\"35\" y=\"52\" width=\"270\" height=\"132\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"170\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">Addition (No By-Product)</text><text x=\"48\" y=\"102\" font-size=\"10.4\">• Polythene ← Ethene (Ziegler: TiCl₄+AlEt₃)</text><text x=\"48\" y=\"126\" font-size=\"10.4\">• Teflon ← CF₂=CF₂ (Non-stick)</text><text x=\"48\" y=\"150\" font-size=\"10.4\">• Natural Rubber ← cis-1,4-Polyisoprene</text><text x=\"48\" y=\"172\" font-size=\"10.4\" fill=\"#dc2626\">• Buna-S ← 1,3-Butadiene + Styrene</text><rect x=\"330\" y=\"52\" width=\"275\" height=\"132\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#059669\"/><text x=\"467\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">Condensation (Eliminates H₂O)</text><text x=\"344\" y=\"102\" font-size=\"10.4\">• Nylon-6,6 ← Hexamethylenediamine + Adipic</text><text x=\"344\" y=\"126\" font-size=\"10.4\">• Nylon-6 ← Caprolactam (293K)</text><text x=\"344\" y=\"150\" font-size=\"10.4\">• Bakelite ← Phenol + Formaldehyde</text><text x=\"344\" y=\"172\" font-size=\"10.4\" fill=\"#1e3a8a\">• Biodegradable: PHBV &amp; Nylon-2-nylon-6</text></svg>"
+  },
+  "mcqs": [
+    {
+      "id": "chem15-m1",
+      "chapterId": 15,
+      "chapterTitle": "अध्याय 15",
+      "chapterTitleEn": "Chapter 15",
+      "topicId": "chemistry-15-t4",
+      "subTopicId": "chemistry-15-t4-s1",
+      "topicCode": "15.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "question": "प्राकृतिक रबड़ (Natural Rubber) निम्नलिखित में किसका बहुलक है?",
+      "questionEn": "Natural rubber is a polymer of which monomer?",
+      "options": [
+        "आइसोप्रीन (Isoprene)",
+        "क्लोरोप्रीन",
+        "एथीन",
+        "ब्यूटाडाइईन"
+      ],
+      "optionsEn": [
+        "Isoprene",
+        "Chloroprene",
+        "Ethene",
+        "Butadiene"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्राकृतिक रबड़ आइसोप्रीन (2-मेथिल-1,3-ब्यूटाडाइईन) का बहुलक है।",
+      "explanationEn": "Natural rubber is cis-1,4-polyisoprene.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem15-m2",
+      "chapterId": 15,
+      "chapterTitle": "अध्याय 15",
+      "chapterTitleEn": "Chapter 15",
+      "topicId": "chemistry-15-t3",
+      "subTopicId": "chemistry-15-t3-s1",
+      "topicCode": "15.3",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "question": "बैकेलाइट (Bakelite) किन एकलकों के संघनन से बनता है?",
+      "questionEn": "Bakelite is formed by condensation of which monomers?",
+      "options": [
+        "फीनॉल तथा फॉर्मेल्डिहाइड (HCHO)",
+        "यूरिया तथा फॉर्मेल्डिहाइड",
+        "मेलामाइन तथा HCHO",
+        "एथीन तथा स्टायरीन"
+      ],
+      "optionsEn": [
+        "Phenol and Formaldehyde (HCHO)",
+        "Urea and Formaldehyde",
+        "Melamine and HCHO",
+        "Ethene and Styrene"
+      ],
+      "correctIndex": 0,
+      "explanation": "फीनॉल व HCHO के संघनन से नोवोलैक तथा आगे थर्मोसेटिंग बैकेलाइट बनता है।",
+      "explanationEn": "Phenol and formaldehyde condense to form thermosetting Bakelite.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem15-m3",
+      "chapterId": 15,
+      "chapterTitle": "अध्याय 15",
+      "chapterTitleEn": "Chapter 15",
+      "topicId": "chemistry-15-t2",
+      "subTopicId": "chemistry-15-t2-s1",
+      "topicCode": "15.2.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2014, 2018, 2022, 2026",
+      "question": "टेफ्लॉन (Teflon) का एकलक (Monomer) है:",
+      "questionEn": "The monomer of Teflon (PTFE) is:",
+      "options": [
+        "टेट्राफ्लोरोएथीन (CF₂=CF₂)",
+        "वाइनिल क्लोराइड",
+        "एथीन",
+        "एक्रिलोनाइट्राइल"
+      ],
+      "optionsEn": [
+        "Tetrafluoroethene (CF₂=CF₂)",
+        "Vinyl chloride",
+        "Ethene",
+        "Acrylonitrile"
+      ],
+      "correctIndex": 0,
+      "explanation": "n(CF₂=CF₂) → -(CF₂-CF₂)ₙ- (टेफ्लॉन/PTFE)।",
+      "explanationEn": "Polymerization of CF₂=CF₂ yields Teflon (PTFE).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem15-m4",
+      "chapterId": 15,
+      "chapterTitle": "अध्याय 15",
+      "chapterTitleEn": "Chapter 15",
+      "topicId": "chemistry-15-t2",
+      "subTopicId": "chemistry-15-t2-s1",
+      "topicCode": "15.2.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2019, 2023",
+      "question": "नायलॉन-6 (Nylon-6) का एकलक होता है:",
+      "questionEn": "The monomer of Nylon-6 is:",
+      "options": [
+        "कैप्रोलैक्टम (Caprolactam)",
+        "एडिपिक अम्ल",
+        "स्टायरीन",
+        "क्लोरोप्रीन"
+      ],
+      "optionsEn": [
+        "Caprolactam",
+        "Adipic acid",
+        "Styrene",
+        "Chloroprene"
+      ],
+      "correctIndex": 0,
+      "explanation": "कैप्रोलैक्टम को जल के साथ गर्म करने पर नायलॉन-6 बनता है।",
+      "explanationEn": "Heating caprolactam with water gives Nylon-6.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem15-m5",
+      "chapterId": 15,
+      "chapterTitle": "अध्याय 15",
+      "chapterTitleEn": "Chapter 15",
+      "topicId": "chemistry-15-t5",
+      "subTopicId": "chemistry-15-t5-s1",
+      "topicCode": "15.5",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2016, 2020, 2024",
+      "question": "निम्नलिखित में कौन जैव-निम्नीकरणीय (Biodegradable) बहुलक है?",
+      "questionEn": "Which of the following is a biodegradable polymer?",
+      "options": [
+        "PHBV तथा सेल्यूलोज",
+        "पॉलीथीन",
+        "PVC",
+        "नायलॉन-6,6"
+      ],
+      "optionsEn": [
+        "PHBV and Cellulose",
+        "Polythene",
+        "PVC",
+        "Nylon-6,6"
+      ],
+      "correctIndex": 0,
+      "explanation": "PHBV (पॉली-β-हाइड्रॉक्सीब्यूटाइरेट-को-β-हाइड्रॉक्सीवैलेरेट) व नायलॉन-2-नायलॉन-6 जैव-निम्नीकरणीय हैं।",
+      "explanationEn": "PHBV and Nylon-2-nylon-6 are synthetic biodegradable polymers.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem15-u1",
+      "chapterId": 15,
+      "chapterTitle": "अध्याय 15",
+      "chapterTitleEn": "Chapter 15",
+      "topicId": "chemistry-15-t4",
+      "subTopicId": "chemistry-15-t4-s1",
+      "topicCode": "15.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2021",
+      "question": "नियोप्रीन (संश्लेषित रबड़) का एकलक है:",
+      "questionEn": "The monomer of synthetic rubber Neoprene is:",
+      "options": [
+        "क्लोरोप्रीन (2-क्लोरो-1,3-ब्यूटाडाइईन)",
+        "आइसोप्रीन",
+        "ब्यूटाडाइईन",
+        "एथीन"
+      ],
+      "optionsEn": [
+        "Chloroprene (2-chloro-1,3-butadiene)",
+        "Isoprene",
+        "Butadiene",
+        "Ethene"
+      ],
+      "correctIndex": 0,
+      "explanation": "क्लोरोप्रीन के मुक्त मूलक बहुलकीकरण से नियोप्रीन बनता है।",
+      "explanationEn": "Free-radical polymerization of chloroprene forms Neoprene.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem15-u2",
+      "chapterId": 15,
+      "chapterTitle": "अध्याय 15",
+      "chapterTitleEn": "Chapter 15",
+      "topicId": "chemistry-15-t4",
+      "subTopicId": "chemistry-15-t4-s1",
+      "topicCode": "15.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2023",
+      "question": "ब्यूना-S (Buna-S) रबड़ के एकलक हैं:",
+      "questionEn": "The monomers of Buna-S rubber are:",
+      "options": [
+        "1,3-ब्यूटाडाइईन तथा स्टायरीन",
+        "1,3-ब्यूटाडाइईन तथा एक्रिलोनाइट्राइल",
+        "आइसोप्रीन तथा सल्फर",
+        "एथीन तथा प्रोपीन"
+      ],
+      "optionsEn": [
+        "1,3-Butadiene and Styrene",
+        "1,3-Butadiene and Acrylonitrile",
+        "Isoprene and Sulphur",
+        "Ethene and Propene"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bu = ब्यूटाडाइईन, Na = सोडियम उत्प्रेरक, S = स्टायरीन।",
+      "explanationEn": "Bu = 1,3-Butadiene, Na = sodium catalyst, S = Styrene.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem15-u3",
+      "chapterId": 15,
+      "chapterTitle": "अध्याय 15",
+      "chapterTitleEn": "Chapter 15",
+      "topicId": "chemistry-15-t2",
+      "subTopicId": "chemistry-15-t2-s1",
+      "topicCode": "15.2.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2025",
+      "question": "PVC (पॉलीवाइनिल क्लोराइड) का एकलक है:",
+      "questionEn": "The monomer of PVC is:",
+      "options": [
+        "वाइनिल क्लोराइड (CH₂=CH-Cl)",
+        "क्लोरोफॉर्म",
+        "एथिल क्लोराइड",
+        "टेट्राफ्लोरोएथीन"
+      ],
+      "optionsEn": [
+        "Vinyl chloride (CH₂=CH-Cl)",
+        "Chloroform",
+        "Ethyl chloride",
+        "Tetrafluoroethene"
+      ],
+      "correctIndex": 0,
+      "explanation": "वाइनिल क्लोराइड के बहुलकीकरण से PVC पाइप व रेनकोट बनते हैं।",
+      "explanationEn": "Polymerization of vinyl chloride (CH₂=CHCl) yields PVC.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem15-m9",
+      "chapterId": 15,
+      "chapterTitle": "अध्याय 15",
+      "chapterTitleEn": "Chapter 15",
+      "topicId": "chemistry-15-t4",
+      "subTopicId": "chemistry-15-t4-s1",
+      "topicCode": "15.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2020, 2024",
+      "question": "प्राकृतिक रबड़ (Natural Rubber) किसका बहुलक है?",
+      "questionEn": "Natural rubber is a polymer of:",
+      "options": [
+        "क्लोरोप्रीन",
+        "आइसोप्रीन (2-मेथिल-1,3-ब्यूटाडाईन)",
+        "स्टाइरीन",
+        "एथीन"
+      ],
+      "optionsEn": [
+        "Chloroprene",
+        "Isoprene (2-methyl-1,3-butadiene)",
+        "Styrene",
+        "Ethene"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्राकृतिक रबड़ सिस-1,4-पॉलीआइसोप्रीन है।",
+      "explanationEn": "Natural rubber is cis-1,4-polyisoprene.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem15-m10",
+      "chapterId": 15,
+      "chapterTitle": "अध्याय 15",
+      "chapterTitleEn": "Chapter 15",
+      "topicId": "chemistry-15-t3",
+      "subTopicId": "chemistry-15-t3-s1",
+      "topicCode": "15.3",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2016, 2021, 2025",
+      "question": "बैकेलाइट (Bakelite) फीनॉल तथा किसकी अभिक्रिया से बनता है?",
+      "questionEn": "Bakelite is formed by condensation of phenol with:",
+      "options": [
+        "एसीटैल्डिहाइड",
+        "फॉर्मेल्डिहाइड (HCHO)",
+        "बेंजैल्डिहाइड",
+        "एसीटोन"
+      ],
+      "optionsEn": [
+        "Acetaldehyde",
+        "Formaldehyde (HCHO)",
+        "Benzaldehyde",
+        "Acetone"
+      ],
+      "correctIndex": 1,
+      "explanation": "फीनॉल + फॉर्मेल्डिहाइड → बैकेलाइट (तापदृढ़ बहुलक)।",
+      "explanationEn": "Phenol + Formaldehyde produces thermosetting Bakelite.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem15-m11",
+      "chapterId": 15,
+      "chapterTitle": "अध्याय 15",
+      "chapterTitleEn": "Chapter 15",
+      "topicId": "chemistry-15-t2",
+      "subTopicId": "chemistry-15-t2-s1",
+      "topicCode": "15.2.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2018, 2023",
+      "question": "नायलॉन-6 (Nylon-6) का एकलक (Monomer) है:",
+      "questionEn": "Monomer of Nylon-6 is:",
+      "options": [
+        "कैप्रोलैक्टम",
+        "ऐडिपिक अम्ल",
+        "वाइनिल क्लोराइड",
+        "टेट्राफ्लुओरोएथीन"
+      ],
+      "optionsEn": [
+        "Caprolactam",
+        "Adipic acid",
+        "Vinyl chloride",
+        "Tetrafluoroethene"
+      ],
+      "correctIndex": 0,
+      "explanation": "कैप्रोलैक्टम को 533–543 K पर जल के साथ गर्म करने से नायलॉन-6 बनता है।",
+      "explanationEn": "Nylon-6 is made by heating Caprolactam with water.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chem15-m12",
+      "chapterId": 15,
+      "chapterTitle": "अध्याय 15",
+      "chapterTitleEn": "Chapter 15",
+      "topicId": "chemistry-15-t5",
+      "subTopicId": "chemistry-15-t5-s1",
+      "topicCode": "15.5",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2019, 2024",
+      "question": "निम्नलिखित में से कौन जैव-निम्नीकरणीय (Biodegradable) बहुलक है?",
+      "questionEn": "Which of the following is a biodegradable polymer?",
+      "options": [
+        "PVC",
+        "टेफ्लॉन",
+        "PHBV (तथा नायलॉन-2-नायलॉन-6)",
+        "पॉलीस्टाइरीन"
+      ],
+      "optionsEn": [
+        "PVC",
+        "Teflon",
+        "PHBV (and Nylon-2-Nylon-6)",
+        "Polystyrene"
+      ],
+      "correctIndex": 2,
+      "explanation": "PHBV तथा नायलॉन-2-नायलॉन-6 पर्यावरण-अनुकूल जैव-निम्नीकरणीय बहुलक हैं।",
+      "explanationEn": "PHBV and Nylon-2-Nylon-6 are biodegradable polymers.",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "chem15-s1",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "variants": [],
+      "question": "योगात्मक बहुलक (Addition) एवं संघनन बहुलक (Condensation) में दो अंतर उदाहरण सहित लिखें।",
+      "questionEn": "Write two differences between addition and condensation polymers with examples.",
+      "answerPoints": [
+        "1. योगात्मक बहुलकीकरण में कोई छोटा अणु बाहर नहीं निकलता (पॉलीथीन, PVC, टेफ्लॉन); संघनन में H₂O/NH₃ जैसे छोटे अणु निकलते हैं (नायलॉन-6,6, बैकेलाइट)।",
+        "2. योगात्मक में असंतृप्त एकलक (द्वि/त्रि-बंध) होते हैं; संघनन में द्वि-क्रियात्मक एकलक।"
+      ],
+      "answerPointsEn": [
+        "1. Addition forms without eliminating small molecules (polythene, PVC); condensation eliminates H₂O/NH₃ (Nylon-6,6, Bakelite).",
+        "2. Addition uses unsaturated monomers; condensation uses bifunctional monomers."
+      ],
+      "topicId": "chemistry-15-t3",
+      "topicCode": "15.3",
+      "subTopicId": "chemistry-15-t3-s1"
+    },
+    {
+      "id": "chem15-s2",
+      "year": "BSEB 2014, 2018, 2022, 2025",
+      "variants": [],
+      "question": "थर्मोप्लास्टिक एवं थर्मोसेटिंग प्लास्टिक में अंतर लिखें।",
+      "questionEn": "Differentiate between thermoplastic and thermosetting plastics.",
+      "answerPoints": [
+        "थर्मोप्लास्टिक: रैखिक श्रृंखला, गर्म करने पर पिघलकर बार-बार नया आकार ले सकते हैं (पॉलीथीन, PVC)। थर्मोसेटिंग: तिर्यक-बंधित, एक बार कठोर होने पर पुनः नहीं पिघलते (बैकेलाइट, मेलामाइन)।"
+      ],
+      "answerPointsEn": [
+        "Thermoplastics: linear chains, soften on heating and can be remoulded (polythene, PVC). Thermosetting: cross-linked, permanently rigid once set (Bakelite, melamine)."
+      ]
+    },
+    {
+      "id": "chem15-s3",
+      "year": "BSEB 2015, 2019, 2023",
+      "variants": [],
+      "question": "रबड़ का वल्कनीकरण (Vulcanization) क्या है? इसके दो लाभ लिखें।",
+      "questionEn": "What is vulcanization of rubber? Write its two benefits.",
+      "answerPoints": [
+        "प्राकृतिक रबड़ को 3–5% सल्फर के साथ 373–415 K पर गर्म करना वल्कनीकरण कहलाता है। लाभ: (1) सल्फर तिर्यक-बंध से तनन सामर्थ्य व प्रत्यास्थता बढ़ती है, (2) उच्च ताप पर चिपचिपा नहीं होता।"
+      ],
+      "answerPointsEn": [
+        "Heating natural rubber with 3–5% sulphur at 373–415 K introduces sulphur cross-links. Benefits: (1) Increases strength and elasticity, (2) Prevents stickiness at higher temperatures."
+      ],
+      "topicId": "chemistry-15-t4",
+      "topicCode": "15.4",
+      "subTopicId": "chemistry-15-t4-s1"
+    },
+    {
+      "id": "chem15-su1",
+      "year": "BSEB 2022",
+      "variants": [],
+      "question": "जैव-निम्नीकरणीय बहुलक (Biodegradable Polymers) क्या हैं? दो उदाहरण दें।",
+      "questionEn": "What are biodegradable polymers? Give two examples.",
+      "answerPoints": [
+        "वे बहुलक जो सूक्ष्मजीवों (जीवाणु/कवक) द्वारा प्राकृतिक रूप से अपघटित होकर पर्यावरण को प्रदूषित नहीं करते। उदाहरण: PHBV तथा नायलॉन-2-नायलॉन-6।"
+      ],
+      "answerPointsEn": [
+        "Polymers degraded naturally by microorganisms into harmless products. Examples: PHBV and Nylon-2-nylon-6."
+      ],
+      "topicId": "chemistry-15-t5",
+      "topicCode": "15.5",
+      "subTopicId": "chemistry-15-t5-s1"
+    },
+    {
+      "id": "chem15-s5",
+      "year": "BSEB 2016, 2021",
+      "marks": 2,
+      "question": "रबड़ का वल्कनीकरण (Vulcanisation) क्या है? यह क्यों किया जाता है?",
+      "questionEn": "What is vulcanisation of rubber and why is it done?",
+      "answerPoints": [
+        "प्राकृतिक रबड़ को 3–5% सल्फर के साथ 373–415 K पर गर्म करने की प्रक्रिया वल्कनीकरण कहलाती है। इससे सल्फर तिर्यक-बंध बनकर रबड़ की प्रत्यास्थता, कठोरता व ताप-सहनशीलता बढ़ जाती है (टायर निर्माण हेतु)।"
+      ],
+      "answerPointsEn": [
+        "Heating raw rubber with 3–5% sulphur at 373–415 K introduces sulphur cross-links, enhancing strength, elasticity, and heat resistance."
+      ],
+      "variants": [],
+      "topicId": "chemistry-15-t4",
+      "topicCode": "15.4",
+      "subTopicId": "chemistry-15-t4-s1"
+    },
+    {
+      "id": "chem15-s6",
+      "year": "BSEB 2019, 2025",
+      "marks": 2,
+      "question": "समबहुलक (Homopolymer) तथा सहबहुलक (Copolymer) को उदाहरण सहित परिभाषित करें।",
+      "questionEn": "Define homopolymer and copolymer with one example each.",
+      "answerPoints": [
+        "1. समबहुलक: एक ही प्रकार के एकलक से बना बहुलक (उदा. पॉलीथीन, PVC, टेफ्लॉन)।",
+        "2. सहबहुलक: दो या अधिक भिन्न एकलकों से बना बहुलक (उदा. ब्यूना-S, नायलॉन-6,6, बैकेलाइट)।"
+      ],
+      "answerPointsEn": [
+        "1. Homopolymer: Made from a single monomer species (Polythene, PVC). 2. Copolymer: Made from two or more different monomers (Buna-S, Nylon-6,6)."
+      ],
+      "variants": []
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "chem15-l1",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "variants": [],
+      "question": "नायलॉन-6,6 तथा बैकेलाइट बनाने की विधि, समीकरण एवं उपयोग लिखें।",
+      "questionEn": "Write the preparation, equations, and uses of Nylon-6,6 and Bakelite.",
+      "answerPoints": [
+        "नायलॉन-6,6: हेक्सामेथिलीन डाइऐमीन + एडिपिक अम्ल —(553 K, उच्च दाब)→ नायलॉन-6,6 + H₂O (रस्सी, ब्रश, वस्त्र)।",
+        "बैकेलाइट: फीनॉल + फॉर्मेल्डिहाइड (अम्ल/क्षार उत्प्रेरक) → नोवोलैक —(+HCHO, Δ)→ तिर्यक-बंधित बैकेलाइट (बिजली के स्विच, बर्तन के हैंडल)।"
+      ],
+      "answerPointsEn": [
+        "Nylon-6,6: Hexamethylenediamine + Adipic acid (553 K, high pressure) → Nylon-6,6 + H₂O (ropes, bristles).",
+        "Bakelite: Phenol + Formaldehyde → Novolac —(+HCHO, heat)→ Cross-linked Bakelite (electric switches, handles)."
+      ]
+    },
+    {
+      "id": "chem15-l2",
+      "year": "BSEB 2015, 2019, 2024",
+      "variants": [],
+      "question": "संश्लेषित रबड़ क्या हैं? नियोप्रीन, ब्यूना-S एवं ब्यूना-N के एकलक तथा उपयोग लिखें।",
+      "questionEn": "What are synthetic rubbers? Write monomers and uses of Neoprene, Buna-S, and Buna-N.",
+      "answerPoints": [
+        "नियोप्रीन: एकलक क्लोरोप्रीन (उपयोग: गैस्केट, कन्वेयर बेल्ट)। ब्यूना-S: 1,3-ब्यूटाडाइईन + स्टायरीन (ऑटो टायर, जूते के सोल)। ब्यूना-N: 1,3-ब्यूटाडाइईन + एक्रिलोनाइट्राइल (तेल सील, टैंक अस्तर)।"
+      ],
+      "answerPointsEn": [
+        "Neoprene: monomer chloroprene (gaskets, hoses). Buna-S: 1,3-butadiene + styrene (auto tyres, footwear). Buna-N: 1,3-butadiene + acrylonitrile (oil seals, tank linings)."
+      ],
+      "topicId": "chemistry-15-t4",
+      "topicCode": "15.4",
+      "subTopicId": "chemistry-15-t4-s1"
+    },
+    {
+      "id": "chem15-l3",
+      "year": "BSEB 2015, 2020, 2025",
+      "marks": 5,
+      "question": "निम्नलिखित पाँच बहुलकों के एकलक (Monomers) के नाम, सूत्र एवं एक-एक उपयोग लिखें: (i) नायलॉन-6,6, (ii) टेरीलीन, (iii) टेफ्लॉन, (iv) ब्यूना-S, (v) बैकेलाइट।",
+      "questionEn": "Write the monomers, structures, and one use each for: (i) Nylon-6,6, (ii) Terylene, (iii) Teflon, (iv) Buna-S, (v) Bakelite.",
+      "answerPoints": [
+        "1. नायलॉन-6,6: हेक्सामेथिलीन डाइऐमीन + ऐडिपिक अम्ल (ब्रश के रेशे, पैराशूट रस्सी)।",
+        "2. टेरीलीन: एथिलीन ग्लाइकॉल + टेरेफ्थैलिक अम्ल (क्रीज़-मुक्त कपड़े)।",
+        "3. टेफ्लॉन: टेट्राफ्लुओरोएथीन CF₂=CF₂ (नॉन-स्टिक बर्तन, ऑयल सील)।",
+        "4. ब्यूना-S: 1,3-ब्यूटाडाईन + स्टाइरीन (ऑटोमोबाइल टायर, जूते के तलवे)।",
+        "5. बैकेलाइट: फीनॉल + फॉर्मेल्डिहाइड (विद्युत स्विच, कंघी, बर्तन के हैंडल)।"
+      ],
+      "answerPointsEn": [
+        "1. Nylon-6,6: Hexamethylenediamine + Adipic acid (bristles, ropes). 2. Terylene: Ethylene glycol + Terephthalic acid (crease-resistant fabric). 3. Teflon: CF₂=CF₂ (non-stick cookware). 4. Buna-S: 1,3-Butadiene + Styrene (tyres). 5. Bakelite: Phenol + Formaldehyde (electrical switches)."
+      ],
+      "variants": []
+    }
+  ],
+  "extras": null,
+  "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"15.1\" data-section=\"theory\"><h2>15.1 बहुलकों का वर्गीकरण (Classification of Polymers)</h2>\n<p class=\"ncert-overview-lead\"><strong>अध्याय परिचय:</strong> योगात्मक व संघनन बहुलक, थर्मोप्लास्टिक बनाम थर्मोसेटिंग, प्राकृतिक रबड़ (आइसोप्रीन) व वल्कनीकरण, संश्लेषित रबड़ (नियोप्रीन, ब्यूना-S, ब्यूना-N), नायलॉन-6,6, बैकेलाइट, टेफ्लॉन तथा जैव-निम्नीकरणीय बहुलक (PHBV, नायलॉन-2-नायलॉन-6)।</p>\n<p class=\"ncert-concept-lead\">Natural/Semi-synthetic/Synthetic; Linear/Branched/Cross-linked; Elastomers, Fibres, Thermoplastics, Thermosetting.</p>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> बहुलकों का वर्गीकरण अध्याय 15 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Natural/Semi-synthetic/Synthetic; Linear/Branched/Cross-linked; Elastomers, Fibres, Thermoplastics, Thermosetting.</li>\n            <li><strong>बोर्ड परीक्षा फोकस:</strong> इस NCERT उप-टॉपिक की परिभाषा, SI मात्रक, शर्तें एवं व्यंजक 1-अंक, 2-अंक तथा 5-अंक के प्रश्नों के लिए अत्यंत उपयोगी हैं।</li>\n          </ul>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>आधार</th><th>तापसुघट्य (Thermoplastic)</th><th>तापदृढ़ (Thermosetting)</th></tr></thead><tbody><tr><td>ताप का प्रभाव</td><td>गर्म करने पर नरम, ठंडा करने पर कठोर (पुनः ढाले जा सकते हैं)</td><td>एक बार कठोर होने पर पुनः नरम नहीं किए जा सकते</td></tr><tr><td>संरचना</td><td>रैखिक या अल्प शाखित शृंखलाएँ</td><td>अत्यधिक तिर्यक-बद्ध (Cross-linked) जालक</td></tr><tr><td>उदाहरण</td><td>पॉलीथीन, PVC, पॉलीस्टाइरीन</td><td>बैकेलाइट, यूरिया-फॉर्मेल्डिहाइड, मेलामाइन</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.2\" data-section=\"theory\"><h2>15.2 योगज बहुलकन (पॉलीथीन, टेफ़्लॉन, PAN) (Addition Polymerisation (Free Radical Mechanism))</h2>\n<p class=\"ncert-concept-lead\">Low/High density polythene (Ziegler-Natta catalyst), PTFE (Teflon), Orlon (PAN).</p>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> योगज बहुलकन (पॉलीथीन, टेफ़्लॉन, PAN) अध्याय 15 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Low/High density polythene (Ziegler-Natta catalyst), PTFE (Teflon), Orlon (PAN).</li>\n            \n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 15.2)</div>\n    <div class=\"ncert-intext-q\">योगात्मक बहुलक (Addition) एवं संघनन बहुलक (Condensation) में दो अंतर उदाहरण सहित लिखें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">1. योगात्मक बहुलकीकरण में कोई छोटा अणु बाहर नहीं निकलता (पॉलीथीन, PVC, टेफ्लॉन); संघनन में H₂O/NH₃ जैसे छोटे अणु निकलते हैं (नायलॉन-6,6, बैकेलाइट)। 2. योगात्मक में असंतृप्त एकलक (द्वि/त्रि-बंध) होते हैं; संघनन में द्वि-क्रियात्मक एकलक।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.3\" data-section=\"theory\"><h2>15.3 संघनन बहुलकन (नायलॉन-6,6, नायलॉन-6, टेरीलीन, बैकेलाइट) (Condensation Polymerisation)</h2>\n<p class=\"ncert-concept-lead\">Nylon-6,6 (hexamethylenediamine + adipic acid); Dacron/Terylene; Bakelite (phenol + formaldehyde).</p>\n<ul><li><b>योगात्मक बहुलक (Addition):</b> बिना किसी छोटे अणु के निष्कासन के बनते हैं — पॉलीथीन, PVC, टेफ्लॉन (PTFE), पैन (Orlon), नियोप्रीन, ब्यूना-S।</li><li><b>संघनन बहुलक (Condensation):</b> H₂O/NH₃/CH₃OH जैसे छोटे अणु निकलते हैं — <b>नायलॉन-6,6, टेरीलीन (डैक्रॉन), बैकेलाइट, मेलामाइन</b>।</li><li><b>थर्मोप्लास्टिक:</b> गर्म करने पर मुलायम, बार-बार ढाला जा सकता है (पॉलीथीन, PVC, पॉलीस्टायरीन)। <b>थर्मोसेटिंग:</b> तिर्यक-बंधित, एक बार जमने पर पुनः नहीं पिघलते (<b>बैकेलाइट, यूरिया-फॉर्मेल्डिहाइड</b>)।</li></ul>\n<div class=\"notes-section\" data-section=\"theory\">\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">योगज बहुलक (Polythene, PVC, Teflon) बनाम संघनन बहुलक (Nylon-6,6, Bakelite)</text><rect x=\"35\" y=\"52\" width=\"270\" height=\"132\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"170\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">Addition (No By-Product)</text><text x=\"48\" y=\"102\" font-size=\"10.4\">• Polythene ← Ethene (Ziegler: TiCl₄+AlEt₃)</text><text x=\"48\" y=\"126\" font-size=\"10.4\">• Teflon ← CF₂=CF₂ (Non-stick)</text><text x=\"48\" y=\"150\" font-size=\"10.4\">• Natural Rubber ← cis-1,4-Polyisoprene</text><text x=\"48\" y=\"172\" font-size=\"10.4\" fill=\"#dc2626\">• Buna-S ← 1,3-Butadiene + Styrene</text><rect x=\"330\" y=\"52\" width=\"275\" height=\"132\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#059669\"/><text x=\"467\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">Condensation (Eliminates H₂O)</text><text x=\"344\" y=\"102\" font-size=\"10.4\">• Nylon-6,6 ← Hexamethylenediamine + Adipic</text><text x=\"344\" y=\"126\" font-size=\"10.4\">• Nylon-6 ← Caprolactam (293K)</text><text x=\"344\" y=\"150\" font-size=\"10.4\">• Bakelite ← Phenol + Formaldehyde</text><text x=\"344\" y=\"172\" font-size=\"10.4\" fill=\"#1e3a8a\">• Biodegradable: PHBV &amp; Nylon-2-nylon-6</text></svg><div class=\"diagram-caption\">चित्र 15.1: योगज बहुलक (Polythene, PVC, Teflon) बनाम संघनन बहुलक (Nylon-6,6, Bakelite)</div>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">प्रमुख बहुलक एवं उनके एकलक (Monomers) — 100% BSEB गारंटी सारणी</div><table class=\"bio-table\"><thead><tr><th>बहुलक का नाम</th><th>एकलक (Monomer)</th><th>प्रकार / उपयोग</th></tr></thead><tbody><tr><td>प्राकृतिक रबड़</td><td>आइसोप्रीन (2-मेथिल-1,3-ब्यूटाडाइईन)</td><td>योगात्मक (टायर, ट्यूब)</td></tr><tr><td>नियोप्रीन</td><td>क्लोरोप्रीन (2-क्लोरो-1,3-ब्यूटाडाइईन)</td><td>संश्लेषित रबड़ (गैस्केट, कन्वेयर बेल्ट)</td></tr><tr><td>टेफ्लॉन (PTFE)</td><td>टेट्राफ्लोरोएथीन (CF₂=CF₂)</td><td>योगात्मक (नॉन-स्टिक बर्तन)</td></tr><tr><td>नायलॉन-6,6</td><td>हेक्सामेथिलीन डाइऐमीन + एडिपिक अम्ल</td><td>संघनन पॉलीएमाइड (रस्सी, ब्रश)</td></tr><tr><td>नायलॉन-6</td><td>कैप्रोलैक्टम (Caprolactam)</td><td>संघनन (टायर कॉर्ड, वस्त्र)</td></tr><tr><td>बैकेलाइट</td><td>फीनॉल + फॉर्मेल्डिहाइड (HCHO)</td><td>थर्मोसेटिंग (बिजली स्विच, कंघी)</td></tr><tr><td>ब्यूना-S</td><td>1,3-ब्यूटाडाइईन + स्टायरीन</td><td>संश्लेषित रबड़ (ऑटो टायर)</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>बहुलक</th><th>एकलक (Monomers)</th><th>प्रकार / उपयोग</th></tr></thead><tbody><tr><td>पॉलीथीन / टेफ्लॉन</td><td>एथीन / टेट्राफ्लुओरोएथीन (CF₂=CF₂)</td><td>योगज · नॉन-स्टिक बर्तन (टेफ्लॉन)</td></tr><tr><td>नायलॉन-6,6</td><td>हेक्सामेथिलीनडाइऐमीन + ऐडिपिक अम्ल</td><td>पॉलीऐमाइड · ब्रश, रस्सी, पैराशूट</td></tr><tr><td>डेक्रॉन (टेरीलीन)</td><td>एथिलीन ग्लाइकॉल + टेरेफ्थैलिक अम्ल</td><td>पॉलीएस्टर · क्रीज-रोधी कपड़े</td></tr><tr><td>बैकेलाइट</td><td>फीनॉल + फॉर्मेल्डिहाइड</td><td>थर्मोसेटिंग · बिजली के स्विच, कंघी</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.4\" data-section=\"theory\"><h2>15.4 रबर — प्राकृतिक, वल्कनीकरण एवं संश्लेषित रबर (Rubber — Natural, Vulcanisation &amp; Synthetic Rubbers)</h2>\n<p class=\"ncert-concept-lead\">cis-1,4-polyisoprene; Vulcanisation (3–5% S cross-links); Neoprene (chloroprene), Buna-N, Buna-S.</p>\n<ul><li><b>प्राकृतिक रबड़:</b> <b>आइसोप्रीन (2-मेथिल-1,3-ब्यूटाडाइईन)</b> का सिस-1,4-बहुलक है।</li><li><b>वल्कनीकरण (Vulcanization):</b> प्राकृतिक रबड़ को <b>3–5% सल्फर (S)</b> के साथ 373–415 K पर गर्म करना — इससे S-तिर्यक बंध बनकर रबड़ मजबूत व प्रत्यास्थ हो जाती है।</li><li><b>जैव-निम्नीकरणीय बहुलक:</b> <b>PHBV</b> (ऑर्थोपेडिक उपकरण व कैप्सूल) तथा <b>नायलॉन-2-नायलॉन-6</b> (ग्लाइसिन + अमीनो कैप्रोइक अम्ल)।</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 टीचर ट्रिक (Ch-15):</b> <b>प्राकृतिक रबड़ = आइसोप्रीन</b>; <b>नियोप्रीन = क्लोरोप्रीन</b>; <b>नायलॉन-6 = कैप्रोलैक्टम</b>; <b>बैकेलाइट = फीनॉल + HCHO</b>; <b>टेफ्लॉन = CF₂=CF₂</b>; <b>ब्यूना-N = ब्यूटाडाइईन + एक्रिलोनाइट्राइल</b>!</div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT मानक मान, सूत्र एवं प्रमुख अभिक्रिया सिद्धांत</span><p>थर्मोप्लास्टिक (पुनः नरम किया जा सकता है: पॉलीथीन, PVC, पॉलीस्टायरीन) बनाम थर्मोसेटिंग (तिर्यक-बंधित, पुनः ढाला नहीं जा सकता: बैकेलाइट, यूरिया-फॉर्मेल्डिहाइड रेजिन) | निओप्रीन (संश्लेषित रबर) का एकलक = क्लोरोप्रीन (2-क्लोरो-1,3-ब्यूटाडाइईन)।</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB टॉपर NCERT अपवाद एवं स्कोरिंग मंत्र</span><p>जिगलर-नाटा उत्प्रेरक (TiCl₄ + (C₂H₅)₃Al) से <strong>उच्च घनत्व पॉलीथीन (HDPE)</strong> बनती है! और प्राकृतिक रबड़ का एकलक <strong>आइसोप्रीन (2-मेथिल-1,3-ब्यूटाडाईन)</strong> तथा निओप्रीन का एकलक <strong>क्लोरोप्रीन</strong> है।</p></div>\n<ul><li>प्राकृतिक रबड़ का एकलक = आइसोप्रीन (2-मेथिल-1,3-ब्यूटाडाइईन); संश्लेषित रबड़ नियोप्रीन = क्लोरोप्रीन।</li></ul>\n<ul><li><strong>वल्कनीकरण (Vulcanisation):</strong> प्राकृतिक रबड़ की प्रत्यास्थता व मजबूती बढ़ाने हेतु उसे 3–5% सल्फर के साथ गर्म करना।</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">प्राकृतिक रबर का वल्कनीकरण (3–5% सल्फर तिर्यक-बंध Cross-Links)</text><line x1=\"65\" y1=\"80\" x2=\"575\" y2=\"80\" stroke=\"#1d4ed8\" stroke-width=\"4\"/><line x1=\"65\" y1=\"145\" x2=\"575\" y2=\"145\" stroke=\"#1d4ed8\" stroke-width=\"4\"/><line x1=\"175\" y1=\"80\" x2=\"175\" y2=\"145\" stroke=\"#d97706\" stroke-width=\"3\" stroke-dasharray=\"4,2\"/><circle cx=\"175\" cy=\"112\" r=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"175\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">S-S</text><line x1=\"425\" y1=\"80\" x2=\"425\" y2=\"145\" stroke=\"#d97706\" stroke-width=\"3\" stroke-dasharray=\"4,2\"/><circle cx=\"425\" cy=\"112\" r=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"425\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">S-S</text><text x=\"320\" y=\"66\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">Polyisoprene Chain 1</text><text x=\"320\" y=\"166\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">Polyisoprene Chain 2</text><text x=\"320\" y=\"192\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#065f46\">5% S → Tyre Rubber (Elasticity ↑) | 30% S → Battery Case (Ebonite)</text></svg><div class=\"diagram-caption\">चित्र 15.2: प्राकृतिक रबर का वल्कनीकरण (3–5% सल्फर तिर्यक-बंध Cross-Links)</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 15.4)</div>\n    <div class=\"ncert-intext-q\">रबड़ का वल्कनीकरण (Vulcanisation) क्या है? यह क्यों किया जाता है?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">प्राकृतिक रबड़ को 3–5% सल्फर के साथ 373–415 K पर गर्म करने की प्रक्रिया वल्कनीकरण कहलाती है। इससे सल्फर तिर्यक-बंध बनकर रबड़ की प्रत्यास्थता, कठोरता व ताप-सहनशीलता बढ़ जाती है (टायर निर्माण हेतु)।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.5\" data-section=\"theory\"><h2>15.5 जैवनिम्नीकरणीय बहुलक (PHBV एवं नायलॉन-2-नायलॉन-6) (Biodegradable Polymers)</h2>\n<p class=\"ncert-concept-lead\">PHBV (3-hydroxybutanoic + 3-hydroxypentanoic acid) & Nylon-2-nylon-6 (glycine + aminocaproic acid).</p>\n</div></div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 NCERT अपवाद एवं BSEB बोर्ड परीक्षा टिप</span><p>बहुलक एकलक (Monomers) हर वर्ष 2–3 Objective में पूछे जाते हैं: टेरीलीन/डेक्रॉन = एथिलीन ग्लाइकॉल + टेरेफ्थैलिक अम्ल; ब्यूना-N = 1,3-ब्यूटाडाइईन + ऐक्रिलोनाइट्राइल; ऑरलॉन/PAN = ऐक्रिलोनाइट्राइल; नोवोलैक = रेखीय बैकेलाइट (पेंट में प्रयुक्त)।</p></div><div class=\"notes-section\" data-section=\"theory\"><h4>शिक्षक शैली गहन NCERT विश्लेषण: बहुलकों का वर्गीकरण, रबड़ का वल्कनीकरण एवं जैव-निम्नीकरणीय बहुलक</h4><p><b>बहुलकों के मुख्य अंतर:</b> <b>योगात्मक बहुलक</b> (पॉलीथीन, PVC, टेफ्लॉन, ब्यूना-S) असंतृप्त एकलकों के बिना किसी उपोत्पाद के जुड़ने से बनते हैं, जबकि <b>संघनन बहुलक</b> (नायलॉन-6,6, टेरीलीन, बैकेलाइट) दो द्वि-क्रियात्मक एकलकों से H₂O/NH₃/CH₃OH निकलकर बनते हैं। <b>रबड़ का वल्कनीकरण:</b> प्राकृतिक रबड़ (सिस-1,4-पॉलीआइसोप्रीन) को <b>3–5% सल्फर (S)</b> के साथ 373-415 K पर गर्म करने से सल्फर तिर्यक-बंध (Cross-links) बनते हैं जिससे रबड़ कठोर व प्रत्यास्थ हो जाता है!</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">🧪 VVI एकलक (Monomers) — BSEB 100% Objective बैंक</span><ul><li><b>नायलॉन-6,6:</b> हेक्सामेथिलीन डाइऐमीन (H₂N(CH₂)₆NH₂) + ऐडिपिक अम्ल (HOOC(CH₂)₄COOH) [ऐमाइड बंध]।</li><li><b>टेरीलीन (डैक्रॉन):</b> एथिलीन ग्लाइकॉल + टेरेफ्थैलिक अम्ल [एस्टर बंध]।</li><li><b>बैकेलाइट (ताप-दृढ़):</b> फीनॉल + फॉर्मेल्डिहाइड (रैखिक मध्यवर्ती = नोवोलैक, पेंट में प्रयुक्त)।</li><li><b>ब्यूना-S (SBR):</b> 1,3-ब्यूटाडाईन + स्टाइरीन; <b>ब्यूना-N:</b> 1,3-ब्यूटाडाईन + ऐक्रिलोनाइट्राइल।</li><li><b>जैव-निम्नीकरणीय बहुलक:</b> <b>PHBV</b> (3-हाइड्रॉक्सीब्यूटेनोइक अम्ल + 3-हाइड्रॉक्सीपेंटेनोइक अम्ल — कैप्सूल खोल) तथा <b>नायलॉन-2-नायलॉन-6</b> (ग्लाइसीन + अमीनो कैप्रोइक अम्ल)।</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<ul><li>नायलॉन-6,6 = हेक्सामेथिलीन डाइऐमीन + ऐडिपिक अम्ल; नायलॉन-6 = कैप्रोलैक्टम।</li><li>बैकेलाइट = फीनॉल + फॉर्मैल्डिहाइड (ताप-दृढ़ प्लास्टिक); टेफ्लॉन = टेट्राफ्लुओरोएथीन (CF₂=CF₂)।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 15.5)</div>\n    <div class=\"ncert-intext-q\">जैव-निम्नीकरणीय बहुलक (Biodegradable Polymers) क्या हैं? दो उदाहरण दें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">वे बहुलक जो सूक्ष्मजीवों (जीवाणु/कवक) द्वारा प्राकृतिक रूप से अपघटित होकर पर्यावरण को प्रदूषित नहीं करते। उदाहरण: PHBV तथा नायलॉन-2-नायलॉन-6।</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>परीक्षा-उपयोगी मुख्य तथ्य (Board VVI One-Liners)</h3><ul><li>PHBV तथा नायलॉन-2-नायलॉन-6 जैव-निम्नीकरणीय (Biodegradable) बहुलक हैं।</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"15.EX\" data-section=\"theory\">\n    <h2>📘 NCERT हल किए गए उदाहरण (Solved Examples — अध्याय 15)</h2>\n    <p class=\"ncert-sec-intro\">बोर्ड परीक्षा में पूरे अंक पाने हेतु चरण-दर-चरण हल, सूत्र एवं व्यंजक:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 15.1</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">नायलॉन-6,6 तथा बैकेलाइट बनाने की विधि, समीकरण एवं उपयोग लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>नायलॉन-6,6: हेक्सामेथिलीन डाइऐमीन + एडिपिक अम्ल —(553 K, उच्च दाब)→ नायलॉन-6,6 + H₂O (रस्सी, ब्रश, वस्त्र)।</li><li>बैकेलाइट: फीनॉल + फॉर्मेल्डिहाइड (अम्ल/क्षार उत्प्रेरक) → नोवोलैक —(+HCHO, Δ)→ तिर्यक-बंधित बैकेलाइट (बिजली के स्विच, बर्तन के हैंडल)।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 15.2</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">संश्लेषित रबड़ क्या हैं? नियोप्रीन, ब्यूना-S एवं ब्यूना-N के एकलक तथा उपयोग लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>नियोप्रीन: एकलक क्लोरोप्रीन (उपयोग: गैस्केट, कन्वेयर बेल्ट)। ब्यूना-S: 1,3-ब्यूटाडाइईन + स्टायरीन (ऑटो टायर, जूते के सोल)। ब्यूना-N: 1,3-ब्यूटाडाइईन + एक्रिलोनाइट्राइल (तेल सील, टैंक अस्तर)।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 15.3</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">योगात्मक बहुलक (Addition) एवं संघनन बहुलक (Condensation) में दो अंतर उदाहरण सहित लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>1. योगात्मक बहुलकीकरण में कोई छोटा अणु बाहर नहीं निकलता (पॉलीथीन, PVC, टेफ्लॉन); संघनन में H₂O/NH₃ जैसे छोटे अणु निकलते हैं (नायलॉन-6,6, बैकेलाइट)।</li><li>2. योगात्मक में असंतृप्त एकलक (द्वि/त्रि-बंध) होते हैं; संघनन में द्वि-क्रियात्मक एकलक।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 15.4</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">थर्मोप्लास्टिक एवं थर्मोसेटिंग प्लास्टिक में अंतर लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>थर्मोप्लास्टिक: रैखिक श्रृंखला, गर्म करने पर पिघलकर बार-बार नया आकार ले सकते हैं (पॉलीथीन, PVC)। थर्मोसेटिंग: तिर्यक-बंधित, एक बार कठोर होने पर पुनः नहीं पिघलते (बैकेलाइट, मेलामाइन)।</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"15.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT अंतिम अभ्यास प्रश्नोत्तर (Final Chapter-End Exercise — अध्याय 15)</h2>\n    <p class=\"ncert-sec-intro\">संपूर्ण बोर्ड-स्तरीय उत्तर देखने के लिए किसी भी NCERT अभ्यास प्रश्न पर टैप करें:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.1</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">योगात्मक बहुलक (Addition) एवं संघनन बहुलक (Condensation) में दो अंतर उदाहरण सहित लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. योगात्मक बहुलकीकरण में कोई छोटा अणु बाहर नहीं निकलता (पॉलीथीन, PVC, टेफ्लॉन); संघनन में H₂O/NH₃ जैसे छोटे अणु निकलते हैं (नायलॉन-6,6, बैकेलाइट)।</li><li>2. योगात्मक में असंतृप्त एकलक (द्वि/त्रि-बंध) होते हैं; संघनन में द्वि-क्रियात्मक एकलक।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.2</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">थर्मोप्लास्टिक एवं थर्मोसेटिंग प्लास्टिक में अंतर लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>थर्मोप्लास्टिक: रैखिक श्रृंखला, गर्म करने पर पिघलकर बार-बार नया आकार ले सकते हैं (पॉलीथीन, PVC)। थर्मोसेटिंग: तिर्यक-बंधित, एक बार कठोर होने पर पुनः नहीं पिघलते (बैकेलाइट, मेलामाइन)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.3</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">रबड़ का वल्कनीकरण (Vulcanization) क्या है? इसके दो लाभ लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>प्राकृतिक रबड़ को 3–5% सल्फर के साथ 373–415 K पर गर्म करना वल्कनीकरण कहलाता है। लाभ: (1) सल्फर तिर्यक-बंध से तनन सामर्थ्य व प्रत्यास्थता बढ़ती है, (2) उच्च ताप पर चिपचिपा नहीं होता।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.4</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">जैव-निम्नीकरणीय बहुलक (Biodegradable Polymers) क्या हैं? दो उदाहरण दें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>वे बहुलक जो सूक्ष्मजीवों (जीवाणु/कवक) द्वारा प्राकृतिक रूप से अपघटित होकर पर्यावरण को प्रदूषित नहीं करते। उदाहरण: PHBV तथा नायलॉन-2-नायलॉन-6।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.5</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">रबड़ का वल्कनीकरण (Vulcanisation) क्या है? यह क्यों किया जाता है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>प्राकृतिक रबड़ को 3–5% सल्फर के साथ 373–415 K पर गर्म करने की प्रक्रिया वल्कनीकरण कहलाती है। इससे सल्फर तिर्यक-बंध बनकर रबड़ की प्रत्यास्थता, कठोरता व ताप-सहनशीलता बढ़ जाती है (टायर निर्माण हेतु)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.6</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">समबहुलक (Homopolymer) तथा सहबहुलक (Copolymer) को उदाहरण सहित परिभाषित करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. समबहुलक: एक ही प्रकार के एकलक से बना बहुलक (उदा. पॉलीथीन, PVC, टेफ्लॉन)।</li><li>2. सहबहुलक: दो या अधिक भिन्न एकलकों से बना बहुलक (उदा. ब्यूना-S, नायलॉन-6,6, बैकेलाइट)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.7</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">नायलॉन-6,6 तथा बैकेलाइट बनाने की विधि, समीकरण एवं उपयोग लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>नायलॉन-6,6: हेक्सामेथिलीन डाइऐमीन + एडिपिक अम्ल —(553 K, उच्च दाब)→ नायलॉन-6,6 + H₂O (रस्सी, ब्रश, वस्त्र)।</li><li>बैकेलाइट: फीनॉल + फॉर्मेल्डिहाइड (अम्ल/क्षार उत्प्रेरक) → नोवोलैक —(+HCHO, Δ)→ तिर्यक-बंधित बैकेलाइट (बिजली के स्विच, बर्तन के हैंडल)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.8</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">संश्लेषित रबड़ क्या हैं? नियोप्रीन, ब्यूना-S एवं ब्यूना-N के एकलक तथा उपयोग लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>नियोप्रीन: एकलक क्लोरोप्रीन (उपयोग: गैस्केट, कन्वेयर बेल्ट)। ब्यूना-S: 1,3-ब्यूटाडाइईन + स्टायरीन (ऑटो टायर, जूते के सोल)। ब्यूना-N: 1,3-ब्यूटाडाइईन + एक्रिलोनाइट्राइल (तेल सील, टैंक अस्तर)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.9</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">निम्नलिखित पाँच बहुलकों के एकलक (Monomers) के नाम, सूत्र एवं एक-एक उपयोग लिखें: (i) नायलॉन-6,6, (ii) टेरीलीन, (iii) टेफ्लॉन, (iv) ब्यूना-S, (v) बैकेलाइट।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. नायलॉन-6,6: हेक्सामेथिलीन डाइऐमीन + ऐडिपिक अम्ल (ब्रश के रेशे, पैराशूट रस्सी)।</li><li>2. टेरीलीन: एथिलीन ग्लाइकॉल + टेरेफ्थैलिक अम्ल (क्रीज़-मुक्त कपड़े)।</li><li>3. टेफ्लॉन: टेट्राफ्लुओरोएथीन CF₂=CF₂ (नॉन-स्टिक बर्तन, ऑयल सील)।</li><li>4. ब्यूना-S: 1,3-ब्यूटाडाईन + स्टाइरीन (ऑटोमोबाइल टायर, जूते के तलवे)।</li><li>5. बैकेलाइट: फीनॉल + फॉर्मेल्डिहाइड (विद्युत स्विच, कंघी, बर्तन के हैंडल)।</li></ul>\n        </details>\n      </div>\n  </section></div>",
+  "unitLabelEn": "Organic Chemistry — Chapter 15",
+  "overviewEn": "Addition & condensation polymers, thermoplastic vs thermosetting, natural rubber (isoprene) & vulcanization, synthetic rubbers (neoprene, Buna-S, Buna-N), Nylon-6,6, Bakelite, Teflon, and biodegradable polymers (PHBV).",
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Important Monomers & Polymers (BSEB Guaranteed MCQs)",
+      "points": [
+        "Addition polymers: Polythene (Ethene), Teflon (CF₂=CF₂), PVC (Vinyl chloride), Buna-S (1,3-Butadiene + Styrene), Buna-N (1,3-Butadiene + Acrylonitrile), Neoprene (Chloroprene).",
+        "Condensation polymers: Nylon-6,6 (Hexamethylenediamine + Adipic acid), Nylon-6 (Caprolactam), Terylene/Dacron (Ethylene glycol + Terephthalic acid), Bakelite (Phenol + Formaldehyde).",
+        "Natural rubber is cis-1,4-polyisoprene; vulcanized by heating with Sulphur (~5%) to improve elasticity & strength."
+      ]
+    }
+  ],
+  "tableEn": {
+    "title": "Important Polymers & Their Monomers (BSEB VVI)",
+    "headers": [
+      "Polymer",
+      "Monomer(s)",
+      "Type"
+    ],
+    "rows": [
+      [
+        "Nylon-6,6",
+        "Adipic acid + Hexamethylenediamine",
+        "Condensation (Polyamide)"
+      ],
+      [
+        "Nylon-6",
+        "Caprolactam",
+        "Condensation"
+      ],
+      [
+        "Teflon (PTFE)",
+        "Tetrafluoroethene (CF₂=CF₂)",
+        "Addition"
+      ],
+      [
+        "Bakelite",
+        "Phenol + Formaldehyde",
+        "Thermosetting Condensation"
+      ],
+      [
+        "Natural Rubber",
+        "Isoprene (2-methyl-1,3-butadiene)",
+        "Addition Elastomer"
+      ]
+    ]
+  },
+  "importantFactsEn": [
+    "Monomer of Natural Rubber is Isoprene; monomer of Neoprene is Chloroprene.",
+    "Bakelite is a cross-linked thermosetting polymer of Phenol and Formaldehyde.",
+    "PHBV and Nylon-2-nylon-6 are biodegradable polymers."
+  ],
+  "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"15.1\" data-section=\"theory\"><h2>15.1 Classification of Polymers</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Addition & condensation polymers, thermoplastic vs thermosetting, natural rubber (isoprene) & vulcanization, synthetic rubbers (neoprene, Buna-S, Buna-N), Nylon-6,6, Bakelite, Teflon, and biodegradable polymers (PHBV).</p>\n<p class=\"ncert-concept-lead\">Natural/Semi-synthetic/Synthetic; Linear/Branched/Cross-linked; Elastomers, Fibres, Thermoplastics, Thermosetting.</p>\n<ul><li>Monomer of Natural Rubber is Isoprene; monomer of Neoprene is Chloroprene.</li><li>Bakelite is a cross-linked thermosetting polymer of Phenol and Formaldehyde.</li><li>PHBV and Nylon-2-nylon-6 are biodegradable polymers.</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Feature</th><th>Thermoplastic</th><th>Thermosetting</th></tr></thead><tbody><tr><td>Effect of Heat</td><td>Soften on heating, harden on cooling (remouldable)</td><td>Undergo permanent cross-linking (cannot be remoulded)</td></tr><tr><td>Structure</td><td>Linear or slightly branched chains</td><td>Heavily cross-linked 3D network</td></tr><tr><td>Examples</td><td>Polythene, PVC, Polystyrene</td><td>Bakelite, Urea-formaldehyde, Melamine</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.2\" data-section=\"theory\"><h2>15.2 Addition Polymerisation (Free Radical Mechanism)</h2>\n<p class=\"ncert-concept-lead\">Low/High density polythene (Ziegler-Natta catalyst), PTFE (Teflon), Orlon (PAN).</p>\n<ul><li><b>Addition Polymers:</b> Formed without elimination of small molecules — Polythene, PVC, Teflon (PTFE), PAN (Orlon), Neoprene, Buna-S.</li><li><b>Condensation Polymers:</b> Eliminate H₂O/NH₃/CH₃OH — <b>Nylon-6,6, Terylene (Dacron), Bakelite, Melamine</b>.</li><li><b>Thermoplastics:</b> Soften on heating, remouldable (Polythene, PVC). <b>Thermosetting:</b> Cross-linked, cannot be remelted (<b>Bakelite, Melamine</b>).</li></ul>\n<div class=\"notes-section\" data-section=\"theory\">\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (15.2)</div>\n    <div class=\"ncert-intext-q\">Write two differences between addition and condensation polymers with examples.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">1. Addition forms without eliminating small molecules (polythene, PVC); condensation eliminates H₂O/NH₃ (Nylon-6,6, Bakelite). 2. Addition uses unsaturated monomers; condensation uses bifunctional monomers.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.3\" data-section=\"theory\"><h2>15.3 Condensation Polymerisation</h2>\n<p class=\"ncert-concept-lead\">Nylon-6,6 (hexamethylenediamine + adipic acid); Dacron/Terylene; Bakelite (phenol + formaldehyde).</p>\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 NCERT Exceptions & BSEB Board Exam Tip</span><p>Polymer Monomers yield 2–3 direct MCQs every year: Terylene/Dacron = Ethylene glycol + Terephthalic acid; Buna-N = 1,3-Butadiene + Acrylonitrile; Orlon/PAN = Acrylonitrile; Novolac = linear phenol-formaldehyde used in paints.</p></div><div class=\"notes-section\" data-section=\"theory\"><h4>Teacher-Style In-Depth NCERT Analysis: Polymer Classification, Vulcanisation &amp; Biodegradable Polymers</h4><p><b>Addition vs Condensation Polymers:</b> <b>Addition polymers</b> (Polythene, PVC, Teflon, Buna-S) form without byproduct loss, while <b>Condensation polymers</b> (Nylon-6,6, Terylene, Bakelite) eliminate small molecules like H₂O/NH₃. <b>Vulcanisation of Rubber:</b> Heating natural rubber (cis-1,4-polyisoprene) with <b>3–5% sulphur</b> at 373-415 K introduces sulphur cross-links improving elasticity and toughness.</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">🧪 VVI Monomer List (100% BSEB Objective Bank)</span><ul><li><b>Nylon-6,6:</b> Hexamethylenediamine + Adipic acid (polyamide).</li><li><b>Terylene (Dacron):</b> Ethylene glycol + Terephthalic acid (polyester).</li><li><b>Bakelite (Thermosetting):</b> Phenol + Formaldehyde (linear Novolac used in paints).</li><li><b>Buna-S:</b> 1,3-Butadiene + Styrene; <b>Buna-N:</b> 1,3-Butadiene + Acrylonitrile.</li><li><b>Biodegradable Polymers:</b> <b>PHBV</b> (orthopaedic/capsules) and <b>Nylon-2-Nylon-6</b> (Glycine + aminocaproic acid).</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<ul><li>Condensation polymers: Nylon-6,6 (Hexamethylenediamine + Adipic acid), Nylon-6 (Caprolactam), Terylene/Dacron (Ethylene glycol + Terephthalic acid), Bakelite (Phenol + Formaldehyde).</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Addition Polymers vs Condensation Polymers & Vulcanised Rubber</text><rect x=\"35\" y=\"52\" width=\"270\" height=\"132\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"170\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">Addition (No By-Product)</text><text x=\"48\" y=\"102\" font-size=\"10.4\">• Polythene ← Ethene (Ziegler: TiCl₄+AlEt₃)</text><text x=\"48\" y=\"126\" font-size=\"10.4\">• Teflon ← CF₂=CF₂ (Non-stick)</text><text x=\"48\" y=\"150\" font-size=\"10.4\">• Natural Rubber ← cis-1,4-Polyisoprene</text><text x=\"48\" y=\"172\" font-size=\"10.4\" fill=\"#dc2626\">• Buna-S ← 1,3-Butadiene + Styrene</text><rect x=\"330\" y=\"52\" width=\"275\" height=\"132\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#059669\"/><text x=\"467\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">Condensation (Eliminates H₂O)</text><text x=\"344\" y=\"102\" font-size=\"10.4\">• Nylon-6,6 ← Hexamethylenediamine + Adipic</text><text x=\"344\" y=\"126\" font-size=\"10.4\">• Nylon-6 ← Caprolactam (293K)</text><text x=\"344\" y=\"150\" font-size=\"10.4\">• Bakelite ← Phenol + Formaldehyde</text><text x=\"344\" y=\"172\" font-size=\"10.4\" fill=\"#1e3a8a\">• Biodegradable: PHBV &amp; Nylon-2-nylon-6</text></svg><div class=\"diagram-caption\">Figure 15.1: Addition Polymers vs Condensation Polymers & Vulcanised Rubber</div>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">Important Polymers & Their Monomers — 100% BSEB Guaranteed Table</div><table class=\"bio-table\"><thead><tr><th>Polymer Name</th><th>Monomer(s)</th><th>Type / Use</th></tr></thead><tbody><tr><td>Natural Rubber</td><td>Isoprene (2-methyl-1,3-butadiene)</td><td>Addition (tyres, tubes)</td></tr><tr><td>Neoprene</td><td>Chloroprene (2-chloro-1,3-butadiene)</td><td>Synthetic rubber (gaskets, belts)</td></tr><tr><td>Teflon (PTFE)</td><td>Tetrafluoroethene (CF₂=CF₂)</td><td>Addition (non-stick cookware)</td></tr><tr><td>Nylon-6,6</td><td>Hexamethylenediamine + Adipic acid</td><td>Condensation polyamide (ropes, bristles)</td></tr><tr><td>Nylon-6</td><td>Caprolactam</td><td>Condensation (tyre cords, fabrics)</td></tr><tr><td>Bakelite</td><td>Phenol + Formaldehyde (HCHO)</td><td>Thermosetting (electric switches)</td></tr><tr><td>Buna-S</td><td>1,3-Butadiene + Styrene</td><td>Synthetic rubber (auto tyres)</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Polymer</th><th>Monomers</th><th>Type / Uses</th></tr></thead><tbody><tr><td>Polythene / Teflon</td><td>Ethene / Tetrafluoroethene (CF₂=CF₂)</td><td>Addition · Non-stick cookware (Teflon)</td></tr><tr><td>Nylon-6,6</td><td>Hexamethylenediamine + Adipic acid</td><td>Polyamide · Bristles, ropes, sheets</td></tr><tr><td>Dacron (Terylene)</td><td>Ethylene glycol + Terephthalic acid</td><td>Polyester · Crease-resistant fabrics</td></tr><tr><td>Bakelite</td><td>Phenol + Formaldehyde</td><td>Thermosetting · Electrical switches, combs</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.4\" data-section=\"theory\"><h2>15.4 Rubber — Natural, Vulcanisation &amp; Synthetic Rubbers</h2>\n<p class=\"ncert-concept-lead\">cis-1,4-polyisoprene; Vulcanisation (3–5% S cross-links); Neoprene (chloroprene), Buna-N, Buna-S.</p>\n<ul><li><b>Natural Rubber:</b> Cis-1,4-polyisoprene; monomer = <b>Isoprene (2-methyl-1,3-butadiene)</b>.</li><li><b>Vulcanization:</b> Heating natural rubber with <b>3–5% Sulphur (S)</b> at 373–415 K introduces sulphur cross-links increasing strength and elasticity.</li><li><b>Biodegradable Polymers:</b> <b>PHBV</b> (orthopaedic devices & drug capsules) and <b>Nylon-2-nylon-6</b> (glycine + aminocaproic acid).</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 Teacher Trick (Ch-15):</b> <b>Natural rubber = Isoprene</b>; <b>Neoprene = Chloroprene</b>; <b>Nylon-6 = Caprolactam</b>; <b>Bakelite = Phenol + HCHO</b>; <b>Teflon = CF₂=CF₂</b>!</div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT Exact Values, Formulas & Key Chemical Principles</span><p>Thermoplastics (remouldable: Polythene, PVC, Polystyrene) vs Thermosetting (cross-linked, infusible: Bakelite, Melamine-formaldehyde) | Monomer of Neoprene (synthetic rubber) = Chloroprene (2-chloro-1,3-butadiene).</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB Topper NCERT Exception &amp; Scoring Tip</span><p>Ziegler-Natta catalyst (TiCl₄ + (C₂H₅)₃Al) manufactures <strong>HDPE</strong>! Natural rubber's monomer is <strong>Isoprene (2-methyl-1,3-butadiene)</strong> and Neoprene's monomer is <strong>Chloroprene</strong>.</p></div>\n<ul><li>Addition polymers: Polythene (Ethene), Teflon (CF₂=CF₂), PVC (Vinyl chloride), Buna-S (1,3-Butadiene + Styrene), Buna-N (1,3-Butadiene + Acrylonitrile), Neoprene (Chloroprene).</li><li>Natural rubber is cis-1,4-polyisoprene; vulcanized by heating with Sulphur (~5%) to improve elasticity & strength.</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"cArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"cArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"cArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"cArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Vulcanisation of Natural Rubber (3–5% Sulphur Cross-Links)</text><line x1=\"65\" y1=\"80\" x2=\"575\" y2=\"80\" stroke=\"#1d4ed8\" stroke-width=\"4\"/><line x1=\"65\" y1=\"145\" x2=\"575\" y2=\"145\" stroke=\"#1d4ed8\" stroke-width=\"4\"/><line x1=\"175\" y1=\"80\" x2=\"175\" y2=\"145\" stroke=\"#d97706\" stroke-width=\"3\" stroke-dasharray=\"4,2\"/><circle cx=\"175\" cy=\"112\" r=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"175\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">S-S</text><line x1=\"425\" y1=\"80\" x2=\"425\" y2=\"145\" stroke=\"#d97706\" stroke-width=\"3\" stroke-dasharray=\"4,2\"/><circle cx=\"425\" cy=\"112\" r=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"425\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">S-S</text><text x=\"320\" y=\"66\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">Polyisoprene Chain 1</text><text x=\"320\" y=\"166\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">Polyisoprene Chain 2</text><text x=\"320\" y=\"192\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#065f46\">5% S → Tyre Rubber (Elasticity ↑) | 30% S → Battery Case (Ebonite)</text></svg><div class=\"diagram-caption\">Figure 15.2: Vulcanisation of Natural Rubber (3–5% Sulphur Cross-Links)</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (15.4)</div>\n    <div class=\"ncert-intext-q\">What is vulcanisation of rubber and why is it done?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Heating raw rubber with 3–5% sulphur at 373–415 K introduces sulphur cross-links, enhancing strength, elasticity, and heat resistance.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.5\" data-section=\"theory\"><h2>15.5 Biodegradable Polymers</h2>\n<p class=\"ncert-concept-lead\">PHBV (3-hydroxybutanoic + 3-hydroxypentanoic acid) & Nylon-2-nylon-6 (glycine + aminocaproic acid).</p>\n\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (15.5)</div>\n    <div class=\"ncert-intext-q\">What are biodegradable polymers? Give two examples.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Polymers degraded naturally by microorganisms into harmless products. Examples: PHBV and Nylon-2-nylon-6.</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"15.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 15)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 15.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write the preparation, equations, and uses of Nylon-6,6 and Bakelite.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Nylon-6,6: Hexamethylenediamine + Adipic acid (553 K, high pressure) → Nylon-6,6 + H₂O (ropes, bristles).</li><li>Bakelite: Phenol + Formaldehyde → Novolac —(+HCHO, heat)→ Cross-linked Bakelite (electric switches, handles).</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 15.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">What are synthetic rubbers? Write monomers and uses of Neoprene, Buna-S, and Buna-N.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Neoprene: monomer chloroprene (gaskets, hoses). Buna-S: 1,3-butadiene + styrene (auto tyres, footwear). Buna-N: 1,3-butadiene + acrylonitrile (oil seals, tank linings).</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 15.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write two differences between addition and condensation polymers with examples.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>1. Addition forms without eliminating small molecules (polythene, PVC); condensation eliminates H₂O/NH₃ (Nylon-6,6, Bakelite).</li><li>2. Addition uses unsaturated monomers; condensation uses bifunctional monomers.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 15.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Differentiate between thermoplastic and thermosetting plastics.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Thermoplastics: linear chains, soften on heating and can be remoulded (polythene, PVC). Thermosetting: cross-linked, permanently rigid once set (Bakelite, melamine).</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"15.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 15)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write two differences between addition and condensation polymers with examples.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Addition forms without eliminating small molecules (polythene, PVC); condensation eliminates H₂O/NH₃ (Nylon-6,6, Bakelite).</li><li>2. Addition uses unsaturated monomers; condensation uses bifunctional monomers.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Differentiate between thermoplastic and thermosetting plastics.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Thermoplastics: linear chains, soften on heating and can be remoulded (polythene, PVC). Thermosetting: cross-linked, permanently rigid once set (Bakelite, melamine).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is vulcanization of rubber? Write its two benefits.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Heating natural rubber with 3–5% sulphur at 373–415 K introduces sulphur cross-links. Benefits: (1) Increases strength and elasticity, (2) Prevents stickiness at higher temperatures.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What are biodegradable polymers? Give two examples.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Polymers degraded naturally by microorganisms into harmless products. Examples: PHBV and Nylon-2-nylon-6.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is vulcanisation of rubber and why is it done?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Heating raw rubber with 3–5% sulphur at 373–415 K introduces sulphur cross-links, enhancing strength, elasticity, and heat resistance.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Define homopolymer and copolymer with one example each.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Homopolymer: Made from a single monomer species (Polythene, PVC). 2. Copolymer: Made from two or more different monomers (Buna-S, Nylon-6,6).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write the preparation, equations, and uses of Nylon-6,6 and Bakelite.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Nylon-6,6: Hexamethylenediamine + Adipic acid (553 K, high pressure) → Nylon-6,6 + H₂O (ropes, bristles).</li><li>Bakelite: Phenol + Formaldehyde → Novolac —(+HCHO, heat)→ Cross-linked Bakelite (electric switches, handles).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What are synthetic rubbers? Write monomers and uses of Neoprene, Buna-S, and Buna-N.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Neoprene: monomer chloroprene (gaskets, hoses). Buna-S: 1,3-butadiene + styrene (auto tyres, footwear). Buna-N: 1,3-butadiene + acrylonitrile (oil seals, tank linings).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write the monomers, structures, and one use each for: (i) Nylon-6,6, (ii) Terylene, (iii) Teflon, (iv) Buna-S, (v) Bakelite.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Nylon-6,6: Hexamethylenediamine + Adipic acid (bristles, ropes). 2. Terylene: Ethylene glycol + Terephthalic acid (crease-resistant fabric). 3. Teflon: CF₂=CF₂ (non-stick cookware). 4. Buna-S: 1,3-Butadiene + Styrene (tyres). 5. Bakelite: Phenol + Formaldehyde (electrical switches).</li></ul>\n        </details>\n      </div>\n  </section></div></div></div>",
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "chem15-27m1",
+        "chapterId": 15,
+        "chapterTitle": "अध्याय 15",
+        "chapterTitleEn": "Chapter 15",
+        "topicId": "chemistry-15-t2",
+        "subTopicId": "chemistry-15-t2-s1",
+        "topicCode": "15.2.1",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "नायलॉन-6,6 के एकलक हैं:",
+        "questionEn": "The monomers of Nylon-6,6 are:",
+        "options": [
+          "हेक्सामेथिलीन डाइऐमीन तथा एडिपिक अम्ल",
+          "कैप्रोलैक्टम",
+          "एथिलीन ग्लाइकॉल तथा टेरेफ्थैलिक अम्ल",
+          "फीनॉल तथा HCHO"
+        ],
+        "optionsEn": [
+          "Hexamethylenediamine and Adipic acid",
+          "Caprolactam",
+          "Ethylene glycol and Terephthalic acid",
+          "Phenol and HCHO"
+        ],
+        "correctIndex": 0,
+        "explanation": "दोनों एकलकों में 6-6 कार्बन होने से इसे नायलॉन-6,6 कहते हैं।",
+        "explanationEn": "Both monomers have 6 carbons each, giving the name Nylon-6,6.",
+        "questionType": "mcq"
+      },
+      {
+        "id": "chem15-27m2",
+        "chapterId": 15,
+        "chapterTitle": "अध्याय 15",
+        "chapterTitleEn": "Chapter 15",
+        "topicId": "chemistry-15-t2",
+        "subTopicId": "chemistry-15-t2-s1",
+        "topicCode": "15.2.1",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "टेरीलीन (डैक्रॉन) एक उदाहरण है:",
+        "questionEn": "Terylene (Dacron) is an example of:",
+        "options": [
+          "पॉलीएस्टर (संघनन बहुलक)",
+          "पॉलीएमाइड",
+          "योगात्मक बहुलक",
+          "प्राकृतिक बहुलक"
+        ],
+        "optionsEn": [
+          "Polyester (condensation polymer)",
+          "Polyamide",
+          "Addition polymer",
+          "Natural polymer"
+        ],
+        "correctIndex": 0,
+        "explanation": "एथिलीन ग्लाइकॉल व टेरेफ्थैलिक अम्ल से एस्टर बंध वाला टेरीलीन बनता है।",
+        "explanationEn": "Formed from ethylene glycol and terephthalic acid via ester linkages.",
+        "questionType": "mcq"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "chem15-27s1",
+        "year": "Expected 2027",
+        "variants": [],
+        "question": "समबहुलक (Homopolymer) तथा सहबहुलक (Copolymer) में अंतर उदाहरण सहित लिखें।",
+        "questionEn": "Differentiate between homopolymer and copolymer with examples.",
+        "answerPoints": [
+          "समबहुलक: एक ही प्रकार के एकलक से बना (पॉलीथीन, PVC)। सहबहुलक: दो या अधिक भिन्न एकलकों से बना (ब्यूना-S, नायलॉन-6,6)।"
+        ],
+        "answerPointsEn": [
+          "Homopolymer: made from single type of monomer (polythene, PVC). Copolymer: made from two or more different monomers (Buna-S, Nylon-6,6)."
+        ]
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "chem15-27l1",
+        "year": "Expected 2027",
+        "variants": [],
+        "question": "जिग्लर-नाटा उत्प्रेरक क्या है? उच्च घनत्व (HDP) तथा निम्न घनत्व पॉलीथीन (LDP) में अंतर लिखें।",
+        "questionEn": "What is Ziegler-Natta catalyst? Differentiate between High Density (HDP) and Low Density Polythene (LDP).",
+        "answerPoints": [
+          "जिग्लर-नाटा उत्प्रेरक: TiCl₄ + (C₂H₅)₃Al (ट्राइएथिल ऐलुमिनियम)। HDP: जिग्लर-नाटा उत्प्रेरक से रैखिक, कठोर (बाल्टी, पाइप)। LDP: उच्च दाब व O₂/परॉक्साइड से शाखित, लचीला (पॉलीथीन बैग, निचोड़ने की बोतलें)।"
+        ],
+        "answerPointsEn": [
+          "Ziegler-Natta catalyst: TiCl₄ + (C₂H₅)₃Al. HDP: linear, tough, formed via Ziegler-Natta (buckets, pipes). LDP: branched, flexible, high pressure/peroxide (squeeze bottles, films)."
+        ]
+      }
+    ]
+  },
+  "secondaryTable": {
+    "title": "महत्वपूर्ण बहुलक, उनके एकलक व उपयोग (BSEB Master Chart)",
+    "headers": [
+      "बहुलक",
+      "एकलक (Monomers)",
+      "प्रकार / उपयोग"
+    ],
+    "rows": [
+      [
+        "पॉलीथीन / टेफ्लॉन",
+        "एथीन / टेट्राफ्लुओरोएथीन (CF₂=CF₂)",
+        "योगज · नॉन-स्टिक बर्तन (टेफ्लॉन)"
+      ],
+      [
+        "नायलॉन-6,6",
+        "हेक्सामेथिलीनडाइऐमीन + ऐडिपिक अम्ल",
+        "पॉलीऐमाइड · ब्रश, रस्सी, पैराशूट"
+      ],
+      [
+        "डेक्रॉन (टेरीलीन)",
+        "एथिलीन ग्लाइकॉल + टेरेफ्थैलिक अम्ल",
+        "पॉलीएस्टर · क्रीज-रोधी कपड़े"
+      ],
+      [
+        "बैकेलाइट",
+        "फीनॉल + फॉर्मेल्डिहाइड",
+        "थर्मोसेटिंग · बिजली के स्विच, कंघी"
+      ]
+    ]
+  },
+  "secondaryTableEn": {
+    "title": "Important Polymers, Monomers & Uses (BSEB Master Chart)",
+    "headers": [
+      "Polymer",
+      "Monomers",
+      "Type / Uses"
+    ],
+    "rows": [
+      [
+        "Polythene / Teflon",
+        "Ethene / Tetrafluoroethene (CF₂=CF₂)",
+        "Addition · Non-stick cookware (Teflon)"
+      ],
+      [
+        "Nylon-6,6",
+        "Hexamethylenediamine + Adipic acid",
+        "Polyamide · Bristles, ropes, sheets"
+      ],
+      [
+        "Dacron (Terylene)",
+        "Ethylene glycol + Terephthalic acid",
+        "Polyester · Crease-resistant fabrics"
+      ],
+      [
+        "Bakelite",
+        "Phenol + Formaldehyde",
+        "Thermosetting · Electrical switches, combs"
+      ]
+    ]
+  },
+  "ncertTopics": [
+    {
+      "id": "chemistry-15-t1",
+      "code": "15.1",
+      "titleEn": "Classification of Polymers",
+      "titleHi": "बहुलकों का वर्गीकरण",
+      "subTopics": [
+        {
+          "id": "chemistry-15-t1-s1",
+          "code": "15.1.1",
+          "titleEn": "Classification of Polymers",
+          "titleHi": "बहुलकों का वर्गीकरण"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-15-t2",
+      "code": "15.2",
+      "titleEn": "Addition Polymerisation (Free Radical Mechanism)",
+      "titleHi": "योगज बहुलकन (पॉलीथीन, टेफ़्लॉन, PAN)",
+      "subTopics": [
+        {
+          "id": "chemistry-15-t2-s1",
+          "code": "15.2.1",
+          "titleEn": "Addition Polymerisation (Free Radical Mechanism)",
+          "titleHi": "योगज बहुलकन (पॉलीथीन, टेफ़्लॉन, PAN)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-15-t3",
+      "code": "15.3",
+      "titleEn": "Condensation Polymerisation",
+      "titleHi": "संघनन बहुलकन (नायलॉन-6,6, नायलॉन-6, टेरीलीन, बैकेलाइट)",
+      "subTopics": [
+        {
+          "id": "chemistry-15-t3-s1",
+          "code": "15.3.1",
+          "titleEn": "Condensation Polymerisation",
+          "titleHi": "संघनन बहुलकन (नायलॉन-6,6, नायलॉन-6, टेरीलीन, बैकेलाइट)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-15-t4",
+      "code": "15.4",
+      "titleEn": "Rubber — Natural, Vulcanisation & Synthetic Rubbers",
+      "titleHi": "रबर — प्राकृतिक, वल्कनीकरण एवं संश्लेषित रबर",
+      "subTopics": [
+        {
+          "id": "chemistry-15-t4-s1",
+          "code": "15.4.1",
+          "titleEn": "Rubber — Natural, Vulcanisation & Synthetic Rubbers",
+          "titleHi": "रबर — प्राकृतिक, वल्कनीकरण एवं संश्लेषित रबर"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-15-t5",
+      "code": "15.5",
+      "titleEn": "Biodegradable Polymers",
+      "titleHi": "जैवनिम्नीकरणीय बहुलक (PHBV एवं नायलॉन-2-नायलॉन-6)",
+      "subTopics": [
+        {
+          "id": "chemistry-15-t5-s1",
+          "code": "15.5.1",
+          "titleEn": "Biodegradable Polymers",
+          "titleHi": "जैवनिम्नीकरणीय बहुलक (PHBV एवं नायलॉन-2-नायलॉन-6)"
+        }
+      ]
+    }
+  ]
+}

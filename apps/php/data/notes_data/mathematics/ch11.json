@@ -1,0 +1,821 @@
+{
+  "id": 11,
+  "unitId": "math-u4",
+  "unitLabel": "इकाई IV · सदिश एवं 3D",
+  "titleHindi": "त्रिविमीय ज्यामिति",
+  "titleEnglish": "Three Dimensional Geometry",
+  "bsebMarksRange": "8 अंक",
+  "overview": "दिक्-कोसाइन (l² + m² + n² = 1), सरल रेखा के समीकरण, दो विषमतलीय रेखाओं के बीच की न्यूनतम दूरी (Shortest Distance) तथा समतल।",
+  "keyPointGroups": [
+    {
+      "heading": "दिक्-कोसाइन एवं न्यूनतम दूरी सूत्र",
+      "points": [
+        "दिक्-कोसाइन संबंध: l² + m² + n² = 1 ; x-अक्ष के दिक्-कोसाइन (1, 0, 0)।",
+        "दो विषमतलीय रेखाओं r = a₁ + λb₁ व r = a₂ + μb₂ के बीच न्यूनतम दूरी d = |(a₂ - a₁)·(b₁ × b₂)| / |b₁ × b₂|।",
+        "समतल ax + by + cz + d = 0 पर बिंदु (x₁, y₁, z₁) से लंब की लंबाई = |ax₁ + by₁ + cz₁ + d| / √(a² + b² + c²)।",
+        "दो समतलों के लंबवत होने की शर्त: a₁a₂ + b₁b₂ + c₁c₂ = 0।"
+      ]
+    }
+  ],
+  "definitions": [],
+  "table": {
+    "title": "3D रेखा एवं समतल के सदिश व कार्तीय रूप",
+    "headers": [
+      "ज्यामितीय वस्तु",
+      "सदिश रूप",
+      "कार्तीय रूप"
+    ],
+    "rows": [
+      [
+        "सरल रेखा (1 बिंदु, दिशा b)",
+        "r = a + λb",
+        "(x-x₁)/a = (y-y₁)/b = (z-z₁)/c"
+      ],
+      [
+        "समतल (अभिलंब रूप)",
+        "r · n̂ = d",
+        "lx + my + nz = d"
+      ],
+      [
+        "दो समतलों के प्रतिच्छेदन से समतल",
+        "r·(n₁+λn₂) = d₁+λd₂",
+        "P₁ + λP₂ = 0"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "दो विषमतलीय रेखाओं के बीच की न्यूनतम दूरी (Shortest Distance) बिहार बोर्ड में लगभग हर वर्ष 5 अंक में पूछी जाती है।"
+  ],
+  "mcqs": [
+    {
+      "id": "math11-m1",
+      "chapterId": 11,
+      "chapterTitle": "त्रिविमीय ज्यामिति (Three Dimensional Geometry)",
+      "chapterTitleEn": "Three Dimensional Geometry",
+      "topicId": "mathematics-11-t1",
+      "subTopicId": "mathematics-11-t1-s1",
+      "topicCode": "11.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "question": "x-अक्ष की दिक-कोज्याएँ (Direction Cosines) होती हैं:",
+      "questionEn": "The direction cosines of the x-axis are:",
+      "options": [
+        "(1, 0, 0)",
+        "(0, 1, 0)",
+        "(0, 0, 1)",
+        "(1, 1, 1)"
+      ],
+      "optionsEn": [
+        "(1, 0, 0)",
+        "(0, 1, 0)",
+        "(0, 0, 1)",
+        "(1, 1, 1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "x-अक्ष के कोण α=0°, β=90°, γ=90° ⇒ (1, 0, 0)।",
+      "explanationEn": "Angles with axes are 0°, 90°, 90° ⇒ (1, 0, 0).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math11-m2",
+      "chapterId": 11,
+      "chapterTitle": "त्रिविमीय ज्यामिति (Three Dimensional Geometry)",
+      "chapterTitleEn": "Three Dimensional Geometry",
+      "topicId": "mathematics-11-t1",
+      "subTopicId": "mathematics-11-t1-s1",
+      "topicCode": "11.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "question": "यदि किसी रेखा के दिक-अनुपात 2, −1, −2 हों, तो उसकी दिक-कोज्याएँ हैं:",
+      "questionEn": "If direction ratios of a line are 2, −1, −2, its direction cosines are:",
+      "options": [
+        "2/3, −1/3, −2/3",
+        "2, −1, −2",
+        "2/9, −1/9, −2/9",
+        "1/3, 1/3, 1/3"
+      ],
+      "optionsEn": [
+        "2/3, −1/3, −2/3",
+        "2, −1, −2",
+        "2/9, −1/9, −2/9",
+        "1/3, 1/3, 1/3"
+      ],
+      "correctIndex": 0,
+      "explanation": "√(4 + 1 + 4) = 3 से भाग देने पर 2/3, −1/3, −2/3।",
+      "explanationEn": "Dividing by √(4 + 1 + 4) = 3 gives 2/3, −1/3, −2/3.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math11-m3",
+      "chapterId": 11,
+      "chapterTitle": "त्रिविमीय ज्यामिति (Three Dimensional Geometry)",
+      "chapterTitleEn": "Three Dimensional Geometry",
+      "topicId": "mathematics-11-t1",
+      "subTopicId": "mathematics-11-t1-s1",
+      "topicCode": "11.2.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2014, 2018, 2022, 2026",
+      "question": "यदि रेखाएँ (x−1)/2 = (y−2)/k = (z−3)/4 और (x−1)/3 = (y−2)/2 = (z−3)/(−2) लंबवत हों, तो k =",
+      "questionEn": "If lines with DRs (2, k, 4) and (3, 2, −2) are perpendicular, then k =",
+      "options": [
+        "1",
+        "−1",
+        "7",
+        "−7"
+      ],
+      "optionsEn": [
+        "1",
+        "−1",
+        "7",
+        "−7"
+      ],
+      "correctIndex": 0,
+      "explanation": "2(3) + 2k + 4(−2) = 0 ⇒ 2k − 2 = 0 ⇒ k = 1।",
+      "explanationEn": "2(3) + 2k − 8 = 0 ⇒ 2k = 2 ⇒ k = 1.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math11-m4",
+      "chapterId": 11,
+      "chapterTitle": "त्रिविमीय ज्यामिति (Three Dimensional Geometry)",
+      "chapterTitleEn": "Three Dimensional Geometry",
+      "topicId": "mathematics-11-t1",
+      "subTopicId": "mathematics-11-t1-s1",
+      "topicCode": "11.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2019, 2023",
+      "question": "समतल 2x − 3y + 6z + 7 = 0 के अभिलंब के दिक-अनुपात हैं:",
+      "questionEn": "Direction ratios of the normal to plane 2x − 3y + 6z + 7 = 0 are:",
+      "options": [
+        "2, −3, 6",
+        "2, 3, 6",
+        "−2, −3, 6",
+        "2, −3, 7"
+      ],
+      "optionsEn": [
+        "2, −3, 6",
+        "2, 3, 6",
+        "−2, −3, 6",
+        "2, −3, 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "x, y, z के गुणांक ही अभिलंब के दिक-अनुपात होते हैं।",
+      "explanationEn": "Coefficients of x, y, z are the direction ratios of the normal.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math11-m5",
+      "chapterId": 11,
+      "chapterTitle": "त्रिविमीय ज्यामिति (Three Dimensional Geometry)",
+      "chapterTitleEn": "Three Dimensional Geometry",
+      "topicId": "mathematics-11-t6",
+      "subTopicId": "mathematics-11-t6-s1",
+      "topicCode": "11.6",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2016, 2020, 2024",
+      "question": "मूल बिंदु (0,0,0) से समतल 2x − 3y + 6z − 14 = 0 की दूरी है:",
+      "questionEn": "Distance of the origin (0,0,0) from the plane 2x − 3y + 6z − 14 = 0 is:",
+      "options": [
+        "2 इकाई",
+        "14 इकाई",
+        "7 इकाई",
+        "2/7 इकाई"
+      ],
+      "optionsEn": [
+        "2 units",
+        "14 units",
+        "7 units",
+        "2/7 units"
+      ],
+      "correctIndex": 0,
+      "explanation": "|−14| / √(4 + 9 + 36) = 14/7 = 2 इकाई।",
+      "explanationEn": "|−14| / √49 = 14/7 = 2 units.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math11-u1",
+      "chapterId": 11,
+      "chapterTitle": "त्रिविमीय ज्यामिति (Three Dimensional Geometry)",
+      "chapterTitleEn": "Three Dimensional Geometry",
+      "topicId": "mathematics-11-t6",
+      "subTopicId": "mathematics-11-t6-s1",
+      "topicCode": "11.6",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2021",
+      "question": "समतलों 2x + y − 2z = 5 और 3x − 6y − 2z = 7 के बीच कोण का cos θ है:",
+      "questionEn": "cos θ between planes 2x + y − 2z = 5 and 3x − 6y − 2z = 7 is:",
+      "options": [
+        "4/21",
+        "16/21",
+        "2/21",
+        "0"
+      ],
+      "optionsEn": [
+        "4/21",
+        "16/21",
+        "2/21",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "|6 − 6 + 4| / (3 × 7) = 4/21।",
+      "explanationEn": "|6 − 6 + 4| / (3 × 7) = 4/21.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math11-u2",
+      "chapterId": 11,
+      "chapterTitle": "त्रिविमीय ज्यामिति (Three Dimensional Geometry)",
+      "chapterTitleEn": "Three Dimensional Geometry",
+      "topicId": "mathematics-11-t4",
+      "subTopicId": "mathematics-11-t4-s1",
+      "topicCode": "11.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2023",
+      "question": "बिंदुओं (1, 2, 3) और (−1, 4, 5) के बीच की दूरी है:",
+      "questionEn": "Distance between points (1, 2, 3) and (−1, 4, 5) is:",
+      "options": [
+        "2√3",
+        "√12 = 4",
+        "6",
+        "√6"
+      ],
+      "optionsEn": [
+        "2√3",
+        "4",
+        "6",
+        "√6"
+      ],
+      "correctIndex": 0,
+      "explanation": "√((−2)² + 2² + 2²) = √12 = 2√3।",
+      "explanationEn": "√(4 + 4 + 4) = √12 = 2√3.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math11-u3",
+      "chapterId": 11,
+      "chapterTitle": "त्रिविमीय ज्यामिति (Three Dimensional Geometry)",
+      "chapterTitleEn": "Three Dimensional Geometry",
+      "topicId": "mathematics-11-t1",
+      "subTopicId": "mathematics-11-t1-s1",
+      "topicCode": "11.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2025",
+      "question": "अक्षों से समान कोण बनाने वाली रेखा की दिक-कोज्याएँ होती हैं:",
+      "questionEn": "Direction cosines of a line equally inclined to all coordinate axes are:",
+      "options": [
+        "±1/√3, ±1/√3, ±1/√3",
+        "1/3, 1/3, 1/3",
+        "1, 1, 1",
+        "1/√2, 1/√2, 0"
+      ],
+      "optionsEn": [
+        "±1/√3, ±1/√3, ±1/√3",
+        "1/3, 1/3, 1/3",
+        "1, 1, 1",
+        "1/√2, 1/√2, 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "l² + l² + l² = 1 ⇒ 3l² = 1 ⇒ l = ±1/√3।",
+      "explanationEn": "3l² = 1 ⇒ l = ±1/√3.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math11-m9",
+      "chapterId": 11,
+      "chapterTitle": "त्रिविमीय ज्यामिति (Three Dimensional Geometry)",
+      "chapterTitleEn": "Three Dimensional Geometry",
+      "topicId": "mathematics-11-t1",
+      "subTopicId": "mathematics-11-t1-s1",
+      "topicCode": "11.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2020, 2024",
+      "question": "तीनों निर्देशांक अक्षों के साथ बराबर कोण बनाने वाली रेखा के दिक्-कोसाइन हैं:",
+      "questionEn": "Direction cosines of a line making equal angles with all three coordinate axes are:",
+      "options": [
+        "(1, 1, 1)",
+        "(±1/√3, ±1/√3, ±1/√3)",
+        "(1/3, 1/3, 1/3)",
+        "(±1/√2, ±1/√2, 0)"
+      ],
+      "optionsEn": [
+        "(1, 1, 1)",
+        "(±1/√3, ±1/√3, ±1/√3)",
+        "(1/3, 1/3, 1/3)",
+        "(±1/√2, ±1/√2, 0)"
+      ],
+      "correctIndex": 1,
+      "explanation": "l²+l²+l² = 1 ⇒ l = ±1/√3।",
+      "explanationEn": "3l² = 1 ⇒ l = m = n = ±1/√3.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math11-m10",
+      "chapterId": 11,
+      "chapterTitle": "त्रिविमीय ज्यामिति (Three Dimensional Geometry)",
+      "chapterTitleEn": "Three Dimensional Geometry",
+      "topicId": "mathematics-11-t6",
+      "subTopicId": "mathematics-11-t6-s1",
+      "topicCode": "11.6",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2016, 2021, 2025",
+      "question": "समतल 2x - 3y + 6z + 14 = 0 की मूल बिंदु (0, 0, 0) से दूरी है:",
+      "questionEn": "Distance of the plane 2x - 3y + 6z + 14 = 0 from the origin is:",
+      "options": [
+        "2",
+        "7",
+        "14",
+        "4"
+      ],
+      "optionsEn": [
+        "2",
+        "7",
+        "14",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "d = |14| / √(4 + 9 + 36) = 14 / 7 = 2।",
+      "explanationEn": "d = 14 / √49 = 2.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math11-m11",
+      "chapterId": 11,
+      "chapterTitle": "त्रिविमीय ज्यामिति (Three Dimensional Geometry)",
+      "chapterTitleEn": "Three Dimensional Geometry",
+      "topicId": "mathematics-11-t1",
+      "subTopicId": "mathematics-11-t1-s1",
+      "topicCode": "11.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2018, 2023",
+      "question": "यदि दो रेखाओं के दिक्-अनुपात (a₁,b₁,c₁) तथा (a₂,b₂,c₂) हों, तो वे परस्पर लंबवत होंगी यदि:",
+      "questionEn": "Two lines with direction ratios (a₁,b₁,c₁) and (a₂,b₂,c₂) are perpendicular iff:",
+      "options": [
+        "a₁/a₂ = b₁/b₂ = c₁/c₂",
+        "a₁a₂ + b₁b₂ + c₁c₂ = 0",
+        "a₁a₂ + b₁b₂ + c₁c₂ = 1",
+        "a₁+a₂ = 0"
+      ],
+      "optionsEn": [
+        "a₁/a₂ = b₁/b₂ = c₁/c₂",
+        "a₁a₂ + b₁b₂ + c₁c₂ = 0",
+        "a₁a₂ + b₁b₂ + c₁c₂ = 1",
+        "a₁+a₂ = 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "लंबवत शर्त: a₁a₂ + b₁b₂ + c₁c₂ = 0।",
+      "explanationEn": "Perpendicularity condition: a₁a₂ + b₁b₂ + c₁c₂ = 0.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "math11-m12",
+      "chapterId": 11,
+      "chapterTitle": "त्रिविमीय ज्यामिति (Three Dimensional Geometry)",
+      "chapterTitleEn": "Three Dimensional Geometry",
+      "topicId": "mathematics-11-t1",
+      "subTopicId": "mathematics-11-t1-s1",
+      "topicCode": "11.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2019, 2024",
+      "question": "यदि किसी रेखा के दिक्-कोसाइन cos α, cos β, cos γ हों, तो sin²α + sin²β + sin²γ का मान है:",
+      "questionEn": "If cos α, cos β, cos γ are direction cosines of a line, then sin²α + sin²β + sin²γ equals:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "(1-cos²α)+(1-cos²β)+(1-cos²γ) = 3 - 1 = 2।",
+      "explanationEn": "3 - (cos²α+cos²β+cos²γ) = 3 - 1 = 2.",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "math11-s1",
+      "year": "BSEB 2014, 2019, 2024",
+      "question": "दो समतलों 2x + 3y + 4z = 4 और 4x + 6y + 8z = 12 के बीच की दूरी ज्ञात करें।",
+      "questionEn": "Find the distance between parallel planes 2x + 3y + 4z = 4 and 4x + 6y + 8z = 12.",
+      "answerPoints": [
+        "दूसरे समतल को 2 से भाग देने पर: 2x + 3y + 4z = 6।",
+        "समांतर समतलों के बीच दूरी = |d₂ − d₁| / √(a² + b² + c²) = |6 − 4| / √(4 + 9 + 16) = 2/√29।"
+      ],
+      "answerPointsEn": [
+        "Dividing second plane by 2: 2x + 3y + 4z = 6.",
+        "Distance = |6 − 4| / √(4 + 9 + 16) = 2/√29."
+      ],
+      "variants": [],
+      "topicId": "mathematics-11-t6",
+      "topicCode": "11.6",
+      "subTopicId": "mathematics-11-t6-s1"
+    },
+    {
+      "id": "math11-s2",
+      "year": "BSEB 2015, 2020, 2025",
+      "question": "उस रेखा का कार्तीय व सदिश समीकरण लिखें जो बिंदु (1, 2, 3) से जाती है और सदिश 3î + 2ĵ − 2k̂ के समांतर है।",
+      "questionEn": "Find vector and Cartesian equations of the line through (1, 2, 3) parallel to 3î + 2ĵ − 2k̂.",
+      "answerPoints": [
+        "सदिश रूप: \\vec{r} = (î + 2ĵ + 3k̂) + λ(3î + 2ĵ − 2k̂)।",
+        "कार्तीय रूप: (x − 1)/3 = (y − 2)/2 = (z − 3)/(−2)।"
+      ],
+      "answerPointsEn": [
+        "Vector form: \\vec{r} = (î + 2ĵ + 3k̂) + λ(3î + 2ĵ − 2k̂).",
+        "Cartesian form: (x − 1)/3 = (y − 2)/2 = (z − 3)/(−2)."
+      ],
+      "variants": [],
+      "topicId": "mathematics-11-t2",
+      "topicCode": "11.2",
+      "subTopicId": "mathematics-11-t2-s1"
+    },
+    {
+      "id": "math11-s3",
+      "year": "BSEB 2017, 2022",
+      "question": "अक्षों पर 2, 3 और 4 अंतःखंड काटने वाले समतल का समीकरण लिखें।",
+      "questionEn": "Write the equation of the plane cutting intercepts 2, 3, 4 on the coordinate axes.",
+      "answerPoints": [
+        "अंतःखंड रूप: x/a + y/b + z/c = 1 ⇒ x/2 + y/3 + z/4 = 1।",
+        "12 से गुणा करने पर: 6x + 4y + 3z = 12।"
+      ],
+      "answerPointsEn": [
+        "Intercept form: x/2 + y/3 + z/4 = 1.",
+        "Multiplying by 12: 6x + 4y + 3z = 12."
+      ],
+      "variants": [],
+      "topicId": "mathematics-11-t5",
+      "topicCode": "11.5",
+      "subTopicId": "mathematics-11-t5-s1"
+    },
+    {
+      "id": "math11-su1",
+      "year": "BSEB 2023",
+      "question": "जाँच करें कि रेखाएँ (x−1)/3 = (y+2)/2 = (z−4)/2 तथा (x−2)/2 = (y−1)/(−5) = (z+1)/2 लंबवत हैं या नहीं।",
+      "questionEn": "Check whether lines with DRs (3, 2, 2) and (2, −5, 2) are perpendicular.",
+      "answerPoints": [
+        "a₁a₂ + b₁b₂ + c₁c₂ = 3(2) + 2(−5) + 2(2) = 6 − 10 + 4 = 0।",
+        "अतः दोनों रेखाएँ परस्पर लंबवत हैं।"
+      ],
+      "answerPointsEn": [
+        "a₁a₂ + b₁b₂ + c₁c₂ = 6 − 10 + 4 = 0.",
+        "Hence the two lines are mutually perpendicular."
+      ],
+      "variants": []
+    },
+    {
+      "id": "math11-s5",
+      "year": "BSEB 2016, 2021",
+      "marks": 2,
+      "question": "समतल 2x + 3y - z = 5 द्वारा अक्षों पर काटे गए अंतःखंड ज्ञात करें।",
+      "questionEn": "Find the intercepts cut off by the plane 2x + 3y - z = 5 on the coordinate axes.",
+      "answerPoints": [
+        "5 से भाग देने पर: x/(5/2) + y/(5/3) + z/(-5) = 1 ⇒ अंतःखंड: 5/2, 5/3 तथा -5।"
+      ],
+      "answerPointsEn": [
+        "Dividing by 5 gives x/(5/2) + y/(5/3) + z/(-5) = 1 ⇒ intercepts 5/2, 5/3, -5."
+      ],
+      "variants": [],
+      "topicId": "mathematics-11-t5",
+      "topicCode": "11.5",
+      "subTopicId": "mathematics-11-t5-s1"
+    },
+    {
+      "id": "math11-s6",
+      "year": "BSEB 2019, 2025",
+      "marks": 2,
+      "question": "बिंदुओं (1, 2, 3) तथा (4, 5, 7) को मिलाने वाली रेखा के दिक्-कोसाइन ज्ञात करें।",
+      "questionEn": "Find the direction cosines of the line joining (1, 2, 3) and (4, 5, 7).",
+      "answerPoints": [
+        "दिक्-अनुपात = (4-1, 5-2, 7-3) = (3, 3, 4); परिमाण = √(9+9+16) = √34 ⇒ दिक्-कोसाइन = (3/√34, 3/√34, 4/√34)।"
+      ],
+      "answerPointsEn": [
+        "DRs = (3, 3, 4); magnitude = √34 ⇒ DCs = (3/√34, 3/√34, 4/√34)."
+      ],
+      "variants": [],
+      "topicId": "mathematics-11-t1",
+      "topicCode": "11.1",
+      "subTopicId": "mathematics-11-t1-s1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "math11-l1",
+      "year": "BSEB 2013, 2017, 2021, 2024, 2026",
+      "question": "रेखाओं \\vec{r} = (î + 2ĵ + k̂) + λ(î − ĵ + k̂) तथा \\vec{r} = (2î − ĵ − k̂) + μ(2î + ĵ + 2k̂) के बीच न्यूनतम दूरी ज्ञात करें।",
+      "questionEn": "Find the shortest distance between lines \\vec{r} = (î + 2ĵ + k̂) + λ(î − ĵ + k̂) and \\vec{r} = (2î − ĵ − k̂) + μ(2î + ĵ + 2k̂).",
+      "answer": "\\vec{a}₁ = î + 2ĵ + k̂, \\vec{b}₁ = î − ĵ + k̂; \\vec{a}₂ = 2î − ĵ − k̂, \\vec{b}₂ = 2î + ĵ + 2k̂।\n\\vec{a}₂ − \\vec{a}₁ = î − 3ĵ − 2k̂।\n\\vec{b}₁ × \\vec{b}₂ = |î  ĵ  k̂; 1  −1  1; 2  1  2| = −3î + 0ĵ + 3k̂ ⇒ |\\vec{b}₁ × \\vec{b}₂| = √(9 + 9) = 3√2।\n(\\vec{b}₁ × \\vec{b}₂) · (\\vec{a}₂ − \\vec{a}₁) = (−3)(1) + 0(−3) + 3(−2) = −9।\nअतः न्यूनतम दूरी d = |−9| / (3√2) = 3/√2 = (3√2)/2 इकाई।",
+      "answerEn": "\\vec{a}₁ = î + 2ĵ + k̂, \\vec{b}₁ = î − ĵ + k̂; \\vec{a}₂ = 2î − ĵ − k̂, \\vec{b}₂ = 2î + ĵ + 2k̂.\n\\vec{a}₂ − \\vec{a}₁ = î − 3ĵ − 2k̂.\n\\vec{b}₁ × \\vec{b}₂ = −3î + 3k̂ ⇒ |\\vec{b}₁ × \\vec{b}₂| = 3√2.\n(\\vec{b}₁ × \\vec{b}₂) · (\\vec{a}₂ − \\vec{a}₁) = −3 − 6 = −9.\nShortest distance d = |−9| / (3√2) = 3√2/2 units.",
+      "variants": [],
+      "answerPoints": [
+        "\\vec{a}₁ = î + 2ĵ + k̂, \\vec{b}₁ = î − ĵ + k̂; \\vec{a}₂ = 2î − ĵ − k̂, \\vec{b}₂ = 2î + ĵ + 2k̂।",
+        "\\vec{a}₂ − \\vec{a}₁ = î − 3ĵ − 2k̂।",
+        "\\vec{b}₁ × \\vec{b}₂ = |î  ĵ  k̂; 1  −1  1; 2  1  2| = −3î + 0ĵ + 3k̂ ⇒ |\\vec{b}₁ × \\vec{b}₂| = √(9 + 9) = 3√2।",
+        "(\\vec{b}₁ × \\vec{b}₂) · (\\vec{a}₂ − \\vec{a}₁) = (−3)(1) + 0(−3) + 3(−2) = −9।",
+        "अतः न्यूनतम दूरी d = |−9| / (3√2) = 3/√2 = (3√2)/2 इकाई।"
+      ],
+      "answerPointsEn": [
+        "\\vec{a}₁ = î + 2ĵ + k̂, \\vec{b}₁ = î − ĵ + k̂; \\vec{a}₂ = 2î − ĵ − k̂, \\vec{b}₂ = 2î + ĵ + 2k̂.",
+        "\\vec{a}₂ − \\vec{a}₁ = î − 3ĵ − 2k̂.",
+        "\\vec{b}₁ × \\vec{b}₂ = −3î + 3k̂ ⇒ |\\vec{b}₁ × \\vec{b}₂| = 3√2.",
+        "(\\vec{b}₁ × \\vec{b}₂) · (\\vec{a}₂ − \\vec{a}₁) = −3 − 6 = −9.",
+        "Shortest distance d = |−9| / (3√2) = 3√2/2 units."
+      ],
+      "topicId": "mathematics-11-t4",
+      "topicCode": "11.4",
+      "subTopicId": "mathematics-11-t4-s1"
+    },
+    {
+      "id": "math11-l2",
+      "year": "BSEB 2015, 2019, 2025",
+      "question": "रेखाओं (x+1)/7 = (y+1)/(−6) = (z+1)/1 तथा (x−3)/1 = (y−5)/(−2) = (z−7)/1 के बीच न्यूनतम दूरी ज्ञात करें।",
+      "questionEn": "Find the shortest distance between lines (x+1)/7 = (y+1)/(−6) = (z+1)/1 and (x−3)/1 = (y−5)/(−2) = (z−7)/1.",
+      "answer": "\\vec{a}₂ − \\vec{a}₁ = 4î + 6ĵ + 8k̂; \\vec{b}₁ = 7î − 6ĵ + k̂; \\vec{b}₂ = î − 2ĵ + k̂।\n\\vec{b}₁ × \\vec{b}₂ = −4î − 6ĵ − 8k̂ ⇒ |\\vec{b}₁ × \\vec{b}₂| = √(16 + 36 + 64) = √116 = 2√29।\n(\\vec{b}₁ × \\vec{b}₂) · (\\vec{a}₂ − \\vec{a}₁) = −16 − 36 − 64 = −116।\nअतः d = |−116| / (2√29) = 2√29 इकाई।",
+      "answerEn": "\\vec{a}₂ − \\vec{a}₁ = 4î + 6ĵ + 8k̂; \\vec{b}₁ = 7î − 6ĵ + k̂; \\vec{b}₂ = î − 2ĵ + k̂.\n\\vec{b}₁ × \\vec{b}₂ = −4î − 6ĵ − 8k̂ ⇒ |\\vec{b}₁ × \\vec{b}₂| = 2√29.\n(\\vec{b}₁ × \\vec{b}₂) · (\\vec{a}₂ − \\vec{a}₁) = −116.\nHence d = 116 / (2√29) = 2√29 units.",
+      "variants": [],
+      "answerPoints": [
+        "\\vec{a}₂ − \\vec{a}₁ = 4î + 6ĵ + 8k̂; \\vec{b}₁ = 7î − 6ĵ + k̂; \\vec{b}₂ = î − 2ĵ + k̂।",
+        "\\vec{b}₁ × \\vec{b}₂ = −4î − 6ĵ − 8k̂ ⇒ |\\vec{b}₁ × \\vec{b}₂| = √(16 + 36 + 64) = √116 = 2√29।",
+        "(\\vec{b}₁ × \\vec{b}₂) · (\\vec{a}₂ − \\vec{a}₁) = −16 − 36 − 64 = −116।",
+        "अतः d = |−116| / (2√29) = 2√29 इकाई।"
+      ],
+      "answerPointsEn": [
+        "\\vec{a}₂ − \\vec{a}₁ = 4î + 6ĵ + 8k̂; \\vec{b}₁ = 7î − 6ĵ + k̂; \\vec{b}₂ = î − 2ĵ + k̂.",
+        "\\vec{b}₁ × \\vec{b}₂ = −4î − 6ĵ − 8k̂ ⇒ |\\vec{b}₁ × \\vec{b}₂| = 2√29.",
+        "(\\vec{b}₁ × \\vec{b}₂) · (\\vec{a}₂ − \\vec{a}₁) = −116.",
+        "Hence d = 116 / (2√29) = 2√29 units."
+      ],
+      "topicId": "mathematics-11-t4",
+      "topicCode": "11.4",
+      "subTopicId": "mathematics-11-t4-s1"
+    },
+    {
+      "id": "math11-l3",
+      "year": "BSEB 2015, 2020, 2025",
+      "marks": 5,
+      "question": "दो विषमतलीय रेखाओं r = (i + 2j + k) + λ(i - j + k) तथा r = (2i - j - k) + μ(2i + j + 2k) के बीच की न्यूनतम दूरी (Shortest Distance) ज्ञात करें।",
+      "questionEn": "Find the shortest distance between the skew lines r = (i + 2j + k) + λ(i - j + k) and r = (2i - j - k) + μ(2i + j + 2k).",
+      "answerPoints": [
+        "1. a₂ - a₁ = (2-1)i + (-1-2)j + (-1-1)k = i - 3j - 2k।",
+        "2. b₁ × b₂ = |i j k; 1 -1 1; 2 1 2| = -3i + 0j + 3k; परिमाण |b₁ × b₂| = √(9+9) = 3√2।",
+        "3. (a₂ - a₁)·(b₁ × b₂) = 1(-3) + (-3)(0) + (-2)(3) = -9।",
+        "4. न्यूनतम दूरी d = |-9| / (3√2) = 3/√2 = (3√2)/2 इकाई।"
+      ],
+      "answerPointsEn": [
+        "1. a₂-a₁ = i - 3j - 2k.",
+        "2. b₁×b₂ = -3i + 3k, |b₁×b₂| = 3√2.",
+        "3. Dot product = -9.",
+        "4. Shortest distance = 9/(3√2) = 3√2/2 units."
+      ],
+      "variants": [],
+      "topicId": "mathematics-11-t4",
+      "topicCode": "11.4",
+      "subTopicId": "mathematics-11-t4-s1"
+    }
+  ],
+  "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"11.1\" data-section=\"theory\"><h2>11.1 रेखा के दिक-कोसाइन एवं दिक-अनुपात (Direction Cosines &amp; Direction Ratios of a Line)</h2>\n<p class=\"ncert-overview-lead\"><strong>अध्याय परिचय:</strong> दिक्-कोसाइन (l² + m² + n² = 1), सरल रेखा के समीकरण, दो विषमतलीय रेखाओं के बीच की न्यूनतम दूरी (Shortest Distance) तथा समतल।</p>\n<div class=\"math-eq-callout\">l = a/√(a²+b²+c²), l² + m² + n² = 1; Line joining P(x₁,y₁,z₁) & Q(x₂,y₂,z₂).</div>\n<ul><li><b>अक्षों की दिक-कोसाइन:</b> x-अक्ष: <b>(1,0,0)</b>; y-अक्ष: <b>(0,1,0)</b>; z-अक्ष: <b>(0,0,1)</b>। सर्वसमिका: <b>l² + m² + n² = 1</b> या cos²α + cos²β + cos²γ = 1।</li><li><b>दो बिंदुओं से जाने वाली रेखा के दिक-अनुपात:</b> (x₂ − x₁, y₂ − y₁, z₂ − z₁)।</li><li><b>रेखा का सदिश व कार्तीय रूप:</b> <b><span class=\"math-vec\">r</span> = <span class=\"math-vec\">a</span> + λ<span class=\"math-vec\">b</span></b> तथा <b>(x − x₁)/a = (y − y₁)/b = (z − z₁)/c</b>।</li><li><b>दो रेखाओं के बीच कोण:</b> cos θ = |a₁a₂ + b₁b₂ + c₁c₂| / [√(a₁²+b₁²+c₁²) √(a₂²+b₂²+c₂²)]। <b>लंबवत शर्त:</b> a₁a₂ + b₁b₂ + c₁c₂ = 0।</li></ul>\n</section>\n<section class=\"ncert-subtopic\" data-topic-code=\"11.2\" data-section=\"theory\"><h2>11.2 अंतरिक्ष में रेखा का समीकरण (Equation of a Line in Space (Vector &amp; Cartesian))</h2>\n<div class=\"math-eq-callout\"><span class=\"math-vec\">r</span> = <span class=\"math-vec\">a</span> + λ<span class=\"math-vec\">b</span>; (x-x₁)/a = (y-y₁)/b = (z-z₁)/c.</div>\n<ul><li>दो विषमतलीय रेखाओं के बीच की न्यूनतम दूरी (Shortest Distance) बिहार बोर्ड में लगभग हर वर्ष 5 अंक में पूछी जाती है।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 11.2)</div>\n    <div class=\"ncert-intext-q\">उस रेखा का कार्तीय व सदिश समीकरण लिखें जो बिंदु (1, 2, 3) से जाती है और सदिश 3î + 2ĵ − 2k̂ के समांतर है।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">सदिश रूप: <span class=\"math-vec\">r</span> = (î + 2ĵ + 3k̂) + λ(3î + 2ĵ − 2k̂)। कार्तीय रूप: (x − 1)/3 = (y − 2)/2 = (z − 3)/(−2)।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"11.3\" data-section=\"theory\"><h2>11.3 दो रेखाओं के मध्य कोण (Angle between Two Lines)</h2>\n<div class=\"math-eq-callout\">cosθ = |<span class=\"math-vec\">b</span>₁ · <span class=\"math-vec\">b</span>₂| / (|<span class=\"math-vec\">b</span>₁||<span class=\"math-vec\">b</span>₂|); Perpendicular: a₁a₂+b₁b₂+c₁c₂ = 0.</div>\n</section>\n<section class=\"ncert-subtopic\" data-topic-code=\"11.4\" data-section=\"theory\"><h2>11.4 विषमतलीय एवं समानांतर रेखाओं के बीच न्यूनतम दूरी (Shortest Distance between Skew &amp; Parallel Lines (5M VVI))</h2>\n<div class=\"math-eq-callout\">Skew: d = |(<span class=\"math-vec\">b</span>₁×<span class=\"math-vec\">b</span>₂)·(<span class=\"math-vec\">a</span>₂-<span class=\"math-vec\">a</span>₁)| / |<span class=\"math-vec\">b</span>₁×<span class=\"math-vec\">b</span>₂|; Parallel: d = |<span class=\"math-vec\">b</span>×(<span class=\"math-vec\">a</span>₂-<span class=\"math-vec\">a</span>₁)| / |<span class=\"math-vec\">b</span>|.</div>\n<ul><li><b>विषमतलीय रेखाएँ (Skew Lines):</b> <span class=\"math-vec\">r</span> = <span class=\"math-vec\">a</span>₁ + λ<span class=\"math-vec\">b</span>₁ और <span class=\"math-vec\">r</span> = <span class=\"math-vec\">a</span>₂ + μ<span class=\"math-vec\">b</span>₂ के बीच न्यूनतम दूरी: <b>d = |(<span class=\"math-vec\">b</span>₁ × <span class=\"math-vec\">b</span>₂) · (<span class=\"math-vec\">a</span>₂ − <span class=\"math-vec\">a</span>₁)| / |<span class=\"math-vec\">b</span>₁ × <span class=\"math-vec\">b</span>₂|</b>।</li><li><b>समांतर रेखाएँ (Parallel Lines):</b> <span class=\"math-vec\">r</span> = <span class=\"math-vec\">a</span>₁ + λ<span class=\"math-vec\">b</span> और <span class=\"math-vec\">r</span> = <span class=\"math-vec\">a</span>₂ + μ<span class=\"math-vec\">b</span> के बीच दूरी: <b>d = |<span class=\"math-vec\">b</span> × (<span class=\"math-vec\">a</span>₂ − <span class=\"math-vec\">a</span>₁)| / |<span class=\"math-vec\">b</span>|</b>।</li><li><b>समतल का समीकरण:</b> ax + by + cz = d (अभिलंब के दिक-अनुपात = a, b, c); अंतःखंड रूप: <b>x/a + y/b + z/c = 1</b>।</li><li><b>बिंदु (x₁,y₁,z₁) से समतल ax+by+cz+d=0 की दूरी:</b> <b>|ax₁ + by₁ + cz₁ + d| / √(a² + b² + c²)</b>।</li></ul>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 टीचर ट्रिक (Ch-11):</b> कार्तीय रेखा में पहले x, y, z के गुणांक <b>+1</b> बनाएँ! <b>न्यूनतम दूरी (Shortest Distance)</b> का एक 5 अंक का प्रश्न बिहार बोर्ड में लगभग हर साल आता है।</div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT मानक सूत्र, प्रमेय एवं हल करने के चरण</span><p>X, Y, Z अक्षों की दिक-कोज्याएँ: (1,0,0), (0,1,0), (0,0,1) | दो रेखाओं के बीच कोण: cosθ = |a₁a₂+b₁b₂+c₁c₂| / [√(a₁²+b₁²+c₁²)√(a₂²+b₂²+c₂²)] | लंबवत शर्त: a₁a₂+b₁b₂+c₁c₂ = 0; समांतर शर्त: a₁/a₂ = b₁/b₂ = c₁/c₂।</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n</div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB बोर्ड परीक्षा लेखन टिप एवं सामान्य गलतियाँ</span><p>5M गारंटीड प्रश्न: विषमतलीय रेखाओं की न्यूनतम दूरी (Shortest Distance) में पहले रेखाओं को मानक रूप (x-x₁)/a = (y-y₁)/b = (z-z₁)/c में बदलें (x, y, z के गुणांक +1 हों!), फिर सारणिक से b₁×b₂ निकालें।</p></div><div class=\"notes-section\" data-section=\"theory\"><h4>शिक्षक शैली NCERT मार्गदर्शिका: दिक्-कोसाइन, सरल रेखा, समतल एवं विषमतलीय रेखाओं की न्यूनतम दूरी</h4><p><b>3D ज्यामिति में 5/5 अंक सुनिश्चित करें:</b>दो विषमतलीय रेखाओं <span class=\"math-vec\">r</span>=<span class=\"math-vec\">a</span>₁+λ<span class=\"math-vec\">b</span>₁ तथा <span class=\"math-vec\">r</span>=<span class=\"math-vec\">a</span>₂+μ<span class=\"math-vec\">b</span>₂ के बीच न्यूनतम दूरी (Shortest Distance) BSEB के लगभग हर पेपर में 5 अंक में पूछी जाती है। यदि रेखाएँ कार्तीय रूप में दी हों तो पहले अंश को मानक रूप (x-x₁)/a = (y-y₁)/b = (z-z₁)/c में बदलें (जैसे 1-x को -(x-1) लिखें!), तभी <span class=\"math-vec\">a</span>₁, <span class=\"math-vec\">b</span>₁ सही मिलेंगे।</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">📐 3D ज्यामिति महा-सूत्र सार</span><ul><li><b>दिक्-कोसाइन संबंध:</b> l² + m² + n² = 1 (अतः sin²α+sin²β+sin²γ = 2)।</li><li><b>दो रेखाओं की लंबवत व समानांतर शर्त:</b> लंबवत: a₁a₂+b₁b₂+c₁c₂=0; समानांतर: a₁/a₂=b₁/b₂=c₁/c₂।</li><li><b>समतल के समीकरण:</b>अभिलंब रूप <span class=\"math-vec\">r</span> · n̂=d; अंतःखंड रूप x/a+y/b+z/c=1; बिंदु व अभिलंब a(x-x₁)+b(y-y₁)+c(z-z₁)=0।</li><li><b>रेखा व समतल के बीच कोण (φ):</b> sinφ = |<span class=\"math-vec\">b</span> · <span class=\"math-vec\">n</span>|/|<span class=\"math-vec\">b</span>||<span class=\"math-vec\">n</span>| (यहाँ sinφ है, cosφ नहीं!)।</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<ul><li>दो विषमतलीय रेखाओं r = a₁ + λb₁ व r = a₂ + μb₂ के बीच न्यूनतम दूरी d = |(a₂ - a₁)·(b₁ × b₂)| / |b₁ × b₂|।</li><li>दो समतलों के लंबवत होने की शर्त: a₁a₂ + b₁b₂ + c₁c₂ = 0।</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"mArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"mArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"mArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"mArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">3D अक्ष एवं दिक-कोज्याएँ (l² + m² + n² = 1) तथा विषमतलीय रेखाओं की न्यूनतम दूरी</text><line x1=\"155\" y1=\"138\" x2=\"155\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"1.6\" marker-end=\"url(#mArrK)\"/><text x=\"162\" y=\"58\" font-size=\"11\" font-weight=\"700\">Z</text><line x1=\"155\" y1=\"138\" x2=\"265\" y2=\"138\" stroke=\"#0f172a\" stroke-width=\"1.6\" marker-end=\"url(#mArrK)\"/><text x=\"270\" y=\"142\" font-size=\"11\" font-weight=\"700\">Y</text><line x1=\"155\" y1=\"138\" x2=\"88\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.6\" marker-end=\"url(#mArrK)\"/><text x=\"74\" y=\"190\" font-size=\"11\" font-weight=\"700\">X</text><line x1=\"155\" y1=\"138\" x2=\"238\" y2=\"75\" stroke=\"#dc2626\" stroke-width=\"2.5\" marker-end=\"url(#mArrR)\"/><text x=\"242\" y=\"74\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">P(x,y,z)</text><text x=\"170\" y=\"198\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">cos²α + cos²β + cos²γ = 1</text><rect x=\"310\" y=\"48\" width=\"300\" height=\"142\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"460\" y=\"72\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">5-Mark VVI: Shortest Distance (SD)</text><text x=\"322\" y=\"98\" font-size=\"10.4\">Skew Lines: r = a₁+λb₁ &amp; r = a₂+μb₂</text><text x=\"322\" y=\"124\" font-size=\"10.8\" font-weight=\"700\" fill=\"#dc2626\">d = | (a₂ - a₁) · (b₁ × b₂) | / |b₁ × b₂|</text><text x=\"322\" y=\"150\" font-size=\"10.4\">Parallel Lines (b₁ = b₂ = b):</text><text x=\"322\" y=\"172\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1e3a8a\">d = | b × (a₂ - a₁) | / |b|</text></svg><div class=\"diagram-caption\">चित्र 11.1: 3D अक्ष एवं दिक-कोज्याएँ (l² + m² + n² = 1) तथा विषमतलीय रेखाओं की न्यूनतम दूरी</div>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">3D ज्यामिति के सुपर-हिट सूत्र सारणी</div><table class=\"bio-table\"><thead><tr><th>संकल्पना</th><th>सूत्र / शर्त</th></tr></thead><tbody><tr><td>दो लंबवत रेखाएँ / समतल</td><td>a₁a₂ + b₁b₂ + c₁c₂ = 0</td></tr><tr><td>दो समांतर रेखाएँ / समतल</td><td>a₁/a₂ = b₁/b₂ = c₁/c₂</td></tr><tr><td>विषमतलीय रेखाओं की न्यूनतम दूरी</td><td>|(<span class=\"math-vec\">b</span>₁ × <span class=\"math-vec\">b</span>₂)·(<span class=\"math-vec\">a</span>₂ − <span class=\"math-vec\">a</span>₁)| / |<span class=\"math-vec\">b</span>₁ × <span class=\"math-vec\">b</span>₂|</td></tr><tr><td>रेखा व समतल के बीच कोण</td><td>sin θ = |<span class=\"math-vec\">b</span> · <span class=\"math-vec\">n</span>| / (|<span class=\"math-vec\">b</span>||<span class=\"math-vec\">n</span>|)</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 11.4)</div>\n    <div class=\"ncert-intext-q\">दो समतलों 2x + 3y + 4z = 4 और 4x + 6y + 8z = 12 के बीच की दूरी ज्ञात करें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">दूसरे समतल को 2 से भाग देने पर: 2x + 3y + 4z = 6। समांतर समतलों के बीच दूरी = |d₂ − d₁| / √(a² + b² + c²) = |6 − 4| / √(4 + 9 + 16) = 2/√29।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"11.5\" data-section=\"theory\"><h2>11.5 समतल के विभिन्न समीकरण (Equation of a Plane (Normal, Intercept &amp; 3-Point Forms))</h2>\n<div class=\"math-eq-callout\"><span class=\"math-vec\">r</span> · n̂ = d; x/a + y/b + z/c = 1; Passing through intersection: π₁ + λπ₂ = 0.</div>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> समतल के विभिन्न समीकरण अध्याय 11 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: <span class=\"math-vec\">r</span> · n̂ = d; x/a + y/b + z/c = 1; Passing through intersection: π₁ + λπ₂ = 0.</li>\n            <li><strong>बोर्ड परीक्षा फोकस:</strong> इस NCERT उप-टॉपिक की परिभाषा, SI मात्रक, शर्तें एवं व्यंजक 1-अंक, 2-अंक तथा 5-अंक के प्रश्नों के लिए अत्यंत उपयोगी हैं।</li>\n          </ul>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>अक्ष / समतल</th><th>दिक्-कोसाइन (l, m, n)</th><th>समीकरण</th></tr></thead><tbody><tr><td>x-अक्ष</td><td>(1, 0, 0)</td><td>y = 0, z = 0</td></tr><tr><td>y-अक्ष</td><td>(0, 1, 0)</td><td>x = 0, z = 0</td></tr><tr><td>z-अक्ष</td><td>(0, 0, 1)</td><td>x = 0, y = 0</td></tr><tr><td>XY-समतल</td><td>अभिलंब (0, 0, 1)</td><td>z = 0</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"11.6\" data-section=\"theory\"><h2>11.6 समतलों/रेखा के बीच कोण एवं बिंदु से समतल की दूरी (Angle between Planes, Line-Plane &amp; Distance of a Point)</h2>\n<div class=\"math-eq-callout\">Distance of (x₁,y₁,z₁) from Ax+By+Cz+D=0 is |Ax₁+By₁+Cz₁+D|/√(A²+B²+C²).</div>\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB टॉपर गणित अपवाद एवं 1-सेकंड शॉर्टकट</span><p>यदि कोई रेखा तीनों अक्षों के साथ बराबर कोण बनाए, तो l=m=n ⇒ 3l²=1 ⇒ दिक्-कोसाइन (± 1/√3, ± 1/√3, ± 1/√3) होते हैं!</p></div>\n<ul><li>समतल ax + by + cz + d = 0 पर बिंदु (x₁, y₁, z₁) से लंब की लंबाई = |ax₁ + by₁ + cz₁ + d| / √(a² + b² + c²)।</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"mArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"mArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"mArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"mArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">समतल का समीकरण (Ax+By+Cz+D=0) एवं बिंदु से लंबवत दूरी</text><polygon points=\"75,155 245,155 295,105 125,105\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><circle cx=\"185\" cy=\"58\" r=\"5\" fill=\"#dc2626\"/><text x=\"195\" y=\"62\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">P(x₁,y₁,z₁)</text><line x1=\"185\" y1=\"63\" x2=\"185\" y2=\"132\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4,2\"/><text x=\"195\" y=\"98\" font-size=\"10.5\" font-weight=\"700\">d</text><rect x=\"330\" y=\"52\" width=\"280\" height=\"132\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"470\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">Plane Formulas (VVI)</text><text x=\"342\" y=\"102\" font-size=\"10.5\">• Intercept Form: x/a + y/b + z/c = 1</text><text x=\"342\" y=\"128\" font-size=\"10.5\">• Point to Plane: |Ax₁+By₁+Cz₁+D|/√(A²+B²+C²)</text><text x=\"342\" y=\"154\" font-size=\"10.5\">• Line-Plane Angle: sinθ = |b·n| / (|b||n|)</text></svg><div class=\"diagram-caption\">चित्र 11.2: समतल का समीकरण (Ax+By+Cz+D=0) एवं बिंदु से लंबवत दूरी</div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>ज्यामितीय वस्तु</th><th>सदिश रूप</th><th>कार्तीय रूप</th></tr></thead><tbody><tr><td>सरल रेखा (1 बिंदु, दिशा b)</td><td>r = a + λb</td><td>(x-x₁)/a = (y-y₁)/b = (z-z₁)/c</td></tr><tr><td>समतल (अभिलंब रूप)</td><td>r · n̂ = d</td><td>lx + my + nz = d</td></tr><tr><td>दो समतलों के प्रतिच्छेदन से समतल</td><td>r·(n₁+λn₂) = d₁+λd₂</td><td>P₁ + λP₂ = 0</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 11.6)</div>\n    <div class=\"ncert-intext-q\">दो समतलों 2x + 3y + 4z = 4 और 4x + 6y + 8z = 12 के बीच की दूरी ज्ञात करें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">दूसरे समतल को 2 से भाग देने पर: 2x + 3y + 4z = 6। समांतर समतलों के बीच दूरी = |d₂ − d₁| / √(a² + b² + c²) = |6 − 4| / √(4 + 9 + 16) = 2/√29।</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>परीक्षा-उपयोगी मुख्य तथ्य (Board VVI One-Liners)</h3></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"11.EX\" data-section=\"theory\">\n    <h2>📘 NCERT हल किए गए उदाहरण (Solved Examples — अध्याय 11)</h2>\n    <p class=\"ncert-sec-intro\">बोर्ड परीक्षा में पूरे अंक पाने हेतु चरण-दर-चरण हल, सूत्र एवं व्यंजक:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 11.1</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">रेखाओं <span class=\"math-vec\">r</span> = (î + 2ĵ + k̂) + λ(î − ĵ + k̂) तथा <span class=\"math-vec\">r</span> = (2î − ĵ − k̂) + μ(2î + ĵ + 2k̂) के बीच न्यूनतम दूरी ज्ञात करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 11.2</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">रेखाओं (x+1)/7 = (y+1)/(−6) = (z+1)/1 तथा (x−3)/1 = (y−5)/(−2) = (z−7)/1 के बीच न्यूनतम दूरी ज्ञात करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 11.3</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">दो समतलों 2x + 3y + 4z = 4 और 4x + 6y + 8z = 12 के बीच की दूरी ज्ञात करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>दूसरे समतल को 2 से भाग देने पर: 2x + 3y + 4z = 6।</li><li>समांतर समतलों के बीच दूरी = |d₂ − d₁| / √(a² + b² + c²) = |6 − 4| / √(4 + 9 + 16) = 2/√29।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 11.4</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">उस रेखा का कार्तीय व सदिश समीकरण लिखें जो बिंदु (1, 2, 3) से जाती है और सदिश 3î + 2ĵ − 2k̂ के समांतर है।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>सदिश रूप: <span class=\"math-vec\">r</span> = (î + 2ĵ + 3k̂) + λ(3î + 2ĵ − 2k̂)।</li><li>कार्तीय रूप: (x − 1)/3 = (y − 2)/2 = (z − 3)/(−2)।</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"11.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT अंतिम अभ्यास प्रश्नोत्तर (Final Chapter-End Exercise — अध्याय 11)</h2>\n    <p class=\"ncert-sec-intro\">संपूर्ण बोर्ड-स्तरीय उत्तर देखने के लिए किसी भी NCERT अभ्यास प्रश्न पर टैप करें:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 11.1</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">दो समतलों 2x + 3y + 4z = 4 और 4x + 6y + 8z = 12 के बीच की दूरी ज्ञात करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>दूसरे समतल को 2 से भाग देने पर: 2x + 3y + 4z = 6।</li><li>समांतर समतलों के बीच दूरी = |d₂ − d₁| / √(a² + b² + c²) = |6 − 4| / √(4 + 9 + 16) = 2/√29।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 11.2</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">उस रेखा का कार्तीय व सदिश समीकरण लिखें जो बिंदु (1, 2, 3) से जाती है और सदिश 3î + 2ĵ − 2k̂ के समांतर है।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>सदिश रूप: <span class=\"math-vec\">r</span> = (î + 2ĵ + 3k̂) + λ(3î + 2ĵ − 2k̂)।</li><li>कार्तीय रूप: (x − 1)/3 = (y − 2)/2 = (z − 3)/(−2)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 11.3</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">अक्षों पर 2, 3 और 4 अंतःखंड काटने वाले समतल का समीकरण लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>अंतःखंड रूप: x/a + y/b + z/c = 1 ⇒ x/2 + y/3 + z/4 = 1।</li><li>12 से गुणा करने पर: 6x + 4y + 3z = 12।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 11.4</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">जाँच करें कि रेखाएँ (x−1)/3 = (y+2)/2 = (z−4)/2 तथा (x−2)/2 = (y−1)/(−5) = (z+1)/2 लंबवत हैं या नहीं।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>a₁a₂ + b₁b₂ + c₁c₂ = 3(2) + 2(−5) + 2(2) = 6 − 10 + 4 = 0।</li><li>अतः दोनों रेखाएँ परस्पर लंबवत हैं।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 11.5</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">समतल 2x + 3y - z = 5 द्वारा अक्षों पर काटे गए अंतःखंड ज्ञात करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>5 से भाग देने पर: x/(5/2) + y/(5/3) + z/(-5) = 1 ⇒ अंतःखंड: 5/2, 5/3 तथा -5।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 11.6</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">बिंदुओं (1, 2, 3) तथा (4, 5, 7) को मिलाने वाली रेखा के दिक्-कोसाइन ज्ञात करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>दिक्-अनुपात = (4-1, 5-2, 7-3) = (3, 3, 4); परिमाण = √(9+9+16) = √34 ⇒ दिक्-कोसाइन = (3/√34, 3/√34, 4/√34)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 11.7</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">रेखाओं <span class=\"math-vec\">r</span> = (î + 2ĵ + k̂) + λ(î − ĵ + k̂) तथा <span class=\"math-vec\">r</span> = (2î − ĵ − k̂) + μ(2î + ĵ + 2k̂) के बीच न्यूनतम दूरी ज्ञात करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 11.8</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">रेखाओं (x+1)/7 = (y+1)/(−6) = (z+1)/1 तथा (x−3)/1 = (y−5)/(−2) = (z−7)/1 के बीच न्यूनतम दूरी ज्ञात करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 11.9</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">दो विषमतलीय रेखाओं r = (i + 2j + k) + λ(i - j + k) तथा r = (2i - j - k) + μ(2i + j + 2k) के बीच की न्यूनतम दूरी (Shortest Distance) ज्ञात करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. a₂ - a₁ = (2-1)i + (-1-2)j + (-1-1)k = i - 3j - 2k।</li><li>2. b₁ × b₂ = |i j k; 1 -1 1; 2 1 2| = -3i + 0j + 3k; परिमाण |b₁ × b₂| = √(9+9) = 3√2।</li><li>3. (a₂ - a₁)·(b₁ × b₂) = 1(-3) + (-3)(0) + (-2)(3) = -9।</li><li>4. न्यूनतम दूरी d = |-9| / (3√2) = 3/√2 = (3√2)/2 इकाई।</li></ul>\n        </details>\n      </div>\n  </section></div></div>",
+  "unitLabelEn": "Unit IV · Vectors & 3D Geometry",
+  "overviewEn": "Direction ratios & cosines, vector & Cartesian equations of line, angle & shortest distance between skew lines, and equation of plane & distance of a point from a plane.",
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Lines, Shortest Distance & Planes",
+      "points": [
+        "Line through (x₁,y₁,z₁) with DRs (a,b,c): (x-x₁)/a = (y-y₁)/b = (z-z₁)/c; Vector form: r = a + λb.",
+        "Shortest distance between skew lines r = a₁ + λb₁ and r = a₂ + μb₂: d = |(a₂ - a₁)·(b₁ × b₂)| / |b₁ × b₂|.",
+        "Plane: Ax + By + Cz + D = 0 (normal vector N = Ai + Bj + Ck). Perpendicular distance from (x₁,y₁,z₁): |Ax₁ + By₁ + Cz₁ + D| / √(A² + B² + C²)."
+      ]
+    }
+  ],
+  "tableEn": {
+    "title": "3D Line & Plane Vector vs Cartesian Equations",
+    "headers": [
+      "Object",
+      "Vector Form",
+      "Cartesian Form"
+    ],
+    "rows": [
+      [
+        "Line (point a, dir b)",
+        "r = a + λb",
+        "(x-x₁)/a = (y-y₁)/b = (z-z₁)/c"
+      ],
+      [
+        "Plane (Normal form)",
+        "r · n̂ = d",
+        "lx + my + nz = d"
+      ],
+      [
+        "Plane through intersection",
+        "r·(n₁+λn₂) = d₁+λd₂",
+        "P₁ + λP₂ = 0"
+      ]
+    ]
+  },
+  "importantFactsEn": [
+    "Direction cosines of x-axis are (1, 0, 0); y-axis (0, 1, 0); z-axis (0, 0, 1).",
+    "Two lines are perpendicular iff a₁a₂ + b₁b₂ + c₁c₂ = 0."
+  ],
+  "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"11.1\" data-section=\"theory\"><h2>11.1 Direction Cosines &amp; Direction Ratios of a Line</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Direction ratios & cosines, vector & Cartesian equations of line, angle & shortest distance between skew lines, and equation of plane & distance of a point from a plane.</p>\n<div class=\"math-eq-callout\">l = a/√(a²+b²+c²), l² + m² + n² = 1; Line joining P(x₁,y₁,z₁) & Q(x₂,y₂,z₂).</div>\n<ul><li><b>Direction cosines of axes:</b> x-axis: <b>(1,0,0)</b>; y-axis: <b>(0,1,0)</b>; z-axis: <b>(0,0,1)</b>. Identity: <b>l² + m² + n² = 1</b>.</li><li><b>Direction ratios through two points:</b> (x₂ − x₁, y₂ − y₁, z₂ − z₁).</li><li><b>Line equations:</b> Vector form <b><span class=\"math-vec\">r</span> = <span class=\"math-vec\">a</span> + λ<span class=\"math-vec\">b</span></b>; Cartesian form <b>(x − x₁)/a = (y − y₁)/b = (z − z₁)/c</b>.</li><li><b>Angle between two lines:</b> cos θ = |a₁a₂ + b₁b₂ + c₁c₂| / [√(a₁²+b₁²+c₁²) √(a₂²+b₂²+c₂²)]. <b>Perpendicular:</b> a₁a₂ + b₁b₂ + c₁c₂ = 0.</li></ul>\n<div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB Topper Maths Exception &amp; 1-Second Shortcut</span><p>If a line makes equal angles with all three coordinate axes, its direction cosines are (± 1/√3, ± 1/√3, ± 1/√3)!</p></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Axis / Plane</th><th>Direction Cosines (l,m,n)</th><th>Equation</th></tr></thead><tbody><tr><td>x-axis</td><td>(1, 0, 0)</td><td>y=0, z=0</td></tr><tr><td>y-axis</td><td>(0, 1, 0)</td><td>x=0, z=0</td></tr><tr><td>z-axis</td><td>(0, 0, 1)</td><td>x=0, y=0</td></tr><tr><td>XY-plane</td><td>Normal (0, 0, 1)</td><td>z=0</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"11.2\" data-section=\"theory\"><h2>11.2 Equation of a Line in Space (Vector &amp; Cartesian)</h2>\n<div class=\"math-eq-callout\"><span class=\"math-vec\">r</span> = <span class=\"math-vec\">a</span> + λ<span class=\"math-vec\">b</span>; (x-x₁)/a = (y-y₁)/b = (z-z₁)/c.</div>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Equation of a Line in Space (Vector & Cartesian) forms a foundational board topic under Chapter 11. Key relation: <span class=\"math-vec\">r</span> = <span class=\"math-vec\">a</span> + λ<span class=\"math-vec\">b</span>; (x-x₁)/a = (y-y₁)/b = (z-z₁)/c.</li>\n            <li><strong>Board Exam Focus:</strong> Memorize the exact definitions, SI units, boundary conditions, and formula derivations from this NCERT section for 1M, 2M, and 5M BSEB questions.</li>\n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (11.2)</div>\n    <div class=\"ncert-intext-q\">Find vector and Cartesian equations of the line through (1, 2, 3) parallel to 3î + 2ĵ − 2k̂.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Vector form: <span class=\"math-vec\">r</span> = (î + 2ĵ + 3k̂) + λ(3î + 2ĵ − 2k̂). Cartesian form: (x − 1)/3 = (y − 2)/2 = (z − 3)/(−2).</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"11.3\" data-section=\"theory\"><h2>11.3 Angle between Two Lines</h2>\n<div class=\"math-eq-callout\">cosθ = |<span class=\"math-vec\">b</span>₁ · <span class=\"math-vec\">b</span>₂| / (|<span class=\"math-vec\">b</span>₁||<span class=\"math-vec\">b</span>₂|); Perpendicular: a₁a₂+b₁b₂+c₁c₂ = 0.</div>\n<ul><li>Two lines are perpendicular iff a₁a₂ + b₁b₂ + c₁c₂ = 0.</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"11.4\" data-section=\"theory\"><h2>11.4 Shortest Distance between Skew &amp; Parallel Lines (5M VVI)</h2>\n<div class=\"math-eq-callout\">Skew: d = |(<span class=\"math-vec\">b</span>₁×<span class=\"math-vec\">b</span>₂)·(<span class=\"math-vec\">a</span>₂-<span class=\"math-vec\">a</span>₁)| / |<span class=\"math-vec\">b</span>₁×<span class=\"math-vec\">b</span>₂|; Parallel: d = |<span class=\"math-vec\">b</span>×(<span class=\"math-vec\">a</span>₂-<span class=\"math-vec\">a</span>₁)| / |<span class=\"math-vec\">b</span>|.</div>\n<div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB Board Exam Tip & Common Mistakes to Avoid</span><p>5M Guaranteed Question: Before computing Shortest Distance, rewrite both lines in standard form (x-x₁)/a = (y-y₁)/b = (z-z₁)/c with +1 coefficients on x, y, z, then compute b₁×b₂ via determinant.</p></div><div class=\"notes-section\" data-section=\"theory\"><h4>Teacher-Style NCERT Guide: Direction Cosines, Lines, Planes &amp; Shortest Distance</h4><p><b>Guaranteed 5M Strategy:</b> Always convert Cartesian lines to standard form (x-x₁)/a = (y-y₁)/b = (z-z₁)/c with coefficient +1 on x, y, z before reading <span class=\"math-vec\">a</span>₁, <span class=\"math-vec\">b</span>₁ for the Skew Lines Shortest Distance formula!</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">📐 3D Geometry Master Formulas</span><ul><li><b>Direction Cosines:</b> l²+m²+n²=1 ⇒ sin²α+sin²β+sin²γ=2.</li><li><b>Lines Perpendicular / Parallel:</b> a₁a₂+b₁b₂+c₁c₂=0 vs a₁/a₂=b₁/b₂=c₁/c₂.</li><li><b>Plane Forms:</b> Normal <span class=\"math-vec\">r</span> · n̂=d; Intercept x/a+y/b+z/c=1.</li><li><b>Line-Plane Angle (φ):</b> sinφ = |<span class=\"math-vec\">b</span> · <span class=\"math-vec\">n</span>|/|<span class=\"math-vec\">b</span>||<span class=\"math-vec\">n</span>| (remember sin, NOT cos!).</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<ul><li>Shortest distance between skew lines r = a₁ + λb₁ and r = a₂ + μb₂: d = |(a₂ - a₁)·(b₁ × b₂)| / |b₁ × b₂|.</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"mArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"mArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"mArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"mArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">3D Direction Cosines (l² + m² + n² = 1) & Shortest Distance of Skew Lines</text><line x1=\"155\" y1=\"138\" x2=\"155\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"1.6\" marker-end=\"url(#mArrK)\"/><text x=\"162\" y=\"58\" font-size=\"11\" font-weight=\"700\">Z</text><line x1=\"155\" y1=\"138\" x2=\"265\" y2=\"138\" stroke=\"#0f172a\" stroke-width=\"1.6\" marker-end=\"url(#mArrK)\"/><text x=\"270\" y=\"142\" font-size=\"11\" font-weight=\"700\">Y</text><line x1=\"155\" y1=\"138\" x2=\"88\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.6\" marker-end=\"url(#mArrK)\"/><text x=\"74\" y=\"190\" font-size=\"11\" font-weight=\"700\">X</text><line x1=\"155\" y1=\"138\" x2=\"238\" y2=\"75\" stroke=\"#dc2626\" stroke-width=\"2.5\" marker-end=\"url(#mArrR)\"/><text x=\"242\" y=\"74\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">P(x,y,z)</text><text x=\"170\" y=\"198\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">cos²α + cos²β + cos²γ = 1</text><rect x=\"310\" y=\"48\" width=\"300\" height=\"142\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"460\" y=\"72\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">5-Mark VVI: Shortest Distance (SD)</text><text x=\"322\" y=\"98\" font-size=\"10.4\">Skew Lines: r = a₁+λb₁ &amp; r = a₂+μb₂</text><text x=\"322\" y=\"124\" font-size=\"10.8\" font-weight=\"700\" fill=\"#dc2626\">d = | (a₂ - a₁) · (b₁ × b₂) | / |b₁ × b₂|</text><text x=\"322\" y=\"150\" font-size=\"10.4\">Parallel Lines (b₁ = b₂ = b):</text><text x=\"322\" y=\"172\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1e3a8a\">d = | b × (a₂ - a₁) | / |b|</text></svg><div class=\"diagram-caption\">Figure 11.1: 3D Direction Cosines (l² + m² + n² = 1) & Shortest Distance of Skew Lines</div>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">3D Geometry Super-Hit Formula Table</div><table class=\"bio-table\"><thead><tr><th>Concept</th><th>Formula / Condition</th></tr></thead><tbody><tr><td>Two perpendicular lines / planes</td><td>a₁a₂ + b₁b₂ + c₁c₂ = 0</td></tr><tr><td>Two parallel lines / planes</td><td>a₁/a₂ = b₁/b₂ = c₁/c₂</td></tr><tr><td>Shortest distance (Skew lines)</td><td>|(<span class=\"math-vec\">b</span>₁ × <span class=\"math-vec\">b</span>₂)·(<span class=\"math-vec\">a</span>₂ − <span class=\"math-vec\">a</span>₁)| / |<span class=\"math-vec\">b</span>₁ × <span class=\"math-vec\">b</span>₂|</td></tr><tr><td>Angle between line & plane</td><td>sin θ = |<span class=\"math-vec\">b</span> · <span class=\"math-vec\">n</span>| / (|<span class=\"math-vec\">b</span>||<span class=\"math-vec\">n</span>|)</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (11.4)</div>\n    <div class=\"ncert-intext-q\">Find the distance between parallel planes 2x + 3y + 4z = 4 and 4x + 6y + 8z = 12.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Dividing second plane by 2: 2x + 3y + 4z = 6. Distance = |6 − 4| / √(4 + 9 + 16) = 2/√29.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"11.5\" data-section=\"theory\"><h2>11.5 Equation of a Plane (Normal, Intercept &amp; 3-Point Forms)</h2>\n<div class=\"math-eq-callout\"><span class=\"math-vec\">r</span> · n̂ = d; x/a + y/b + z/c = 1; Passing through intersection: π₁ + λπ₂ = 0.</div>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Equation of a Plane (Normal, Intercept & 3-Point Forms) forms a foundational board topic under Chapter 11. Key relation: <span class=\"math-vec\">r</span> · n̂ = d; x/a + y/b + z/c = 1; Passing through intersection: π₁ + λπ₂ = 0.</li>\n            \n          </ul>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Object</th><th>Vector Form</th><th>Cartesian Form</th></tr></thead><tbody><tr><td>Line (point a, dir b)</td><td>r = a + λb</td><td>(x-x₁)/a = (y-y₁)/b = (z-z₁)/c</td></tr><tr><td>Plane (Normal form)</td><td>r · n̂ = d</td><td>lx + my + nz = d</td></tr><tr><td>Plane through intersection</td><td>r·(n₁+λn₂) = d₁+λd₂</td><td>P₁ + λP₂ = 0</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"11.6\" data-section=\"theory\"><h2>11.6 Angle between Planes, Line-Plane &amp; Distance of a Point</h2>\n<div class=\"math-eq-callout\">Distance of (x₁,y₁,z₁) from Ax+By+Cz+D=0 is |Ax₁+By₁+Cz₁+D|/√(A²+B²+C²).</div>\n<ul><li><b>Skew Lines:</b> Shortest distance between <span class=\"math-vec\">r</span> = <span class=\"math-vec\">a</span>₁ + λ<span class=\"math-vec\">b</span>₁ and <span class=\"math-vec\">r</span> = <span class=\"math-vec\">a</span>₂ + μ<span class=\"math-vec\">b</span>₂: <b>d = |(<span class=\"math-vec\">b</span>₁ × <span class=\"math-vec\">b</span>₂) · (<span class=\"math-vec\">a</span>₂ − <span class=\"math-vec\">a</span>₁)| / |<span class=\"math-vec\">b</span>₁ × <span class=\"math-vec\">b</span>₂|</b>.</li><li><b>Parallel Lines:</b> Distance between <span class=\"math-vec\">r</span> = <span class=\"math-vec\">a</span>₁ + λ<span class=\"math-vec\">b</span> and <span class=\"math-vec\">r</span> = <span class=\"math-vec\">a</span>₂ + μ<span class=\"math-vec\">b</span>: <b>d = |<span class=\"math-vec\">b</span> × (<span class=\"math-vec\">a</span>₂ − <span class=\"math-vec\">a</span>₁)| / |<span class=\"math-vec\">b</span>|</b>.</li><li><b>Equation of a Plane:</b> ax + by + cz = d (normal DRs = a, b, c); Intercept form: <b>x/a + y/b + z/c = 1</b>.</li><li><b>Distance of point (x₁,y₁,z₁) from plane ax+by+cz+d=0:</b> <b>|ax₁ + by₁ + cz₁ + d| / √(a² + b² + c²)</b>.</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 Teacher Trick (Ch-11):</b> Always make coefficients of x, y, z equal to <b>+1</b> in Cartesian line form first! One 5M question on <b>Shortest Distance between Skew Lines</b> appears almost every year in BSEB.</div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT Exact Formulas, Theorems & Solving Method</span><p>Direction cosines of X, Y, Z axes: (1,0,0), (0,1,0), (0,0,1) | Angle between lines: cosθ = |a₁a₂+b₁b₂+c₁c₂| / [√(Σa₁²)√(Σa₂²)] | Perpendicular: a₁a₂+b₁b₂+c₁c₂ = 0; Parallel: a₁/a₂ = b₁/b₂ = c₁/c₂.</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n<ul><li>Line through (x₁,y₁,z₁) with DRs (a,b,c): (x-x₁)/a = (y-y₁)/b = (z-z₁)/c; Vector form: r = a + λb.</li><li>Plane: Ax + By + Cz + D = 0 (normal vector N = Ai + Bj + Ck). Perpendicular distance from (x₁,y₁,z₁): |Ax₁ + By₁ + Cz₁ + D| / √(A² + B² + C²).</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"mArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"mArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"mArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"mArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Plane Equation (Ax + By + Cz + D = 0) & Distance From Point P(x₁,y₁,z₁)</text><polygon points=\"75,155 245,155 295,105 125,105\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><circle cx=\"185\" cy=\"58\" r=\"5\" fill=\"#dc2626\"/><text x=\"195\" y=\"62\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">P(x₁,y₁,z₁)</text><line x1=\"185\" y1=\"63\" x2=\"185\" y2=\"132\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4,2\"/><text x=\"195\" y=\"98\" font-size=\"10.5\" font-weight=\"700\">d</text><rect x=\"330\" y=\"52\" width=\"280\" height=\"132\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"470\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">Plane Formulas (VVI)</text><text x=\"342\" y=\"102\" font-size=\"10.5\">• Intercept Form: x/a + y/b + z/c = 1</text><text x=\"342\" y=\"128\" font-size=\"10.5\">• Point to Plane: |Ax₁+By₁+Cz₁+D|/√(A²+B²+C²)</text><text x=\"342\" y=\"154\" font-size=\"10.5\">• Line-Plane Angle: sinθ = |b·n| / (|b||n|)</text></svg><div class=\"diagram-caption\">Figure 11.2: Plane Equation (Ax + By + Cz + D = 0) & Distance From Point P(x₁,y₁,z₁)</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (11.6)</div>\n    <div class=\"ncert-intext-q\">Find the distance between parallel planes 2x + 3y + 4z = 4 and 4x + 6y + 8z = 12.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Dividing second plane by 2: 2x + 3y + 4z = 6. Distance = |6 − 4| / √(4 + 9 + 16) = 2/√29.</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3><ul><li>Direction cosines of x-axis are (1, 0, 0); y-axis (0, 1, 0); z-axis (0, 0, 1).</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"11.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 11)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 11.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Find the shortest distance between lines <span class=\"math-vec\">r</span> = (î + 2ĵ + k̂) + λ(î − ĵ + k̂) and <span class=\"math-vec\">r</span> = (2î − ĵ − k̂) + μ(2î + ĵ + 2k̂).</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 11.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Find the shortest distance between lines (x+1)/7 = (y+1)/(−6) = (z+1)/1 and (x−3)/1 = (y−5)/(−2) = (z−7)/1.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 11.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Find the distance between parallel planes 2x + 3y + 4z = 4 and 4x + 6y + 8z = 12.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Dividing second plane by 2: 2x + 3y + 4z = 6.</li><li>Distance = |6 − 4| / √(4 + 9 + 16) = 2/√29.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 11.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Find vector and Cartesian equations of the line through (1, 2, 3) parallel to 3î + 2ĵ − 2k̂.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Vector form: <span class=\"math-vec\">r</span> = (î + 2ĵ + 3k̂) + λ(3î + 2ĵ − 2k̂).</li><li>Cartesian form: (x − 1)/3 = (y − 2)/2 = (z − 3)/(−2).</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"11.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 11)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 11.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Find the distance between parallel planes 2x + 3y + 4z = 4 and 4x + 6y + 8z = 12.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Dividing second plane by 2: 2x + 3y + 4z = 6.</li><li>Distance = |6 − 4| / √(4 + 9 + 16) = 2/√29.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 11.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Find vector and Cartesian equations of the line through (1, 2, 3) parallel to 3î + 2ĵ − 2k̂.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Vector form: <span class=\"math-vec\">r</span> = (î + 2ĵ + 3k̂) + λ(3î + 2ĵ − 2k̂).</li><li>Cartesian form: (x − 1)/3 = (y − 2)/2 = (z − 3)/(−2).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 11.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write the equation of the plane cutting intercepts 2, 3, 4 on the coordinate axes.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Intercept form: x/2 + y/3 + z/4 = 1.</li><li>Multiplying by 12: 6x + 4y + 3z = 12.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 11.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Check whether lines with DRs (3, 2, 2) and (2, −5, 2) are perpendicular.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>a₁a₂ + b₁b₂ + c₁c₂ = 6 − 10 + 4 = 0.</li><li>Hence the two lines are mutually perpendicular.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 11.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Find the intercepts cut off by the plane 2x + 3y - z = 5 on the coordinate axes.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Dividing by 5 gives x/(5/2) + y/(5/3) + z/(-5) = 1 ⇒ intercepts 5/2, 5/3, -5.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 11.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Find the direction cosines of the line joining (1, 2, 3) and (4, 5, 7).</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>DRs = (3, 3, 4); magnitude = √34 ⇒ DCs = (3/√34, 3/√34, 4/√34).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 11.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Find the shortest distance between lines <span class=\"math-vec\">r</span> = (î + 2ĵ + k̂) + λ(î − ĵ + k̂) and <span class=\"math-vec\">r</span> = (2î − ĵ − k̂) + μ(2î + ĵ + 2k̂).</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 11.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Find the shortest distance between lines (x+1)/7 = (y+1)/(−6) = (z+1)/1 and (x−3)/1 = (y−5)/(−2) = (z−7)/1.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 11.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Find the shortest distance between the skew lines r = (i + 2j + k) + λ(i - j + k) and r = (2i - j - k) + μ(2i + j + 2k).</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. a₂-a₁ = i - 3j - 2k.</li><li>2. b₁×b₂ = -3i + 3k, |b₁×b₂| = 3√2.</li><li>3. Dot product = -9.</li><li>4. Shortest distance = 9/(3√2) = 3√2/2 units.</li></ul>\n        </details>\n      </div>\n  </section></div></div></div></div>",
+  "title": "त्रिविमीय ज्यामिति (Three Dimensional Geometry)",
+  "titleEn": "Three Dimensional Geometry",
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "math11-e1",
+        "chapterId": 11,
+        "chapterTitle": "त्रिविमीय ज्यामिति (Three Dimensional Geometry)",
+        "chapterTitleEn": "Three Dimensional Geometry",
+        "topicId": "mathematics-11-t1",
+        "subTopicId": "mathematics-11-t1-s1",
+        "topicCode": "11.1",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "2027 Expected",
+        "question": "यदि किसी रेखा के दिक-कोसाइन (1/c, 1/c, 1/c) हों, तो c का मान होगा:",
+        "questionEn": "If direction cosines of a line are (1/c, 1/c, 1/c), then c =",
+        "options": [
+          "±√3",
+          "3",
+          "±3",
+          "1/√3"
+        ],
+        "optionsEn": [
+          "±√3",
+          "3",
+          "±3",
+          "1/√3"
+        ],
+        "correctIndex": 0,
+        "explanation": "3/c² = 1 ⇒ c = ±√3।",
+        "explanationEn": "3/c² = 1 ⇒ c = ±√3.",
+        "questionType": "mcq"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "math11-es1",
+        "year": "2027 Expected",
+        "question": "बिंदु (2, 5, −3) की समतल \\vec{r} · (6î − 3ĵ + 2k̂) = 4 से दूरी ज्ञात करें।",
+        "questionEn": "Find the distance of point (2, 5, −3) from plane \\vec{r} · (6î − 3ĵ + 2k̂) = 4.",
+        "answerPoints": [
+          "समतल: 6x − 3y + 2z − 4 = 0।",
+          "दूरी = |12 − 15 − 6 − 4| / √(36+9+4) = 13/7 इकाई।"
+        ],
+        "answerPointsEn": [
+          "Plane: 6x − 3y + 2z − 4 = 0.",
+          "Distance = |12 − 15 − 6 − 4| / 7 = 13/7 units."
+        ],
+        "variants": [],
+        "topicId": "mathematics-11-t6",
+        "topicCode": "11.6",
+        "subTopicId": "mathematics-11-t6-s1"
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "math11-el1",
+        "year": "2027 Expected",
+        "question": "समांतर रेखाओं \\vec{r} = (î + 2ĵ − 4k̂) + λ(2î + 3ĵ + 6k̂) और \\vec{r} = (3î + 3ĵ − 5k̂) + μ(2î + 3ĵ + 6k̂) के बीच की दूरी ज्ञात करें।",
+        "questionEn": "Find the distance between parallel lines \\vec{r} = (î + 2ĵ − 4k̂) + λ(2î + 3ĵ + 6k̂) and \\vec{r} = (3î + 3ĵ − 5k̂) + μ(2î + 3ĵ + 6k̂).",
+        "answer": "\\vec{b} = 2î + 3ĵ + 6k̂ (|\\vec{b}| = 7); \\vec{a}₂ − \\vec{a}₁ = 2î + ĵ − k̂। \\vec{b} × (\\vec{a}₂ − \\vec{a}₁) = −9î + 14ĵ − 4k̂। दूरी d = √(81+196+16)/7 = √293/7 इकाई।",
+        "answerEn": "\\vec{b} = 2î + 3ĵ + 6k̂ (|\\vec{b}| = 7); \\vec{a}₂ − \\vec{a}₁ = 2î + ĵ − k̂. \\vec{b} × (\\vec{a}₂ − \\vec{a}₁) = −9î + 14ĵ − 4k̂. Distance d = √293/7 units.",
+        "variants": [],
+        "topicId": "mathematics-11-t4",
+        "topicCode": "11.4",
+        "subTopicId": "mathematics-11-t4-s1"
+      }
+    ]
+  },
+  "diagram": {
+    "title": "त्रिविमीय ज्यामिति — NCERT गणित ग्राफ",
+    "caption": "आरेख 11.1: त्रिविमीय ज्यामिति",
+    "svgMarkup": "<svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"mArrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"mArrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"mArrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"mArrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">3D अक्ष एवं दिक-कोज्याएँ (l² + m² + n² = 1) तथा विषमतलीय रेखाओं की न्यूनतम दूरी</text><line x1=\"155\" y1=\"138\" x2=\"155\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"1.6\" marker-end=\"url(#mArrK)\"/><text x=\"162\" y=\"58\" font-size=\"11\" font-weight=\"700\">Z</text><line x1=\"155\" y1=\"138\" x2=\"265\" y2=\"138\" stroke=\"#0f172a\" stroke-width=\"1.6\" marker-end=\"url(#mArrK)\"/><text x=\"270\" y=\"142\" font-size=\"11\" font-weight=\"700\">Y</text><line x1=\"155\" y1=\"138\" x2=\"88\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.6\" marker-end=\"url(#mArrK)\"/><text x=\"74\" y=\"190\" font-size=\"11\" font-weight=\"700\">X</text><line x1=\"155\" y1=\"138\" x2=\"238\" y2=\"75\" stroke=\"#dc2626\" stroke-width=\"2.5\" marker-end=\"url(#mArrR)\"/><text x=\"242\" y=\"74\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">P(x,y,z)</text><text x=\"170\" y=\"198\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">cos²α + cos²β + cos²γ = 1</text><rect x=\"310\" y=\"48\" width=\"300\" height=\"142\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"460\" y=\"72\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">5-Mark VVI: Shortest Distance (SD)</text><text x=\"322\" y=\"98\" font-size=\"10.4\">Skew Lines: r = a₁+λb₁ &amp; r = a₂+μb₂</text><text x=\"322\" y=\"124\" font-size=\"10.8\" font-weight=\"700\" fill=\"#dc2626\">d = | (a₂ - a₁) · (b₁ × b₂) | / |b₁ × b₂|</text><text x=\"322\" y=\"150\" font-size=\"10.4\">Parallel Lines (b₁ = b₂ = b):</text><text x=\"322\" y=\"172\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1e3a8a\">d = | b × (a₂ - a₁) | / |b|</text></svg>"
+  },
+  "ncertTopics": [
+    {
+      "id": "mathematics-11-t1",
+      "code": "11.1",
+      "titleEn": "Direction Cosines & Direction Ratios of a Line",
+      "titleHi": "रेखा के दिक-कोसाइन एवं दिक-अनुपात",
+      "subTopics": [
+        {
+          "id": "mathematics-11-t1-s1",
+          "code": "11.1.1",
+          "titleEn": "Direction Cosines & Direction Ratios of a Line",
+          "titleHi": "रेखा के दिक-कोसाइन एवं दिक-अनुपात"
+        }
+      ]
+    },
+    {
+      "id": "mathematics-11-t2",
+      "code": "11.2",
+      "titleEn": "Equation of a Line in Space (Vector & Cartesian)",
+      "titleHi": "अंतरिक्ष में रेखा का समीकरण",
+      "subTopics": [
+        {
+          "id": "mathematics-11-t2-s1",
+          "code": "11.2.1",
+          "titleEn": "Equation of a Line in Space (Vector & Cartesian)",
+          "titleHi": "अंतरिक्ष में रेखा का समीकरण"
+        }
+      ]
+    },
+    {
+      "id": "mathematics-11-t3",
+      "code": "11.3",
+      "titleEn": "Angle between Two Lines",
+      "titleHi": "दो रेखाओं के मध्य कोण",
+      "subTopics": [
+        {
+          "id": "mathematics-11-t3-s1",
+          "code": "11.3.1",
+          "titleEn": "Angle between Two Lines",
+          "titleHi": "दो रेखाओं के मध्य कोण"
+        }
+      ]
+    },
+    {
+      "id": "mathematics-11-t4",
+      "code": "11.4",
+      "titleEn": "Shortest Distance between Skew & Parallel Lines (5M VVI)",
+      "titleHi": "विषमतलीय एवं समानांतर रेखाओं के बीच न्यूनतम दूरी",
+      "subTopics": [
+        {
+          "id": "mathematics-11-t4-s1",
+          "code": "11.4.1",
+          "titleEn": "Shortest Distance between Skew & Parallel Lines (5M VVI)",
+          "titleHi": "विषमतलीय एवं समानांतर रेखाओं के बीच न्यूनतम दूरी"
+        }
+      ]
+    },
+    {
+      "id": "mathematics-11-t5",
+      "code": "11.5",
+      "titleEn": "Equation of a Plane (Normal, Intercept & 3-Point Forms)",
+      "titleHi": "समतल के विभिन्न समीकरण",
+      "subTopics": [
+        {
+          "id": "mathematics-11-t5-s1",
+          "code": "11.5.1",
+          "titleEn": "Equation of a Plane (Normal, Intercept & 3-Point Forms)",
+          "titleHi": "समतल के विभिन्न समीकरण"
+        }
+      ]
+    },
+    {
+      "id": "mathematics-11-t6",
+      "code": "11.6",
+      "titleEn": "Angle between Planes, Line-Plane & Distance of a Point",
+      "titleHi": "समतलों/रेखा के बीच कोण एवं बिंदु से समतल की दूरी",
+      "subTopics": [
+        {
+          "id": "mathematics-11-t6-s1",
+          "code": "11.6.1",
+          "titleEn": "Angle between Planes, Line-Plane & Distance of a Point",
+          "titleHi": "समतलों/रेखा के बीच कोण एवं बिंदु से समतल की दूरी"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2251 @@
+{
+  "subjectId": "biology10",
+  "totalMcqs": 66,
+  "mcqs": [
+    {
+      "id": "biology10-pb1",
+      "chapterId": 1,
+      "chapterTitle": "जैव प्रक्रम",
+      "chapterTitleEn": "Life Processes",
+      "topicId": "biology10-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "फुफ्फुसीय धमनी किस प्रकार का रक्त ले जाती है?",
+      "questionEn": "What type of blood does the pulmonary artery carry?",
+      "options": [
+        "ऑक्सीजनित रक्त हृदय को",
+        "विऑक्सीजनित रक्त हृदय से फेफड़ों को",
+        "केवल जल",
+        "केवल लसीका"
+      ],
+      "optionsEn": [
+        "Oxygenated blood to heart",
+        "Deoxygenated blood from heart to lungs",
+        "Only water",
+        "Only lymph"
+      ],
+      "correctIndex": 1,
+      "explanation": "फुफ्फुसीय धमनी एक अपवाद है — यह विऑक्सीजनित रक्त हृदय से फेफड़ों तक ले जाती है; फुफ्फुसीय शिरा ऑक्सीजनित रक्त लाती है।",
+      "explanationEn": "Pulmonary artery is an exception — it carries deoxygenated blood from heart to lungs; pulmonary vein brings oxygenated blood.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb2",
+      "chapterId": 1,
+      "chapterTitle": "जैव प्रक्रम",
+      "chapterTitleEn": "Life Processes",
+      "topicId": "biology10-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "केस: फेफड़ों में लाखों वायुकोशों की पतली भित्तियाँ होने से गैस-विनिमय तेज़ होता है। वायुकोशों का मुख्य कार्य है—",
+      "questionEn": "Case: Thin walls of millions of alveoli in lungs speed gas exchange. Main function of alveoli is—",
+      "options": [
+        "रक्त पचाना",
+        "रक्त व वायु के बीच O2-CO2 विनिमय",
+        "मूत्र बनाना",
+        "भोजन अवशोषित करना"
+      ],
+      "optionsEn": [
+        "Digest blood",
+        "O2-CO2 exchange between blood and air",
+        "Make urine",
+        "Absorb food"
+      ],
+      "correctIndex": 1,
+      "explanation": "वायुकोशों से O2 रक्त में व CO2 बाहर जाती है; इनका विशाल क्षेत्रफल विनिमय बढ़ाता है।",
+      "explanationEn": "O2 enters blood and CO2 leaves through alveoli; their large area increases exchange.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology10-pb3",
+      "chapterId": 1,
+      "chapterTitle": "जैव प्रक्रम",
+      "chapterTitleEn": "Life Processes",
+      "topicId": "biology10-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): छोटी आंत की विलाई (villi) अवशोषण बढ़ाती हैं।\nकारण (R): विलाई उँगली-जैसे प्रवर्धन हैं जिनमें केशिकाओं का जाल होता है और क्षेत्रफल अधिक होता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Villi of small intestine increase absorption.\nReason (R): Villi are finger-like projections with a network of capillaries and large surface area.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "अधिक क्षेत्रफल व रक्त-जाल के कारण पचे पदार्थ शीघ्र रक्त में अवशोषित होते हैं।",
+      "explanationEn": "Due to larger area and blood network digested substances are quickly absorbed into blood.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology10-pb4",
+      "chapterId": 1,
+      "chapterTitle": "जैव प्रक्रम",
+      "chapterTitleEn": "Life Processes",
+      "topicId": "biology10-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कथन I: शिराएँ रक्त को हृदय की ओर लाती हैं। कथन II: धमनियाँ रक्त को हृदय से दूर ले जाती हैं। कथन III: केशिकाओं में गैसों का विनिमय होता है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Veins bring blood towards heart. Statement II: Arteries carry blood away from heart. Statement III: Gas exchange occurs in capillaries. Which statements are correct?",
+      "options": [
+        "I, II और III सभी",
+        "केवल I",
+        "केवल II",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III all",
+        "Only I",
+        "Only II",
+        "None"
+      ],
+      "correctIndex": 0,
+      "explanation": "तीनों कथन परिसंचरण की सही दिशा व केशिका-विनिमय बताते हैं।",
+      "explanationEn": "All three statements correctly give circulation direction and capillary exchange.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology10-pb5",
+      "chapterId": 1,
+      "chapterTitle": "जैव प्रक्रम",
+      "chapterTitleEn": "Life Processes",
+      "topicId": "biology10-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "जाइलम — पत्तियों से भोजन का परिवहन",
+        "फ्लोएम — भोजन का परिवहन",
+        "धमनी — हृदय से रक्त बाहर",
+        "शिरा — हृदय की ओर रक्त"
+      ],
+      "optionsEn": [
+        "Xylem — transport of food from leaves",
+        "Phloem — transport of food",
+        "Artery — blood away from heart",
+        "Vein — blood towards heart"
+      ],
+      "correctIndex": 0,
+      "explanation": "जाइलम जड़ों से जल व खनिज ऊपर ले जाता है; भोजन फ्लोएम वहन करता है — इसलिए यह युग्म गलत है।",
+      "explanationEn": "Xylem carries water and minerals upward from roots; phloem carries food — hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb6",
+      "chapterId": 1,
+      "chapterTitle": "जैव प्रक्रम",
+      "chapterTitleEn": "Life Processes",
+      "topicId": "biology10-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "चित्र में वर्णित संरचना पहचानिए: ग्लोमेरुलस (केशिका-गुच्छ) व बॉमेन संपुट से बनी कप-जैसी संरचना जहाँ रक्त का छनन होता है।",
+      "questionEn": "Identify the structure described: cup-like structure made of glomerulus (capillary tuft) and Bowman's capsule where blood is filtered.",
+      "options": [
+        "वायुकोश",
+        "नेफ्रॉन का संपुट (renal corpuscle)",
+        "विलाई",
+        "रंध्र"
+      ],
+      "optionsEn": [
+        "Alveolus",
+        "Capsule of nephron (renal corpuscle)",
+        "Villous",
+        "Stomata"
+      ],
+      "correctIndex": 1,
+      "explanation": "ग्लोमेरुलस में उच्च दाब से रक्त छनता है; छनित द्रव नेफ्रॉन नलिका में जाता है।",
+      "explanationEn": "Blood is filtered under high pressure in glomerulus; filtrate goes into nephron tubule.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb7",
+      "chapterId": 1,
+      "chapterTitle": "जैव प्रक्रम",
+      "chapterTitleEn": "Life Processes",
+      "topicId": "biology10-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "नेफ्रॉन की भूमिका है— रक्त से—",
+      "questionEn": "Role of nephron is — from blood—",
+      "options": [
+        "केवल O2 लेना",
+        "छनन द्वारा अपशिष्ट हटाना और उपयोगी पदार्थों का पुनः अवशोषण",
+        "भोजन जोड़ना",
+        "हार्मोन बनाना मात्र"
+      ],
+      "optionsEn": [
+        "Only take O2",
+        "Removing waste by filtration and reabsorbing useful substances",
+        "Adding food",
+        "Only making hormones"
+      ],
+      "correctIndex": 1,
+      "explanation": "नेफ्रॉन ग्लोमेरुलस में छानता है और नलिका में ग्लूकोज़-जल आदि का पुनः अवशोषण कर मूत्र बनाता है।",
+      "explanationEn": "Nephron filters in glomerulus and reabsorbs glucose-water etc. in tubule to form urine.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb8",
+      "chapterId": 1,
+      "chapterTitle": "जैव प्रक्रम",
+      "chapterTitleEn": "Life Processes",
+      "topicId": "biology10-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: गुर्दे विफल होने पर रोगी का रक्त मशीन से छानकर विषैले पदार्थ हटाए जाते हैं। यह कृत्रिम विधि कहलाती है—",
+      "questionEn": "Case: In kidney failure patient's blood is filtered by machine to remove toxic substances. This artificial method is called—",
+      "options": [
+        "डायलिसिस",
+        "प्रकाश-संश्लेषण",
+        "निषेचन",
+        "किण्वन"
+      ],
+      "optionsEn": [
+        "Dialysis",
+        "Photosynthesis",
+        "Fertilisation",
+        "Fermentation"
+      ],
+      "correctIndex": 0,
+      "explanation": "डायलिसिस में मशीन रक्त छानकर यूरिया जैसे अपशिष्ट हटाती है — यह कृत्रिम गुर्दे का कार्य करती है।",
+      "explanationEn": "In dialysis a machine filters blood removing wastes like urea — it acts as artificial kidney.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology10-pb9",
+      "chapterId": 1,
+      "chapterTitle": "जैव प्रक्रम",
+      "chapterTitleEn": "Life Processes",
+      "topicId": "biology10-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): वाष्पोत्सर्जन (transpiration) से जल ऊपर चढ़ने में सहायता मिलती है।\nकारण (R): पत्तियों के रंध्रों से जल वाष्प के रूप में उड़ने से जाइलम में खिंचाव (pull) बनता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Transpiration helps water rise up.\nReason (R): Evaporation of water vapour from leaf stomata creates a pull in xylem.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "वाष्पोत्सर्जन-खिंचाव जड़ों से जल को पत्तियों तक ऊपर खींचता है।",
+      "explanationEn": "Transpiration pull draws water from roots up to leaves.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology10-pb10",
+      "chapterId": 1,
+      "chapterTitle": "जैव प्रक्रम",
+      "chapterTitleEn": "Life Processes",
+      "topicId": "biology10-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कथन I: हृदय एक पेशीय पंप है। कथन II: फुफ्फुसीय शिरा ऑक्सीजनित रक्त लाती है। कथन III: महाधमनी शरीर को रक्त भेजती है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Heart is a muscular pump. Statement II: Pulmonary vein brings oxygenated blood. Statement III: Aorta sends blood to body. Which statements are correct?",
+      "options": [
+        "I, II और III सभी",
+        "केवल I",
+        "केवल II",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III all",
+        "Only I",
+        "Only II",
+        "None"
+      ],
+      "correctIndex": 0,
+      "explanation": "तीनों कथन हृदय-परिसंचरण के सही वर्णन हैं — महाधमनी से शरीर-परिसंचरण प्रारंभ होता है।",
+      "explanationEn": "All three statements correctly describe heart circulation — systemic circulation begins from aorta.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology10-pb11",
+      "chapterId": 1,
+      "chapterTitle": "जैव प्रक्रम",
+      "chapterTitleEn": "Life Processes",
+      "topicId": "biology10-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "questionEn": "Which of the following statements is untrue?",
+      "options": [
+        "फुफ्फुसीय धमनी ऑक्सीजनित रक्त फेफड़ों से हृदय लाती है",
+        "फुफ्फुसीय शिरा ऑक्सीजनित रक्त लाती है",
+        "द्वि-परिसंचरण में रक्त हृदय से दो बार गुजरता है",
+        "वल्व रक्त का उल्टा प्रवाह रोकते हैं"
+      ],
+      "optionsEn": [
+        "Pulmonary artery brings oxygenated blood from lungs to heart",
+        "Pulmonary vein brings oxygenated blood",
+        "In double circulation blood passes through heart twice",
+        "Valves prevent backflow of blood"
+      ],
+      "correctIndex": 0,
+      "explanation": "फुफ्फुसीय धमनी विऑक्सीजनित रक्त हृदय से फेफड़ों को ले जाती है — दिया गया कथन असत्य है।",
+      "explanationEn": "Pulmonary artery carries deoxygenated blood from heart to lungs — the given statement is untrue.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb12",
+      "chapterId": 2,
+      "chapterTitle": "नियंत्रण एवं समन्वय",
+      "chapterTitleEn": "Control and Coordination",
+      "topicId": "biology10-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "दो न्यूरॉनों के बीच संदेश पहुँचाने वाला संधि-स्थल है—",
+      "questionEn": "The junction site transmitting message between two neurons is—",
+      "options": [
+        "रंध्र",
+        "सिनैप्स (तंत्रिका-संधि)",
+        "ग्लोमेरुलस",
+        "विलाई"
+      ],
+      "optionsEn": [
+        "Stomata",
+        "Synapse",
+        "Glomerulus",
+        "Villi"
+      ],
+      "correctIndex": 1,
+      "explanation": "सिनैप्स पर रासायनिक संकेत एक न्यूरॉन से अगले तक पहुँचता है; यह संदेश-प्रसारण की दिशा तय करता है।",
+      "explanationEn": "At synapse a chemical signal passes from one neuron to next; it fixes transmission direction.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb13",
+      "chapterId": 2,
+      "chapterTitle": "नियंत्रण एवं समन्वय",
+      "chapterTitleEn": "Control and Coordination",
+      "topicId": "biology10-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: भोजन की गंध से लार आना व स्वाद याद आना मस्तिष्क के किस भाग से जुड़ा है?",
+      "questionEn": "Case: Salivation and remembering taste on smelling food is linked to which part of brain?",
+      "options": [
+        "अनुमस्तिष्क",
+        "प्रमस्तिष्क (सेरीब्रम — सोच, स्मृति)",
+        "मेडुला",
+        "मेरुरज्जु"
+      ],
+      "optionsEn": [
+        "Cerebellum",
+        "Cerebrum (thinking, memory)",
+        "Medulla",
+        "Spinal cord"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रमस्तिष्क सोच, स्मृति व संवेदनाओं का केंद्र है; गंध-पहचान व स्मरण इसी से जुड़ा है।",
+      "explanationEn": "Cerebrum is centre of thinking, memory and sensations; smell recognition and recall link to it.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology10-pb14",
+      "chapterId": 2,
+      "chapterTitle": "नियंत्रण एवं समन्वय",
+      "chapterTitleEn": "Control and Coordination",
+      "topicId": "biology10-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अभिकथन (A): प्रतिवर्ती क्रिया सोचने से पहले तुरंत होती है।\nकारण (R): प्रतिवर्ती चाप में संदेश मेरुरज्जु से होकर सीधा पेशी तक जाता है, मस्तिष्क तक नहीं।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Reflex action occurs immediately before thinking.\nReason (R): In reflex arc message goes via spinal cord directly to muscle, not to brain.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "मेरुरज्जु-मार्ग छोटा होने से प्रतिक्रिया तीव्र होती है — जैसे गर्म वस्तु छूने पर हाथ खिंचना।",
+      "explanationEn": "Short spinal pathway makes response fast — like pulling hand back on touching hot object.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology10-pb15",
+      "chapterId": 2,
+      "chapterTitle": "नियंत्रण एवं समन्वय",
+      "chapterTitleEn": "Control and Coordination",
+      "topicId": "biology10-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कथन I: मस्तिष्क निर्णय का केंद्र है। कथन II: मेरुरज्जु प्रतिवर्ती क्रियाओं का केंद्र है। कथन III: न्यूरॉन में संदेश द्रुमिका से अक्षतंतु की ओर चलता है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Brain is centre of decision. Statement II: Spinal cord is centre of reflex actions. Statement III: In neuron message travels from dendrite towards axon. Which statements are correct?",
+      "options": [
+        "I, II और III सभी",
+        "केवल I",
+        "केवल II",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III all",
+        "Only I",
+        "Only II",
+        "None"
+      ],
+      "correctIndex": 0,
+      "explanation": "तीनों कथन तंत्रिका-नियंत्रण के सही मूल बिंदु हैं।",
+      "explanationEn": "All three statements are correct basic points of nervous control.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology10-pb16",
+      "chapterId": 2,
+      "chapterTitle": "नियंत्रण एवं समन्वय",
+      "chapterTitleEn": "Control and Coordination",
+      "topicId": "biology10-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "एड्रेनलिन — अधिवृक्क ग्रंथि",
+        "इंसुलिन — थायरॉइड ग्रंथि",
+        "वृद्धि हार्मोन — पीयूष ग्रंथि",
+        "थायरॉक्सिन — थायरॉइड ग्रंथि"
+      ],
+      "optionsEn": [
+        "Adrenaline — adrenal gland",
+        "Insulin — thyroid gland",
+        "Growth hormone — pituitary gland",
+        "Thyroxine — thyroid gland"
+      ],
+      "correctIndex": 1,
+      "explanation": "इंसुलिन अग्न्याशय (pancreas) से स्रावित होता है, थायरॉइड से नहीं — इसलिए यह युग्म गलत है।",
+      "explanationEn": "Insulin is secreted by pancreas, not thyroid — hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb17",
+      "chapterId": 2,
+      "chapterTitle": "नियंत्रण एवं समन्वय",
+      "chapterTitleEn": "Control and Coordination",
+      "topicId": "biology10-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "चित्र में वर्णित चाप पहचानिए: संवेदी अंग → संवेदी न्यूरॉन → मेरुरज्जु → प्रेरक न्यूरॉन → पेशी। यह चाप है—",
+      "questionEn": "Identify the arc described: sense organ → sensory neuron → spinal cord → motor neuron → muscle. This arc is—",
+      "options": [
+        "परिसंचरण चाप",
+        "प्रतिवर्ती चाप",
+        "प्रकाश-संश्लेषण चाप",
+        "श्रृंखला"
+      ],
+      "optionsEn": [
+        "Circulatory arc",
+        "Reflex arc",
+        "Photosynthesis arc",
+        "Chain"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह प्रतिवर्ती चाप है; घुटने की जाँच (knee jerk reflex) इसी का उदाहरण है।",
+      "explanationEn": "This is reflex arc; knee jerk reflex is its example.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb18",
+      "chapterId": 2,
+      "chapterTitle": "नियंत्रण एवं समन्वय",
+      "chapterTitleEn": "Control and Coordination",
+      "topicId": "biology10-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "प्रकाश की ओर तने की वृद्धि (फोटोट्रॉपिज़्म) में ऑक्सिन का कार्य है—",
+      "questionEn": "In stem growth towards light (phototropism), auxin's role is—",
+      "options": [
+        "जड़ बढ़ाना मात्र",
+        "छायादार ओर कोशिकाओं को लंबा करके तने को प्रकाश की ओर मोड़ना",
+        "बीज बनाना",
+        "पत्ते गिराना"
+      ],
+      "optionsEn": [
+        "Only grow root",
+        "Elongating cells on shaded side bending stem towards light",
+        "Make seeds",
+        "Shed leaves"
+      ],
+      "correctIndex": 1,
+      "explanation": "ऑक्सिन छायादार ओर अधिक कार्य करके कोशिकाएँ लंबी करता है, इसलिए तना प्रकाश की ओर झुकता है।",
+      "explanationEn": "Auxin acts more on shaded side elongating cells, so stem bends towards light.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb19",
+      "chapterId": 2,
+      "chapterTitle": "नियंत्रण एवं समन्वय",
+      "chapterTitleEn": "Control and Coordination",
+      "topicId": "biology10-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "केस: रोगी के रक्त में ग्लूकोज़ अधिक पाया जाता है और चिकित्सक इंसुलिन देते हैं। समस्या है—",
+      "questionEn": "Case: Patient's blood glucose is high and doctor gives insulin. The problem is—",
+      "options": [
+        "थायरॉक्सिन की अधिकता",
+        "इंसुलिन की कमी (मधुमेह)",
+        "वृद्धि हार्मोन की अधिकता",
+        "एड्रेनलिन की कमी"
+      ],
+      "optionsEn": [
+        "Excess thyroxine",
+        "Insulin deficiency (diabetes)",
+        "Excess growth hormone",
+        "Adrenaline deficiency"
+      ],
+      "correctIndex": 1,
+      "explanation": "इंसुलिन रक्त-शर्करा नियंत्रित करता है; इसकी कमी से मधुमेह में रक्त-ग्लूकोज़ बढ़ जाता है।",
+      "explanationEn": "Insulin controls blood sugar; its deficiency raises blood glucose in diabetes.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology10-pb20",
+      "chapterId": 2,
+      "chapterTitle": "नियंत्रण एवं समन्वय",
+      "chapterTitleEn": "Control and Coordination",
+      "topicId": "biology10-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): थायरॉक्सिन के लिए आयोडीन आवश्यक है।\nकारण (R): आयोडीन की कमी से थायरॉइड ग्रंथि बड़ी हो जाती है (घेंघा) और उपापचय दर घटती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Iodine is essential for thyroxine.\nReason (R): Iodine deficiency enlarges thyroid gland (goitre) and metabolic rate falls.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "इसीलिए आयोडीन-युक्त नमक घेंघे से बचाव के लिए उपयोग होता है।",
+      "explanationEn": "Hence iodised salt is used to prevent goitre.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology10-pb21",
+      "chapterId": 2,
+      "chapterTitle": "नियंत्रण एवं समन्वय",
+      "chapterTitleEn": "Control and Coordination",
+      "topicId": "biology10-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कथन I: ऑक्सिन वृद्धि-प्रेरक है। कथन II: एब्सिसिक अम्ल वृद्धि-रोधी/विलयन (wilting) हार्मोन है। कथन III: साइटोकाइनिन कोशिका-विभाजन रोकता है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Auxin is growth-promoting. Statement II: Abscisic acid is growth-inhibiting/wilting hormone. Statement III: Cytokinin stops cell division. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "साइटोकाइनिन कोशिका-विभाजन को बढ़ावा देता है, रोकता नहीं — इसलिए कथन III गलत है।",
+      "explanationEn": "Cytokinin promotes cell division, does not stop it — hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology10-pb22",
+      "chapterId": 2,
+      "chapterTitle": "नियंत्रण एवं समन्वय",
+      "chapterTitleEn": "Control and Coordination",
+      "topicId": "biology10-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "questionEn": "Which of the following statements is untrue?",
+      "options": [
+        "वृद्धि हार्मोन केवल बचपन में ही स्रावित होता है और वयस्कों पर कोई प्रभाव नहीं डालता",
+        "वृद्धि हार्मोन की अधिकता से लंबाई बढ़ सकती है",
+        "एड्रेनलिन हृदय-गति बढ़ाता है",
+        "इंसुलिन अग्न्याशय से निकलता है"
+      ],
+      "optionsEn": [
+        "Growth hormone is secreted only in childhood and has no effect on adults",
+        "Excess growth hormone can increase height",
+        "Adrenaline increases heart rate",
+        "Insulin comes from pancreas"
+      ],
+      "correctIndex": 0,
+      "explanation": "वृद्धि हार्मोन वयस्कों में भी विभिन्न प्रभाव डालता है; 'केवल बचपन' कथन असत्य है।",
+      "explanationEn": "Growth hormone also affects adults in various ways; 'only childhood' statement is untrue.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb23",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में जनन",
+      "chapterTitleEn": "How Do Organisms Reproduce",
+      "topicId": "biology10-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अमीबा में द्विखंडन किस प्रकार होता है?",
+      "questionEn": "How does binary fission occur in Amoeba?",
+      "options": [
+        "कलिकाएँ बनकर",
+        "केन्द्रक के विभाजन के बाद कोशिका दो समान भागों में बँटकर",
+        "बीजाणुओं से",
+        "युग्मकों के मेल से"
+      ],
+      "optionsEn": [
+        "By buds",
+        "Nucleus divides then cell splits into two similar parts",
+        "By spores",
+        "By fusion of gametes"
+      ],
+      "correctIndex": 1,
+      "explanation": "द्विखंडन में केन्द्रक विभाजित होकर कोशिकाद्रव्य दो भागों में बँटता है और दो समान संतति-अमीबा बनते हैं।",
+      "explanationEn": "In binary fission nucleus divides and cytoplasm splits into two, forming two similar daughter amoebas.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb24",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में जनन",
+      "chapterTitleEn": "How Do Organisms Reproduce",
+      "topicId": "biology10-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: हाइड्रा के शरीर से बाहर छोटी कलिका (bud) बनकर अलग होती है और नया जीव बनता है। यह विधि है—",
+      "questionEn": "Case: A small bud forms outside Hydra's body, separates and forms a new organism. This method is—",
+      "options": [
+        "द्विखंडन",
+        "मुकुलन (बडिंग)",
+        "खंडन",
+        "वर्धी प्रवर्धन"
+      ],
+      "optionsEn": [
+        "Binary fission",
+        "Budding",
+        "Fragmentation",
+        "Vegetative propagation"
+      ],
+      "correctIndex": 1,
+      "explanation": "शरीर पर उभरी कलिका से नया जीव बनना मुकुलन है — हाइड्रा व यीस्ट इसके उदाहरण हैं।",
+      "explanationEn": "A new organism from a bud arising on the body is budding — Hydra and yeast are examples.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology10-pb25",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में जनन",
+      "chapterTitleEn": "How Do Organisms Reproduce",
+      "topicId": "biology10-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): वर्धी प्रवर्धन से संततियाँ आनुवंशिक रूप से समान होती हैं।\nकारण (R): इसमें युग्मकों का संलयन नहीं होता; नया पौधा जनक की कायिक कोशिकाओं से बनता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Offspring by vegetative propagation are genetically similar.\nReason (R): No gamete fusion occurs; new plant forms from parental somatic cells.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "युग्मक-संलयन के बिना बने होने से संतति जनक की प्रतिलिपि होती है।",
+      "explanationEn": "Without gamete fusion offspring is a copy of the parent.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology10-pb26",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में जनन",
+      "chapterTitleEn": "How Do Organisms Reproduce",
+      "topicId": "biology10-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कथन I: निषेचन में नर व मादा युग्मक जुड़ते हैं। कथन II: युग्मनज (ज़ाइगोट) से भ्रूण बनता है। कथन III: अलैंगिक जनन में अत्यधिक विविधता आती है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: In fertilisation male and female gametes fuse. Statement II: Embryo forms from zygote. Statement III: Asexual reproduction brings great variation. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "अलैंगिक जनन में विविधता अत्यंत कम होती है; विविधता लैंगिक जनन से आती है — इसलिए कथन III गलत है।",
+      "explanationEn": "Variation is very low in asexual reproduction; variation comes from sexual reproduction — hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology10-pb27",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में जनन",
+      "chapterTitleEn": "How Do Organisms Reproduce",
+      "topicId": "biology10-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "प्लाज्मोडियम — बहुखंडन",
+        "अमीबा — मुकुलन",
+        "यीस्ट — मुकुलन",
+        "हाइड्रा — मुकुलन"
+      ],
+      "optionsEn": [
+        "Plasmodium — multiple fission",
+        "Amoeba — budding",
+        "Yeast — budding",
+        "Hydra — budding"
+      ],
+      "correctIndex": 1,
+      "explanation": "अमीबा में द्विखंडन होता है, मुकुलन नहीं — इसलिए यह युग्म गलत है।",
+      "explanationEn": "Amoeba shows binary fission, not budding — hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb28",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में जनन",
+      "chapterTitleEn": "How Do Organisms Reproduce",
+      "topicId": "biology10-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "चित्र में वर्णित परिवर्तन पहचानिए: निषेचन के बाद अंडाशय बढ़कर फल बनता है और बीजांड बीज बनता है।",
+      "questionEn": "Identify the change described: after fertilisation ovary grows into fruit and ovule becomes seed.",
+      "options": [
+        "परागण",
+        "निषेचनोत्तर विकास",
+        "अंकुरण",
+        "वर्धी प्रवर्धन"
+      ],
+      "optionsEn": [
+        "Pollination",
+        "Post-fertilisation development",
+        "Germination",
+        "Vegetative propagation"
+      ],
+      "correctIndex": 1,
+      "explanation": "निषेचन के बाद युग्मनज भ्रूण व बीज बनता है और अंडाशय फल बनता है — यही निषेचनोत्तर विकास है।",
+      "explanationEn": "After fertilisation zygote becomes embryo and seed and ovary becomes fruit — this is post-fertilisation development.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb29",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में जनन",
+      "chapterTitleEn": "How Do Organisms Reproduce",
+      "topicId": "biology10-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "गर्भनाल (प्लेसेंटा) का कार्य है—",
+      "questionEn": "The function of placenta is to—",
+      "options": [
+        "केवल रक्त रोकना",
+        "माँ से भ्रूण को पोषण व O2 पहुँचाना और अपशिष्ट हटाना",
+        "शुक्राणु बनाना",
+        "अंडा बनाना"
+      ],
+      "optionsEn": [
+        "Only stop blood",
+        "Provide nutrition and O2 from mother to foetus and remove waste",
+        "Make sperm",
+        "Make egg"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्लेसेंटा माँ व भ्रूण के बीच पोषण, श्वसन व उत्सर्जन का विनिमय-स्थल है।",
+      "explanationEn": "Placenta is the exchange site for nutrition, respiration and excretion between mother and foetus.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb30",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में जनन",
+      "chapterTitleEn": "How Do Organisms Reproduce",
+      "topicId": "biology10-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "केस: प्याज़ के शल्कपत्र (बल्ब) में संचित भोजन से अगले मौसम में पत्ते व फूल आते हैं। यह उदाहरण है—",
+      "questionEn": "Case: In onion bulb stored food produces leaves and flowers next season. This is an example of—",
+      "options": [
+        "द्विखंडन",
+        "वर्धी प्रवर्धन",
+        "बहुखंडन",
+        "परागण"
+      ],
+      "optionsEn": [
+        "Binary fission",
+        "Vegetative propagation",
+        "Multiple fission",
+        "Pollination"
+      ],
+      "correctIndex": 1,
+      "explanation": "बल्ब जैसी कायिक संरचनाओं से नए पौधे बनना वर्धी प्रवर्धन है; आलू व प्याज़ इसके उदाहरण हैं।",
+      "explanationEn": "New plants from vegetative structures like bulb is vegetative propagation; potato and onion are examples.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology10-pb31",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में जनन",
+      "chapterTitleEn": "How Do Organisms Reproduce",
+      "topicId": "biology10-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): शुक्राणु गतिशील होते हैं और अंडे तक पहुँचते हैं।\nकारण (R): शुक्राणु में लंबी पूँछ (फ्लैजेलम) होती है जो तैरने में सहायता करती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Sperms are motile and reach the egg.\nReason (R): Sperm has a long tail (flagellum) that helps in swimming.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "पूँछ की गति से शुक्राणु फैलोपियन नली में अंडे तक पहुँचकर निषेचन करते हैं।",
+      "explanationEn": "Tail movement takes sperm in fallopian tube to egg for fertilisation.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology10-pb32",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में जनन",
+      "chapterTitleEn": "How Do Organisms Reproduce",
+      "topicId": "biology10-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कथन I: मानव निषेचन फैलोपियन नली में होता है। कथन II: आरोपण (इम्प्लांटेशन) गर्भाशय में होता है। कथन III: शुक्राणु व अंडा दोनों युग्मक हैं। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Human fertilisation occurs in fallopian tube. Statement II: Implantation occurs in uterus. Statement III: Sperm and egg both are gametes. Which statements are correct?",
+      "options": [
+        "I, II और III सभी",
+        "केवल I",
+        "केवल II",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III all",
+        "Only I",
+        "Only II",
+        "None"
+      ],
+      "correctIndex": 0,
+      "explanation": "तीनों कथन मानव-प्रजनन के सही बिंदु हैं — निषेचन नली में, आरोपण गर्भाशय में।",
+      "explanationEn": "All three statements are correct points of human reproduction — fertilisation in tube, implantation in uterus.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology10-pb33",
+      "chapterId": 3,
+      "chapterTitle": "जीवों में जनन",
+      "chapterTitleEn": "How Do Organisms Reproduce",
+      "topicId": "biology10-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "अवरोधक विधि — शुक्राणु व अंडे का मिलना रोकना",
+        "हार्मोनल विधि — अंडोत्सर्ग रोकना",
+        "IUD — आरोपण रोकना",
+        "पुरुष नसबंदी — अंडवाहिनी काटना"
+      ],
+      "optionsEn": [
+        "Barrier method — preventing sperm-egg meeting",
+        "Hormonal method — preventing ovulation",
+        "IUD — preventing implantation",
+        "Male sterilisation — cutting oviduct"
+      ],
+      "correctIndex": 3,
+      "explanation": "पुरुष नसबंदी में शुक्रवाहिनी (vas deferens) काटी जाती है, अंडवाहिनी (oviduct) महिला नसबंदी में — इसलिए यह युग्म गलत है।",
+      "explanationEn": "Male sterilisation cuts vas deferens, oviduct is cut in female sterilisation — hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb34",
+      "chapterId": 4,
+      "chapterTitle": "आनुवंशिकता एवं विकास",
+      "chapterTitleEn": "Heredity and Evolution",
+      "topicId": "biology10-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "मेण्डल के एक-लक्षण संकरण की द्वितीय पीढ़ी (F2) में लक्षणों का प्रयोगात्मक अनुपात है—",
+      "questionEn": "In Mendel's monohybrid cross, the phenotypic ratio in second generation (F2) is—",
+      "options": [
+        "1 : 1",
+        "3 : 1 (प्रभावी : अप्रभावी)",
+        "1 : 2 : 1",
+        "9 : 3 : 3 : 1"
+      ],
+      "optionsEn": [
+        "1 : 1",
+        "3 : 1 (dominant : recessive)",
+        "1 : 2 : 1",
+        "9 : 3 : 3 : 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "F2 में प्रभावी व अप्रभावी लक्षणों का अनुपात 3 : 1 मिलता है; जीनोटाइप अनुपात 1 : 2 : 1 होता है।",
+      "explanationEn": "In F2 dominant to recessive phenotypic ratio is 3 : 1; genotypic ratio is 1 : 2 : 1.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb35",
+      "chapterId": 4,
+      "chapterTitle": "आनुवंशिकता एवं विकास",
+      "chapterTitleEn": "Heredity and Evolution",
+      "topicId": "biology10-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Practice",
+      "question": "केस: लंबा (TT) मटर बौने (tt) से संकरित करने पर F1 की सभी संततियाँ लंबी होती हैं। लंबा लक्षण है—",
+      "questionEn": "Case: Crossing tall (TT) pea with dwarf (tt) gives all tall F1 offspring. Tall trait is—",
+      "options": [
+        "अप्रभावी",
+        "प्रभावी",
+        "लुप्त",
+        "अप्रकट"
+      ],
+      "optionsEn": [
+        "Recessive",
+        "Dominant",
+        "Vanished",
+        "Hidden"
+      ],
+      "correctIndex": 1,
+      "explanation": "विषमयुग्मजी (Tt) अवस्था में भी प्रकट होने वाला लक्षण प्रभावी कहलाता है — लंबा लक्षण प्रभावी है।",
+      "explanationEn": "The trait appearing even in heterozygous (Tt) condition is dominant — tall is dominant.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology10-pb36",
+      "chapterId": 4,
+      "chapterTitle": "आनुवंशिकता एवं विकास",
+      "chapterTitleEn": "Heredity and Evolution",
+      "topicId": "biology10-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): अर्जित लक्षण (जैसे कटा पूँछ, व्यायाम से बनी पेशियाँ) वंशागत नहीं होते।\nकारण (R): इनसे जनन-कोशिकाओं (germ cells) के DNA में परिवर्तन नहीं होता।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Acquired traits (like cut tail, muscles built by exercise) are not inherited.\nReason (R): They do not change DNA of germ cells.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "केवल जनन-कोशिका DNA में परिवर्तन ही अगली पीढ़ी को जाता है; कायिक परिवर्तन नहीं जाता।",
+      "explanationEn": "Only changes in germ cell DNA pass to next generation; somatic changes do not.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology10-pb37",
+      "chapterId": 4,
+      "chapterTitle": "आनुवंशिकता एवं विकास",
+      "chapterTitleEn": "Heredity and Evolution",
+      "topicId": "biology10-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कथन I: मानव मादा में XX गुणसूत्र होते हैं। कथन II: मानव नर में XY गुणसूत्र होते हैं। कथन III: बच्चे का लिंग माता के गुणसूत्रों से निर्धारित होता है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Human female has XX chromosomes. Statement II: Human male has XY chromosomes. Statement III: Child's sex is determined by mother's chromosomes. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "पिता X या Y देता है, इसलिए बच्चे का लिंग तय करता है; माता हमेशा X देती है — इसलिए कथन III गलत है।",
+      "explanationEn": "Father gives X or Y, so determines child's sex; mother always gives X — hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology10-pb38",
+      "chapterId": 4,
+      "chapterTitle": "आनुवंशिकता एवं विकास",
+      "chapterTitleEn": "Heredity and Evolution",
+      "topicId": "biology10-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "कशेरुकी अग्रपादों की समान संरचना — समजात अंग",
+        "पक्षी व कीट के पंख (कार्य समान) — सादृश्य अंग",
+        "पक्षी व कीट के पंख — समजात अंग",
+        "आर्कियोप्टेरिक्स — संक्रमणकालीन जीवाश्म"
+      ],
+      "optionsEn": [
+        "Similar structure of vertebrate forelimbs — homologous organs",
+        "Bird and insect wings (similar function) — analogous organs",
+        "Bird and insect wings — homologous organs",
+        "Archaeopteryx — transitional fossil"
+      ],
+      "correctIndex": 2,
+      "explanation": "पक्षी व कीट के पंखों की संरचना भिन्न है, कार्य समान — ये सादृश्य अंग हैं, समजात नहीं; इसलिए यह युग्म गलत है।",
+      "explanationEn": "Bird and insect wings differ in structure, similar in function — these are analogous, not homologous; hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb39",
+      "chapterId": 4,
+      "chapterTitle": "आनुवंशिकता एवं विकास",
+      "chapterTitleEn": "Heredity and Evolution",
+      "topicId": "biology10-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "चित्र में वर्णित तालिका (Punnett वर्ग) पहचानिए: Tt × Tt संकरण में चार खाने TT, Tt, Tt, tt दर्शाते हैं—",
+      "questionEn": "Identify the table described: in Tt × Tt cross four squares TT, Tt, Tt, tt show—",
+      "options": [
+        "लक्षण-प्ररूप अनुपात 3 : 1",
+        "जीन-प्ररूप अनुपात 1 : 2 : 1",
+        "1 : 1 अनुपात",
+        "9 : 3 : 3 : 1"
+      ],
+      "optionsEn": [
+        "Phenotypic ratio 3 : 1",
+        "Genotypic ratio 1 : 2 : 1",
+        "1 : 1 ratio",
+        "9 : 3 : 3 : 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "चार खानों में 1 TT, 2 Tt, 1 tt — जीनोटाइप अनुपात 1 : 2 : 1 है; लक्षण-प्ररूप 3 लंबा : 1 बौना है।",
+      "explanationEn": "Four squares give 1 TT, 2 Tt, 1 tt — genotypic ratio 1 : 2 : 1; phenotype is 3 tall : 1 dwarf.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb40",
+      "chapterId": 4,
+      "chapterTitle": "आनुवंशिकता एवं विकास",
+      "chapterTitleEn": "Heredity and Evolution",
+      "topicId": "biology10-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "जीवाश्मों की आयु का अनुमान लगाने में सापेक्ष विधि में यह माना जाता है कि—",
+      "questionEn": "In relative method of fossil dating it is assumed that—",
+      "options": [
+        "ऊपरी परतें पुरानी होती हैं",
+        "गहरी परतों के जीवाश्म अधिक पुराने होते हैं",
+        "सभी जीवाश्म एक साथ बने",
+        "पत्थर आयु नहीं बताते"
+      ],
+      "optionsEn": [
+        "Upper layers are older",
+        "Fossils in deeper layers are older",
+        "All fossils formed together",
+        "Stones tell no age"
+      ],
+      "correctIndex": 1,
+      "explanation": "अवसादन से निचली परतें पहले बनीं, इसलिए गहरे जीवाश्म अपेक्षाकृत पुराने होते हैं।",
+      "explanationEn": "Lower layers formed earlier by sedimentation, so deeper fossils are relatively older.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb41",
+      "chapterId": 4,
+      "chapterTitle": "आनुवंशिकता एवं विकास",
+      "chapterTitleEn": "Heredity and Evolution",
+      "topicId": "biology10-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: डार्विन ने गैलापागोस द्वीपों में फिंच पक्षियों की चोंच में भिन्नता देखी जो भोजन-स्रोत अनुसार भिन्न थी। यह उदाहरण है—",
+      "questionEn": "Case: Darwin saw beak variation in finches of Galapagos islands according to food source. This is an example of—",
+      "options": [
+        "उपयोग-अनुपयोग नहीं",
+        "प्राकृतिक चयन द्वारा विकास",
+        "अर्जित लक्षण की वंशागति",
+        "स्थिर प्रजातियाँ"
+      ],
+      "optionsEn": [
+        "Not use-disuse",
+        "Evolution by natural selection",
+        "Inheritance of acquired traits",
+        "Static species"
+      ],
+      "correctIndex": 1,
+      "explanation": "भोजन हेतु अनुकूल चोंच-विविधताओं का चयन प्राकृतिक चयन है — डार्विन के विकासवाद का आधार।",
+      "explanationEn": "Selection of favourable beak variations for food is natural selection — basis of Darwin's evolution.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology10-pb42",
+      "chapterId": 4,
+      "chapterTitle": "आनुवंशिकता एवं विकास",
+      "chapterTitleEn": "Heredity and Evolution",
+      "topicId": "biology10-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अभिकथन (A): लैंगिक जनन में संततियों में विविधता आती है।\nकारण (R): युग्मकों के DNA में प्रतिलिपि-त्रुटियों व मिश्रण से नए संयोजन बनते हैं।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Variation appears in offspring in sexual reproduction.\nReason (R): New combinations form by copying errors and mixing in gamete DNA.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "विविधता विकास के लिए कच्चा माल है — अनुकूल विविधता प्राकृतिक चयन से बचती है।",
+      "explanationEn": "Variation is raw material for evolution — favourable variation survives by natural selection.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology10-pb43",
+      "chapterId": 4,
+      "chapterTitle": "आनुवंशिकता एवं विकास",
+      "chapterTitleEn": "Heredity and Evolution",
+      "topicId": "biology10-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कथन I: जीन DNA का खंड है जो प्रोटीन/लक्षण नियंत्रित करता है। कथन II: प्रभावी लक्षण विषमयुग्मजी में भी प्रकट होता है। कथन III: अप्रभावी लक्षण विषमयुग्मजी में प्रकट होता है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Gene is a DNA segment controlling protein/trait. Statement II: Dominant trait appears even in heterozygous. Statement III: Recessive trait appears in heterozygous. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "अप्रभावी लक्षण प्रभावी की उपस्थिति में दब जाता है और केवल शुद्ध अवस्था में प्रकट होता है — इसलिए कथन III गलत है।",
+      "explanationEn": "Recessive trait is suppressed by dominant and appears only in pure state — hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology10-pb44",
+      "chapterId": 4,
+      "chapterTitle": "आनुवंशिकता एवं विकास",
+      "chapterTitleEn": "Heredity and Evolution",
+      "topicId": "biology10-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "questionEn": "Which of the following statements is untrue?",
+      "options": [
+        "बच्चे का लिंग माता के X गुणसूत्र से निर्धारित होता है",
+        "मानव नर XY होता है",
+        "मानव मादा XX होती है",
+        "पिता का Y बच्चे को नर बनाता है"
+      ],
+      "optionsEn": [
+        "Child's sex is determined by mother's X chromosome",
+        "Human male is XY",
+        "Human female is XX",
+        "Father's Y makes child male"
+      ],
+      "correctIndex": 0,
+      "explanation": "बच्चे का लिंग पिता द्वारा निर्धारित होता है (X या Y) — माता हमेशा X देती है; पहला कथन असत्य है।",
+      "explanationEn": "Child's sex is determined by father (X or Y) — mother always gives X; first statement is untrue.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb45",
+      "chapterId": 5,
+      "chapterTitle": "हमारा पर्यावरण",
+      "chapterTitleEn": "Our Environment",
+      "topicId": "biology10-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "'10% नियम' के अनुसार यदि उत्पादक स्तर पर 10,000 J ऊर्जा है, तो अगले पोषण स्तर पर उपलब्ध ऊर्जा होगी—",
+      "questionEn": "According to '10% law', if producers have 10,000 J energy, energy at next trophic level will be—",
+      "options": [
+        "10,000 J",
+        "1,000 J",
+        "100 J",
+        "10 J"
+      ],
+      "optionsEn": [
+        "10,000 J",
+        "1,000 J",
+        "100 J",
+        "10 J"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रत्येक स्तर पर केवल लगभग 10% ऊर्जा अगले स्तर को मिलती है, शेष ऊष्मा आदि में नष्ट होती है।",
+      "explanationEn": "At each level only about 10% energy reaches next level, rest is lost as heat etc.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb46",
+      "chapterId": 5,
+      "chapterTitle": "हमारा पर्यावरण",
+      "chapterTitleEn": "Our Environment",
+      "topicId": "biology10-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "केस: खेत में छिड़का DDT वर्षा से जल में और भोजन-श्रृंखला में बढ़ते हुए बाज़ तक पहुँचता है, जहाँ इसकी मात्रा सबसे अधिक होती है। यह घटना है—",
+      "questionEn": "Case: DDT sprayed in fields reaches water and through food chain accumulates most in hawk. This event is—",
+      "options": [
+        "जैव संचय नहीं",
+        "जैव आवर्धन (बायोमैग्निफिकेशन)",
+        "प्रकाश-संश्लेषण",
+        "सुपोषण मात्र"
+      ],
+      "optionsEn": [
+        "Not bioaccumulation",
+        "Biomagnification",
+        "Photosynthesis",
+        "Only eutrophication"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रत्येक पोषण स्तर पर DDT की सांद्रता बढ़ती जाती है; शीर्ष उपभोक्ता में सर्वाधिक होती है — यही जैव आवर्धन है।",
+      "explanationEn": "DDT concentration rises at each trophic level; highest in top consumer — this is biomagnification.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology10-pb47",
+      "chapterId": 5,
+      "chapterTitle": "हमारा पर्यावरण",
+      "chapterTitleEn": "Our Environment",
+      "topicId": "biology10-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): अपघटक पारिस्थितिकी तंत्र का संतुलन बनाए रखते हैं।\nकारण (R): वे मृत पदार्थों को अपघटित करके पोषक तत्व मिट्टी में लौटाते हैं जिससे उत्पादक पुनः बढ़ते हैं।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Decomposers maintain ecosystem balance.\nReason (R): They decompose dead matter returning nutrients to soil so producers grow again.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "पोषक तत्वों के पुनःचक्रण से पारितंत्र चलता रहता है; अपघटकों के बिना मृत पदार्थ जमा हो जाएगा।",
+      "explanationEn": "Nutrient recycling keeps ecosystem running; without decomposers dead matter would pile up.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology10-pb48",
+      "chapterId": 5,
+      "chapterTitle": "हमारा पर्यावरण",
+      "chapterTitleEn": "Our Environment",
+      "topicId": "biology10-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कथन I: उत्पादक सौर ऊर्जा को रासायनिक ऊर्जा में बदलते हैं। कथन II: उपभोक्ता जीवित जीव खाते हैं। कथन III: अपघटक भोजन-श्रृंखला से भोजन पाते हैं और उत्पादक हैं। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Producers convert solar energy into chemical energy. Statement II: Consumers eat living organisms. Statement III: Decomposers get food from food chain and are producers. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "अपघटक मृत पदार्थों से भोजन पाते हैं और उत्पादक नहीं होते — इसलिए कथन III गलत है।",
+      "explanationEn": "Decomposers feed on dead matter and are not producers — hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology10-pb49",
+      "chapterId": 5,
+      "chapterTitle": "हमारा पर्यावरण",
+      "chapterTitleEn": "Our Environment",
+      "topicId": "biology10-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "शाकाहारी — प्राथमिक उपभोक्ता",
+        "मांसाहारी — द्वितीयक उपभोक्ता",
+        "अपघटक — उत्पादक",
+        "घास — उत्पादक"
+      ],
+      "optionsEn": [
+        "Herbivore — primary consumer",
+        "Carnivore — secondary consumer",
+        "Decomposer — producer",
+        "Grass — producer"
+      ],
+      "correctIndex": 2,
+      "explanation": "अपघटक उत्पादक नहीं होते; वे मृत पदार्थों से पोषण पाते हैं — इसलिए यह युग्म गलत है।",
+      "explanationEn": "Decomposers are not producers; they feed on dead matter — hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb50",
+      "chapterId": 5,
+      "chapterTitle": "हमारा पर्यावरण",
+      "chapterTitleEn": "Our Environment",
+      "topicId": "biology10-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "चित्र में वर्णित व्यवस्था पहचानिए: घास से चूहा, साँप, बाज़ तक अनेक परस्पर जुड़ी श्रृंखलाएँ एक जाल जैसा रूप बनाती हैं।",
+      "questionEn": "Identify the arrangement described: many interconnected chains from grass to mouse, snake, hawk forming a web-like pattern.",
+      "options": [
+        "खाद्य श्रृंखला",
+        "खाद्य जाल",
+        "पोषण स्तर",
+        "जैव आवर्धन"
+      ],
+      "optionsEn": [
+        "Food chain",
+        "Food web",
+        "Trophic level",
+        "Biomagnification"
+      ],
+      "correctIndex": 1,
+      "explanation": "परस्पर जुड़ी अनेक खाद्य श्रृंखलाओं का जाल खाद्य जाल कहलाता है — प्रकृति में यही वास्तविक रूप है।",
+      "explanationEn": "Web of many interconnected food chains is a food web — this is the real form in nature.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb51",
+      "chapterId": 5,
+      "chapterTitle": "हमारा पर्यावरण",
+      "chapterTitleEn": "Our Environment",
+      "topicId": "biology10-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "ओज़ोन परत का मुख्य कार्य है—",
+      "questionEn": "The main function of ozone layer is to—",
+      "options": [
+        "वर्षा करना",
+        "हानिकारक पराबैंगनी (UV) किरणें सोखना",
+        "ऑक्सीजन बनाना",
+        "ताप बढ़ाना"
+      ],
+      "optionsEn": [
+        "Cause rain",
+        "Absorb harmful ultraviolet (UV) rays",
+        "Make oxygen",
+        "Increase temperature"
+      ],
+      "correctIndex": 1,
+      "explanation": "समतापमंडल की ओज़ोन UV सोखती है; CFC से क्षय होने पर त्वचा-कैंसर व मोतियाबिंद का खतरा बढ़ता है।",
+      "explanationEn": "Stratospheric ozone absorbs UV; depletion by CFC increases skin cancer and cataract risk.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb52",
+      "chapterId": 5,
+      "chapterTitle": "हमारा पर्यावरण",
+      "chapterTitleEn": "Our Environment",
+      "topicId": "biology10-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "केस: प्लास्टिक की बोतलें मिट्टी में सैकड़ों वर्षों तक पड़ी रहती हैं और जल-निकास रोकती हैं। प्लास्टिक है—",
+      "questionEn": "Case: Plastic bottles remain in soil for hundreds of years and block drainage. Plastic is—",
+      "options": [
+        "जैव-निम्नीकरणीय",
+        "अजैव-निम्नीकरणीय (नॉन-बायोडिग्रेडेबल)",
+        "उत्पादक",
+        "अपघटक"
+      ],
+      "optionsEn": [
+        "Biodegradable",
+        "Non-biodegradable",
+        "Producer",
+        "Decomposer"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्लास्टिक व काँच जैसे पदार्थ सूक्ष्मजीवों द्वारा नहीं सड़ते, इसलिए अजैव-निम्नीकरणीय कहलाते हैं।",
+      "explanationEn": "Plastic and glass etc. are not decayed by microorganisms, hence non-biodegradable.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology10-pb53",
+      "chapterId": 5,
+      "chapterTitle": "हमारा पर्यावरण",
+      "chapterTitleEn": "Our Environment",
+      "topicId": "biology10-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): मनुष्य में DDT जैसी हानिकारक पदार्थों का जैव-आवर्धन अधिक होता है।\nकारण (R): मनुष्य खाद्य श्रृंखला के ऊपरी स्तरों से भोजन ग्रहण करता है जहाँ सांद्रता बढ़ी होती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Biomagnification of harmful substances like DDT is high in humans.\nReason (R): Man takes food from upper levels of food chain where concentration is increased.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "ऊपरी पोषण स्तर पर होने के कारण मनुष्य में विषाक्त पदार्थ सबसे अधिक संचित होते हैं।",
+      "explanationEn": "Being at upper trophic level, toxic substances accumulate most in humans.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology10-pb54",
+      "chapterId": 5,
+      "chapterTitle": "हमारा पर्यावरण",
+      "chapterTitleEn": "Our Environment",
+      "topicId": "biology10-5-t1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कथन I: ऊर्जा का प्रवाह पारिस्थितिकी तंत्र में एक-दिशीय है। कथन II: पोषक तत्वों का चक्रण होता है। कथन III: ऊर्जा भोजन-श्रृंखला में पुनःचक्रित होती है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Energy flow in ecosystem is unidirectional. Statement II: Nutrients are cycled. Statement III: Energy is recycled in food chain. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "ऊर्जा एकदिशा बहती है और प्रत्येक स्तर पर नष्ट होती है; पुनःचक्रण केवल पोषक तत्वों का होता है — इसलिए कथन III गलत है।",
+      "explanationEn": "Energy flows unidirectionally and is lost at each level; only nutrients are recycled — hence statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology10-pb55",
+      "chapterId": 5,
+      "chapterTitle": "हमारा पर्यावरण",
+      "chapterTitleEn": "Our Environment",
+      "topicId": "biology10-5-t2",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "question": "निम्नलिखित में से कौन-सा कथन असत्य है?",
+      "questionEn": "Which of the following statements is untrue?",
+      "options": [
+        "काँच जैव-निम्नीकरणीय है",
+        "काग़ज़ जैव-निम्नीकरणीय है",
+        "DDT का जैव-आवर्धन शीर्ष उपभोक्ता तक बढ़ता है",
+        "ऊर्जा का 10% नियम प्रत्येक स्तर पर लागू होता है"
+      ],
+      "optionsEn": [
+        "Glass is biodegradable",
+        "Paper is biodegradable",
+        "DDT biomagnifies up to top consumer",
+        "10% law of energy applies at each level"
+      ],
+      "correctIndex": 0,
+      "explanation": "काँच अजैव-निम्नीकरणीय है, जैव-निम्नीकरणीय नहीं — यह कथन असत्य है।",
+      "explanationEn": "Glass is non-biodegradable, not biodegradable — this statement is untrue.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb56",
+      "chapterId": 6,
+      "chapterTitle": "प्राकृतिक संसाधनों का प्रबंधन",
+      "chapterTitleEn": "Management of Natural Resources",
+      "topicId": "biology10-6-t1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "जल में कोलीफ़ॉर्म जीवाणु की उपस्थिति किसका सूचक है?",
+      "questionEn": "Presence of coliform bacteria in water indicates what?",
+      "options": [
+        "जल की शुद्धता",
+        "मल-मिश्रण (सीवेज) से प्रदूषण",
+        "केवल खारापन",
+        "केवल कठोरता"
+      ],
+      "optionsEn": [
+        "Purity of water",
+        "Pollution from faecal (sewage) mixing",
+        "Only salinity",
+        "Only hardness"
+      ],
+      "correctIndex": 1,
+      "explanation": "कोलीफ़ॉर्म जीवाणु मानव आंत में पाए जाते हैं; जल में इनकी उपस्थिति मल-प्रदूषण व रोगाणुओं की संभावना बताती है।",
+      "explanationEn": "Coliform bacteria occur in human intestine; their presence in water indicates faecal pollution and possible germs.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb57",
+      "chapterId": 6,
+      "chapterTitle": "प्राकृतिक संसाधनों का प्रबंधन",
+      "chapterTitleEn": "Management of Natural Resources",
+      "topicId": "biology10-6-t1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: दक्षिण बिहार में बाढ़ का जल रोककर खेतों तक पहुँचाने वाली परंपरागत प्रणाली है—",
+      "questionEn": "Case: The traditional system in South Bihar that holds flood water and channels it to fields is—",
+      "options": [
+        "खादिन",
+        "कुल्ह",
+        "आहर-पाइन (Ahars-Pynes)",
+        "एरीज़"
+      ],
+      "optionsEn": [
+        "Khadin",
+        "Kulhs",
+        "Ahars and Pynes",
+        "Eris"
+      ],
+      "correctIndex": 2,
+      "explanation": "बिहार की परंपरागत जल-संचयन प्रणाली आहर (गड्ढे) व पाइन (नहरें) है; खादिन राजस्थान की है।",
+      "explanationEn": "Bihar's traditional harvesting system is Ahars (pits) and Pynes (channels); Khadin belongs to Rajasthan.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology10-pb58",
+      "chapterId": 6,
+      "chapterTitle": "प्राकृतिक संसाधनों का प्रबंधन",
+      "chapterTitleEn": "Management of Natural Resources",
+      "topicId": "biology10-6-t2",
+      "topicCode": "6.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "अभिकथन (A): पुनः उपयोग (Reuse) पुनःचक्रण (Recycle) से बेहतर माना जाता है।\nकारण (R): पुनःचक्रण में पदार्थ को फिर से बनाने में कुछ ऊर्जा अवश्य लगती है, जबकि पुनः उपयोग में अतिरिक्त ऊर्जा नहीं लगती।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Reuse is considered better than recycle.\nReason (R): Recycling always consumes some energy to remake material, whereas reuse needs no extra energy.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "ऊर्जा-बचत के कारण 5R में Reuse को Recycle से ऊपर रखा जाता है।",
+      "explanationEn": "Due to energy saving Reuse is placed above Recycle among the 5 Rs.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology10-pb59",
+      "chapterId": 6,
+      "chapterTitle": "प्राकृतिक संसाधनों का प्रबंधन",
+      "chapterTitleEn": "Management of Natural Resources",
+      "topicId": "biology10-6-t1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कथन I: कोयला नवीकरणीय है। कथन II: सौर ऊर्जा नवीकरणीय है। कथन III: वन के दावेदारों में स्थानीय लोग शामिल हैं। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Coal is renewable. Statement II: Solar energy is renewable. Statement III: Forest stakeholders include local people. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल II और III",
+        "केवल I",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only II and III",
+        "Only I",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "कोयला अनवीकरणीय है (लाखों वर्षों में बना, सीमित) — इसलिए कथन I गलत है।",
+      "explanationEn": "Coal is non-renewable (formed over millions of years, limited) — hence statement I is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology10-pb60",
+      "chapterId": 6,
+      "chapterTitle": "प्राकृतिक संसाधनों का प्रबंधन",
+      "chapterTitleEn": "Management of Natural Resources",
+      "topicId": "biology10-6-t1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "चिपको आंदोलन — रेनी गाँव की महिलाएँ",
+        "अमृता देवी — खेजड़ी वृक्षों की रक्षा हेतु बलिदान",
+        "अरबारी (सल वन) — ए. के. बनर्जी व गाँववाले",
+        "कोलीफ़ॉर्म जीवाणु — जल शुद्धता का सूचक"
+      ],
+      "optionsEn": [
+        "Chipko movement — women of Reni village",
+        "Amrita Devi — sacrifice protecting Khejri trees",
+        "Arabari (Sal forest) — A.K. Banerjee and villagers",
+        "Coliform bacteria — indicator of water purity"
+      ],
+      "correctIndex": 3,
+      "explanation": "कोलीफ़ॉर्म जीवाणु जल-शुद्धता नहीं, मल-प्रदूषण के सूचक हैं — इसलिए यह युग्म गलत है।",
+      "explanationEn": "Coliform bacteria indicate faecal pollution, not water purity — hence this pair is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb61",
+      "chapterId": 6,
+      "chapterTitle": "प्राकृतिक संसाधनों का प्रबंधन",
+      "chapterTitleEn": "Management of Natural Resources",
+      "topicId": "biology10-6-t2",
+      "topicCode": "6.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "चित्र में वर्णित चक्र पहचानिए: वर्षा जल → चेक-डैम/खादिन → मिट्टी में रिसाव → भूजल पुनर्भरण → कुएँ व फसलें। यह है—",
+      "questionEn": "Identify the cycle described: rainwater → check dam/khadin → soil percolation → groundwater recharge → wells and crops.",
+      "options": [
+        "जल-चक्र मात्र नहीं",
+        "वाटरशेड/परंपरागत जल संचयन चक्र",
+        "बाढ़ चक्र",
+        "वाष्पीकरण चक्र"
+      ],
+      "optionsEn": [
+        "Not merely water cycle",
+        "Watershed/traditional water harvesting cycle",
+        "Flood cycle",
+        "Evaporation cycle"
+      ],
+      "correctIndex": 1,
+      "explanation": "वाटरशेड प्रबंधन में वर्षा जल रोककर रिसाने से भूजल बढ़ता है — यही संचयन-चक्र है।",
+      "explanationEn": "In watershed management holding rainwater to percolate raises groundwater — this is the harvesting cycle.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb62",
+      "chapterId": 6,
+      "chapterTitle": "प्राकृतिक संसाधनों का प्रबंधन",
+      "chapterTitleEn": "Management of Natural Resources",
+      "topicId": "biology10-6-t1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कोयला व पेट्रोलियम (जीवाश्म ईंधन) कैसे बने?",
+      "questionEn": "How were coal and petroleum (fossil fuels) formed?",
+      "options": [
+        "केवल वर्षा से",
+        "लाखों वर्ष पहले दबे जीव-जंतुओं/पादपों के ताप-दाब से अपघटन से",
+        "केवल वायु से",
+        "चट्टानों के पिघलने से"
+      ],
+      "optionsEn": [
+        "Only by rain",
+        "By decomposition under heat-pressure of organisms/plants buried millions of years ago",
+        "Only by air",
+        "By melting of rocks"
+      ],
+      "correctIndex": 1,
+      "explanation": "दबे जीवों का लाखों वर्षों में ताप-दाब से अपघटन होकर कोयला व पेट्रोलियम बनते हैं, इसलिए ये अनवीकरणीय हैं।",
+      "explanationEn": "Buried organisms decomposed under heat-pressure over millions of years form coal and petroleum, hence non-renewable.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "biology10-pb63",
+      "chapterId": 6,
+      "chapterTitle": "प्राकृतिक संसाधनों का प्रबंधन",
+      "chapterTitleEn": "Management of Natural Resources",
+      "topicId": "biology10-6-t2",
+      "topicCode": "6.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "केस: बड़े बाँध के जल से डूबे क्षेत्र के आदिवासी बिना पर्याप्त पुनर्वास के उजड़े। यह बाँध की किस प्रकार की समस्या है?",
+      "questionEn": "Case: Tribals of area submerged by a big dam were displaced without adequate rehabilitation. This is what type of dam problem?",
+      "options": [
+        "केवल पारिस्थितिक",
+        "सामाजिक समस्या",
+        "केवल आर्थिक लाभ",
+        "कोई समस्या नहीं"
+      ],
+      "optionsEn": [
+        "Only ecological",
+        "Social problem",
+        "Only economic gain",
+        "No problem"
+      ],
+      "correctIndex": 1,
+      "explanation": "बड़े बाँधों की सामाजिक समस्या है — किसानों व आदिवासियों का विस्थापन व अपर्याप्त पुनर्वास।",
+      "explanationEn": "Social problem of big dams is displacement of peasants and tribals and inadequate rehabilitation.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "biology10-pb64",
+      "chapterId": 6,
+      "chapterTitle": "प्राकृतिक संसाधनों का प्रबंधन",
+      "chapterTitleEn": "Management of Natural Resources",
+      "topicId": "biology10-6-t2",
+      "topicCode": "6.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): भूजल के रूप में जल संग्रह वाष्पीकरण से बचता है।\nकारण (R): भूमि के नीचे संचित जल गर्मी व वायु से सुरक्षित रहता है और कुओं को रिचार्ज करता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Storing water as groundwater saves it from evaporation.\nReason (R): Water stored underground stays safe from heat and wind and recharges wells.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R correctly explains A.",
+        "Both A and R are true but R does not correctly explain A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "भूजल वाष्पित नहीं होता, मच्छर-प्रजनन नहीं बनाता और वनस्पति को नमी देता है।",
+      "explanationEn": "Groundwater does not evaporate, creates no mosquito breeding and gives moisture to vegetation.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "biology10-pb65",
+      "chapterId": 6,
+      "chapterTitle": "प्राकृतिक संसाधनों का प्रबंधन",
+      "chapterTitleEn": "Management of Natural Resources",
+      "topicId": "biology10-6-t1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कथन I: 5R में Refuse सबसे पहले आता है। कथन II: Recycle में ऊर्जा लगती है। कथन III: Reuse में Recycle से अधिक ऊर्जा लगती है। कौन-से कथन सही हैं?",
+      "questionEn": "Statement I: Refuse comes first among 5 Rs. Statement II: Recycle consumes energy. Statement III: Reuse consumes more energy than Recycle. Which statements are correct?",
+      "options": [
+        "I, II और III",
+        "केवल I और II",
+        "केवल III",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "I, II and III",
+        "Only I and II",
+        "Only III",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reuse में अतिरिक्त ऊर्जा नहीं लगती, इसलिए यह Recycle से बेहतर है — कथन III गलत है।",
+      "explanationEn": "Reuse needs no extra energy, so it is better than Recycle — statement III is wrong.",
+      "questionType": "statement"
+    },
+    {
+      "id": "biology10-pb66",
+      "chapterId": 6,
+      "chapterTitle": "प्राकृतिक संसाधनों का प्रबंधन",
+      "chapterTitleEn": "Management of Natural Resources",
+      "topicId": "biology10-6-t2",
+      "topicCode": "6.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "निम्नलिखित में से कौन-सा युग्म गलत है?",
+      "questionEn": "Which of the following pairs is incorrect?",
+      "options": [
+        "बिहार — आहर और पाइन",
+        "राजस्थान — खादिन, टांका, नाड़ी",
+        "हिमाचल प्रदेश — कुल्ह",
+        "बिहार — खादिन"
+      ],
+      "optionsEn": [
+        "Bihar — Ahars and Pynes",
+        "Rajasthan — Khadin, Tanka, Nadi",
+        "Himachal Pradesh — Kulhs",
+        "Bihar — Khadin"
+      ],
+      "correctIndex": 3,
+      "explanation": "खादिन राजस्थान की प्रणाली है, बिहार की नहीं; बिहार में आहर-पाइन है — इसलिए यह युग्म गलत है।",
+      "explanationEn": "Khadin is Rajasthan's system, not Bihar's; Bihar has Ahars-Pynes — hence this pair is incorrect.",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "biology10-pb-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "धमनी और शिरा में अंतर दीजिए। फुफ्फुसीय परिसंचरण का अपवाद स्पष्ट कीजिए।",
+      "questionEn": "Distinguish between artery and vein. Explain the exception of pulmonary circulation.",
+      "answerPoints": [
+        "धमनियाँ रक्त हृदय से बाहर ले जाती हैं; शिराएँ हृदय की ओर लाती हैं।",
+        "महाधमनी ऑक्सीजनित रक्त शरीर को भेजती है।",
+        "फुफ्फुसीय धमनी विऑक्सीजनित रक्त फेफड़ों को, फुफ्फुसीय शिरा ऑक्सीजनित रक्त वापस लाती है — यही अपवाद है।"
+      ],
+      "answerPointsEn": [
+        "Arteries carry blood away from heart; veins bring towards heart.",
+        "Aorta sends oxygenated blood to body.",
+        "Pulmonary artery carries deoxygenated blood to lungs, pulmonary vein brings oxygenated back — this is the exception."
+      ]
+    },
+    {
+      "id": "biology10-pb-s2",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "शब्दों में वर्णित नेफ्रॉन के भागों के कार्य लिखिए। जाइलम व फ्लोएम का परिवहन-कार्य भी दीजिए।",
+      "questionEn": "Write functions of nephron parts described in words. Also give transport functions of xylem and phloem.",
+      "answerPoints": [
+        "ग्लोमेरुलस में दबाव से छनन होता है; नलिका में उपयोगी पदार्थों का पुनः अवशोषण होता है।",
+        "मूत्रवाहिनी मूत्र मूत्राशय तक ले जाती है।",
+        "जाइलम जल-खनिज ऊपर, फ्लोएम भोजन पत्तियों से अन्य भागों तक वहन करता है।"
+      ],
+      "answerPointsEn": [
+        "Filtration by pressure in glomerulus; reabsorption of useful substances in tubule.",
+        "Ureter carries urine to urinary bladder.",
+        "Xylem carries water-minerals upward, phloem carries food from leaves to other parts."
+      ]
+    },
+    {
+      "id": "biology10-pb-s3",
+      "year": "Practice",
+      "marks": 2,
+      "question": "प्रतिवर्ती चाप के चरण शब्दों में क्रम से लिखिए। प्रतिवर्ती क्रिया तीव्र क्यों होती है?",
+      "questionEn": "Write steps of reflex arc in words in order. Why is reflex action fast?",
+      "answerPoints": [
+        "संवेदी अंग → संवेदी न्यूरॉन → मेरुरज्जु → प्रेरक न्यूरॉन → पेशी/प्रभावक।",
+        "संदेश मस्तिष्क तक न जाकर मेरुरज्जु से सीधा जाता है, इसलिए विलंब नहीं होता।",
+        "उदाहरण — गर्म वस्तु छूने पर हाथ खिंचना।"
+      ],
+      "answerPointsEn": [
+        "Sense organ → sensory neuron → spinal cord → motor neuron → muscle/effector.",
+        "Message goes via spinal cord directly, not to brain, so no delay.",
+        "Example — pulling hand back on touching a hot object."
+      ]
+    },
+    {
+      "id": "biology10-pb-s4",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "इंसुलिन, थायरॉक्सिन और एड्रेनलिन की ग्रंथि व कार्य लिखिए। कमी के एक-एक प्रभाव दीजिए।",
+      "questionEn": "Write gland and function of insulin, thyroxine and adrenaline. Give one effect of each deficiency.",
+      "answerPoints": [
+        "इंसुलिन (अग्न्याशय) — रक्त-ग्लूकोज़ नियंत्रित करता है; कमी से मधुमेह।",
+        "थायरॉक्सिन (थायरॉइड, आयोडीन सहित) — उपापचय दर; कमी से घेंघा व सुस्ती।",
+        "एड्रेनलिन (अधिवृक्क) — संकट में हृदय-गति व रक्त-प्रवाह बढ़ाता है।"
+      ],
+      "answerPointsEn": [
+        "Insulin (pancreas) — controls blood glucose; deficiency causes diabetes.",
+        "Thyroxine (thyroid, with iodine) — metabolic rate; deficiency causes goitre and lethargy.",
+        "Adrenaline (adrenal) — increases heart rate and blood flow in emergency."
+      ]
+    },
+    {
+      "id": "biology10-pb-s5",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "ऑक्सिन, जिबरेलिन, साइटोकाइनिन और एब्सिसिक अम्ल के एक-एक मुख्य कार्य लिखिए।",
+      "questionEn": "Write one main function each of auxin, gibberellin, cytokinin and abscisic acid.",
+      "answerPoints": [
+        "ऑक्सिन — कोशिका लंबाई बढ़ाकर तने की वृद्धि/प्रकाश की ओर झुकाव।",
+        "जिबरेलिन — तने की लंबाई बढ़ाना; साइटोकाइनिन — कोशिका-विभाजन बढ़ाना।",
+        "एब्सिसिक अम्ल — वृद्धि रोकना, विलयन (मुरझाना) व बीज-सुप्ति बढ़ाना।"
+      ],
+      "answerPointsEn": [
+        "Auxin — bends stem towards light by elongating cells/growth.",
+        "Gibberellin — increases stem length; cytokinin — promotes cell division.",
+        "Abscisic acid — inhibits growth, promotes wilting and seed dormancy."
+      ]
+    },
+    {
+      "id": "biology10-pb-s6",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "द्विखंडन, मुकुलन और खंडन में अंतर उदाहरणों से दीजिए।",
+      "questionEn": "Distinguish between binary fission, budding and fragmentation with examples.",
+      "answerPoints": [
+        "द्विखंडन — अमीबा में केन्द्रक विभाजन के बाद दो समान संततियाँ।",
+        "मुकुलन — हाइड्रा व यीस्ट में कलिका अलग होकर नया जीव बनाती है।",
+        "खंडन — स्पाइरोगाइरा/प्लेनेरिया के टुकड़ों से प्रत्येक नया जीव बनाता है।"
+      ],
+      "answerPointsEn": [
+        "Binary fission — in Amoeba two similar daughters after nuclear division.",
+        "Budding — in Hydra and yeast a bud separates forming new organism.",
+        "Fragmentation — each fragment of Spirogyra/Planaria forms new organism."
+      ]
+    },
+    {
+      "id": "biology10-pb-s7",
+      "year": "Practice",
+      "marks": 2,
+      "question": "निषेचन, आरोपण और प्लेसेंटा के कार्य शब्दों में स्पष्ट कीजिए।",
+      "questionEn": "Explain in words functions of fertilisation, implantation and placenta.",
+      "answerPoints": [
+        "निषेचन फैलोपियन नली में शुक्राणु-अंडा संलयन से युग्मनज बनता है।",
+        "युग्मनज विभाजित होकर गर्भाशय में आरोपित (implant) होता है।",
+        "प्लेसेंटा माँ से पोषण/O2 भ्रूण को देता है और अपशिष्ट हटाता है।"
+      ],
+      "answerPointsEn": [
+        "Fertilisation in fallopian tube — sperm-egg fusion forms zygote.",
+        "Zygote divides and implants in uterus.",
+        "Placenta gives nutrition/O2 from mother to foetus and removes waste."
+      ]
+    },
+    {
+      "id": "biology10-pb-s8",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "F1 और F2 पीढ़ियों में मेण्डल के परिणाम स्पष्ट कीजिए। बच्चे का लिंग निर्धारण कौन करता है — कारण दीजिए।",
+      "questionEn": "Explain Mendel's results in F1 and F2 generations. Who determines child's sex — give reason.",
+      "answerPoints": [
+        "F1 में सभी संततियाँ प्रभावी लक्षण (लंबा) दिखाती हैं — Tt विषमयुग्मजी।",
+        "F2 में लक्षण-प्ररूप 3 : 1, जीन-प्ररूप 1 : 2 : 1 मिलता है।",
+        "पिता X या Y देता है, माता हमेशा X — इसलिए लिंग पिता से निर्धारित होता है।"
+      ],
+      "answerPointsEn": [
+        "In F1 all offspring show dominant trait (tall) — heterozygous Tt.",
+        "In F2 phenotype 3 : 1, genotype 1 : 2 : 1 is obtained.",
+        "Father gives X or Y, mother always X — so sex is determined by father."
+      ]
+    },
+    {
+      "id": "biology10-pb-s9",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "उत्पादक, उपभोक्ता और अपघटक के कार्य लिखिए। 10% नियम और जैव-आवर्धन का अर्थ उदाहरण से दीजिए।",
+      "questionEn": "Write functions of producers, consumers and decomposers. Explain 10% law and biomagnification with examples.",
+      "answerPoints": [
+        "उत्पादक (घास) भोजन बनाते हैं; उपभोक्ता (हिरन, शेर) खाते हैं; अपघटक (कवक-बैक्टीरिया) मृत पदार्थ सड़ाते हैं।",
+        "10% नियम — अगले स्तर को केवल ~10% ऊर्जा मिलती है, शेष नष्ट होती है।",
+        "जैव-आवर्धन — भोजन-श्रृंखला ऊपर बढ़ने पर DDT की सांद्रता बढ़ती है, शीर्ष पर सबसे अधिक।"
+      ],
+      "answerPointsEn": [
+        "Producers (grass) make food; consumers (deer, lion) eat; decomposers (fungi-bacteria) decay dead matter.",
+        "10% law — only ~10% energy reaches next level, rest is lost.",
+        "Biomagnification — DDT concentration increases up the food chain, highest at top."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "biology10-pb-l1",
+      "year": "Exemplar",
+      "marks": 5,
+      "question": "मानव जैव-प्रक्रमों — पोषण, श्वसन, परिसंचरण व उत्सर्जन — को एकीकृत रूप से समझाइए। पादप-परिवहन (जाइलम-फ्लोएम) का भी उल्लेख कीजिए।",
+      "questionEn": "Explain human life processes — nutrition, respiration, circulation and excretion — integrally. Also mention plant transport (xylem-phloem).",
+      "answerPoints": [
+        "पोषण — मुँह से बड़ी आंत तक: लार एमाइलेज, आमाशय HCl-पेप्सिन, यकृत पित्त, अग्न्याशय एंजाइम, विलाई अवशोषण।",
+        "श्वसन — अंतःश्वसन (मध्यपट फैलना) से वायु वायुकोशों तक; O2 रक्त में, CO2 बाहर; कोशिकीय श्वसन से ATP बनता है।",
+        "द्वि-परिसंचरण — फुफ्फुसीय (हृदय→फेफड़े→हृदय) व प्रणालीगत (हृदय→शरीर→हृदय); फुफ्फुसीय धमनी अपवाद है।",
+        "हृदय — चार कक्ष पेशीय पंप, वल्व उल्टा बहाव रोकते हैं; धमनी बाहर, शिरा अंदर, केशिकाओं में विनिमय।",
+        "उत्सर्जन — नेफ्रॉन में ग्लोमेरुलस छनन, नलिका में पुनः अवशोषण, मूत्रवाहिनी-मूत्राशय मार्ग; डायलिसिस कृत्रिम विधि है।",
+        "पादप परिवहन — जाइलम जड़ से जल-खनिज ऊपर (वाष्पोत्सर्जन खिंचाव), फ्लोएम पत्तियों से भोजन वहन करता है।",
+        "लसीका — अतिरिक्त द्रव व वसा-अवशोषण (लैक्टियल) में सहायता करती है।",
+        "सभी प्रक्रम ऊर्जा-प्रबंधन से जुड़े हैं: भोजन → श्वसन → ATP → कार्य व वृद्धि।"
+      ],
+      "answerPointsEn": [
+        "Nutrition — mouth to large intestine: salivary amylase, stomach HCl-pepsin, liver bile, pancreas enzymes, villi absorption.",
+        "Respiration — inhalation (diaphragm flattening) air to alveoli; O2 into blood, CO2 out; ATP by cellular respiration.",
+        "Double circulation — pulmonary (heart→lungs→heart) and systemic (heart→body→heart); pulmonary artery is exception.",
+        "Heart — four-chamber muscular pump, valves prevent backflow; arteries out, veins in, exchange in capillaries.",
+        "Excretion — nephron glomerular filtration, tubular reabsorption, ureter-bladder path; dialysis is artificial method.",
+        "Plant transport — xylem water-minerals upward from roots (transpiration pull), phloem carries food from leaves.",
+        "Lymph — helps in excess fluid and fat absorption (lacteals).",
+        "All processes linked to energy management: food → respiration → ATP → work and growth."
+      ]
+    },
+    {
+      "id": "biology10-pb-l2",
+      "year": "Practice",
+      "marks": 5,
+      "question": "तंत्रिका व रासायनिक नियंत्रण की तुलना कीजिए। प्रतिवर्ती चाप, मस्तिष्क के भाग और पादप हार्मोनों के उदाहरण दीजिए।",
+      "questionEn": "Compare nervous and chemical control. Give examples of reflex arc, brain parts and plant hormones.",
+      "answerPoints": [
+        "तंत्रिका नियंत्रण — तीव्र, अल्पकालिक, न्यूरॉन-सिनैप्स द्वारा बिंदुवार; रासायनिक — हार्मोन धीरे, दीर्घकालिक, रक्त द्वारा सर्वत्र।",
+        "न्यूरॉन — द्रुमिका → कोशिका-काय → अक्षतंतु → सिनैप्स; संदेश एक ही दिशा में चलता है।",
+        "प्रतिवर्ती चाप — संवेदी अंग → मेरुरज्जु → पेशी; मस्तिष्क से बायपास इसलिए तीव्र प्रतिक्रिया।",
+        "मस्तिष्क — प्रमस्तिष्क (सोच-स्मृति), अनुमस्तिष्क (संतुलन), मेडुला (श्वसन, हृदय-स्पंदन, BP)।",
+        "अंतःस्रावी ग्रंथियाँ — पीयूष (वृद्धि), थायरॉइड (थायरॉक्सिन, आयोडीन), अग्न्याशय (इंसुलिन), अधिवृक्क (एड्रेनलिन)।",
+        "कमी-अधिकता रोग — इंसुलिन कमी मधुमेह, थायरॉक्सिन कमी घेंघा, वृद्धि हार्मोन असंतुलन लंबाई प्रभावित करता है।",
+        "पादप हार्मोन — ऑक्सिन (झुकाव), जिबरेलिन (लंबाई), साइटोकाइनिन (विभाजन), एब्सिसिक अम्ल (वृद्धि-रोध, विलयन)।",
+        "समन्वय — तंत्रिका त्वरित सुरक्षा व रासायनिक दीर्घकालिक वृद्धि-विकास दोनों आवश्यक हैं।"
+      ],
+      "answerPointsEn": [
+        "Nervous control — fast, short-term, neuron-synapse point-to-point; chemical — hormones slow, long-term, everywhere by blood.",
+        "Neuron — dendrite → cell body → axon → synapse; message travels in one direction.",
+        "Reflex arc — sense organ → spinal cord → muscle; bypassing brain gives fast response.",
+        "Brain — cerebrum (thinking-memory), cerebellum (balance), medulla (breathing, heartbeat, BP).",
+        "Endocrine glands — pituitary (growth), thyroid (thyroxine, iodine), pancreas (insulin), adrenal (adrenaline).",
+        "Deficiency-excess disorders — insulin lack diabetes, thyroxine lack goitre, growth hormone imbalance affects height.",
+        "Plant hormones — auxin (bending), gibberellin (length), cytokinin (division), abscisic acid (growth inhibition, wilting).",
+        "Coordination — nervous quick protection and chemical long-term growth-development both are needed."
+      ]
+    },
+    {
+      "id": "biology10-pb-l3",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "अलैंगिक जनन की विधियों की तुलना कीजिए। पादपों में लैंगिक जनन और मानव-निषेचन व गर्भ-विकास के चरण समझाइए।",
+      "questionEn": "Compare modes of asexual reproduction. Explain sexual reproduction in plants and stages of human fertilisation and pregnancy.",
+      "answerPoints": [
+        "अलैंगिक — द्विखंडन (अमीबा), मुकुलन (हाइड्रा, यीस्ट), बहुखंडन (प्लाज्मोडियम), खंडन (स्पाइरोगाइरा), बीजाणु (राइज़ोपस, फर्न), वर्धी (आलू, ब्रायोफिल्लम)।",
+        "अलैंगिक में युग्मक-संलयन नहीं, संततियाँ समान, विविधता कम; लैंगिक में विविधता अधिक होती है।",
+        "पादप लैंगिक — पुंकेसर (पराग) व स्त्रीकेसर (वर्तिकाग्र, वर्तिका, अंडाशय-बीजांड); परागण स्व/पर, निषेचन से ज़ाइगोट।",
+        "निषेचनोत्तर — बीजांड→बीज, अंडाशय→फल; वर्धी प्रवर्धन कायिक भागों से क्लोन बनाता है।",
+        "मानव लैंगिक — नर शुक्राणु (वृषण, टेस्टोस्टेरोन), मादा अंडा (अंडाशय, एस्ट्रोजन); निषेचन फैलोपियन नली में।",
+        "आरोपण — युग्मनज गर्भाशय भित्ति में जुड़ता है; प्लेसेंटा पोषण-O2 व अपशिष्ट-विनिमय करता है।",
+        "गर्भ-विकास — कोशिका-विभाजन से भ्रूण के अंग बनते हैं; प्रसव तक वृद्धि चलती है।",
+        "जन्म-नियंत्रण — अवरोधक, हार्मोनल (अंडोत्सर्ग-रोध), IUD (आरोपण-रोध), नसबंदी — परिवार नियोजन के उपाय।"
+      ],
+      "answerPointsEn": [
+        "Asexual — binary fission (Amoeba), budding (Hydra, yeast), multiple fission (Plasmodium), fragmentation (Spirogyra), spores (Rhizopus, fern), vegetative (potato, Bryophyllum).",
+        "No gamete fusion in asexual, offspring similar, less variation; more variation in sexual.",
+        "Plant sexual — stamen (pollen) and pistil (stigma, style, ovary-ovule); self/cross pollination, zygote by fertilisation.",
+        "Post-fertilisation — ovule→seed, ovary→fruit; vegetative propagation makes clones from somatic parts.",
+        "Human sexual — male sperm (testes, testosterone), female egg (ovary, estrogen); fertilisation in fallopian tube.",
+        "Implantation — zygote attaches to uterine wall; placenta exchanges nutrition-O2 and waste.",
+        "Pregnancy development — embryo organs form by cell division; growth continues till delivery.",
+        "Birth control — barrier, hormonal (ovulation stop), IUD (implantation stop), sterilisation — family planning measures."
+      ]
+    },
+    {
+      "id": "biology10-pb-l4",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "मेण्डल के संकरण प्रयोगों, लिंग-निर्धारण और विकास के प्रमाणों (जीवाश्म, समजात अंग, प्राकृतिक चयन) को बिंदुओं में समझाइए।",
+      "questionEn": "Explain Mendel's crossing experiments, sex determination and evidences of evolution (fossils, homologous organs, natural selection) in points.",
+      "answerPoints": [
+        "एक-लक्षण संकरण — लंबा × बौना मटर: F1 सभी लंबा (प्रभावी), F2 लक्षण-प्ररूप 3 : 1, जीन-प्ररूप 1 : 2 : 1।",
+        "द्वि-लक्षण संकरण — 9 : 3 : 3 : 1 अनुपात, लक्षणों का स्वतंत्र वितरण; जीन DNA-खंड, TT/Tt/tt जीनोटाइप।",
+        "प्रभावी विषमयुग्मजी में भी प्रकट होता है; अप्रभावी शुद्ध अवस्था में ही दिखता है।",
+        "लिंग-निर्धारण — मादा XX, नर XY; पिता का X/Y तय करता है, माता हमेशा X देती है।",
+        "विविधता — लैंगिक जनन की DNA-प्रतिलिपि त्रुटियाँ; अर्जित (कायिक) लक्षण वंशागत नहीं होते, जनन-कोशिका DNA ही जाता है।",
+        "जीवाश्म — चट्टानों की गहरी परतें पुरानी; आर्कियोप्टेरिक्स संक्रमणकालीन कड़ी है।",
+        "समजात अंग — कशेरुकी अग्रपाद समान संरचना भिन्न कार्य; सादृश्य अंग — पक्षी-कीट पंख समान कार्य भिन्न संरचना।",
+        "डार्विन — फिंच चोंच विविधता व प्राकृतिक चयन; अनुकूल विविधता जीवित रहकर अगली पीढ़ी को जाती है।"
+      ],
+      "answerPointsEn": [
+        "Monohybrid cross — tall × dwarf pea: F1 all tall (dominant), F2 phenotype 3 : 1, genotype 1 : 2 : 1.",
+        "Dihybrid cross — 9 : 3 : 3 : 1 ratio, independent assortment; genes are DNA segments, TT/Tt/tt genotypes.",
+        "Dominant appears even in heterozygous; recessive appears only in pure state.",
+        "Sex determination — female XX, male XY; father's X/Y decides, mother always gives X.",
+        "Variation — DNA copying errors in sexual reproduction; acquired (somatic) traits not inherited, only germ-cell DNA passes.",
+        "Fossils — deeper rock layers older; Archaeopteryx is transitional link.",
+        "Homologous organs — vertebrate forelimbs similar structure different function; analogous — bird-insect wings similar function different structure.",
+        "Darwin — finch beak variation and natural selection; favourable variation survives to next generation."
+      ]
+    }
+  ]
+}

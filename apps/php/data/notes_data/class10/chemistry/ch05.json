@@ -1,0 +1,1178 @@
+{
+  "id": 5,
+  "unitId": "chem10-u3",
+  "unitLabel": "इकाई III · आवर्त वर्गीकरण",
+  "titleHindi": "तत्वों का आवर्त वर्गीकरण",
+  "titleEnglish": "Periodic Classification of Elements",
+  "bsebMarksRange": "4 अंक",
+  "overview": "इस अध्याय में मेंडेलीव की सारणी से आधुनिक आवर्त सारणी तक के विकास का वर्णन है। आवर्तों और वर्गों में परमाणु त्रिज्या, धात्विक गुण तथा विद्युत ऋणात्मकता के रुझान भी बताए गए हैं।",
+  "overviewEn": "This chapter describes the development from Mendeleev table to the modern periodic table. Trends of atomic radius, metallic character and electronegativity in periods and groups are also explained.",
+  "keyPointGroups": [
+    {
+      "heading": "1. तत्वों का आवर्त वर्गीकरण — मुख्य अवधारणाएँ",
+      "points": [
+        "आवर्त सारणी: तत्वों की वह सारणीबद्ध व्यवस्था जिसमें तत्व परमाणु संख्या के बढ़ते क्रम में रखे जाते हैं और उनके गुण आवर्ती रूप से दोहराते हैं।",
+        "आवर्त: आवर्त सारणी की क्षैतिज पंक्ति, जिसके सभी तत्वों के परमाणुओं में इलेक्ट्रॉन कोशों की संख्या समान होती है और पंक्ति संख्या वही कोश संख्या बताती है।",
+        "वर्ग: आवर्त सारणी का ऊर्ध्वाधर स्तंभ, जिसके सभी तत्वों के बाह्य कोश में इलेक्ट्रॉनों की संख्या समान होती है और गुणों में समानता रहती है।",
+        "आधुनिक आवर्त नियम: वह नियम जिसके अनुसार तत्वों के भौतिक और रासायनिक गुण उनकी परमाणु संख्याओं के आवर्ती फलन होते हैं।"
+      ]
+    },
+    {
+      "heading": "2. तत्वों का आवर्त वर्गीकरण — प्रमुख तथ्य",
+      "points": [
+        "परमाणु त्रिज्या: परमाणु के केंद्र से सबसे बाहरी इलेक्ट्रॉन कोश तक की अनुमानित दूरी, जो आवर्त में सामान्यतः बाएँ से दाएँ घटती है।",
+        "विद्युत ऋणात्मकता: सहसंयोजी बंध में साझा किए गए इलेक्ट्रॉनों को अपनी ओर आकर्षित करने की किसी तत्व के परमाणु की प्रवृत्ति।",
+        "धात्विक गुण: तत्व की इलेक्ट्रॉन त्यागकर धनायन बनाने की प्रवृत्ति, जो वर्ग में ऊपर से नीचे बढ़ती है और आवर्त में बाएँ से दाएँ घटती है।"
+      ]
+    },
+    {
+      "heading": "3. आवर्त नियम एवं प्रवृत्तियाँ",
+      "points": [
+        "आधुनिक आवर्त नियम: तत्वों के गुण उनकी परमाणु संख्या के आवर्ती फलन होते हैं।",
+        "आवर्त में बाएँ से दाएँ परमाणु त्रिज्या घटती है, वर्ग में ऊपर से नीचे बढ़ती है।",
+        "धात्विक गुण वर्ग में नीचे बढ़ते हैं और आवर्त में दाएँ घटते हैं।",
+        "विद्युत ऋणात्मकता आवर्त में बाएँ से दाएँ बढ़ती है (फ्लोरीन सर्वाधिक)।",
+        "हैलोजन (वर्ग 17) एक संयोजकता दर्शाते हैं, क्षार धातुएँ (वर्ग 1) भी एक।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Periodic Classification of Elements — Key Concepts",
+      "points": [
+        "Periodic table: The tabular arrangement of elements in increasing order of atomic number in which their properties recur periodically.",
+        "Period: A horizontal row of the periodic table in which all elements have atoms with the same number of electron shells, the row number giving that shell number.",
+        "Group: A vertical column of the periodic table in which all elements have the same number of electrons in the outermost shell and show similar properties.",
+        "Modern periodic law: The law according to which the physical and chemical properties of elements are periodic functions of their atomic numbers."
+      ]
+    },
+    {
+      "heading": "2. Periodic Classification of Elements — Important Facts",
+      "points": [
+        "Atomic radius: The approximate distance from the centre of an atom to the outermost electron shell, which generally decreases across a period from left to right.",
+        "Electronegativity: The tendency of an atom of an element to attract the shared electrons of a covalent bond towards itself.",
+        "Metallic character: The tendency of an element to lose electrons and form cations, which increases down a group and decreases across a period from left to right."
+      ]
+    },
+    {
+      "heading": "3. Periodic Law and Trends",
+      "points": [
+        "Modern periodic law: properties of elements are periodic functions of their atomic number.",
+        "Atomic radius decreases across a period and increases down a group.",
+        "Metallic character increases down a group and decreases across a period.",
+        "Electronegativity increases across a period (fluorine is highest).",
+        "Halogens (group 17) show valency one, as do alkali metals (group 1)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "आवर्त सारणी",
+      "englishTerm": "Periodic table",
+      "definition": "तत्वों की वह सारणीबद्ध व्यवस्था जिसमें तत्व परमाणु संख्या के बढ़ते क्रम में रखे जाते हैं और उनके गुण आवर्ती रूप से दोहराते हैं।"
+    },
+    {
+      "term": "आवर्त",
+      "englishTerm": "Period",
+      "definition": "आवर्त सारणी की क्षैतिज पंक्ति, जिसके सभी तत्वों के परमाणुओं में इलेक्ट्रॉन कोशों की संख्या समान होती है और पंक्ति संख्या वही कोश संख्या बताती है।"
+    },
+    {
+      "term": "वर्ग",
+      "englishTerm": "Group",
+      "definition": "आवर्त सारणी का ऊर्ध्वाधर स्तंभ, जिसके सभी तत्वों के बाह्य कोश में इलेक्ट्रॉनों की संख्या समान होती है और गुणों में समानता रहती है।"
+    },
+    {
+      "term": "आधुनिक आवर्त नियम",
+      "englishTerm": "Modern periodic law",
+      "definition": "वह नियम जिसके अनुसार तत्वों के भौतिक और रासायनिक गुण उनकी परमाणु संख्याओं के आवर्ती फलन होते हैं।"
+    }
+  ],
+  "table": {
+    "title": "तत्वों का आवर्त वर्गीकरण — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "आवर्त सारणी",
+        "तत्वों की वह सारणीबद्ध व्यवस्था जिसमें तत्व परमाणु संख्या के बढ़ते क्रम में रखे जाते हैं और उनके गुण आवर्ती रूप से दोहराते हैं।"
+      ],
+      [
+        "आवर्त",
+        "आवर्त सारणी की क्षैतिज पंक्ति, जिसके सभी तत्वों के परमाणुओं में इलेक्ट्रॉन कोशों की संख्या समान होती है और पंक्ति संख्या वही कोश संख्या बताती है।"
+      ],
+      [
+        "वर्ग",
+        "आवर्त सारणी का ऊर्ध्वाधर स्तंभ, जिसके सभी तत्वों के बाह्य कोश में इलेक्ट्रॉनों की संख्या समान होती है और गुणों में समानता रहती है।"
+      ],
+      [
+        "आधुनिक आवर्त नियम",
+        "वह नियम जिसके अनुसार तत्वों के भौतिक और रासायनिक गुण उनकी परमाणु संख्याओं के आवर्ती फलन होते हैं।"
+      ],
+      [
+        "परमाणु त्रिज्या",
+        "परमाणु के केंद्र से सबसे बाहरी इलेक्ट्रॉन कोश तक की अनुमानित दूरी, जो आवर्त में सामान्यतः बाएँ से दाएँ घटती है।"
+      ],
+      [
+        "विद्युत ऋणात्मकता",
+        "सहसंयोजी बंध में साझा किए गए इलेक्ट्रॉनों को अपनी ओर आकर्षित करने की किसी तत्व के परमाणु की प्रवृत्ति।"
+      ],
+      [
+        "धात्विक गुण",
+        "तत्व की इलेक्ट्रॉन त्यागकर धनायन बनाने की प्रवृत्ति, जो वर्ग में ऊपर से नीचे बढ़ती है और आवर्त में बाएँ से दाएँ घटती है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Periodic Classification of Elements — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Periodic table",
+        "The tabular arrangement of elements in increasing order of atomic number in which their properties recur periodically."
+      ],
+      [
+        "Period",
+        "A horizontal row of the periodic table in which all elements have atoms with the same number of electron shells, the row number giving that shell number."
+      ],
+      [
+        "Group",
+        "A vertical column of the periodic table in which all elements have the same number of electrons in the outermost shell and show similar properties."
+      ],
+      [
+        "Modern periodic law",
+        "The law according to which the physical and chemical properties of elements are periodic functions of their atomic numbers."
+      ],
+      [
+        "Atomic radius",
+        "The approximate distance from the centre of an atom to the outermost electron shell, which generally decreases across a period from left to right."
+      ],
+      [
+        "Electronegativity",
+        "The tendency of an atom of an element to attract the shared electrons of a covalent bond towards itself."
+      ],
+      [
+        "Metallic character",
+        "The tendency of an element to lose electrons and form cations, which increases down a group and decreases across a period from left to right."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "तत्वों की वह सारणीबद्ध व्यवस्था जिसमें तत्व परमाणु संख्या के बढ़ते क्रम में रखे जाते हैं और उनके गुण आवर्ती रूप से दोहराते हैं।",
+    "आवर्त सारणी की क्षैतिज पंक्ति, जिसके सभी तत्वों के परमाणुओं में इलेक्ट्रॉन कोशों की संख्या समान होती है और पंक्ति संख्या वही कोश संख्या बताती है।",
+    "आवर्त सारणी का ऊर्ध्वाधर स्तंभ, जिसके सभी तत्वों के बाह्य कोश में इलेक्ट्रॉनों की संख्या समान होती है और गुणों में समानता रहती है।",
+    "वह नियम जिसके अनुसार तत्वों के भौतिक और रासायनिक गुण उनकी परमाणु संख्याओं के आवर्ती फलन होते हैं।",
+    "परमाणु के केंद्र से सबसे बाहरी इलेक्ट्रॉन कोश तक की अनुमानित दूरी, जो आवर्त में सामान्यतः बाएँ से दाएँ घटती है।",
+    "सहसंयोजी बंध में साझा किए गए इलेक्ट्रॉनों को अपनी ओर आकर्षित करने की किसी तत्व के परमाणु की प्रवृत्ति।",
+    "तत्व की इलेक्ट्रॉन त्यागकर धनायन बनाने की प्रवृत्ति, जो वर्ग में ऊपर से नीचे बढ़ती है और आवर्त में बाएँ से दाएँ घटती है।",
+    "आधुनिक आवर्त सारणी का आधार परमाणु संख्या है, परमाणु द्रव्यमान नहीं।",
+    "उत्कृष्ट गैसें वर्ग 18 में हैं और उनका बाह्य कोश पूर्ण होता है।",
+    "आवर्त में बाएँ से दाएँ धात्विक गुण घटते हैं, अधात्विक गुण बढ़ते हैं।"
+  ],
+  "importantFactsEn": [
+    "The tabular arrangement of elements in increasing order of atomic number in which their properties recur periodically.",
+    "A horizontal row of the periodic table in which all elements have atoms with the same number of electron shells, the row number giving that shell number.",
+    "A vertical column of the periodic table in which all elements have the same number of electrons in the outermost shell and show similar properties.",
+    "The law according to which the physical and chemical properties of elements are periodic functions of their atomic numbers.",
+    "The approximate distance from the centre of an atom to the outermost electron shell, which generally decreases across a period from left to right.",
+    "The tendency of an atom of an element to attract the shared electrons of a covalent bond towards itself.",
+    "The tendency of an element to lose electrons and form cations, which increases down a group and decreases across a period from left to right.",
+    "The modern periodic table is based on atomic number, not atomic mass.",
+    "Noble gases occupy group 18 and have complete outer shells.",
+    "Metallic character decreases and non-metallic character increases across a period from left to right."
+  ],
+  "mcqs": [
+    {
+      "id": "chemistry10-ch5-m1",
+      "topicId": "chemistry10-5-t1",
+      "subTopicId": "chemistry10-5-t1-s4",
+      "topicCode": "5.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "आधुनिक आवर्त सारणी में तत्वों के वर्गीकरण का आधार क्या है?",
+      "questionEn": "What is the basis of classification of elements in the Modern Periodic Table?",
+      "options": [
+        "परमाणु संख्या",
+        "परमाणु द्रव्यमान",
+        "परमाणु आयतन",
+        "न्यूट्रॉन संख्या"
+      ],
+      "optionsEn": [
+        "Atomic number",
+        "Atomic mass",
+        "Atomic volume",
+        "Number of neutrons"
+      ],
+      "correctIndex": 0,
+      "explanation": "हेनरी मोज़ले ने सिद्ध किया कि तत्वों के गुणधर्म उनकी परमाणु संख्या (Z) के आवर्त फलन होते हैं।",
+      "explanationEn": "Henry Moseley showed that element properties are a periodic function of atomic number (Z).",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "layer": 2,
+      "q": "आधुनिक आवर्त सारणी में तत्वों के वर्गीकरण का आधार क्या है?",
+      "ans": 0,
+      "exp": "हेनरी मोज़ले ने सिद्ध किया कि तत्वों के गुणधर्म उनकी परमाणु संख्या (Z) के आवर्त फलन होते हैं।"
+    },
+    {
+      "id": "chemistry10-ch5-m2",
+      "topicId": "chemistry10-5-t1",
+      "subTopicId": "chemistry10-5-t1-s4",
+      "topicCode": "5.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "आधुनिक आवर्त सारणी में कुल कितने आवर्त (Periods) और वर्ग (Groups) होते हैं?",
+      "questionEn": "How many periods and groups are there in the Modern Periodic Table?",
+      "options": [
+        "6 आवर्त और 16 वर्ग",
+        "7 आवर्त और 18 वर्ग",
+        "18 आवर्त और 7 वर्ग",
+        "8 आवर्त और 18 वर्ग"
+      ],
+      "optionsEn": [
+        "6 periods and 16 groups",
+        "7 periods and 18 groups",
+        "18 periods and 7 groups",
+        "8 periods and 18 groups"
+      ],
+      "correctIndex": 1,
+      "explanation": "आधुनिक आवर्त सारणी में 7 क्षैतिज पंक्तियाँ (आवर्त) और 18 ऊर्ध्वाधर स्तंभ (वर्ग) होते हैं।",
+      "explanationEn": "The Modern Periodic Table consists of 7 horizontal periods and 18 vertical groups.",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "layer": 2,
+      "q": "आधुनिक आवर्त सारणी में कुल कितने आवर्त (Periods) और वर्ग (Groups) होते हैं?",
+      "ans": 1,
+      "exp": "आधुनिक आवर्त सारणी में 7 क्षैतिज पंक्तियाँ (आवर्त) और 18 ऊर्ध्वाधर स्तंभ (वर्ग) होते हैं।"
+    },
+    {
+      "id": "chemistry10-ch5-m3",
+      "topicId": "chemistry10-5-t1",
+      "subTopicId": "chemistry10-5-t1-s2",
+      "topicCode": "5.1.2",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "न्यूलैंड्स का अष्टक सिद्धांत किस तत्व तक ही लागू होता था?",
+      "questionEn": "Newlands' Law of Octaves was found to be applicable only up to which element?",
+      "options": [
+        "ऑक्सीजन (O)",
+        "सोडियम (Na)",
+        "कैल्शियम (Ca)",
+        "लोहा (Fe)"
+      ],
+      "optionsEn": [
+        "Oxygen (O)",
+        "Sodium (Na)",
+        "Calcium (Ca)",
+        "Iron (Fe)"
+      ],
+      "correctIndex": 2,
+      "explanation": "कैल्शियम (Z=20) के बाद प्रत्येक आठवें तत्व के गुण प्रथम तत्व से नहीं मिलते थे।",
+      "explanationEn": "After calcium (Ca), every eighth element did not share properties similar to the first.",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "layer": 2,
+      "q": "न्यूलैंड्स का अष्टक सिद्धांत किस तत्व तक ही लागू होता था?",
+      "ans": 2,
+      "exp": "कैल्शियम (Z=20) के बाद प्रत्येक आठवें तत्व के गुण प्रथम तत्व से नहीं मिलते थे।"
+    },
+    {
+      "id": "chemistry10-ch5-m4",
+      "topicId": "chemistry10-5-t1",
+      "subTopicId": "chemistry10-5-t1-s3",
+      "topicCode": "5.1.3",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "मेंडलीफ़ द्वारा भविष्यवाणी किया गया तत्व 'एका-एल्युमिनियम' बाद में किस नाम से खोजा गया?",
+      "questionEn": "The element predicted by Mendeleev as 'Eka-aluminium' was later discovered as:",
+      "options": [
+        "स्कैंडियम (Sc)",
+        "जर्मेनियम (Ge)",
+        "सिलिकॉन (Si)",
+        "गैलियम (Ga)"
+      ],
+      "optionsEn": [
+        "Scandium (Sc)",
+        "Germanium (Ge)",
+        "Silicon (Si)",
+        "Gallium (Ga)"
+      ],
+      "correctIndex": 3,
+      "explanation": "एका-बोरॉन = Sc, एका-एल्युमिनियम = Ga, एका-सिलिकॉन = Ge।",
+      "explanationEn": "Eka-boron became Scandium (Sc), Eka-aluminium became Gallium (Ga), and Eka-silicon became Germanium (Ge).",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "layer": 2,
+      "q": "मेंडलीफ़ द्वारा भविष्यवाणी किया गया तत्व 'एका-एल्युमिनियम' बाद में किस नाम से खोजा गया?",
+      "ans": 3,
+      "exp": "एका-बोरॉन = Sc, एका-एल्युमिनियम = Ga, एका-सिलिकॉन = Ge।"
+    },
+    {
+      "id": "chemistry10-ch5-m5",
+      "topicId": "chemistry10-5-t2",
+      "subTopicId": "chemistry10-5-t2-s1",
+      "topicCode": "5.2",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "आवर्त में बाईं से दाईं ओर जाने पर तत्वों की परमाणु त्रिज्या (आकार) में क्या परिवर्तन होता है?",
+      "questionEn": "How does atomic radius change as we move from left to right across a period?",
+      "options": [
+        "घटती है",
+        "बढ़ती है",
+        "समान रहती है",
+        "पहले बढ़ती फिर घटती है"
+      ],
+      "optionsEn": [
+        "Decreases",
+        "Increases",
+        "Remains constant",
+        "First increases then decreases"
+      ],
+      "correctIndex": 0,
+      "explanation": "कोशों की संख्या स्थिर रहने पर नाभिकीय आवेश बढ़ता है, जिससे इलेक्ट्रॉन केंद्र की ओर अधिक खिंचते हैं।",
+      "explanationEn": "Effective nuclear charge increases while shell number stays constant, pulling electrons closer.",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "layer": 2,
+      "q": "आवर्त में बाईं से दाईं ओर जाने पर तत्वों की परमाणु त्रिज्या (आकार) में क्या परिवर्तन होता है?",
+      "ans": 0,
+      "exp": "कोशों की संख्या स्थिर रहने पर नाभिकीय आवेश बढ़ता है, जिससे इलेक्ट्रॉन केंद्र की ओर अधिक खिंचते हैं।"
+    },
+    {
+      "id": "chemistry10-ch5-m6",
+      "topicId": "chemistry10-5-t1",
+      "subTopicId": "chemistry10-5-t1-s4",
+      "topicCode": "5.1",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक ही वर्ग (Group) में ऊपर से नीचे जाने पर धात्विक गुण (Metallic character):",
+      "questionEn": "On moving down a group in the Modern Periodic Table, metallic character:",
+      "options": [
+        "घटता है",
+        "बढ़ता है",
+        "शून्य हो जाता है",
+        "अपरिवर्तित रहता है"
+      ],
+      "optionsEn": [
+        "Decreases",
+        "Increases",
+        "Becomes zero",
+        "Remains unchanged"
+      ],
+      "correctIndex": 1,
+      "explanation": "नीचे जाने पर नए कोश जुड़ने से आकार बढ़ता है और बाहरी इलेक्ट्रॉन त्यागना आसान हो जाता है।",
+      "explanationEn": "Additional electron shells increase atomic size, making it easier to lose valence electrons.",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "layer": 2,
+      "q": "एक ही वर्ग (Group) में ऊपर से नीचे जाने पर धात्विक गुण (Metallic character):",
+      "ans": 1,
+      "exp": "नीचे जाने पर नए कोश जुड़ने से आकार बढ़ता है और बाहरी इलेक्ट्रॉन त्यागना आसान हो जाता है।"
+    },
+    {
+      "id": "chemistry10-ch5-m7",
+      "topicId": "chemistry10-5-t1",
+      "subTopicId": "chemistry10-5-t1-s4",
+      "topicCode": "5.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "आधुनिक आवर्त सारणी के वर्ग 18 के तत्वों को क्या कहा जाता है?",
+      "questionEn": "Elements belonging to Group 18 of the Modern Periodic Table are called:",
+      "options": [
+        "हैलोजन",
+        "क्षार धातुएँ",
+        "उत्कृष्ट (अक्रिय) गैसें",
+        "उपधातुएँ"
+      ],
+      "optionsEn": [
+        "Halogens",
+        "Alkali metals",
+        "Noble (inert) gases",
+        "Metalloids"
+      ],
+      "correctIndex": 2,
+      "explanation": "He, Ne, Ar, Kr, Xe, Rn वर्ग 18 की उत्कृष्ट गैसें हैं जिनका बाह्य कोश पूर्ण भरा होता है।",
+      "explanationEn": "Group 18 elements (He, Ne, Ar, Kr, Xe, Rn) have completely filled outer shells and are called noble gases.",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "layer": 2,
+      "q": "आधुनिक आवर्त सारणी के वर्ग 18 के तत्वों को क्या कहा जाता है?",
+      "ans": 2,
+      "exp": "He, Ne, Ar, Kr, Xe, Rn वर्ग 18 की उत्कृष्ट गैसें हैं जिनका बाह्य कोश पूर्ण भरा होता है।"
+    },
+    {
+      "id": "chemistry10-ch5-m8",
+      "topicId": "chemistry10-5-t1",
+      "subTopicId": "chemistry10-5-t1-s2",
+      "topicCode": "5.1",
+      "questionType": "numerical",
+      "difficulty": "hard",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "question": "एक तत्व का इलेक्ट्रॉनिक विन्यास 2, 8, 7 है। यह आधुनिक आवर्त सारणी में किस आवर्त और वर्ग में होगा?",
+      "questionEn": "An element has electronic configuration 2, 8, 7. Which period and group does it belong to?",
+      "options": [
+        "आवर्त 2, वर्ग 7",
+        "आवर्त 7, वर्ग 3",
+        "आवर्त 3, वर्ग 7",
+        "आवर्त 3, वर्ग 17"
+      ],
+      "optionsEn": [
+        "Period 2, Group 7",
+        "Period 7, Group 3",
+        "Period 3, Group 7",
+        "Period 3, Group 17"
+      ],
+      "correctIndex": 3,
+      "explanation": "3 कोश = आवर्त 3; 7 संयोजक इलेक्ट्रॉन होने से वर्ग = 10 + 7 = 17 (क्लोरीन)।",
+      "explanationEn": "3 electron shells → Period 3; 7 valence electrons → Group 10 + 7 = 17 (chlorine).",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "layer": 2,
+      "q": "एक तत्व का इलेक्ट्रॉनिक विन्यास 2, 8, 7 है। यह आधुनिक आवर्त सारणी में किस आवर्त और वर्ग में होगा?",
+      "ans": 3,
+      "exp": "3 कोश = आवर्त 3; 7 संयोजक इलेक्ट्रॉन होने से वर्ग = 10 + 7 = 17 (क्लोरीन)।"
+    },
+    {
+      "id": "chemistry10-ch5-m9",
+      "topicId": "chemistry10-5-t1",
+      "subTopicId": "chemistry10-5-t1-s2",
+      "topicCode": "5.1",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "आवर्त सारणी में बाईं ओर से दाईं ओर जाने पर तत्वों के ऑक्साइडों की अम्लीय प्रकृति:",
+      "questionEn": "Moving from left to right across a period, the acidic nature of oxides generally:",
+      "options": [
+        "बढ़ती है",
+        "घटती है",
+        "समान रहती है",
+        "लुप्त हो जाती है"
+      ],
+      "optionsEn": [
+        "Increases",
+        "Decreases",
+        "Remains constant",
+        "Disappears"
+      ],
+      "correctIndex": 0,
+      "explanation": "बाएँ से दाएँ अधात्विक गुण बढ़ता है, अतः ऑक्साइड क्षारीय से अम्लीय होते जाते हैं।",
+      "explanationEn": "Non-metallic character increases left to right, shifting oxides from basic to acidic.",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "layer": 2,
+      "q": "आवर्त सारणी में बाईं ओर से दाईं ओर जाने पर तत्वों के ऑक्साइडों की अम्लीय प्रकृति:",
+      "ans": 0,
+      "exp": "बाएँ से दाएँ अधात्विक गुण बढ़ता है, अतः ऑक्साइड क्षारीय से अम्लीय होते जाते हैं।"
+    },
+    {
+      "id": "chemistry10-ch5-m10",
+      "topicId": "chemistry10-5-t1",
+      "subTopicId": "chemistry10-5-t1-s2",
+      "topicCode": "5.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "आवर्त 2 में सर्वाधिक विद्युत ऋणात्मक (Electronegative) तत्व कौन-सा है?",
+      "questionEn": "Which is the most electronegative element in Period 2?",
+      "options": [
+        "लिथियम (Li)",
+        "फ्लोरीन (F)",
+        "नाइट्रोजन (N)",
+        "ऑक्सीजन (O)"
+      ],
+      "optionsEn": [
+        "Lithium (Li)",
+        "Fluorine (F)",
+        "Nitrogen (N)",
+        "Oxygen (O)"
+      ],
+      "correctIndex": 1,
+      "explanation": "फ्लोरीन (F) न केवल आवर्त 2 में बल्कि पूरी आवर्त सारणी में सर्वाधिक विद्युत ऋणात्मक तत्व है।",
+      "explanationEn": "Fluorine (F) is the most electronegative element in Period 2 and in the entire periodic table.",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "layer": 2,
+      "q": "आवर्त 2 में सर्वाधिक विद्युत ऋणात्मक (Electronegative) तत्व कौन-सा है?",
+      "ans": 1,
+      "exp": "फ्लोरीन (F) न केवल आवर्त 2 में बल्कि पूरी आवर्त सारणी में सर्वाधिक विद्युत ऋणात्मक तत्व है।"
+    },
+    {
+      "id": "chemistry10-ch5-m11",
+      "topicId": "chemistry10-5-t1",
+      "subTopicId": "chemistry10-5-t2-s1",
+      "topicCode": "5.1",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निम्न में से कौन-सा तत्व एक उपधातु (Metalloid) है?",
+      "questionEn": "Which of the following elements is a metalloid?",
+      "options": [
+        "सोडियम (Na)",
+        "क्लोरीन (Cl)",
+        "सिलिकॉन (Si)",
+        "कैल्शियम (Ca)"
+      ],
+      "optionsEn": [
+        "Sodium (Na)",
+        "Chlorine (Cl)",
+        "Silicon (Si)",
+        "Calcium (Ca)"
+      ],
+      "correctIndex": 2,
+      "explanation": "B, Si, Ge, As, Sb, Te और Po धातु व अधातु के बीच की उपधातुएँ हैं।",
+      "explanationEn": "Silicon (Si) lies on the zig-zag metalloid line showing properties of both metals and non-metals.",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "layer": 2,
+      "q": "निम्न में से कौन-सा तत्व एक उपधातु (Metalloid) है?",
+      "ans": 2,
+      "exp": "B, Si, Ge, As, Sb, Te और Po धातु व अधातु के बीच की उपधातुएँ हैं।"
+    },
+    {
+      "id": "chemistry10-ch5-m12",
+      "topicId": "chemistry10-5-t2",
+      "subTopicId": "chemistry10-5-t2-s1",
+      "topicCode": "5.2",
+      "questionType": "numerical",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "डॉबेराइनर त्रिक (Li, Na, K) में यदि Li=7 और K=39 हो, तो Na का अनुमानित परमाणु द्रव्यमान होगा:",
+      "questionEn": "In the Döbereiner triad (Li, Na, K), if Li = 7 and K = 39, the estimated atomic mass of Na is:",
+      "options": [
+        "32",
+        "46",
+        "16",
+        "23"
+      ],
+      "optionsEn": [
+        "32",
+        "46",
+        "16",
+        "23"
+      ],
+      "correctIndex": 3,
+      "explanation": "औसत = (7 + 39) / 2 = 46 / 2 = 23।",
+      "explanationEn": "Average atomic mass = (7 + 39) / 2 = 23.",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "layer": 2,
+      "q": "डॉबेराइनर त्रिक (Li, Na, K) में यदि Li=7 और K=39 हो, तो Na का अनुमानित परमाणु द्रव्यमान होगा:",
+      "ans": 3,
+      "exp": "औसत = (7 + 39) / 2 = 46 / 2 = 23।"
+    },
+    {
+      "id": "chemistry10-ch5-m13",
+      "topicId": "chemistry10-5-t1",
+      "subTopicId": "chemistry10-5-t2-s2",
+      "topicCode": "5.1",
+      "questionType": "assertion-reason",
+      "difficulty": "hard",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "question": "अभिकथन (A): एक ही वर्ग के सभी तत्वों के रासायनिक गुण समान होते हैं। कारण (R): उनके बाह्यतम कोश में संयोजक इलेक्ट्रॉनों की संख्या समान होती है।",
+      "questionEn": "Assertion (A): All elements in the same group have similar chemical properties. Reason (R): They have the same number of valence electrons in their outermost shell.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं पर R, A की व्याख्या नहीं है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "रासायनिक अभिक्रियाशीलता बाह्यतम कोश के संयोजक इलेक्ट्रॉनों पर निर्भर करती है जो एक वर्ग में समान होते हैं।",
+      "explanationEn": "Chemical reactivity depends on valence electrons, which are identical for elements in the same group.",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "layer": 2,
+      "q": "अभिकथन (A): एक ही वर्ग के सभी तत्वों के रासायनिक गुण समान होते हैं। कारण (R): उनके बाह्यतम कोश में संयोजक इलेक्ट्रॉनों की संख्या समान होती है।",
+      "ans": 0,
+      "exp": "रासायनिक अभिक्रियाशीलता बाह्यतम कोश के संयोजक इलेक्ट्रॉनों पर निर्भर करती है जो एक वर्ग में समान होते हैं।"
+    },
+    {
+      "id": "chemistry10-ch5-m14",
+      "topicId": "chemistry10-5-t1",
+      "subTopicId": "chemistry10-5-t1-s4",
+      "topicCode": "5.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "आवर्त 3 में कुल कितने तत्व उपस्थित होते हैं?",
+      "questionEn": "How many elements are present in Period 3 of the Modern Periodic Table?",
+      "options": [
+        "2",
+        "8",
+        "18",
+        "32"
+      ],
+      "optionsEn": [
+        "2",
+        "8",
+        "18",
+        "32"
+      ],
+      "correctIndex": 1,
+      "explanation": "आवर्त 3 (Na से Ar तक) में कुल 8 तत्व होते हैं।",
+      "explanationEn": "Period 3 runs from sodium (Na, Z=11) to argon (Ar, Z=18), containing 8 elements.",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "layer": 2,
+      "q": "आवर्त 3 में कुल कितने तत्व उपस्थित होते हैं?",
+      "ans": 1,
+      "exp": "आवर्त 3 (Na से Ar तक) में कुल 8 तत्व होते हैं।"
+    },
+    {
+      "id": "chemistry10-ch5-m15",
+      "topicId": "chemistry10-5-t2",
+      "subTopicId": "chemistry10-5-t2-s2",
+      "topicCode": "5.2.2",
+      "questionType": "mcq",
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "एक तत्व X सूत्र XCl₂ वाला ठोस क्लोराइड बनाता है जिसका गलनांक उच्च है। X संभवतः किस तत्व के समूह में होगा?",
+      "questionEn": "An element X forms a solid chloride XCl₂ with a high melting point. X would most likely be in the same group as:",
+      "options": [
+        "Na",
+        "Al",
+        "Mg",
+        "Si"
+      ],
+      "optionsEn": [
+        "Na",
+        "Al",
+        "Mg",
+        "Si"
+      ],
+      "correctIndex": 2,
+      "explanation": "XCl₂ का अर्थ है X की संयोजकता 2 है, अतः यह Mg (वर्ग 2) के समूह में होगा।",
+      "explanationEn": "Formula XCl₂ implies valency 2, matching Group 2 element magnesium (Mg).",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "layer": 2,
+      "q": "एक तत्व X सूत्र XCl₂ वाला ठोस क्लोराइड बनाता है जिसका गलनांक उच्च है। X संभवतः किस तत्व के समूह में होगा?",
+      "ans": 2,
+      "exp": "XCl₂ का अर्थ है X की संयोजकता 2 है, अतः यह Mg (वर्ग 2) के समूह में होगा।"
+    },
+    {
+      "id": "chemistry10-ch5-m16",
+      "topicId": "chemistry10-5-t1",
+      "subTopicId": "chemistry10-5-t1-s2",
+      "topicCode": "5.1",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "आवर्त में बाईं से दाईं ओर जाने पर तत्वों की संयोजकता में क्या प्रवृत्ति दिखती है?",
+      "questionEn": "What is the trend in valency of elements across a period from left to right?",
+      "options": [
+        "लगातार बढ़ती है",
+        "लगातार घटती है",
+        "समान रहती है",
+        "पहले 1 से 4 तक बढ़ती है फिर घटकर 0 हो जाती है"
+      ],
+      "optionsEn": [
+        "Increases continuously",
+        "Decreases continuously",
+        "Remains constant",
+        "First rises from 1 to 4, then falls to 0"
+      ],
+      "correctIndex": 3,
+      "explanation": "वर्ग 1→18 में संयोजकता क्रम: 1, 2, 3, 4, 3, 2, 1, 0 होता है।",
+      "explanationEn": "Valency rises from 1 to 4 (Groups 1–14) and then decreases from 3 to 0 (Groups 15–18).",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "layer": 2,
+      "q": "आवर्त में बाईं से दाईं ओर जाने पर तत्वों की संयोजकता में क्या प्रवृत्ति दिखती है?",
+      "ans": 3,
+      "exp": "वर्ग 1→18 में संयोजकता क्रम: 1, 2, 3, 4, 3, 2, 1, 0 होता है।"
+    },
+    {
+      "id": "chemistry10-ch5-m17",
+      "topicId": "chemistry10-5-t2",
+      "subTopicId": "chemistry10-5-t2-s1",
+      "topicCode": "5.2",
+      "questionType": "case-based",
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "केस: एक वैज्ञानिक ने तत्वों को बढ़ते परमाणु द्रव्यमान से सजाते समय Co (58.9) को Ni (58.7) से पहले रख दिया ताकि समान गुण मिलें। यह वैज्ञानिक थे:",
+      "questionEn": "Case: A scientist placed Co (58.9) before Ni (58.7) while ordering by atomic mass so that similar chemical properties aligned. This scientist was:",
+      "options": [
+        "दमित्री मेंडलीफ़",
+        "जॉन न्यूलैंड्स",
+        "डॉबेराइनर",
+        "हेनरी मोज़ले"
+      ],
+      "optionsEn": [
+        "Dmitri Mendeleev",
+        "John Newlands",
+        "Döbereiner",
+        "Henry Moseley"
+      ],
+      "correctIndex": 0,
+      "explanation": "मेंडलीफ़ ने समान गुणधर्मों को प्राथमिकता देने के लिए कुछ स्थानों पर परमाणु द्रव्यमान का क्रम बदला था।",
+      "explanationEn": "Mendeleev occasionally inverted atomic mass order (like Co before Ni) to keep chemically similar elements grouped.",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "layer": 2,
+      "q": "केस: एक वैज्ञानिक ने तत्वों को बढ़ते परमाणु द्रव्यमान से सजाते समय Co (58.9) को Ni (58.7) से पहले रख दिया ताकि समान गुण मिलें। यह वैज्ञानिक थे:",
+      "ans": 0,
+      "exp": "मेंडलीफ़ ने समान गुणधर्मों को प्राथमिकता देने के लिए कुछ स्थानों पर परमाणु द्रव्यमान का क्रम बदला था।"
+    },
+    {
+      "id": "chemistry10-ch5-m18",
+      "topicId": "chemistry10-5-t1",
+      "subTopicId": "chemistry10-5-t2-s2",
+      "topicCode": "5.1",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "वर्ग 17 के तत्व (F, Cl, Br, I) सामान्यतः क्या कहलाते हैं?",
+      "questionEn": "Group 17 elements (F, Cl, Br, I) are commonly known as:",
+      "options": [
+        "क्षार धातुएँ",
+        "हैलोजन (Halogens)",
+        "उत्कृष्ट गैसें",
+        "संक्रमण धातुएँ"
+      ],
+      "optionsEn": [
+        "Alkali metals",
+        "Halogens",
+        "Noble gases",
+        "Transition metals"
+      ],
+      "correctIndex": 1,
+      "explanation": "वर्ग 17 के तत्व लवण-निर्माता होने के कारण 'हैलोजन' कहलाते हैं।",
+      "explanationEn": "Group 17 elements are called halogens ('salt formers').",
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "layer": 2,
+      "q": "वर्ग 17 के तत्व (F, Cl, Br, I) सामान्यतः क्या कहलाते हैं?",
+      "ans": 1,
+      "exp": "वर्ग 17 के तत्व लवण-निर्माता होने के कारण 'हैलोजन' कहलाते हैं।"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "chemistry10-ch5-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-5-t1",
+      "difficulty": "vvi",
+      "source": "vvi",
+      "question": "आधुनिक आवर्त नियम लिखिए। इसने मेंडलीफ़ की आवर्त सारणी की किन दो कमियों को दूर किया?",
+      "questionEn": "State the Modern Periodic Law. Which two limitations of Mendeleev's periodic table did it resolve?",
+      "answerPoints": [
+        "आधुनिक आवर्त नियम: तत्वों के गुणधर्म उनकी परमाणु संख्या (Z) के आवर्त फलन होते हैं।",
+        "(1) समस्थानिकों की समस्या: समान परमाणु संख्या होने से एक तत्व के सभी समस्थानिक एक ही स्थान पर आ गए।",
+        "(2) कोबाल्ट-निकेल असंगति: परमाणु संख्या के क्रम में Co (27) स्वतः Ni (28) से पहले आ गया।"
+      ],
+      "answerPointsEn": [
+        "Modern Periodic Law: Properties of elements are a periodic function of their atomic number (Z).",
+        "(1) Isotopes: Same atomic number placed all isotopes of an element in a single slot.",
+        "(2) Co–Ni inversion: Ordering by atomic number naturally placed Co (27) before Ni (28)."
+      ],
+      "chapterId": 5,
+      "topicCode": "5.1",
+      "subTopicId": "chemistry10-5-t1-s4"
+    },
+    {
+      "id": "chemistry10-ch5-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-5-t2",
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "आवर्त में बाईं से दाईं ओर जाने पर परमाणु त्रिज्या क्यों घटती है?",
+      "questionEn": "Why does atomic radius decrease as we move from left to right across a period?",
+      "answerPoints": [
+        "एक ही आवर्त में सभी तत्वों के कोशों की संख्या समान रहती है।",
+        "बाईं से दाईं ओर प्रोटॉन (नाभिकीय आवेश) बढ़ते जाने से संयोजी इलेक्ट्रॉन नाभिक की ओर अधिक आकर्षण महसूस करते हैं और परमाणु सिकुड़ जाता है।"
+      ],
+      "answerPointsEn": [
+        "Elements in the same period share the same number of electron shells.",
+        "Increasing nuclear charge pulls valence electrons closer to the nucleus, shrinking the atomic radius."
+      ],
+      "chapterId": 5,
+      "topicCode": "5.2",
+      "subTopicId": "chemistry10-5-t2-s1"
+    },
+    {
+      "id": "chemistry10-ch5-s3",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-5-t1",
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "डॉबेराइनर के त्रिक नियम को एक उदाहरण सहित लिखिए।",
+      "questionEn": "State Döbereiner's Law of Triads with one example.",
+      "answerPoints": [
+        "जब समान गुणों वाले तीन तत्वों को बढ़ते परमाणु द्रव्यमान में रखते हैं, तो मध्य तत्व का द्रव्यमान शेष दोनों के औसत के लगभग बराबर होता है।",
+        "उदाहरण: Li (7), Na (23), K (39) → औसत = (7+39)/2 = 23 (जो Na का द्रव्यमान है)।"
+      ],
+      "answerPointsEn": [
+        "When three chemically similar elements are arranged by increasing atomic mass, the middle element's mass is roughly the average of the other two.",
+        "Example: Li (7), Na (23), K (39) → mean = (7+39)/2 = 23 (mass of Na)."
+      ],
+      "chapterId": 5
+    },
+    {
+      "id": "chemistry10-ch5-s4",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-5-t2",
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "उत्कृष्ट गैसों (Noble Gases) को एक अलग वर्ग 18 में क्यों रखा गया है?",
+      "questionEn": "Why were noble gases placed in a separate Group 18?",
+      "answerPoints": [
+        "उत्कृष्ट गैसें (He, Ne, Ar आदि) अत्यंत अक्रिय होती हैं और वायुमंडल में बहुत कम मात्रा में पाई जाती हैं।",
+        "इनके बाह्यतम कोश पूर्ण रूप से भरे होते हैं; इसलिए इन्हें बिना पुरानी संरचना बदले अलग वर्ग 18 में रखा गया।"
+      ],
+      "answerPointsEn": [
+        "Noble gases are chemically inert and present in trace concentrations, so they were discovered late.",
+        "Their outermost electron shells are completely filled, allowing them to fit cleanly into Group 18 without disturbing existing groups."
+      ],
+      "chapterId": 5
+    },
+    {
+      "id": "chemistry10-ch5-s5",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "chemistry10-5-t1",
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "एक तत्व का इलेक्ट्रॉनिक विन्यास 2, 8, 2 है। इसकी (क) परमाणु संख्या, (ख) आवर्त, (ग) वर्ग तथा (घ) प्रकृति (धातु/अधातु) बताइए।",
+      "questionEn": "An element has electronic configuration 2, 8, 2. State its (a) atomic number, (b) period, (c) group, and (d) metallic/non-metallic nature.",
+      "answerPoints": [
+        "(क) परमाणु संख्या = 2 + 8 + 2 = 12 (मैग्नीशियम, Mg)।",
+        "(ख) 3 कोश होने से आवर्त 3। (ग) 2 संयोजक इलेक्ट्रॉन होने से वर्ग 2।",
+        "(घ) 2 इलेक्ट्रॉन त्यागने की प्रवृत्ति के कारण यह धातु है।"
+      ],
+      "answerPointsEn": [
+        "(a) Atomic number = 2 + 8 + 2 = 12 (Magnesium, Mg).",
+        "(b) 3 shells → Period 3. (c) 2 valence e⁻ → Group 2.",
+        "(d) Tends to lose 2 electrons, so it is a metal."
+      ],
+      "chapterId": 5,
+      "topicCode": "5.1",
+      "subTopicId": "chemistry10-5-t1-s2"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "chemistry10-ch5-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry10-5-t1",
+      "difficulty": "vvi",
+      "source": "vvi",
+      "question": "आधुनिक आवर्त सारणी में (क) परमाणु आकार, (ख) धात्विक गुण, (ग) अधात्विक गुण, (घ) संयोजकता और (ङ) संयोजक इलेक्ट्रॉनों की प्रवृत्तियाँ आवर्त (→) व वर्ग (↓) में स्पष्ट कीजिए।",
+      "questionEn": "Explain the trends across a period (→) and down a group (↓) in the Modern Periodic Table for: (a) atomic size, (b) metallic character, (c) non-metallic character, (d) valency, and (e) valence electrons.",
+      "answerPoints": [
+        "[1 अंक] परमाणु आकार: आवर्त में घटता है (नाभिकीय आवेश ↑); वर्ग में बढ़ता है (नए कोश ↑)।",
+        "[1 अंक] धात्विक गुण: आवर्त में घटता है; वर्ग में बढ़ता है (इलेक्ट्रॉन त्याग आसान)।",
+        "[1 अंक] अधात्विक गुण: आवर्त में बढ़ता है; वर्ग में घटता है।",
+        "[1 अंक] संयोजकता: आवर्त में पहले 1→4 बढ़ती है फिर 3→0 घटती है; वर्ग में समान रहती है।",
+        "[1 अंक] संयोजक इलेक्ट्रॉन: आवर्त में 1→8 बढ़ते हैं; वर्ग में समान रहते हैं।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Atomic size: Decreases across a period (Z_eff ↑); increases down a group (new shells ↑).",
+        "[1 mark] Metallic character: Decreases across a period; increases down a group.",
+        "[1 mark] Non-metallic character: Increases across a period; decreases down a group.",
+        "[1 mark] Valency: Rises 1→4 then falls 3→0 across a period; remains same down a group.",
+        "[1 mark] Valence electrons: Increase 1→8 across a period; remain same down a group."
+      ],
+      "chapterId": 5,
+      "topicCode": "5.1",
+      "subTopicId": "chemistry10-5-t1-s4"
+    },
+    {
+      "id": "chemistry10-ch5-l2",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry10-5-t1",
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "मेंडलीफ़ की आवर्त सारणी और आधुनिक आवर्त सारणी में पाँच प्रमुख अंतर लिखिए।",
+      "questionEn": "Write five major differences between Mendeleev's Periodic Table and the Modern Periodic Table.",
+      "answerPoints": [
+        "[1 अंक] आधार: मेंडलीफ़ = परमाणु द्रव्यमान; आधुनिक = परमाणु संख्या (Z)।",
+        "[1 अंक] संरचना: मेंडलीफ़ = 8 वर्ग, 6 आवर्त; आधुनिक = 18 वर्ग, 7 आवर्त।",
+        "[1 अंक] समस्थानिक: मेंडलीफ़ में स्थान नहीं; आधुनिक में एक ही स्थान पर व्यवस्थित।",
+        "[1 अंक] असंगत युग्म: मेंडलीफ़ में Co–Ni का क्रम उल्टा; आधुनिक में परमाणु संख्या से स्वतः सही।",
+        "[1 अंक] उत्कृष्ट गैसें: मेंडलीफ़ की मूल सारणी में नहीं थीं; आधुनिक में वर्ग 18 में सुरक्षित स्थान।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Basis: Mendeleev used atomic mass; Modern table uses atomic number (Z).",
+        "[1 mark] Structure: Mendeleev had 8 groups, 6 periods; Modern has 18 groups, 7 periods.",
+        "[1 mark] Isotopes: No separate slot in Mendeleev; same atomic number puts them together in Modern table.",
+        "[1 mark] Anomalous pairs: Co placed before Ni in Mendeleev; resolved naturally in Modern table.",
+        "[1 mark] Noble gases: Absent in original Mendeleev table; cleanly placed in Group 18 of Modern table."
+      ],
+      "chapterId": 5,
+      "topicCode": "5.1",
+      "subTopicId": "chemistry10-5-t1-s4"
+    },
+    {
+      "id": "chemistry10-ch5-l3",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "chemistry10-5-t1",
+      "difficulty": "medium",
+      "source": "vvi",
+      "question": "तत्वों के वर्गीकरण में न्यूलैंड्स के अष्टक सिद्धांत की दो उपलब्धियाँ तथा तीन सीमाएँ (दोष) लिखिए।",
+      "questionEn": "State two achievements and three limitations of Newlands' Law of Octaves in classifying elements.",
+      "answerPoints": [
+        "[2 अंक] उपलब्धियाँ: (1) पहली बार तत्वों को बढ़ते परमाणु द्रव्यमान से सजाने पर गुणों की आवर्तिता (पुनरावृत्ति) का विचार दिया। (2) हल्के तत्वों (जैसे Li, Na, K) के रासायनिक संबंधों को सही दर्शाया।",
+        "[1 अंक] सीमा 1: यह सिद्धांत केवल कैल्शियम (Ca) तक ही लागू होता था।",
+        "[1 अंक] सीमा 2: न्यूलैंड्स ने माना कि प्रकृति में केवल 56 तत्व हैं और नए तत्वों के लिए कोई रिक्त स्थान नहीं छोड़ा।",
+        "[1 अंक] सीमा 3: Co और Ni को एक ही स्थान पर तथा Fe को इनसे दूर रखकर समान गुणों की अवहेलना की।"
+      ],
+      "answerPointsEn": [
+        "[2 marks] Achievements: (1) First introduced the idea of periodic repetition of properties with atomic mass. (2) Grouped light elements like Li, Na, K accurately.",
+        "[1 mark] Limitation 1: Applicable only up to calcium (Ca).",
+        "[1 mark] Limitation 2: Assumed only 56 elements exist and left no gaps for future discoveries.",
+        "[1 mark] Limitation 3: Placed Co and Ni together in the halogen column and separated Fe far from them."
+      ],
+      "chapterId": 5,
+      "topicCode": "5.1"
+    }
+  ],
+  "fullNotesHtml": "<section class=\"chapter-notes\">\n  <h2>अध्याय 5: तत्वों का आवर्त वर्गीकरण (Periodic Classification of Elements)</h2>\n  <p>तत्वों के गुणों का क्रमबद्ध अध्ययन करने के लिए उन्हें समान गुणों वाले समूहों में व्यवस्थित करना <strong>तत्वों का आवर्त वर्गीकरण</strong> कहलाता है। प्रारंभिक प्रयासों (डॉबेराइनर, न्यूलैंड्स, मेंडलीफ़) के बाद हेनरी मोज़ले ने <strong>आधुनिक आवर्त नियम</strong> दिया।</p>\n\n  <div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\">\n    <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 280\" width=\"100%\" role=\"img\" aria-label=\"Modern Periodic Table Trends\">\n  <rect x=\"4\" y=\"4\" width=\"712\" height=\"272\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">Trends in the Modern Periodic Table (18 Groups, 7 Periods)</text>\n  <!-- Top horizontal arrow: Across a Period -->\n  <line x1=\"175\" y1=\"54\" x2=\"625\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <polygon points=\"625,54 613,48 613,60\" fill=\"#2563eb\"/>\n  <text x=\"400\" y=\"46\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">Across a Period (Left → Right) : Shells same, Z_eff ↑</text>\n  <!-- Left vertical arrow: Down a Group -->\n  <line x1=\"56\" y1=\"85\" x2=\"56\" y2=\"245\" stroke=\"#059669\" stroke-width=\"2.5\"/>\n  <polygon points=\"56,245 50,233 62,233\" fill=\"#059669\"/>\n  <text x=\"38\" y=\"165\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#059669\" transform=\"rotate(-90 38 165)\">Down a Group (Shells ↑)</text>\n\n  <!-- Central Mini Periodic Grid Card -->\n  <rect x=\"92\" y=\"76\" width=\"590\" height=\"174\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-opacity=\"0.2\"/>\n\n  <!-- Column headers -->\n  <text x=\"260\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">Property</text>\n  <text x=\"435\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">Across Period (→)</text>\n  <text x=\"595\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#059669\">Down Group (↓)</text>\n  <line x1=\"110\" y1=\"106\" x2=\"665\" y2=\"106\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/>\n\n  <g font-family=\"sans-serif\" font-size=\"11\">\n    <text x=\"120\" y=\"130\" font-weight=\"600\" fill=\"currentColor\">Atomic Size (Radius)</text>\n    <text x=\"435\" y=\"130\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#dc2626\">Decreases ↓</text>\n    <text x=\"595\" y=\"130\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#059669\">Increases ↑</text>\n\n    <line x1=\"110\" y1=\"140\" x2=\"665\" y2=\"140\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/>\n    <text x=\"120\" y=\"160\" font-weight=\"600\" fill=\"currentColor\">Metallic Character</text>\n    <text x=\"435\" y=\"160\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#dc2626\">Decreases ↓</text>\n    <text x=\"595\" y=\"160\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#059669\">Increases ↑</text>\n\n    <line x1=\"110\" y1=\"170\" x2=\"665\" y2=\"170\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/>\n    <text x=\"120\" y=\"190\" font-weight=\"600\" fill=\"currentColor\">Non-metallic Character</text>\n    <text x=\"435\" y=\"190\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#2563eb\">Increases ↑</text>\n    <text x=\"595\" y=\"190\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#dc2626\">Decreases ↓</text>\n\n    <line x1=\"110\" y1=\"200\" x2=\"665\" y2=\"200\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/>\n    <text x=\"120\" y=\"220\" font-weight=\"600\" fill=\"currentColor\">Valence Electrons</text>\n    <text x=\"435\" y=\"220\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1 → 8 (increases)</text>\n    <text x=\"595\" y=\"220\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#059669\">Remains Same</text>\n\n    <line x1=\"110\" y1=\"230\" x2=\"665\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/>\n    <text x=\"120\" y=\"244\" font-weight=\"600\" fill=\"currentColor\">Valency</text>\n    <text x=\"435\" y=\"244\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1 → 2 → 3 → 4 → 3 → 2 → 1 → 0</text>\n    <text x=\"595\" y=\"244\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#059669\">Remains Same</text>\n  </g>\n  <text x=\"360\" y=\"266\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Metalloids (B, Si, Ge, As, Sb, Te, Po) form a zig-zag line separating Metals (left) and Non-metals (right).</text>\n</svg>\n    <p style=\"font-size:12px;opacity:0.8;\">चित्र 5.1: आधुनिक आवर्त सारणी के आवर्तों (→) तथा वर्गों (↓) में गुणधर्मों की प्रवृत्तियाँ।</p>\n  </div>\n\n  <h3>1. प्रारंभिक वर्गीकरण प्रयासों की तुलना</h3>\n  <table>\n    <thead>\n      <tr><th>वैज्ञानिक</th><th>नियम / आधार</th><th>प्रमुख उदाहरण / सफलता</th><th>सीमा (दोष)</th></tr>\n    </thead>\n    <tbody>\n      <tr><td><strong>डॉबेराइनर</strong> (त्रिक नियम, 1817)</td><td>परमाणु द्रव्यमान; मध्य तत्व का द्रव्यमान शेष दो का औसत</td><td><code>(Li=7, Na=23, K=39)</code> → औसत 23; <code>(Ca, Sr, Ba)</code>; <code>(Cl, Br, I)</code></td><td>केवल 3 त्रिक ही पहचान सके</td></tr>\n      <tr><td><strong>न्यूलैंड्स</strong> (अष्टक सिद्धांत, 1866)</td><td>परमाणु द्रव्यमान; प्रत्येक 8वाँ तत्व 1ले तत्व जैसा (संगीत के सुर)</td><td>Li के बाद Na (8वाँ) के गुण समान</td><td>केवल <strong>कैल्शियम (Ca)</strong> तक लागू; कोबाल्ट व निकेल एक स्थान पर</td></tr>\n      <tr><td><strong>मेंडलीफ़</strong> (आवर्त नियम, 1869)</td><td>परमाणु द्रव्यमान का आवर्त फलन</td><td>अज्ञात तत्वों हेतु खाली स्थान (एका-बोरॉन=<strong>Sc</strong>, एका-एल्युमिनियम=<strong>Ga</strong>, एका-सिलिकॉन=<strong>Ge</strong>)</td><td>हाइड्रोजन की स्थिति अनिश्चित; समस्थानिकों का स्थान नहीं; Co (58.9) को Ni (58.7) से पहले रखा</td></tr>\n    </tbody>\n  </table>\n\n  <h3>2. आधुनिक आवर्त नियम एवं संरचना (हेनरी मोज़ले, 1913)</h3>\n  <p><strong>नियम:</strong> \"तत्वों के गुणधर्म उनकी <strong>परमाणु संख्या (Atomic Number, Z)</strong> के आवर्त फलन होते हैं।\"</p>\n  <ul>\n    <li>कुल <strong>18 ऊर्ध्वाधर स्तंभ (वर्ग / Groups)</strong> और <strong>7 क्षैतिज पंक्तियाँ (आवर्त / Periods)</strong>।</li>\n    <li><strong>आवर्त क्षमता (2n² सूत्र):</strong> आवर्त 1 = 2 तत्व (H, He); आवर्त 2 = 8; आवर्त 3 = 8; आवर्त 4 = 18; आवर्त 5 = 18; आवर्त 6 = 32; आवर्त 7 = अपूर्ण/32।</li>\n    <li><strong>उपधातुएँ (Metalloids):</strong> आवर्त सारणी में एक टेढ़ी-मेढ़ी (zig-zag) रेखा धातुओं (बाईं ओर) को अधातुओं (दाईं ओर) से अलग करती है — <code>B, Si, Ge, As, Sb, Te, Po</code>।</li>\n    <li><strong>प्रमुख वर्ग नाम:</strong> वर्ग 1 = क्षार धातुएँ; वर्ग 2 = क्षारीय मृदा धातुएँ; वर्ग 17 = हैलोजन; वर्ग 18 = उत्कृष्ट/अक्रिय गैसें।</li>\n  </ul>\n\n  <h3>3. आवर्त 2 एवं आवर्त 3 के तत्वों का विन्यास एवं संयोजकता तालिका</h3>\n  <table>\n    <thead>\n      <tr><th>आवर्त 3 तत्व</th><th>परमाणु क्रमांक (Z)</th><th>इलेक्ट्रॉनिक विन्यास (K,L,M)</th><th>संयोजक e⁻</th><th>संयोजकता</th><th>प्रकृति</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>सोडियम (Na)</td><td>11</td><td>2, 8, 1</td><td>1</td><td>1</td><td>प्रबल धातु</td></tr>\n      <tr><td>मैग्नीशियम (Mg)</td><td>12</td><td>2, 8, 2</td><td>2</td><td>2</td><td>धातु</td></tr>\n      <tr><td>एल्युमिनियम (Al)</td><td>13</td><td>2, 8, 3</td><td>3</td><td>3</td><td>धातु (उभयधर्मी ऑक्साइड)</td></tr>\n      <tr><td>सिलिकॉन (Si)</td><td>14</td><td>2, 8, 4</td><td>4</td><td>4</td><td>उपधातु</td></tr>\n      <tr><td>फॉस्फोरस (P)</td><td>15</td><td>2, 8, 5</td><td>5</td><td>3</td><td>अधातु</td></tr>\n      <tr><td>सल्फर (S)</td><td>16</td><td>2, 8, 6</td><td>6</td><td>2</td><td>अधातु</td></tr>\n      <tr><td>क्लोरीन (Cl)</td><td>17</td><td>2, 8, 7</td><td>7</td><td>1</td><td>प्रबल अधातु (हैलोजन)</td></tr>\n      <tr><td>आर्गन (Ar)</td><td>18</td><td>2, 8, 8</td><td>8</td><td>0</td><td>उत्कृष्ट गैस</td></tr>\n    </tbody>\n  </table>\n\n  <h3>4. मेंडलीफ़ बनाम आधुनिक आवर्त सारणी तुलना</h3>\n  <table>\n    <thead>\n      <tr><th>तुलना का आधार</th><th>मेंडलीफ़ की आवर्त सारणी</th><th>आधुनिक आवर्त सारणी</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>मौलिक आधार</td><td>परमाणु द्रव्यमान (Atomic Mass)</td><td>परमाणु संख्या (Atomic Number, Z)</td></tr>\n      <tr><td>संरचना</td><td>8 वर्ग और 6 आवर्त</td><td>18 वर्ग और 7 आवर्त</td></tr>\n      <tr><td>समस्थानिकों की स्थिति</td><td>अलग स्थान नहीं दिया जा सका</td><td>समान Z के कारण एक ही स्थान</td></tr>\n      <tr><td>असंगत युग्म (Co–Ni)</td><td>Co (58.9) को Ni (58.7) से पहले रखा</td><td>Z=27 (Co), Z=28 (Ni) से स्वतः क्रमबद्ध</td></tr>\n      <tr><td>उत्कृष्ट गैसें</td><td>मूल सारणी में अनुपस्थित</td><td>वर्ग 18 में पृथक एवं स्पष्ट स्थान</td></tr>\n    </tbody>\n  </table>\n\n  <h3>5. आवर्त प्रवृत्तियों के हल किए गए उदाहरण</h3>\n  <div class=\"worked-example\">\n    <h4>उदाहरण 1: परमाणु संख्या Z = 12 (Mg) एवं Z = 17 (Cl) की स्थिति ज्ञात करना</h4>\n    <ul>\n      <li><strong>Z = 12:</strong> विन्यास <code>2, 8, 2</code> → 3 कोश = <strong>आवर्त 3</strong>; 2 संयोजक इलेक्ट्रॉन = <strong>वर्ग 2</strong>; यह एक <strong>धातु</strong> (Mg) है।</li>\n      <li><strong>Z = 17:</strong> विन्यास <code>2, 8, 7</code> → 3 कोश = <strong>आवर्त 3</strong>; 7 संयोजक इलेक्ट्रॉन = <strong>वर्ग 17</strong> (10+7); यह एक <strong>अधातु</strong> (Cl, हैलोजन) है।</li>\n    </ul>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>उदाहरण 2: आवर्त 2 के तत्वों में परमाणु त्रिज्या का क्रम</h4>\n    <p>तत्व: <code>Li (152 pm), Be (111), B (88), C (77), N (74), O (66), F (64)</code>। बाएँ से दाएँ कोश संख्या (2) स्थिर रहती है पर नाभिकीय आवेश बढ़ने से इलेक्ट्रॉन केंद्र की ओर खिंचते हैं, इसलिए परमाणु त्रिज्या <strong>घटती</strong> है। (सबसे बड़ा = <strong>Li</strong>, सबसे छोटा = <strong>F</strong>)।</p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>उदाहरण 3: डॉबेराइनर त्रिक की जाँच</h4>\n    <p>क्या <code>(Li=6.9, Na=23.0, K=39.0)</code> त्रिक है? औसत = <code>(6.9 + 39.0) / 2 = 22.95 ≈ 23.0</code> → <strong>हाँ, यह डॉबेराइनर त्रिक है।</strong></p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>उदाहरण 4: ऑक्साइड की प्रकृति में प्रवृत्ति</h4>\n    <p>आवर्त में बाएँ से दाएँ धातु गुण घटता है → ऑक्साइड <strong>क्षारीय</strong> (Na₂O, MgO) → <strong>उभयधर्मी</strong> (Al₂O₃) → <strong>अम्लीय</strong> (SiO₂, P₂O₅, SO₃, Cl₂O₇) होते जाते हैं।</p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>उदाहरण 5: वर्ग 1 (क्षार धातुएँ) व वर्ग 17 (हैलोजन) में क्रियाशीलता प्रवृत्ति</h4>\n    <p>वर्ग 1 में ऊपर से नीचे (<code>Li &lt; Na &lt; K</code>) आकार बढ़ने से इलेक्ट्रॉन त्याग आसान होता है, इसलिए <strong>धातु क्रियाशीलता बढ़ती है</strong>। इसके विपरीत वर्ग 17 में (<code>F &gt; Cl &gt; Br &gt; I</code>) आकार बढ़ने से इलेक्ट्रॉन ग्रहण कठिन होता है, इसलिए <strong>अधातु क्रियाशीलता घटती है</strong>।</p>\n  </div>\n\n  <h3>6. प्रमुख आवर्त प्रवृत्तियाँ त्वरित पुनरावृत्ति (Quick Recap)</h3>\n  <table>\n    <thead>\n      <tr><th>गुणधर्म</th><th>आवर्त में (बाएँ → दाएँ)</th><th>वर्ग में (ऊपर → नीचे)</th><th>मुख्य कारण</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>परमाणु आकार (त्रिज्या)</td><td>घटता है</td><td>बढ़ता है</td><td>आवर्त में Z_eff ↑; वर्ग में नए कोश ↑</td></tr>\n      <tr><td>धात्विक गुण (इलेक्ट्रॉन त्याग)</td><td>घटता है</td><td>बढ़ता है</td><td>बड़े आकार से इलेक्ट्रॉन निकालना आसान</td></tr>\n      <tr><td>अधात्विक गुण / विद्युत ऋणात्मकता</td><td>बढ़ता है</td><td>घटता है</td><td>नाभिक का बाहरी इलेक्ट्रॉन पर आकर्षण</td></tr>\n      <tr><td>संयोजक इलेक्ट्रॉन</td><td>1 से 8 तक बढ़ते हैं</td><td>समान रहते हैं</td><td>वर्ग के तत्वों के बाह्य गुण समान</td></tr>\n      <tr><td>संयोजकता</td><td>1→2→3→4→3→2→1→0</td><td>समान रहती है</td><td>अष्टक नियम (8 − संयोजक e⁻)</td></tr>\n    </tbody>\n  </table>\n\n  <h3>7. सामान्य गलतियाँ एवं Expected 2027 बोर्ड भार</h3>\n  <div class=\"mistakes-box\">\n    <ul>\n      <li><strong>गलती 1:</strong> मेंडलीफ़ (परमाणु <em>द्रव्यमान</em>) और आधुनिक आवर्त सारणी (परमाणु <em>संख्या</em>) के आधार को उलट देना।</li>\n      <li><strong>गलती 2:</strong> वर्ग 13 से 18 के तत्वों की वर्ग संख्या गलत लिखना (यदि संयोजक इलेक्ट्रॉन 3 से 8 हों, तो <strong>वर्ग संख्या = 10 + संयोजक इलेक्ट्रॉन</strong>)।</li>\n      <li><strong>गलती 3:</strong> आवर्त में बाएँ से दाएँ जाने पर <em>संयोजकता</em> को लगातार बढ़ता मान लेना — संयोजकता <strong>1 → 2 → 3 → 4 → 3 → 2 → 1 → 0</strong> होती है।</li>\n      <li><strong>गलती 4:</strong> एका-बोरॉन (Sc), एका-एल्युमिनियम (Ga) और एका-सिलिकॉन (Ge) के वास्तविक नाम आपस में बदल देना।</li>\n    </ul>\n  </div>\n  <div class=\"expected-box\">\n    <p><strong>BSEB अनुमानित भार:</strong> 4–5 अंक (2–3 MCQ + 1 लघु उत्तरीय आवर्त प्रवृत्तियाँ/त्रिक पर + कभी-कभी 1 दीर्घ उत्तरीय मेंडलीफ़ बनाम आधुनिक आवर्त सारणी)।</p>\n    <ul>\n      <li><strong>उच्च प्राथमिकता विषय:</strong> (1) आधुनिक आवर्त नियम, (2) आवर्त व वर्ग संख्या निकालना, (3) परमाणु त्रिज्या व धात्विक गुण प्रवृत्ति, (4) डॉबेराइनर त्रिक व न्यूलैंड्स सीमा, (5) मेंडलीफ़ की उपलब्धियाँ व दोष।</li>\n    </ul>\n  </div>\n</section>",
+  "fullNotesHtmlEn": "<section class=\"chapter-notes\">\n  <h2>Chapter 5: Periodic Classification of Elements</h2>\n  <p>Arranging elements into groups with similar chemical properties for systematic study is called <strong>periodic classification</strong>. Early attempts by Döbereiner, Newlands, and Mendeleev paved the way for Henry Moseley's <strong>Modern Periodic Table</strong>.</p>\n\n  <div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\">\n    <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 280\" width=\"100%\" role=\"img\" aria-label=\"Modern Periodic Table Trends\">\n  <rect x=\"4\" y=\"4\" width=\"712\" height=\"272\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.2\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">Trends in the Modern Periodic Table (18 Groups, 7 Periods)</text>\n  <!-- Top horizontal arrow: Across a Period -->\n  <line x1=\"175\" y1=\"54\" x2=\"625\" y2=\"54\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <polygon points=\"625,54 613,48 613,60\" fill=\"#2563eb\"/>\n  <text x=\"400\" y=\"46\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">Across a Period (Left → Right) : Shells same, Z_eff ↑</text>\n  <!-- Left vertical arrow: Down a Group -->\n  <line x1=\"56\" y1=\"85\" x2=\"56\" y2=\"245\" stroke=\"#059669\" stroke-width=\"2.5\"/>\n  <polygon points=\"56,245 50,233 62,233\" fill=\"#059669\"/>\n  <text x=\"38\" y=\"165\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#059669\" transform=\"rotate(-90 38 165)\">Down a Group (Shells ↑)</text>\n\n  <!-- Central Mini Periodic Grid Card -->\n  <rect x=\"92\" y=\"76\" width=\"590\" height=\"174\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke=\"currentColor\" stroke-opacity=\"0.2\"/>\n\n  <!-- Column headers -->\n  <text x=\"260\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">Property</text>\n  <text x=\"435\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">Across Period (→)</text>\n  <text x=\"595\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#059669\">Down Group (↓)</text>\n  <line x1=\"110\" y1=\"106\" x2=\"665\" y2=\"106\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/>\n\n  <g font-family=\"sans-serif\" font-size=\"11\">\n    <text x=\"120\" y=\"130\" font-weight=\"600\" fill=\"currentColor\">Atomic Size (Radius)</text>\n    <text x=\"435\" y=\"130\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#dc2626\">Decreases ↓</text>\n    <text x=\"595\" y=\"130\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#059669\">Increases ↑</text>\n\n    <line x1=\"110\" y1=\"140\" x2=\"665\" y2=\"140\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/>\n    <text x=\"120\" y=\"160\" font-weight=\"600\" fill=\"currentColor\">Metallic Character</text>\n    <text x=\"435\" y=\"160\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#dc2626\">Decreases ↓</text>\n    <text x=\"595\" y=\"160\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#059669\">Increases ↑</text>\n\n    <line x1=\"110\" y1=\"170\" x2=\"665\" y2=\"170\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/>\n    <text x=\"120\" y=\"190\" font-weight=\"600\" fill=\"currentColor\">Non-metallic Character</text>\n    <text x=\"435\" y=\"190\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#2563eb\">Increases ↑</text>\n    <text x=\"595\" y=\"190\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#dc2626\">Decreases ↓</text>\n\n    <line x1=\"110\" y1=\"200\" x2=\"665\" y2=\"200\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/>\n    <text x=\"120\" y=\"220\" font-weight=\"600\" fill=\"currentColor\">Valence Electrons</text>\n    <text x=\"435\" y=\"220\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1 → 8 (increases)</text>\n    <text x=\"595\" y=\"220\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#059669\">Remains Same</text>\n\n    <line x1=\"110\" y1=\"230\" x2=\"665\" y2=\"230\" stroke=\"currentColor\" stroke-opacity=\"0.12\"/>\n    <text x=\"120\" y=\"244\" font-weight=\"600\" fill=\"currentColor\">Valency</text>\n    <text x=\"435\" y=\"244\" text-anchor=\"middle\" font-weight=\"600\" fill=\"currentColor\">1 → 2 → 3 → 4 → 3 → 2 → 1 → 0</text>\n    <text x=\"595\" y=\"244\" text-anchor=\"middle\" font-weight=\"600\" fill=\"#059669\">Remains Same</text>\n  </g>\n  <text x=\"360\" y=\"266\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"currentColor\">Metalloids (B, Si, Ge, As, Sb, Te, Po) form a zig-zag line separating Metals (left) and Non-metals (right).</text>\n</svg>\n    <p style=\"font-size:12px;opacity:0.8;\">Figure 5.1: Key periodic trends across a period (→) and down a group (↓) in the Modern Periodic Table.</p>\n  </div>\n\n  <h3>1. Comparison of Early Classification Attempts</h3>\n  <table>\n    <thead>\n      <tr><th>Scientist</th><th>Basis / Law</th><th>Major Success / Examples</th><th>Limitation</th></tr>\n    </thead>\n    <tbody>\n      <tr><td><strong>Döbereiner</strong> (Triads, 1817)</td><td>Atomic mass; middle element mass = average of outer two</td><td><code>(Li=7, Na=23, K=39)</code>; <code>(Ca, Sr, Ba)</code>; <code>(Cl, Br, I)</code></td><td>Could identify only 3 triads</td></tr>\n      <tr><td><strong>Newlands</strong> (Octaves, 1866)</td><td>Atomic mass; every 8th element repeats 1st's properties</td><td>Li and Na (8th) share similar properties</td><td>Worked only up to <strong>Calcium (Ca)</strong>; placed Co &amp; Ni together</td></tr>\n      <tr><td><strong>Mendeleev</strong> (Periodic Law, 1869)</td><td>Periodic function of atomic mass</td><td>Predicted missing elements: Eka-boron=<strong>Sc</strong>, Eka-aluminium=<strong>Ga</strong>, Eka-silicon=<strong>Ge</strong></td><td>Uncertain position of H; no slot for isotopes; Co (58.9) placed before Ni (58.7)</td></tr>\n    </tbody>\n  </table>\n\n  <h3>2. Modern Periodic Law &amp; Structure (Henry Moseley, 1913)</h3>\n  <p><strong>Law:</strong> \"Properties of elements are a periodic function of their <strong>atomic number (Z)</strong>.\"</p>\n  <ul>\n    <li><strong>18 vertical columns (Groups)</strong> and <strong>7 horizontal rows (Periods)</strong>.</li>\n    <li><strong>Period capacities (2n² shell rule):</strong> Period 1 = 2 elements; P2 = 8; P3 = 8; P4 = 18; P5 = 18; P6 = 32; P7 = 32.</li>\n    <li><strong>Metalloids:</strong> A zig-zag line separates metals (left) from non-metals (right) — <code>B, Si, Ge, As, Sb, Te, Po</code>.</li>\n    <li><strong>Named Groups:</strong> Group 1 = Alkali metals; Group 2 = Alkaline earth metals; Group 17 = Halogens; Group 18 = Noble (inert) gases.</li>\n  </ul>\n\n  <h3>3. Period 3 Elements — Configuration, Valency &amp; Nature</h3>\n  <table>\n    <thead>\n      <tr><th>Period 3 Element</th><th>Atomic No. (Z)</th><th>Config. (K,L,M)</th><th>Valence e⁻</th><th>Valency</th><th>Nature</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>Sodium (Na)</td><td>11</td><td>2, 8, 1</td><td>1</td><td>1</td><td>Strong Metal</td></tr>\n      <tr><td>Magnesium (Mg)</td><td>12</td><td>2, 8, 2</td><td>2</td><td>2</td><td>Metal</td></tr>\n      <tr><td>Aluminium (Al)</td><td>13</td><td>2, 8, 3</td><td>3</td><td>3</td><td>Metal (Amphoteric oxide)</td></tr>\n      <tr><td>Silicon (Si)</td><td>14</td><td>2, 8, 4</td><td>4</td><td>4</td><td>Metalloid</td></tr>\n      <tr><td>Phosphorus (P)</td><td>15</td><td>2, 8, 5</td><td>5</td><td>3</td><td>Non-metal</td></tr>\n      <tr><td>Sulphur (S)</td><td>16</td><td>2, 8, 6</td><td>6</td><td>2</td><td>Non-metal</td></tr>\n      <tr><td>Chlorine (Cl)</td><td>17</td><td>2, 8, 7</td><td>7</td><td>1</td><td>Strong Non-metal (Halogen)</td></tr>\n      <tr><td>Argon (Ar)</td><td>18</td><td>2, 8, 8</td><td>8</td><td>0</td><td>Noble Gas</td></tr>\n    </tbody>\n  </table>\n\n  <h3>4. Mendeleev vs Modern Periodic Table Comparison</h3>\n  <table>\n    <thead>\n      <tr><th>Basis</th><th>Mendeleev's Periodic Table</th><th>Modern Periodic Table</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>Fundamental Basis</td><td>Atomic Mass</td><td>Atomic Number (Z)</td></tr>\n      <tr><td>Structure</td><td>8 Groups and 6 Periods</td><td>18 Groups and 7 Periods</td></tr>\n      <tr><td>Position of Isotopes</td><td>Could not be accommodated cleanly</td><td>Placed in a single slot (same Z)</td></tr>\n      <tr><td>Anomalous Pair (Co–Ni)</td><td>Co (58.9) placed before Ni (58.7)</td><td>Naturally ordered: Co (27), Ni (28)</td></tr>\n      <tr><td>Noble Gases</td><td>Absent in original table</td><td>Cleanly placed in Group 18</td></tr>\n    </tbody>\n  </table>\n\n  <h3>5. Worked Examples on Periodic Trends</h3>\n  <div class=\"worked-example\">\n    <h4>Example 1: Locating Z = 12 (Mg) and Z = 17 (Cl)</h4>\n    <ul>\n      <li><strong>Z = 12:</strong> Config <code>2, 8, 2</code> → 3 shells = <strong>Period 3</strong>; 2 valence e⁻ = <strong>Group 2</strong>; a <strong>metal</strong> (Mg).</li>\n      <li><strong>Z = 17:</strong> Config <code>2, 8, 7</code> → 3 shells = <strong>Period 3</strong>; 7 valence e⁻ = <strong>Group 17</strong> (10+7); a <strong>non-metal</strong> (Cl, halogen).</li>\n    </ul>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>Example 2: Atomic Radius Trend in Period 2</h4>\n    <p>Elements: <code>Li (152 pm), Be (111), B (88), C (77), N (74), O (66), F (64)</code>. Across a period, shells stay constant (2) while nuclear charge increases, pulling electrons closer → atomic radius <strong>decreases</strong>. (Largest = <strong>Li</strong>, smallest = <strong>F</strong>).</p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>Example 3: Verifying a Döbereiner Triad</h4>\n    <p>For <code>(Li=6.9, Na=23.0, K=39.0)</code>: mean = <code>(6.9 + 39.0) / 2 = 22.95 ≈ 23.0</code> → <strong>Yes, it is a valid triad.</strong></p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>Example 4: Trend in Oxide Nature Across Period 3</h4>\n    <p>Left → Right, metallic character decreases → oxides shift from <strong>basic</strong> (Na₂O, MgO) → <strong>amphoteric</strong> (Al₂O₃) → <strong>acidic</strong> (SiO₂, P₂O₅, SO₃, Cl₂O₇).</p>\n  </div>\n\n  <div class=\"worked-example\">\n    <h4>Example 5: Reactivity Trend Down Group 1 vs Group 17</h4>\n    <p>In Group 1 (<code>Li &lt; Na &lt; K</code>), larger atomic radius makes losing the outer electron easier, so <strong>metallic reactivity increases</strong> down the group. Conversely, in Group 17 (<code>F &gt; Cl &gt; Br &gt; I</code>), larger size reduces nuclear pull for gaining an electron, so <strong>non-metallic reactivity decreases</strong> down the group.</p>\n  </div>\n\n  <h3>6. Periodic Trends Quick Recap Table</h3>\n  <table>\n    <thead>\n      <tr><th>Property</th><th>Across Period (Left → Right)</th><th>Down Group (Top → Bottom)</th><th>Primary Reason</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>Atomic Size (Radius)</td><td>Decreases</td><td>Increases</td><td>Z_eff ↑ across period; new shells ↑ down group</td></tr>\n      <tr><td>Metallic Character</td><td>Decreases</td><td>Increases</td><td>Easier to lose outer e⁻ as size increases</td></tr>\n      <tr><td>Non-metallic / Electronegativity</td><td>Increases</td><td>Decreases</td><td>Stronger nuclear pull on valence e⁻</td></tr>\n      <tr><td>Valence Electrons</td><td>Increases (1 → 8)</td><td>Remains Same</td><td>Accounts for similar group chemistry</td></tr>\n      <tr><td>Valency</td><td>1→2→3→4→3→2→1→0</td><td>Remains Same</td><td>Octet rule (8 − valence e⁻)</td></tr>\n    </tbody>\n  </table>\n\n  <h3>7. Common Mistakes &amp; Expected 2027 Board Weightage</h3>\n  <div class=\"mistakes-box\">\n    <ul>\n      <li><strong>Mistake 1:</strong> Mixing up the basis of Mendeleev's table (atomic <em>mass</em>) with the Modern table (atomic <em>number</em>).</li>\n      <li><strong>Mistake 2:</strong> Forgetting to add 10 for p-block groups (3–8 valence e⁻ → <strong>Group = 10 + valence e⁻</strong>).</li>\n      <li><strong>Mistake 3:</strong> Assuming valency rises monotonically across a period — it follows <strong>1 → 2 → 3 → 4 → 3 → 2 → 1 → 0</strong>.</li>\n      <li><strong>Mistake 4:</strong> Swapping Eka-boron (Sc), Eka-aluminium (Ga), and Eka-silicon (Ge).</li>\n    </ul>\n  </div>\n  <div class=\"expected-box\">\n    <p><strong>BSEB Expected Weightage:</strong> 4–5 Marks (2–3 MCQs + 1 Short Question on trends/triads + occasional Long Question comparing Mendeleev vs Modern table).</p>\n    <ul>\n      <li><strong>Top Focus Topics:</strong> (1) Modern Periodic Law, (2) Predicting period/group from Z, (3) Atomic radius &amp; metallic trend, (4) Döbereiner triads &amp; Newlands limits, (5) Mendeleev achievements &amp; defects.</li>\n    </ul>\n  </div>\n</section>",
+  "unitLabelEn": "Unit III · Periodic Classification",
+  "ncertTopics": [
+    {
+      "id": "chemistry10-5-t1",
+      "code": "5.1",
+      "titleHi": "तत्वों का आवर्त वर्गीकरण — मुख्य अवधारणाएँ",
+      "titleEn": "Periodic Classification of Elements — Key Concepts",
+      "subTopics": [
+        {
+          "id": "chemistry10-5-t1-s1",
+          "code": "5.1.1",
+          "titleHi": "आवर्त सारणी",
+          "titleEn": "Periodic table"
+        },
+        {
+          "id": "chemistry10-5-t1-s2",
+          "code": "5.1.2",
+          "titleHi": "आवर्त",
+          "titleEn": "Period"
+        },
+        {
+          "id": "chemistry10-5-t1-s3",
+          "code": "5.1.3",
+          "titleHi": "वर्ग",
+          "titleEn": "Group"
+        },
+        {
+          "id": "chemistry10-5-t1-s4",
+          "code": "5.1.4",
+          "titleHi": "आधुनिक आवर्त नियम",
+          "titleEn": "Modern periodic law"
+        }
+      ]
+    },
+    {
+      "id": "chemistry10-5-t2",
+      "code": "5.2",
+      "titleHi": "तत्वों का आवर्त वर्गीकरण — प्रमुख तथ्य",
+      "titleEn": "Periodic Classification of Elements — Important Facts",
+      "subTopics": [
+        {
+          "id": "chemistry10-5-t2-s1",
+          "code": "5.2.1",
+          "titleHi": "परमाणु त्रिज्या",
+          "titleEn": "Atomic radius"
+        },
+        {
+          "id": "chemistry10-5-t2-s2",
+          "code": "5.2.2",
+          "titleHi": "विद्युत ऋणात्मकता",
+          "titleEn": "Electronegativity"
+        },
+        {
+          "id": "chemistry10-5-t2-s3",
+          "code": "5.2.3",
+          "titleHi": "धात्विक गुण",
+          "titleEn": "Metallic character"
+        }
+      ]
+    }
+  ],
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "chemistry10-ch5-m8",
+        "topicId": "chemistry10-5-t1",
+        "subTopicId": "chemistry10-5-t1-s2",
+        "topicCode": "5.1",
+        "questionType": "numerical",
+        "difficulty": "hard",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "question": "एक तत्व का इलेक्ट्रॉनिक विन्यास 2, 8, 7 है। यह आधुनिक आवर्त सारणी में किस आवर्त और वर्ग में होगा?",
+        "questionEn": "An element has electronic configuration 2, 8, 7. Which period and group does it belong to?",
+        "options": [
+          "आवर्त 2, वर्ग 7",
+          "आवर्त 7, वर्ग 3",
+          "आवर्त 3, वर्ग 7",
+          "आवर्त 3, वर्ग 17"
+        ],
+        "optionsEn": [
+          "Period 2, Group 7",
+          "Period 7, Group 3",
+          "Period 3, Group 7",
+          "Period 3, Group 17"
+        ],
+        "correctIndex": 3,
+        "explanation": "3 कोश = आवर्त 3; 7 संयोजक इलेक्ट्रॉन होने से वर्ग = 10 + 7 = 17 (क्लोरीन)।",
+        "explanationEn": "3 electron shells → Period 3; 7 valence electrons → Group 10 + 7 = 17 (chlorine).",
+        "chapterId": 5,
+        "chapterTitle": "अध्याय 5",
+        "chapterTitleEn": "Chapter 5",
+        "layer": 2,
+        "q": "एक तत्व का इलेक्ट्रॉनिक विन्यास 2, 8, 7 है। यह आधुनिक आवर्त सारणी में किस आवर्त और वर्ग में होगा?",
+        "ans": 3,
+        "exp": "3 कोश = आवर्त 3; 7 संयोजक इलेक्ट्रॉन होने से वर्ग = 10 + 7 = 17 (क्लोरीन)।"
+      },
+      {
+        "id": "chemistry10-ch5-m13",
+        "topicId": "chemistry10-5-t1",
+        "subTopicId": "chemistry10-5-t2-s2",
+        "topicCode": "5.1",
+        "questionType": "assertion-reason",
+        "difficulty": "hard",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "question": "अभिकथन (A): एक ही वर्ग के सभी तत्वों के रासायनिक गुण समान होते हैं। कारण (R): उनके बाह्यतम कोश में संयोजक इलेक्ट्रॉनों की संख्या समान होती है।",
+        "questionEn": "Assertion (A): All elements in the same group have similar chemical properties. Reason (R): They have the same number of valence electrons in their outermost shell.",
+        "options": [
+          "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+          "A और R दोनों सत्य हैं पर R, A की व्याख्या नहीं है",
+          "A सत्य है पर R असत्य है",
+          "A असत्य है पर R सत्य है"
+        ],
+        "optionsEn": [
+          "Both A and R are true and R is the correct explanation of A",
+          "Both A and R are true but R is not the correct explanation of A",
+          "A is true but R is false",
+          "A is false but R is true"
+        ],
+        "correctIndex": 0,
+        "explanation": "रासायनिक अभिक्रियाशीलता बाह्यतम कोश के संयोजक इलेक्ट्रॉनों पर निर्भर करती है जो एक वर्ग में समान होते हैं।",
+        "explanationEn": "Chemical reactivity depends on valence electrons, which are identical for elements in the same group.",
+        "chapterId": 5,
+        "chapterTitle": "अध्याय 5",
+        "chapterTitleEn": "Chapter 5",
+        "layer": 2,
+        "q": "अभिकथन (A): एक ही वर्ग के सभी तत्वों के रासायनिक गुण समान होते हैं। कारण (R): उनके बाह्यतम कोश में संयोजक इलेक्ट्रॉनों की संख्या समान होती है।",
+        "ans": 0,
+        "exp": "रासायनिक अभिक्रियाशीलता बाह्यतम कोश के संयोजक इलेक्ट्रॉनों पर निर्भर करती है जो एक वर्ग में समान होते हैं।"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "chemistry10-ch5-s1",
+        "year": "NCERT",
+        "marks": 2,
+        "topicId": "chemistry10-5-t1",
+        "difficulty": "vvi",
+        "source": "vvi",
+        "question": "आधुनिक आवर्त नियम लिखिए। इसने मेंडलीफ़ की आवर्त सारणी की किन दो कमियों को दूर किया?",
+        "questionEn": "State the Modern Periodic Law. Which two limitations of Mendeleev's periodic table did it resolve?",
+        "answerPoints": [
+          "आधुनिक आवर्त नियम: तत्वों के गुणधर्म उनकी परमाणु संख्या (Z) के आवर्त फलन होते हैं।",
+          "(1) समस्थानिकों की समस्या: समान परमाणु संख्या होने से एक तत्व के सभी समस्थानिक एक ही स्थान पर आ गए।",
+          "(2) कोबाल्ट-निकेल असंगति: परमाणु संख्या के क्रम में Co (27) स्वतः Ni (28) से पहले आ गया।"
+        ],
+        "answerPointsEn": [
+          "Modern Periodic Law: Properties of elements are a periodic function of their atomic number (Z).",
+          "(1) Isotopes: Same atomic number placed all isotopes of an element in a single slot.",
+          "(2) Co–Ni inversion: Ordering by atomic number naturally placed Co (27) before Ni (28)."
+        ],
+        "chapterId": 5,
+        "topicCode": "5.1",
+        "subTopicId": "chemistry10-5-t1-s4"
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "chemistry10-ch5-l1",
+        "year": "NCERT",
+        "marks": 5,
+        "topicId": "chemistry10-5-t1",
+        "difficulty": "vvi",
+        "source": "vvi",
+        "question": "आधुनिक आवर्त सारणी में (क) परमाणु आकार, (ख) धात्विक गुण, (ग) अधात्विक गुण, (घ) संयोजकता और (ङ) संयोजक इलेक्ट्रॉनों की प्रवृत्तियाँ आवर्त (→) व वर्ग (↓) में स्पष्ट कीजिए।",
+        "questionEn": "Explain the trends across a period (→) and down a group (↓) in the Modern Periodic Table for: (a) atomic size, (b) metallic character, (c) non-metallic character, (d) valency, and (e) valence electrons.",
+        "answerPoints": [
+          "[1 अंक] परमाणु आकार: आवर्त में घटता है (नाभिकीय आवेश ↑); वर्ग में बढ़ता है (नए कोश ↑)।",
+          "[1 अंक] धात्विक गुण: आवर्त में घटता है; वर्ग में बढ़ता है (इलेक्ट्रॉन त्याग आसान)।",
+          "[1 अंक] अधात्विक गुण: आवर्त में बढ़ता है; वर्ग में घटता है।",
+          "[1 अंक] संयोजकता: आवर्त में पहले 1→4 बढ़ती है फिर 3→0 घटती है; वर्ग में समान रहती है।",
+          "[1 अंक] संयोजक इलेक्ट्रॉन: आवर्त में 1→8 बढ़ते हैं; वर्ग में समान रहते हैं।"
+        ],
+        "answerPointsEn": [
+          "[1 mark] Atomic size: Decreases across a period (Z_eff ↑); increases down a group (new shells ↑).",
+          "[1 mark] Metallic character: Decreases across a period; increases down a group.",
+          "[1 mark] Non-metallic character: Increases across a period; decreases down a group.",
+          "[1 mark] Valency: Rises 1→4 then falls 3→0 across a period; remains same down a group.",
+          "[1 mark] Valence electrons: Increase 1→8 across a period; remain same down a group."
+        ],
+        "chapterId": 5,
+        "topicCode": "5.1",
+        "subTopicId": "chemistry10-5-t1-s4"
+      }
+    ]
+  }
+}

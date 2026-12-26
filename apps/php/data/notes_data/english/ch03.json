@@ -1,0 +1,513 @@
+{
+  "id": 3,
+  "unitId": "eng-u1",
+  "unitLabel": "Prose (Rainbow Part II)",
+  "titleHindi": "3. A Pinch of Snuff (एक चुटकी सुंघनी) — Manohar Malgonkar",
+  "titleEnglish": "A Pinch of Snuff — Manohar Malgonkar",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "\"A Pinch of Snuff\" is a humorous short story by Manohar Malgonkar. It revolves around Nanukaka, the narrator’s maternal uncle, who visits Delhi to meet a Minister. Using sheer wit, confidence, a pinch of snuff, and clever bluffing (posing as a hereditary astrologer of the Maharaja of Ninnore), Nanukaka gets his work done effortlessly.",
+  "keyPointGroups": [
+    {
+      "heading": "Characters & Plot",
+      "points": [
+        "Author: Manohar Malgonkar (1913–2010), renowned Indian English novelist.",
+        "Nanukaka: The narrator’s maternal uncle (मामा), a master of wit and bluffing, fond of taking a pinch of snuff.",
+        "Narrator: An Under-Secretary on probation in a Delhi ministry.",
+        "Sohanlal Ratiram: Party Boss in Delhi; his son wanted to marry Hazrat Barkat Ali’s daughter.",
+        "Welfare Minister: The politician Nanukaka wanted to meet."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Snuff (सुंघनी)",
+      "def": "Powdered tobacco inhaled through the nose; Nanukaka’s signature habit whenever he thinks or plans."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Character",
+      "Role in the Story"
+    ],
+    "rows": [
+      [
+        "Nanukaka",
+        "Clever maternal uncle who bluffs his way to meet the Minister"
+      ],
+      [
+        "Narrator",
+        "Under-Secretary on probation, forced to act as Nanukaka’s chauffeur"
+      ],
+      [
+        "Sohanlal Ratiram",
+        "Party Boss in Delhi"
+      ],
+      [
+        "Rati Ram",
+        "Sohanlal’s son"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Nanukaka travelled in Second Class on a Third Class ticket.",
+    "He brought a kitten in a basket.",
+    "He hired a grand Outlandish car from Sikka Auto Dealers and made the narrator wear a Jodhpuri coat and turban as a chauffeur.",
+    "He wrote \"Hereditary Astrologer to the Maharaja of Ninnore\" in the Minister’s visitors’ book."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch3-mcq-1",
+      "q": "Who is the author of \"A Pinch of Snuff\"?",
+      "options": [
+        "Manohar Malgonkar",
+        "Pearl S. Buck",
+        "H. E. Bates",
+        "Shiga Naoya"
+      ],
+      "ans": 0,
+      "exp": "Manohar Malgonkar wrote A Pinch of Snuff.",
+      "explanation": "Manohar Malgonkar wrote A Pinch of Snuff.",
+      "question": "Who is the author of \"A Pinch of Snuff\"?",
+      "correctIndex": 0,
+      "questionEn": "Who is the author of \"A Pinch of Snuff\"?",
+      "optionsEn": [
+        "Manohar Malgonkar",
+        "Pearl S. Buck",
+        "H. E. Bates",
+        "Shiga Naoya"
+      ],
+      "explanationEn": "Manohar Malgonkar wrote A Pinch of Snuff.",
+      "questionType": "mcq",
+      "topicId": "eng-3-t1",
+      "topicCode": "3.1",
+      "subTopicId": "eng-3-t1-s4"
+    },
+    {
+      "id": "eng-ch3-mcq-2",
+      "q": "Nanukaka was the narrator’s:",
+      "options": [
+        "paternal uncle",
+        "maternal uncle",
+        "brother",
+        "friend"
+      ],
+      "ans": 1,
+      "exp": "Nanukaka was the narrator’s maternal uncle (मामा).",
+      "explanation": "Nanukaka was the narrator’s maternal uncle (मामा).",
+      "question": "Nanukaka was the narrator’s:",
+      "correctIndex": 1,
+      "questionEn": "Nanukaka was the narrator’s:",
+      "optionsEn": [
+        "paternal uncle",
+        "maternal uncle",
+        "brother",
+        "friend"
+      ],
+      "explanationEn": "Nanukaka was the narrator’s maternal uncle (मामा).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch3-mcq-3",
+      "q": "The narrator was an ___ on probation:",
+      "options": [
+        "IAS Officer",
+        "Under-Secretary",
+        "Minister",
+        "Clerk"
+      ],
+      "ans": 1,
+      "exp": "He was an Under-Secretary on probation.",
+      "explanation": "He was an Under-Secretary on probation.",
+      "question": "The narrator was an ___ on probation:",
+      "correctIndex": 1,
+      "questionEn": "The narrator was an ___ on probation:",
+      "optionsEn": [
+        "IAS Officer",
+        "Under-Secretary",
+        "Minister",
+        "Clerk"
+      ],
+      "explanationEn": "He was an Under-Secretary on probation.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch3-mcq-4",
+      "q": "Nanukaka travelled in Second Class on a ___ ticket:",
+      "options": [
+        "First Class",
+        "Third Class",
+        "Platform",
+        "Free"
+      ],
+      "ans": 1,
+      "exp": "He had a Third Class ticket.",
+      "explanation": "He had a Third Class ticket.",
+      "question": "Nanukaka travelled in Second Class on a ___ ticket:",
+      "correctIndex": 1,
+      "questionEn": "Nanukaka travelled in Second Class on a ___ ticket:",
+      "optionsEn": [
+        "First Class",
+        "Third Class",
+        "Platform",
+        "Free"
+      ],
+      "explanationEn": "He had a Third Class ticket.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch3-mcq-5",
+      "q": "What did Nanukaka bring in a basket?",
+      "options": [
+        "A puppy",
+        "A kitten",
+        "Mangoes",
+        "Sweets"
+      ],
+      "ans": 1,
+      "exp": "He brought a kitten in a basket.",
+      "explanation": "He brought a kitten in a basket.",
+      "question": "What did Nanukaka bring in a basket?",
+      "correctIndex": 1,
+      "questionEn": "What did Nanukaka bring in a basket?",
+      "optionsEn": [
+        "A puppy",
+        "A kitten",
+        "Mangoes",
+        "Sweets"
+      ],
+      "explanationEn": "He brought a kitten in a basket.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch3-mcq-6",
+      "q": "Nanukaka had to meet a:",
+      "options": [
+        "Doctor",
+        "Minister",
+        "Judge",
+        "Teacher"
+      ],
+      "ans": 1,
+      "exp": "He came to Delhi to see a Minister.",
+      "explanation": "He came to Delhi to see a Minister.",
+      "question": "Nanukaka had to meet a:",
+      "correctIndex": 1,
+      "questionEn": "Nanukaka had to meet a:",
+      "optionsEn": [
+        "Doctor",
+        "Minister",
+        "Judge",
+        "Teacher"
+      ],
+      "explanationEn": "He came to Delhi to see a Minister.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch3-mcq-7",
+      "q": "Who was Sohanlal Ratiram?",
+      "options": [
+        "A Minister",
+        "A Party Boss in Delhi",
+        "A Maharaja",
+        "A Tailor"
+      ],
+      "ans": 1,
+      "exp": "Sohanlal Ratiram was the Party Boss in Delhi.",
+      "explanation": "Sohanlal Ratiram was the Party Boss in Delhi.",
+      "question": "Who was Sohanlal Ratiram?",
+      "correctIndex": 1,
+      "questionEn": "Who was Sohanlal Ratiram?",
+      "optionsEn": [
+        "A Minister",
+        "A Party Boss in Delhi",
+        "A Maharaja",
+        "A Tailor"
+      ],
+      "explanationEn": "Sohanlal Ratiram was the Party Boss in Delhi.",
+      "questionType": "mcq",
+      "topicId": "eng-3-t2",
+      "topicCode": "3.2",
+      "subTopicId": "eng-3-t2-s2"
+    },
+    {
+      "id": "eng-ch3-mcq-8",
+      "q": "Nanukaka posed as the hereditary astrologer of the Maharaja of:",
+      "options": [
+        "Ninnore",
+        "Jaipur",
+        "Udaipur",
+        "Mysore"
+      ],
+      "ans": 0,
+      "exp": "He signed as Hereditary Astrologer to the Maharaja of Ninnore.",
+      "explanation": "He signed as Hereditary Astrologer to the Maharaja of Ninnore.",
+      "question": "Nanukaka posed as the hereditary astrologer of the Maharaja of:",
+      "correctIndex": 0,
+      "questionEn": "Nanukaka posed as the hereditary astrologer of the Maharaja of:",
+      "optionsEn": [
+        "Ninnore",
+        "Jaipur",
+        "Udaipur",
+        "Mysore"
+      ],
+      "explanationEn": "He signed as Hereditary Astrologer to the Maharaja of Ninnore.",
+      "questionType": "mcq",
+      "topicId": "eng-3-t2",
+      "topicCode": "3.2",
+      "subTopicId": "eng-3-t2-s3"
+    },
+    {
+      "id": "eng-ch3-mcq-9",
+      "q": "The Minister Nanukaka wanted to meet was the:",
+      "question": "The Minister Nanukaka wanted to meet was the:",
+      "options": [
+        "Finance Minister",
+        "Railway Minister",
+        "Prime Minister",
+        "Welfare Minister"
+      ],
+      "optionsEn": [
+        "Finance Minister",
+        "Railway Minister",
+        "Prime Minister",
+        "Welfare Minister"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Nanukaka came to Delhi to meet the Welfare Minister.",
+      "explanation": "Nanukaka came to Delhi to meet the Welfare Minister.",
+      "explanationEn": "Nanukaka came to Delhi to meet the Welfare Minister.",
+      "questionEn": "The Minister Nanukaka wanted to meet was the:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-3-t2",
+      "topicCode": "3.2",
+      "subTopicId": "eng-3-t2-s1"
+    },
+    {
+      "id": "eng-ch3-mcq-10",
+      "q": "According to the character table, the narrator is forced to act as Nanukaka's:",
+      "question": "According to the character table, the narrator is forced to act as Nanukaka's:",
+      "options": [
+        "Chauffeur",
+        "Secretary",
+        "Bodyguard",
+        "Cook"
+      ],
+      "optionsEn": [
+        "Chauffeur",
+        "Secretary",
+        "Bodyguard",
+        "Cook"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "The narrator, an Under-Secretary on probation, is forced to act as Nanukaka's chauffeur.",
+      "explanation": "The narrator, an Under-Secretary on probation, is forced to act as Nanukaka's chauffeur.",
+      "explanationEn": "The narrator, an Under-Secretary on probation, is forced to act as Nanukaka's chauffeur.",
+      "questionEn": "According to the character table, the narrator is forced to act as Nanukaka's:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch3-mcq-11",
+      "q": "Nanukaka made the narrator wear a Jodhpuri coat and turban and pose as a:",
+      "question": "Nanukaka made the narrator wear a Jodhpuri coat and turban and pose as a:",
+      "options": [
+        "Minister",
+        "Chauffeur of a grand car",
+        "Big officer",
+        "Maharaja"
+      ],
+      "optionsEn": [
+        "Minister",
+        "Chauffeur of a grand car",
+        "Big officer",
+        "Maharaja"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Nanukaka hired a grand car and made the narrator wear a Jodhpuri coat and turban as a chauffeur.",
+      "explanation": "Nanukaka hired a grand car and made the narrator wear a Jodhpuri coat and turban as a chauffeur.",
+      "explanationEn": "Nanukaka hired a grand car and made the narrator wear a Jodhpuri coat and turban as a chauffeur.",
+      "questionEn": "Nanukaka made the narrator wear a Jodhpuri coat and turban and pose as a:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch3-mcq-12",
+      "q": "Sohanlal Ratiram's son Rati Ram wanted to marry the daughter of:",
+      "question": "Sohanlal Ratiram's son Rati Ram wanted to marry the daughter of:",
+      "options": [
+        "A Minister",
+        "The Maharaja of Ninnore",
+        "Hazrat Barkat Ali",
+        "A party boss"
+      ],
+      "optionsEn": [
+        "A Minister",
+        "The Maharaja of Ninnore",
+        "Hazrat Barkat Ali",
+        "A party boss"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Sohanlal Ratiram's son wanted to marry Hazrat Barkat Ali's daughter.",
+      "explanation": "Sohanlal Ratiram's son wanted to marry Hazrat Barkat Ali's daughter.",
+      "explanationEn": "Sohanlal Ratiram's son wanted to marry Hazrat Barkat Ali's daughter.",
+      "questionEn": "Sohanlal Ratiram's son Rati Ram wanted to marry the daughter of:",
+      "difficulty": "ncert",
+      "questionType": "mcq",
+      "topicId": "eng-3-t2",
+      "topicCode": "3.2",
+      "subTopicId": "eng-3-t2-s2"
+    },
+    {
+      "id": "eng-ch3-mcq-13",
+      "q": "In this story, 'snuff' means:",
+      "question": "In this story, 'snuff' means:",
+      "options": [
+        "A pinch of sweets",
+        "A small cloth cap",
+        "Incense smoke",
+        "Powdered tobacco inhaled through the nose"
+      ],
+      "optionsEn": [
+        "A pinch of sweets",
+        "A small cloth cap",
+        "Incense smoke",
+        "Powdered tobacco inhaled through the nose"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Snuff is powdered tobacco inhaled through the nose; it is Nanukaka's signature habit when he thinks or plans.",
+      "explanation": "Snuff is powdered tobacco inhaled through the nose; it is Nanukaka's signature habit when he thinks or plans.",
+      "explanationEn": "Snuff is powdered tobacco inhaled through the nose; it is Nanukaka's signature habit when he thinks or plans.",
+      "questionEn": "In this story, 'snuff' means:",
+      "difficulty": "ncert",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch3-sq-1",
+      "q": "Who was Nanukaka and why did he come to Delhi?",
+      "a": "Nanukaka was the narrator’s maternal uncle. He came to Delhi to meet a Minister for some personal work.",
+      "marks": 2,
+      "answerPoints": [
+        "Nanukaka was the narrator’s maternal uncle. He came to Delhi to meet a Minister for some personal work."
+      ],
+      "questionEn": "Who was Nanukaka and why did he come to Delhi?",
+      "answerPointsEn": [
+        "Nanukaka was the narrator’s maternal uncle. He came to Delhi to meet a Minister for some personal work."
+      ]
+    },
+    {
+      "id": "eng-ch3-sq-2",
+      "q": "How did Nanukaka impress Sohanlal Ratiram?",
+      "a": "By dropping the name of Hazrat Barkat Ali (the Ambassador) and pretending to be close to him.",
+      "marks": 2,
+      "answerPoints": [
+        "By dropping the name of Hazrat Barkat Ali (the Ambassador) and pretending to be close to him."
+      ],
+      "questionEn": "How did Nanukaka impress Sohanlal Ratiram?",
+      "answerPointsEn": [
+        "By dropping the name of Hazrat Barkat Ali (the Ambassador) and pretending to be close to him."
+      ],
+      "topicId": "eng-3-t2",
+      "topicCode": "3.2",
+      "subTopicId": "eng-3-t2-s2"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch3-lq-1",
+      "q": "Write a character sketch of Nanukaka.",
+      "a": "Nanukaka is a witty, resourceful, and confident man who knows how to get things done in bureaucratic Delhi. He is fond of a pinch of snuff, wears a Jodhpuri coat and orange turban, and uses clever bluffing—such as posing as a Maharaja’s astrologer—to make the Welfare Minister come to his doorstep.",
+      "marks": 5,
+      "answerPoints": [
+        "Nanukaka is a witty, resourceful, and confident man who knows how to get things done in bureaucratic Delhi. He is fond of a pinch of snuff, wears a Jodhpuri coat and orange turban, and uses clever bluffing—such as posing as a Maharaja’s astrologer—to make the Welfare Minister come to his doorstep."
+      ],
+      "questionEn": "Write a character sketch of Nanukaka.",
+      "answerPointsEn": [
+        "Nanukaka is a witty, resourceful, and confident man who knows how to get things done in bureaucratic Delhi. He is fond of a pinch of snuff, wears a Jodhpuri coat and orange turban, and uses clever bluffing—such as posing as a Maharaja’s astrologer—to make the Welfare Minister come to his doorstep."
+      ],
+      "topicId": "eng-3-t1",
+      "topicCode": "3.1",
+      "subTopicId": "eng-3-t1-s2"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Character sketch of Nanukaka"
+  ],
+  "fullNotesHtml": "<h2>3. A Pinch of Snuff (एक चुटकी सुंघनी) — Manohar Malgonkar</h2><p>“A Pinch of Snuff” मनोहर मलगांवकर की हास्य-प्रधान लघुकथा है। मामा नानूकाका की चतुराई, आत्मविश्वास और एक चुटकी सुंघनी के साथ दिल्ली के मंत्री से काम निकलवाने की कला ही इसका केंद्र है।</p><h3>लेखक परिचय</h3><p>मनोहर मलगांवकर (1913–2010) प्रसिद्ध भारतीय अंग्रेज़ी उपन्यासकार और कथाकार थे। इस कहानी में वे दिल्ली की नौकरशाही और मंत्री-संस्कृति को हल्के-फुल्के व्यंग्य से दिखाते हैं। कथावाचक स्वयं एक परिवीक्षा पर Under-Secretary है, इसलिए मामा की चालाकी उसके लिए भी परीक्षा बन जाती है।</p><h3>केंद्रीय विषय</h3><p>केंद्रीय विषय है कि नौकरशाही व्यवस्था में काम केवल नियम से नहीं, पहचान, आत्मविश्वास और समय की चाल से निकलता है। नानूकाका मामा हैं — कथावाचक के ननिहाल पक्ष के — और सुंघनी सूंघते हुए योजना बनाते हैं। वे स्वयं को निमन्नोर के महाराजा का वंशानुगत ज्योतिषी बताकर मंत्री को अपने पास आने पर मजबूर कर देते हैं। कहानी हँसी के साथ यह भी दिखाती है कि प्रतिष्ठा का प्रदर्शन (Jodhpuri coat, बड़ी Outstanding कार) व्यवस्था को कितना प्रभावित करता है।</p><h3>पाठ का सारांश</h3><p>नानूकाका दिल्ली आते हैं और कथावाचक (परिवीक्षा पर Under-Secretary) को अपने काम में लगाते हैं। वे Second Class में Third Class के टिकट पर यात्रा करके आते हैं और साथ में टोकरी में एक बिल्ली का बच्चा लाते हैं — यह सादगी और जुगाड़ दोनों दिखाता है। मंत्री से मिलना उनका उद्देश्य है।</p><p>दिल्ली में वे Sikka Auto Dealers से भव्य Outstanding कार किराए पर लेते हैं और कथावाचक को Jodhpuri coat और पगड़ी पहनाकर chauffeur बना देते हैं। पार्टी बॉस Sohanlal Ratiram के पुत्र Rati Ram का विवाह Hazrat Barkat Ali की पुत्री से कराने की पृष्ठभूमि इस भीड़भाड़ वाले दिल्ली-प्रसंग को रंग देती है।</p><p>अंत में नानूकाका मंत्री की visitors’ book में स्वयं को “Hereditary Astrologer to the Maharaja of Ninnore” लिखते हैं। यही ब्लफ़ काम करता है — मंत्री स्वयं उनके पास आ जाता है। चरित्र-चित्रण में लिखिए: हाज़िरजवाब, आत्मविश्वासी, साधन-संपन्न मामा, जो सुंघनी की चुटकी से योजना बनाकर नौकरशाही को मात देते हैं; कथावाचक विवश chauffeur बनकर हास्य का माध्यम है।</p><h3>मुख्य बिंदु</h3><h3>Characters &amp; Plot</h3><ul><li>Author: Manohar Malgonkar (1913–2010), renowned Indian English novelist.</li><li>Nanukaka: The narrator’s maternal uncle (मामा), a master of wit and bluffing, fond of taking a pinch of snuff.</li><li>Narrator: An Under-Secretary on probation in a Delhi ministry.</li><li>Sohanlal Ratiram: Party Boss in Delhi; his son wanted to marry Hazrat Barkat Ali’s daughter.</li><li>Welfare Minister: The politician Nanukaka wanted to meet.</li></ul><h3>शब्दार्थ — मुख्य पद और परिभाषाएँ</h3><table><tr><th>पद</th><th>अर्थ / परिभाषा</th></tr><tr><td><strong>Snuff (सुंघनी)</strong></td><td>Powdered tobacco inhaled through the nose; Nanukaka’s signature habit whenever he thinks or plans.</td></tr></table><h3>तुलना / तथ्य-तालिका</h3><table><tr><th>Character</th><th>Role in the Story</th></tr><tr><td>Nanukaka</td><td>Clever maternal uncle who bluffs his way to meet the Minister</td></tr><tr><td>Narrator</td><td>Under-Secretary on probation, forced to act as Nanukaka’s chauffeur</td></tr><tr><td>Sohanlal Ratiram</td><td>Party Boss in Delhi</td></tr><tr><td>Rati Ram</td><td>Sohanlal’s son</td></tr></table><h3>शैली और साहित्यिक विशेषताएँ</h3><ul><li>हास्य-व्यंग्य: नौकरशाही और मंत्री-संस्कृति पर हल्की चोट।</li><li>प्रतीक-वस्तु: सुंघनी (snuff) की चुटकी — सोचने का संकेत और चरित्र-चिह्न।</li><li>ब्लफ़-कथानक: वंशानुगत ज्योतिषी का दावा, visitors’ book में हस्ताक्षर।</li><li>विरोधाभास: Third Class टिकट पर Second Class यात्रा; मामा की सादगी बनाम भव्य कार का प्रदर्शन।</li><li>प्रथम-पुरुष कथन: Under-Secretary कथावाचक की विवशता से हास्य गहरा होता है।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Nanukaka travelled in Second Class on a Third Class ticket.</li><li>He brought a kitten in a basket.</li><li>He hired a grand Outlandish car from Sikka Auto Dealers and made the narrator wear a Jodhpuri coat and turban as a chauffeur.</li><li>He wrote &quot;Hereditary Astrologer to the Maharaja of Ninnore&quot; in the Minister’s visitors’ book.</li><li>ट्रैप: नानूकाका मामा (maternal uncle) हैं, चाचा नहीं; कथावाचक Under-Secretary है, मंत्री नहीं।</li><li>ट्रैप: मंत्री Welfare Minister है; Sohanlal Ratiram Party Boss है, महाराजा नहीं।</li><li>ट्रैप: ज्योतिषी-पद निमन्नोर के Maharaja से है — Jaipur या Mysore नहीं।</li><li>ट्रैप: बिल्ली टोकरी में लाई गई; Second Class यात्रा Third Class टिकट पर थी।</li><li>ट्रैप: Jodhpuri coat-पगड़ी कथावाचक (chauffeur-वेश) को पहनाई गई, नानूकाका को नहीं।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>चरित्र-चित्रण की शुरुआत पहचान से कीजिए: नानूकाका कथावाचक के मामा हैं, चतुर और आत्मविश्वासी, जिनकी योजना सुंघनी की चुटकी के साथ बनती है। फिर ब्लफ़ को क्रम से लिखिए — visitors’ book में “Hereditary Astrologer to the Maharaja of Ninnore” हस्ताक्षर, किराए की भव्य कार, और कथावाचक का chauffeur-वेश (Jodhpuri coat और पगड़ी)।</p><p>सादगी वाले प्रसंग (Third Class टिकट पर Second Class यात्रा, टोकरी में बिल्ली का बच्चा) जुगाड़ और हास्य दोनों दिखाते हैं। Welfare Minister से मिलने के उद्देश्य से उत्तर समाप्त कीजिए: मंत्री स्वयं उनके पास आता है — व्यवस्था दिखावे और पहचान से प्रभावित होती है।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Character sketch of Nanukaka</li></ul><p>चरित्र-चित्रण (5 अंक) के लिए चार गुण लिखिए — चतुराई/ब्लफ़, आत्मविश्वास, साधन-संपन्नता, सुंघनी-आदत — प्रत्येक के साथ एक प्रसंग (ज्योतिषी हस्ताक्षर, कार और chauffeur-वेश, सस्ती यात्रा)। अंत में एक पंक्ति: व्यवस्था दिखावे से चलती है।</p>",
+  "fullNotesHtmlEn": "<h2>A Pinch of Snuff — Manohar Malgonkar</h2><p>&quot;A Pinch of Snuff&quot; is a humorous short story by Manohar Malgonkar. Its centre is Nanukaka's wit, confidence and a pinch of snuff, by which he gets his work done with a Minister in Delhi.</p><h3>Author Introduction</h3><p>Manohar Malgonkar (1913-2010) was a renowned Indian English novelist and story-writer. Here he presents Delhi's bureaucracy and ministerial culture with light satire. The narrator himself is an Under-Secretary on probation, so his uncle's cleverness becomes a test for him too.</p><h3>Central Theme</h3><p>The central subject is that in a bureaucratic system work gets done not by rules alone but by connections, confidence and timely bluff. Nanukaka, the narrator's maternal uncle, plans while taking a pinch of snuff. Posing as the hereditary astrologer of the Maharaja of Ninnore, he makes the Welfare Minister come to him. The comedy also shows how outward show — a Jodhpuri coat and a grand car — impresses the system.</p><h3>Summary of the Chapter</h3><p>Nanukaka arrives in Delhi and involves the narrator, an Under-Secretary on probation, in his work. He travels Second Class on a Third Class ticket and brings a kitten in a basket — thrift and resourcefulness in one. His object is to meet a Minister.</p><p>In Delhi he hires a grand Outlandish car from Sikka Auto Dealers and makes the narrator wear a Jodhpuri coat and turban as a chauffeur. The background of Party Boss Sohanlal Ratiram's son Rati Ram wanting to marry Hazrat Barkat Ali's daughter colours this crowded Delhi episode.</p><p>Finally Nanukaka writes himself in the Minister's visitors' book as &quot;Hereditary Astrologer to the Maharaja of Ninnore&quot;. The bluff works — the Minister himself comes to him. For a character sketch stress the witty, confident, resourceful uncle who plans over a pinch of snuff and outwits bureaucracy, with the helpless narrator-chauffeur as the comic foil.</p><h3>Key Points</h3><h3>Characters &amp; Plot</h3><ul><li>Author: Manohar Malgonkar (1913–2010), renowned Indian English novelist.</li><li>Nanukaka: The narrator’s maternal uncle (मामा), a master of wit and bluffing, fond of taking a pinch of snuff.</li><li>Narrator: An Under-Secretary on probation in a Delhi ministry.</li><li>Sohanlal Ratiram: Party Boss in Delhi; his son wanted to marry Hazrat Barkat Ali’s daughter.</li><li>Welfare Minister: The politician Nanukaka wanted to meet.</li></ul><h3>Vocabulary — Key Terms and Definitions</h3><table><tr><th>Term</th><th>Meaning / Definition</th></tr><tr><td><strong>Snuff (सुंघनी)</strong></td><td>Powdered tobacco inhaled through the nose; Nanukaka’s signature habit whenever he thinks or plans.</td></tr></table><h3>Comparison / Fact Table</h3><table><tr><th>Character</th><th>Role in the Story</th></tr><tr><td>Nanukaka</td><td>Clever maternal uncle who bluffs his way to meet the Minister</td></tr><tr><td>Narrator</td><td>Under-Secretary on probation, forced to act as Nanukaka’s chauffeur</td></tr><tr><td>Sohanlal Ratiram</td><td>Party Boss in Delhi</td></tr><tr><td>Rati Ram</td><td>Sohanlal’s son</td></tr></table><h3>Style and Literary Features</h3><ul><li>Humour and satire: a light dig at bureaucracy and ministerial culture.</li><li>Motif-object: the pinch of snuff signals thinking and marks the character.</li><li>Bluff plot: the claim of hereditary astrologer, signed in the visitors' book.</li><li>Irony: Second Class travel on a Third Class ticket; uncle's thrift versus the grand-car show.</li><li>First-person narration: the probation Under-Secretary's helplessness deepens the comedy.</li></ul><h3>Important Facts and Examination Traps</h3><ul><li>Nanukaka travelled in Second Class on a Third Class ticket.</li><li>He brought a kitten in a basket.</li><li>He hired a grand Outlandish car from Sikka Auto Dealers and made the narrator wear a Jodhpuri coat and turban as a chauffeur.</li><li>He wrote &quot;Hereditary Astrologer to the Maharaja of Ninnore&quot; in the Minister’s visitors’ book.</li><li>Trap: Nanukaka is the maternal uncle, not a paternal uncle; the narrator is an Under-Secretary, not a Minister.</li><li>Trap: the Minister is the Welfare Minister; Sohanlal Ratiram is a Party Boss, not a Maharaja.</li><li>Trap: the astrologer claim is to the Maharaja of Ninnore — not Jaipur or Mysore.</li><li>Trap: the kitten came in a basket; Second Class travel was on a Third Class ticket.</li><li>Trap: the Jodhpuri coat and turban were put on the narrator as chauffeur, not on Nanukaka.</li></ul><h3>Answer-Writing Expansion</h3><p>Begin a character sketch with identification: Nanukaka, the narrator's maternal uncle, is witty and confident, and plans over a pinch of snuff. Then narrate the bluff in order — the &quot;Hereditary Astrologer to the Maharaja of Ninnore&quot; signature in the visitors' book, the hired grand car, and the narrator's chauffeur disguise (Jodhpuri coat and turban).</p><p>The thrifty episodes (Second Class travel on a Third Class ticket, a kitten in a basket) show both resourcefulness and humour. End with the purpose of meeting the Welfare Minister: the Minister himself comes to him — the system is swayed by show and connections.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Character sketch of Nanukaka</li></ul><p>For the character sketch (5 marks) give four traits — wit/bluff, confidence, resourcefulness, snuff habit — each with one episode (astrologer signature, hired car and chauffeur disguise, thrifty travel). End with: the system runs on show.</p>",
+  "ncertTopics": [
+    {
+      "id": "eng-3-t1",
+      "code": "3.1",
+      "titleHi": "एक चुटकी सुंघनी — मुख्य अवधारणाएँ",
+      "titleEn": "A Pinch of Snuff — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-3-t1-s1",
+          "code": "3.1.1",
+          "titleHi": "मनोहर मलगांवकर परिचय",
+          "titleEn": "Manohar Malgonkar"
+        },
+        {
+          "id": "eng-3-t1-s2",
+          "code": "3.1.2",
+          "titleHi": "नानूकाका: मामा चरित्र",
+          "titleEn": "Nanukaka"
+        },
+        {
+          "id": "eng-3-t1-s3",
+          "code": "3.1.3",
+          "titleHi": "दिल्ली नौकरशाही व्यंग्य",
+          "titleEn": "Delhi Bureaucracy Satire"
+        },
+        {
+          "id": "eng-3-t1-s4",
+          "code": "3.1.4",
+          "titleHi": "सुंघनी प्रतीक",
+          "titleEn": "Pinch of Snuff Motif"
+        }
+      ]
+    },
+    {
+      "id": "eng-3-t2",
+      "code": "3.2",
+      "titleHi": "एक चुटकी सुंघनी — प्रमुख तथ्य",
+      "titleEn": "A Pinch of Snuff — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-3-t2-s1",
+          "code": "3.2.1",
+          "titleHi": "Welfare Minister प्रसंग",
+          "titleEn": "Welfare Minister Episode"
+        },
+        {
+          "id": "eng-3-t2-s2",
+          "code": "3.2.2",
+          "titleHi": "Sohanlal Ratiram और Rati Ram",
+          "titleEn": "Sohanlal Ratiram and Rati Ram"
+        },
+        {
+          "id": "eng-3-t2-s3",
+          "code": "3.2.3",
+          "titleHi": "ज्योतिषी ब्लफ़",
+          "titleEn": "Hereditary Astrologer Bluff"
+        },
+        {
+          "id": "eng-3-t2-s4",
+          "code": "3.2.4",
+          "titleHi": "हास्य और विरोधाभास",
+          "titleEn": "Humour and Irony"
+        }
+      ]
+    }
+  ]
+}

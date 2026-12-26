@@ -1,0 +1,477 @@
+{
+  "id": 21,
+  "unitId": "hin-u2",
+  "unitLabel": "काव्य खंड (दिगंत भाग 2)",
+  "titleHindi": "21. उषा (शमशेर बहादुर सिंह)",
+  "titleEnglish": "Usha (Shamsher Bahadur Singh)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "प्रयोगवादी कवि शमशेर बहादुर सिंह ने सूर्योदय से पहले के आकाश के बदलते रंगों की तुलना राख से लीपे चौके, काली सिल और नीले जल से की है।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "प्रयोगवादी कवि शमशेर बहादुर सिंह ने सूर्योदय से पहले के आकाश के बदलते रंगों की तुलना राख से लीपे चौके, काली सिल और नीले जल से की है।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "प्रयोगवादी कवि शमशेर बहादुर सिंह ने सूर्योदय से पहले के आकाश के बदलते रंगों की तुलना राख से लीपे चौके, काली सिल और नीले जल से की है।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "21. उषा (शमशेर बहादुर सिंह)"
+      ],
+      [
+        "खंड",
+        "काव्य खंड (दिगंत भाग 2)"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "प्रयोगवादी कवि शमशेर बहादुर सिंह ने सूर्योदय से पहले के आकाश के बदलते रंगों की तुलना राख से लीपे चौके, काली सिल और नीले जल से की है।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch21-mcq-1",
+      "q": "प्रातःकाल का नभ कैसा था?",
+      "options": [
+        "लाल",
+        "नीले शंख जैसा",
+        "पीला",
+        "काला"
+      ],
+      "ans": 1,
+      "exp": "नीले शंख जैसा।",
+      "explanation": "नीले शंख जैसा।",
+      "question": "प्रातःकाल का नभ कैसा था?",
+      "correctIndex": 1,
+      "questionEn": "How was the morning sky like?",
+      "optionsEn": [
+        "Red",
+        "Like a blue conch",
+        "Yellow",
+        "Black"
+      ],
+      "explanationEn": "Like a blue conch.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "hin-ch21-mcq-2",
+      "q": "शमशेर बहादुर सिंह को किस रूप में जाना जाता है?",
+      "question": "शमशेर बहादुर सिंह को किस रूप में जाना जाता है?",
+      "questionEn": "By what identity is Shamsher Bahadur Singh known?",
+      "options": [
+        "प्रयोगवादी कवि",
+        "वीर रस के कवि",
+        "सूफी कवि",
+        "रीतिवादी कवि"
+      ],
+      "optionsEn": [
+        "A Prayogvadi poet",
+        "A poet of Veer ras",
+        "A Sufi poet",
+        "A Ritikal poet"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "शमशेर बहादुर सिंह प्रयोगवादी कवि हैं।",
+      "explanation": "शमशेर बहादुर सिंह प्रयोगवादी कवि हैं।",
+      "explanationEn": "Shamsher Bahadur Singh is a Prayogvadi poet.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-21-t1",
+      "topicCode": "21.1"
+    },
+    {
+      "id": "hin-ch21-mcq-3",
+      "q": "भोर के आकाश का वर्णन किसके माध्यम से किया गया है?",
+      "question": "भोर के आकाश का वर्णन किसके माध्यम से किया गया है?",
+      "questionEn": "By what means is the dawn sky described?",
+      "options": [
+        "केवल शास्त्रीय अलंकारों के",
+        "ग्रामीण उपमानों के माध्यम से",
+        "केवल पौराणिक कथाओं के",
+        "केवल राजनीतिक नारों के"
+      ],
+      "optionsEn": [
+        "Only through classical figures",
+        "Through rural similes (upaman)",
+        "Only through mythological tales",
+        "Only through political slogans"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "ग्रामीण उपमानों से भोर का सजीव चित्र है।",
+      "explanation": "ग्रामीण उपमानों से भोर का सजीव चित्र है।",
+      "explanationEn": "A vivid picture of dawn is drawn through rural similes.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch21-mcq-4",
+      "q": "निम्न में कौन-सा ग्रामीण उपमान पाठ में है?",
+      "question": "निम्न में कौन-सा ग्रामीण उपमान पाठ में है?",
+      "questionEn": "Which of the following rural similes is in the lesson?",
+      "options": [
+        "केवल संगमरमर की सीढ़ी",
+        "केवल बिजली का खंभा",
+        "राख से लीपा चौका",
+        "केवल चाँदी का सिंहासन"
+      ],
+      "optionsEn": [
+        "Only marble stairs",
+        "Only an electric pole",
+        "The chauka smeared with ash",
+        "Only a silver throne"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "राख से लीपा चौका ग्रामीण उपमान है।",
+      "explanation": "राख से लीपा चौका ग्रामीण उपमान है।",
+      "explanationEn": "The chauka smeared with ash is a rural simile.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch21-mcq-5",
+      "q": "‘काली सिल’ किस सूची में आता है?",
+      "question": "‘काली सिल’ किस सूची में आता है?",
+      "questionEn": "In which list does ‘kaali sil’ (black slab) fall?",
+      "options": [
+        "नदियों के नामों में",
+        "पक्षियों के नामों में",
+        "युद्ध के अस्त्रों में",
+        "भोर के रंगों के ग्रामीण उपमानों में"
+      ],
+      "optionsEn": [
+        "In the names of rivers",
+        "In the names of birds",
+        "In the weapons of war",
+        "In the rural similes of dawn's colours"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "काली सिल उपमानों की सूची में है।",
+      "explanation": "काली सिल उपमानों की सूची में है।",
+      "explanationEn": "Kaali sil is in the list of similes.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch21-mcq-6",
+      "q": "लाल खड़िया का उल्लेख किस संदर्भ में है?",
+      "question": "लाल खड़िया का उल्लेख किस संदर्भ में है?",
+      "questionEn": "In what context is red chalk (laal khadiya) mentioned?",
+      "options": [
+        "ग्रामीण उपमान के रूप में",
+        "केवल रंगों की दुकान में",
+        "केवल स्कूल की सामग्री में",
+        "केवल दीवार-लेखन में"
+      ],
+      "optionsEn": [
+        "As a rural simile",
+        "Only in a colour shop",
+        "Only as school material",
+        "Only in wall writing"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "लाल खड़िया भी ग्रामीण उपमानों में गिना गया है।",
+      "explanation": "लाल खड़िया भी ग्रामीण उपमानों में गिना गया है।",
+      "explanationEn": "Red chalk too is counted among the rural similes.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch21-mcq-7",
+      "q": "नीले जल से किसकी तुलना की गई है (पाठ्य तथ्य के अनुसार)?",
+      "question": "नीले जल से किसकी तुलना की गई है (पाठ्य तथ्य के अनुसार)?",
+      "questionEn": "With what (as per the overview) are the sky's changing colours compared?",
+      "options": [
+        "केवल नदी के जल की",
+        "सूर्योदय से पहले आकाश के बदलते रंगों की",
+        "केवल समुद्र की",
+        "केवल वर्षा की"
+      ],
+      "optionsEn": [
+        "Only with river water",
+        "With an ash-smeared chauka, black sil and blue water",
+        "Only with the ocean",
+        "Only with rain"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "आकाश के बदलते रंगों की तुलना राख-चौके, काली सिल और नीले जल से है।",
+      "explanation": "आकाश के बदलते रंगों की तुलना राख-चौके, काली सिल और नीले जल से है।",
+      "explanationEn": "The sky's changing colours are compared to ash-smeared chauka, black sil and blue water.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch21-mcq-8",
+      "q": "“उषा का जादू” कब टूटता है?",
+      "question": "“उषा का जादू” कब टूटता है?",
+      "questionEn": "When does the ‘magic of dawn’ break?",
+      "options": [
+        "रात्रि होने पर",
+        "मध्याह्न में",
+        "सूर्योदय होने पर",
+        "वर्षा आने पर"
+      ],
+      "optionsEn": [
+        "On nightfall",
+        "At midday",
+        "On sunrise",
+        "On rain"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "सूर्योदय पर उषा का जादू टूट जाता है।",
+      "explanation": "सूर्योदय पर उषा का जादू टूट जाता है।",
+      "explanationEn": "On sunrise the magic of dawn breaks.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch21-mcq-9",
+      "q": "‘उषा’ का अर्थ क्या है?",
+      "question": "‘उषा’ का अर्थ क्या है?",
+      "questionEn": "What is the meaning of ‘Usha’?",
+      "options": [
+        "केवल रात्रि",
+        "केवल मध्याह्न",
+        "केवल संध्या",
+        "प्रातःकाल / भोर"
+      ],
+      "optionsEn": [
+        "Only night",
+        "Only midday",
+        "Only evening",
+        "Dawn / morning"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "उषा अर्थात् भोर, प्रातःकाल।",
+      "explanation": "उषा अर्थात् भोर, प्रातःकाल।",
+      "explanationEn": "Usha means dawn, morning.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch21-mcq-10",
+      "q": "‘चौका’ शब्द यहाँ किसके लिए है?",
+      "question": "‘चौका’ शब्द यहाँ किसके लिए है?",
+      "questionEn": "For what is the word ‘chauka’ here?",
+      "options": [
+        "राख से लीपा गया स्थान (घर का भाग)",
+        "केवल चौकोर वस्तु",
+        "केवल बाज़ार",
+        "केवल खेत"
+      ],
+      "optionsEn": [
+        "A place smeared with ash (a part of the house)",
+        "Only a square object",
+        "Only a market",
+        "Only a field"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "चौका राख से लीपा गया स्थान है।",
+      "explanation": "चौका राख से लीपा गया स्थान है।",
+      "explanationEn": "Chauka is a place smeared with ash.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch21-mcq-11",
+      "q": "कविता का सौंदर्य किसमें है?",
+      "question": "कविता का सौंदर्य किसमें है?",
+      "questionEn": "Wherein lies the beauty of the poem?",
+      "options": [
+        "केवल युद्ध-वर्णन में",
+        "ग्रामीण उपमानों से भोर का सजीव चित्र",
+        "केवल राजनीतिक संदेश में",
+        "केवल पौराणिक कथा में"
+      ],
+      "optionsEn": [
+        "Only in description of war",
+        "In the vivid picture of dawn through rural similes",
+        "Only in a political message",
+        "Only in a mythological tale"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "सौंदर्य ग्रामीण उपमानों में खींचे भोर-चित्र में है।",
+      "explanation": "सौंदर्य ग्रामीण उपमानों में खींचे भोर-चित्र में है।",
+      "explanationEn": "The beauty lies in the dawn-picture drawn through rural similes.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch21-mcq-12",
+      "q": "निम्न में कौन-सा कथन सही नहीं है?",
+      "question": "निम्न में कौन-सा कथन सही नहीं है?",
+      "questionEn": "Which of the following statements is NOT correct?",
+      "options": [
+        "उषा का जादू सूर्योदय पर टूटता है",
+        "कवि प्रयोगवादी हैं",
+        "उषा का जादू रात्रि होने पर टूटता है",
+        "उपमान ग्रामीण हैं"
+      ],
+      "optionsEn": [
+        "The magic of dawn breaks on sunrise",
+        "The poet is a Prayogvadi",
+        "The magic of dawn breaks on nightfall",
+        "The similes are rural"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "रात्रि वाला कथन पाठ के विरुद्ध है।",
+      "explanation": "रात्रि वाला कथन पाठ के विरुद्ध है।",
+      "explanationEn": "The nightfall statement is against the lesson.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch21-mcq-13",
+      "q": "‘सिल’ का अर्थ क्या है?",
+      "question": "‘सिल’ का अर्थ क्या है?",
+      "questionEn": "What is the meaning of ‘sil’?",
+      "options": [
+        "केवल धागा",
+        "केवल कपड़ा",
+        "केवल दीवार",
+        "पत्थर की सपाट सिल (चपटी पट्टी)"
+      ],
+      "optionsEn": [
+        "Only thread",
+        "Only cloth",
+        "Only a wall",
+        "A flat stone slab"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "सिल पत्थर की चपटी पट्टी है।",
+      "explanation": "सिल पत्थर की चपटी पट्टी है।",
+      "explanationEn": "Sil is a flat stone slab.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch21-sq-1",
+      "q": "\"उषा का जादू\" कब टूटता है?",
+      "a": "सूर्योदय होने पर उषा का जादू टूट जाता है।",
+      "marks": 2,
+      "answerPoints": [
+        "सूर्योदय होने पर उषा का जादू टूट जाता है।"
+      ],
+      "questionEn": "When does the ‘magic of dawn’ break?",
+      "answerPointsEn": [
+        "On sunrise the magic of dawn breaks."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch21-lq-1",
+      "q": "\"उषा\" कविता का सौंदर्य स्पष्ट करें।",
+      "a": "कवि ने ग्रामीण उपमानों (राख से लीपा चौका, काली सिल, लाल खड़िया) के माध्यम से भोर के आकाश का सजीव चित्र खींचा है।",
+      "marks": 5,
+      "answerPoints": [
+        "कवि ने ग्रामीण उपमानों (राख से लीपा चौका, काली सिल, लाल खड़िया) के माध्यम से भोर के आकाश का सजीव चित्र खींचा है।"
+      ],
+      "questionEn": "Make clear the beauty of the poem “Usha”.",
+      "answerPointsEn": [
+        "Through rural similes (ash-smeared chauka, black sil, red chalk) the poet has drawn a vivid picture of the dawn sky."
+      ]
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Usha (Shamsher Bahadur Singh) का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>21. उषा (शमशेर बहादुर सिंह)</h2><p>“उषा” प्रयोगवादी कवि शमशेर बहादुर सिंह की कविता है, जिसमें सूर्योदय से पहले के आकाश के बदलते रंगों की तुलना राख से लीपे चौके, काली सिल और नीले जल से की गई है। कवि ने ग्रामीण उपमानों — राख से लीपा चौका, काली सिल, लाल खड़िया — के माध्यम से भोर के आकाश का सजीव चित्र खींचा है। सूर्योदय होने पर उषा का जादू टूट जाता है।</p><h3>परिचय (Overview)</h3><p>प्रयोगवादी कवि शमशेर बहादुर सिंह ने सूर्योदय से पहले के आकाश के बदलते रंगों की तुलना राख से लीपे चौके, काली सिल और नीले जल से की है।</p><h3>कवि-परिचय — प्रयोगवादी कवि शमशेर बहादुर सिंह</h3><p>शमशेर बहादुर सिंह प्रयोगवादी कवि हैं — यही उनकी पाठ्य पहचान है। प्रयोगवादी कविता में नया अनुभव और नई अभिव्यक्ति खोजी जाती है; यहाँ वह नवीनता भोर के आकाश के वर्णन में दिखती है, जहाँ प्रकृति का चित्र गाँव की रोज़मर्रा की वस्तुओं से बनाया गया है। परीक्षा में ‘प्रयोगवादी’ विशेषण अवश्य लिखें।</p><ul><li>पहचान-युग्म: शमशेर बहादुर सिंह — प्रयोगवादी कवि; विषय — उषा (भोर)।</li></ul><h3>केंद्रीय भाव — भोर के बदलते रंगों का सौंदर्य</h3><p>कविता का केंद्रीय सौंदर्य सूर्योदय से पहले के आकाश के बदलते रंगों में है। कवि ने उन क्षणों को पकड़ा है जब रात बीत रही है और दिन आने वाला है — आकाश के रंग धीरे-धीरे बदल रहे हैं। यही क्षणिक सौंदर्य ‘उषा का जादू’ कहलाता है, और सूर्योदय होने पर वह जादू टूट जाता है। Short प्रश्न ठीक इसी परिवर्तन पर है।</p><ul><li>भाव का क्रम: रात्रि का अंत → बदलते रंग → सूर्योदय पर जादू का टूटना।</li></ul><h3>कविता का सारांश — ग्रामीण उपमानों से भोर-चित्र</h3><p>सारांश का मुख्य बिंदु उपमानों की सूची है: कवि ने ग्रामीण उपमानों (राख से लीपा चौका, काली सिल, लाल खड़िया) के माध्यम से भोर के आकाश का सजीव चित्र खींचा है। पाठ्य तथ्यों में नीले जल की तुलना भी दी गई है। इन साधारण गाँव की वस्तुओं से आकाश के रंगों को समझाना ही कविता की नवीनता है — शहरी या शास्त्रीय उपमानों से नहीं, गाँव के अनुभव से चित्र बना है।</p><ul><li>उपमान-सूची तीनों अवश्य लिखें: राख-चौका, काली सिल, लाल खड़िया (साथ में नीला जल का उल्लेख)।</li></ul><h3>परीक्षा-योग्य बिंदु</h3><ul><li>कवि-पहचान: प्रयोगवादी कवि शमशेर बहादुर सिंह।</li><li>सौंदर्य-पहचान: ग्रामीण उपमानों से भोर का सजीव चित्र; जादू सूर्योदय पर टूटता है।</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>प्रयोगवादी कवि शमशेर बहादुर सिंह ने सूर्योदय से पहले के आकाश के बदलते रंगों की तुलना राख से लीपे चौके, काली सिल और नीले जल से की है।</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>प्रयोगवादी कवि शमशेर बहादुर सिंह ने सूर्योदय से पहले के आकाश के बदलते रंगों की तुलना राख से लीपे चौके, काली सिल और नीले जल से की है।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>21. उषा (शमशेर बहादुर सिंह)</td></tr><tr><td>खंड</td><td>काव्य खंड (दिगंत भाग 2)</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>सूर्योदय होने पर उषा का जादू टूट जाता है।</li><li>कवि ने ग्रामीण उपमानों (राख से लीपा चौका, काली सिल, लाल खड़िया) के माध्यम से भोर के आकाश का सजीव चित्र खींचा है।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>उषा — प्रातःकाल/भोर</li><li>प्रयोगवादी — नयी अभिव्यक्ति खोजने वाला कवि</li><li>उपमान — तुलना के लिए लायी गयी वस्तु</li><li>ग्रामीण — गाँव से संबंधित</li><li>चौका — राख से लीपा गया स्थान</li><li>सिल — पत्थर की चपटी पट्टी</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>शमशेर बहादुर सिंह किस रूप में जाने जाते हैं? — प्रयोगवादी कवि लिखें।</li><li>“उषा का जादू” कब टूटता है? — सूर्योदय पर लिखें।</li><li>ग्रामीण उपमान कौन-से हैं? — राख-चौका, काली सिल, लाल खड़िया लिखें।</li><li>नीले जल से किसकी तुलना है? — बदलते रंगों की लिखें।</li><li>कविता का सौंदर्य स्पष्ट करें — कवि, उपमान-सूची, भोर-चित्र, जादू-टूटना क्रम से लिखें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>उषा के जादू का टूटना सूर्योदय पर है — रात्रि या मध्याह्न पर नहीं।</li><li>उपमान ग्रामीण हैं — राख-चौका, काली सिल, लाल खड़िया; शहरी वस्तुएँ न लिखें।</li><li>कवि प्रयोगवादी हैं — वीर रस या सूफी कवि न लिखें।</li><li>प्रयोगवादी कवि शमशेर बहादुर सिंह ने सूर्योदय से पहले के आकाश के बदलते रंगों की तुलना राख से लीपे चौके, काली सिल और नीले जल से की है।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>इस कविता से सौंदर्य (3–5 अंक) अपेक्षित है। उत्तर में कवि-परिचय, भोर के बदलते रंग, ग्रामीण उपमानों की सूची और सूर्योदय पर जादू टूटने का कथन क्रम से लिखें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में कवि और काव्य-रूप/रस/विधा लिखें; (2) केंद्रीय भाव को क्रम से तीन-चार बिंदुओं में विकसित करें — तथ्य-तालिका और मुख्य बिंदुओं का क्रम ही उत्तर की रूपरेखा है; (3) अंत में एक निष्कर्षात्मक पंक्ति लिखें। लंबी भूमिका से बचें — इस खंड में अंक तथ्यों के क्रम से मिलते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Usha (Shamsher Bahadur Singh) का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Usha (Shamsher Bahadur Singh)</h2><p>“Usha” is a poem of the Prayogvadi poet Shamsher Bahadur Singh, in which the changing colours of the sky before sunrise are compared to an ash-smeared chauka, a black sil (stone slab) and blue water. Through rural similes - ash-smeared chauka, black sil, red chalk - the poet has drawn a vivid picture of the dawn sky. On sunrise the magic of dawn breaks.</p><h3>Introduction (Overview)</h3><p>The Prayogvadi poet Shamsher Bahadur Singh has compared the changing colours of the sky before sunrise to an ash-smeared chauka, a black sil and blue water.</p><h3>Poet introduction — the Prayogvadi poet Shamsher Bahadur Singh</h3><p>Shamsher Bahadur Singh is a Prayogvadi poet - this is his lesson identity. In Prayogvadi poetry new experience and new expression are sought; here that novelty is seen in the description of the dawn sky, where the picture of nature is made from everyday village objects. In the examination definitely write the epithet ‘Prayogvadi’.</p><ul><li>Identity-pair: Shamsher Bahadur Singh - Prayogvadi poet; subject - Usha (dawn).</li></ul><h3>Central idea — beauty of dawn's changing colours</h3><p>The central beauty of the poem lies in the changing colours of the sky before sunrise. The poet has caught those moments when night is passing and day is about to come - the sky's colours are slowly changing. This very fleeting beauty is called the ‘magic of dawn’, and on sunrise that magic breaks. The short question is precisely on this change.</p><ul><li>Order of the feeling: end of night → changing colours → breaking of magic on sunrise.</li></ul><h3>Summary of the poem — dawn-picture through rural similes</h3><p>The main point of the summary is the list of similes: through rural similes (ash-smeared chauka, black sil, red chalk) the poet has drawn a vivid picture of the dawn sky. In the lesson facts the comparison with blue water is also given. Explaining the sky's colours through these ordinary village objects is itself the novelty of the poem - the picture is made not from urban or classical similes but from village experience.</p><ul><li>Definitely write all three similes: ash-chauka, black sil, red chalk (along with mention of blue water).</li></ul><h3>Examination-worthy points</h3><ul><li>Poet-identity: the Prayogvadi poet Shamsher Bahadur Singh.</li><li>Beauty-identification: vivid dawn-picture through rural similes; the magic breaks on sunrise.</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Usha — dawn/morning</li><li>Prayogvadi — poet seeking new expression</li><li>Upaman — the object brought for comparison</li><li>Grameen — relating to the village</li><li>Chauka — a place smeared with ash</li><li>Sil — a flat stone slab</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>In what identity is Shamsher Bahadur Singh known? - write Prayogvadi poet.</li><li>When does the ‘magic of dawn’ break? - write on sunrise.</li><li>Which are the rural similes? - write ash-chauka, black sil, red chalk.</li><li>With blue water comparison is of what? - write of the changing colours.</li><li>Make clear the poem's beauty - write poet, simile-list, dawn-picture, breaking of magic in order.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>The breaking of dawn's magic is on sunrise - not on night or midday.</li><li>The similes are rural - ash-chauka, black sil, red chalk; do not write urban objects.</li><li>The poet is a Prayogvadi - do not write a Veer-ras or Sufi poet.</li></ul><h3>Exam Writing Expansion</h3><p>The beauty (3-5 marks) is expected from this poem. In the answer write in order the poet's introduction, dawn's changing colours, the list of rural similes and the statement of magic breaking on sunrise.</p><p>Answer-writing method: (1) write the poet and the poetic form/ras/genre in the first line; (2) develop the central idea in three-four points in order - the order of the fact table and key points is itself the outline of the answer; (3) end with one concluding line. Avoid a long introduction - in this section marks come from the order of facts.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Usha (Shamsher Bahadur Singh) का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — The beauty (3-5 marks) is expected from this poem. In the answer write in order the poet's introduction, dawn's changing colours, the list of rural similes and the statement of magic breaking on sunrise.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-21-t1",
+      "code": "21.1",
+      "titleHi": "21. उषा (शमशेर बहादुर सिंह) — मुख्य अवधारणाएँ",
+      "titleEn": "Usha (Shamsher Bahadur Singh) — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-21-t1-s1",
+          "code": "21.1.1",
+          "titleHi": "लेखक/कवि परिचय",
+          "titleEn": "Author introduction"
+        },
+        {
+          "id": "hin-21-t1-s2",
+          "code": "21.1.2",
+          "titleHi": "केंद्रीय भाव/विषय",
+          "titleEn": "Central idea"
+        },
+        {
+          "id": "hin-21-t1-s3",
+          "code": "21.1.3",
+          "titleHi": "पाठ का सारांश",
+          "titleEn": "Summary of the lesson"
+        },
+        {
+          "id": "hin-21-t1-s4",
+          "code": "21.1.4",
+          "titleHi": "शब्दावली और परिभाषाएँ",
+          "titleEn": "Vocabulary and definitions"
+        }
+      ]
+    },
+    {
+      "id": "hin-21-t2",
+      "code": "21.2",
+      "titleHi": "21. उषा (शमशेर बहादुर सिंह) — प्रमुख तथ्य",
+      "titleEn": "Usha (Shamsher Bahadur Singh) — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-21-t2-s1",
+          "code": "21.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-21-t2-s2",
+          "code": "21.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-21-t2-s3",
+          "code": "21.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-21-t2-s4",
+          "code": "21.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

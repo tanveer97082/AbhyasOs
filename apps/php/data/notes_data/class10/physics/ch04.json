@@ -1,0 +1,1042 @@
+{
+  "id": 4,
+  "unitId": "phy10-u2",
+  "unitLabel": "इकाई II · विद्युत एवं चुम्बकत्व",
+  "titleHindi": "विद्युत धारा के चुम्बकीय प्रभाव",
+  "titleEnglish": "Magnetic Effects of Electric Current",
+  "bsebMarksRange": "5 अंक",
+  "overview": "इस अध्याय में धारावाही चालक के चुंबकीय क्षेत्र, क्षेत्र रेखाओं और उनसे जुड़े नियमों का अध्ययन है। विद्युतचुम्बकीय प्रेरण, मोटर और ए.सी. जनित्र के सिद्धांत भी शामिल हैं।",
+  "overviewEn": "This chapter studies the magnetic field of a current-carrying conductor, field lines and the associated rules. Electromagnetic induction and the principles of a motor and an AC generator are also included.",
+  "keyPointGroups": [
+    {
+      "heading": "1. विद्युत धारा के चुम्बकीय प्रभाव — मुख्य अवधारणाएँ",
+      "points": [
+        "चुंबकीय क्षेत्र: चुंबक या धारावाही चालक के आसपास का वह क्षेत्र जिसमें अन्य चुंबक या धारावाही चालक बल का अनुभव करता है, जिसे B से दर्शाते हैं।",
+        "चुंबकीय क्षेत्र रेखाएँ: काल्पनिक वक्र रेखाएँ जिनकी किसी बिंदु पर स्पर्श रेखा चुंबकीय क्षेत्र की दिशा बताती है, जो बाहर उत्तरी ध्रुव से दक्षिणी ध्रुव की ओर होती हैं।",
+        "दक्षिण हस्त अंगुष्ठ नियम: दाहिने हाथ की अंगुलियों को धारा की दिशा में मोड़ने पर फैला अंगूठा उस बिंदु पर चुंबकीय क्षेत्र की दिशा बताता है।",
+        "फ्लेमिंग वामहस्त नियम: बाएँ हाथ के अंगूठे, तर्जनी और मध्यमा अंगुली को परस्पर लंबवत रखने पर अंगूठा चालक पर बल की दिशा, तर्जनी क्षेत्र और मध्यमा धारा की दिशा बताती है।"
+      ]
+    },
+    {
+      "heading": "2. विद्युत धारा के चुम्बकीय प्रभाव — प्रमुख तथ्य",
+      "points": [
+        "विद्युतचुम्बकीय प्रेरण: किसी कुंडली से जुड़े चुंबकीय फ्लक्स में परिवर्तन होने पर कुंडली में प्रेरित विद्युत वाहक बल उत्पन्न होने की घटना।",
+        "विद्युत मोटर: ऐसा यंत्र जो चुंबकीय क्षेत्र में धारावाही कुंडली पर लगने वाले बल के कारण विद्युत ऊर्जा को यांत्रिक ऊर्जा में बदलकर घूर्णन उत्पन्न करता है।",
+        "ए.सी. जनित्र: ऐसा यंत्र जो चुंबकीय क्षेत्र में कुंडली को यांत्रिक रूप से घुमाकर दिशा में आवर्ती प्रत्यावर्ती विद्युत धारा उत्पन्न करता है।"
+      ]
+    },
+    {
+      "heading": "3. चुंबकीय प्रभाव एवं प्रेरण",
+      "points": [
+        "दक्षिण हस्त अंगुष्ठ नियम से धारावाही तार के चुंबकीय क्षेत्र की दिशा ज्ञात होती है।",
+        "फ्लेमिंग वामहस्त नियम मोटर पर बल की दिशा बताता है; दक्षिण हस्त नियम जनित्र की प्रेरित धारा की।",
+        "चुंबकीय क्षेत्र की तीव्रता दूरी के साथ घटती है (B ∝ I/r)।",
+        "विद्युतचुम्बकीय प्रेरण: चुंबकीय फ्लक्स बदलने पर EMF प्रेरित होता है; लेंज का नियम इसका विरोध करता है।",
+        "50 Hz AC में धारा एक सेकंड में 100 बार दिशा बदलती है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Magnetic Effects of Electric Current — Key Concepts",
+      "points": [
+        "Magnetic field: The region around a magnet or a current-carrying conductor in which another magnet or current-carrying conductor experiences a force, denoted by B.",
+        "Magnetic field lines: Imaginary curved lines whose tangent at a point gives the direction of the magnetic field, directed outside from the north pole to the south pole.",
+        "Right-hand thumb rule: When the fingers of the right hand curl along the current, the stretched thumb gives the direction of the magnetic field at that point.",
+        "Fleming left-hand rule: With the thumb, index finger and middle finger of the left hand mutually perpendicular, the thumb gives the force direction, the index finger the field direction and the middle finger the current direction."
+      ]
+    },
+    {
+      "heading": "2. Magnetic Effects of Electric Current — Important Facts",
+      "points": [
+        "Electromagnetic induction: The phenomenon of an induced electromotive force being produced in a coil when the magnetic flux linked with the coil changes.",
+        "Electric motor: A device that converts electrical energy into mechanical energy and produces rotation due to force on a current-carrying coil in a magnetic field.",
+        "AC generator: A device that produces alternating electric current, periodic in direction, by mechanically rotating a coil in a magnetic field."
+      ]
+    },
+    {
+      "heading": "3. Magnetic Effects and Induction",
+      "points": [
+        "The right-hand thumb rule gives the direction of the magnetic field around a current-carrying conductor.",
+        "Fleming's left-hand rule gives the force on a motor coil; the right-hand rule gives the induced current in a generator.",
+        "Magnetic field strength falls with distance (B ∝ I/r).",
+        "Electromagnetic induction: a changing magnetic flux induces an emf; Lenz's law opposes the change.",
+        "50 Hz AC changes direction 100 times per second."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "चुंबकीय क्षेत्र",
+      "englishTerm": "Magnetic field",
+      "definition": "चुंबक या धारावाही चालक के आसपास का वह क्षेत्र जिसमें अन्य चुंबक या धारावाही चालक बल का अनुभव करता है, जिसे B से दर्शाते हैं।"
+    },
+    {
+      "term": "चुंबकीय क्षेत्र रेखाएँ",
+      "englishTerm": "Magnetic field lines",
+      "definition": "काल्पनिक वक्र रेखाएँ जिनकी किसी बिंदु पर स्पर्श रेखा चुंबकीय क्षेत्र की दिशा बताती है, जो बाहर उत्तरी ध्रुव से दक्षिणी ध्रुव की ओर होती हैं।"
+    },
+    {
+      "term": "दक्षिण हस्त अंगुष्ठ नियम",
+      "englishTerm": "Right-hand thumb rule",
+      "definition": "दाहिने हाथ की अंगुलियों को धारा की दिशा में मोड़ने पर फैला अंगूठा उस बिंदु पर चुंबकीय क्षेत्र की दिशा बताता है।"
+    },
+    {
+      "term": "फ्लेमिंग वामहस्त नियम",
+      "englishTerm": "Fleming left-hand rule",
+      "definition": "बाएँ हाथ के अंगूठे, तर्जनी और मध्यमा अंगुली को परस्पर लंबवत रखने पर अंगूठा चालक पर बल की दिशा, तर्जनी क्षेत्र और मध्यमा धारा की दिशा बताती है।"
+    }
+  ],
+  "table": {
+    "title": "विद्युत धारा के चुम्बकीय प्रभाव — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "चुंबकीय क्षेत्र",
+        "चुंबक या धारावाही चालक के आसपास का वह क्षेत्र जिसमें अन्य चुंबक या धारावाही चालक बल का अनुभव करता है, जिसे B से दर्शाते हैं।"
+      ],
+      [
+        "चुंबकीय क्षेत्र रेखाएँ",
+        "काल्पनिक वक्र रेखाएँ जिनकी किसी बिंदु पर स्पर्श रेखा चुंबकीय क्षेत्र की दिशा बताती है, जो बाहर उत्तरी ध्रुव से दक्षिणी ध्रुव की ओर होती हैं।"
+      ],
+      [
+        "दक्षिण हस्त अंगुष्ठ नियम",
+        "दाहिने हाथ की अंगुलियों को धारा की दिशा में मोड़ने पर फैला अंगूठा उस बिंदु पर चुंबकीय क्षेत्र की दिशा बताता है।"
+      ],
+      [
+        "फ्लेमिंग वामहस्त नियम",
+        "बाएँ हाथ के अंगूठे, तर्जनी और मध्यमा अंगुली को परस्पर लंबवत रखने पर अंगूठा चालक पर बल की दिशा, तर्जनी क्षेत्र और मध्यमा धारा की दिशा बताती है।"
+      ],
+      [
+        "विद्युतचुम्बकीय प्रेरण",
+        "किसी कुंडली से जुड़े चुंबकीय फ्लक्स में परिवर्तन होने पर कुंडली में प्रेरित विद्युत वाहक बल उत्पन्न होने की घटना।"
+      ],
+      [
+        "विद्युत मोटर",
+        "ऐसा यंत्र जो चुंबकीय क्षेत्र में धारावाही कुंडली पर लगने वाले बल के कारण विद्युत ऊर्जा को यांत्रिक ऊर्जा में बदलकर घूर्णन उत्पन्न करता है।"
+      ],
+      [
+        "ए.सी. जनित्र",
+        "ऐसा यंत्र जो चुंबकीय क्षेत्र में कुंडली को यांत्रिक रूप से घुमाकर दिशा में आवर्ती प्रत्यावर्ती विद्युत धारा उत्पन्न करता है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Magnetic Effects of Electric Current — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Magnetic field",
+        "The region around a magnet or a current-carrying conductor in which another magnet or current-carrying conductor experiences a force, denoted by B."
+      ],
+      [
+        "Magnetic field lines",
+        "Imaginary curved lines whose tangent at a point gives the direction of the magnetic field, directed outside from the north pole to the south pole."
+      ],
+      [
+        "Right-hand thumb rule",
+        "When the fingers of the right hand curl along the current, the stretched thumb gives the direction of the magnetic field at that point."
+      ],
+      [
+        "Fleming left-hand rule",
+        "With the thumb, index finger and middle finger of the left hand mutually perpendicular, the thumb gives the force direction, the index finger the field direction and the middle finger the current direction."
+      ],
+      [
+        "Electromagnetic induction",
+        "The phenomenon of an induced electromotive force being produced in a coil when the magnetic flux linked with the coil changes."
+      ],
+      [
+        "Electric motor",
+        "A device that converts electrical energy into mechanical energy and produces rotation due to force on a current-carrying coil in a magnetic field."
+      ],
+      [
+        "AC generator",
+        "A device that produces alternating electric current, periodic in direction, by mechanically rotating a coil in a magnetic field."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "चुंबक या धारावाही चालक के आसपास का वह क्षेत्र जिसमें अन्य चुंबक या धारावाही चालक बल का अनुभव करता है, जिसे B से दर्शाते हैं।",
+    "काल्पनिक वक्र रेखाएँ जिनकी किसी बिंदु पर स्पर्श रेखा चुंबकीय क्षेत्र की दिशा बताती है, जो बाहर उत्तरी ध्रुव से दक्षिणी ध्रुव की ओर होती हैं।",
+    "दाहिने हाथ की अंगुलियों को धारा की दिशा में मोड़ने पर फैला अंगूठा उस बिंदु पर चुंबकीय क्षेत्र की दिशा बताता है।",
+    "बाएँ हाथ के अंगूठे, तर्जनी और मध्यमा अंगुली को परस्पर लंबवत रखने पर अंगूठा चालक पर बल की दिशा, तर्जनी क्षेत्र और मध्यमा धारा की दिशा बताती है।",
+    "किसी कुंडली से जुड़े चुंबकीय फ्लक्स में परिवर्तन होने पर कुंडली में प्रेरित विद्युत वाहक बल उत्पन्न होने की घटना।",
+    "ऐसा यंत्र जो चुंबकीय क्षेत्र में धारावाही कुंडली पर लगने वाले बल के कारण विद्युत ऊर्जा को यांत्रिक ऊर्जा में बदलकर घूर्णन उत्पन्न करता है।",
+    "ऐसा यंत्र जो चुंबकीय क्षेत्र में कुंडली को यांत्रिक रूप से घुमाकर दिशा में आवर्ती प्रत्यावर्ती विद्युत धारा उत्पन्न करता है।",
+    "दक्षिण हस्त अंगुष्ठ नियम से धारावाही तार के चुंबकीय क्षेत्र की दिशा ज्ञात होती है।",
+    "फ्लेमिंग वामहस्त नियम मोटर पर बल की दिशा बताता है; दक्षिण हस्त नियम जनित्र की प्रेरित धारा की।",
+    "50 Hz AC में धारा एक सेकंड में 100 बार दिशा बदलती है।"
+  ],
+  "importantFactsEn": [
+    "The region around a magnet or a current-carrying conductor in which another magnet or current-carrying conductor experiences a force, denoted by B.",
+    "Imaginary curved lines whose tangent at a point gives the direction of the magnetic field, directed outside from the north pole to the south pole.",
+    "When the fingers of the right hand curl along the current, the stretched thumb gives the direction of the magnetic field at that point.",
+    "With the thumb, index finger and middle finger of the left hand mutually perpendicular, the thumb gives the force direction, the index finger the field direction and the middle finger the current direction.",
+    "The phenomenon of an induced electromotive force being produced in a coil when the magnetic flux linked with the coil changes.",
+    "A device that converts electrical energy into mechanical energy and produces rotation due to force on a current-carrying coil in a magnetic field.",
+    "A device that produces alternating electric current, periodic in direction, by mechanically rotating a coil in a magnetic field.",
+    "The right-hand thumb rule gives the direction of the magnetic field around a current-carrying wire.",
+    "Fleming's left-hand rule gives the force on a motor coil; the right-hand rule gives the induced current in a generator.",
+    "In 50 Hz AC the current changes direction 100 times each second."
+  ],
+  "mcqs": [
+    {
+      "id": "physics10-ch4-m1",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "subTopicId": "physics10-4-t1-s2",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "छड़ चुंबक के बाहर चुंबकीय क्षेत्र रेखाओं की दिशा क्या होती है?",
+      "question": "छड़ चुंबक के बाहर चुंबकीय क्षेत्र रेखाओं की दिशा क्या होती है?",
+      "questionEn": "Outside a bar magnet, magnetic field lines are directed from:",
+      "options": [
+        "उत्तरी ध्रुव (N) से दक्षिणी ध्रुव (S)",
+        "दक्षिणी ध्रुव (S) से उत्तरी ध्रुव (N)",
+        "दोनों ध्रुवों से अनंत की ओर",
+        "केवल केंद्र में"
+      ],
+      "optionsEn": [
+        "North pole (N) to South pole (S)",
+        "South pole (S) to North pole (N)",
+        "Both poles to infinity",
+        "Only at the centre"
+      ],
+      "ans": "उत्तरी ध्रुव (N) से दक्षिणी ध्रुव (S)",
+      "correctIndex": 0,
+      "exp": "चुंबक के बाहर क्षेत्र रेखाएँ N से S की ओर और भीतर S से N की ओर जाकर बंद वक्र बनाती हैं।",
+      "explanation": "चुंबक के बाहर क्षेत्र रेखाएँ N से S की ओर और भीतर S से N की ओर जाकर बंद वक्र बनाती हैं।",
+      "explanationEn": "Outside a magnet, lines run N → S, and inside they run S → N to form closed loops."
+    },
+    {
+      "id": "physics10-ch4-m2",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t2",
+      "subTopicId": "physics10-4-t2-s2",
+      "topicCode": "4.2",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "mcq",
+      "q": "विद्युत मोटर किस ऊर्जा को किस ऊर्जा में रूपांतरित करती है?",
+      "question": "विद्युत मोटर किस ऊर्जा को किस ऊर्जा में रूपांतरित करती है?",
+      "questionEn": "An electric motor converts:",
+      "options": [
+        "यांत्रिक ऊर्जा को विद्युत ऊर्जा में",
+        "विद्युत ऊर्जा को यांत्रिक ऊर्जा में",
+        "रासायनिक ऊर्जा को विद्युत ऊर्जा में",
+        "ऊष्मा ऊर्जा को ध्वनि ऊर्जा में"
+      ],
+      "optionsEn": [
+        "Mechanical energy into electrical energy",
+        "Electrical energy into mechanical energy",
+        "Chemical energy into electrical energy",
+        "Heat energy into sound energy"
+      ],
+      "ans": "विद्युत ऊर्जा को यांत्रिक ऊर्जा में",
+      "correctIndex": 1,
+      "exp": "विद्युत मोटर विद्युत ऊर्जा लेकर घूर्णन (यांत्रिक ऊर्जा) उत्पन्न करती है।",
+      "explanation": "विद्युत मोटर विद्युत ऊर्जा लेकर घूर्णन (यांत्रिक ऊर्जा) उत्पन्न करती है।",
+      "explanationEn": "An electric motor takes electrical energy and converts it into mechanical rotation."
+    },
+    {
+      "id": "physics10-ch4-m3",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "subTopicId": "physics10-4-t1-s1",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "किसी लंबी सीधी धारावाही परिनालिका के भीतर चुंबकीय क्षेत्र कैसा होता है?",
+      "question": "किसी लंबी सीधी धारावाही परिनालिका के भीतर चुंबकीय क्षेत्र कैसा होता है?",
+      "questionEn": "The magnetic field inside a long straight current-carrying solenoid is:",
+      "options": [
+        "शून्य होता है",
+        "सिरों पर शून्य होता है",
+        "सभी बिंदुओं पर एकसमान होता है",
+        "किनारों पर घटता है"
+      ],
+      "optionsEn": [
+        "Zero",
+        "Zero at the ends",
+        "Same (uniform) at all points",
+        "Decreases near the edges"
+      ],
+      "ans": "सभी बिंदुओं पर एकसमान होता है",
+      "correctIndex": 2,
+      "exp": "परिनालिका के भीतर चुंबकीय क्षेत्र रेखाएँ समानांतर व समान दूरी पर होती हैं, अतः क्षेत्र एकसमान रहता है।",
+      "explanation": "परिनालिका के भीतर चुंबकीय क्षेत्र रेखाएँ समानांतर व समान दूरी पर होती हैं, अतः क्षेत्र एकसमान रहता है।",
+      "explanationEn": "Inside a solenoid, field lines are parallel and equally spaced, meaning the magnetic field is uniform."
+    },
+    {
+      "id": "physics10-ch4-m4",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "subTopicId": "physics10-4-t2-s3",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "भारत में उत्पादित प्रत्यावर्ती धारा (AC) की आवृत्ति कितनी होती है?",
+      "question": "भारत में उत्पादित प्रत्यावर्ती धारा (AC) की आवृत्ति कितनी होती है?",
+      "questionEn": "What is the frequency of alternating current (AC) supplied in India?",
+      "options": [
+        "25 Hz",
+        "60 Hz",
+        "100 Hz",
+        "50 Hz"
+      ],
+      "optionsEn": [
+        "25 Hz",
+        "60 Hz",
+        "100 Hz",
+        "50 Hz"
+      ],
+      "ans": "50 Hz",
+      "correctIndex": 3,
+      "exp": "भारत में घरेलू AC सप्लाई 220 V और 50 Hz होती है।",
+      "explanation": "भारत में घरेलू AC सप्लाई 220 V और 50 Hz होती है।",
+      "explanationEn": "Domestic AC supply in India is 220 V at 50 Hz."
+    },
+    {
+      "id": "physics10-ch4-m5",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "subTopicId": "physics10-4-t1-s4",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "फ्लेमिंग के वामहस्त नियम में अँगूठा किस राशि की दिशा को दर्शाता है?",
+      "question": "फ्लेमिंग के वामहस्त नियम में अँगूठा किस राशि की दिशा को दर्शाता है?",
+      "questionEn": "In Fleming's left-hand rule, the thumb represents the direction of:",
+      "options": [
+        "चालक पर लगने वाले बल (गति)",
+        "विद्युत धारा",
+        "चुंबकीय क्षेत्र",
+        "प्रतिरोध"
+      ],
+      "optionsEn": [
+        "Force (motion) on the conductor",
+        "Electric current",
+        "Magnetic field",
+        "Resistance"
+      ],
+      "ans": "चालक पर लगने वाले बल (गति)",
+      "correctIndex": 0,
+      "exp": "बाएँ हाथ में तर्जनी = चुंबकीय क्षेत्र (B), मध्यमा = धारा (I), अँगूठा = बल/गति (F)।",
+      "explanation": "बाएँ हाथ में तर्जनी = चुंबकीय क्षेत्र (B), मध्यमा = धारा (I), अँगूठा = बल/गति (F)।",
+      "explanationEn": "Left hand: forefinger = magnetic field (B), middle finger = current (I), thumb = force/motion (F)."
+    },
+    {
+      "id": "physics10-ch4-m6",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t2",
+      "subTopicId": "physics10-4-t2-s1",
+      "topicCode": "4.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "विद्युत चुंबकीय प्रेरण की खोज किसने की थी?",
+      "question": "विद्युत चुंबकीय प्रेरण की खोज किसने की थी?",
+      "questionEn": "Who discovered electromagnetic induction?",
+      "options": [
+        "ओम",
+        "माइकल फैराडे",
+        "ओर्स्टेड",
+        "न्यूटन"
+      ],
+      "optionsEn": [
+        "Ohm",
+        "Michael Faraday",
+        "Oersted",
+        "Newton"
+      ],
+      "ans": "माइकल फैराडे",
+      "correctIndex": 1,
+      "exp": "माइकल फैराडे ने 1831 में विद्युत चुंबकीय प्रेरण की खोज की थी।",
+      "explanation": "माइकल फैराडे ने 1831 में विद्युत चुंबकीय प्रेरण की खोज की थी।",
+      "explanationEn": "Michael Faraday discovered electromagnetic induction in 1831."
+    },
+    {
+      "id": "physics10-ch4-m7",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "subTopicId": "physics10-4-t1-s1",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "घरेलू विद्युत परिपथ में लघुपथन (Short circuit) के समय परिपथ में विद्युत धारा का मान:",
+      "question": "घरेलू विद्युत परिपथ में लघुपथन (Short circuit) के समय परिपथ में विद्युत धारा का मान:",
+      "questionEn": "At the time of short circuit, the current in the circuit:",
+      "options": [
+        "अत्यंत कम हो जाता है",
+        "परिवर्तित नहीं होता",
+        "बहुत अधिक बढ़ जाता है",
+        "निरंतर घटता है"
+      ],
+      "optionsEn": [
+        "Reduces substantially",
+        "Does not change",
+        "Increases heavily",
+        "Decreases continuously"
+      ],
+      "ans": "बहुत अधिक बढ़ जाता है",
+      "correctIndex": 2,
+      "exp": "जीवित और उदासीन तार के सीधे संपर्क से प्रतिरोध लगभग शून्य हो जाता है, अतः धारा अत्यधिक बढ़ जाती है।",
+      "explanation": "जीवित और उदासीन तार के सीधे संपर्क से प्रतिरोध लगभग शून्य हो जाता है, अतः धारा अत्यधिक बढ़ जाती है।",
+      "explanationEn": "Direct contact of live and neutral wires drops resistance near zero, causing a massive surge in current."
+    },
+    {
+      "id": "physics10-ch4-m8",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "subTopicId": "physics10-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "घरेलू वायरिंग में भूसंपर्क तार (Earth wire) का विद्युतरोधी आवरण सामान्यतः किस रंग का होता है?",
+      "question": "घरेलू वायरिंग में भूसंपर्क तार (Earth wire) का विद्युतरोधी आवरण सामान्यतः किस रंग का होता है?",
+      "questionEn": "What is the standard insulation colour of the earth wire in domestic circuits?",
+      "options": [
+        "लाल",
+        "काला",
+        "नीला",
+        "हरा"
+      ],
+      "optionsEn": [
+        "Red",
+        "Black",
+        "Blue",
+        "Green"
+      ],
+      "ans": "हरा",
+      "correctIndex": 3,
+      "exp": "लाल = जीवित (Live), काला = उदासीन (Neutral), हरा = भूसंपर्क (Earth)।",
+      "explanation": "लाल = जीवित (Live), काला = उदासीन (Neutral), हरा = भूसंपर्क (Earth)।",
+      "explanationEn": "Red = Live, Black = Neutral, Green = Earth."
+    },
+    {
+      "id": "physics10-ch4-m9",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "subTopicId": "physics10-4-t1-s2",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "questionType": "assertion-reason",
+      "q": "कथन (A): दो चुंबकीय क्षेत्र रेखाएँ कभी एक-दूसरे को नहीं काटतीं। कारण (R): प्रतिच्छेदन बिंदु पर चुंबकीय क्षेत्र की दो दिशाएँ संभव नहीं हैं।",
+      "question": "कथन (A): दो चुंबकीय क्षेत्र रेखाएँ कभी एक-दूसरे को नहीं काटतीं। कारण (R): प्रतिच्छेदन बिंदु पर चुंबकीय क्षेत्र की दो दिशाएँ संभव नहीं हैं।",
+      "questionEn": "Assertion (A): Two magnetic field lines never intersect each other. Reason (R): At a point of intersection, the magnetic field cannot have two directions.",
+      "options": [
+        "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं पर R, A की सही व्याख्या नहीं है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, and R correctly explains A",
+        "Both A and R are true, but R does not explain A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "ans": "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+      "correctIndex": 0,
+      "exp": "प्रतिच्छेदन बिंदु पर चुंबकीय सुई को एक साथ दो दिशाओं की ओर इशारा करना पड़ेगा, जो असंभव है।",
+      "explanation": "प्रतिच्छेदन बिंदु पर चुंबकीय सुई को एक साथ दो दिशाओं की ओर इशारा करना पड़ेगा, जो असंभव है।",
+      "explanationEn": "At a crossing point a compass needle would have to point in two directions at once, which is impossible."
+    },
+    {
+      "id": "physics10-ch4-m10",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "subTopicId": "physics10-4-t2-s3",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "numerical",
+      "q": "50 Hz आवृत्ति वाली प्रत्यावर्ती धारा (AC) 1 सेकंड में कितनी बार अपनी दिशा बदलती है?",
+      "question": "50 Hz आवृत्ति वाली प्रत्यावर्ती धारा (AC) 1 सेकंड में कितनी बार अपनी दिशा बदलती है?",
+      "questionEn": "How many times does a 50 Hz alternating current (AC) reverse its direction in 1 second?",
+      "options": [
+        "50 बार",
+        "100 बार",
+        "25 बार",
+        "200 बार"
+      ],
+      "optionsEn": [
+        "50 times",
+        "100 times",
+        "25 times",
+        "200 times"
+      ],
+      "ans": "100 बार",
+      "correctIndex": 1,
+      "exp": "प्रत्येक एक चक्र में AC दो बार दिशा बदलती है, अतः 2 × 50 = 100 बार प्रति सेकंड।",
+      "explanation": "प्रत्येक एक चक्र में AC दो बार दिशा बदलती है, अतः 2 × 50 = 100 बार प्रति सेकंड।",
+      "explanationEn": "AC reverses direction twice per cycle: 2 × 50 = 100 times per second."
+    },
+    {
+      "id": "physics10-ch4-m11",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "subTopicId": "physics10-4-t1-s1",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "चुंबकीय क्षेत्र (B) का S.I. मात्रक क्या है?",
+      "question": "चुंबकीय क्षेत्र (B) का S.I. मात्रक क्या है?",
+      "questionEn": "What is the SI unit of magnetic field (B)?",
+      "options": [
+        "वाट (W)",
+        "ऐम्पियर (A)",
+        "टेस्ला (T)",
+        "जूल (J)"
+      ],
+      "optionsEn": [
+        "Watt (W)",
+        "Ampere (A)",
+        "Tesla (T)",
+        "Joule (J)"
+      ],
+      "ans": "टेस्ला (T)",
+      "correctIndex": 2,
+      "exp": "चुंबकीय क्षेत्र की प्रबलता का SI मात्रक टेस्ला (T) है।",
+      "explanation": "चुंबकीय क्षेत्र की प्रबलता का SI मात्रक टेस्ला (T) है।",
+      "explanationEn": "The SI unit of magnetic field strength is the tesla (T)."
+    },
+    {
+      "id": "physics10-ch4-m12",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t2",
+      "subTopicId": "physics10-4-t2-s2",
+      "topicCode": "4.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "विद्युत जनित्र किस सिद्धांत पर कार्य करता है?",
+      "question": "विद्युत जनित्र किस सिद्धांत पर कार्य करता है?",
+      "questionEn": "An electric generator works on the principle of:",
+      "options": [
+        "ओम का नियम",
+        "जूल का तापन नियम",
+        "स्नेल का नियम",
+        "विद्युत चुंबकीय प्रेरण"
+      ],
+      "optionsEn": [
+        "Ohm's law",
+        "Joule's law of heating",
+        "Snell's law",
+        "Electromagnetic induction"
+      ],
+      "ans": "विद्युत चुंबकीय प्रेरण",
+      "correctIndex": 3,
+      "exp": "विद्युत जनित्र यांत्रिक ऊर्जा को विद्युत चुंबकीय प्रेरण के सिद्धांत से विद्युत ऊर्जा में बदलता है।",
+      "explanation": "विद्युत जनित्र यांत्रिक ऊर्जा को विद्युत चुंबकीय प्रेरण के सिद्धांत से विद्युत ऊर्जा में बदलता है।",
+      "explanationEn": "An electric generator converts mechanical energy into electrical energy using electromagnetic induction."
+    },
+    {
+      "id": "physics10-ch4-m13",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "subTopicId": "physics10-4-t1-s2",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "सीधे धारावाही चालक के चारों ओर चुंबकीय क्षेत्र रेखाओं की आकृति कैसी होती है?",
+      "question": "सीधे धारावाही चालक के चारों ओर चुंबकीय क्षेत्र रेखाओं की आकृति कैसी होती है?",
+      "questionEn": "What is the shape of magnetic field lines around a straight current-carrying conductor?",
+      "options": [
+        "संकेंद्री वृत्त",
+        "समानांतर सीधी रेखाएँ",
+        "परवलय",
+        "त्रिभुजाकार"
+      ],
+      "optionsEn": [
+        "Concentric circles",
+        "Parallel straight lines",
+        "Parabolas",
+        "Triangles"
+      ],
+      "ans": "संकेंद्री वृत्त",
+      "correctIndex": 0,
+      "exp": "सीधे तार के चारों ओर चुंबकीय क्षेत्र रेखाएँ संकेंद्री वृत्तों के रूप में होती हैं जिनका केंद्र तार पर होता है।",
+      "explanation": "सीधे तार के चारों ओर चुंबकीय क्षेत्र रेखाएँ संकेंद्री वृत्तों के रूप में होती हैं जिनका केंद्र तार पर होता है।",
+      "explanationEn": "Magnetic field lines around a straight current-carrying wire form concentric circles centred on the wire."
+    },
+    {
+      "id": "physics10-ch4-m14",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "subTopicId": "physics10-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "case-based",
+      "q": "220 V परिपथ में 2 kW का हीटर जुड़ा है। परिपथ की सुरक्षित धारा सीमा 5 A है तो क्या होगा?",
+      "question": "220 V परिपथ में 2 kW का हीटर जुड़ा है। परिपथ की सुरक्षित धारा सीमा 5 A है तो क्या होगा?",
+      "questionEn": "A 2 kW heater is connected to a 220 V circuit rated for 5 A. What will happen?",
+      "options": [
+        "हीटर सामान्य चलेगा",
+        "अतिभारण से फ्यूज पिघल जाएगा",
+        "वोल्टता शून्य हो जाएगी",
+        "धारा घटकर 1 A हो जाएगी"
+      ],
+      "optionsEn": [
+        "The heater runs normally",
+        "Overloading melts the fuse",
+        "Voltage drops to zero",
+        "Current drops to 1 A"
+      ],
+      "ans": "अतिभारण से फ्यूज पिघल जाएगा",
+      "correctIndex": 1,
+      "exp": "हीटर 2000/220 ≈ 9.09 A धारा खींचेगा जो 5 A से अधिक है, अतः फ्यूज टूट जाएगा।",
+      "explanation": "हीटर 2000/220 ≈ 9.09 A धारा खींचेगा जो 5 A से अधिक है, अतः फ्यूज टूट जाएगा।",
+      "explanationEn": "The heater draws 2000/220 ≈ 9.09 A, exceeding the 5 A rating, so the fuse melts."
+    },
+    {
+      "id": "physics10-ch4-m15",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "subTopicId": "physics10-4-t1-s2",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "questionType": "statement",
+      "q": "चित्र 4.1 के अनुसार, छड़ चुंबक के भीतर चुंबकीय क्षेत्र रेखाओं की दिशा होती है:",
+      "question": "चित्र 4.1 के अनुसार, छड़ चुंबक के भीतर चुंबकीय क्षेत्र रेखाओं की दिशा होती है:",
+      "questionEn": "As depicted in Fig. 4.1, inside a bar magnet the magnetic field lines run from:",
+      "options": [
+        "N ध्रुव से S ध्रुव",
+        "दोनों ओर बाहर",
+        "S ध्रुव से N ध्रुव",
+        "केंद्र से ध्रुवों की ओर"
+      ],
+      "optionsEn": [
+        "N pole to S pole",
+        "Outwards on both sides",
+        "S pole to N pole",
+        "Centre to poles"
+      ],
+      "ans": "S ध्रुव से N ध्रुव",
+      "correctIndex": 2,
+      "exp": "बंद वक्र पूरा करने के लिए चुंबक के बाहर रेखाएँ N से S तथा भीतर S से N की ओर जाती हैं।",
+      "explanation": "बंद वक्र पूरा करने के लिए चुंबक के बाहर रेखाएँ N से S तथा भीतर S से N की ओर जाती हैं।",
+      "explanationEn": "To form closed loops, field lines run N → S outside and S → N inside the magnet."
+    },
+    {
+      "id": "physics10-ch4-m16",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t2",
+      "subTopicId": "physics10-4-t2-s2",
+      "topicCode": "4.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "विद्युत फ्यूज को घरेलू परिपथ में किस तार के श्रेणी क्रम में लगाया जाता है?",
+      "question": "विद्युत फ्यूज को घरेलू परिपथ में किस तार के श्रेणी क्रम में लगाया जाता है?",
+      "questionEn": "An electric fuse is always connected in series with which wire?",
+      "options": [
+        "उदासीन तार (Neutral)",
+        "भूसंपर्क तार (Earth)",
+        "बाहरी पोल तार",
+        "विद्युन्मय तार (Live)"
+      ],
+      "optionsEn": [
+        "Neutral wire",
+        "Earth wire",
+        "External pole wire",
+        "Live wire"
+      ],
+      "ans": "विद्युन्मय तार (Live)",
+      "correctIndex": 3,
+      "exp": "फ्यूज को सदैव जीवित (लाल) तार के श्रेणी क्रम में लगाते हैं ताकि अतिभारण पर उपकरण सुरक्षित रूप से कट जाए।",
+      "explanation": "फ्यूज को सदैव जीवित (लाल) तार के श्रेणी क्रम में लगाते हैं ताकि अतिभारण पर उपकरण सुरक्षित रूप से कट जाए।",
+      "explanationEn": "The fuse is connected in series with the live (red) wire so the appliance is isolated immediately during a fault."
+    },
+    {
+      "id": "physics10-ch4-m17",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "subTopicId": "physics10-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "विद्युत चुंबक बनाने में प्रायः किस पदार्थ की क्रोड का उपयोग किया जाता है?",
+      "question": "विद्युत चुंबक बनाने में प्रायः किस पदार्थ की क्रोड का उपयोग किया जाता है?",
+      "questionEn": "Which material is commonly used as the core of an electromagnet?",
+      "options": [
+        "नर्म लोहा (Soft iron)",
+        "इस्पात (Steel)",
+        "ताँबा (Copper)",
+        "प्लास्टिक (Plastic)"
+      ],
+      "optionsEn": [
+        "Soft iron",
+        "Steel",
+        "Copper",
+        "Plastic"
+      ],
+      "ans": "नर्म लोहा (Soft iron)",
+      "correctIndex": 0,
+      "exp": "नर्म लोहा धारा बहते ही तीव्र चुंबकीय हो जाता है और धारा बंद करते ही तुरंत विचुंबकित हो जाता है।",
+      "explanation": "नर्म लोहा धारा बहते ही तीव्र चुंबकीय हो जाता है और धारा बंद करते ही तुरंत विचुंबकित हो जाता है।",
+      "explanationEn": "Soft iron magnetises strongly when current flows and loses magnetism immediately when current stops."
+    },
+    {
+      "id": "physics10-ch4-m18",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "subTopicId": "physics10-4-t1-s1",
+      "topicCode": "4.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "mcq",
+      "q": "धारावाही तार के चारों ओर चुंबकीय क्षेत्र की दिशा ज्ञात करने का नियम कौन-सा है?",
+      "question": "धारावाही तार के चारों ओर चुंबकीय क्षेत्र की दिशा ज्ञात करने का नियम कौन-सा है?",
+      "questionEn": "Which rule gives the direction of the magnetic field around a straight current-carrying wire?",
+      "options": [
+        "फ्लेमिंग का वामहस्त नियम",
+        "दक्षिण-हस्त अंगुष्ठ नियम (मैक्सवेल कॉर्कस्क्रू नियम)",
+        "ओम का नियम",
+        "लेंज का नियम"
+      ],
+      "optionsEn": [
+        "Fleming's left-hand rule",
+        "Right-hand thumb rule",
+        "Ohm's law",
+        "Lenz's law"
+      ],
+      "ans": "दक्षिण-हस्त अंगुष्ठ नियम (मैक्सवेल कॉर्कस्क्रू नियम)",
+      "correctIndex": 1,
+      "exp": "दक्षिण-हस्त अंगुष्ठ नियम में अँगूठा धारा की दिशा और मुड़ी उँगलियाँ चुंबकीय क्षेत्र की दिशा दर्शाती हैं।",
+      "explanation": "दक्षिण-हस्त अंगुष्ठ नियम में अँगूठा धारा की दिशा और मुड़ी उँगलियाँ चुंबकीय क्षेत्र की दिशा दर्शाती हैं।",
+      "explanationEn": "In the right-hand thumb rule, the thumb points along current and curled fingers show magnetic field lines."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "physics10-ch4-s1",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "दो चुंबकीय क्षेत्र रेखाएँ एक-दूसरे को क्यों नहीं काटतीं?",
+      "questionEn": "Why do two magnetic field lines never intersect each other?",
+      "answerPoints": [
+        "यदि दो चुंबकीय क्षेत्र रेखाएँ एक-दूसरे को काटतीं, तो प्रतिच्छेदन बिंदु पर दिक्सूची की सुई दो भिन्न दिशाओं की ओर संकेत करती।",
+        "एक ही बिंदु पर चुंबकीय क्षेत्र की दो दिशाएँ होना असंभव है।"
+      ],
+      "answerPointsEn": [
+        "If two lines intersected, a compass needle placed at that point would have to point in two different directions.",
+        "This is impossible because a magnetic field can have only one unique direction at a given point."
+      ],
+      "topicId": "physics10-4-t1",
+      "topicCode": "4.1",
+      "subTopicId": "physics10-4-t1-s2"
+    },
+    {
+      "id": "physics10-ch4-s2",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "फ्लेमिंग का वामहस्त नियम लिखिए।",
+      "questionEn": "State Fleming's left-hand rule.",
+      "answerPoints": [
+        "बाएँ हाथ की तर्जनी, मध्यमा तथा अँगूठे को परस्पर लंबवत फैलाइए।",
+        "यदि तर्जनी चुंबकीय क्षेत्र (B) की और मध्यमा धारा (I) की दिशा बताए, तो अँगूठा चालक पर लगने वाले बल (गति, F) की दिशा बताता है।"
+      ],
+      "answerPointsEn": [
+        "Stretch the thumb, forefinger, and middle finger of your left hand mutually perpendicular to one another.",
+        "If the forefinger points along the magnetic field (B) and middle finger along current (I), the thumb points along the force/motion (F)."
+      ],
+      "topicId": "physics10-4-t1",
+      "topicCode": "4.1",
+      "subTopicId": "physics10-4-t1-s4"
+    },
+    {
+      "id": "physics10-ch4-s3",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "विद्युत चुंबक और स्थायी चुंबक में दो अंतर लिखिए।",
+      "questionEn": "Write two differences between an electromagnet and a permanent magnet.",
+      "answerPoints": [
+        "विद्युत चुंबक अस्थायी होता है (धारा बंद करते ही चुंबकत्व समाप्त), जबकि स्थायी चुंबक का चुंबकत्व दीर्घकालिक होता है।",
+        "विद्युत चुंबक की शक्ति धारा/फेरों की संख्या से बदली जा सकती है और ध्रुवता उल्टी जा सकती है।"
+      ],
+      "answerPointsEn": [
+        "An electromagnet is temporary (loses magnetism when current stops), whereas a permanent magnet retains magnetism permanently.",
+        "The strength and polarity of an electromagnet can be changed by altering current or coil turns."
+      ]
+    },
+    {
+      "id": "physics10-ch4-s4",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "घरेलू विद्युत उपकरणों में भूसंपर्क तार (Earth wire) का क्या महत्व है?",
+      "questionEn": "What is the function of an earth wire in domestic electrical appliances?",
+      "answerPoints": [
+        "भूसंपर्क तार (हरा) उपकरण के धात्विक आवरण को भूमि में गड़ी धातु की प्लेट से जोड़ता है।",
+        "धारा रिसाव होने पर यह निम्न प्रतिरोध पथ प्रदान कर अतिरिक्त धारा को पृथ्वी में भेज देता है और व्यक्ति को गंभीर बिजली के झटके से बचाता है।"
+      ],
+      "answerPointsEn": [
+        "The green earth wire connects the metallic body of appliances to a metal plate buried deep in the ground.",
+        "In case of current leakage, it provides a low-resistance path to Earth, preventing dangerous electric shocks."
+      ],
+      "topicId": "physics10-4-t2",
+      "topicCode": "4.2",
+      "subTopicId": "physics10-4-t2-s2"
+    },
+    {
+      "id": "physics10-ch4-s5",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "परिनालिका क्या है? धारावाही परिनालिका किस प्रकार व्यवहार करती है?",
+      "questionEn": "What is a solenoid? How does a current-carrying solenoid behave?",
+      "answerPoints": [
+        "पास-पास लिपटे विद्युतरोधी ताँबे के तार की बेलनाकार कुंडली को परिनालिका कहते हैं।",
+        "धारा प्रवाहित होने पर यह छड़ चुंबक की भाँति व्यवहार करती है तथा इसके भीतर चुंबकीय क्षेत्र एकसमान व समानांतर होता है।"
+      ],
+      "answerPointsEn": [
+        "A solenoid is a coil of many circular turns of insulated copper wire wrapped closely in the shape of a cylinder.",
+        "When current flows through it, it acts like a bar magnet with a uniform magnetic field inside."
+      ],
+      "topicId": "physics10-4-t1",
+      "topicCode": "4.1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "physics10-ch4-l1",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "विद्युत मोटर का सिद्धांत, नामांकित कार्यप्रणाली तथा उपयोग लिखिए।",
+      "questionEn": "Explain the principle, working, and uses of an electric motor.",
+      "answerPoints": [
+        "सिद्धांत (1.5 अंक): जब किसी धारावाही आयताकार कुंडली को चुंबकीय क्षेत्र में रखा जाता है, तो उस पर एक बल-युग्म कार्य करता है जो कुंडली को लगातार घुमाता है (फ्लेमिंग वामहस्त नियम)।",
+        "कार्यप्रणाली (2.5 अंक): बैटरी से ब्रश व विभक्त वलय (कम्युटेटर) द्वारा कुंडली में धारा भेजी जाती है। कुंडली की दोनों भुजाओं पर विपरीत दिशाओं में बल लगते हैं जिससे वह आधा चक्कर घूमती है। विभक्त वलय हर आधे चक्कर में धारा की दिशा उलट देता है, जिससे घूर्णन निरंतर रहता है।",
+        "उपयोग (1 अंक): विद्युत पंखे, वाशिंग मशीन, मिक्सर, रेफ्रिजरेटर और पानी के पंप।"
+      ],
+      "answerPointsEn": [
+        "Principle (1.5 marks): A current-carrying rectangular coil placed in a magnetic field experiences a couple of forces that rotates it continuously (Fleming's left-hand rule).",
+        "Working (2.5 marks): Current enters via brushes and split-ring commutator. Opposite forces act on the two sides of the coil. Every half rotation, the split ring reverses current direction so rotation continues in the same sense.",
+        "Uses (1 mark): Electric fans, washing machines, mixers, refrigerators, and water pumps."
+      ],
+      "topicId": "physics10-4-t2",
+      "topicCode": "4.2",
+      "subTopicId": "physics10-4-t2-s2"
+    },
+    {
+      "id": "physics10-ch4-l2",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "विद्युत चुंबकीय प्रेरण क्या है? AC जनित्र का सिद्धांत और कार्यप्रणाली स्पष्ट कीजिए।",
+      "questionEn": "What is electromagnetic induction? Explain the principle and working of an AC generator.",
+      "answerPoints": [
+        "विद्युत चुंबकीय प्रेरण (1.5 अंक): किसी कुंडली से संबद्ध चुंबकीय फ्लक्स में परिवर्तन के कारण उसमें प्रेरित धारा उत्पन्न होने की घटना।",
+        "सिद्धांत (1 अंक): यांत्रिक ऊर्जा को चुंबकीय क्षेत्र में कुंडली घुमाकर विद्युत ऊर्जा में बदलना (फ्लेमिंग दक्षिण-हस्त नियम)।",
+        "कार्यप्रणाली (2.5 अंक): कुंडली को आर्मेचर की सहायता से घुमाने पर दोनों भुजाएँ चुंबकीय रेखाओं को काटती हैं। पूर्ण सर्पी वलयों (slip rings) के कारण हर आधे चक्कर के बाद बाहरी परिपथ में धारा की दिशा बदल जाती है, जिससे प्रत्यावर्ती धारा (AC) उत्पन्न होती है।"
+      ],
+      "answerPointsEn": [
+        "Electromagnetic induction (1.5 marks): Generation of induced current in a coil when the magnetic flux linked with it changes.",
+        "Principle (1 mark): Converts mechanical energy into electrical energy using Fleming's right-hand rule.",
+        "Working (2.5 marks): Rotating the coil cuts magnetic field lines. Slip rings maintain sliding contact with brushes; every half rotation, induced current reverses in the external circuit, producing AC."
+      ],
+      "topicId": "physics10-4-t2",
+      "topicCode": "4.2",
+      "subTopicId": "physics10-4-t2-s1"
+    },
+    {
+      "id": "physics10-ch4-l3",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "घरेलू विद्युत परिपथ का वर्णन कीजिए तथा लघुपथन (Short circuit), अतिभारण (Overloading) एवं फ्यूज की सुरक्षा भूमिका समझाइए।",
+      "questionEn": "Describe a domestic electric circuit and explain short-circuiting, overloading, and the safety role of a fuse.",
+      "answerPoints": [
+        "घरेलू परिपथ (2 अंक): मुख्य सप्लाई 220 V (50 Hz) की होती है जिसमें लाल (जीवित), काला (उदासीन) और हरा (भूसंपर्क) तार होते हैं। सभी उपकरण समानांतर क्रम में जोड़े जाते हैं।",
+        "लघुपथन (1 अंक): जीवित व उदासीन तार के सीधे संपर्क से प्रतिरोध लगभग शून्य होने पर अत्यधिक धारा प्रवाहित होती है, जिससे आग लग सकती है।",
+        "अतिभारण (1 अंक): एक ही सॉकेट से कई उच्च शक्ति उपकरण चलाने या वोल्टता बढ़ने पर क्षमता से अधिक धारा बहना।",
+        "फ्यूज की भूमिका (1 अंक): जीवित तार के श्रेणी क्रम में लगा कम गलनांक का सुरक्षा तार अधिक धारा आने पर पिघलकर परिपथ को तुरंत बंद कर देता है।"
+      ],
+      "answerPointsEn": [
+        "Domestic circuit (2 marks): Supplied at 220 V (50 Hz) with live (red), neutral (black), and earth (green) wires. All appliances are wired in parallel.",
+        "Short-circuiting (1 mark): Direct contact between live and neutral wires drops resistance near zero, creating dangerously high current.",
+        "Overloading (1 mark): Excessive current caused by running too many high-power devices on one socket or voltage surges.",
+        "Role of fuse (1 mark): Low-melting-point wire in series with the live wire melts during excess current, breaking the circuit safely."
+      ],
+      "topicId": "physics10-4-t2",
+      "topicCode": "4.2",
+      "subTopicId": "physics10-4-t2-s2"
+    }
+  ],
+  "fullNotesHtml": "<section class=\"chapter-notes\" data-ch=\"4\">\n  <h3>1. चुंबकीय क्षेत्र एवं चुंबकीय क्षेत्र रेखाएँ (Magnetic Field &amp; Lines)</h3>\n  <p>किसी चुंबक के चारों ओर का वह क्षेत्र जहाँ उसके चुंबकीय बल का अनुभव किया जा सकता है, <strong>चुंबकीय क्षेत्र (Magnetic Field)</strong> कहलाता है। यह एक सदिश राशि है (दिशा और परिमाण दोनों)। इसका SI मात्रक <strong>टेस्ला (T)</strong> है।</p>\n  <ul>\n    <li><strong>बाहर की दिशा:</strong> उत्तरी ध्रुव (<strong>N</strong>) से दक्षिणी ध्रुव (<strong>S</strong>) की ओर।</li>\n    <li><strong>चुंबक के भीतर दिशा:</strong> दक्षिणी ध्रुव (<strong>S</strong>) से उत्तरी ध्रुव (<strong>N</strong>) की ओर। इस प्रकार ये सदैव <strong>बंद वक्र (closed loops)</strong> बनाती हैं।</li>\n    <li><strong>प्रतिच्छेदन क्यों नहीं?</strong> दो चुंबकीय क्षेत्र रेखाएँ कभी एक-दूसरे को नहीं काटतीं। यदि वे काटें, तो उस बिंदु पर चुंबकीय सुई को दो दिशाओं की ओर संकेत करना पड़ेगा, जो असंभव है।</li>\n    <li><strong>क्षेत्र की प्रबलता:</strong> ध्रुवों के पास क्षेत्र रेखाएँ सर्वाधिक सघन होती हैं, इसलिए वहाँ चुंबकीय क्षेत्र सबसे प्रबल होता है।</li>\n  </ul>\n\n  <figure class=\"diagram-figure\" style=\"margin:1.25rem 0;padding:0.75rem;border:1px solid rgba(128,128,128,0.35);border-radius:10px;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\" role=\"img\" aria-label=\"Bar magnet magnetic field lines running from North pole to South pole outside\" style=\"max-width:100%;height:auto;color:currentColor;\"><rect x=\"6\" y=\"6\" width=\"628\" height=\"298\" rx=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1.5\"/><text x=\"320\" y=\"29\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Magnetic Field Lines of a Bar Magnet</text><path d=\"M 225 120 C 200 62, 440 62, 415 120\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><polygon points=\"328,77 316,71 316,83\" fill=\"#2563eb\"/><path d=\"M 225 130 C 120 35, 520 35, 415 130\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-opacity=\"0.8\"/><polygon points=\"328,58 316,52 316,64\" fill=\"#2563eb\"/><path d=\"M 225 160 C 200 218, 440 218, 415 160\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><polygon points=\"328,203 316,197 316,209\" fill=\"#2563eb\"/><path d=\"M 225 150 C 120 245, 520 245, 415 150\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-opacity=\"0.8\"/><polygon points=\"328,222 316,216 316,228\" fill=\"#2563eb\"/><line x1=\"125\" y1=\"140\" x2=\"220\" y2=\"140\" stroke=\"#059669\" stroke-width=\"2\"/><polygon points=\"155,140 167,134 167,146\" fill=\"#059669\"/><line x1=\"420\" y1=\"140\" x2=\"515\" y2=\"140\" stroke=\"#059669\" stroke-width=\"2\"/><polygon points=\"480,140 468,134 468,146\" fill=\"#059669\"/><rect x=\"220\" y=\"118\" width=\"100\" height=\"44\" rx=\"4\" fill=\"#dc2626\" fill-opacity=\"0.88\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"320\" y=\"118\" width=\"100\" height=\"44\" rx=\"4\" fill=\"#2563eb\" fill-opacity=\"0.88\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"270\" y=\"147\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#ffffff\">N</text><text x=\"370\" y=\"147\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#ffffff\">S</text><text x=\"320\" y=\"180\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">Inside: S → N   |   Outside: N → S</text><rect x=\"28\" y=\"242\" width=\"584\" height=\"48\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1\"/><text x=\"44\" y=\"262\" font-size=\"11.5\" fill=\"currentColor\">Key Property: Field lines form CLOSED loops and NEVER intersect each other.</text><text x=\"44\" y=\"280\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.85\">Strength is highest at poles (crowded lines)  |  SI Unit of Magnetic Field (B): Tesla (T)</text></svg><figcaption style=\"margin-top:0.5rem;font-size:0.9rem;opacity:0.88;\">चित्र 4.1: छड़ चुंबक के चारों ओर चुंबकीय क्षेत्र रेखाएँ — बाहर N से S तथा भीतर S से N की ओर बंद वक्र बनाती हैं।</figcaption></figure>\n\n  <h3>2. धारावाही चालक, परिनालिका और विद्युत चुंबक</h3>\n  <p>ओर्स्टेड के प्रयोग ने सिद्ध किया कि विद्युत धारावाही तार के चारों ओर चुंबकीय क्षेत्र उत्पन्न होता है।</p>\n  <ul>\n    <li><strong>सीधे धारावाही चालक का क्षेत्र:</strong> संकेंद्री वृत्तों के रूप में होता है। इसकी दिशा <strong>दक्षिण-हस्त अंगुष्ठ नियम (Right-Hand Thumb Rule)</strong> से ज्ञात की जाती है: दाहिने हाथ का अँगूठा धारा की दिशा में हो, तो मुड़ी हुई उँगलियाँ चुंबकीय क्षेत्र की दिशा बताती हैं।</li>\n    <li><strong>परिनालिका (Solenoid):</strong> पास-पास लिपटे विद्युतरोधी ताँबे के तार की बेलनाकार कुंडली। धारा प्रवाहित होने पर यह छड़ चुंबक की भाँति व्यवहार करती है। <em>परिनालिका के भीतर चुंबकीय क्षेत्र सभी बिंदुओं पर एकसमान और समानांतर होता है।</em></li>\n    <li><strong>विद्युत चुंबक (Electromagnet):</strong> परिनालिका के भीतर नर्म लोहे की क्रोड रखने पर शक्तिशाली अस्थायी चुंबक बनता है। इसकी शक्ति फेरों की संख्या और धारा बढ़ाने पर बढ़ती है।</li>\n  </ul>\n\n  <h3>3. प्रमुख नियम और उपकरणों की तुलना (Comparison Table)</h3>\n  <table>\n    <thead>\n      <tr><th>नियम / उपकरण</th><th>क्या ज्ञात करता है / कार्य</th><th>हाथ / ऊर्जा रूपांतरण</th></tr>\n    </thead>\n    <tbody>\n      <tr><td><strong>दक्षिण-हस्त अंगुष्ठ नियम</strong></td><td>धारावाही चालक के चारों ओर चुंबकीय क्षेत्र की दिशा</td><td>दाहिना हाथ (अँगूठा = धारा I)</td></tr>\n      <tr><td><strong>फ्लेमिंग का वामहस्त नियम</strong></td><td>चुंबकीय क्षेत्र में धारावाही चालक पर लगने वाले <strong>बल (F)</strong> की दिशा</td><td>बायाँ हाथ: तर्जनी = क्षेत्र (B), मध्यमा = धारा (I), अँगूठा = बल (F)</td></tr>\n      <tr><td><strong>फ्लेमिंग का दक्षिण-हस्त नियम</strong></td><td><strong>प्रेरित धारा</strong> की दिशा (विद्युत चुंबकीय प्रेरण)</td><td>दायाँ हाथ: तर्जनी = क्षेत्र, अँगूठा = गति, मध्यमा = प्रेरित धारा</td></tr>\n      <tr><td><strong>विद्युत मोटर (Motor)</strong></td><td>विद्युत ऊर्जा → यांत्रिक ऊर्जा</td><td>फ्लेमिंग वामहस्त नियम</td></tr>\n      <tr><td><strong>विद्युत जनित्र (Generator)</strong></td><td>यांत्रिक ऊर्जा → विद्युत ऊर्जा</td><td>फ्लेमिंग दक्षिण-हस्त नियम</td></tr>\n    </tbody>\n  </table>\n\n  <h3>4. AC बनाम DC तथा घरेलू विद्युत परिपथ</h3>\n  <table>\n    <thead>\n      <tr><th>विशेषता</th><th>प्रत्यावर्ती धारा (AC)</th><th>दिष्ट धारा (DC)</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>दिशा परिवर्तन</td><td>समान समय अंतराल के बाद दिशा बदलती है</td><td>सदैव एक ही दिशा में बहती है</td></tr>\n      <tr><td>भारत में आवृत्ति</td><td><strong>50 Hz</strong> (1 सेकंड में 100 बार दिशा बदलती है)</td><td>0 Hz (नियत दिशा)</td></tr>\n      <tr><td>स्रोत</td><td>AC जनित्र, पावर प्लांट</td><td>बैटरी, शुष्क सेल, DC जनित्र</td></tr>\n      <tr><td>पारेषण (Transmission)</td><td>कम ऊर्जा हानि के साथ लंबी दूरी तक संभव</td><td>अधिक ऊर्जा हानि</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li><strong>घरेलू परिपथ के तीन तार:</strong> (1) <strong>विद्युन्मय/जीवित तार (Live — लाल)</strong>, (2) <strong>उदासीन तार (Neutral — काला)</strong> — इन दोनों के बीच भारत में विभवांतर <strong><code>220 V</code></strong> होता है, और (3) <strong>भूसंपर्क तार (Earth — हरा)</strong> — धात्विक उपकरणों के आवरण में धारा रिसाव होने पर करंट को सुरक्षित रूप से पृथ्वी में भेजता है।</li>\n    <li><strong>लघुपथन (Short Circuit):</strong> जब लाल (जीवित) और काला (उदासीन) तार सीधे संपर्क में आ जाते हैं, तो प्रतिरोध लगभग शून्य होने से धारा अचानक बहुत बढ़ जाती है।</li>\n    <li><strong>अतिभारण (Overloading):</strong> एक ही सॉकेट में कई उच्च शक्ति वाले उपकरण जोड़ने या वोल्टता वृद्धि से अत्यधिक धारा बहना।</li>\n    <li><strong>विद्युत फ्यूज:</strong> सदैव <strong>जीवित तार के श्रेणी क्रम</strong> में जुड़ता है; कम गलनांक व उच्च प्रतिरोध वाली मिश्रधातु (टिन-सीसा) का बना होता है और सुरक्षा युक्ति के रूप में कार्य करता है।</li>\n  </ul>\n\n  <h3>4.5. चुंबकीय क्षेत्र को प्रभावित करने वाले कारक एवं सुरक्षा उपाय (Quick Revision)</h3>\n  <table>\n    <thead>\n      <tr><th>व्यवस्था</th><th>क्षेत्र की आकृति</th><th>प्रबलता बढ़ाने का तरीका</th></tr>\n    </thead>\n    <tbody>\n      <tr><td><strong>सीधा धारावाही तार</strong></td><td>तार के चारों ओर संकेंद्री वृत्त</td><td>धारा (<code>I</code>) बढ़ाएँ; तार के समीप रहें (<code>B ∝ I/r</code>)</td></tr>\n      <tr><td><strong>वृत्ताकार धारावाही लूप</strong></td><td>केंद्र में सीधी, किनारों पर वृत्ताकार रेखाएँ</td><td>फेरों की संख्या (<code>n</code>) और धारा बढ़ाएँ</td></tr>\n      <tr><td><strong>परिनालिका (Solenoid)</strong></td><td>भीतर एकसमान समानांतर, बाहर छड़ चुंबक जैसी</td><td>फेरों की संख्या, धारा बढ़ाएँ या नर्म लोहे की क्रोड रखें</td></tr>\n    </tbody>\n  </table>\n  <p><strong>घरेलू सुरक्षा के तीन नियम:</strong> (1) सभी उपकरणों के धात्विक आवरण को भूसंपर्क तार (हरा) से जोड़ना चाहिए। (2) सही क्षमता का फ्यूज/MCB सदैव जीवित तार के श्रेणी क्रम में लगाना चाहिए। (3) गीले हाथों से स्विच नहीं छूना चाहिए तथा एक ही सॉकेट में कई उच्च शक्ति उपकरण नहीं जोड़ने चाहिए।</p>\n  <p><strong>स्थायी चुंबक बनाम विद्युत चुंबक:</strong> स्थायी चुंबक कठोर इस्पात या एल्निको (Alnico) से बनते हैं और लाउडस्पीकर, गैल्वेनोमीटर व कंपास में उपयोग होते हैं। विद्युत चुंबक नर्म लोहे की क्रोड से बनते हैं और क्रेन, विद्युत घंटी, MRI मशीन व रिले में उपयोग होते हैं।</p>\n  <p><strong>डी.सी. जनित्र बनाम ए.सी. जनित्र:</strong> ए.सी. जनित्र में पूर्ण सर्पी वलय (slip rings) लगे होते हैं जिससे बाहरी परिपथ में धारा हर आधे चक्कर में दिशा बदलती है, जबकि डी.सी. जनित्र में विभक्त वलय (split-ring commutator) लगा होता है जिससे धारा एक ही दिशा में प्रवाहित होती है।</p>\n  <p><strong>ओर्स्टेड का प्रयोग एवं क्लॉक-फेस नियम:</strong> 1820 में हेंस क्रिश्चियन ओर्स्टेड ने देखा कि किसी धारावाही तार के समीप रखी दिक्सूची की सुई विक्षेपित हो जाती है, और धारा की दिशा उलटने पर विक्षेप की दिशा भी उलट जाती है। वृत्ताकार धारावाही लूप के जिस फलक में धारा <em>दक्षिणावर्त (clockwise)</em> बहती है, वह <strong>दक्षिणी ध्रुव (S)</strong> तथा जिस फलक में धारा <em>वामावर्त (anticlockwise)</em> बहती है, वह <strong>उत्तरी ध्रुव (N)</strong> की भाँति व्यवहार करता है।</p>\n  <p><strong>विद्युत मोटर व जनित्र में प्रमुख अंतर:</strong> विद्युत मोटर में बैटरी द्वारा धारा भेजकर यांत्रिक घूर्णन प्राप्त किया जाता है (फ्लेमिंग वामहस्त नियम, विभक्त वलय), जबकि विद्युत जनित्र में बाहरी यांत्रिक ऊर्जा से चुंबकीय क्षेत्र में कुंडली घुमाकर विद्युत धारा उत्पन्न की जाती है (फ्लेमिंग दक्षिण-हस्त नियम)।</p>\n\n  <h3>5. उदाहरण / अनुप्रयोग प्रश्न (Worked Examples)</h3>\n  <div class=\"worked-example\">\n    <p><strong>उदाहरण 1 (AC दिशा परिवर्तन):</strong> भारत में घरेलू AC की आवृत्ति <code>50 Hz</code> है। यह 1 सेकंड में कितनी बार अपनी दिशा बदलती है?</p>\n    <ul>\n      <li>प्रत्येक एक चक्र में AC दो बार दिशा बदलती है। अतः <code>50 Hz</code> आवृत्ति में: <code>2 × 50 = <strong>100 बार प्रति सेकंड</strong></code>।</li>\n    </ul>\n  </div>\n  <div class=\"worked-example\">\n    <p><strong>उदाहरण 2 (फ्यूज रेटिंग):</strong> <code>220 V</code> पर कार्य करने वाला <code>2 kW (2000 W)</code> का हीटर <code>5 A</code> वाले परिपथ में चलाया जाता है। क्या होगा?</p>\n    <ul>\n      <li><strong>धारा गणना:</strong> <code>I = P / V = 2000 / 220 ≈ <strong>9.09 A</strong></code>।</li>\n      <li><strong>परिणाम:</strong> यह धारा <code>5 A</code> की सुरक्षित सीमा से अधिक है, अतः अतिभारण होगा और <code>5 A</code> का फ्यूज पिघलकर परिपथ को सुरक्षित रूप से तोड़ देगा।</li>\n    </ul>\n  </div>\n  <div class=\"worked-example\">\n    <p><strong>उदाहरण 3 (वामहस्त नियम दिशा):</strong> यदि कोई धनावेशित कण (अल्फा कण) पश्चिम की ओर जाते समय चुंबकीय क्षेत्र द्वारा उत्तर की ओर विक्षेपित हो जाता है, तो चुंबकीय क्षेत्र की दिशा क्या है?</p>\n    <ul>\n      <li>धारा (I) की दिशा पश्चिम (मध्यमा) और बल (F) की दिशा उत्तर (अँगूठा) रखने पर फ्लेमिंग वामहस्त नियम से तर्जनी <strong>ऊपर की ओर (upward)</strong> संकेत करती है।</li>\n    </ul>\n  </div>\n\n  <h3>6. परीक्षा में सामान्य गलतियाँ (Common Exam Mistakes)</h3>\n  <ul>\n    <li><strong>AC दिशा परिवर्तन संख्या:</strong> आवृत्ति <code>50 Hz</code> है, परंतु दिशा परिवर्तन <code>100 बार/सेकंड</code> होता है।</li>\n    <li><strong>वामहस्त बनाम दक्षिण-हस्त नियम:</strong> <em>मोटर/बल → बायाँ हाथ</em>; <em>जनित्र/प्रेरित धारा → दायाँ हाथ</em>।</li>\n    <li><strong>तारों के रंग:</strong> लाल = Live (विद्युन्मय), काला = Neutral (उदासीन), हरा = Earth (भूसंपर्क)।</li>\n  </ul>\n\n  <div class=\"expected-2027-box\" style=\"margin-top:1.25rem;padding:0.9rem 1rem;border-left:4px solid #7c3aed;border-radius:6px;\">\n    <h4>🎯 Expected 2027 — BSEB Board Weightage (5 अंक)</h4>\n    <p>इस अध्याय से सामान्यतः <strong>5 अंक</strong> के प्रश्न पूछे जाते हैं: <strong>2–3 वस्तुनिष्ठ (MCQ)</strong> और <strong>1 लघु उत्तरीय (2 अंक)</strong> (अथवा विद्युत मोटर/जनित्र सिद्धांत पर दीर्घ प्रश्न)।</p>\n    <p><strong>सर्वाधिक संभावित विषय:</strong> चुंबकीय क्षेत्र रेखाओं के गुण, फ्लेमिंग वामहस्त नियम, परिनालिका, विद्युत चुंबक, AC बनाम DC, भूसंपर्क तार (Earthing), तथा लघुपथन/अतिभारण।</p>\n  </div>\n</section>",
+  "fullNotesHtmlEn": "<section class=\"chapter-notes\" data-ch=\"4\">\n  <h3>1. Magnetic Field and Magnetic Field Lines</h3>\n  <p>The region around a magnet where its magnetic force can be detected is called its <strong>magnetic field</strong>. It is a vector quantity (has both magnitude and direction) with SI unit <strong>tesla (T)</strong>.</p>\n  <ul>\n    <li><strong>Outside the magnet:</strong> Field lines emerge from the <strong>North (N)</strong> pole and merge at the <strong>South (S)</strong> pole.</li>\n    <li><strong>Inside the magnet:</strong> Field lines run from the <strong>South (S)</strong> pole to the <strong>North (N)</strong> pole, forming <strong>closed continuous curves</strong>.</li>\n    <li><strong>Why they never intersect:</strong> If two field lines crossed, a compass needle at the point of intersection would have to point in two directions simultaneously, which is impossible.</li>\n    <li><strong>Strength of field:</strong> Crowded lines near the poles indicate the strongest magnetic field.</li>\n  </ul>\n\n  <figure class=\"diagram-figure\" style=\"margin:1.25rem 0;padding:0.75rem;border:1px solid rgba(128,128,128,0.35);border-radius:10px;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\" role=\"img\" aria-label=\"Bar magnet magnetic field lines running from North pole to South pole outside\" style=\"max-width:100%;height:auto;color:currentColor;\"><rect x=\"6\" y=\"6\" width=\"628\" height=\"298\" rx=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1.5\"/><text x=\"320\" y=\"29\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Magnetic Field Lines of a Bar Magnet</text><path d=\"M 225 120 C 200 62, 440 62, 415 120\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><polygon points=\"328,77 316,71 316,83\" fill=\"#2563eb\"/><path d=\"M 225 130 C 120 35, 520 35, 415 130\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-opacity=\"0.8\"/><polygon points=\"328,58 316,52 316,64\" fill=\"#2563eb\"/><path d=\"M 225 160 C 200 218, 440 218, 415 160\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><polygon points=\"328,203 316,197 316,209\" fill=\"#2563eb\"/><path d=\"M 225 150 C 120 245, 520 245, 415 150\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-opacity=\"0.8\"/><polygon points=\"328,222 316,216 316,228\" fill=\"#2563eb\"/><line x1=\"125\" y1=\"140\" x2=\"220\" y2=\"140\" stroke=\"#059669\" stroke-width=\"2\"/><polygon points=\"155,140 167,134 167,146\" fill=\"#059669\"/><line x1=\"420\" y1=\"140\" x2=\"515\" y2=\"140\" stroke=\"#059669\" stroke-width=\"2\"/><polygon points=\"480,140 468,134 468,146\" fill=\"#059669\"/><rect x=\"220\" y=\"118\" width=\"100\" height=\"44\" rx=\"4\" fill=\"#dc2626\" fill-opacity=\"0.88\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"320\" y=\"118\" width=\"100\" height=\"44\" rx=\"4\" fill=\"#2563eb\" fill-opacity=\"0.88\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"270\" y=\"147\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#ffffff\">N</text><text x=\"370\" y=\"147\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#ffffff\">S</text><text x=\"320\" y=\"180\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">Inside: S → N   |   Outside: N → S</text><rect x=\"28\" y=\"242\" width=\"584\" height=\"48\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1\"/><text x=\"44\" y=\"262\" font-size=\"11.5\" fill=\"currentColor\">Key Property: Field lines form CLOSED loops and NEVER intersect each other.</text><text x=\"44\" y=\"280\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.85\">Strength is highest at poles (crowded lines)  |  SI Unit of Magnetic Field (B): Tesla (T)</text></svg><figcaption style=\"margin-top:0.5rem;font-size:0.9rem;opacity:0.88;\">Fig. 4.1: Magnetic field lines around a bar magnet form closed loops — N → S outside the magnet and S → N inside.</figcaption></figure>\n\n  <h3>2. Current-Carrying Conductor, Solenoid, and Electromagnet</h3>\n  <p>Oersted's experiment proved that an electric current flowing through a wire produces a magnetic field around it.</p>\n  <ul>\n    <li><strong>Straight conductor:</strong> Field lines form concentric circles. Direction is given by the <strong>Right-Hand Thumb Rule</strong>: point your right thumb along the current; curled fingers give the direction of magnetic field lines.</li>\n    <li><strong>Solenoid:</strong> A cylindrical coil of many closely wound insulated copper turns. When current passes, it acts like a bar magnet. <em>Inside a solenoid, the magnetic field is uniform and parallel everywhere.</em></li>\n    <li><strong>Electromagnet:</strong> Placing a soft iron core inside a current-carrying solenoid forms a strong temporary magnet. Its strength increases with more turns or higher current.</li>\n  </ul>\n\n  <h3>3. Key Rules and Devices (Comparison Table)</h3>\n  <table>\n    <thead>\n      <tr><th>Rule / Device</th><th>Purpose / Energy Conversion</th><th>Hand / Governing Rule</th></tr>\n    </thead>\n    <tbody>\n      <tr><td><strong>Right-Hand Thumb Rule</strong></td><td>Direction of magnetic field around a current-carrying wire</td><td>Right hand (thumb = current I)</td></tr>\n      <tr><td><strong>Fleming's Left-Hand Rule</strong></td><td>Direction of <strong>force (F)</strong> on a current-carrying conductor</td><td>Left hand: Fore = B, Middle = I, Thumb = F</td></tr>\n      <tr><td><strong>Fleming's Right-Hand Rule</strong></td><td>Direction of <strong>induced current</strong> (EM induction)</td><td>Right hand: Fore = B, Thumb = motion, Middle = I</td></tr>\n      <tr><td><strong>Electric Motor</strong></td><td>Electrical energy → Mechanical energy</td><td>Fleming's Left-Hand Rule</td></tr>\n      <tr><td><strong>Electric Generator</strong></td><td>Mechanical energy → Electrical energy</td><td>Fleming's Right-Hand Rule</td></tr>\n    </tbody>\n  </table>\n\n  <h3>4. AC vs DC and Domestic Electric Circuits</h3>\n  <table>\n    <thead>\n      <tr><th>Feature</th><th>Alternating Current (AC)</th><th>Direct Current (DC)</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>Direction</td><td>Reverses periodically at fixed intervals</td><td>Flows in one constant direction</td></tr>\n      <tr><td>Frequency in India</td><td><strong>50 Hz</strong> (reverses 100 times per second)</td><td>0 Hz</td></tr>\n      <tr><td>Sources</td><td>AC generator, power stations</td><td>Battery, dry cell, DC generator</td></tr>\n      <tr><td>Long-distance transmission</td><td>Economical with low energy loss</td><td>Higher energy loss</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li><strong>Three domestic wires:</strong> (1) <strong>Live wire (Red)</strong>, (2) <strong>Neutral wire (Black)</strong> — potential difference in India is <strong><code>220 V</code></strong>, and (3) <strong>Earth wire (Green)</strong> — connects metallic bodies of appliances to Earth to prevent fatal shocks from current leakage.</li>\n    <li><strong>Short circuit:</strong> Direct contact between live and neutral wires reduces resistance near zero, causing a sudden dangerous surge of current.</li>\n    <li><strong>Overloading:</strong> Connecting too many high-power appliances to a single socket causes excess current and overheating.</li>\n    <li><strong>Electric fuse:</strong> Always connected in <strong>series with the live wire</strong>; made of a low-melting-point alloy that melts and breaks the circuit during fault current.</li>\n  </ul>\n\n  <h3>4.5. Factors Affecting Magnetic Field &amp; Safety Summary</h3>\n  <table>\n    <thead>\n      <tr><th>Conductor Geometry</th><th>Shape of Field Lines</th><th>How to Increase Strength</th></tr>\n    </thead>\n    <tbody>\n      <tr><td><strong>Straight Wire</strong></td><td>Concentric circles around the wire</td><td>Increase current (<code>I</code>); move closer (<code>B ∝ I/r</code>)</td></tr>\n      <tr><td><strong>Circular Loop</strong></td><td>Straight at centre, curved near wire</td><td>Increase number of turns (<code>n</code>) and current</td></tr>\n      <tr><td><strong>Solenoid</strong></td><td>Uniform &amp; parallel inside; bar-magnet outside</td><td>More turns, higher current, insert soft iron core</td></tr>\n    </tbody>\n  </table>\n  <p><strong>Three Key Domestic Safety Practices:</strong> (1) Always connect metallic appliance bodies to the green earth wire. (2) Keep a correctly rated fuse or MCB in series with the live wire. (3) Avoid touching switches with wet hands and never overload a single socket with multiple high-power appliances.</p>\n  <p><strong>Permanent Magnets vs Electromagnets:</strong> Permanent magnets are made of hard steel or Alnico and are used in compasses, loudspeakers, and galvanometers. Electromagnets use soft iron cores and are essential in heavy cranes, electric bells, relays, and MRI scanners.</p>\n  <p><strong>AC Generator vs DC Generator:</strong> An AC generator uses full slip rings so the external current reverses every half rotation, whereas a DC generator uses a split-ring commutator to keep the current flowing in one single direction in the external circuit.</p>\n  <p><strong>Oersted's Experiment &amp; Clock-Face Rule:</strong> In 1820, Hans Christian Oersted showed that a compass needle deflects near a current-carrying wire, and reversing the current reverses the deflection. For a current-carrying circular loop, the face where current flows <em>clockwise</em> behaves as a <strong>South (S) pole</strong>, while the face with <em>anticlockwise</em> current behaves as a <strong>North (N) pole</strong>.</p>\n  <p><strong>Key Difference — Motor vs Generator:</strong> An electric motor takes electrical input to produce mechanical rotation (Fleming's left-hand rule, split-ring commutator), whereas a generator takes mechanical input to rotate a coil in a magnetic field and produce induced electric current (Fleming's right-hand rule).</p>\n\n  <h3>5. Worked Examples</h3>\n  <div class=\"worked-example\">\n    <p><strong>Example 1 (AC Direction Reversals):</strong> Domestic AC in India has a frequency of <code>50 Hz</code>. How many times does it reverse direction in 1 second?</p>\n    <ul>\n      <li>AC reverses direction twice per cycle. Therefore, in 1 second: <code>2 × 50 = <strong>100 times</strong></code>.</li>\n    </ul>\n  </div>\n  <div class=\"worked-example\">\n    <p><strong>Example 2 (Fuse Safety):</strong> An electric heater rated <code>2 kW (2000 W)</code> operates at <code>220 V</code> on a <code>5 A</code> circuit. What happens?</p>\n    <ul>\n      <li><strong>Current drawn:</strong> <code>I = P / V = 2000 / 220 ≈ <strong>9.09 A</strong></code>.</li>\n      <li><strong>Result:</strong> Because 9.09 A exceeds the 5 A rating, overloading occurs and the fuse melts, safely disconnecting the circuit.</li>\n    </ul>\n  </div>\n  <div class=\"worked-example\">\n    <p><strong>Example 3 (Left-Hand Rule):</strong> A positively charged alpha particle projected west is deflected north by a magnetic field. What is the direction of the magnetic field?</p>\n    <ul>\n      <li>With current (middle finger) pointing west and force (thumb) pointing north, Fleming's left-hand rule shows the forefinger (magnetic field B) pointing <strong>upward</strong>.</li>\n    </ul>\n  </div>\n\n  <h3>6. Common Exam Mistakes to Avoid</h3>\n  <ul>\n    <li><strong>Frequency vs reversals:</strong> India's AC frequency is <code>50 Hz</code>, so it reverses direction <code>100 times/sec</code>.</li>\n    <li><strong>Left vs right hand rules:</strong> <em>Motor / Force → Left hand</em>; <em>Generator / Induced current → Right hand</em>.</li>\n    <li><strong>Wire colour codes:</strong> Red = Live, Black = Neutral, Green = Earth.</li>\n  </ul>\n\n  <div class=\"expected-2027-box\" style=\"margin-top:1.25rem;padding:0.9rem 1rem;border-left:4px solid #7c3aed;border-radius:6px;\">\n    <h4>🎯 Expected 2027 — BSEB Board Weightage (5 Marks)</h4>\n    <p>Expected weightage is around <strong>5 marks</strong>: <strong>2–3 MCQs</strong> and <strong>1 short answer (2 marks)</strong> (or a long question on motor/generator principles).</p>\n    <p><strong>High-yield topics:</strong> Properties of magnetic field lines, Fleming's left-hand rule, solenoid, electromagnet, AC vs DC, earthing, short-circuiting &amp; overloading.</p>\n  </div>\n</section>",
+  "unitLabelEn": "Unit II · Electricity & Magnetism",
+  "ncertTopics": [
+    {
+      "id": "physics10-4-t1",
+      "code": "4.1",
+      "titleHi": "विद्युत धारा के चुम्बकीय प्रभाव — मुख्य अवधारणाएँ",
+      "titleEn": "Magnetic Effects of Electric Current — Key Concepts",
+      "subTopics": [
+        {
+          "id": "physics10-4-t1-s1",
+          "code": "4.1.1",
+          "titleHi": "चुंबकीय क्षेत्र",
+          "titleEn": "Magnetic field"
+        },
+        {
+          "id": "physics10-4-t1-s2",
+          "code": "4.1.2",
+          "titleHi": "चुंबकीय क्षेत्र रेखाएँ",
+          "titleEn": "Magnetic field lines"
+        },
+        {
+          "id": "physics10-4-t1-s3",
+          "code": "4.1.3",
+          "titleHi": "दक्षिण हस्त अंगुष्ठ नियम",
+          "titleEn": "Right-hand thumb rule"
+        },
+        {
+          "id": "physics10-4-t1-s4",
+          "code": "4.1.4",
+          "titleHi": "फ्लेमिंग वामहस्त नियम",
+          "titleEn": "Fleming left-hand rule"
+        }
+      ]
+    },
+    {
+      "id": "physics10-4-t2",
+      "code": "4.2",
+      "titleHi": "विद्युत धारा के चुम्बकीय प्रभाव — प्रमुख तथ्य",
+      "titleEn": "Magnetic Effects of Electric Current — Important Facts",
+      "subTopics": [
+        {
+          "id": "physics10-4-t2-s1",
+          "code": "4.2.1",
+          "titleHi": "विद्युतचुम्बकीय प्रेरण",
+          "titleEn": "Electromagnetic induction"
+        },
+        {
+          "id": "physics10-4-t2-s2",
+          "code": "4.2.2",
+          "titleHi": "विद्युत मोटर",
+          "titleEn": "Electric motor"
+        },
+        {
+          "id": "physics10-4-t2-s3",
+          "code": "4.2.3",
+          "titleHi": "ए.सी. जनित्र",
+          "titleEn": "AC generator"
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "title": "Magnetic Field Lines of a Bar Magnet",
+    "caption": "छड़ चुंबक की चुंबकीय क्षेत्र रेखाएँ: बाहर N से S तथा भीतर S से N की ओर बंद वक्र।",
+    "captionEn": "Magnetic field lines of a bar magnet forming closed loops: N→S outside, S→N inside.",
+    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\" role=\"img\" aria-label=\"Bar magnet magnetic field lines running from North pole to South pole outside\" style=\"max-width:100%;height:auto;color:currentColor;\"><rect x=\"6\" y=\"6\" width=\"628\" height=\"298\" rx=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1.5\"/><text x=\"320\" y=\"29\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Magnetic Field Lines of a Bar Magnet</text><path d=\"M 225 120 C 200 62, 440 62, 415 120\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><polygon points=\"328,77 316,71 316,83\" fill=\"#2563eb\"/><path d=\"M 225 130 C 120 35, 520 35, 415 130\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-opacity=\"0.8\"/><polygon points=\"328,58 316,52 316,64\" fill=\"#2563eb\"/><path d=\"M 225 160 C 200 218, 440 218, 415 160\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><polygon points=\"328,203 316,197 316,209\" fill=\"#2563eb\"/><path d=\"M 225 150 C 120 245, 520 245, 415 150\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-opacity=\"0.8\"/><polygon points=\"328,222 316,216 316,228\" fill=\"#2563eb\"/><line x1=\"125\" y1=\"140\" x2=\"220\" y2=\"140\" stroke=\"#059669\" stroke-width=\"2\"/><polygon points=\"155,140 167,134 167,146\" fill=\"#059669\"/><line x1=\"420\" y1=\"140\" x2=\"515\" y2=\"140\" stroke=\"#059669\" stroke-width=\"2\"/><polygon points=\"480,140 468,134 468,146\" fill=\"#059669\"/><rect x=\"220\" y=\"118\" width=\"100\" height=\"44\" rx=\"4\" fill=\"#dc2626\" fill-opacity=\"0.88\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"320\" y=\"118\" width=\"100\" height=\"44\" rx=\"4\" fill=\"#2563eb\" fill-opacity=\"0.88\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"270\" y=\"147\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#ffffff\">N</text><text x=\"370\" y=\"147\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#ffffff\">S</text><text x=\"320\" y=\"180\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">Inside: S → N   |   Outside: N → S</text><rect x=\"28\" y=\"242\" width=\"584\" height=\"48\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1\"/><text x=\"44\" y=\"262\" font-size=\"11.5\" fill=\"currentColor\">Key Property: Field lines form CLOSED loops and NEVER intersect each other.</text><text x=\"44\" y=\"280\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.85\">Strength is highest at poles (crowded lines)  |  SI Unit of Magnetic Field (B): Tesla (T)</text></svg>"
+  },
+  "expected2027": {
+    "weightage": "5 अंक",
+    "weightageEn": "5 Marks",
+    "mcqs": 3,
+    "shortQuestions": 1,
+    "longQuestions": 0,
+    "priorityTopics": [
+      "चुंबकीय क्षेत्र रेखाओं के गुण",
+      "फ्लेमिंग वामहस्त व दक्षिण-हस्त नियम",
+      "परिनालिका एवं विद्युत चुंबक",
+      "AC बनाम DC एवं भूसंपर्क तार"
+    ],
+    "priorityTopicsEn": [
+      "Properties of magnetic field lines",
+      "Fleming's left- & right-hand rules",
+      "Solenoid & electromagnet",
+      "AC vs DC & earthing"
+    ]
+  }
+}

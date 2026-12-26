@@ -1,0 +1,1230 @@
+{
+  "id": 3,
+  "unitId": "bio10-u2",
+  "unitLabel": "इकाई II · जनन, आनुवंशिकता एवं विकास",
+  "titleHindi": "जीवों में जनन",
+  "titleEnglish": "How Do Organisms Reproduce",
+  "bsebMarksRange": "5–6 अंक",
+  "overview": "इस अध्याय में अलैंगिक और लैंगिक जनन की विधियों का वर्णन किया गया है। पुष्प की संरचना, परागण, निषेचन तथा गर्भनिरोध के उपायों की मूल जानकारी भी दी गई है।",
+  "overviewEn": "This chapter describes methods of asexual and sexual reproduction. Basic information about flower structure, pollination, fertilisation and contraceptive methods is also given.",
+  "keyPointGroups": [
+    {
+      "heading": "1. जीवों में जनन — मुख्य अवधारणाएँ",
+      "points": [
+        "अलैंगिक जनन: जनन की वह विधि जिसमें केवल एक ही जनक भाग लेकर संतति उत्पन्न होती है और संतति आनुवंशिक रूप से जनक के समान होती है।",
+        "युग्मक: जनन कोशिका जो नर या मादा जीव द्वारा उत्पन्न होती है और निषेचन में सम्मिलित होती है।",
+        "द्विखंडन: अलैंगिक जनन की विधि जिसमें एककोशिकीय जीव का केन्द्रक विभाजित होकर दो समान संतति कोशिकाएँ बनती हैं जैसे अमीबा में।",
+        "मुकुलन: अलैंगिक जनन की विधि जिसमें जनक के शरीर पर उभरी छोटी कलिका वृद्धि करके नई संतति बनाती है जैसे हाइड्रा और यीस्ट में।",
+        "खंडन: अलैंगिक जनन की विधि जिसमें बहुकोशिकीय जीव का शरीर टुकड़ों में टूटकर प्रत्येक खंड से नया जीव बनता है जैसे स्पाइरोगाइरा में।",
+        "पुनर्जनन: कटे हुए भागों से नए जीव के विकास की क्षमता जिसमें प्लेनेरिया जैसे जीवों में कटा भाग फिर से सम्पूर्ण शरीर बना सकता है।",
+        "बीजाणु निर्माण: अलैंगिक जनन की विधि जिसमें कवक जैसे जीव बीजाणुधानियों से अनेक बीजाणु उत्पन्न करते हैं जो अनुकूल परिस्थिति में अंकुरित होते हैं।"
+      ]
+    },
+    {
+      "heading": "2. जीवों में जनन — प्रमुख तथ्य",
+      "points": [
+        "वर्धी प्रवर्धन: पादपों में तने, जड़ या पत्ती जैसे वर्धी भागों से नए पादप उत्पन्न होने की विधि जैसे आलू की आँखों से।",
+        "पुंकेसर: पुष्प का नर जनन भाग जिसमें परागकोश में परागकण उत्पन्न होते हैं।",
+        "स्त्रीकेसर: पुष्प का मादा जनन भाग जिसके अण्डाशय में अण्ड कोशिका पाई जाती है।",
+        "परागण: परागकोश से परागकणों का उसी पुष्प या उसी प्रजाति के दूसरे पुष्प की वर्तिकाग्र तक पहुँचना।",
+        "निषेचन: नर युग्मक के मादा युग्मक से संलयन की प्रक्रिया जिससे युग्मनज बनता है और बीज व फल का विकास होता है।",
+        "गर्भनिरोध: गर्भाधान को रोकने के उपाय जैसे अवरोधक साधन, हार्मोनल गोलियाँ और स्थायी विधियाँ जो युग्मकों के संलयन या आरोपण को रोकते हैं।"
+      ]
+    },
+    {
+      "heading": "3. जनन के प्रकार एवं पुष्प के भाग",
+      "points": [
+        "अलैंगिक जनन: द्विखंडन, मुकुलन, खंडन, पुनर्जनन, बीजाणु निर्माण और कायिक प्रवर्धन।",
+        "पुंकेसर नर भाग (परागकण) और स्त्रीकेसर मादा भाग (अंड कोशिका) है।",
+        "परागण के बाद निषेचन से युग्मनज बनता है; अंडाशय से फल, बीजांड से बीज।",
+        "यांत्रिक गर्भनिरोधक युग्मकों का मिलन रोकते हैं; हार्मोनल गोलियाँ अंडोत्सर्ग रोकती हैं।",
+        "कायिक प्रवर्धन में संतति जनक के समान होती है, लैंगिक जनन में भिन्नता अधिक।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. How Do Organisms Reproduce — Key Concepts",
+      "points": [
+        "Asexual Reproduction: The method of reproduction in which offspring are produced from a single parent and are genetically identical to the parent.",
+        "Gamete: The reproductive cell produced by a male or female organism that takes part in fertilisation.",
+        "Binary Fission: The asexual method in which the nucleus of a unicellular organism divides forming two similar daughter cells as in Amoeba.",
+        "Budding: The asexual method in which a small bud arising on the parent body grows into a new offspring as in Hydra and yeast.",
+        "Fragmentation: The asexual method in which the body of a multicellular organism breaks into fragments and each fragment forms a new organism as in Spirogyra.",
+        "Regeneration: The ability to grow a new organism from cut parts in which a cut part can regenerate the whole body as in Planaria.",
+        "Spore Formation: The asexual method in which organisms such as fungi produce many spores from sporangia that germinate under favourable conditions."
+      ]
+    },
+    {
+      "heading": "2. How Do Organisms Reproduce — Important Facts",
+      "points": [
+        "Vegetative Propagation: The method in plants in which new plants arise from vegetative parts such as stem, root or leaf as from eyes of potato.",
+        "Stamen: The male reproductive part of a flower in which pollen grains are produced in the anther.",
+        "Pistil: The female reproductive part of a flower whose ovary contains the egg cell.",
+        "Pollination: The transfer of pollen grains from the anther to the stigma of the same flower or another flower of the same species.",
+        "Fertilisation: The fusion of male gamete with female gamete forming a zygote leading to development of seed and fruit.",
+        "Contraception: Methods to prevent pregnancy such as barrier methods, hormonal pills and permanent methods that prevent fusion or implantation of gametes."
+      ]
+    },
+    {
+      "heading": "3. Types of Reproduction and Parts of a Flower",
+      "points": [
+        "Asexual reproduction: binary fission, budding, fragmentation, regeneration, spore formation and vegetative propagation.",
+        "Stamen is the male part (pollen), pistil the female part (egg cell).",
+        "Pollination is followed by fertilisation; ovary becomes fruit, ovule becomes seed.",
+        "Barrier contraceptives stop gametes meeting; hormonal pills prevent ovulation.",
+        "Vegetative propagation gives offspring identical to the parent, sexual reproduction gives variation."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "अलैंगिक जनन",
+      "englishTerm": "Asexual Reproduction",
+      "definition": "जनन की वह विधि जिसमें केवल एक ही जनक भाग लेकर संतति उत्पन्न होती है और संतति आनुवंशिक रूप से जनक के समान होती है।"
+    },
+    {
+      "term": "युग्मक",
+      "englishTerm": "Gamete",
+      "definition": "जनन कोशिका जो नर या मादा जीव द्वारा उत्पन्न होती है और निषेचन में सम्मिलित होती है।"
+    },
+    {
+      "term": "द्विखंडन",
+      "englishTerm": "Binary Fission",
+      "definition": "अलैंगिक जनन की विधि जिसमें एककोशिकीय जीव का केन्द्रक विभाजित होकर दो समान संतति कोशिकाएँ बनती हैं जैसे अमीबा में।"
+    },
+    {
+      "term": "मुकुलन",
+      "englishTerm": "Budding",
+      "definition": "अलैंगिक जनन की विधि जिसमें जनक के शरीर पर उभरी छोटी कलिका वृद्धि करके नई संतति बनाती है जैसे हाइड्रा और यीस्ट में।"
+    }
+  ],
+  "table": {
+    "title": "जीवों में जनन — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "अलैंगिक जनन",
+        "जनन की वह विधि जिसमें केवल एक ही जनक भाग लेकर संतति उत्पन्न होती है और संतति आनुवंशिक रूप से जनक के समान होती है।"
+      ],
+      [
+        "युग्मक",
+        "जनन कोशिका जो नर या मादा जीव द्वारा उत्पन्न होती है और निषेचन में सम्मिलित होती है।"
+      ],
+      [
+        "द्विखंडन",
+        "अलैंगिक जनन की विधि जिसमें एककोशिकीय जीव का केन्द्रक विभाजित होकर दो समान संतति कोशिकाएँ बनती हैं जैसे अमीबा में।"
+      ],
+      [
+        "मुकुलन",
+        "अलैंगिक जनन की विधि जिसमें जनक के शरीर पर उभरी छोटी कलिका वृद्धि करके नई संतति बनाती है जैसे हाइड्रा और यीस्ट में।"
+      ],
+      [
+        "खंडन",
+        "अलैंगिक जनन की विधि जिसमें बहुकोशिकीय जीव का शरीर टुकड़ों में टूटकर प्रत्येक खंड से नया जीव बनता है जैसे स्पाइरोगाइरा में।"
+      ],
+      [
+        "पुनर्जनन",
+        "कटे हुए भागों से नए जीव के विकास की क्षमता जिसमें प्लेनेरिया जैसे जीवों में कटा भाग फिर से सम्पूर्ण शरीर बना सकता है।"
+      ],
+      [
+        "बीजाणु निर्माण",
+        "अलैंगिक जनन की विधि जिसमें कवक जैसे जीव बीजाणुधानियों से अनेक बीजाणु उत्पन्न करते हैं जो अनुकूल परिस्थिति में अंकुरित होते हैं।"
+      ],
+      [
+        "वर्धी प्रवर्धन",
+        "पादपों में तने, जड़ या पत्ती जैसे वर्धी भागों से नए पादप उत्पन्न होने की विधि जैसे आलू की आँखों से।"
+      ],
+      [
+        "पुंकेसर",
+        "पुष्प का नर जनन भाग जिसमें परागकोश में परागकण उत्पन्न होते हैं।"
+      ],
+      [
+        "स्त्रीकेसर",
+        "पुष्प का मादा जनन भाग जिसके अण्डाशय में अण्ड कोशिका पाई जाती है।"
+      ],
+      [
+        "परागण",
+        "परागकोश से परागकणों का उसी पुष्प या उसी प्रजाति के दूसरे पुष्प की वर्तिकाग्र तक पहुँचना।"
+      ],
+      [
+        "निषेचन",
+        "नर युग्मक के मादा युग्मक से संलयन की प्रक्रिया जिससे युग्मनज बनता है और बीज व फल का विकास होता है।"
+      ],
+      [
+        "गर्भनिरोध",
+        "गर्भाधान को रोकने के उपाय जैसे अवरोधक साधन, हार्मोनल गोलियाँ और स्थायी विधियाँ जो युग्मकों के संलयन या आरोपण को रोकते हैं।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "How Do Organisms Reproduce — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Asexual Reproduction",
+        "The method of reproduction in which offspring are produced from a single parent and are genetically identical to the parent."
+      ],
+      [
+        "Gamete",
+        "The reproductive cell produced by a male or female organism that takes part in fertilisation."
+      ],
+      [
+        "Binary Fission",
+        "The asexual method in which the nucleus of a unicellular organism divides forming two similar daughter cells as in Amoeba."
+      ],
+      [
+        "Budding",
+        "The asexual method in which a small bud arising on the parent body grows into a new offspring as in Hydra and yeast."
+      ],
+      [
+        "Fragmentation",
+        "The asexual method in which the body of a multicellular organism breaks into fragments and each fragment forms a new organism as in Spirogyra."
+      ],
+      [
+        "Regeneration",
+        "The ability to grow a new organism from cut parts in which a cut part can regenerate the whole body as in Planaria."
+      ],
+      [
+        "Spore Formation",
+        "The asexual method in which organisms such as fungi produce many spores from sporangia that germinate under favourable conditions."
+      ],
+      [
+        "Vegetative Propagation",
+        "The method in plants in which new plants arise from vegetative parts such as stem, root or leaf as from eyes of potato."
+      ],
+      [
+        "Stamen",
+        "The male reproductive part of a flower in which pollen grains are produced in the anther."
+      ],
+      [
+        "Pistil",
+        "The female reproductive part of a flower whose ovary contains the egg cell."
+      ],
+      [
+        "Pollination",
+        "The transfer of pollen grains from the anther to the stigma of the same flower or another flower of the same species."
+      ],
+      [
+        "Fertilisation",
+        "The fusion of male gamete with female gamete forming a zygote leading to development of seed and fruit."
+      ],
+      [
+        "Contraception",
+        "Methods to prevent pregnancy such as barrier methods, hormonal pills and permanent methods that prevent fusion or implantation of gametes."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "जनन की वह विधि जिसमें केवल एक ही जनक भाग लेकर संतति उत्पन्न होती है और संतति आनुवंशिक रूप से जनक के समान होती है।",
+    "जनन कोशिका जो नर या मादा जीव द्वारा उत्पन्न होती है और निषेचन में सम्मिलित होती है।",
+    "अलैंगिक जनन की विधि जिसमें एककोशिकीय जीव का केन्द्रक विभाजित होकर दो समान संतति कोशिकाएँ बनती हैं जैसे अमीबा में।",
+    "अलैंगिक जनन की विधि जिसमें जनक के शरीर पर उभरी छोटी कलिका वृद्धि करके नई संतति बनाती है जैसे हाइड्रा और यीस्ट में।",
+    "अलैंगिक जनन की विधि जिसमें बहुकोशिकीय जीव का शरीर टुकड़ों में टूटकर प्रत्येक खंड से नया जीव बनता है जैसे स्पाइरोगाइरा में।",
+    "कटे हुए भागों से नए जीव के विकास की क्षमता जिसमें प्लेनेरिया जैसे जीवों में कटा भाग फिर से सम्पूर्ण शरीर बना सकता है।",
+    "अलैंगिक जनन की विधि जिसमें कवक जैसे जीव बीजाणुधानियों से अनेक बीजाणु उत्पन्न करते हैं जो अनुकूल परिस्थिति में अंकुरित होते हैं।",
+    "पादपों में तने, जड़ या पत्ती जैसे वर्धी भागों से नए पादप उत्पन्न होने की विधि जैसे आलू की आँखों से।",
+    "पुष्प का नर जनन भाग जिसमें परागकोश में परागकण उत्पन्न होते हैं।",
+    "पुष्प का मादा जनन भाग जिसके अण्डाशय में अण्ड कोशिका पाई जाती है।",
+    "परागकोश से परागकणों का उसी पुष्प या उसी प्रजाति के दूसरे पुष्प की वर्तिकाग्र तक पहुँचना।",
+    "नर युग्मक के मादा युग्मक से संलयन की प्रक्रिया जिससे युग्मनज बनता है और बीज व फल का विकास होता है।",
+    "गर्भाधान को रोकने के उपाय जैसे अवरोधक साधन, हार्मोनल गोलियाँ और स्थायी विधियाँ जो युग्मकों के संलयन या आरोपण को रोकते हैं।",
+    "द्विखंडन में एककोशिकीय जीव दो समान संतति कोशिकाओं में बंट जाता है (अमीबा, जीवाणु)।",
+    "स्त्रीकेसर के अंडाशय से फल तथा बीजांड से बीज बनता है।",
+    "युग्मक अगुणित (n) होते हैं और निषेचन से द्विगुणित (2n) युग्मनज बनता है।"
+  ],
+  "importantFactsEn": [
+    "The method of reproduction in which offspring are produced from a single parent and are genetically identical to the parent.",
+    "The reproductive cell produced by a male or female organism that takes part in fertilisation.",
+    "The asexual method in which the nucleus of a unicellular organism divides forming two similar daughter cells as in Amoeba.",
+    "The asexual method in which a small bud arising on the parent body grows into a new offspring as in Hydra and yeast.",
+    "The asexual method in which the body of a multicellular organism breaks into fragments and each fragment forms a new organism as in Spirogyra.",
+    "The ability to grow a new organism from cut parts in which a cut part can regenerate the whole body as in Planaria.",
+    "The asexual method in which organisms such as fungi produce many spores from sporangia that germinate under favourable conditions.",
+    "The method in plants in which new plants arise from vegetative parts such as stem, root or leaf as from eyes of potato.",
+    "The male reproductive part of a flower in which pollen grains are produced in the anther.",
+    "The female reproductive part of a flower whose ovary contains the egg cell.",
+    "The transfer of pollen grains from the anther to the stigma of the same flower or another flower of the same species.",
+    "The fusion of male gamete with female gamete forming a zygote leading to development of seed and fruit.",
+    "Methods to prevent pregnancy such as barrier methods, hormonal pills and permanent methods that prevent fusion or implantation of gametes.",
+    "In binary fission a unicellular organism splits into two identical daughter cells (Amoeba, bacteria).",
+    "The ovary of a flower becomes the fruit and the ovule becomes the seed.",
+    "Gametes are haploid (n) and fertilisation forms the diploid (2n) zygote."
+  ],
+  "mcqs": [
+    {
+      "id": "biology10-ch3-m1",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "biology10-3-t2",
+      "subTopicId": "biology10-3-t2-s1",
+      "topicCode": "3.2.1",
+      "layer": 2,
+      "q": "पुष्प में निषेचन के पश्चात् अंडाशय और बीजांड क्रमशः किसमें विकसित होते हैं?",
+      "question": "पुष्प में निषेचन के पश्चात् अंडाशय और बीजांड क्रमशः किसमें विकसित होते हैं?",
+      "questionEn": "After fertilisation in a flower, the ovary and ovule respectively develop into:",
+      "options": [
+        "बीज एवं फल",
+        "फल एवं बीज",
+        "भ्रूण एवं परागकण",
+        "पंखुड़ी एवं बाह्यदल"
+      ],
+      "optionsEn": [
+        "Seed and fruit",
+        "Fruit and seed",
+        "Embryo and pollen",
+        "Petal and sepal"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "निषेचन के बाद अंडाशय फल में तथा उसके अंदर स्थित बीजांड बीज में रूपांतरित हो जाते हैं।",
+      "explanation": "निषेचन के बाद अंडाशय फल में तथा उसके अंदर स्थित बीजांड बीज में रूपांतरित हो जाते हैं।",
+      "explanationEn": "Following fertilisation, the ovary matures into the fruit and ovules develop into seeds.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch3-m2",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "biology10-3-t1",
+      "subTopicId": "biology10-3-t1-s1",
+      "topicCode": "3.1",
+      "layer": 2,
+      "q": "निम्नलिखित में से किस जीव में बहुविखंडन (Multiple fission) द्वारा अलैंगिक जनन होता है?",
+      "question": "निम्नलिखित में से किस जीव में बहुविखंडन (Multiple fission) द्वारा अलैंगिक जनन होता है?",
+      "questionEn": "In which organism does asexual reproduction occur via multiple fission?",
+      "options": [
+        "अमीबा",
+        "हाइड्रा",
+        "स्पाइरोगायरा",
+        "प्लाज्मोडियम (मलेरिया परजीवी)"
+      ],
+      "optionsEn": [
+        "Amoeba",
+        "Hydra",
+        "Spirogyra",
+        "Plasmodium (malarial parasite)"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "प्लाज्मोडियम में एक ही कोशिका एक साथ अनेक संतति कोशिकाओं में विभाजित हो जाती है।",
+      "explanation": "प्लाज्मोडियम में एक ही कोशिका एक साथ अनेक संतति कोशिकाओं में विभाजित हो जाती है।",
+      "explanationEn": "Plasmodium divides into many daughter cells simultaneously by multiple fission.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch3-m3",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "biology10-3-t2",
+      "subTopicId": "biology10-3-t2-s2",
+      "topicCode": "3.2.2",
+      "layer": 2,
+      "q": "मानव में शुक्राणु और अंडाणु का निषेचन सामान्यतः किस अंग में होता है?",
+      "question": "मानव में शुक्राणु और अंडाणु का निषेचन सामान्यतः किस अंग में होता है?",
+      "questionEn": "In humans, fertilisation of sperm and egg normally occurs in the:",
+      "options": [
+        "गर्भाशय (Uterus)",
+        "योनि (Vagina)",
+        "अंडाशय (Ovary)",
+        "अंडवाहिका (Oviduct / Fallopian tube)"
+      ],
+      "optionsEn": [
+        "Uterus",
+        "Vagina",
+        "Ovary",
+        "Oviduct (Fallopian tube)"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "निषेचन अंडवाहिका (फैलोपियन ट्यूब) में होता है; तत्पश्चात युग्मनज गर्भाशय में रोपित होता है।",
+      "explanation": "निषेचन अंडवाहिका (फैलोपियन ट्यूब) में होता है; तत्पश्चात युग्मनज गर्भाशय में रोपित होता है।",
+      "explanationEn": "Fertilisation takes place in the oviduct; the zygote subsequently implants in the uterus.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch3-m4",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "biology10-3-t2",
+      "subTopicId": "biology10-3-t2-s1",
+      "topicCode": "3.2",
+      "layer": 2,
+      "q": "पत्थरचट्टा (Bryophyllum) में कायिक प्रवर्धन किस भाग द्वारा होता है?",
+      "question": "पत्थरचट्टा (Bryophyllum) में कायिक प्रवर्धन किस भाग द्वारा होता है?",
+      "questionEn": "Vegetative propagation in Bryophyllum takes place through its:",
+      "options": [
+        "जड़",
+        "तना",
+        "परागकण",
+        "पत्ती की कोर पर स्थित कलिकाएँ"
+      ],
+      "optionsEn": [
+        "Root",
+        "Stem",
+        "Pollen grains",
+        "Buds along leaf margins"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "ब्रायोफिलम की पत्ती के किनारों पर उपस्थित अपस्थानिक कलिकाएँ मृदा में गिरकर नए पौधे बनाती हैं।",
+      "explanation": "ब्रायोफिलम की पत्ती के किनारों पर उपस्थित अपस्थानिक कलिकाएँ मृदा में गिरकर नए पौधे बनाती हैं।",
+      "explanationEn": "Notches along Bryophyllum leaf margins produce buds that fall onto soil and grow into new plants.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch3-m5",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "biology10-3-t2",
+      "subTopicId": "biology10-3-t2-s1",
+      "topicCode": "3.2.1",
+      "layer": 2,
+      "q": "निम्नलिखित में से कौन-सा एकलिंगी पुष्प का उदाहरण है?",
+      "question": "निम्नलिखित में से कौन-सा एकलिंगी पुष्प का उदाहरण है?",
+      "questionEn": "Which of the following is an example of a unisexual flower?",
+      "options": [
+        "गुड़हल (Hibiscus)",
+        "सरसों (Mustard)",
+        "पपीता (Papaya)",
+        "मटर (Pea)"
+      ],
+      "optionsEn": [
+        "Hibiscus",
+        "Mustard",
+        "Papaya",
+        "Pea"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "पपीता व तरबूज एकलिंगी पुष्प हैं; गुड़हल व सरसों उभयलिंगी पुष्प होते हैं।",
+      "explanation": "पपीता व तरबूज एकलिंगी पुष्प हैं; गुड़हल व सरसों उभयलिंगी पुष्प होते हैं।",
+      "explanationEn": "Papaya and watermelon have unisexual flowers; hibiscus and mustard are bisexual.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch3-m6",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "biology10-3-t2",
+      "subTopicId": "biology10-3-t2-s2",
+      "topicCode": "3.2",
+      "layer": 2,
+      "q": "आरेख आधारित: पुष्प आरेख में नर जनन भाग (पुंकेसर) किन दो संरचनाओं से मिलकर बनता है?",
+      "question": "आरेख आधारित: पुष्प आरेख में नर जनन भाग (पुंकेसर) किन दो संरचनाओं से मिलकर बनता है?",
+      "questionEn": "Diagram-based: In the flower diagram, the male reproductive part (stamen) consists of which two structures?",
+      "options": [
+        "वर्तिकाग्र एवं वर्तिका",
+        "परागकोष एवं तंतु",
+        "अंडाशय एवं बीजांड",
+        "बाह्यदल एवं पंखुड़ी"
+      ],
+      "optionsEn": [
+        "Stigma and style",
+        "Anther and filament",
+        "Ovary and ovule",
+        "Sepal and petal"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "पुंकेसर (Stamen) के दो भाग हैं—परागकोष (परागकण बनाता है) और तंतु (Filament)।",
+      "explanation": "पुंकेसर (Stamen) के दो भाग हैं—परागकोष (परागकण बनाता है) और तंतु (Filament)।",
+      "explanationEn": "The stamen consists of the anther (producing pollen grains) and the supporting filament.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch3-m7",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "biology10-3-t2",
+      "subTopicId": "biology10-3-t2-s2",
+      "topicCode": "3.2.2",
+      "layer": 2,
+      "q": "निम्नलिखित में से कौन-सा यौन संचारित रोग विषाणु (Virus) द्वारा होता है?",
+      "question": "निम्नलिखित में से कौन-सा यौन संचारित रोग विषाणु (Virus) द्वारा होता है?",
+      "questionEn": "Which of the following sexually transmitted diseases is caused by a virus?",
+      "options": [
+        "गोनोरिया",
+        "सिफलिस",
+        "HIV-AIDS",
+        "टायफॉइड"
+      ],
+      "optionsEn": [
+        "Gonorrhoea",
+        "Syphilis",
+        "HIV-AIDS",
+        "Typhoid"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "HIV-AIDS और मस्सा (Warts) विषाणु जनित रोग हैं; गोनोरिया और सिफलिस जीवाणु जनित हैं।",
+      "explanation": "HIV-AIDS और मस्सा (Warts) विषाणु जनित रोग हैं; गोनोरिया और सिफलिस जीवाणु जनित हैं।",
+      "explanationEn": "HIV-AIDS and genital warts are viral STDs; gonorrhoea and syphilis are bacterial.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch3-m8",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "biology10-3-t2",
+      "subTopicId": "biology10-3-t2-s2",
+      "topicCode": "3.2.2",
+      "layer": 2,
+      "q": "अभिकथन (A): मानव में वृषण उदर गुहा के बाहर वृषणकोष में स्थित होते हैं।\nकारण (R): शुक्राणु निर्माण के लिए सामान्य शरीर तापमान से लगभग 2–3°C कम तापमान आवश्यक होता है।",
+      "question": "अभिकथन (A): मानव में वृषण उदर गुहा के बाहर वृषणकोष में स्थित होते हैं।\nकारण (R): शुक्राणु निर्माण के लिए सामान्य शरीर तापमान से लगभग 2–3°C कम तापमान आवश्यक होता है।",
+      "questionEn": "Assertion (A): Testes in human males are located outside the abdominal cavity in the scrotum.\nReason (R): Sperm formation requires a temperature 2–3°C lower than normal body temperature.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है",
+        "A सत्य है परंतु R असत्य है",
+        "A असत्य है परंतु R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "शुक्राणु उत्पादन के लिए थोड़ा कम तापमान अनिवार्य है, इसलिए वृषण वृषणकोष में स्थित होते हैं।",
+      "explanation": "शुक्राणु उत्पादन के लिए थोड़ा कम तापमान अनिवार्य है, इसलिए वृषण वृषणकोष में स्थित होते हैं।",
+      "explanationEn": "Sperm production requires slightly cooler conditions than core body temperature, hence the scrotum.",
+      "questionType": "assertion-reason",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch3-m9",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "biology10-3-t1",
+      "subTopicId": "biology10-3-t1-s2",
+      "topicCode": "3.1.2",
+      "layer": 2,
+      "q": "प्लेनेरिया में एक कटे हुए टुकड़े से पूर्ण जीव विकसित होने की क्षमता क्या कहलाती है?",
+      "question": "प्लेनेरिया में एक कटे हुए टुकड़े से पूर्ण जीव विकसित होने की क्षमता क्या कहलाती है?",
+      "questionEn": "The ability of Planaria to develop a complete organism from cut body fragments is called:",
+      "options": [
+        "मुकुलन",
+        "बीजाणु समासंघ",
+        "पुनरुद्भवन (Regeneration)",
+        "परागण"
+      ],
+      "optionsEn": [
+        "Budding",
+        "Spore formation",
+        "Regeneration",
+        "Pollination"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "प्लेनेरिया और हाइड्रा में विशिष्ट कोशिकाओं द्वारा पुनरुद्भवन की उच्च क्षमता होती है।",
+      "explanation": "प्लेनेरिया और हाइड्रा में विशिष्ट कोशिकाओं द्वारा पुनरुद्भवन की उच्च क्षमता होती है।",
+      "explanationEn": "Planaria and Hydra possess specialised cells enabling regeneration of full organisms from body pieces.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch3-m10",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "biology10-3-t2",
+      "subTopicId": "biology10-3-t2-s2",
+      "topicCode": "3.2.2",
+      "layer": 2,
+      "q": "माता के रक्त से गर्भस्थ भ्रूण को पोषण व ऑक्सीजन प्रदान करने वाली तश्तरीनुमा संरचना है:",
+      "question": "माता के रक्त से गर्भस्थ भ्रूण को पोषण व ऑक्सीजन प्रदान करने वाली तश्तरीनुमा संरचना है:",
+      "questionEn": "The disc-like tissue that supplies nutrition and oxygen from mother's blood to the developing embryo is:",
+      "options": [
+        "प्लेसेंटा (अपरा)",
+        "अंडवाहिका",
+        "प्रोस्टेट",
+        "वर्तिकाग्र"
+      ],
+      "optionsEn": [
+        "Placenta",
+        "Oviduct",
+        "Prostate",
+        "Stigma"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "प्लेसेंटा भ्रूण और माता के रक्त के बीच पोषक तत्वों, O₂ तथा अपशिष्टों के आदान-प्रदान का माध्यम है।",
+      "explanation": "प्लेसेंटा भ्रूण और माता के रक्त के बीच पोषक तत्वों, O₂ तथा अपशिष्टों के आदान-प्रदान का माध्यम है।",
+      "explanationEn": "The placenta mediates exchange of glucose, oxygen, and waste materials between mother and fetus.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch3-m11",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "biology10-3-t1",
+      "subTopicId": "biology10-3-t1-s1",
+      "topicCode": "3.1",
+      "layer": 2,
+      "q": "राइजोपस (ब्रेड मोल्ड) में मुख्य अलैंगिक जनन विधि कौन-सी है?",
+      "question": "राइजोपस (ब्रेड मोल्ड) में मुख्य अलैंगिक जनन विधि कौन-सी है?",
+      "questionEn": "Which is the primary mode of asexual reproduction in Rhizopus (bread mould)?",
+      "options": [
+        "द्विविखंडन",
+        "मुकुलन",
+        "बीजाणु समासंघ (Spore formation)",
+        "खंडन"
+      ],
+      "optionsEn": [
+        "Binary fission",
+        "Budding",
+        "Spore formation",
+        "Fragmentation"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "राइजोपस की बीजाणुधानी (Sporangia) में सूक्ष्म बीजाणु बनते हैं जो नमी पाकर नया कवक बनाते हैं।",
+      "explanation": "राइजोपस की बीजाणुधानी (Sporangia) में सूक्ष्म बीजाणु बनते हैं जो नमी पाकर नया कवक बनाते हैं।",
+      "explanationEn": "Rhizopus produces tiny thick-walled spores inside sporangia that germinate on moist surfaces.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch3-m12",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "biology10-3-t2",
+      "subTopicId": "biology10-3-t2-s2",
+      "topicCode": "3.2.2",
+      "layer": 2,
+      "q": "निम्नलिखित में से कौन-सी गर्भनिरोधक विधि गर्भधारण के साथ-साथ यौन संचारित रोगों (STDs) से भी सुरक्षा देती है?",
+      "question": "निम्नलिखित में से कौन-सी गर्भनिरोधक विधि गर्भधारण के साथ-साथ यौन संचारित रोगों (STDs) से भी सुरक्षा देती है?",
+      "questionEn": "Which contraceptive method prevents both pregnancy and sexually transmitted diseases (STDs)?",
+      "options": [
+        "मौखिक गर्भनिरोधक गोली",
+        "कॉपर-T",
+        "कंडोम (यांत्रिक अवरोध)",
+        "ट्यूबेक्टॉमी"
+      ],
+      "optionsEn": [
+        "Oral contraceptive pill",
+        "Copper-T",
+        "Condom (Barrier method)",
+        "Tubectomy"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "कंडोम शारीरिक अवरोध पैदा करता है जिससे शुक्राणु और रोगाणुओं दोनों का स्थानांतरण रुकता है।",
+      "explanation": "कंडोम शारीरिक अवरोध पैदा करता है जिससे शुक्राणु और रोगाणुओं दोनों का स्थानांतरण रुकता है।",
+      "explanationEn": "Condoms act as a mechanical barrier preventing both fertilisation and transmission of STDs.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice"
+    },
+    {
+      "id": "biology10-ch3-m13",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "biology10-3-t1",
+      "subTopicId": "biology10-3-t1-s1",
+      "topicCode": "3.1",
+      "layer": 2,
+      "q": "अभिकथन (A): DNA प्रतिकृति के दौरान उत्पन्न विभिन्नताएँ प्रजाति की उत्तरजीविता में सहायक होती हैं।\nकारण (R): बदलते वातावरण में कुछ विभिन्नताएँ जीवों को अनुकूलन में मदद करती हैं।",
+      "question": "अभिकथन (A): DNA प्रतिकृति के दौरान उत्पन्न विभिन्नताएँ प्रजाति की उत्तरजीविता में सहायक होती हैं।\nकारण (R): बदलते वातावरण में कुछ विभिन्नताएँ जीवों को अनुकूलन में मदद करती हैं।",
+      "questionEn": "Assertion (A): Variations arising during DNA copying help in survival of a species.\nReason (R): In changing environments, some variations help organisms adapt.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं परंतु R, A की सही व्याख्या नहीं है",
+        "A सत्य है परंतु R असत्य है",
+        "A असत्य है परंतु R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "विभिन्नताएँ प्राकृतिक आपदा या ताप परिवर्तन की स्थिति में पूरी प्रजाति को विलुप्त होने से बचाती हैं।",
+      "explanation": "विभिन्नताएँ प्राकृतिक आपदा या ताप परिवर्तन की स्थिति में पूरी प्रजाति को विलुप्त होने से बचाती हैं।",
+      "explanationEn": "Variations give populations resilience to survive sudden environmental shifts such as temperature rise.",
+      "questionType": "assertion-reason",
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar"
+    },
+    {
+      "id": "biology10-ch3-m14",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "biology10-3-t2",
+      "subTopicId": "biology10-3-t2-s2",
+      "topicCode": "3.2.2",
+      "layer": 2,
+      "q": "निम्नलिखित में से कौन-सी ग्रंथि नर जनन तंत्र में शुक्राणुओं को पोषण व तरल माध्यम प्रदान करती है?",
+      "question": "निम्नलिखित में से कौन-सी ग्रंथि नर जनन तंत्र में शुक्राणुओं को पोषण व तरल माध्यम प्रदान करती है?",
+      "questionEn": "Which glands supply fluid medium and nutrition to sperm in the human male reproductive system?",
+      "options": [
+        "अंडाशय व गर्भाशय",
+        "शुक्राशय व प्रोस्टेट ग्रंथि",
+        "थायरॉइड व पीयूष",
+        "अधिवृक्क व अग्न्याशय"
+      ],
+      "optionsEn": [
+        "Ovary and uterus",
+        "Seminal vesicles and prostate gland",
+        "Thyroid and pituitary",
+        "Adrenal and pancreas"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "शुक्राशय व प्रोस्टेट के स्राव शुक्राणुओं के परिवहन को आसान बनाते हैं और उन्हें पोषण देते हैं।",
+      "explanation": "शुक्राशय व प्रोस्टेट के स्राव शुक्राणुओं के परिवहन को आसान बनाते हैं और उन्हें पोषण देते हैं।",
+      "explanationEn": "Secretions from the seminal vesicles and prostate gland nourish sperm and ease their transport.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch3-m15",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "biology10-3-t1",
+      "subTopicId": "biology10-3-t1-s1",
+      "topicCode": "3.1",
+      "layer": 2,
+      "q": "स्पाइरोगायरा सामान्यतः किस विधि द्वारा प्रजनन करता है?",
+      "question": "स्पाइरोगायरा सामान्यतः किस विधि द्वारा प्रजनन करता है?",
+      "questionEn": "Spirogyra commonly reproduces by:",
+      "options": [
+        "खंडन (Fragmentation)",
+        "बहुविखंडन",
+        "बीजाणु निर्माण",
+        "कायिक प्रवर्धन"
+      ],
+      "optionsEn": [
+        "Fragmentation",
+        "Multiple fission",
+        "Spore formation",
+        "Vegetative propagation"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "परिपक्व होने पर स्पाइरोगायरा छोटे टुकड़ों में टूट जाता है और प्रत्येक टुकड़ा नया जीव बन जाता है।",
+      "explanation": "परिपक्व होने पर स्पाइरोगायरा छोटे टुकड़ों में टूट जाता है और प्रत्येक टुकड़ा नया जीव बन जाता है।",
+      "explanationEn": "Mature Spirogyra filaments break into smaller fragments that each grow into a new filament.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch3-m16",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "biology10-3-t2",
+      "subTopicId": "biology10-3-t2-s1",
+      "topicCode": "3.2.1",
+      "layer": 2,
+      "q": "केस आधारित: किसी पुष्प के परागकोष को कली अवस्था में हटा दिया गया ताकि स्व-परागण न हो सके, और दूसरे पौधे के परागकण उस पर डाले गए। यह प्रक्रिया कहलाती है:",
+      "question": "केस आधारित: किसी पुष्प के परागकोष को कली अवस्था में हटा दिया गया ताकि स्व-परागण न हो सके, और दूसरे पौधे के परागकण उस पर डाले गए। यह प्रक्रिया कहलाती है:",
+      "questionEn": "Case-based: Anthers of a flower are removed before opening to prevent self-pollination, and pollen from another plant is placed on its stigma. This is:",
+      "options": [
+        "द्विविखंडन",
+        "पर-परागण (Cross-pollination)",
+        "मुकुलन",
+        "स्व-परागण"
+      ],
+      "optionsEn": [
+        "Binary fission",
+        "Cross-pollination",
+        "Budding",
+        "Self-pollination"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "परागकणों का एक पौधे के पुष्प से दूसरे पौधे के पुष्प के वर्तिकाग्र पर जाना पर-परागण कहलाता है।",
+      "explanation": "परागकणों का एक पौधे के पुष्प से दूसरे पौधे के पुष्प के वर्तिकाग्र पर जाना पर-परागण कहलाता है।",
+      "explanationEn": "Transfer of pollen from one plant's flower to another's stigma is cross-pollination.",
+      "questionType": "case-based",
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice"
+    },
+    {
+      "id": "biology10-ch3-m17",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "biology10-3-t1",
+      "subTopicId": "biology10-3-t1-s1",
+      "topicCode": "3.1",
+      "layer": 2,
+      "q": "हाइड्रा और यीस्ट दोनों में कौन-सी अलैंगिक जनन विधि समान रूप से पाई जाती है?",
+      "question": "हाइड्रा और यीस्ट दोनों में कौन-सी अलैंगिक जनन विधि समान रूप से पाई जाती है?",
+      "questionEn": "Which asexual reproduction method is common to both Hydra and Yeast?",
+      "options": [
+        "बहुविखंडन",
+        "खंडन",
+        "बीजाणु समासंघ",
+        "मुकुलन (Budding)"
+      ],
+      "optionsEn": [
+        "Multiple fission",
+        "Fragmentation",
+        "Spore formation",
+        "Budding"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "हाइड्रा और यीस्ट दोनों के शरीर पर एक उभार (मुकुल) बनता है जो विकसित होकर अलग हो जाता है।",
+      "explanation": "हाइड्रा और यीस्ट दोनों के शरीर पर एक उभार (मुकुल) बनता है जो विकसित होकर अलग हो जाता है।",
+      "explanationEn": "Both Hydra and yeast develop an outgrowth (bud) that matures and detaches as a new organism.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT"
+    },
+    {
+      "id": "biology10-ch3-m18",
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "topicId": "biology10-3-t2",
+      "subTopicId": "biology10-3-t2-s2",
+      "topicCode": "3.2.2",
+      "layer": 2,
+      "q": "निम्नलिखित में से कौन-सा विकल्प पुरुषों में शल्य गर्भनिरोधक विधि (Vasectomy) को सही दर्शाता है?",
+      "question": "निम्नलिखित में से कौन-सा विकल्प पुरुषों में शल्य गर्भनिरोधक विधि (Vasectomy) को सही दर्शाता है?",
+      "questionEn": "Which option correctly describes surgical contraception (vasectomy) in males?",
+      "options": [
+        "अंडवाहिका को अवरुद्ध करना",
+        "शुक्रवाहिनी (Vas deferens) को काटकर बाँधना",
+        "गर्भाशय में कॉपर-T रखना",
+        "अंडाशय को हटाना"
+      ],
+      "optionsEn": [
+        "Blocking the oviduct",
+        "Cutting and tying the vas deferens",
+        "Inserting Copper-T in uterus",
+        "Removing the ovary"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "वैसक्टॉमी में शुक्रवाहिनी को अवरुद्ध कर शुक्राणुओं का स्थानांतरण रोका जाता है।",
+      "explanation": "वैसक्टॉमी में शुक्रवाहिनी को अवरुद्ध कर शुक्राणुओं का स्थानांतरण रोका जाता है।",
+      "explanationEn": "Vasectomy blocks the vas deferens to stop sperm transport without affecting hormone production.",
+      "questionType": "mcq",
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Expected 2027"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "biology10-ch3-sq1",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "जनन में DNA प्रतिकृति का क्या महत्व है?",
+      "questionEn": "What is the importance of DNA copying in reproduction?",
+      "answerPoints": [
+        "DNA में प्रोटीन संश्लेषण की सूचना होती है जो जीव के शारीरिक अभिकल्प (body design) का आधार है।",
+        "प्रतिकृति के दौरान सूक्ष्म परिवर्तन से विभिन्नता उत्पन्न होती है, जो प्रजाति की उत्तरजीविता व विकास के लिए अनिवार्य है।"
+      ],
+      "answerPointsEn": [
+        "DNA carries instructions for making proteins that determine an organism's body design.",
+        "Slight variations during DNA copying ensure long-term survival and evolution of species."
+      ],
+      "topicId": "biology10-3-t1",
+      "topicCode": "3.1",
+      "subTopicId": "biology10-3-t1-s1"
+    },
+    {
+      "id": "biology10-ch3-sq2",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "स्व-परागण एवं पर-परागण में दो प्रमुख अंतर लिखिए।",
+      "questionEn": "Write two main differences between self-pollination and cross-pollination.",
+      "answerPoints": [
+        "स्व-परागण में परागकण उसी पुष्प (या उसी पौधे के दूसरे पुष्प) के वर्तिकाग्र पर गिरते हैं; बाह्य कारक आवश्यक नहीं।",
+        "पर-परागण में परागकण उसी प्रजाति के दूसरे पौधे के पुष्प पर पहुँचते हैं (वायु, जल या कीट द्वारा), जिससे आनुवंशिक विविधता बढ़ती है।"
+      ],
+      "answerPointsEn": [
+        "Self-pollination transfers pollen to the stigma of the same flower/plant; no external agent is needed.",
+        "Cross-pollination transfers pollen between different plants via wind, water, or insects, increasing genetic variation."
+      ]
+    },
+    {
+      "id": "biology10-ch3-sq3",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "माता के शरीर में गर्भस्थ भ्रूण को पोषण किस प्रकार मिलता है?",
+      "questionEn": "How does the embryo get nourishment inside the mother's body?",
+      "answerPoints": [
+        "प्लेसेंटा (अपरा) नामक विशेष तश्तरीनुमा ऊतक भ्रूण को माता की गर्भाशय भित्ति से जोड़ता है।",
+        "इसमें स्थित विलाई (प्रवर्ध) के माध्यम से ग्लूकोज़ व O₂ भ्रूण तक पहुँचते हैं और अपशिष्ट माता के रक्त में निकलते हैं।"
+      ],
+      "answerPointsEn": [
+        "A disc-like tissue called the placenta connects the embryo to the uterine wall.",
+        "Through villi in the placenta, glucose and oxygen enter the embryo while wastes pass into the mother's blood."
+      ]
+    },
+    {
+      "id": "biology10-ch3-sq4",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "गर्भनिरोधक युक्तियाँ अपनाने के क्या मुख्य कारण हो सकते हैं?",
+      "questionEn": "What could be the main reasons for adopting contraceptive methods?",
+      "answerPoints": [
+        "अवांछित गर्भधारण रोककर परिवार नियोजन तथा मातृ स्वास्थ्य की रक्षा करना।",
+        "कंडोम जैसे यांत्रिक अवरोध से HIV-AIDS, सिफलिस और गोनोरिया जैसे यौन संचारित रोगों (STDs) से बचाव करना।"
+      ],
+      "answerPointsEn": [
+        "To prevent unwanted pregnancies, space births, and protect maternal health.",
+        "Barrier methods like condoms also protect against sexually transmitted diseases (STDs)."
+      ]
+    },
+    {
+      "id": "biology10-ch3-sq5",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "द्विविखंडन एवं बहुविखंडन में दो अंतर उदाहरण सहित स्पष्ट कीजिए।",
+      "questionEn": "Differentiate between binary fission and multiple fission with examples.",
+      "answerPoints": [
+        "द्विविखंडन में एकल कोशिका केवल दो संतति कोशिकाओं में बँटती है (उदा. अमीबा, लीशमैनिया)।",
+        "बहुविखंडन में एकल कोशिका अनुकूल/प्रतिकूल स्थिति में एक साथ अनेक संतति कोशिकाओं में बँटती है (उदा. प्लाज्मोडियम)।"
+      ],
+      "answerPointsEn": [
+        "In binary fission, one parent cell splits into exactly two daughter cells (e.g., Amoeba, Leishmania).",
+        "In multiple fission, one cell divides into many daughter cells simultaneously (e.g., Plasmodium)."
+      ],
+      "topicId": "biology10-3-t1",
+      "topicCode": "3.1",
+      "subTopicId": "biology10-3-t1-s3"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "biology10-ch3-lq1",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "पुष्प की अनुदैर्ध्य काट में विभिन्न भागों का वर्णन करते हुए निषेचन तथा फल-बीज निर्माण की प्रक्रिया समझाइए।",
+      "questionEn": "Describe the parts of a bisexual flower and explain fertilisation followed by fruit and seed formation.",
+      "answerPoints": [
+        "पुष्प के चार भाग (2 अंक): बाह्यदल (रक्षा), पंखुड़ी (कीट आकर्षण), पुंकेसर = परागकोष+तंतु (नर भाग), स्त्रीकेसर = वर्तिकाग्र+वर्तिका+अंडाशय (मादा भाग)।",
+        "परागण (1 अंक): परागकण का परागकोष से वर्तिकाग्र तक पहुँचना।",
+        "निषेचन (1 अंक): पराग नलिका बीजांड तक जाकर नर व मादा युग्मक का संलयन करती है और युग्मनज बनाती है।",
+        "पश्च-निषेचन (1 अंक): युग्मनज → भ्रूण, बीजांड → बीज, अंडाशय → फल।"
+      ],
+      "answerPointsEn": [
+        "Four floral parts (2 marks): Sepals (protection), petals (pollination attraction), stamen (anther+filament), pistil (stigma+style+ovary).",
+        "Pollination (1 mark): Pollen reaches stigma from anther.",
+        "Fertilisation (1 mark): Pollen tube carries male gamete to ovule to fuse with egg cell, forming a zygote.",
+        "Post-fertilisation (1 mark): Zygote → embryo, ovule → seed, ovary → fruit."
+      ]
+    },
+    {
+      "id": "biology10-ch3-lq2",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "कायिक प्रवर्धन क्या है? इसकी विधियाँ और कृषि में इसके तीन प्रमुख लाभ बताइए।",
+      "questionEn": "What is vegetative propagation? Describe its methods and three major advantages in agriculture.",
+      "answerPoints": [
+        "परिभाषा (1 अंक): जड़, तना या पत्ती जैसे कायिक भागों से नया पौधा विकसित होने की अलैंगिक विधि।",
+        "उदाहरण/विधियाँ (1.5 अंक): कलम लगाना (गुलाब), दाब लगाना (चमेली), रोपण (आम), प्राकृतिक प्रवर्ध (आलू का कंद, ब्रायोफिलम की पत्ती)।",
+        "लाभ (2.5 अंक): (1) बीज रहित पौधों (केला, अंगूर, गन्ना) का उत्पादन संभव, (2) संतति जनक के आनुवंशिक रूप से समान, (3) बीज से उगने वाले पौधों की तुलना में जल्दी फूल व फल लगते हैं।"
+      ],
+      "answerPointsEn": [
+        "Definition (1 mark): Asexual reproduction where new plants develop from roots, stems, or leaves.",
+        "Methods/examples (1.5 marks): Cutting (rose), layering (jasmine), grafting (mango), natural (potato tuber, Bryophyllum leaf).",
+        "Advantages (2.5 marks): (1) Propagates seedless crops (banana, sugarcane), (2) Maintains genetically identical desirable traits, (3) Earlier flowering and fruiting than seed-grown plants."
+      ],
+      "topicId": "biology10-3-t2",
+      "topicCode": "3.2",
+      "subTopicId": "biology10-3-t2-s1"
+    },
+    {
+      "id": "biology10-ch3-lq3",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "मानव मादा जनन तंत्र के प्रमुख अंगों, निषेचन, रोपण और ऋतुस्राव (Menstruation) का वर्णन कीजिए।",
+      "questionEn": "Describe the major organs of the human female reproductive system, fertilisation, implantation, and menstruation.",
+      "answerPoints": [
+        "प्रमुख अंग (1.5 अंक): एक जोड़ी अंडाशय, अंडवाहिकाएँ (फैलोपियन ट्यूब), गर्भाशय, ग्रीवा एवं योनि।",
+        "निषेचन व रोपण (1.5 अंक): निषेचन अंडवाहिका में होता है; युग्मनज भ्रूण बनकर गर्भाशय की मोटी दीवार में रोपित होता है और प्लेसेंटा से पोषण लेता है।",
+        "ऋतुस्राव (2 अंक): यदि अंड निषेचित नहीं होता, तो गर्भाशय की मोटी रक्त-समृद्ध परत टूटकर लगभग 2–8 दिनों तक रक्त व श्लेष्मा के रूप में बाहर निकल जाती है; यह चक्र लगभग 28 दिन का होता है।"
+      ],
+      "answerPointsEn": [
+        "Major organs (1.5 marks): Pair of ovaries, oviducts (fallopian tubes), uterus, cervix, and vagina.",
+        "Fertilisation & implantation (1.5 marks): Fusion occurs in oviduct; developing embryo implants in thick uterine lining and connects via placenta.",
+        "Menstruation (2 marks): Without fertilisation, the uterine lining sheds as blood and mucus for 2–8 days roughly every 28 days."
+      ],
+      "topicId": "biology10-3-t2",
+      "topicCode": "3.2",
+      "subTopicId": "biology10-3-t2-s5"
+    }
+  ],
+  "fullNotesHtml": "<article class=\"enriched-notes\" data-chapter=\"bio10-ch03\" data-lang=\"hi\">\n<section class=\"expected-2027-box\" style=\"padding:1rem 1.2rem;border-left:4px solid #10b981;background:rgba(16,185,129,0.08);border-radius:8px;margin-bottom:1.25rem;\">\n  <h2 style=\"margin-top:0;\">अध्याय 3: जीवों में जनन — Expected 2027 बोर्ड वेटेज</h2>\n  <p><strong>कुल संभावित अंक:</strong> 5–6 अंक</p>\n  <ul>\n    <li><strong>वस्तुनिष्ठ (1 अंक):</strong> 2–3 प्रश्न (द्विविखंडन, मुकुलन, पुष्प के भाग, निषेचन स्थल, प्लेसेंटा, गर्भनिरोधन)</li>\n    <li><strong>लघु उत्तरीय (2 अंक):</strong> 1 प्रश्न (स्व-परागण बनाम पर-परागण, DNA प्रतिकृति का महत्व, प्लेसेंटा के कार्य)</li>\n    <li><strong>दीर्घ उत्तरीय (5 अंक):</strong> संभावित प्रश्न (पुष्प में निषेचन एवं फल-बीज निर्माण / मानव मादा या नर जनन तंत्र)</li>\n  </ul>\n</section>\n\n<section>\n  <h2>3.1 DNA प्रतिकृति एवं अलैंगिक जनन की विधियाँ</h2>\n  <p>जनन के मूल में <strong>DNA (डिऑक्सीराइबोन्यूक्लिक अम्ल)</strong> की प्रतिकृति (कॉपी) बनना निहित है। प्रतिकृति के दौरान सूक्ष्म त्रुटियों से <strong>विभिन्नता (Variation)</strong> उत्पन्न होती है, जो प्रतिकूल परिस्थितियों में प्रजाति की उत्तरजीविता (Survival) के लिए आवश्यक है।</p>\n  <table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\">\n    <thead>\n      <tr style=\"background:rgba(148,163,184,0.18);\">\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">अलैंगिक जनन विधि</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">प्रमुख विशेषता</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">बोर्ड उदाहरण</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>द्विविखंडन (Binary Fission)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">एकल कोशिका दो समान भागों में विभाजित</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">अमीबा (किसी तल से), लीशमैनिया (निश्चित तल)</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>बहुविखंडन (Multiple Fission)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">एक साथ अनेक संतति कोशिकाएँ</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">प्लाज्मोडियम (मलेरिया परजीवी)</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>खंडन (Fragmentation)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">सरल बहुकोशिकीय शरीर टुकड़ों में बँटकर बढ़ता है</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">स्पाइरोगायरा</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>पुनरुद्भवन (Regeneration)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">कटे शरीर के टुकड़ों से पूर्ण जीव निर्माण</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">प्लेनेरिया, हाइड्रा</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>मुकुलन (Budding)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">बाह्य उभार (मुकुल) से नया जीव</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">हाइड्रा, यीस्ट</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>कायिक प्रवर्धन (Vegetative)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">जड़, तना या पत्ती से नया पौधा</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">ब्रायोफिलम (पत्ती), आलू, गन्ना, गुलाब</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>बीजाणु समासंघ (Spore Formation)</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">मोटे आवरण वाले सूक्ष्म बीजाणु</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">राइजोपस (ब्रेड मोल्ड)</td></tr>\n    </tbody>\n  </table>\n</section>\n\n<section>\n  <h2>3.2 पुष्पीय पादपों में लैंगिक जनन</h2>\n  <p>पुष्प आवृतबीजी पौधों का जनन अंग है। <strong>एकलिंगी पुष्प</strong> (पपीता, तरबूज) में केवल पुंकेसर या केवल स्त्रीकेसर होता है, जबकि <strong>उभयलिंगी पुष्प</strong> (गुड़हल, सरसों) में दोनों जनन अंग होते हैं।</p>\n  <figure class=\"bio-diagram\" style=\"margin:1.25rem 0;padding:1rem;border:1px solid rgba(148,163,184,0.35);border-radius:12px;background:rgba(148,163,184,0.06);\">\n<svg viewBox=\"0 0 680 320\" width=\"100%\" role=\"img\" aria-labelledby=\"svg-c10b3-title-hi svg-c10b3-desc-hi\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:680px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <title id=\"svg-c10b3-title-hi\">उभयलिंगी पुष्प की अनुदैर्ध्य काट</title>\n  <desc id=\"svg-c10b3-desc-hi\">पंखुड़ी, बाह्यदल, पुंकेसर (परागकोष, तंतु) तथा स्त्रीकेसर (वर्तिकाग्र, वर्तिका, अंडाशय, बीजांड) दर्शाता पुष्प आरेख।</desc>\n  <!-- Stalk & Receptacle -->\n  <rect x=\"330\" y=\"254\" width=\"20\" height=\"52\" rx=\"4\" fill=\"rgba(16,185,129,0.4)\" stroke=\"#10b981\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"340\" cy=\"248\" rx=\"48\" ry=\"14\" fill=\"rgba(16,185,129,0.3)\" stroke=\"#10b981\" stroke-width=\"1.5\"/>\n  <!-- Sepals -->\n  <path d=\"M298,248 Q250,256 226,232 Q265,228 308,240 Z\" fill=\"rgba(16,185,129,0.45)\" stroke=\"#059669\" stroke-width=\"1.5\"/>\n  <path d=\"M382,248 Q430,256 454,232 Q415,228 372,240 Z\" fill=\"rgba(16,185,129,0.45)\" stroke=\"#059669\" stroke-width=\"1.5\"/>\n  <!-- Petals -->\n  <path d=\"M312,236 Q190,196 196,104 Q248,118 304,212 Z\" fill=\"rgba(244,114,182,0.28)\" stroke=\"#ec4899\" stroke-width=\"2\"/>\n  <path d=\"M368,236 Q490,196 484,104 Q432,118 376,212 Z\" fill=\"rgba(244,114,182,0.28)\" stroke=\"#ec4899\" stroke-width=\"2\"/>\n  <!-- Stamens -->\n  <path d=\"M315,232 Q272,174 260,118\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3.5\"/>\n  <ellipse cx=\"258\" cy=\"112\" rx=\"14\" ry=\"8\" transform=\"rotate(-25 258 112)\" fill=\"#f59e0b\" stroke=\"#b45309\" stroke-width=\"1.5\"/>\n  <path d=\"M365,232 Q408,174 420,118\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3.5\"/>\n  <ellipse cx=\"422\" cy=\"112\" rx=\"14\" ry=\"8\" transform=\"rotate(25 422 112)\" fill=\"#f59e0b\" stroke=\"#b45309\" stroke-width=\"1.5\"/>\n  <!-- Pistil (Carple) -->\n  <ellipse cx=\"340\" cy=\"204\" rx=\"34\" ry=\"38\" fill=\"rgba(167,139,250,0.25)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <rect x=\"330\" y=\"96\" width=\"20\" height=\"72\" rx=\"6\" fill=\"rgba(167,139,250,0.28)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <ellipse cx=\"340\" cy=\"92\" rx=\"22\" ry=\"10\" fill=\"rgba(139,92,246,0.55)\" stroke=\"#6d28d9\" stroke-width=\"2\"/>\n  <!-- Ovules -->\n  <circle cx=\"330\" cy=\"198\" r=\"7\" fill=\"rgba(56,189,248,0.45)\" stroke=\"#0284c7\" stroke-width=\"1.2\"/>\n  <circle cx=\"350\" cy=\"198\" r=\"7\" fill=\"rgba(56,189,248,0.45)\" stroke=\"#0284c7\" stroke-width=\"1.2\"/>\n  <circle cx=\"340\" cy=\"216\" r=\"7\" fill=\"rgba(56,189,248,0.45)\" stroke=\"#0284c7\" stroke-width=\"1.2\"/>\n  <!-- Labels left -->\n  <line x1=\"258\" y1=\"108\" x2=\"150\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <text x=\"144\" y=\"65\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">परागकोष (Anther)</text>\n  <line x1=\"276\" y1=\"158\" x2=\"150\" y2=\"128\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <text x=\"144\" y=\"132\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">तंतु (Filament)</text>\n  <text x=\"144\" y=\"147\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">[पुंकेसर = नर भाग]</text>\n  <line x1=\"224\" y1=\"184\" x2=\"150\" y2=\"196\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <text x=\"144\" y=\"200\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">पंखुड़ी (Petal)</text>\n  <line x1=\"242\" y1=\"240\" x2=\"150\" y2=\"256\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <text x=\"144\" y=\"260\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">बाह्यदल (Sepal)</text>\n  <!-- Labels right -->\n  <line x1=\"362\" y1=\"90\" x2=\"520\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <text x=\"526\" y=\"60\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">वर्तिकाग्र (Stigma)</text>\n  <line x1=\"350\" y1=\"130\" x2=\"520\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <text x=\"526\" y=\"124\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">वर्तिका (Style)</text>\n  <line x1=\"374\" y1=\"202\" x2=\"520\" y2=\"192\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <text x=\"526\" y=\"196\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">अंडाशय (Ovary → फल)</text>\n  <line x1=\"356\" y1=\"216\" x2=\"520\" y2=\"246\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <text x=\"526\" y=\"250\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">बीजांड (Ovule → बीज)</text>\n  <text x=\"526\" y=\"266\" text-anchor=\"start\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">[स्त्रीकेसर = मादा भाग]</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:0.88rem;margin-top:0.5rem;opacity:0.85;\"><strong>आरेख 3.1:</strong> उभयलिंगी पुष्प की संरचना — निषेचन के बाद अंडाशय फल में और बीजांड बीज में रूपांतरित हो जाते हैं।</figcaption>\n</figure>\n  <ul>\n    <li><strong>परागण (Pollination):</strong> परागकणों का परागकोष से वर्तिकाग्र तक स्थानांतरण। एक ही पुष्प में हो तो <strong>स्व-परागण</strong>; एक पुष्प से दूसरे पुष्प पर (वायु, जल या कीट द्वारा) हो तो <strong>पर-परागण</strong>।</li>\n    <li><strong>निषेचन एवं पश्च-निषेचन परिवर्तन:</strong> वर्तिकाग्र पर परागकण अंकुरित होकर <strong>पराग नलिका</strong> बनाता है जो बीजांड तक जाती है। नर व मादा युग्मक मिलकर <strong>युग्मनज (Zygote)</strong> बनाते हैं → भ्रूण विकसित होता है → <strong>बीजांड → बीज</strong> तथा <strong>अंडाशय → फल</strong> बनता है। बाह्यदल, पंखुड़ी व पुंकेसर प्रायः झड़ जाते हैं।</li>\n  </ul>\n</section>\n\n<section>\n  <h2>3.3 मानव जनन तंत्र एवं प्लेसेंटा</h2>\n  <p><strong>नर जनन तंत्र:</strong> <strong>वृषण</strong> (उदर गुहा के बाहर वृषणकोष में स्थित क्योंकि शुक्राणु निर्माण हेतु शरीर के तापमान से 2–3°C कम तापमान आवश्यक है) शुक्राणु एवं टेस्टोस्टेरॉन बनाते हैं। शुक्रवाहिनी → <strong>शुक्राशय व प्रोस्टेट ग्रंथि</strong> (पोषण व तरल माध्यम) → मूत्रमार्ग।</p>\n  <p><strong>मादा जनन तंत्र:</strong> <strong>अंडाशय</strong> अंडकोशिका व एस्ट्रोजेन बनाते हैं। निषेचन हमेशा <strong>अंडवाहिका (फैलोपियन ट्यूब)</strong> में होता है। निषेचित अंड (युग्मनज) विभाजित होकर <strong>गर्भाशय</strong> की मोटी, रक्त-समृद्ध दीवार में रोपित हो जाता है।</p>\n  <p><strong>प्लेसेंटा (अपरा):</strong> एक विशिष्ट तश्तरीनुमा ऊतक जो भ्रूण को माता के रक्त से जोड़ता है। इसके माध्यम से भ्रूण को <strong>ऑक्सीजन व ग्लूकोज़</strong> प्राप्त होता है और भ्रूण का अपशिष्ट (CO₂ आदि) माता के रक्त में स्थानांतरित हो जाता है।</p>\n  <p><strong>ऋतुस्राव (Menstruation):</strong> यदि अंड का निषेचन नहीं होता, तो गर्भाशय की मोटी परत टूटकर रक्त व श्लेष्मा के रूप में 2–8 दिनों तक योनि मार्ग से बाहर निकल जाती है।</p>\n</section>\n\n<section>\n  <h2>3.4 जनन स्वास्थ्य एवं गर्भनिरोधन</h2>\n  <ul>\n    <li><strong>यौन संचारित रोग (STDs):</strong> जीवाणु जनित — <em>गोनोरिया, सिफलिस</em>; विषाणु जनित — <em>मस्सा (Warts), HIV-AIDS</em>।</li>\n    <li><strong>गर्भनिरोधक विधियाँ:</strong> (1) <strong>यांत्रिक अवरोध</strong> (कंडोम — STDs से भी सुरक्षा), (2) <strong>रासायनिक/मौखिक गोलियाँ</strong> (हार्मोन संतुलन बदलकर अंडोत्सर्ग रोकना), (3) <strong>लूप / कॉपर-T</strong> (गर्भाशय में रोपण रोकना), (4) <strong>शल्य विधि</strong> (पुरुष में शुक्रवाहिनी बंदी/वैसक्टॉमी, स्त्री में अंडवाहिका बंदी/ट्यूबेक्टॉमी)।</li>\n  </ul>\n</section>\n\n<section class=\"exam-traps\" style=\"padding:1rem 1.2rem;border-left:4px solid #f59e0b;background:rgba(245,158,11,0.08);border-radius:8px;margin-top:1.25rem;\">\n  <h2 style=\"margin-top:0;\">आम बोर्ड परीक्षा जाल (Common Exam Traps)</h2>\n  <ul>\n    <li><strong>जाल 1 (मानव निषेचन स्थल):</strong> ❌ \"निषेचन गर्भाशय में होता है।\" → ✅ निषेचन <strong>अंडवाहिका (फैलोपियन ट्यूब)</strong> में होता है; केवल रोपण व भ्रूण विकास गर्भाशय में होता है।</li>\n    <li><strong>जाल 2 (फल बनाम बीज):</strong> ❌ \"अंडाशय से बीज और बीजांड से फल बनता है।\" → ✅ <strong>अंडाशय → फल</strong> और <strong>बीजांड → बीज</strong>।</li>\n    <li><strong>जाल 3 (HIV-AIDS बनाम सिफलिस):</strong> ❌ \"AIDS जीवाणु से होता है।\" → ✅ <strong>HIV-AIDS</strong> व मस्सा <em>विषाणु (Virus)</em> से, जबकि गोनोरिया व सिफलिस <em>जीवाणु (Bacteria)</em> से होते हैं।</li>\n    <li><strong>जाल 4 (कॉपर-T और STD):</strong> ❌ \"कॉपर-T से यौन रोग रुकते हैं।\" → ✅ कॉपर-T केवल गर्भधारण रोकता है; STDs से बचाव केवल यांत्रिक अवरोध (कंडोम) से होता है।</li>\n  </ul>\n</section>\n\n<section class=\"expected-checklist\" style=\"margin-top:1.1rem;padding:0.95rem 1.15rem;border-left:4px solid #6366f1;background:rgba(99,102,241,0.07);border-radius:8px;\"><h2 style=\"margin-top:0;\">Expected 2027 अंतिम चेकलिस्ट — अध्याय 3: जीवों में जनन</h2><ul><li><strong>2 अंक अभ्यास:</strong> जनन में DNA प्रतिकृति का क्या महत्व है?</li>\n<li><strong>2 अंक अभ्यास:</strong> स्व-परागण एवं पर-परागण में दो प्रमुख अंतर लिखिए।</li>\n<li><strong>2 अंक अभ्यास:</strong> माता के शरीर में गर्भस्थ भ्रूण को पोषण किस प्रकार मिलता है?</li>\n<li><strong>2 अंक अभ्यास:</strong> गर्भनिरोधक युक्तियाँ अपनाने के क्या मुख्य कारण हो सकते हैं?</li>\n<li><strong>5 अंक अभ्यास:</strong> पुष्प की अनुदैर्ध्य काट में विभिन्न भागों का वर्णन करते हुए निषेचन तथा फल-बीज निर्माण की प्रक्रिया समझाइए।</li>\n<li><strong>5 अंक अभ्यास:</strong> कायिक प्रवर्धन क्या है? इसकी विधियाँ और कृषि में इसके तीन प्रमुख लाभ बताइए।</li></ul></section>\n</article>",
+  "fullNotesHtmlEn": "<article class=\"enriched-notes\" data-chapter=\"bio10-ch03\" data-lang=\"en\">\n<section class=\"expected-2027-box\" style=\"padding:1rem 1.2rem;border-left:4px solid #10b981;background:rgba(16,185,129,0.08);border-radius:8px;margin-bottom:1.25rem;\">\n  <h2 style=\"margin-top:0;\">Chapter 3: How Do Organisms Reproduce — Expected 2027 Board Weightage</h2>\n  <p><strong>Total Expected Marks:</strong> 5–6 marks</p>\n  <ul>\n    <li><strong>Objective (1 mark):</strong> 2–3 MCQs (binary fission, budding, flower parts, site of fertilisation, placenta, contraception)</li>\n    <li><strong>Short Answer (2 marks):</strong> 1 question (self vs cross pollination, role of DNA copying, function of placenta)</li>\n    <li><strong>Long Answer (5 marks):</strong> High-yield prompt (fertilisation &amp; fruit/seed formation in flowers / male or female reproductive system)</li>\n  </ul>\n</section>\n\n<section>\n  <h2>3.1 DNA Copying &amp; Modes of Asexual Reproduction</h2>\n  <p>Reproduction fundamentally involves creating a <strong>DNA (Deoxyribonucleic Acid)</strong> copy. Slight inaccuracies during DNA copying introduce <strong>variations</strong>, which are crucial for species survival when environmental conditions change.</p>\n  <table style=\"width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.93rem;\">\n    <thead>\n      <tr style=\"background:rgba(148,163,184,0.18);\">\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Asexual Mode</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Key Feature</th>\n        <th style=\"border:1px solid rgba(148,163,184,0.4);padding:8px;text-align:left;\">Classic Examples</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Binary Fission</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Single cell splits into two equal halves</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><em>Amoeba</em> (any plane), <em>Leishmania</em> (fixed plane)</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Multiple Fission</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Produces many daughter cells simultaneously</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><em>Plasmodium</em> (malarial parasite)</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Fragmentation</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Simple multicellular body breaks into pieces that grow</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><em>Spirogyra</em></td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Regeneration</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Cut body fragments regrow entire organism</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><em>Planaria</em>, <em>Hydra</em></td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Budding</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Outgrowth (bud) detaches as a new individual</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><em>Hydra</em>, Yeast</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Vegetative Propagation</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">New plants grow from root, stem, or leaf</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><em>Bryophyllum</em> (leaf buds), potato, sugarcane</td></tr>\n      <tr><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><strong>Spore Formation</strong></td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\">Thick-walled spores survive harsh conditions</td><td style=\"border:1px solid rgba(148,163,184,0.3);padding:8px;\"><em>Rhizopus</em> (bread mould)</td></tr>\n    </tbody>\n  </table>\n</section>\n\n<section>\n  <h2>3.2 Sexual Reproduction in Flowering Plants</h2>\n  <p>The flower is the reproductive organ of angiosperms. <strong>Unisexual flowers</strong> (papaya, watermelon) contain either stamens or carpels; <strong>bisexual flowers</strong> (hibiscus, mustard) contain both.</p>\n  <figure class=\"bio-diagram\" style=\"margin:1.25rem 0;padding:1rem;border:1px solid rgba(148,163,184,0.35);border-radius:12px;background:rgba(148,163,184,0.06);\">\n<svg viewBox=\"0 0 680 320\" width=\"100%\" role=\"img\" aria-labelledby=\"svg-c10b3-title-en svg-c10b3-desc-en\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:680px;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <title id=\"svg-c10b3-title-en\">Longitudinal Section of a Bisexual Flower</title>\n  <desc id=\"svg-c10b3-desc-en\">Labeled cross-section showing sepals, petals, stamen (anther, filament), and pistil (stigma, style, ovary, ovule).</desc>\n  <rect x=\"330\" y=\"254\" width=\"20\" height=\"52\" rx=\"4\" fill=\"rgba(16,185,129,0.4)\" stroke=\"#10b981\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"340\" cy=\"248\" rx=\"48\" ry=\"14\" fill=\"rgba(16,185,129,0.3)\" stroke=\"#10b981\" stroke-width=\"1.5\"/>\n  <path d=\"M298,248 Q250,256 226,232 Q265,228 308,240 Z\" fill=\"rgba(16,185,129,0.45)\" stroke=\"#059669\" stroke-width=\"1.5\"/>\n  <path d=\"M382,248 Q430,256 454,232 Q415,228 372,240 Z\" fill=\"rgba(16,185,129,0.45)\" stroke=\"#059669\" stroke-width=\"1.5\"/>\n  <path d=\"M312,236 Q190,196 196,104 Q248,118 304,212 Z\" fill=\"rgba(244,114,182,0.28)\" stroke=\"#ec4899\" stroke-width=\"2\"/>\n  <path d=\"M368,236 Q490,196 484,104 Q432,118 376,212 Z\" fill=\"rgba(244,114,182,0.28)\" stroke=\"#ec4899\" stroke-width=\"2\"/>\n  <path d=\"M315,232 Q272,174 260,118\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3.5\"/>\n  <ellipse cx=\"258\" cy=\"112\" rx=\"14\" ry=\"8\" transform=\"rotate(-25 258 112)\" fill=\"#f59e0b\" stroke=\"#b45309\" stroke-width=\"1.5\"/>\n  <path d=\"M365,232 Q408,174 420,118\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3.5\"/>\n  <ellipse cx=\"422\" cy=\"112\" rx=\"14\" ry=\"8\" transform=\"rotate(25 422 112)\" fill=\"#f59e0b\" stroke=\"#b45309\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"340\" cy=\"204\" rx=\"34\" ry=\"38\" fill=\"rgba(167,139,250,0.25)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <rect x=\"330\" y=\"96\" width=\"20\" height=\"72\" rx=\"6\" fill=\"rgba(167,139,250,0.28)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <ellipse cx=\"340\" cy=\"92\" rx=\"22\" ry=\"10\" fill=\"rgba(139,92,246,0.55)\" stroke=\"#6d28d9\" stroke-width=\"2\"/>\n  <circle cx=\"330\" cy=\"198\" r=\"7\" fill=\"rgba(56,189,248,0.45)\" stroke=\"#0284c7\" stroke-width=\"1.2\"/>\n  <circle cx=\"350\" cy=\"198\" r=\"7\" fill=\"rgba(56,189,248,0.45)\" stroke=\"#0284c7\" stroke-width=\"1.2\"/>\n  <circle cx=\"340\" cy=\"216\" r=\"7\" fill=\"rgba(56,189,248,0.45)\" stroke=\"#0284c7\" stroke-width=\"1.2\"/>\n  <line x1=\"258\" y1=\"108\" x2=\"150\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <text x=\"144\" y=\"65\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Anther (Pollen)</text>\n  <line x1=\"276\" y1=\"158\" x2=\"150\" y2=\"128\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <text x=\"144\" y=\"132\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Filament</text>\n  <text x=\"144\" y=\"147\" text-anchor=\"end\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">[Stamen = Male]</text>\n  <line x1=\"224\" y1=\"184\" x2=\"150\" y2=\"196\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <text x=\"144\" y=\"200\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Petal (Attracts insects)</text>\n  <line x1=\"242\" y1=\"240\" x2=\"150\" y2=\"256\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <text x=\"144\" y=\"260\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Sepal (Protection)</text>\n  <line x1=\"362\" y1=\"90\" x2=\"520\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <text x=\"526\" y=\"60\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Stigma (Sticky)</text>\n  <line x1=\"350\" y1=\"130\" x2=\"520\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <text x=\"526\" y=\"124\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Style</text>\n  <line x1=\"374\" y1=\"202\" x2=\"520\" y2=\"192\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <text x=\"526\" y=\"196\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Ovary (→ Fruit)</text>\n  <line x1=\"356\" y1=\"216\" x2=\"520\" y2=\"246\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <text x=\"526\" y=\"250\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Ovule (→ Seed)</text>\n  <text x=\"526\" y=\"266\" text-anchor=\"start\" font-size=\"10\" fill=\"currentColor\" opacity=\"0.8\">[Pistil/Carpel = Female]</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:0.88rem;margin-top:0.5rem;opacity:0.85;\"><strong>Fig. 3.1:</strong> Cross-section of a bisexual flower — after fertilisation, the ovary becomes fruit and ovules become seeds.</figcaption>\n</figure>\n  <ul>\n    <li><strong>Pollination:</strong> Transfer of pollen grains from anther to stigma. Within the same flower → <strong>self-pollination</strong>; between different flowers (via wind, water, or insects) → <strong>cross-pollination</strong>.</li>\n    <li><strong>Fertilisation &amp; Post-fertilisation:</strong> Pollen germinates on the stigma to grow a <strong>pollen tube</strong> down to the ovule. Male and female gametes fuse to form a <strong>zygote</strong> → develops into an embryo → <strong>ovule becomes seed</strong> and <strong>ovary becomes fruit</strong>. Sepals, petals, and stamens usually wither and fall off.</li>\n  </ul>\n</section>\n\n<section>\n  <h2>3.3 Human Reproductive Systems &amp; Placenta</h2>\n  <p><strong>Male Reproductive System:</strong> <strong>Testes</strong> lie outside the abdominal cavity inside the scrotum because sperm formation requires a temperature 2–3°C lower than body temperature. They produce sperm and testosterone. Secretions from the <strong>seminal vesicles and prostate gland</strong> provide fluid transport and nutrition.</p>\n  <p><strong>Female Reproductive System:</strong> <strong>Ovaries</strong> release eggs and secrete oestrogen. Fertilisation always occurs in the <strong>oviduct (fallopian tube)</strong>. The dividing zygote implants into the thick, blood-rich lining of the <strong>uterus</strong>.</p>\n  <p><strong>Placenta:</strong> A specialised disc-shaped tissue connecting the embryo to the mother's blood. It transfers <strong>oxygen and glucose</strong> from mother to embryo and removes wastes (CO₂, urea) from embryo to mother's blood.</p>\n  <p><strong>Menstruation:</strong> If the egg is not fertilised, the thickened uterine lining breaks down and exits through the vagina as blood and mucus lasting 2–8 days.</p>\n</section>\n\n<section>\n  <h2>3.4 Reproductive Health &amp; Contraception</h2>\n  <ul>\n    <li><strong>Sexually Transmitted Diseases (STDs):</strong> Bacterial — <em>gonorrhoea, syphilis</em>; Viral — <em>warts, HIV-AIDS</em>.</li>\n    <li><strong>Contraceptive Methods:</strong> (1) <strong>Barrier method</strong> (condoms — also reduce STD risk), (2) <strong>Chemical/Oral pills</strong> (alter hormonal balance to prevent egg release), (3) <strong>IUCDs like Loop / Copper-T</strong> (placed in uterus to prevent pregnancy), (4) <strong>Surgical methods</strong> (vasectomy in males, tubectomy in females).</li>\n  </ul>\n</section>\n\n<section class=\"exam-traps\" style=\"padding:1rem 1.2rem;border-left:4px solid #f59e0b;background:rgba(245,158,11,0.08);border-radius:8px;margin-top:1.25rem;\">\n  <h2 style=\"margin-top:0;\">Common Board Exam Traps</h2>\n  <ul>\n    <li><strong>Trap 1 (Site of human fertilisation):</strong> ❌ \"Fertilisation takes place in the uterus.\" → ✅ Fertilisation occurs in the <strong>oviduct (fallopian tube)</strong>; implantation and fetal development happen in the uterus.</li>\n    <li><strong>Trap 2 (Fruit vs Seed):</strong> ❌ \"Ovary turns into seed.\" → ✅ <strong>Ovary → fruit</strong> and <strong>ovule → seed</strong>.</li>\n    <li><strong>Trap 3 (HIV-AIDS vs Syphilis):</strong> ❌ \"AIDS is a bacterial infection.\" → ✅ <strong>HIV-AIDS</strong> and warts are <em>viral</em>; gonorrhoea and syphilis are <em>bacterial</em>.</li>\n    <li><strong>Trap 4 (Copper-T &amp; STDs):</strong> ❌ \"Copper-T prevents STDs.\" → ✅ Copper-T only prevents pregnancy; condoms provide barrier protection against STDs.</li>\n  </ul>\n</section>\n\n<section class=\"expected-checklist\" style=\"margin-top:1.1rem;padding:0.95rem 1.15rem;border-left:4px solid #6366f1;background:rgba(99,102,241,0.07);border-radius:8px;\"><h2 style=\"margin-top:0;\">Expected 2027 Final Checklist — Chapter 3: How Do Organisms Reproduce</h2><ul><li><strong>2-Mark Practice:</strong> What is the importance of DNA copying in reproduction?</li>\n<li><strong>2-Mark Practice:</strong> Write two main differences between self-pollination and cross-pollination.</li>\n<li><strong>2-Mark Practice:</strong> How does the embryo get nourishment inside the mother's body?</li>\n<li><strong>2-Mark Practice:</strong> What could be the main reasons for adopting contraceptive methods?</li>\n<li><strong>5-Mark Practice:</strong> Describe the parts of a bisexual flower and explain fertilisation followed by fruit and seed formation.</li>\n<li><strong>5-Mark Practice:</strong> What is vegetative propagation? Describe its methods and three major advantages in agriculture.</li></ul></section>\n</article>",
+  "unitLabelEn": "Unit II · Reproduction, Heredity and Evolution",
+  "ncertTopics": [
+    {
+      "id": "biology10-3-t1",
+      "code": "3.1",
+      "titleHi": "जीवों में जनन — मुख्य अवधारणाएँ",
+      "titleEn": "How Do Organisms Reproduce — Key Concepts",
+      "subTopics": [
+        {
+          "id": "biology10-3-t1-s1",
+          "code": "3.1.1",
+          "titleHi": "अलैंगिक जनन",
+          "titleEn": "Asexual Reproduction"
+        },
+        {
+          "id": "biology10-3-t1-s2",
+          "code": "3.1.2",
+          "titleHi": "युग्मक",
+          "titleEn": "Gamete"
+        },
+        {
+          "id": "biology10-3-t1-s3",
+          "code": "3.1.3",
+          "titleHi": "द्विखंडन",
+          "titleEn": "Binary Fission"
+        },
+        {
+          "id": "biology10-3-t1-s4",
+          "code": "3.1.4",
+          "titleHi": "मुकुलन",
+          "titleEn": "Budding"
+        },
+        {
+          "id": "biology10-3-t1-s5",
+          "code": "3.1.5",
+          "titleHi": "खंडन",
+          "titleEn": "Fragmentation"
+        },
+        {
+          "id": "biology10-3-t1-s6",
+          "code": "3.1.6",
+          "titleHi": "पुनर्जनन",
+          "titleEn": "Regeneration"
+        },
+        {
+          "id": "biology10-3-t1-s7",
+          "code": "3.1.7",
+          "titleHi": "बीजाणु निर्माण",
+          "titleEn": "Spore Formation"
+        }
+      ]
+    },
+    {
+      "id": "biology10-3-t2",
+      "code": "3.2",
+      "titleHi": "जीवों में जनन — प्रमुख तथ्य",
+      "titleEn": "How Do Organisms Reproduce — Important Facts",
+      "subTopics": [
+        {
+          "id": "biology10-3-t2-s1",
+          "code": "3.2.1",
+          "titleHi": "वर्धी प्रवर्धन",
+          "titleEn": "Vegetative Propagation"
+        },
+        {
+          "id": "biology10-3-t2-s2",
+          "code": "3.2.2",
+          "titleHi": "पुंकेसर",
+          "titleEn": "Stamen"
+        },
+        {
+          "id": "biology10-3-t2-s3",
+          "code": "3.2.3",
+          "titleHi": "स्त्रीकेसर",
+          "titleEn": "Pistil"
+        },
+        {
+          "id": "biology10-3-t2-s4",
+          "code": "3.2.4",
+          "titleHi": "परागण",
+          "titleEn": "Pollination"
+        },
+        {
+          "id": "biology10-3-t2-s5",
+          "code": "3.2.5",
+          "titleHi": "निषेचन",
+          "titleEn": "Fertilisation"
+        },
+        {
+          "id": "biology10-3-t2-s6",
+          "code": "3.2.6",
+          "titleHi": "गर्भनिरोध",
+          "titleEn": "Contraception"
+        }
+      ]
+    }
+  ],
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "biology10-ch3-e27-m1",
+        "chapterId": 3,
+        "chapterTitle": "अध्याय 3",
+        "chapterTitleEn": "Chapter 3",
+        "topicId": "biology10-3-t1",
+        "subTopicId": "biology10-3-t1-s1",
+        "topicCode": "3.1",
+        "layer": 2,
+        "q": "हाइड्रा और यीस्ट दोनों में कौन-सी अलैंगिक जनन विधि समान रूप से पाई जाती है?",
+        "question": "हाइड्रा और यीस्ट दोनों में कौन-सी अलैंगिक जनन विधि समान रूप से पाई जाती है?",
+        "questionEn": "Which asexual reproduction method is common to both Hydra and Yeast?",
+        "options": [
+          "बहुविखंडन",
+          "खंडन",
+          "बीजाणु समासंघ",
+          "मुकुलन (Budding)"
+        ],
+        "optionsEn": [
+          "Multiple fission",
+          "Fragmentation",
+          "Spore formation",
+          "Budding"
+        ],
+        "ans": 3,
+        "correctIndex": 3,
+        "exp": "हाइड्रा और यीस्ट दोनों के शरीर पर एक उभार (मुकुल) बनता है जो विकसित होकर अलग हो जाता है।",
+        "explanation": "हाइड्रा और यीस्ट दोनों के शरीर पर एक उभार (मुकुल) बनता है जो विकसित होकर अलग हो जाता है।",
+        "explanationEn": "Both Hydra and yeast develop an outgrowth (bud) that matures and detaches as a new organism.",
+        "questionType": "mcq",
+        "difficulty": "easy",
+        "source": "ncert",
+        "year": "Expected 2027"
+      },
+      {
+        "id": "biology10-ch3-e27-m2",
+        "chapterId": 3,
+        "chapterTitle": "अध्याय 3",
+        "chapterTitleEn": "Chapter 3",
+        "topicId": "biology10-3-t2",
+        "subTopicId": "biology10-3-t2-s2",
+        "topicCode": "3.2.2",
+        "layer": 2,
+        "q": "निम्नलिखित में से कौन-सा विकल्प पुरुषों में शल्य गर्भनिरोधक विधि (Vasectomy) को सही दर्शाता है?",
+        "question": "निम्नलिखित में से कौन-सा विकल्प पुरुषों में शल्य गर्भनिरोधक विधि (Vasectomy) को सही दर्शाता है?",
+        "questionEn": "Which option correctly describes surgical contraception (vasectomy) in males?",
+        "options": [
+          "अंडवाहिका को अवरुद्ध करना",
+          "शुक्रवाहिनी (Vas deferens) को काटकर बाँधना",
+          "गर्भाशय में कॉपर-T रखना",
+          "अंडाशय को हटाना"
+        ],
+        "optionsEn": [
+          "Blocking the oviduct",
+          "Cutting and tying the vas deferens",
+          "Inserting Copper-T in uterus",
+          "Removing the ovary"
+        ],
+        "ans": 1,
+        "correctIndex": 1,
+        "exp": "वैसक्टॉमी में शुक्रवाहिनी को अवरुद्ध कर शुक्राणुओं का स्थानांतरण रोका जाता है।",
+        "explanation": "वैसक्टॉमी में शुक्रवाहिनी को अवरुद्ध कर शुक्राणुओं का स्थानांतरण रोका जाता है।",
+        "explanationEn": "Vasectomy blocks the vas deferens to stop sperm transport without affecting hormone production.",
+        "questionType": "mcq",
+        "difficulty": "hard",
+        "source": "ncert-exemplar",
+        "year": "Expected 2027"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "biology10-ch3-e27-s1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "question": "द्विविखंडन एवं बहुविखंडन में दो अंतर उदाहरण सहित स्पष्ट कीजिए।",
+        "questionEn": "Differentiate between binary fission and multiple fission with examples.",
+        "answerPoints": [
+          "द्विविखंडन में एकल कोशिका केवल दो संतति कोशिकाओं में बँटती है (उदा. अमीबा, लीशमैनिया)।",
+          "बहुविखंडन में एकल कोशिका अनुकूल/प्रतिकूल स्थिति में एक साथ अनेक संतति कोशिकाओं में बँटती है (उदा. प्लाज्मोडियम)।"
+        ],
+        "answerPointsEn": [
+          "In binary fission, one parent cell splits into exactly two daughter cells (e.g., Amoeba, Leishmania).",
+          "In multiple fission, one cell divides into many daughter cells simultaneously (e.g., Plasmodium)."
+        ],
+        "topicId": "biology10-3-t1",
+        "topicCode": "3.1",
+        "subTopicId": "biology10-3-t1-s3"
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "biology10-ch3-e27-l1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "question": "पुष्प की अनुदैर्ध्य काट में विभिन्न भागों का वर्णन करते हुए निषेचन तथा फल-बीज निर्माण की प्रक्रिया समझाइए।",
+        "questionEn": "Describe the parts of a bisexual flower and explain fertilisation followed by fruit and seed formation.",
+        "answerPoints": [
+          "पुष्प के चार भाग (2 अंक): बाह्यदल (रक्षा), पंखुड़ी (कीट आकर्षण), पुंकेसर = परागकोष+तंतु (नर भाग), स्त्रीकेसर = वर्तिकाग्र+वर्तिका+अंडाशय (मादा भाग)।",
+          "परागण (1 अंक): परागकण का परागकोष से वर्तिकाग्र तक पहुँचना।",
+          "निषेचन (1 अंक): पराग नलिका बीजांड तक जाकर नर व मादा युग्मक का संलयन करती है और युग्मनज बनाती है।",
+          "पश्च-निषेचन (1 अंक): युग्मनज → भ्रूण, बीजांड → बीज, अंडाशय → फल।"
+        ],
+        "answerPointsEn": [
+          "Four floral parts (2 marks): Sepals (protection), petals (pollination attraction), stamen (anther+filament), pistil (stigma+style+ovary).",
+          "Pollination (1 mark): Pollen reaches stigma from anther.",
+          "Fertilisation (1 mark): Pollen tube carries male gamete to ovule to fuse with egg cell, forming a zygote.",
+          "Post-fertilisation (1 mark): Zygote → embryo, ovule → seed, ovary → fruit."
+        ]
+      }
+    ]
+  }
+}

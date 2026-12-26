@@ -1,0 +1,975 @@
+{
+  "id": 16,
+  "unitId": "unit-10",
+  "unitLabel": "इकाई X · पारिस्थितिकी",
+  "titleHindi": "पर्यावरणीय मुद्दे",
+  "titleEnglish": "Environmental Issues",
+  "bsebMarksRange": "4–6 अंक",
+  "overview": "बढ़ती आबादी और कारखानों से हवा, पानी और मिट्टी का प्रदूषण, प्लास्टिक व रेडियोधर्मी कचरा, ग्लोबल वार्मिंग (भूमंडलीय तापन), ओजोन परत में छेद और जंगलों की कटाई बड़ी समस्या बन गई है। इस आखिरी अध्याय में हम इन सबके कारण, आंकड़े और रोकने के पक्के उपाय सीखेंगे।",
+  "keyPointGroups": [
+    {
+      "heading": "1. हवा और पानी का प्रदूषण व उन्हें रोकने के उपाय",
+      "points": [
+        "स्थिरवैद्युत अवक्षेपित्र (Electrostatic Precipitator): बिजली घरों (थर्मल पावर प्लांट) के धुएँ से 99% से ज्यादा धूल के कण हटाने की सबसे बढ़िया मशीन! मार्जक (Scrubber) धुएँ से SO₂ जैसी गैसें हटाता है। CPCB के मुताबिक 2.5 माइक्रोमीटर या उससे छोटे धूल कण (PM 2.5) फेफड़ों के लिए सबसे खतरनाक हैं।",
+        "उत्प्रेरक परिवर्तक (Catalytic Converter): गाड़ियों में लगा प्लैटिनम-पैलेडियम व रोडियम वाला यंत्र जो जहरीली गैसों (CO, NOₓ, अधजले हाइड्रोकार्बन) को साफ CO₂, N₂ और पानी की भाप में बदल देता है। इसमें बिना सीसे (Unleaded) वाला पेट्रोल ही डालना चाहिए। दिल्ली में 2002 के अंत तक सारी बसें CNG पर चला दी गईं।",
+        "जैव आवर्धन (Biomagnification): न सड़ने वाले जहर (जैसे DDT, पारा) का खाद्य शृंखला में ऊपर जाने पर लगातार बढ़ना — पानी (0.003 ppb) → प्राणिप्लवक (0.04 ppm) → छोटी मछली (0.5 ppm) → बड़ी मछली (2 ppm) → मछली खाने वाले पक्षी (25 ppm), जिससे पक्षियों के अंडों का छिलका पतला होकर समय से पहले टूट जाता है!",
+        "सुपोषण (Eutrophication): नालों के नाइट्रोजन-फॉस्फोरस से झील का प्राकृतिक रूप से बूढ़ा होना (Natural ageing) — इसमें ऊपर खूब काई (शैवाल प्रस्फुटन) फैल जाती है और पानी में ऑक्सीजन घटने से मछलियाँ मर जाती हैं। कैलिफोर्निया के अर्काटा शहर (FOAM) ने प्राकृतिक दलदली तालाबों से गंदा पानी साफ करने का शानदार तरीका बनाया।"
+      ]
+    },
+    {
+      "heading": "2. हरितगृह प्रभाव (Greenhouse Effect), ग्लोबल वार्मिंग और ओजोन छिद्र",
+      "points": [
+        "हरितगृह प्रभाव एक प्राकृतिक घटना है जो धरती को गर्म रखती है — इसके बिना धरती का औसत तापमान 15°C की जगह −18°C (बर्फ जैसा ठंडा) होता! हरितगृह गैसों का हिस्सा (याद रखें): CO₂ (60%), CH₄ (20%), CFC (14%) और N₂O (6%)।",
+        "पिछली सदी में धरती का तापमान 0.6°C बढ़ा है, जिससे एल नीनो असर, ध्रुवों की बर्फ पिघलना और समुद्र का जलस्तर बढ़ना दिख रहा है।",
+        "समतापमंडल (Stratosphere) का \"अच्छा ओजोन\" सूरज की खतरनाक UV-B किरणों को रोककर हमारी रक्षा करता है। ओजोन की मोटाई डॉब्सन इकाई (DU) में नापते हैं।",
+        "फ्रिज-AC से निकलने वाली CFC गैस से UV किरणें क्लोरीन परमाणु निकालती हैं, जो ओजोन (O₃ → O₂) को लगातार तोड़ते रहते हैं — इसी से अंटार्कटिका के ऊपर ओजोन छिद्र (Ozone Hole) बना। UV-B किरणों से DNA खराब होता है, त्वचा का कैंसर और आँखों में हिम-अंधता (Snow-blindness / कॉर्निया में सूजन) होती है।"
+      ]
+    },
+    {
+      "heading": "3. प्लास्टिक कचरा, जैविक खेती और जंगल बचाने के आंदोलन",
+      "points": [
+        "अहमद खान (बेंगलुरु) ने प्लास्टिक कचरे को पीसकर \"पॉलीब्लेंड\" पाउडर बनाया और उसे डामर (बिटुमेन) में मिलाकर सड़क बनाई — इससे सड़क पर पानी का असर कम हुआ और सड़क की उम्र 3 गुना बढ़ गई।",
+        "रमेश चंद्र डागर (सोनीपत, हरियाणा) ने एकीकृत जैविक खेती (मधुमक्खी पालन, डेयरी, बारिश का पानी जमा करना, कम्पोस्ट खाद और खेती को जोड़कर) का जीरो-वेस्ट मॉडल तैयार किया।",
+        "जंगल बचाओ आंदोलन: 1731 में राजस्थान के जोधपुर में अमृता देवी बिश्नोई ने खेजड़ी पेड़ बचाने के लिए अपनी जान दे दी थी। 1974 में गढ़वाल हिमालय में पेड़ों से चिपककर \"चिपको आंदोलन\" चला। 1980 के दशक में भारत सरकार ने संयुक्त वन प्रबंधन (JFM) शुरू किया।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "जैव आवर्धन",
+      "englishTerm": "Biomagnification",
+      "definition": "खाद्य शृंखला में नीचे से ऊपर जाने पर न सड़ने वाले जहरीले रसायनों (जैसे DDT या पारा) की मात्रा का हर अगले जीव के शरीर में कई गुना बढ़ते जाना।"
+    },
+    {
+      "term": "सुपोषण (यूट्रोफिकेशन)",
+      "englishTerm": "Eutrophication",
+      "definition": "नाइट्रोजन व फॉस्फोरस ज्यादा मिल जाने से झील का प्राकृतिक रूप से बूढ़ा होकर उथला व गंदा हो जाना, जिससे खूब काई जमती है और मछलियाँ मरने लगती हैं।"
+    },
+    {
+      "term": "डॉब्सन इकाई (DU)",
+      "englishTerm": "Dobson Unit",
+      "definition": "वायुमंडल (समतापमंडल) में धरती से ऊपर तक ओजोन परत की मोटाई नापने की मानक इकाई।"
+    },
+    {
+      "term": "पॉलीब्लेंड",
+      "englishTerm": "Polyblend",
+      "definition": "अहमद खान द्वारा पुराने प्लास्टिक को रीसाइकिल करके बनाया गया बारीक पाउडर, जिसे डामर में मिलाकर बहुत मजबूत सड़कें बनती हैं।"
+    }
+  ],
+  "table": {
+    "title": "भारत और दुनिया के प्रमुख पर्यावरण कानून व समझौते (VVI वर्ष याद रखें)",
+    "headers": [
+      "कानून / समझौते का नाम",
+      "वर्ष",
+      "मुख्य मकसद"
+    ],
+    "rows": [
+      [
+        "जल प्रदूषण नियंत्रण अधिनियम",
+        "1974",
+        "भारत की नदियों और पानी को गंदगी से बचाना"
+      ],
+      [
+        "वायु प्रदूषण नियंत्रण अधिनियम",
+        "1981 (1987 संशोधन)",
+        "हवा का प्रदूषण रोकना; 1987 में शोर (ध्वनि) को भी वायु प्रदूषक मान लिया गया"
+      ],
+      [
+        "पर्यावरण संरक्षण अधिनियम",
+        "1986",
+        "हवा, पानी और मिट्टी — तीनों की गुणवत्ता बचाना व सुधारना"
+      ],
+      [
+        "मॉन्ट्रियल प्रोटोकॉल (कनाडा)",
+        "1987 (लागू 1989)",
+        "ओजोन परत तोड़ने वाली गैसों (CFC आदि) पर रोक लगाना"
+      ],
+      [
+        "राष्ट्रीय वन नीति (भारत)",
+        "1988",
+        "मैदानी इलाकों में 33% और पहाड़ों में 67% जंगल लगाने का लक्ष्य"
+      ],
+      [
+        "क्योटो प्रोटोकॉल (जापान)",
+        "1997",
+        "हरितगृह गैसें कम करके ग्लोबल वार्मिंग रोकना"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "इलेक्ट्रॉनिक कचरे (E-waste) से निपटने का एकमात्र सही तरीका रीसाइक्लिंग (पुनर्चक्रण) है; रेडियोधर्मी कचरे को मजबूत डिब्बों में बंद करके जमीन के 500 मीटर नीचे चट्टानों में दबाया जाता है।",
+    "वायु अधिनियम (1981) में 1987 में बदलाव करके तेज शोर को भी वायु प्रदूषक जोड़ा गया — 150 dB से ज्यादा (जेट विमान जैसा) शोर कान का पर्दा फाड़ सकता है।",
+    "डीजल-पेट्रोल से CNG बेहतर क्यों है? क्योंकि यह सस्ती है, ज्यादा साफ जलती है और इसमें मिलावट या चोरी नहीं हो सकती।",
+    "निचली हवा (क्षोभमंडल) में ओजोन \"खराब ओजोन\" है जो पौधों व फेफड़ों को नुकसान पहुँचाती है, जबकि ऊपर (समतापमंडल) में \"अच्छा ओजोन\" UV किरणों से हमें बचाता है।"
+  ],
+  "diagram": {
+    "title": "स्थिरवैद्युत अवक्षेपित्र और हरितगृह गैसों का हिस्सा",
+    "subtitle": "99% धूल हटाने वाली मशीन और CO₂ (60%), CH₄ (20%), CFC (14%), N₂O (6%)",
+    "caption": "चित्र 16.1: स्थिरवैद्युत अवक्षेपित्र का काम और ग्लोबल वार्मिंग में हरितगृह गैसों का योगदान (NCERT)",
+    "labels": [
+      {
+        "id": "corona",
+        "label": "ऋणावेशित तार (इलेक्ट्रॉन कोरोना)",
+        "detail": "हजारों वोल्ट के तार से इलेक्ट्रॉन निकलकर धुएँ के धूल कणों पर ऋणात्मक (−) चार्ज चिपका देते हैं।"
+      },
+      {
+        "id": "plates",
+        "label": "जमीन से जुड़ी संग्रहण प्लेटें",
+        "detail": "ऋणावेशित धूल कण इन प्लेटों से चिपककर नीचे गिर जाते हैं और चिमनी से साफ हवा बाहर जाती है।"
+      },
+      {
+        "id": "ghg_co2",
+        "label": "CO₂ (60%) और CH₄ (20%)",
+        "detail": "कोयला-पेट्रोल जलने से CO₂ और धान के खेत व पशुओं से मीथेन ग्लोबल वार्मिंग की सबसे बड़ी वजह हैं।"
+      },
+      {
+        "id": "ghg_cfc",
+        "label": "CFC (14%) और N₂O (6%)",
+        "detail": "CFC गर्मी भी बढ़ाती है और ऊपर जाकर ओजोन परत में छेद भी करती है।"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "ch16-m1",
+      "chapterId": 16,
+      "chapterTitle": "अध्याय 16",
+      "chapterTitleEn": "Chapter 16",
+      "topicId": "biology-16-t7",
+      "subTopicId": "biology-16-t7-s1",
+      "topicCode": "16.7.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2011, 2015, 2019, 2022, 2025",
+      "question": "वायुमंडल में ओजोन परत की मोटाई किस इकाई में मापी जाती है?",
+      "questionEn": "In which unit is the thickness of the atmospheric ozone layer measured?",
+      "options": [
+        "डेसीबल (dB)",
+        "डॉब्सन इकाई (DU) — क्षति कारक: CFC (क्लोरोफ्लोरोकार्बन)",
+        "पीपीएम (ppm)",
+        "हर्ट्ज"
+      ],
+      "optionsEn": [
+        "Decibel (dB)",
+        "Dobson Unit (DU) — Depleting agent: CFC (Chlorofluorocarbon)",
+        "ppm",
+        "Hertz"
+      ],
+      "correctIndex": 1,
+      "explanation": "ओजोन की मोटाई डॉब्सन इकाई (DU) में मापी जाती है; CFC से मुक्त Cl परमाणु UV की उपस्थिति में ओजोन विघटित करते हैं।",
+      "explanationEn": "Ozone thickness is measured in Dobson Units (DU); Cl atoms released from CFCs under UV degrade ozone.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch16-m2",
+      "chapterId": 16,
+      "chapterTitle": "अध्याय 16",
+      "chapterTitleEn": "Chapter 16",
+      "topicId": "biology-16-t7",
+      "subTopicId": "biology-16-t7-s1",
+      "topicCode": "16.7.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "question": "मॉन्ट्रियल प्रोटोकॉल (1987) किसके संरक्षण हेतु हस्ताक्षरित किया गया था?",
+      "questionEn": "The Montreal Protocol (1987) was signed to protect against:",
+      "options": [
+        "ओजोन क्षरण करने वाले पदार्थों (CFC) के उत्सर्जन पर नियंत्रण",
+        "बाघ संरक्षण",
+        "मृदा अपरदन",
+        "ध्वनि प्रदूषण"
+      ],
+      "optionsEn": [
+        "Emission of ozone-depleting substances (CFCs)",
+        "Tiger conservation",
+        "Soil erosion",
+        "Noise pollution"
+      ],
+      "correctIndex": 0,
+      "explanation": "1987 में मॉन्ट्रियल (कनाडा) में ओजोन क्षरण रोकने हेतु अंतरराष्ट्रीय संधि हुई (1989 से प्रभावी)।",
+      "explanationEn": "Signed in 1987 at Montreal (Canada) to curb ozone depletion (effective from 1989).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch16-m3",
+      "chapterId": 16,
+      "chapterTitle": "अध्याय 16",
+      "chapterTitleEn": "Chapter 16",
+      "topicId": "biology-16-t4",
+      "subTopicId": "biology-16-t4-s1",
+      "topicCode": "16.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2017, 2021, 2024, 2026",
+      "question": "विश्वव्यापी उष्णता (Global Warming) के लिए विभिन्न हरितगृह गैसों का योगदान क्रमशः कितना है?",
+      "questionEn": "What is the relative contribution of various greenhouse gases to Global Warming?",
+      "options": [
+        "CO₂ (60%), CH₄ (20%), CFC (14%), N₂O (6%)",
+        "केवल O₂ व N₂",
+        "CH₄ (60%), CO₂ (20%)",
+        "SO₂ (80%)"
+      ],
+      "optionsEn": [
+        "CO₂ (60%), CH₄ (20%), CFC (14%), N₂O (6%)",
+        "O₂ and N₂ only",
+        "CH₄ (60%), CO₂ (20%)",
+        "SO₂ (80%)"
+      ],
+      "correctIndex": 0,
+      "explanation": "हरितगृह प्रभाव में सर्वाधिक योगदान CO₂ (60%), फिर मीथेन CH₄ (20%), CFC (14%) तथा N₂O (6%) का है।",
+      "explanationEn": "CO₂ contributes 60%, Methane (CH₄) 20%, CFCs 14%, and N₂O 6% to the greenhouse effect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch16-m4",
+      "chapterId": 16,
+      "chapterTitle": "अध्याय 16",
+      "chapterTitleEn": "Chapter 16",
+      "topicId": "biology-16-t9",
+      "subTopicId": "biology-16-t9-s1",
+      "topicCode": "16.9.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2017, 2020, 2023, 2025",
+      "question": "चिपको आंदोलन (1974) गढ़वाल हिमालय में किस उद्देश्य से प्रारंभ हुआ था?",
+      "questionEn": "The Chipko Movement (1974) in Garhwal Himalayas was launched for what purpose?",
+      "options": [
+        "वृक्षों को कटने से बचाने हेतु (पेड़ों से चिपककर)",
+        "नदी बाँध बनाने हेतु",
+        "खनिज खनन हेतु",
+        "प्लास्टिक निर्माण हेतु"
+      ],
+      "optionsEn": [
+        "Protecting trees from felling (by hugging trees)",
+        "Building river dams",
+        "Mineral mining",
+        "Plastic manufacturing"
+      ],
+      "correctIndex": 0,
+      "explanation": "1974 में गढ़वाल हिमालय की महिलाओं ने ठेकेदारों से वृक्ष बचाने हेतु पेड़ों से चिपककर चिपको आंदोलन चलाया।",
+      "explanationEn": "In 1974, local women of Garhwal Himalayas hugged trees to protect them from contractors.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch16-m5",
+      "chapterId": 16,
+      "chapterTitle": "अध्याय 16",
+      "chapterTitleEn": "Chapter 16",
+      "topicId": "biology-16-t1",
+      "subTopicId": "biology-16-t1-s1",
+      "topicCode": "16.1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2014, 2018, 2022, 2025",
+      "question": "तापीय विद्युत संयंत्रों से निकलने वाले 99% कणिकीय पदार्थों को हटाने वाला सर्वोत्तम उपकरण है:",
+      "questionEn": "Which is the most widely used device to remove 99% of particulate matter from thermal power plant exhaust?",
+      "options": [
+        "स्थिर वैद्युत अवक्षेपित्र (Electrostatic Precipitator)",
+        "उत्प्रेरक परिवर्तक",
+        "सौर पैनल",
+        "बायोरिएक्टर"
+      ],
+      "optionsEn": [
+        "Electrostatic Precipitator",
+        "Catalytic Converter",
+        "Solar Panel",
+        "Bioreactor"
+      ],
+      "correctIndex": 0,
+      "explanation": "स्थिर वैद्युत अवक्षेपित्र इलेक्ट्रोड तारों के कोरोना से धूल कणों को ऋणावेशित कर संग्राहक प्लेटों पर चिपका देता है।",
+      "explanationEn": "Electrostatic precipitators negatively charge dust particles via corona discharge and attract them onto collecting plates.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch16-m6",
+      "chapterId": 16,
+      "chapterTitle": "अध्याय 16",
+      "chapterTitleEn": "Chapter 16",
+      "topicId": "biology-16-t2",
+      "subTopicId": "biology-16-t2-s1",
+      "topicCode": "16.2.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2018, 2021, 2024",
+      "question": "जलीय खाद्य शृंखला में DDT की सांद्रता मत्स्यभक्षी पक्षियों में 25 ppm तक बढ़ना क्या कहलाता है?",
+      "questionEn": "Increase in DDT concentration up to 25 ppm in fish-eating birds along an aquatic food chain is called:",
+      "options": [
+        "सुपोषण (Eutrophication)",
+        "जैव आवर्धन (Biomagnification)",
+        "शैवाल प्रस्फुटन",
+        "क्षालन"
+      ],
+      "optionsEn": [
+        "Eutrophication",
+        "Biomagnification",
+        "Algal Bloom",
+        "Elution"
+      ],
+      "correctIndex": 1,
+      "explanation": "DDT या पारा जैसे अनिम्नीकरणीय विष की क्रमिक पोषी स्तरों पर सांद्रता बढ़ना जैव आवर्धन है (पक्षियों के अण्डकवच पतले होते हैं)।",
+      "explanationEn": "Progressive increase in concentration of non-biodegradable toxins like DDT or mercury across trophic levels is Biomagnification.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch16-m7",
+      "chapterId": 16,
+      "chapterTitle": "अध्याय 16",
+      "chapterTitleEn": "Chapter 16",
+      "topicId": "biology-16-t7",
+      "subTopicId": "biology-16-t7-s1",
+      "topicCode": "16.7.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2019, 2023, 2026",
+      "question": "UV-B विकिरण के कारण मानव नेत्र के कॉर्निया में होने वाली सूजन क्या कहलाती है?",
+      "questionEn": "Inflammation of the human cornea caused by UV-B radiation is called:",
+      "options": [
+        "हिम-अंधता (Snow-blindness)",
+        "रतौंधी",
+        "वर्णांधता",
+        "निकट दृष्टिदोष"
+      ],
+      "optionsEn": [
+        "Snow-blindness",
+        "Night blindness",
+        "Colour blindness",
+        "Myopia"
+      ],
+      "correctIndex": 0,
+      "explanation": "ओजोन क्षरण से आने वाली उच्च UV-B किरणें कॉर्निया को क्षति पहुँचाकर हिम-अंधता व मोतियाबिंद करती हैं।",
+      "explanationEn": "High UV-B radiation from ozone depletion damages the cornea causing snow-blindness and cataracts.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch16-m8",
+      "chapterId": 16,
+      "chapterTitle": "अध्याय 16",
+      "chapterTitleEn": "Chapter 16",
+      "topicId": "biology-16-t3",
+      "subTopicId": "biology-16-t3-s1",
+      "topicCode": "16.3.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2014, 2019, 2022",
+      "question": "प्लास्टिक कचरे से \"पॉलीब्लेंड\" नामक महीन पाउडर बनाकर सड़क निर्माण की विधि किसने विकसित की?",
+      "questionEn": "Who developed 'Polyblend', a fine powder of recycled plastic used for laying durable roads?",
+      "options": [
+        "अहमद खान (बेंगलुरु)",
+        "रमेश चंद्र डागर (सोनीपत)",
+        "अमृता देवी विश्नोई",
+        "सुंदरलाल बहुगुणा"
+      ],
+      "optionsEn": [
+        "Ahmed Khan (Bengaluru)",
+        "Ramesh Chandra Dagar (Sonipat)",
+        "Amrita Devi Bishnoi",
+        "Sunderlal Bahuguna"
+      ],
+      "correctIndex": 0,
+      "explanation": "बेंगलुरु के अहमद खान ने पॉलीब्लेंड को बिटुमेन में मिलाकर अधिक टिकाऊ जलरोधी सड़कें बनाईं।",
+      "explanationEn": "Ahmed Khan of Bengaluru mixed Polyblend with bitumen to build water-repellent, longer-lasting roads.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch16-m9",
+      "chapterId": 16,
+      "chapterTitle": "अध्याय 16",
+      "chapterTitleEn": "Chapter 16",
+      "topicId": "biology-16-t2",
+      "subTopicId": "biology-16-t2-s1",
+      "topicCode": "16.2.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2011, 2015, 2019, 2023, 2026",
+      "question": "भोपाल गैस त्रासदी (2–3 दिसंबर 1984) में यूनियन कार्बाइड कारखाने से कौन-सी जहरीली गैस का रिसाव हुआ था?",
+      "questionEn": "Which toxic gas leaked from the Union Carbide factory during the Bhopal Gas Tragedy (2–3 December 1984)?",
+      "options": [
+        "मिथाइल आइसोसाइनेट (MIC) — अम्ल वर्षा हेतु SO₂ व NO₂",
+        "ऑक्सीजन व नाइट्रोजन",
+        "मीथेन व हीलियम",
+        "कार्बन डाइऑक्साइड व आर्गन"
+      ],
+      "optionsEn": [
+        "Methyl Isocyanate (MIC) — Acid rain gases: SO₂ & NO₂",
+        "Oxygen & Nitrogen",
+        "Methane & Helium",
+        "Carbon dioxide & Argon"
+      ],
+      "correctIndex": 0,
+      "explanation": "भोपाल त्रासदी में MIC गैस का रिसाव हुआ था। अम्ल वर्षा में SO₂ व NO₂ जल से क्रिया कर H₂SO₄ व HNO₃ बनाते हैं (सूचक: लाइकेन)।",
+      "explanationEn": "MIC gas leaked in the Bhopal tragedy. For acid rain, SO₂ and NO₂ react with water to form H₂SO₄ and HNO₃ (indicator: lichens).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch16-m10",
+      "chapterId": 16,
+      "chapterTitle": "अध्याय 16",
+      "chapterTitleEn": "Chapter 16",
+      "topicId": "biology-16-t1",
+      "subTopicId": "biology-16-t1-s1",
+      "topicCode": "16.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "question": "वायु (प्रदूषण निरोध एवं नियंत्रण) अधिनियम 1981 में किस वर्ष संशोधन कर शोर (ध्वनि) को वायु प्रदूषक में जोड़ा गया?",
+      "questionEn": "In which year was the Air (Prevention and Control of Pollution) Act, 1981 amended to include Noise as an air pollutant?",
+      "options": [
+        "1987 (अमृता देवी बलिदान: 1731)",
+        "1972 (1947)",
+        "1992 (1974)",
+        "2002 (1985)"
+      ],
+      "optionsEn": [
+        "1987 (Amrita Devi sacrifice: 1731)",
+        "1972 (1947)",
+        "1992 (1974)",
+        "2002 (1985)"
+      ],
+      "correctIndex": 0,
+      "explanation": "1987 के संशोधन से ध्वनि प्रदूषण (मात्रक dB; जेट विमान 150 dB) को वायु अधिनियम 1981 में जोड़ा गया; अमृता देवी बलिदान 1731 में हुआ।",
+      "explanationEn": "Noise pollution (unit dB; jet plane 150 dB) was added to the Air Act in 1987; Amrita Devi's sacrifice occurred in 1731.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch16-m11",
+      "chapterId": 16,
+      "chapterTitle": "अध्याय 16",
+      "chapterTitleEn": "Chapter 16",
+      "topicId": "biology-16-t7",
+      "subTopicId": "biology-16-t7-s1",
+      "topicCode": "16.7.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2021",
+      "question": "भारत सरकार द्वारा पर्यावरण (संरक्षण) अधिनियम (Environment Protection Act) किस वर्ष पारित किया गया था?",
+      "questionEn": "In which year was the Environment (Protection) Act passed by the Government of India?",
+      "options": [
+        "1986",
+        "1974",
+        "1992",
+        "2000"
+      ],
+      "optionsEn": [
+        "1986",
+        "1974",
+        "1992",
+        "2000"
+      ],
+      "correctIndex": 0,
+      "explanation": "पर्यावरण की गुणवत्ता की रक्षा हेतु भारत सरकार ने 1986 में पर्यावरण (संरक्षण) अधिनियम पारित किया।",
+      "explanationEn": "The Government of India passed the Environment (Protection) Act in 1986 to safeguard environmental quality.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch16-m12",
+      "chapterId": 16,
+      "chapterTitle": "अध्याय 16",
+      "chapterTitleEn": "Chapter 16",
+      "topicId": "biology-16-t3",
+      "subTopicId": "biology-16-t3-s1",
+      "topicCode": "16.3",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2023",
+      "question": "रेडियोधर्मी अपशिष्ट (Radioactive Waste) को पृथ्वी के भीतर कितनी गहराई पर ढालयुक्त पात्रों में दफनाने की संस्तुति की गई है?",
+      "questionEn": "At what depth beneath Earth's rocks is pre-treated radioactive waste recommended to be buried in shielded containers?",
+      "options": [
+        "50 मीटर नीचे",
+        "500 मीटर नीचे",
+        "5 किलोमीटर नीचे",
+        "10 मीटर नीचे"
+      ],
+      "optionsEn": [
+        "50 metres deep",
+        "500 metres deep",
+        "5 kilometres deep",
+        "10 metres deep"
+      ],
+      "correctIndex": 1,
+      "explanation": "रेडियोधर्मी अपशिष्ट को ढालयुक्त पात्रों में पृथ्वी की सतह से लगभग 500 मीटर नीचे चट्टानों में दफनाना सुरक्षित माना जाता है।",
+      "explanationEn": "Radioactive waste is recommended to be stored in shielded containers buried about 500 m deep beneath rocks.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch16-m13",
+      "chapterId": 16,
+      "chapterTitle": "अध्याय 16",
+      "chapterTitleEn": "Chapter 16",
+      "topicId": "biology-16-t1",
+      "subTopicId": "biology-16-t1-s1",
+      "topicCode": "16.1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2025",
+      "question": "उत्प्रेरक परिवर्तक (Catalytic Converter) में किन महँगी धातुओं का उत्प्रेरक के रूप में प्रयोग होता है?",
+      "questionEn": "Which expensive metals are used as catalysts in a Catalytic Converter?",
+      "options": [
+        "प्लैटिनम, पैलेडियम एवं रोडियम (Pt–Pd–Rh)",
+        "लोहा, ताँबा एवं जस्ता",
+        "सीसा एवं पारा",
+        "सोडियम एवं पोटैशियम"
+      ],
+      "optionsEn": [
+        "Platinum, Palladium, and Rhodium (Pt–Pd–Rh)",
+        "Iron, Copper, and Zinc",
+        "Lead and Mercury",
+        "Sodium and Potassium"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्लैटिनम-पैलेडियम और रोडियम जहरीली गैसों को CO₂, N₂ व H₂O में बदलते हैं (सीसा-रहित पेट्रोल आवश्यक)।",
+      "explanationEn": "Platinum-palladium and rhodium convert poisonous gases into CO₂, N₂, and H₂O (unleaded petrol is mandatory).",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "ch16-s1",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "marks": 2,
+      "question": "जैव आवर्धन (Biomagnification) क्या है? DDT के उदाहरण द्वारा समझाएँ।",
+      "answerPoints": [
+        "खाद्य शृंखला में क्रमिक पोषी स्तरों पर अनिम्नीकरणीय विषैले पदार्थ (DDT, पारा) की सांद्रता में वृद्धि जैव आवर्धन है।",
+        "क्रम: जल (0.003 ppb) ➔ प्राणिप्लवक (0.04 ppm) ➔ छोटी मछली (0.5 ppm) ➔ बड़ी मछली (2 ppm) ➔ पक्षी (25 ppm — कैल्सियम उपापचय बाधित, पतला अण्डकवच)।"
+      ],
+      "questionEn": "What is Biomagnification? Explain with the example of DDT.",
+      "answerPointsEn": [
+        "Increase in concentration of non-biodegradable toxicants (DDT, mercury) at successive trophic levels in a food chain is Biomagnification.",
+        "Sequence: Water (0.003 ppb) ➔ Zooplankton (0.04 ppm) ➔ Small fish (0.5 ppm) ➔ Large fish (2 ppm) ➔ Bird (25 ppm — disturbs calcium metabolism, thinning eggshells)."
+      ],
+      "variants": [],
+      "topicId": "biology-16-t2",
+      "topicCode": "16.2",
+      "subTopicId": "biology-16-t2-s1"
+    },
+    {
+      "id": "ch16-s2",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "marks": 2,
+      "question": "सुपोषण (Eutrophication) एवं शैवाल प्रस्फुटन (Algal Bloom) पर संक्षिप्त टिप्पणी लिखें।",
+      "answerPoints": [
+        "नाइट्रोजन व फॉस्फोरस युक्त अपशिष्ट मिलने से झीलों की प्राकृतिक कालप्रभावन (उथली व गर्म होना) सुपोषण कहलाता है।",
+        "अधिक पोषकों से प्लवकीय शैवालों की अत्यधिक वृद्धि शैवाल प्रस्फुटन है, जिससे जल की O₂ घटती है और मछलियाँ मर जाती हैं।"
+      ],
+      "questionEn": "Write brief notes on Eutrophication and Algal Bloom.",
+      "answerPointsEn": [
+        "Natural ageing of a lake (becoming shallower and warmer) due to nutrient enrichment with nitrogen and phosphorus wastes is Eutrophication.",
+        "Excessive proliferation of planktonic algae due to high nutrients is Algal Bloom, depleting dissolved O₂ and killing fish."
+      ],
+      "variants": [],
+      "topicId": "biology-16-t2",
+      "topicCode": "16.2",
+      "subTopicId": "biology-16-t2-s1"
+    },
+    {
+      "id": "ch16-s3",
+      "year": "BSEB 2014, 2018, 2022, 2026",
+      "marks": 2,
+      "question": "हरितगृह प्रभाव (Greenhouse Effect) तथा विश्वव्यापी उष्णता से आप क्या समझते हैं?",
+      "answerPoints": [
+        "CO₂ (60%), CH₄ (20%), CFC (14%) व N₂O (6%) पृथ्वी से परावर्तित दीर्घतरंग विकिरण को रोककर वायुमंडल को गर्म रखती हैं।",
+        "इनकी मात्रा बढ़ने से पृथ्वी का औसत ताप बढ़ना विश्वव्यापी उष्णता है (ध्रुवीय बर्फ पिघलना, एल-नीनो प्रभाव)।"
+      ],
+      "questionEn": "What do you understand by Greenhouse Effect and Global Warming?",
+      "answerPointsEn": [
+        "CO₂ (60%), CH₄ (20%), CFC (14%), and N₂O (6%) trap long-wave infrared radiation reflected from Earth, warming the atmosphere.",
+        "Rising levels of these gases increase Earth's average temperature — causing Global Warming (melting polar ice, El Nino effect)."
+      ],
+      "variants": [],
+      "topicId": "biology-16-t4",
+      "topicCode": "16.4",
+      "subTopicId": "biology-16-t4-s1"
+    },
+    {
+      "id": "ch16-s4",
+      "year": "BSEB 2015, 2019, 2023",
+      "marks": 2,
+      "question": "ई-अपशिष्ट (E-waste) क्या है? इसके सुरक्षित निपटान का उपाय लिखें।",
+      "answerPoints": [
+        "मरम्मत न हो सकने वाले पुराने कंप्यूटर व इलेक्ट्रॉनिक सामान ई-अपशिष्ट कहलाते हैं।",
+        "इनसे ताँबा, लोहा, सिलिकॉन, निकिल व सोना निकालने हेतु पर्यावरण-अनुकूल पुनर्चक्रण (Recycling) ही सर्वोत्तम समाधान है।"
+      ],
+      "questionEn": "What is E-waste? Suggest the best solution for its safe disposal.",
+      "answerPointsEn": [
+        "Irreparable computers and other discarded electronic goods are called electronic wastes (E-waste).",
+        "Eco-friendly recycling to recover metals like copper, iron, silicon, nickel, and gold is the only sustainable solution."
+      ],
+      "variants": [],
+      "topicId": "biology-16-t3",
+      "topicCode": "16.3",
+      "subTopicId": "biology-16-t3-s1"
+    },
+    {
+      "id": "ch16-s5",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "marks": 2,
+      "question": "अम्लीय वर्षा (Acid Rain) तथा ध्वनि प्रदूषण (Noise Pollution) के कारण व दुष्प्रभाव लिखें।",
+      "answerPoints": [
+        "अम्ल वर्षा: वायु के SO₂ व NO₂ वर्षा जल से मिलकर H₂SO₄ व HNO₃ बनाते हैं, जिससे स्मारक (संगमरमर कैंसर) व फसलें नष्ट होती हैं (लाइकेन संकेतक)।",
+        "ध्वनि प्रदूषण: >80 dB शोर (जेट विमान 150 dB) से बहरापन, उच्च रक्तचाप, एड्रीनैलिन स्राव वृद्धि व मानसिक तनाव होता है।"
+      ],
+      "questionEn": "Write the causes and harmful effects of Acid Rain and Noise Pollution.",
+      "answerPointsEn": [
+        "Acid Rain: Atmospheric SO₂ and NO₂ combine with rainwater to form H₂SO₄ and HNO₃, damaging monuments (marble cancer) and crops (lichens act as indicators).",
+        "Noise Pollution: Sound >80 dB (jet plane 150 dB) causes deafness, high BP, increased adrenaline secretion, and mental stress."
+      ],
+      "variants": [],
+      "topicId": "biology-16-t2",
+      "topicCode": "16.2",
+      "subTopicId": "biology-16-t2-s1"
+    },
+    {
+      "id": "ch16-s6",
+      "question": "अमृता देवी विश्नोई (1731) एवं संयुक्त वन प्रबंधन (JFM) पर संक्षिप्त टिप्पणी लिखें।",
+      "questionEn": "Write brief notes on Amrita Devi Bishnoi (1731) and Joint Forest Management (JFM).",
+      "answerPoints": [
+        "1731 में जोधपुर (राजस्थान) में खेजड़ी के वृक्षों को बचाने हेतु अमृता देवी विश्नोई व सैकड़ों लोगों ने अपने प्राण न्योछावर किए (उनकी स्मृति में राष्ट्रीय वन्यजीव संरक्षण पुरस्कार)।",
+        "संयुक्त वन प्रबंधन (JFM — 1980 का दशक): स्थानीय समुदायों की भागीदारी से वनों की रक्षा व वनोत्पादों (फल, गोंद, औषधि) का सतत लाभ।"
+      ],
+      "answerPointsEn": [
+        "In 1731 in Jodhpur (Rajasthan), Amrita Devi Bishnoi and hundreds of villagers sacrificed their lives hugging Khejri trees (honoured by the National Wildlife Protection Award).",
+        "Joint Forest Management (JFM — 1980s): Involving local communities in forest protection in return for sustainable forest products (fruits, gum, medicines)."
+      ],
+      "year": "BSEB 2022",
+      "variants": []
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "ch16-l1",
+      "year": "BSEB 2011, 2015, 2019, 2022, 2025",
+      "marks": 5,
+      "question": "वायु प्रदूषण क्या है? इसके नियंत्रण हेतु स्थिर वैद्युत अवक्षेपित्र, मार्जक, उत्प्रेरक परिवर्तक एवं CNG की भूमिका का वर्णन करें।",
+      "answerPoints": [
+        "वायु (प्रदूषण निरोध एवं नियंत्रण) अधिनियम 1981 (1987 में शोर शामिल); PM 2.5 कण श्वसन हेतु सर्वाधिक घातक।",
+        "1. स्थिर वैद्युत अवक्षेपित्र: तापीय संयंत्रों के 99% कणिकीय पदार्थ हटाता है। 2. मार्जक (Scrubber): SO₂ जैसी गैसें हटाता है।",
+        "3. उत्प्रेरक परिवर्तक (प्लैटिनम-पैलेडियम-रोडियम): जहरीली गैसों को CO₂, N₂ व H₂O में बदलता है (सीसा-रहित पेट्रोल आवश्यक)।",
+        "4. दिल्ली में CNG बसें (सस्ती, पूर्ण दहन, मिलावट असंभव) तथा भारत स्टेज उत्सर्जन मानक।"
+      ],
+      "questionEn": "What is Air Pollution? Describe the roles of Electrostatic Precipitator, Scrubber, Catalytic Converter, and CNG in its control.",
+      "answerPointsEn": [
+        "Air (Prevention and Control of Pollution) Act 1981 (noise added in 1987); PM 2.5 particles are most harmful to respiration.",
+        "1. Electrostatic Precipitator: Removes 99% particulate matter from thermal power plants. 2. Scrubber: Removes gases like SO₂.",
+        "3. Catalytic Converter (Platinum-Palladium-Rhodium): Converts toxic gases into CO₂, N₂, and H₂O (requires unleaded petrol).",
+        "4. CNG buses in Delhi (cheaper, burns efficiently, cannot be adulterated) and Bharat Stage emission norms."
+      ],
+      "variants": [],
+      "topicId": "biology-16-t1",
+      "topicCode": "16.1",
+      "subTopicId": "biology-16-t1-s1"
+    },
+    {
+      "id": "ch16-l2",
+      "year": "BSEB 2012, 2016, 2020, 2023, 2026",
+      "marks": 5,
+      "question": "ओजोन परत क्षरण के कारण, मानव स्वास्थ्य पर दुष्प्रभाव एवं मॉन्ट्रियल प्रोटोकॉल का वर्णन करें।",
+      "variants": [
+        {
+          "question": "वनोन्मूलन के कारण, दुष्परिणाम तथा वन संरक्षण में जनभागीदारी (अमृता देवी, चिपको, JFM) का वर्णन करें।",
+          "year": "BSEB 2014, 2018, 2021, 2024"
+        }
+      ],
+      "answerPoints": [
+        "समतापमंडल का \"अच्छा ओजोन\" सूर्य की हानिकारक UV-B किरणों को अवशोषित करता है (मोटाई: डॉब्सन इकाई DU)।",
+        "क्षरण कारण: रेफ्रिजरेटर/एरोसोल से निकले CFC पर UV किरणें पड़ने पर क्लोरीन परमाणु मुक्त होकर उत्प्रेरक रूप में O₃ को O₂ में तोड़ते हैं (अंटार्कटिका ओजोन छिद्र)।",
+        "दुष्प्रभाव: DNA उत्परिवर्तन, त्वचा बुढ़ापा व त्वचा कैंसर, कॉर्निया सूजन (हिम-अंधता) व मोतियाबिंद।",
+        "नियंत्रण: मॉन्ट्रियल प्रोटोकॉल (1987) द्वारा CFC व अन्य ओजोन क्षयकारी पदार्थों पर वैश्विक रोक।"
+      ],
+      "questionEn": "Describe the causes of Ozone Layer Depletion, its harmful effects on human health, and the Montreal Protocol.",
+      "answerPointsEn": [
+        "'Good ozone' in the stratosphere absorbs harmful solar UV-B radiation (thickness measured in Dobson Units, DU).",
+        "Cause of depletion: UV rays act on CFCs from refrigerators/aerosols releasing Cl atoms that catalytically degrade O₃ to O₂ (Antarctic ozone hole).",
+        "Harmful effects: DNA mutation, skin ageing & skin cancer, corneal inflammation (snow-blindness), and cataract.",
+        "Control: Montreal Protocol (1987) globally restricting emission of CFCs and ozone-depleting substances."
+      ],
+      "topicId": "biology-16-t5",
+      "topicCode": "16.5",
+      "subTopicId": "biology-16-t5-s1"
+    }
+  ],
+  "extras": {
+    "flowchartTitle": "पानी की खाद्य शृंखला में DDT का जैव आवर्धन",
+    "flowchartSteps": "पानी (0.003 ppb) ➔ प्राणिप्लवक (0.04 ppm) ➔ छोटी मछली (0.5 ppm) ➔ बड़ी मछली (2 ppm) ➔ मछली खाने वाले पक्षी (25 ppm — पतला अंडा छिलका)",
+    "ncertHighlight": "NCERT पक्का तथ्य: ओजोन की मोटाई डॉब्सन इकाई (DU) में नापते हैं। मॉन्ट्रियल प्रोटोकॉल (1987) ओजोन बचाने के लिए है; हरितगृह गैसों में CO₂ (60%) और CH₄ (20%) का सबसे बड़ा हिस्सा है।",
+    "comparisonPair": {
+      "sectionTitle": "अच्छा ओजोन (समतापमंडल) बनाम खराब ओजोन (क्षोभमंडल)",
+      "leftTitle": "(A) अच्छा ओजोन (समतापमंडल — ऊपर)",
+      "leftPoints": [
+        "वायुमंडल की ऊपरी परत समतापमंडल में सुरक्षा कवच बनकर रहता है।",
+        "सूरज की खतरनाक UV-B किरणों को रोककर DNA खराबी व त्वचा कैंसर से बचाता है।",
+        "CFC से निकले क्लोरीन परमाणु इसे तोड़कर ओजोन छिद्र बनाते हैं।"
+      ],
+      "rightTitle": "(B) खराब ओजोन (क्षोभमंडल — नीचे)",
+      "rightPoints": [
+        "धरती के पास निचली हवा (क्षोभमंडल) में प्रदूषक गैस के रूप में बनता है।",
+        "यह पौधों और इंसान-जानवरों के फेफड़ों को नुकसान पहुँचाता है।"
+      ]
+    }
+  },
+  "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"16.1\" data-section=\"theory\"><h2>16.1 वायु प्रदूषण एवं उसका नियंत्रण (Air Pollution and its Control)</h2>\n<p class=\"ncert-overview-lead\"><strong>अध्याय परिचय:</strong> बढ़ती आबादी और कारखानों से हवा, पानी और मिट्टी का प्रदूषण, प्लास्टिक व रेडियोधर्मी कचरा, ग्लोबल वार्मिंग (भूमंडलीय तापन), ओजोन परत में छेद और जंगलों की कटाई बड़ी समस्या बन गई है। इस आखिरी अध्याय में हम इन सबके कारण, आंकड़े और रोकने के पक्के उपाय सीखेंगे।</p>\n<div class=\"math-eq-callout\">Electrostatic precipitator (99% PM), Scrubber (SO₂), Catalytic converter (Pt-Pd-Rh), CNG, Bharat Stage norms, Noise pollution.</div>\n<ul class=\"pl-5 list-disc space-y-1 marker:text-[#14532d]\"><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>9 प्रमुख कारक:</b> कार्बनिक यौगिकों, नाइट्रोजन के ऑक्साइड (NOₓ) व सल्फर यौगिकों की बढ़ती सांद्रता, स्वचालित वाहनों का धुआँ/निर्वातक, औद्योगिक धुआँ, घरेलू अपमार्जक व पीड़कनाशी, एरोसॉल, क्षोभमंडलीय ओजोन (बुरा ओजोन), तथा प्राकृतिक प्रदूषक (ज्वालामुखी गैसें, परागकण, धूल कण)।<br/>• <i>विशेष ऐतिहासिक नोट:</i> पश्चिमी मध्य अफ्रीका के <b>कैमरून (Cameroon — लेक न्योस)</b> में <b>अगस्त 1986</b> में ज्वालामुखी गैस रिसाव से हजारों लोगों की मृत्यु हो गई थी।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>वायु प्रदूषकों के 2 वर्ग:</b> (1) <b>प्राथमिक प्रदूषक</b> (जो सीधे स्रोत से वायु में मिलते हैं — <b>SO₂, CO, NOₓ</b>); (2) <b>द्वितीयक प्रदूषक</b> (प्राथमिक प्रदूषकों की आपसी रासायनिक क्रिया से बने — <b>PAN / पेरॉक्सी एसिटिल नाइट्रेट</b>, स्मॉग)।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>प्रमुख दुष्प्रभाव:</b> फ्लोराइड व PAN पत्तीदार सब्जियों को नुकसान पहुँचाते हैं; NOₓ व फ्लोराइड फसल उत्पादकता घटाते हैं; <b>SO₂ से लाइकेन की मृत्यु</b> होती है (SO₂ सूचक) तथा मानव आँख व गले में रूखापन आता है; हाइड्रोकार्बन से <b>कैंसर</b>; PAN से आँखों में जलन व फेफड़ों को क्षति; <b>CO (कार्बन मोनोऑक्साइड)</b> से <b>हृदय-वाहिका तंत्र (Cardiovascular system)</b> को क्षति; रुई के महीन धूलकण से श्वसन व <b>दमा (Asthma)</b> रोग।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>प्रदूषित शहर व नियंत्रण उपकरण:</b> CPCB (अगस्त 2003) की सूची में अहमदाबाद प्रथम व कानपुर द्वितीय स्थान पर रहे; 1990 के वैश्विक अध्ययन में <b>दिल्ली 4थे स्थान</b> पर थी। <b>नियंत्रण उपकरण:</b> <b>स्थिर वैद्युत अवक्षेपित्र (Electrostatic Precipitator — 99% कणिकीय पदार्थ हटाता है)</b>, मार्जक (Scrubber — SO₂ हटाता है), उत्प्रेरक परिवर्तक (Pt-Pd-Rh), तथा दिल्ली में <b>CNG</b> बसें।</li></ul><div data-pdf-block=\"true\" data-pdf-gap=\"2\" class=\"box-vvi print-avoid-break\"><span class=\"box-title\">🔥 भोपाल गैस त्रासदी (Bhopal Gas Tragedy — 1-Mark व 2-Mark VVI)</span><b>2–3 दिसंबर 1984 की मध्यरात्रि</b> को भोपाल स्थित <b>यूनियन कार्बाइड कंपनी (Union Carbide)</b> के कीटनाशक कारखाने से अत्यंत जहरीली गैस <b>मिथाइल आइसोसाइनेट (MIC — Methyl Isocyanate)</b> <i>(व फॉस्जीन)</i> का रिसाव हुआ, जिससे हजारों लोगों की मृत्यु हो गई व लाखों लोग आँख और श्वसन रोगों से पीड़ित हुए।</div><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg viewBox=\"0 0 680 155\" class=\"w-full h-auto bg-white\"><rect x=\"0\" y=\"0\" width=\"680\" height=\"155\" fill=\"#ffffff\"></rect><text x=\"340\" y=\"19\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">जलीय खाद्य शृंखला में DDT का जैव आवर्धन (Biomagnification)</text><defs><marker id=\"arrBio\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0 0, 7 3.5, 0 7\" fill=\"#dc2626\"></polygon></marker></defs><rect x=\"14\" y=\"42\" width=\"106\" height=\"62\" rx=\"7\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.4\"></rect><text x=\"67\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0369a1\">तालाब का जल</text><text x=\"67\" y=\"81\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"bold\" fill=\"#0c4a6e\">0.003 ppb</text><text x=\"67\" y=\"95\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#475569\">(न्यूनतम DDT)</text><line x1=\"120\" y1=\"73\" x2=\"144\" y2=\"73\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrBio)\"></line><rect x=\"148\" y=\"42\" width=\"108\" height=\"62\" rx=\"7\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.4\"></rect><text x=\"202\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#15803d\">प्राणिप्लवक</text><text x=\"202\" y=\"81\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"bold\" fill=\"#14532d\">0.04 ppm</text><text x=\"202\" y=\"95\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#475569\">(Zooplankton)</text><line x1=\"256\" y1=\"73\" x2=\"280\" y2=\"73\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrBio)\"></line><rect x=\"284\" y=\"42\" width=\"108\" height=\"62\" rx=\"7\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"1.4\"></rect><text x=\"338\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#854d0e\">छोटी मछली</text><text x=\"338\" y=\"81\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"bold\" fill=\"#713f12\">0.5 ppm</text><text x=\"338\" y=\"95\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#475569\">(Small Fish)</text><line x1=\"392\" y1=\"73\" x2=\"416\" y2=\"73\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrBio)\"></line><rect x=\"420\" y=\"42\" width=\"108\" height=\"62\" rx=\"7\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"1.4\"></rect><text x=\"474\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#9a3412\">बड़ी मछली</text><text x=\"474\" y=\"81\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"bold\" fill=\"#7c2d12\">2 ppm</text><text x=\"474\" y=\"95\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#475569\">(Large Fish)</text><line x1=\"528\" y1=\"73\" x2=\"552\" y2=\"73\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrBio)\"></line><rect x=\"556\" y=\"42\" width=\"112\" height=\"62\" rx=\"7\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.6\"></rect><text x=\"612\" y=\"62\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#991b1b\">मत्स्यभक्षी पक्षी</text><text x=\"612\" y=\"79\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#7f1d1d\">25 ppm (सर्वाधिक)</text><text x=\"612\" y=\"94\" text-anchor=\"middle\" font-size=\"8.3\" fill=\"#991b1b\">पतला अण्डकवच ➔ टूटना</text><text x=\"340\" y=\"132\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"bold\" fill=\"#b91c1c\">प्रत्येक ऊपरी पोषी स्तर पर अनिम्नीकरणीय विष (DDT / पारा) की सांद्रता कई गुना बढ़ती जाती है!</text></svg></div></section><section>\n<ul><li>स्थिरवैद्युत अवक्षेपित्र (Electrostatic Precipitator): बिजली घरों (थर्मल पावर प्लांट) के धुएँ से 99% से ज्यादा धूल के कण हटाने की सबसे बढ़िया मशीन! मार्जक (Scrubber) धुएँ से SO₂ जैसी गैसें हटाता है। CPCB के मुताबिक 2.5 माइक्रोमीटर या उससे छोटे धूल कण (PM 2.5) फेफड़ों के लिए सबसे खतरनाक हैं।</li><li>उत्प्रेरक परिवर्तक (Catalytic Converter): गाड़ियों में लगा प्लैटिनम-पैलेडियम व रोडियम वाला यंत्र जो जहरीली गैसों (CO, NOₓ, अधजले हाइड्रोकार्बन) को साफ CO₂, N₂ और पानी की भाप में बदल देता है। इसमें बिना सीसे (Unleaded) वाला पेट्रोल ही डालना चाहिए। दिल्ली में 2002 के अंत तक सारी बसें CNG पर चला दी गईं।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"16.2\" data-section=\"theory\"><h2>16.2 जल प्रदूषण: BOD, सुपोषण एवं जैव आवर्धन (Water Pollution: BOD, Eutrophication &amp; Biomagnification)</h2>\n<p class=\"ncert-concept-lead\">BOD rises with sewage; Algal bloom; DDT biomagnification (0.003 ppb → 25 ppm in birds); FOAM (Arcata).</p>\n<div data-pdf-block=\"true\" data-pdf-gap=\"2\" class=\"box-ncert print-avoid-break\"><span class=\"box-title\">⭐ प्रदूषण एवं प्रदूषक के प्रकार (पर्यावरण संरक्षण अधिनियम — 1986)</span>• <b>प्रदूषण (Pollution):</b> भूमि, जल व वायुमंडल के भौतिक, रासायनिक या जैविक गुणों में होने वाला कोई भी अवांछित परिवर्तन जो मानव व अन्य जीवों के लिए हानिकारक हो। भारत सरकार ने <b>पर्यावरण (संरक्षण) अधिनियम 1986</b> पारित किया।<br/>• <b>प्रदूषक (Pollutants) के 2 वर्ग:</b><br/>  (1) <b>जैव निम्नीकरणीय (Biodegradable):</b> सूक्ष्मजीवों द्वारा अपघटित होने वाले — <i>वाहित मल (Sewage), कृषि अपशिष्ट, कागज, लकड़ी, पत्ती</i>।<br/>  (2) <b>जैव अनिम्नीकरणीय (Non-biodegradable):</b> जो आसानी से अपघटित नहीं होते — <i>प्लास्टिक, रसायन (DDT), भारी धातुएँ, रेडियोधर्मी पदार्थ</i>।<br/>• <b>प्रदूषण के 5 प्रकार:</b> वायु, जल, ध्वनि (शोर), भूमि (मृदा) तथा विकिरण प्रदूषण।</div>\n<ul><li>जैव आवर्धन (Biomagnification): न सड़ने वाले जहर (जैसे DDT, पारा) का खाद्य शृंखला में ऊपर जाने पर लगातार बढ़ना — पानी (0.003 ppb) → प्राणिप्लवक (0.04 ppm) → छोटी मछली (0.5 ppm) → बड़ी मछली (2 ppm) → मछली खाने वाले पक्षी (25 ppm), जिससे पक्षियों के अंडों का छिलका पतला होकर समय से पहले टूट जाता है!</li><li>सुपोषण (Eutrophication): नालों के नाइट्रोजन-फॉस्फोरस से झील का प्राकृतिक रूप से बूढ़ा होना (Natural ageing) — इसमें ऊपर खूब काई (शैवाल प्रस्फुटन) फैल जाती है और पानी में ऑक्सीजन घटने से मछलियाँ मर जाती हैं। कैलिफोर्निया के अर्काटा शहर (FOAM) ने प्राकृतिक दलदली तालाबों से गंदा पानी साफ करने का शानदार तरीका बनाया।</li></ul>\n<ul><li><strong>जैव आवर्धन (Biomagnification):</strong> खाद्य शृंखला में नीचे से ऊपर जाने पर न सड़ने वाले जहरीले रसायनों (जैसे DDT या पारा) की मात्रा का हर अगले जीव के शरीर में कई गुना बढ़ते जाना।</li><li><strong>सुपोषण (यूट्रोफिकेशन) (Eutrophication):</strong> नाइट्रोजन व फॉस्फोरस ज्यादा मिल जाने से झील का प्राकृतिक रूप से बूढ़ा होकर उथला व गंदा हो जाना, जिससे खूब काई जमती है और मछलियाँ मरने लगती हैं।</li></ul>\n<div class=\"diagram-caption flex flex-wrap items-center justify-between gap-2\"><span class=\"flex-1 text-center\">चित्र 16.1: प्रमुख हरितगृह गैसों का सापेक्ष योगदान (CO₂ 60%, CH₄ 20%, CFC 14%, N₂O 6%) एवं अम्ल वर्षा व ओजोन परत</span></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"16.3\" data-section=\"theory\"><h2>16.3 ठोस अपशिष्ट, कृषि रसायन एवं रेडियोसक्रिय अपशिष्ट (Solid Wastes, Agro-Chemicals &amp; Radioactive Wastes)</h2>\n<p class=\"ncert-concept-lead\">Polyblend (Ahmed Khan); E-waste recycling; Integrated organic farming (Ramesh Chandra Dagar); Chernobyl/Three Mile Island.</p>\n<ul><li>इलेक्ट्रॉनिक कचरे (E-waste) से निपटने का एकमात्र सही तरीका रीसाइक्लिंग (पुनर्चक्रण) है; रेडियोधर्मी कचरे को मजबूत डिब्बों में बंद करके जमीन के 500 मीटर नीचे चट्टानों में दबाया जाता है।</li></ul>\n<ul><li><strong>पॉलीब्लेंड (Polyblend):</strong> अहमद खान द्वारा पुराने प्लास्टिक को रीसाइकिल करके बनाया गया बारीक पाउडर, जिसे डामर में मिलाकर बहुत मजबूत सड़कें बनती हैं।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"16.4\" data-section=\"theory\"><h2>16.4 ग्रीनहाउस प्रभाव एवं विश्वव्यापी उष्णता (Greenhouse Effect &amp; Global Warming)</h2>\n<div class=\"math-eq-callout\">CO₂ (60%), CH₄ (20%), CFCs (14%), N₂O (6%); Average Earth temp 15°C (would be -18°C without GHG).</div>\n<ul><li>हरितगृह प्रभाव एक प्राकृतिक घटना है जो धरती को गर्म रखती है — इसके बिना धरती का औसत तापमान 15°C की जगह −18°C (बर्फ जैसा ठंडा) होता! हरितगृह गैसों का हिस्सा (याद रखें): CO₂ (60%), CH₄ (20%), CFC (14%) और N₂O (6%)।</li><li>पिछली सदी में धरती का तापमान 0.6°C बढ़ा है, जिससे एल नीनो असर, ध्रुवों की बर्फ पिघलना और समुद्र का जलस्तर बढ़ना दिख रहा है।</li><li>समतापमंडल (Stratosphere) का \"अच्छा ओजोन\" सूरज की खतरनाक UV-B किरणों को रोककर हमारी रक्षा करता है। ओजोन की मोटाई डॉब्सन इकाई (DU) में नापते हैं।</li><li>फ्रिज-AC से निकलने वाली CFC गैस से UV किरणें क्लोरीन परमाणु निकालती हैं, जो ओजोन (O₃ → O₂) को लगातार तोड़ते रहते हैं — इसी से अंटार्कटिका के ऊपर ओजोन छिद्र (Ozone Hole) बना। UV-B किरणों से DNA खराब होता है, त्वचा का कैंसर और आँखों में हिम-अंधता (Snow-blindness / कॉर्निया में सूजन) होती है।</li><li>अहमद खान (बेंगलुरु) ने प्लास्टिक कचरे को पीसकर \"पॉलीब्लेंड\" पाउडर बनाया और उसे डामर (बिटुमेन) में मिलाकर सड़क बनाई — इससे सड़क पर पानी का असर कम हुआ और सड़क की उम्र 3 गुना बढ़ गई।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 16.4)</div>\n    <div class=\"ncert-intext-q\">हरितगृह प्रभाव (Greenhouse Effect) तथा विश्वव्यापी उष्णता से आप क्या समझते हैं?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">CO₂ (60%), CH₄ (20%), CFC (14%) व N₂O (6%) पृथ्वी से परावर्तित दीर्घतरंग विकिरण को रोककर वायुमंडल को गर्म रखती हैं। इनकी मात्रा बढ़ने से पृथ्वी का औसत ताप बढ़ना विश्वव्यापी उष्णता है (ध्रुवीय बर्फ पिघलना, एल-नीनो प्रभाव)।</div>\n    </details>\n  </div><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg viewBox=\"0 0 680 182\" class=\"w-full h-auto bg-white\"><rect x=\"0\" y=\"0\" width=\"680\" height=\"182\" fill=\"#ffffff\"></rect><text x=\"340\" y=\"19\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">ध्वनि प्रदूषण तीव्रता पैमाना (dB) एवं प्रमुख पर्यावरण अधिनियम/आंदोलन</text><rect x=\"24\" y=\"36\" width=\"150\" height=\"36\" rx=\"5\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.4\"></rect><text x=\"99\" y=\"52\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#166534\">25–30 dB</text><text x=\"99\" y=\"65\" text-anchor=\"middle\" font-size=\"8.8\" fill=\"#15803d\">साधारण सहनीय ध्वनि</text><rect x=\"184\" y=\"36\" width=\"150\" height=\"36\" rx=\"5\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"1.4\"></rect><text x=\"259\" y=\"52\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#854d0e\">80 dB</text><text x=\"259\" y=\"65\" text-anchor=\"middle\" font-size=\"8.8\" fill=\"#a16207\">बेचैनी व शोर आरंभ</text><rect x=\"344\" y=\"36\" width=\"150\" height=\"36\" rx=\"5\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"1.4\"></rect><text x=\"419\" y=\"52\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#9a3412\">130–140 dB</text><text x=\"419\" y=\"65\" text-anchor=\"middle\" font-size=\"8.8\" fill=\"#c2410c\">तीव्र पीड़ा व सिरदर्द</text><rect x=\"504\" y=\"36\" width=\"152\" height=\"36\" rx=\"5\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.5\"></rect><text x=\"580\" y=\"52\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#991b1b\">150 dB (जेट विमान)</text><text x=\"580\" y=\"65\" text-anchor=\"middle\" font-size=\"8.8\" fill=\"#b91c1c\">कर्णपटह क्षति / बहरापन</text><rect x=\"24\" y=\"88\" width=\"632\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.3\"></rect><text x=\"340\" y=\"106\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"bold\" fill=\"#0f172a\">बिहार बोर्ड VVI वर्ष-सारणी (एक नजर में याद करें):</text><text x=\"340\" y=\"125\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"bold\" fill=\"#065f46\">1731: अमृता देवी विश्नोई (जोधपुर)  •  1974: चिपको आंदोलन (गढ़वाल)  •  1981: वायु अधिनियम (1987 में शोर शामिल)</text><text x=\"340\" y=\"143\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"bold\" fill=\"#1e40af\">2–3 दिस. 1984: भोपाल गैस त्रासदी (MIC)  •  1985: गंगा कार्य योजना  •  1986: पर्यावरण संरक्षण अधिनियम</text><text x=\"340\" y=\"160\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"bold\" fill=\"#9a3412\">1987: मॉन्ट्रियल प्रोटोकॉल (1989 प्रभावी)  •  1980s: संयुक्त वन प्रबंधन (JFM)</text></svg></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"16.5\" data-section=\"theory\"><h2>16.5 ओज़ोन अवक्षय (मॉन्ट्रियल प्रोटोकॉल) एवं वनोन्मूलन (Ozone Depletion &amp; Deforestation)</h2>\n<p class=\"ncert-concept-lead\">Dobson units (DU); CFC Cl radicals; Montreal Protocol (1987); Chipko Movement, Amrita Devi Bishnoi, JFM.</p>\n<ul class=\"pl-5 list-disc space-y-1.5 marker:text-[#14532d]\"><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>हरितगृह प्रभाव (Greenhouse Effect) एवं ग्लोबल वार्मिंग:</b> जीवाश्म ईंधन के दहन व वन कटाई से वायुमंडल में CO₂ बढ़ी है। CO₂ व अन्य हरितगृह गैसें पृथ्वी से परावर्तित <b>अवरक्त (Infrared)</b> ऊष्मीय किरणों को सोखकर बाहर जाने से रोकती हैं। <b>4 मुख्य हरितगृह गैसें:</b> <b>CO₂ (60%)</b>, <b>CH₄ (20%)</b>, <b>CFCs (14%)</b>, तथा <b>N₂O (6%)</b>।<br/>• <b>ग्लोबल वार्मिंग का खतरा:</b> पृथ्वी का औसत ताप बढ़ना (अनुमानित वृद्धि <b>1.5°C से 4.5°C</b>) ➔ <b>ध्रुवीय हिमटोप (Polar ice caps)</b> पिघलना ➔ समुद्र का जलस्तर बढ़ना ➔ तटीय क्षेत्र व द्वीप जलमग्न।<br/>• <b>4 नियंत्रण उपाय:</b> (1) जीवाश्म ईंधन का कम उपयोग, (2) अधिक से अधिक वृक्षारोपण, (3) जनसंख्या नियंत्रण, (4) ऊर्जा संरक्षण व दक्ष उपयोग।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>ओजोन परत (Ozone Layer — O₃) एवं मॉन्ट्रियल प्रोटोकॉल:</b> अधिकांश वायुमंडलीय गैसें ट्रोपोस्फियर में होती हैं, जबकि <b>अच्छा ओजोन समतापमंडल (Stratosphere) में 16 km से 50 km की ऊँचाई</b> पर पाया जाता है। यह सूर्य की घातक <b>पराबैंगनी (UV-B)</b> किरणों से रक्षा करता है (UV-B से <b>हिम-अंधता / Snow-blindness</b> व त्वचा कैंसर होता है)।<br/>• ओजोन की मोटाई का मात्रक = <b>डॉब्सन इकाई (Dobson Unit — DU)</b>। सर्वाधिक घातक CFC = <b>फ्रिऑन (CCl₂F₂)</b>।<br/>• <b>मॉन्ट्रियल प्रोटोकॉल (Montreal Protocol):</b> CFC व ओजोन क्षयकारी रसायनों के उत्सर्जन को कम करने हेतु <b>1987 में मॉन्ट्रियल (कनाडा)</b> में हस्ताक्षरित तथा <b>जनवरी 1989</b> से प्रभावी हुआ।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>अम्लीय वर्षा (Acid Rain — VVI):</b> वायुमंडल में मौजूद SO₂ व NO₂ वर्षा के जल से क्रिया कर प्रबल अम्ल बनाते हैं:<br/><code>SO₂ + H₂O ➔ H₂SO₄ (सल्फ्यूरिक अम्ल)</code>  |  <code>NO₂ + H₂O ➔ HNO₃ (नाइट्रिक अम्ल)</code><br/>• <b>प्रभाव:</b> जीव-जंतु, मकानों/ऐतिहासिक स्मारकों (ताजमहल का संगमरमर कैंसर), पुलों व सड़कों को क्षति; पत्तियों में प्रकाश संश्लेषण धीमा पड़ना। <b>लाइकेन (Lichens) अम्ल वर्षा व SO₂ प्रदूषण के सर्वोत्तम जैव संकेतक</b> हैं।</li></ul><img alt=\"चित्र 16.1: प्रमुख हरितगृह गैसों का सापेक्ष योगदान (CO₂ 60%, CH₄ 20%, CFC 14%, N₂O 6%) एवं अम्ल वर्षा व ओजोन परत\" class=\"ncert-custom-img\" style=\"display:none\"/><img alt=\"चित्र 16.2: जलीय खाद्य शृंखला में DDT का जैव आवर्धन (0.003 ppb से मत्स्यभक्षी पक्षी में 25 ppm तक वृद्धि)\" class=\"ncert-custom-img\" style=\"display:none\"/><img alt=\"चित्र 16.3: ध्वनि तीव्रता (डेसीबल dB) पैमाना एवं भारत के प्रमुख पर्यावरण संरक्षण अधिनियम व आंदोलन\" class=\"ncert-custom-img\" style=\"display:none\"/><div class=\"diagram-caption flex flex-wrap items-center justify-between gap-2\"><span class=\"flex-1 text-center\">चित्र 16.3: ध्वनि तीव्रता (डेसीबल dB) पैमाना एवं भारत के प्रमुख पर्यावरण संरक्षण अधिनियम व आंदोलन</span></div></section>\n<ul><li>रमेश चंद्र डागर (सोनीपत, हरियाणा) ने एकीकृत जैविक खेती (मधुमक्खी पालन, डेयरी, बारिश का पानी जमा करना, कम्पोस्ट खाद और खेती को जोड़कर) का जीरो-वेस्ट मॉडल तैयार किया।</li><li>जंगल बचाओ आंदोलन: 1731 में राजस्थान के जोधपुर में अमृता देवी बिश्नोई ने खेजड़ी पेड़ बचाने के लिए अपनी जान दे दी थी। 1974 में गढ़वाल हिमालय में पेड़ों से चिपककर \"चिपको आंदोलन\" चला। 1980 के दशक में भारत सरकार ने संयुक्त वन प्रबंधन (JFM) शुरू किया।</li></ul>\n<ul><li><strong>डॉब्सन इकाई (DU) (Dobson Unit):</strong> वायुमंडल (समतापमंडल) में धरती से ऊपर तक ओजोन परत की मोटाई नापने की मानक इकाई।</li></ul>\n<div id=\"chapter-16-diagram-1\" data-pdf-block=\"true\" data-pdf-gap=\"2.2\" class=\"diagram-slot print-avoid-break\"><div class=\"diagram-slot-body\"><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg viewBox=\"0 0 680 198\" class=\"w-full h-auto bg-white\"><rect x=\"0\" y=\"0\" width=\"680\" height=\"198\" fill=\"#ffffff\"></rect><text x=\"340\" y=\"19\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">हरितगृह गैसों का योगदान (%) एवं समतापमंडलीय ओजोन परत संरक्षण</text><g transform=\"translate(155, 110)\"><circle r=\"62\" fill=\"#fee2e2\" stroke=\"#b91c1c\" stroke-width=\"1.5\"></circle><path d=\"M 0,0 L 0,-62 A 62,62 0 1,1 -36.4,50.2 Z\" fill=\"#fca5a5\" stroke=\"#b91c1c\" stroke-width=\"1.2\"></path><path d=\"M 0,0 L -36.4,50.2 A 62,62 0 0,1 -59,-19 Z\" fill=\"#fde047\" stroke=\"#a16207\" stroke-width=\"1.2\"></path><path d=\"M 0,0 L -59,-19 A 62,62 0 0,1 -22.8,-57.6 Z\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"></path><path d=\"M 0,0 L -22.8,-57.6 A 62,62 0 0,1 0,-62 Z\" fill=\"#86efac\" stroke=\"#15803d\" stroke-width=\"1.2\"></path><text x=\"24\" y=\"6\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#7f1d1d\">CO₂</text><text x=\"24\" y=\"19\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#7f1d1d\">60%</text><text x=\"-34\" y=\"16\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#713f12\">CH₄ 20%</text><text x=\"-34\" y=\"-22\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#1e3a8a\">CFC 14%</text><text x=\"-8\" y=\"-44\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\" fill=\"#14532d\">N₂O 6%</text><text x=\"0\" y=\"79\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\">हरितगृह गैसों का योगदान</text></g><line x1=\"312\" y1=\"30\" x2=\"312\" y2=\"188\" stroke=\"#cbd5e1\" stroke-dasharray=\"4,3\"></line><g transform=\"translate(332, 32)\"><rect x=\"0\" y=\"2\" width=\"330\" height=\"72\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"></rect><text x=\"165\" y=\"20\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"bold\" fill=\"#1e40af\">समतापमंडल (16–50 km): अच्छा ओजोन (O₃)</text><text x=\"165\" y=\"36\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#1d4ed8\">UV-B किरणों को रोकता है • मोटाई = डॉब्सन इकाई (DU)</text><text x=\"165\" y=\"51\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#991b1b\">क्षरण: फ्रिऑन (CCl₂F₂ / CFC) के क्लोरीन परमाणु द्वारा</text><text x=\"165\" y=\"65\" text-anchor=\"middle\" font-size=\"9.3\" font-weight=\"bold\" fill=\"#065f46\">मॉन्ट्रियल प्रोटोकॉल: 1987 हस्ताक्षरित, जन. 1989 प्रभावी</text><rect x=\"0\" y=\"84\" width=\"330\" height=\"68\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.4\"></rect><text x=\"165\" y=\"102\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"bold\" fill=\"#92400e\">अम्लीय वर्षा (Acid Rain — pH &lt; 5.6)</text><text x=\"165\" y=\"118\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"bold\" fill=\"#78350f\">SO₂ + H₂O ➔ H₂SO₄  |  NO₂ + H₂O ➔ HNO₃</text><text x=\"165\" y=\"135\" text-anchor=\"middle\" font-size=\"9.4\" fill=\"#475569\">स्मारक (संगमरमर कैंसर) व फसलें नष्ट • सूचक = लाइकेन</text></g></svg></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 16.5)</div>\n    <div class=\"ncert-intext-q\">अमृता देवी विश्नोई (1731) एवं संयुक्त वन प्रबंधन (JFM) पर संक्षिप्त टिप्पणी लिखें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">1731 में जोधपुर (राजस्थान) में खेजड़ी के वृक्षों को बचाने हेतु अमृता देवी विश्नोई व सैकड़ों लोगों ने अपने प्राण न्योछावर किए (उनकी स्मृति में राष्ट्रीय वन्यजीव संरक्षण पुरस्कार)। संयुक्त वन प्रबंधन (JFM — 1980 का दशक): स्थानीय समुदायों की भागीदारी से वनों की रक्षा व वनोत्पादों (फल, गोंद, औषधि) का सतत लाभ।</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>परीक्षा-उपयोगी मुख्य तथ्य (Board VVI One-Liners)</h3><ul><li>इलेक्ट्रॉनिक कचरे (E-waste) से निपटने का एकमात्र सही तरीका रीसाइक्लिंग (पुनर्चक्रण) है; रेडियोधर्मी कचरे को मजबूत डिब्बों में बंद करके जमीन के 500 मीटर नीचे चट्टानों में दबाया जाता है।</li><li>वायु अधिनियम (1981) में 1987 में बदलाव करके तेज शोर को भी वायु प्रदूषक जोड़ा गया — 150 dB से ज्यादा (जेट विमान जैसा) शोर कान का पर्दा फाड़ सकता है।</li><li>डीजल-पेट्रोल से CNG बेहतर क्यों है? क्योंकि यह सस्ती है, ज्यादा साफ जलती है और इसमें मिलावट या चोरी नहीं हो सकती।</li><li>निचली हवा (क्षोभमंडल) में ओजोन \"खराब ओजोन\" है जो पौधों व फेफड़ों को नुकसान पहुँचाती है, जबकि ऊपर (समतापमंडल) में \"अच्छा ओजोन\" UV किरणों से हमें बचाता है।</li></ul></div>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"16.EX\" data-section=\"theory\">\n    <h2>📘 NCERT हल किए गए उदाहरण (Solved Examples — अध्याय 16)</h2>\n    <p class=\"ncert-sec-intro\">बोर्ड परीक्षा में पूरे अंक पाने हेतु चरण-दर-चरण हल, सूत्र एवं व्यंजक:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 16.1</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">वायु प्रदूषण क्या है? इसके नियंत्रण हेतु स्थिर वैद्युत अवक्षेपित्र, मार्जक, उत्प्रेरक परिवर्तक एवं CNG की भूमिका का वर्णन करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>वायु (प्रदूषण निरोध एवं नियंत्रण) अधिनियम 1981 (1987 में शोर शामिल); PM 2.5 कण श्वसन हेतु सर्वाधिक घातक।</li><li>1. स्थिर वैद्युत अवक्षेपित्र: तापीय संयंत्रों के 99% कणिकीय पदार्थ हटाता है। 2. मार्जक (Scrubber): SO₂ जैसी गैसें हटाता है।</li><li>3. उत्प्रेरक परिवर्तक (प्लैटिनम-पैलेडियम-रोडियम): जहरीली गैसों को CO₂, N₂ व H₂O में बदलता है (सीसा-रहित पेट्रोल आवश्यक)।</li><li>4. दिल्ली में CNG बसें (सस्ती, पूर्ण दहन, मिलावट असंभव) तथा भारत स्टेज उत्सर्जन मानक।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 16.2</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">ओजोन परत क्षरण के कारण, मानव स्वास्थ्य पर दुष्प्रभाव एवं मॉन्ट्रियल प्रोटोकॉल का वर्णन करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>समतापमंडल का \"अच्छा ओजोन\" सूर्य की हानिकारक UV-B किरणों को अवशोषित करता है (मोटाई: डॉब्सन इकाई DU)।</li><li>क्षरण कारण: रेफ्रिजरेटर/एरोसोल से निकले CFC पर UV किरणें पड़ने पर क्लोरीन परमाणु मुक्त होकर उत्प्रेरक रूप में O₃ को O₂ में तोड़ते हैं (अंटार्कटिका ओजोन छिद्र)।</li><li>दुष्प्रभाव: DNA उत्परिवर्तन, त्वचा बुढ़ापा व त्वचा कैंसर, कॉर्निया सूजन (हिम-अंधता) व मोतियाबिंद।</li><li>नियंत्रण: मॉन्ट्रियल प्रोटोकॉल (1987) द्वारा CFC व अन्य ओजोन क्षयकारी पदार्थों पर वैश्विक रोक।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 16.3</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">जैव आवर्धन (Biomagnification) क्या है? DDT के उदाहरण द्वारा समझाएँ।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>खाद्य शृंखला में क्रमिक पोषी स्तरों पर अनिम्नीकरणीय विषैले पदार्थ (DDT, पारा) की सांद्रता में वृद्धि जैव आवर्धन है।</li><li>क्रम: जल (0.003 ppb) ➔ प्राणिप्लवक (0.04 ppm) ➔ छोटी मछली (0.5 ppm) ➔ बड़ी मछली (2 ppm) ➔ पक्षी (25 ppm — कैल्सियम उपापचय बाधित, पतला अण्डकवच)।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 16.4</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">सुपोषण (Eutrophication) एवं शैवाल प्रस्फुटन (Algal Bloom) पर संक्षिप्त टिप्पणी लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>नाइट्रोजन व फॉस्फोरस युक्त अपशिष्ट मिलने से झीलों की प्राकृतिक कालप्रभावन (उथली व गर्म होना) सुपोषण कहलाता है।</li><li>अधिक पोषकों से प्लवकीय शैवालों की अत्यधिक वृद्धि शैवाल प्रस्फुटन है, जिससे जल की O₂ घटती है और मछलियाँ मर जाती हैं।</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"16.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT अंतिम अभ्यास प्रश्नोत्तर (Final Chapter-End Exercise — अध्याय 16)</h2>\n    <p class=\"ncert-sec-intro\">संपूर्ण बोर्ड-स्तरीय उत्तर देखने के लिए किसी भी NCERT अभ्यास प्रश्न पर टैप करें:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 16.1</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">जैव आवर्धन (Biomagnification) क्या है? DDT के उदाहरण द्वारा समझाएँ।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>खाद्य शृंखला में क्रमिक पोषी स्तरों पर अनिम्नीकरणीय विषैले पदार्थ (DDT, पारा) की सांद्रता में वृद्धि जैव आवर्धन है।</li><li>क्रम: जल (0.003 ppb) ➔ प्राणिप्लवक (0.04 ppm) ➔ छोटी मछली (0.5 ppm) ➔ बड़ी मछली (2 ppm) ➔ पक्षी (25 ppm — कैल्सियम उपापचय बाधित, पतला अण्डकवच)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 16.2</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">सुपोषण (Eutrophication) एवं शैवाल प्रस्फुटन (Algal Bloom) पर संक्षिप्त टिप्पणी लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>नाइट्रोजन व फॉस्फोरस युक्त अपशिष्ट मिलने से झीलों की प्राकृतिक कालप्रभावन (उथली व गर्म होना) सुपोषण कहलाता है।</li><li>अधिक पोषकों से प्लवकीय शैवालों की अत्यधिक वृद्धि शैवाल प्रस्फुटन है, जिससे जल की O₂ घटती है और मछलियाँ मर जाती हैं।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 16.3</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">हरितगृह प्रभाव (Greenhouse Effect) तथा विश्वव्यापी उष्णता से आप क्या समझते हैं?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>CO₂ (60%), CH₄ (20%), CFC (14%) व N₂O (6%) पृथ्वी से परावर्तित दीर्घतरंग विकिरण को रोककर वायुमंडल को गर्म रखती हैं।</li><li>इनकी मात्रा बढ़ने से पृथ्वी का औसत ताप बढ़ना विश्वव्यापी उष्णता है (ध्रुवीय बर्फ पिघलना, एल-नीनो प्रभाव)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 16.4</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">ई-अपशिष्ट (E-waste) क्या है? इसके सुरक्षित निपटान का उपाय लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>मरम्मत न हो सकने वाले पुराने कंप्यूटर व इलेक्ट्रॉनिक सामान ई-अपशिष्ट कहलाते हैं।</li><li>इनसे ताँबा, लोहा, सिलिकॉन, निकिल व सोना निकालने हेतु पर्यावरण-अनुकूल पुनर्चक्रण (Recycling) ही सर्वोत्तम समाधान है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 16.5</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">अम्लीय वर्षा (Acid Rain) तथा ध्वनि प्रदूषण (Noise Pollution) के कारण व दुष्प्रभाव लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>अम्ल वर्षा: वायु के SO₂ व NO₂ वर्षा जल से मिलकर H₂SO₄ व HNO₃ बनाते हैं, जिससे स्मारक (संगमरमर कैंसर) व फसलें नष्ट होती हैं (लाइकेन संकेतक)।</li><li>ध्वनि प्रदूषण: >80 dB शोर (जेट विमान 150 dB) से बहरापन, उच्च रक्तचाप, एड्रीनैलिन स्राव वृद्धि व मानसिक तनाव होता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 16.6</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">अमृता देवी विश्नोई (1731) एवं संयुक्त वन प्रबंधन (JFM) पर संक्षिप्त टिप्पणी लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1731 में जोधपुर (राजस्थान) में खेजड़ी के वृक्षों को बचाने हेतु अमृता देवी विश्नोई व सैकड़ों लोगों ने अपने प्राण न्योछावर किए (उनकी स्मृति में राष्ट्रीय वन्यजीव संरक्षण पुरस्कार)।</li><li>संयुक्त वन प्रबंधन (JFM — 1980 का दशक): स्थानीय समुदायों की भागीदारी से वनों की रक्षा व वनोत्पादों (फल, गोंद, औषधि) का सतत लाभ।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 16.7</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">वायु प्रदूषण क्या है? इसके नियंत्रण हेतु स्थिर वैद्युत अवक्षेपित्र, मार्जक, उत्प्रेरक परिवर्तक एवं CNG की भूमिका का वर्णन करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>वायु (प्रदूषण निरोध एवं नियंत्रण) अधिनियम 1981 (1987 में शोर शामिल); PM 2.5 कण श्वसन हेतु सर्वाधिक घातक।</li><li>1. स्थिर वैद्युत अवक्षेपित्र: तापीय संयंत्रों के 99% कणिकीय पदार्थ हटाता है। 2. मार्जक (Scrubber): SO₂ जैसी गैसें हटाता है।</li><li>3. उत्प्रेरक परिवर्तक (प्लैटिनम-पैलेडियम-रोडियम): जहरीली गैसों को CO₂, N₂ व H₂O में बदलता है (सीसा-रहित पेट्रोल आवश्यक)।</li><li>4. दिल्ली में CNG बसें (सस्ती, पूर्ण दहन, मिलावट असंभव) तथा भारत स्टेज उत्सर्जन मानक।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 16.8</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">ओजोन परत क्षरण के कारण, मानव स्वास्थ्य पर दुष्प्रभाव एवं मॉन्ट्रियल प्रोटोकॉल का वर्णन करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>समतापमंडल का \"अच्छा ओजोन\" सूर्य की हानिकारक UV-B किरणों को अवशोषित करता है (मोटाई: डॉब्सन इकाई DU)।</li><li>क्षरण कारण: रेफ्रिजरेटर/एरोसोल से निकले CFC पर UV किरणें पड़ने पर क्लोरीन परमाणु मुक्त होकर उत्प्रेरक रूप में O₃ को O₂ में तोड़ते हैं (अंटार्कटिका ओजोन छिद्र)।</li><li>दुष्प्रभाव: DNA उत्परिवर्तन, त्वचा बुढ़ापा व त्वचा कैंसर, कॉर्निया सूजन (हिम-अंधता) व मोतियाबिंद।</li><li>नियंत्रण: मॉन्ट्रियल प्रोटोकॉल (1987) द्वारा CFC व अन्य ओजोन क्षयकारी पदार्थों पर वैश्विक रोक।</li></ul>\n        </details>\n      </div>\n  </section></div></div>",
+  "unitLabelEn": "Unit X · Ecology",
+  "overviewEn": "Air pollution (electrostatic precipitator, catalytic converter, CNG), water pollution (BOD, eutrophication, biomagnification), solid waste, greenhouse effect & global warming, ozone depletion (Montreal Protocol), and reforestation (Chipko Movement).",
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Air & Water Pollution",
+      "points": [
+        "Electrostatic precipitator removes 99% particulate matter from thermal power exhaust. Catalytic converters use Pt-Pd-Rh to reduce unburnt hydrocarbons & NOx (require unleaded petrol).",
+        "Biomagnification: Progressive increase in concentration of non-biodegradable toxins like DDT (0.003 ppb in water → 25 ppm in fish-eating birds) causing eggshell thinning.",
+        "Eutrophication: Natural/cultural ageing of a lake by nutrient enrichment (N, P) causing algal blooms and fish mortality."
+      ]
+    },
+    {
+      "heading": "2. Greenhouse Effect, Ozone & Forest Conservation",
+      "points": [
+        "Greenhouse gases relative contribution: CO₂ (60%), CH₄ (20%), CFCs (14%), N₂O (6%). Causes global warming & El Nino effect.",
+        "Good ozone lies in the Stratosphere (measured in Dobson Units, DU). CFCs release Cl atoms degrading O₃ (Antarctic ozone hole). Montreal Protocol (1987) controls ODS.",
+        "Chipko Movement (1974, Garhwal Himalayas) & Amrita Devi Bishnoi Wildlife Protection Award; Joint Forest Management (JFM, 1980s)."
+      ]
+    }
+  ],
+  "tableEn": {
+    "title": "Major Environmental Treaties & Laws (BSEB VVI)",
+    "headers": [
+      "Act / Protocol",
+      "Year",
+      "Purpose"
+    ],
+    "rows": [
+      [
+        "Air (Prevention & Control of Pollution) Act",
+        "1981 (amended 1987)",
+        "Controls air & noise pollution in India"
+      ],
+      [
+        "Environment (Protection) Act",
+        "1986",
+        "Comprehensive protection of air, water & soil"
+      ],
+      [
+        "Montreal Protocol",
+        "1987 (effective 1989)",
+        "Phase out Ozone Depleting Substances (CFCs)"
+      ],
+      [
+        "Kyoto Protocol",
+        "1997",
+        "Reduce greenhouse gas emissions"
+      ]
+    ]
+  },
+  "importantFactsEn": [
+    "Ozone thickness in the atmosphere is measured in Dobson Units (DU).",
+    "Greenhouse gas share: CO₂ (60%) > CH₄ (20%) > CFCs (14%) > N₂O (6%).",
+    "Bhopal Gas Tragedy (1984) was caused by Methyl Isocyanate (MIC) gas leak."
+  ],
+  "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"16.1\" data-section=\"theory\"><h2>16.1 Air Pollution and its Control</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Air pollution (electrostatic precipitator, catalytic converter, CNG), water pollution (BOD, eutrophication, biomagnification), solid waste, greenhouse effect & global warming, ozone depletion (Montreal Protocol), and reforestation (Chipko Movement).</p>\n<div class=\"math-eq-callout\">Electrostatic precipitator (99% PM), Scrubber (SO₂), Catalytic converter (Pt-Pd-Rh), CNG, Bharat Stage norms, Noise pollution.</div>\n<div class=\"callout callout-amber\">\n  <div class=\"callout-title\">⭐ Pollution &amp; Types of Pollutants (Environment Protection Act — 1986)</div>\n  <p>• <strong>Pollution:</strong> Any undesirable change in physical, chemical, or biological characteristics of air, land, water, or soil that harms humans and other living organisms. Government of India passed the <strong>Environment (Protection) Act, 1986</strong>.<br/>\n  • <strong>2 Categories of Pollutants:</strong><br/>\n  <strong>(1) Biodegradable:</strong> Decomposed by microbes — sewage, agricultural waste, paper, wood, leaves.<br/>\n  <strong>(2) Non-biodegradable:</strong> Not easily degraded — plastics, chemicals (DDT), heavy metals, radioactive substances.<br/>\n  • <strong>5 Types of Pollution:</strong> Air, Water, Noise, Soil (Land), and Radioactive pollution.</p>\n</div>\n<ul>\n  <li><strong>9 Major Causes:</strong> Rising concentrations of organic compounds, nitrogen oxides (NO<sub>x</sub>) &amp; sulphur compounds, automobile exhaust, industrial smoke, domestic detergents &amp; pesticides, aerosols, tropospheric ozone (bad ozone), and natural pollutants (volcanic gases, pollen, dust).<br/>\n  • <strong>Historical Note:</strong> In August 1986 at Lake Nyos, Cameroon (West-Central Africa), volcanic gas release killed thousands of people.</li>\n  <li><strong>2 Classes of Air Pollutants:</strong> (1) <strong>Primary Pollutants</strong> (emitted directly from source — SO<sub>2</sub>, CO, NO<sub>x</sub>); (2) <strong>Secondary Pollutants</strong> (formed by chemical reactions among primary pollutants — <strong>PAN / Peroxyacetyl nitrate</strong>, Smog).</li>\n  <li><strong>Major Harmful Effects:</strong> Fluorides &amp; PAN damage leafy vegetables; NO<sub>x</sub> &amp; fluorides cut crop yield; SO<sub>2</sub> kills lichens (<strong>SO<sub>2</sub> indicator</strong>) and causes dry eyes/throat in humans; hydrocarbons cause cancer; PAN causes eye irritation &amp; lung damage; CO (carbon monoxide) impairs the cardiovascular system; fine cotton dust causes respiratory trouble and asthma.</li>\n  <li><strong>Polluted Cities &amp; Control Devices:</strong> In CPCB's August 2003 survey, Ahmedabad ranked 1st and Kanpur 2nd; in a 1990 global study, Delhi ranked 4th. <strong>Control Devices:</strong> <strong>Electrostatic Precipitator</strong> (removes <strong>99% particulate matter</strong>), <strong>Scrubber</strong> (removes SO<sub>2</sub>), <strong>Catalytic Converter</strong> (Pt-Pd-Rh), and <strong>CNG buses</strong> in Delhi.</li>\n</ul>\n\n<div class=\"callout callout-rose\">\n  <div class=\"callout-title\">🔥 Bhopal Gas Tragedy (1-Mark &amp; 2-Mark VVI)</div>\n  <p>On the midnight of <strong>2–3 December 1984</strong>, lethal gas <strong>Methyl Isocyanate (MIC)</strong> (and phosgene) leaked from the <strong>Union Carbide</strong> pesticide plant in Bhopal, killing thousands and leaving lakhs suffering from eye and respiratory ailments.</p>\n</div>\n<ul>\n  <li><strong>Sources:</strong> (1) Natural sources: Uranium-235, Radium-224, Radon-222; (2) Man-made sources: Mining &amp; refining of plutonium/thorium, nuclear weapons, and nuclear reactors.</li>\n  <li><strong>Nuclear Weapons (Historical Facts):</strong> In 1945 in Japan, the first atomic bomb was dropped on <strong>Hiroshima (6 August)</strong> and the second on <strong>Nagasaki (9 August)</strong>. Nuclear fission uses U-235 &amp; Pu-239, while fusion uses lithium or hydrogen.</li>\n  <li><strong>Nuclear Reactors, Effects &amp; Control:</strong> Both coolant and fuel emit radiation; radioactive wastes (iodine &amp; phosphorus isotopes) enter humans via water/slime/fish causing <strong>blood cancer (leukaemia)</strong> and high mutation rates. <strong>4 Controls:</strong> Leakage prevention, regular radiation monitoring, strict safety protocols, and burying pre-treated waste in shielded containers <strong>500 m deep</strong> beneath rocks.</li>\n</ul>\n<div class=\"callout callout-blue\">\n  <p>• In India, the <strong>Air (Prevention and Control of Pollution) Act, 1981</strong> was amended in <strong>1987</strong> to include <strong>Noise</strong> as an air pollutant.<br/>\n  • <strong>Unit:</strong> <strong>Decibel (dB)</strong>. Normal tolerable level = 25–30 dB; discomfort begins at 80 dB; severe pain &amp; headache at 130–140 dB; Jet plane take-off = <strong>150 dB</strong> (damages eardrums &amp; causes permanent deafness).<br/>\n  • <strong>5 Harmful Effects:</strong> Deafness, headache/high BP/heart disease, elevated adrenaline secretion, severe mental stress, and emotional disturbance.<br/>\n  • <strong>5 Control Measures:</strong> Low-noise machinery, regular oiling/greasing of machines, locating industries away from cities, quieter vehicle/aircraft engines, restricting loudspeakers.</p>\n</div>\n<ul><li>Electrostatic precipitator removes 99% particulate matter from thermal power exhaust. Catalytic converters use Pt-Pd-Rh to reduce unburnt hydrocarbons & NOx (require unleaded petrol).</li><li>Eutrophication: Natural/cultural ageing of a lake by nutrient enrichment (N, P) causing algal blooms and fish mortality.</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"16.2\" data-section=\"theory\"><h2>16.2 Water Pollution: BOD, Eutrophication &amp; Biomagnification</h2>\n<p class=\"ncert-concept-lead\">BOD rises with sewage; Algal bloom; DDT biomagnification (0.003 ppb → 25 ppm in birds); FOAM (Arcata).</p>\n<ul>\n  <li><strong>Water Pollution:</strong> Nearly <strong>70% of Indian rivers</strong> are polluted. <strong>8 Major Causes:</strong> (1) Domestic detergents/soaps (foam), (2) Municipal sewage, (3) Industrial effluents, (4) Agricultural runoff &amp; chemical fertilisers, (5) Pesticides, (6) Thermal pollution (hot water), (7) Heavy metals (arsenic, lead, mercury — highly toxic &amp; damage treatment plants), (8) Immersion of corpses.<br/>\n  • <strong>Key NCERT Concepts:</strong> Sewage raises water <strong>BOD</strong> and depletes dissolved O<sub>2</sub>; excess nitrogen/phosphorus causes <strong>Algal Bloom</strong> and natural ageing of lakes (<strong>Eutrophication</strong>).</li>\n  <li><strong>4 Control Measures &amp; Ganga Action Plan:</strong> (1) Biodegradable manure instead of chemical fertilisers, (2) Industries away from settlements with treated discharge, (3) Banning disposal of corpses in rivers, (4) Cooling hot industrial water in cooling ponds. Government of India launched the ₹250 crore <strong>Ganga Action Plan in 1985</strong>.</li>\n  <li><strong>Biomagnification (VVI 2 Marks):</strong> Progressive increase in concentration of non-biodegradable toxicants (such as <strong>DDT, Mercury</strong>) at successive higher trophic levels in a food chain.<br/>\n  • <strong>Effect on Birds:</strong> High DDT (<strong>25 ppm</strong>) disturbs <strong>calcium metabolism</strong> in birds ➔ causes thinning of eggshells and premature breaking!</li>\n  <li><strong>Weedicides:</strong> Excessive use of <strong>2,4-D</strong> (Dichlorophenoxy acetic acid) causes physical deformities &amp; skin diseases in animals and root tumours in plants, blocking nutrient uptake.</li>\n  <li><strong>Solid Waste &amp; Organic Farming:</strong> Open dumps breed flies, mosquitoes, and rats ➔ spreading malaria, filariasis, and dengue. 3 classes: (1) Biodegradable (leaves, vegetable peels, wood), (2) Non-biodegradable (plastics), (3) Recyclable (metals) — alongside <strong>Ahmed Khan's Polyblend</strong> (Bengaluru) and <strong>E-waste</strong>.<br/>\n  • <strong>Organic Farming:</strong> Using plant residues, dung, and farm waste as organic manure to boost soil fertility and crop yield (zero-waste integrated model — <strong>Ramesh Chandra Dagar, Sonipat</strong>).</li>\n</ul>\n\n\n  \n\n<ul><li>Biomagnification: Progressive increase in concentration of non-biodegradable toxins like DDT (0.003 ppb in water → 25 ppm in fish-eating birds) causing eggshell thinning.</li></ul>\n<div class=\"diagram-card\">\n  <svg viewBox=\"0 0 680 155\" class=\"w-full h-auto bg-white\"><rect x=\"0\" y=\"0\" width=\"680\" height=\"155\" fill=\"#ffffff\"></rect><text x=\"340\" y=\"19\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">Biomagnification of DDT in an Aquatic Food Chain</text><defs><marker id=\"arrBio\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0 0, 7 3.5, 0 7\" fill=\"#dc2626\"></polygon></marker></defs><rect x=\"14\" y=\"42\" width=\"106\" height=\"62\" rx=\"7\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.4\"></rect><text x=\"67\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0369a1\">Pond Water</text><text x=\"67\" y=\"81\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"bold\" fill=\"#0c4a6e\">0.003 ppb</text><text x=\"67\" y=\"95\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#475569\">(Lowest DDT)</text><line x1=\"120\" y1=\"73\" x2=\"144\" y2=\"73\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrBio)\"></line><rect x=\"148\" y=\"42\" width=\"108\" height=\"62\" rx=\"7\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.4\"></rect><text x=\"202\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#15803d\">Zooplankton</text><text x=\"202\" y=\"81\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"bold\" fill=\"#14532d\">0.04 ppm</text><text x=\"202\" y=\"95\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#475569\">(Zooplankton)</text><line x1=\"256\" y1=\"73\" x2=\"280\" y2=\"73\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrBio)\"></line><rect x=\"284\" y=\"42\" width=\"108\" height=\"62\" rx=\"7\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"1.4\"></rect><text x=\"338\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#854d0e\">Small Fish</text><text x=\"338\" y=\"81\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"bold\" fill=\"#713f12\">0.5 ppm</text><text x=\"338\" y=\"95\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#475569\">(Small Fish)</text><line x1=\"392\" y1=\"73\" x2=\"416\" y2=\"73\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrBio)\"></line><rect x=\"420\" y=\"42\" width=\"108\" height=\"62\" rx=\"7\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"1.4\"></rect><text x=\"474\" y=\"64\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#9a3412\">Large Fish</text><text x=\"474\" y=\"81\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"bold\" fill=\"#7c2d12\">2 ppm</text><text x=\"474\" y=\"95\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#475569\">(Large Fish)</text><line x1=\"528\" y1=\"73\" x2=\"552\" y2=\"73\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrBio)\"></line><rect x=\"556\" y=\"42\" width=\"112\" height=\"62\" rx=\"7\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.6\"></rect><text x=\"612\" y=\"62\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#991b1b\">Fish-eating Bird</text><text x=\"612\" y=\"79\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#7f1d1d\">25 ppm (Highest)</text><text x=\"612\" y=\"94\" text-anchor=\"middle\" font-size=\"8.3\" fill=\"#991b1b\">Thin Eggshell ➔ Breakage</text><text x=\"340\" y=\"132\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"bold\" fill=\"#b91c1c\">Concentration of non-biodegradable toxin (DDT / Mercury) multiplies at every higher trophic level!</text></svg>\n  \n  <div class=\"diagram-caption\">Figure 16.2: Biomagnification of DDT in an Aquatic Food Chain (Rising from 0.003 ppb to 25 ppm in Fish-eating Birds)</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (16.2)</div>\n    <div class=\"ncert-intext-q\">Write brief notes on Eutrophication and Algal Bloom.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Natural ageing of a lake (becoming shallower and warmer) due to nutrient enrichment with nitrogen and phosphorus wastes is Eutrophication. Excessive proliferation of planktonic algae due to high nutrients is Algal Bloom, depleting dissolved O₂ and killing fish.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"16.3\" data-section=\"theory\"><h2>16.3 Solid Wastes, Agro-Chemicals &amp; Radioactive Wastes</h2>\n<p class=\"ncert-concept-lead\">Polyblend (Ahmed Khan); E-waste recycling; Integrated organic farming (Ramesh Chandra Dagar); Chernobyl/Three Mile Island.</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Solid Wastes, Agro-Chemicals & Radioactive Wastes forms a foundational board topic under Chapter 16. Key relation: Polyblend (Ahmed Khan); E-waste recycling; Integrated organic farming (Ramesh Chandra Dagar); Chernobyl/Three Mile Island.</li>\n            <li><strong>Board Exam Focus:</strong> Memorize the exact definitions, SI units, boundary conditions, and formula derivations from this NCERT section for 1M, 2M, and 5M BSEB questions.</li>\n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"16.4\" data-section=\"theory\"><h2>16.4 Greenhouse Effect &amp; Global Warming</h2>\n<div class=\"math-eq-callout\">CO₂ (60%), CH₄ (20%), CFCs (14%), N₂O (6%); Average Earth temp 15°C (would be -18°C without GHG).</div>\n<ul><li>Greenhouse gases relative contribution: CO₂ (60%), CH₄ (20%), CFCs (14%), N₂O (6%). Causes global warming & El Nino effect.</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (16.4)</div>\n    <div class=\"ncert-intext-q\">What do you understand by Greenhouse Effect and Global Warming?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">CO₂ (60%), CH₄ (20%), CFC (14%), and N₂O (6%) trap long-wave infrared radiation reflected from Earth, warming the atmosphere. Rising levels of these gases increase Earth's average temperature — causing Global Warming (melting polar ice, El Nino effect).</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"16.5\" data-section=\"theory\"><h2>16.5 Ozone Depletion &amp; Deforestation</h2>\n<p class=\"ncert-concept-lead\">Dobson units (DU); CFC Cl radicals; Montreal Protocol (1987); Chipko Movement, Amrita Devi Bishnoi, JFM.</p>\n<ul>\n  <li><strong>Greenhouse Effect &amp; Global Warming:</strong> Fossil fuel combustion and deforestation have raised atmospheric CO<sub>2</sub>. CO<sub>2</sub> and other greenhouse gases trap long-wave infrared heat reflected by Earth. <strong>4 Major Greenhouse Gases:</strong> <strong>CO<sub>2</sub> (60%), CH<sub>4</sub> (20%), CFCs (14%), and N<sub>2</sub>O (6%)</strong>.<br/>\n  • <strong>Threat of Global Warming:</strong> Rise in Earth's mean temperature (projected 1.5°C to 4.5°C) ➔ melting of polar ice caps ➔ sea-level rise ➔ submergence of coastal areas &amp; islands.<br/>\n  • <strong>4 Control Measures:</strong> (1) Cut fossil fuel use, (2) Massive afforestation, (3) Population control, (4) Energy conservation &amp; efficiency.</li>\n  <li><strong>Ozone Layer (O<sub>3</sub>) &amp; Montreal Protocol:</strong> Most atmospheric gases lie in the troposphere, whereas <strong>good ozone</strong> lies in the <strong>Stratosphere (16–50 km altitude)</strong>. It shields Earth from lethal <strong>UV-B radiation</strong> (UV-B causes <strong>Snow-blindness</strong> &amp; skin cancer).<br/>\n  • Unit of ozone thickness = <strong>Dobson Unit (DU)</strong>. Most destructive CFC = <strong>Freon (CCl<sub>2</sub>F<sub>2</sub>)</strong>.<br/>\n  • <strong>Montreal Protocol:</strong> Signed at Montreal (Canada) in <strong>1987</strong> and effective from <strong>January 1989</strong> to curb emission of CFCs and ozone-depleting substances.</li>\n  <li><strong>Acid Rain (VVI):</strong> Atmospheric SO<sub>2</sub> and NO<sub>2</sub> react with rainwater to form strong acids:<br/>\n  <code>SO₂ + H₂O ➔ H₂SO₄ (Sulphuric acid)</code> | <code>NO₂ + H₂O ➔ HNO₃ (Nitric acid)</code><br/>\n  • <strong>Effects:</strong> Damages organisms, buildings/monuments (<strong>Marble Cancer of Taj Mahal</strong>), bridges, and roads; slows leaf photosynthesis. <strong>Lichens</strong> are the best bio-indicators of acid rain and SO<sub>2</sub> pollution.</li>\n</ul>\n\n\n  \n</div>\n<div class=\"callout callout-emerald\">\n  <p>• <strong>Deforestation:</strong> Conversion of forested areas to non-forested ones (main driver: growing population — farmland, housing, fuel, furniture). Elevates atmospheric CO<sub>2</sub> and destroys biodiversity.<br/>\n  • <strong>Reforestation:</strong> Process of restoring a forest that once existed. <strong>Silviculture:</strong> Scientific cultivation of trees to develop forests.<br/>\n  • <strong>Amrita Devi Bishnoi (1731, Jodhpur, Rajasthan):</strong> Protesting the felling of Khejri trees for the king's palace, Amrita Devi, her 3 daughters, and hundreds of Bishnois hugged trees and sacrificed their lives. In her honour, Government of India instituted the <strong>Amrita Devi Bishnoi Wildlife Protection Award</strong>.<br/>\n  • <strong>Chipko Movement (1974, Garhwal Himalayas):</strong> Led by <strong>Sunderlal Bahuguna</strong> with courageous local women hugging trees to stop contractors from logging them. (Also <strong>Joint Forest Management / JFM</strong> introduced by Government of India in the 1980s).</p>\n</div>\n\n\n  \n\n\n<ul><li>Good ozone lies in the Stratosphere (measured in Dobson Units, DU). CFCs release Cl atoms degrading O₃ (Antarctic ozone hole). Montreal Protocol (1987) controls ODS.</li></ul>\n<div class=\"diagram-card\">\n  <svg viewBox=\"0 0 680 198\" class=\"w-full h-auto bg-white\"><rect x=\"0\" y=\"0\" width=\"680\" height=\"198\" fill=\"#ffffff\"></rect><text x=\"340\" y=\"19\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">Contribution of Greenhouse Gases (%) & Stratospheric Ozone Layer Protection</text><g transform=\"translate(155, 110)\"><circle r=\"62\" fill=\"#fee2e2\" stroke=\"#b91c1c\" stroke-width=\"1.5\"></circle><path d=\"M 0,0 L 0,-62 A 62,62 0 1,1 -36.4,50.2 Z\" fill=\"#fca5a5\" stroke=\"#b91c1c\" stroke-width=\"1.2\"></path><path d=\"M 0,0 L -36.4,50.2 A 62,62 0 0,1 -59,-19 Z\" fill=\"#fde047\" stroke=\"#a16207\" stroke-width=\"1.2\"></path><path d=\"M 0,0 L -59,-19 A 62,62 0 0,1 -22.8,-57.6 Z\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"></path><path d=\"M 0,0 L -22.8,-57.6 A 62,62 0 0,1 0,-62 Z\" fill=\"#86efac\" stroke=\"#15803d\" stroke-width=\"1.2\"></path><text x=\"24\" y=\"6\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#7f1d1d\">CO₂</text><text x=\"24\" y=\"19\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#7f1d1d\">60%</text><text x=\"-34\" y=\"16\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#713f12\">CH₄ 20%</text><text x=\"-34\" y=\"-22\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#1e3a8a\">CFC 14%</text><text x=\"-8\" y=\"-44\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"bold\" fill=\"#14532d\">N₂O 6%</text><text x=\"0\" y=\"79\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\">Greenhouse Gases Share</text></g><line x1=\"312\" y1=\"30\" x2=\"312\" y2=\"188\" stroke=\"#cbd5e1\" stroke-dasharray=\"4,3\"></line><g transform=\"translate(332, 32)\"><rect x=\"0\" y=\"2\" width=\"330\" height=\"72\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.4\"></rect><text x=\"165\" y=\"20\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"bold\" fill=\"#1e40af\">Stratosphere (16–50 km): Good Ozone (O₃)</text><text x=\"165\" y=\"36\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#1d4ed8\">Blocks UV-B rays • Thickness = Dobson Unit (DU)</text><text x=\"165\" y=\"51\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#991b1b\">Depletion: By Cl atoms from Freon (CCl₂F₂ / CFC)</text><text x=\"165\" y=\"65\" text-anchor=\"middle\" font-size=\"9.3\" font-weight=\"bold\" fill=\"#065f46\">Montreal Protocol: Signed 1987, Effective Jan 1989</text><rect x=\"0\" y=\"84\" width=\"330\" height=\"68\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.4\"></rect><text x=\"165\" y=\"102\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"bold\" fill=\"#92400e\">Acid Rain (pH &lt; 5.6)</text><text x=\"165\" y=\"118\" text-anchor=\"middle\" font-size=\"9.8\" font-weight=\"bold\" fill=\"#78350f\">SO₂ + H₂O ➔ H₂SO₄  |  NO₂ + H₂O ➔ HNO₃</text><text x=\"165\" y=\"135\" text-anchor=\"middle\" font-size=\"9.4\" fill=\"#475569\">Damages monuments (marble cancer) & crops • Indicator = Lichens</text></g></svg>\n  \n  <div class=\"diagram-caption\">Figure 16.1: Relative Contribution of Greenhouse Gases (CO2 60%, CH4 20%, CFC 14%, N2O 6%), Acid Rain &amp; Ozone Layer</div>\n<div class=\"diagram-card\">\n  <svg viewBox=\"0 0 680 182\" class=\"w-full h-auto bg-white\"><rect x=\"0\" y=\"0\" width=\"680\" height=\"182\" fill=\"#ffffff\"></rect><text x=\"340\" y=\"19\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">Noise Pollution Intensity Scale (dB) & Key Environmental Acts/Movements</text><rect x=\"24\" y=\"36\" width=\"150\" height=\"36\" rx=\"5\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.4\"></rect><text x=\"99\" y=\"52\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#166534\">25–30 dB</text><text x=\"99\" y=\"65\" text-anchor=\"middle\" font-size=\"8.8\" fill=\"#15803d\">Normal Tolerable Sound</text><rect x=\"184\" y=\"36\" width=\"150\" height=\"36\" rx=\"5\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"1.4\"></rect><text x=\"259\" y=\"52\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#854d0e\">80 dB</text><text x=\"259\" y=\"65\" text-anchor=\"middle\" font-size=\"8.8\" fill=\"#a16207\">Discomfort & Noise Starts</text><rect x=\"344\" y=\"36\" width=\"150\" height=\"36\" rx=\"5\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"1.4\"></rect><text x=\"419\" y=\"52\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#9a3412\">130–140 dB</text><text x=\"419\" y=\"65\" text-anchor=\"middle\" font-size=\"8.8\" fill=\"#c2410c\">Severe Pain & Headache</text><rect x=\"504\" y=\"36\" width=\"152\" height=\"36\" rx=\"5\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.5\"></rect><text x=\"580\" y=\"52\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#991b1b\">150 dB (Jet Plane)</text><text x=\"580\" y=\"65\" text-anchor=\"middle\" font-size=\"8.8\" fill=\"#b91c1c\">Eardrum Damage / Deafness</text><rect x=\"24\" y=\"88\" width=\"632\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.3\"></rect><text x=\"340\" y=\"106\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"bold\" fill=\"#0f172a\">Bihar Board VVI Year Table (Quick Memorisation):</text><text x=\"340\" y=\"125\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"bold\" fill=\"#065f46\">1731: Amrita Devi Bishnoi (Jodhpur)  •  1974: Chipko Movement (Garhwal)  •  1981: Air Act (Noise added 1987)</text><text x=\"340\" y=\"143\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"bold\" fill=\"#1e40af\">2–3 Dec 1984: Bhopal Gas Tragedy (MIC)  •  1985: Ganga Action Plan  •  1986: Environment Protection Act</text><text x=\"340\" y=\"160\" text-anchor=\"middle\" font-size=\"9.6\" font-weight=\"bold\" fill=\"#9a3412\">1987: Montreal Protocol (Effective 1989)  •  1980s: Joint Forest Management (JFM)</text></svg>\n  \n  <div class=\"diagram-caption\">Figure 16.3: Noise Intensity Scale (dB) and Major Indian Environmental Conservation Acts &amp; Movements</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (16.5)</div>\n    <div class=\"ncert-intext-q\">Write brief notes on Amrita Devi Bishnoi (1731) and Joint Forest Management (JFM).</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">In 1731 in Jodhpur (Rajasthan), Amrita Devi Bishnoi and hundreds of villagers sacrificed their lives hugging Khejri trees (honoured by the National Wildlife Protection Award). Joint Forest Management (JFM — 1980s): Involving local communities in forest protection in return for sustainable forest products (fruits, gum, medicines).</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3><ul><li>Ozone thickness in the atmosphere is measured in Dobson Units (DU).</li><li>Greenhouse gas share: CO₂ (60%) > CH₄ (20%) > CFCs (14%) > N₂O (6%).</li><li>Bhopal Gas Tragedy (1984) was caused by Methyl Isocyanate (MIC) gas leak.</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"16.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 16)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 16.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">What is Air Pollution? Describe the roles of Electrostatic Precipitator, Scrubber, Catalytic Converter, and CNG in its control.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Air (Prevention and Control of Pollution) Act 1981 (noise added in 1987); PM 2.5 particles are most harmful to respiration.</li><li>1. Electrostatic Precipitator: Removes 99% particulate matter from thermal power plants. 2. Scrubber: Removes gases like SO₂.</li><li>3. Catalytic Converter (Platinum-Palladium-Rhodium): Converts toxic gases into CO₂, N₂, and H₂O (requires unleaded petrol).</li><li>4. CNG buses in Delhi (cheaper, burns efficiently, cannot be adulterated) and Bharat Stage emission norms.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 16.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Describe the causes of Ozone Layer Depletion, its harmful effects on human health, and the Montreal Protocol.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>'Good ozone' in the stratosphere absorbs harmful solar UV-B radiation (thickness measured in Dobson Units, DU).</li><li>Cause of depletion: UV rays act on CFCs from refrigerators/aerosols releasing Cl atoms that catalytically degrade O₃ to O₂ (Antarctic ozone hole).</li><li>Harmful effects: DNA mutation, skin ageing & skin cancer, corneal inflammation (snow-blindness), and cataract.</li><li>Control: Montreal Protocol (1987) globally restricting emission of CFCs and ozone-depleting substances.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 16.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">What is Biomagnification? Explain with the example of DDT.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Increase in concentration of non-biodegradable toxicants (DDT, mercury) at successive trophic levels in a food chain is Biomagnification.</li><li>Sequence: Water (0.003 ppb) ➔ Zooplankton (0.04 ppm) ➔ Small fish (0.5 ppm) ➔ Large fish (2 ppm) ➔ Bird (25 ppm — disturbs calcium metabolism, thinning eggshells).</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 16.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write brief notes on Eutrophication and Algal Bloom.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Natural ageing of a lake (becoming shallower and warmer) due to nutrient enrichment with nitrogen and phosphorus wastes is Eutrophication.</li><li>Excessive proliferation of planktonic algae due to high nutrients is Algal Bloom, depleting dissolved O₂ and killing fish.</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"16.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 16)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 16.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is Biomagnification? Explain with the example of DDT.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Increase in concentration of non-biodegradable toxicants (DDT, mercury) at successive trophic levels in a food chain is Biomagnification.</li><li>Sequence: Water (0.003 ppb) ➔ Zooplankton (0.04 ppm) ➔ Small fish (0.5 ppm) ➔ Large fish (2 ppm) ➔ Bird (25 ppm — disturbs calcium metabolism, thinning eggshells).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 16.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write brief notes on Eutrophication and Algal Bloom.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Natural ageing of a lake (becoming shallower and warmer) due to nutrient enrichment with nitrogen and phosphorus wastes is Eutrophication.</li><li>Excessive proliferation of planktonic algae due to high nutrients is Algal Bloom, depleting dissolved O₂ and killing fish.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 16.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What do you understand by Greenhouse Effect and Global Warming?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>CO₂ (60%), CH₄ (20%), CFC (14%), and N₂O (6%) trap long-wave infrared radiation reflected from Earth, warming the atmosphere.</li><li>Rising levels of these gases increase Earth's average temperature — causing Global Warming (melting polar ice, El Nino effect).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 16.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is E-waste? Suggest the best solution for its safe disposal.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Irreparable computers and other discarded electronic goods are called electronic wastes (E-waste).</li><li>Eco-friendly recycling to recover metals like copper, iron, silicon, nickel, and gold is the only sustainable solution.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 16.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write the causes and harmful effects of Acid Rain and Noise Pollution.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Acid Rain: Atmospheric SO₂ and NO₂ combine with rainwater to form H₂SO₄ and HNO₃, damaging monuments (marble cancer) and crops (lichens act as indicators).</li><li>Noise Pollution: Sound >80 dB (jet plane 150 dB) causes deafness, high BP, increased adrenaline secretion, and mental stress.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 16.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write brief notes on Amrita Devi Bishnoi (1731) and Joint Forest Management (JFM).</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>In 1731 in Jodhpur (Rajasthan), Amrita Devi Bishnoi and hundreds of villagers sacrificed their lives hugging Khejri trees (honoured by the National Wildlife Protection Award).</li><li>Joint Forest Management (JFM — 1980s): Involving local communities in forest protection in return for sustainable forest products (fruits, gum, medicines).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 16.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is Air Pollution? Describe the roles of Electrostatic Precipitator, Scrubber, Catalytic Converter, and CNG in its control.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Air (Prevention and Control of Pollution) Act 1981 (noise added in 1987); PM 2.5 particles are most harmful to respiration.</li><li>1. Electrostatic Precipitator: Removes 99% particulate matter from thermal power plants. 2. Scrubber: Removes gases like SO₂.</li><li>3. Catalytic Converter (Platinum-Palladium-Rhodium): Converts toxic gases into CO₂, N₂, and H₂O (requires unleaded petrol).</li><li>4. CNG buses in Delhi (cheaper, burns efficiently, cannot be adulterated) and Bharat Stage emission norms.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 16.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Describe the causes of Ozone Layer Depletion, its harmful effects on human health, and the Montreal Protocol.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>'Good ozone' in the stratosphere absorbs harmful solar UV-B radiation (thickness measured in Dobson Units, DU).</li><li>Cause of depletion: UV rays act on CFCs from refrigerators/aerosols releasing Cl atoms that catalytically degrade O₃ to O₂ (Antarctic ozone hole).</li><li>Harmful effects: DNA mutation, skin ageing & skin cancer, corneal inflammation (snow-blindness), and cataract.</li><li>Control: Montreal Protocol (1987) globally restricting emission of CFCs and ozone-depleting substances.</li></ul>\n        </details>\n      </div>\n  </section></div></div>",
+  "unitEn": "Unit X · Ecology",
+  "boardWeightageEn": "4–6 Marks",
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "ch16-e1",
+        "chapterId": 16,
+        "chapterTitle": "अध्याय 16",
+        "chapterTitleEn": "Chapter 16",
+        "topicId": "biology-16-t3",
+        "subTopicId": "biology-16-t3-s1",
+        "topicCode": "16.3",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "सोनीपत (हरियाणा) के किस किसान ने मधुमक्खी पालन, डेयरी, जल संचयन व कंपोस्टिंग को जोड़कर शून्य-अपशिष्ट 'एकीकृत जैविक खेती' मॉडल बनाया?",
+        "questionEn": "Which farmer from Sonipat (Haryana) created the zero-waste 'Integrated Organic Farming' model combining bee-keeping, dairy, water harvesting, and composting?",
+        "options": [
+          "रमेश चंद्र डागर",
+          "अहमद खान",
+          "सुंदरलाल बहुगुणा",
+          "एम. एस. स्वामीनाथन"
+        ],
+        "optionsEn": [
+          "Ramesh Chandra Dagar",
+          "Ahmed Khan",
+          "Sunderlal Bahuguna",
+          "M. S. Swaminathan"
+        ],
+        "correctIndex": 0,
+        "explanation": "रमेश चंद्र डागर ने हरियाणा किसान कल्याण क्लब बनाकर शून्य-अपशिष्ट एकीकृत जैविक खेती विकसित की।",
+        "explanationEn": "Ramesh Chandra Dagar established the Haryana Kisan Welfare Club and pioneered zero-waste integrated organic farming.",
+        "questionType": "mcq"
+      },
+      {
+        "id": "ch16-e2",
+        "chapterId": 16,
+        "chapterTitle": "अध्याय 16",
+        "chapterTitleEn": "Chapter 16",
+        "topicId": "biology-16-t7",
+        "subTopicId": "biology-16-t7-s1",
+        "topicCode": "16.7.1",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "वायुमंडल के किस मंडल में 'अच्छा ओजोन' (Good Ozone) तथा किस मंडल में 'बुरा ओजोन' पाया जाता है?",
+        "questionEn": "In which atmospheric layers are 'Good Ozone' and 'Bad Ozone' found respectively?",
+        "options": [
+          "समतापमंडल (Stratosphere) तथा क्षोभमंडल (Troposphere)",
+          "क्षोभमंडल तथा समतापमंडल",
+          "आयनमंडल तथा मध्य मंडल",
+          "केवल क्षोभमंडल"
+        ],
+        "optionsEn": [
+          "Stratosphere and Troposphere",
+          "Troposphere and Stratosphere",
+          "Ionosphere and Mesosphere",
+          "Troposphere only"
+        ],
+        "correctIndex": 0,
+        "explanation": "समतापमंडल का अच्छा ओजोन UV किरणों से बचाता है जबकि क्षोभमंडल का बुरा ओजोन पादपों व जंतुओं को हानि पहुँचाता है।",
+        "explanationEn": "Good ozone in the stratosphere shields from UV rays whereas bad ozone in the troposphere harms plants and animals.",
+        "questionType": "mcq"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "ch16-es1",
+        "question": "स्थिर वैद्युत अवक्षेपित्र (Electrostatic Precipitator) एवं मार्जक (Scrubber) किस प्रकार वायु प्रदूषण नियंत्रित करते हैं?",
+        "questionEn": "How do an Electrostatic Precipitator and a Scrubber control air pollution?",
+        "answerPoints": [
+          "स्थिर वैद्युत अवक्षेपित्र: इलेक्ट्रोड तारों से मुक्त इलेक्ट्रॉन धूल कणों को ऋणावेशित कर संग्राहक प्लेटों पर चिपकाकर 99% कणिकीय पदार्थ हटाते हैं।",
+          "मार्जक (Scrubber): जल या चूने के फुहारे से निर्वातक गुजारकर सल्फर डाइऑक्साइड (SO₂) जैसी हानिकारक गैसों को हटाता है।"
+        ],
+        "answerPointsEn": [
+          "Electrostatic Precipitator: Electrode wires release electrons charging dust particles negatively so they stick to grounded collecting plates, removing 99% particulate matter.",
+          "Scrubber: Passes exhaust through a spray of water or lime to remove harmful gases like sulphur dioxide (SO₂)."
+        ],
+        "year": "Expected 2027",
+        "variants": [],
+        "topicId": "biology-16-t1",
+        "topicCode": "16.1",
+        "subTopicId": "biology-16-t1-s1"
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "ch16-el1",
+        "question": "जल प्रदूषण के प्रमुख कारणों, BOD एवं सुपोषण (Eutrophication) तथा जैव आवर्धन (DDT उदाहरण सहित) का विस्तार से वर्णन करें।",
+        "questionEn": "Describe in detail the major causes of Water Pollution, BOD & Eutrophication, and Biomagnification (with the DDT example).",
+        "answerPoints": [
+          "जल प्रदूषण के कारण: घरेलू वाहित मल, औद्योगिक अपशिष्ट, कृषि उर्वरक/कीटनाशक, तापीय प्रदूषण व भारी धातुएँ (पारा, सीसा, आर्सेनिक)।",
+          "BOD व सुपोषण: वाहित मल से BOD बढ़ती व घुलित O₂ घटती है; N व P से शैवाल प्रस्फुटन व झील का सुपोषण।",
+          "जैव आवर्धन: DDT (0.003 ppb → 25 ppm पक्षियों में) से कैल्शियम उपापचय बाधित व अण्डकवच पतला; गंगा कार्य योजना (1985)।"
+        ],
+        "answerPointsEn": [
+          "Causes of water pollution: Domestic sewage, industrial effluents, agricultural fertilisers/pesticides, thermal pollution, and heavy metals (Hg, Pb, As).",
+          "BOD & Eutrophication: Sewage elevates BOD and depletes dissolved O₂; N & P trigger algal bloom and lake eutrophication.",
+          "Biomagnification: DDT (0.003 ppb → 25 ppm in birds) disrupts calcium metabolism thinning eggshells; Ganga Action Plan (1985)."
+        ],
+        "year": "Expected 2027",
+        "variants": [],
+        "topicId": "biology-16-t2",
+        "topicCode": "16.2",
+        "subTopicId": "biology-16-t2-s1"
+      }
+    ]
+  },
+  "ncertTopics": [
+    {
+      "id": "biology-16-t1",
+      "code": "16.1",
+      "titleEn": "Air Pollution and its Control",
+      "titleHi": "वायु प्रदूषण एवं उसका नियंत्रण",
+      "subTopics": [
+        {
+          "id": "biology-16-t1-s1",
+          "code": "16.1.1",
+          "titleEn": "Air Pollution and its Control",
+          "titleHi": "वायु प्रदूषण एवं उसका नियंत्रण"
+        }
+      ]
+    },
+    {
+      "id": "biology-16-t2",
+      "code": "16.2",
+      "titleEn": "Water Pollution: BOD, Eutrophication & Biomagnification",
+      "titleHi": "जल प्रदूषण: BOD, सुपोषण एवं जैव आवर्धन",
+      "subTopics": [
+        {
+          "id": "biology-16-t2-s1",
+          "code": "16.2.1",
+          "titleEn": "Water Pollution: BOD, Eutrophication & Biomagnification",
+          "titleHi": "जल प्रदूषण: BOD, सुपोषण एवं जैव आवर्धन"
+        }
+      ]
+    },
+    {
+      "id": "biology-16-t3",
+      "code": "16.3",
+      "titleEn": "Solid Wastes, Agro-Chemicals & Radioactive Wastes",
+      "titleHi": "ठोस अपशिष्ट, कृषि रसायन एवं रेडियोसक्रिय अपशिष्ट",
+      "subTopics": [
+        {
+          "id": "biology-16-t3-s1",
+          "code": "16.3.1",
+          "titleEn": "Solid Wastes, Agro-Chemicals & Radioactive Wastes",
+          "titleHi": "ठोस अपशिष्ट, कृषि रसायन एवं रेडियोसक्रिय अपशिष्ट"
+        }
+      ]
+    },
+    {
+      "id": "biology-16-t4",
+      "code": "16.4",
+      "titleEn": "Greenhouse Effect & Global Warming",
+      "titleHi": "ग्रीनहाउस प्रभाव एवं विश्वव्यापी उष्णता",
+      "subTopics": [
+        {
+          "id": "biology-16-t4-s1",
+          "code": "16.4.1",
+          "titleEn": "Greenhouse Effect & Global Warming",
+          "titleHi": "ग्रीनहाउस प्रभाव एवं विश्वव्यापी उष्णता"
+        }
+      ]
+    },
+    {
+      "id": "biology-16-t5",
+      "code": "16.5",
+      "titleEn": "Ozone Depletion & Deforestation",
+      "titleHi": "ओज़ोन अवक्षय (मॉन्ट्रियल प्रोटोकॉल) एवं वनोन्मूलन",
+      "subTopics": [
+        {
+          "id": "biology-16-t5-s1",
+          "code": "16.5.1",
+          "titleEn": "Ozone Depletion & Deforestation",
+          "titleHi": "ओज़ोन अवक्षय (मॉन्ट्रियल प्रोटोकॉल) एवं वनोन्मूलन"
+        }
+      ]
+    }
+  ]
+}

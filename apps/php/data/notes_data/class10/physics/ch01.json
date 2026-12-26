@@ -1,0 +1,1044 @@
+{
+  "id": 1,
+  "unitId": "phy10-u1",
+  "unitLabel": "इकाई I · प्रकाश",
+  "titleHindi": "प्रकाश — परावर्तन तथा अपवर्तन",
+  "titleEnglish": "Light – Reflection and Refraction",
+  "bsebMarksRange": "7 अंक",
+  "overview": "इस अध्याय में प्रकाश का परावर्तन, गोलीय दर्पणों द्वारा प्रतिबिंब निर्माण और दर्पण सूत्र का अध्ययन है। अपवर्तन, अपवर्तनांक तथा लेंसों द्वारा प्रतिबिंब निर्माण भी समझाया गया है।",
+  "overviewEn": "This chapter studies reflection of light, image formation by spherical mirrors and the mirror formula. Refraction, refractive index and image formation by lenses are also explained.",
+  "keyPointGroups": [
+    {
+      "heading": "1. प्रकाश — परावर्तन तथा अपवर्तन — मुख्य अवधारणाएँ",
+      "points": [
+        "परावर्तन: प्रकाश का किसी चिकने पृष्ठ से उसी माध्यम में लौटना, जिसमें आपतन कोण परावर्तन कोण के बराबर होता है और आपतित किरण, परावर्तित किरण तथा अभिलंब एक तल में होते हैं।",
+        "अपवर्तन: एक पारदर्शी माध्यम से दूसरे माध्यम में जाने पर प्रकाश की दिशा में परिवर्तन, जो माध्यम बदलने पर प्रकाश की चाल बदलने के कारण होता है।",
+        "अवतल दर्पण: गोले के अंदर की ओर वक्रित परावर्तक पृष्ठ वाला दर्पण, जो समानांतर किरणों को एक बिंदु पर अभिसारित करता है।",
+        "उत्तल दर्पण: गोले के बाहर की ओर उभरा परावर्तक पृष्ठ वाला दर्पण, जो समानांतर किरणों को फैलाता है और विस्तृत दृष्टि क्षेत्र प्रदान करता है।"
+      ]
+    },
+    {
+      "heading": "2. प्रकाश — परावर्तन तथा अपवर्तन — प्रमुख तथ्य",
+      "points": [
+        "मुख्य फोकस: दर्पण की मुख्य अक्ष पर वह बिंदु जहाँ अक्ष के समानांतर आपतित किरणें परावर्तन के पश्चात मिलती हैं या मिलती हुई प्रतीत होती हैं।",
+        "अपवर्तनांक: निर्वात में प्रकाश की चाल और माध्यम में प्रकाश की चाल का अनुपात, अर्थात् n = निर्वात में चाल/माध्यम में चाल।",
+        "आवर्धन: प्रतिबिंब की ऊँचाई और वस्तु की ऊँचाई का अनुपात, जो दर्पण के लिए m = −v/u द्वारा व्यक्त होता है।"
+      ]
+    },
+    {
+      "heading": "3. दर्पण-लेंस सूत्र एवं अपवर्तन",
+      "points": [
+        "दर्पण सूत्र 1/v + 1/u = 1/f तथा लेंस सूत्र 1/v − 1/u = 1/f है; चिह्न परिपाटी का पालन आवश्यक है।",
+        "अपवर्तनांक n = c/v; प्रकाश के एक माध्यम से दूसरे में जाने पर चाल और दिशा बदलती है, आवृत्ति नहीं।",
+        "आवर्धन दर्पण में m = −v/u और लेंस में m = v/u होता है।",
+        "लेंस की क्षमता P = 1/f (f मीटर में) और मात्रक डायोप्टर (D) है।",
+        "उत्तल दर्पण सदैव आभासी, सीधा और छोटा प्रतिबिंब बनाता है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Light – Reflection and Refraction — Key Concepts",
+      "points": [
+        "Reflection: The return of light into the same medium from a smooth surface, in which the angle of incidence equals the angle of reflection and the incident ray, reflected ray and normal lie in one plane.",
+        "Refraction: The change in direction of light when it passes from one transparent medium to another, caused by a change in the speed of light in the new medium.",
+        "Concave mirror: A mirror having a reflecting surface curved inwards like the inside of a sphere, which converges parallel rays to a point.",
+        "Convex mirror: A mirror having a reflecting surface bulging outwards like the outside of a sphere, which diverges parallel rays and gives a wide field of view."
+      ]
+    },
+    {
+      "heading": "2. Light – Reflection and Refraction — Important Facts",
+      "points": [
+        "Principal focus: The point on the principal axis of a mirror where rays parallel to the axis meet after reflection, or appear to meet.",
+        "Refractive index: The ratio of the speed of light in vacuum to the speed of light in the medium, that is, n = speed in vacuum/speed in medium.",
+        "Magnification: The ratio of the height of the image to the height of the object, expressed for a mirror as m = −v/u."
+      ]
+    },
+    {
+      "heading": "3. Mirror and Lens Formulae and Refraction",
+      "points": [
+        "Mirror formula 1/v + 1/u = 1/f; lens formula 1/v − 1/u = 1/f - follow the sign convention.",
+        "Refractive index n = c/v; light changes speed and direction between media, not frequency.",
+        "Magnification: m = −v/u for a mirror and m = v/u for a lens.",
+        "Power of a lens P = 1/f (f in metres), unit dioptre (D).",
+        "A convex mirror always gives a virtual, erect, diminished image."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "परावर्तन",
+      "englishTerm": "Reflection",
+      "definition": "प्रकाश का किसी चिकने पृष्ठ से उसी माध्यम में लौटना, जिसमें आपतन कोण परावर्तन कोण के बराबर होता है और आपतित किरण, परावर्तित किरण तथा अभिलंब एक तल में होते हैं।"
+    },
+    {
+      "term": "अपवर्तन",
+      "englishTerm": "Refraction",
+      "definition": "एक पारदर्शी माध्यम से दूसरे माध्यम में जाने पर प्रकाश की दिशा में परिवर्तन, जो माध्यम बदलने पर प्रकाश की चाल बदलने के कारण होता है।"
+    },
+    {
+      "term": "अवतल दर्पण",
+      "englishTerm": "Concave mirror",
+      "definition": "गोले के अंदर की ओर वक्रित परावर्तक पृष्ठ वाला दर्पण, जो समानांतर किरणों को एक बिंदु पर अभिसारित करता है।"
+    },
+    {
+      "term": "उत्तल दर्पण",
+      "englishTerm": "Convex mirror",
+      "definition": "गोले के बाहर की ओर उभरा परावर्तक पृष्ठ वाला दर्पण, जो समानांतर किरणों को फैलाता है और विस्तृत दृष्टि क्षेत्र प्रदान करता है।"
+    }
+  ],
+  "table": {
+    "title": "प्रकाश — परावर्तन तथा अपवर्तन — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "परावर्तन",
+        "प्रकाश का किसी चिकने पृष्ठ से उसी माध्यम में लौटना, जिसमें आपतन कोण परावर्तन कोण के बराबर होता है और आपतित किरण, परावर्तित किरण तथा अभिलंब एक तल में होते हैं।"
+      ],
+      [
+        "अपवर्तन",
+        "एक पारदर्शी माध्यम से दूसरे माध्यम में जाने पर प्रकाश की दिशा में परिवर्तन, जो माध्यम बदलने पर प्रकाश की चाल बदलने के कारण होता है।"
+      ],
+      [
+        "अवतल दर्पण",
+        "गोले के अंदर की ओर वक्रित परावर्तक पृष्ठ वाला दर्पण, जो समानांतर किरणों को एक बिंदु पर अभिसारित करता है।"
+      ],
+      [
+        "उत्तल दर्पण",
+        "गोले के बाहर की ओर उभरा परावर्तक पृष्ठ वाला दर्पण, जो समानांतर किरणों को फैलाता है और विस्तृत दृष्टि क्षेत्र प्रदान करता है।"
+      ],
+      [
+        "मुख्य फोकस",
+        "दर्पण की मुख्य अक्ष पर वह बिंदु जहाँ अक्ष के समानांतर आपतित किरणें परावर्तन के पश्चात मिलती हैं या मिलती हुई प्रतीत होती हैं।"
+      ],
+      [
+        "अपवर्तनांक",
+        "निर्वात में प्रकाश की चाल और माध्यम में प्रकाश की चाल का अनुपात, अर्थात् n = निर्वात में चाल/माध्यम में चाल।"
+      ],
+      [
+        "आवर्धन",
+        "प्रतिबिंब की ऊँचाई और वस्तु की ऊँचाई का अनुपात, जो दर्पण के लिए m = −v/u द्वारा व्यक्त होता है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Light – Reflection and Refraction — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Reflection",
+        "The return of light into the same medium from a smooth surface, in which the angle of incidence equals the angle of reflection and the incident ray, reflected ray and normal lie in one plane."
+      ],
+      [
+        "Refraction",
+        "The change in direction of light when it passes from one transparent medium to another, caused by a change in the speed of light in the new medium."
+      ],
+      [
+        "Concave mirror",
+        "A mirror having a reflecting surface curved inwards like the inside of a sphere, which converges parallel rays to a point."
+      ],
+      [
+        "Convex mirror",
+        "A mirror having a reflecting surface bulging outwards like the outside of a sphere, which diverges parallel rays and gives a wide field of view."
+      ],
+      [
+        "Principal focus",
+        "The point on the principal axis of a mirror where rays parallel to the axis meet after reflection, or appear to meet."
+      ],
+      [
+        "Refractive index",
+        "The ratio of the speed of light in vacuum to the speed of light in the medium, that is, n = speed in vacuum/speed in medium."
+      ],
+      [
+        "Magnification",
+        "The ratio of the height of the image to the height of the object, expressed for a mirror as m = −v/u."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "प्रकाश का किसी चिकने पृष्ठ से उसी माध्यम में लौटना, जिसमें आपतन कोण परावर्तन कोण के बराबर होता है और आपतित किरण, परावर्तित किरण तथा अभिलंब एक तल में होते हैं।",
+    "एक पारदर्शी माध्यम से दूसरे माध्यम में जाने पर प्रकाश की दिशा में परिवर्तन, जो माध्यम बदलने पर प्रकाश की चाल बदलने के कारण होता है।",
+    "गोले के अंदर की ओर वक्रित परावर्तक पृष्ठ वाला दर्पण, जो समानांतर किरणों को एक बिंदु पर अभिसारित करता है।",
+    "गोले के बाहर की ओर उभरा परावर्तक पृष्ठ वाला दर्पण, जो समानांतर किरणों को फैलाता है और विस्तृत दृष्टि क्षेत्र प्रदान करता है।",
+    "दर्पण की मुख्य अक्ष पर वह बिंदु जहाँ अक्ष के समानांतर आपतित किरणें परावर्तन के पश्चात मिलती हैं या मिलती हुई प्रतीत होती हैं।",
+    "निर्वात में प्रकाश की चाल और माध्यम में प्रकाश की चाल का अनुपात, अर्थात् n = निर्वात में चाल/माध्यम में चाल।",
+    "प्रतिबिंब की ऊँचाई और वस्तु की ऊँचाई का अनुपात, जो दर्पण के लिए m = −v/u द्वारा व्यक्त होता है।",
+    "दर्पण सूत्र 1/v + 1/u = 1/f तथा लेंस सूत्र 1/v − 1/u = 1/f हैं; चिह्न परिपाटी का पालन आवश्यक है।",
+    "अपवर्तनांक n = c/v; माध्यम बदलने पर प्रकाश की चाल व दिशा बदलती है, आवृत्ति नहीं।",
+    "लेंस की क्षमता P = 1/f होती है और इसका मात्रक डायोप्टर (D) है।"
+  ],
+  "importantFactsEn": [
+    "The return of light into the same medium from a smooth surface, in which the angle of incidence equals the angle of reflection and the incident ray, reflected ray and normal lie in one plane.",
+    "The change in direction of light when it passes from one transparent medium to another, caused by a change in the speed of light in the new medium.",
+    "A mirror having a reflecting surface curved inwards like the inside of a sphere, which converges parallel rays to a point.",
+    "A mirror having a reflecting surface bulging outwards like the outside of a sphere, which diverges parallel rays and gives a wide field of view.",
+    "The point on the principal axis of a mirror where rays parallel to the axis meet after reflection, or appear to meet.",
+    "The ratio of the speed of light in vacuum to the speed of light in the medium, that is, n = speed in vacuum/speed in medium.",
+    "The ratio of the height of the image to the height of the object, expressed for a mirror as m = −v/u.",
+    "The mirror formula is 1/v + 1/u = 1/f and the lens formula 1/v − 1/u = 1/f; follow the sign convention.",
+    "Refractive index n = c/v; light changes speed and direction between media but keeps its frequency.",
+    "Lens power P = 1/f is measured in dioptres (D)."
+  ],
+  "mcqs": [
+    {
+      "id": "physics10-ch1-m1",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "subTopicId": "physics10-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "समतल दर्पण द्वारा बना प्रतिबिम्ब सदैव कैसा होता है?",
+      "question": "समतल दर्पण द्वारा बना प्रतिबिम्ब सदैव कैसा होता है?",
+      "questionEn": "What is the nature of the image formed by a plane mirror?",
+      "options": [
+        "आभासी, सीधा तथा वस्तु के बराबर",
+        "वास्तविक, उल्टा तथा वस्तु के बराबर",
+        "आभासी, सीधा तथा छोटा",
+        "वास्तविक, सीधा तथा बड़ा"
+      ],
+      "optionsEn": [
+        "Virtual, erect, and same size",
+        "Real, inverted, and same size",
+        "Virtual, erect, and diminished",
+        "Real, erect, and enlarged"
+      ],
+      "ans": "आभासी, सीधा तथा वस्तु के बराबर",
+      "correctIndex": 0,
+      "exp": "समतल दर्पण सदैव आभासी, सीधा, पार्श्व-परिवर्तित तथा वस्तु के समान आकार का प्रतिबिम्ब दर्पण के पीछे बनाता है।",
+      "explanation": "समतल दर्पण सदैव आभासी, सीधा, पार्श्व-परिवर्तित तथा वस्तु के समान आकार का प्रतिबिम्ब दर्पण के पीछे बनाता है।",
+      "explanationEn": "A plane mirror always forms a virtual, erect, laterally inverted image of the same size behind the mirror."
+    },
+    {
+      "id": "physics10-ch1-m2",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "subTopicId": "physics10-1-t1-s3",
+      "topicCode": "1.1.3",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "यदि किसी गोलीय दर्पण की वक्रता त्रिज्या 32 cm है, तो उसकी फोकस दूरी कितनी होगी?",
+      "question": "यदि किसी गोलीय दर्पण की वक्रता त्रिज्या 32 cm है, तो उसकी फोकस दूरी कितनी होगी?",
+      "questionEn": "If the radius of curvature of a spherical mirror is 32 cm, its focal length is:",
+      "options": [
+        "8 cm",
+        "16 cm",
+        "32 cm",
+        "64 cm"
+      ],
+      "optionsEn": [
+        "8 cm",
+        "16 cm",
+        "32 cm",
+        "64 cm"
+      ],
+      "ans": "16 cm",
+      "correctIndex": 1,
+      "exp": "छोटे द्वारक के गोलीय दर्पण के लिए f = R / 2 = 32 / 2 = 16 cm होता है।",
+      "explanation": "छोटे द्वारक के गोलीय दर्पण के लिए f = R / 2 = 32 / 2 = 16 cm होता है।",
+      "explanationEn": "For a spherical mirror of small aperture, f = R / 2 = 32 / 2 = 16 cm."
+    },
+    {
+      "id": "physics10-ch1-m3",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "subTopicId": "physics10-1-t1-s3",
+      "topicCode": "1.1",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "mcq",
+      "q": "वाहनों में पश्च-दृश्य (साइड-मिरर) के रूप में किस दर्पण का उपयोग किया जाता है?",
+      "question": "वाहनों में पश्च-दृश्य (साइड-मिरर) के रूप में किस दर्पण का उपयोग किया जाता है?",
+      "questionEn": "Which mirror is used as a rear-view mirror in vehicles?",
+      "options": [
+        "अवतल दर्पण",
+        "समतल दर्पण",
+        "उत्तल दर्पण",
+        "परवलयाकार दर्पण"
+      ],
+      "optionsEn": [
+        "Concave mirror",
+        "Plane mirror",
+        "Convex mirror",
+        "Parabolic mirror"
+      ],
+      "ans": "उत्तल दर्पण",
+      "correctIndex": 2,
+      "exp": "उत्तल दर्पण सदैव सीधा, छोटा प्रतिबिम्ब बनाता है और इसका दृष्टि क्षेत्र बहुत विस्तृत होता है।",
+      "explanation": "उत्तल दर्पण सदैव सीधा, छोटा प्रतिबिम्ब बनाता है और इसका दृष्टि क्षेत्र बहुत विस्तृत होता है।",
+      "explanationEn": "A convex mirror always produces an erect, diminished image and provides a much wider field of view."
+    },
+    {
+      "id": "physics10-ch1-m4",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "subTopicId": "physics10-1-t1-s3",
+      "topicCode": "1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "अवतल दर्पण द्वारा किसी वस्तु का सीधा और आभासी प्रतिबिम्ब प्राप्त करने के लिए वस्तु को कहाँ रखा जाना चाहिए?",
+      "question": "अवतल दर्पण द्वारा किसी वस्तु का सीधा और आभासी प्रतिबिम्ब प्राप्त करने के लिए वस्तु को कहाँ रखा जाना चाहिए?",
+      "questionEn": "To obtain a virtual and erect image with a concave mirror, where should the object be placed?",
+      "options": [
+        "वक्रता केंद्र C पर",
+        "फोकस F पर",
+        "C तथा F के बीच",
+        "ध्रुव P तथा फोकस F के बीच"
+      ],
+      "optionsEn": [
+        "At centre of curvature C",
+        "At focus F",
+        "Between C and F",
+        "Between pole P and focus F"
+      ],
+      "ans": "ध्रुव P तथा फोकस F के बीच",
+      "correctIndex": 3,
+      "exp": "जब वस्तु P और F के बीच होती है, तो अवतल दर्पण दर्पण के पीछे आभासी, सीधा और विवर्धित प्रतिबिम्ब बनाता है।",
+      "explanation": "जब वस्तु P और F के बीच होती है, तो अवतल दर्पण दर्पण के पीछे आभासी, सीधा और विवर्धित प्रतिबिम्ब बनाता है।",
+      "explanationEn": "When the object lies between P and F, a concave mirror forms a virtual, erect, and magnified image behind the mirror."
+    },
+    {
+      "id": "physics10-ch1-m5",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "subTopicId": "physics10-1-t2-s2",
+      "topicCode": "1.2.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "प्रकाश के एक माध्यम से दूसरे माध्यम में प्रवेश करने पर कौन-सी भौतिक राशि अपरिवर्तित रहती है?",
+      "question": "प्रकाश के एक माध्यम से दूसरे माध्यम में प्रवेश करने पर कौन-सी भौतिक राशि अपरिवर्तित रहती है?",
+      "questionEn": "Which physical quantity remains unchanged when light passes from one medium to another?",
+      "options": [
+        "आवृत्ति (Frequency)",
+        "चाल (Speed)",
+        "तरंगदैर्ध्य (Wavelength)",
+        "तीव्रता (Intensity)"
+      ],
+      "optionsEn": [
+        "Frequency",
+        "Speed",
+        "Wavelength",
+        "Intensity"
+      ],
+      "ans": "आवृत्ति (Frequency)",
+      "correctIndex": 0,
+      "exp": "अपवर्तन के दौरान प्रकाश की आवृत्ति स्रोत पर निर्भर होने के कारण नियत रहती है, जबकि चाल व तरंगदैर्ध्य बदल जाते हैं।",
+      "explanation": "अपवर्तन के दौरान प्रकाश की आवृत्ति स्रोत पर निर्भर होने के कारण नियत रहती है, जबकि चाल व तरंगदैर्ध्य बदल जाते हैं।",
+      "explanationEn": "Frequency depends only on the source of light and remains unchanged during refraction, while speed and wavelength change."
+    },
+    {
+      "id": "physics10-ch1-m6",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "subTopicId": "physics10-1-t2-s2",
+      "topicCode": "1.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "हीरे का अपवर्तनांक 2.42 है। हीरे में प्रकाश की चाल लगभग कितनी होगी?",
+      "question": "हीरे का अपवर्तनांक 2.42 है। हीरे में प्रकाश की चाल लगभग कितनी होगी?",
+      "questionEn": "The refractive index of diamond is 2.42. What is the approximate speed of light in diamond?",
+      "options": [
+        "3.0 × 10⁸ m/s",
+        "1.24 × 10⁸ m/s",
+        "2.0 × 10⁸ m/s",
+        "2.42 × 10⁸ m/s"
+      ],
+      "optionsEn": [
+        "3.0 × 10⁸ m/s",
+        "1.24 × 10⁸ m/s",
+        "2.0 × 10⁸ m/s",
+        "2.42 × 10⁸ m/s"
+      ],
+      "ans": "1.24 × 10⁸ m/s",
+      "correctIndex": 1,
+      "exp": "v = c / n = (3 × 10⁸) / 2.42 ≈ 1.24 × 10⁸ m/s।",
+      "explanation": "v = c / n = (3 × 10⁸) / 2.42 ≈ 1.24 × 10⁸ m/s।",
+      "explanationEn": "Using v = c / n = (3 × 10⁸) / 2.42 ≈ 1.24 × 10⁸ m/s."
+    },
+    {
+      "id": "physics10-ch1-m7",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "subTopicId": "physics10-1-t2-s3",
+      "topicCode": "1.2.3",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "questionType": "numerical",
+      "q": "एक लेंस की क्षमता −2.0 D है। इसकी फोकस दूरी और प्रकृति क्या होगी?",
+      "question": "एक लेंस की क्षमता −2.0 D है। इसकी फोकस दूरी और प्रकृति क्या होगी?",
+      "questionEn": "A lens has a power of −2.0 D. What are its focal length and nature?",
+      "options": [
+        "+0.5 m, उत्तल लेंस",
+        "+50 cm, उत्तल लेंस",
+        "−50 cm, अवतल लेंस",
+        "−2 m, अवतल लेंस"
+      ],
+      "optionsEn": [
+        "+0.5 m, convex lens",
+        "+50 cm, convex lens",
+        "−50 cm, concave lens",
+        "−2 m, concave lens"
+      ],
+      "ans": "−50 cm, अवतल लेंस",
+      "correctIndex": 2,
+      "exp": "f = 1/P = 1/(−2.0) = −0.5 m = −50 cm। ऋणात्मक चिह्न दर्शाता है कि यह अवतल लेंस है।",
+      "explanation": "f = 1/P = 1/(−2.0) = −0.5 m = −50 cm। ऋणात्मक चिह्न दर्शाता है कि यह अवतल लेंस है।",
+      "explanationEn": "f = 1/P = 1/(−2.0) = −0.5 m = −50 cm. The negative sign indicates a concave (diverging) lens."
+    },
+    {
+      "id": "physics10-ch1-m8",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "subTopicId": "physics10-1-t1-s2",
+      "topicCode": "1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "स्नेल के नियम को किस समीकरण से व्यक्त किया जाता है?",
+      "question": "स्नेल के नियम को किस समीकरण से व्यक्त किया जाता है?",
+      "questionEn": "Snell's law of refraction is expressed as:",
+      "options": [
+        "n = sin r / sin i",
+        "n = cos i / cos r",
+        "n = tan i / tan r",
+        "n = sin i / sin r"
+      ],
+      "optionsEn": [
+        "n = sin r / sin i",
+        "n = cos i / cos r",
+        "n = tan i / tan r",
+        "n = sin i / sin r"
+      ],
+      "ans": "n = sin i / sin r",
+      "correctIndex": 3,
+      "exp": "स्नेल के नियम के अनुसार आपतन कोण की ज्या (sin i) तथा अपवर्तन कोण की ज्या (sin r) का अनुपात स्थिरांक होता है।",
+      "explanation": "स्नेल के नियम के अनुसार आपतन कोण की ज्या (sin i) तथा अपवर्तन कोण की ज्या (sin r) का अनुपात स्थिरांक होता है।",
+      "explanationEn": "According to Snell's law, the ratio sin i / sin r is constant for a given pair of media and colour of light."
+    },
+    {
+      "id": "physics10-ch1-m9",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "subTopicId": "physics10-1-t1-s3",
+      "topicCode": "1.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "questionType": "assertion-reason",
+      "q": "कथन (A): अवतल दर्पण का उपयोग सौर भट्टियों में सूर्य के प्रकाश को केंद्रित करने के लिए होता है। कारण (R): अवतल दर्पण एक अभिसारी दर्पण है।",
+      "question": "कथन (A): अवतल दर्पण का उपयोग सौर भट्टियों में सूर्य के प्रकाश को केंद्रित करने के लिए होता है। कारण (R): अवतल दर्पण एक अभिसारी दर्पण है।",
+      "questionEn": "Assertion (A): Concave mirrors are used in solar furnaces to concentrate sunlight. Reason (R): A concave mirror is a converging mirror.",
+      "options": [
+        "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं लेकिन R, A की सही व्याख्या नहीं है",
+        "A सत्य है लेकिन R असत्य है",
+        "A असत्य है लेकिन R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, and R correctly explains A",
+        "Both A and R are true, but R does not explain A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "ans": "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+      "correctIndex": 0,
+      "exp": "अवतल दर्पण समानांतर सूर्य-किरणों को अपने मुख्य फोकस पर अभिसरित कर देता है, जिससे वहाँ उच्च ताप उत्पन्न होता है।",
+      "explanation": "अवतल दर्पण समानांतर सूर्य-किरणों को अपने मुख्य फोकस पर अभिसरित कर देता है, जिससे वहाँ उच्च ताप उत्पन्न होता है।",
+      "explanationEn": "A concave mirror converges parallel sun rays to its principal focus, producing intense heat at that point."
+    },
+    {
+      "id": "physics10-ch1-m10",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "subTopicId": "physics10-1-t1-s3",
+      "topicCode": "1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "अवतल दर्पण के सामने 20 cm पर रखी वस्तु का वास्तविक प्रतिबिम्ब 20 cm पर ही बनता है। दर्पण की फोकस दूरी है:",
+      "question": "अवतल दर्पण के सामने 20 cm पर रखी वस्तु का वास्तविक प्रतिबिम्ब 20 cm पर ही बनता है। दर्पण की फोकस दूरी है:",
+      "questionEn": "An object placed 20 cm in front of a concave mirror forms a real image at 20 cm. The focal length is:",
+      "options": [
+        "−20 cm",
+        "−10 cm",
+        "+10 cm",
+        "−40 cm"
+      ],
+      "optionsEn": [
+        "−20 cm",
+        "−10 cm",
+        "+10 cm",
+        "−40 cm"
+      ],
+      "ans": "−10 cm",
+      "correctIndex": 1,
+      "exp": "u = −20 cm, v = −20 cm ⇒ 1/f = 1/(−20) + 1/(−20) = −2/20 = −1/10 ⇒ f = −10 cm।",
+      "explanation": "u = −20 cm, v = −20 cm ⇒ 1/f = 1/(−20) + 1/(−20) = −2/20 = −1/10 ⇒ f = −10 cm।",
+      "explanationEn": "Here u = v = −20 cm (object is at C = 2f), so f = −10 cm."
+    },
+    {
+      "id": "physics10-ch1-m11",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "subTopicId": "physics10-1-t1-s1",
+      "topicCode": "1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "mcq",
+      "q": "एक प्रकाश किरण दर्पण की सतह पर लंबवत (90°) आपतित होती है। परावर्तन कोण का मान कितना होगा?",
+      "question": "एक प्रकाश किरण दर्पण की सतह पर लंबवत (90°) आपतित होती है। परावर्तन कोण का मान कितना होगा?",
+      "questionEn": "A ray of light falls normally (90° to the surface) on a mirror. What is the angle of reflection?",
+      "options": [
+        "90°",
+        "45°",
+        "0°",
+        "180°"
+      ],
+      "optionsEn": [
+        "90°",
+        "45°",
+        "0°",
+        "180°"
+      ],
+      "ans": "0°",
+      "correctIndex": 2,
+      "exp": "अभिलंब के साथ बना आपतन कोण ∠i = 0° है, अतः ∠r = ∠i = 0° होगा और किरण उसी पथ पर लौट जाएगी।",
+      "explanation": "अभिलंब के साथ बना आपतन कोण ∠i = 0° है, अतः ∠r = ∠i = 0° होगा और किरण उसी पथ पर लौट जाएगी।",
+      "explanationEn": "The angle with the normal is ∠i = 0°, so ∠r = ∠i = 0° and the ray retraces its path."
+    },
+    {
+      "id": "physics10-ch1-m12",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "subTopicId": "physics10-1-t2-s3",
+      "topicCode": "1.2.3",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "लेंस की क्षमता का S.I. मात्रक क्या है?",
+      "question": "लेंस की क्षमता का S.I. मात्रक क्या है?",
+      "questionEn": "What is the SI unit of power of a lens?",
+      "options": [
+        "मीटर (m)",
+        "वाट (W)",
+        "जूल (J)",
+        "डायोप्टर (D)"
+      ],
+      "optionsEn": [
+        "Metre (m)",
+        "Watt (W)",
+        "Joule (J)",
+        "Dioptre (D)"
+      ],
+      "ans": "डायोप्टर (D)",
+      "correctIndex": 3,
+      "exp": "लेंस की क्षमता P = 1/f (मीटर में) का SI मात्रक डायोप्टर (D) है, जहाँ 1 D = 1 m⁻¹।",
+      "explanation": "लेंस की क्षमता P = 1/f (मीटर में) का SI मात्रक डायोप्टर (D) है, जहाँ 1 D = 1 m⁻¹।",
+      "explanationEn": "The SI unit of power of a lens is the dioptre (D), where 1 D = 1 m⁻¹."
+    },
+    {
+      "id": "physics10-ch1-m13",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "subTopicId": "physics10-1-t2-s3",
+      "topicCode": "1.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "questionType": "mcq",
+      "q": "यदि किसी दर्पण का आवर्धन m = −2 है, तो प्रतिबिम्ब की प्रकृति क्या है?",
+      "question": "यदि किसी दर्पण का आवर्धन m = −2 है, तो प्रतिबिम्ब की प्रकृति क्या है?",
+      "questionEn": "If the magnification of a mirror is m = −2, the image is:",
+      "options": [
+        "वास्तविक, उल्टा तथा दोगुना बड़ा",
+        "आभासी, सीधा तथा दोगुना बड़ा",
+        "वास्तविक, उल्टा तथा आधा",
+        "आभासी, उल्टा तथा छोटा"
+      ],
+      "optionsEn": [
+        "Real, inverted, and twice the size",
+        "Virtual, erect, and twice the size",
+        "Real, inverted, and half the size",
+        "Virtual, inverted, and diminished"
+      ],
+      "ans": "वास्तविक, उल्टा तथा दोगुना बड़ा",
+      "correctIndex": 0,
+      "exp": "ऋणात्मक चिह्न वास्तविक और उल्टा प्रतिबिम्ब दर्शाता है, तथा |m| = 2 दर्शाता है कि प्रतिबिम्ब वस्तु से दोगुना बड़ा है।",
+      "explanation": "ऋणात्मक चिह्न वास्तविक और उल्टा प्रतिबिम्ब दर्शाता है, तथा |m| = 2 दर्शाता है कि प्रतिबिम्ब वस्तु से दोगुना बड़ा है।",
+      "explanationEn": "The negative sign means real and inverted, and |m| = 2 means the image is twice as tall as the object."
+    },
+    {
+      "id": "physics10-ch1-m14",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "subTopicId": "physics10-1-t1-s2",
+      "topicCode": "1.1.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "case-based",
+      "q": "काँच के आयताकार स्लैब से प्रकाश की किरण तिरछी गुजरती है। निर्गत किरण आपतित किरण के सापेक्ष कैसी होती है?",
+      "question": "काँच के आयताकार स्लैब से प्रकाश की किरण तिरछी गुजरती है। निर्गत किरण आपतित किरण के सापेक्ष कैसी होती है?",
+      "questionEn": "When a light ray passes obliquely through a rectangular glass slab, the emergent ray is:",
+      "options": [
+        "आपतित किरण पर लंबवत",
+        "आपतित किरण के समानांतर किंतु पार्श्व-विस्थापित",
+        "उसी रेखा पर बिना विस्थापन के",
+        "पूर्णतः परावर्तित"
+      ],
+      "optionsEn": [
+        "Perpendicular to incident ray",
+        "Parallel to incident ray but laterally displaced",
+        "Collinear without displacement",
+        "Totally reflected"
+      ],
+      "ans": "आपतित किरण के समानांतर किंतु पार्श्व-विस्थापित",
+      "correctIndex": 1,
+      "exp": "दोनों समानांतर फलकों पर समान और विपरीत अपवर्तन के कारण निर्गत किरण आपतित किरण के समानांतर हो जाती है।",
+      "explanation": "दोनों समानांतर फलकों पर समान और विपरीत अपवर्तन के कारण निर्गत किरण आपतित किरण के समानांतर हो जाती है।",
+      "explanationEn": "Equal and opposite refraction at the two parallel faces makes the emergent ray parallel to the incident ray, shifted laterally."
+    },
+    {
+      "id": "physics10-ch1-m15",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "subTopicId": "physics10-1-t2-s1",
+      "topicCode": "1.2.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "statement",
+      "q": "उत्तल लेंस से संबंधित निम्नलिखित में से कौन-सा कथन सही है?",
+      "question": "उत्तल लेंस से संबंधित निम्नलिखित में से कौन-सा कथन सही है?",
+      "questionEn": "Which of the following statements is correct for a convex lens?",
+      "options": [
+        "यह सदैव आभासी प्रतिबिम्ब बनाता है",
+        "इसकी फोकस दूरी ऋणात्मक होती है",
+        "यह बीच में मोटा तथा किनारों पर पतला होता है",
+        "यह सदैव अपसारी लेंस कहलाता है"
+      ],
+      "optionsEn": [
+        "It always forms virtual images",
+        "Its focal length is negative",
+        "It is thicker at the middle and thinner at the edges",
+        "It is always called a diverging lens"
+      ],
+      "ans": "यह बीच में मोटा तथा किनारों पर पतला होता है",
+      "correctIndex": 2,
+      "exp": "उत्तल लेंस बीच में मोटा, किनारों पर पतला होता है और अभिसारी (धनात्मक फोकस दूरी) लेंस कहलाता है।",
+      "explanation": "उत्तल लेंस बीच में मोटा, किनारों पर पतला होता है और अभिसारी (धनात्मक फोकस दूरी) लेंस कहलाता है।",
+      "explanationEn": "A convex lens is thicker at the centre, thinner at the edges, and acts as a converging lens with positive focal length."
+    },
+    {
+      "id": "physics10-ch1-m16",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "subTopicId": "physics10-1-t1-s3",
+      "topicCode": "1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "आरेख (चित्र 1.1) के अनुसार, यदि वस्तु को अवतल दर्पण के वक्रता केंद्र C से परे रखा जाए तो प्रतिबिम्ब कहाँ बनता है?",
+      "question": "आरेख (चित्र 1.1) के अनुसार, यदि वस्तु को अवतल दर्पण के वक्रता केंद्र C से परे रखा जाए तो प्रतिबिम्ब कहाँ बनता है?",
+      "questionEn": "As shown in the ray diagram (Fig. 1.1), if an object is placed beyond C of a concave mirror, where is the image formed?",
+      "options": [
+        "अनंत पर",
+        "C से परे",
+        "P तथा F के बीच",
+        "F तथा C के बीच"
+      ],
+      "optionsEn": [
+        "At infinity",
+        "Beyond C",
+        "Between P and F",
+        "Between F and C"
+      ],
+      "ans": "F तथा C के बीच",
+      "correctIndex": 3,
+      "exp": "जब वस्तु C से परे होती है तो वास्तविक, उल्टा तथा छोटा प्रतिबिम्ब फोकस F और वक्रता केंद्र C के बीच बनता है।",
+      "explanation": "जब वस्तु C से परे होती है तो वास्तविक, उल्टा तथा छोटा प्रतिबिम्ब फोकस F और वक्रता केंद्र C के बीच बनता है।",
+      "explanationEn": "For an object beyond C, a real, inverted, and diminished image is formed between F and C."
+    },
+    {
+      "id": "physics10-ch1-m17",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "subTopicId": "physics10-1-t2-s2",
+      "topicCode": "1.2",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "q": "निम्नलिखित में से किस पदार्थ का अपवर्तनांक सर्वाधिक है?",
+      "question": "निम्नलिखित में से किस पदार्थ का अपवर्तनांक सर्वाधिक है?",
+      "questionEn": "Which of the following materials has the highest refractive index?",
+      "options": [
+        "हीरा (Diamond)",
+        "काँच (Glass)",
+        "जल (Water)",
+        "वायु (Air)"
+      ],
+      "optionsEn": [
+        "Diamond",
+        "Glass",
+        "Water",
+        "Air"
+      ],
+      "ans": "हीरा (Diamond)",
+      "correctIndex": 0,
+      "exp": "हीरे का अपवर्तनांक 2.42 होता है, जो दिए गए विकल्पों में सर्वाधिक है।",
+      "explanation": "हीरे का अपवर्तनांक 2.42 होता है, जो दिए गए विकल्पों में सर्वाधिक है।",
+      "explanationEn": "Diamond has a refractive index of 2.42, the highest among the given options."
+    },
+    {
+      "id": "physics10-ch1-m18",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "subTopicId": "physics10-1-t2-s3",
+      "topicCode": "1.2.3",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "+3 D और −1 D क्षमता के दो पतले लेंसों को संपर्क में रखा गया है। संयुक्त लेंस की क्षमता क्या होगी?",
+      "question": "+3 D और −1 D क्षमता के दो पतले लेंसों को संपर्क में रखा गया है। संयुक्त लेंस की क्षमता क्या होगी?",
+      "questionEn": "Two thin lenses of powers +3 D and −1 D are placed in contact. What is the power of the combination?",
+      "options": [
+        "+4 D",
+        "+2 D",
+        "−2 D",
+        "−3 D"
+      ],
+      "optionsEn": [
+        "+4 D",
+        "+2 D",
+        "−2 D",
+        "−3 D"
+      ],
+      "ans": "+2 D",
+      "correctIndex": 1,
+      "exp": "संयुक्त क्षमता P = P₁ + P₂ = +3 + (−1) = +2 D।",
+      "explanation": "संयुक्त क्षमता P = P₁ + P₂ = +3 + (−1) = +2 D।",
+      "explanationEn": "Net power P = P₁ + P₂ = +3 + (−1) = +2 D."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "physics10-ch1-s1",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "वाहनों में पश्च-दृश्य (rear-view) दर्पण के रूप में उत्तल दर्पण को क्यों वरीयता दी जाती है?",
+      "questionEn": "Why is a convex mirror preferred as a rear-view mirror in vehicles?",
+      "answerPoints": [
+        "उत्तल दर्पण सदैव वस्तु का सीधा तथा छोटा प्रतिबिम्ब बनाता है।",
+        "बाहर की ओर वक्रित होने के कारण इसका दृष्टि-क्षेत्र (field of view) बहुत बड़ा होता है, जिससे चालक पीछे के बड़े क्षेत्र के यातायात को स्पष्ट देख सकता है।"
+      ],
+      "answerPointsEn": [
+        "A convex mirror always forms an erect and diminished image.",
+        "Being curved outward, it offers a much wider field of view, allowing the driver to see more traffic behind safely."
+      ],
+      "topicId": "physics10-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "physics10-1-t1-s4"
+    },
+    {
+      "id": "physics10-ch1-s2",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "प्रकाश के परावर्तन के दोनों नियमों को लिखिए।",
+      "questionEn": "State the two laws of reflection of light.",
+      "answerPoints": [
+        "प्रथम नियम: आपतित किरण, परावर्तित किरण तथा आपतन बिंदु पर अभिलंब — तीनों एक ही तल में होते हैं।",
+        "द्वितीय नियम: आपतन कोण (∠i) सदैव परावर्तन कोण (∠r) के बराबर होता है (∠i = ∠r)।"
+      ],
+      "answerPointsEn": [
+        "First law: The incident ray, the reflected ray, and the normal at the point of incidence all lie in the same plane.",
+        "Second law: The angle of incidence equals the angle of reflection (∠i = ∠r)."
+      ],
+      "topicId": "physics10-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "physics10-1-t1-s1"
+    },
+    {
+      "id": "physics10-ch1-s3",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "एक लेंस की क्षमता +2.5 D है। इसकी फोकस दूरी ज्ञात कीजिए तथा लेंस का प्रकार बताइए।",
+      "questionEn": "A lens has power +2.5 D. Find its focal length and state its type.",
+      "answerPoints": [
+        "सूत्र: f = 1/P = 1/2.5 = +0.4 m = +40 cm।",
+        "धनात्मक फोकस दूरी होने के कारण यह एक उत्तल (अभिसारी) लेंस है।"
+      ],
+      "answerPointsEn": [
+        "Formula: f = 1/P = 1/2.5 = +0.4 m = +40 cm.",
+        "Since the focal length is positive, it is a convex (converging) lens."
+      ]
+    },
+    {
+      "id": "physics10-ch1-s4",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "अपवर्तनांक को परिभाषित कीजिए। वायु के सापेक्ष जल का अपवर्तनांक 1.33 होने का क्या अर्थ है?",
+      "questionEn": "Define refractive index. What does it mean to say the refractive index of water is 1.33?",
+      "answerPoints": [
+        "निर्वात में प्रकाश की चाल (c) तथा किसी माध्यम में प्रकाश की चाल (v) के अनुपात को उस माध्यम का निरपेक्ष अपवर्तनांक (n = c/v) कहते हैं।",
+        "n = 1.33 का अर्थ है कि वायु/निर्वात में प्रकाश की चाल, जल में उसकी चाल की 1.33 गुना है।"
+      ],
+      "answerPointsEn": [
+        "Absolute refractive index is the ratio of the speed of light in vacuum (c) to its speed in the medium (v): n = c/v.",
+        "n = 1.33 means light travels 1.33 times faster in vacuum/air than in water."
+      ],
+      "topicId": "physics10-1-t2",
+      "topicCode": "1.2",
+      "subTopicId": "physics10-1-t2-s2"
+    },
+    {
+      "id": "physics10-ch1-s5",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "उत्तल दर्पण और अवतल दर्पण में दो प्रमुख अंतर लिखिए।",
+      "questionEn": "Write two key differences between a concave mirror and a convex mirror.",
+      "answerPoints": [
+        "अवतल दर्पण का परावर्तक पृष्ठ अंदर की ओर धँसा (अभिसारी, f ऋणात्मक) होता है, जबकि उत्तल दर्पण का बाहर की ओर उभरा (अपसारी, f धनात्मक) होता है।",
+        "अवतल दर्पण वास्तविक व आभासी दोनों प्रकार के प्रतिबिम्ब बना सकता है, जबकि उत्तल दर्पण सदैव आभासी, सीधा व छोटा प्रतिबिम्ब बनाता है।"
+      ],
+      "answerPointsEn": [
+        "A concave mirror curves inward (converging, f < 0), while a convex mirror curves outward (diverging, f > 0).",
+        "A concave mirror forms both real and virtual images, whereas a convex mirror always forms a virtual, erect, and diminished image."
+      ],
+      "topicId": "physics10-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "physics10-1-t1-s3"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "physics10-ch1-l1",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "अवतल दर्पण के सामने किसी वस्तु को (क) C से परे, (ख) C तथा F के बीच, और (ग) P तथा F के बीच रखने पर बने प्रतिबिम्ब की स्थिति, प्रकृति और आकार को स्पष्ट कीजिए तथा उपयोग लिखिए।",
+      "questionEn": "Explain the position, nature, and size of the image formed by a concave mirror when the object is placed (a) beyond C, (b) between C and F, and (c) between P and F. Also mention two uses.",
+      "answerPoints": [
+        "(क) C से परे (1 अंक): प्रतिबिम्ब F और C के बीच बनेगा; वास्तविक, उल्टा तथा वस्तु से छोटा।",
+        "(ख) C तथा F के बीच (1 अंक): प्रतिबिम्ब C से परे बनेगा; वास्तविक, उल्टा तथा वस्तु से बड़ा (विवर्धित)।",
+        "(ग) P तथा F के बीच (1.5 अंक): प्रतिबिम्ब दर्पण के पीछे बनेगा; आभासी, सीधा तथा वस्तु से बड़ा।",
+        "उपयोग (1.5 अंक): शेविंग दर्पण व दंत चिकित्सक (P–F के बीच रखकर बड़ा सीधा प्रतिबिम्ब), वाहनों की हेडलाइट व टॉर्च (समानांतर किरण पुंज प्राप्त करने हेतु) तथा सौर भट्टी।"
+      ],
+      "answerPointsEn": [
+        "(a) Beyond C (1 mark): Image forms between F and C; real, inverted, and diminished.",
+        "(b) Between C and F (1 mark): Image forms beyond C; real, inverted, and enlarged.",
+        "(c) Between P and F (1.5 marks): Image forms behind the mirror; virtual, erect, and magnified.",
+        "Uses (1.5 marks): Shaving and dentist mirrors (erect magnified image), vehicle headlights/torches (parallel beam), and solar furnaces."
+      ],
+      "topicId": "physics10-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "physics10-1-t1-s3"
+    },
+    {
+      "id": "physics10-ch1-l2",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "एक 5 cm ऊँची वस्तु को 15 cm फोकस दूरी वाले उत्तल लेंस के मुख्य अक्ष के लंबवत 25 cm दूरी पर रखा गया है। प्रतिबिम्ब की स्थिति, आकार और प्रकृति ज्ञात कीजिए। लेंस की क्षमता भी निकालिए।",
+      "questionEn": "A 5 cm tall object is placed perpendicular to the principal axis of a convex lens of focal length 15 cm at a distance of 25 cm. Find the position, size, and nature of the image, and calculate the lens power.",
+      "answerPoints": [
+        "दिया है (1 अंक): h = +5 cm, f = +15 cm, u = −25 cm।",
+        "लेंस सूत्र (1.5 अंक): 1/v = 1/f + 1/u = 1/15 − 1/25 = (5 − 3)/75 = 2/75 ⇒ v = +37.5 cm (लेंस के दूसरी ओर)।",
+        "आवर्धन एवं आकार (1.5 अंक): m = v/u = 37.5/(−25) = −1.5 ⇒ h′ = m × h = −1.5 × 5 = −7.5 cm। प्रतिबिम्ब वास्तविक, उल्टा और बड़ा है।",
+        "लेंस क्षमता (1 अंक): P = 100/f = 100/15 ≈ +6.67 D।"
+      ],
+      "answerPointsEn": [
+        "Given (1 mark): h = +5 cm, f = +15 cm, u = −25 cm.",
+        "Lens formula (1.5 marks): 1/v = 1/f + 1/u = 1/15 − 1/25 = 2/75 ⇒ v = +37.5 cm (other side of lens).",
+        "Magnification & size (1.5 marks): m = v/u = 37.5/(−25) = −1.5 ⇒ h′ = −7.5 cm. Image is real, inverted, and enlarged.",
+        "Lens power (1 mark): P = 100/f = 100/15 ≈ +6.67 D."
+      ]
+    },
+    {
+      "id": "physics10-ch1-l3",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "प्रकाश के अपवर्तन को परिभाषित कीजिए। इसके दोनों नियम लिखिए तथा काँच के आयताकार स्लैब से होने वाले अपवर्तन की प्रक्रिया और पार्श्व विस्थापन को समझाइए।",
+      "questionEn": "Define refraction of light. State its two laws and explain refraction through a rectangular glass slab along with lateral displacement.",
+      "answerPoints": [
+        "परिभाषा (1 अंक): प्रकाश की किरण के एक पारदर्शी माध्यम से दूसरे में जाने पर चाल परिवर्तन के कारण मुड़ने की घटना को अपवर्तन कहते हैं।",
+        "प्रथम नियम (1 अंक): आपतित किरण, अपवर्तित किरण और आपतन बिंदु पर अभिलंब एक ही तल में होते हैं।",
+        "द्वितीय नियम / स्नेल का नियम (1 अंक): निश्चित रंग और माध्यम युग्म हेतु sin i / sin r = स्थिरांक (अपवर्तनांक)।",
+        "काँच के स्लैब से अपवर्तन (2 अंक): वायु से काँच में प्रवेश पर किरण अभिलंब की ओर मुड़ती है और काँच से वायु में निकलते समय अभिलंब से दूर। निर्गत किरण आपतित किरण के समानांतर होती है और उनके बीच की लंबवत दूरी को पार्श्व विस्थापन कहते हैं।"
+      ],
+      "answerPointsEn": [
+        "Definition (1 mark): Bending of light as it passes obliquely from one transparent medium to another due to a change in speed.",
+        "First law (1 mark): Incident ray, refracted ray, and the normal at the point of incidence lie in the same plane.",
+        "Second law / Snell's law (1 mark): For a given pair of media and colour, sin i / sin r = constant (refractive index).",
+        "Glass slab & lateral displacement (2 marks): Entering glass bends the ray towards the normal; exiting into air bends it away. The emergent ray is parallel to the incident ray, and the perpendicular shift between them is lateral displacement."
+      ],
+      "topicId": "physics10-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "physics10-1-t1-s2"
+    }
+  ],
+  "fullNotesHtml": "<section class=\"chapter-notes\" data-ch=\"1\">\n  <h3>1. प्रकाश का परावर्तन (Reflection of Light)</h3>\n  <p><strong>प्रकाश</strong> ऊर्जा का वह विद्युत-चुम्बकीय रूप है जो हमारी आँखों में दृष्टि की संवेदना उत्पन्न करता है। निर्वात में प्रकाश की चाल <code>c = 3 × 10⁸ m/s</code> होती है। जब प्रकाश किसी पॉलिशदार या चमकदार सतह (जैसे दर्पण) से टकराकर उसी माध्यम में वापस लौटता है, तो इस घटना को <strong>प्रकाश का परावर्तन</strong> कहते हैं।</p>\n  <ul>\n    <li><strong>परावर्तन का प्रथम नियम:</strong> आपतित किरण, परावर्तित किरण तथा आपतन बिंदु पर खींचा गया अभिलंब — तीनों एक ही तल में स्थित होते हैं।</li>\n    <li><strong>परावर्तन का द्वितीय नियम:</strong> आपतन कोण (<code>∠i</code>) सदैव परावर्तन कोण (<code>∠r</code>) के बराबर होता है, अर्थात् <code>∠i = ∠r</code>।</li>\n    <li><strong>समतल दर्पण द्वारा बना प्रतिबिम्ब:</strong> आभासी, सीधा, वस्तु के आकार के बराबर, दर्पण के पीछे उतनी ही दूरी पर जितना वस्तु आगे है, तथा <em>पार्श्व-परिवर्तित (laterally inverted)</em> होता है। समतल दर्पण की फोकस दूरी अनंत (<code>∞</code>) होती है।</li>\n  </ul>\n\n  <h3>2. गोलीय दर्पण और मुख्य परिभाषाएँ (Spherical Mirrors)</h3>\n  <p>गोलीय दर्पण वे दर्पण हैं जिनका परावर्तक पृष्ठ किसी खोखले गोले का एक भाग होता है। इसके दो प्रकार हैं: <strong>अवतल दर्पण (Concave Mirror)</strong> जिसका परावर्तक पृष्ठ अंदर की ओर धँसा होता है (अभिसारी दर्पण), तथा <strong>उत्तल दर्पण (Convex Mirror)</strong> जिसका परावर्तक पृष्ठ बाहर की ओर उभरा होता है (अपसारी दर्पण)।</p>\n  <ul>\n    <li><strong>ध्रुव (P):</strong> परावर्तक पृष्ठ के केंद्र बिंदु को ध्रुव कहते हैं।</li>\n    <li><strong>वक्रता केंद्र (C) एवं वक्रता त्रिज्या (R):</strong> दर्पण जिस गोले का भाग है, उसका केंद्र <code>C</code> और त्रिज्या <code>R</code> कहलाती है।</li>\n    <li><strong>मुख्य फोकस (F) एवं फोकस दूरी (f):</strong> मुख्य अक्ष के समानांतर आने वाली किरणें परावर्तन के बाद जिस बिंदु पर मिलती हैं (अवतल) या मिलती हुई प्रतीत होती हैं (उत्तल), उसे मुख्य फोकस कहते हैं। <code>f = R / 2</code> (छोटे द्वारक के लिए)।</li>\n    <li><strong>नई कार्तीय चिह्न परिपाटी:</strong> सभी दूरियाँ ध्रुव <code>P</code> से मापी जाती हैं। आपतित प्रकाश की दिशा में दूरियाँ धनात्मक (<code>+</code>) और विपरीत दिशा में ऋणात्मक (<code>−</code>) ली जाती हैं। मुख्य अक्ष से ऊपर ऊँचाई <code>+</code> तथा नीचे <code>−</code> होती है।</li>\n    <li><strong>अवतल दर्पण:</strong> <code>u &lt; 0</code>, <code>f &lt; 0</code>, <code>R &lt; 0</code>। वास्तविक प्रतिबिम्ब के लिए <code>v &lt; 0</code> और आभासी के लिए <code>v &gt; 0</code>।</li>\n    <li><strong>उत्तल दर्पण:</strong> <code>u &lt; 0</code>, <code>f &gt; 0</code>, <code>v &gt; 0</code> (सदैव आभासी, सीधा एवं छोटा प्रतिबिम्ब)।</li>\n  </ul>\n\n  <figure class=\"diagram-figure\" style=\"margin:1.25rem 0;padding:0.75rem;border:1px solid rgba(128,128,128,0.35);border-radius:10px;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\" role=\"img\" aria-label=\"Concave mirror ray diagram for object beyond centre of curvature\" style=\"max-width:100%;height:auto;color:currentColor;\"><rect x=\"6\" y=\"6\" width=\"628\" height=\"298\" rx=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1.5\"/><text x=\"320\" y=\"30\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Concave Mirror Ray Diagram (Object Beyond C)</text><line x1=\"40\" y1=\"165\" x2=\"590\" y2=\"165\" stroke=\"currentColor\" stroke-opacity=\"0.65\" stroke-width=\"1.5\" stroke-dasharray=\"6,4\"/><text x=\"58\" y=\"183\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.8\">Principal Axis</text><path d=\"M 495 55 Q 535 165 495 275\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><line x1=\"498\" y1=\"68\" x2=\"510\" y2=\"60\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"507\" y1=\"95\" x2=\"519\" y2=\"87\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"513\" y1=\"125\" x2=\"525\" y2=\"117\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"516\" y1=\"165\" x2=\"528\" y2=\"157\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"513\" y1=\"205\" x2=\"525\" y2=\"197\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"506\" y1=\"235\" x2=\"518\" y2=\"227\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"498\" y1=\"262\" x2=\"510\" y2=\"254\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"515\" cy=\"165\" r=\"4\" fill=\"#2563eb\"/><text x=\"524\" y=\"182\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">P</text><circle cx=\"400\" cy=\"165\" r=\"4\" fill=\"#dc2626\"/><text x=\"396\" y=\"155\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">F</text><circle cx=\"285\" cy=\"165\" r=\"4\" fill=\"#059669\"/><text x=\"280\" y=\"155\" font-size=\"13\" font-weight=\"700\" fill=\"#059669\">C</text><line x1=\"175\" y1=\"165\" x2=\"175\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"3\"/><polygon points=\"175,89 169,101 181,101\" fill=\"currentColor\"/><text x=\"166\" y=\"84\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">A</text><text x=\"168\" y=\"183\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">B</text><line x1=\"175\" y1=\"95\" x2=\"504\" y2=\"95\" stroke=\"#dc2626\" stroke-width=\"2\"/><polygon points=\"340,95 330,90 330,100\" fill=\"#dc2626\"/><line x1=\"504\" y1=\"95\" x2=\"310\" y2=\"225\" stroke=\"#dc2626\" stroke-width=\"2\"/><polygon points=\"445,135 456,134 450,126\" fill=\"#dc2626\"/><line x1=\"175\" y1=\"95\" x2=\"510\" y2=\"201\" stroke=\"#059669\" stroke-width=\"2\"/><polygon points=\"335,146 327,138 324,147\" fill=\"#059669\"/><line x1=\"510\" y1=\"201\" x2=\"290\" y2=\"201\" stroke=\"#059669\" stroke-width=\"2\"/><polygon points=\"385,201 395,196 395,206\" fill=\"#059669\"/><line x1=\"342\" y1=\"165\" x2=\"342\" y2=\"195\" stroke=\"#d97706\" stroke-width=\"3\"/><polygon points=\"342,201 336,189 348,189\" fill=\"#d97706\"/><text x=\"333\" y=\"218\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">A'</text><text x=\"336\" y=\"157\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">B'</text><rect x=\"28\" y=\"242\" width=\"584\" height=\"46\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1\"/><text x=\"44\" y=\"261\" font-size=\"11.5\" fill=\"currentColor\">Image Position: Between F and C   |   Nature: Real &amp; Inverted   |   Size: Diminished (|m| &lt; 1)</text><text x=\"44\" y=\"279\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.85\">Mirror Formula: 1/f = 1/v + 1/u   |   Magnification: m = h'/h = −v/u   |   f = R/2</text></svg><figcaption style=\"margin-top:0.5rem;font-size:0.9rem;opacity:0.88;\">चित्र 1.1: अवतल दर्पण में जब वस्तु वक्रता केंद्र (C) से परे रखी हो, तब C तथा F के बीच वास्तविक, उल्टा और छोटा प्रतिबिम्ब बनता है।</figcaption></figure>\n\n  <h3>3. दर्पण और लेंस के सभी प्रमुख सूत्र (Formula Sheet)</h3>\n  <table>\n    <thead>\n      <tr><th>भौतिक राशि / नियम</th><th>सूत्र</th><th>इकाई / महत्वपूर्ण शर्त</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>फोकस दूरी और वक्रता त्रिज्या</td><td><code>f = R / 2</code></td><td>मीटर (m) या सेंटीमीटर (cm)</td></tr>\n      <tr><td>दर्पण सूत्र (Mirror Formula)</td><td><code>1/f = 1/v + 1/u</code></td><td>चिह्न परिपाटी अनिवार्य</td></tr>\n      <tr><td>दर्पण आवर्धन (Magnification)</td><td><code>m = h′/h = −v/u</code></td><td>मात्रकहीन; m &lt; 0 वास्तविक, m &gt; 0 आभासी</td></tr>\n      <tr><td>स्नेल का नियम (Snell's Law)</td><td><code>n = sin i / sin r = n₂₁</code></td><td>स्थिरांक (दो माध्यमों के युग्म हेतु)</td></tr>\n      <tr><td>निरपेक्ष अपवर्तनांक</td><td><code>n = c / v</code></td><td>सदैव ≥ 1 (निर्वात के लिए n = 1)</td></tr>\n      <tr><td>लेंस सूत्र (Lens Formula)</td><td><code>1/f = 1/v − 1/u</code></td><td>चिह्न परिपाटी अनिवार्य</td></tr>\n      <tr><td>लेंस आवर्धन</td><td><code>m = h′/h = +v/u</code></td><td>उत्तल हेतु +/− दोनों, अवतल हेतु सदैव +</td></tr>\n      <tr><td>लेंस की क्षमता (Power)</td><td><code>P = 1 / f (m में) = 100 / f (cm में)</code></td><td>डायोप्टर (D), 1 D = 1 m⁻¹</td></tr>\n      <tr><td>संयुक्त लेंसों की क्षमता</td><td><code>P = P₁ + P₂ + P₃ + …</code></td><td>संपर्क में रखे पतले लेंस</td></tr>\n    </tbody>\n  </table>\n\n  <h3>4. प्रकाश का अपवर्तन और गोलीय लेंस (Refraction &amp; Lenses)</h3>\n  <p>जब प्रकाश एक पारदर्शी माध्यम से दूसरे पारदर्शी माध्यम में तिरछा प्रवेश करता है, तो उसकी चाल बदलने के कारण वह अपने मार्ग से मुड़ जाता है। इसे <strong>प्रकाश का अपवर्तन</strong> कहते हैं।</p>\n  <ul>\n    <li><strong>विरल से सघन माध्यम:</strong> प्रकाश की चाल घटती है और किरण <em>अभिलंब की ओर</em> मुड़ जाती है (<code>∠r &lt; ∠i</code>)।</li>\n    <li><strong>सघन से विरल माध्यम:</strong> प्रकाश की चाल बढ़ती है और किरण <em>अभिलंब से दूर</em> हट जाती है (<code>∠r &gt; ∠i</code>)।</li>\n    <li><strong>अपवर्तन के दौरान अपरिवर्तित राशि:</strong> प्रकाश की <em>आवृत्ति (frequency)</em> कभी नहीं बदलती, जबकि चाल और तरंगदैर्ध्य बदल जाते हैं।</li>\n    <li><strong>कुछ सामान्य अपवर्तनांक:</strong> वायु <code>1.0003</code>, जल <code>1.33</code>, काँच (क्राउन) <code>1.52</code>, हीरा <code>2.42</code> (उच्चतम प्राकृतिक अपवर्तनांक)।</li>\n  </ul>\n\n  <h3>5. अवतल बनाम उत्तल लेंस तथा दर्पण (Comparison Table)</h3>\n  <table>\n    <thead>\n      <tr><th>विशेषता</th><th>अवतल दर्पण (Concave Mirror)</th><th>उत्तल दर्पण (Convex Mirror)</th><th>उत्तल लेंस (Convex Lens)</th><th>अवतल लेंस (Concave Lens)</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>प्रकृति</td><td>अभिसारी (Converging)</td><td>अपसारी (Diverging)</td><td>अभिसारी (Converging)</td><td>अपसारी (Diverging)</td></tr>\n      <tr><td>फोकस दूरी (f)</td><td>ऋणात्मक (−)</td><td>धनात्मक (+)</td><td>धनात्मक (+)</td><td>ऋणात्मक (−)</td></tr>\n      <tr><td>प्रतिबिम्ब की प्रकृति</td><td>वास्तविक/उल्टा तथा आभासी/सीधा (P–F के बीच)</td><td>सदैव आभासी, सीधा व छोटा</td><td>वास्तविक/उल्टा तथा आभासी/सीधा (O–F₁ के बीच)</td><td>सदैव आभासी, सीधा व छोटा</td></tr>\n      <tr><td>प्रमुख उपयोग</td><td>हेडलाइट, शेविंग दर्पण, दंत चिकित्सक, सौर भट्टी</td><td>वाहनों के पश्च-दृश्य (side-view) दर्पण</td><td>आवर्धक लेंस, कैमरा, सूक्ष्मदर्शी, दूर दृष्टि दोष</td><td>निकट दृष्टि दोष (मायोपिया) सुधार</td></tr>\n    </tbody>\n  </table>\n\n  <h3>6. अवतल दर्पण एवं उत्तल लेंस: प्रतिबिम्ब की स्थिति (सारांश)</h3>\n  <table>\n    <thead>\n      <tr><th>वस्तु की स्थिति</th><th>प्रतिबिम्ब की स्थिति (अवतल दर्पण)</th><th>आकार एवं प्रकृति</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>अनंत पर</td><td>फोकस F पर</td><td>अत्यधिक छोटा (बिंदुवत), वास्तविक एवं उल्टा</td></tr>\n      <tr><td>C से परे</td><td>F तथा C के बीच</td><td>छोटा, वास्तविक एवं उल्टा</td></tr>\n      <tr><td>C पर</td><td>C पर</td><td>वस्तु के बराबर, वास्तविक एवं उल्टा</td></tr>\n      <tr><td>C तथा F के बीच</td><td>C से परे</td><td>बड़ा (विवर्धित), वास्तविक एवं उल्टा</td></tr>\n      <tr><td>F पर</td><td>अनंत पर</td><td>अत्यधिक बड़ा, वास्तविक एवं उल्टा</td></tr>\n      <tr><td>P तथा F के बीच</td><td>दर्पण के पीछे</td><td>बड़ा, आभासी एवं सीधा</td></tr>\n    </tbody>\n  </table>\n\n  <h3>7. चरण-दर-चरण हल किए गए आंकिक प्रश्न (Worked Numericals)</h3>\n  <div class=\"worked-example\">\n    <p><strong>उदाहरण 1 (दर्पण सूत्र):</strong> एक अवतल दर्पण की फोकस दूरी <code>15 cm</code> है। उससे <code>30 cm</code> दूर रखी <code>4 cm</code> ऊँची वस्तु के प्रतिबिम्ब की स्थिति, प्रकृति और आकार ज्ञात कीजिए।</p>\n    <ul>\n      <li><strong>दिया है:</strong> अवतल दर्पण हेतु <code>f = −15 cm</code>, <code>u = −30 cm</code>, <code>h = +4 cm</code>।</li>\n      <li><strong>सूत्र:</strong> <code>1/v = 1/f − 1/u = 1/(−15) − 1/(−30) = −2/30 + 1/30 = −1/30</code> ⇒ <strong><code>v = −30 cm</code></strong>।</li>\n      <li><strong>आवर्धन:</strong> <code>m = −v/u = −(−30)/(−30) = −1</code>। अतः <code>h′ = m × h = −4 cm</code>।</li>\n      <li><strong>निष्कर्ष:</strong> प्रतिबिम्ब दर्पण के सामने <code>30 cm</code> (वक्रता केंद्र C पर) बनेगा; वास्तविक, उल्टा तथा वस्तु के बराबर (<code>4 cm</code>) होगा।</li>\n    </ul>\n  </div>\n  <div class=\"worked-example\">\n    <p><strong>उदाहरण 2 (लेंस सूत्र एवं क्षमता):</strong> एक उत्तल लेंस की फोकस दूरी <code>20 cm</code> है। लेंस से <code>10 cm</code> दूरी पर रखी वस्तु का प्रतिबिम्ब कहाँ बनेगा? लेंस की क्षमता भी ज्ञात कीजिए।</p>\n    <ul>\n      <li><strong>दिया है:</strong> <code>f = +20 cm</code>, <code>u = −10 cm</code>।</li>\n      <li><strong>सूत्र:</strong> <code>1/v = 1/f + 1/u = 1/20 + 1/(−10) = (1 − 2)/20 = −1/20</code> ⇒ <strong><code>v = −20 cm</code></strong>।</li>\n      <li><strong>आवर्धन:</strong> <code>m = v/u = (−20)/(−10) = +2</code> (सीधा, आभासी व दोगुना बड़ा)।</li>\n      <li><strong>क्षमता:</strong> <code>P = 100/f = 100/20 = <strong>+5 D</strong></code>।</li>\n    </ul>\n  </div>\n  <div class=\"worked-example\">\n    <p><strong>उदाहरण 3 (अपवर्तनांक):</strong> यदि काँच का अपवर्तनांक <code>1.5</code> है, तो काँच में प्रकाश की चाल कितनी होगी? (निर्वात में चाल <code>3 × 10⁸ m/s</code>)</p>\n    <ul>\n      <li><strong>सूत्र:</strong> <code>n = c / v ⇒ v = c / n</code>।</li>\n      <li><strong>गणना:</strong> <code>v = (3 × 10⁸) / 1.5 = <strong>2 × 10⁸ m/s</strong></code>।</li>\n    </ul>\n  </div>\n  <div class=\"worked-example\">\n    <p><strong>उदाहरण 4 (संयुक्त लेंस):</strong> <code>+4 D</code> और <code>−1.5 D</code> क्षमता के दो लेंस संपर्क में रखे गए हैं। संयुक्त लेंस की क्षमता और फोकस दूरी ज्ञात कीजिए।</p>\n    <ul>\n      <li><strong>संयुक्त क्षमता:</strong> <code>P = P₁ + P₂ = +4 + (−1.5) = <strong>+2.5 D</strong></code> (उत्तल लेंस की भाँति व्यवहार करेगा)।</li>\n      <li><strong>फोकस दूरी:</strong> <code>f = 1/P = 1/2.5 = 0.4 m = <strong>+40 cm</strong></code>।</li>\n    </ul>\n  </div>\n\n  <h3>8. परीक्षा में सामान्य गलतियाँ (Common Exam Mistakes)</h3>\n  <ul>\n    <li><strong>चिह्न परिपाटी की गलती:</strong> वस्तु की दूरी <code>u</code> लगभग हमेशा ऋणात्मक (<code>−</code>) होती है; विद्यार्थी प्रायः अवतल दर्पण की <code>f</code> को धनात्मक लिख देते हैं।</li>\n    <li><strong>दर्पण व लेंस सूत्र में भ्रम:</strong> दर्पण में <code>+</code> (<code>1/f = 1/v + 1/u</code>) और <code>m = −v/u</code> होता है, जबकि लेंस में <code>−</code> (<code>1/f = 1/v − 1/u</code>) और <code>m = +v/u</code> होता है।</li>\n    <li><strong>क्षमता की इकाई भूलना:</strong> <code>P = 1/f</code> में <code>f</code> हमेशा मीटर में रखना चाहिए। यदि <code>f</code> cm में है तो <code>P = 100/f</code> उपयोग करें।</li>\n  </ul>\n\n  <div class=\"expected-2027-box\" style=\"margin-top:1.25rem;padding:0.9rem 1rem;border-left:4px solid #2563eb;border-radius:6px;\">\n    <h4>🎯 Expected 2027 — BSEB Board Weightage (7 अंक)</h4>\n    <p>इस अध्याय से बोर्ड परीक्षा में लगभग <strong>7 अंक</strong> के प्रश्न पूछे जाते हैं: <strong>3–4 वस्तुनिष्ठ (MCQ)</strong>, <strong>1 लघु उत्तरीय (2 अंक)</strong> तथा कभी-कभी <strong>1 दीर्घ उत्तरीय (5 अंक — किरण आरेख / सूत्र व्युत्पत्ति या आंकिक)</strong>।</p>\n    <p><strong>सर्वाधिक संभावित विषय:</strong> अवतल दर्पण/उत्तल लेंस किरण आरेख, <code>1/f = 1/v + 1/u</code> पर आधारित आंकिक, स्नेल का नियम, अपवर्तनांक, तथा लेंस की क्षमता (<code>P = 1/f</code>)।</p>\n  </div>\n</section>",
+  "fullNotesHtmlEn": "<section class=\"chapter-notes\" data-ch=\"1\">\n  <h3>1. Reflection of Light</h3>\n  <p><strong>Light</strong> is a form of electromagnetic radiation that produces the sensation of vision. Its speed in vacuum is <code>c = 3 × 10⁸ m/s</code>. When light strikes a smooth, polished surface (such as a mirror) and bounces back into the same medium, the phenomenon is called <strong>reflection of light</strong>.</p>\n  <ul>\n    <li><strong>First Law of Reflection:</strong> The incident ray, the reflected ray, and the normal at the point of incidence all lie in the same plane.</li>\n    <li><strong>Second Law of Reflection:</strong> The angle of incidence (<code>∠i</code>) is always equal to the angle of reflection (<code>∠r</code>), i.e., <code>∠i = ∠r</code>.</li>\n    <li><strong>Image formed by a plane mirror:</strong> Always virtual, erect, same size as the object, located as far behind the mirror as the object is in front of it, and <em>laterally inverted</em>. Focal length of a plane mirror is infinity (<code>∞</code>).</li>\n  </ul>\n\n  <h3>2. Spherical Mirrors and Key Definitions</h3>\n  <p>A spherical mirror has a reflecting surface that forms part of a hollow sphere. There are two types: <strong>Concave mirror</strong> (reflecting surface curved inward; converging) and <strong>Convex mirror</strong> (reflecting surface curved outward; diverging).</p>\n  <ul>\n    <li><strong>Pole (P):</strong> The geometric centre of the spherical mirror's reflecting surface.</li>\n    <li><strong>Centre of Curvature (C) &amp; Radius (R):</strong> The centre and radius of the sphere of which the mirror is a part.</li>\n    <li><strong>Principal Focus (F) &amp; Focal Length (f):</strong> Rays parallel to the principal axis meet (concave) or appear to diverge from (convex) this point after reflection. For small apertures, <code>f = R / 2</code>.</li>\n    <li><strong>New Cartesian Sign Convention:</strong> All distances are measured from the pole <code>P</code>. Distances measured in the direction of incident light are positive (<code>+</code>); opposite to it are negative (<code>−</code>). Heights above the principal axis are <code>+</code>; below are <code>−</code>.</li>\n    <li><strong>Concave mirror signs:</strong> <code>u &lt; 0</code>, <code>f &lt; 0</code>, <code>R &lt; 0</code>; <code>v &lt; 0</code> for real images, <code>v &gt; 0</code> for virtual images.</li>\n    <li><strong>Convex mirror signs:</strong> <code>u &lt; 0</code>, <code>f &gt; 0</code>, <code>v &gt; 0</code> (always virtual, erect, and diminished).</li>\n  </ul>\n\n  <figure class=\"diagram-figure\" style=\"margin:1.25rem 0;padding:0.75rem;border:1px solid rgba(128,128,128,0.35);border-radius:10px;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\" role=\"img\" aria-label=\"Concave mirror ray diagram for object beyond centre of curvature\" style=\"max-width:100%;height:auto;color:currentColor;\"><rect x=\"6\" y=\"6\" width=\"628\" height=\"298\" rx=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1.5\"/><text x=\"320\" y=\"30\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Concave Mirror Ray Diagram (Object Beyond C)</text><line x1=\"40\" y1=\"165\" x2=\"590\" y2=\"165\" stroke=\"currentColor\" stroke-opacity=\"0.65\" stroke-width=\"1.5\" stroke-dasharray=\"6,4\"/><text x=\"58\" y=\"183\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.8\">Principal Axis</text><path d=\"M 495 55 Q 535 165 495 275\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><line x1=\"498\" y1=\"68\" x2=\"510\" y2=\"60\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"507\" y1=\"95\" x2=\"519\" y2=\"87\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"513\" y1=\"125\" x2=\"525\" y2=\"117\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"516\" y1=\"165\" x2=\"528\" y2=\"157\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"513\" y1=\"205\" x2=\"525\" y2=\"197\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"506\" y1=\"235\" x2=\"518\" y2=\"227\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"498\" y1=\"262\" x2=\"510\" y2=\"254\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"515\" cy=\"165\" r=\"4\" fill=\"#2563eb\"/><text x=\"524\" y=\"182\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">P</text><circle cx=\"400\" cy=\"165\" r=\"4\" fill=\"#dc2626\"/><text x=\"396\" y=\"155\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">F</text><circle cx=\"285\" cy=\"165\" r=\"4\" fill=\"#059669\"/><text x=\"280\" y=\"155\" font-size=\"13\" font-weight=\"700\" fill=\"#059669\">C</text><line x1=\"175\" y1=\"165\" x2=\"175\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"3\"/><polygon points=\"175,89 169,101 181,101\" fill=\"currentColor\"/><text x=\"166\" y=\"84\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">A</text><text x=\"168\" y=\"183\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">B</text><line x1=\"175\" y1=\"95\" x2=\"504\" y2=\"95\" stroke=\"#dc2626\" stroke-width=\"2\"/><polygon points=\"340,95 330,90 330,100\" fill=\"#dc2626\"/><line x1=\"504\" y1=\"95\" x2=\"310\" y2=\"225\" stroke=\"#dc2626\" stroke-width=\"2\"/><polygon points=\"445,135 456,134 450,126\" fill=\"#dc2626\"/><line x1=\"175\" y1=\"95\" x2=\"510\" y2=\"201\" stroke=\"#059669\" stroke-width=\"2\"/><polygon points=\"335,146 327,138 324,147\" fill=\"#059669\"/><line x1=\"510\" y1=\"201\" x2=\"290\" y2=\"201\" stroke=\"#059669\" stroke-width=\"2\"/><polygon points=\"385,201 395,196 395,206\" fill=\"#059669\"/><line x1=\"342\" y1=\"165\" x2=\"342\" y2=\"195\" stroke=\"#d97706\" stroke-width=\"3\"/><polygon points=\"342,201 336,189 348,189\" fill=\"#d97706\"/><text x=\"333\" y=\"218\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">A'</text><text x=\"336\" y=\"157\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">B'</text><rect x=\"28\" y=\"242\" width=\"584\" height=\"46\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1\"/><text x=\"44\" y=\"261\" font-size=\"11.5\" fill=\"currentColor\">Image Position: Between F and C   |   Nature: Real &amp; Inverted   |   Size: Diminished (|m| &lt; 1)</text><text x=\"44\" y=\"279\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.85\">Mirror Formula: 1/f = 1/v + 1/u   |   Magnification: m = h'/h = −v/u   |   f = R/2</text></svg><figcaption style=\"margin-top:0.5rem;font-size:0.9rem;opacity:0.88;\">Fig. 1.1: Ray diagram for a concave mirror when the object is placed beyond C — a real, inverted, and diminished image forms between F and C.</figcaption></figure>\n\n  <h3>3. Complete Formula Sheet</h3>\n  <table>\n    <thead>\n      <tr><th>Quantity / Law</th><th>Formula</th><th>Unit / Key Condition</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>Focal length &amp; Radius</td><td><code>f = R / 2</code></td><td>m or cm (small aperture)</td></tr>\n      <tr><td>Mirror Formula</td><td><code>1/f = 1/v + 1/u</code></td><td>Apply Cartesian sign convention</td></tr>\n      <tr><td>Mirror Magnification</td><td><code>m = h′/h = −v/u</code></td><td>Unitless; m &lt; 0 real, m &gt; 0 virtual</td></tr>\n      <tr><td>Snell's Law of Refraction</td><td><code>n = sin i / sin r = n₂₁</code></td><td>Constant for a given pair of media</td></tr>\n      <tr><td>Absolute Refractive Index</td><td><code>n = c / v</code></td><td>Always ≥ 1 (n = 1 for vacuum)</td></tr>\n      <tr><td>Lens Formula</td><td><code>1/f = 1/v − 1/u</code></td><td>Apply Cartesian sign convention</td></tr>\n      <tr><td>Lens Magnification</td><td><code>m = h′/h = +v/u</code></td><td>Convex: +/− both; Concave: always +</td></tr>\n      <tr><td>Power of a Lens</td><td><code>P = 1 / f (in m) = 100 / f (in cm)</code></td><td>Dioptre (D), 1 D = 1 m⁻¹</td></tr>\n      <tr><td>Lenses in Contact</td><td><code>P = P₁ + P₂ + P₃ + …</code></td><td>Algebraic sum with signs</td></tr>\n    </tbody>\n  </table>\n\n  <h3>4. Refraction of Light and Spherical Lenses</h3>\n  <p>When light travels obliquely from one transparent medium to another, its speed changes and it bends at the boundary. This is <strong>refraction of light</strong>.</p>\n  <ul>\n    <li><strong>Rarer to denser medium:</strong> Speed decreases; ray bends <em>towards the normal</em> (<code>∠r &lt; ∠i</code>).</li>\n    <li><strong>Denser to rarer medium:</strong> Speed increases; ray bends <em>away from the normal</em> (<code>∠r &gt; ∠i</code>).</li>\n    <li><strong>Unchanged quantity:</strong> The <em>frequency</em> of light stays constant during refraction, while speed and wavelength change.</li>\n    <li><strong>Standard refractive indices:</strong> Air <code>1.0003</code>, Water <code>1.33</code>, Crown glass <code>1.52</code>, Diamond <code>2.42</code> (highest natural refractive index).</li>\n  </ul>\n\n  <h3>5. Concave vs Convex Mirrors &amp; Lenses (Comparison Table)</h3>\n  <table>\n    <thead>\n      <tr><th>Property</th><th>Concave Mirror</th><th>Convex Mirror</th><th>Convex Lens</th><th>Concave Lens</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>Nature</td><td>Converging</td><td>Diverging</td><td>Converging</td><td>Diverging</td></tr>\n      <tr><td>Focal length (f)</td><td>Negative (−)</td><td>Positive (+)</td><td>Positive (+)</td><td>Negative (−)</td></tr>\n      <tr><td>Image nature</td><td>Real/inverted &amp; virtual/erect (between P and F)</td><td>Always virtual, erect, diminished</td><td>Real/inverted &amp; virtual/erect (between O and F₁)</td><td>Always virtual, erect, diminished</td></tr>\n      <tr><td>Key uses</td><td>Headlights, shaving mirror, dentist mirror, solar furnace</td><td>Rear-view mirrors in vehicles</td><td>Magnifying glass, camera, microscope, hypermetropia</td><td>Correction of myopia</td></tr>\n    </tbody>\n  </table>\n\n  <h3>6. Image Formation Summary (Concave Mirror)</h3>\n  <table>\n    <thead>\n      <tr><th>Object Position</th><th>Image Position</th><th>Size &amp; Nature</th></tr>\n    </thead>\n    <tbody>\n      <tr><td>At infinity</td><td>At focus F</td><td>Highly diminished (point-sized), real &amp; inverted</td></tr>\n      <tr><td>Beyond C</td><td>Between F and C</td><td>Diminished, real &amp; inverted</td></tr>\n      <tr><td>At C</td><td>At C</td><td>Same size, real &amp; inverted</td></tr>\n      <tr><td>Between C and F</td><td>Beyond C</td><td>Enlarged, real &amp; inverted</td></tr>\n      <tr><td>At F</td><td>At infinity</td><td>Highly enlarged, real &amp; inverted</td></tr>\n      <tr><td>Between P and F</td><td>Behind the mirror</td><td>Enlarged, virtual &amp; erect</td></tr>\n    </tbody>\n  </table>\n\n  <h3>7. Step-by-Step Worked Numericals</h3>\n  <div class=\"worked-example\">\n    <p><strong>Example 1 (Mirror Formula):</strong> An object <code>4 cm</code> tall is placed <code>30 cm</code> in front of a concave mirror of focal length <code>15 cm</code>. Find the position, nature, and height of the image.</p>\n    <ul>\n      <li><strong>Given:</strong> <code>f = −15 cm</code>, <code>u = −30 cm</code>, <code>h = +4 cm</code>.</li>\n      <li><strong>Formula:</strong> <code>1/v = 1/f − 1/u = 1/(−15) − 1/(−30) = (−2 + 1)/30 = −1/30</code> ⇒ <strong><code>v = −30 cm</code></strong>.</li>\n      <li><strong>Magnification:</strong> <code>m = −v/u = −(−30)/(−30) = −1</code> ⇒ <code>h′ = m × h = −4 cm</code>.</li>\n      <li><strong>Result:</strong> Image forms <code>30 cm</code> in front of the mirror (at C); it is real, inverted, and of the same size (<code>4 cm</code>).</li>\n    </ul>\n  </div>\n  <div class=\"worked-example\">\n    <p><strong>Example 2 (Lens Formula &amp; Power):</strong> A convex lens has focal length <code>20 cm</code>. An object is placed at <code>10 cm</code> from it. Find the image distance, magnification, and power of the lens.</p>\n    <ul>\n      <li><strong>Given:</strong> <code>f = +20 cm</code>, <code>u = −10 cm</code>.</li>\n      <li><strong>Formula:</strong> <code>1/v = 1/f + 1/u = 1/20 − 1/10 = −1/20</code> ⇒ <strong><code>v = −20 cm</code></strong>.</li>\n      <li><strong>Magnification:</strong> <code>m = v/u = (−20)/(−10) = +2</code> (virtual, erect, doubled in size).</li>\n      <li><strong>Power:</strong> <code>P = 100/f = 100/20 = <strong>+5 D</strong></code>.</li>\n    </ul>\n  </div>\n  <div class=\"worked-example\">\n    <p><strong>Example 3 (Refractive Index):</strong> The refractive index of glass is <code>1.5</code>. Calculate the speed of light in glass if its speed in vacuum is <code>3 × 10⁸ m/s</code>.</p>\n    <ul>\n      <li><strong>Formula:</strong> <code>n = c / v ⇒ v = c / n</code>.</li>\n      <li><strong>Calculation:</strong> <code>v = (3 × 10⁸) / 1.5 = <strong>2 × 10⁸ m/s</strong></code>.</li>\n    </ul>\n  </div>\n  <div class=\"worked-example\">\n    <p><strong>Example 4 (Lens Combination):</strong> Two thin lenses of powers <code>+4 D</code> and <code>−1.5 D</code> are placed in contact. Find the net power and focal length of the combination.</p>\n    <ul>\n      <li><strong>Net Power:</strong> <code>P = P₁ + P₂ = +4 + (−1.5) = <strong>+2.5 D</strong></code> (acts as a convex lens).</li>\n      <li><strong>Focal Length:</strong> <code>f = 1/P = 1/2.5 = 0.4 m = <strong>+40 cm</strong></code>.</li>\n    </ul>\n  </div>\n\n  <h3>8. Common Exam Mistakes to Avoid</h3>\n  <ul>\n    <li><strong>Sign convention slips:</strong> Object distance <code>u</code> is almost always negative; forgetting the minus sign for concave mirror <code>f</code> ruins every numerical.</li>\n    <li><strong>Mixing mirror and lens formulas:</strong> Mirrors use <code>1/f = 1/v + 1/u</code> with <code>m = −v/u</code>; lenses use <code>1/f = 1/v − 1/u</code> with <code>m = +v/u</code>.</li>\n    <li><strong>Unit mismatch in lens power:</strong> Always convert <code>f</code> to metres for <code>P = 1/f</code> (or use <code>P = 100/f</code> when <code>f</code> is in cm).</li>\n  </ul>\n\n  <div class=\"expected-2027-box\" style=\"margin-top:1.25rem;padding:0.9rem 1rem;border-left:4px solid #2563eb;border-radius:6px;\">\n    <h4>🎯 Expected 2027 — BSEB Board Weightage (7 Marks)</h4>\n    <p>Expected weightage in the board exam is around <strong>7 marks</strong>: <strong>3–4 MCQs</strong>, <strong>1 short answer (2 marks)</strong>, and occasionally <strong>1 long answer (5 marks — ray diagram / formula derivation / numerical)</strong>.</p>\n    <p><strong>High-yield topics:</strong> Concave mirror &amp; convex lens ray diagrams, mirror/lens formula numericals, Snell's law, refractive index, and lens power (<code>P = 1/f</code>).</p>\n  </div>\n</section>",
+  "unitLabelEn": "Unit I · Light",
+  "ncertTopics": [
+    {
+      "id": "physics10-1-t1",
+      "code": "1.1",
+      "titleHi": "प्रकाश — परावर्तन तथा अपवर्तन — मुख्य अवधारणाएँ",
+      "titleEn": "Light – Reflection and Refraction — Key Concepts",
+      "subTopics": [
+        {
+          "id": "physics10-1-t1-s1",
+          "code": "1.1.1",
+          "titleHi": "परावर्तन",
+          "titleEn": "Reflection"
+        },
+        {
+          "id": "physics10-1-t1-s2",
+          "code": "1.1.2",
+          "titleHi": "अपवर्तन",
+          "titleEn": "Refraction"
+        },
+        {
+          "id": "physics10-1-t1-s3",
+          "code": "1.1.3",
+          "titleHi": "अवतल दर्पण",
+          "titleEn": "Concave mirror"
+        },
+        {
+          "id": "physics10-1-t1-s4",
+          "code": "1.1.4",
+          "titleHi": "उत्तल दर्पण",
+          "titleEn": "Convex mirror"
+        }
+      ]
+    },
+    {
+      "id": "physics10-1-t2",
+      "code": "1.2",
+      "titleHi": "प्रकाश — परावर्तन तथा अपवर्तन — प्रमुख तथ्य",
+      "titleEn": "Light – Reflection and Refraction — Important Facts",
+      "subTopics": [
+        {
+          "id": "physics10-1-t2-s1",
+          "code": "1.2.1",
+          "titleHi": "मुख्य फोकस",
+          "titleEn": "Principal focus"
+        },
+        {
+          "id": "physics10-1-t2-s2",
+          "code": "1.2.2",
+          "titleHi": "अपवर्तनांक",
+          "titleEn": "Refractive index"
+        },
+        {
+          "id": "physics10-1-t2-s3",
+          "code": "1.2.3",
+          "titleHi": "आवर्धन",
+          "titleEn": "Magnification"
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "title": "Concave Mirror Ray Diagram (Object Beyond C)",
+    "caption": "अवतल दर्पण में C से परे रखी वस्तु का F व C के बीच वास्तविक, उल्टा और छोटा प्रतिबिम्ब।",
+    "captionEn": "Real, inverted, and diminished image formed between F and C for an object beyond C.",
+    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\" role=\"img\" aria-label=\"Concave mirror ray diagram for object beyond centre of curvature\" style=\"max-width:100%;height:auto;color:currentColor;\"><rect x=\"6\" y=\"6\" width=\"628\" height=\"298\" rx=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.22\" stroke-width=\"1.5\"/><text x=\"320\" y=\"30\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Concave Mirror Ray Diagram (Object Beyond C)</text><line x1=\"40\" y1=\"165\" x2=\"590\" y2=\"165\" stroke=\"currentColor\" stroke-opacity=\"0.65\" stroke-width=\"1.5\" stroke-dasharray=\"6,4\"/><text x=\"58\" y=\"183\" font-size=\"11\" fill=\"currentColor\" opacity=\"0.8\">Principal Axis</text><path d=\"M 495 55 Q 535 165 495 275\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><line x1=\"498\" y1=\"68\" x2=\"510\" y2=\"60\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"507\" y1=\"95\" x2=\"519\" y2=\"87\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"513\" y1=\"125\" x2=\"525\" y2=\"117\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"516\" y1=\"165\" x2=\"528\" y2=\"157\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"513\" y1=\"205\" x2=\"525\" y2=\"197\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"506\" y1=\"235\" x2=\"518\" y2=\"227\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"498\" y1=\"262\" x2=\"510\" y2=\"254\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"515\" cy=\"165\" r=\"4\" fill=\"#2563eb\"/><text x=\"524\" y=\"182\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">P</text><circle cx=\"400\" cy=\"165\" r=\"4\" fill=\"#dc2626\"/><text x=\"396\" y=\"155\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">F</text><circle cx=\"285\" cy=\"165\" r=\"4\" fill=\"#059669\"/><text x=\"280\" y=\"155\" font-size=\"13\" font-weight=\"700\" fill=\"#059669\">C</text><line x1=\"175\" y1=\"165\" x2=\"175\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"3\"/><polygon points=\"175,89 169,101 181,101\" fill=\"currentColor\"/><text x=\"166\" y=\"84\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">A</text><text x=\"168\" y=\"183\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">B</text><line x1=\"175\" y1=\"95\" x2=\"504\" y2=\"95\" stroke=\"#dc2626\" stroke-width=\"2\"/><polygon points=\"340,95 330,90 330,100\" fill=\"#dc2626\"/><line x1=\"504\" y1=\"95\" x2=\"310\" y2=\"225\" stroke=\"#dc2626\" stroke-width=\"2\"/><polygon points=\"445,135 456,134 450,126\" fill=\"#dc2626\"/><line x1=\"175\" y1=\"95\" x2=\"510\" y2=\"201\" stroke=\"#059669\" stroke-width=\"2\"/><polygon points=\"335,146 327,138 324,147\" fill=\"#059669\"/><line x1=\"510\" y1=\"201\" x2=\"290\" y2=\"201\" stroke=\"#059669\" stroke-width=\"2\"/><polygon points=\"385,201 395,196 395,206\" fill=\"#059669\"/><line x1=\"342\" y1=\"165\" x2=\"342\" y2=\"195\" stroke=\"#d97706\" stroke-width=\"3\"/><polygon points=\"342,201 336,189 348,189\" fill=\"#d97706\"/><text x=\"333\" y=\"218\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">A'</text><text x=\"336\" y=\"157\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">B'</text><rect x=\"28\" y=\"242\" width=\"584\" height=\"46\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1\"/><text x=\"44\" y=\"261\" font-size=\"11.5\" fill=\"currentColor\">Image Position: Between F and C   |   Nature: Real &amp; Inverted   |   Size: Diminished (|m| &lt; 1)</text><text x=\"44\" y=\"279\" font-size=\"11.5\" fill=\"currentColor\" opacity=\"0.85\">Mirror Formula: 1/f = 1/v + 1/u   |   Magnification: m = h'/h = −v/u   |   f = R/2</text></svg>"
+  },
+  "expected2027": {
+    "weightage": "7 अंक",
+    "weightageEn": "7 Marks",
+    "mcqs": 4,
+    "shortQuestions": 1,
+    "longQuestions": 1,
+    "priorityTopics": [
+      "अवतल/उत्तल दर्पण किरण आरेख",
+      "दर्पण व लेंस सूत्र आंकिक",
+      "स्नेल का नियम एवं अपवर्तनांक",
+      "लेंस की क्षमता (P = 1/f)"
+    ],
+    "priorityTopicsEn": [
+      "Concave/convex mirror ray diagrams",
+      "Mirror & lens formula numericals",
+      "Snell's law & refractive index",
+      "Power of lens (P = 1/f)"
+    ]
+  }
+}

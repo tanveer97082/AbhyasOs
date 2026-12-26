@@ -1,0 +1,433 @@
+{
+  "id": 13,
+  "unitId": "urd-u2",
+  "unitLabel": "حصہ نظم و غزل (کہکشاں حصہ دوم)",
+  "titleHindi": "13. برق کلیسا (اکبر الہ آبادی)",
+  "titleEnglish": "Barq-e-Kaleesa (Akbar Allahabadi)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "اکبر الہ آبادی کی ظریفانہ و طنزیہ نظم جس میں مغربی تہذیب کی چمک دمک پر دلچسپ طنز کیا گیا ہے۔",
+  "keyPointGroups": [
+    {
+      "heading": "مصنف / شاعر کا تعارف اور اہم نکات",
+      "points": [
+        "اکبر الہ آبادی کی ظریفانہ و طنزیہ نظم جس میں مغربی تہذیب کی چمک دمک پر دلچسپ طنز کیا گیا ہے۔"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "مرکزی خیال",
+      "def": "اکبر الہ آبادی کی ظریفانہ و طنزیہ نظم جس میں مغربی تہذیب کی چمک دمک پر دلچسپ طنز کیا گیا ہے۔"
+    }
+  ],
+  "table": {
+    "headers": [
+      "عنوان",
+      "تفصیل"
+    ],
+    "rows": [
+      [
+        "سبق / باب",
+        "13. برق کلیسا (اکبر الہ آبادی)"
+      ],
+      [
+        "حصہ",
+        "حصہ نظم و غزل (کہکشاں حصہ دوم)"
+      ],
+      [
+        "بورڈ نمبر",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "اکبر الہ آبادی کی ظریفانہ و طنزیہ نظم جس میں مغربی تہذیب کی چمک دمک پر دلچسپ طنز کیا گیا ہے۔"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "urd-ch13-mcq-1",
+      "q": "اکبر الہ آبادی کس قسم کے شاعر ہیں؟",
+      "options": [
+        "مرثیہ گو",
+        "ظریفانہ / طنزیہ",
+        "رومانوی",
+        "صوفی"
+      ],
+      "ans": 1,
+      "exp": "ظریفانہ اور طنزیہ شاعر۔",
+      "explanation": "ظریفانہ اور طنزیہ شاعر۔",
+      "question": "اکبر الہ آبادی کس قسم کے شاعر ہیں؟",
+      "correctIndex": 1,
+      "questionEn": "What kind of poet is Akbar Allahabadi?",
+      "optionsEn": [
+        "Marsiya poet",
+        "Humorous / Satirical poet",
+        "Romantic poet",
+        "Sufi poet"
+      ],
+      "explanationEn": "Akbar Allahabadi is celebrated as the foremost humorous and satirical poet (zarifana/tanziya shair) of Urdu literature.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch13-mcq-2",
+      "q": "نظم \"برق کلیسا\" کے شاعر کون ہیں؟",
+      "question": "نظم \"برق کلیسا\" کے شاعر کون ہیں؟",
+      "questionEn": "Who is the poet of the poem \"Barq-e-Kaleesa\"?",
+      "options": [
+        "اکبر الہ آبادی",
+        "ظفر کمالی",
+        "عمیق حنفی",
+        "اقبال"
+      ],
+      "optionsEn": [
+        "Akbar Allahabadi",
+        "Zafar Kamali",
+        "Ameeq Hanafi",
+        "Allama Iqbal"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "نظم \"برق کلیسا\" اکبر الہ آبادی کی مشہور طنزیہ و ظریفانہ نظم ہے۔",
+      "explanation": "نظم \"برق کلیسا\" اکبر الہ آبادی کی مشہور طنزیہ و ظریفانہ نظم ہے۔",
+      "explanationEn": "\"Barq-e-Kaleesa\" is a famous satirical and humorous poem by Akbar Allahabadi.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch13-mcq-3",
+      "q": "اکبر الہ آبادی کا پورا نام کیا تھا؟",
+      "question": "اکبر الہ آبادی کا پورا نام کیا تھا؟",
+      "questionEn": "What was the full name of Akbar Allahabadi?",
+      "options": [
+        "میر اکبر علی",
+        "سید محمد اکبر",
+        "سید اکبر حسین رضوی",
+        "مرزا اکبر بیگ"
+      ],
+      "optionsEn": [
+        "Mir Akbar Ali",
+        "Syed Muhammad Akbar",
+        "Syed Akbar Husain Rizvi",
+        "Mirza Akbar Baig"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "اکبر الہ آبادی کا اصل نام سید اکبر حسین رضوی تھا۔",
+      "explanation": "اکبر الہ آبادی کا اصل نام سید اکبر حسین رضوی تھا۔",
+      "explanationEn": "Akbar Allahabadi's full name was Syed Akbar Husain Rizvi.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch13-mcq-4",
+      "q": "اکبر الہ آبادی کو کس خطاب سے یاد کیا جاتا ہے؟",
+      "question": "اکبر الہ آبادی کو کس خطاب سے یاد کیا جاتا ہے؟",
+      "questionEn": "By which honorific title is Akbar Allahabadi remembered?",
+      "options": [
+        "شاعرِ مشرق",
+        "ملک الشعرا",
+        "خدائے سخن",
+        "لسان العصر"
+      ],
+      "optionsEn": [
+        "Shair-e-Mashriq",
+        "Malik-ush-Shuara",
+        "Khuda-e-Sukhan",
+        "Lisan-ul-Asr"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "اپنے عہد کی تہذیبی تبدیلیوں کی بہترین ترجمانی کی وجہ سے انہیں \"لسان العصر\" کہا جاتا ہے۔",
+      "explanation": "اپنے عہد کی تہذیبی تبدیلیوں کی بہترین ترجمانی کی وجہ سے انہیں \"لسان العصر\" کہا جاتا ہے۔",
+      "explanationEn": "He is known as \"Lisan-ul-Asr\" (Tongue of the Age) for expressing the cultural debates of his era.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch13-mcq-5",
+      "q": "\"برق کلیسا\" کے لفظی معنی کیا ہیں؟",
+      "question": "\"برق کلیسا\" کے لفظی معنی کیا ہیں؟",
+      "questionEn": "What is the literal meaning of \"Barq-e-Kaleesa\"?",
+      "options": [
+        "کلیسہ کی بجلی / چمک",
+        "سورج کی روشنی",
+        "شہر کی دیوار",
+        "مشرق کی ہوا"
+      ],
+      "optionsEn": [
+        "Lightning/glitter of the church",
+        "Light of the sun",
+        "Wall of the city",
+        "Wind of the East"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "\"برق\" کے معنی بجلی اور \"کلیسا\" کے معنی گرجا گھر ہیں، جو یہاں مغربی تہذیب کی چمک کا استعارہ ہے۔",
+      "explanation": "\"برق\" کے معنی بجلی اور \"کلیسا\" کے معنی گرجا گھر ہیں، جو یہاں مغربی تہذیب کی چمک کا استعارہ ہے۔",
+      "explanationEn": "\"Barq\" means lightning/glitter and \"kaleesa\" means church; together they symbolize Western cultural glamour.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch13-mcq-6",
+      "q": "اکبر الہ آبادی نے اپنی شاعری میں کس چیز کی اندھی تقلید پر طنز کیا ہے؟",
+      "question": "اکبر الہ آبادی نے اپنی شاعری میں کس چیز کی اندھی تقلید پر طنز کیا ہے؟",
+      "questionEn": "Blind imitation of what did Akbar Allahabadi satirize in his poetry?",
+      "options": [
+        "قدیم شاعری",
+        "مغربی تہذیب",
+        "کھیل کود",
+        "دیہی زندگی"
+      ],
+      "optionsEn": [
+        "Classical poetry",
+        "Western civilization",
+        "Sports",
+        "Village life"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "اکبر نے مغربی تہذیب کی اندھی تقلید اور مشرقی اقدار کی فراموشی پر طنز کیا ہے۔",
+      "explanation": "اکبر نے مغربی تہذیب کی اندھی تقلید اور مشرقی اقدار کی فراموشی پر طنز کیا ہے۔",
+      "explanationEn": "Akbar satirized the blind imitation of Western civilization and the neglect of Eastern values.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch13-mcq-7",
+      "q": "پیشہ کے لحاظ سے اکبر الہ آبادی کیا تھے؟",
+      "question": "پیشہ کے لحاظ سے اکبر الہ آبادی کیا تھے؟",
+      "questionEn": "What was Akbar Allahabadi by profession?",
+      "options": [
+        "طبیب",
+        "سپاہی",
+        "جج / منصف",
+        "تاجر"
+      ],
+      "optionsEn": [
+        "Physician",
+        "Soldier",
+        "Judge / Magistrate",
+        "Merchant"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "اکبر الہ آبادی برطانوی دور میں جج (سیشن جج) کے عہدے پر فائز رہے۔",
+      "explanation": "اکبر الہ آبادی برطانوی دور میں جج (سیشن جج) کے عہدے پر فائز رہے۔",
+      "explanationEn": "Akbar Allahabadi served as a judge during the British period.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch13-mcq-8",
+      "q": "اکبر الہ آبادی کی شاعری کی نمایاں ادبی صنعت یا اسلوب کیا ہے؟",
+      "question": "اکبر الہ آبادی کی شاعری کی نمایاں ادبی صنعت یا اسلوب کیا ہے؟",
+      "questionEn": "What is the most distinctive literary style of Akbar Allahabadi's poetry?",
+      "options": [
+        "تاریخی مثنوی",
+        "صرف نوحہ خوانی",
+        "خالص مرثیہ گوئی",
+        "طنز و مزاح"
+      ],
+      "optionsEn": [
+        "Historical masnavi",
+        "Only elegiac lament",
+        "Pure marsiya writing",
+        "Satire and humor (tanz-o-mazah)"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "وہ سنجیدہ معاشرتی و تہذیبی مسائل کو ہلکے پھلکے طنز اور مزاح میں بیان کرتے تھے۔",
+      "explanation": "وہ سنجیدہ معاشرتی و تہذیبی مسائل کو ہلکے پھلکے طنز اور مزاح میں بیان کرتے تھے۔",
+      "explanationEn": "He expressed serious social and cultural critiques through witty satire and humor.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "ncert"
+    },
+    {
+      "id": "urd-ch13-mcq-9",
+      "q": "نظم \"برق کلیسا\" میں شاعر کی ہمدردی کس کے ساتھ ہے؟",
+      "question": "نظم \"برق کلیسا\" میں شاعر کی ہمدردی کس کے ساتھ ہے؟",
+      "questionEn": "In the poem \"Barq-e-Kaleesa\", where do the poet's sympathies lie?",
+      "options": [
+        "مشرقی تہذیب اور اخلاقی اقدار کے ساتھ",
+        "مغربی فیشن کے ساتھ",
+        "نوآبادیاتی نظام کے ساتھ",
+        "بے مقصد تقلید کے ساتھ"
+      ],
+      "optionsEn": [
+        "With Eastern culture and moral values",
+        "With Western fashion",
+        "With colonial rule",
+        "With aimless imitation"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "اکبر مشرقی اخلاقیات، حیا اور خودداری کے زبردست حامی تھے۔",
+      "explanation": "اکبر مشرقی اخلاقیات، حیا اور خودداری کے زبردست حامی تھے۔",
+      "explanationEn": "Akbar strongly championed Eastern morality, modesty, and cultural self-respect.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch13-mcq-10",
+      "q": "اکبر الہ آبادی کی شاعری کا ایک منفرد لسانی پہلو کیا تھا؟",
+      "question": "اکبر الہ آبادی کی شاعری کا ایک منفرد لسانی پہلو کیا تھا؟",
+      "questionEn": "What was a unique linguistic feature of Akbar Allahabadi's poetry?",
+      "options": [
+        "صرف عربی الفاظ کا استعمال",
+        "انگریزی الفاظ کا طنزیہ و برمحل استعمال",
+        "صرف فارسی میں شاعری",
+        "محاوروں سے گریز"
+      ],
+      "optionsEn": [
+        "Using only Arabic words",
+        "Witty and apt incorporation of English words",
+        "Writing exclusively in Persian",
+        "Avoiding idioms"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "مغربی تہذیب پر طنز کرتے ہوئے وہ اردو اشعار میں انگریزی الفاظ کو نہایت ہنرمندی سے استعمال کرتے تھے۔",
+      "explanation": "مغربی تہذیب پر طنز کرتے ہوئے وہ اردو اشعار میں انگریزی الفاظ کو نہایت ہنرمندی سے استعمال کرتے تھے۔",
+      "explanationEn": "He cleverly wove English vocabulary into Urdu verses to heighten his satire of Westernized society.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "vvi"
+    },
+    {
+      "id": "urd-ch13-mcq-11",
+      "q": "درج ذیل بیانات پر غور کریں: (A) اکبر الہ آبادی کو لسان العصر کہا جاتا ہے۔ (B) ان کی شاعری میں طنز کے بجائے صرف رومانوی جذبات ملتے ہیں۔",
+      "question": "درج ذیل بیانات پر غور کریں: (A) اکبر الہ آبادی کو لسان العصر کہا جاتا ہے۔ (B) ان کی شاعری میں طنز کے بجائے صرف رومانوی جذبات ملتے ہیں۔",
+      "questionEn": "Consider: (A) Akbar Allahabadi is called Lisan-ul-Asr. (B) His poetry contains only romantic emotions without satire.",
+      "options": [
+        "دونوں درست ہیں",
+        "A غلط ہے لیکن B درست ہے",
+        "A درست ہے لیکن B غلط ہے",
+        "دونوں غلط ہیں"
+      ],
+      "optionsEn": [
+        "Both are correct",
+        "A is incorrect but B is correct",
+        "A is correct but B is incorrect",
+        "Both are incorrect"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "انہیں لسان العصر کہا جاتا ہے، لیکن ان کی شاعری کی پہچان رومانویت نہیں بلکہ طنز و مزاح ہے۔",
+      "explanation": "انہیں لسان العصر کہا جاتا ہے، لیکن ان کی شاعری کی پہچان رومانویت نہیں بلکہ طنز و مزاح ہے۔",
+      "explanationEn": "He is indeed called Lisan-ul-Asr, but his hallmark is satire and humor, not pure romanticism.",
+      "questionType": "statement",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch13-mcq-12",
+      "q": "اکبر الہ آبادی کس شہر کے قریب پیدا ہوئے تھے؟",
+      "question": "اکبر الہ آبادی کس شہر کے قریب پیدا ہوئے تھے؟",
+      "questionEn": "Near which city was Akbar Allahabadi born?",
+      "options": [
+        "آگرہ",
+        "پٹنہ",
+        "دہلی",
+        "الہ آباد (بارہ)"
+      ],
+      "optionsEn": [
+        "Agra",
+        "Patna",
+        "Delhi",
+        "Allahabad (Bara)"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "وہ 1846 میں الہ آباد کے قریب موضع بارہ میں پیدا ہوئے۔",
+      "explanation": "وہ 1846 میں الہ آباد کے قریب موضع بارہ میں پیدا ہوئے۔",
+      "explanationEn": "He was born in 1846 in village Bara near Allahabad.",
+      "questionType": "mcq",
+      "difficulty": "medium",
+      "source": "practice"
+    },
+    {
+      "id": "urd-ch13-mcq-13",
+      "q": "نظم \"برق کلیسا\" سے طلبہ کو کیا بنیادی سبق ملتا ہے؟",
+      "question": "نظم \"برق کلیسا\" سے طلبہ کو کیا بنیادی سبق ملتا ہے؟",
+      "questionEn": "What fundamental lesson do students draw from \"Barq-e-Kaleesa\"?",
+      "options": [
+        "اندھی تقلید کے بجائے اپنی شناخت اور اقدار کو بچانا",
+        "اپنی تہذیب کو مکمل چھوڑ دینا",
+        "تنقید سے گریز کرنا",
+        "صرف ظاہری چمک کو اہمیت دینا"
+      ],
+      "optionsEn": [
+        "Preserving one's identity and values instead of blind imitation",
+        "Completely abandoning one's heritage",
+        "Avoiding critical thought",
+        "Valuing only outward glitter"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "شاعر کا پیغام ہے کہ ظاہری چمک سے مرعوب ہوئے بغیر اپنی تہذیبی اور اخلاقی بنیادوں پر قائم رہیں۔",
+      "explanation": "شاعر کا پیغام ہے کہ ظاہری چمک سے مرعوب ہوئے بغیر اپنی تہذیبی اور اخلاقی بنیادوں پر قائم رہیں۔",
+      "explanationEn": "The poet urges readers not to be dazzled by superficial glamour and to stay rooted in their moral values.",
+      "questionType": "mcq",
+      "difficulty": "easy",
+      "source": "practice"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "urd-ch13-sq-1",
+      "q": "\"برق کلیسا\" سے شاعر کی کیا مراد ہے؟",
+      "a": "مغربی تہذیب اور اس کی پرکشش مگر کھوکھلی چمک۔",
+      "marks": 2,
+      "answerPoints": [
+        "مغربی تہذیب اور اس کی پرکشش مگر کھوکھلی چمک۔"
+      ],
+      "questionEn": "What does the poet mean by \"Barq-e-Kaleesa\"?",
+      "answerPointsEn": [
+        "\"Barq-e-Kaleesa\" (Lightning/Glitter of the Church) symbolizes Western civilization and its dazzling outward glamour.",
+        "Akbar Allahabadi suggests that despite its superficial attraction, blindly imitating Western culture can harm Eastern moral values."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "urd-ch13-lq-1",
+      "q": "\"برق کلیسا\" کا خلاصہ لکھیں۔",
+      "a": "اکبر الہ آبادی مشرقی اقدار کی حمایت کرتے ہوئے مغربی تہذیب کی اندھی تقلید پر طنز کرتے ہیں۔",
+      "marks": 5,
+      "answerPoints": [
+        "اکبر الہ آبادی مشرقی اقدار کی حمایت کرتے ہوئے مغربی تہذیب کی اندھی تقلید پر طنز کرتے ہیں۔"
+      ],
+      "questionEn": "Write a summary of the poem \"Barq-e-Kaleesa\".",
+      "answerPointsEn": [
+        "Akbar Allahabadi defends Eastern moral and cultural values while using witty satire against the blind imitation of Western civilization.",
+        "Through the symbol of 'Barq-e-Kaleesa', he highlights how modern Western glamour attracts young minds while masking its hollowness.",
+        "The poem uses gentle humor and sharp irony rather than harsh preaching to make its social critique memorable.",
+        "Its core message is to remain rooted in one's own heritage, self-respect, and spiritual values."
+      ]
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Barq-e-Kaleesa (Akbar Allahabadi) کا خلاصہ اور اہم سوالات"
+  ],
+  "fullNotesHtml": "<h2>13. برق کلیسا — اکبر الہ آبادی (کہکشاں حصہ دوم)</h2>\n<p><strong>&laquo;برق کلیسا&raquo;</strong> اردو ادب کے بے مثل طنزیہ و ظریفانہ شاعر <strong>اکبر الہ آبادی</strong> کی ایک شہرہ آفاق نظم ہے۔ اس نظم میں شاعر نے برطانوی دور کے دوران تیزی سے پھیلتی ہوئی <strong>مغربی تہذیب کی ظاہری چمک دمک</strong> اور مشرقی اقدار کی کمزوری پر نہایت دلچسپ، شائستہ اور کاٹ دار طنز کیا ہے۔</p>\n\n<h3>شاعر کا تعارف: لسان العصر اکبر الہ آبادی</h3>\n<p>اکبر الہ آبادی کا اصل نام <strong>سید اکبر حسین رضوی</strong> تھا۔ وہ 1846 میں الہ آباد کے قریب موضع بارہ میں پیدا ہوئے اور 1921 میں وفات پائی۔ پیشے کے لحاظ سے وہ ایک معزز <strong>جج</strong> تھے، لیکن اردو ادب میں ان کی شہرت <strong>لسان العصر</strong> (اپنے زمانے کی زبان) کے طور پر ہے۔ انہوں نے انگریزی حکومت کے اثر سے پیدا ہونے والی معاشرتی، تعلیمی اور تہذیبی تبدیلیوں کا باریک بینی سے مشاہدہ کیا اور انہیں طنز و مزاح کے پیرائے میں پیش کیا۔</p>\n\n<h3>عنوان کی وضاحت: برق کلیسا</h3>\n<p>لفظ <strong>&laquo;برق&raquo;</strong> کے معنی بجلی یا تیز چمک کے ہیں اور <strong>&laquo;کلیسا&raquo;</strong> کے معنی گرجا گھر ہیں۔ یہاں &laquo;برق کلیسا&raquo; ایک بلیغ استعارہ ہے جس سے شاعر کی مراد <strong>مغربی تہذیب کی پرکشش مگر کھوکھلی چمک دمک</strong> ہے جو دیکھنے میں تو دلکش ہے لیکن اپنی اصل روح میں مشرقی اخلاقیات اور مذہبی روایات کے لیے خطرہ بن سکتی ہے۔</p>\n\n<h3>مرکزی خیال</h3>\n<p>نظم &laquo;برق کلیسا&raquo; کا مرکزی خیال <strong>مغربی تہذیب کی اندھی تقلید سے اجتناب اور مشرقی اقدار کی حفاظت</strong> ہے۔ اکبر الہ آبادی یہ واضح کرتے ہیں کہ ظاہری شان و شوکت، نئے فیشن اور مصنوعی رکھ رکھاؤ سے انسان کی حقیقی عظمت نہیں بنتی، بلکہ اصل طاقت کردار، حیا، تہذیبی خودداری اور اخلاقی بصیرت میں پوشیدہ ہے۔</p>\n\n<h3>نظم کا خلاصہ اور فکری پہلو</h3>\n<p>اس نظم میں شاعر نے ایک علامتی منظر اور ظریفانہ انداز کے ذریعے دکھایا ہے کہ کس طرح نوآبادیاتی دور کا نوجوان طبقہ مغربی روشنی اور چمک سے مرعوب ہو رہا ہے۔ اکبر وعظ و نصیحت کی خشک زبان اختیار نہیں کرتے بلکہ مسکراہٹ کے پردے میں ایسا گہرا نشتر چلاتے ہیں جو قاری کو دیر تک سوچنے پر مجبور کر دیتا ہے۔</p>\n<ul>\n  <li><strong>مغربی تقلید پر طنز:</strong> شاعر اس ذہنیت کی مخالفت کرتے ہیں جو ہر مغربی چیز کو بغیر پرکھے اعلیٰ مان لیتی ہے۔</li>\n  <li><strong>مشرقی تہذیب کا دفاع:</strong> وہ اپنی روایت، سادگی اور اخلاقی وقار کی اہمیت اجاگر کرتے ہیں۔</li>\n  <li><strong>ظرافت کا فن:</strong> ان کے یہاں تلخی نہیں بلکہ شائستہ مزاح اور چبھتا ہوا طنز ساتھ ساتھ چلتا ہے۔</li>\n</ul>\n\n<h3>اکبر الہ آبادی کے اسلوب کی نمایاں خصوصیات</h3>\n<table>\n  <thead>\n    <tr><th>خصوصیت</th><th>وضاحت</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>طنز و مزاح</td><td>سنجیدہ تہذیبی مسائل کو ہلکے پھلکے اور مؤثر طنز میں بیان کرنا</td></tr>\n    <tr><td>انگریزی الفاظ کا استعمال</td><td>مغربی تہذیب پر طنز کرنے کے لیے اردو اشعار میں انگریزی الفاظ کا برمحل امتزاج</td></tr>\n    <tr><td>سادگی اور روانی</td><td>عام فہم زبان اور چست بندش جس سے شعر فوراً ذہن میں بیٹھ جائے</td></tr>\n    <tr><td>اصلاحی مقصد</td><td>محض ہنسانا نہیں بلکہ قوم کو خودداری اور تہذیبی شعور کی طرف بلانا</td></tr>\n  </tbody>\n</table>\n\n<h3>اہم امتحانی نکات (BSEB Exam Pointers)</h3>\n<ul>\n  <li><strong>اکبر کا خطاب:</strong> &laquo;لسان العصر&raquo; (اکثر 1 نمبر کے معروضی سوال میں پوچھا جاتا ہے)۔</li>\n  <li><strong>اصل نام:</strong> سید اکبر حسین رضوی۔</li>\n  <li><strong>&laquo;برق کلیسا&raquo; کا مفہوم:</strong> مغربی تہذیب کی چمک دمک۔</li>\n  <li><strong>پیشہ:</strong> جج / منصف۔</li>\n  <li><strong>جواب لکھنے کی تجویز:</strong> طویل جواب میں اکبر کے ظریفانہ اسلوب، مغربی تقلید پر تنقید اور مشرقی اقدار کی حمایت کے تینوں نکات الگ الگ واضح کریں۔</li>\n</ul>\n<h3>مشکل الفاظ اور اصطلاحات کے معنی</h3>\n<table>\n  <thead>\n    <tr><th>لفظ / ترکیب</th><th>لغوی و اصطلاحی مفہوم</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>برق</td><td>بجلی، تیز چمک دمک</td></tr>\n    <tr><td>کلیسا</td><td>گرجا گھر؛ یہاں مغربی تہذیب کا استعارہ</td></tr>\n    <tr><td>تقلید</td><td>بغیر سوچے سمجھے کسی کی پیروی کرنا</td></tr>\n    <tr><td>ظریفانہ شاعری</td><td>ایسی شاعری جس میں ہلکا پھلکا مزاح اور لطیف طنز ہو</td></tr>\n    <tr><td>اقدار</td><td>اخلاقی، تہذیبی اور انسانی اصول</td></tr>\n  </tbody>\n</table>\n<h3>انشائیہ جواب لکھنے کا عملی خاکہ (5 نمبر)</h3>\n<p>اگر امتحان میں سوال آئے: <em>&laquo;نظم برق کلیسا کا خلاصہ یا مرکزی خیال بیان کریں&raquo;</em> تو اپنا جواب ان تین حصوں میں لکھیں:</p>\n<ol>\n  <li><strong>تعارف:</strong> واضح کریں کہ یہ اکبر الہ آبادی (لسان العصر) کی طنزیہ و ظریفانہ نظم ہے جو مغربی تہذیب کی چمک پر تنقید کرتی ہے۔</li>\n  <li><strong>تجزیہ:</strong> بتائیں کہ شاعر &laquo;برق کلیسا&raquo; کے استعارے سے نوجوان نسل کو اندھی تقلید کے خطرات سے آگاہ کرتے ہیں۔</li>\n  <li><strong>نتیجہ:</strong> آخر میں لکھیں کہ نظم کا مثبت پیغام اپنی مشرقی شناخت، سادگی اور اخلاقی خودداری کو محفوظ رکھنا ہے۔</li>\n</ol>",
+  "fullNotesHtmlEn": "<h2>13. Barq-e-Kaleesa — Akbar Allahabadi</h2>\n<p><strong>&ldquo;Barq-e-Kaleesa&rdquo;</strong> is a celebrated satirical and humorous poem by <strong>Akbar Allahabadi</strong>, one of the sharpest social commentators in Urdu literature. Written against the backdrop of British colonial influence, the poem uses wit and gentle irony to critique the dazzling superficiality of Western civilization and the blind imitation of its manners.</p>\n\n<h3>Poet Introduction: Lisan-ul-Asr Akbar Allahabadi</h3>\n<p>Akbar Allahabadi&rsquo;s full name was <strong>Syed Akbar Husain Rizvi</strong>. Born in 1846 in Bara near Allahabad, he passed away in 1921. By profession he served as a respected <strong>judge</strong>, yet his enduring fame rests on his title <strong>Lisan-ul-Asr</strong> (&ldquo;Tongue of the Age&rdquo;). He keenly observed the educational, cultural, and social shifts of his time and transformed them into memorable, witty verse.</p>\n\n<h3>Meaning of the Title: Barq-e-Kaleesa</h3>\n<p>Literally, <strong><em>barq</em></strong> means lightning or glitter, and <strong><em>kaleesa</em></strong> means church. Together, <em>Barq-e-Kaleesa</em> serves as a sharp metaphor for the <strong>alluring yet hollow glamour of Western civilization</strong>, which dazzles outward senses while threatening rooted Eastern moral traditions.</p>\n\n<h3>Central Theme</h3>\n<p>The central theme of the poem is <strong>rejecting blind imitation of Western culture and preserving Eastern moral and cultural values</strong>. Akbar emphasizes that true dignity does not come from outward fashion or borrowed glamour, but from self-respect, simplicity, and ethical strength.</p>\n\n<h3>Summary &amp; Social Critique</h3>\n<p>Rather than delivering a dry moral sermon, Akbar Allahabadi relies on crisp humor and vivid imagery. He shows how colonial modernity seduces impressionable minds into admiring everything Western without critical judgment.</p>\n<ul>\n  <li><strong>Satire of blind imitation:</strong> He mocks the mindset that equates adopting Western habits with genuine progress.</li>\n  <li><strong>Defense of Eastern values:</strong> He champions modesty, cultural confidence, and moral depth.</li>\n  <li><strong>Power of wit:</strong> His criticism remains memorable precisely because it makes the reader smile before making them reflect.</li>\n</ul>\n\n<h3>Distinctive Features of Akbar&rsquo;s Style</h3>\n<table>\n  <thead>\n    <tr><th>Stylistic Feature</th><th>Explanation</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Satire &amp; Humor (Tanz-o-Mazah)</td><td>Conveys serious cultural critiques through witty, accessible verse</td></tr>\n    <tr><td>Incorporation of English Words</td><td>Aptly blends English vocabulary into Urdu lines to sharpen irony</td></tr>\n    <tr><td>Clarity &amp; Fluency</td><td>Simple, memorable phrasing that reads effortlessly aloud</td></tr>\n    <tr><td>Reformist Purpose</td><td>Aims not merely to entertain, but to awaken cultural self-respect</td></tr>\n  </tbody>\n</table>\n\n<h3>High-Yield BSEB Exam Pointers</h3>\n<ul>\n  <li><strong>Honorific Title:</strong> <em>Lisan-ul-Asr</em> (frequently asked in 1-mark objective questions).</li>\n  <li><strong>Full Name:</strong> Syed Akbar Husain Rizvi.</li>\n  <li><strong>Profession:</strong> Judge / Magistrate.</li>\n  <li><strong>Core Metaphor:</strong> <em>Barq-e-Kaleesa</em> = outward glamour of Western civilization.</li>\n  <li><strong>Writing Tip:</strong> In the 5-mark summary question, clearly mention Akbar&rsquo;s satirical style, his critique of blind Western imitation, and his support for Eastern moral values.</li>\n</ul>\n<h3>Key Vocabulary &amp; Terms</h3>\n<table>\n  <thead>\n    <tr><th>Term</th><th>Literal &amp; Literary Meaning</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Barq</td><td>Lightning, dazzling flash, outward glitter</td></tr>\n    <tr><td>Kaleesa</td><td>Church; used here as a metaphor for Western civilization</td></tr>\n    <tr><td>Taqleed</td><td>Blind imitation without critical reflection</td></tr>\n    <tr><td>Zarifana Shairi</td><td>Humorous poetry blended with witty social satire</td></tr>\n    <tr><td>Aqdaar</td><td>Moral, cultural, and ethical values</td></tr>\n  </tbody>\n</table>\n<h3>5-Mark Answer Writing Outline</h3>\n<p>When answering <em>&ldquo;Summarize the poem Barq-e-Kaleesa&rdquo;</em> in the board exam, organize your response into three crisp steps:</p>\n<ol>\n  <li><strong>Introduction:</strong> Identify Akbar Allahabadi (<em>Lisan-ul-Asr</em>) and classify the poem as a witty satirical critique of Western glamour.</li>\n  <li><strong>Core Analysis:</strong> Explain how the metaphor <em>Barq-e-Kaleesa</em> warns youth against blindly imitating foreign lifestyles while forgetting their roots.</li>\n  <li><strong>Conclusion:</strong> Emphasize the constructive message&mdash;protecting Eastern morality, simplicity, and cultural self-respect.</li>\n</ol>",
+  "ncertTopics": [
+    "اکبر الہ آبادی کی طنزیہ و ظریفانہ شاعری / Satirical and humorous poetry of Akbar Allahabadi",
+    "برق کلیسا کی علامت / Symbolism of Barq-e-Kaleesa",
+    "مشرقی اقدار بمقابلہ مغربی تہذیب / Eastern values vs. Western civilization",
+    "نظم کا مرکزی خیال اور خلاصہ / Central theme and summary"
+  ]
+}

@@ -1,0 +1,2197 @@
+{
+  "subjectId": "chemistry9",
+  "totalMcqs": 65,
+  "mcqs": [
+    {
+      "id": "chemistry9-pb1",
+      "chapterId": 1,
+      "chapterTitle": "हमारे आस-पास का पदार्थ",
+      "chapterTitleEn": "Matter in Our Surroundings",
+      "topicId": "chemistry9-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "पदार्थ की परिभाषा है —",
+      "questionEn": "Matter is defined as —",
+      "options": [
+        "जिसका द्रव्यमान हो, जो स्थान घेरे और सूक्ष्म कणों से बना हो",
+        "केवल ठोस वस्तु",
+        "केवल रंगीन वस्तु",
+        "केवल भारी वस्तु"
+      ],
+      "optionsEn": [
+        "जिसका द्रव्यमान हो, जो स्थान घेरे और सूक्ष्म कणों से बना हो",
+        "केवल ठोस वस्तु",
+        "केवल रंगीन वस्तु",
+        "केवल भारी वस्तु"
+      ],
+      "correctIndex": 0,
+      "explanation": "Matter has mass, occupies space and is made of tiny particles.",
+      "explanationEn": "Matter has mass, occupies space and is made of tiny particles.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb2",
+      "chapterId": 1,
+      "chapterTitle": "हमारे आस-पास का पदार्थ",
+      "chapterTitleEn": "Matter in Our Surroundings",
+      "topicId": "chemistry9-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "ठोस के गुणों के बारे में सही कथन है —",
+      "questionEn": "Which statement about solids is correct?",
+      "options": [
+        "आकार और आयतन निश्चित, कण निकट और व्यवस्थित",
+        "आकार अनिश्चित, आयतन निश्चित",
+        "कण दूर-दूर और स्वतंत्र",
+        "कोई बल नहीं"
+      ],
+      "optionsEn": [
+        "आकार और आयतन निश्चित, कण निकट और व्यवस्थित",
+        "आकार अनिश्चित, आयतन निश्चित",
+        "कण दूर-दूर और स्वतंत्र",
+        "कोई बल नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "ठोस में कण निकटतम और अंतर्कण बल सबसे प्रबल होता है।",
+      "explanationEn": "In solids particles are closest with strongest intermolecular forces.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry9-pb3",
+      "chapterId": 1,
+      "chapterTitle": "हमारे आस-पास का पदार्थ",
+      "chapterTitleEn": "Matter in Our Surroundings",
+      "topicId": "chemistry9-1-t3",
+      "topicCode": "1.3.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "द्रव का आकार बर्तन के अनुसार बदलता है पर आयतन निश्चित रहता है — यह किसका गुण है?",
+      "questionEn": "A liquid takes the shape of its container but volume is fixed. This is a property of —",
+      "options": [
+        "द्रव",
+        "ठोस",
+        "गैस",
+        "प्लाज़्मा"
+      ],
+      "optionsEn": [
+        "द्रव",
+        "ठोस",
+        "गैस",
+        "प्लाज़्मा"
+      ],
+      "correctIndex": 0,
+      "explanation": "द्रव का आयतन निश्चित पर आकार अनिश्चित होता है।",
+      "explanationEn": "Liquids have definite volume but indefinite shape.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb4",
+      "chapterId": 1,
+      "chapterTitle": "हमारे आस-पास का पदार्थ",
+      "chapterTitleEn": "Matter in Our Surroundings",
+      "topicId": "chemistry9-1-t4",
+      "topicCode": "1.4.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "गैस का आकार और आयतन दोनों अनिश्चित क्यों होते हैं?",
+      "questionEn": "Why are shape and volume of a gas indefinite?",
+      "options": [
+        "कण दूर-दूर, तीव्र गति से स्वतंत्र घूमते हैं",
+        "कण निकट होते हैं",
+        "कण स्थिर होते हैं",
+        "कोई कण नहीं"
+      ],
+      "optionsEn": [
+        "कण दूर-दूर, तीव्र गति से स्वतंत्र घूमते हैं",
+        "कण निकट होते हैं",
+        "कण स्थिर होते हैं",
+        "कोई कण नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "गैस के कणों में अंतर्कण स्थान अधिक और बल नग्ण्य होता है।",
+      "explanationEn": "Gas particles have large intermolecular space and negligible forces.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb5",
+      "chapterId": 1,
+      "chapterTitle": "हमारे आस-पास का पदार्थ",
+      "chapterTitleEn": "Matter in Our Surroundings",
+      "topicId": "chemistry9-1-t5",
+      "topicCode": "1.5.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कमरे में इत्र की खुशबू फैल जाती है। यह किस गुण को दर्शाता है?",
+      "questionEn": "Perfume scent spreads in a room. This shows —",
+      "options": [
+        "विसरण (डिफ्यूज़न)",
+        "केवल गुरुत्व",
+        "केवल चुंबकत्व",
+        "केवल रंग"
+      ],
+      "optionsEn": [
+        "विसरण (डिफ्यूज़न)",
+        "केवल गुरुत्व",
+        "केवल चुंबकत्व",
+        "केवल रंग"
+      ],
+      "correctIndex": 0,
+      "explanation": "पदार्थ के कण स्वयं फैलकर विसरण करते हैं।",
+      "explanationEn": "Particles spread on their own by diffusion.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry9-pb6",
+      "chapterId": 1,
+      "chapterTitle": "हमारे आस-पास का पदार्थ",
+      "chapterTitleEn": "Matter in Our Surroundings",
+      "topicId": "chemistry9-1-t6",
+      "topicCode": "1.6.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "ब्राउनियन गति के बारे में सही कथन है —",
+      "questionEn": "Which statement about Brownian motion is correct?",
+      "options": [
+        "सूक्ष्म कणों की अनियमित निरंतर गति ताप पर निर्भर है",
+        "यह केवल ठोस में होती है",
+        "यह ताप से अप्रभावित है",
+        "यह स्थिर गति है"
+      ],
+      "optionsEn": [
+        "सूक्ष्म कणों की अनियमित निरंतर गति ताप पर निर्भर है",
+        "यह केवल ठोस में होती है",
+        "यह ताप से अप्रभावित है",
+        "यह स्थिर गति है"
+      ],
+      "correctIndex": 0,
+      "explanation": "पराग कणों की गति विसरण और कणों के सिद्धांत का प्रमाण है।",
+      "explanationEn": "Random motion of pollen grains proves particle theory and diffusion.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry9-pb7",
+      "chapterId": 1,
+      "chapterTitle": "हमारे आस-पास का पदार्थ",
+      "chapterTitleEn": "Matter in Our Surroundings",
+      "topicId": "chemistry9-1-t7",
+      "topicCode": "1.7.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "ताप बढ़ाने पर विसरण दर का क्या होता है?",
+      "questionEn": "On increasing temperature, diffusion rate —",
+      "options": [
+        "बढ़ जाती है",
+        "घट जाती है",
+        "अपरिवर्तित रहती है",
+        "शून्य हो जाती है"
+      ],
+      "optionsEn": [
+        "बढ़ जाती है",
+        "घट जाती है",
+        "अपरिवर्तित रहती है",
+        "शून्य हो जाती है"
+      ],
+      "correctIndex": 0,
+      "explanation": "ताप बढ़ने से कणों की गति-ऊर्जा बढ़ती है, विसरण तेज़ होता है।",
+      "explanationEn": "Higher temperature increases particle energy and diffusion quickens.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb8",
+      "chapterId": 1,
+      "chapterTitle": "हमारे आस-पास का पदार्थ",
+      "chapterTitleEn": "Matter in Our Surroundings",
+      "topicId": "chemistry9-1-t8",
+      "topicCode": "1.8.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): गैस बर्तन का आयतन पूरी तरह भर देती है। कारण (R): गैस कण दूर-दूर और तीव्र गति से हर दिशा में फैलते हैं।",
+      "questionEn": "Assertion (A): A gas fills the whole vessel volume. Reason (R): Gas particles are far apart and move fast in all directions.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "कणों की स्वतंत्र गति से गैस पूरा आयतन लेती है।",
+      "explanationEn": "Free movement of particles makes gas occupy full volume.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry9-pb9",
+      "chapterId": 1,
+      "chapterTitle": "हमारे आस-पास का पदार्थ",
+      "chapterTitleEn": "Matter in Our Surroundings",
+      "topicId": "chemistry9-1-t9",
+      "topicCode": "1.9.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "ऊर्ध्वपातन (सब्लिमेशन) का उदाहरण है —",
+      "questionEn": "An example of sublimation is —",
+      "options": [
+        "कपूर और नैप्थलीन का सीधे वाष्प बनना",
+        "पानी का उबलना",
+        "बर्फ जमना",
+        "मोम पिघलना"
+      ],
+      "optionsEn": [
+        "कपूर और नैप्थलीन का सीधे वाष्प बनना",
+        "पानी का उबलना",
+        "बर्फ जमना",
+        "मोम पिघलना"
+      ],
+      "correctIndex": 0,
+      "explanation": "ठोस का बिना द्रव बने सीधे वाष्प बनना ऊर्ध्वपातन है।",
+      "explanationEn": "Solid converting directly to vapour is sublimation.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb10",
+      "chapterId": 1,
+      "chapterTitle": "हमारे आस-पास का पदार्थ",
+      "chapterTitleEn": "Matter in Our Surroundings",
+      "topicId": "chemistry9-1-t10",
+      "topicCode": "1.10.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "ठोस का आयतन संपीड़न से नहीं बदलता",
+        "गैस को आसानी से संपीड़ित किया जा सकता है",
+        "द्रव का कोई आयतन नहीं होता",
+        "ताप बढ़ने पर ठोस पिघल सकता है"
+      ],
+      "optionsEn": [
+        "ठोस का आयतन संपीड़न से नहीं बदलता",
+        "गैस को आसानी से संपीड़ित किया जा सकता है",
+        "द्रव का कोई आयतन नहीं होता",
+        "ताप बढ़ने पर ठोस पिघल सकता है"
+      ],
+      "correctIndex": 2,
+      "explanation": "द्रव का आयतन निश्चित होता है; कथन गलत है।",
+      "explanationEn": "A liquid has definite volume; the statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb11",
+      "chapterId": 1,
+      "chapterTitle": "हमारे आस-पास का पदार्थ",
+      "chapterTitleEn": "Matter in Our Surroundings",
+      "topicId": "chemistry9-1-t11",
+      "topicCode": "1.11.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "गर्मियों में पानी की बूंदें कूलर से निकलकर वायु में मिल जाती हैं और कमरा ठंडा लगता है। यह क्रिया है —",
+      "questionEn": "In summer droplets from a cooler mix into air and the room cools. This is —",
+      "options": [
+        "वाष्पीकरण",
+        "जमन",
+        "संघनन",
+        "पिघलन"
+      ],
+      "optionsEn": [
+        "वाष्पीकरण",
+        "जमन",
+        "संघनन",
+        "पिघलन"
+      ],
+      "correctIndex": 0,
+      "explanation": "द्रव वाष्प बनकर वायु में फैलता है — वाष्पीकरण।",
+      "explanationEn": "Liquid spreads into air as vapour — evaporation.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry9-pb12",
+      "chapterId": 1,
+      "chapterTitle": "हमारे आस-पास का पदार्थ",
+      "chapterTitleEn": "Matter in Our Surroundings",
+      "topicId": "chemistry9-1-t12",
+      "topicCode": "1.12.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "लुप्त ऊष्मा (लेटेंट हीट) के बारे में सही कथन है —",
+      "questionEn": "Which statement about latent heat is correct?",
+      "options": [
+        "अवस्था परिवर्तन में ताप स्थिर रहकर दी गई ऊष्मा",
+        "ताप बढ़ाने वाली ऊष्मा",
+        "जलने की ऊष्मा",
+        "कोई ऊष्मा नहीं"
+      ],
+      "optionsEn": [
+        "अवस्था परिवर्तन में ताप स्थिर रहकर दी गई ऊष्मा",
+        "ताप बढ़ाने वाली ऊष्मा",
+        "जलने की ऊष्मा",
+        "कोई ऊष्मा नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "पिघलने/उबलने में ऊष्मा अवस्था बदलने में व्यय होती है, ताप नहीं बढ़ता।",
+      "explanationEn": "During melting/boiling heat changes state without raising temperature.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry9-pb13",
+      "chapterId": 1,
+      "chapterTitle": "हमारे आस-पास का पदार्थ",
+      "chapterTitleEn": "Matter in Our Surroundings",
+      "topicId": "chemistry9-1-t13",
+      "topicCode": "1.13.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "0°C पर 1 ग्राम बर्फ को पिघलाने के लिए आवश्यक लुप्त ऊष्मा (गलन) लगभग कितनी है?",
+      "questionEn": "Latent heat of fusion of ice is about 334 J/g. Heat needed to melt 1 g ice at 0°C is —",
+      "options": [
+        "334 J",
+        "0 J",
+        "100 J",
+        "3340 J"
+      ],
+      "optionsEn": [
+        "334 J",
+        "0 J",
+        "100 J",
+        "3340 J"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 g × 334 J/g = 334 J (ताप स्थिर रहता है)।",
+      "explanationEn": "1 g × 334 J/g = 334 J (temperature remains constant).",
+      "questionType": "numerical"
+    },
+    {
+      "id": "chemistry9-pb14",
+      "chapterId": 1,
+      "chapterTitle": "हमारे आस-पास का पदार्थ",
+      "chapterTitleEn": "Matter in Our Surroundings",
+      "topicId": "chemistry9-1-t14",
+      "topicCode": "1.14.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "प्लाज़्मा किसका उदाहरण है?",
+      "questionEn": "Plasma is an example of —",
+      "options": [
+        "आयनित गैस, सूर्य और नियॉन में पाया जाने वाला",
+        "केवल ठोस",
+        "केवल द्रव",
+        "कोई अवस्था नहीं"
+      ],
+      "optionsEn": [
+        "आयनित गैस, सूर्य और नियॉन में पाया जाने वाला",
+        "केवल ठोस",
+        "केवल द्रव",
+        "कोई अवस्था नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "अत्यधिक ताप पर गैस आयनित होकर प्लाज़्मा बनती है।",
+      "explanationEn": "At very high temperature gas ionises to form plasma.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb15",
+      "chapterId": 1,
+      "chapterTitle": "हमारे आस-पास का पदार्थ",
+      "chapterTitleEn": "Matter in Our Surroundings",
+      "topicId": "chemistry9-1-t15",
+      "topicCode": "1.15.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): ठोस का आकार निश्चित होता है। कारण (R): ठोस के कणों के बीच आकर्षण बल प्रबल और स्थान न्यूनतम होता है।",
+      "questionEn": "Assertion (A): A solid has definite shape. Reason (R): Attractive forces between solid particles are strong and space is minimum.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रबल बल और निकटता से आकार-आयतन निश्चित रहते हैं।",
+      "explanationEn": "Strong forces and closeness keep shape and volume definite.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry9-pb16",
+      "chapterId": 1,
+      "chapterTitle": "हमारे आस-पास का पदार्थ",
+      "chapterTitleEn": "Matter in Our Surroundings",
+      "topicId": "chemistry9-1-t16",
+      "topicCode": "1.16.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सिरिंज से हवा दबाने पर आयतन घटता है पर पानी दबाने पर नहीं। कारण है —",
+      "questionEn": "Pressing air in a syringe reduces volume but water does not. The reason is —",
+      "options": [
+        "गैस में अंतर्कण स्थान अधिक होता है",
+        "पानी ठोस है",
+        "हवा भारी है",
+        "सिरिंज छोटी है"
+      ],
+      "optionsEn": [
+        "गैस में अंतर्कण स्थान अधिक होता है",
+        "पानी ठोस है",
+        "हवा भारी है",
+        "सिरिंज छोटी है"
+      ],
+      "correctIndex": 0,
+      "explanation": "गैस के कणों के बीच बड़ा रिक्त स्थान दबाने से घटता है।",
+      "explanationEn": "Large empty space between gas particles decreases on compression.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry9-pb17",
+      "chapterId": 2,
+      "chapterTitle": "क्या हमारे आस-पास का पदार्थ शुद्ध है?",
+      "chapterTitleEn": "Is Matter Around Us Pure",
+      "topicId": "chemistry9-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "शुद्ध पदार्थ किसे कहते हैं?",
+      "questionEn": "What is a pure substance?",
+      "options": [
+        "एक ही प्रकार के कणों वाला पदार्थ",
+        "दो पदार्थों का मिश्रण",
+        "केवल रंगीन पदार्थ",
+        "केवल भारी पदार्थ"
+      ],
+      "optionsEn": [
+        "एक ही प्रकार के कणों वाला पदार्थ",
+        "दो पदार्थों का मिश्रण",
+        "केवल रंगीन पदार्थ",
+        "केवल भारी पदार्थ"
+      ],
+      "correctIndex": 0,
+      "explanation": "एक ही घटक से बना पदार्थ शुद्ध है, जैसे ऑक्सीजन, जल।",
+      "explanationEn": "A substance made of one type of particle is pure, e.g. oxygen, water.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb18",
+      "chapterId": 2,
+      "chapterTitle": "क्या हमारे आस-पास का पदार्थ शुद्ध है?",
+      "chapterTitleEn": "Is Matter Around Us Pure",
+      "topicId": "chemistry9-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "मिश्रण के बारे में सही कथन है —",
+      "questionEn": "Which statement about a mixture is correct?",
+      "options": [
+        "दो या अधिक पदार्थों का भौतिक मिश्रण, अनुपात बदल सकता है",
+        "नियत अनुपात में रासायनिक संयोग",
+        "केवल एक तत्व",
+        "कण दिखाई नहीं देते हमेशा"
+      ],
+      "optionsEn": [
+        "दो या अधिक पदार्थों का भौतिक मिश्रण, अनुपात बदल सकता है",
+        "नियत अनुपात में रासायनिक संयोग",
+        "केवल एक तत्व",
+        "कण दिखाई नहीं देते हमेशा"
+      ],
+      "correctIndex": 0,
+      "explanation": "मिश्रण में घटक भौतिक विधि से अलग हो सकते हैं।",
+      "explanationEn": "Components of a mixture can be separated physically.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry9-pb19",
+      "chapterId": 2,
+      "chapterTitle": "क्या हमारे आस-पास का पदार्थ शुद्ध है?",
+      "chapterTitleEn": "Is Matter Around Us Pure",
+      "topicId": "chemistry9-2-t3",
+      "topicCode": "2.3.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "नमक का पानी समांगी मिश्रण क्यों है?",
+      "questionEn": "Why is salt solution a homogeneous mixture?",
+      "options": [
+        "रचना पूरे घोल में एकसमान है",
+        "कण आँख से दिखते हैं",
+        "केवल नमक है",
+        "केवल पानी है"
+      ],
+      "optionsEn": [
+        "रचना पूरे घोल में एकसमान है",
+        "कण आँख से दिखते हैं",
+        "केवल नमक है",
+        "केवल पानी है"
+      ],
+      "correctIndex": 0,
+      "explanation": "समांगी मिश्रण में घटक पूर्णतः मिले होते हैं।",
+      "explanationEn": "In a homogeneous mixture components are uniformly mixed.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb20",
+      "chapterId": 2,
+      "chapterTitle": "क्या हमारे आस-पास का पदार्थ शुद्ध है?",
+      "chapterTitleEn": "Is Matter Around Us Pure",
+      "topicId": "chemistry9-2-t4",
+      "topicCode": "2.4.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "रेत और पानी का मिश्रण किस प्रकार का है?",
+      "questionEn": "Sand and water mixture is —",
+      "options": [
+        "विषमांगी मिश्रण",
+        "समांगी मिश्रण",
+        "शुद्ध पदार्थ",
+        "यौगिक"
+      ],
+      "optionsEn": [
+        "विषमांगी मिश्रण",
+        "समांगी मिश्रण",
+        "शुद्ध पदार्थ",
+        "यौगिक"
+      ],
+      "correctIndex": 0,
+      "explanation": "दो प्रावस्थाएँ स्पष्ट दिखती हैं — विषमांगी।",
+      "explanationEn": "Two phases are clearly visible — heterogeneous.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb21",
+      "chapterId": 2,
+      "chapterTitle": "क्या हमारे आस-पास का पदार्थ शुद्ध है?",
+      "chapterTitleEn": "Is Matter Around Us Pure",
+      "topicId": "chemistry9-2-t5",
+      "topicCode": "2.5.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "10 ग्राम नमक को 90 ग्राम पानी में घोलने पर नमक का द्रव्यमान प्रतिशत है —",
+      "questionEn": "10 g salt dissolved in 90 g water. Mass percentage of salt is —",
+      "options": [
+        "10%",
+        "9%",
+        "11%",
+        "90%"
+      ],
+      "optionsEn": [
+        "10%",
+        "9%",
+        "11%",
+        "90%"
+      ],
+      "correctIndex": 0,
+      "explanation": "10/(10+90)×100 = 10%।",
+      "explanationEn": "10/(10+90)×100 = 10%.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "chemistry9-pb22",
+      "chapterId": 2,
+      "chapterTitle": "क्या हमारे आस-पास का पदार्थ शुद्ध है?",
+      "chapterTitleEn": "Is Matter Around Us Pure",
+      "topicId": "chemistry9-2-t6",
+      "topicCode": "2.6.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "विलयन के घटकों के बारे में सही कथन है —",
+      "questionEn": "Which statement about solution components is correct?",
+      "options": [
+        "विलेय कम मात्रा में, विलायक अधिक मात्रा में होता है",
+        "विलेय हमेशा अधिक होता है",
+        "दोनों तत्व हैं",
+        "कोई घटक नहीं"
+      ],
+      "optionsEn": [
+        "विलेय कम मात्रा में, विलायक अधिक मात्रा में होता है",
+        "विलेय हमेशा अधिक होता है",
+        "दोनों तत्व हैं",
+        "कोई घटक नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "जैसे नमक विलेय और पानी विलायक है।",
+      "explanationEn": "Salt is solute and water is solvent.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry9-pb23",
+      "chapterId": 2,
+      "chapterTitle": "क्या हमारे आस-पास का पदार्थ शुद्ध है?",
+      "chapterTitleEn": "Is Matter Around Us Pure",
+      "topicId": "chemistry9-2-t7",
+      "topicCode": "2.7.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कोलॉइड का उदाहरण है —",
+      "questionEn": "An example of a colloid is —",
+      "options": [
+        "दूध",
+        "नमक का पानी",
+        "चीनी का घोल",
+        "शुद्ध ऑक्सीजन"
+      ],
+      "optionsEn": [
+        "दूध",
+        "नमक का पानी",
+        "चीनी का घोल",
+        "शुद्ध ऑक्सीजन"
+      ],
+      "correctIndex": 0,
+      "explanation": "दूध कोलॉइड है जिसमें कण बिखरे रहते हैं।",
+      "explanationEn": "Milk is a colloid with dispersed particles.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb24",
+      "chapterId": 2,
+      "chapterTitle": "क्या हमारे आस-पास का पदार्थ शुद्ध है?",
+      "chapterTitleEn": "Is Matter Around Us Pure",
+      "topicId": "chemistry9-2-t8",
+      "topicCode": "2.8.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसान के खेत में कीटनाशक का घोल छिड़कने से पहले मिलाया जाता है। यह घोल है —",
+      "questionEn": "Pesticide solution is mixed before spraying in a field. It is a —",
+      "options": [
+        "विलयन (समांगी मिश्रण)",
+        "शुद्ध तत्व",
+        "यौगिक",
+        "कोई मिश्रण नहीं"
+      ],
+      "optionsEn": [
+        "विलयन (समांगी मिश्रण)",
+        "शुद्ध तत्व",
+        "यौगिक",
+        "कोई मिश्रण नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "कीटनाशक पानी में घुलकर विलयन बनाता है।",
+      "explanationEn": "Pesticide dissolves in water forming a solution.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry9-pb25",
+      "chapterId": 2,
+      "chapterTitle": "क्या हमारे आस-पास का पदार्थ शुद्ध है?",
+      "chapterTitleEn": "Is Matter Around Us Pure",
+      "topicId": "chemistry9-2-t9",
+      "topicCode": "2.9.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): निस्यंदन से रेत और पानी अलग होते हैं। कारण (R): रेत के कण छन्नी से बड़े होते हैं और रुक जाते हैं।",
+      "questionEn": "Assertion (A): Filtration separates sand and water. Reason (R): Sand particles are larger than filter pores and are retained.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "आकार अंतर ही निस्यंदन का आधार है।",
+      "explanationEn": "Size difference is the basis of filtration.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry9-pb26",
+      "chapterId": 2,
+      "chapterTitle": "क्या हमारे आस-पास का पदार्थ शुद्ध है?",
+      "chapterTitleEn": "Is Matter Around Us Pure",
+      "topicId": "chemistry9-2-t10",
+      "topicCode": "2.10.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "वायु शुद्ध पदार्थ है",
+        "जल यौगिक है",
+        "ऑक्सीजन तत्व है",
+        "नमक का पानी मिश्रण है"
+      ],
+      "optionsEn": [
+        "वायु शुद्ध पदार्थ है",
+        "जल यौगिक है",
+        "ऑक्सीजन तत्व है",
+        "नमक का पानी मिश्रण है"
+      ],
+      "correctIndex": 0,
+      "explanation": "वायु कई गैसों का मिश्रण है, शुद्ध नहीं; कथन गलत है।",
+      "explanationEn": "Air is a mixture of gases, not pure; the statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb27",
+      "chapterId": 2,
+      "chapterTitle": "क्या हमारे आस-पास का पदार्थ शुद्ध है?",
+      "chapterTitleEn": "Is Matter Around Us Pure",
+      "topicId": "chemistry9-2-t11",
+      "topicCode": "2.11.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "टिंडल प्रभाव किसमें दिखाई देता है?",
+      "questionEn": "Tyndall effect is seen in —",
+      "options": [
+        "कोलॉइड में",
+        "वास्तविक विलयन में",
+        "शुद्ध पदार्थ में",
+        "केवल ठोस में"
+      ],
+      "optionsEn": [
+        "कोलॉइड में",
+        "वास्तविक विलयन में",
+        "शुद्ध पदार्थ में",
+        "केवल ठोस में"
+      ],
+      "correctIndex": 0,
+      "explanation": "कोलॉइड के कण प्रकाश बिखेरते हैं — टिंडल प्रभाव।",
+      "explanationEn": "Colloid particles scatter light — Tyndall effect.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry9-pb28",
+      "chapterId": 2,
+      "chapterTitle": "क्या हमारे आस-पास का पदार्थ शुद्ध है?",
+      "chapterTitleEn": "Is Matter Around Us Pure",
+      "topicId": "chemistry9-2-t12",
+      "topicCode": "2.12.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निलंबन (सस्पेंशन) की पहचान है —",
+      "questionEn": "A suspension is identified by —",
+      "options": [
+        "कण कुछ देर में नीचे बैठ जाते हैं",
+        "पूर्णतः पारदर्शी है",
+        "कण कभी नहीं बैठते",
+        "केवल गैस है"
+      ],
+      "optionsEn": [
+        "कण कुछ देर में नीचे बैठ जाते हैं",
+        "पूर्णतः पारदर्शी है",
+        "कण कभी नहीं बैठते",
+        "केवल गैस है"
+      ],
+      "correctIndex": 0,
+      "explanation": "अधिक बड़े कण गुरुत्व से बैठ जाते हैं — निलंबन।",
+      "explanationEn": "Larger particles settle by gravity — a suspension.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb29",
+      "chapterId": 2,
+      "chapterTitle": "क्या हमारे आस-पास का पदार्थ शुद्ध है?",
+      "chapterTitleEn": "Is Matter Around Us Pure",
+      "topicId": "chemistry9-2-t13",
+      "topicCode": "2.13.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "20 ग्राम चीनी को 80 ग्राम पानी में घोलने पर चीनी का प्रतिशत है —",
+      "questionEn": "20 g sugar in 80 g water. Percentage of sugar is —",
+      "options": [
+        "20%",
+        "25%",
+        "80%",
+        "16%"
+      ],
+      "optionsEn": [
+        "20%",
+        "25%",
+        "80%",
+        "16%"
+      ],
+      "correctIndex": 0,
+      "explanation": "20/(20+80)×100 = 20%।",
+      "explanationEn": "20/(20+80)×100 = 20%.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "chemistry9-pb30",
+      "chapterId": 2,
+      "chapterTitle": "क्या हमारे आस-पास का पदार्थ शुद्ध है?",
+      "chapterTitleEn": "Is Matter Around Us Pure",
+      "topicId": "chemistry9-2-t14",
+      "topicCode": "2.14.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "प्रयोगशाला में संतृप्त विलयन बनाने के लिए अतिरिक्त चीनी घोलने पर तल में रहती है। इसका अर्थ है —",
+      "questionEn": "Extra sugar remains undissolved in a saturated solution. This means —",
+      "options": [
+        "विलयन संतृप्त है, और अधिक विलेय नहीं घुलेगा",
+        "विलयन तनु है",
+        "चीनी अघुलनशील है",
+        "पानी कम है"
+      ],
+      "optionsEn": [
+        "विलयन संतृप्त है, और अधिक विलेय नहीं घुलेगा",
+        "विलयन तनु है",
+        "चीनी अघुलनशील है",
+        "पानी कम है"
+      ],
+      "correctIndex": 0,
+      "explanation": "नियत ताप पर अधिक विलेय घोलना संभव नहीं — संतृप्त विलयन।",
+      "explanationEn": "At fixed temperature no more solute dissolves — saturated solution.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry9-pb31",
+      "chapterId": 2,
+      "chapterTitle": "क्या हमारे आस-पास का पदार्थ शुद्ध है?",
+      "chapterTitleEn": "Is Matter Around Us Pure",
+      "topicId": "chemistry9-2-t15",
+      "topicCode": "2.15.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): समांगी मिश्रण के घटक आँख से अलग नहीं दिखते। कारण (R): घटक समान रूप से मिश्रित होते हैं।",
+      "questionEn": "Assertion (A): Components of a homogeneous mixture are not visible separately. Reason (R): Components are uniformly mixed.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "एकसमान वितरण से पृथक् प्रावस्था नहीं दिखती।",
+      "explanationEn": "Uniform distribution shows no separate phase.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry9-pb32",
+      "chapterId": 2,
+      "chapterTitle": "क्या हमारे आस-पास का पदार्थ शुद्ध है?",
+      "chapterTitleEn": "Is Matter Around Us Pure",
+      "topicId": "chemistry9-2-t16",
+      "topicCode": "2.16.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "कौन-सा पदार्थ तत्व है, यौगिक नहीं?",
+      "questionEn": "Which substance is an element, not a compound?",
+      "options": [
+        "लोहा (Fe)",
+        "जल (H2O)",
+        "नमक (NaCl)",
+        "कार्बन डाइऑक्साइड (CO2)"
+      ],
+      "optionsEn": [
+        "लोहा (Fe)",
+        "जल (H2O)",
+        "नमक (NaCl)",
+        "कार्बन डाइऑक्साइड (CO2)"
+      ],
+      "correctIndex": 0,
+      "explanation": "लोहा एक ही प्रकार के परमाणुओं से बना तत्व है।",
+      "explanationEn": "Iron is an element made of one type of atom.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb33",
+      "chapterId": 3,
+      "chapterTitle": "परमाणु एवं अणु",
+      "chapterTitleEn": "Atoms and Molecules",
+      "topicId": "chemistry9-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "डाल्टन के परमाणु सिद्धांत के अनुसार परमाणु है —",
+      "questionEn": "According to Dalton, an atom is —",
+      "options": [
+        "पदार्थ का अविभाज्य सूक्ष्मतम कण",
+        "केवल इलेक्ट्रॉन",
+        "केवल नाभिक",
+        "मिश्रण"
+      ],
+      "optionsEn": [
+        "पदार्थ का अविभाज्य सूक्ष्मतम कण",
+        "केवल इलेक्ट्रॉन",
+        "केवल नाभिक",
+        "मिश्रण"
+      ],
+      "correctIndex": 0,
+      "explanation": "डाल्टन ने परमाणु को अविभाज्य माना था।",
+      "explanationEn": "Dalton considered the atom indivisible.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb34",
+      "chapterId": 3,
+      "chapterTitle": "परमाणु एवं अणु",
+      "chapterTitleEn": "Atoms and Molecules",
+      "topicId": "chemistry9-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "परमाणु और अणु के बारे में सही कथन है —",
+      "questionEn": "Which statement about atom and molecule is correct?",
+      "options": [
+        "अणु स्वतंत्र रह सकने वाला परमाणुओं का समूह है",
+        "परमाणु स्वतंत्र रहता है हमेशा",
+        "अणु केवल ठोस में होता है",
+        "परमाणु सबसे बड़ा कण है"
+      ],
+      "optionsEn": [
+        "अणु स्वतंत्र रह सकने वाला परमाणुओं का समूह है",
+        "परमाणु स्वतंत्र रहता है हमेशा",
+        "अणु केवल ठोस में होता है",
+        "परमाणु सबसे बड़ा कण है"
+      ],
+      "correctIndex": 0,
+      "explanation": "H2, O2, H2O स्वतंत्र अणु हैं; परमाणु सामान्यतः स्वतंत्र नहीं रहते।",
+      "explanationEn": "H2, O2, H2O are independent molecules; atoms generally do not stay independent.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry9-pb35",
+      "chapterId": 3,
+      "chapterTitle": "परमाणु एवं अणु",
+      "chapterTitleEn": "Atoms and Molecules",
+      "topicId": "chemistry9-3-t3",
+      "topicCode": "3.3.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "तत्व किसे कहते हैं?",
+      "questionEn": "What is an element?",
+      "options": [
+        "एक ही प्रकार के परमाणुओं से बना शुद्ध पदार्थ",
+        "दो तत्वों का मिश्रण",
+        "केवल यौगिक",
+        "केवल गैस"
+      ],
+      "optionsEn": [
+        "एक ही प्रकार के परमाणुओं से बना शुद्ध पदार्थ",
+        "दो तत्वों का मिश्रण",
+        "केवल यौगिक",
+        "केवल गैस"
+      ],
+      "correctIndex": 0,
+      "explanation": "एक ही प्रकार के परमाणुओं वाला पदार्थ तत्व है।",
+      "explanationEn": "A pure substance of one type of atom is an element.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb36",
+      "chapterId": 3,
+      "chapterTitle": "परमाणु एवं अणु",
+      "chapterTitleEn": "Atoms and Molecules",
+      "topicId": "chemistry9-3-t4",
+      "topicCode": "3.4.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "यौगिक का उदाहरण है —",
+      "questionEn": "An example of a compound is —",
+      "options": [
+        "जल H2O",
+        "ऑक्सीजन O2",
+        "लोहा Fe",
+        "हीलियम He"
+      ],
+      "optionsEn": [
+        "जल H2O",
+        "ऑक्सीजन O2",
+        "लोहा Fe",
+        "हीलियम He"
+      ],
+      "correctIndex": 0,
+      "explanation": "जल दो तत्वों H और O के नियत अनुपात से बना यौगिक है।",
+      "explanationEn": "Water is a compound of H and O in fixed ratio.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb37",
+      "chapterId": 3,
+      "chapterTitle": "परमाणु एवं अणु",
+      "chapterTitleEn": "Atoms and Molecules",
+      "topicId": "chemistry9-3-t5",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "H2O का आणविक द्रव्यमान है (H=1, O=16) —",
+      "questionEn": "Molecular mass of H2O (H=1, O=16) is —",
+      "options": [
+        "18 u",
+        "17 u",
+        "20 u",
+        "16 u"
+      ],
+      "optionsEn": [
+        "18 u",
+        "17 u",
+        "20 u",
+        "16 u"
+      ],
+      "correctIndex": 0,
+      "explanation": "2×1 + 16 = 18 u।",
+      "explanationEn": "2×1 + 16 = 18 u.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "chemistry9-pb38",
+      "chapterId": 3,
+      "chapterTitle": "परमाणु एवं अणु",
+      "chapterTitleEn": "Atoms and Molecules",
+      "topicId": "chemistry9-3-t6",
+      "topicCode": "3.6.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "CO2 का आणविक द्रव्यमान है (C=12, O=16) —",
+      "questionEn": "Molecular mass of CO2 (C=12, O=16) is —",
+      "options": [
+        "44 u",
+        "28 u",
+        "36 u",
+        "40 u"
+      ],
+      "optionsEn": [
+        "44 u",
+        "28 u",
+        "36 u",
+        "40 u"
+      ],
+      "correctIndex": 0,
+      "explanation": "12 + 2×16 = 44 u।",
+      "explanationEn": "12 + 2×16 = 44 u.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "chemistry9-pb39",
+      "chapterId": 3,
+      "chapterTitle": "परमाणु एवं अणु",
+      "chapterTitleEn": "Atoms and Molecules",
+      "topicId": "chemistry9-3-t7",
+      "topicCode": "3.7.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Practice",
+      "question": "कैल्शियम (Ca) की संयोजकता है —",
+      "questionEn": "Valency of calcium (Ca) is —",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "optionsEn": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ca दो इलेक्ट्रॉन देकर Ca2+ बनाता है, संयोजकता 2 है।",
+      "explanationEn": "Ca loses two electrons to form Ca2+, valency 2.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb40",
+      "chapterId": 3,
+      "chapterTitle": "परमाणु एवं अणु",
+      "chapterTitleEn": "Atoms and Molecules",
+      "topicId": "chemistry9-3-t8",
+      "topicCode": "3.8.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सही सूत्र कौन-सा है? मैग्नीशियम (Mg, संयोजकता 2) और क्लोरीन (Cl, संयोजकता 1) का यौगिक —",
+      "questionEn": "Correct formula of magnesium (Mg, valency 2) and chlorine (Cl, valency 1) compound is —",
+      "options": [
+        "MgCl2",
+        "MgCl",
+        "Mg2Cl",
+        "MgCl3"
+      ],
+      "optionsEn": [
+        "MgCl2",
+        "MgCl",
+        "Mg2Cl",
+        "MgCl3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mg2+ और 2Cl- से MgCl2 बनता है; द्रव्यमान 24+71=95 u।",
+      "explanationEn": "Mg2+ with 2Cl- forms MgCl2; mass 24+71=95 u.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "chemistry9-pb41",
+      "chapterId": 3,
+      "chapterTitle": "परमाणु एवं अणु",
+      "chapterTitleEn": "Atoms and Molecules",
+      "topicId": "chemistry9-3-t9",
+      "topicCode": "3.9.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): O3 ओज़ोन स्वतंत्र अणु है। कारण (R): तीन ऑक्सीजन परमाणु मिलकर नया अणु बनाते हैं।",
+      "questionEn": "Assertion (A): O3 ozone is an independent molecule. Reason (R): Three oxygen atoms combine to form a new molecule.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "O3 तीन O परमाणुओं का तत्व-अणु है।",
+      "explanationEn": "O3 is an elemental molecule of three O atoms.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry9-pb42",
+      "chapterId": 3,
+      "chapterTitle": "परमाणु एवं अणु",
+      "chapterTitleEn": "Atoms and Molecules",
+      "topicId": "chemistry9-3-t10",
+      "topicCode": "3.10.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "NaCl का सूत्र Na2Cl है",
+        "H2O में H:O परमाणु अनुपात 2:1 है",
+        "CH4 में कार्बन की संयोजकता 4 है",
+        "Al की संयोजकता 3 है"
+      ],
+      "optionsEn": [
+        "NaCl का सूत्र Na2Cl है",
+        "H2O में H:O परमाणु अनुपात 2:1 है",
+        "CH4 में कार्बन की संयोजकता 4 है",
+        "Al की संयोजकता 3 है"
+      ],
+      "correctIndex": 0,
+      "explanation": "NaCl में Na:Cl अनुपात 1:1 है; Na2Cl सूत्र गलत है।",
+      "explanationEn": "Na:Cl ratio in NaCl is 1:1; Na2Cl formula is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb43",
+      "chapterId": 3,
+      "chapterTitle": "परमाणु एवं अणु",
+      "chapterTitleEn": "Atoms and Molecules",
+      "topicId": "chemistry9-3-t11",
+      "topicCode": "3.11.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "CH4 का आणविक द्रव्यमान है (C=12, H=1) —",
+      "questionEn": "Molecular mass of CH4 (C=12, H=1) is —",
+      "options": [
+        "16 u",
+        "14 u",
+        "18 u",
+        "12 u"
+      ],
+      "optionsEn": [
+        "16 u",
+        "14 u",
+        "18 u",
+        "12 u"
+      ],
+      "correctIndex": 0,
+      "explanation": "12 + 4×1 = 16 u।",
+      "explanationEn": "12 + 4×1 = 16 u.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "chemistry9-pb44",
+      "chapterId": 3,
+      "chapterTitle": "परमाणु एवं अणु",
+      "chapterTitleEn": "Atoms and Molecules",
+      "topicId": "chemistry9-3-t12",
+      "topicCode": "3.12.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "रसोई में खाना पकाने पर गैस की गंध फैलती है। यह अणुओं की किस विशेषता को दर्शाता है?",
+      "questionEn": "Cooking gas smell spreads in the kitchen. This shows which molecular property?",
+      "options": [
+        "अणुओं की निरंतर गति और विसरण",
+        "अणुओं का स्थिर होना",
+        "केवल गुरुत्व",
+        "केवल रंग"
+      ],
+      "optionsEn": [
+        "अणुओं की निरंतर गति और विसरण",
+        "अणुओं का स्थिर होना",
+        "केवल गुरुत्व",
+        "केवल रंग"
+      ],
+      "correctIndex": 0,
+      "explanation": "गैस अणुओं की गति से विसरण होता है।",
+      "explanationEn": "Diffusion occurs due to movement of gas molecules.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry9-pb45",
+      "chapterId": 3,
+      "chapterTitle": "परमाणु एवं अणु",
+      "chapterTitleEn": "Atoms and Molecules",
+      "topicId": "chemistry9-3-t13",
+      "topicCode": "3.13.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "1 मोल में कणों की संख्या है —",
+      "questionEn": "Number of particles in 1 mole is —",
+      "options": [
+        "6.022×10^23",
+        "6.022×10^22",
+        "1×10^23",
+        "22.4×10^23"
+      ],
+      "optionsEn": [
+        "6.022×10^23",
+        "6.022×10^22",
+        "1×10^23",
+        "22.4×10^23"
+      ],
+      "correctIndex": 0,
+      "explanation": "आवोगाद्रो संख्या 6.022×10^23 है।",
+      "explanationEn": "Avogadro number is 6.022×10^23.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry9-pb46",
+      "chapterId": 3,
+      "chapterTitle": "परमाणु एवं अणु",
+      "chapterTitleEn": "Atoms and Molecules",
+      "topicId": "chemistry9-3-t14",
+      "topicCode": "3.14.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "NaCl का मोलर द्रव्यमान है (Na=23, Cl=35.5) —",
+      "questionEn": "Molar mass of NaCl (Na=23, Cl=35.5) is —",
+      "options": [
+        "58.5 g/mol",
+        "57.5 g/mol",
+        "60 g/mol",
+        "58 g/mol"
+      ],
+      "optionsEn": [
+        "58.5 g/mol",
+        "57.5 g/mol",
+        "60 g/mol",
+        "58 g/mol"
+      ],
+      "correctIndex": 0,
+      "explanation": "23 + 35.5 = 58.5 g/mol।",
+      "explanationEn": "23 + 35.5 = 58.5 g/mol.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "chemistry9-pb47",
+      "chapterId": 3,
+      "chapterTitle": "परमाणु एवं अणु",
+      "chapterTitleEn": "Atoms and Molecules",
+      "topicId": "chemistry9-3-t15",
+      "topicCode": "3.15.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "Al2O3 में Al और O का परमाणु अनुपात है —",
+      "questionEn": "Atomic ratio of Al and O in Al2O3 is —",
+      "options": [
+        "2:3",
+        "3:2",
+        "1:1",
+        "2:1"
+      ],
+      "optionsEn": [
+        "2:3",
+        "3:2",
+        "1:1",
+        "2:1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Al2O3 में 2 Al और 3 O परमाणु हैं।",
+      "explanationEn": "Al2O3 has 2 Al and 3 O atoms.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb48",
+      "chapterId": 3,
+      "chapterTitle": "परमाणु एवं अणु",
+      "chapterTitleEn": "Atoms and Molecules",
+      "topicId": "chemistry9-3-t16",
+      "topicCode": "3.16.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): CaCl2 का सूत्र CaCl2 ही है। कारण (R): Ca की संयोजकता 2 और Cl की 1 है, इसलिए 2 Cl चाहिए।",
+      "questionEn": "Assertion (A): Formula of calcium chloride is CaCl2. Reason (R): Ca valency 2 and Cl valency 1, so two Cl are needed.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "संयोजकताओं का क्रॉस से CaCl2 बनता है।",
+      "explanationEn": "Crossing valencies gives CaCl2.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry9-pb49",
+      "chapterId": 4,
+      "chapterTitle": "परमाणु की संरचना",
+      "chapterTitleEn": "Structure of the Atom",
+      "topicId": "chemistry9-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "परमाणु के मूल कण हैं —",
+      "questionEn": "Fundamental particles of an atom are —",
+      "options": [
+        "इलेक्ट्रॉन, प्रोटॉन और न्यूट्रॉन",
+        "केवल प्रोटॉन",
+        "केवल इलेक्ट्रॉन",
+        "केवल न्यूट्रॉन"
+      ],
+      "optionsEn": [
+        "इलेक्ट्रॉन, प्रोटॉन और न्यूट्रॉन",
+        "केवल प्रोटॉन",
+        "केवल इलेक्ट्रॉन",
+        "केवल न्यूट्रॉन"
+      ],
+      "correctIndex": 0,
+      "explanation": "तीन मूल कण इलेक्ट्रॉन, प्रोटॉन, न्यूट्रॉन हैं।",
+      "explanationEn": "The three fundamental particles are electron, proton and neutron.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb50",
+      "chapterId": 4,
+      "chapterTitle": "परमाणु की संरचना",
+      "chapterTitleEn": "Structure of the Atom",
+      "topicId": "chemistry9-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "प्रोटॉन के बारे में सही कथन है —",
+      "questionEn": "Which statement about proton is correct?",
+      "options": [
+        "धनावेशित, नाभिक में उपस्थित, द्रव्यमान लगभग 1.67×10^-27 kg",
+        "ऋणावेशित और हल्का",
+        "उदासीन",
+        "नाभिक के बाहर घूमता है"
+      ],
+      "optionsEn": [
+        "धनावेशित, नाभिक में उपस्थित, द्रव्यमान लगभग 1.67×10^-27 kg",
+        "ऋणावेशित और हल्का",
+        "उदासीन",
+        "नाभिक के बाहर घूमता है"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रोटॉन धनावेशित मौलिक कण है।",
+      "explanationEn": "Proton is a positively charged fundamental particle.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry9-pb51",
+      "chapterId": 4,
+      "chapterTitle": "परमाणु की संरचना",
+      "chapterTitleEn": "Structure of the Atom",
+      "topicId": "chemistry9-4-t3",
+      "topicCode": "4.3.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "इलेक्ट्रॉन का आवेश है —",
+      "questionEn": "Charge of an electron is —",
+      "options": [
+        "ऋणात्मक (-1.6×10^-19 C)",
+        "धनात्मक",
+        "उदासीन",
+        "दोगुना धन"
+      ],
+      "optionsEn": [
+        "ऋणात्मक (-1.6×10^-19 C)",
+        "धनात्मक",
+        "उदासीन",
+        "दोगुना धन"
+      ],
+      "correctIndex": 0,
+      "explanation": "इलेक्ट्रॉन ऋणावेशित है।",
+      "explanationEn": "Electron is negatively charged.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb52",
+      "chapterId": 4,
+      "chapterTitle": "परमाणु की संरचना",
+      "chapterTitleEn": "Structure of the Atom",
+      "topicId": "chemistry9-4-t4",
+      "topicCode": "4.4.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "न्यूट्रॉन किसमें नहीं पाया जाता?",
+      "questionEn": "Neutron is absent in which atom?",
+      "options": [
+        "साधारण हाइड्रोजन (H-1)",
+        "कार्बन-12",
+        "ऑक्सीजन-16",
+        "सोडियम-23"
+      ],
+      "optionsEn": [
+        "साधारण हाइड्रोजन (H-1)",
+        "कार्बन-12",
+        "ऑक्सीजन-16",
+        "सोडियम-23"
+      ],
+      "correctIndex": 0,
+      "explanation": "H-1 में केवल 1 प्रोटॉन होता है, न्यूट्रॉन नहीं।",
+      "explanationEn": "H-1 has only one proton and no neutron.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb53",
+      "chapterId": 4,
+      "chapterTitle": "परमाणु की संरचना",
+      "chapterTitleEn": "Structure of the Atom",
+      "topicId": "chemistry9-4-t5",
+      "topicCode": "4.5.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "रदरफोर्ड के प्रयोग में सोने की पन्नी से अधिकांश α-कण निकल गए। इससे सिद्ध हुआ —",
+      "questionEn": "In Rutherford experiment most alpha particles passed through gold foil. This proved —",
+      "options": [
+        "परमाणु का अधिकांश भाग रिक्त है",
+        "परमाणु ठोस गोला है",
+        "इलेक्ट्रॉन भारी है",
+        "नाभिक हल्का है"
+      ],
+      "optionsEn": [
+        "परमाणु का अधिकांश भाग रिक्त है",
+        "परमाणु ठोस गोला है",
+        "इलेक्ट्रॉन भारी है",
+        "नाभिक हल्का है"
+      ],
+      "correctIndex": 0,
+      "explanation": "खाली स्थान से कण निकलने से परमाणु रिक्त सिद्ध हुआ; केंद्र में नाभिक है।",
+      "explanationEn": "Particles passing through empty space shows the atom is mostly empty with central nucleus.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry9-pb54",
+      "chapterId": 4,
+      "chapterTitle": "परमाणु की संरचना",
+      "chapterTitleEn": "Structure of the Atom",
+      "topicId": "chemistry9-4-t6",
+      "topicCode": "4.6.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "रदरफोर्ड मॉडल के बारे में सही कथन है —",
+      "questionEn": "Which statement about Rutherford model is correct?",
+      "options": [
+        "धनावेशित नाभिक केंद्र में, इलेक्ट्रॉन चारों ओर घूमते हैं",
+        "इलेक्ट्रॉन नाभिक के अंदर हैं",
+        "परमाणु विभाज्य नहीं",
+        "कोई नाभिक नहीं"
+      ],
+      "optionsEn": [
+        "धनावेशित नाभिक केंद्र में, इलेक्ट्रॉन चारों ओर घूमते हैं",
+        "इलेक्ट्रॉन नाभिक के अंदर हैं",
+        "परमाणु विभाज्य नहीं",
+        "कोई नाभिक नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "रदरफोर्ड ने नाभिकीय मॉडल दिया।",
+      "explanationEn": "Rutherford gave the nuclear model.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry9-pb55",
+      "chapterId": 4,
+      "chapterTitle": "परमाणु की संरचना",
+      "chapterTitleEn": "Structure of the Atom",
+      "topicId": "chemistry9-4-t7",
+      "topicCode": "4.7.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "question": "थॉमसन मॉडल किसे कहते हैं?",
+      "questionEn": "Thomson's model is called —",
+      "options": [
+        "प्लम पुडिंग/तरबूज़ मॉडल",
+        "नाभिकीय मॉडल",
+        "बोहर मॉडल",
+        "कोई नहीं"
+      ],
+      "optionsEn": [
+        "प्लम पुडिंग/तरबूज़ मॉडल",
+        "नाभिकीय मॉडल",
+        "बोहर मॉडल",
+        "कोई नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "धनावेशित पुडिंग में इलेक्ट्रॉन किशमिश समान — थॉमसन मॉडल।",
+      "explanationEn": "Electrons like raisins in positively charged pudding — Thomson model.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb56",
+      "chapterId": 4,
+      "chapterTitle": "परमाणु की संरचना",
+      "chapterTitleEn": "Structure of the Atom",
+      "topicId": "chemistry9-4-t8",
+      "topicCode": "4.8.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "K कोश में इलेक्ट्रॉनों की अधिकतम संख्या है —",
+      "questionEn": "Maximum electrons in K shell is —",
+      "options": [
+        "2",
+        "8",
+        "18",
+        "32"
+      ],
+      "optionsEn": [
+        "2",
+        "8",
+        "18",
+        "32"
+      ],
+      "correctIndex": 0,
+      "explanation": "2n² नियम से K (n=1) में 2×1² = 2।",
+      "explanationEn": "By 2n² rule, K (n=1) holds 2×1² = 2.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "chemistry9-pb57",
+      "chapterId": 4,
+      "chapterTitle": "परमाणु की संरचना",
+      "chapterTitleEn": "Structure of the Atom",
+      "topicId": "chemistry9-4-t9",
+      "topicCode": "4.9.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अभिकथन (A): परमाणु संख्या तत्व की पहचान है। कारण (R): परमाणु संख्या प्रोटॉनों की संख्या है जो तत्व-दर-तत्व बदलती है।",
+      "questionEn": "Assertion (A): Atomic number identifies an element. Reason (R): Atomic number is number of protons which varies element to element.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रोटॉन संख्या ही तत्व तय करती है।",
+      "explanationEn": "Proton number decides the element.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry9-pb58",
+      "chapterId": 4,
+      "chapterTitle": "परमाणु की संरचना",
+      "chapterTitleEn": "Structure of the Atom",
+      "topicId": "chemistry9-4-t10",
+      "topicCode": "4.10.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "कौन-सा कथन गलत है?",
+      "questionEn": "Which statement is incorrect?",
+      "options": [
+        "समस्थानिकों में प्रोटॉन भिन्न होते हैं",
+        "समस्थानिकों में न्यूट्रॉन संख्या भिन्न होती है",
+        "समभारिकों में द्रव्यमान संख्या समान होती है",
+        "इलेक्ट्रॉन का द्रव्यमान प्रोटॉन से बहुत कम है"
+      ],
+      "optionsEn": [
+        "समस्थानिकों में प्रोटॉन भिन्न होते हैं",
+        "समस्थानिकों में न्यूट्रॉन संख्या भिन्न होती है",
+        "समभारिकों में द्रव्यमान संख्या समान होती है",
+        "इलेक्ट्रॉन का द्रव्यमान प्रोटॉन से बहुत कम है"
+      ],
+      "correctIndex": 0,
+      "explanation": "समस्थानिकों में प्रोटॉन समान, न्यूट्रॉन भिन्न होते हैं; कथन गलत है।",
+      "explanationEn": "Isotopes have same protons, different neutrons; the statement is incorrect.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb59",
+      "chapterId": 4,
+      "chapterTitle": "परमाणु की संरचना",
+      "chapterTitleEn": "Structure of the Atom",
+      "topicId": "chemistry9-4-t11",
+      "topicCode": "4.11.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "कार्बन-12 और कार्बन-14 दोनों कार्बन ही हैं क्योंकि —",
+      "questionEn": "Carbon-12 and carbon-14 are both carbon because —",
+      "options": [
+        "दोनों की परमाणु संख्या 6 समान है",
+        "दोनों का द्रव्यमान समान है",
+        "दोनों गैस हैं",
+        "दोनों ठोस हैं"
+      ],
+      "optionsEn": [
+        "दोनों की परमाणु संख्या 6 समान है",
+        "दोनों का द्रव्यमान समान है",
+        "दोनों गैस हैं",
+        "दोनों ठोस हैं"
+      ],
+      "correctIndex": 0,
+      "explanation": "Z=6 समान होने से दोनों कार्बन समस्थानिक हैं।",
+      "explanationEn": "Same Z=6 makes them carbon isotopes.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "chemistry9-pb60",
+      "chapterId": 4,
+      "chapterTitle": "परमाणु की संरचना",
+      "chapterTitleEn": "Structure of the Atom",
+      "topicId": "chemistry9-4-t12",
+      "topicCode": "4.12.1",
+      "layer": 3,
+      "difficulty": "vvi",
+      "source": "practice",
+      "year": "Expected 2027",
+      "question": "द्रव्यमान संख्या के बारे में सही कथन है —",
+      "questionEn": "Which statement about mass number is correct?",
+      "options": [
+        "A = प्रोटॉन + न्यूट्रॉन",
+        "A = प्रोटॉन संख्या",
+        "A = इलेक्ट्रॉन संख्या",
+        "A केवल न्यूट्रॉन है"
+      ],
+      "optionsEn": [
+        "A = प्रोटॉन + न्यूट्रॉन",
+        "A = प्रोटॉन संख्या",
+        "A = इलेक्ट्रॉन संख्या",
+        "A केवल न्यूट्रॉन है"
+      ],
+      "correctIndex": 0,
+      "explanation": "A = Z + N होता है।",
+      "explanationEn": "A = Z + N.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry9-pb61",
+      "chapterId": 4,
+      "chapterTitle": "परमाणु की संरचना",
+      "chapterTitleEn": "Structure of the Atom",
+      "topicId": "chemistry9-4-t13",
+      "topicCode": "4.13.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसी तत्व में 11 प्रोटॉन और 12 न्यूट्रॉन हैं। द्रव्यमान संख्या है —",
+      "questionEn": "An element has 11 protons and 12 neutrons. Mass number is —",
+      "options": [
+        "23",
+        "11",
+        "12",
+        "1"
+      ],
+      "optionsEn": [
+        "23",
+        "11",
+        "12",
+        "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "11 + 12 = 23 (सोडियम-23)।",
+      "explanationEn": "11 + 12 = 23 (sodium-23).",
+      "questionType": "numerical"
+    },
+    {
+      "id": "chemistry9-pb62",
+      "chapterId": 4,
+      "chapterTitle": "परमाणु की संरचना",
+      "chapterTitleEn": "Structure of the Atom",
+      "topicId": "chemistry9-4-t14",
+      "topicCode": "4.14.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert-exemplar",
+      "year": "Exemplar",
+      "question": "L कोश में अधिकतम इलेक्ट्रॉन संख्या है —",
+      "questionEn": "Maximum electrons in L shell is —",
+      "options": [
+        "8",
+        "2",
+        "18",
+        "32"
+      ],
+      "optionsEn": [
+        "8",
+        "2",
+        "18",
+        "32"
+      ],
+      "correctIndex": 0,
+      "explanation": "2×2² = 8।",
+      "explanationEn": "2×2² = 8.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "chemistry9-pb63",
+      "chapterId": 4,
+      "chapterTitle": "परमाणु की संरचना",
+      "chapterTitleEn": "Structure of the Atom",
+      "topicId": "chemistry9-4-t15",
+      "topicCode": "4.15.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "question": "अभिकथन (A): सोडियम (Z=11) का इलेक्ट्रॉनिक विन्यास 2,8,1 है। कारण (R): सबसे बाहरी कोश में 1 संयोजी इलेक्ट्रॉन है।",
+      "questionEn": "Assertion (A): Sodium (Z=11) configuration is 2,8,1. Reason (R): Outermost shell has 1 valence electron.",
+      "options": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "optionsEn": [
+        "A और R दोनों सही हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सही पर R व्याख्या नहीं",
+        "A सही, R गलत",
+        "A गलत, R सही"
+      ],
+      "correctIndex": 0,
+      "explanation": "बाहरी 1 इलेक्ट्रॉन से Na की क्रियाशीलता समझ आती है।",
+      "explanationEn": "The outer single electron explains sodium reactivity.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "chemistry9-pb64",
+      "chapterId": 4,
+      "chapterTitle": "परमाणु की संरचना",
+      "chapterTitleEn": "Structure of the Atom",
+      "topicId": "chemistry9-4-t16",
+      "topicCode": "4.16.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "समभारिक (आइसोबार) का उदाहरण है —",
+      "questionEn": "An example of isobars is —",
+      "options": [
+        "आर्गन-40 और कैल्शियम-40",
+        "कार्बन-12 और कार्बन-14",
+        "हाइड्रोजन-1 और हाइड्रोजन-2",
+        "ऑक्सीजन-16 और ऑक्सीजन-18"
+      ],
+      "optionsEn": [
+        "आर्गन-40 और कैल्शियम-40",
+        "कार्बन-12 और कार्बन-14",
+        "हाइड्रोजन-1 और हाइड्रोजन-2",
+        "ऑक्सीजन-16 और ऑक्सीजन-18"
+      ],
+      "correctIndex": 0,
+      "explanation": "दोनों की A=40 समान पर Z भिन्न है।",
+      "explanationEn": "Both have A=40 but different Z.",
+      "questionType": "statement"
+    },
+    {
+      "id": "chemistry9-pb65",
+      "chapterId": 4,
+      "chapterTitle": "परमाणु की संरचना",
+      "chapterTitleEn": "Structure of the Atom",
+      "topicId": "chemistry9-4-t17",
+      "topicCode": "4.17.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "ऑक्सीजन (Z=8) के इलेक्ट्रॉनिक विन्यास में M कोश में कितने इलेक्ट्रॉन हैं?",
+      "questionEn": "In oxygen (Z=8) configuration, how many electrons are in M shell?",
+      "options": [
+        "0",
+        "2",
+        "6",
+        "8"
+      ],
+      "optionsEn": [
+        "0",
+        "2",
+        "6",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "विन्यास 2,6 है — M कोश खाली है।",
+      "explanationEn": "Configuration is 2,6 — M shell is empty.",
+      "questionType": "numerical"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "chemistry9-pb-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "ठोस, द्रव और गैस के कण-व्यवहार के आधार पर अंतर स्पष्ट कीजिए।",
+      "questionEn": "Distinguish solid, liquid and gas on the basis of particle behaviour.",
+      "answerPoints": [
+        "ठोस: कण निकट, प्रबल बल, निश्चित आकार-आयतन।",
+        "द्रव: कण अपेक्षाकृत दूर, निश्चित आयतन, अनिश्चित आकार।",
+        "गैस: कण दूर, नग्ण्य बल, अनिश्चित आकार-आयतन।"
+      ],
+      "answerPointsEn": [
+        "Solid: particles close, strong forces, definite shape-volume.",
+        "Liquid: particles farther, definite volume, indefinite shape.",
+        "Gas: particles far, negligible force, indefinite shape-volume."
+      ]
+    },
+    {
+      "id": "chemistry9-pb-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "शुद्ध पदार्थ और मिश्रण में दो-दो उदाहरणों सहित अंतर स्पष्ट कीजिए।",
+      "questionEn": "Distinguish pure substance and mixture with two examples each.",
+      "answerPoints": [
+        "शुद्ध: एक ही प्रकार के कण — ऑक्सीजन, जल।",
+        "मिश्रण: दो या अधिक पदार्थों का भौतिक योग — वायु, नमक का पानी।",
+        "मिश्रण के घटक भौतिक विधि से अलग हो सकते हैं।"
+      ],
+      "answerPointsEn": [
+        "Pure: one type of particle — oxygen, water.",
+        "Mixture: physical combination of two or more — air, salt solution.",
+        "Mixture components can be separated physically."
+      ]
+    },
+    {
+      "id": "chemistry9-pb-s3",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "परमाणु और अणु में अंतर उदाहरण सहित स्पष्ट कीजिए।",
+      "questionEn": "Distinguish atom and molecule with examples.",
+      "answerPoints": [
+        "परमाणु तत्व का सूक्ष्मतम कण है — H, O, Fe।",
+        "अणु परमाणुओं का स्वतंत्र समूह है — H2, O2, H2O।",
+        "तत्व-अणु एक ही तत्व के, यौगिक-अणु भिन्न तत्वों के होते हैं।"
+      ],
+      "answerPointsEn": [
+        "Atom is the smallest particle of an element — H, O, Fe.",
+        "Molecule is an independent group of atoms — H2, O2, H2O.",
+        "Elemental molecules have one element; compound molecules have different elements."
+      ]
+    },
+    {
+      "id": "chemistry9-pb-s4",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "H2O, CO2 और CH4 के आणविक द्रव्यमान परिकलित कीजिए (H=1, C=12, O=16)।",
+      "questionEn": "Calculate molecular masses of H2O, CO2 and CH4 (H=1, C=12, O=16).",
+      "answerPoints": [
+        "H2O = 2×1+16 = 18 u।",
+        "CO2 = 12+2×16 = 44 u।",
+        "CH4 = 12+4×1 = 16 u।"
+      ],
+      "answerPointsEn": [
+        "H2O = 2×1+16 = 18 u.",
+        "CO2 = 12+2×16 = 44 u.",
+        "CH4 = 12+4×1 = 16 u."
+      ]
+    },
+    {
+      "id": "chemistry9-pb-s5",
+      "year": "Exemplar",
+      "marks": 2,
+      "question": "थॉमसन और रदरफोर्ड मॉडल में अंतर स्पष्ट कीजिए।",
+      "questionEn": "Distinguish Thomson and Rutherford models.",
+      "answerPoints": [
+        "थॉमसन: धनावेशित पुडिंग में इलेक्ट्रॉन — प्लम पुडिंग।",
+        "रदरफोर्ड: केंद्र में नाभिक, चारों ओर इलेक्ट्रॉन; अधिकांश α-कण निकल गए।",
+        "रदरफोर्ड ने परमाणु का रिक्त होना और नाभिक सिद्ध किया।"
+      ],
+      "answerPointsEn": [
+        "Thomson: electrons in positively charged pudding — plum pudding.",
+        "Rutherford: central nucleus, electrons around; most alpha particles passed.",
+        "Rutherford proved empty space and nucleus in the atom."
+      ]
+    },
+    {
+      "id": "chemistry9-pb-s6",
+      "year": "Practice",
+      "marks": 2,
+      "question": "समस्थानिक और समभारिक में अंतर उदाहरण सहित स्पष्ट कीजिए।",
+      "questionEn": "Distinguish isotopes and isobars with examples.",
+      "answerPoints": [
+        "समस्थानिक: Z समान, A भिन्न — कार्बन-12 और कार्बन-14।",
+        "समभारिक: A समान, Z भिन्न — आर्गन-40 और कैल्शियम-40।",
+        "दोनों परमाणु संरचना को समझने में सहायक हैं।"
+      ],
+      "answerPointsEn": [
+        "Isotopes: same Z, different A — carbon-12 and carbon-14.",
+        "Isobars: same A, different Z — argon-40 and calcium-40.",
+        "Both help understand atomic structure."
+      ]
+    },
+    {
+      "id": "chemistry9-pb-s7",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "कोलॉइड और निलंबन में अंतर टिंडल प्रभाव सहित स्पष्ट कीजिए।",
+      "questionEn": "Distinguish colloid and suspension including Tyndall effect.",
+      "answerPoints": [
+        "कोलॉइड कण प्रकाश बिखेरते हैं (टिंडल) — दूध।",
+        "निलंबन के कण गुरुत्व से नीचे बैठ जाते हैं।",
+        "वास्तविक घोल में टिंडल नहीं दिखता।"
+      ],
+      "answerPointsEn": [
+        "Colloid particles scatter light (Tyndall) — milk.",
+        "Suspension particles settle by gravity.",
+        "True solutions show no Tyndall effect."
+      ]
+    },
+    {
+      "id": "chemistry9-pb-s8",
+      "year": "Practice",
+      "marks": 2,
+      "question": "सोडियम (Z=11) और ऑक्सीजन (Z=8) के इलेक्ट्रॉनिक विन्यास लिखिए।",
+      "questionEn": "Write electronic configurations of sodium (Z=11) and oxygen (Z=8).",
+      "answerPoints": [
+        "सोडियम: 2,8,1 (बाहरी 1 इलेक्ट्रॉन)।",
+        "ऑक्सीजन: 2,6 (बाहरी 6 इलेक्ट्रॉन)।",
+        "K,L,M कोशों में 2,8,18 तक क्षमता होती है।"
+      ],
+      "answerPointsEn": [
+        "Sodium: 2,8,1 (1 outer electron).",
+        "Oxygen: 2,6 (6 outer electrons).",
+        "K,L,M shells hold up to 2,8,18 electrons."
+      ]
+    },
+    {
+      "id": "chemistry9-pb-s9",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "विसरण और ब्राउनियन गति पदार्थ के कण-सिद्धांत को कैसे सिद्ध करते हैं?",
+      "questionEn": "How do diffusion and Brownian motion prove the particle theory of matter?",
+      "answerPoints": [
+        "इत्र की खुशबू फैलना विसरण दर्शाता है — कण गतिशील हैं।",
+        "पराग कणों की अनियमित गति ब्राउनियन गति है।",
+        "ताप बढ़ने पर गति और विसरण तेज़ होते हैं।"
+      ],
+      "answerPointsEn": [
+        "Perfume spreading shows diffusion — particles move.",
+        "Random motion of pollen grains is Brownian motion.",
+        "Motion and diffusion quicken on heating."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "chemistry9-pb-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "पदार्थ की तीन अवस्थाओं के गुणों की तुलना कण-व्यवहार के आधार पर उदाहरण सहित कीजिए।",
+      "questionEn": "Compare properties of three states of matter on particle-behaviour basis with examples.",
+      "answerPoints": [
+        "ठोस: निश्चित आकार-आयतन, प्रबल अंतर्कण बल, न्यून स्थान।",
+        "द्रव: निश्चित आयतन, अनिश्चित आकार, मध्यम बल-स्थान।",
+        "गैस: अनिश्चित आकार-आयतन, नग्ण्य बल, अधिक स्थान।",
+        "अवस्था परिवर्तन: पिघलना, वाष्पीकरण, संघनन, जमन, ऊर्ध्वपातन।",
+        "ऊष्मा देने/लेने से अवस्था बदलती है; लुप्त ऊष्मा ताप स्थिर रखती है।"
+      ],
+      "answerPointsEn": [
+        "Solid: definite shape-volume, strong forces, minimum space.",
+        "Liquid: definite volume, indefinite shape, moderate force-space.",
+        "Gas: indefinite shape-volume, negligible force, large space.",
+        "State changes: melting, evaporation, condensation, freezing, sublimation.",
+        "Heat changes state; latent heat keeps temperature constant."
+      ]
+    },
+    {
+      "id": "chemistry9-pb-l2",
+      "year": "Exemplar",
+      "marks": 5,
+      "question": "शुद्ध पदार्थ, मिश्रण, विलयन, कोलॉइड और निलंबन को उदाहरणों सहित विस्तार से समझाइए।",
+      "questionEn": "Explain in detail pure substances, mixtures, solutions, colloids and suspensions with examples.",
+      "answerPoints": [
+        "शुद्ध पदार्थ: तत्व (Fe, O2) और यौगिक (H2O, NaCl)।",
+        "मिश्रण: समांगी (नमक जल) और विषमांगी (रेत जल)।",
+        "विलयन: विलेय+विलायक; द्रव्यमान % से सांद्रता मापते हैं।",
+        "कोलॉइड: दूध, टिंडल प्रभाव; निलंबन: कीचड़युक्त जल।",
+        "पृथक्करण: निस्यंदन, वाष्पीकरण, केंद्रापसरण।"
+      ],
+      "answerPointsEn": [
+        "Pure substances: elements (Fe, O2) and compounds (H2O, NaCl).",
+        "Mixtures: homogeneous (salt water) and heterogeneous (sand water).",
+        "Solution: solute+solvent; concentration by mass %.",
+        "Colloid: milk, Tyndall effect; suspension: muddy water.",
+        "Separation: filtration, evaporation, centrifugation."
+      ]
+    },
+    {
+      "id": "chemistry9-pb-l3",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "परमाणु की संरचना के विकास को थॉमसन, रदरफोर्ड और बोहर मॉडलों से समझाइए।",
+      "questionEn": "Explain development of atomic structure through Thomson, Rutherford and Bohr models.",
+      "answerPoints": [
+        "थॉमसन: प्लम पुडिंग — धन पुडिंग में इलेक्ट्रॉन।",
+        "रदरफोर्ड: α-कण प्रकीर्णन से केंद्र नाभिक और रिक्त स्थान सिद्ध।",
+        "बोहर: निश्चित कक्षों (K,L,M) में इलेक्ट्रॉन; क्षमता 2n²।",
+        "परमाणु संख्या Z और द्रव्यमान संख्या A की परिभाषा।",
+        "समस्थानिक-समभारिक से मॉडल की पुष्टि होती है।"
+      ],
+      "answerPointsEn": [
+        "Thomson: plum pudding — electrons in positive pudding.",
+        "Rutherford: alpha scattering proved central nucleus and empty space.",
+        "Bohr: electrons in fixed shells (K,L,M); capacity 2n².",
+        "Definitions of atomic number Z and mass number A.",
+        "Isotopes-isobars support the model."
+      ]
+    },
+    {
+      "id": "chemistry9-pb-l4",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "NaCl, MgCl2, CaCl2 और Al2O3 के सूत्र संयोजकताओं से निकालिए और आणविक द्रव्यमान परिकलित कीजिए।",
+      "questionEn": "Derive formulae of NaCl, MgCl2, CaCl2 and Al2O3 from valencies and calculate molecular masses.",
+      "answerPoints": [
+        "Na(1)+Cl(1) → NaCl; द्रव्यमान 23+35.5=58.5 u।",
+        "Mg(2)+Cl(1) → MgCl2; द्रव्यमान 24+71=95 u।",
+        "Ca(2)+Cl(1) → CaCl2; द्रव्यमान 40+71=111 u।",
+        "Al(3)+O(2) → Al2O3; द्रव्यमान 2×27+3×16=102 u।",
+        "संयोजकताओं का क्रॉस नियम सूत्र देता है।"
+      ],
+      "answerPointsEn": [
+        "Na(1)+Cl(1) → NaCl; mass 23+35.5=58.5 u.",
+        "Mg(2)+Cl(1) → MgCl2; mass 24+71=95 u.",
+        "Ca(2)+Cl(1) → CaCl2; mass 40+71=111 u.",
+        "Al(3)+O(2) → Al2O3; mass 2×27+3×16=102 u.",
+        "Crossing valencies gives the formula."
+      ]
+    }
+  ]
+}

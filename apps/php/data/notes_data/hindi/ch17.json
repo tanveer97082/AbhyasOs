@@ -1,0 +1,486 @@
+{
+  "id": 17,
+  "unitId": "hin-u2",
+  "unitLabel": "काव्य खंड (दिगंत भाग 2)",
+  "titleHindi": "17. छप्पय (नाभादास)",
+  "titleEnglish": "Chhappay (Nabhadas)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "भक्तमाल के रचयिता नाभादास ने कबीर और सूरदास की काव्य-प्रतिभा एवं भक्ति की महिमा का गुणगान किया है।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "भक्तमाल के रचयिता नाभादास ने कबीर और सूरदास की काव्य-प्रतिभा एवं भक्ति की महिमा का गुणगान किया है।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "भक्तमाल के रचयिता नाभादास ने कबीर और सूरदास की काव्य-प्रतिभा एवं भक्ति की महिमा का गुणगान किया है।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "17. छप्पय (नाभादास)"
+      ],
+      [
+        "खंड",
+        "काव्य खंड (दिगंत भाग 2)"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "भक्तमाल के रचयिता नाभादास ने कबीर और सूरदास की काव्य-प्रतिभा एवं भक्ति की महिमा का गुणगान किया है।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch17-mcq-1",
+      "q": "\"भक्तमाल\" किसकी रचना है?",
+      "options": [
+        "नाभादास",
+        "भूषण",
+        "तुलसीदास",
+        "जायसी"
+      ],
+      "ans": 0,
+      "exp": "नाभादास ने भक्तमाल लिखी।",
+      "explanation": "नाभादास ने भक्तमाल लिखी।",
+      "question": "\"भक्तमाल\" किसकी रचना है?",
+      "correctIndex": 0,
+      "questionEn": "Who composed “Bhaktamal”?",
+      "optionsEn": [
+        "Nabhadas",
+        "Bhushan",
+        "Tulsidas",
+        "Jayasi"
+      ],
+      "explanationEn": "Nabhadas wrote Bhaktamal.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "hin-ch17-mcq-2",
+      "q": "नाभादास ने किन दो कवियों की प्रतिभा और भक्ति-महिमा का गुणगान किया है?",
+      "question": "नाभादास ने किन दो कवियों की प्रतिभा और भक्ति-महिमा का गुणगान किया है?",
+      "questionEn": "Of which two poets has Nabhadas sung the glory of talent and devotion?",
+      "options": [
+        "कबीर और सूरदास",
+        "जायसी और भूषण",
+        "तुलसीदास और प्रसाद",
+        "शमशेर और मुक्तिबोध"
+      ],
+      "optionsEn": [
+        "Kabir and Surdas",
+        "Jayasi and Bhushan",
+        "Tulsidas and Prasad",
+        "Shamsher and Muktibodh"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "नाभादास ने कबीर और सूरदास की काव्य-प्रतिभा व भक्ति-महिमा का गुणगान किया है।",
+      "explanation": "नाभादास ने कबीर और सूरदास की काव्य-प्रतिभा व भक्ति-महिमा का गुणगान किया है।",
+      "explanationEn": "Nabhadas has sung the glory of Kabir's and Surdas's poetic talent and devotion.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-17-t1",
+      "topicCode": "17.1"
+    },
+    {
+      "id": "hin-ch17-mcq-3",
+      "q": "कबीर ने किस प्रकार बात कही (पाठ के अनुसार)?",
+      "question": "कबीर ने किस प्रकार बात कही (पाठ के अनुसार)?",
+      "questionEn": "How did Kabir speak (according to the lesson)?",
+      "options": [
+        "केवल पक्ष लेकर",
+        "किसी का पक्षपात किए बिना खरी-खरी",
+        "केवल रूपक में",
+        "केवल प्रशंसा में"
+      ],
+      "optionsEn": [
+        "Taking sides only",
+        "Without partisanship, bluntly (khari-khari)",
+        "Only in metaphor",
+        "Only in praise"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "कबीर ने बिना पक्षपात खरी-खरी बात कही।",
+      "explanation": "कबीर ने बिना पक्षपात खरी-खरी बात कही।",
+      "explanationEn": "Kabir spoke bluntly without partisanship.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch17-mcq-4",
+      "q": "कबीर ने किनकी निंदा की?",
+      "question": "कबीर ने किनकी निंदा की?",
+      "questionEn": "Whom did Kabir condemn?",
+      "options": [
+        "भक्तों की",
+        "कवियों की",
+        "भक्ति-विमुख धर्मों की",
+        "जनता की"
+      ],
+      "optionsEn": [
+        "Devotees",
+        "Poets",
+        "Religions averse to devotion",
+        "The people"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "भक्ति-विमुख धर्मों की निंदा की गई।",
+      "explanation": "भक्ति-विमुख धर्मों की निंदा की गई।",
+      "explanationEn": "Religions averse to devotion were condemned.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch17-mcq-5",
+      "q": "कबीर की निर्भीक सत्यवादिता से क्या अभिप्राय है?",
+      "question": "कबीर की निर्भीक सत्यवादिता से क्या अभिप्राय है?",
+      "questionEn": "What is meant by Kabir's fearless truthfulness?",
+      "options": [
+        "केवल मीठी बात",
+        "केवल मौन रहना",
+        "केवल प्रशंसा करना",
+        "बिना डरे सत्य कहना"
+      ],
+      "optionsEn": [
+        "Only sweet talk",
+        "Only remaining silent",
+        "Only praising",
+        "Speaking truth without fear"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "निर्भीक सत्यवादिता अर्थात् बिना डरे सत्य कहना।",
+      "explanation": "निर्भीक सत्यवादिता अर्थात् बिना डरे सत्य कहना।",
+      "explanationEn": "Fearless truthfulness means speaking truth without fear.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch17-mcq-6",
+      "q": "सूरदास की किस विशेषता की प्रशंसा की गई है?",
+      "question": "सूरदास की किस विशेषता की प्रशंसा की गई है?",
+      "questionEn": "Which quality of Surdas has been praised?",
+      "options": [
+        "अद्भुत कृष्ण-भक्ति और काव्य-सौंदर्य",
+        "वीरता और युद्ध-कौशल",
+        "राजनीति और शासन",
+        "प्रकृति-चित्रण मात्र"
+      ],
+      "optionsEn": [
+        "Wonderful Krishna-devotion and poetic beauty",
+        "Bravery and skill in war",
+        "Politics and governance",
+        "Merely portrayal of nature"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "सूरदास की कृष्ण-भक्ति और काव्य-सौंदर्य की प्रशंसा है।",
+      "explanation": "सूरदास की कृष्ण-भक्ति और काव्य-सौंदर्य की प्रशंसा है।",
+      "explanationEn": "Surdas's Krishna-devotion and poetic beauty have been praised.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch17-mcq-7",
+      "q": "“भक्तमाल” में मुख्य रूप से किसका गुणगान है?",
+      "question": "“भक्तमाल” में मुख्य रूप से किसका गुणगान है?",
+      "questionEn": "What is chiefly sung in “Bhaktamal”?",
+      "options": [
+        "वीरों की",
+        "भक्तों की महिमा का",
+        "राजाओं की",
+        "प्रकृति की"
+      ],
+      "optionsEn": [
+        "Of heroes",
+        "The glory of the devotees",
+        "Of kings",
+        "Of nature"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "भक्तमाल में भक्तों की महिमा का गुणगान है।",
+      "explanation": "भक्तमाल में भक्तों की महिमा का गुणगान है।",
+      "explanationEn": "Bhaktamal sings the glory of the devotees.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch17-mcq-8",
+      "q": "‘खरी-खरी’ का अर्थ क्या है?",
+      "question": "‘खरी-खरी’ का अर्थ क्या है?",
+      "questionEn": "What is the meaning of ‘khari-khari’?",
+      "options": [
+        "केवल खरीदी हुई वस्तु",
+        "केवल कठोर स्वर",
+        "स्पष्ट और निर्भीक बात",
+        "केवल लंबी कविता"
+      ],
+      "optionsEn": [
+        "Only a purchased thing",
+        "Only a harsh tone",
+        "Clear and fearless speech",
+        "Only a long poem"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "खरी-खरी अर्थात् स्पष्ट, निर्भीक बात।",
+      "explanation": "खरी-खरी अर्थात् स्पष्ट, निर्भीक बात।",
+      "explanationEn": "Khari-khari means clear, fearless speech.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch17-mcq-9",
+      "q": "निम्न में कौन-सा कथन सही नहीं है?",
+      "question": "निम्न में कौन-सा कथन सही नहीं है?",
+      "questionEn": "Which of the following statements is NOT correct?",
+      "options": [
+        "कबीर ने बिना पक्षपात बात कही",
+        "कबीर ने भक्ति-विमुख धर्मों की निंदा की",
+        "सूरदास की कृष्ण-भक्ति की प्रशंसा हुई",
+        "नाभादास ने कबीर को पक्षपाती बताया है"
+      ],
+      "optionsEn": [
+        "Kabir spoke without partisanship",
+        "Kabir condemned devotion-averse religions",
+        "Surdas's Krishna-devotion was praised",
+        "Nabhadas called Kabir partisan"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "पक्षपाती कथन पाठ के विरुद्ध है।",
+      "explanation": "पक्षपाती कथन पाठ के विरुद्ध है।",
+      "explanationEn": "The partisan statement is against the lesson.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch17-mcq-10",
+      "q": "छप्पय किसे कहते हैं?",
+      "question": "छप्पय किसे कहते हैं?",
+      "questionEn": "What is a ‘Chhappay’?",
+      "options": [
+        "छह चरणों वाला एक छंद",
+        "केवल एक पंक्ति",
+        "केवल गद्य-रचना",
+        "केवल लोकगीत"
+      ],
+      "optionsEn": [
+        "A metre of six lines",
+        "Only a single line",
+        "Only a prose work",
+        "Only a folk song"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "छप्पय छह चरणों का छंद है — शीर्षक इसी विधा को बताता है।",
+      "explanation": "छप्पय छह चरणों का छंद है — शीर्षक इसी विधा को बताता है।",
+      "explanationEn": "Chhappay is a six-line metre - the title points to this form.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-17-t1",
+      "topicCode": "17.1"
+    },
+    {
+      "id": "hin-ch17-mcq-11",
+      "q": "‘भक्तमाल’ शब्द से क्या संकेत मिलता है?",
+      "question": "‘भक्तमाल’ शब्द से क्या संकेत मिलता है?",
+      "questionEn": "What does the word ‘Bhaktamal’ indicate?",
+      "options": [
+        "केवल एक माला का वर्णन",
+        "भक्तों के चरित्रों/महिमा की माला-जैसी रचना",
+        "केवल फूलों की सूची",
+        "केवल मंदिर का नाम"
+      ],
+      "optionsEn": [
+        "Only description of a garland",
+        "A work garlanding the character/glory of devotees",
+        "Only a list of flowers",
+        "Only the name of a temple"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "भक्तमाल अर्थात् भक्तों की महिमा को माला-रूप में गूँथना।",
+      "explanation": "भक्तमाल अर्थात् भक्तों की महिमा को माला-रूप में गूँथना।",
+      "explanationEn": "Bhaktamal means stringing the glory of devotees like a garland.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch17-mcq-12",
+      "q": "किसकी निर्भीक सत्यवादिता का उल्लेख है?",
+      "question": "किसकी निर्भीक सत्यवादिता का उल्लेख है?",
+      "questionEn": "Whose fearless truthfulness is mentioned?",
+      "options": [
+        "सूरदास की",
+        "नाभादास की",
+        "कबीर की",
+        "भूषण की"
+      ],
+      "optionsEn": [
+        "Surdas's",
+        "Nabhadas's",
+        "Kabir's",
+        "Bhushan's"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "कबीर की निर्भीक सत्यवादिता का उल्लेख है।",
+      "explanation": "कबीर की निर्भीक सत्यवादिता का उल्लेख है।",
+      "explanationEn": "Kabir's fearless truthfulness is mentioned.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch17-mcq-13",
+      "q": "इन छप्पयों का केंद्रीय भाव क्या है?",
+      "question": "इन छप्पयों का केंद्रीय भाव क्या है?",
+      "questionEn": "What is the central feeling of these chhappays?",
+      "options": [
+        "युद्ध-वर्णन",
+        "प्रकृति-चित्रण",
+        "राजनीतिक उपदेश",
+        "कबीर-सूर की प्रतिभा और भक्ति-महिमा का गुणगान"
+      ],
+      "optionsEn": [
+        "Description of war",
+        "Portrayal of nature",
+        "Political instruction",
+        "Singing the glory of Kabir's and Sur's talent and devotion"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "केंद्रीय भाव कबीर और सूर की प्रतिभा-भक्ति का गुणगान है।",
+      "explanation": "केंद्रीय भाव कबीर और सूर की प्रतिभा-भक्ति का गुणगान है।",
+      "explanationEn": "The central feeling is singing the glory of Kabir's and Sur's talent and devotion.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-17-t1",
+      "topicCode": "17.1",
+      "subTopicId": "hin-17-t1-s2"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch17-sq-1",
+      "q": "नाभादास ने कबीर की किस विशेषता का उल्लेख किया है?",
+      "a": "कबीर ने किसी का पक्षपात किए बिना खरी-खरी बात कही और भक्ति विमुख धर्मों की निंदा की।",
+      "marks": 2,
+      "answerPoints": [
+        "कबीर ने किसी का पक्षपात किए बिना खरी-खरी बात कही और भक्ति विमुख धर्मों की निंदा की।"
+      ],
+      "questionEn": "Which quality of Kabir has Nabhadas mentioned?",
+      "answerPointsEn": [
+        "Kabir spoke bluntly without partisanship to anyone and condemned religions averse to devotion."
+      ],
+      "topicId": "hin-17-t1",
+      "topicCode": "17.1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch17-lq-1",
+      "q": "नाभादास के छप्पय का सारांश लिखें।",
+      "a": "नाभादास ने कबीर की निर्भीक सत्यवादिता और सूरदास की अद्भुत कृष्ण-भक्ति एवं काव्य-सौंदर्य की प्रशंसा की है।",
+      "marks": 5,
+      "answerPoints": [
+        "नाभादास ने कबीर की निर्भीक सत्यवादिता और सूरदास की अद्भुत कृष्ण-भक्ति एवं काव्य-सौंदर्य की प्रशंसा की है।"
+      ],
+      "questionEn": "Write the summary of Nabhadas's Chhappay.",
+      "answerPointsEn": [
+        "Nabhadas has praised Kabir's fearless truthfulness and Surdas's wonderful Krishna-devotion and poetic beauty."
+      ],
+      "topicId": "hin-17-t1",
+      "topicCode": "17.1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Chhappay (Nabhadas) का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>17. छप्पय (नाभादास)</h2><p>“छप्पय” नाभादास की रचना-परंपरा का प्रसंग है, जो भक्तमाल के रचयिता हैं। इसमें उन्होंने कबीर और सूरदास की काव्य-प्रतिभा एवं भक्ति की महिमा का गुणगान किया है। कबीर के लिए निर्भीक सत्यवादिता और बिना पक्षपात खरी-खरी बात कहने की विशेषता गिनाई गई है, जबकि सूरदास के लिए अद्भुत कृष्ण-भक्ति और काव्य-सौंदर्य की प्रशंसा की गई है।</p><h3>परिचय (Overview)</h3><p>भक्तमाल के रचयिता नाभादास ने कबीर और सूरदास की काव्य-प्रतिभा एवं भक्ति की महिमा का गुणगान किया है।</p><h3>कवि-परिचय — भक्तमाल के रचयिता नाभादास</h3><p>नाभादास भक्तमाल के रचयिता हैं — यही तथ्य MCQ में पूछा गया है। ‘भक्तमाल’ का अर्थ भक्तों की महिमा को माला के रूप में गूँथना है; इस रचना-परंपरा में भक्तों की महिमा का गुणगान ही मुख्य कार्य है। इसलिए छप्पयों में भी दो भक्त-कवियों — कबीर और सूरदास — की प्रतिभा और भक्ति का गुणगान मिलता है।</p><ul><li>कवि-पहचान का क्रम: नाभादास — भक्तमाल; गुणगान के विषय: कबीर और सूरदास।</li></ul><h3>केंद्रीय भाव — कबीर की निर्भीक सत्यवादिता</h3><p>कबीर के विषय में मुख्य कथन है कि उन्होंने किसी का पक्षपात किए बिना खरी-खरी बात कही और भक्ति-विमुख धर्मों की निंदा की। ‘खरी-खरी’ का अर्थ स्पष्ट और निर्भीक बात है — बिना डरे, बिना पक्ष लिए सत्य कहना ही निर्भीक सत्यवादिता है। Short प्रश्न ठीक इसी विशेषता पर है, इसलिए उत्तर में ‘बिना पक्षपात’ और ‘खरी-खरी’ दोनों शब्द रखें।</p><ul><li>निंदा का विषय भक्ति-विमुख धर्म है — भक्तों की नहीं, धर्म के उस रूप की जो भक्ति से विमुख है।</li></ul><h3>कविता का सारांश — कबीर और सूरदास की प्रशंसा</h3><p>सारांश दो समानांतर प्रशंसाओं से बनता है: नाभादास ने कबीर की निर्भीक सत्यवादिता की और सूरदास की अद्भुत कृष्ण-भक्ति एवं काव्य-सौंदर्य की प्रशंसा की है। एक ओर सत्य का निर्भीक स्वर, दूसरी ओर कृष्ण-भक्ति का मधुर सौंदर्य — दोनों मिलकर भक्ति-परंपरा की दो धाराओं को सामने लाते हैं। Long उत्तर में दोनों प्रशंसाएँ अलग-अलग बिंदुओं में लिखें।</p><ul><li>युग्म याद रखें: कबीर — सत्यवादिता; सूरदास — कृष्ण-भक्ति और काव्य-सौंदर्य।</li></ul><h3>परीक्षा-योग्य बिंदु</h3><ul><li>रचना-विधा: छप्पय छह चरणों का छंद है; भक्तमाल भक्तों की महिमा की रचना है।</li><li>विशेषता-युग्म: कबीर — बिना पक्षपात खरी-खरी; सूरदास — अद्भुत कृष्ण-भक्ति, काव्य-सौंदर्य।</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>भक्तमाल के रचयिता नाभादास ने कबीर और सूरदास की काव्य-प्रतिभा एवं भक्ति की महिमा का गुणगान किया है।</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>भक्तमाल के रचयिता नाभादास ने कबीर और सूरदास की काव्य-प्रतिभा एवं भक्ति की महिमा का गुणगान किया है।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>17. छप्पय (नाभादास)</td></tr><tr><td>खंड</td><td>काव्य खंड (दिगंत भाग 2)</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>कबीर ने किसी का पक्षपात किए बिना खरी-खरी बात कही और भक्ति विमुख धर्मों की निंदा की।</li><li>नाभादास ने कबीर की निर्भीक सत्यवादिता और सूरदास की अद्भुत कृष्ण-भक्ति एवं काव्य-सौंदर्य की प्रशंसा की है।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>छप्पय — छह चरणों वाला छंद</li><li>भक्तमाल — भक्तों की महिमा की रचना</li><li>खरी-खरी — स्पष्ट और निर्भीक बात</li><li>निर्भीक — बिना डरे</li><li>पक्षपात — एक पक्ष लेना</li><li>भक्ति-विमुख — भक्ति से विमुख/विरुद्ध</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>भक्तमाल के रचयिता कौन हैं? — नाभादास लिखें।</li><li>कबीर की विशेषता क्या है? — बिना पक्षपात खरी-खरी लिखें।</li><li>किसकी निंदा की गई? — भक्ति-विमुख धर्मों की लिखें।</li><li>सूरदास की प्रशंसा किस पर है? — कृष्ण-भक्ति और काव्य-सौंदर्य लिखें।</li><li>छप्पय का सारांश लिखें — रचयिता, कबीर-विशेषता, सूर-प्रशंसा क्रम से लिखें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>कबीर पक्षपाती नहीं थे — ‘बिना पक्षपात’ ही उत्तर है।</li><li>निंदा भक्ति-विमुख धर्मों की है, भक्तों की नहीं।</li><li>सूरदास की प्रशंसा वीरता पर नहीं, कृष्ण-भक्ति और काव्य-सौंदर्य पर है।</li><li>भक्तमाल के रचयिता नाभादास ने कबीर और सूरदास की काव्य-प्रतिभा एवं भक्ति की महिमा का गुणगान किया है।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>इस पाठ से सारांश (3–5 अंक) अपेक्षित है। उत्तर में नाभादास-भक्तमाल परिचय, कबीर की निर्भीक सत्यवादिता और सूरदास की कृष्ण-भक्ति-काव्य-सौंदर्य प्रशंसा क्रम से लिखें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में कवि और काव्य-रूप/रस/विधा लिखें; (2) केंद्रीय भाव को क्रम से तीन-चार बिंदुओं में विकसित करें — तथ्य-तालिका और मुख्य बिंदुओं का क्रम ही उत्तर की रूपरेखा है; (3) अंत में एक निष्कर्षात्मक पंक्ति लिखें। लंबी भूमिका से बचें — इस खंड में अंक तथ्यों के क्रम से मिलते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Chhappay (Nabhadas) का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Chhappay (Nabhadas)</h2><p>“Chhappay” is an episode of the work-tradition of Nabhadas, who is the author of Bhaktamal. In it he has sung the glory of Kabir's and Surdas's poetic talent and the greatness of devotion. For Kabir the qualities of fearless truthfulness and of speaking bluntly without partisanship are counted, whereas for Surdas the praise is of wonderful Krishna-devotion and poetic beauty.</p><h3>Introduction (Overview)</h3><p>Nabhadas, the author of Bhaktamal, has sung the glory of Kabir's and Surdas's poetic talent and the greatness of devotion.</p><h3>Poet introduction — Nabhadas, author of Bhaktamal</h3><p>Nabhadas is the author of Bhaktamal - this very fact has been asked in MCQs. ‘Bhaktamal’ means stringing the glory of devotees like a garland; in this work-tradition singing the glory of devotees is the main task. Therefore in the chhappays too the glory of two devotee-poets - Kabir and Surdas - their talent and devotion - is sung.</p><ul><li>Order: poet-identity Nabhadas - Bhaktamal; subjects of the glory-song: Kabir and Surdas.</li></ul><h3>Central idea — Kabir's fearless truthfulness</h3><p>The main statement about Kabir is that he spoke bluntly (khari-khari) without showing partisanship to anyone and condemned religions averse to devotion. ‘Khari-khari’ means clear and fearless speech - speaking truth without fear and without taking sides is fearless truthfulness. The short question is precisely on this quality, so keep both words ‘without partisanship’ and ‘bluntly’ in the answer.</p><ul><li>The object of condemnation is devotion-averse religion - not of devotees, but of that form of religion which is averse to devotion.</li></ul><h3>Summary of the poem — praise of Kabir and Surdas</h3><p>The summary is formed of two parallel praises: Nabhadas has praised Kabir's fearless truthfulness and Surdas's wonderful Krishna-devotion and poetic beauty. On one side the fearless voice of truth, on the other the sweet beauty of Krishna-devotion - together they bring forth two streams of the devotion tradition. In the long answer write both praises in separate points.</p><ul><li>Remember the pair: Kabir - truthfulness; Surdas - Krishna-devotion and poetic beauty.</li></ul><h3>Examination-worthy points</h3><ul><li>Work-form: chhappay is a six-line metre; Bhaktamal is a work on the glory of devotees.</li><li>Quality-pair: Kabir - blunt without partisanship; Surdas - wonderful Krishna-devotion, poetic beauty.</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Chhappay — a six-line metre</li><li>Bhaktamal — a work on the glory of devotees</li><li>Khari-khari — clear and fearless speech</li><li>Nirbhik — fearless</li><li>Pakshpaat — taking one side</li><li>Bhakti-vimukh — averse to devotion</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>Who is the author of Bhaktamal? - write Nabhadas.</li><li>What is Kabir's quality? - write blunt without partisanship.</li><li>Of whom was condemnation made? - write of devotion-averse religions.</li><li>On what is Surdas's praise? - write Krishna-devotion and poetic beauty.</li><li>Write the summary of the Chhappay - write author, Kabir's quality, Sur's praise in order.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>Kabir was not partisan - ‘without partisanship’ alone is the answer.</li><li>The condemnation is of devotion-averse religions, not of devotees.</li><li>Surdas's praise is not on bravery but on Krishna-devotion and poetic beauty.</li></ul><h3>Exam Writing Expansion</h3><p>A summary (3-5 marks) is expected from this lesson. In the answer write in order Nabhadas-Bhaktamal introduction, Kabir's fearless truthfulness and the praise of Surdas's Krishna-devotion and poetic beauty.</p><p>Answer-writing method: (1) write the poet and the poetic form/ras/genre in the first line; (2) develop the central idea in three-four points in order - the order of the fact table and key points is itself the outline of the answer; (3) end with one concluding line. Avoid a long introduction - in this section marks come from the order of facts.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Chhappay (Nabhadas) का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — A summary (3-5 marks) is expected from this lesson. In the answer write in order Nabhadas-Bhaktamal introduction, Kabir's fearless truthfulness and the praise of Surdas's Krishna-devotion and poetic beauty.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-17-t1",
+      "code": "17.1",
+      "titleHi": "17. छप्पय (नाभादास) — मुख्य अवधारणाएँ",
+      "titleEn": "Chhappay (Nabhadas) — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-17-t1-s1",
+          "code": "17.1.1",
+          "titleHi": "लेखक/कवि परिचय",
+          "titleEn": "Author introduction"
+        },
+        {
+          "id": "hin-17-t1-s2",
+          "code": "17.1.2",
+          "titleHi": "केंद्रीय भाव/विषय",
+          "titleEn": "Central idea"
+        },
+        {
+          "id": "hin-17-t1-s3",
+          "code": "17.1.3",
+          "titleHi": "पाठ का सारांश",
+          "titleEn": "Summary of the lesson"
+        },
+        {
+          "id": "hin-17-t1-s4",
+          "code": "17.1.4",
+          "titleHi": "शब्दावली और परिभाषाएँ",
+          "titleEn": "Vocabulary and definitions"
+        }
+      ]
+    },
+    {
+      "id": "hin-17-t2",
+      "code": "17.2",
+      "titleHi": "17. छप्पय (नाभादास) — प्रमुख तथ्य",
+      "titleEn": "Chhappay (Nabhadas) — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-17-t2-s1",
+          "code": "17.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-17-t2-s2",
+          "code": "17.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-17-t2-s3",
+          "code": "17.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-17-t2-s4",
+          "code": "17.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

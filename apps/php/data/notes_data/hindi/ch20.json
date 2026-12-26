@@ -1,0 +1,479 @@
+{
+  "id": 20,
+  "unitId": "hin-u2",
+  "unitLabel": "काव्य खंड (दिगंत भाग 2)",
+  "titleHindi": "20. पुत्र वियोग (सुभद्रा कुमारी चौहान)",
+  "titleEnglish": "Putra Viyog (Subhadra Kumari Chauhan)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "कवयित्री सुभद्रा कुमारी चौहान ने अपने असमय दिवंगत पुत्र के शोक और एक माँ की असीम ममता को मार्मिक शब्दों में व्यक्त किया है।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "कवयित्री सुभद्रा कुमारी चौहान ने अपने असमय दिवंगत पुत्र के शोक और एक माँ की असीम ममता को मार्मिक शब्दों में व्यक्त किया है।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "कवयित्री सुभद्रा कुमारी चौहान ने अपने असमय दिवंगत पुत्र के शोक और एक माँ की असीम ममता को मार्मिक शब्दों में व्यक्त किया है।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "20. पुत्र वियोग (सुभद्रा कुमारी चौहान)"
+      ],
+      [
+        "खंड",
+        "काव्य खंड (दिगंत भाग 2)"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "कवयित्री सुभद्रा कुमारी चौहान ने अपने असमय दिवंगत पुत्र के शोक और एक माँ की असीम ममता को मार्मिक शब्दों में व्यक्त किया है।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch20-mcq-1",
+      "q": "\"पुत्र वियोग\" किसकी रचना है?",
+      "options": [
+        "महादेवी वर्मा",
+        "सुभद्रा कुमारी चौहान",
+        "मीराबाई",
+        "अनामिका"
+      ],
+      "ans": 1,
+      "exp": "सुभद्रा कुमारी चौहान।",
+      "explanation": "सुभद्रा कुमारी चौहान।",
+      "question": "\"पुत्र वियोग\" किसकी रचना है?",
+      "correctIndex": 1,
+      "questionEn": "To whom does “Putra Viyog” belong?",
+      "optionsEn": [
+        "Mahadevi Verma",
+        "Subhadra Kumari Chauhan",
+        "Meerabai",
+        "Anamika"
+      ],
+      "explanationEn": "Subhadra Kumari Chauhan.",
+      "questionType": "mcq",
+      "topicId": "hin-20-t1",
+      "topicCode": "20.1"
+    },
+    {
+      "id": "hin-ch20-mcq-2",
+      "q": "कवयित्री ने किसके शोक को मार्मिक शब्दों में व्यक्त किया है?",
+      "question": "कवयित्री ने किसके शोक को मार्मिक शब्दों में व्यक्त किया है?",
+      "questionEn": "Whose grief has the poetess expressed in touching words?",
+      "options": [
+        "अपने असमय दिवंगत पुत्र के",
+        "अपने पिता के",
+        "अपने पति के",
+        "अपने भाई के"
+      ],
+      "optionsEn": [
+        "Of her untimely deceased son",
+        "Of her father",
+        "Of her husband",
+        "Of her brother"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "कवयित्री ने पुत्र के शोक को व्यक्त किया है।",
+      "explanation": "कवयित्री ने पुत्र के शोक को व्यक्त किया है।",
+      "explanationEn": "The poetess has expressed grief for her son.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch20-mcq-3",
+      "q": "माँ के लिए मन समझाना क्यों कठिन है?",
+      "question": "माँ के लिए मन समझाना क्यों कठिन है?",
+      "questionEn": "Why is it hard for the mother to console her mind?",
+      "options": [
+        "धन की कमी के कारण",
+        "खोया पुत्र वापस नहीं आ सकता",
+        "घर बदलने के कारण",
+        "यात्रा के कारण"
+      ],
+      "optionsEn": [
+        "Because of lack of wealth",
+        "The lost son cannot return",
+        "Because of changing house",
+        "Because of travelling"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "खोया पुत्र वापस नहीं आ सकता — इसलिए मन समझाना कठिन है।",
+      "explanation": "खोया पुत्र वापस नहीं आ सकता — इसलिए मन समझाना कठिन है।",
+      "explanationEn": "The lost son cannot return - therefore consoling the mind is hard.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch20-mcq-4",
+      "q": "माँ को हर पल क्या आता है?",
+      "question": "माँ को हर पल क्या आता है?",
+      "questionEn": "What comes to the mother every moment?",
+      "options": [
+        "केवल थकान",
+        "केवल क्रोध",
+        "पुत्र की याद",
+        "केवल भय"
+      ],
+      "optionsEn": [
+        "Only tiredness",
+        "Only anger",
+        "Memory of the son",
+        "Only fear"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "हर पल पुत्र की याद आती है।",
+      "explanation": "हर पल पुत्र की याद आती है।",
+      "explanationEn": "The son's memory comes every moment.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch20-mcq-5",
+      "q": "“दिशाएँ हँस रही हैं” — इस कथन में कैसी विषमता है?",
+      "question": "“दिशाएँ हँस रही हैं” — इस कथन में कैसी विषमता है?",
+      "questionEn": "In the statement ‘the directions are smiling’ what contrast is there?",
+      "options": [
+        "दुनिया और माँ दोनों प्रसन्न",
+        "दुनिया दुखी, माँ प्रसन्न",
+        "दोनों सूने",
+        "बाहर की दुनिया प्रसन्न, माँ का संसार सूना"
+      ],
+      "optionsEn": [
+        "Both world and mother happy",
+        "World sad, mother happy",
+        "Both empty",
+        "Outside world happy, the mother's world empty"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "दिशाएँ (बाहरी प्रकृति/दुनिया) हँस रही हैं, पर कवयित्री का संसार सूना है।",
+      "explanation": "दिशाएँ (बाहरी प्रकृति/दुनिया) हँस रही हैं, पर कवयित्री का संसार सूना है।",
+      "explanationEn": "The directions (the outer world) are smiling, but the poetess's world is empty.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch20-mcq-6",
+      "q": "कवयित्री का संसार कैसा है?",
+      "question": "कवयित्री का संसार कैसा है?",
+      "questionEn": "How is the poetess's world?",
+      "options": [
+        "सूना",
+        "भरा-पूरा",
+        "उत्सवपूर्ण",
+        "शांत मात्र"
+      ],
+      "optionsEn": [
+        "Bereft / empty",
+        "Full and complete",
+        "Festive",
+        "Merely peaceful"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "कवयित्री का संसार सूना है।",
+      "explanation": "कवयित्री का संसार सूना है।",
+      "explanationEn": "The poetess's world is bereft.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch20-mcq-7",
+      "q": "पुत्र को किस रूप में कहा गया है?",
+      "question": "पुत्र को किस रूप में कहा गया है?",
+      "questionEn": "In what form is the son called?",
+      "options": [
+        "दीपक",
+        "खिलौना",
+        "पुष्प",
+        "चंद्रमा"
+      ],
+      "optionsEn": [
+        "A lamp",
+        "A toy (khilona)",
+        "A flower",
+        "The moon"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "पुत्र को खिलौना कहा गया है, जो उनसे छिन गया।",
+      "explanation": "पुत्र को खिलौना कहा गया है, जो उनसे छिन गया।",
+      "explanationEn": "The son is called a toy, which was snatched from her.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch20-mcq-8",
+      "q": "खिलौना (पुत्र) किससे छिन गया बताया गया है?",
+      "question": "खिलौना (पुत्र) किससे छिन गया बताया गया है?",
+      "questionEn": "From whom is the toy (son) said to be snatched?",
+      "options": [
+        "पिता से",
+        "समाज से",
+        "माँ/कवयित्री से",
+        "गाँव से"
+      ],
+      "optionsEn": [
+        "From the father",
+        "From society",
+        "From the mother / poetess",
+        "From the village"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "खिलौना उनसे (माँ से) छिन गया है।",
+      "explanation": "खिलौना उनसे (माँ से) छिन गया है।",
+      "explanationEn": "The toy was snatched from her (the mother).",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch20-mcq-9",
+      "q": "‘वियोग’ का अर्थ क्या है?",
+      "question": "‘वियोग’ का अर्थ क्या है?",
+      "questionEn": "What is the meaning of ‘viyog’?",
+      "options": [
+        "केवल मिलन",
+        "केवल उत्सव",
+        "केवल यात्रा",
+        "बिछोह / जुदाई"
+      ],
+      "optionsEn": [
+        "Only union",
+        "Only a festival",
+        "Only a journey",
+        "Separation"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "वियोग अर्थात् बिछोह।",
+      "explanation": "वियोग अर्थात् बिछोह।",
+      "explanationEn": "Viyog means separation.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch20-mcq-10",
+      "q": "‘ममता’ का अर्थ क्या है?",
+      "question": "‘ममता’ का अर्थ क्या है?",
+      "questionEn": "What is the meaning of ‘mamta’?",
+      "options": [
+        "माँ का असीम प्रेम",
+        "केवल दया",
+        "केवल क्रोध",
+        "केवल भय"
+      ],
+      "optionsEn": [
+        "A mother's boundless love",
+        "Only kindness",
+        "Only anger",
+        "Only fear"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "ममता माँ का असीम प्रेम है।",
+      "explanation": "ममता माँ का असीम प्रेम है।",
+      "explanationEn": "Mamta is a mother's boundless love.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch20-mcq-11",
+      "q": "कविता का केंद्रीय भाव क्या है?",
+      "question": "कविता का केंद्रीय भाव क्या है?",
+      "questionEn": "What is the central feeling of the poem?",
+      "options": [
+        "वीरता का गुणगान",
+        "पुत्र-वियोग का शोक और माँ की असीम ममता",
+        "प्रकृति-सौंदर्य",
+        "राजनीतिक व्यंग्य"
+      ],
+      "optionsEn": [
+        "Praise of bravery",
+        "Grief of separation from the son and a mother's boundless love",
+        "Beauty of nature",
+        "Political satire"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "केंद्रीय भाव शोक और असीम ममता है।",
+      "explanation": "केंद्रीय भाव शोक और असीम ममता है।",
+      "explanationEn": "The central feeling is grief and boundless maternal love.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch20-mcq-12",
+      "q": "निम्न में कौन-सा कथन सही नहीं है?",
+      "question": "निम्न में कौन-सा कथन सही नहीं है?",
+      "questionEn": "Which of the following statements is NOT correct?",
+      "options": [
+        "पुत्र असमय दिवंगत हुआ",
+        "माँ का संसार सूना है",
+        "पुत्र वापस आ सकता है इसलिए माँ शांत है",
+        "हर पल पुत्र की याद आती है"
+      ],
+      "optionsEn": [
+        "The son died untimely",
+        "The mother's world is bereft",
+        "The son can return, so the mother is calm",
+        "The son's memory comes every moment"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "वापसी वाला कथन पाठ के विरुद्ध है।",
+      "explanation": "वापसी वाला कथन पाठ के विरुद्ध है।",
+      "explanationEn": "The return statement is against the lesson.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch20-mcq-13",
+      "q": "‘असमय दिवंगत’ से क्या अभिप्राय है?",
+      "question": "‘असमय दिवंगत’ से क्या अभिप्राय है?",
+      "questionEn": "What is meant by ‘asamay divangat’?",
+      "options": [
+        "केवल लंबी यात्रा",
+        "केवल बीमारी का नाम",
+        "केवल नींद",
+        "समय से पहले मृत्यु"
+      ],
+      "optionsEn": [
+        "Only a long journey",
+        "Only the name of an illness",
+        "Only sleep",
+        "Death before one's time"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "असमय दिवंगत अर्थात् समय से पहले चल बसना।",
+      "explanation": "असमय दिवंगत अर्थात् समय से पहले चल बसना।",
+      "explanationEn": "Asamay divangat means passing away before one's time.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch20-sq-1",
+      "q": "माँ के लिए अपना मन समझाना क्यों कठिन है?",
+      "a": "क्योंकि खोया हुआ पुत्र वापस नहीं आ सकता और हर पल उसकी याद आती है।",
+      "marks": 2,
+      "answerPoints": [
+        "क्योंकि खोया हुआ पुत्र वापस नहीं आ सकता और हर पल उसकी याद आती है।"
+      ],
+      "questionEn": "Why is it hard for the mother to console her mind?",
+      "answerPointsEn": [
+        "Because the lost son cannot return and his memory comes every moment."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch20-lq-1",
+      "q": "\"पुत्र वियोग\" कविता का भावार्थ लिखें।",
+      "a": "कवयित्री कहती हैं कि आज दिशाएँ हँस रही हैं, पर उनका संसार सूना है क्योंकि उनका खिलौना (पुत्र) उनसे छिन गया है।",
+      "marks": 5,
+      "answerPoints": [
+        "कवयित्री कहती हैं कि आज दिशाएँ हँस रही हैं, पर उनका संसार सूना है क्योंकि उनका खिलौना (पुत्र) उनसे छिन गया है।"
+      ],
+      "questionEn": "Write the meaning of the poem “Putra Viyog”.",
+      "answerPointsEn": [
+        "The poetess says that today the directions are smiling, but her world is bereft because her toy (son) has been snatched from her."
+      ],
+      "topicId": "hin-20-t1",
+      "topicCode": "20.1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Putra Viyog (Subhadra Kumari Chauhan) का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>20. पुत्र वियोग (सुभद्रा कुमारी चौहान)</h2><p>“पुत्र वियोग” सुभद्रा कुमारी चौहान की मार्मिक रचना है, जिसमें कवयित्री ने अपने असमय दिवंगत पुत्र के शोक और एक माँ की असीम ममता को व्यक्त किया है। यहाँ बाहर की दुनिया हँसती प्रतीत होती है, पर माँ का संसार सूना है — क्योंकि खोया हुआ पुत्र वापस नहीं आ सकता। पुत्र को कवयित्री ने अपना ‘खिलौना’ कहा है, जो उनसे छिन गया है।</p><h3>परिचय (Overview)</h3><p>कवयित्री सुभद्रा कुमारी चौहान ने अपने असमय दिवंगत पुत्र के शोक और एक माँ की असीम ममता को मार्मिक शब्दों में व्यक्त किया है।</p><h3>कवयित्री-परिचय — सुभद्रा कुमारी चौहान</h3><p>“पुत्र वियोग” सुभद्रा कुमारी चौहान की रचना है — MCQ में ठीक यही पूछा गया है। कवयित्री ने अपने असमय दिवंगत पुत्र के शोक को मार्मिक शब्दों में व्यक्त किया है। ‘असमय दिवंगत’ का अर्थ है समय से पहले चल बसना — यही शब्द इस शोक की असहनीयता को बताता है। उत्तर की पहली पंक्ति में कवयित्री-नाम और विषय (पुत्र-शोक) साथ लिखें।</p><ul><li>पहचान-युग्म: सुभद्रा कुमारी चौहान — पुत्र वियोग।</li></ul><h3>केंद्रीय भाव — शोक और असीम ममता</h3><p>कविता का केंद्रीय भाव दो शब्दों में बँधा है: पुत्र-वियोग का शोक और माँ की असीम ममता। माँ के लिए अपना मन समझाना कठिन है, क्योंकि खोया हुआ पुत्र वापस नहीं आ सकता और हर पल उसकी याद आती है — Short प्रश्न ठीक यही पूछता है। इसलिए उत्तर में ‘वापस नहीं आ सकता’ और ‘हर पल याद’ दोनों कारण अवश्य लिखें।</p><ul><li>शोक की गहनता का कारण दोहरा है: वापसी की असंभवता और निरंतर स्मृति।</li></ul><h3>कविता का सारांश — हँसती दिशाएँ और सूना संसार</h3><p>सारांश की सबसे मार्मिक पंक्ति है: आज दिशाएँ हँस रही हैं, पर कवयित्री का संसार सूना है, क्योंकि उनका खिलौना (पुत्र) उनसे छिन गया है। बाहर की दुनिया में उत्सव-सा वातावरण है, पर भीतर का संसार रिक्त है — यही विषमता कविता का हृदय है। ‘खिलौना’ शब्द पुत्र के प्रति माँ के स्नेह की सरल और गहरी अभिव्यक्ति है। Long उत्तर में हँसती दिशाएँ, सूना संसार और छिना खिलौना — तीनों बिंदु क्रम से रखें।</p><ul><li>त्रिकोण याद रखें: दिशाएँ हँस रही हैं → संसार सूना → खिलौना (पुत्र) छिन गया।</li></ul><h3>परीक्षा-योग्य बिंदु</h3><ul><li>विषय-पहचान: असमय दिवंगत पुत्र का शोक — माँ की असीम ममता।</li><li>भावार्थ-त्रिकोण: हँसती दिशाएँ → सूना संसार → छिना खिलौना।</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>कवयित्री सुभद्रा कुमारी चौहान ने अपने असमय दिवंगत पुत्र के शोक और एक माँ की असीम ममता को मार्मिक शब्दों में व्यक्त किया है।</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>कवयित्री सुभद्रा कुमारी चौहान ने अपने असमय दिवंगत पुत्र के शोक और एक माँ की असीम ममता को मार्मिक शब्दों में व्यक्त किया है।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>20. पुत्र वियोग (सुभद्रा कुमारी चौहान)</td></tr><tr><td>खंड</td><td>काव्य खंड (दिगंत भाग 2)</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>क्योंकि खोया हुआ पुत्र वापस नहीं आ सकता और हर पल उसकी याद आती है।</li><li>कवयित्री कहती हैं कि आज दिशाएँ हँस रही हैं, पर उनका संसार सूना है क्योंकि उनका खिलौना (पुत्र) उनसे छिन गया है।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>वियोग — बिछोह/जुदाई</li><li>ममता — माँ का असीम प्रेम</li><li>असमय — समय से पहले</li><li>खिलौना — यहाँ पुत्र के लिए स्नेहपूर्वक शब्द</li><li>सूना — खाली/रिक्त</li><li>शोक — गहरा दुःख</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>“पुत्र वियोग” किसकी रचना है? — सुभद्रा कुमारी चौहान लिखें।</li><li>मन समझाना कठिन क्यों है? — पुत्र वापस नहीं आ सकता लिखें।</li><li>दिशाएँ और संसार की विषमता क्या है? — हँसती दिशाएँ, सूना संसार लिखें।</li><li>पुत्र को क्या कहा गया है? — खिलौना लिखें।</li><li>कविता का भावार्थ लिखें — कवयित्री, कठिनाई-कारण, विषमता, खिलौना क्रम से लिखें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>पुत्र वापस नहीं आ सकता — ‘कुछ समय में शांति’ न लिखें।</li><li>‘खिलौना’ पुत्र के लिए है — किसी वस्तु के लिए नहीं।</li><li>दिशाएँ हँस रही हैं, पर माँ का संसार सूना है — दोनों पक्ष अलग-अलग लिखें।</li><li>कवयित्री सुभद्रा कुमारी चौहान ने अपने असमय दिवंगत पुत्र के शोक और एक माँ की असीम ममता को मार्मिक शब्दों में व्यक्त किया है।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>इस कविता से भावार्थ (3–5 अंक) अपेक्षित है। उत्तर में कवयित्री-परिचय, मन समझाने की कठिनाई के कारण, हँसती दिशाएँ-सूना संसार और छिना खिलौना क्रम से लिखें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में कवि और काव्य-रूप/रस/विधा लिखें; (2) केंद्रीय भाव को क्रम से तीन-चार बिंदुओं में विकसित करें — तथ्य-तालिका और मुख्य बिंदुओं का क्रम ही उत्तर की रूपरेखा है; (3) अंत में एक निष्कर्षात्मक पंक्ति लिखें। लंबी भूमिका से बचें — इस खंड में अंक तथ्यों के क्रम से मिलते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Putra Viyog (Subhadra Kumari Chauhan) का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Putra Viyog (Subhadra Kumari Chauhan)</h2><p>“Putra Viyog” is a touching work of Subhadra Kumari Chauhan, in which the poetess has expressed the grief for her untimely deceased son and a mother's boundless love. Here the outer world seems to be smiling, but the mother's world is bereft - because the lost son cannot return. The poetess has called her son her ‘toy’ (khilona), which has been snatched from her.</p><h3>Introduction (Overview)</h3><p>Poetess Subhadra Kumari Chauhan has expressed in touching words the grief for her untimely deceased son and a mother's boundless love.</p><h3>Poetess introduction — Subhadra Kumari Chauhan</h3><p>“Putra Viyog” is the work of Subhadra Kumari Chauhan - precisely this has been asked in the MCQ. The poetess has expressed the grief for her untimely deceased son in touching words. ‘Asamay divangat’ means passing away before one's time - this very word tells the unbearableness of this grief. In the first line of the answer write the poetess's name and subject (grief for the son) together.</p><ul><li>Identity-pair: Subhadra Kumari Chauhan - Putra Viyog.</li></ul><h3>Central idea — grief and boundless maternal love</h3><p>The central feeling of the poem is bound in two words: grief of separation from the son and a mother's boundless love. It is hard for the mother to console her mind, because the lost son cannot return and his memory comes every moment - the short question asks precisely this. Therefore in the answer definitely write both reasons - ‘cannot return’ and ‘memory every moment’.</p><ul><li>The reason for the depth of grief is double: impossibility of return and constant remembrance.</li></ul><h3>Summary of the poem — smiling directions and the bereft world</h3><p>The most touching line of the summary is: today the directions are smiling, but the poetess's world is bereft, because her toy (son) has been snatched from her. In the outer world there is a festive atmosphere, but the inner world is empty - this very contrast is the heart of the poem. The word ‘toy’ is a simple and deep expression of the mother's affection for her son. In the long answer keep the three points in order - smiling directions, bereft world and snatched toy.</p><ul><li>Remember the triangle: directions are smiling → world bereft → toy (son) snatched.</li></ul><h3>Examination-worthy points</h3><ul><li>Subject-identification: grief for the untimely deceased son - a mother's boundless love.</li><li>Triangle of meaning: smiling directions → bereft world → snatched toy.</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Viyog — separation</li><li>Mamta — a mother's boundless love</li><li>Asamay — before one's time</li><li>Khilona — here an affectionate word for the son</li><li>Soona — empty/bereft</li><li>Shok — deep grief</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>Whose work is “Putra Viyog”? - write Subhadra Kumari Chauhan.</li><li>Why is consoling the mind hard? - write the son cannot return.</li><li>What is the contrast of directions and world? - write smiling directions, bereft world.</li><li>What is the son called? - write toy.</li><li>Write the meaning of the poem - write poetess, reason for difficulty, contrast, toy in order.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>The son cannot return - do not write ‘peace in some time’.</li><li>‘Toy’ is for the son - not for any object.</li><li>The directions are smiling, but the mother's world is bereft - write both sides separately.</li></ul><h3>Exam Writing Expansion</h3><p>The meaning (3-5 marks) is expected from this poem. In the answer write in order the poetess's introduction, the reasons for the difficulty of consoling the mind, the smiling directions-bereft world and the snatched toy.</p><p>Answer-writing method: (1) write the poet and the poetic form/ras/genre in the first line; (2) develop the central idea in three-four points in order - the order of the fact table and key points is itself the outline of the answer; (3) end with one concluding line. Avoid a long introduction - in this section marks come from the order of facts.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Putra Viyog (Subhadra Kumari Chauhan) का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — The meaning (3-5 marks) is expected from this poem. In the answer write in order the poetess's introduction, the reasons for the difficulty of consoling the mind, the smiling directions-bereft world and the snatched toy.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-20-t1",
+      "code": "20.1",
+      "titleHi": "20. पुत्र वियोग (सुभद्रा कुमारी चौहान) — मुख्य अवधारणाएँ",
+      "titleEn": "Putra Viyog (Subhadra Kumari Chauhan) — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-20-t1-s1",
+          "code": "20.1.1",
+          "titleHi": "लेखक/कवि परिचय",
+          "titleEn": "Author introduction"
+        },
+        {
+          "id": "hin-20-t1-s2",
+          "code": "20.1.2",
+          "titleHi": "केंद्रीय भाव/विषय",
+          "titleEn": "Central idea"
+        },
+        {
+          "id": "hin-20-t1-s3",
+          "code": "20.1.3",
+          "titleHi": "पाठ का सारांश",
+          "titleEn": "Summary of the lesson"
+        },
+        {
+          "id": "hin-20-t1-s4",
+          "code": "20.1.4",
+          "titleHi": "शब्दावली और परिभाषाएँ",
+          "titleEn": "Vocabulary and definitions"
+        }
+      ]
+    },
+    {
+      "id": "hin-20-t2",
+      "code": "20.2",
+      "titleHi": "20. पुत्र वियोग (सुभद्रा कुमारी चौहान) — प्रमुख तथ्य",
+      "titleEn": "Putra Viyog (Subhadra Kumari Chauhan) — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-20-t2-s1",
+          "code": "20.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-20-t2-s2",
+          "code": "20.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-20-t2-s3",
+          "code": "20.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-20-t2-s4",
+          "code": "20.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

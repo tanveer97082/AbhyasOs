@@ -100,7 +100,33 @@
     if (params.get('class') && Array.from(cls.options).some((o) => o.value === params.get('class'))) {
       cls.value = params.get('class');
     }
-    const urlSubj = params.get('subject') || '';
+    const rawUrlSubj = (params.get('subject') || '').trim();
+    const subjectAliases = {
+      'cb-urdu': 'urducb11',
+      'bseb-hindi': 'hindibseb11',
+      'bseb-english': 'englishbseb11',
+      maths: 'mathematics',
+      sst: 'socialscience',
+      social: 'socialscience',
+      bio: 'biology',
+      phy: 'physics',
+      chem: 'chemistry',
+    };
+    const urlSubj = subjectAliases[rawUrlSubj.toLowerCase()] || rawUrlSubj;
+    const classForSubjectId = (sid) => {
+      const s = String(sid || '').toLowerCase();
+      if (/cb11$/.test(s)) return 'class11cbse';
+      if (/cb12$/.test(s)) return 'class12cbse';
+      if (/bseb11$/.test(s)) return 'class11';
+      const low = s.match(/(10|9|8|7|6)$/);
+      return low ? `class${low[1]}` : '';
+    };
+    if (urlSubj) {
+      const impliedClass = classForSubjectId(urlSubj);
+      if (impliedClass && impliedClass !== cls.value && Array.from(cls.options).some((o) => o.value === impliedClass)) {
+        cls.value = impliedClass;
+      }
+    }
     const urlCh = params.get('id') || '';
     const urlTopic = params.get('topicId') || '';
 
@@ -145,6 +171,15 @@
       const host = document.createElement('div');
       host.appendChild(safeDoc);
 
+      // Some chapter files wrap the entire notes body in a single
+      // <section class="chapter-notes">; unwrap it so H2/H3 topic splitting works.
+      while (host.children.length === 1) {
+        const only = host.firstElementChild;
+        if (!only || only.tagName !== 'SECTION' || only.classList.contains('ncert-subtopic')) break;
+        while (only.firstChild) host.insertBefore(only.firstChild, only);
+        only.remove();
+      }
+
       const sections = Array.from(host.querySelectorAll('section.ncert-subtopic'));
       const ncertTopics = Array.isArray(ch.ncertTopics) ? ch.ncertTopics : [];
       const topics = [];
@@ -184,6 +219,10 @@
         let currentTitle = '';
         const flush = () => {
           if (currentWrap.childNodes.length === 0) return;
+          if (!currentWrap.textContent.trim() && !currentWrap.querySelector('img, svg, table, figure')) {
+            currentWrap = document.createElement('div');
+            return;
+          }
           const idx = topics.length;
           const title = currentTitle || `${isHi ? 'अध्याय' : 'Topic'} ${idx + 1}`;
           const taxMeta = matchTaxonomyForHeading(title);
@@ -1128,9 +1167,14 @@
             const label = medium === 'hi' ? `${s.h || s.e} (${s.e || s.i})` : `${s.e || s.h}`;
             subj.appendChild(el('option', { value: s.i, text: label }));
           }
-          if (Array.from(subj.options).some((o) => o.value === prev)) {
-            subj.value = prev;
+          const wanted = String(prev || '').trim().toLowerCase();
+          let resolved = Array.from(subj.options).some((o) => o.value === prev) ? prev : '';
+          if (!resolved && wanted) {
+            const exact = list.find((s) => String(s.i || '').toLowerCase() === wanted);
+            const prefixed = exact || list.find((s) => String(s.i || '').toLowerCase().startsWith(wanted));
+            if (prefixed) resolved = prefixed.i;
           }
+          if (resolved) subj.value = resolved;
         }
         syncTierFilterOptions(cls.value, subj.value);
         ctx().ensureUrduFontLoaded?.(subj.value);

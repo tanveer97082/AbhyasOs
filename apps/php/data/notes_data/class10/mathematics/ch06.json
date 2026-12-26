@@ -1,0 +1,1138 @@
+{
+  "id": 6,
+  "unitId": "math10-u3",
+  "unitLabel": "इकाई III · ज्यामिति एवं निर्देशांक ज्यामिति",
+  "titleHindi": "त्रिभुज",
+  "titleEnglish": "Triangles",
+  "bsebMarksRange": "4 अंक",
+  "overview": "इस अध्याय में त्रिभुजों की समरूपता, आधारभूत समानुपातिकता प्रमेय और पाइथागोरस प्रमेय का अध्ययन है। समरूपता की कसौटियाँ और मध्यबिंदु प्रमेय भी शामिल हैं।",
+  "overviewEn": "This chapter studies similarity of triangles, the Basic Proportionality Theorem and the Pythagoras theorem. Criteria for similarity and the midpoint theorem are also included.",
+  "keyPointGroups": [
+    {
+      "heading": "1. त्रिभुज — मुख्य अवधारणाएँ",
+      "points": [
+        "समरूप त्रिभुज: वह त्रिभुज युग्म जिनके संगत कोण बराबर हों और संगत भुजाएँ समानुपात में हों, परंतु आकार भिन्न हो सकता है।",
+        "सर्वांगसम त्रिभुज: वह त्रिभुज युग्म जिनकी संगत भुजाएँ और संगत कोण सभी बराबर हों, अर्थात् आकार और माप दोनों समान हों।",
+        "आधारभूत समानुपात प्रमेय: त्रिभुज की एक भुजा के समानांतर खींची गई रेखा शेष दो भुजाओं को समान अनुपात में विभाजित करती है, जिसे थेल्स प्रमेय भी कहते हैं।",
+        "पाइथागोरस प्रमेय: समकोण त्रिभुज में कर्ण का वर्ग शेष दो भुजाओं के वर्गों के योग के बराबर होता है, अर्थात् कर्ण^2 = लंब^2 + आधार^2।"
+      ]
+    },
+    {
+      "heading": "2. त्रिभुज — प्रमुख तथ्य",
+      "points": [
+        "मध्यबिंदु प्रमेय: त्रिभुज की किन्हीं दो भुजाओं के मध्यबिंदुओं को जोड़ने वाला रेखाखंड तीसरी भुजा के समानांतर और उसकी आधी लंबाई का होता है।",
+        "SSS समरूपता कसौटी: यदि दो त्रिभुजों की संगत भुजाएँ समानुपात में हों तो दोनों त्रिभुज समरूप होते हैं।",
+        "SAS समरूपता कसौटी: यदि दो त्रिभुजों की संगत भुजाओं के एक युग्म के बीच का कोण बराबर हो और वे भुजाएँ समानुपात में हों तो त्रिभुज समरूप होते हैं।"
+      ]
+    },
+    {
+      "heading": "3. समरूपता की कसौटियाँ एवं पाइथागोरस प्रमेय",
+      "points": [
+        "थेल्स प्रमेय: DE ∥ BC ⇒ AD/DB = AE/EC।",
+        "समरूपता की कसौटियाँ AA, SSS और SAS हैं।",
+        "समरूप त्रिभुजों के क्षेत्रफलों का अनुपात संगत भुजाओं के अनुपात का वर्ग होता है।",
+        "पाइथागोरस: कर्ण^2 = लंब^2 + आधार^2; विलोम से समकोण त्रिभुज की पहचान होती है।",
+        "मध्यबिंदु प्रमेय: दो भुजाओं के मध्यबिंदुओं को जोड़ने वाला रेखाखंड तीसरी भुजा के समानांतर और उसकी आधी होता है।",
+        "समरूप त्रिभुजों में संगत भुजाओं का अनुपात परिमापों के अनुपात के बराबर होता है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Triangles — Key Concepts",
+      "points": [
+        "Similar triangles: A pair of triangles whose corresponding angles are equal and corresponding sides are proportional, though size may differ.",
+        "Congruent triangles: A pair of triangles whose corresponding sides and corresponding angles are all equal, that is, both shape and size are the same.",
+        "Basic Proportionality Theorem: A line drawn parallel to one side of a triangle divides the other two sides in the same ratio, also called the Thales theorem.",
+        "Pythagoras theorem: In a right triangle the square of the hypotenuse equals the sum of squares of the other two sides, that is, hypotenuse^2 = perpendicular^2 + base^2."
+      ]
+    },
+    {
+      "heading": "2. Triangles — Important Facts",
+      "points": [
+        "Midpoint theorem: The segment joining the midpoints of two sides of a triangle is parallel to the third side and half its length.",
+        "SSS similarity criterion: If the corresponding sides of two triangles are proportional, then the two triangles are similar.",
+        "SAS similarity criterion: If an angle of one triangle equals the included angle of another and the sides around these angles are proportional, the triangles are similar."
+      ]
+    },
+    {
+      "heading": "3. Similarity Criteria and the Pythagoras Theorem",
+      "points": [
+        "Thales theorem: DE ∥ BC ⇒ AD/DB = AE/EC.",
+        "The similarity criteria are AA, SSS and SAS.",
+        "The ratio of areas of similar triangles is the square of the ratio of corresponding sides.",
+        "Pythagoras: hypotenuse^2 = perpendicular^2 + base^2; the converse identifies a right triangle.",
+        "Midpoint theorem: the segment joining the midpoints of two sides is parallel to the third side and half its length.",
+        "In similar triangles the ratio of corresponding sides equals the ratio of perimeters."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "समरूप त्रिभुज",
+      "englishTerm": "Similar triangles",
+      "definition": "वह त्रिभुज युग्म जिनके संगत कोण बराबर हों और संगत भुजाएँ समानुपात में हों, परंतु आकार भिन्न हो सकता है।"
+    },
+    {
+      "term": "सर्वांगसम त्रिभुज",
+      "englishTerm": "Congruent triangles",
+      "definition": "वह त्रिभुज युग्म जिनकी संगत भुजाएँ और संगत कोण सभी बराबर हों, अर्थात् आकार और माप दोनों समान हों।"
+    },
+    {
+      "term": "आधारभूत समानुपात प्रमेय",
+      "englishTerm": "Basic Proportionality Theorem",
+      "definition": "त्रिभुज की एक भुजा के समानांतर खींची गई रेखा शेष दो भुजाओं को समान अनुपात में विभाजित करती है, जिसे थेल्स प्रमेय भी कहते हैं।"
+    },
+    {
+      "term": "पाइथागोरस प्रमेय",
+      "englishTerm": "Pythagoras theorem",
+      "definition": "समकोण त्रिभुज में कर्ण का वर्ग शेष दो भुजाओं के वर्गों के योग के बराबर होता है, अर्थात् कर्ण^2 = लंब^2 + आधार^2।"
+    }
+  ],
+  "table": {
+    "title": "त्रिभुज — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "समरूप त्रिभुज",
+        "वह त्रिभुज युग्म जिनके संगत कोण बराबर हों और संगत भुजाएँ समानुपात में हों, परंतु आकार भिन्न हो सकता है।"
+      ],
+      [
+        "सर्वांगसम त्रिभुज",
+        "वह त्रिभुज युग्म जिनकी संगत भुजाएँ और संगत कोण सभी बराबर हों, अर्थात् आकार और माप दोनों समान हों।"
+      ],
+      [
+        "आधारभूत समानुपात प्रमेय",
+        "त्रिभुज की एक भुजा के समानांतर खींची गई रेखा शेष दो भुजाओं को समान अनुपात में विभाजित करती है, जिसे थेल्स प्रमेय भी कहते हैं।"
+      ],
+      [
+        "पाइथागोरस प्रमेय",
+        "समकोण त्रिभुज में कर्ण का वर्ग शेष दो भुजाओं के वर्गों के योग के बराबर होता है, अर्थात् कर्ण^2 = लंब^2 + आधार^2।"
+      ],
+      [
+        "मध्यबिंदु प्रमेय",
+        "त्रिभुज की किन्हीं दो भुजाओं के मध्यबिंदुओं को जोड़ने वाला रेखाखंड तीसरी भुजा के समानांतर और उसकी आधी लंबाई का होता है।"
+      ],
+      [
+        "SSS समरूपता कसौटी",
+        "यदि दो त्रिभुजों की संगत भुजाएँ समानुपात में हों तो दोनों त्रिभुज समरूप होते हैं।"
+      ],
+      [
+        "SAS समरूपता कसौटी",
+        "यदि दो त्रिभुजों की संगत भुजाओं के एक युग्म के बीच का कोण बराबर हो और वे भुजाएँ समानुपात में हों तो त्रिभुज समरूप होते हैं।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Triangles — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Similar triangles",
+        "A pair of triangles whose corresponding angles are equal and corresponding sides are proportional, though size may differ."
+      ],
+      [
+        "Congruent triangles",
+        "A pair of triangles whose corresponding sides and corresponding angles are all equal, that is, both shape and size are the same."
+      ],
+      [
+        "Basic Proportionality Theorem",
+        "A line drawn parallel to one side of a triangle divides the other two sides in the same ratio, also called the Thales theorem."
+      ],
+      [
+        "Pythagoras theorem",
+        "In a right triangle the square of the hypotenuse equals the sum of squares of the other two sides, that is, hypotenuse^2 = perpendicular^2 + base^2."
+      ],
+      [
+        "Midpoint theorem",
+        "The segment joining the midpoints of two sides of a triangle is parallel to the third side and half its length."
+      ],
+      [
+        "SSS similarity criterion",
+        "If the corresponding sides of two triangles are proportional, then the two triangles are similar."
+      ],
+      [
+        "SAS similarity criterion",
+        "If an angle of one triangle equals the included angle of another and the sides around these angles are proportional, the triangles are similar."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "वह त्रिभुज युग्म जिनके संगत कोण बराबर हों और संगत भुजाएँ समानुपात में हों, परंतु आकार भिन्न हो सकता है।",
+    "वह त्रिभुज युग्म जिनकी संगत भुजाएँ और संगत कोण सभी बराबर हों, अर्थात् आकार और माप दोनों समान हों।",
+    "त्रिभुज की एक भुजा के समानांतर खींची गई रेखा शेष दो भुजाओं को समान अनुपात में विभाजित करती है, जिसे थेल्स प्रमेय भी कहते हैं।",
+    "समकोण त्रिभुज में कर्ण का वर्ग शेष दो भुजाओं के वर्गों के योग के बराबर होता है, अर्थात् कर्ण^2 = लंब^2 + आधार^2।",
+    "त्रिभुज की किन्हीं दो भुजाओं के मध्यबिंदुओं को जोड़ने वाला रेखाखंड तीसरी भुजा के समानांतर और उसकी आधी लंबाई का होता है।",
+    "यदि दो त्रिभुजों की संगत भुजाएँ समानुपात में हों तो दोनों त्रिभुज समरूप होते हैं।",
+    "यदि दो त्रिभुजों की संगत भुजाओं के एक युग्म के बीच का कोण बराबर हो और वे भुजाएँ समानुपात में हों तो त्रिभुज समरूप होते हैं।",
+    "समरूप त्रिभुजों के क्षेत्रफलों का अनुपात उनकी संगत भुजाओं के अनुपात के वर्ग के बराबर होता है।",
+    "6, 8, 10 तथा 5, 12, 13 पाइथागोरस त्रिक हैं: 6^2 + 8^2 = 10^2।",
+    "DE ∥ BC होने पर ΔADE ∼ ΔABC, इसलिए AD/AB = AE/AC = DE/BC।"
+  ],
+  "importantFactsEn": [
+    "A pair of triangles whose corresponding angles are equal and corresponding sides are proportional, though size may differ.",
+    "A pair of triangles whose corresponding sides and corresponding angles are all equal, that is, both shape and size are the same.",
+    "A line drawn parallel to one side of a triangle divides the other two sides in the same ratio, also called the Thales theorem.",
+    "In a right triangle the square of the hypotenuse equals the sum of squares of the other two sides, that is, hypotenuse^2 = perpendicular^2 + base^2.",
+    "The segment joining the midpoints of two sides of a triangle is parallel to the third side and half its length.",
+    "If the corresponding sides of two triangles are proportional, then the two triangles are similar.",
+    "If an angle of one triangle equals the included angle of another and the sides around these angles are proportional, the triangles are similar.",
+    "The ratio of areas of similar triangles equals the square of the ratio of their corresponding sides.",
+    "6, 8, 10 and 5, 12, 13 are Pythagorean triples: 6^2 + 8^2 = 10^2.",
+    "When DE ∥ BC, ΔADE ∼ ΔABC, hence AD/AB = AE/AC = DE/BC."
+  ],
+  "mcqs": [
+    {
+      "id": "mathematics10-ch6-m1",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics10-6-t1",
+      "subTopicId": "mathematics10-6-t1-s1",
+      "topicCode": "6.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "दो समरूप त्रिभुजों की भुजाएँ 4 : 9 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात होगा:",
+      "question": "दो समरूप त्रिभुजों की भुजाएँ 4 : 9 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात होगा:",
+      "questionEn": "Sides of two similar triangles are in the ratio 4 : 9. Areas of these triangles are in the ratio:",
+      "options": [
+        "16 : 81",
+        "4 : 9",
+        "81 : 16",
+        "2 : 3"
+      ],
+      "optionsEn": [
+        "16 : 81",
+        "4 : 9",
+        "81 : 16",
+        "2 : 3"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "क्षेत्रफलों का अनुपात = (भुजाओं का अनुपात)² = (4/9)² = 16 : 81।",
+      "explanation": "क्षेत्रफलों का अनुपात = (भुजाओं का अनुपात)² = (4/9)² = 16 : 81।",
+      "explanationEn": "Area ratio = (4/9)² = 16 : 81."
+    },
+    {
+      "id": "mathematics10-ch6-m2",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics10-6-t1",
+      "subTopicId": "mathematics10-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "△ABC में AB = 6√3 cm, AC = 12 cm और BC = 6 cm हैं। कोण B है:",
+      "question": "△ABC में AB = 6√3 cm, AC = 12 cm और BC = 6 cm हैं। कोण B है:",
+      "questionEn": "In △ABC, AB = 6√3 cm, AC = 12 cm, and BC = 6 cm. The angle B is:",
+      "options": [
+        "120°",
+        "90°",
+        "60°",
+        "45°"
+      ],
+      "optionsEn": [
+        "120°",
+        "90°",
+        "60°",
+        "45°"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "AB² + BC² = 108 + 36 = 144 = AC², अतः ∠B = 90°।",
+      "explanation": "AB² + BC² = 108 + 36 = 144 = AC², अतः ∠B = 90°।",
+      "explanationEn": "AB² + BC² = 108 + 36 = 144 = AC² ⇒ ∠B = 90°."
+    },
+    {
+      "id": "mathematics10-ch6-m3",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics10-6-t1",
+      "subTopicId": "mathematics10-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "△ABC में DE ∥ BC, AD = 1.5 cm, DB = 3 cm और AE = 1 cm हो, तो EC होगा:",
+      "question": "△ABC में DE ∥ BC, AD = 1.5 cm, DB = 3 cm और AE = 1 cm हो, तो EC होगा:",
+      "questionEn": "In △ABC, DE ∥ BC with AD = 1.5 cm, DB = 3 cm, and AE = 1 cm. Then EC is:",
+      "options": [
+        "1.5 cm",
+        "3 cm",
+        "2 cm",
+        "4 cm"
+      ],
+      "optionsEn": [
+        "1.5 cm",
+        "3 cm",
+        "2 cm",
+        "4 cm"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "AD/DB = AE/EC ⇒ 1.5/3 = 1/EC ⇒ EC = 2 cm।",
+      "explanation": "AD/DB = AE/EC ⇒ 1.5/3 = 1/EC ⇒ EC = 2 cm।",
+      "explanationEn": "By BPT: 1.5/3 = 1/EC ⇒ EC = 2 cm."
+    },
+    {
+      "id": "mathematics10-ch6-m4",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics10-6-t1",
+      "subTopicId": "mathematics10-6-t1-s1",
+      "topicCode": "6.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "conceptual",
+      "q": "सभी समबाहु त्रिभुज होते हैं:",
+      "question": "सभी समबाहु त्रिभुज होते हैं:",
+      "questionEn": "All equilateral triangles are always:",
+      "options": [
+        "सर्वांगसम",
+        "विषमबाहु",
+        "समकोण",
+        "समरूप"
+      ],
+      "optionsEn": [
+        "Congruent",
+        "Scalene",
+        "Right-angled",
+        "Similar"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "सभी समबाहु त्रिभुजों के कोण 60°, 60°, 60° होते हैं, अतः AA से वे सदैव समरूप होते हैं।",
+      "explanation": "सभी समबाहु त्रिभुजों के कोण 60°, 60°, 60° होते हैं, अतः AA से वे सदैव समरूप होते हैं।",
+      "explanationEn": "All angles are 60°, so all equilateral triangles are similar."
+    },
+    {
+      "id": "mathematics10-ch6-m5",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics10-6-t1",
+      "subTopicId": "mathematics10-6-t1-s1",
+      "topicCode": "6.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "दो समरूप त्रिभुजों के क्षेत्रफल 64 cm² और 121 cm² हैं। उनकी संगत भुजाओं का अनुपात होगा:",
+      "question": "दो समरूप त्रिभुजों के क्षेत्रफल 64 cm² और 121 cm² हैं। उनकी संगत भुजाओं का अनुपात होगा:",
+      "questionEn": "Areas of two similar triangles are 64 cm² and 121 cm². The ratio of their corresponding sides is:",
+      "options": [
+        "8 : 11",
+        "64 : 121",
+        "4 : 11",
+        "11 : 8"
+      ],
+      "optionsEn": [
+        "8 : 11",
+        "64 : 121",
+        "4 : 11",
+        "11 : 8"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "भुजा अनुपात = √(64/121) = 8 : 11।",
+      "explanation": "भुजा अनुपात = √(64/121) = 8 : 11।",
+      "explanationEn": "Side ratio = √(64/121) = 8 : 11."
+    },
+    {
+      "id": "mathematics10-ch6-m6",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics10-6-t1",
+      "subTopicId": "mathematics10-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "numerical",
+      "q": "एक समबाहु त्रिभुज ABC की भुजा 2a है। इसके प्रत्येक शीर्षलंब (ऊँचाई) की लंबाई है:",
+      "question": "एक समबाहु त्रिभुज ABC की भुजा 2a है। इसके प्रत्येक शीर्षलंब (ऊँचाई) की लंबाई है:",
+      "questionEn": "The side of an equilateral triangle is 2a. The length of each altitude is:",
+      "options": [
+        "a√2",
+        "a√3",
+        "2a√3",
+        "a"
+      ],
+      "optionsEn": [
+        "a√2",
+        "a√3",
+        "2a√3",
+        "a"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "ऊँचाई = √((2a)² − a²) = √(3a²) = a√3।",
+      "explanation": "ऊँचाई = √((2a)² − a²) = √(3a²) = a√3।",
+      "explanationEn": "Altitude = √((2a)² − a²) = a√3."
+    },
+    {
+      "id": "mathematics10-ch6-m7",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics10-6-t1",
+      "subTopicId": "mathematics10-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "conceptual",
+      "q": "△ABC एक समद्विबाहु त्रिभुज है जिसमें ∠C = 90° है। तब निम्नलिखित में से कौन सत्य है?",
+      "question": "△ABC एक समद्विबाहु त्रिभुज है जिसमें ∠C = 90° है। तब निम्नलिखित में से कौन सत्य है?",
+      "questionEn": "△ABC is an isosceles triangle right-angled at C. Which relation is TRUE?",
+      "options": [
+        "AB² = AC²",
+        "AC² = 2AB²",
+        "AB² = 2AC²",
+        "AB = 2AC"
+      ],
+      "optionsEn": [
+        "AB² = AC²",
+        "AC² = 2AB²",
+        "AB² = 2AC²",
+        "AB = 2AC"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "AC = BC तथा पाइथागोरस से AB² = AC² + BC² = 2AC²।",
+      "explanation": "AC = BC तथा पाइथागोरस से AB² = AC² + BC² = 2AC²।",
+      "explanationEn": "Since AC = BC, AB² = AC² + BC² = 2AC²."
+    },
+    {
+      "id": "mathematics10-ch6-m8",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics10-6-t1",
+      "subTopicId": "mathematics10-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "यदि एक समचतुर्भुज के विकर्ण 6 cm और 8 cm हैं, तो इसकी प्रत्येक भुजा की लंबाई होगी:",
+      "question": "यदि एक समचतुर्भुज के विकर्ण 6 cm और 8 cm हैं, तो इसकी प्रत्येक भुजा की लंबाई होगी:",
+      "questionEn": "If the diagonals of a rhombus are 6 cm and 8 cm, the length of each side is:",
+      "options": [
+        "4 cm",
+        "7 cm",
+        "10 cm",
+        "5 cm"
+      ],
+      "optionsEn": [
+        "4 cm",
+        "7 cm",
+        "10 cm",
+        "5 cm"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "विकर्ण समकोण पर समद्विभाजित करते हैं: भुजा = √(3² + 4²) = √25 = 5 cm।",
+      "explanation": "विकर्ण समकोण पर समद्विभाजित करते हैं: भुजा = √(3² + 4²) = √25 = 5 cm।",
+      "explanationEn": "Diagonals bisect at 90°: side = √(3² + 4²) = 5 cm."
+    },
+    {
+      "id": "mathematics10-ch6-m9",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics10-6-t1",
+      "subTopicId": "mathematics10-6-t1-s1",
+      "topicCode": "6.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "दो समरूप त्रिभुजों के परिमाप 30 cm और 20 cm हैं। यदि पहले त्रिभुज की एक भुजा 12 cm है, तो दूसरे की संगत भुजा होगी:",
+      "question": "दो समरूप त्रिभुजों के परिमाप 30 cm और 20 cm हैं। यदि पहले त्रिभुज की एक भुजा 12 cm है, तो दूसरे की संगत भुजा होगी:",
+      "questionEn": "Perimeters of two similar triangles are 30 cm and 20 cm. If one side of the first is 12 cm, the corresponding side of the second is:",
+      "options": [
+        "8 cm",
+        "6 cm",
+        "9 cm",
+        "10 cm"
+      ],
+      "optionsEn": [
+        "8 cm",
+        "6 cm",
+        "9 cm",
+        "10 cm"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "परिमाप अनुपात = भुजा अनुपात ⇒ 30/20 = 12/x ⇒ x = (12×20)/30 = 8 cm।",
+      "explanation": "परिमाप अनुपात = भुजा अनुपात ⇒ 30/20 = 12/x ⇒ x = (12×20)/30 = 8 cm।",
+      "explanationEn": "Perimeter ratio = side ratio ⇒ 30/20 = 12/x ⇒ x = 8 cm."
+    },
+    {
+      "id": "mathematics10-ch6-m10",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics10-6-t1",
+      "subTopicId": "mathematics10-6-t1-s3",
+      "topicCode": "6.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "conceptual",
+      "q": "आधारभूत आनुपातिकता प्रमेय (BPT) को किस अन्य नाम से जाना जाता है?",
+      "question": "आधारभूत आनुपातिकता प्रमेय (BPT) को किस अन्य नाम से जाना जाता है?",
+      "questionEn": "The Basic Proportionality Theorem (BPT) is also known as:",
+      "options": [
+        "पाइथागोरस प्रमेय",
+        "थेल्स प्रमेय",
+        "यूक्लिड प्रमेय",
+        "हेरोन प्रमेय"
+      ],
+      "optionsEn": [
+        "Pythagoras Theorem",
+        "Thales' Theorem",
+        "Euclid's Theorem",
+        "Heron's Theorem"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "BPT (प्रमेय 6.1) को यूनानी गणितज्ञ थेल्स के नाम पर थेल्स प्रमेय कहते हैं।",
+      "explanation": "BPT (प्रमेय 6.1) को यूनानी गणितज्ञ थेल्स के नाम पर थेल्स प्रमेय कहते हैं।",
+      "explanationEn": "BPT (Theorem 6.1) is famously known as Thales' Theorem."
+    },
+    {
+      "id": "mathematics10-ch6-m11",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics10-6-t1",
+      "subTopicId": "mathematics10-6-t1-s1",
+      "topicCode": "6.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): सभी सर्वांगसम त्रिभुज समरूप होते हैं। तर्क (R): सर्वांगसम त्रिभुजों के संगत कोण बराबर और संगत भुजाओं का अनुपात 1:1 होता है।",
+      "question": "अभिकथन (A): सभी सर्वांगसम त्रिभुज समरूप होते हैं। तर्क (R): सर्वांगसम त्रिभुजों के संगत कोण बराबर और संगत भुजाओं का अनुपात 1:1 होता है।",
+      "questionEn": "Assertion (A): All congruent triangles are similar. Reason (R): Congruent triangles have equal corresponding angles and sides in ratio 1:1.",
+      "options": [
+        "A और R दोनों सत्य हैं, R सही व्याख्या है",
+        "A और R दोनों सत्य हैं, R सही व्याख्या नहीं है",
+        "A सत्य है, R असत्य है",
+        "A असत्य है, R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R true, R explains A",
+        "Both A and R true, R does not explain A",
+        "A true, R false",
+        "A false, R true"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "बराबर कोण और समानुपाती भुजाएँ (अनुपात 1:1) समरूपता की दोनों शर्तें पूर्ण करती हैं।",
+      "explanation": "बराबर कोण और समानुपाती भुजाएँ (अनुपात 1:1) समरूपता की दोनों शर्तें पूर्ण करती हैं।",
+      "explanationEn": "Equal angles and constant ratio 1:1 satisfy both similarity requirements."
+    },
+    {
+      "id": "mathematics10-ch6-m12",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics10-6-t1",
+      "subTopicId": "mathematics10-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): 3 cm, 4 cm, 6 cm भुजाओं वाला त्रिभुज एक समकोण त्रिभुज है। तर्क (R): समकोण त्रिभुज में कर्ण² = आधार² + लंब² होता है।",
+      "question": "अभिकथन (A): 3 cm, 4 cm, 6 cm भुजाओं वाला त्रिभुज एक समकोण त्रिभुज है। तर्क (R): समकोण त्रिभुज में कर्ण² = आधार² + लंब² होता है।",
+      "questionEn": "Assertion (A): A triangle with sides 3 cm, 4 cm, 6 cm is a right triangle. Reason (R): In a right triangle, hypotenuse² = base² + perpendicular².",
+      "options": [
+        "A और R दोनों सत्य हैं, R सही व्याख्या है",
+        "A और R दोनों सत्य हैं, R सही व्याख्या नहीं है",
+        "A सत्य है, R असत्य है",
+        "A असत्य है, R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R true, R explains A",
+        "Both A and R true, R does not explain A",
+        "A true, R false",
+        "A false, R true"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "3² + 4² = 9 + 16 = 25 ≠ 36 = 6²। अतः यह समकोण त्रिभुज नहीं है (A असत्य, R सत्य)।",
+      "explanation": "3² + 4² = 9 + 16 = 25 ≠ 36 = 6²। अतः यह समकोण त्रिभुज नहीं है (A असत्य, R सत्य)।",
+      "explanationEn": "3² + 4² = 25 ≠ 36 = 6². Thus A is false and R is true."
+    },
+    {
+      "id": "mathematics10-ch6-m13",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics10-6-t1",
+      "subTopicId": "mathematics10-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "case-based",
+      "q": "एक व्यक्ति 15 m पूर्व जाता है और फिर 8 m उत्तर जाता है। वह अपने प्रारंभिक बिंदु से कितनी दूरी पर है?",
+      "question": "एक व्यक्ति 15 m पूर्व जाता है और फिर 8 m उत्तर जाता है। वह अपने प्रारंभिक बिंदु से कितनी दूरी पर है?",
+      "questionEn": "A man goes 15 m due east and then 8 m due north. How far is he from the starting point?",
+      "options": [
+        "17 m",
+        "23 m",
+        "13 m",
+        "19 m"
+      ],
+      "optionsEn": [
+        "17 m",
+        "23 m",
+        "13 m",
+        "19 m"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "पाइथागोरस से दूरी = √(15² + 8²) = √(225 + 64) = √289 = 17 m।",
+      "explanation": "पाइथागोरस से दूरी = √(15² + 8²) = √(225 + 64) = √289 = 17 m।",
+      "explanationEn": "Distance = √(15² + 8²) = √289 = 17 m."
+    },
+    {
+      "id": "mathematics10-ch6-m14",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics10-6-t1",
+      "subTopicId": "mathematics10-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "case-based",
+      "q": "90 cm की एक लड़की बल्ब लगे खंभे से 1.2 m/s की चाल से दूर जाती है। यदि बल्ब 3.6 m ऊँचा है, तो 4 s बाद छाया की लंबाई होगी:",
+      "question": "90 cm की एक लड़की बल्ब लगे खंभे से 1.2 m/s की चाल से दूर जाती है। यदि बल्ब 3.6 m ऊँचा है, तो 4 s बाद छाया की लंबाई होगी:",
+      "questionEn": "A girl of height 90 cm walks away from a lamp-post of height 3.6 m at 1.2 m/s. Her shadow length after 4 s is:",
+      "options": [
+        "1.2 m",
+        "1.6 m",
+        "2.0 m",
+        "2.4 m"
+      ],
+      "optionsEn": [
+        "1.2 m",
+        "1.6 m",
+        "2.0 m",
+        "2.4 m"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "4 s में दूरी = 4.8 m। समरूपता से: 3.6/0.9 = (4.8+x)/x ⇒ 4x = 4.8+x ⇒ 3x = 4.8 ⇒ x = 1.6 m।",
+      "explanation": "4 s में दूरी = 4.8 m। समरूपता से: 3.6/0.9 = (4.8+x)/x ⇒ 4x = 4.8+x ⇒ 3x = 4.8 ⇒ x = 1.6 m।",
+      "explanationEn": "Distance = 4.8 m. By similarity: 3.6/0.9 = (4.8+x)/x ⇒ 3x = 4.8 ⇒ x = 1.6 m."
+    },
+    {
+      "id": "mathematics10-ch6-m15",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics10-6-t1",
+      "subTopicId": "mathematics10-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "conceptual",
+      "q": "किसी त्रिभुज की दो भुजाओं के मध्य-बिंदुओं को मिलाने वाला रेखाखंड तीसरी भुजा का होता है:",
+      "question": "किसी त्रिभुज की दो भुजाओं के मध्य-बिंदुओं को मिलाने वाला रेखाखंड तीसरी भुजा का होता है:",
+      "questionEn": "The line segment joining the mid-points of two sides of a triangle is equal to:",
+      "options": [
+        "तीसरी भुजा के बराबर",
+        "तीसरी भुजा का दोगुना",
+        "तीसरी भुजा का आधा",
+        "तीसरी भुजा का एक-तिहाई"
+      ],
+      "optionsEn": [
+        "Equal to the third side",
+        "Double the third side",
+        "Half of the third side",
+        "One-third of the third side"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "मध्य-बिंदु प्रमेय (BPT उपप्रमेय) के अनुसार यह तीसरी भुजा के समांतर तथा उसका आधा होता है।",
+      "explanation": "मध्य-बिंदु प्रमेय (BPT उपप्रमेय) के अनुसार यह तीसरी भुजा के समांतर तथा उसका आधा होता है।",
+      "explanationEn": "By midpoint theorem, it is parallel to and half the length of the third side."
+    },
+    {
+      "id": "mathematics10-ch6-m16",
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "topicId": "mathematics10-6-t1",
+      "subTopicId": "mathematics10-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "conceptual",
+      "q": "दो वर्ग समरूप होते हैं यदि:",
+      "question": "दो वर्ग समरूप होते हैं यदि:",
+      "questionEn": "Two squares are always:",
+      "options": [
+        "केवल जब भुजाएँ समान हों",
+        "केवल जब क्षेत्रफल समान हों",
+        "कभी समरूप नहीं",
+        "सदैव समरूप"
+      ],
+      "optionsEn": [
+        "Only if sides are equal",
+        "Only if areas are equal",
+        "Never similar",
+        "Always similar"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "सभी वर्गों के चारों कोण 90° होते हैं और सभी भुजाएँ समान अनुपात में रहती हैं।",
+      "explanation": "सभी वर्गों के चारों कोण 90° होते हैं और सभी भुजाएँ समान अनुपात में रहती हैं।",
+      "explanationEn": "All angles are 90° and side ratios are equal, so all squares are similar."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "mathematics10-ch6-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "एक 10 m लंबी सीढ़ी दीवार के सहारे 8 m ऊँची खिड़की तक पहुँचती है। दीवार से सीढ़ी के निचले सिरे की दूरी ज्ञात कीजिए।",
+      "questionEn": "A 10 m ladder reaches a window 8 m above the ground. Find the distance of the foot of the ladder from the base of the wall.",
+      "answerPoints": [
+        "समकोण त्रिभुज में कर्ण = 10 m, ऊँचाई = 8 m, आधार = x m।",
+        "पाइथागोरस प्रमेय: x² + 8² = 10² ⇒ x² = 100 − 64 = 36।",
+        "अतः x = 6 m।"
+      ],
+      "answerPointsEn": [
+        "Hypotenuse = 10 m, perpendicular = 8 m, base = x m.",
+        "Pythagoras theorem: x² + 8² = 10² ⇒ x² = 36.",
+        "Hence x = 6 m."
+      ]
+    },
+    {
+      "id": "mathematics10-ch6-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "समरूप आकृतियों और सर्वांगसम आकृतियों में तीन अंतर लिखिए।",
+      "questionEn": "Write three differences between similar figures and congruent figures.",
+      "answerPoints": [
+        "आकार व माप: सर्वांगसम में आकार व माप दोनों समान; समरूप में केवल आकार समान (माप भिन्न हो सकता है)।",
+        "भुजाएँ: सर्वांगसम में संगत भुजाएँ बराबर (1:1); समरूप में संगत भुजाएँ समानुपाती।",
+        "चिह्न: सर्वांगसम (≅), समरूप (~)। सभी सर्वांगसम आकृतियाँ समरूप होती हैं पर विलोम सत्य नहीं।"
+      ],
+      "answerPointsEn": [
+        "Shape/Size: congruent have same shape & size; similar have same shape only.",
+        "Sides: congruent sides are equal (1:1); similar sides are proportional.",
+        "Symbol: congruent (≅), similar (~)."
+      ],
+      "topicId": "mathematics10-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "mathematics10-6-t1-s1"
+    },
+    {
+      "id": "mathematics10-ch6-s3",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "△ABC ~ △DEF है, ar(△ABC) = 64 cm², ar(△DEF) = 121 cm² और EF = 15.4 cm हो, तो BC ज्ञात कीजिए।",
+      "questionEn": "Let △ABC ~ △DEF with areas 64 cm² and 121 cm². If EF = 15.4 cm, find BC.",
+      "answerPoints": [
+        "ar(△ABC)/ar(△DEF) = (BC/EF)² ⇒ 64/121 = (BC/15.4)²।",
+        "दोनों पक्षों का वर्गमूल लेने पर: 8/11 = BC/15.4।",
+        "BC = (8 × 15.4)/11 = 8 × 1.4 = 11.2 cm।"
+      ],
+      "answerPointsEn": [
+        "ar(△ABC)/ar(△DEF) = (BC/EF)² ⇒ 64/121 = (BC/15.4)².",
+        "Square root: 8/11 = BC/15.4.",
+        "BC = 8 × 1.4 = 11.2 cm."
+      ]
+    },
+    {
+      "id": "mathematics10-ch6-s4",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "दो खंभे 6 m और 11 m ऊँचे हैं जो समतल भूमि पर खड़े हैं। यदि उनके पादों के बीच की दूरी 12 m हो, तो उनके ऊपरी सिरों की दूरी ज्ञात कीजिए।",
+      "questionEn": "Two poles of heights 6 m and 11 m stand on a plane ground. If the distance between their feet is 12 m, find the distance between their tops.",
+      "answerPoints": [
+        "ऊँचाई का अंतर = 11 − 6 = 5 m। क्षैतिज दूरी = 12 m।",
+        "समकोण त्रिभुज से सिरों की दूरी d = √(12² + 5²) = √(144 + 25)।",
+        "d = √169 = 13 m।"
+      ],
+      "answerPointsEn": [
+        "Height difference = 11 − 6 = 5 m; horizontal gap = 12 m.",
+        "Distance d = √(12² + 5²) = √169.",
+        "Hence d = 13 m."
+      ]
+    },
+    {
+      "id": "mathematics10-ch6-s5",
+      "year": "NCERT",
+      "marks": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "question": "सिद्ध कीजिए कि यदि △ABC में ∠C = 90° तथा AC = BC हो, तो AB² = 2AC² होता है।",
+      "questionEn": "Prove that in an isosceles triangle ABC right-angled at C, AB² = 2AC².",
+      "answerPoints": [
+        "दिया है: ∠C = 90° और AC = BC।",
+        "पाइथागोरस प्रमेय से: AB² = AC² + BC²।",
+        "BC = AC रखने पर: AB² = AC² + AC² = 2AC² (इति सिद्धम्)।"
+      ],
+      "answerPointsEn": [
+        "Given: ∠C = 90° and AC = BC.",
+        "By Pythagoras theorem: AB² = AC² + BC².",
+        "Substituting BC = AC gives AB² = 2AC²."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "mathematics10-ch6-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "hard",
+      "source": "ncert",
+      "question": "थेल्स प्रमेय (आधारभूत आनुपातिकता प्रमेय / BPT) का कथन लिखिए और इसे सिद्ध कीजिए।",
+      "questionEn": "State and prove Thales' Theorem (Basic Proportionality Theorem / BPT).",
+      "answerPoints": [
+        "[1 अंक] कथन एवं नामांकित चित्र: यदि △ABC में DE ∥ BC हो, तो सिद्ध करना है AD/DB = AE/EC।",
+        "[1 अंक] रचना: BE तथा CD को मिलाइए; DM ⊥ AC तथा EN ⊥ AB खींचिए।",
+        "[1 अंक] ar(△ADE)/ar(△BDE) = (½·AD·EN)/(½·DB·EN) = AD/DB …(1)।",
+        "[1 अंक] ar(△ADE)/ar(△DEC) = (½·AE·DM)/(½·EC·DM) = AE/EC …(2)।",
+        "[1 अंक] चूँकि △BDE और △DEC एक ही आधार DE और समांतर रेखाओं DE, BC के बीच हैं, इसलिए ar(△BDE)=ar(△DEC)। अतः (1) और (2) से AD/DB = AE/EC।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Statement & figure: In △ABC, DE ∥ BC; to prove AD/DB = AE/EC.",
+        "[1 mark] Construction: Join BE, CD; draw DM ⊥ AC and EN ⊥ AB.",
+        "[1 mark] ar(△ADE)/ar(△BDE) = AD/DB …(1).",
+        "[1 mark] ar(△ADE)/ar(△DEC) = AE/EC …(2).",
+        "[1 mark] Since △BDE and △DEC share base DE between parallels DE and BC, their areas are equal ⇒ AD/DB = AE/EC."
+      ],
+      "topicId": "mathematics10-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "mathematics10-6-t1-s3"
+    },
+    {
+      "id": "mathematics10-ch6-l2",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "hard",
+      "source": "ncert",
+      "question": "पाइथागोरस प्रमेय का कथन लिखिए और सिद्ध कीजिए कि समकोण त्रिभुज में कर्ण का वर्ग अन्य दो भुजाओं के वर्गों के योग के बराबर होता है।",
+      "questionEn": "State and prove the Pythagoras Theorem.",
+      "answerPoints": [
+        "[1 अंक] दिया है: △ABC जिसमें ∠B = 90°। सिद्ध करना है: AC² = AB² + BC²। रचना: BD ⊥ AC खींचिए।",
+        "[1 अंक] △ADB ~ △ABC (AA से, ∠A उभयनिष्ठ तथा ∠D = ∠B = 90°) ⇒ AD/AB = AB/AC ⇒ AB² = AD·AC …(1)।",
+        "[1 अंक] △BDC ~ △ABC (AA से, ∠C उभयनिष्ठ तथा ∠D = ∠B = 90°) ⇒ CD/BC = BC/AC ⇒ BC² = CD·AC …(2)।",
+        "[1 अंक] समीकरण (1) और (2) जोड़ने पर: AB² + BC² = AC(AD + CD)।",
+        "[1 अंक] चूँकि AD + CD = AC, अतः AB² + BC² = AC² (इति सिद्धम्)।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Given △ABC with ∠B = 90°. To prove AC² = AB² + BC². Construct BD ⊥ AC.",
+        "[1 mark] △ADB ~ △ABC ⇒ AB² = AD·AC …(1).",
+        "[1 mark] △BDC ~ △ABC ⇒ BC² = CD·AC …(2).",
+        "[1 mark] Add (1) and (2): AB² + BC² = AC(AD + CD).",
+        "[1 mark] Since AD + CD = AC, AB² + BC² = AC²."
+      ],
+      "topicId": "mathematics10-6-t1",
+      "topicCode": "6.1",
+      "subTopicId": "mathematics10-6-t1-s4"
+    },
+    {
+      "id": "mathematics10-ch6-l3",
+      "year": "NCERT",
+      "marks": 5,
+      "difficulty": "medium",
+      "source": "ncert",
+      "question": "एक समचतुर्भुज की भुजाओं के वर्गों का योग उसके विकर्णों के वर्गों के योग के बराबर होता है — सिद्ध कीजिए।",
+      "questionEn": "Prove that the sum of the squares of the sides of a rhombus is equal to the sum of the squares of its diagonals.",
+      "answerPoints": [
+        "[1 अंक] समचतुर्भुज ABCD में विकर्ण AC और BD बिंदु O पर समकोण (90°) पर परस्पर समद्विभाजित करते हैं।",
+        "[1 अंक] इसलिए AO = OC = AC/2 तथा BO = OD = BD/2।",
+        "[1 अंक] समकोण △AOB में: AB² = AO² + BO² = (AC/2)² + (BD/2)² = (AC² + BD²)/4।",
+        "[1 अंक] अतः 4AB² = AC² + BD²।",
+        "[1 अंक] चूँकि समचतुर्भुज की चारों भुजाएँ बराबर (AB=BC=CD=DA) होती हैं, इसलिए AB² + BC² + CD² + DA² = AC² + BD²।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Diagonals AC and BD of rhombus ABCD bisect each other at 90° at O.",
+        "[1 mark] AO = AC/2 and BO = BD/2.",
+        "[1 mark] In right △AOB: AB² = (AC/2)² + (BD/2)².",
+        "[1 mark] Multiply by 4: 4AB² = AC² + BD².",
+        "[1 mark] Since AB = BC = CD = DA, AB² + BC² + CD² + DA² = AC² + BD²."
+      ]
+    }
+  ],
+  "fullNotesHtml": "<div class=\"notes-enriched\">\n<h2>अध्याय 6: त्रिभुज (Triangles)</h2>\n<p class=\"lead\"><strong>BSEB परीक्षा भार:</strong> 4 अंक (प्रमेय पर आधारित MCQ + 2 अंक समरूपता/पाइथागोरस प्रश्न या 5 अंक प्रमेय सिद्धि)। थेल्स प्रमेय (BPT), समरूपता कसौटियाँ, क्षेत्रफल अनुपात और पाइथागोरस प्रमेय इस अध्याय के चार स्तंभ हैं।</p>\n\n<h3>1. समरूप आकृतियाँ एवं त्रिभुजों की समरूपता</h3>\n<p>दो त्रिभुज <code>△ABC</code> और <code>△DEF</code> <strong>समरूप (△ABC ~ △DEF)</strong> कहलाते हैं यदि: (i) उनके संगत कोण बराबर हों, तथा (ii) उनकी संगत भुजाएँ एक ही अनुपात (समानुपाती) में हों।</p>\n<ul>\n  <li><strong>ध्यान दें:</strong> सभी सर्वांगसम आकृतियाँ समरूप होती हैं, किंतु सभी समरूप आकृतियाँ सर्वांगसम नहीं होतीं।</li>\n  <li>सभी वृत्त, सभी वर्ग और सभी समबाहु त्रिभुज आपस में सदैव समरूप होते हैं।</li>\n</ul>\n\n<h3>2. थेल्स प्रमेय / आधारभूत आनुपातिकता प्रमेय (BPT — प्रमेय 6.1)</h3>\n<div class=\"formula-box\">\n  <p><strong>कथन:</strong> यदि किसी त्रिभुज की एक भुजा के समांतर अन्य दो भुजाओं को भिन्न-भिन्न बिंदुओं पर प्रतिच्छेद करने के लिए एक रेखा खींची जाए, तो ये अन्य दो भुजाएँ एक ही अनुपात में विभाजित हो जाती हैं।</p>\n  <p>यदि <code>DE ∥ BC</code>, तो <strong>AD / DB = AE / EC</strong> (तथा <code>AD / AB = AE / AC = DE / BC</code>)।</p>\n</div>\n<div class=\"diagram-box\">\n  <h4>आरेख 6.1: थेल्स प्रमेय (BPT) एवं समरूपता अनुपात</h4>\n  <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 250\" role=\"img\" aria-label=\"Thales Theorem / Basic Proportionality Theorem in triangle ABC with DE parallel to BC\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g transform=\"translate(20,10)\">\n    <polygon points=\"145,25 40,210 250,210\" fill=\"rgba(37,99,235,0.10)\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n    <line x1=\"92\" y1=\"118\" x2=\"198\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"2.8\"/>\n    <text x=\"145\" y=\"16\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">A</text>\n    <text x=\"25\" y=\"220\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">B</text>\n    <text x=\"256\" y=\"220\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">C</text>\n    <text x=\"72\" y=\"114\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">D</text>\n    <text x=\"208\" y=\"114\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">E</text>\n    <path d=\"M 138 118 L 146 113 L 146 123 Z\" fill=\"#dc2626\"/>\n    <path d=\"M 138 210 L 146 205 L 146 215 Z\" fill=\"#2563eb\"/>\n    <text x=\"145\" y=\"232\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"currentColor\">DE ∥ BC (थेल्स प्रमेय / BPT)</text>\n  </g>\n  <g transform=\"translate(320,35)\">\n    <rect x=\"0\" y=\"0\" width=\"255\" height=\"175\" rx=\"10\" fill=\"rgba(13,148,136,0.08)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <text x=\"128\" y=\"28\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0d9488\">मुख्य परिणाम (BPT &amp; समरूपता)</text>\n    <text x=\"20\" y=\"60\" font-size=\"12.5\" fill=\"currentColor\">1. AD / DB = AE / EC</text>\n    <text x=\"20\" y=\"88\" font-size=\"12.5\" fill=\"currentColor\">2. AD / AB = AE / AC = DE / BC</text>\n    <text x=\"20\" y=\"116\" font-size=\"12.5\" fill=\"currentColor\">3. △ADE ~ △ABC (AA समरूपता)</text>\n    <text x=\"20\" y=\"146\" font-size=\"12\" font-weight=\"700\" fill=\"#7c3aed\">ar(△ADE) / ar(△ABC) = (DE / BC)²</text>\n  </g>\n</svg>\n  <p class=\"caption\">रेखा DE भुजा BC के समांतर है, अतः △ADE ~ △ABC और संगत भुजाएँ समानुपाती हैं।</p>\n</div>\n\n<h3>3. समरूपता की तीन कसौटियाँ एवं प्रमुख प्रमेय</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>प्रमेय / कसौटी</th><th>शर्त</th><th>निष्कर्ष</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>AAA / AA समरूपता</td><td>∠A = ∠D, ∠B = ∠E (2 कोण बराबर)</td><td>△ABC ~ △DEF</td></tr>\n    <tr><td>SSS समरूपता</td><td>AB/DE = BC/EF = CA/FD</td><td>△ABC ~ △DEF</td></tr>\n    <tr><td>SAS समरूपता</td><td>AB/DE = AC/DF तथा ∠A = ∠D</td><td>△ABC ~ △DEF</td></tr>\n    <tr><td>क्षेत्रफल अनुपात (प्रमेय 6.6)</td><td>△ABC ~ △DEF</td><td>ar(△ABC)/ar(△DEF) = (AB/DE)² = (BC/EF)² = (CA/FD)²</td></tr>\n    <tr><td>पाइथागोरस प्रमेय (प्रमेय 6.8)</td><td>△ABC में ∠B = 90°</td><td>AC² = AB² + BC² (कर्ण² = लंब² + आधार²)</td></tr>\n  </tbody>\n</table>\n\n<h3>4. चरण-दर-चरण हल किए गए उदाहरण (Worked Numericals)</h3>\n<div class=\"example-box\">\n  <h4>उदाहरण 1: △ABC में DE ∥ BC है। यदि AD = 1.5 cm, DB = 3 cm और AE = 1 cm हो, तो EC ज्ञात कीजिए।</h4>\n  <ol>\n    <li>थेल्स प्रमेय से: AD / DB = AE / EC</li>\n    <li>1.5 / 3 = 1 / EC ⇒ 1/2 = 1/EC ⇒ <strong>EC = 2 cm</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 2: △ABC ~ △DEF है, ar(△ABC) = 64 cm², ar(△DEF) = 121 cm² और EF = 15.4 cm है, तो BC ज्ञात कीजिए।</h4>\n  <ol>\n    <li>प्रमेय 6.6 से: ar(△ABC) / ar(△DEF) = (BC / EF)²</li>\n    <li>64 / 121 = (BC / 15.4)² ⇒ वर्गमूल लेने पर: 8 / 11 = BC / 15.4।</li>\n    <li>BC = (8 × 15.4) / 11 = 8 × 1.4 = <strong>11.2 cm</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 3: एक 10 m लंबी सीढ़ी दीवार पर टिकी है और भूमि से 8 m ऊँची खिड़की तक पहुँचती है। दीवार के आधार से सीढ़ी के निचले सिरे की दूरी ज्ञात कीजिए।</h4>\n  <ol>\n    <li>सीढ़ी कर्ण = 10 m, ऊँचाई = 8 m, आधार = x m।</li>\n    <li>पाइथागोरस प्रमेय: x² + 8² = 10² ⇒ x² = 100 − 64 = 36 ⇒ <strong>x = 6 m</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 4: △ABC में AB = 6√3 cm, AC = 12 cm और BC = 6 cm हो, तो ∠B ज्ञात कीजिए।</h4>\n  <ol>\n    <li>AB² + BC² = (6√3)² + 6² = 108 + 36 = 144।</li>\n    <li>AC² = 12² = 144।</li>\n    <li>चूँकि AB² + BC² = AC², पाइथागोरस विलोम से AC के सामने का कोण <strong>∠B = 90°</strong> है।</li>\n  </ol>\n</div>\n\n<h3>5. सामान्य परीक्षा जाल व त्रुटियाँ (Common Board Traps)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>सामान्य भ्रम / गलती</th><th>सही गणितीय तथ्य</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>क्षेत्रफल अनुपात में वर्ग करना भूल जाना</td><td>क्षेत्रफल अनुपात = भुजा अनुपात का <strong>वर्ग</strong>! भुजा 4:9 ⇒ क्षेत्रफल <strong>16:81</strong>।</td></tr>\n    <tr><td>समरूपता लिखते समय शीर्षों का क्रम बिगाड़ना</td><td>संगत शीर्ष समान स्थान पर होने चाहिए (जैसे △ABC ~ △DEF में ∠A = ∠D, ∠B = ∠E)।</td></tr>\n    <tr><td>AD/AB = AE/EC लिख देना</td><td>सही अनुपात या तो AD/DB = AE/EC या AD/AB = AE/AC रखें — मिश्रित न करें!</td></tr>\n    <tr><td>समद्विबाहु समकोण त्रिभुज में AB² = AC² मान लेना</td><td>यदि ∠C = 90° और AC = BC, तो AB² = AC² + BC² = <strong>2AC²</strong>।</td></tr>\n  </tbody>\n</table>\n\n<h3>6. प्रमुख प्रमेयों का सारांश व उपप्रमेय (Corollary Sheet)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>प्रमेय संख्या</th><th>नाम</th><th>मुख्य कथन / परिणाम</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>प्रमेय 6.1</td><td>थेल्स / BPT</td><td>DE ∥ BC ⇒ AD/DB = AE/EC</td></tr>\n    <tr><td>प्रमेय 6.2</td><td>BPT का विलोम</td><td>AD/DB = AE/EC ⇒ DE ∥ BC</td></tr>\n    <tr><td>प्रमेय 6.3</td><td>AAA (या AA) समरूपता</td><td>संगत कोण बराबर ⇒ संगत भुजाएँ समानुपाती ⇒ समरूप</td></tr>\n    <tr><td>प्रमेय 6.4</td><td>SSS समरूपता</td><td>तीनों भुजाओं का अनुपात बराबर ⇒ त्रिभुज समरूप</td></tr>\n    <tr><td>प्रमेय 6.5</td><td>SAS समरूपता</td><td>दो भुजाएँ समानुपाती + उनके बीच का कोण बराबर ⇒ समरूप</td></tr>\n    <tr><td>प्रमेय 6.6</td><td>समरूप क्षेत्रफल अनुपात</td><td>क्षेत्रफल अनुपात = संगत भुजा/माध्यिका/ऊँचाई अनुपात का वर्ग</td></tr>\n    <tr><td>प्रमेय 6.8</td><td>पाइथागोरस प्रमेय</td><td>∠B = 90° ⇒ AC² = AB² + BC²</td></tr>\n    <tr><td>प्रमेय 6.9</td><td>पाइथागोरस का विलोम</td><td>AC² = AB² + BC² ⇒ ∠B = 90°</td></tr>\n  </tbody>\n</table>\n\n<h3>7. अतिरिक्त बोर्ड-स्तरीय हल किए गए उदाहरण</h3>\n<div class=\"example-box\">\n  <h4>उदाहरण 5: एक समलंब ABCD में AB ∥ DC है और विकर्ण AC व BD बिंदु O पर प्रतिच्छेद करते हैं। दर्शाइए कि AO/BO = CO/DO।</h4>\n  <ol>\n    <li>△AOB और △COD में: ∠AOB = ∠COD (शीर्षाभिमुख कोण)।</li>\n    <li>AB ∥ DC होने से ∠OAB = ∠OCD और ∠OBA = ∠ODC (एकांतर अंतःकोण)।</li>\n    <li>AA समरूपता से △AOB ~ △COD।</li>\n    <li>संगत भुजाएँ समानुपाती होती हैं: AO/CO = BO/DO ⇒ तिरछे गुणा/विनियम से <strong>AO/BO = CO/DO</strong>।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 6: दो समरूप त्रिभुजों के क्षेत्रफल बराबर हों, तो सिद्ध कीजिए कि वे सर्वांगसम होते हैं।</h4>\n  <ol>\n    <li>माना △ABC ~ △DEF तथा ar(△ABC) = ar(△DEF)।</li>\n    <li>प्रमेय 6.6 से: ar(△ABC)/ar(△DEF) = (AB/DE)² = (BC/EF)² = (CA/FD)²।</li>\n    <li>क्षेत्रफल समान होने से यह अनुपात 1 है ⇒ AB = DE, BC = EF, CA = FD।</li>\n    <li>SSS सर्वांगसमता कसौटी से <strong>△ABC ≅ △DEF</strong> (इति सिद्धम्)।</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>उदाहरण 7: एक हवाई जहाज एक हवाई अड्डे से उत्तर की ओर 1000 km/h और दूसरा पश्चिम की ओर 1200 km/h की चाल से उड़ता है। 1½ घंटे बाद उनके बीच की दूरी ज्ञात कीजिए।</h4>\n  <ol>\n    <li>1½ घंटे (3/2 h) में उत्तर दूरी = 1000 × 3/2 = 1500 km।</li>\n    <li>पश्चिम दूरी = 1200 × 3/2 = 1800 km।</li>\n    <li>उत्तर व पश्चिम के बीच कोण 90° है ⇒ दूरी = √(1500² + 1800²) = 300√(25 + 36) = <strong>300√61 km</strong>।</li>\n  </ol>\n</div>\n\n<h3>8. प्रमेय लेखन व परीक्षा चेकलिस्ट</h3>\n<ul>\n  <li>समरूपता और सर्वांगसमता में मुख्य अंतर: <strong>~</strong> (समान आकार) बनाम <strong>≅</strong> (समान आकार + समान माप)।</li>\n  <li>पाइथागोरस त्रिक (Pythagorean Triplets) जो MCQ में सीधे समय बचाते हैं: <code>(3,4,5)</code>, <code>(5,12,13)</code>, <code>(6,8,10)</code>, <code>(7,24,25)</code>, <code>(8,15,17)</code>, <code>(9,40,41)</code>।</li>\n  <li>यदि 5 अंक का प्रमेय पूछा जाए तो पेंसिल-स्केल से साफ चित्र बनाएँ और रचना वाली रेखा को डैश (dashed) लाइन से दिखाएँ।</li>\n</ul>\n\n<h3>9. NCERT Exemplar स्तर के त्वरित अभ्यास प्रश्न (Quick-Solve Bank)</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>समरूपता / पाइथागोरस प्रश्न</th><th>कुंजी सूत्र व चरण</th><th>अंतिम उत्तर</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>भुजा अनुपात 2 : 3 ⇒ क्षेत्रफल अनुपात</td><td>(2/3)² = 4/9</td><td><strong>4 : 9</strong></td></tr>\n    <tr><td>क्षेत्रफल अनुपात 25 : 49 ⇒ परिमाप अनुपात</td><td>√(25/49) = 5/7</td><td><strong>5 : 7</strong></td></tr>\n    <tr><td>आयत की भुजाएँ 9 cm, 12 cm ⇒ विकर्ण</td><td>√(9² + 12²) = √225</td><td><strong>15 cm</strong></td></tr>\n    <tr><td>समबाहु त्रिभुज (भुजा 8 cm) की ऊँचाई</td><td>(√3/2) × 8</td><td><strong>4√3 cm</strong></td></tr>\n    <tr><td>वर्ग की भुजा 10 cm ⇒ विकर्ण लंबाई</td><td>a√2 = 10√2</td><td><strong>10√2 cm</strong></td></tr>\n  </tbody>\n</table>\n<h3>10. समरूपता से जुड़े विशेष मानक सूत्र</h3>\n<ul>\n  <li><strong>समबाहु त्रिभुज:</strong> यदि भुजा <code>a</code> हो तो ऊँचाई = <code>(√3/2)a</code> तथा क्षेत्रफल = <code>(√3/4)a²</code>।</li>\n  <li><strong>समरूप त्रिभुजों की माध्यिकाएँ, कोण समद्विभाजक व शीर्षलंब:</strong> इन सभी का अनुपात संगत भुजाओं के अनुपात के बराबर होता है, और क्षेत्रफल अनुपात इन सबके <strong>वर्ग</strong> के बराबर होता है।</li>\n  <li><strong>समकोण त्रिभुज में कर्ण पर लंब:</strong> यदि ∠B = 90° और BD ⊥ AC, तो <code>BD² = AD · CD</code> (बहुत उपयोगी बोर्ड उपप्रमेय!)।</li>\n  <li><strong>चित्र लेबलिंग नियम:</strong> आकृति में समान कोणों को समान चाप (arc) चिह्न से दिखाएँ ताकि परीक्षक को एक नज़र में AA समरूपता स्पष्ट हो।</li>\n</ul>\n<div class=\"example-box\">\n  <h4>अतिरिक्त त्वरित जाँच: समरूप त्रिभुज एवं छाया प्रश्न</h4>\n  <p>एक 6 m ऊँचे ऊर्ध्वाधर स्तंभ की भूमि पर छाया की लंबाई 4 m है, उसी समय एक मीनार की छाया 28 m है। समरूपता से: 6/4 = h/28 ⇒ <strong>h = (6 × 28)/4 = 42 m</strong>। यह बोर्ड परीक्षा में 2 अंक का अत्यंत लोकप्रिय प्रश्न है।</p>\n</div>\n<div class=\"example-box\">\n  <h4>महत्वपूर्ण स्मरण सूत्र: समरूपता की तीन मुख्य कसौटियाँ</h4>\n  <p>AA (दो कोण बराबर), SSS (तीनों भुजाएँ समानुपाती), और SAS (दो भुजाएँ समानुपाती व उनके बीच का कोण बराबर)।</p>\n</div>\n\n<div class=\"expected-box\">\n  <h4>Expected 2027 — BSEB बोर्ड परीक्षा भार एवं फोकस</h4>\n  <ul>\n    <li><strong>अनुमानित अंक:</strong> 4–7 अंक (2–3 वस्तुनिष्ठ MCQ + 1 लघु या 5 अंक प्रमेय)।</li>\n    <li><strong>उच्च प्राथमिकता विषय:</strong> थेल्स प्रमेय (BPT) की उपपत्ति व अनुप्रयोग, समरूप त्रिभुजों के क्षेत्रफल का अनुपात, पाइथागोरस प्रमेय एवं उसका विलोम।</li>\n    <li><strong>लेखन टिप:</strong> प्रमेय सिद्ध करते समय स्पष्ट नामांकित चित्र + दिया है, सिद्ध करना है, रचना और उपपत्ति — चारों शीर्षक अवश्य लिखें।</li>\n  </ul>\n</div>\n</div>",
+  "fullNotesHtmlEn": "<div class=\"notes-enriched\">\n<h2>Chapter 6: Triangles</h2>\n<p class=\"lead\"><strong>BSEB Exam Weightage:</strong> 4 Marks (theorem-based MCQs + 2-mark similarity/Pythagoras problems or a 5-mark proof). Thales' Theorem (BPT), similarity criteria, area ratios, and the Pythagoras Theorem form the four pillars of this chapter.</p>\n\n<h3>1. Similar Figures &amp; Triangle Similarity</h3>\n<p>Two triangles <code>△ABC</code> and <code>△DEF</code> are <strong>similar (△ABC ~ △DEF)</strong> if: (i) their corresponding angles are equal, and (ii) their corresponding sides are in the same ratio (proportional).</p>\n<ul>\n  <li><strong>Note:</strong> All congruent figures are similar, but not all similar figures are congruent.</li>\n  <li>All circles, all squares, and all equilateral triangles are always similar to each other.</li>\n</ul>\n\n<h3>2. Basic Proportionality Theorem / Thales' Theorem (BPT — Theorem 6.1)</h3>\n<div class=\"formula-box\">\n  <p><strong>Statement:</strong> If a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, the other two sides are divided in the same ratio.</p>\n  <p>If <code>DE ∥ BC</code>, then <strong>AD / DB = AE / EC</strong> (and also <code>AD / AB = AE / AC = DE / BC</code>).</p>\n</div>\n<div class=\"diagram-box\">\n  <h4>Diagram 6.1: Thales' Theorem (BPT) &amp; Similarity Ratios</h4>\n  <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 250\" role=\"img\" aria-label=\"Thales Theorem / Basic Proportionality Theorem in triangle ABC with DE parallel to BC\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g transform=\"translate(20,10)\">\n    <polygon points=\"145,25 40,210 250,210\" fill=\"rgba(37,99,235,0.10)\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n    <line x1=\"92\" y1=\"118\" x2=\"198\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"2.8\"/>\n    <text x=\"145\" y=\"16\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">A</text>\n    <text x=\"25\" y=\"220\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">B</text>\n    <text x=\"256\" y=\"220\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">C</text>\n    <text x=\"72\" y=\"114\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">D</text>\n    <text x=\"208\" y=\"114\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">E</text>\n    <path d=\"M 138 118 L 146 113 L 146 123 Z\" fill=\"#dc2626\"/>\n    <path d=\"M 138 210 L 146 205 L 146 215 Z\" fill=\"#2563eb\"/>\n    <text x=\"145\" y=\"232\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"currentColor\">DE ∥ BC (थेल्स प्रमेय / BPT)</text>\n  </g>\n  <g transform=\"translate(320,35)\">\n    <rect x=\"0\" y=\"0\" width=\"255\" height=\"175\" rx=\"10\" fill=\"rgba(13,148,136,0.08)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <text x=\"128\" y=\"28\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0d9488\">मुख्य परिणाम (BPT &amp; समरूपता)</text>\n    <text x=\"20\" y=\"60\" font-size=\"12.5\" fill=\"currentColor\">1. AD / DB = AE / EC</text>\n    <text x=\"20\" y=\"88\" font-size=\"12.5\" fill=\"currentColor\">2. AD / AB = AE / AC = DE / BC</text>\n    <text x=\"20\" y=\"116\" font-size=\"12.5\" fill=\"currentColor\">3. △ADE ~ △ABC (AA समरूपता)</text>\n    <text x=\"20\" y=\"146\" font-size=\"12\" font-weight=\"700\" fill=\"#7c3aed\">ar(△ADE) / ar(△ABC) = (DE / BC)²</text>\n  </g>\n</svg>\n  <p class=\"caption\">Since DE is parallel to BC, △ADE ~ △ABC and corresponding sides are proportional.</p>\n</div>\n\n<h3>3. Similarity Criteria &amp; Core Theorems</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Theorem / Criterion</th><th>Condition</th><th>Conclusion</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>AAA / AA Similarity</td><td>∠A = ∠D, ∠B = ∠E (2 equal angles)</td><td>△ABC ~ △DEF</td></tr>\n    <tr><td>SSS Similarity</td><td>AB/DE = BC/EF = CA/FD</td><td>△ABC ~ △DEF</td></tr>\n    <tr><td>SAS Similarity</td><td>AB/DE = AC/DF and ∠A = ∠D</td><td>△ABC ~ △DEF</td></tr>\n    <tr><td>Area Ratio (Theorem 6.6)</td><td>△ABC ~ △DEF</td><td>ar(△ABC)/ar(△DEF) = (AB/DE)² = (BC/EF)² = (CA/FD)²</td></tr>\n    <tr><td>Pythagoras (Theorem 6.8)</td><td>∠B = 90° in △ABC</td><td>AC² = AB² + BC²</td></tr>\n  </tbody>\n</table>\n\n<h3>4. Step-by-Step Worked Numericals</h3>\n<div class=\"example-box\">\n  <h4>Example 1: In △ABC, DE ∥ BC. If AD = 1.5 cm, DB = 3 cm, and AE = 1 cm, find EC.</h4>\n  <ol>\n    <li>By BPT: AD / DB = AE / EC</li>\n    <li>1.5 / 3 = 1 / EC ⇒ 1/2 = 1/EC ⇒ <strong>EC = 2 cm</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 2: If △ABC ~ △DEF with ar(△ABC) = 64 cm², ar(△DEF) = 121 cm², and EF = 15.4 cm, find BC.</h4>\n  <ol>\n    <li>By Theorem 6.6: ar(△ABC) / ar(△DEF) = (BC / EF)²</li>\n    <li>64 / 121 = (BC / 15.4)² ⇒ taking square root: 8 / 11 = BC / 15.4.</li>\n    <li>BC = (8 × 15.4) / 11 = 8 × 1.4 = <strong>11.2 cm</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 3: A 10 m ladder reaches a window 8 m above the ground. Find the distance of its foot from the wall.</h4>\n  <ol>\n    <li>Hypotenuse = 10 m, height = 8 m, base = x m.</li>\n    <li>Pythagoras theorem: x² + 8² = 10² ⇒ x² = 100 − 64 = 36 ⇒ <strong>x = 6 m</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 4: In △ABC, AB = 6√3 cm, AC = 12 cm, and BC = 6 cm. Find ∠B.</h4>\n  <ol>\n    <li>AB² + BC² = (6√3)² + 6² = 108 + 36 = 144.</li>\n    <li>AC² = 12² = 144.</li>\n    <li>By converse of Pythagoras, the angle opposite AC is <strong>∠B = 90°</strong>.</li>\n  </ol>\n</div>\n\n<h3>5. Common Board Exam Traps &amp; Mistakes</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Common Trap / Mistake</th><th>Correct Mathematical Fact</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Forgetting to square the side ratio for area</td><td>Area ratio = <strong>square</strong> of side ratio! Sides 4:9 ⇒ Areas <strong>16:81</strong>.</td></tr>\n    <tr><td>Mismatching vertex order in similarity notation</td><td>Corresponding vertices must match positionally (△ABC ~ △DEF means ∠A = ∠D).</td></tr>\n    <tr><td>Mixing AD/AB = AE/EC</td><td>Keep symmetric ratios: either AD/DB = AE/EC or AD/AB = AE/AC.</td></tr>\n    <tr><td>Writing AB² = AC² for isosceles right triangle</td><td>If ∠C = 90° and AC = BC, then AB² = <strong>2AC²</strong>.</td></tr>\n  </tbody>\n</table>\n\n<h3>6. Complete Theorem Summary &amp; Corollaries</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Theorem No.</th><th>Name</th><th>Core Statement / Result</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Theorem 6.1</td><td>Thales' / BPT</td><td>DE ∥ BC ⇒ AD/DB = AE/EC</td></tr>\n    <tr><td>Theorem 6.2</td><td>Converse of BPT</td><td>AD/DB = AE/EC ⇒ DE ∥ BC</td></tr>\n    <tr><td>Theorem 6.3</td><td>AAA (or AA) Similarity</td><td>Equal corresponding angles ⇒ similar triangles</td></tr>\n    <tr><td>Theorem 6.4</td><td>SSS Similarity</td><td>Proportional corresponding sides ⇒ similar</td></tr>\n    <tr><td>Theorem 6.5</td><td>SAS Similarity</td><td>Two sides proportional + included angle equal ⇒ similar</td></tr>\n    <tr><td>Theorem 6.6</td><td>Area Ratio Theorem</td><td>Area ratio = square of side/median/altitude ratio</td></tr>\n    <tr><td>Theorem 6.8</td><td>Pythagoras Theorem</td><td>∠B = 90° ⇒ AC² = AB² + BC²</td></tr>\n    <tr><td>Theorem 6.9</td><td>Converse of Pythagoras</td><td>AC² = AB² + BC² ⇒ ∠B = 90°</td></tr>\n  </tbody>\n</table>\n\n<h3>7. Additional Board-Level Worked Numericals</h3>\n<div class=\"example-box\">\n  <h4>Example 5: Diagonals of a trapezium ABCD with AB ∥ DC intersect at O. Show that AO/BO = CO/DO.</h4>\n  <ol>\n    <li>In △AOB and △COD: ∠AOB = ∠COD (vertically opposite angles).</li>\n    <li>Since AB ∥ DC, ∠OAB = ∠OCD and ∠OBA = ∠ODC (alternate interior angles).</li>\n    <li>By AA similarity, △AOB ~ △COD.</li>\n    <li>Corresponding sides are proportional: AO/CO = BO/DO ⇒ <strong>AO/BO = CO/DO</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 6: Prove that if areas of two similar triangles are equal, they are congruent.</h4>\n  <ol>\n    <li>Let △ABC ~ △DEF with ar(△ABC) = ar(△DEF).</li>\n    <li>By Theorem 6.6: (AB/DE)² = (BC/EF)² = (CA/FD)² = ar(△ABC)/ar(△DEF) = 1.</li>\n    <li>Therefore AB = DE, BC = EF, and CA = FD.</li>\n    <li>By SSS congruence criterion, <strong>△ABC ≅ △DEF</strong>.</li>\n  </ol>\n</div>\n<div class=\"example-box\">\n  <h4>Example 7: One plane flies north at 1000 km/h and another flies west at 1200 km/h from the same airport. Find the distance between them after 1½ hours.</h4>\n  <ol>\n    <li>North distance in 3/2 h = 1000 × 3/2 = 1500 km.</li>\n    <li>West distance in 3/2 h = 1200 × 3/2 = 1800 km.</li>\n    <li>Right angle between north &amp; west ⇒ d = √(1500² + 1800²) = 300√(25 + 36) = <strong>300√61 km</strong>.</li>\n  </ol>\n</div>\n\n<h3>8. Proof-Writing &amp; Exam Checklist</h3>\n<ul>\n  <li>Symbol reminder: <strong>~</strong> means similar (same shape); <strong>≅</strong> means congruent (same shape &amp; size).</li>\n  <li>High-speed Pythagorean triplets for MCQs: <code>(3,4,5)</code>, <code>(5,12,13)</code>, <code>(6,8,10)</code>, <code>(7,24,25)</code>, <code>(8,15,17)</code>, <code>(9,40,41)</code>.</li>\n  <li>In 5-mark theorem proofs, draw construction lines dashed and cite the exact criterion (AA, SSS, SAS) at every similarity step.</li>\n</ul>\n\n<h3>9. NCERT Exemplar Quick-Solve Practice Table</h3>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"width:100%;border-collapse:collapse;\">\n  <thead>\n    <tr><th>Similarity / Pythagoras Prompt</th><th>Key Step</th><th>Final Answer</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Side ratio 2 : 3 ⇒ area ratio</td><td>(2/3)² = 4/9</td><td><strong>4 : 9</strong></td></tr>\n    <tr><td>Area ratio 25 : 49 ⇒ perimeter ratio</td><td>√(25/49) = 5/7</td><td><strong>5 : 7</strong></td></tr>\n    <tr><td>Rectangle sides 9 cm, 12 cm ⇒ diagonal</td><td>√(9² + 12²) = √225</td><td><strong>15 cm</strong></td></tr>\n    <tr><td>Equilateral triangle (side 8 cm) altitude</td><td>(√3/2) × 8</td><td><strong>4√3 cm</strong></td></tr>\n    <tr><td>Square side 10 cm ⇒ diagonal</td><td>a√2 = 10√2</td><td><strong>10√2 cm</strong></td></tr>\n  </tbody>\n</table>\n<h3>10. High-Yield Geometric Corollaries</h3>\n<ul>\n  <li><strong>Equilateral triangle (side a):</strong> Altitude = <code>(√3/2)a</code> and Area = <code>(√3/4)a²</code>.</li>\n  <li><strong>Corresponding linear parts:</strong> Medians, angle bisectors, altitudes, and perimeters of similar triangles share the exact same ratio as sides; area ratio is its <strong>square</strong>.</li>\n  <li><strong>Right-triangle altitude corollary:</strong> If ∠B = 90° and BD ⊥ AC, then <code>BD² = AD · CD</code>.</li>\n  <li><strong>Diagram tip:</strong> Mark equal angles with matching arcs so AA similarity is visually unmistakable.</li>\n</ul>\n<div class=\"example-box\">\n  <h4>Bonus Quick Check: Pole &amp; Tower Shadow Problem</h4>\n  <p>A vertical pole of length 6 m casts a shadow 4 m long on the ground, while at the same time a tower casts a shadow 28 m long. By AA similarity: 6/4 = h/28 ⇒ <strong>h = (6 × 28)/4 = 42 m</strong>. This is a classic 2-mark board exam favourite.</p>\n</div>\n<div class=\"example-box\">\n  <h4>Core Similarity Reminder</h4>\n  <p>AA (two equal angles), SSS (all three sides proportional), and SAS (two proportional sides with equal included angle). Remember: in any similarity proof, writing corresponding vertices in matching order ensures every side ratio and area ratio is automatically right.</p>\n</div>\n\n<div class=\"expected-box\">\n  <h4>Expected 2027 — BSEB Board Exam Weightage &amp; Focus</h4>\n  <ul>\n    <li><strong>Estimated Marks:</strong> 4–7 marks (2–3 objective MCQs + 1 short problem or 5-mark proof).</li>\n    <li><strong>High-Priority Topics:</strong> Thales' theorem (BPT) proof &amp; applications, area ratio of similar triangles, Pythagoras theorem &amp; converse.</li>\n    <li><strong>Scoring Tip:</strong> For theorem proofs, always write four clear headings: <em>Given, To Prove, Construction, Proof</em> alongside a neatly labelled figure.</li>\n  </ul>\n</div>\n</div>",
+  "unitLabelEn": "Unit III · Geometry & Coordinate Geometry",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-6-t1",
+      "code": "6.1",
+      "titleHi": "त्रिभुज — मुख्य अवधारणाएँ",
+      "titleEn": "Triangles — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-6-t1-s1",
+          "code": "6.1.1",
+          "titleHi": "समरूप त्रिभुज",
+          "titleEn": "Similar triangles"
+        },
+        {
+          "id": "mathematics10-6-t1-s2",
+          "code": "6.1.2",
+          "titleHi": "सर्वांगसम त्रिभुज",
+          "titleEn": "Congruent triangles"
+        },
+        {
+          "id": "mathematics10-6-t1-s3",
+          "code": "6.1.3",
+          "titleHi": "आधारभूत समानुपात प्रमेय",
+          "titleEn": "Basic Proportionality Theorem"
+        },
+        {
+          "id": "mathematics10-6-t1-s4",
+          "code": "6.1.4",
+          "titleHi": "पाइथागोरस प्रमेय",
+          "titleEn": "Pythagoras theorem"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-6-t2",
+      "code": "6.2",
+      "titleHi": "त्रिभुज — प्रमुख तथ्य",
+      "titleEn": "Triangles — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-6-t2-s1",
+          "code": "6.2.1",
+          "titleHi": "मध्यबिंदु प्रमेय",
+          "titleEn": "Midpoint theorem"
+        },
+        {
+          "id": "mathematics10-6-t2-s2",
+          "code": "6.2.2",
+          "titleHi": "SSS समरूपता कसौटी",
+          "titleEn": "SSS similarity criterion"
+        },
+        {
+          "id": "mathematics10-6-t2-s3",
+          "code": "6.2.3",
+          "titleHi": "SAS समरूपता कसौटी",
+          "titleEn": "SAS similarity criterion"
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "title": "थेल्स प्रमेय (BPT) एवं समरूप त्रिभुज अनुपात",
+    "titleEn": "Thales' Theorem (BPT) & Similarity Ratios",
+    "caption": "DE ∥ BC होने पर AD/DB = AE/EC और ar(△ADE)/ar(△ABC) = (DE/BC)²।",
+    "captionEn": "When DE ∥ BC, AD/DB = AE/EC and ar(△ADE)/ar(△ABC) = (DE/BC)².",
+    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 250\" role=\"img\" aria-label=\"Thales Theorem / Basic Proportionality Theorem in triangle ABC with DE parallel to BC\" style=\"width:100%;max-width:600px;height:auto;display:block;margin:1rem auto;\">\n  <g transform=\"translate(20,10)\">\n    <polygon points=\"145,25 40,210 250,210\" fill=\"rgba(37,99,235,0.10)\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n    <line x1=\"92\" y1=\"118\" x2=\"198\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"2.8\"/>\n    <text x=\"145\" y=\"16\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">A</text>\n    <text x=\"25\" y=\"220\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">B</text>\n    <text x=\"256\" y=\"220\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">C</text>\n    <text x=\"72\" y=\"114\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">D</text>\n    <text x=\"208\" y=\"114\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">E</text>\n    <path d=\"M 138 118 L 146 113 L 146 123 Z\" fill=\"#dc2626\"/>\n    <path d=\"M 138 210 L 146 205 L 146 215 Z\" fill=\"#2563eb\"/>\n    <text x=\"145\" y=\"232\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"currentColor\">DE ∥ BC (थेल्स प्रमेय / BPT)</text>\n  </g>\n  <g transform=\"translate(320,35)\">\n    <rect x=\"0\" y=\"0\" width=\"255\" height=\"175\" rx=\"10\" fill=\"rgba(13,148,136,0.08)\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n    <text x=\"128\" y=\"28\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0d9488\">मुख्य परिणाम (BPT &amp; समरूपता)</text>\n    <text x=\"20\" y=\"60\" font-size=\"12.5\" fill=\"currentColor\">1. AD / DB = AE / EC</text>\n    <text x=\"20\" y=\"88\" font-size=\"12.5\" fill=\"currentColor\">2. AD / AB = AE / AC = DE / BC</text>\n    <text x=\"20\" y=\"116\" font-size=\"12.5\" fill=\"currentColor\">3. △ADE ~ △ABC (AA समरूपता)</text>\n    <text x=\"20\" y=\"146\" font-size=\"12\" font-weight=\"700\" fill=\"#7c3aed\">ar(△ADE) / ar(△ABC) = (DE / BC)²</text>\n  </g>\n</svg>"
+  },
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "math10-ch6-27m1",
+        "chapterId": 6,
+        "chapterTitle": "अध्याय 6",
+        "chapterTitleEn": "Chapter 6",
+        "topicId": "mathematics10-6-t1",
+        "subTopicId": "mathematics10-6-t1-s1",
+        "topicCode": "6.1",
+        "layer": 2,
+        "difficulty": "easy",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "दो समरूप त्रिभुजों की भुजाएँ 4 : 9 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात होगा:",
+        "question": "दो समरूप त्रिभुजों की भुजाएँ 4 : 9 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात होगा:",
+        "questionEn": "Sides of two similar triangles are in the ratio 4 : 9. Areas of these triangles are in the ratio:",
+        "options": [
+          "16 : 81",
+          "4 : 9",
+          "81 : 16",
+          "2 : 3"
+        ],
+        "optionsEn": [
+          "16 : 81",
+          "4 : 9",
+          "81 : 16",
+          "2 : 3"
+        ],
+        "ans": 0,
+        "correctIndex": 0,
+        "exp": "क्षेत्रफलों का अनुपात = (भुजाओं का अनुपात)² = (4/9)² = 16 : 81।",
+        "explanation": "क्षेत्रफलों का अनुपात = (भुजाओं का अनुपात)² = (4/9)² = 16 : 81।",
+        "explanationEn": "Area ratio = (4/9)² = 16 : 81."
+      },
+      {
+        "id": "math10-ch6-27m2",
+        "chapterId": 6,
+        "chapterTitle": "अध्याय 6",
+        "chapterTitleEn": "Chapter 6",
+        "topicId": "mathematics10-6-t1",
+        "subTopicId": "mathematics10-6-t1-s1",
+        "topicCode": "6.1.1",
+        "layer": 2,
+        "difficulty": "easy",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "△ABC में AB = 6√3 cm, AC = 12 cm और BC = 6 cm हैं। कोण B है:",
+        "question": "△ABC में AB = 6√3 cm, AC = 12 cm और BC = 6 cm हैं। कोण B है:",
+        "questionEn": "In △ABC, AB = 6√3 cm, AC = 12 cm, and BC = 6 cm. The angle B is:",
+        "options": [
+          "120°",
+          "90°",
+          "60°",
+          "45°"
+        ],
+        "optionsEn": [
+          "120°",
+          "90°",
+          "60°",
+          "45°"
+        ],
+        "ans": 1,
+        "correctIndex": 1,
+        "exp": "AB² + BC² = 108 + 36 = 144 = AC², अतः ∠B = 90°।",
+        "explanation": "AB² + BC² = 108 + 36 = 144 = AC², अतः ∠B = 90°।",
+        "explanationEn": "AB² + BC² = 108 + 36 = 144 = AC² ⇒ ∠B = 90°."
+      },
+      {
+        "id": "math10-ch6-27m3",
+        "chapterId": 6,
+        "chapterTitle": "अध्याय 6",
+        "chapterTitleEn": "Chapter 6",
+        "topicId": "mathematics10-6-t1",
+        "subTopicId": "mathematics10-6-t1-s1",
+        "topicCode": "6.1.1",
+        "layer": 2,
+        "difficulty": "hard",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "questionType": "case-based",
+        "q": "90 cm की एक लड़की बल्ब लगे खंभे से 1.2 m/s की चाल से दूर जाती है। यदि बल्ब 3.6 m ऊँचा है, तो 4 s बाद छाया की लंबाई होगी:",
+        "question": "90 cm की एक लड़की बल्ब लगे खंभे से 1.2 m/s की चाल से दूर जाती है। यदि बल्ब 3.6 m ऊँचा है, तो 4 s बाद छाया की लंबाई होगी:",
+        "questionEn": "A girl of height 90 cm walks away from a lamp-post of height 3.6 m at 1.2 m/s. Her shadow length after 4 s is:",
+        "options": [
+          "1.2 m",
+          "1.6 m",
+          "2.0 m",
+          "2.4 m"
+        ],
+        "optionsEn": [
+          "1.2 m",
+          "1.6 m",
+          "2.0 m",
+          "2.4 m"
+        ],
+        "ans": 1,
+        "correctIndex": 1,
+        "exp": "4 s में दूरी = 4.8 m। समरूपता से: 3.6/0.9 = (4.8+x)/x ⇒ 4x = 4.8+x ⇒ 3x = 4.8 ⇒ x = 1.6 m।",
+        "explanation": "4 s में दूरी = 4.8 m। समरूपता से: 3.6/0.9 = (4.8+x)/x ⇒ 4x = 4.8+x ⇒ 3x = 4.8 ⇒ x = 1.6 m।",
+        "explanationEn": "Distance = 4.8 m. By similarity: 3.6/0.9 = (4.8+x)/x ⇒ 3x = 4.8 ⇒ x = 1.6 m."
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "math10-ch6-27s1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "difficulty": "medium",
+        "source": "ncert",
+        "question": "△ABC ~ △DEF है, ar(△ABC) = 64 cm², ar(△DEF) = 121 cm² और EF = 15.4 cm हो, तो BC ज्ञात कीजिए।",
+        "questionEn": "Let △ABC ~ △DEF with areas 64 cm² and 121 cm². If EF = 15.4 cm, find BC.",
+        "answerPoints": [
+          "ar(△ABC)/ar(△DEF) = (BC/EF)² ⇒ 64/121 = (BC/15.4)²।",
+          "दोनों पक्षों का वर्गमूल लेने पर: 8/11 = BC/15.4।",
+          "BC = (8 × 15.4)/11 = 8 × 1.4 = 11.2 cm।"
+        ],
+        "answerPointsEn": [
+          "ar(△ABC)/ar(△DEF) = (BC/EF)² ⇒ 64/121 = (BC/15.4)².",
+          "Square root: 8/11 = BC/15.4.",
+          "BC = 8 × 1.4 = 11.2 cm."
+        ]
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "math10-ch6-27l1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "difficulty": "hard",
+        "source": "ncert",
+        "question": "थेल्स प्रमेय (आधारभूत आनुपातिकता प्रमेय / BPT) का कथन लिखिए और इसे सिद्ध कीजिए।",
+        "questionEn": "State and prove Thales' Theorem (Basic Proportionality Theorem / BPT).",
+        "answerPoints": [
+          "[1 अंक] कथन एवं नामांकित चित्र: यदि △ABC में DE ∥ BC हो, तो सिद्ध करना है AD/DB = AE/EC।",
+          "[1 अंक] रचना: BE तथा CD को मिलाइए; DM ⊥ AC तथा EN ⊥ AB खींचिए।",
+          "[1 अंक] ar(△ADE)/ar(△BDE) = (½·AD·EN)/(½·DB·EN) = AD/DB …(1)।",
+          "[1 अंक] ar(△ADE)/ar(△DEC) = (½·AE·DM)/(½·EC·DM) = AE/EC …(2)।",
+          "[1 अंक] चूँकि △BDE और △DEC एक ही आधार DE और समांतर रेखाओं DE, BC के बीच हैं, इसलिए ar(△BDE)=ar(△DEC)। अतः (1) और (2) से AD/DB = AE/EC।"
+        ],
+        "answerPointsEn": [
+          "[1 mark] Statement & figure: In △ABC, DE ∥ BC; to prove AD/DB = AE/EC.",
+          "[1 mark] Construction: Join BE, CD; draw DM ⊥ AC and EN ⊥ AB.",
+          "[1 mark] ar(△ADE)/ar(△BDE) = AD/DB …(1).",
+          "[1 mark] ar(△ADE)/ar(△DEC) = AE/EC …(2).",
+          "[1 mark] Since △BDE and △DEC share base DE between parallels DE and BC, their areas are equal ⇒ AD/DB = AE/EC."
+        ],
+        "topicId": "mathematics10-6-t1",
+        "topicCode": "6.1",
+        "subTopicId": "mathematics10-6-t1-s3"
+      }
+    ]
+  }
+}

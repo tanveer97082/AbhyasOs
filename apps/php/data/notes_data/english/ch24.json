@@ -1,0 +1,493 @@
+{
+  "id": 24,
+  "unitId": "eng-u3",
+  "unitLabel": "Story of English",
+  "titleHindi": "24. Story of English Drama, Novel & Indian Writers",
+  "titleEnglish": "Story of English Drama, Novel & Indian Writers",
+  "bsebMarksRange": "5–8 Marks",
+  "overview": "Covers the rise of English Drama (Miracle/Morality plays, Shakespeare, Shaw) and Novel (Richardson, Fielding, Austen, Dickens) along with major Indian English writers like R. K. Narayan, Mulk Raj Anand, Raja Rao, Rabindranath Tagore, and Sarojini Naidu.",
+  "keyPointGroups": [
+    {
+      "heading": "Drama, Novel & Indian Writers",
+      "points": [
+        "Father of English Drama: William Shakespeare (Hamlet, Macbeth, Othello, King Lear).",
+        "Early Novelists: Samuel Richardson (Pamela), Henry Fielding (Tom Jones), Jane Austen (Pride and Prejudice), Charles Dickens (David Copperfield).",
+        "Indian English Trio: Mulk Raj Anand (Untouchable), R. K. Narayan (The Guide), Raja Rao (Kanthapura).",
+        "Nobel Laureate: Rabindranath Tagore (Gitanjali, 1913)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Tragedy & Comedy",
+      "def": "Two classical forms of drama; Shakespeare excelled in both."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Author",
+      "Famous Work"
+    ],
+    "rows": [
+      [
+        "William Shakespeare",
+        "Macbeth, Hamlet, Othello"
+      ],
+      [
+        "R. K. Narayan",
+        "The Guide, Malgudi Days"
+      ],
+      [
+        "Mulk Raj Anand",
+        "Untouchable, Coolie"
+      ],
+      [
+        "Rabindranath Tagore",
+        "Gitanjali"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Rabindranath Tagore won the Nobel Prize in 1913 for Gitanjali.",
+    "R. K. Narayan created the fictional town of Malgudi."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch24-mcq-1",
+      "q": "Who wrote \"The Guide\"?",
+      "options": [
+        "Mulk Raj Anand",
+        "R. K. Narayan",
+        "Raja Rao",
+        "Kamala Das"
+      ],
+      "ans": 1,
+      "exp": "R. K. Narayan wrote The Guide.",
+      "explanation": "R. K. Narayan wrote The Guide.",
+      "question": "Who wrote \"The Guide\"?",
+      "correctIndex": 1,
+      "questionEn": "Who wrote \"The Guide\"?",
+      "optionsEn": [
+        "Mulk Raj Anand",
+        "R. K. Narayan",
+        "Raja Rao",
+        "Kamala Das"
+      ],
+      "explanationEn": "R. K. Narayan wrote The Guide.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch24-mcq-2",
+      "q": "\"Gitanjali\" was written by:",
+      "options": [
+        "Sarojini Naidu",
+        "Rabindranath Tagore",
+        "Toru Dutt",
+        "Aurobindo"
+      ],
+      "ans": 1,
+      "exp": "Rabindranath Tagore wrote Gitanjali.",
+      "explanation": "Rabindranath Tagore wrote Gitanjali.",
+      "question": "\"Gitanjali\" was written by:",
+      "correctIndex": 1,
+      "questionEn": "\"Gitanjali\" was written by:",
+      "optionsEn": [
+        "Sarojini Naidu",
+        "Rabindranath Tagore",
+        "Toru Dutt",
+        "Aurobindo"
+      ],
+      "explanationEn": "Rabindranath Tagore wrote Gitanjali.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch24-mcq-3",
+      "q": "Who wrote \"Macbeth\" and \"Hamlet\"?",
+      "options": [
+        "Marlowe",
+        "William Shakespeare",
+        "G. B. Shaw",
+        "T. S. Eliot"
+      ],
+      "ans": 1,
+      "exp": "Shakespeare wrote Macbeth and Hamlet.",
+      "explanation": "Shakespeare wrote Macbeth and Hamlet.",
+      "question": "Who wrote \"Macbeth\" and \"Hamlet\"?",
+      "correctIndex": 1,
+      "questionEn": "Who wrote \"Macbeth\" and \"Hamlet\"?",
+      "optionsEn": [
+        "Marlowe",
+        "William Shakespeare",
+        "G. B. Shaw",
+        "T. S. Eliot"
+      ],
+      "explanationEn": "Shakespeare wrote Macbeth and Hamlet.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch24-mcq-4",
+      "q": "\"Pamela\" was written by:",
+      "question": "\"Pamela\" was written by:",
+      "questionEn": "\"Pamela\" was written by:",
+      "options": [
+        "Henry Fielding",
+        "Samuel Richardson",
+        "Jane Austen",
+        "Charles Dickens"
+      ],
+      "optionsEn": [
+        "Henry Fielding",
+        "Samuel Richardson",
+        "Jane Austen",
+        "Charles Dickens"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Samuel Richardson wrote Pamela.",
+      "explanation": "Samuel Richardson wrote Pamela.",
+      "explanationEn": "Samuel Richardson wrote Pamela.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch24-mcq-5",
+      "q": "\"Tom Jones\" was written by:",
+      "question": "\"Tom Jones\" was written by:",
+      "questionEn": "\"Tom Jones\" was written by:",
+      "options": [
+        "Samuel Richardson",
+        "Charles Dickens",
+        "Henry Fielding",
+        "Jane Austen"
+      ],
+      "optionsEn": [
+        "Samuel Richardson",
+        "Charles Dickens",
+        "Henry Fielding",
+        "Jane Austen"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Henry Fielding wrote Tom Jones.",
+      "explanation": "Henry Fielding wrote Tom Jones.",
+      "explanationEn": "Henry Fielding wrote Tom Jones.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch24-mcq-6",
+      "q": "\"Pride and Prejudice\" was written by:",
+      "question": "\"Pride and Prejudice\" was written by:",
+      "questionEn": "\"Pride and Prejudice\" was written by:",
+      "options": [
+        "Charlotte Bronte",
+        "George Eliot",
+        "Virginia Woolf",
+        "Jane Austen"
+      ],
+      "optionsEn": [
+        "Charlotte Bronte",
+        "George Eliot",
+        "Virginia Woolf",
+        "Jane Austen"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Jane Austen wrote Pride and Prejudice.",
+      "explanation": "Jane Austen wrote Pride and Prejudice.",
+      "explanationEn": "Jane Austen wrote Pride and Prejudice.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch24-mcq-7",
+      "q": "\"David Copperfield\" was written by:",
+      "question": "\"David Copperfield\" was written by:",
+      "questionEn": "\"David Copperfield\" was written by:",
+      "options": [
+        "Charles Dickens",
+        "Mark Twain",
+        "Thomas Hardy",
+        "Rudyard Kipling"
+      ],
+      "optionsEn": [
+        "Charles Dickens",
+        "Mark Twain",
+        "Thomas Hardy",
+        "Rudyard Kipling"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Charles Dickens wrote David Copperfield.",
+      "explanation": "Charles Dickens wrote David Copperfield.",
+      "explanationEn": "Charles Dickens wrote David Copperfield.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch24-mcq-8",
+      "q": "\"Untouchable\" was written by:",
+      "question": "\"Untouchable\" was written by:",
+      "questionEn": "\"Untouchable\" was written by:",
+      "options": [
+        "Raja Rao",
+        "Mulk Raj Anand",
+        "R. K. Narayan",
+        "Kamala Das"
+      ],
+      "optionsEn": [
+        "Raja Rao",
+        "Mulk Raj Anand",
+        "R. K. Narayan",
+        "Kamala Das"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Mulk Raj Anand wrote Untouchable.",
+      "explanation": "Mulk Raj Anand wrote Untouchable.",
+      "explanationEn": "Mulk Raj Anand wrote Untouchable.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch24-mcq-9",
+      "q": "\"Kanthapura\" was written by:",
+      "question": "\"Kanthapura\" was written by:",
+      "questionEn": "\"Kanthapura\" was written by:",
+      "options": [
+        "R. K. Narayan",
+        "Mulk Raj Anand",
+        "Raja Rao",
+        "Sarojini Naidu"
+      ],
+      "optionsEn": [
+        "R. K. Narayan",
+        "Mulk Raj Anand",
+        "Raja Rao",
+        "Sarojini Naidu"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Raja Rao wrote Kanthapura.",
+      "explanation": "Raja Rao wrote Kanthapura.",
+      "explanationEn": "Raja Rao wrote Kanthapura.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "eng-ch24-mcq-10",
+      "q": "Rabindranath Tagore won the Nobel Prize in 1913 for:",
+      "question": "Rabindranath Tagore won the Nobel Prize in 1913 for:",
+      "questionEn": "Rabindranath Tagore won the Nobel Prize in 1913 for:",
+      "options": [
+        "The Guide",
+        "Kanthapura",
+        "Coolie",
+        "Gitanjali"
+      ],
+      "optionsEn": [
+        "The Guide",
+        "Kanthapura",
+        "Coolie",
+        "Gitanjali"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Tagore won the Nobel Prize in 1913 for Gitanjali.",
+      "explanation": "Tagore won the Nobel Prize in 1913 for Gitanjali.",
+      "explanationEn": "Tagore won the Nobel Prize in 1913 for Gitanjali.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "eng-24-t2",
+      "topicCode": "24.2",
+      "subTopicId": "eng-24-t2-s2"
+    },
+    {
+      "id": "eng-ch24-mcq-11",
+      "q": "R. K. Narayan created the fictional town of:",
+      "question": "R. K. Narayan created the fictional town of:",
+      "questionEn": "R. K. Narayan created the fictional town of:",
+      "options": [
+        "Malgudi",
+        "Mayapore",
+        "Kanthapura",
+        "Srinagar"
+      ],
+      "optionsEn": [
+        "Malgudi",
+        "Mayapore",
+        "Kanthapura",
+        "Srinagar"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "R. K. Narayan created the fictional town of Malgudi.",
+      "explanation": "R. K. Narayan created the fictional town of Malgudi.",
+      "explanationEn": "R. K. Narayan created the fictional town of Malgudi.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch24-mcq-12",
+      "q": "\"Coolie\" appears in the table as a work of:",
+      "question": "\"Coolie\" appears in the table as a work of:",
+      "questionEn": "\"Coolie\" appears in the table as a work of:",
+      "options": [
+        "R. K. Narayan",
+        "Mulk Raj Anand",
+        "Raja Rao",
+        "Rabindranath Tagore"
+      ],
+      "optionsEn": [
+        "R. K. Narayan",
+        "Mulk Raj Anand",
+        "Raja Rao",
+        "Rabindranath Tagore"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "Coolie is listed under Mulk Raj Anand in the table.",
+      "explanation": "Coolie is listed under Mulk Raj Anand in the table.",
+      "explanationEn": "Coolie is listed under Mulk Raj Anand in the table.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch24-mcq-13",
+      "q": "Tragedy and Comedy are:",
+      "question": "Tragedy and Comedy are:",
+      "questionEn": "Tragedy and Comedy are:",
+      "options": [
+        "two forms of the novel",
+        "two kinds of poetry only",
+        "two classical forms of drama",
+        "forms of painting"
+      ],
+      "optionsEn": [
+        "two forms of the novel",
+        "two kinds of poetry only",
+        "two classical forms of drama",
+        "forms of painting"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Tragedy and Comedy are two classical forms of drama.",
+      "explanation": "Tragedy and Comedy are two classical forms of drama.",
+      "explanationEn": "Tragedy and Comedy are two classical forms of drama.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "eng-24-t1",
+      "topicCode": "24.1",
+      "subTopicId": "eng-24-t1-s2"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch24-sq-1",
+      "q": "Name three famous Indian English novelists and one work of each.",
+      "a": "Mulk Raj Anand (Untouchable), R. K. Narayan (The Guide), and Raja Rao (Kanthapura).",
+      "marks": 2,
+      "answerPoints": [
+        "Mulk Raj Anand (Untouchable), R. K. Narayan (The Guide), and Raja Rao (Kanthapura)."
+      ],
+      "questionEn": "Name three famous Indian English novelists and one work of each.",
+      "answerPointsEn": [
+        "Mulk Raj Anand (Untouchable), R. K. Narayan (The Guide), and Raja Rao (Kanthapura)."
+      ],
+      "topicId": "eng-24-t1",
+      "topicCode": "24.1",
+      "subTopicId": "eng-24-t1-s1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch24-lq-1",
+      "q": "Write a short note on Indian English Literature.",
+      "a": "Indian English literature began in the 19th century and flourished in the 20th century with poets like Tagore and Sarojini Naidu and the famous trio of novelists—Mulk Raj Anand, R. K. Narayan, and Raja Rao—who portrayed Indian society and freedom struggle vividly.",
+      "marks": 5,
+      "answerPoints": [
+        "Indian English literature began in the 19th century and flourished in the 20th century with poets like Tagore and Sarojini Naidu and the famous trio of novelists—Mulk Raj Anand, R. K. Narayan, and Raja Rao—who portrayed Indian society and freedom struggle vividly."
+      ],
+      "questionEn": "Write a short note on Indian English Literature.",
+      "answerPointsEn": [
+        "Indian English literature began in the 19th century and flourished in the 20th century with poets like Tagore and Sarojini Naidu and the famous trio of novelists—Mulk Raj Anand, R. K. Narayan, and Raja Rao—who portrayed Indian society and freedom struggle vividly."
+      ],
+      "topicId": "eng-24-t1",
+      "topicCode": "24.1",
+      "subTopicId": "eng-24-t1-s1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Match authors with their works"
+  ],
+  "fullNotesHtml": "<h2>24. Story of English Drama, Novel &amp; Indian Writers</h2><p>अंग्रेज़ी साहित्य केवल कविता तक सीमित नहीं है। नाटक और उपन्यास ने इसे जन-जन तक पहुँचाया, और भारत के लेखकों ने अंग्रेज़ी को भारतीय समाज की आवाज़ बना दिया। इस अध्याय में लेखक-रचना के युग्म (author-work pairs) ही परीक्षा का मुख्य केंद्र हैं, इसलिए तालिका को ध्यान से याद करना चाहिए।</p><h3>परिचय (Overview)</h3><p>Covers the rise of English Drama (Miracle/Morality plays, Shakespeare, Shaw) and Novel (Richardson, Fielding, Austen, Dickens) along with major Indian English writers like R. K. Narayan, Mulk Raj Anand, Raja Rao, Rabindranath Tagore, and Sarojini Naidu.</p><h3>English Drama का विकास</h3><p>English drama का प्रारंभ Miracle और Morality plays से माना जाता है। बाद में Shakespeare ने इसमें वह ऊँचाई लाई कि उन्हें इस अध्याय में Father of English Drama कहा गया है; उनकी प्रसिद्ध tragedies — Hamlet, Macbeth, Othorello और King Lear — बार-बार पूछी जाती हैं। Shaw जैसे आधुनिक नाटककारों ने इसके बाद के युग को आगे बढ़ाया। Tragedy और Comedy नाटक के दो शास्त्रीय रूप हैं, और Shakespeare दोनों में सिद्धहस्त थे।</p><ul><li>परीक्षा-युक्ति: नाटककार पूछे तो Shakespeare का नाम और कोई एक tragedy अवश्य लिखें।</li></ul><h3>English Novel के प्रारंभिक लेखक</h3><ul><li>Samuel Richardson — Pamela; Henry Fielding — Tom Jones; Jane Austen — Pride and Prejudice; Charles Dickens — David Copperfield। ये चारों नाम प्रारंभिक उपन्यास-युग की पहचान हैं और matching प्रश्नों में इसी क्रम से पूछे जाते हैं। साथ ही Pamela को प्रारंभिक अंग्रेज़ी उपन्यास की दिशा देने वाली रचना के रूप में याद रखें।</li><li>इनमें से किसी एक लेखक की रचना पूछी जाए तो केवल रचना का नाम ही नहीं, लेखक का नाम भी लिखें — matching में दोनों अंक दिलाते हैं।</li></ul><h3>Indian English साहित्य की त्रयी</h3><p>Mulk Raj Anand (Untouchable, Coolie), R. K. Narayan (The Guide, Malgudi Days) और Raja Rao (Kanthapura) — ये तीनों Indian English के प्रसिद्ध उपन्यासकार हैं। Narayan ने काल्पनिक नगर Malgudi की रचना की, और Rabindranath Tagore को Gitanjali (1913) पर Nobel Prize मिला — भारत का पहला साहित्यिक Nobel। Sarojini Naidu काव्य-धारा की प्रतिनिधि भारतीय अंग्रेज़ी कवयित्री हैं।</p><ul><li>Long answer में क्रम याद रखें: कविता में Tagore और Naidu, उपन्यास में Anand–Narayan–Rao की त्रयी, जिन्होंने भारतीय समाज और स्वतंत्रता-संघर्ष को जीवंत रूप से चित्रित किया।</li></ul><h3>उत्तर लिखने की विधि</h3><ul><li>लेखक-रचना मिलान में तालिका की प्रत्येक पंक्ति को दो बार पढ़ें — एक बार लेखक से रचना, दूसरी बार रचना से लेखक की ओर।</li><li>Long answer में Drama, फिर Novel, फिर Indian writers — यही तीन-चरणीय क्रम अंक दिलाता है।</li></ul><h3>Shaw और Sarojini Naidu — पहचान</h3><ul><li>George Bernard Shaw आधुनिक English drama के प्रमुख नाटककार हैं; drama के विकास का क्रम — Miracle/Morality plays से Shakespeare, फिर Shaw — Long answer में इसी क्रम से लिखें।</li><li>Sarojini Naidu भारतीय अंग्रेज़ी कवयित्री हैं; Tagore के साथ मिलकर वे Indian English poetry की दो प्रतिनिधि आवाज़ें मानी जाती हैं — एक काव्य-संग्रह पूछा जाए तो दोनों के नामों का प्रयोग-क्षेत्र अलग-अलग लिखें।</li></ul><h3>मुख्य बिंदु</h3><h3>Drama, Novel &amp; Indian Writers</h3><ul><li>Father of English Drama: William Shakespeare (Hamlet, Macbeth, Othello, King Lear).</li><li>Early Novelists: Samuel Richardson (Pamela), Henry Fielding (Tom Jones), Jane Austen (Pride and Prejudice), Charles Dickens (David Copperfield).</li><li>Indian English Trio: Mulk Raj Anand (Untouchable), R. K. Narayan (The Guide), Raja Rao (Kanthapura).</li><li>Nobel Laureate: Rabindranath Tagore (Gitanjali, 1913).</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>Tragedy &amp; Comedy</td><td>Two classical forms of drama; Shakespeare excelled in both.</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Author</th><th>Famous Work</th></tr><tr><td>William Shakespeare</td><td>Macbeth, Hamlet, Othello</td></tr><tr><td>R. K. Narayan</td><td>The Guide, Malgudi Days</td></tr><tr><td>Mulk Raj Anand</td><td>Untouchable, Coolie</td></tr><tr><td>Rabindranath Tagore</td><td>Gitanjali</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>The Guide के लेखक Narayan हैं, Anand नहीं; Untouchable Anand की है।</li><li>Gitanjali पर Nobel (1913) Tagore को मिला — वर्ष के साथ याद करें।</li><li>Kanthapura Raja Rao की है; Malgudi का स्रष्टा Narayan है।</li><li>Rabindranath Tagore won the Nobel Prize in 1913 for Gitanjali.</li><li>R. K. Narayan created the fictional town of Malgudi.</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>Matching प्रश्नों के लिए तथ्य-तालिका की चार पंक्तियाँ और key points के चार प्रारंभिक उपन्यासकार अवश्य याद करें; Long answer में Drama → Novel → Indian writers का क्रम रखें।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Match authors with their works</li><li>Marks range (BSEB): 5–8 Marks — Matching प्रश्नों के लिए तथ्य-तालिका की चार पंक्तियाँ और key points के चार प्रारंभिक उपन्यासकार अवश्य याद करें; Long answer में Drama → Novel → Indian writers का क्रम रखें।</li></ul>",
+  "fullNotesHtmlEn": "<h2>Story of English Drama, Novel &amp; Indian Writers</h2><p>English literature is not confined to poetry alone. Drama and the novel took it to the common people, and the writers of India turned English into the voice of Indian society. In this chapter the author-work pairs are the main centre of the examination, so the table must be remembered carefully.</p><h3>Introduction (Overview)</h3><p>Covers the rise of English Drama (Miracle/Morality plays, Shakespeare, Shaw) and Novel (Richardson, Fielding, Austen, Dickens) along with major Indian English writers like R. K. Narayan, Mulk Raj Anand, Raja Rao, Rabindranath Tagore, and Sarojini Naidu.</p><h3>Development of English drama</h3><p>English drama is traced to Miracle and Morality plays. Later Shakespeare raised it to such a height that he is called the Father of English Drama in this chapter; his famous tragedies - Hamlet, Macbeth, Othello and King Lear - are repeatedly asked. Modern dramatists like Shaw carried the age that followed forward. Tragedy and Comedy are the two classical forms of drama, and Shakespeare excelled in both.</p><ul><li>Exam tip: if a dramatist is asked, definitely write Shakespeare's name with one of his tragedies.</li></ul><h3>Early writers of the English novel</h3><ul><li>Samuel Richardson - Pamela; Henry Fielding - Tom Jones; Jane Austen - Pride and Prejudice; Charles Dickens - David Copperfield. These four names mark the early age of the novel and are asked in matching questions in this very order. Also remember Pamela as the work that gave direction to the early English novel.</li><li>If the work of any one of these writers is asked, write the writer's name along with the title - in matching, both earn marks.</li></ul><h3>The trio of Indian English literature</h3><p>Mulk Raj Anand (Untouchable, Coolie), R. K. Narayan (The Guide, Malgudi Days) and Raja Rao (Kanthapura) - these three are the famous novelists of Indian English. Narayan created the fictional town of Malgudi, and Rabindranath Tagore received the Nobel Prize in 1913 for Gitanjali - India's first literary Nobel. Sarojini Naidu is the representative Indian English poetess of the poetic stream.</p><ul><li>Keep this order in a long answer: in poetry Tagore and Naidu, in the novel the Anand-Narayan-Rao trio, who portrayed Indian society and the freedom struggle vividly.</li></ul><h3>How to write the answer</h3><ul><li>In author-work matching read every row of the table twice - once from the author to the work, and again from the work to the author.</li><li>In a long answer use this three-stage order: Drama, then the Novel, then Indian writers - this earns marks.</li></ul><h3>Identifying Shaw and Sarojini Naidu</h3><ul><li>George Bernard Shaw is a major modern English dramatist; write the development of drama in a long answer in this order - from Miracle/Morality plays to Shakespeare, then Shaw.</li><li>Sarojini Naidu is a poetess of Indian English; together with Tagore they are taken as the two representative voices of Indian English poetry - if a collection of poems is asked, write the fields of both names separately.</li></ul><h3>Key Points</h3><h3>Drama, Novel &amp; Indian Writers</h3><ul><li>Father of English Drama: William Shakespeare (Hamlet, Macbeth, Othello, King Lear).</li><li>Early Novelists: Samuel Richardson (Pamela), Henry Fielding (Tom Jones), Jane Austen (Pride and Prejudice), Charles Dickens (David Copperfield).</li><li>Indian English Trio: Mulk Raj Anand (Untouchable), R. K. Narayan (The Guide), Raja Rao (Kanthapura).</li><li>Nobel Laureate: Rabindranath Tagore (Gitanjali, 1913).</li></ul><h3>Vocabulary and Definitions</h3><table><tr><th>Term</th><th>Definition</th></tr><tr><td>Tragedy &amp; Comedy</td><td>Two classical forms of drama; Shakespeare excelled in both.</td></tr></table><h3>Fact Table</h3><table><tr><th>Author</th><th>Famous Work</th></tr><tr><td>William Shakespeare</td><td>Macbeth, Hamlet, Othello</td></tr><tr><td>R. K. Narayan</td><td>The Guide, Malgudi Days</td></tr><tr><td>Mulk Raj Anand</td><td>Untouchable, Coolie</td></tr><tr><td>Rabindranath Tagore</td><td>Gitanjali</td></tr></table><h3>Important Facts and Exam Traps</h3><ul><li>The Guide is by Narayan, not Anand; Untouchable is Anand's.</li><li>The Nobel (1913) for Gitanjali went to Tagore - remember it with the year.</li><li>Kanthapura is Raja Rao's; the creator of Malgudi is Narayan.</li><li>Rabindranath Tagore won the Nobel Prize in 1913 for Gitanjali.</li><li>R. K. Narayan created the fictional town of Malgudi.</li></ul><h3>Exam Writing Expansion</h3><p>For matching questions definitely remember the four rows of the fact table and the four early novelists of the key points; in a long answer keep the order Drama to Novel to Indian writers.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Match authors with their works</li><li>Marks range (BSEB): 5–8 Marks — For matching questions definitely remember the four rows of the fact table and the four early novelists of the key points; in a long answer keep the order Drama to Novel to Indian writers.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "eng-24-t1",
+      "code": "24.1",
+      "titleHi": "Drama, Novel और Indian Writers — मुख्य अवधारणाएँ",
+      "titleEn": "Drama, Novel and Indian Writers — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-24-t1-s1",
+          "code": "24.1.1",
+          "titleHi": "English Drama का विकास",
+          "titleEn": "Development of English drama"
+        },
+        {
+          "id": "eng-24-t1-s2",
+          "code": "24.1.2",
+          "titleHi": "Tragedy और Comedy",
+          "titleEn": "Tragedy and Comedy"
+        },
+        {
+          "id": "eng-24-t1-s3",
+          "code": "24.1.3",
+          "titleHi": "प्रारंभिक उपन्यासकार",
+          "titleEn": "Early novelists"
+        },
+        {
+          "id": "eng-24-t1-s4",
+          "code": "24.1.4",
+          "titleHi": "Shakespeare की tragedies",
+          "titleEn": "Shakespeare's tragedies"
+        }
+      ]
+    },
+    {
+      "id": "eng-24-t2",
+      "code": "24.2",
+      "titleHi": "Drama, Novel और Indian Writers — प्रमुख तथ्य",
+      "titleEn": "Drama, Novel and Indian Writers — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-24-t2-s1",
+          "code": "24.2.1",
+          "titleHi": "Indian English त्रयी",
+          "titleEn": "The Indian English trio"
+        },
+        {
+          "id": "eng-24-t2-s2",
+          "code": "24.2.2",
+          "titleHi": "Tagore और Nobel (1913)",
+          "titleEn": "Tagore and the Nobel (1913)"
+        },
+        {
+          "id": "eng-24-t2-s3",
+          "code": "24.2.3",
+          "titleHi": "Malgudi नगर",
+          "titleEn": "The town of Malgudi"
+        },
+        {
+          "id": "eng-24-t2-s4",
+          "code": "24.2.4",
+          "titleHi": "Sarojini Naidu",
+          "titleEn": "Sarojini Naidu"
+        }
+      ]
+    }
+  ]
+}

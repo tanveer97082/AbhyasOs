@@ -1,0 +1,976 @@
+{
+  "id": 14,
+  "unitId": "unit-10",
+  "unitLabel": "इकाई X · पारिस्थितिकी",
+  "titleHindi": "परितंत्र",
+  "titleEnglish": "Ecosystem",
+  "bsebMarksRange": "4–6 अंक",
+  "overview": "परितंत्र (Ecosystem) प्रकृति की काम करने वाली इकाई है जहाँ सभी जीव-जंतु, पेड़-पौधे और हवा-पानी-मिट्टी एक साथ मिलकर काम करते हैं। इस अध्याय में हम उत्पादकता (GPP व NPP), सड़ने-गलने की क्रिया (अपघटन), ऊर्जा का 10% नियम, पारिस्थितिक पिरामिड, अनुक्रमण और कार्बन-फॉस्फोरस चक्र पढ़ेंगे।",
+  "keyPointGroups": [
+    {
+      "heading": "1. परितंत्र के घटक, उत्पादकता (GPP/NPP) और अपघटन (Decomposition)",
+      "points": [
+        "उत्पादकता: हरे पौधे प्रकाश संश्लेषण से कुल जितना भोजन बनाते हैं वह सकल प्राथमिक उत्पादकता (GPP) है। इसमें से पौधे खुद साँस लेने (श्वसन = R) में कुछ खर्च कर देते हैं — जो बचा वही नेट प्राथमिक उत्पादकता (NPP) है। सूत्र: NPP = GPP − R।",
+        "पूरी पृथ्वी के जीवमंडल की सालाना NPP लगभग 170 बिलियन टन (सूखा वजन) है — इसमें 70% सतह घेरने वाले समुद्रों का हिस्सा सिर्फ 55 बिलियन टन है।",
+        "अपघटन (सड़ने-गलने) के 5 आसान चरण: (1) खंडन / Fragmentation (केंचुए जैसे जीव सूखे पत्तों को छोटे टुकड़ों में तोड़ते हैं), (2) निक्षालन / Leaching (पानी में घुलने वाले पोषक मिट्टी में नीचे चले जाते हैं), (3) अपचयन / Catabolism (जीवाणु व कवक के एंजाइम इन्हें सरल पदार्थों में तोड़ते हैं), (4) ह्यूमसभवन / Humification (गहरे रंग का खाद जैसा ह्यूमस बनता है), (5) खनिजीकरण / Mineralisation (ह्यूमस से धीरे-धीरे खनिज पोषक बाहर निकलते हैं)।",
+        "गर्म व नमी वाले मौसम और नाइट्रोजन से भरे कचरे में सड़न तेज होती है; ठंड, बिना ऑक्सीजन और लिग्निन/काइटिन ज्यादा होने पर सड़न धीमी पड़ जाती है।"
+      ]
+    },
+    {
+      "heading": "2. ऊर्जा प्रवाह (10% नियम) और पारिस्थितिक पिरामिड",
+      "points": [
+        "सूरज की कुल रोशनी का 50% से कम हिस्सा ही प्रकाश संश्लेषण के काम का (PAR) होता है, और पौधे उस PAR का भी सिर्फ 2–10% ही पकड़ पाते हैं।",
+        "ऊर्जा हमेशा एक ही दिशा में बहती है (सूर्य → पौधे → शाकाहारी → मांसाहारी)। लिंडमान का 10% नियम: हर अगले स्तर पर सिर्फ 10% ऊर्जा ही पहुँचती है, बाकी 90% गर्मी बनकर उड़ जाती है।",
+        "खाद्य शृंखला के 2 प्रकार: चारण खाद्य शृंखला (GFC — हरे पौधों से शुरू: घास → बकरी → मनुष्य; पानी में मुख्य) और अपरद खाद्य शृंखला (DFC — मरे हुए पत्तों/कचरे से शुरू; जमीन पर मुख्य)।",
+        "पारिस्थितिक पिरामिड: संख्या और जैवभार (वजन) का पिरामिड सीधा या उल्टा दोनों हो सकता है (जैसे समुद्र में जैवभार का पिरामिड उल्टा होता है क्योंकि छोटे पादपप्लवक का कुल वजन मछलियों से कम होता है), लेकिन ऊर्जा का पिरामिड हमेशा सीधा ही होता है!"
+      ]
+    },
+    {
+      "heading": "3. पारिस्थितिक अनुक्रमण (Succession), पोषक चक्र और प्रकृति की सेवाएँ",
+      "points": [
+        "पारिस्थितिक अनुक्रमण: किसी खाली जगह पर धीरे-धीरे पौधों व जीवों का बदलते जाना जब तक वहाँ स्थायी जंगल (चरम समुदाय / Climax community) न बन जाए। सूखी चट्टान पर सबसे पहले आने वाली जाति (अन्वेषक जाति / Pioneer species) लाइकेन होती है, और पानी/तालाब में सबसे पहले पादपप्लवक (Phytoplankton) आते हैं।",
+        "पोषक चक्र 2 तरह के: गैसीय चक्र (नाइट्रोजन व कार्बन — मुख्य भंडार हवा/वायुमंडल) और अवसादी चक्र (सल्फर व फॉस्फोरस — मुख्य भंडार चट्टानें/धरती; फॉस्फोरस चक्र में हवा से कोई खास लेन-देन नहीं होता)।",
+        "रॉबर्ट कॉन्स्टांजा ने प्रकृति की मुफ्त सेवाओं (मिट्टी बनाना 50%, मनोरंजन व पोषक चक्र <10%, मौसम नियंत्रण व वन्यजीव घर 6% प्रत्येक) की सालाना कीमत लगभग 33 ट्रिलियन डॉलर आँकी थी।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "नेट प्राथमिक उत्पादकता (NPP)",
+      "englishTerm": "Net Primary Productivity",
+      "definition": "पौधों द्वारा बनाए गए कुल भोजन (GPP) में से उनकी श्वसन खपत (R) घटाने पर बचा हुआ असली जैवभार (NPP = GPP − R), जिसे शाकाहारी व अपघटक खाते हैं।"
+    },
+    {
+      "term": "खड़ी फसल (Standing Crop)",
+      "englishTerm": "Standing Crop",
+      "definition": "किसी खास समय पर हर पोषी स्तर में मौजूद जीवित पदार्थ (कुल वजन/जैवभार या जीवों की संख्या) की मात्रा।"
+    },
+    {
+      "term": "अन्वेषक जाति",
+      "englishTerm": "Pioneer Species",
+      "definition": "किसी बिल्कुल खाली जगह पर सबसे पहले आकर बसने वाली जाति — जैसे नंगी चट्टानों पर लाइकेन और पानी में पादपप्लवक।"
+    },
+    {
+      "term": "स्तरीकरण",
+      "englishTerm": "Stratification",
+      "definition": "किसी जंगल या परितंत्र में पौधों का ऊँचाई के हिसाब से अलग-अलग मंजिलों में बँटा होना (सबसे ऊपर बड़े पेड़, बीच में झाड़ियाँ, नीचे घास)।"
+    }
+  ],
+  "table": {
+    "title": "पारिस्थितिक पिरामिड के प्रकार और आकृति (बोर्ड में पक्का सवाल)",
+    "headers": [
+      "पिरामिड का प्रकार",
+      "आमतौर पर आकृति",
+      "अपवाद (उल्टा कब बनता है)",
+      "आसान कारण"
+    ],
+    "rows": [
+      [
+        "संख्या का पिरामिड",
+        "सीधा (घास का मैदान)",
+        "उल्टा (एक बड़े पेड़ पर कीड़े/पक्षी)",
+        "एक अकेले बड़े पेड़ पर हजारों कीड़े व पक्षी रहते हैं"
+      ],
+      [
+        "जैवभार का पिरामिड",
+        "सीधा (जंगल)",
+        "उल्टा (समुद्र में)",
+        "पादपप्लवक का वजन कम होता है पर वे बहुत तेजी से नए बनते रहते हैं"
+      ],
+      [
+        "ऊर्जा का पिरामिड",
+        "हमेशा सीधा",
+        "कोई अपवाद नहीं!",
+        "हर अगले स्तर पर 90% ऊर्जा गर्मी बनकर खो जाती है, सिर्फ 10% आगे जाती है"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "द्वितीयक अनुक्रमण (जले हुए जंगल या बाढ़ की जमीन पर) प्राथमिक अनुक्रमण (नंगी चट्टान/नए तालाब) से बहुत तेज होता है क्योंकि वहाँ पहले से मिट्टी और कुछ बीज मौजूद रहते हैं।",
+    "पिरामिड की कमियाँ: ये एक ही जीव को दो स्तरों पर नहीं दिखा पाते (जैसे गौरैया दाना भी खाती है और कीड़े भी), ये खाद्य जाल की जगह सीधी लाइन मान लेते हैं और अपघटकों को कोई जगह नहीं देते।",
+    "पृथ्वी का कुल 71% कार्बन समुद्र के पानी में घुला हुआ है; कोयला-पेट्रोल (जीवाश्म ईंधन) भी कार्बन के बड़े भंडार हैं।",
+    "प्रकृति की सेवाओं के कुल मूल्य में सबसे बड़ा हिस्सा (50%) मिट्टी बनाने (Soil formation) का है।"
+  ],
+  "diagram": {
+    "title": "ऊर्जा का सीधा पिरामिड और लिंडमान का 10% नियम",
+    "subtitle": "सूरज (10,00,000 J) से पौधे (10,000 J) और शीर्ष उपभोक्ता (10 J) तक एकतरफा बहाव",
+    "caption": "चित्र 14.1: ऊर्जा का हमेशा सीधा पिरामिड और हर स्तर पर 10% ऊर्जा का आगे जाना (NCERT)",
+    "labels": [
+      {
+        "id": "t1",
+        "label": "पहला स्तर: उत्पादक / पौधे (10,000 J)",
+        "detail": "हरे पौधे सूरज की 10,00,000 J रोशनी का लगभग 1% ही भोजन (रासायनिक ऊर्जा) में बदलते हैं।"
+      },
+      {
+        "id": "t2",
+        "label": "दूसरा स्तर: प्राथमिक उपभोक्ता (1,000 J)",
+        "detail": "शाकाहारी जीवों को पौधों की सिर्फ 10% ऊर्जा मिलती है; 90% गर्मी बनकर उड़ जाती है।"
+      },
+      {
+        "id": "t3",
+        "label": "तीसरा स्तर: द्वितीयक उपभोक्ता (100 J)",
+        "detail": "मांसाहारी जंतुओं तक ऊर्जा और घटकर मात्र 100 J बचती है।"
+      },
+      {
+        "id": "t4",
+        "label": "चौथा स्तर: शीर्ष उपभोक्ता (10 J)",
+        "detail": "सबसे ऊपर वाले जीव को बहुत कम ऊर्जा मिलती है, इसलिए खाद्य शृंखला 4–5 चरण से लंबी नहीं होती।"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "ch14-m1",
+      "chapterId": 14,
+      "chapterTitle": "अध्याय 14",
+      "chapterTitleEn": "Chapter 14",
+      "topicId": "biology-14-t4",
+      "subTopicId": "biology-14-t4-s1",
+      "topicCode": "14.4",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2011, 2015, 2019, 2022, 2025",
+      "question": "निम्नलिखित में से कौन-सा पारिस्थितिक पिरामिड सदैव सीधा (Always Upright) होता है?",
+      "questionEn": "Which of the following ecological pyramids is Always Upright?",
+      "options": [
+        "संख्या का पिरामिड",
+        "जैवभार का पिरामिड (समुद्र में उल्टा)",
+        "ऊर्जा का पिरामिड (सदैव सीधा)",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "Pyramid of Number",
+        "Pyramid of Biomass (inverted in sea)",
+        "Pyramid of Energy (Always upright)",
+        "None of these"
+      ],
+      "correctIndex": 2,
+      "explanation": "लिंडमान के 10% नियम के कारण प्रत्येक पोषी स्तर पर ऊर्जा घटती है, अतः ऊर्जा का पिरामिड सदैव सीधा होता है।",
+      "explanationEn": "Due to Lindeman's 10% law, energy decreases at every successive trophic level, so the pyramid of energy is always upright.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch14-m2",
+      "chapterId": 14,
+      "chapterTitle": "अध्याय 14",
+      "chapterTitleEn": "Chapter 14",
+      "topicId": "biology-14-t1",
+      "subTopicId": "biology-14-t1-s1",
+      "topicCode": "14.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "question": "नेट प्राथमिक उत्पादकता (NPP), सकल प्राथमिक उत्पादकता (GPP) तथा श्वसन हानि (R) के बीच सही संबंध है:",
+      "questionEn": "The correct relationship between Net Primary Productivity (NPP), Gross Primary Productivity (GPP), and Respiration loss (R) is:",
+      "options": [
+        "NPP = GPP + R",
+        "NPP = GPP − R",
+        "GPP = NPP − R",
+        "NPP = R − GPP"
+      ],
+      "optionsEn": [
+        "NPP = GPP + R",
+        "NPP = GPP − R",
+        "GPP = NPP − R",
+        "NPP = R − GPP"
+      ],
+      "correctIndex": 1,
+      "explanation": "पौधों के श्वसन व्यय (R) को सकल उत्पादकता (GPP) से घटाने पर परपोषियों हेतु उपलब्ध NPP प्राप्त होती है।",
+      "explanationEn": "Subtracting plant respiratory losses (R) from gross productivity (GPP) yields NPP available to heterotrophs.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch14-m3",
+      "chapterId": 14,
+      "chapterTitle": "अध्याय 14",
+      "chapterTitleEn": "Chapter 14",
+      "topicId": "biology-14-t3",
+      "subTopicId": "biology-14-t3-s1",
+      "topicCode": "14.3",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2017, 2021, 2024",
+      "question": "परितंत्र में ऊर्जा प्रवाह के 10% नियम का प्रतिपादन किसने किया?",
+      "questionEn": "Who proposed the 10% Law of energy flow in an ecosystem?",
+      "options": [
+        "ओडम",
+        "रेमंड लिंडमान (1942)",
+        "टैन्सले",
+        "रॉबर्ट कॉन्स्टैंजा"
+      ],
+      "optionsEn": [
+        "Odum",
+        "Raymond Lindeman (1942)",
+        "Tansley",
+        "Robert Constanza"
+      ],
+      "correctIndex": 1,
+      "explanation": "लिंडमान के 10% नियम अनुसार एक पोषी स्तर से अगले पोषी स्तर में केवल 10% ऊर्जा स्थानांतरित होती है।",
+      "explanationEn": "According to Lindeman's 10% Law, only 10% of energy is transferred from one trophic level to the next.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch14-m4",
+      "chapterId": 14,
+      "chapterTitle": "अध्याय 14",
+      "chapterTitleEn": "Chapter 14",
+      "topicId": "biology-14-t1",
+      "subTopicId": "biology-14-t1-s1",
+      "topicCode": "14.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2017, 2020, 2023",
+      "question": "पारिस्थितिक तंत्र (Ecosystem) शब्द सर्वप्रथम किसने दिया?",
+      "questionEn": "Who first coined the term 'Ecosystem'?",
+      "options": [
+        "ए. जी. टैन्सले (1935)",
+        "हैकैल",
+        "डार्विन",
+        "मेंडल"
+      ],
+      "optionsEn": [
+        "A. G. Tansley (1935)",
+        "Haeckel",
+        "Darwin",
+        "Mendel"
+      ],
+      "correctIndex": 0,
+      "explanation": "ए. जी. टैन्सले ने 1935 में इकोसिस्टम (परितंत्र) शब्द प्रतिपादित किया।",
+      "explanationEn": "A. G. Tansley coined the term Ecosystem in 1935.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch14-m5",
+      "chapterId": 14,
+      "chapterTitle": "अध्याय 14",
+      "chapterTitleEn": "Chapter 14",
+      "topicId": "biology-14-t5",
+      "subTopicId": "biology-14-t5-s1",
+      "topicCode": "14.5",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2014, 2018, 2022, 2025",
+      "question": "नग्न चट्टानों पर प्राथमिक पादप अनुक्रमण (Xerarch Succession) की अग्रणी (Pioneer) जाति कौन-सी होती है?",
+      "questionEn": "Which is the pioneer species in primary plant succession on bare rocks (Xerarch Succession)?",
+      "options": [
+        "लाइकेन (Lichens)",
+        "बड़े वृक्ष",
+        "पादपप्लवक",
+        "घास"
+      ],
+      "optionsEn": [
+        "Lichens",
+        "Large trees",
+        "Phytoplanktons",
+        "Grasses"
+      ],
+      "correctIndex": 0,
+      "explanation": "नग्न चट्टान पर लाइकेन अम्ल स्रावित कर चट्टान गलाते व मृदा बनाते हैं; जलारंभी में अग्रणी जाति पादपप्लवक होती है।",
+      "explanationEn": "On bare rocks, lichens secrete acids to weather rock and form soil; in hydrarch succession, phytoplanktons are pioneers.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch14-m6",
+      "chapterId": 14,
+      "chapterTitle": "अध्याय 14",
+      "chapterTitleEn": "Chapter 14",
+      "topicId": "biology-14-t6",
+      "subTopicId": "biology-14-t6-s1",
+      "topicCode": "14.6",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2018, 2021, 2025",
+      "question": "फॉस्फोरस चक्र (अवसादी चक्र) का प्राकृतिक भंडार मुख्यतः कहाँ होता है?",
+      "questionEn": "Where is the natural reservoir of the Phosphorus cycle (sedimentary cycle) mainly located?",
+      "options": [
+        "वायुमंडल में",
+        "चट्टानों में (फॉस्फेट के रूप में)",
+        "बादलों में",
+        "ओजोन परत में"
+      ],
+      "optionsEn": [
+        "In the atmosphere",
+        "In rocks (as phosphates)",
+        "In clouds",
+        "In the ozone layer"
+      ],
+      "correctIndex": 1,
+      "explanation": "कार्बन व नाइट्रोजन गैसीय चक्र हैं जबकि फॉस्फोरस व सल्फर अवसादी चक्र हैं जिनका भंडार भूपर्पटी की चट्टानों में है।",
+      "explanationEn": "Carbon and nitrogen are gaseous cycles, whereas phosphorus and sulphur are sedimentary cycles stored in Earth's crust rocks.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch14-m7",
+      "chapterId": 14,
+      "chapterTitle": "अध्याय 14",
+      "chapterTitleEn": "Chapter 14",
+      "topicId": "biology-14-t6",
+      "subTopicId": "biology-14-t6-s1",
+      "topicCode": "14.6.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2019, 2023, 2026",
+      "question": "पादप प्रकाश संश्लेषण के लिए आपतित प्रकाश संश्लेषी सक्रिय विकिरण (PAR) का कितना प्रतिशत ग्रहण करते हैं?",
+      "questionEn": "What percentage of incident Photosynthetically Active Radiation (PAR) do plants capture for photosynthesis?",
+      "options": [
+        "2 से 10 प्रतिशत",
+        "50 प्रतिशत",
+        "80 प्रतिशत",
+        "100 प्रतिशत"
+      ],
+      "optionsEn": [
+        "2 to 10 percent",
+        "50 percent",
+        "80 percent",
+        "100 percent"
+      ],
+      "correctIndex": 0,
+      "explanation": "कुल सौर विकिरण का <50% PAR होता है और पादप केवल 2–10% PAR का ही स्थिरीकरण करते हैं।",
+      "explanationEn": "Less than 50% of total solar radiation is PAR, and plants capture only 2–10% of PAR.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch14-m8",
+      "chapterId": 14,
+      "chapterTitle": "अध्याय 14",
+      "chapterTitleEn": "Chapter 14",
+      "topicId": "biology-14-t3",
+      "subTopicId": "biology-14-t3-s1",
+      "topicCode": "14.3.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2014, 2019, 2022",
+      "question": "अपरद (Detritus) को छोटे कणों में तोड़ने वाला प्रमुख अपरदाहारी जीव (किसान का मित्र) है:",
+      "questionEn": "Which major detritivore (farmer's friend) breaks down detritus into smaller particles?",
+      "options": [
+        "केंचुआ (Earthworm)",
+        "शेर",
+        "हिरण",
+        "बाज"
+      ],
+      "optionsEn": [
+        "Earthworm",
+        "Lion",
+        "Deer",
+        "Hawk"
+      ],
+      "correctIndex": 0,
+      "explanation": "केंचुआ अपघटन के प्रथम चरण खंडन (Fragmentation) में मृत कार्बनिक पदार्थों को छोटे कणों में तोड़ता है।",
+      "explanationEn": "Earthworms break down dead organic matter into smaller particles during Fragmentation, the first step of decomposition.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch14-m9",
+      "chapterId": 14,
+      "chapterTitle": "अध्याय 14",
+      "chapterTitleEn": "Chapter 14",
+      "topicId": "biology-14-t6",
+      "subTopicId": "biology-14-t6-s1",
+      "topicCode": "14.6",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "question": "रॉबर्ट कॉन्स्टैंजा के अनुसार प्रकृति की पारितंत्र सेवाओं का वार्षिक औसत मूल्य कितना आँका गया है?",
+      "questionEn": "According to Robert Constanza, what is the estimated average annual value of nature's ecosystem services?",
+      "options": [
+        "18 ट्रिलियन अमेरिकी डॉलर",
+        "33 ट्रिलियन अमेरिकी डॉलर (वैश्विक GNP का लगभग दोगुना)",
+        "100 ट्रिलियन अमेरिकी डॉलर",
+        "5 ट्रिलियन अमेरिकी डॉलर"
+      ],
+      "optionsEn": [
+        "18 Trillion US Dollars",
+        "33 Trillion US Dollars (nearly twice global GNP)",
+        "100 Trillion US Dollars",
+        "5 Trillion US Dollars"
+      ],
+      "correctIndex": 1,
+      "explanation": "रॉबर्ट कॉन्स्टैंजा ने पारितंत्र सेवाओं का मूल्य 33 ट्रिलियन US आँका, जो वैश्विक GNP (18 ट्रिलियन US) का लगभग दोगुना है।",
+      "explanationEn": "Robert Constanza estimated ecosystem services at 33 trillion US , nearly double the global GNP of 18 trillion US.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch14-m10",
+      "chapterId": 14,
+      "chapterTitle": "अध्याय 14",
+      "chapterTitleEn": "Chapter 14",
+      "topicId": "biology-14-t5",
+      "subTopicId": "biology-14-t5-s1",
+      "topicCode": "14.5",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2019, 2023, 2026",
+      "question": "जल में होने वाले पादप अनुक्रमण (Hydrarch Succession) तथा नग्न चट्टान (Xerarch) दोनों किस चरम अवस्था की ओर अग्रसर होते हैं?",
+      "questionEn": "Both Hydrarch succession (in water) and Xerarch succession (on bare rock) lead to which climax condition?",
+      "options": [
+        "समोद्भिद (Mesic) चरम वन अवस्था",
+        "मरुस्थल अवस्था",
+        "समुद्र अवस्था",
+        "बर्फ अवस्था"
+      ],
+      "optionsEn": [
+        "Mesic climax forest condition",
+        "Desert condition",
+        "Ocean condition",
+        "Ice condition"
+      ],
+      "correctIndex": 0,
+      "explanation": "जलक्रमण (अग्रगामी: पादप प्लवक) व मरुक्रमण (अग्रगामी: लाइकेन) दोनों मध्यम जल वाली समोद्भिद (Mesic) वन अवस्था में पहुँचते हैं।",
+      "explanationEn": "Both hydrarch (pioneer: phytoplankton) and xerarch (pioneer: lichens) progress towards medium-water mesic forest conditions.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch14-m11",
+      "chapterId": 14,
+      "chapterTitle": "अध्याय 14",
+      "chapterTitleEn": "Chapter 14",
+      "topicId": "biology-14-t1",
+      "subTopicId": "biology-14-t1-s1",
+      "topicCode": "14.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2021",
+      "question": "समुद्री पारितंत्र में जीवभार का पिरामिड (Pyramid of Biomass) कैसा होता है?",
+      "questionEn": "What is the shape of the Pyramid of Biomass in a sea/marine ecosystem?",
+      "options": [
+        "सदैव सीधा",
+        "उल्टा (Inverted)",
+        "आयताकार",
+        "गोलाकार"
+      ],
+      "optionsEn": [
+        "Always upright",
+        "Inverted",
+        "Rectangular",
+        "Circular"
+      ],
+      "correctIndex": 1,
+      "explanation": "समुद्र में मछलियों का जैवभार पादपप्लवकों के जैवभार से अधिक होता है, अतः पिरामिड उल्टा बनता है।",
+      "explanationEn": "In the sea, biomass of fishes far exceeds that of phytoplanktons, producing an inverted pyramid.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch14-m12",
+      "chapterId": 14,
+      "chapterTitle": "अध्याय 14",
+      "chapterTitleEn": "Chapter 14",
+      "topicId": "biology-14-t2",
+      "subTopicId": "biology-14-t2-s1",
+      "topicCode": "14.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2023",
+      "question": "अपघटन (Decomposition) के पाँचों चरणों का सही क्रम क्या है?",
+      "questionEn": "What is the correct sequence of the five steps of Decomposition?",
+      "options": [
+        "खंडन → निक्षालन → अपचयन → ह्यूमसभवन → खनिजीकरण",
+        "खनिजीकरण → खंडन → निक्षालन → अपचयन → ह्यूमसभवन",
+        "निक्षालन → ह्यूमसभवन → खंडन → अपचयन → खनिजीकरण",
+        "ह्यूमसभवन → खंडन → खनिजीकरण → निक्षालन → अपचयन"
+      ],
+      "optionsEn": [
+        "Fragmentation → Leaching → Catabolism → Humification → Mineralisation",
+        "Mineralisation → Fragmentation → Leaching → Catabolism → Humification",
+        "Leaching → Humification → Fragmentation → Catabolism → Mineralisation",
+        "Humification → Fragmentation → Mineralisation → Leaching → Catabolism"
+      ],
+      "correctIndex": 0,
+      "explanation": "सही क्रम: खंडन, निक्षालन, अपचयन, ह्यूमसभवन और अंत में खनिजीकरण।",
+      "explanationEn": "Correct sequence: Fragmentation, Leaching, Catabolism, Humification, and finally Mineralisation.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch14-m13",
+      "chapterId": 14,
+      "chapterTitle": "अध्याय 14",
+      "chapterTitleEn": "Chapter 14",
+      "topicId": "biology-14-t6",
+      "subTopicId": "biology-14-t6-s1",
+      "topicCode": "14.6",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2025",
+      "question": "हरे पौधे प्रतिवर्ष प्रकाश संश्लेषण द्वारा लगभग कितना कार्बन स्थिर करते हैं?",
+      "questionEn": "Approximately how much carbon is fixed annually by green plants through photosynthesis?",
+      "options": [
+        "4 × 10¹³ kg",
+        "4 × 10⁶ kg",
+        "4 × 10²⁰ kg",
+        "4 × 10⁹ kg"
+      ],
+      "optionsEn": [
+        "4 × 10¹³ kg",
+        "4 × 10⁶ kg",
+        "4 × 10²⁰ kg",
+        "4 × 10⁹ kg"
+      ],
+      "correctIndex": 0,
+      "explanation": "एक आकलन के अनुसार जीवमंडल में प्रतिवर्ष लगभग 4 × 10¹³ kg कार्बन प्रकाश संश्लेषण से स्थिर होता है।",
+      "explanationEn": "Approximately 4 × 10¹³ kg of carbon is fixed in the biosphere annually through photosynthesis.",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "ch14-s1",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "marks": 2,
+      "question": "प्राथमिक उत्पादकता (GPP व NPP) तथा द्वितीयक उत्पादकता को परिभाषित करें।",
+      "answerPoints": [
+        "GPP: प्रकाश संश्लेषण द्वारा पौधों में जैवभार उत्पादन की कुल दर। NPP = GPP − R (श्वसन हानि)।",
+        "द्वितीयक उत्पादकता: उपभोक्ताओं द्वारा नए कार्बनिक पदार्थों के निर्माण की दर।"
+      ],
+      "questionEn": "Define Primary Productivity (GPP and NPP) and Secondary Productivity.",
+      "answerPointsEn": [
+        "GPP: Total rate of biomass production by plants via photosynthesis. NPP = GPP − R (respiration loss).",
+        "Secondary Productivity: Rate of formation of new organic matter by consumers."
+      ],
+      "variants": [],
+      "topicId": "biology-14-t1",
+      "topicCode": "14.1",
+      "subTopicId": "biology-14-t1-s1"
+    },
+    {
+      "id": "ch14-s2",
+      "year": "BSEB 2013, 2017, 2021, 2025",
+      "marks": 2,
+      "question": "चारण खाद्य शृंखला (GFC) तथा अपरद खाद्य शृंखला (DFC) में अंतर लिखें।",
+      "answerPoints": [
+        "GFC हरे पादपों (उत्पादकों) से प्रारंभ होती है व सौर ऊर्जा पर सीधी निर्भर है (घास ➔ बकरी ➔ मनुष्य)।",
+        "DFC मृत कार्बनिक पदार्थों (अपरद) व अपघटकों से शुरू होती है; स्थलीय परितंत्र में अधिक ऊर्जा DFC से बहती है।"
+      ],
+      "questionEn": "Differentiate between Grazing Food Chain (GFC) and Detritus Food Chain (DFC).",
+      "answerPointsEn": [
+        "GFC begins with green plants (producers) and directly depends on solar energy (Grass ➔ Goat ➔ Man).",
+        "DFC starts with dead organic matter (detritus) and decomposers; in terrestrial ecosystems, a larger fraction of energy flows through DFC."
+      ],
+      "variants": []
+    },
+    {
+      "id": "ch14-s3",
+      "year": "BSEB 2014, 2018, 2022, 2026",
+      "marks": 2,
+      "question": "ऊर्जा का पिरामिड सदैव सीधा क्यों होता है?",
+      "answerPoints": [
+        "ऊर्जा का प्रवाह सदैव एकदिशीय (सूर्य ➔ उत्पादक ➔ उपभोक्ता) होता है।",
+        "प्रत्येक पोषी स्तर पर लगभग 90% ऊर्जा ऊष्मा के रूप में नष्ट हो जाती है और केवल 10% आगे जाती है, अतः आधार सदैव चौड़ा व शीर्ष संकरा रहता है।"
+      ],
+      "questionEn": "Why is the Pyramid of Energy always upright?",
+      "answerPointsEn": [
+        "Energy flow is always unidirectional (Sun ➔ Producers ➔ Consumers).",
+        "At each trophic level ~90% energy is lost as heat and only 10% passes onward, so the base is always widest and apex narrowest."
+      ],
+      "variants": [],
+      "topicId": "biology-14-t3",
+      "topicCode": "14.3",
+      "subTopicId": "biology-14-t3-s1"
+    },
+    {
+      "id": "ch14-s4",
+      "year": "BSEB 2015, 2019, 2023",
+      "marks": 2,
+      "question": "ह्यूमस (Humus) एवं खनिजीकरण (Mineralisation) से आप क्या समझते हैं?",
+      "answerPoints": [
+        "ह्यूमसभवन से गहरे रंग का अक्रिस्टलीय पदार्थ ह्यूमस बनता है जो सूक्ष्मजीवी क्रिया के प्रति अत्यंत प्रतिरोधी व पोषकों का भंडार है।",
+        "सूक्ष्मजीवों द्वारा ह्यूमस का धीमा अपघटन होकर अकार्बनिक खनिज पोषक मुक्त होना खनिजीकरण कहलाता है।"
+      ],
+      "questionEn": "What do you understand by Humus and Mineralisation?",
+      "answerPointsEn": [
+        "Humification produces dark-coloured amorphous Humus which is highly resistant to microbial action and acts as a nutrient reservoir.",
+        "Slow degradation of humus by microbes releasing inorganic mineral nutrients is called Mineralisation."
+      ],
+      "variants": [],
+      "topicId": "biology-14-t2",
+      "topicCode": "14.2",
+      "subTopicId": "biology-14-t2-s1"
+    },
+    {
+      "id": "ch14-s5",
+      "year": "BSEB 2014, 2018, 2022, 2025",
+      "marks": 2,
+      "question": "आहार शृंखला एवं आहार जाल (Food Web) में क्या अंतर है? पारितंत्र में ऊर्जा प्रवाह कैसा होता है?",
+      "answerPoints": [
+        "आहार शृंखला जीवों का सीधा क्रम है (घास ➔ टिड्डा ➔ मेंढक ➔ साँप ➔ बाज), जबकि अनेक आहार शृंखलाओं का आपसी जाल आहार जाल कहलाता है।",
+        "पारितंत्र में ऊर्जा का प्रवाह सदैव एकदिशीय (Unidirectional) होता है तथा ऊष्मागतिकी के दोनों नियमों का पालन करता है।"
+      ],
+      "questionEn": "What is the difference between Food Chain and Food Web? How does energy flow in an ecosystem?",
+      "answerPointsEn": [
+        "A food chain is a linear feeding sequence (Grass ➔ Grasshopper ➔ Frog ➔ Snake ➔ Hawk), whereas an interconnected network of multiple chains is a food web.",
+        "Energy flow in an ecosystem is always unidirectional and obeys both laws of thermodynamics."
+      ],
+      "variants": [],
+      "topicId": "biology-14-t3",
+      "topicCode": "14.3",
+      "subTopicId": "biology-14-t3-s1"
+    },
+    {
+      "id": "ch14-s6",
+      "question": "प्राथमिक अनुक्रमण (Primary Succession) एवं द्वितीयक अनुक्रमण (Secondary Succession) में अंतर लिखें।",
+      "questionEn": "Differentiate between Primary Succession and Secondary Succession.",
+      "answerPoints": [
+        "प्राथमिक अनुक्रमण: ऐसे निर्जीव क्षेत्र (नग्न चट्टान, नया तालाब) पर शुरू होता है जहाँ पहले कोई जीव व मृदा नहीं थी — अत्यंत धीमा होता है।",
+        "द्वितीयक अनुक्रमण: आग/बाढ़ से नष्ट क्षेत्र में जहाँ पहले से मृदा व कुछ बीज मौजूद हैं — इसलिए यह अपेक्षाकृत तेज होता है।"
+      ],
+      "answerPointsEn": [
+        "Primary Succession: Starts in barren areas (bare rock, newly cooled lava/pond) lacking soil and prior life — very slow.",
+        "Secondary Succession: Occurs in areas where prior communities were destroyed (fire/flood) but soil already exists — therefore faster."
+      ],
+      "year": "BSEB 2022",
+      "variants": [],
+      "topicId": "biology-14-t5",
+      "topicCode": "14.5",
+      "subTopicId": "biology-14-t5-s1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "ch14-l1",
+      "year": "BSEB 2011, 2015, 2019, 2022, 2025",
+      "marks": 5,
+      "question": "परितंत्र में अपघटन (Decomposition) के पाँचों चरणों तथा इसे प्रभावित करने वाले कारकों का वर्णन करें।",
+      "answerPoints": [
+        "1. खंडन (Fragmentation): केंचुआ जैसे अपरदाहारियों द्वारा अपरद को छोटे कणों में तोड़ना।",
+        "2. निक्षालन (Leaching): जल में घुलनशील अकार्बनिक पोषकों का मृदा संस्तर में नीचे जाकर अनुपलब्ध लवण बनना।",
+        "3. अपचयन (Catabolism): जीवाणु व कवक एंजाइमों द्वारा सरल अकार्बनिक पदार्थों में टूटना।",
+        "4. ह्यूमसभवन (Humification) तथा 5. खनिजीकरण (Mineralisation)।",
+        "प्रभावित कारक: गर्म व आर्द्र वातावरण + O₂ + नाइट्रोजन/शर्करा समृद्ध अपरद में तेज; लिग्निन/काइटिन व कम ताप में धीमा।"
+      ],
+      "questionEn": "Describe the five steps of Decomposition in an ecosystem and the factors affecting its rate.",
+      "answerPointsEn": [
+        "1. Fragmentation: Detritivores like earthworms break detritus into smaller particles.",
+        "2. Leaching: Water-soluble inorganic nutrients seep down into soil horizon and precipitate as unavailable salts.",
+        "3. Catabolism: Bacterial and fungal enzymes degrade detritus into simpler inorganic substances.",
+        "4. Humification and 5. Mineralisation.",
+        "Affecting factors: Faster in warm & moist climate with O₂ and nitrogen/sugar-rich detritus; slower with lignin/chitin and low temperature."
+      ],
+      "variants": [],
+      "topicId": "biology-14-t2",
+      "topicCode": "14.2",
+      "subTopicId": "biology-14-t2-s1"
+    },
+    {
+      "id": "ch14-l2",
+      "year": "BSEB 2012, 2016, 2020, 2023, 2026",
+      "marks": 5,
+      "question": "पारिस्थितिक पिरामिड क्या हैं? संख्या, जैवभार एवं ऊर्जा के पिरामिडों का सचित्र वर्णन करें।",
+      "variants": [
+        {
+          "question": "कार्बन चक्र एवं फॉस्फोरस चक्र का तुलनात्मक आरेखीय वर्णन करें।",
+          "year": "BSEB 2014, 2018, 2021, 2024"
+        }
+      ],
+      "answerPoints": [
+        "विभिन्न पोषी स्तरों पर जीवों की संख्या, जैवभार या ऊर्जा का ग्राफीय निरूपण पारिस्थितिक पिरामिड (एल्टोनियन पिरामिड) है।",
+        "1. संख्या का पिरामिड: घासस्थल में सीधा, एक वृक्ष पर कीट/पक्षी में उल्टा।",
+        "2. जैवभार का पिरामिड: स्थल पर सीधा, समुद्र में उल्टा (पादपप्लवक का जैवभार मछलियों से कम)।",
+        "3. ऊर्जा का पिरामिड: सदैव सीधा (10% नियम: 10,000 J ➔ 1,000 J ➔ 100 J ➔ 10 J)।"
+      ],
+      "questionEn": "What are Ecological Pyramids? Describe Pyramids of Number, Biomass, and Energy with diagrams.",
+      "answerPointsEn": [
+        "Graphical representation of number, biomass, or energy across trophic levels is an ecological (Eltonian) pyramid.",
+        "1. Pyramid of Number: Upright in grassland, inverted on a single tree supporting birds and parasites.",
+        "2. Pyramid of Biomass: Upright on land, inverted in sea (biomass of phytoplanktons < fishes).",
+        "3. Pyramid of Energy: Always upright (10% law: 10,000 J ➔ 1,000 J ➔ 100 J ➔ 10 J)."
+      ],
+      "topicId": "biology-14-t4",
+      "topicCode": "14.4",
+      "subTopicId": "biology-14-t4-s1"
+    }
+  ],
+  "extras": {
+    "flowchartTitle": "अपघटन के 5 चरण और ऊर्जा का 10% नियम",
+    "flowchartSteps": "अपघटन: खंडन ➔ निक्षालन ➔ अपचयन ➔ ह्यूमसभवन ➔ खनिजीकरण  |  ऊर्जा: 10,000 J (पौधे) ➔ 1,000 J ➔ 100 J ➔ 10 J (10% नियम)",
+    "ncertHighlight": "NCERT पक्का तथ्य: NPP = GPP − R। ऊर्जा का पिरामिड हमेशा सीधा होता है जबकि समुद्र में जैवभार का पिरामिड उल्टा होता है। फॉस्फोरस चक्र का असली भंडार चट्टानें हैं।",
+    "comparisonPair": {
+      "sectionTitle": "चारण खाद्य शृंखला (GFC) बनाम अपरद खाद्य शृंखला (DFC)",
+      "leftTitle": "(A) चारण खाद्य शृंखला (GFC)",
+      "leftPoints": [
+        "हरे पौधों (उत्पादकों) से शुरू होती है (घास ➔ बकरी ➔ मनुष्य)।",
+        "सीधे सूरज की रोशनी पर निर्भर करती है।",
+        "पानी (जलीय परितंत्र) में ऊर्जा बहने का मुख्य रास्ता है।"
+      ],
+      "rightTitle": "(B) अपरद खाद्य शृंखला (DFC)",
+      "rightPoints": [
+        "मरे हुए सूखे पत्तों/कचरे (अपरद) और सड़ने वाले जीवों (कवक-जीवाणु) से शुरू होती है।",
+        "जमीन (स्थलीय परितंत्र) पर ऊर्जा का बड़ा हिस्सा इसी रास्ते से बहता है।",
+        "प्रकृति में कई जगह GFC से जुड़कर खाद्य जाल (Food Web) बनाती है।"
+      ]
+    }
+  },
+  "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"14.1\" data-section=\"theory\"><h2>14.1 परितंत्र — संरचना, कार्य एवं उत्पादकता (Ecosystem — Structure, Function &amp; Productivity)</h2>\n<p class=\"ncert-overview-lead\"><strong>अध्याय परिचय:</strong> परितंत्र (Ecosystem) प्रकृति की काम करने वाली इकाई है जहाँ सभी जीव-जंतु, पेड़-पौधे और हवा-पानी-मिट्टी एक साथ मिलकर काम करते हैं। इस अध्याय में हम उत्पादकता (GPP व NPP), सड़ने-गलने की क्रिया (अपघटन), ऊर्जा का 10% नियम, पारिस्थितिक पिरामिड, अनुक्रमण और कार्बन-फॉस्फोरस चक्र पढ़ेंगे।</p>\n<div class=\"math-eq-callout\">Stratification; GPP - R = NPP; Annual biosphere NPP ≈ 170 billion tons (55 billion tons oceans).</div>\n<div class=\"chapter-notes-wrapper\"><section><div class=\"sec-banner print-heading\" data-pdf-block=\"true\" data-pdf-keep-with-next=\"true\">1. पारितंत्र (Ecosystem) — परिभाषा एवं जैविक/अजैविक घटक</div><div class=\"box-ncert print-avoid-break\" data-pdf-block=\"true\"><p><strong>पारितंत्र (Ecosystem):</strong> यह जीवमंडल (Biosphere) की <strong>स्वपोषित संरचनात्मक एवं कार्यात्मक इकाई</strong> है, जहाँ सभी सजीव (जैविक घटक) आपस में तथा अपने भौतिक पर्यावरण (अजैविक घटक) के साथ निरंतर पारस्परिक क्रिया करते हैं।</p><p class=\"mt-1\"><strong>शब्द का प्रयोग:</strong> <strong>ए. जी. टैन्सले (A. G. Tansley, 1935)</strong> ने सर्वप्रथम Ecosystem शब्द दिया।</p></div>\n<ul><li>उत्पादकता: हरे पौधे प्रकाश संश्लेषण से कुल जितना भोजन बनाते हैं वह सकल प्राथमिक उत्पादकता (GPP) है। इसमें से पौधे खुद साँस लेने (श्वसन = R) में कुछ खर्च कर देते हैं — जो बचा वही नेट प्राथमिक उत्पादकता (NPP) है। सूत्र: NPP = GPP − R।</li><li>पूरी पृथ्वी के जीवमंडल की सालाना NPP लगभग 170 बिलियन टन (सूखा वजन) है — इसमें 70% सतह घेरने वाले समुद्रों का हिस्सा सिर्फ 55 बिलियन टन है।</li><li>गर्म व नमी वाले मौसम और नाइट्रोजन से भरे कचरे में सड़न तेज होती है; ठंड, बिना ऑक्सीजन और लिग्निन/काइटिन ज्यादा होने पर सड़न धीमी पड़ जाती है।</li></ul>\n<ul><li><strong>नेट प्राथमिक उत्पादकता (NPP) (Net Primary Productivity):</strong> पौधों द्वारा बनाए गए कुल भोजन (GPP) में से उनकी श्वसन खपत (R) घटाने पर बचा हुआ असली जैवभार (NPP = GPP − R), जिसे शाकाहारी व अपघटक खाते हैं।</li><li><strong>स्तरीकरण (Stratification):</strong> किसी जंगल या परितंत्र में पौधों का ऊँचाई के हिसाब से अलग-अलग मंजिलों में बँटा होना (सबसे ऊपर बड़े पेड़, बीच में झाड़ियाँ, नीचे घास)।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"14.2\" data-section=\"theory\"><h2>14.2 अपघटन (खंडन, निक्षालन, अपचयन, ह्यूमीभवन, खनिजीकरण) (Decomposition)</h2>\n<div class=\"math-eq-callout\">Detritivores (Earthworm); Warm, moist, O₂-rich conditions speed up; Lignin/chitin slows down.</div>\n<ul><li>अपघटन (सड़ने-गलने) के 5 आसान चरण: (1) खंडन / Fragmentation (केंचुए जैसे जीव सूखे पत्तों को छोटे टुकड़ों में तोड़ते हैं), (2) निक्षालन / Leaching (पानी में घुलने वाले पोषक मिट्टी में नीचे चले जाते हैं), (3) अपचयन / Catabolism (जीवाणु व कवक के एंजाइम इन्हें सरल पदार्थों में तोड़ते हैं), (4) ह्यूमसभवन / Humification (गहरे रंग का खाद जैसा ह्यूमस बनता है), (5) खनिजीकरण / Mineralisation (ह्यूमस से धीरे-धीरे खनिज पोषक बाहर निकलते हैं)।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 14.2)</div>\n    <div class=\"ncert-intext-q\">नेट प्राथमिक उत्पादकता (NPP), सकल प्राथमिक उत्पादकता (GPP) तथा श्वसन हानि (R) के बीच सही संबंध है:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">NPP = GPP − R — पौधों के श्वसन व्यय (R) को सकल उत्पादकता (GPP) से घटाने पर परपोषियों हेतु उपलब्ध NPP प्राप्त होती है।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"14.3\" data-section=\"theory\"><h2>14.3 ऊर्जा प्रवाह एवं लिंडमैन का 10% नियम (Energy Flow &amp; 10% Law)</h2>\n<div class=\"math-eq-callout\">Unidirectional flow; PAR < 50% of solar radiation, plants capture 2–10% PAR; Grazing & Detritus food chains.</div>\n<ul><li>सूरज की कुल रोशनी का 50% से कम हिस्सा ही प्रकाश संश्लेषण के काम का (PAR) होता है, और पौधे उस PAR का भी सिर्फ 2–10% ही पकड़ पाते हैं।</li><li>ऊर्जा हमेशा एक ही दिशा में बहती है (सूर्य → पौधे → शाकाहारी → मांसाहारी)। लिंडमान का 10% नियम: हर अगले स्तर पर सिर्फ 10% ऊर्जा ही पहुँचती है, बाकी 90% गर्मी बनकर उड़ जाती है।</li><li>खाद्य शृंखला के 2 प्रकार: चारण खाद्य शृंखला (GFC — हरे पौधों से शुरू: घास → बकरी → मनुष्य; पानी में मुख्य) और अपरद खाद्य शृंखला (DFC — मरे हुए पत्तों/कचरे से शुरू; जमीन पर मुख्य)।</li></ul>\n<div id=\"chapter-14-diagram-1\" data-pdf-block=\"true\" data-pdf-gap=\"2.2\" class=\"diagram-slot print-avoid-break\"><div class=\"diagram-slot-body\"><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg viewBox=\"0 0 680 215\" class=\"w-full h-auto bg-white\"><rect x=\"0\" y=\"0\" width=\"680\" height=\"215\" fill=\"#ffffff\"></rect><text x=\"340\" y=\"20\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e293b\">घास के मैदान का आहार जाल (Food Web) एवं एकदिशीय ऊर्जा प्रवाह</text><rect x=\"20\" y=\"88\" width=\"96\" height=\"44\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.8\"></rect><text x=\"68\" y=\"108\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#166534\">घास (उत्पादक)</text><text x=\"68\" y=\"123\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#15803d\">पोषी स्तर T₁</text><rect x=\"182\" y=\"34\" width=\"95\" height=\"36\" rx=\"7\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"1.5\"></rect><text x=\"229\" y=\"56\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#854d0e\">टिड्डा (T₂)</text><rect x=\"182\" y=\"92\" width=\"95\" height=\"36\" rx=\"7\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"1.5\"></rect><text x=\"229\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#854d0e\">खरगोश (T₂)</text><rect x=\"182\" y=\"150\" width=\"95\" height=\"36\" rx=\"7\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"1.5\"></rect><text x=\"229\" y=\"172\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#854d0e\">चूहा (T₂)</text><rect x=\"362\" y=\"58\" width=\"100\" height=\"36\" rx=\"7\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"1.5\"></rect><text x=\"412\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#9a3412\">गिरगिट (T₃)</text><rect x=\"362\" y=\"132\" width=\"100\" height=\"36\" rx=\"7\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"1.5\"></rect><text x=\"412\" y=\"154\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#9a3412\">सर्प / साँप (T₃)</text><rect x=\"545\" y=\"88\" width=\"112\" height=\"44\" rx=\"8\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.8\"></rect><text x=\"601\" y=\"108\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#991b1b\">बाज (शीर्ष)</text><text x=\"601\" y=\"123\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#b91c1c\">पोषी स्तर T₃/T₄</text><defs><marker id=\"arr14\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0 0, 7 3.5, 0 7\" fill=\"#475569\"></polygon></marker></defs><line x1=\"116\" y1=\"98\" x2=\"178\" y2=\"54\" stroke=\"#475569\" stroke-width=\"1.6\" marker-end=\"url(#arr14)\"></line><line x1=\"116\" y1=\"110\" x2=\"178\" y2=\"110\" stroke=\"#475569\" stroke-width=\"1.6\" marker-end=\"url(#arr14)\"></line><line x1=\"116\" y1=\"122\" x2=\"178\" y2=\"165\" stroke=\"#475569\" stroke-width=\"1.6\" marker-end=\"url(#arr14)\"></line><path d=\"M 277,46 Q 420,25 542,96\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" marker-end=\"url(#arr14)\"></path><line x1=\"277\" y1=\"58\" x2=\"358\" y2=\"74\" stroke=\"#475569\" stroke-width=\"1.6\" marker-end=\"url(#arr14)\"></line><line x1=\"277\" y1=\"110\" x2=\"540\" y2=\"110\" stroke=\"#475569\" stroke-width=\"1.6\" marker-end=\"url(#arr14)\"></line><line x1=\"277\" y1=\"164\" x2=\"358\" y2=\"152\" stroke=\"#475569\" stroke-width=\"1.6\" marker-end=\"url(#arr14)\"></line><path d=\"M 277,174 Q 445,198 545,126\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" marker-end=\"url(#arr14)\"></path><line x1=\"462\" y1=\"78\" x2=\"541\" y2=\"103\" stroke=\"#475569\" stroke-width=\"1.6\" marker-end=\"url(#arr14)\"></line><line x1=\"462\" y1=\"146\" x2=\"541\" y2=\"118\" stroke=\"#475569\" stroke-width=\"1.6\" marker-end=\"url(#arr14)\"></line></svg></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"14.4\" data-section=\"theory\"><h2>14.4 पारिस्थितिक पिरामिड (संख्या, जैवभार, ऊर्जा) (Ecological Pyramids)</h2>\n<p class=\"ncert-concept-lead\">Pyramid of Energy is ALWAYS upright; Biomass inverted in sea.</p>\n<ul><li>पारिस्थितिक पिरामिड: संख्या और जैवभार (वजन) का पिरामिड सीधा या उल्टा दोनों हो सकता है (जैसे समुद्र में जैवभार का पिरामिड उल्टा होता है क्योंकि छोटे पादपप्लवक का कुल वजन मछलियों से कम होता है), लेकिन ऊर्जा का पिरामिड हमेशा सीधा ही होता है!</li></ul>\n<ul><li><strong>खड़ी फसल (Standing Crop) (Standing Crop):</strong> किसी खास समय पर हर पोषी स्तर में मौजूद जीवित पदार्थ (कुल वजन/जैवभार या जीवों की संख्या) की मात्रा।</li></ul>\n<div class=\"diagram-caption flex flex-wrap items-center justify-between gap-2\"><span class=\"flex-1 text-center\">चित्र 14.1: घासस्थल पारितंत्र का आहार जाल (5 अंतर्संबंधित आहार शृंखलाएँ) एवं पोषी स्तर (T₁–T₄)</span></div></div></section><section><div class=\"sec-banner print-heading\" data-pdf-block=\"true\" data-pdf-keep-with-next=\"true\">3. पारिस्थितिक पिरामिड (Ecological Pyramids) एवं लिंडमान का 10% नियम (VVI)</div><div class=\"table-wrapper-block\" data-pdf-block=\"true\" data-pdf-table=\"true\"><table class=\"bio-table\"><thead><tr><th style=\"width:24%\">पिरामिड का प्रकार</th><th style=\"width:24%\">आकार (सीधा / उल्टा)</th><th style=\"width:52%\">उदाहरण एवं बोर्ड VVI विशेष तथ्य</th></tr></thead><tbody><tr><td><strong>1. संख्या का पिरामिड (Pyramid of Number)</strong></td><td>घासस्थल/तालाब में <strong>सीधा</strong>; एक वृक्ष पर <strong>उल्टा</strong>।</td><td>एक विशाल वृक्ष (1) ➔ अनेक पक्षी ➔ असंख्य कीड़े/परजीवी ➔ करोड़ों जीवाणु व कवक (आधार संकरा, शीर्ष चौड़ा = <strong>उल्टा</strong>)।</td></tr><tr><td><strong>2. जीवभार का पिरामिड (Pyramid of Biomass)</strong></td><td>स्थल/वन में <strong>सीधा</strong>; <strong>समुद्री पारितंत्र में उल्टा</strong>।</td><td>समुद्र में पादपप्लवकों का जीवभार (कम) मछलियों के जीवभार (अधिक) से कम होता है, इसलिए <strong>उल्टा पिरामिड</strong> बनता है।</td></tr><tr><td><strong>3. ऊर्जा का पिरामिड (Pyramid of Energy)</strong></td><td><strong>सदैव सीधा (Always Upright)</strong> — कभी उल्टा नहीं!</td><td>उत्पादक <strong>1000 J</strong> ➔ चूहा <strong>100 J</strong> ➔ साँप <strong>10 J</strong> ➔ गिद्ध <strong>1 J</strong>।</td></tr></tbody></table></div><div class=\"box-vvi print-avoid-break\" data-pdf-block=\"true\"><p><strong>लिंडमान का 10% ऊर्जा नियम (Lindeman&#x27;s 10% Law — 1942):</strong></p><p class=\"mt-0.5\">प्रत्येक पोषी स्तर से अगले उच्च पोषी स्तर में केवल <strong>10% ऊर्जा</strong> ही स्थानांतरित होती है; शेष <strong>90% ऊर्जा</strong> श्वसन व ऊष्मा के रूप में नष्ट हो जाती है।<br/><strong>उदाहरण:</strong> घास (<strong>10,000 kcal</strong>) ➔ टिड्डा (<strong>1,000 kcal</strong>) ➔ मेंढक (<strong>100 kcal</strong>) ➔ साँप (<strong>10 kcal</strong>)।</p><p class=\"mt-1\"><strong>पारितंत्र के 2 प्रमुख कार्य:</strong> (1) <strong>ऊर्जा प्रवाह (Energy Flow)</strong> तथा (2) <strong>पदार्थों का चक्रण (Nutrient Cycling)</strong> — इन दोनों से प्रकृति में <strong>पारिस्थितिक संतुलन (Ecological Balance)</strong> बना रहता है।</p></div><div id=\"chapter-14-diagram-2\" data-pdf-block=\"true\" data-pdf-gap=\"2.2\" class=\"diagram-slot print-avoid-break\"><div class=\"diagram-slot-body\"><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg viewBox=\"0 0 680 210\" class=\"w-full h-auto bg-white\"><rect x=\"0\" y=\"0\" width=\"680\" height=\"210\" fill=\"#ffffff\"></rect><g transform=\"translate(20, 12)\"><text x=\"155\" y=\"16\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#065f46\">(A) ऊर्जा का पिरामिड — सदैव सीधा (10% नियम)</text><polygon points=\"122,32 188,32 204,64 106,64\" fill=\"#fca5a5\" stroke=\"#b91c1c\" stroke-width=\"1.3\"></polygon><text x=\"155\" y=\"52\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#7f1d1d\">गिद्ध (T₄) — 1 J</text><polygon points=\"94,64 216,64 236,98 74,98\" fill=\"#fdba74\" stroke=\"#c2410c\" stroke-width=\"1.3\"></polygon><text x=\"155\" y=\"85\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#7c2d12\">साँप (T₃) — 10 J</text><polygon points=\"62,98 248,98 270,134 40,134\" fill=\"#fde047\" stroke=\"#a16207\" stroke-width=\"1.3\"></polygon><text x=\"155\" y=\"120\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#713f12\">चूहा (T₂) — 100 J</text><polygon points=\"28,134 282,134 304,172 6,172\" fill=\"#86efac\" stroke=\"#15803d\" stroke-width=\"1.3\"></polygon><text x=\"155\" y=\"157\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#14532d\">उत्पादक / हरे पौधे (T₁) — 1000 J</text><text x=\"155\" y=\"188\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">प्रत्येक स्तर पर 90% ऊर्जा ऊष्मा के रूप में क्षय</text></g><line x1=\"340\" y1=\"16\" x2=\"340\" y2=\"195\" stroke=\"#cbd5e1\" stroke-dasharray=\"4,3\"></line><g transform=\"translate(360, 12)\"><text x=\"150\" y=\"16\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#1e40af\">(B) एक वृक्ष का संख्या पिरामिड — उल्टा</text><polygon points=\"18,32 282,32 260,68 40,68\" fill=\"#c7d2fe\" stroke=\"#4338ca\" stroke-width=\"1.3\"></polygon><text x=\"150\" y=\"54\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#312e81\">असंख्य परजीवी / जीवाणु (शीर्ष चौड़ा)</text><polygon points=\"50,68 250,68 228,104 72,104\" fill=\"#bae6fd\" stroke=\"#0369a1\" stroke-width=\"1.3\"></polygon><text x=\"150\" y=\"90\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#0c4a6e\">बहुत से कीड़े / जूँ</text><polygon points=\"84,104 216,104 194,138 106,138\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"1.3\"></polygon><text x=\"150\" y=\"125\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#78350f\">अनेक पक्षी (प्रा. उपभोक्ता)</text><polygon points=\"118,138 182,138 168,172 132,172\" fill=\"#86efac\" stroke=\"#15803d\" stroke-width=\"1.3\"></polygon><text x=\"150\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#14532d\">1 वृक्ष</text><text x=\"150\" y=\"188\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">आधार संकीर्ण (1 वृक्ष) एवं ऊपर संख्या बढ़ती है</text></g></svg></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 14.4)</div>\n    <div class=\"ncert-intext-q\">ऊर्जा का पिरामिड सदैव सीधा क्यों होता है?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">ऊर्जा का प्रवाह सदैव एकदिशीय (सूर्य ➔ उत्पादक ➔ उपभोक्ता) होता है। प्रत्येक पोषी स्तर पर लगभग 90% ऊर्जा ऊष्मा के रूप में नष्ट हो जाती है और केवल 10% आगे जाती है, अतः आधार सदैव चौड़ा व शीर्ष संकरा रहता है।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"14.5\" data-section=\"theory\"><h2>14.5 पारिस्थितिक अनुक्रमण (जलारंभी व शुष्कारंभी) (Ecological Succession (Hydrarch &amp; Xerarch))</h2>\n<p class=\"ncert-concept-lead\">Pioneer species (Lichens/Phytoplankton) → Seral stages → Climax community (Mesic forest).</p>\n<ul><li>पारिस्थितिक अनुक्रमण: किसी खाली जगह पर धीरे-धीरे पौधों व जीवों का बदलते जाना जब तक वहाँ स्थायी जंगल (चरम समुदाय / Climax community) न बन जाए। सूखी चट्टान पर सबसे पहले आने वाली जाति (अन्वेषक जाति / Pioneer species) लाइकेन होती है, और पानी/तालाब में सबसे पहले पादपप्लवक (Phytoplankton) आते हैं।</li><li>रॉबर्ट कॉन्स्टांजा ने प्रकृति की मुफ्त सेवाओं (मिट्टी बनाना 50%, मनोरंजन व पोषक चक्र <10%, मौसम नियंत्रण व वन्यजीव घर 6% प्रत्येक) की सालाना कीमत लगभग 33 ट्रिलियन डॉलर आँकी थी।</li></ul>\n<ul><li><strong>अन्वेषक जाति (Pioneer Species):</strong> किसी बिल्कुल खाली जगह पर सबसे पहले आकर बसने वाली जाति — जैसे नंगी चट्टानों पर लाइकेन और पानी में पादपप्लवक।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"14.6\" data-section=\"theory\"><h2>14.6 पोषक चक्रण (कार्बन व फॉस्फोरस) एवं परितंत्र सेवाएँ (Nutrient Cycling (Carbon &amp; Phosphorus) &amp; Ecosystem Services)</h2>\n<p class=\"ncert-concept-lead\">Gaseous (C, N) vs Sedimentary (P, S); Robert Constanza valued ecosystem services at US $33 trillion/yr.</p>\n<ul class=\"list-disc pl-4 space-y-1 mb-2\" data-pdf-block=\"true\"><li><strong>(A) जैविक घटक (Biotic Components):</strong><ul class=\"list-circle pl-4 mt-0.5 space-y-0.5\"><li><strong>1. उत्पादक (Producers / स्वपोषी):</strong> वे हरे पादप जो क्लोरोफिल व सूर्य के प्रकाश की उपस्थिति में प्रकाश संश्लेषण द्वारा अपना भोजन स्वयं बनाते हैं।<br/><code>6CO₂ + 12H₂O ──(प्रकाश / क्लोरोफिल)──➔ C₆H₁₂O₆ + 6O₂ + 6H₂O</code><br/><em>उदाहरण:</em> हरे पेड़-पौधे, घास, शैवाल तथा जल-निमग्न पौधे जैसे <strong>पादप प्लवक (Phytoplankton), हाइड्रिला (Hydrilla), वोल्फिया (Wolffia)</strong>।</li><li><strong>2. उपभोक्ता (Consumers / परपोषी):</strong> जो भोजन हेतु प्रत्यक्ष या अप्रत्यक्ष रूप से उत्पादकों पर निर्भर रहते हैं — (i) <strong>प्राथमिक उपभोक्ता (शाकाहारी):</strong> गाय, बकरी, खरगोश, हिरन, टिड्डा; (ii) <strong>द्वितीयक उपभोक्ता (मांसाहारी):</strong> मेंढक, चूहा, गिरगिट; (iii) <strong>तृतीयक / उच्चतम उपभोक्ता:</strong> साँप, चील, बाज, गिद्ध, शेर, बाघ।</li><li><strong>3. अपघटक (Decomposers — प्राकृतिक सफाईकर्मी):</strong> मुख्यतः <strong>जीवाणु (Bacteria)</strong> व <strong>कवक (Fungi)</strong> जो मृत जीवों के जटिल कार्बनिक पदार्थों को सरल अकार्बनिक पोषकों में तोड़कर प्रकृति में लौटाते हैं। <strong>अपघटन के 5 NCERT चरण:</strong> (1) खंडन (Fragmentation — केंचुआ जैसे अपरदाहारी), (2) निक्षालन (Leaching), (3) अपचयन (Catabolism), (4) ह्यूमसभवन (Humification), (5) खनिजीकरण (Mineralisation)।</li></ul></li><li><strong>(B) अजैविक घटक (Abiotic Components):</strong> निर्जीव भौतिक व रासायनिक कारक — <strong>मृदा (Soil), जल (H₂O), गैसें (CO₂, O₂, N₂), तथा सूर्य का प्रकाश</strong>।</li></ul></section><section><div class=\"sec-banner print-heading\" data-pdf-block=\"true\" data-pdf-keep-with-next=\"true\">2. आहार शृंखला (Food Chain), आहार जाल (Food Web) एवं पोषी स्तर</div><div class=\"box-ncert print-avoid-break\" data-pdf-block=\"true\"><p><strong>आहार शृंखला (Food Chain):</strong> पारितंत्र में एक जीव दूसरे जीव को खाकर ऊर्जा प्राप्त करता है। जीवों की इस क्रमबद्ध शृंखला को आहार शृंखला कहते हैं। इसमें <strong>ऊर्जा का प्रवाह सदैव एकदिशीय (Unidirectional)</strong> होता है।</p><ul class=\"list-disc pl-4 mt-1 space-y-0.5\"><li><strong>घासस्थल आहार शृंखला:</strong> घास ➔ टिड्डा ➔ मेंढक ➔ साँप ➔ बाज / शेर।</li><li><strong>वन आहार शृंखला:</strong> घास / पेड़ ➔ हिरन ➔ बाघ / शेर।</li><li><strong>जलीय / तालाब आहार शृंखला:</strong> शैवाल (पादप प्लवक) ➔ छोटे जंतु (प्राणि प्लवक) ➔ छोटी मछली ➔ बड़ी मछली ➔ मांसाहारी पक्षी।</li></ul></div><div class=\"box-flow print-avoid-break\" data-pdf-block=\"true\"><p><strong>आहार जाल (Food Web):</strong> प्रकृति में अनेक आहार शृंखलाएँ आपस में जुड़कर एक जाल बनाती हैं, जिसे आहार जाल कहते हैं। <strong>घास के मैदान की 5 जुड़ी शृंखलाएँ:</strong></p><ol class=\"list-decimal pl-5 mt-1 space-y-0.5 text-[10.5px]\"><li>घास ➔ टिड्डा ➔ बाज</li><li>घास ➔ टिड्डा ➔ गिरगिट ➔ बाज</li><li>घास ➔ खरगोश ➔ बाज</li><li>घास ➔ चूहा ➔ सर्प ➔ बाज</li><li>घास ➔ चूहा ➔ बाज</li></ol></div><p class=\"mb-2\" data-pdf-block=\"true\"><strong>पोषी स्तर (Trophic Levels):</strong> आहार शृंखला में भोजन व ऊर्जा का प्रत्येक चरण एक पोषी स्तर कहलाता है — <strong>T₁</strong> (उत्पादक / हरे पौधे), <strong>T₂</strong> (प्राथमिक उपभोक्ता / शाकाहारी), <strong>T₃</strong> (द्वितीयक उपभोक्ता / मांसाहारी), <strong>T₄</strong> (तृतीयक / शीर्ष उपभोक्ता)।</p><img alt=\"चित्र 14.1: घासस्थल पारितंत्र का आहार जाल (5 अंतर्संबंधित आहार शृंखलाएँ) एवं पोषी स्तर (T₁–T₄)\" class=\"ncert-custom-img\" style=\"display:none\"/></div><img alt=\"चित्र 14.2: (A) ऊर्जा का सदैव सीधा पिरामिड (10% नियम) तथा (B) एक वृक्ष का उल्टा संख्या पिरामिड\" class=\"ncert-custom-img\" style=\"display:none\"/></div><img alt=\"चित्र 14.3: पारितंत्र में फॉस्फोरस चक्र (अवसादी चक्र — चट्टानों से मृदा, उत्पादक, उपभोक्ता व अपरद का प्रवाह)\" class=\"ncert-custom-img\" style=\"display:none\"/></div><div class=\"diagram-caption flex flex-wrap items-center justify-between gap-2\"><span class=\"flex-1 text-center\">चित्र 14.3: पारितंत्र में फॉस्फोरस चक्र (अवसादी चक्र — चट्टानों से मृदा, उत्पादक, उपभोक्ता व अपरद का प्रवाह)</span></div></div><div class=\"box-vvi print-avoid-break\" data-pdf-block=\"true\"><p><strong>पारितंत्र सेवाएँ (Ecosystem Services) एवं रॉबर्ट कॉन्स्टैंजा का आकलन:</strong></p><p class=\"mt-0.5\">स्वस्थ पारितंत्र से मिलने वाले <strong>6 प्रमुख लाभ:</strong> (1) सूखा व बाढ़ को रोकना, (2) पोषक चक्रण, (3) मृदा की उर्वरता बनाना, (4) वन्यजीवों को आवास देना, (5) फसलों में परागण (Pollination), (6) जैव विविधता बनाए रखना।</p><p class=\"mt-1\"><strong>रॉबर्ट कॉन्स्टैंजा (Robert Constanza)</strong> और उनके साथियों ने प्रकृति की इन निःशुल्क सेवाओं का वार्षिक औसत मूल्य <strong>33 ट्रिलियन अमेरिकी डॉलर (33 Trillion US $)</strong> आँका है, जो कि संपूर्ण विश्व के सकल राष्ट्रीय उत्पाद (<strong>GNP = 18 ट्रिलियन अमेरिकी डॉलर</strong>) का <strong>लगभग दोगुना</strong> है।</p></div></section>\n<ul><li>पोषक चक्र 2 तरह के: गैसीय चक्र (नाइट्रोजन व कार्बन — मुख्य भंडार हवा/वायुमंडल) और अवसादी चक्र (सल्फर व फॉस्फोरस — मुख्य भंडार चट्टानें/धरती; फॉस्फोरस चक्र में हवा से कोई खास लेन-देन नहीं होता)।</li></ul>\n<div class=\"diagram-caption flex flex-wrap items-center justify-between gap-2\"><span class=\"flex-1 text-center\">चित्र 14.2: (A) ऊर्जा का सदैव सीधा पिरामिड (10% नियम) तथा (B) एक वृक्ष का उल्टा संख्या पिरामिड</span></div></section><section><div class=\"sec-banner print-heading\" data-pdf-block=\"true\" data-pdf-keep-with-next=\"true\">4. ऊष्मागतिकी के नियम एवं उत्पादकता (Productivity — GPP, NPP)</div><div class=\"box-ncert print-avoid-break\" data-pdf-block=\"true\"><p><strong>ऊष्मागतिकी के दो नियम (Laws of Thermodynamics in Ecosystem):</strong></p><ul class=\"list-disc pl-4 mt-0.5 space-y-0.5\"><li><strong>प्रथम नियम (ऊर्जा संरक्षण):</strong> ऊर्जा को न तो उत्पन्न किया जा सकता है और न ही नष्ट; इसे केवल एक रूप से दूसरे रूप में बदला जा सकता है (जैसे सूर्य की प्रकाशीय ऊर्जा ➔ रासायनिक ऊर्जा)।</li><li><strong>द्वितीय नियम:</strong> ऊर्जा के एक रूप से दूसरे रूप में रूपांतरण के दौरान कुछ न कुछ ऊर्जा सदैव <strong>ऊष्मा के रूप में नष्ट (~90%)</strong> हो जाती है — कोई भी रूपांतरण 100% दक्ष नहीं होता।</li></ul></div><h3 class=\"sub-heading print-heading\" data-pdf-block=\"true\" data-pdf-keep-with-next=\"true\">उत्पादकता (Productivity) के प्रकार एवं सूत्र</h3><p class=\"mb-1\" data-pdf-block=\"true\">जैवभार उत्पादन की दर को <strong>उत्पादकता</strong> कहते हैं। इसके <strong>3 आधार</strong> होते हैं — (1) जैवभार उत्पादन दर, (2) प्रति इकाई क्षेत्रफल, (3) प्रति इकाई समय। इसका मात्रक <strong>g m⁻² yr⁻¹</strong> या <strong>kcal m⁻² yr⁻¹</strong> होता है।</p><ul class=\"list-disc pl-4 space-y-1 mb-2\" data-pdf-block=\"true\"><li><strong>1. प्राथमिक उत्पादकता (Primary Productivity):</strong> प्रकाश संश्लेषण के दौरान उत्पादकों (पौधों) द्वारा प्रति इकाई क्षेत्र व समय में उत्पादित कार्बनिक पदार्थ की मात्रा। इसके 2 रूप हैं:<br/>• <strong>सकल प्राथमिक उत्पादकता (GPP — Gross Primary Productivity):</strong> प्रकाश संश्लेषण में कार्बनिक पदार्थ के कुल उत्पादन की दर।<br/>• <strong>शुद्ध प्राथमिक उत्पादकता (NPP — Net Primary Productivity):</strong> GPP में से पौधों की श्वसन हानि (<strong>R</strong>) घटाने पर बचा हुआ जैवभार, जो उपभोक्ताओं के लिए उपलब्ध होता है।<br/><strong>VVI सूत्र:</strong> <code>NPP = GPP − R</code></li><li><strong>2. द्वितीयक उत्पादकता (Secondary Productivity):</strong> <strong>उपभोक्ताओं (Consumers)</strong> के स्तर पर नए कार्बनिक पदार्थों के संचय/निर्माण की दर को द्वितीयक उत्पादकता कहते हैं।</li></ul></section><section><div class=\"sec-banner print-heading\" data-pdf-block=\"true\" data-pdf-keep-with-next=\"true\">5. पारिस्थितिक / पादप अनुक्रमण (Plant Succession — Hydrarch &amp; Xerarch)</div><div class=\"box-ncert print-avoid-break\" data-pdf-block=\"true\"><p><strong>अनुक्रमण (Ecological Succession):</strong> किसी खाली स्थान पर समय के साथ पादप व जंतु समुदायों में होने वाला क्रमिक और पूर्वानुमेय परिवर्तन, जो अंततः एक स्थायी <strong>चरम समुदाय (Climax Community — वन)</strong> बनाता है।</p><ul class=\"list-disc pl-4 mt-1 space-y-0.5\"><li><strong>अग्रगामी / पायनियर प्रजाति (Pioneer Species):</strong> खाली क्षेत्र में सबसे पहले <strong>उपनिवेश (Colonization)</strong> करने वाली जाति (जैसे चट्टान पर <strong>लाइकेन</strong>, जल में <strong>पादप प्लवक</strong>)।</li><li><strong>2 प्रकार:</strong> (1) <strong>प्राथमिक अनुक्रमण (Primary):</strong> उस जगह जहाँ पहले कोई जीव नहीं था (नग्न चट्टान, नया तालाब) — बहुत <strong>धीमा</strong> होता है। (2) <strong>द्वितीयक अनुक्रमण (Secondary):</strong> जहाँ पहले समुदाय था पर आग/बाढ़ से नष्ट हो गया — यहाँ मृदा पहले से होती है, इसलिए <strong>तेज</strong> होता है।</li><li><strong>आवास के आधार पर 3 वर्ग:</strong> <strong>जलक्रमण (Hydrosere)</strong> — जल में, <strong>मरुक्रमण (Xerosere)</strong> — शुष्क चट्टान पर, तथा <strong>लवणमृदा क्रमण (Halosere)</strong> — लवणीय भूमि पर। दोनों (जल व मरु) अनुक्रमण अंततः <strong>समोद्भिद (Mesic — मध्यम जल)</strong> चरम वन अवस्था की ओर जाते हैं!</li></ul></div><div class=\"box-flow print-avoid-break\" data-pdf-block=\"true\"><p><strong>1. जल में पादप अनुक्रमण (Hydrarch Succession):</strong></p><p class=\"text-[10.5px] font-semibold text-blue-900 mt-0.5\">जलाशय ➔ पादप प्लवक (अग्रगामी) ➔ जल-निमग्न पादप (हाइड्रिला) ➔ प्लवी पादप (कमल, सिंघाड़ा) ➔ दलदली/उभयचर (रीड-स्वैम्प) ➔ दलदली घास (मार्श-मीडो) ➔ झाड़ी अवस्था ➔ चरम वन समुदाय (समोद्भिद)</p><p class=\"mt-1.5\"><strong>2. नग्न चट्टानों पर अनुक्रमण (Xerarch Succession):</strong></p><p class=\"text-[10.5px] font-semibold text-amber-900 mt-0.5\">नग्न चट्टान ➔ लाइकेन (अग्रगामी — अम्ल स्राव कर चट्टान गलाते हैं) ➔ अपरदन व थोड़ी मृदा निर्माण ➔ ब्रायोफाइट्स (मॉस) ➔ घास/छोटे पौधे ➔ झाड़ी अवस्था ➔ चरम वन समुदाय (समोद्भिद)</p></div></section><section><div class=\"sec-banner print-heading\" data-pdf-block=\"true\" data-pdf-keep-with-next=\"true\">6. पोषक चक्रण (C, N, P चक्र) एवं पारितंत्र सेवाएँ (Ecosystem Services)</div><ul class=\"list-disc pl-4 space-y-1.5 mb-2\" data-pdf-block=\"true\"><li><strong>1. कार्बन चक्र (Carbon Cycle — गैसीय चक्र):</strong> एक आकलन के अनुसार हरे पौधे प्रतिवर्ष प्रकाश संश्लेषण द्वारा लगभग <strong>4 × 10¹³ kg कार्बन</strong> स्थिर करते हैं। कार्बन के <strong>4 प्रमुख निर्जीव स्रोत:</strong> (i) वायुमंडल व जल में घुली CO₂, (ii) चट्टानों के कार्बोनेट, (iii) कोयला, ग्रेफाइट व पेट्रोलियम (जीवाश्म ईंधन), (iv) जंतुओं की त्वचा व कंकाल।</li><li><strong>2. नाइट्रोजन चक्र (Nitrogen Cycle — गैसीय चक्र):</strong> वायुमंडलीय N₂ को <strong>राइजोबियम (दलहनी जड़)</strong> व <strong>तड़ित (बिजली)</strong> द्वारा नाइट्रेट में स्थिर किया जाता है ➔ पौधे ग्रहण करते हैं ➔ जंतु खाते हैं ➔ मृत्यु के बाद सूक्ष्मजीवों द्वारा <strong>अमोनीकरण (NH₃)</strong> ➔ <strong>नाइट्रीकरण (नाइट्रेट)</strong> ➔ पौधों द्वारा पुनः उपयोग या <strong>विनाइट्रीकरण</strong> द्वारा वापस वायु में N₂।</li><li><strong>3. फॉस्फोरस चक्र (Phosphorus Cycle — अवसादी चक्र / Sedimentary):</strong> इसका मुख्य भंडार <strong>चट्टानी फॉस्फेट</strong> है (वायुमंडल से गैसीय विनिमय नगण्य)। यह जीवों में <strong>न्यूक्लिक अम्ल (DNA/RNA), फॉस्फोलिपिड (झिल्ली), ATP, ADP, दाँतों व हड्डियों</strong> का प्रमुख घटक है।<br/><strong>पौधों में फॉस्फोरस के 2 प्रमुख लाभ:</strong> (i) स्वस्थ व भारी बीजों का निर्माण तथा रोग व कीटों के प्रति प्रतिरोधकता बढ़ाना; (ii) जड़ों का तीव्र एवं मजबूत विकास।</li></ul><div id=\"chapter-14-diagram-3\" data-pdf-block=\"true\" data-pdf-gap=\"2.2\" class=\"diagram-slot print-avoid-break\"><div class=\"diagram-slot-body\"><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg viewBox=\"0 0 680 190\" class=\"w-full h-auto bg-white\"><rect x=\"0\" y=\"0\" width=\"680\" height=\"190\" fill=\"#ffffff\"></rect><text x=\"340\" y=\"19\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">स्थलीय पारितंत्र में फॉस्फोरस चक्र (अवसादी चक्र — मुख्य स्रोत: चट्टानी खनिज)</text><defs><marker id=\"arrP\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0 0, 7 3.5, 0 7\" fill=\"#0f766e\"></polygon></marker></defs><rect x=\"20\" y=\"118\" width=\"132\" height=\"48\" rx=\"8\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.6\"></rect><text x=\"86\" y=\"139\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#1e293b\">चट्टानी खनिज</text><text x=\"86\" y=\"154\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">(फॉस्फेट भंडार)</text><rect x=\"235\" y=\"118\" width=\"142\" height=\"48\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"1.6\"></rect><text x=\"306\" y=\"139\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#78350f\">मृदा विलयन</text><text x=\"306\" y=\"154\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#92400e\">(घुलनशील फॉस्फेट)</text><rect x=\"235\" y=\"34\" width=\"142\" height=\"44\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.6\"></rect><text x=\"306\" y=\"54\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#166534\">उत्पादक (हरे पौधे)</text><text x=\"306\" y=\"68\" text-anchor=\"middle\" font-size=\"9\" fill=\"#15803d\">(जड़ें मजबूत व स्वस्थ बीज)</text><rect x=\"490\" y=\"34\" width=\"160\" height=\"44\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"></rect><text x=\"570\" y=\"54\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#1e3a8a\">उपभोक्ता (जंतु)</text><text x=\"570\" y=\"68\" text-anchor=\"middle\" font-size=\"9\" fill=\"#1d4ed8\">(ATP, DNA, दाँत व हड्डियाँ)</text><rect x=\"490\" y=\"118\" width=\"160\" height=\"48\" rx=\"8\" fill=\"#fce7f3\" stroke=\"#be185d\" stroke-width=\"1.6\"></rect><text x=\"570\" y=\"139\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#831843\">अपरद (मृत अवशेष)</text><text x=\"570\" y=\"154\" text-anchor=\"middle\" font-size=\"9\" fill=\"#9d174d\">जीवाणु द्वारा अपघटन</text><line x1=\"152\" y1=\"142\" x2=\"231\" y2=\"142\" stroke=\"#0f766e\" stroke-width=\"1.8\" marker-end=\"url(#arrP)\"></line><text x=\"192\" y=\"135\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#0f766e\">अपक्षय</text><line x1=\"306\" y1=\"118\" x2=\"306\" y2=\"82\" stroke=\"#0f766e\" stroke-width=\"1.8\" marker-end=\"url(#arrP)\"></line><text x=\"275\" y=\"103\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#0f766e\">अवशोषण</text><line x1=\"377\" y1=\"56\" x2=\"486\" y2=\"56\" stroke=\"#0f766e\" stroke-width=\"1.8\" marker-end=\"url(#arrP)\"></line><text x=\"432\" y=\"49\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#0f766e\">भोजन द्वारा</text><line x1=\"570\" y1=\"78\" x2=\"570\" y2=\"114\" stroke=\"#0f766e\" stroke-width=\"1.8\" marker-end=\"url(#arrP)\"></line><text x=\"615\" y=\"100\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#0f766e\">मृत्यु / अवशेष</text><line x1=\"377\" y1=\"74\" x2=\"486\" y2=\"128\" stroke=\"#0f766e\" stroke-width=\"1.4\" stroke-dasharray=\"3,2\" marker-end=\"url(#arrP)\"></line><text x=\"444\" y=\"100\" text-anchor=\"middle\" font-size=\"8.8\" fill=\"#0f766e\">पत्ती गिरना</text><line x1=\"490\" y1=\"142\" x2=\"381\" y2=\"142\" stroke=\"#0f766e\" stroke-width=\"1.8\" marker-end=\"url(#arrP)\"></line><text x=\"435\" y=\"156\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#0f766e\">अपघटन (वापस मृदा में)</text></svg></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 14.6)</div>\n    <div class=\"ncert-intext-q\">आहार शृंखला एवं आहार जाल (Food Web) में क्या अंतर है? पारितंत्र में ऊर्जा प्रवाह कैसा होता है?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">आहार शृंखला जीवों का सीधा क्रम है (घास ➔ टिड्डा ➔ मेंढक ➔ साँप ➔ बाज), जबकि अनेक आहार शृंखलाओं का आपसी जाल आहार जाल कहलाता है। पारितंत्र में ऊर्जा का प्रवाह सदैव एकदिशीय (Unidirectional) होता है तथा ऊष्मागतिकी के दोनों नियमों का पालन करता है।</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>परीक्षा-उपयोगी मुख्य तथ्य (Board VVI One-Liners)</h3><ul><li>द्वितीयक अनुक्रमण (जले हुए जंगल या बाढ़ की जमीन पर) प्राथमिक अनुक्रमण (नंगी चट्टान/नए तालाब) से बहुत तेज होता है क्योंकि वहाँ पहले से मिट्टी और कुछ बीज मौजूद रहते हैं।</li><li>पिरामिड की कमियाँ: ये एक ही जीव को दो स्तरों पर नहीं दिखा पाते (जैसे गौरैया दाना भी खाती है और कीड़े भी), ये खाद्य जाल की जगह सीधी लाइन मान लेते हैं और अपघटकों को कोई जगह नहीं देते।</li><li>पृथ्वी का कुल 71% कार्बन समुद्र के पानी में घुला हुआ है; कोयला-पेट्रोल (जीवाश्म ईंधन) भी कार्बन के बड़े भंडार हैं।</li><li>प्रकृति की सेवाओं के कुल मूल्य में सबसे बड़ा हिस्सा (50%) मिट्टी बनाने (Soil formation) का है।</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"14.EX\" data-section=\"theory\">\n    <h2>📘 NCERT हल किए गए उदाहरण (Solved Examples — अध्याय 14)</h2>\n    <p class=\"ncert-sec-intro\">बोर्ड परीक्षा में पूरे अंक पाने हेतु चरण-दर-चरण हल, सूत्र एवं व्यंजक:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 14.1</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">परितंत्र में अपघटन (Decomposition) के पाँचों चरणों तथा इसे प्रभावित करने वाले कारकों का वर्णन करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>1. खंडन (Fragmentation): केंचुआ जैसे अपरदाहारियों द्वारा अपरद को छोटे कणों में तोड़ना।</li><li>2. निक्षालन (Leaching): जल में घुलनशील अकार्बनिक पोषकों का मृदा संस्तर में नीचे जाकर अनुपलब्ध लवण बनना।</li><li>3. अपचयन (Catabolism): जीवाणु व कवक एंजाइमों द्वारा सरल अकार्बनिक पदार्थों में टूटना।</li><li>4. ह्यूमसभवन (Humification) तथा 5. खनिजीकरण (Mineralisation)।</li><li>प्रभावित कारक: गर्म व आर्द्र वातावरण + O₂ + नाइट्रोजन/शर्करा समृद्ध अपरद में तेज; लिग्निन/काइटिन व कम ताप में धीमा।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 14.2</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">पारिस्थितिक पिरामिड क्या हैं? संख्या, जैवभार एवं ऊर्जा के पिरामिडों का सचित्र वर्णन करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>विभिन्न पोषी स्तरों पर जीवों की संख्या, जैवभार या ऊर्जा का ग्राफीय निरूपण पारिस्थितिक पिरामिड (एल्टोनियन पिरामिड) है।</li><li>1. संख्या का पिरामिड: घासस्थल में सीधा, एक वृक्ष पर कीट/पक्षी में उल्टा।</li><li>2. जैवभार का पिरामिड: स्थल पर सीधा, समुद्र में उल्टा (पादपप्लवक का जैवभार मछलियों से कम)।</li><li>3. ऊर्जा का पिरामिड: सदैव सीधा (10% नियम: 10,000 J ➔ 1,000 J ➔ 100 J ➔ 10 J)।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 14.3</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">प्राथमिक उत्पादकता (GPP व NPP) तथा द्वितीयक उत्पादकता को परिभाषित करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>GPP: प्रकाश संश्लेषण द्वारा पौधों में जैवभार उत्पादन की कुल दर। NPP = GPP − R (श्वसन हानि)।</li><li>द्वितीयक उत्पादकता: उपभोक्ताओं द्वारा नए कार्बनिक पदार्थों के निर्माण की दर।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 14.4</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">चारण खाद्य शृंखला (GFC) तथा अपरद खाद्य शृंखला (DFC) में अंतर लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>GFC हरे पादपों (उत्पादकों) से प्रारंभ होती है व सौर ऊर्जा पर सीधी निर्भर है (घास ➔ बकरी ➔ मनुष्य)।</li><li>DFC मृत कार्बनिक पदार्थों (अपरद) व अपघटकों से शुरू होती है; स्थलीय परितंत्र में अधिक ऊर्जा DFC से बहती है।</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"14.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT अंतिम अभ्यास प्रश्नोत्तर (Final Chapter-End Exercise — अध्याय 14)</h2>\n    <p class=\"ncert-sec-intro\">संपूर्ण बोर्ड-स्तरीय उत्तर देखने के लिए किसी भी NCERT अभ्यास प्रश्न पर टैप करें:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 14.1</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">प्राथमिक उत्पादकता (GPP व NPP) तथा द्वितीयक उत्पादकता को परिभाषित करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>GPP: प्रकाश संश्लेषण द्वारा पौधों में जैवभार उत्पादन की कुल दर। NPP = GPP − R (श्वसन हानि)।</li><li>द्वितीयक उत्पादकता: उपभोक्ताओं द्वारा नए कार्बनिक पदार्थों के निर्माण की दर।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 14.2</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">चारण खाद्य शृंखला (GFC) तथा अपरद खाद्य शृंखला (DFC) में अंतर लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>GFC हरे पादपों (उत्पादकों) से प्रारंभ होती है व सौर ऊर्जा पर सीधी निर्भर है (घास ➔ बकरी ➔ मनुष्य)।</li><li>DFC मृत कार्बनिक पदार्थों (अपरद) व अपघटकों से शुरू होती है; स्थलीय परितंत्र में अधिक ऊर्जा DFC से बहती है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 14.3</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">ऊर्जा का पिरामिड सदैव सीधा क्यों होता है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>ऊर्जा का प्रवाह सदैव एकदिशीय (सूर्य ➔ उत्पादक ➔ उपभोक्ता) होता है।</li><li>प्रत्येक पोषी स्तर पर लगभग 90% ऊर्जा ऊष्मा के रूप में नष्ट हो जाती है और केवल 10% आगे जाती है, अतः आधार सदैव चौड़ा व शीर्ष संकरा रहता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 14.4</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">ह्यूमस (Humus) एवं खनिजीकरण (Mineralisation) से आप क्या समझते हैं?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>ह्यूमसभवन से गहरे रंग का अक्रिस्टलीय पदार्थ ह्यूमस बनता है जो सूक्ष्मजीवी क्रिया के प्रति अत्यंत प्रतिरोधी व पोषकों का भंडार है।</li><li>सूक्ष्मजीवों द्वारा ह्यूमस का धीमा अपघटन होकर अकार्बनिक खनिज पोषक मुक्त होना खनिजीकरण कहलाता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 14.5</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">आहार शृंखला एवं आहार जाल (Food Web) में क्या अंतर है? पारितंत्र में ऊर्जा प्रवाह कैसा होता है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>आहार शृंखला जीवों का सीधा क्रम है (घास ➔ टिड्डा ➔ मेंढक ➔ साँप ➔ बाज), जबकि अनेक आहार शृंखलाओं का आपसी जाल आहार जाल कहलाता है।</li><li>पारितंत्र में ऊर्जा का प्रवाह सदैव एकदिशीय (Unidirectional) होता है तथा ऊष्मागतिकी के दोनों नियमों का पालन करता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 14.6</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">प्राथमिक अनुक्रमण (Primary Succession) एवं द्वितीयक अनुक्रमण (Secondary Succession) में अंतर लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>प्राथमिक अनुक्रमण: ऐसे निर्जीव क्षेत्र (नग्न चट्टान, नया तालाब) पर शुरू होता है जहाँ पहले कोई जीव व मृदा नहीं थी — अत्यंत धीमा होता है।</li><li>द्वितीयक अनुक्रमण: आग/बाढ़ से नष्ट क्षेत्र में जहाँ पहले से मृदा व कुछ बीज मौजूद हैं — इसलिए यह अपेक्षाकृत तेज होता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 14.7</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">परितंत्र में अपघटन (Decomposition) के पाँचों चरणों तथा इसे प्रभावित करने वाले कारकों का वर्णन करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. खंडन (Fragmentation): केंचुआ जैसे अपरदाहारियों द्वारा अपरद को छोटे कणों में तोड़ना।</li><li>2. निक्षालन (Leaching): जल में घुलनशील अकार्बनिक पोषकों का मृदा संस्तर में नीचे जाकर अनुपलब्ध लवण बनना।</li><li>3. अपचयन (Catabolism): जीवाणु व कवक एंजाइमों द्वारा सरल अकार्बनिक पदार्थों में टूटना।</li><li>4. ह्यूमसभवन (Humification) तथा 5. खनिजीकरण (Mineralisation)।</li><li>प्रभावित कारक: गर्म व आर्द्र वातावरण + O₂ + नाइट्रोजन/शर्करा समृद्ध अपरद में तेज; लिग्निन/काइटिन व कम ताप में धीमा।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 14.8</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">पारिस्थितिक पिरामिड क्या हैं? संख्या, जैवभार एवं ऊर्जा के पिरामिडों का सचित्र वर्णन करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>विभिन्न पोषी स्तरों पर जीवों की संख्या, जैवभार या ऊर्जा का ग्राफीय निरूपण पारिस्थितिक पिरामिड (एल्टोनियन पिरामिड) है।</li><li>1. संख्या का पिरामिड: घासस्थल में सीधा, एक वृक्ष पर कीट/पक्षी में उल्टा।</li><li>2. जैवभार का पिरामिड: स्थल पर सीधा, समुद्र में उल्टा (पादपप्लवक का जैवभार मछलियों से कम)।</li><li>3. ऊर्जा का पिरामिड: सदैव सीधा (10% नियम: 10,000 J ➔ 1,000 J ➔ 100 J ➔ 10 J)।</li></ul>\n        </details>\n      </div>\n  </section></div></div>",
+  "unitLabelEn": "Unit X · Ecology",
+  "overviewEn": "Productivity (GPP, NPP = GPP - R), decomposition steps, energy flow (10% law by Lindeman), ecological pyramids (number, biomass, energy), ecological succession (hydrarch & xerarch), and nutrient cycling (carbon & phosphorus).",
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Productivity, Decomposition & Energy Flow",
+      "points": [
+        "GPP (Gross Primary Productivity) minus Respiration (R) = NPP (Net Primary Productivity, available to herbivores).",
+        "Decomposition steps: Fragmentation (earthworm), Leaching, Catabolism (bacterial/fungal enzymes), Humification (dark humus), Mineralization.",
+        "10% Energy Law (Lindeman): Only 10% of energy transfers to the next trophic level; Pyramid of Energy is ALWAYS upright."
+      ]
+    },
+    {
+      "heading": "2. Ecological Pyramids & Succession",
+      "points": [
+        "Pyramid of Biomass in sea/aquatic ecosystem is inverted (phytoplankton biomass < zooplankton/fish biomass).",
+        "Primary succession begins on bare rock (xerarch — pioneer species: Lichens) or new water body (hydrarch — pioneer: Phytoplankton), culminating in a stable Climax forest community.",
+        "Phosphorus cycle is a sedimentary cycle (rock weathering); Carbon cycle is gaseous."
+      ]
+    }
+  ],
+  "tableEn": {
+    "title": "Ecological Pyramids (BSEB VVI)",
+    "headers": [
+      "Pyramid Type",
+      "Shape",
+      "Exception / Key Note"
+    ],
+    "rows": [
+      [
+        "Pyramid of Energy",
+        "Always Upright",
+        "Follows Lindeman's 10% law (never inverted)"
+      ],
+      [
+        "Pyramid of Biomass",
+        "Upright on land",
+        "Inverted in sea (phytoplankton < fishes)"
+      ],
+      [
+        "Pyramid of Number",
+        "Upright in grassland",
+        "Inverted in single tree ecosystem"
+      ]
+    ]
+  },
+  "importantFactsEn": [
+    "NPP = GPP - R; annual NPP of whole biosphere is ~170 billion tons (oceans contribute only 55 billion tons).",
+    "PAR (Photosynthetically Active Radiation) is <50% of incident solar radiation; plants capture 2–10% of PAR.",
+    "Pioneer species in lithosere (bare rock) are Lichens; climax community is Mesic forest."
+  ],
+  "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"14.1\" data-section=\"theory\"><h2>14.1 Ecosystem — Structure, Function &amp; Productivity</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Productivity (GPP, NPP = GPP - R), decomposition steps, energy flow (10% law by Lindeman), ecological pyramids (number, biomass, energy), ecological succession (hydrarch & xerarch), and nutrient cycling (carbon & phosphorus).</p>\n<div class=\"math-eq-callout\">Stratification; GPP - R = NPP; Annual biosphere NPP ≈ 170 billion tons (55 billion tons oceans).</div>\n<p><strong>Ecosystem:</strong> A self-sustaining structural and functional unit of the biosphere where all living organisms (biotic components) continuously interact among themselves and with their physical environment (abiotic components).</p>\n<p><strong>Term Coined By:</strong> <strong>A. G. Tansley (1935)</strong> first coined the term Ecosystem.</p>\n<p><strong>Two Laws of Thermodynamics in Ecosystem:</strong></p>\n<ul>\n  <li><strong>First Law (Conservation of Energy):</strong> Energy can neither be created nor destroyed; it can only be transformed from one form to another (e.g., solar light energy ➔ chemical energy).</li>\n  <li><strong>Second Law:</strong> During every energy transformation, a significant portion (~90%) is invariably lost as heat — no energy transfer is 100% efficient.</li>\n</ul>\n<p>The rate of biomass production is called <strong>Productivity</strong>. It has 3 dimensions — (1) rate of biomass production, (2) per unit area, (3) per unit time. Expressed in <strong>g m<sup>−2</sup> yr<sup>−1</sup></strong> or <strong>kcal m<sup>−2</sup> yr<sup>−1</sup></strong>.</p>\n<ul>\n  <li><strong>1. Primary Productivity:</strong> Amount of organic matter produced per unit area over a time period by plants during photosynthesis. Two forms:<br/>\n  • <strong>Gross Primary Productivity (GPP):</strong> Total rate of organic matter production during photosynthesis.<br/>\n  • <strong>Net Primary Productivity (NPP):</strong> Available biomass for heterotrophs after subtracting respiratory losses (R) of plants from GPP.<br/>\n  <strong>VVI Formula:</strong> <code>NPP = GPP − R</code></li>\n  <li><strong>2. Secondary Productivity:</strong> Rate of formation of new organic matter by <strong>consumers</strong>.</li>\n</ul>\n<ul><li>GPP (Gross Primary Productivity) minus Respiration (R) = NPP (Net Primary Productivity, available to herbivores).</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"14.2\" data-section=\"theory\"><h2>14.2 Decomposition</h2>\n<div class=\"math-eq-callout\">Detritivores (Earthworm); Warm, moist, O₂-rich conditions speed up; Lignin/chitin slows down.</div>\n<ul>\n  <li><strong>(A) Biotic Components:</strong>\n    <ul>\n      <li><strong>1. Producers (Autotrophs):</strong> Green plants that synthesise their own food via photosynthesis using chlorophyll and sunlight.<br/><code>6CO₂ + 12H₂O ──(Light / Chlorophyll)──➔ C₆H₁₂O₆ + 6O₂ + 6H₂O</code><br/>Examples: Green trees, grasses, algae, and aquatic plants like Phytoplankton, <em>Hydrilla</em>, <em>Wolffia</em>.</li>\n      <li><strong>2. Consumers (Heterotrophs):</strong> Directly or indirectly depend on producers for food — (i) <strong>Primary Consumers (Herbivores):</strong> Cow, goat, rabbit, deer, grasshopper; (ii) <strong>Secondary Consumers (Carnivores):</strong> Frog, mouse, lizard; (iii) <strong>Tertiary / Top Consumers:</strong> Snake, eagle, hawk, vulture, lion, tiger.</li>\n      <li><strong>3. Decomposers (Natural Scavengers):</strong> Mainly bacteria and fungi that break down complex organic matter of dead organisms into simple inorganic nutrients returning them to nature. <strong>5 NCERT Steps of Decomposition:</strong> (1) <strong>Fragmentation</strong> (by detritivores like earthworm), (2) <strong>Leaching</strong>, (3) <strong>Catabolism</strong>, (4) <strong>Humification</strong>, (5) <strong>Mineralisation</strong>.</li>\n    </ul>\n  </li>\n  <li><strong>(B) Abiotic Components:</strong> Non-living physical and chemical factors — Soil, Water (H<sub>2</sub>O), Gases (CO<sub>2</sub>, O<sub>2</sub>, N<sub>2</sub>), and Sunlight.</li>\n</ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (14.2)</div>\n    <div class=\"ncert-intext-q\">The correct relationship between Net Primary Productivity (NPP), Gross Primary Productivity (GPP), and Respiration loss (R) is:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">NPP = GPP − R — Subtracting plant respiratory losses (R) from gross productivity (GPP) yields NPP available to heterotrophs.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"14.3\" data-section=\"theory\"><h2>14.3 Energy Flow &amp; 10% Law</h2>\n<div class=\"math-eq-callout\">Unidirectional flow; PAR < 50% of solar radiation, plants capture 2–10% PAR; Grazing & Detritus food chains.</div>\n<p><strong>Food Chain:</strong> Sequential chain of organisms in an ecosystem where one organism eats another to obtain energy. Energy flow in a food chain is always <strong>Unidirectional</strong>.</p>\n<ul>\n  <li><strong>Grassland Food Chain:</strong> Grass ➔ Grasshopper ➔ Frog ➔ Snake ➔ Hawk / Lion.</li>\n  <li><strong>Forest Food Chain:</strong> Grass / Trees ➔ Deer ➔ Tiger / Lion.</li>\n  <li><strong>Aquatic / Pond Food Chain:</strong> Algae (Phytoplankton) ➔ Small animals (Zooplankton) ➔ Small fish ➔ Big fish ➔ Piscivorous bird.</li>\n</ul>\n<p><strong>Food Web:</strong> Natural interconnection of several food chains forming a network. <strong>5 Interlinked Chains of a Grassland:</strong></p>\n<ol>\n  <li>Grass ➔ Grasshopper ➔ Hawk</li>\n  <li>Grass ➔ Grasshopper ➔ Lizard ➔ Hawk</li>\n  <li>Grass ➔ Rabbit ➔ Hawk</li>\n  <li>Grass ➔ Mouse ➔ Snake ➔ Hawk</li>\n  <li>Grass ➔ Mouse ➔ Hawk</li>\n</ol>\n<p><strong>Trophic Levels:</strong> Each step of food and energy transfer in a food chain — <strong>T<sub>1</sub></strong> (Producers / Green plants), <strong>T<sub>2</sub></strong> (Primary consumers / Herbivores), <strong>T<sub>3</sub></strong> (Secondary consumers / Carnivores), <strong>T<sub>4</sub></strong> (Tertiary / Top consumers).</p>\n\n\n  \n\n<div class=\"callout callout-rose\">\n  <div class=\"callout-title\">Lindeman's 10% Energy Law (1942)</div>\n  <p>Only <strong>10% of energy</strong> is transferred from one trophic level to the next higher trophic level; the remaining 90% is lost as heat and respiration.<br/>Example: Grass (10,000 kcal) ➔ Grasshopper (1,000 kcal) ➔ Frog (100 kcal) ➔ Snake (10 kcal).</p>\n</div>\n<p><strong>2 Core Functions of an Ecosystem:</strong> (1) <strong>Energy Flow</strong> and (2) <strong>Nutrient Cycling</strong> — together maintaining <strong>Ecological Balance</strong> in nature.</p>\n\n\n  \n\n<ul><li>Decomposition steps: Fragmentation (earthworm), Leaching, Catabolism (bacterial/fungal enzymes), Humification (dark humus), Mineralization.</li><li>10% Energy Law (Lindeman): Only 10% of energy transfers to the next trophic level; Pyramid of Energy is ALWAYS upright.</li></ul>\n<div class=\"diagram-card\">\n  <svg viewBox=\"0 0 680 215\" class=\"w-full h-auto bg-white\"><rect x=\"0\" y=\"0\" width=\"680\" height=\"215\" fill=\"#ffffff\"></rect><text x=\"340\" y=\"20\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e293b\">Grassland Food Web & Unidirectional Energy Flow</text><rect x=\"20\" y=\"88\" width=\"96\" height=\"44\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.8\"></rect><text x=\"68\" y=\"108\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#166534\">Grass (Producer)</text><text x=\"68\" y=\"123\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#15803d\">Trophic Level T₁</text><rect x=\"182\" y=\"34\" width=\"95\" height=\"36\" rx=\"7\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"1.5\"></rect><text x=\"229\" y=\"56\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#854d0e\">Grasshopper (T₂)</text><rect x=\"182\" y=\"92\" width=\"95\" height=\"36\" rx=\"7\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"1.5\"></rect><text x=\"229\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#854d0e\">Rabbit (T₂)</text><rect x=\"182\" y=\"150\" width=\"95\" height=\"36\" rx=\"7\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"1.5\"></rect><text x=\"229\" y=\"172\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#854d0e\">Mouse (T₂)</text><rect x=\"362\" y=\"58\" width=\"100\" height=\"36\" rx=\"7\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"1.5\"></rect><text x=\"412\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#9a3412\">Lizard (T₃)</text><rect x=\"362\" y=\"132\" width=\"100\" height=\"36\" rx=\"7\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"1.5\"></rect><text x=\"412\" y=\"154\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#9a3412\">Snake (T₃)</text><rect x=\"545\" y=\"88\" width=\"112\" height=\"44\" rx=\"8\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.8\"></rect><text x=\"601\" y=\"108\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#991b1b\">Hawk (Top)</text><text x=\"601\" y=\"123\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#b91c1c\">Trophic Level T₃/T₄</text><defs><marker id=\"arr14\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0 0, 7 3.5, 0 7\" fill=\"#475569\"></polygon></marker></defs><line x1=\"116\" y1=\"98\" x2=\"178\" y2=\"54\" stroke=\"#475569\" stroke-width=\"1.6\" marker-end=\"url(#arr14)\"></line><line x1=\"116\" y1=\"110\" x2=\"178\" y2=\"110\" stroke=\"#475569\" stroke-width=\"1.6\" marker-end=\"url(#arr14)\"></line><line x1=\"116\" y1=\"122\" x2=\"178\" y2=\"165\" stroke=\"#475569\" stroke-width=\"1.6\" marker-end=\"url(#arr14)\"></line><path d=\"M 277,46 Q 420,25 542,96\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" marker-end=\"url(#arr14)\"></path><line x1=\"277\" y1=\"58\" x2=\"358\" y2=\"74\" stroke=\"#475569\" stroke-width=\"1.6\" marker-end=\"url(#arr14)\"></line><line x1=\"277\" y1=\"110\" x2=\"540\" y2=\"110\" stroke=\"#475569\" stroke-width=\"1.6\" marker-end=\"url(#arr14)\"></line><line x1=\"277\" y1=\"164\" x2=\"358\" y2=\"152\" stroke=\"#475569\" stroke-width=\"1.6\" marker-end=\"url(#arr14)\"></line><path d=\"M 277,174 Q 445,198 545,126\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" marker-end=\"url(#arr14)\"></path><line x1=\"462\" y1=\"78\" x2=\"541\" y2=\"103\" stroke=\"#475569\" stroke-width=\"1.6\" marker-end=\"url(#arr14)\"></line><line x1=\"462\" y1=\"146\" x2=\"541\" y2=\"118\" stroke=\"#475569\" stroke-width=\"1.6\" marker-end=\"url(#arr14)\"></line></svg>\n  \n  <div class=\"diagram-caption\">Figure 14.1: Grassland Ecosystem Food Web (5 Interconnected Food Chains) and Trophic Levels (T1–T4)</div>\n<div class=\"diagram-card\">\n  <svg viewBox=\"0 0 680 190\" class=\"w-full h-auto bg-white\"><rect x=\"0\" y=\"0\" width=\"680\" height=\"190\" fill=\"#ffffff\"></rect><text x=\"340\" y=\"19\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">Phosphorus Cycle in Terrestrial Ecosystem (Sedimentary — Source: Rock Minerals)</text><defs><marker id=\"arrP\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0 0, 7 3.5, 0 7\" fill=\"#0f766e\"></polygon></marker></defs><rect x=\"20\" y=\"118\" width=\"132\" height=\"48\" rx=\"8\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.6\"></rect><text x=\"86\" y=\"139\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#1e293b\">Rock Minerals</text><text x=\"86\" y=\"154\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">(Phosphate Reservoir)</text><rect x=\"235\" y=\"118\" width=\"142\" height=\"48\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"1.6\"></rect><text x=\"306\" y=\"139\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#78350f\">Soil Solution</text><text x=\"306\" y=\"154\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#92400e\">(Soluble Phosphate)</text><rect x=\"235\" y=\"34\" width=\"142\" height=\"44\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.6\"></rect><text x=\"306\" y=\"54\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#166534\">Producers (Green Plants)</text><text x=\"306\" y=\"68\" text-anchor=\"middle\" font-size=\"9\" fill=\"#15803d\">(Strong roots & healthy seeds)</text><rect x=\"490\" y=\"34\" width=\"160\" height=\"44\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"></rect><text x=\"570\" y=\"54\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#1e3a8a\">Consumers (Animals)</text><text x=\"570\" y=\"68\" text-anchor=\"middle\" font-size=\"9\" fill=\"#1d4ed8\">(ATP, DNA, Teeth & Bones)</text><rect x=\"490\" y=\"118\" width=\"160\" height=\"48\" rx=\"8\" fill=\"#fce7f3\" stroke=\"#be185d\" stroke-width=\"1.6\"></rect><text x=\"570\" y=\"139\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#831843\">Detritus (Dead Remains)</text><text x=\"570\" y=\"154\" text-anchor=\"middle\" font-size=\"9\" fill=\"#9d174d\">Decomposition by Bacteria</text><line x1=\"152\" y1=\"142\" x2=\"231\" y2=\"142\" stroke=\"#0f766e\" stroke-width=\"1.8\" marker-end=\"url(#arrP)\"></line><text x=\"192\" y=\"135\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#0f766e\">Weathering</text><line x1=\"306\" y1=\"118\" x2=\"306\" y2=\"82\" stroke=\"#0f766e\" stroke-width=\"1.8\" marker-end=\"url(#arrP)\"></line><text x=\"275\" y=\"103\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#0f766e\">Uptake</text><line x1=\"377\" y1=\"56\" x2=\"486\" y2=\"56\" stroke=\"#0f766e\" stroke-width=\"1.8\" marker-end=\"url(#arrP)\"></line><text x=\"432\" y=\"49\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#0f766e\">Feeding</text><line x1=\"570\" y1=\"78\" x2=\"570\" y2=\"114\" stroke=\"#0f766e\" stroke-width=\"1.8\" marker-end=\"url(#arrP)\"></line><text x=\"615\" y=\"100\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#0f766e\">Death / Litter</text><line x1=\"377\" y1=\"74\" x2=\"486\" y2=\"128\" stroke=\"#0f766e\" stroke-width=\"1.4\" stroke-dasharray=\"3,2\" marker-end=\"url(#arrP)\"></line><text x=\"444\" y=\"100\" text-anchor=\"middle\" font-size=\"8.8\" fill=\"#0f766e\">Litter Fall</text><line x1=\"490\" y1=\"142\" x2=\"381\" y2=\"142\" stroke=\"#0f766e\" stroke-width=\"1.8\" marker-end=\"url(#arrP)\"></line><text x=\"435\" y=\"156\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"bold\" fill=\"#0f766e\">Decomposition (Back to Soil)</text></svg>\n  \n  <div class=\"diagram-caption\">Figure 14.3: Phosphorus Cycle in Ecosystem (Sedimentary Cycle — Flow from Rocks to Soil, Producers, Consumers &amp; Detritus)</div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"14.4\" data-section=\"theory\"><h2>14.4 Ecological Pyramids</h2>\n<p class=\"ncert-concept-lead\">Pyramid of Energy is ALWAYS upright; Biomass inverted in sea.</p>\n<ul><li>Pyramid of Biomass in sea/aquatic ecosystem is inverted (phytoplankton biomass < zooplankton/fish biomass).</li></ul>\n<div class=\"diagram-card\">\n  <svg viewBox=\"0 0 680 210\" class=\"w-full h-auto bg-white\"><rect x=\"0\" y=\"0\" width=\"680\" height=\"210\" fill=\"#ffffff\"></rect><g transform=\"translate(20, 12)\"><text x=\"155\" y=\"16\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#065f46\">(A) Pyramid of Energy — Always Upright (10% Law)</text><polygon points=\"122,32 188,32 204,64 106,64\" fill=\"#fca5a5\" stroke=\"#b91c1c\" stroke-width=\"1.3\"></polygon><text x=\"155\" y=\"52\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#7f1d1d\">Vulture (T₄) — 1 J</text><polygon points=\"94,64 216,64 236,98 74,98\" fill=\"#fdba74\" stroke=\"#c2410c\" stroke-width=\"1.3\"></polygon><text x=\"155\" y=\"85\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#7c2d12\">Snake (T₃) — 10 J</text><polygon points=\"62,98 248,98 270,134 40,134\" fill=\"#fde047\" stroke=\"#a16207\" stroke-width=\"1.3\"></polygon><text x=\"155\" y=\"120\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#713f12\">Mouse (T₂) — 100 J</text><polygon points=\"28,134 282,134 304,172 6,172\" fill=\"#86efac\" stroke=\"#15803d\" stroke-width=\"1.3\"></polygon><text x=\"155\" y=\"157\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#14532d\">Producers / Green Plants (T₁) — 1000 J</text><text x=\"155\" y=\"188\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">90% energy lost as heat at every trophic level</text></g><line x1=\"340\" y1=\"16\" x2=\"340\" y2=\"195\" stroke=\"#cbd5e1\" stroke-dasharray=\"4,3\"></line><g transform=\"translate(360, 12)\"><text x=\"150\" y=\"16\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#1e40af\">(B) Pyramid of Number (Single Tree) — Inverted</text><polygon points=\"18,32 282,32 260,68 40,68\" fill=\"#c7d2fe\" stroke=\"#4338ca\" stroke-width=\"1.3\"></polygon><text x=\"150\" y=\"54\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#312e81\">Countless Parasites / Bacteria (Broad Apex)</text><polygon points=\"50,68 250,68 228,104 72,104\" fill=\"#bae6fd\" stroke=\"#0369a1\" stroke-width=\"1.3\"></polygon><text x=\"150\" y=\"90\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#0c4a6e\">Numerous Insects / Lice</text><polygon points=\"84,104 216,104 194,138 106,138\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"1.3\"></polygon><text x=\"150\" y=\"125\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#78350f\">Many Birds (Primary Consumers)</text><polygon points=\"118,138 182,138 168,172 132,172\" fill=\"#86efac\" stroke=\"#15803d\" stroke-width=\"1.3\"></polygon><text x=\"150\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#14532d\">1 Tree</text><text x=\"150\" y=\"188\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#475569\">Narrow base (1 tree), count increases upwards</text></g></svg>\n  \n  <div class=\"diagram-caption\">Figure 14.2: (A) Always Upright Pyramid of Energy (10% Law) and (B) Inverted Pyramid of Number for a Single Tree</div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"notes-table\">\n  <thead><tr><th>Type of Pyramid</th><th>Shape (Upright / Inverted)</th><th>Example &amp; Board VVI Fact</th></tr></thead>\n  <tbody>\n    <tr><td><strong>1. Pyramid of Number</strong></td><td>Upright in grassland/pond; <strong>Inverted on a single tree</strong>.</td><td>One huge tree (1) ➔ many birds ➔ countless insects/parasites ➔ millions of bacteria &amp; fungi (narrow base, broad apex = Inverted).</td></tr>\n    <tr><td><strong>2. Pyramid of Biomass</strong></td><td>Upright on land/forest; <strong>Inverted in sea/marine ecosystem</strong>.</td><td>In oceans, standing biomass of phytoplanktons (less) is lower than fishes (more), producing an inverted pyramid.</td></tr>\n    <tr><td><strong>3. Pyramid of Energy</strong></td><td><strong>Always Upright — NEVER Inverted!</strong></td><td>Producers 1000 J ➔ Mouse 100 J ➔ Snake 10 J ➔ Vulture 1 J.</td></tr>\n  </tbody>\n</table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (14.4)</div>\n    <div class=\"ncert-intext-q\">Why is the Pyramid of Energy always upright?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Energy flow is always unidirectional (Sun ➔ Producers ➔ Consumers). At each trophic level ~90% energy is lost as heat and only 10% passes onward, so the base is always widest and apex narrowest.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"14.5\" data-section=\"theory\"><h2>14.5 Ecological Succession (Hydrarch &amp; Xerarch)</h2>\n<p class=\"ncert-concept-lead\">Pioneer species (Lichens/Phytoplankton) → Seral stages → Climax community (Mesic forest).</p>\n<p><strong>Ecological Succession:</strong> Gradual and fairly predictable change in species composition of a given barren area over time, culminating in a stable <strong>Climax Community (Forest)</strong>.</p>\n<ul>\n  <li><strong>Pioneer Species:</strong> The first species to colonise a barren area (e.g., <strong>Lichens</strong> on bare rock, <strong>Phytoplanktons</strong> in water).</li>\n  <li><strong>2 Types:</strong> (1) <strong>Primary Succession:</strong> Starts where no living organisms ever existed (bare rock, newly formed pond) — very slow. (2) <strong>Secondary Succession:</strong> Occurs where natural biotic communities were destroyed (fire/flood) — soil is already present, hence faster.</li>\n  <li><strong>3 Habitat Categories:</strong> <strong>Hydrosere</strong> (in water), <strong>Xerosere</strong> (on dry bare rock), and <strong>Halosere</strong> (saline land). Both Hydrarch and Xerarch successions lead to a medium-water <strong>Mesic Climax Forest</strong>!</li>\n</ul>\n<div class=\"callout callout-blue\">\n  <div class=\"callout-title\">1. Hydrarch Succession (In Water)</div>\n  <p>Water Body ➔ <strong>Phytoplankton (Pioneer)</strong> ➔ Submerged Plants (<em>Hydrilla</em>) ➔ Free-floating Plants (Lotus, <em>Trapa</em>) ➔ Reed-Swamp Stage ➔ Marsh-Meadow Stage ➔ Scrub Stage ➔ <strong>Climax Forest Community (Mesic)</strong></p>\n</div>\n<div class=\"callout callout-amber\">\n  <div class=\"callout-title\">2. Xerarch Succession (On Bare Rocks)</div>\n  <p>Bare Rock ➔ <strong>Lichens (Pioneer — secrete acids to dissolve rock)</strong> ➔ Weathering &amp; thin soil formation ➔ Bryophytes (Mosses) ➔ Herbs/Grasses ➔ Scrub Stage ➔ <strong>Climax Forest Community (Mesic)</strong></p>\n</div>\n<ul><li>Primary succession begins on bare rock (xerarch — pioneer species: Lichens) or new water body (hydrarch — pioneer: Phytoplankton), culminating in a stable Climax forest community.</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"14.6\" data-section=\"theory\"><h2>14.6 Nutrient Cycling (Carbon &amp; Phosphorus) &amp; Ecosystem Services</h2>\n<p class=\"ncert-concept-lead\">Gaseous (C, N) vs Sedimentary (P, S); Robert Constanza valued ecosystem services at US $33 trillion/yr.</p>\n<ul>\n  <li><strong>1. Carbon Cycle (Gaseous Cycle):</strong> According to one estimate, green plants fix approximately <strong>4 × 10<sup>13</sup> kg of carbon</strong> annually via photosynthesis. 4 major abiotic reservoirs: (i) CO<sub>2</sub> dissolved in atmosphere &amp; oceans, (ii) Rock carbonates, (iii) Coal, graphite &amp; petroleum (fossil fuels), (iv) Animal shells &amp; skeletons.</li>\n  <li><strong>2. Nitrogen Cycle (Gaseous Cycle):</strong> Atmospheric N<sub>2</sub> is fixed into nitrates by <em>Rhizobium</em> (legume roots) and lightning ➔ absorbed by plants ➔ consumed by animals ➔ after death, microbial ammonification (NH<sub>3</sub>) ➔ nitrification (nitrates) ➔ reused by plants or returned to air as N<sub>2</sub> by denitrification.</li>\n  <li><strong>3. Phosphorus Cycle (Sedimentary Cycle):</strong> Natural reservoir is <strong>rock phosphates</strong> (gaseous exchange with atmosphere is negligible). Major constituent of nucleic acids (DNA/RNA), phospholipids (biological membranes), ATP, ADP, teeth, and bones.<br/>\n  <strong>2 Key Benefits of Phosphorus in Plants:</strong> (i) Formation of healthy heavy seeds and disease/pest resistance; (ii) Rapid and strong root development.</li>\n</ul>\n\n\n  \n</div>\n\n<div class=\"callout callout-emerald\">\n  <div class=\"callout-title\">Ecosystem Services &amp; Robert Constanza's Estimate</div>\n  <p><strong>6 Key Benefits of Healthy Ecosystems:</strong> (1) Mitigate droughts &amp; floods, (2) Cycle nutrients, (3) Generate fertile soils, (4) Provide wildlife habitat, (5) Pollinate crops, (6) Maintain biodiversity.<br/>\n  <strong>Robert Constanza</strong> and his colleagues put an average annual price tag of <strong>33 Trillion US Dollars</strong> on these fundamental ecosystem services — nearly twice the global Gross National Product (<strong>GNP = 18 Trillion US $</strong>).</p>\n</div>\n</div>\n<ul><li>Phosphorus cycle is a sedimentary cycle (rock weathering); Carbon cycle is gaseous.</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (14.6)</div>\n    <div class=\"ncert-intext-q\">What is the difference between Food Chain and Food Web? How does energy flow in an ecosystem?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">A food chain is a linear feeding sequence (Grass ➔ Grasshopper ➔ Frog ➔ Snake ➔ Hawk), whereas an interconnected network of multiple chains is a food web. Energy flow in an ecosystem is always unidirectional and obeys both laws of thermodynamics.</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3><ul><li>NPP = GPP - R; annual NPP of whole biosphere is ~170 billion tons (oceans contribute only 55 billion tons).</li><li>PAR (Photosynthetically Active Radiation) is <50% of incident solar radiation; plants capture 2–10% of PAR.</li><li>Pioneer species in lithosere (bare rock) are Lichens; climax community is Mesic forest.</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"14.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 14)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 14.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Describe the five steps of Decomposition in an ecosystem and the factors affecting its rate.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>1. Fragmentation: Detritivores like earthworms break detritus into smaller particles.</li><li>2. Leaching: Water-soluble inorganic nutrients seep down into soil horizon and precipitate as unavailable salts.</li><li>3. Catabolism: Bacterial and fungal enzymes degrade detritus into simpler inorganic substances.</li><li>4. Humification and 5. Mineralisation.</li><li>Affecting factors: Faster in warm & moist climate with O₂ and nitrogen/sugar-rich detritus; slower with lignin/chitin and low temperature.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 14.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">What are Ecological Pyramids? Describe Pyramids of Number, Biomass, and Energy with diagrams.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Graphical representation of number, biomass, or energy across trophic levels is an ecological (Eltonian) pyramid.</li><li>1. Pyramid of Number: Upright in grassland, inverted on a single tree supporting birds and parasites.</li><li>2. Pyramid of Biomass: Upright on land, inverted in sea (biomass of phytoplanktons < fishes).</li><li>3. Pyramid of Energy: Always upright (10% law: 10,000 J ➔ 1,000 J ➔ 100 J ➔ 10 J).</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 14.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Define Primary Productivity (GPP and NPP) and Secondary Productivity.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>GPP: Total rate of biomass production by plants via photosynthesis. NPP = GPP − R (respiration loss).</li><li>Secondary Productivity: Rate of formation of new organic matter by consumers.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 14.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Differentiate between Grazing Food Chain (GFC) and Detritus Food Chain (DFC).</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>GFC begins with green plants (producers) and directly depends on solar energy (Grass ➔ Goat ➔ Man).</li><li>DFC starts with dead organic matter (detritus) and decomposers; in terrestrial ecosystems, a larger fraction of energy flows through DFC.</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"14.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 14)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 14.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Define Primary Productivity (GPP and NPP) and Secondary Productivity.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>GPP: Total rate of biomass production by plants via photosynthesis. NPP = GPP − R (respiration loss).</li><li>Secondary Productivity: Rate of formation of new organic matter by consumers.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 14.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Differentiate between Grazing Food Chain (GFC) and Detritus Food Chain (DFC).</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>GFC begins with green plants (producers) and directly depends on solar energy (Grass ➔ Goat ➔ Man).</li><li>DFC starts with dead organic matter (detritus) and decomposers; in terrestrial ecosystems, a larger fraction of energy flows through DFC.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 14.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why is the Pyramid of Energy always upright?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Energy flow is always unidirectional (Sun ➔ Producers ➔ Consumers).</li><li>At each trophic level ~90% energy is lost as heat and only 10% passes onward, so the base is always widest and apex narrowest.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 14.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What do you understand by Humus and Mineralisation?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Humification produces dark-coloured amorphous Humus which is highly resistant to microbial action and acts as a nutrient reservoir.</li><li>Slow degradation of humus by microbes releasing inorganic mineral nutrients is called Mineralisation.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 14.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is the difference between Food Chain and Food Web? How does energy flow in an ecosystem?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>A food chain is a linear feeding sequence (Grass ➔ Grasshopper ➔ Frog ➔ Snake ➔ Hawk), whereas an interconnected network of multiple chains is a food web.</li><li>Energy flow in an ecosystem is always unidirectional and obeys both laws of thermodynamics.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 14.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Differentiate between Primary Succession and Secondary Succession.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Primary Succession: Starts in barren areas (bare rock, newly cooled lava/pond) lacking soil and prior life — very slow.</li><li>Secondary Succession: Occurs in areas where prior communities were destroyed (fire/flood) but soil already exists — therefore faster.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 14.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Describe the five steps of Decomposition in an ecosystem and the factors affecting its rate.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Fragmentation: Detritivores like earthworms break detritus into smaller particles.</li><li>2. Leaching: Water-soluble inorganic nutrients seep down into soil horizon and precipitate as unavailable salts.</li><li>3. Catabolism: Bacterial and fungal enzymes degrade detritus into simpler inorganic substances.</li><li>4. Humification and 5. Mineralisation.</li><li>Affecting factors: Faster in warm & moist climate with O₂ and nitrogen/sugar-rich detritus; slower with lignin/chitin and low temperature.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 14.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What are Ecological Pyramids? Describe Pyramids of Number, Biomass, and Energy with diagrams.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Graphical representation of number, biomass, or energy across trophic levels is an ecological (Eltonian) pyramid.</li><li>1. Pyramid of Number: Upright in grassland, inverted on a single tree supporting birds and parasites.</li><li>2. Pyramid of Biomass: Upright on land, inverted in sea (biomass of phytoplanktons < fishes).</li><li>3. Pyramid of Energy: Always upright (10% law: 10,000 J ➔ 1,000 J ➔ 100 J ➔ 10 J).</li></ul>\n        </details>\n      </div>\n  </section></div>",
+  "unitEn": "Unit X · Ecology",
+  "boardWeightageEn": "4–6 Marks",
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "ch14-e1",
+        "chapterId": 14,
+        "chapterTitle": "अध्याय 14",
+        "chapterTitleEn": "Chapter 14",
+        "topicId": "biology-14-t3",
+        "subTopicId": "biology-14-t3-s1",
+        "topicCode": "14.3",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "यदि उत्पादकों (घास) के पास 10,000 J ऊर्जा है, तो तृतीयक उपभोक्ता (बाज — T₄) तक कितनी ऊर्जा पहुँचेगी?",
+        "questionEn": "If producers (grass) contain 10,000 J of energy, how much energy will reach the tertiary consumer (hawk — T₄)?",
+        "options": [
+          "1000 J",
+          "100 J",
+          "10 J",
+          "1 J"
+        ],
+        "optionsEn": [
+          "1000 J",
+          "100 J",
+          "10 J",
+          "1 J"
+        ],
+        "correctIndex": 2,
+        "explanation": "10% नियम: T₁ (10,000 J) → T₂ (1,000 J) → T₃ (100 J) → T₄ (10 J)।",
+        "explanationEn": "10% Law: T₁ (10,000 J) → T₂ (1,000 J) → T₃ (100 J) → T₄ (10 J).",
+        "questionType": "mcq"
+      },
+      {
+        "id": "ch14-e2",
+        "chapterId": 14,
+        "chapterTitle": "अध्याय 14",
+        "chapterTitleEn": "Chapter 14",
+        "topicId": "biology-14-t6",
+        "subTopicId": "biology-14-t6-s1",
+        "topicCode": "14.6",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "निम्नलिखित में से कौन-सा एक अवसादी पोषक चक्र (Sedimentary Nutrient Cycle) है?",
+        "questionEn": "Which of the following is a Sedimentary Nutrient Cycle?",
+        "options": [
+          "कार्बन चक्र",
+          "नाइट्रोजन चक्र",
+          "फॉस्फोरस चक्र",
+          "ऑक्सीजन चक्र"
+        ],
+        "optionsEn": [
+          "Carbon cycle",
+          "Nitrogen cycle",
+          "Phosphorus cycle",
+          "Oxygen cycle"
+        ],
+        "correctIndex": 2,
+        "explanation": "फॉस्फोरस व सल्फर अवसादी चक्र हैं जिनका भंडार भूपर्पटी की चट्टानों में होता है।",
+        "explanationEn": "Phosphorus and sulphur are sedimentary cycles whose reservoirs lie in Earth's crust.",
+        "questionType": "mcq"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "ch14-es1",
+        "question": "पारितंत्र सेवाएँ (Ecosystem Services) क्या हैं? रॉबर्ट कॉन्स्टैंजा द्वारा इनका वार्षिक मूल्य कितना आँका गया?",
+        "questionEn": "What are Ecosystem Services? What annual value did Robert Constanza estimate for them?",
+        "answerPoints": [
+          "स्वस्थ पारितंत्र से मिलने वाले लाभ — जैसे बाढ़-सूखा नियंत्रण, पोषक चक्रण, मृदा निर्माण, फसलों का परागण व जैव विविधता संरक्षण।",
+          "रॉबर्ट कॉन्स्टैंजा ने इनका औसत वार्षिक मूल्य 33 ट्रिलियन अमेरिकी डॉलर आँका (वैश्विक GNP 18 ट्रिलियन US $ का लगभग दोगुना)।"
+        ],
+        "answerPointsEn": [
+          "Benefits provided by healthy ecosystems — drought/flood mitigation, nutrient cycling, fertile soil generation, crop pollination, and biodiversity maintenance.",
+          "Robert Constanza estimated their average annual price tag at 33 Trillion US Dollars (nearly twice the global GNP of 18 Trillion US $)."
+        ],
+        "year": "Expected 2027",
+        "variants": [],
+        "topicId": "biology-14-t6",
+        "topicCode": "14.6",
+        "subTopicId": "biology-14-t6-s1"
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "ch14-el1",
+        "question": "पादप अनुक्रमण (Plant Succession) क्या है? जलक्रमण (Hydrarch) तथा मरुक्रमण (Xerarch) के क्रमिक चरणों का वर्णन करें।",
+        "questionEn": "What is Plant Succession? Describe the sequential stages of Hydrarch and Xerarch succession.",
+        "answerPoints": [
+          "अनुक्रमण: खाली क्षेत्र में पादप समुदायों का क्रमिक परिवर्तन जो अंततः स्थायी चरम वन (समोद्भिद) समुदाय बनाता है।",
+          "जलक्रमण (Hydrarch): पादप प्लवक (अग्रगामी) → जल-निमग्न → प्लवी → रीड-स्वैम्प → मार्श-मीडो → झाड़ी → चरम वन।",
+          "मरुक्रमण (Xerarch): नग्न चट्टान → लाइकेन (अग्रगामी) → मॉस (ब्रायोफाइट) → घास → झाड़ी → चरम वन समुदाय।"
+        ],
+        "answerPointsEn": [
+          "Succession: Orderly, predictable change in plant communities on a barren area leading to a stable climax mesic forest.",
+          "Hydrarch: Phytoplankton (pioneer) → Submerged → Floating → Reed-swamp → Marsh-meadow → Scrub → Climax forest.",
+          "Xerarch: Bare rock → Lichens (pioneer) → Bryophytes (mosses) → Grasses → Scrub → Climax forest."
+        ],
+        "year": "Expected 2027",
+        "variants": [],
+        "topicId": "biology-14-t5",
+        "topicCode": "14.5",
+        "subTopicId": "biology-14-t5-s1"
+      }
+    ]
+  },
+  "ncertTopics": [
+    {
+      "id": "biology-14-t1",
+      "code": "14.1",
+      "titleEn": "Ecosystem — Structure, Function & Productivity",
+      "titleHi": "परितंत्र — संरचना, कार्य एवं उत्पादकता",
+      "subTopics": [
+        {
+          "id": "biology-14-t1-s1",
+          "code": "14.1.1",
+          "titleEn": "Ecosystem — Structure, Function & Productivity",
+          "titleHi": "परितंत्र — संरचना, कार्य एवं उत्पादकता"
+        }
+      ]
+    },
+    {
+      "id": "biology-14-t2",
+      "code": "14.2",
+      "titleEn": "Decomposition",
+      "titleHi": "अपघटन (खंडन, निक्षालन, अपचयन, ह्यूमीभवन, खनिजीकरण)",
+      "subTopics": [
+        {
+          "id": "biology-14-t2-s1",
+          "code": "14.2.1",
+          "titleEn": "Decomposition",
+          "titleHi": "अपघटन (खंडन, निक्षालन, अपचयन, ह्यूमीभवन, खनिजीकरण)"
+        }
+      ]
+    },
+    {
+      "id": "biology-14-t3",
+      "code": "14.3",
+      "titleEn": "Energy Flow & 10% Law",
+      "titleHi": "ऊर्जा प्रवाह एवं लिंडमैन का 10% नियम",
+      "subTopics": [
+        {
+          "id": "biology-14-t3-s1",
+          "code": "14.3.1",
+          "titleEn": "Energy Flow & 10% Law",
+          "titleHi": "ऊर्जा प्रवाह एवं लिंडमैन का 10% नियम"
+        }
+      ]
+    },
+    {
+      "id": "biology-14-t4",
+      "code": "14.4",
+      "titleEn": "Ecological Pyramids",
+      "titleHi": "पारिस्थितिक पिरामिड (संख्या, जैवभार, ऊर्जा)",
+      "subTopics": [
+        {
+          "id": "biology-14-t4-s1",
+          "code": "14.4.1",
+          "titleEn": "Ecological Pyramids",
+          "titleHi": "पारिस्थितिक पिरामिड (संख्या, जैवभार, ऊर्जा)"
+        }
+      ]
+    },
+    {
+      "id": "biology-14-t5",
+      "code": "14.5",
+      "titleEn": "Ecological Succession (Hydrarch & Xerarch)",
+      "titleHi": "पारिस्थितिक अनुक्रमण (जलारंभी व शुष्कारंभी)",
+      "subTopics": [
+        {
+          "id": "biology-14-t5-s1",
+          "code": "14.5.1",
+          "titleEn": "Ecological Succession (Hydrarch & Xerarch)",
+          "titleHi": "पारिस्थितिक अनुक्रमण (जलारंभी व शुष्कारंभी)"
+        }
+      ]
+    },
+    {
+      "id": "biology-14-t6",
+      "code": "14.6",
+      "titleEn": "Nutrient Cycling (Carbon & Phosphorus) & Ecosystem Services",
+      "titleHi": "पोषक चक्रण (कार्बन व फॉस्फोरस) एवं परितंत्र सेवाएँ",
+      "subTopics": [
+        {
+          "id": "biology-14-t6-s1",
+          "code": "14.6.1",
+          "titleEn": "Nutrient Cycling (Carbon & Phosphorus) & Ecosystem Services",
+          "titleHi": "पोषक चक्रण (कार्बन व फॉस्फोरस) एवं परितंत्र सेवाएँ"
+        }
+      ]
+    }
+  ]
+}

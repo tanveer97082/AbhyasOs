@@ -1,0 +1,481 @@
+{
+  "id": 23,
+  "unitId": "hin-u2",
+  "unitLabel": "काव्य खंड (दिगंत भाग 2)",
+  "titleHindi": "23. अधिनायक (रघुवीर सहाय)",
+  "titleEnglish": "Adhinayak (Raghuvir Sahay)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "आधुनिक राजनीतिक व्यंग्य कविता जिसमें \"हरचरना\" जैसे आम आदमी की दयनीय स्थिति और सत्ता के दिखावे पर प्रहार किया गया है।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "आधुनिक राजनीतिक व्यंग्य कविता जिसमें \"हरचरना\" जैसे आम आदमी की दयनीय स्थिति और सत्ता के दिखावे पर प्रहार किया गया है।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "आधुनिक राजनीतिक व्यंग्य कविता जिसमें \"हरचरना\" जैसे आम आदमी की दयनीय स्थिति और सत्ता के दिखावे पर प्रहार किया गया है।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "23. अधिनायक (रघुवीर सहाय)"
+      ],
+      [
+        "खंड",
+        "काव्य खंड (दिगंत भाग 2)"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "आधुनिक राजनीतिक व्यंग्य कविता जिसमें \"हरचरना\" जैसे आम आदमी की दयनीय स्थिति और सत्ता के दिखावे पर प्रहार किया गया है।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch23-mcq-1",
+      "q": "\"हरचरना\" किस कविता का पात्र है?",
+      "options": [
+        "उषा",
+        "अधिनायक",
+        "हार-जीत",
+        "गाँव का घर"
+      ],
+      "ans": 1,
+      "exp": "हरचरना अधिनायक कविता का पात्र है।",
+      "explanation": "हरचरना अधिनायक कविता का पात्र है।",
+      "question": "\"हरचरना\" किस कविता का पात्र है?",
+      "correctIndex": 1,
+      "questionEn": "“Harcharna” is a character of which poem?",
+      "optionsEn": [
+        "Usha",
+        "Adhinayak",
+        "Haar-Jeet",
+        "Gaanv Ka Ghar"
+      ],
+      "explanationEn": "Harcharna is a character of the poem Adhinayak.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "hin-ch23-mcq-2",
+      "q": "“अधिनायक” किस प्रकार की कविता है?",
+      "question": "“अधिनायक” किस प्रकार की कविता है?",
+      "questionEn": "Of what kind is “Adhinayak”?",
+      "options": [
+        "आधुनिक राजनीतिक व्यंग्य कविता",
+        "भक्ति-पद",
+        "वीर-गाथा",
+        "प्रकृति-गीत"
+      ],
+      "optionsEn": [
+        "A modern political satirical poem",
+        "A devotional pad",
+        "A heroic ballad",
+        "A nature song"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "यह आधुनिक राजनीतिक व्यंग्य कविता है।",
+      "explanation": "यह आधुनिक राजनीतिक व्यंग्य कविता है।",
+      "explanationEn": "It is a modern political satirical poem.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-23-t1",
+      "topicCode": "23.1"
+    },
+    {
+      "id": "hin-ch23-mcq-3",
+      "q": "हरचरना कौन है?",
+      "question": "हरचरना कौन है?",
+      "questionEn": "Who is Harcharna?",
+      "options": [
+        "एक राजा",
+        "गरीब आम भारतीय नागरिक / स्कूली लड़का",
+        "एक सेनापति",
+        "एक धनी व्यापारी"
+      ],
+      "optionsEn": [
+        "A king",
+        "A poor common Indian citizen / school boy",
+        "A general",
+        "A rich trader"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "हरचरना गरीब आम नागरिक/स्कूली लड़का है।",
+      "explanation": "हरचरना गरीब आम नागरिक/स्कूली लड़का है।",
+      "explanationEn": "Harcharna is a poor common citizen / school boy.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch23-mcq-4",
+      "q": "हरचरना ने क्या पहना है?",
+      "question": "हरचरना ने क्या पहना है?",
+      "questionEn": "What has Harcharna worn?",
+      "options": [
+        "रेशमी वस्त्र",
+        "सैन्य वर्दी",
+        "फटा सुथन्ना",
+        "राजसी पोशाक"
+      ],
+      "optionsEn": [
+        "Silk clothes",
+        "A military uniform",
+        "Torn suthanna (trousers)",
+        "Royal dress"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "हरचरना फटा सुथन्ना पहनता है।",
+      "explanation": "हरचरना फटा सुथन्ना पहनता है।",
+      "explanationEn": "Harcharna wears a torn suthanna.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch23-mcq-5",
+      "q": "हरचरना राष्ट्रीय पर्व पर क्या करता है?",
+      "question": "हरचरना राष्ट्रीय पर्व पर क्या करता है?",
+      "questionEn": "What does Harcharna do on the national festival?",
+      "options": [
+        "केवल सोता है",
+        "केवल खेलता है",
+        "केवल यात्रा करता है",
+        "गुणगान करता है"
+      ],
+      "optionsEn": [
+        "Only sleeps",
+        "Only plays",
+        "Only travels",
+        "He sings in praise (gungan)"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "वह राष्ट्रीय पर्व पर गुणगान करता है।",
+      "explanation": "वह राष्ट्रीय पर्व पर गुणगान करता है।",
+      "explanationEn": "He sings in praise on the national festival.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch23-mcq-6",
+      "q": "आज़ादी के बाद नेताओं की स्थिति कैसी बताई गई है?",
+      "question": "आज़ादी के बाद नेताओं की स्थिति कैसी बताई गई है?",
+      "questionEn": "How is the condition of leaders after independence described?",
+      "options": [
+        "सत्ता के मद में राजशाही ठाठ में",
+        "सादगी में",
+        "गरीबी में",
+        "वनवास में"
+      ],
+      "optionsEn": [
+        "Drunk with power, living in royal splendour",
+        "In simplicity",
+        "In poverty",
+        "In exile"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "नेता राजशाही ठाठ में रहते हैं।",
+      "explanation": "नेता राजशाही ठाठ में रहते हैं।",
+      "explanationEn": "Leaders live in royal splendour.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch23-mcq-7",
+      "q": "आम जनता की स्थिति कैसी बताई गई है?",
+      "question": "आम जनता की स्थिति कैसी बताई गई है?",
+      "questionEn": "How is the common people's condition described?",
+      "options": [
+        "राजशाही ठाठ में",
+        "गरीबी में जी रही है",
+        "समृद्धि में",
+        "दरबार में"
+      ],
+      "optionsEn": [
+        "In royal splendour",
+        "Living in poverty",
+        "In prosperity",
+        "In court"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "आम जनता गरीबी में जी रही है।",
+      "explanation": "आम जनता गरीबी में जी रही है।",
+      "explanationEn": "The common people live in poverty.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch23-mcq-8",
+      "q": "कवि किस पर प्रहार करता है?",
+      "question": "कवि किस पर प्रहार करता है?",
+      "questionEn": "At what does the poet strike?",
+      "options": [
+        "केवल प्रकृति पर",
+        "केवल भाषा पर",
+        "सत्ता के दिखावे पर",
+        "केवल ऋतुओं पर"
+      ],
+      "optionsEn": [
+        "Only at nature",
+        "Only at language",
+        "At the show of power",
+        "Only at seasons"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "सत्ता के दिखावे पर व्यंग्य-प्रहार है।",
+      "explanation": "सत्ता के दिखावे पर व्यंग्य-प्रहार है।",
+      "explanationEn": "There is a satirical strike at the show of power.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch23-mcq-9",
+      "q": "‘अधिनायक’ का अर्थ क्या है?",
+      "question": "‘अधिनायक’ का अर्थ क्या है?",
+      "questionEn": "What is the meaning of ‘Adhinayak’?",
+      "options": [
+        "केवल सैनिक",
+        "केवल कवि",
+        "केवल व्यापारी",
+        "प्रमुख नेता / अगुआ"
+      ],
+      "optionsEn": [
+        "Only a soldier",
+        "Only a poet",
+        "Only a trader",
+        "Chief leader"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "अधिनायक अर्थात् प्रमुख नेता।",
+      "explanation": "अधिनायक अर्थात् प्रमुख नेता।",
+      "explanationEn": "Adhinayak means chief leader.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-23-t1",
+      "topicCode": "23.1"
+    },
+    {
+      "id": "hin-ch23-mcq-10",
+      "q": "‘व्यंग्य’ का अर्थ क्या है?",
+      "question": "‘व्यंग्य’ का अर्थ क्या है?",
+      "questionEn": "What is the meaning of ‘vyangya’ (satire)?",
+      "options": [
+        "कटाक्ष द्वारा आलोचना",
+        "केवल प्रशंसा",
+        "केवल वर्णन",
+        "केवल प्रार्थना"
+      ],
+      "optionsEn": [
+        "Criticism through sarcasm",
+        "Only praise",
+        "Only description",
+        "Only prayer"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "व्यंग्य कटाक्षपूर्ण आलोचना है।",
+      "explanation": "व्यंग्य कटाक्षपूर्ण आलोचना है।",
+      "explanationEn": "Satire is sarcastic criticism.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch23-mcq-11",
+      "q": "कविता का केंद्रीय भाव क्या है?",
+      "question": "कविता का केंद्रीय भाव क्या है?",
+      "questionEn": "What is the central feeling of the poem?",
+      "options": [
+        "प्रेम की अमरता",
+        "नेताओं के राजशाही ठाठ बनाम जनता की गरीबी पर व्यंग्य",
+        "माँ की ममता",
+        "भोर का सौंदर्य"
+      ],
+      "optionsEn": [
+        "Immortality of love",
+        "Satire on leaders' royal splendour versus people's poverty",
+        "A mother's love",
+        "Beauty of dawn"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "केंद्रीय भाव ठाठ-गरीबी की विषमता पर व्यंग्य है।",
+      "explanation": "केंद्रीय भाव ठाठ-गरीबी की विषमता पर व्यंग्य है।",
+      "explanationEn": "The central feeling is satire on the contrast of splendour and poverty.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch23-mcq-12",
+      "q": "निम्न में कौन-सा कथन सही नहीं है?",
+      "question": "निम्न में कौन-सा कथन सही नहीं है?",
+      "questionEn": "Which of the following statements is NOT correct?",
+      "options": [
+        "हरचरना गरीब आम आदमी है",
+        "नेता राजशाही ठाठ में हैं",
+        "हरचरना धनी और समृद्ध है",
+        "जनता गरीबी में है"
+      ],
+      "optionsEn": [
+        "Harcharna is a poor common man",
+        "Leaders live in royal splendour",
+        "Harcharna is rich and prosperous",
+        "The people live in poverty"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "धनी वाला कथन पाठ के विरुद्ध है।",
+      "explanation": "धनी वाला कथन पाठ के विरुद्ध है।",
+      "explanationEn": "The rich statement is against the lesson.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch23-mcq-13",
+      "q": "‘फटा सुथन्ना’ किसका संकेत है?",
+      "question": "‘फटा सुथन्ना’ किसका संकेत है?",
+      "questionEn": "Of what is the ‘torn suthanna’ an indication?",
+      "options": [
+        "उसके उत्साह का",
+        "उसके पद का",
+        "उसकी यात्रा का",
+        "हरचरना की गरीबी का"
+      ],
+      "optionsEn": [
+        "Of his enthusiasm",
+        "Of his post",
+        "Of his journey",
+        "Of Harcharna's poverty"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "फटा सुथन्ना गरीबी की ओर संकेत करता है (गरीब पात्र के साथ)।",
+      "explanation": "फटा सुथन्ना गरीबी की ओर संकेत करता है (गरीब पात्र के साथ)।",
+      "explanationEn": "The torn suthanna indicates poverty, along with the poor character.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch23-sq-1",
+      "q": "हरचरना कौन है?",
+      "a": "वह एक गरीब आम भारतीय नागरिक/स्कूली लड़का है जो फटा सुथन्ना पहने राष्ट्रीय पर्व पर गुणगान करता है।",
+      "marks": 2,
+      "answerPoints": [
+        "वह एक गरीब आम भारतीय नागरिक/स्कूली लड़का है जो फटा सुथन्ना पहने राष्ट्रीय पर्व पर गुणगान करता है।"
+      ],
+      "questionEn": "Who is Harcharna?",
+      "answerPointsEn": [
+        "He is a poor common Indian citizen/school boy who, wearing a torn suthanna, sings in praise on the national festival."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch23-lq-1",
+      "q": "\"अधिनायक\" कविता का व्यंग्य स्पष्ट करें।",
+      "a": "रघुवीर सहाय दिखाते हैं कि आज़ादी के बाद भी सत्ता के मद में चूर नेता राजशाही ठाठ में रहते हैं और आम जनता गरीबी में जी रही है।",
+      "marks": 5,
+      "answerPoints": [
+        "रघुवीर सहाय दिखाते हैं कि आज़ादी के बाद भी सत्ता के मद में चूर नेता राजशाही ठाठ में रहते हैं और आम जनता गरीबी में जी रही है।"
+      ],
+      "questionEn": "Make clear the satire of the poem “Adhinayak”.",
+      "answerPointsEn": [
+        "Raghuvir Sahay shows that even after independence leaders drunk with power live in royal splendour and the common people live in poverty."
+      ],
+      "topicId": "hin-23-t1",
+      "topicCode": "23.1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Adhinayak (Raghuvir Sahay) का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>23. अधिनायक (रघुवीर सहाय)</h2><p>“अधिनायक” रघुवीर सहाय की आधुनिक राजनीतिक व्यंग्य कविता है, जिसमें “हरचरना” जैसे आम आदमी की दयनीय स्थिति और सत्ता के दिखावे पर प्रहार किया गया है। हरचरना एक गरीब आम भारतीय नागरिक/स्कूली लड़का है, जो फटा सुथन्ना पहने राष्ट्रीय पर्व पर गुणगान करता है। इसके विपरीत आज़ादी के बाद भी सत्ता के मद में चूर नेता राजशाही ठाठ में रहते हैं।</p><h3>परिचय (Overview)</h3><p>आधुनिक राजनीतिक व्यंग्य कविता जिसमें &quot;हरचरना&quot; जैसे आम आदमी की दयनीय स्थिति और सत्ता के दिखावे पर प्रहार किया गया है।</p><h3>कवि और विधा — रघुवीर सहाय का राजनीतिक व्यंग्य</h3><p>कवि रघुवीर सहाय हैं और यह आधुनिक राजनीतिक व्यंग्य कविता है — विधा-पहचान ही पहला तथ्य है। व्यंग्य का अर्थ है कटाक्ष द्वारा आलोचना: यहाँ कवि सत्ता के दिखावे पर प्रहार करते हैं और आम आदमी की दयनीय स्थिति को सामने लाते हैं। परीक्षा में विधा-नाम (राजनीतिक व्यंग्य) अवश्य लिखें।</p><ul><li>पहचान-युग्म: रघुवीर सहाय — अधिनायक (राजनीतिक व्यंग्य)।</li></ul><h3>पात्र-चित्रण — हरचरना : गरीब आम आदमी</h3><p>हरचरना एक गरीब आम भारतीय नागरिक/स्कूली लड़का है, जो फटा सुथन्ना पहने राष्ट्रीय पर्व पर गुणगान करता है — Short प्रश्न ठीक इसी पर है। ‘फटा सुथन्ना’ उसकी गरीबी का संकेत है, और राष्ट्रीय पर्व पर गुणगान उस स्थिति को उभारता है जिसमें साधारण नागरिक उत्सव में शामिल तो होता है, पर जीवन-स्थिति नहीं बदलती। उत्तर में गरीब, आम नागरिक/स्कूली लड़का, फटा सुथन्ना और गुणगान — चारों तत्व लिखें।</p><ul><li>हरचरना किसी असाधारण नायक का नाम नहीं — वह आम जनता का प्रतिनिधि-पात्र है।</li></ul><h3>केंद्रीय व्यंग्य — राजशाही ठाठ बनाम गरीबी</h3><p>कविता का व्यंग्य स्पष्ट तुलना से बनता है: रघुवीर सहाय दिखाते हैं कि आज़ादी के बाद भी सत्ता के मद में चूर नेता राजशाही ठाठ में रहते हैं और आम जनता गरीबी में जी रही है। एक ओर सत्ता का दिखावा और ठाठ, दूसरी ओर जनता की गरीबी — इसी विषमता पर प्रहार कविता का केंद्र है। Long उत्तर में दोनों पक्षों को अलग-अलग बिंदुओं में लिखकर तुलना पूर्ण करें।</p><ul><li>व्यंग्य-त्रिकोण: नेता — राजशाही ठाठ; जनता — गरीबी; कवि — दोनों का अंतर उजागर।</li></ul><h3>परीक्षा-योग्य बिंदु</h3><ul><li>पात्र-पहचान: हरचरना — गरीब आम नागरिक/स्कूली लड़का, फटा सुथन्ना।</li><li>व्यंग्य-सूत्र: सत्ता के दिखावे पर प्रहार — ठाठ बनाम गरीबी।</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>आधुनिक राजनीतिक व्यंग्य कविता जिसमें &quot;हरचरना&quot; जैसे आम आदमी की दयनीय स्थिति और सत्ता के दिखावे पर प्रहार किया गया है।</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>आधुनिक राजनीतिक व्यंग्य कविता जिसमें &quot;हरचरना&quot; जैसे आम आदमी की दयनीय स्थिति और सत्ता के दिखावे पर प्रहार किया गया है।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>23. अधिनायक (रघुवीर सहाय)</td></tr><tr><td>खंड</td><td>काव्य खंड (दिगंत भाग 2)</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>वह एक गरीब आम भारतीय नागरिक/स्कूली लड़का है जो फटा सुथन्ना पहने राष्ट्रीय पर्व पर गुणगान करता है।</li><li>रघुवीर सहाय दिखाते हैं कि आज़ादी के बाद भी सत्ता के मद में चूर नेता राजशाही ठाठ में रहते हैं और आम जनता गरीबी में जी रही है।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>अधिनायक — प्रमुख नेता/अगुआ</li><li>व्यंग्य — कटाक्ष द्वारा आलोचना</li><li>हरचरना — गरीब आम नागरिक (पात्र)</li><li>सुथन्ना — पायजामा/निचला वस्त्र</li><li>गुणगान — प्रशंसा में गाना/कहना</li><li>राजशाही ठाठ — राजाओं जैसी शान-शौकत</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>हरचरना किस कविता का पात्र है? — अधिनायक लिखें।</li><li>हरचरना कौन है? — गरीब आम नागरिक/स्कूली लड़का लिखें।</li><li>फटा सुथन्ना और गुणगान का प्रसंग क्या है? — गरीबी और राष्ट्रीय पर्व लिखें।</li><li>नेताओं और जनता की स्थिति कैसी है? — राजशाही ठाठ बनाम गरीबी लिखें।</li><li>व्यंग्य स्पष्ट करें — विधा, पात्र, तुलना क्रम से लिखें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>हरचरना धनी या राजसी पात्र नहीं — गरीब आम आदमी है।</li><li>फटा सुथन्ना हरचरना का वर्णन है, नेताओं का नहीं।</li><li>व्यंग्य का लक्ष्य सत्ता का दिखावा है — आम जनता नहीं।</li><li>आधुनिक राजनीतिक व्यंग्य कविता जिसमें &quot;हरचरना&quot; जैसे आम आदमी की दयनीय स्थिति और सत्ता के दिखावे पर प्रहार किया गया है।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>इस कविता से व्यंग्य (3–5 अंक) अपेक्षित है। उत्तर में कवि-विधा परिचय, हरचरना-चित्रण (चार तत्व) और ठाठ-बनाम-गरीबी तुलना क्रम से लिखें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में कवि और काव्य-रूप/रस/विधा लिखें; (2) केंद्रीय भाव को क्रम से तीन-चार बिंदुओं में विकसित करें — तथ्य-तालिका और मुख्य बिंदुओं का क्रम ही उत्तर की रूपरेखा है; (3) अंत में एक निष्कर्षात्मक पंक्ति लिखें। लंबी भूमिका से बचें — इस खंड में अंक तथ्यों के क्रम से मिलते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Adhinayak (Raghuvir Sahay) का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Adhinayak (Raghuvir Sahay)</h2><p>“Adhinayak” is a modern political satirical poem of Raghuvir Sahay, in which a strike is made at the pitiable condition of a common man like “Harcharna” and at the show of power. Harcharna is a poor common Indian citizen / school boy who, wearing a torn suthanna, sings in praise on the national festival. In contrast, even after independence, leaders drunk with power live in royal splendour.</p><h3>Introduction (Overview)</h3><p>A modern political satirical poem in which a strike is made at the pitiable condition of a common man like Harcharna and at the show of power.</p><h3>Poet and genre — Raghuvir Sahay's political satire</h3><p>The poet is Raghuvir Sahay and this is a modern political satirical poem - genre-identification is itself the first fact. Satire means criticism through sarcasm: here the poet strikes at the show of power and brings forth the pitiable condition of the common man. In the examination definitely write the genre-name (political satire).</p><ul><li>Identity-pair: Raghuvir Sahay - Adhinayak (political satire).</li></ul><h3>Characterisation — Harcharna: the poor common man</h3><p>Harcharna is a poor common Indian citizen / school boy who, wearing a torn suthanna, sings in praise on the national festival - the short question is precisely on this. The ‘torn suthanna’ is the indication of his poverty, and singing in praise on the national festival brings out that state in which the ordinary citizen joins the festival but his life-condition does not change. In the answer write all four elements - poor, common citizen/school boy, torn suthanna and singing in praise.</p><ul><li>Harcharna is no extraordinary hero's name - he is the representative character of the common people.</li></ul><h3>Central satire — royal splendour versus poverty</h3><p>The poem's satire is formed of a clear comparison: Raghuvir Sahay shows that even after independence leaders drunk with power live in royal splendour while the common people live in poverty. On one side the show and splendour of power, on the other side the people's poverty - the strike at this very contrast is the centre of the poem. In the long answer write both sides in separate points and complete the comparison.</p><ul><li>Satire-triangle: leaders - royal splendour; people - poverty; poet - exposing the difference between the two.</li></ul><h3>Examination-worthy points</h3><ul><li>Character-identification: Harcharna - poor common citizen/school boy, torn suthanna.</li><li>Satire-formula: strike at the show of power - splendour versus poverty.</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Adhinayak — chief leader</li><li>Vyangya — criticism through sarcasm</li><li>Harcharna — poor common citizen (character)</li><li>Suthanna — trousers/lower garment</li><li>Gungan — singing/saying in praise</li><li>Rajshahi thaath — royal splendour/show</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>Harcharna is a character of which poem? - write Adhinayak.</li><li>Who is Harcharna? - write poor common citizen/school boy.</li><li>What is the episode of torn suthanna and praising? - write poverty and national festival.</li><li>What is leaders' and people's condition? - write royal splendour versus poverty.</li><li>Make clear the satire - write genre, character, comparison in order.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>Harcharna is not a rich or royal character - he is a poor common man.</li><li>The torn suthanna describes Harcharna, not the leaders.</li><li>The target of satire is the show of power - not the common people.</li></ul><h3>Exam Writing Expansion</h3><p>The satire (3-5 marks) is expected from this poem. In the answer write in order the poet-genre introduction, Harcharna's portrayal (four elements) and the splendour-versus-poverty comparison.</p><p>Answer-writing method: (1) write the poet and the poetic form/ras/genre in the first line; (2) develop the central idea in three-four points in order - the order of the fact table and key points is itself the outline of the answer; (3) end with one concluding line. Avoid a long introduction - in this section marks come from the order of facts.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Adhinayak (Raghuvir Sahay) का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — The satire (3-5 marks) is expected from this poem. In the answer write in order the poet-genre introduction, Harcharna's portrayal (four elements) and the splendour-versus-poverty comparison.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-23-t1",
+      "code": "23.1",
+      "titleHi": "23. अधिनायक (रघुवीर सहाय) — मुख्य अवधारणाएँ",
+      "titleEn": "Adhinayak (Raghuvir Sahay) — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-23-t1-s1",
+          "code": "23.1.1",
+          "titleHi": "लेखक/कवि परिचय",
+          "titleEn": "Author introduction"
+        },
+        {
+          "id": "hin-23-t1-s2",
+          "code": "23.1.2",
+          "titleHi": "केंद्रीय भाव/विषय",
+          "titleEn": "Central idea"
+        },
+        {
+          "id": "hin-23-t1-s3",
+          "code": "23.1.3",
+          "titleHi": "पाठ का सारांश",
+          "titleEn": "Summary of the lesson"
+        },
+        {
+          "id": "hin-23-t1-s4",
+          "code": "23.1.4",
+          "titleHi": "शब्दावली और परिभाषाएँ",
+          "titleEn": "Vocabulary and definitions"
+        }
+      ]
+    },
+    {
+      "id": "hin-23-t2",
+      "code": "23.2",
+      "titleHi": "23. अधिनायक (रघुवीर सहाय) — प्रमुख तथ्य",
+      "titleEn": "Adhinayak (Raghuvir Sahay) — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-23-t2-s1",
+          "code": "23.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-23-t2-s2",
+          "code": "23.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-23-t2-s3",
+          "code": "23.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-23-t2-s4",
+          "code": "23.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

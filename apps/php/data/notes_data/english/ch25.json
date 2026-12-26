@@ -1,0 +1,495 @@
+{
+  "id": 25,
+  "unitId": "eng-u4",
+  "unitLabel": "English Grammar & Composition",
+  "titleHindi": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+  "titleEnglish": "Tense, Time & Sequence of Tenses",
+  "bsebMarksRange": "5–8 Marks",
+  "overview": "Complete BSEB Grammar guide to Present, Past, and Future Tenses (Simple, Continuous, Perfect, Perfect Continuous), conditional sentences, and Sequence of Tenses used in 10+ MCQs in Bihar Board.",
+  "keyPointGroups": [
+    {
+      "heading": "12 Tense Structures & Golden Rules",
+      "points": [
+        "Simple Present (V1/V5): Universal truths, daily habits (e.g., \"The sun rises in the east\", \"He goes to school daily\").",
+        "Present Perfect (has/have + V3): Actions just completed or with \"yet, already, just, ever, since, for\".",
+        "Simple Past (V2): Definite past time markers (\"yesterday, ago, last night, in 1947\").",
+        "Past Continuous + Simple Past: \"When I was reading, he came.\"",
+        "Conditional Type 2: If + Past Simple, ... would + V1 (\"If I were a bird, I would fly\")."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Tense",
+      "def": "The form of a verb that shows the time of an action and its degree of completeness."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Tense",
+      "Structure",
+      "Signal Words"
+    ],
+    "rows": [
+      [
+        "Simple Present",
+        "S + V1/V5 + O",
+        "always, daily, usually, every day"
+      ],
+      [
+        "Present Continuous",
+        "S + is/am/are + V4 + O",
+        "now, at present, look!"
+      ],
+      [
+        "Present Perfect",
+        "S + has/have + V3 + O",
+        "just, already, yet, ever"
+      ],
+      [
+        "Simple Past",
+        "S + V2 + O",
+        "yesterday, ago, last week"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "With \"since/for + time\", use Perfect or Perfect Continuous tense.",
+    "After \"It is time / It is high time\", use V2 (Simple Past)."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch25-mcq-1",
+      "q": "She ___ to Patna yesterday.",
+      "options": [
+        "go",
+        "goes",
+        "went",
+        "gone"
+      ],
+      "ans": 2,
+      "exp": "\"yesterday\" takes Simple Past (V2 = went).",
+      "explanation": "\"yesterday\" takes Simple Past (V2 = went).",
+      "question": "She ___ to Patna yesterday.",
+      "correctIndex": 2,
+      "questionEn": "She ___ to Patna yesterday.",
+      "optionsEn": [
+        "go",
+        "goes",
+        "went",
+        "gone"
+      ],
+      "explanationEn": "\"yesterday\" takes Simple Past (V2 = went).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch25-mcq-2",
+      "q": "It has been raining ___ morning.",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "by"
+      ],
+      "ans": 1,
+      "exp": "Point of time (\"morning\") takes \"since\".",
+      "explanation": "Point of time (\"morning\") takes \"since\".",
+      "question": "It has been raining ___ morning.",
+      "correctIndex": 1,
+      "questionEn": "It has been raining ___ morning.",
+      "optionsEn": [
+        "for",
+        "since",
+        "from",
+        "by"
+      ],
+      "explanationEn": "Point of time (\"morning\") takes \"since\".",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch25-mcq-3",
+      "q": "If I ___ a king, I would help the poor.",
+      "options": [
+        "am",
+        "was",
+        "were",
+        "had"
+      ],
+      "ans": 2,
+      "exp": "Imaginary condition takes \"were\" with all subjects.",
+      "explanation": "Imaginary condition takes \"were\" with all subjects.",
+      "question": "If I ___ a king, I would help the poor.",
+      "correctIndex": 2,
+      "questionEn": "If I ___ a king, I would help the poor.",
+      "optionsEn": [
+        "am",
+        "was",
+        "were",
+        "had"
+      ],
+      "explanationEn": "Imaginary condition takes \"were\" with all subjects.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch25-mcq-4",
+      "q": "The patient ___ before the doctor came.",
+      "options": [
+        "died",
+        "had died",
+        "dies",
+        "has died"
+      ],
+      "ans": 1,
+      "exp": "Earlier of two past actions takes Past Perfect (had died).",
+      "explanation": "Earlier of two past actions takes Past Perfect (had died).",
+      "question": "The patient ___ before the doctor came.",
+      "correctIndex": 1,
+      "questionEn": "The patient ___ before the doctor came.",
+      "optionsEn": [
+        "died",
+        "had died",
+        "dies",
+        "has died"
+      ],
+      "explanationEn": "Earlier of two past actions takes Past Perfect (had died).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "eng-ch25-mcq-5",
+      "q": "The sun ___ in the east. (universal truth)",
+      "question": "The sun ___ in the east. (universal truth)",
+      "questionEn": "The sun ___ in the east. (universal truth)",
+      "options": [
+        "rise",
+        "rising",
+        "rose",
+        "rises"
+      ],
+      "optionsEn": [
+        "rise",
+        "rising",
+        "rose",
+        "rises"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Universal truth takes Simple Present: rises.",
+      "explanation": "Universal truth takes Simple Present: rises.",
+      "explanationEn": "Universal truth takes Simple Present: rises.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch25-mcq-6",
+      "q": "He ___ here since 2020.",
+      "question": "He ___ here since 2020.",
+      "questionEn": "He ___ here since 2020.",
+      "options": [
+        "has been living",
+        "live",
+        "lives",
+        "lived yesterday"
+      ],
+      "optionsEn": [
+        "has been living",
+        "live",
+        "lives",
+        "lived yesterday"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Since + point of time takes Perfect Continuous: has been living.",
+      "explanation": "Since + point of time takes Perfect Continuous: has been living.",
+      "explanationEn": "Since + point of time takes Perfect Continuous: has been living.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "eng-ch25-mcq-7",
+      "q": "It is high time we ___ our mistakes.",
+      "question": "It is high time we ___ our mistakes.",
+      "questionEn": "It is high time we ___ our mistakes.",
+      "options": [
+        "accept",
+        "accepted",
+        "will accept",
+        "accepts"
+      ],
+      "optionsEn": [
+        "accept",
+        "accepted",
+        "will accept",
+        "accepts"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "After 'It is high time' comes V2: accepted.",
+      "explanation": "After 'It is high time' comes V2: accepted.",
+      "explanationEn": "After 'It is high time' comes V2: accepted.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "eng-25-t2",
+      "topicCode": "25.2",
+      "subTopicId": "eng-25-t2-s2"
+    },
+    {
+      "id": "eng-ch25-mcq-8",
+      "q": "If it rains tomorrow, we ___ at home.",
+      "question": "If it rains tomorrow, we ___ at home.",
+      "questionEn": "If it rains tomorrow, we ___ at home.",
+      "options": [
+        "stay",
+        "stayed",
+        "will stay",
+        "would stay"
+      ],
+      "optionsEn": [
+        "stay",
+        "stayed",
+        "will stay",
+        "would stay"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "Conditional Type 1: If + Present, will + V1: will stay.",
+      "explanation": "Conditional Type 1: If + Present, will + V1: will stay.",
+      "explanationEn": "Conditional Type 1: If + Present, will + V1: will stay.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch25-mcq-9",
+      "q": "While she ___ , the phone rang.",
+      "question": "While she ___ , the phone rang.",
+      "questionEn": "While she ___ , the phone rang.",
+      "options": [
+        "cooks",
+        "cooked",
+        "has cooked",
+        "was cooking"
+      ],
+      "optionsEn": [
+        "cooks",
+        "cooked",
+        "has cooked",
+        "was cooking"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Long action interrupted by a short event: was cooking.",
+      "explanation": "Long action interrupted by a short event: was cooking.",
+      "explanationEn": "Long action interrupted by a short event: was cooking.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch25-mcq-10",
+      "q": "I have been waiting ___ two hours.",
+      "question": "I have been waiting ___ two hours.",
+      "questionEn": "I have been waiting ___ two hours.",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "by"
+      ],
+      "optionsEn": [
+        "for",
+        "since",
+        "from",
+        "by"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "Period of time (two hours) takes 'for'.",
+      "explanation": "Period of time (two hours) takes 'for'.",
+      "explanationEn": "Period of time (two hours) takes 'for'.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch25-mcq-11",
+      "q": "They ___ the match last night.",
+      "question": "They ___ the match last night.",
+      "questionEn": "They ___ the match last night.",
+      "options": [
+        "play",
+        "played",
+        "plays",
+        "have played yesterday"
+      ],
+      "optionsEn": [
+        "play",
+        "played",
+        "plays",
+        "have played yesterday"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "'Last night' (definite past) takes Simple Past: played.",
+      "explanation": "'Last night' (definite past) takes Simple Past: played.",
+      "explanationEn": "'Last night' (definite past) takes Simple Past: played.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch25-mcq-12",
+      "q": "She has ___ finished her work. (just completed)",
+      "question": "She has ___ finished her work. (just completed)",
+      "questionEn": "She has ___ finished her work. (just completed)",
+      "options": [
+        "yesterday",
+        "ago",
+        "already",
+        "daily"
+      ],
+      "optionsEn": [
+        "yesterday",
+        "ago",
+        "already",
+        "daily"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "'Already' is a signal of Present Perfect.",
+      "explanation": "'Already' is a signal of Present Perfect.",
+      "explanationEn": "'Already' is a signal of Present Perfect.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "eng-ch25-mcq-13",
+      "q": "If you had worked hard, you ___ .",
+      "question": "If you had worked hard, you ___ .",
+      "questionEn": "If you had worked hard, you ___ .",
+      "options": [
+        "pass",
+        "passed",
+        "will pass",
+        "would have passed"
+      ],
+      "optionsEn": [
+        "pass",
+        "passed",
+        "will pass",
+        "would have passed"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "Conditional Type 3: would have + V3: would have passed.",
+      "explanation": "Conditional Type 3: would have + V3: would have passed.",
+      "explanationEn": "Conditional Type 3: would have + V3: would have passed.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch25-sq-1",
+      "q": "What is the difference between \"since\" and \"for\"?",
+      "a": "\"Since\" is used for a point of time (since 2020, since Monday), while \"for\" is used for a period of time (for two hours, for five days).",
+      "marks": 2,
+      "answerPoints": [
+        "\"Since\" is used for a point of time (since 2020, since Monday), while \"for\" is used for a period of time (for two hours, for five days)."
+      ],
+      "questionEn": "What is the difference between \"since\" and \"for\"?",
+      "answerPointsEn": [
+        "\"Since\" is used for a point of time (since 2020, since Monday), while \"for\" is used for a period of time (for two hours, for five days)."
+      ],
+      "topicId": "eng-25-t1",
+      "topicCode": "25.1",
+      "subTopicId": "eng-25-t1-s3"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch25-lq-1",
+      "q": "Explain the rules of Conditional Sentences with examples.",
+      "a": "Type 1 (Probable): If + Simple Present, Simple Future. Type 2 (Imaginary): If + Simple Past (were/V2), would + V1. Type 3 (Unfulfilled Past): If + Past Perfect (had + V3), would have + V3.",
+      "marks": 5,
+      "answerPoints": [
+        "Type 1 (Probable): If + Simple Present, Simple Future. Type 2 (Imaginary): If + Simple Past (were/V2), would + V1. Type 3 (Unfulfilled Past): If + Past Perfect (had + V3), would have + V3."
+      ],
+      "questionEn": "Explain the rules of Conditional Sentences with examples.",
+      "answerPointsEn": [
+        "Type 1 (Probable): If + Simple Present, Simple Future. Type 2 (Imaginary): If + Simple Past (were/V2), would + V1. Type 3 (Unfulfilled Past): If + Past Perfect (had + V3), would have + V3."
+      ],
+      "topicId": "eng-25-t2",
+      "topicCode": "25.2",
+      "subTopicId": "eng-25-t2-s1"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Tense fill-in-the-blanks (4–6 MCQs)"
+  ],
+  "fullNotesHtml": "<h2>25. Tense, Time &amp; Sequence of Tenses (काल और नियम)</h2><p>Tense क्रिया का वह रूप है जो बताता है कि कार्य कब हुआ और वह कितना पूर्ण हुआ। Bihar Board में tense से हर वर्ष अनेक MCQ आते हैं, और अधिकांश गलतियाँ signal words — yesterday, since, for, already — को न पहचानने से होती हैं। इस अध्याय में बारह tense-संरचनाओं को signal words सहित याद करना ही सफलता की कुंजी है।</p><h3>परिचय (Overview)</h3><p>Complete BSEB Grammar guide to Present, Past, and Future Tenses (Simple, Continuous, Perfect, Perfect Continuous), conditional sentences, and Sequence of Tenses used in 10+ MCQs in Bihar Board.</p><h3>Present Tense के मुख्य रूप</h3><ul><li>Simple Present (V1/V5): सार्वभौमिक सत्य और दैनिक आदत के लिए — ‘The sun rises in the east’, ‘He goes to school daily’। संकेत शब्द: always, daily, usually, every day। तीसरे व्यक्ति एकवचन (he/she/it) के साथ V5 (goes, plays) आता है।</li><li>Present Continuous (is/am/are + V-ing): कार्य इस समय चल रहा हो — ‘Look! She is singing.’ संकेत: now, at present, look!</li><li>Present Perfect (has/have + V3): कार्य अभी-अभी पूर्ण हुआ हो या जिसका परिणाम वर्तमान में दिखे — संकेत: just, already, yet, ever।</li><li>Present Perfect Continuous (has/have been + V-ing): कार्य कुछ समय से चल रहा हो — ‘It has been raining since morning’ में since बिंदु-समय के साथ आता है।</li></ul><h3>Past Tense और Sequence of Tenses</h3><ul><li>Simple Past (V2): निश्चित बीते समय के लिए — yesterday, ago, last night, in 1947। ‘She went to Patna yesterday’ में went ही सही है।</li><li>Past Continuous + Simple Past: लंबा चलता कार्य Past Continuous में और बीच में घटी छोटी घटना Simple Past में — ‘When I was reading, he came.’</li><li>Past Perfect (had + V3): दो बीती घटनाओं में जो पहले हुई, वह Past Perfect में — ‘The patient had died before the doctor came.’</li><li>Since/for नियम: ‘since/for + time’ के साथ Perfect या Perfect Continuous tense लें; since बिंदु-समय (since 2020, since Monday) और for अवधि-समय (for two hours, for five days) के लिए है। ‘It is time / It is high time’ के बाद V2 आता है।</li></ul><h3>Conditional Sentences — तीन प्रकार</h3><ul><li>Type 1 (संभाव्य / probable): If + Simple Present, … will + V1 — ‘If it rains tomorrow, we will stay at home.’</li><li>Type 2 (काल्पनिक / imaginary): If + Simple Past (were/V2), … would + V1 — ‘If I were a bird, I would fly.’ ‘If I were a king’ में were ही आता है, was नहीं।</li><li>Type 3 (अपूर्ण बीता / unfulfilled past): If + Past Perfect (had + V3), … would have + V3 — ‘If you had worked hard, you would have passed.’ परीक्षा में तीनों प्रकारों की संरचना के साथ एक-एक उदाहरण अवश्य लिखें।</li></ul><h3>MCQ हल करने की तरकीब</h3><ul><li>पहले वाक्य में signal word ढूँढ़ें — yesterday/ago Past की ओर, since/for Perfect की ओर, now Continuous की ओर इशारा करते हैं।</li><li>यदि विकल्पों में had + V3 और V2 दोनों हों और दो घटनाएँ हों तो पहले कार्य के लिए Past Perfect चुनें।</li></ul><h3>मुख्य बिंदु</h3><h3>12 Tense Structures &amp; Golden Rules</h3><ul><li>Simple Present (V1/V5): Universal truths, daily habits (e.g., &quot;The sun rises in the east&quot;, &quot;He goes to school daily&quot;).</li><li>Present Perfect (has/have + V3): Actions just completed or with &quot;yet, already, just, ever, since, for&quot;.</li><li>Simple Past (V2): Definite past time markers (&quot;yesterday, ago, last night, in 1947&quot;).</li><li>Past Continuous + Simple Past: &quot;When I was reading, he came.&quot;</li><li>Conditional Type 2: If + Past Simple, ... would + V1 (&quot;If I were a bird, I would fly&quot;).</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>Tense</td><td>The form of a verb that shows the time of an action and its degree of completeness.</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>Tense</th><th>Structure</th><th>Signal Words</th></tr><tr><td>Simple Present</td><td>S + V1/V5 + O</td><td>always, daily, usually, every day</td></tr><tr><td>Present Continuous</td><td>S + is/am/are + V4 + O</td><td>now, at present, look!</td></tr><tr><td>Present Perfect</td><td>S + has/have + V3 + O</td><td>just, already, yet, ever</td></tr><tr><td>Simple Past</td><td>S + V2 + O</td><td>yesterday, ago, last week</td></tr></table><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>Since बिंदु-समय के लिए, for अवधि के लिए — ‘since two hours’ कभी नहीं लिखें।</li><li>‘If I were’ में were आता है; Type 2 में was गलत है।</li><li>It is high time के बाद V2 आता है, V1 नहीं।</li><li>With &quot;since/for + time&quot;, use Perfect or Perfect Continuous tense.</li><li>After &quot;It is time / It is high time&quot;, use V2 (Simple Past).</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>Tense के 4–6 MCQ हर वर्ष अपेक्षित हैं। तालिका की चार संरचनाएँ (Simple Present, Present Continuous, Present Perfect, Simple Past) और since/for का अंतर रट लें।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Tense fill-in-the-blanks (4–6 MCQs)</li><li>Marks range (BSEB): 5–8 Marks — Tense के 4–6 MCQ हर वर्ष अपेक्षित हैं। तालिका की चार संरचनाएँ (Simple Present, Present Continuous, Present Perfect, Simple Past) और since/for का अंतर रट लें।</li></ul>",
+  "fullNotesHtmlEn": "<h2>Tense, Time &amp; Sequence of Tenses</h2><p>Tense is the form of a verb that shows when an action happened and how complete it was. Many MCQs come from tense every year in the Bihar Board, and most mistakes happen by not recognising the signal words - yesterday, since, for, already. In this chapter remembering the twelve tense structures together with their signal words is the key to success.</p><h3>Introduction (Overview)</h3><p>Complete BSEB Grammar guide to Present, Past, and Future Tenses (Simple, Continuous, Perfect, Perfect Continuous), conditional sentences, and Sequence of Tenses used in 10+ MCQs in Bihar Board.</p><h3>Main forms of the present tense</h3><ul><li>Simple Present (V1/V5): for universal truth and daily habit - 'The sun rises in the east', 'He goes to school daily'. Signal words: always, daily, usually, every day. With a third-person singular subject (he/she/it) comes V5 (goes, plays).</li><li>Present Continuous (is/am/are + V-ing): the action is going on now - 'Look! She is singing.' Signals: now, at present, look!</li><li>Present Perfect (has/have + V3): the action has just been completed or its result is visible - signals: just, already, yet, ever.</li><li>Present Perfect Continuous (has/have been + V-ing): the action has been going on for some time - in 'It has been raining since morning' since comes with a point of time.</li></ul><h3>Past tense and sequence of tenses</h3><ul><li>Simple Past (V2): for a definite past time - yesterday, ago, last night, in 1947. In 'She went to Patna yesterday' went alone is correct.</li><li>Past Continuous + Simple Past: the long-going action in Past Continuous and the short intervening event in Simple Past - 'When I was reading, he came.'</li><li>Past Perfect (had + V3): of two past events, the earlier one goes into Past Perfect - 'The patient had died before the doctor came.'</li><li>The since/for rule: with 'since/for + time' take Perfect or Perfect Continuous tense; since is for a point of time (since 2020, since Monday) and for for a period of time (for two hours, for five days). After 'It is time / It is high time' comes V2.</li></ul><h3>Conditional sentences - three types</h3><ul><li>Type 1 (probable): If + Simple Present, ... will + V1 - 'If it rains tomorrow, we will stay at home.'</li><li>Type 2 (imaginary): If + Simple Past (were/V2), ... would + V1 - 'If I were a bird, I would fly.' In 'If I were a king' were alone comes, not was.</li><li>Type 3 (unfulfilled past): If + Past Perfect (had + V3), ... would have + V3 - 'If you had worked hard, you would have passed.' In the examination definitely write one example with the structure of all three types.</li></ul><h3>Technique for solving MCQs</h3><ul><li>First find the signal word in the sentence - yesterday/ago point to the past, since/for to the perfect, now to the continuous.</li><li>If both had + V3 and V2 are among the options and there are two events, choose Past Perfect for the earlier action.</li></ul><h3>Key Points</h3><h3>12 Tense Structures &amp; Golden Rules</h3><ul><li>Simple Present (V1/V5): Universal truths, daily habits (e.g., &quot;The sun rises in the east&quot;, &quot;He goes to school daily&quot;).</li><li>Present Perfect (has/have + V3): Actions just completed or with &quot;yet, already, just, ever, since, for&quot;.</li><li>Simple Past (V2): Definite past time markers (&quot;yesterday, ago, last night, in 1947&quot;).</li><li>Past Continuous + Simple Past: &quot;When I was reading, he came.&quot;</li><li>Conditional Type 2: If + Past Simple, ... would + V1 (&quot;If I were a bird, I would fly&quot;).</li></ul><h3>Vocabulary and Definitions</h3><table><tr><th>Term</th><th>Definition</th></tr><tr><td>Tense</td><td>The form of a verb that shows the time of an action and its degree of completeness.</td></tr></table><h3>Fact Table</h3><table><tr><th>Tense</th><th>Structure</th><th>Signal Words</th></tr><tr><td>Simple Present</td><td>S + V1/V5 + O</td><td>always, daily, usually, every day</td></tr><tr><td>Present Continuous</td><td>S + is/am/are + V4 + O</td><td>now, at present, look!</td></tr><tr><td>Present Perfect</td><td>S + has/have + V3 + O</td><td>just, already, yet, ever</td></tr><tr><td>Simple Past</td><td>S + V2 + O</td><td>yesterday, ago, last week</td></tr></table><h3>Important Facts and Exam Traps</h3><ul><li>Since is for a point of time, for for a period - never write 'since two hours'.</li><li>In 'If I were' comes were; was is wrong in Type 2.</li><li>After It is high time comes V2, not V1.</li><li>With &quot;since/for + time&quot;, use Perfect or Perfect Continuous tense.</li><li>After &quot;It is time / It is high time&quot;, use V2 (Simple Past).</li></ul><h3>Exam Writing Expansion</h3><p>Four to six tense MCQs are expected every year. Memorise the four structures of the table (Simple Present, Present Continuous, Present Perfect, Simple Past) and the difference of since and for.</p><h3>Expected Questions 2027 — Preparation Hints</h3><ul><li>Tense fill-in-the-blanks (4–6 MCQs)</li><li>Marks range (BSEB): 5–8 Marks — Four to six tense MCQs are expected every year. Memorise the four structures of the table (Simple Present, Present Continuous, Present Perfect, Simple Past) and the difference of since and for.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "eng-25-t1",
+      "code": "25.1",
+      "titleHi": "Tense और Sequence of Tenses — मुख्य अवधारणाएँ",
+      "titleEn": "Tense and Sequence of Tenses — Key Concepts",
+      "subTopics": [
+        {
+          "id": "eng-25-t1-s1",
+          "code": "25.1.1",
+          "titleHi": "Present Tense के रूप",
+          "titleEn": "Forms of present tense"
+        },
+        {
+          "id": "eng-25-t1-s2",
+          "code": "25.1.2",
+          "titleHi": "Past Tense के रूप",
+          "titleEn": "Forms of past tense"
+        },
+        {
+          "id": "eng-25-t1-s3",
+          "code": "25.1.3",
+          "titleHi": "Since और For का अंतर",
+          "titleEn": "Difference of since and for"
+        },
+        {
+          "id": "eng-25-t1-s4",
+          "code": "25.1.4",
+          "titleHi": "Sequence of Tenses",
+          "titleEn": "Sequence of tenses"
+        }
+      ]
+    },
+    {
+      "id": "eng-25-t2",
+      "code": "25.2",
+      "titleHi": "Tense और Sequence of Tenses — प्रमुख तथ्य",
+      "titleEn": "Tense and Sequence of Tenses — Important Facts",
+      "subTopics": [
+        {
+          "id": "eng-25-t2-s1",
+          "code": "25.2.1",
+          "titleHi": "Conditional Type 1–3",
+          "titleEn": "Conditional Types 1-3"
+        },
+        {
+          "id": "eng-25-t2-s2",
+          "code": "25.2.2",
+          "titleHi": "It is high time नियम",
+          "titleEn": "It is high time rule"
+        },
+        {
+          "id": "eng-25-t2-s3",
+          "code": "25.2.3",
+          "titleHi": "Signal words की पहचान",
+          "titleEn": "Recognising signal words"
+        },
+        {
+          "id": "eng-25-t2-s4",
+          "code": "25.2.4",
+          "titleHi": "Perfect और Perfect Continuous",
+          "titleEn": "Perfect and Perfect Continuous"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "id": 27,
+  "unitId": "hin-u3",
+  "unitLabel": "हिंदी व्याकरण एवं रचना",
+  "titleHindi": "27. संज्ञा, सर्वनाम, विशेषण, क्रिया, काल और कारक",
+  "titleEnglish": "Sangya, Sarvanam, Visheshan, Kriya, Kaal & Karak",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "बिहार बोर्ड 12वीं व्याकरण के लिए पद-परिचय (संज्ञा के 5 भेद, सर्वनाम के 6 भेद, विशेषण के 4 भेद, क्रिया, काल के 3 भेद और कारक के 8 भेद) के संपूर्ण नियम।",
+  "keyPointGroups": [
+    {
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
+      "points": [
+        "बिहार बोर्ड 12वीं व्याकरण के लिए पद-परिचय (संज्ञा के 5 भेद, सर्वनाम के 6 भेद, विशेषण के 4 भेद, क्रिया, काल के 3 भेद और कारक के 8 भेद) के संपूर्ण नियम।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "मुख्य भाव",
+      "def": "बिहार बोर्ड 12वीं व्याकरण के लिए पद-परिचय (संज्ञा के 5 भेद, सर्वनाम के 6 भेद, विशेषण के 4 भेद, क्रिया, काल के 3 भेद और कारक के 8 भेद) के संपूर्ण नियम।"
+    }
+  ],
+  "table": {
+    "headers": [
+      "तत्व",
+      "विवरण"
+    ],
+    "rows": [
+      [
+        "शीर्षक",
+        "27. संज्ञा, सर्वनाम, विशेषण, क्रिया, काल और कारक"
+      ],
+      [
+        "खंड",
+        "हिंदी व्याकरण एवं रचना"
+      ],
+      [
+        "बोर्ड अंक भार",
+        "3–5 Marks"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "बिहार बोर्ड 12वीं व्याकरण के लिए पद-परिचय (संज्ञा के 5 भेद, सर्वनाम के 6 भेद, विशेषण के 4 भेद, क्रिया, काल के 3 भेद और कारक के 8 भेद) के संपूर्ण नियम।"
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "hin-ch27-mcq-1",
+      "q": "कारक के कितने भेद होते हैं?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ans": 2,
+      "exp": "हिंदी में कारक के 8 भेद होते हैं।",
+      "explanation": "हिंदी में कारक के 8 भेद होते हैं।",
+      "question": "कारक के कितने भेद होते हैं?",
+      "correctIndex": 2,
+      "questionEn": "How many types of karak (case) are there in Hindi?",
+      "optionsEn": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "explanationEn": "There are 8 types of karak (case) in Hindi.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "hin-ch27-mcq-2",
+      "q": "सर्वनाम के कितने भेद होते हैं?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "ans": 2,
+      "exp": "सर्वनाम के 6 भेद होते हैं।",
+      "explanation": "सर्वनाम के 6 भेद होते हैं।",
+      "question": "सर्वनाम के कितने भेद होते हैं?",
+      "correctIndex": 2,
+      "questionEn": "How many types of sarvanam (pronoun) are there?",
+      "optionsEn": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "explanationEn": "There are 6 types of sarvanam (pronoun).",
+      "questionType": "mcq",
+      "topicId": "hin-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "hin-27-t1-s1"
+    },
+    {
+      "id": "hin-ch27-mcq-3",
+      "q": "\"हिमालय\" कौन-सी संज्ञा है?",
+      "options": [
+        "जातिवाचक",
+        "व्यक्तिवाचक",
+        "भाववाचक",
+        "समूहवाचक"
+      ],
+      "ans": 1,
+      "exp": "व्यक्तिवाचक संज्ञा।",
+      "explanation": "व्यक्तिवाचक संज्ञा।",
+      "question": "\"हिमालय\" कौन-सी संज्ञा है?",
+      "correctIndex": 1,
+      "questionEn": "Which type of noun is Himalaya?",
+      "optionsEn": [
+        "Jativachak (common)",
+        "Vyaktivachak (proper)",
+        "Bhavachak (abstract)",
+        "Samuhvachak (collective)"
+      ],
+      "explanationEn": "Himalaya is a vyaktivachak (proper) noun.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "hin-ch27-mcq-4",
+      "q": "संज्ञा के कितने भेद होते हैं?",
+      "question": "संज्ञा के कितने भेद होते हैं?",
+      "questionEn": "How many types of noun (sangya) are there?",
+      "options": [
+        "5",
+        "3",
+        "4",
+        "6"
+      ],
+      "optionsEn": [
+        "5",
+        "3",
+        "4",
+        "6"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "हिंदी व्याकरण में संज्ञा के 5 भेद हैं: व्यक्तिवाचक, जातिवाचक, भाववाचक, समूहवाचक, द्रव्यवाचक।",
+      "explanation": "हिंदी व्याकरण में संज्ञा के 5 भेद हैं: व्यक्तिवाचक, जातिवाचक, भाववाचक, समूहवाचक, द्रव्यवाचक।",
+      "explanationEn": "In Hindi grammar there are 5 types of noun: vyaktivachak, jativachak, bhavachak, samuhvachak and dravyavachak.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-27-t1",
+      "topicCode": "27.1"
+    },
+    {
+      "id": "hin-ch27-mcq-5",
+      "q": "विशेषण के कितने मुख्य भेद होते हैं?",
+      "question": "विशेषण के कितने मुख्य भेद होते हैं?",
+      "questionEn": "How many main types of adjective (visheshan) are there?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "optionsEn": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "विशेषण के 4 भेद हैं: गुणवाचक, संख्यावाचक, परिमाणवाचक और सार्वनामिक विशेषण।",
+      "explanation": "विशेषण के 4 भेद हैं: गुणवाचक, संख्यावाचक, परिमाणवाचक और सार्वनामिक विशेषण।",
+      "explanationEn": "There are 4 types of adjective: gunavachak, sankhyavachak, parimanavachak and sarvanamik visheshan.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "hin-27-t1-s2"
+    },
+    {
+      "id": "hin-ch27-mcq-6",
+      "q": "‘बुढ़ापा’ किस संज्ञा का उदाहरण है?",
+      "question": "‘बुढ़ापा’ किस संज्ञा का उदाहरण है?",
+      "questionEn": "Which type of noun is 'budhapa' (old age)?",
+      "options": [
+        "जातिवाचक",
+        "व्यक्तिवाचक",
+        "भाववाचक",
+        "समूहवाचक"
+      ],
+      "optionsEn": [
+        "Jativachak (common)",
+        "Vyaktivachak (proper)",
+        "Bhavachak (abstract)",
+        "Samuhvachak (collective)"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "अवस्था या गुण का बोध कराने वाला ‘बुढ़ापा’ भाववाचक संज्ञा है।",
+      "explanation": "अवस्था या गुण का बोध कराने वाला ‘बुढ़ापा’ भाववाचक संज्ञा है।",
+      "explanationEn": "'Budhapa' denotes a state or quality, so it is a bhavachak (abstract) noun.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch27-mcq-7",
+      "q": "‘सभा’ शब्द कौन-सी संज्ञा है?",
+      "question": "‘सभा’ शब्द कौन-सी संज्ञा है?",
+      "questionEn": "Which type of noun is the word 'sabha' (assembly)?",
+      "options": [
+        "द्रव्यवाचक",
+        "व्यक्तिवाचक",
+        "भाववाचक",
+        "समूहवाचक"
+      ],
+      "optionsEn": [
+        "Dravyavachak (material)",
+        "Vyaktivachak (proper)",
+        "Bhavachak (abstract)",
+        "Samuhvachak (collective)"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "व्यक्तियों के समूह का बोध कराने के कारण ‘सभा’ समूहवाचक संज्ञा है।",
+      "explanation": "व्यक्तियों के समूह का बोध कराने के कारण ‘सभा’ समूहवाचक संज्ञा है।",
+      "explanationEn": "Because 'sabha' denotes a group of people, it is a samuhvachak (collective) noun.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch27-mcq-8",
+      "q": "‘सोना’ (धातु) किस प्रकार की संज्ञा है?",
+      "question": "‘सोना’ (धातु) किस प्रकार की संज्ञा है?",
+      "questionEn": "Which type of noun is 'sona' (gold, metal)?",
+      "options": [
+        "द्रव्यवाचक",
+        "समूहवाचक",
+        "भाववाचक",
+        "व्यक्तिवाचक"
+      ],
+      "optionsEn": [
+        "Dravyavachak (material)",
+        "Samuhvachak (collective)",
+        "Bhavachak (abstract)",
+        "Vyaktivachak (proper)"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "माप-तौल की जाने वाली धातु ‘सोना’ द्रव्यवाचक संज्ञा है।",
+      "explanation": "माप-तौल की जाने वाली धातु ‘सोना’ द्रव्यवाचक संज्ञा है।",
+      "explanationEn": "Gold ('sona'), a measurable/weighable metal, is a dravyavachak (material) noun.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch27-mcq-9",
+      "q": "‘जो करेगा सो भरेगा’ — ‘जो/सो’ किस सर्वनाम के भेद हैं?",
+      "question": "‘जो करेगा सो भरेगा’ — ‘जो/सो’ किस सर्वनाम के भेद हैं?",
+      "questionEn": "In 'jo karega so bharega', which type of pronoun are 'jo/so'?",
+      "options": [
+        "प्रश्नवाचक",
+        "संबंधवाचक",
+        "निजवाचक",
+        "अनिश्चयवाचक"
+      ],
+      "optionsEn": [
+        "Prashnavachak (interrogative)",
+        "Sambandhvachak (relative)",
+        "Nijvachak (reflexive)",
+        "Anishchayvachak (indefinite)"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "‘जो-सो’ दो उपवाक्यों में संबंध जोड़ते हैं — संबंधवाचक सर्वनाम।",
+      "explanation": "‘जो-सो’ दो उपवाक्यों में संबंध जोड़ते हैं — संबंधवाचक सर्वनाम।",
+      "explanationEn": "'Jo-so' connects two clauses in a relation, so it is a sambandhvachak (relative) pronoun.",
+      "questionType": "mcq",
+      "difficulty": "vvi",
+      "topicId": "hin-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "hin-27-t1-s1"
+    },
+    {
+      "id": "hin-ch27-mcq-10",
+      "q": "‘बाहर कोई खड़ा है’ — ‘कोई’ कौन-सा सर्वनाम है?",
+      "question": "‘बाहर कोई खड़ा है’ — ‘कोई’ कौन-सा सर्वनाम है?",
+      "questionEn": "In 'bahar koi khada hai', which type of pronoun is 'koi'?",
+      "options": [
+        "निश्चयवाचक",
+        "निजवाचक",
+        "अनिश्चयवाचक",
+        "पुरुषवाचक"
+      ],
+      "optionsEn": [
+        "Nishchayvachak (definite)",
+        "Nijvachak (reflexive)",
+        "Anishchayvachak (indefinite)",
+        "Purushvachak (personal)"
+      ],
+      "ans": 2,
+      "correctIndex": 2,
+      "exp": "निश्चित व्यक्ति का बोध न होने से ‘कोई’ अनिश्चयवाचक सर्वनाम है।",
+      "explanation": "निश्चित व्यक्ति का बोध न होने से ‘कोई’ अनिश्चयवाचक सर्वनाम है।",
+      "explanationEn": "Because it does not refer to a definite person, 'koi' is an anishchayvachak (indefinite) pronoun.",
+      "questionType": "mcq",
+      "difficulty": "ncert",
+      "topicId": "hin-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "hin-27-t1-s1"
+    },
+    {
+      "id": "hin-ch27-mcq-11",
+      "q": "‘राम ने रावण को बाण से मारा’ — ‘बाण से’ में कौन-सा कारक है?",
+      "question": "‘राम ने रावण को बाण से मारा’ — ‘बाण से’ में कौन-सा कारक है?",
+      "questionEn": "In 'Ram ne Ravan ko ban se mara', which karak (case) is 'ban se'?",
+      "options": [
+        "अपादान",
+        "अधिकरण",
+        "संबंध",
+        "करण"
+      ],
+      "optionsEn": [
+        "Apadan (ablative)",
+        "Adhikaran (locative)",
+        "Sambandh (genitive)",
+        "Karan (instrumental)"
+      ],
+      "ans": 3,
+      "correctIndex": 3,
+      "exp": "साधन के अर्थ में ‘से’ करण कारक होता है।",
+      "explanation": "साधन के अर्थ में ‘से’ करण कारक होता है।",
+      "explanationEn": "In the sense of an instrument, 'se' marks the karan (instrumental) case.",
+      "questionType": "mcq",
+      "difficulty": "vvi"
+    },
+    {
+      "id": "hin-ch27-mcq-12",
+      "q": "‘मेज पर पुस्तक रखी है’ — इसमें कौन-सा कारक है?",
+      "question": "‘मेज पर पुस्तक रखी है’ — इसमें कौन-सा कारक है?",
+      "questionEn": "In 'mej par pustak rakhi hai', which karak (case) is present?",
+      "options": [
+        "अधिकरण",
+        "संबंध",
+        "कर्म",
+        "अपादान"
+      ],
+      "optionsEn": [
+        "Adhikaran (locative)",
+        "Sambandh (genitive)",
+        "Karm (accusative)",
+        "Apadan (ablative)"
+      ],
+      "ans": 0,
+      "correctIndex": 0,
+      "exp": "क्रिया का आधार बताने वाला ‘पर’ अधिकरण कारक होता है।",
+      "explanation": "क्रिया का आधार बताने वाला ‘पर’ अधिकरण कारक होता है।",
+      "explanationEn": "'Par', which shows the base or location of an action, marks the adhikaran (locative) case.",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    },
+    {
+      "id": "hin-ch27-mcq-13",
+      "q": "‘बच्चे मैदान में खेल रहे हैं’ — यह किस काल का वाक्य है?",
+      "question": "‘बच्चे मैदान में खेल रहे हैं’ — यह किस काल का वाक्य है?",
+      "questionEn": "'Bachche maidan mein khel rahe hain' belongs to which tense (kaal)?",
+      "options": [
+        "भूतकाल",
+        "वर्तमान काल",
+        "भविष्यत् काल",
+        "संदिग्ध भूतकाल"
+      ],
+      "optionsEn": [
+        "Bhoot kaal (past tense)",
+        "Vartaman kaal (present tense)",
+        "Bhavishyat kaal (future tense)",
+        "Sandigdh bhoot kaal (doubtful past tense)"
+      ],
+      "ans": 1,
+      "correctIndex": 1,
+      "exp": "क्रिया वर्तमान समय में चल रही है (अपूर्ण वर्तमान काल)।",
+      "explanation": "क्रिया वर्तमान समय में चल रही है (अपूर्ण वर्तमान काल)।",
+      "explanationEn": "The action is going on in the present time (incomplete present tense).",
+      "questionType": "mcq",
+      "difficulty": "ncert"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "hin-ch27-sq-1",
+      "q": "संज्ञा के पाँचों भेदों के नाम उदाहरण सहित लिखें।",
+      "a": "1. व्यक्तिवाचक (राम), 2. जातिवाचक (नदी), 3. भाववाचक (मिठास), 4. समूहवाचक (भीड़), 5. द्रव्यवाचक (सोना)।",
+      "marks": 2,
+      "answerPoints": [
+        "1. व्यक्तिवाचक (राम), 2. जातिवाचक (नदी), 3. भाववाचक (मिठास), 4. समूहवाचक (भीड़), 5. द्रव्यवाचक (सोना)।"
+      ],
+      "questionEn": "Write the names of all five types of noun (sangya) with examples.",
+      "answerPointsEn": [
+        "1. Vyaktivachak (proper - Ram), 2. Jativachak (common - nadi/river), 3. Bhavachak (abstract - mithas/sweetness), 4. Samuhvachak (collective - bheed/crowd), 5. Dravyavachak (material - sona/gold)."
+      ],
+      "topicId": "hin-27-t1",
+      "topicCode": "27.1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "hin-ch27-lq-1",
+      "q": "कारक के आठों भेद और उनके विभक्ति चिह्न लिखें।",
+      "a": "कर्ता (ने), कर्म (को), करण (से/द्वारा), संप्रदान (को/के लिए), अपादान (से - अलगाव), संबंध (का/के/की), अधिकरण (में/पर), संबोधन (हे/अरे)।",
+      "marks": 5,
+      "answerPoints": [
+        "कर्ता (ने), कर्म (को), करण (से/द्वारा), संप्रदान (को/के लिए), अपादान (से - अलगाव), संबंध (का/के/की), अधिकरण (में/पर), संबोधन (हे/अरे)।"
+      ],
+      "questionEn": "Write all eight karak (cases) with their vibhakti (case-ending) markers.",
+      "answerPointsEn": [
+        "Karta (ne), karm (ko), karan (se/dwara), sampradan (ko/ke liye), apadan (se - separation), sambandh (ka/ke/ki), adhikaran (me/par), sambodhan (he/are)."
+      ],
+      "topicId": "hin-27-t1",
+      "topicCode": "27.1",
+      "subTopicId": "hin-27-t1-s4"
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Sangya, Sarvanam, Visheshan, Kriya, Kaal & Karak का सारांश एवं प्रश्नोत्तर"
+  ],
+  "fullNotesHtml": "<h2>27. संज्ञा, सर्वनाम, विशेषण, क्रिया, काल और कारक</h2><p>बिहार बोर्ड 12वीं हिंदी व्याकरण के पद-परिचय खंड में संज्ञा, सर्वनाम, विशेषण, क्रिया, काल और कारक के भेद तथा उनकी पहचान पर MCQ और लघु/दीर्घ प्रश्न दोनों बनते हैं। यह अध्याय छहों पदों के भेद, उदाहरण और विभक्ति-चिह्नों को एक ही तालिका-क्रम में देता है ताकि पहचान-प्रश्नों में तुरंत उत्तर मिले।</p><h3>परिचय (Overview)</h3><p>बिहार बोर्ड 12वीं व्याकरण के लिए पद-परिचय (संज्ञा के 5 भेद, सर्वनाम के 6 भेद, विशेषण के 4 भेद, क्रिया, काल के 3 भेद और कारक के 8 भेद) के संपूर्ण नियम।</p><h3>संज्ञा और उसके पाँच भेद</h3><p>संज्ञा किसी व्यक्ति, वस्तु, स्थान, भाव या द्रव्य के नाम को कहते हैं — पद-परिचय का यही पहला स्तंभ है और MCQ में संज्ञा-भेद की पहचान सबसे अधिक पूछी जाती है।</p><ul><li>व्यक्तिवाचक — विशेष नाम: राम, पटना, हिमालय। (हिमालय किसी एक पर्वत का नाम है, इसीलिए व्यक्तिवाचक है — परीक्षा का प्रिय उदाहरण।)</li><li>जातिवाचक — पूरी जाति का बोध: नदी, पर्वत, लड़का।</li><li>भाववाचक — भाव/अवस्था का बोध: मिठास, बुढ़ापा, बचपन।</li><li>समूहवाचक — समूह का एक नाम: भीड़, सभा, कक्षा।</li><li>द्रव्यवाचक — मापा/तौला जाने वाला द्रव्य: सोना, घी।</li></ul><h3>सर्वनाम के छह भेद और विशेषण के चार भेद</h3><p>सर्वनाम संज्ञा के स्थान पर प्रयुक्त होने वाला पद है। बिहार बोर्ड की पाठ्य-सामग्री में इसके 6 भेद माने जाते हैं।</p><p>विशेषण संज्ञा या सर्वनाम की विशेषता बताता है; इसके 4 मुख्य भेद हैं — गुणवाचक (सुंदर), संख्यावाचक (चार), परिमाणवाचक (कुछ) और सार्वनामिक (वही, अपना)।</p><ul><li>पुरुषवाचक — मैं, हम, तुम, आप।</li><li>निश्चयवाचक — यह, वह, ये, वे, स्वयं।</li><li>अनिश्चयवाचक — कोई, कुछ, किसी।</li><li>संबंधवाचक — जो, सो, जैसा, वैसा।</li><li>प्रश्नवाचक — कौन, क्या, कहाँ।</li><li>निजवाचक — आप, अपने आप, स्वयं।</li></ul><h3>क्रिया, काल और कारक</h3><p>क्रिया वाक्य में काम (करना या होना) का बोध कराती है — जैसे 'बच्चे खेल रहे हैं' में 'खेल रहे हैं'।</p><p>काल के 3 मुख्य भेद हैं — भूतकाल, वर्तमान काल, भविष्यत् काल। उदाहरण: 'मैं पुस्तक पढ़ चुका था' (भूतकाल), 'बच्चे मैदान में खेल रहे हैं' (वर्तमान काल), 'वह कल पटना जाएगा' (भविष्यत् काल)।</p><p>कारक क्रिया के साथ संबंध रखने वाला पद है; हिंदी में कारक 8 हैं — कर्ता (ने), कर्म (को), करण (से/द्वारा), संप्रदान (को/के लिए), अपादान (से — अलगाव), संबंध (का/के/की), अधिकरण (में/पर), संबोधन (हे/अरे)।</p><ul><li>'राम ने रावण को बाण से मारा' — 'बाण से' साधन होने से करण कारक है; 'गंगा हिमालय से निकलती है' में 'से' उद्गम बताता है, अतः अपादान — एक ही चिह्न का अर्थ-भेद पहचानें।</li></ul><h3>परीक्षा-योग्य बिंदु</h3><ul><li>तीनों संख्याएँ एक साथ रटें: संज्ञा 5, सर्वनाम 6, विशेषण 4, काल 3, कारक 8।</li><li>पहचान-प्रश्नों में उदाहरण-शब्द की विशेषता देखें: विशेष नाम = व्यक्तिवाचक; भाव = भाववाचक; समूह = समूहवाचक; तौलने योग्य = द्रव्यवाचक।</li><li>कारक की पहचान चिह्न से करें — ने (कर्ता), को (कर्म/संप्रदान), से (करण/अपादान — अर्थ से अंतर), का-के-की (संबंध), में-पर (अधिकरण), हे-अरे (संबोधन)।</li></ul><h3>मुख्य बिंदु (Key Point Groups)</h3><h3>लेखक/कवि परिचय एवं मुख्य बिंदु</h3><ul><li>बिहार बोर्ड 12वीं व्याकरण के लिए पद-परिचय (संज्ञा के 5 भेद, सर्वनाम के 6 भेद, विशेषण के 4 भेद, क्रिया, काल के 3 भेद और कारक के 8 भेद) के संपूर्ण नियम।</li></ul><h3>शब्दावली और परिभाषाएँ</h3><table><tr><th>पद</th><th>परिभाषा</th></tr><tr><td>मुख्य भाव</td><td>बिहार बोर्ड 12वीं व्याकरण के लिए पद-परिचय (संज्ञा के 5 भेद, सर्वनाम के 6 भेद, विशेषण के 4 भेद, क्रिया, काल के 3 भेद और कारक के 8 भेद) के संपूर्ण नियम।</td></tr></table><h3>तथ्य-तालिका</h3><table><tr><th>तत्व</th><th>विवरण</th></tr><tr><td>शीर्षक</td><td>27. संज्ञा, सर्वनाम, विशेषण, क्रिया, काल और कारक</td></tr><tr><td>खंड</td><td>हिंदी व्याकरण एवं रचना</td></tr><tr><td>बोर्ड अंक भार</td><td>3–5 Marks</td></tr></table><h3>पाठ्य तथ्य (प्रश्नोत्तरों से)</h3><ul><li>1. व्यक्तिवाचक (राम), 2. जातिवाचक (नदी), 3. भाववाचक (मिठास), 4. समूहवाचक (भीड़), 5. द्रव्यवाचक (सोना)।</li><li>कर्ता (ने), कर्म (को), करण (से/द्वारा), संप्रदान (को/के लिए), अपादान (से - अलगाव), संबंध (का/के/की), अधिकरण (में/पर), संबोधन (हे/अरे)।</li></ul><h3>कठिन शब्द और पद</h3><ul><li>पद-परिचय — शब्दों के वर्गीकरण का अध्ययन</li><li>व्यक्तिवाचक — विशेष व्यक्ति/स्थान का नाम (राम, हिमालय)</li><li>भाववाचक — भाव या अवस्था का बोध (मिठास, बुढ़ापा)</li><li>समूहवाचक — समूह का बोध (भीड़, सभा)</li><li>द्रव्यवाचक — मापी जाने वाली वस्तु (सोना, घी)</li><li>सार्वनामिक विशेषण — सर्वनाम से बना विशेषण (वही, अपना)</li></ul><h3>संभावित बोर्ड प्रश्न और उत्तर-दिशा</h3><ul><li>संज्ञा के पाँच भेद उदाहरण सहित लिखें — तथ्य-तालिका के क्रम में लिखें।</li><li>सर्वनाम के छह भेद कौन-से हैं? — प्रत्येक का एक उदाहरण दें।</li><li>कारक के आठ भेद और विभक्ति चिह्न लिखें — LQ रूप में पूछा जाता है।</li><li>काल के तीन भेद उदाहरण सहित समझाएँ।</li><li>‘हिमालय’ और ‘पर्वत’ में संज्ञा-भेद का अंतर स्पष्ट करें।</li></ul><h3>महत्वपूर्ण तथ्य और परीक्षा-ट्रैप</h3><ul><li>संज्ञा के 5 भेद और सर्वनाम के 6 भेद — दोनों संख्याएँ अलग याद रखें (5 और 6 को न बदलें)।</li><li>'हिमालय' विशेष पर्वत का नाम होने से व्यक्तिवाचक है, पर 'पर्वत' जातिवाचक — यही ट्रैप सबसे अधिक पूछी जाती है।</li><li>कारक 8 और काल 3 — दोनों की संख्या आपस में न घुलें।</li><li>एक ही चिह्न 'से' करण (साधन) और अपादान (अलगाव/उद्गम) दोनों का हो सकता है — अर्थ से निर्णय करें।</li><li>बिहार बोर्ड 12वीं व्याकरण के लिए पद-परिचय (संज्ञा के 5 भेद, सर्वनाम के 6 भेद, विशेषण के 4 भेद, क्रिया, काल के 3 भेद और कारक के 8 भेद) के संपूर्ण नियम।</li></ul><h3>परीक्षा-लेखन विस्तार</h3><p>इस खंड से पद-परिचय पर 3–5 अंक नियमित हैं। उत्तर में पहले भेदों की संख्या, फिर हर भेद का नाम और एक उदाहरण अवश्य लिखें।</p><p>उत्तर-लेखन विधि: (1) पहली पंक्ति में परिभाषा या नियम लिखें; (2) भेदों की सूची उसी क्रम में दें जिस क्रम में तालिका में है — हर भेद के साथ एक उदाहरण अनिवार्य है; (3) अंत में एक व्यावहारिक निष्कर्ष लिखें। परिभाषा और उदाहरण के अभाव में अंक काटे जाते हैं।</p><h3>अपेक्षित प्रश्न 2027 — तैयारी संकेत</h3><ul><li>Sangya, Sarvanam, Visheshan, Kriya, Kaal &amp; Karak का सारांश एवं प्रश्नोत्तर</li><li>Marks range: 3–5 Marks</li></ul>",
+  "fullNotesHtmlEn": "<h2>Sangya, Sarvanam, Visheshan, Kriya, Kaal &amp; Karak</h2><p>In the pad-parichay (word-class) section of BSEB class 12 Hindi grammar, both MCQs and short/long questions are formed on the types of noun, pronoun, adjective, verb, tense and case and on identifying them. This chapter gives the types of all six word-classes, their examples and case markers in a single table order so that identification questions are answered at once.</p><h3>Introduction (Overview)</h3><p>BSEB class 12 grammar needs the full rules of pad-parichay: 5 types of noun (sangya), 6 types of pronoun (sarvanam), 4 types of adjective (visheshan), verb (kriya), 3 tenses (kaal) and 8 cases (karak).</p><h3>The noun and its five types</h3><p>A noun is the name of any person, thing, place, feeling or substance - this is the first pillar of pad-parichay, and identifying the type of a noun is the most common MCQ.</p><ul><li>Vyaktivachak (proper) - a particular name: Ram, Patna, Himalaya. (Himalaya is the name of one particular mountain, hence a proper noun - the favourite example of the exam.)</li><li>Jativachak (common) - the whole class: nadi (river), parvat (mountain), ladka (boy).</li><li>Bhavachak (abstract) - a feeling or state: mithas (sweetness), budhapa (old age), bachpan (childhood).</li><li>Samuhvachak (collective) - one name of a group: bheed (crowd), sabha (assembly), kaksha (class).</li><li>Dravyavachak (material) - a substance that can be measured or weighed: sona (gold), ghee.</li></ul><h3>The six types of pronoun and four types of adjective</h3><p>A pronoun is a word used in place of a noun. The BSEB syllabus takes 6 types of it.</p><p>An adjective tells the quality of a noun or pronoun; it has 4 main types - gunavachak (qualitative: sundar), sankhyavachak (numerical: char), parimanavachak (quantitative: kuchh) and sarvanamik (pronominal: vahi, apna).</p><ul><li>Purushvachak (personal) - main (I), hum (we), tum (you), aap (you respectful).</li><li>Nishchayvachak (definite) - yah, vah, ye, ve, svayam.</li><li>Anishchayvachak (indefinite) - koi (someone), kuchh (some), kisi.</li><li>Sambandhvachak (relative) - jo, so, jaisa, vaisa.</li><li>Prashnavachak (interrogative) - kaun (who), kya (what), kahan (where).</li><li>Nijvachak (reflexive) - aap, apne aap, svayam.</li></ul><h3>Verb, tense and case</h3><p>A verb shows an action (doing or happening) in a sentence - as 'khel rahe hain' in 'bachche khel rahe hain'.</p><p>Tense has 3 main types - bhoot kaal (past), vartaman kaal (present), bhavishyat kaal (future). Examples: 'main pustak padh chuka tha' (past), 'bachche maidan me khel rahe hain' (present), 'vah kal Patna jayega' (future).</p><p>A case (karak) is a word related to the verb; Hindi has 8 cases - karta (ne), karm (ko), karan (se/dwara), sampradan (ko/ke liye), apadan (se - separation), sambandh (ka/ke/ki), adhikaran (me/par), sambodhan (he/are).</p><ul><li>In 'Ram ne Ravan ko ban se mara', 'ban se' is an instrument, hence the karan case; in 'Ganga Himalaya se nikalti hai', 'se' shows origin, hence apadan - notice the difference of meaning of the same marker.</li></ul><h3>Examination-worthy points</h3><ul><li>Memorise the numbers together: noun 5, pronoun 6, adjective 4, tense 3, case 8.</li><li>In identification questions look at the nature of the example word: a particular name = vyaktivachak; a feeling = bhavachak; a group = samuhvachak; a weighable substance = dravyavachak.</li><li>Identify a case by its marker - ne (karta), ko (karm/sampradan), se (karan/apadan - tell by meaning), ka-ke-ki (sambandh), me-par (adhikaran), he-are (sambodhan).</li></ul><h3>Vocabulary and Key Terms</h3><ul><li>Pad-parichay - the study of the classification of words</li><li>Vyaktivachak - the name of a particular person or place (Ram, Himalaya)</li><li>Bhavachak - denoting a feeling or state (mithas, budhapa)</li><li>Samuhvachak - denoting a group (bheed, sabha)</li><li>Dravyavachak - a measurable substance (sona, ghee)</li><li>Sarvanamik visheshan - an adjective formed from a pronoun (vahi, apna)</li></ul><h3>Probable Board Questions and Answer Direction</h3><ul><li>Write the five types of noun with examples - follow the order of the fact table.</li><li>Which are the six types of pronoun? - give one example of each.</li><li>Write the eight cases with their vibhakti markers - asked as a long question.</li><li>Explain the three tenses with examples.</li><li>Clarify the difference of noun-type between Himalaya and parvat.</li></ul><h3>Important Facts and Exam Traps</h3><ul><li>Noun has 5 types and pronoun 6 - keep the two counts apart (do not swap 5 and 6).</li><li>Himalaya is vyaktivachak (proper) as the name of a particular mountain, while parvat is jativachak (common) - this trap is asked most often.</li><li>Do not mix up 8 cases (karak) with 3 tenses (kaal).</li><li>The same marker 'se' can be karan (instrument) or apadan (separation/origin) - decide by the meaning.</li></ul><h3>Exam Writing Expansion</h3><p>From this section 3-5 marks on pad-parichay are regular. In the answer first write the number of types, then the name of each type with one example.</p><p>Answer-writing method: (1) write the definition or rule in the first line; (2) give the list of types in the same order as the table - one example with each type is compulsory; (3) end with a practical conclusion. Marks are cut in the absence of definition and examples.</p><h3>Expected Questions 2027 - Preparation Hints</h3><ul><li>Sangya, Sarvanam, Visheshan, Kriya, Kaal &amp; Karak का सारांश एवं प्रश्नोत्तर</li><li>Marks range (BSEB): 3–5 Marks — From this section 3-5 marks on pad-parichay are regular. In the answer first write the number of types, then the name of each type with one example.</li></ul>",
+  "ncertTopics": [
+    {
+      "id": "hin-27-t1",
+      "code": "27.1",
+      "titleHi": "27. संज्ञा, सर्वनाम, विशेषण, क्रिया, काल और कारक — मुख्य अवधारणाएँ",
+      "titleEn": "Sangya, Sarvanam, Visheshan, Kriya, Kaal & Karak — Key Concepts",
+      "subTopics": [
+        {
+          "id": "hin-27-t1-s1",
+          "code": "27.1.1",
+          "titleHi": "संज्ञा और सर्वनाम के भेद",
+          "titleEn": "Types of noun and pronoun"
+        },
+        {
+          "id": "hin-27-t1-s2",
+          "code": "27.1.2",
+          "titleHi": "विशेषण के भेद",
+          "titleEn": "Types of adjective"
+        },
+        {
+          "id": "hin-27-t1-s3",
+          "code": "27.1.3",
+          "titleHi": "क्रिया और काल",
+          "titleEn": "Verb and tense"
+        },
+        {
+          "id": "hin-27-t1-s4",
+          "code": "27.1.4",
+          "titleHi": "कारक और विभक्ति चिह्न",
+          "titleEn": "Cases and their markers"
+        }
+      ]
+    },
+    {
+      "id": "hin-27-t2",
+      "code": "27.2",
+      "titleHi": "27. संज्ञा, सर्वनाम, विशेषण, क्रिया, काल और कारक — प्रमुख तथ्य",
+      "titleEn": "Sangya, Sarvanam, Visheshan, Kriya, Kaal & Karak — Important Facts",
+      "subTopics": [
+        {
+          "id": "hin-27-t2-s1",
+          "code": "27.2.1",
+          "titleHi": "महत्वपूर्ण तथ्य",
+          "titleEn": "Important facts"
+        },
+        {
+          "id": "hin-27-t2-s2",
+          "code": "27.2.2",
+          "titleHi": "परीक्षा-ट्रैप",
+          "titleEn": "Exam traps"
+        },
+        {
+          "id": "hin-27-t2-s3",
+          "code": "27.2.3",
+          "titleHi": "अपेक्षित प्रश्न 2027",
+          "titleEn": "Expected questions 2027"
+        },
+        {
+          "id": "hin-27-t2-s4",
+          "code": "27.2.4",
+          "titleHi": "उत्तर-लेखन विस्तार",
+          "titleEn": "Answer-writing expansion"
+        }
+      ]
+    }
+  ]
+}

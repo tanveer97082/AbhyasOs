@@ -1,0 +1,1159 @@
+{
+  "id": 1,
+  "unitId": "unit-6",
+  "unitLabel": "इकाई VI · जनन",
+  "titleHindi": "जीवों में जनन",
+  "titleEnglish": "Reproduction in Organisms",
+  "bsebMarksRange": "3–5 अंक",
+  "overview": "जनन एक जैविक प्रक्रिया है जिसमें जीव अपने समान संतति उत्पन्न करता है। यह प्रजातियों की निरंतरता को पीढ़ी-दर-पीढ़ी बनाए रखता है। जनन मुख्यतः दो प्रकार का होता है—अलैंगिक जनन (एकल जनक, बिना युग्मक संलयन के) तथा लैंगिक जनन (नर व मादा युग्मकों का निर्माण एवं संलयन)।",
+  "keyPointGroups": [
+    {
+      "heading": "1. जीवनकाल (Lifespan) एवं कोशिका विभाजन",
+      "points": [
+        "जन्म से प्राकृतिक मृत्यु (Natural Death) तक की अवधि को जीवनकाल (Lifespan) कहते हैं। जीवों का जीवनकाल उनके आकार (Size) पर निर्भर नहीं करता (उदाहरण: कौआ 15 वर्ष तथा तोता 140 वर्ष)।",
+        "अमर जीव (Immortal): एककोशिकीय जीवों (जैसे अमीबा) की प्राकृतिक मृत्यु नहीं होती क्योंकि वे विभाजित होकर दो नई संतति बना लेते हैं।",
+        "कोशिका विभाजन: केंद्रक के विभाजन को Karyokinesis तथा कोशिकाद्रव्य के विभाजन को Cytokinesis कहते हैं।"
+      ]
+    },
+    {
+      "heading": "2. पौधों में कायिक प्रवर्धन (Vegetative Propagation)",
+      "points": [
+        "कन्द (Tuber): आलू (आँख/कक्षस्थ कलिका द्वारा) | प्रकन्द (Rhizome): अदरक, हल्दी, केला, बाँस | शल्ककन्द (Bulb): प्याज, लहसुन।",
+        "उपरिभूस्तारी (Runner): दूब घास | अंतःभूस्तारी (Sucker): पुदीना, गुलदाउदी | भूस्तरिका (Offset): जलकुंभी (Water Hyacinth)।",
+        "पत्ती द्वारा कायिक प्रवर्धन: पत्थरचट्टा (Bryophyllum) एवं Kalanchoe की पत्तियों के कटे किनारों से अपस्थानिक कलिकाएँ (Adventitious buds) निकलकर नया पौधा बनाती हैं।"
+      ]
+    },
+    {
+      "heading": "3. लैंगिक जनन की तीन प्रमुख घटनाएँ (Pre, Fertilization, Post)",
+      "points": [
+        "(I) निषेचन-पूर्व घटनाएँ: युग्मकजनन (युग्मक सदैव अगुणित n — समयुग्मक Cladophora/Ulothrix, असमयुग्मक Fucus, विषमयुग्मक मनुष्य/Chara) तथा युग्मक स्थानांतरण (शैवाल, ब्रायोफाइट्स व टेरिडोफाइट्स में माध्यम जल; पुष्पी पादपों में परागण)।",
+        "जीवों की लिंगता: एकलिंगी (मानव, पपीता, खजूर) | उभयलिंगी/द्विलिंगी (केंचुआ, जोंक, स्पंज, फीताकृमि, गुड़हल, मटर)।",
+        "(II) निषेचन (Syngamy): अगुणित नर व मादा युग्मक के संलयन से द्विगुणित युग्मनज (2n) का निर्माण। बाह्य निषेचन (शैवाल, मछलियाँ, उभयचर/मेंढक) तथा आंतरिक निषेचन (सरीसृप, पक्षी, स्तनधारी, पुष्पी पादप)।",
+        "(III) निषेचन-पश्च घटनाएँ: युग्मनज में समसूत्री विभाजन व कोशिका विभेदीकरण से भ्रूणोद्भव (Embryogenesis)। अण्डप्रजक जीवों के अण्डों पर CaCO₃ का कठोर कवच होता है। पुष्पी पादपों में युग्मनज ➔ भ्रूण, बीजाण्ड ➔ बीज, अण्डाशय ➔ फल तथा अण्डाशय भित्ति ➔ फलभित्ति बनती है।"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "क्लोन",
+      "englishTerm": "Clone",
+      "definition": "आकारिकी तथा आनुवंशिक रूप से एक-दूसरे तथा अपने एकल जनक के पूर्णतः समान संतति जीवों का समूह।"
+    },
+    {
+      "term": "अनिषेकजनन",
+      "englishTerm": "Parthenogenesis",
+      "definition": "बिना निषेचन के मादा युग्मक (अण्डाणु) से सीधे नए जीव का विकास; उदाहरण—रोटीफर्स, मधुमक्खी (ड्रोन), कुछ छिपकलियाँ तथा टर्की पक्षी।"
+    },
+    {
+      "term": "अण्डप्रजक एवं सजीवप्रजक",
+      "englishTerm": "Oviparous & Viviparous",
+      "definition": "अण्डप्रजक जीव CaCO₃ कवच युक्त अण्डे देते हैं (सरीसृप, पक्षी), जबकि सजीवप्रजक मादा शरीर के भीतर भ्रूण विकसित कर शिशु को जन्म देते हैं (मानव, स्तनधारी)।"
+    },
+    {
+      "term": "उभयलिंगाश्रयी एवं एकलिंगाश्रयी",
+      "englishTerm": "Monoecious & Dioecious",
+      "definition": "एक ही पादप पर नर व मादा पुष्प होना उभयलिंगाश्रयी (कुकुरबिटा, नारियल) तथा अलग-अलग पादप पर होना एकलिंगाश्रयी (पपीता, खजूर) कहलाता है।"
+    }
+  ],
+  "table": {
+    "title": "प्रमुख जीवों की जीवन अवधि (NCERT & Board Notes)",
+    "headers": [
+      "जीव (Organism)",
+      "जीवन अवधि",
+      "जीव (Organism)",
+      "जीवन अवधि"
+    ],
+    "rows": [
+      [
+        "तितली (Butterfly)",
+        "1–2 सप्ताह",
+        "घोड़ा (Horse)",
+        "50 वर्ष (NCERT) / 60 वर्ष"
+      ],
+      [
+        "कौआ (Crow)",
+        "15 वर्ष",
+        "मगरमच्छ (Crocodile)",
+        "60 वर्ष"
+      ],
+      [
+        "कुत्ता (Dog)",
+        "20–30 वर्ष",
+        "कछुआ (Tortoise)",
+        "100–150 वर्ष (NCERT)"
+      ],
+      [
+        "बन्दर (Monkey)",
+        "26 वर्ष",
+        "तोता (Parrot)",
+        "140 वर्ष"
+      ],
+      [
+        "बिल्ली (Cat)",
+        "15–20 वर्ष (NCERT)",
+        "बरगद एवं सिकोया",
+        "बरगद: 200–300+ वर्ष | सिकोया: 3000–4000 वर्ष"
+      ]
+    ]
+  },
+  "secondaryTable": {
+    "title": "NCERT प्रमुख जीवों की द्विगुणित (2n) एवं युग्मक (n) गुणसूत्र संख्या",
+    "headers": [
+      "जीव (Organism)",
+      "जनक (2n)",
+      "युग्मक (n)",
+      "जीव (Organism)",
+      "जनक (2n)",
+      "युग्मक (n)"
+    ],
+    "rows": [
+      [
+        "मनुष्य (Human)",
+        "46",
+        "23",
+        "धान (Rice)",
+        "24",
+        "12"
+      ],
+      [
+        "कुत्ता (Dog)",
+        "78",
+        "39",
+        "मक्का (Maize)",
+        "20",
+        "10"
+      ],
+      [
+        "बिल्ली (Cat)",
+        "38",
+        "19",
+        "आलू (Potato)",
+        "48",
+        "24"
+      ],
+      [
+        "तितली (Butterfly)",
+        "380",
+        "190",
+        "सेब (Apple)",
+        "34",
+        "17"
+      ],
+      [
+        "फलमक्खी (Fruit fly)",
+        "8",
+        "4",
+        "प्याज (Onion - NCERT)",
+        "16",
+        "8"
+      ],
+      [
+        "घरेलू मक्खी (House fly)",
+        "12",
+        "6",
+        "चूहा (Rat)",
+        "42",
+        "21"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "बंगाल का आतंक (Terror of Bengal): जलकुंभी (Water Hyacinth / Eichhornia) स्थिर जल में भूस्तरिका (Offset) द्वारा तेजी से फैलकर जल से सारी घुली ऑक्सीजन खींच लेती है, जिससे मछलियाँ मर जाती हैं।",
+    "अनोखी पुष्पन घटना: बाँस (Bamboo) अपने पूरे जीवनकाल (50–100 वर्ष) में केवल एक बार पुष्प देता है। नीला कुरेंजी (Strobilanthus kunthiana) प्रत्येक 12 वर्ष में एक बार पुष्प देता है (केरल, कर्नाटक, तमिलनाडु की पहाड़ियों में)।",
+    "संख्यात्मक नियम (VVI): 1 अर्द्धसूत्री विभाजन से 4 शुक्राणु बनते हैं, अतः 124 शुक्राणुओं के निर्माण हेतु 124 ÷ 4 = 31 अर्द्धसूत्री विभाजन आवश्यक होते हैं।",
+    "एककोशिकीय जीव (अमीबा) प्राकृतिक मृत्यु से मुक्त (अमर) माने जाते हैं तथा शैवाल, कवक व ब्रायोफाइट्स का मुख्य पादप काय अगुणित (Haploid) होता है।"
+  ],
+  "diagram": {
+    "title": "NCERT प्रमुख अलैंगिक संरचनाएँ (Infographic Diagram)",
+    "subtitle": "अमीबा में द्विविखण्डन, यीस्ट में मुकुलन, पत्थरचट्टा (अपस्थानिक कलिका) एवं पेनिसिलियम (कोनिडिया)",
+    "caption": "चित्र 1.1: अलैंगिक जनन की चारों प्रमुख NCERT संरचनाएँ — द्विविखण्डन, मुकुलन, पत्ती कलिका एवं कोनिडिया",
+    "labels": [
+      {
+        "id": "fission",
+        "label": "अमीबा में द्विविखण्डन",
+        "detail": "जनक अमीबा में पहले केन्द्रक विभाजन (Karyokinesis) और फिर कोशिकाद्रव्य विभाजन से दो समान पुत्री कोशिकाएँ बनती हैं।"
+      },
+      {
+        "id": "budding",
+        "label": "यीस्ट में मुकुलन (Bud)",
+        "detail": "जनक कोशिका पर असमान उभार (मुकुल) बनता है जो केन्द्रक प्राप्त कर अलग हो जाता है।"
+      },
+      {
+        "id": "bryophyllum",
+        "label": "पत्थरचट्टा (अपस्थानिक कलिका)",
+        "detail": "पत्थरचट्टा (Bryophyllum) की पत्ती के कटे किनारों से अपस्थानिक कलिकाएँ निकलकर नए पौधे बनाती हैं।"
+      },
+      {
+        "id": "conidia",
+        "label": "पेनिसिलियम (कोनिडिया)",
+        "detail": "कवक पेनिसिलियम में कोनिडियोफोर के शीर्ष पर अचल बीजाणुओं (कोनिडिया) की शृंखला बनती है।"
+      }
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "ch1-m1",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology-1-t2",
+      "subTopicId": "biology-1-t2-s1",
+      "topicCode": "1.1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2011, 2016, 2021, 2025",
+      "question": "इनमें से किस पादप को \"बंगाल का आतंक (Terror of Bengal)\" कहा जाता है?",
+      "questionEn": "Which of the following plants is called the 'Terror of Bengal'?",
+      "options": [
+        "ब्रायोफिलम (पत्ती)",
+        "जलकुंभी (भूस्तरिका / Offset)",
+        "अगेव (पत्रप्रकलिका)",
+        "अदरक (प्रकन्द)"
+      ],
+      "optionsEn": [
+        "Bryophyllum (Leaf)",
+        "Water Hyacinth (Offset)",
+        "Agave (Bulbil)",
+        "Ginger (Rhizome)"
+      ],
+      "correctIndex": 1,
+      "explanation": "जलकुंभी (Eichhornia crassipes) भूस्तरिका (Offset) द्वारा तेजी से फैलकर जल से घुलित O₂ खींच लेती है, जिससे मछलियाँ मर जाती हैं।",
+      "explanationEn": "Water Hyacinth (Eichhornia crassipes) spreads rapidly via offsets and drains dissolved O2 from water, killing fish.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch1-m2",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology-1-t2",
+      "subTopicId": "biology-1-t2-s1",
+      "topicCode": "1.1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2017, 2020, 2024",
+      "question": "अदरक (Ginger) तथा केला में कायिक प्रवर्धन किसके द्वारा होता है?",
+      "questionEn": "Vegetative propagation in Ginger and Banana takes place through:",
+      "options": [
+        "कन्द (Tuber)",
+        "प्रकन्द (Rhizome)",
+        "शल्ककन्द (Bulb)",
+        "भूस्तरिका (Offset)"
+      ],
+      "optionsEn": [
+        "Tuber",
+        "Rhizome",
+        "Bulb",
+        "Offset"
+      ],
+      "correctIndex": 1,
+      "explanation": "अदरक, हल्दी, केला एवं बाँस में भूमिगत तने अर्थात प्रकन्द (Rhizome) की पर्वसंधियों से नए पौधे बनते हैं।",
+      "explanationEn": "In ginger, turmeric, banana, and bamboo, new plants arise from nodes of the underground stem called rhizome.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch1-m3",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology-1-t2",
+      "subTopicId": "biology-1-t2-s1",
+      "topicCode": "1.1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2018, 2021, 2023",
+      "question": "पत्थरचट्टा (Bryophyllum) में कायिक प्रवर्धन किसके द्वारा होता है?",
+      "questionEn": "In Bryophyllum (Patharchatta), vegetative propagation occurs through:",
+      "options": [
+        "जड़ों द्वारा",
+        "तने द्वारा",
+        "पत्तियों के किनारों की अपस्थानिक कलिकाओं द्वारा",
+        "पुष्प द्वारा"
+      ],
+      "optionsEn": [
+        "Roots",
+        "Stem",
+        "Adventitious buds on leaf margins",
+        "Flowers"
+      ],
+      "correctIndex": 2,
+      "explanation": "पत्थरचट्टा (Bryophyllum) की पत्ती के कटे किनारों (Notches) पर बनी अपस्थानिक कलिकाएँ नया पौधा बनाती हैं।",
+      "explanationEn": "Adventitious buds arising from notches along the leaf margins of Bryophyllum grow into new plants.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch1-m4",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology-1-t1",
+      "subTopicId": "biology-1-t1-s1",
+      "topicCode": "1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2011, 2015, 2020, 2023, 2026",
+      "question": "यीस्ट (Yeast) तथा हाइड्रा में अलैंगिक जनन मुख्यतः किस विधि द्वारा होता है?",
+      "questionEn": "Asexual reproduction in Yeast and Hydra mainly occurs by which method?",
+      "options": [
+        "द्विविखण्डन",
+        "मुकुलन (Budding)",
+        "कोनिडिया",
+        "जेम्यूल"
+      ],
+      "optionsEn": [
+        "Binary fission",
+        "Budding",
+        "Conidia",
+        "Gemmules"
+      ],
+      "correctIndex": 1,
+      "explanation": "यीस्ट (एककोशिकीय कवक) एवं हाइड्रा में जनक शरीर पर कलिका (Bud) बनकर अलैंगिक जनन होता है।",
+      "explanationEn": "In Yeast (unicellular fungus) and Hydra, a bud grows on the parent body and detaches to form a new organism.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch1-m5",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology-1-t1",
+      "subTopicId": "biology-1-t1-s1",
+      "topicCode": "1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2016, 2021, 2024",
+      "question": "पेनिसिलियम (Penicillium) तथा स्पंज में अलैंगिक जनन संरचनाएँ क्रमशः क्या हैं?",
+      "questionEn": "What are the asexual reproductive structures in Penicillium and Sponges respectively?",
+      "options": [
+        "चलबीजाणु व मुकुल",
+        "कोनिडिया व जेम्यूल (Gemmule)",
+        "कन्द व प्रकन्द",
+        "युग्मक व युग्मनज"
+      ],
+      "optionsEn": [
+        "Zoospores and Buds",
+        "Conidia and Gemmules",
+        "Tuber and Rhizome",
+        "Gamete and Zygote"
+      ],
+      "correctIndex": 1,
+      "explanation": "पेनिसिलियम में कोनिडिया (Conidia) तथा मीठे जल के स्पंज (Spongilla) में आंतरिक कलिकाएँ जेम्यूल बनती हैं।",
+      "explanationEn": "Penicillium forms exogenously borne conidia, while freshwater sponges (Spongilla) form internal buds called gemmules.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch1-m6",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology-1-t1",
+      "subTopicId": "biology-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2017, 2020, 2022, 2025",
+      "question": "मद चक्र (Oestrus cycle) किन स्तनधारियों में पाया जाता है?",
+      "questionEn": "Oestrus cycle is found in which group of mammals?",
+      "options": [
+        "मनुष्य",
+        "बंदर",
+        "गाय, भेड़, कुत्ता व हिरण (नॉन-प्राइमेट्स)",
+        "गोरिल्ला व एप"
+      ],
+      "optionsEn": [
+        "Humans",
+        "Monkeys",
+        "Cow, Sheep, Dog and Deer (Non-primates)",
+        "Gorilla and Apes"
+      ],
+      "correctIndex": 2,
+      "explanation": "नॉन-प्राइमेट स्तनधारियों में मद चक्र तथा प्राइमेट्स (मनुष्य, बंदर, एप) में मासिक/ऋतुस्राव चक्र पाया जाता है।",
+      "explanationEn": "Non-primate mammals exhibit oestrus cycle, whereas primates (humans, monkeys, apes) exhibit menstrual cycle.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch1-m7",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology-1-t2",
+      "subTopicId": "biology-1-t2-s3",
+      "topicCode": "1.2.3",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2014, 2018, 2022, 2025",
+      "question": "नीला कुरेंजी (Strobilanthes kunthiana) में कितने वर्षों में एक बार पुष्पन होता है?",
+      "questionEn": "Neelakuranji (Strobilanthes kunthiana) flowers once in how many years?",
+      "options": [
+        "5 वर्ष",
+        "10 वर्ष",
+        "12 वर्ष",
+        "50 वर्ष"
+      ],
+      "optionsEn": [
+        "5 years",
+        "10 years",
+        "12 years",
+        "50 years"
+      ],
+      "correctIndex": 2,
+      "explanation": "नीला कुरेंजी प्रत्येक 12 वर्ष में एक बार (2006, 2018) पुष्पन करता है, जबकि बाँस 50–100 वर्ष में एक बार।",
+      "explanationEn": "Neelakuranji flowers once every 12 years (2006, 2018), whereas Bamboo flowers once in 50–100 years.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch1-m8",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology-1-t2",
+      "subTopicId": "biology-1-t2-s3",
+      "topicCode": "1.2.3",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2013, 2017, 2020, 2024",
+      "question": "निम्नलिखित में से किसमें मुख्य पादप काय अगुणित (Haploid) होता है?",
+      "questionEn": "In which of the following is the main plant body haploid (n)?",
+      "options": [
+        "शैवाल",
+        "कवक",
+        "ब्रायोफाइट्स",
+        "इनमें से सभी"
+      ],
+      "optionsEn": [
+        "Algae",
+        "Fungi",
+        "Bryophytes",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "explanation": "शैवाल, कवक एवं ब्रायोफाइट्स तीनों का मुख्य पादप काय अगुणित (n) होता है।",
+      "explanationEn": "Algae, fungi, and bryophytes all have a haploid (n) dominant plant body.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch1-m9",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology-1-t2",
+      "subTopicId": "biology-1-t2-s3",
+      "topicCode": "1.2.3",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2015, 2019, 2023, 2026",
+      "question": "124 शुक्राणुओं के निर्माण में कितने अर्द्धसूत्री विभाजन की आवश्यकता होती है?",
+      "questionEn": "How many meiotic divisions are required for the formation of 124 sperms?",
+      "options": [
+        "31",
+        "62",
+        "124",
+        "248"
+      ],
+      "optionsEn": [
+        "31",
+        "62",
+        "124",
+        "248"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 अर्द्धसूत्री विभाजन से 4 शुक्राणु बनते हैं, अतः 124 ÷ 4 = 31 अर्द्धसूत्री विभाजन आवश्यक होते हैं।",
+      "explanationEn": "One meiotic division produces 4 sperms; therefore, 124 / 4 = 31 meiotic divisions are required.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch1-m10",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology-1-t4",
+      "subTopicId": "biology-1-t4-s1",
+      "topicCode": "1.2.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2012, 2018, 2021, 2025",
+      "question": "बिना निषेचन के मादा युग्मक से नए जीव के विकास को क्या कहते हैं?",
+      "questionEn": "Development of a new organism from a female gamete without fertilisation is called:",
+      "options": [
+        "युग्मक संलयन",
+        "अनिषेकजनन (Parthenogenesis)",
+        "द्विविखण्डन",
+        "पुनरुद्भवन"
+      ],
+      "optionsEn": [
+        "Syngamy",
+        "Parthenogenesis",
+        "Binary fission",
+        "Regeneration"
+      ],
+      "correctIndex": 1,
+      "explanation": "रोटीफर्स, मधुमक्खी (नर ड्रोन), कुछ छिपकलियों तथा टर्की पक्षी में बिना निषेचन के अनिषेकजनन होता है।",
+      "explanationEn": "Parthenogenesis occurs in rotifers, honeybees (male drones), some lizards, and turkey birds without fertilisation.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch1-u1",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology-1-t2",
+      "subTopicId": "biology-1-t2-s1",
+      "topicCode": "1.2.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2018",
+      "question": "निम्नलिखित में से किस फर्न (ओफियोग्लॉसम) के अर्द्धसूत्री कोशिका (2n) में सर्वाधिक गुणसूत्र पाए जाते हैं?",
+      "questionEn": "What is the chromosome number in the meiocyte (2n) of Ophioglossum (a fern)?",
+      "options": [
+        "46",
+        "380",
+        "1260",
+        "630"
+      ],
+      "optionsEn": [
+        "46",
+        "380",
+        "1260",
+        "630"
+      ],
+      "correctIndex": 2,
+      "explanation": "ओफियोग्लॉसम (एक फर्न) की अर्द्धसूत्री कोशिका में 2n = 1260 तथा युग्मक में n = 630 गुणसूत्र होते हैं।",
+      "explanationEn": "Ophioglossum (a fern) has the highest chromosome count in NCERT Table 1.1: 2n = 1260 (gamete n = 630).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch1-u2",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology-1-t3",
+      "subTopicId": "biology-1-t3-s1",
+      "topicCode": "1.2",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2022",
+      "question": "निम्नलिखित में से कौन एकलिंगी (Unisexual) जन्तु है?",
+      "questionEn": "Which of the following is a unisexual animal?",
+      "options": [
+        "केंचुआ",
+        "जोंक",
+        "तिलचट्टा (Cockroach)",
+        "फीताकृमि"
+      ],
+      "optionsEn": [
+        "Earthworm",
+        "Leech",
+        "Cockroach",
+        "Tapeworm"
+      ],
+      "correctIndex": 2,
+      "explanation": "तिलचट्टा एकलिंगी (Unisexual) है, जबकि केंचुआ, जोंक, स्पंज व फीताकृमि द्विलिंगी/उभयलिंगी हैं।",
+      "explanationEn": "Cockroach is unisexual, whereas earthworm, leech, sponge, and tapeworm are bisexual (hermaphrodites).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "ch1-u3",
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "topicId": "biology-1-t1",
+      "subTopicId": "biology-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 2,
+      "level": "L2",
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "BSEB 2024",
+      "question": "प्रतिकूल परिस्थितियों में अमीबा अपने चारों ओर त्रि-स्तरीय कठोर आवरण बनाता है, इस क्रिया को क्या कहते हैं?",
+      "questionEn": "Under unfavourable conditions, Amoeba secretes a hard three-layered covering around itself. This phenomenon is called:",
+      "options": [
+        "मुकुलन",
+        "पुटीभवन (Encystation)",
+        "खण्डीभवन",
+        "पुनरुद्भवन"
+      ],
+      "optionsEn": [
+        "Budding",
+        "Encystation",
+        "Fragmentation",
+        "Regeneration"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रतिकूल परिस्थितियों में अमीबा कूटपाद समेटकर त्रि-स्तरीय कठोर भित्ति बनाता है जिसे पुटीभवन (Encystation) कहते हैं।",
+      "explanationEn": "During unfavourable conditions, Amoeba withdraws its pseudopodia and forms a three-layered cyst (encystation).",
+      "questionType": "mcq"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "ch1-s1",
+      "year": "BSEB 2012, 2016, 2019, 2023, 2026",
+      "marks": 2,
+      "question": "अलैंगिक जनन द्वारा उत्पन्न संतति को क्लोन (Clone) क्यों कहा जाता है?",
+      "variants": [
+        {
+          "question": "क्लोन क्या है? यह लैंगिक संतति से किस प्रकार भिन्न है?",
+          "year": "BSEB 2014, 2021"
+        }
+      ],
+      "answerPoints": [
+        "अलैंगिक जनन में केवल एक ही जनक भाग लेता है तथा अर्द्धसूत्री विभाजन या युग्मक संलयन नहीं होता।",
+        "अतः उत्पन्न संतति आकारिकी (बाह्य रूप) एवं आनुवंशिक रूप से अपने जनक तथा एक-दूसरे के पूर्णतः समान होती है, जिसे क्लोन कहते हैं।"
+      ],
+      "questionEn": "Why are offspring formed by asexual reproduction referred to as clones?",
+      "answerPointsEn": [
+        "Asexual reproduction involves only a single parent with no meiosis or fusion of gametes.",
+        "Hence, the offspring produced are morphologically and genetically identical to the parent and to each other, called clones."
+      ],
+      "topicId": "biology-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "biology-1-t1-s1"
+    },
+    {
+      "id": "ch1-s2",
+      "year": "BSEB 2013, 2018, 2022, 2025",
+      "marks": 2,
+      "question": "जलकुंभी को \"बंगाल का आतंक (Terror of Bengal)\" क्यों कहा जाता है?",
+      "answerPoints": [
+        "जलकुंभी (Eichhornia) स्थिर जल में भूस्तरिका (Offset) द्वारा अत्यंत तीव्र गति से फैलने वाला विदेशी खरपतवार है।",
+        "यह जल से घुलित ऑक्सीजन (O₂) खींच लेती है, जिससे मछलियाँ व अन्य जलीय जीव मरने लगते हैं। इसी कारण इसे बंगाल का आतंक कहते हैं।"
+      ],
+      "questionEn": "Why is Water Hyacinth called the 'Terror of Bengal'?",
+      "answerPointsEn": [
+        "Water Hyacinth (Eichhornia crassipes) is an exotic aquatic weed that multiplies rapidly in standing water via offsets.",
+        "It drains dissolved oxygen (O2) from water, leading to death of fishes and aquatic organisms; hence called 'Terror of Bengal'."
+      ],
+      "variants": []
+    },
+    {
+      "id": "ch1-s3",
+      "year": "BSEB 2011, 2015, 2020, 2024",
+      "marks": 2,
+      "question": "कायिक प्रवर्धन क्या है? किन्हीं चार कायिक प्रवर्धों के उदाहरण दें।",
+      "variants": [
+        {
+          "question": "पौधों में प्राकृतिक कायिक जनन की प्रमुख संरचनाएँ लिखें।",
+          "year": "BSEB 2017, 2022"
+        }
+      ],
+      "answerPoints": [
+        "पादपों के कायिक भागों (जड़, तना, पत्ती) से नए पौधे का निर्माण कायिक प्रवर्धन कहलाता है।",
+        "उदाहरण: (1) आलू — कन्द (आँख), (2) अदरक/केला — प्रकन्द, (3) जलकुंभी — भूस्तरिका (Offset), (4) पत्थरचट्टा — पत्ती की अपस्थानिक कलिका।"
+      ],
+      "questionEn": "What is vegetative propagation? Give four examples of vegetative propagules.",
+      "answerPointsEn": [
+        "Formation of new plants from vegetative parts (root, stem, leaf) is called vegetative propagation.",
+        "Examples: (1) Potato — Tuber (eyes), (2) Ginger/Banana — Rhizome, (3) Water Hyacinth — Offset, (4) Bryophyllum — Leaf adventitious buds."
+      ],
+      "topicId": "biology-1-t2",
+      "topicCode": "1.1.1",
+      "subTopicId": "biology-1-t2-s1"
+    },
+    {
+      "id": "ch1-s4",
+      "year": "BSEB 2014, 2017, 2021, 2025",
+      "marks": 2,
+      "question": "बाह्य निषेचन की क्या हानियाँ हैं? अण्डप्रजक की तुलना में सजीवप्रजक संतति अधिक सुरक्षित क्यों होती है?",
+      "variants": [
+        {
+          "question": "अण्डप्रजक एवं सजीवप्रजक जन्तुओं में दो प्रमुख अंतर लिखें।",
+          "year": "BSEB 2016, 2023"
+        }
+      ],
+      "answerPoints": [
+        "बाह्य निषेचन में युग्मक बड़ी संख्या में नष्ट हो जाते हैं तथा उत्पन्न संतानें परभक्षियों से असुरक्षित रहती हैं।",
+        "सजीवप्रजक में भ्रूण का विकास मादा शरीर के भीतर सुरक्षित वातावरण व पोषण में होता है, जबकि अण्डप्रजक के CaCO₃ कवच युक्त अण्डे बाहरी खतरों के संपर्क में रहते हैं।"
+      ],
+      "questionEn": "What are the disadvantages of external fertilisation? Why are offspring of viviparous animals safer than oviparous animals?",
+      "answerPointsEn": [
+        "In external fertilisation, huge numbers of gametes are wasted and offspring remain extremely vulnerable to predators.",
+        "In viviparous animals, embryonic development takes place inside the female body with proper care and nutrition, unlike calcareous eggs laid outside."
+      ],
+      "topicId": "biology-1-t4",
+      "topicCode": "1.2.1",
+      "subTopicId": "biology-1-t4-s1"
+    },
+    {
+      "id": "ch1-s5",
+      "year": "BSEB 2013, 2019, 2024",
+      "marks": 2,
+      "question": "मासिक चक्र (Menstrual cycle) एवं मद चक्र (Oestrus cycle) में दो प्रमुख अंतर लिखें।",
+      "answerPoints": [
+        "मासिक चक्र प्राइमेट्स (मानव, बंदर, एप) में होता है तथा इसमें रक्तस्राव होता है (~28 दिन)।",
+        "मद चक्र नॉन-प्राइमेट्स (गाय, भेड़, कुत्ता, हिरण) में होता है तथा इसमें रक्तस्राव नहीं होता।"
+      ],
+      "questionEn": "Write two major differences between Menstrual cycle and Oestrus cycle.",
+      "answerPointsEn": [
+        "Menstrual cycle occurs in primate mammals (human, monkey, ape) and involves bleeding (~28 days).",
+        "Oestrus cycle occurs in non-primate mammals (cow, sheep, dog, deer) and does not involve bleeding."
+      ],
+      "variants": []
+    },
+    {
+      "id": "ch1-us1",
+      "year": "BSEB 2023",
+      "marks": 2,
+      "question": "अनिषेकजनन (Parthenogenesis) को उदाहरण सहित परिभाषित करें।",
+      "variants": [],
+      "answerPoints": [
+        "बिना निषेचन के मादा युग्मक से सीधे नए जीव का विकास अनिषेकजनन (Parthenogenesis) कहलाता है।",
+        "उदाहरण: मधुमक्खी (नर ड्रोन), रोटीफर्स, कुछ छिपकलियाँ तथा टर्की पक्षी।"
+      ],
+      "questionEn": "Define Parthenogenesis with suitable examples.",
+      "answerPointsEn": [
+        "Development of a new organism directly from an unfertilised female gamete without fertilisation is called parthenogenesis.",
+        "Examples: Honeybee (male drones), Rotifers, some lizards, and Turkey birds."
+      ],
+      "topicId": "biology-1-t5",
+      "topicCode": "1.2.2",
+      "subTopicId": "biology-1-t5-s1"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "ch1-l1",
+      "year": "BSEB 2012, 2016, 2020, 2024",
+      "marks": 5,
+      "question": "अलैंगिक जनन क्या है? जीवों में पाए जाने वाले अलैंगिक जनन की प्रमुख विधियों का सचित्र वर्णन करें।",
+      "variants": [
+        {
+          "question": "अलैंगिक एवं लैंगिक जनन में अंतर स्पष्ट करें तथा अलैंगिक जनन की विधियाँ लिखें।",
+          "year": "BSEB 2015, 2019, 2025"
+        }
+      ],
+      "answerPoints": [
+        "परिभाषा: एकल जनक द्वारा बिना युग्मक संलयन के क्लोन संतति उत्पन्न करना अलैंगिक जनन है।",
+        "1. द्विविखण्डन (अमीबा, पैरामीशियम): केन्द्रक व कोशिकाद्रव्य विभाजन से दो पुत्री जीव।",
+        "2. मुकुलन (यीस्ट, हाइड्रा): जनक शरीर पर कलिका (Bud) बनकर अलग होना।",
+        "3. बीजाणुजनन: क्लैमाइडोमोनास में चलबीजाणु (Zoospores) तथा पेनिसिलियम में कोनिडिया।",
+        "4. जेम्यूल (स्पंज), खण्डीभवन (स्पाइरोगाइरा), पुनरुद्भवन (प्लेनेरिया) एवं कायिक प्रवर्धन (आलू, अदरक, पत्थरचट्टा)।"
+      ],
+      "questionEn": "What is asexual reproduction? Describe the major modes of asexual reproduction in organisms with diagrams.",
+      "answerPointsEn": [
+        "Definition: Production of clone offspring by a single parent without gamete fusion.",
+        "1. Binary fission (Amoeba, Paramecium): Karyokinesis and cytokinesis forming two daughter cells.",
+        "2. Budding (Yeast, Hydra): Outgrowth (bud) develops on parent body and detaches.",
+        "3. Sporogenesis: Motile zoospores in Chlamydomonas and conidia in Penicillium.",
+        "4. Gemmules (Sponges), Fragmentation (Spirogyra), Regeneration (Planaria), and Vegetative propagation (Potato, Ginger, Bryophyllum)."
+      ],
+      "topicId": "biology-1-t1",
+      "topicCode": "1.1",
+      "subTopicId": "biology-1-t1-s1"
+    },
+    {
+      "id": "ch1-l2",
+      "year": "BSEB 2013, 2017, 2021, 2023, 2026",
+      "marks": 5,
+      "question": "लैंगिक जनन की प्रमुख घटनाओं (निषेचन-पूर्व, निषेचन तथा निषेचन-पश्च) का विस्तारपूर्वक वर्णन करें।",
+      "answerPoints": [
+        "1. निषेचन-पूर्व घटनाएँ: (क) युग्मकजनन — अर्द्धसूत्री विभाजन द्वारा अगुणित (n) समयुग्मक/असमयुग्मक/विषमयुग्मक निर्माण; (ख) युग्मक स्थानांतरण — निम्न पादपों में जल माध्यम व पुष्पी पादपों में परागण।",
+        "2. निषेचन (Syngamy): नर व मादा युग्मक के संलयन से द्विगुणित युग्मनज (2n) का निर्माण — बाह्य निषेचन (मेंढक) तथा आंतरिक निषेचन (मनुष्य, पक्षी)।",
+        "3. निषेचन-पश्च घटनाएँ: युग्मनज से समसूत्री विदलन व कोशिका विभेदीकरण द्वारा भ्रूणोद्भव (Embryogenesis)।",
+        "4. अण्डप्रजक बनाम सजीवप्रजक विकास तथा पुष्पीय पादपों में बीजाण्ड ➔ बीज, अण्डाशय ➔ फल एवं अण्डाशय भित्ति ➔ फलभित्ति का निर्माण।"
+      ],
+      "questionEn": "Describe in detail the major events of sexual reproduction (Pre-fertilisation, Fertilisation, and Post-fertilisation).",
+      "answerPointsEn": [
+        "1. Pre-fertilisation events: (a) Gametogenesis — formation of haploid (n) isogametes/anisogametes/heterogametes via meiosis; (b) Gamete transfer — water medium in lower plants and pollination in angiosperms.",
+        "2. Fertilisation (Syngamy): Fusion of male and female gametes forming diploid zygote (2n) — external (frog) and internal (human, birds).",
+        "3. Post-fertilisation events: Embryogenesis from zygote via mitotic cleavage and cell differentiation.",
+        "4. Oviparous vs Viviparous development and floral transformations: Ovule -> Seed, Ovary -> Fruit, Ovary wall -> Pericarp."
+      ],
+      "variants": [],
+      "topicId": "biology-1-t4",
+      "topicCode": "1.2.1",
+      "subTopicId": "biology-1-t4-s1"
+    }
+  ],
+  "extras": {
+    "flowchartTitle": "जीवन चक्र का आसान क्रम",
+    "flowchartSteps": "जन्म (Birth) ➔ वृद्धि (Growth) ➔ परिपक्वता (Maturity) ➔ जनन (Reproduction) ➔ मृत्यु (Death)",
+    "ncertHighlight": "NCERT पक्का तथ्य: प्याज (Onion) की द्विगुणित कोशिका (2n) में 16 गुणसूत्र और युग्मक (n) में 8 गुणसूत्र होते हैं। कछुए की उम्र NCERT के अनुसार 100–150 वर्ष और घोड़े की 50–60 वर्ष होती है।",
+    "comparisonPair": {
+      "sectionTitle": "अलैंगिक जनन बनाम लैंगिक जनन (VVI अंतर)",
+      "leftTitle": "(A) अलैंगिक जनन (Asexual Reproduction)",
+      "leftPoints": [
+        "इसमें सिर्फ एक ही जनक (Single Parent) भाग लेता है।",
+        "युग्मक (शुक्राणु/अंडाणु) बनना और निषेचन नहीं होता।",
+        "बच्चे शक्ल और जीन दोनों में बिल्कुल जनक की कॉपी (क्लोन) होते हैं।",
+        "तरीके: द्विविखण्डन (अमीबा), चलबीजाणु (क्लैमाइडोमोनास), कोनिडिया (पेनिसिलियम), मुकुलन (यीस्ट, हाइड्रा), जेम्यूल (स्पंज), खण्डीभवन (स्पाइरोगाइरा), पुनरुद्भवन (प्लेनेरिया)।"
+      ],
+      "rightTitle": "(B) लैंगिक जनन (Sexual Reproduction)",
+      "rightPoints": [
+        "इसमें आमतौर पर दो जनक (नर और मादा) भाग लेते हैं।",
+        "अर्द्धसूत्री विभाजन से युग्मक बनते हैं और फिर निषेचन (मिलन) होता है।",
+        "बच्चे बिल्कुल कॉपी नहीं होते — उनमें नए गुण व विभिन्नताएँ (Variations) आती हैं।",
+        "अवस्थाएँ: किशोरावस्था/कायिक अवस्था ➔ जनन अवस्था ➔ बुढ़ापा (जीर्णावस्था / Senescence)।"
+      ]
+    },
+    "secondaryComparison": {
+      "sectionTitle": "मासिक चक्र बनाम मद चक्र (2-अंक VVI)",
+      "leftTitle": "मासिक चक्र (Menstrual Cycle)",
+      "leftPoints": [
+        "प्राइमेट्स (Primate) मादाओं में होता है — जैसे मनुष्य, बंदर, गोरिल्ला, एप।",
+        "अवधि: लगभग 28 दिन; चक्र की शुरुआत में खून बहता (Bleeding) है।"
+      ],
+      "rightTitle": "मद चक्र (Oestrus Cycle)",
+      "rightPoints": [
+        "नॉन-प्राइमेट स्तनधारियों में होता है — जैसे गाय, भैंस, भेड़, हिरण, कुत्ता, चूहा।",
+        "अवधि: लगभग 21 दिन (प्रजाति के हिसाब से); इसमें रक्तस्राव नहीं होता।"
+      ]
+    }
+  },
+  "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"1.1\" data-section=\"theory\"><h2>1.1 जीवनकाल एवं अलैंगिक जनन (Lifespan &amp; Asexual Reproduction)</h2>\n<p class=\"ncert-overview-lead\"><strong>अध्याय परिचय:</strong> जनन एक जैविक प्रक्रिया है जिसमें जीव अपने समान संतति उत्पन्न करता है। यह प्रजातियों की निरंतरता को पीढ़ी-दर-पीढ़ी बनाए रखता है। जनन मुख्यतः दो प्रकार का होता है—अलैंगिक जनन (एकल जनक, बिना युग्मक संलयन के) तथा लैंगिक जनन (नर व मादा युग्मकों का निर्माण एवं संलयन)।</p>\n<p class=\"ncert-concept-lead\">Binary fission (Amoeba), Budding (Yeast), Zoospores (Chlamydomonas), Conidia (Penicillium), Gemmules (Sponge).</p>\n<ul class=\"pl-5 list-disc space-y-1 marker:text-[#14532d]\"><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>जीवनकाल (Lifespan):</b> किसी जीव के <b>जन्म से लेकर उसकी प्राकृतिक मृत्यु (Natural Death)</b> तक के समय को जीवनकाल कहते हैं।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\">प्रत्येक जीव का जीवनकाल अलग-अलग होता है — यह कुछ दिनों से लेकर कई हजार वर्षों तक हो सकता है। उदाहरण: <b>तितली (Butterfly): 1–2 सप्ताह</b> तथा <b>सिकोइया वृक्ष (<i>Sequoia</i>): 3000–4000 वर्ष</b>।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\">जीवों का जीवनकाल उनके <b>आकार (Size) पर निर्भर नहीं करता</b>। जैसे — <b>तोता (Parrot: 140 वर्ष)</b> तथा <b>कौआ (Crow: 15 वर्ष)</b> का आकार लगभग समान है, फिर भी जीवनकाल में भारी अंतर है। इसी प्रकार <b>आम</b> के वृक्ष का जीवनकाल <b>पीपल</b> के वृक्ष की तुलना में बहुत कम होता है ।</li></ul><div data-pdf-block=\"true\" data-pdf-gap=\"2\" class=\"box-ncert print-avoid-break\"><span class=\"box-title\">⭐ NCERT मुख्य तथ्य: एककोशिकीय जीवों की अमरता</span>पृथ्वी पर प्रत्येक जीव की मृत्यु निश्चित है, परन्तु <b>एककोशिकीय जीव (Unicellular Organisms)</b> जैसे — <b>अमीबा (Amoeba)</b> को छोड़कर कोई भी जीव अमर नहीं है। एककोशिकीय जीवों की प्राकृतिक मृत्यु नहीं होती क्योंकि वे परिपक्व होकर द्विविखण्डन द्वारा दो नए पुत्री जीवों में विभाजित हो जाते हैं।</div><div class=\"my-2\">\n<div class=\"overflow-x-auto\"></div></div><div data-pdf-block=\"true\" data-pdf-gap=\"2\" class=\"box-flow print-avoid-break\"><span class=\"box-title\">🔹 कोशिका विभाजन के दो महत्वपूर्ण चरण</span><b>1. केन्द्रक विभाजन (Karyokinesis):</b> कोशिका के केन्द्रक (Nucleus) का विभाजन।<br/><b>2. कोशिकाद्रव्य विभाजन (Cytokinesis):</b> कोशिका के कोशिकाद्रव्य (Cytoplasm) का विभाजन।</div><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg class=\"bio-svg\" viewBox=\"0 0 640 160\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"640\" height=\"160\" fill=\"#f0fdf4\" rx=\"6\"></rect><text x=\"320\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#166534\">प्रमुख कायिक प्रवर्ध (Vegetative Propagules — NCERT Fig. 1.4)</text><ellipse cx=\"80\" cy=\"86\" rx=\"46\" ry=\"30\" fill=\"#d97706\" fill-opacity=\"0.35\" stroke=\"#92400e\" stroke-width=\"2\"></ellipse><circle cx=\"62\" cy=\"76\" r=\"3\" fill=\"#78350f\"></circle><path d=\"M62,73 Q58,56 50,52 M62,73 Q68,58 74,55\" stroke=\"#15803d\" stroke-width=\"2\" fill=\"none\"></path><circle cx=\"98\" cy=\"80\" r=\"3\" fill=\"#78350f\"></circle><path d=\"M98,77 Q105,60 114,56\" stroke=\"#15803d\" stroke-width=\"2\" fill=\"none\"></path><text x=\"80\" y=\"135\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">आलू की आँखें</text><text x=\"80\" y=\"149\" text-anchor=\"middle\" font-size=\"10\">(कन्द / Tuber)</text><path d=\"M180,95 C175,75 205,68 220,78 C235,62 265,68 268,88 C272,106 245,112 228,104 C210,114 185,110 180,95 Z\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"></path><line x1=\"205\" y1=\"74\" x2=\"205\" y2=\"106\" stroke=\"#a16207\" stroke-dasharray=\"3,2\"></line><line x1=\"238\" y1=\"70\" x2=\"238\" y2=\"106\" stroke=\"#a16207\" stroke-dasharray=\"3,2\"></line><path d=\"M220,76 L220,52 M220,60 L212,52 M220,60 L228,52\" stroke=\"#15803d\" stroke-width=\"2\"></path><text x=\"225\" y=\"135\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">अदरक (प्रकन्द)</text><text x=\"225\" y=\"149\" text-anchor=\"middle\" font-size=\"10\">(पर्वसंधि व कलिका)</text><path d=\"M350,115 C320,95 322,55 365,42 C408,55 410,95 380,115 Z\" fill=\"#4ade80\" stroke=\"#166534\" stroke-width=\"2\"></path><line x1=\"365\" y1=\"42\" x2=\"365\" y2=\"115\" stroke=\"#166534\" stroke-width=\"1.5\"></line><circle cx=\"332\" cy=\"68\" r=\"5\" fill=\"#fef08a\" stroke=\"#15803d\"></circle><circle cx=\"328\" cy=\"92\" r=\"5\" fill=\"#fef08a\" stroke=\"#15803d\"></circle><circle cx=\"398\" cy=\"68\" r=\"5\" fill=\"#fef08a\" stroke=\"#15803d\"></circle><circle cx=\"402\" cy=\"92\" r=\"5\" fill=\"#fef08a\" stroke=\"#15803d\"></circle><text x=\"365\" y=\"135\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">पत्थरचट्टा (पत्ती)</text><text x=\"365\" y=\"149\" text-anchor=\"middle\" font-size=\"10\">(अपस्थानिक कलिकाएँ)</text><line x1=\"470\" y1=\"95\" x2=\"615\" y2=\"95\" stroke=\"#0284c7\" stroke-width=\"2\" stroke-dasharray=\"4,2\"></line><line x1=\"505\" y1=\"92\" x2=\"578\" y2=\"92\" stroke=\"#15803d\" stroke-width=\"3.5\"></line><ellipse cx=\"495\" cy=\"72\" rx=\"14\" ry=\"20\" fill=\"#22c55e\" stroke=\"#14532d\" stroke-width=\"1.5\"></ellipse><ellipse cx=\"514\" cy=\"74\" rx=\"12\" ry=\"18\" fill=\"#22c55e\" stroke=\"#14532d\" stroke-width=\"1.5\"></ellipse><ellipse cx=\"578\" cy=\"74\" rx=\"13\" ry=\"18\" fill=\"#22c55e\" stroke=\"#14532d\" stroke-width=\"1.5\"></ellipse><path d=\"M502,94 L495,115 M505,94 L508,116 M578,94 L574,114 M580,94 L586,114\" stroke=\"#78350f\" stroke-width=\"1.5\"></path><text x=\"542\" y=\"84\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#991b1b\" font-weight=\"700\">भूस्तारिका</text><text x=\"542\" y=\"135\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">जलकुंभी (Offset)</text><text x=\"542\" y=\"149\" text-anchor=\"middle\" font-size=\"10\">(बंगाल का आतंक)</text></svg></div><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg class=\"bio-svg\" viewBox=\"0 0 580 140\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"580\" height=\"140\" fill=\"#fefce8\" rx=\"6\"></rect><text x=\"290\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#854d0e\">स्व-परागण (Self Pollination) बनाम पर-परागण (Cross Pollination)</text><rect x=\"20\" y=\"30\" width=\"240\" height=\"98\" fill=\"#fff\" stroke=\"#eab308\" rx=\"5\"></rect><line x1=\"140\" y1=\"115\" x2=\"140\" y2=\"75\" stroke=\"#16a34a\" stroke-width=\"3\"></line><circle cx=\"140\" cy=\"65\" r=\"22\" fill=\"#fce7f3\" stroke=\"#db2777\" stroke-width=\"1.8\"></circle><circle cx=\"128\" cy=\"62\" r=\"4\" fill=\"#eab308\"></circle><circle cx=\"140\" cy=\"68\" r=\"5\" fill=\"#16a34a\"></circle><path d=\"M128,56 Q134,42 140,61\" stroke=\"#dc2626\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"3,2\"></path><text x=\"140\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#854d0e\">स्व-परागण (एक ही पुष्प — मटर)</text><rect x=\"285\" y=\"30\" width=\"275\" height=\"98\" fill=\"#fff\" stroke=\"#2563eb\" rx=\"5\"></rect><line x1=\"355\" y1=\"115\" x2=\"355\" y2=\"78\" stroke=\"#16a34a\" stroke-width=\"3\"></line><circle cx=\"355\" cy=\"66\" r=\"20\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.8\"></circle><circle cx=\"348\" cy=\"64\" r=\"4\" fill=\"#eab308\"></circle><line x1=\"490\" y1=\"115\" x2=\"490\" y2=\"78\" stroke=\"#16a34a\" stroke-width=\"3\"></line><circle cx=\"490\" cy=\"66\" r=\"20\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.8\"></circle><circle cx=\"490\" cy=\"66\" r=\"5\" fill=\"#15803d\"></circle><path d=\"M352,58 Q422,26 486,60\" stroke=\"#dc2626\" stroke-width=\"2.2\" fill=\"none\"></path><polygon points=\"484,54 491,62 481,62\" fill=\"#dc2626\"></polygon><text x=\"422\" y=\"42\" text-anchor=\"middle\" font-size=\"10\" fill=\"#dc2626\" font-weight=\"700\">वायु / जल / कीट / पक्षी</text><text x=\"422\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">पर-परागण (दो भिन्न पादपों के पुष्प)</text></svg></div><div class=\"table-scroll-wrap\" data-section=\"tables\"><table class=\"bio-table\" data-pdf-table=\"true\"><thead><tr><th>कायिक प्रवर्ध (Vegetative Propagule)</th><th>प्रमुख उदाहरण (NCERT + PDF)</th><th>विशेष बिंदु</th></tr></thead><tbody><tr><td class=\"font-bold\">प्रकन्द (Rhizome)</td><td>अदरक (Ginger), केला (Banana), हल्दी, बाँस (Bamboo)</td><td>भूमिगत पर्वसंधियों (Nodes) से नई कलिकाएँ निकलती हैं।</td></tr><tr><td class=\"font-bold\">कन्द (Tuber)</td><td>आलू (Potato)</td><td>आलू पर उपस्थित <b>आँखें (Eyes)</b> अंकुरित होकर नया पौधा बनाती हैं।</td></tr><tr><td class=\"font-bold\">बल्ब / शल्ककन्द (Bulb)</td><td>प्याज (Onion), लहसुन (Garlic)</td><td>भोज्य पदार्थ संग्रहित करने वाली बड़ी भूमिगत कलिकाएँ।</td></tr><tr><td class=\"font-bold\">उपरिभूस्तारी (Runner)</td><td>दूब घास (Grass)</td><td>भूमि की सतह पर रेंगने वाला तना।</td></tr><tr><td class=\"font-bold\">अंतःभूस्तारी (Sucker)</td><td>पुदीना (Mint), गुलदाउदी</td><td>भूमिगत शाखा से नया प्ररोह बनता है।</td></tr><tr><td class=\"font-bold\">भूस्तारिका (Offset)</td><td>जलकुंभी (Water Hyacinth), पिस्टिया</td><td>जलीय पादपों में एक पर्व लंबा क्षैतिज तना।</td></tr><tr><td class=\"font-bold\">पत्रप्रकलिका (Bulbil)</td><td>अगेव (<i>Agave</i>)</td><td>मांसल कलिका जो नया पौधा बनाती है।</td></tr><tr><td class=\"font-bold\">पत्ती द्वारा अपस्थानिक कलिकाएँ</td><td>पत्थरचट्टा (<i>Bryophyllum</i>), <i>Kalanchoe verticillata</i></td><td>पत्ती के कटे किनारों (Notches) से कलिकाएँ निकलती हैं।</td></tr></tbody></table></div><div class=\"table-scroll-wrap\" data-section=\"tables\"><table class=\"bio-table\" data-pdf-table=\"true\"><thead><tr><th>जीव का नाम</th><th>अर्द्धसूत्री कोशिका (2n)</th><th>युग्मक (n)</th><th>जीव का नाम</th><th>अर्द्धसूत्री कोशिका (2n)</th><th>युग्मक (n)</th></tr></thead><tbody><tr><td class=\"font-bold\">मनुष्य (Human)</td><td>46</td><td>23</td><td class=\"font-bold\">धान (Rice)</td><td>24</td><td>12</td></tr><tr><td class=\"font-bold\">कुत्ता (Dog)</td><td>78</td><td>39</td><td class=\"font-bold\">मक्का (Maize)</td><td>20</td><td>10</td></tr><tr><td class=\"font-bold\">बिल्ली (Cat)</td><td>38</td><td>19</td><td class=\"font-bold\">प्याज (Onion)</td><td>16</td><td>8</td></tr><tr><td class=\"font-bold\">चूहा (Rat)</td><td>42</td><td>21</td><td class=\"font-bold\">आलू (Potato)</td><td>48</td><td>24</td></tr><tr><td class=\"font-bold\">फलमक्खी (Fruit fly)</td><td>8</td><td>4</td><td class=\"font-bold\">सेब (Apple)</td><td>34</td><td>17</td></tr><tr><td class=\"font-bold\">घरेलू मक्खी (House fly)</td><td>12</td><td>6</td><td class=\"font-bold\">तितली (Butterfly)</td><td>380</td><td>190</td></tr><tr><td class=\"font-bold\" colSpan=\"3\">ओफियोग्लॉसम (एक फर्न) — सर्वाधिक गुणसूत्र</td><td class=\"font-bold\" colSpan=\"3\">2n = 1260, n = 630</td></tr></tbody></table></div></section><section>\n<p data-pdf-block=\"true\" data-pdf-gap=\"1.2\"><b>क्लोन (Clone):</b> अलैंगिक जनन से उत्पन्न वे संततियाँ जो <b>आकारिकी (Morphologically) एवं आनुवंशिक (Genetically)</b> रूप से अपने जनक तथा एक-दूसरे के पूर्णतः समान होती हैं, क्लोन कहलाती हैं। यह बैक्टीरिया, कवक, प्रोटोजोआ, शैवाल, निम्न पौधों व जन्तुओं में पाया जाता है।</p><div class=\"overflow-x-auto my-2\"></div>\n<ul><li>जन्म से प्राकृतिक मृत्यु (Natural Death) तक की अवधि को जीवनकाल (Lifespan) कहते हैं। जीवों का जीवनकाल उनके आकार (Size) पर निर्भर नहीं करता (उदाहरण: कौआ 15 वर्ष तथा तोता 140 वर्ष)।</li><li>अमर जीव (Immortal): एककोशिकीय जीवों (जैसे अमीबा) की प्राकृतिक मृत्यु नहीं होती क्योंकि वे विभाजित होकर दो नई संतति बना लेते हैं।</li><li>कोशिका विभाजन: केंद्रक के विभाजन को Karyokinesis तथा कोशिकाद्रव्य के विभाजन को Cytokinesis कहते हैं।</li></ul>\n<ul><li><strong>क्लोन (Clone):</strong> आकारिकी तथा आनुवंशिक रूप से एक-दूसरे तथा अपने एकल जनक के पूर्णतः समान संतति जीवों का समूह।</li></ul>\n<div id=\"chapter-1-diagram\" data-pdf-block=\"true\" data-pdf-gap=\"2.2\" class=\"diagram-slot print-avoid-break\"><div class=\"diagram-slot-body\"><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg class=\"bio-svg\" viewBox=\"0 0 640 165\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"640\" height=\"165\" fill=\"#f8fafc\" rx=\"6\"></rect><text x=\"320\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a8a\">अमीबा में द्विविखण्डन (Binary Fission in Amoeba)</text><path d=\"M45,75 C30,55 60,42 82,55 C105,45 120,70 105,92 C115,115 80,125 65,112 C40,122 30,95 45,75 Z\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"2\"></path><circle cx=\"75\" cy=\"82\" r=\"14\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.5\"></circle><text x=\"75\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#111\">1. जनक अमीबा</text><text x=\"75\" y=\"152\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">(कूटपाद व केन्द्रक)</text><line x1=\"124\" y1=\"82\" x2=\"152\" y2=\"82\" stroke=\"#dc2626\" stroke-width=\"2.2\"></line><polygon points=\"152,77 162,82 152,87\" fill=\"#dc2626\"></polygon><path d=\"M172,72 C160,52 195,42 220,56 C248,46 270,68 258,92 C265,112 232,122 212,108 C185,120 162,98 172,72 Z\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"2\"></path><ellipse cx=\"215\" cy=\"82\" rx=\"26\" ry=\"10\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.5\"></ellipse><text x=\"215\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#111\">2. केन्द्रक दीर्घीकरण</text><text x=\"215\" y=\"152\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">(Karyokinesis)</text><line x1=\"276\" y1=\"82\" x2=\"302\" y2=\"82\" stroke=\"#dc2626\" stroke-width=\"2.2\"></line><polygon points=\"302,77 312,82 302,87\" fill=\"#dc2626\"></polygon><path d=\"M328,72 C320,50 358,45 378,68 C392,50 432,50 432,80 C436,112 396,120 378,96 C358,118 320,112 328,72 Z\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"2\"></path><circle cx=\"352\" cy=\"82\" r=\"11\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.5\"></circle><circle cx=\"406\" cy=\"82\" r=\"11\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.5\"></circle><line x1=\"378\" y1=\"62\" x2=\"378\" y2=\"102\" stroke=\"#991b1b\" stroke-dasharray=\"3,2\" stroke-width=\"1.5\"></line><text x=\"380\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#111\">3. कोशिकाद्रव्य संकीर्णन</text><text x=\"380\" y=\"152\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">(Cytokinesis)</text><line x1=\"446\" y1=\"82\" x2=\"472\" y2=\"82\" stroke=\"#dc2626\" stroke-width=\"2.2\"></line><polygon points=\"472,77 482,82 472,87\" fill=\"#dc2626\"></polygon><path d=\"M498,74 C490,54 518,48 532,62 C545,76 536,104 516,104 C496,104 490,88 498,74 Z\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2\"></path><circle cx=\"516\" cy=\"78\" r=\"10\" fill=\"#ef4444\"></circle><path d=\"M568,74 C560,54 588,48 602,62 C615,76 606,104 586,104 C566,104 560,88 568,74 Z\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2\"></path><circle cx=\"586\" cy=\"78\" r=\"10\" fill=\"#ef4444\"></circle><text x=\"552\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#15803d\" font-weight=\"700\">4. दो पुत्री अमीबा</text><text x=\"552\" y=\"152\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">(क्लोन)</text></svg></div>\n<div class=\"diagram-caption flex flex-wrap items-center justify-between gap-2\"><span class=\"flex-1 text-center\">चित्र 1.1: अमीबा में द्विविखण्डन (Binary Fission in Amoeba)</span></div></div><h3 data-pdf-block=\"true\" data-pdf-keep-with-next=\"true\" data-pdf-gap=\"1\" class=\"sub-heading print-heading\">(B) यीस्ट में मुकुलन (Budding in Yeast)</h3><p data-pdf-block=\"true\" data-pdf-gap=\"1.2\">यीस्ट (एककोशिकीय कवक) में जनक कोशिका पर एक छोटी कलिका/उभार (Bud) निकलती है। केन्द्रक विभाजित होकर एक भाग कलिका में चला जाता है। अंत में कलिका पृथक होकर नया यीस्ट बनाती है (कभी-कभी कलिकाओं की श्रृंखला बनती है)।</p><div data-pdf-block=\"true\" data-pdf-gap=\"2.2\" class=\"diagram-slot print-avoid-break\"><div class=\"diagram-slot-body\"><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg class=\"bio-svg\" viewBox=\"0 0 600 145\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"145\" fill=\"#fffbeb\" rx=\"6\"></rect><text x=\"300\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#92400e\">यीस्ट में मुकुलन (Budding in Yeast)</text><ellipse cx=\"75\" cy=\"78\" rx=\"30\" ry=\"38\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"></ellipse><circle cx=\"75\" cy=\"72\" r=\"10\" fill=\"#dc2626\"></circle><circle cx=\"75\" cy=\"96\" r=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\"></circle><text x=\"75\" y=\"132\" text-anchor=\"middle\" font-size=\"11\">जनक यीस्ट</text><text x=\"125\" y=\"82\" font-size=\"18\" fill=\"#dc2626\">→</text><ellipse cx=\"190\" cy=\"84\" rx=\"28\" ry=\"34\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"></ellipse><ellipse cx=\"206\" cy=\"46\" rx=\"12\" ry=\"14\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"></ellipse><circle cx=\"192\" cy=\"70\" r=\"9\" fill=\"#dc2626\"></circle><text x=\"190\" y=\"132\" text-anchor=\"middle\" font-size=\"11\">मुकुल (Bud) का उभार</text><text x=\"242\" y=\"82\" font-size=\"18\" fill=\"#dc2626\">→</text><ellipse cx=\"310\" cy=\"86\" rx=\"28\" ry=\"33\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"></ellipse><ellipse cx=\"324\" cy=\"45\" rx=\"15\" ry=\"17\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"></ellipse><path d=\"M312,76 C318,62 320,56 324,47\" stroke=\"#dc2626\" stroke-width=\"6\" stroke-linecap=\"round\"></path><text x=\"310\" y=\"132\" text-anchor=\"middle\" font-size=\"11\">केन्द्रक विभाजन</text><text x=\"366\" y=\"82\" font-size=\"18\" fill=\"#dc2626\">→</text><ellipse cx=\"440\" cy=\"88\" rx=\"26\" ry=\"30\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"></ellipse><circle cx=\"440\" cy=\"84\" r=\"8\" fill=\"#dc2626\"></circle><ellipse cx=\"456\" cy=\"52\" rx=\"15\" ry=\"17\" fill=\"#fcd34d\" stroke=\"#b45309\" stroke-width=\"2\"></ellipse><circle cx=\"456\" cy=\"52\" r=\"6\" fill=\"#dc2626\"></circle><ellipse cx=\"474\" cy=\"34\" rx=\"10\" ry=\"11\" fill=\"#fcd34d\" stroke=\"#b45309\" stroke-width=\"2\"></ellipse><circle cx=\"474\" cy=\"34\" r=\"4\" fill=\"#dc2626\"></circle><text x=\"455\" y=\"132\" text-anchor=\"middle\" font-size=\"11\">मुकुल श्रृंखला</text><text x=\"502\" y=\"82\" font-size=\"18\" fill=\"#dc2626\">→</text><ellipse cx=\"552\" cy=\"82\" rx=\"20\" ry=\"25\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2\"></ellipse><circle cx=\"552\" cy=\"78\" r=\"7\" fill=\"#dc2626\"></circle><text x=\"552\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" fill=\"#15803d\" font-weight=\"700\">नया यीस्ट</text></svg></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\" data-pdf-table=\"true\"><thead><tr><th>जीव का नाम</th><th>जीवनकाल</th><th>जीव का नाम</th><th>जीवनकाल</th></tr></thead><tbody><tr><td class=\"font-bold\">तितली (Butterfly)</td><td>1–2 सप्ताह</td><td class=\"font-bold\">बिल्ली (Cat)</td><td>15–20 वर्ष</td></tr><tr><td class=\"font-bold\">फलमक्खी (Fruit fly)</td><td>लगभग 2 सप्ताह</td><td class=\"font-bold\">गाय (Cow)</td><td>20–25 वर्ष</td></tr><tr><td class=\"font-bold\">धान का पौधा (Rice)</td><td>3–4 माह</td><td class=\"font-bold\">कुत्ता (Dog)</td><td>20–30 वर्ष</td></tr><tr><td class=\"font-bold\">गुलाब (Rose)</td><td>5–7 वर्ष</td><td class=\"font-bold\">केला (Banana)</td><td>25 वर्ष</td></tr><tr><td class=\"font-bold\">कौआ (Crow)</td><td>15 वर्ष</td><td class=\"font-bold\">बन्दर (Monkey)</td><td>26 वर्ष</td></tr><tr><td class=\"font-bold\">मगरमच्छ (Crocodile)</td><td>60 वर्ष</td><td class=\"font-bold\">घोड़ा (Horse)</td><td>60 वर्ष</td></tr><tr><td class=\"font-bold\">हाथी (Elephant)</td><td>60–90 वर्ष</td><td class=\"font-bold\">कछुआ (Tortoise)</td><td>100–150 वर्ष</td></tr><tr><td class=\"font-bold\">तोता (Parrot)</td><td>140 वर्ष</td><td class=\"font-bold\">बरगद (Banyan)</td><td>200–300 वर्ष</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\" data-pdf-table=\"true\"><thead><tr><th>क्र.</th><th>अलैंगिक जनन (Asexual Reproduction)</th><th>लैंगिक जनन (Sexual Reproduction)</th></tr></thead><tbody><tr><td class=\"font-bold\">1</td><td>केवल <b>एकल जनक (Single parent)</b> भाग लेता है।</td><td>दो विपरीत लिंगी जनक (नर एवं मादा) भाग लेते हैं।</td></tr><tr><td class=\"font-bold\">2</td><td>युग्मक निर्माण व निषेचन <b>नहीं</b> होता है।</td><td>अर्द्धसूत्री विभाजन से युग्मक बनते हैं व <b>निषेचन</b> होता है।</td></tr><tr><td class=\"font-bold\">3</td><td>यह सरल तथा <b>तीव्र</b> प्रक्रिया है।</td><td>यह जटिल तथा <b>धीमी</b> प्रक्रिया है।</td></tr><tr><td class=\"font-bold\">4</td><td>उत्पन्न संतान आकारिकी व आनुवंशिक रूप से जनक के समान — <b>क्लोन (Clone)</b>।</td><td>संतान में आनुवंशिक <b>विभिन्नताएँ (Variations)</b> होती हैं (क्लोन नहीं)।</td></tr><tr><td class=\"font-bold\">5</td><td>उदा.: अमीबा, यीस्ट, हाइड्रा, बैक्टीरिया, शैवाल।</td><td>उदा.: मनुष्य, पक्षी, पुष्पीय पादप, स्तनधारी।</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\" data-pdf-table=\"true\"><thead><tr><th>अलैंगिक जनन की विधि</th><th>संक्षिप्त प्रक्रिया</th><th>प्रमुख उदाहरण (NCERT सत्यापित)</th></tr></thead><tbody><tr><td class=\"font-bold\">1. द्विविखण्डन (Binary Fission)</td><td>जनक कोशिका दो बराबर पुत्री कोशिकाओं में विभाजित हो जाती है।</td><td>अमीबा (<i>Amoeba</i>), पैरामीशियम, यूग्लीना</td></tr><tr><td class=\"font-bold\">2. बीजाणुजनन (Sporogenesis)</td><td>विशेष बीजाणुओं जैसे चलबीजाणु (Zoospores) या कोनिडिया द्वारा।</td><td>क्लैमाइडोमोनास (चलबीजाणु), पेनिसिलियम (कोनिडिया)</td></tr><tr><td class=\"font-bold\">3. मुकुलन (Budding)</td><td>जनक शरीर पर छोटा उभार (मुकुल/Bud) बनता है जो अलग होकर नया जीव बनाता है।</td><td>यीस्ट (<i>Yeast</i>), हाइड्रा (<i>Hydra</i>)</td></tr><tr><td class=\"font-bold\">4. कलिका / जेम्यूल (Gemmules)</td><td>आंतरिक कलिकाएँ (जेम्यूल) बनती हैं जो नया जीव बनाती हैं।</td><td>स्पंज (<i>Spongilla</i>)</td></tr><tr><td class=\"font-bold\">5. खण्डीभवन (Fragmentation)</td><td>जीव का शरीर कई टुकड़ों में टूट जाता है और प्रत्येक टुकड़ा नया जीव बनाता है।</td><td>स्पाइरोगाइरा, यूलोथ्रिक्स, हाइड्रा</td></tr><tr><td class=\"font-bold\">6. पुनरुद्भवन (Regeneration)</td><td>कटे हुए शरीर के अंग से पुनः पूर्ण जीव का निर्माण।</td><td>प्लेनेरिया (<i>Planaria</i>), स्पंज, हाइड्रा</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.1.1\" data-section=\"theory\"><h2>1.1.1 पादपों में कायिक प्रवर्धन (Vegetative Propagation in Plants)</h2>\n<p class=\"ncert-concept-lead\">Runner, Rhizome (Ginger), Sucker, Tuber (Potato eyes), Offset (Water hyacinth — Terror of Bengal), Bulb (Onion), Leaf buds (Bryophyllum).</p>\n<ul><li>कन्द (Tuber): आलू (आँख/कक्षस्थ कलिका द्वारा) | प्रकन्द (Rhizome): अदरक, हल्दी, केला, बाँस | शल्ककन्द (Bulb): प्याज, लहसुन।</li><li>उपरिभूस्तारी (Runner): दूब घास | अंतःभूस्तारी (Sucker): पुदीना, गुलदाउदी | भूस्तरिका (Offset): जलकुंभी (Water Hyacinth)।</li><li>पत्ती द्वारा कायिक प्रवर्धन: पत्थरचट्टा (Bryophyllum) एवं Kalanchoe की पत्तियों के कटे किनारों से अपस्थानिक कलिकाएँ (Adventitious buds) निकलकर नया पौधा बनाती हैं।</li></ul>\n<div class=\"diagram-caption flex flex-wrap items-center justify-between gap-2\"><span class=\"flex-1 text-center\">चित्र 1.2: यीस्ट में मुकुलन (Budding in Yeast)</span></div></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.2\" data-section=\"theory\"><h2>1.2 लैंगिक जनन एवं जीवन की प्रावस्थाएँ (Sexual Reproduction &amp; Life Phases)</h2>\n<p class=\"ncert-concept-lead\">Juvenile/Vegetative → Reproductive → Senescent phase; Oestrus vs Menstrual cycle; Continuous vs Seasonal breeders.</p>\n<p data-pdf-block=\"true\" data-pdf-gap=\"1.2\"><b>परिभाषा:</b> वह जैविक प्रक्रम जिसमें कोई जीव अपने ही समान नए जीव (संतति/संतान) को जन्म देता है, <b>जनन</b> कहलाता है। जनन पृथ्वी पर पीढ़ी-दर-पीढ़ी <b>प्रजाति की निरंतरता (Continuity of Species)</b> बनाए रखता है।</p><div data-pdf-block=\"true\" data-pdf-gap=\"2\" class=\"box-flow print-avoid-break\"><span class=\"box-title\">🔄 जीवन चक्र का क्रम</span><div class=\"flow-chain\"><span class=\"flow-node\">जन्म (Birth)</span><span class=\"flow-arrow\">→</span><span class=\"flow-node\">वृद्धि (Growth)</span><span class=\"flow-arrow\">→</span><span class=\"flow-node\">परिपक्वता (Maturity)</span><span class=\"flow-arrow\">→</span><span class=\"flow-node\">जनन (Reproduction)</span><span class=\"flow-arrow\">→</span><span class=\"flow-node\">मृत्यु (Death)</span></div></div><div class=\"box-vvi my-2\"><div data-pdf-block=\"true\" data-pdf-keep-with-next=\"true\" data-pdf-gap=\"1\" class=\"box-title\">🔥 VVI बोर्ड प्रश्न (2/5 अंक): अलैंगिक एवं लैंगिक जनन में अंतर स्पष्ट करें</div><div class=\"overflow-x-auto\"></div></div><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg class=\"bio-svg\" viewBox=\"0 0 540 190\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"540\" height=\"190\" fill=\"#fff\" rx=\"6\"></rect><text x=\"270\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#991b1b\">द्विलिंगी पुष्प की अनुदैर्ध्य काट (L.S. of Bisexual Flower)</text><rect x=\"264\" y=\"152\" width=\"12\" height=\"30\" fill=\"#16a34a\"></rect><ellipse cx=\"270\" cy=\"148\" rx=\"28\" ry=\"12\" fill=\"#22c55e\" stroke=\"#14532d\" stroke-width=\"1.5\"></ellipse><path d=\"M245,148 Q205,158 190,136 Q220,138 245,140 Z\" fill=\"#4ade80\" stroke=\"#14532d\" stroke-width=\"1.5\"></path><path d=\"M295,148 Q335,158 350,136 Q320,138 295,140 Z\" fill=\"#4ade80\" stroke=\"#14532d\" stroke-width=\"1.5\"></path><path d=\"M250,140 Q180,105 188,48 Q228,60 258,128 Z\" fill=\"#fbcfe8\" stroke=\"#be185d\" stroke-width=\"1.8\"></path><path d=\"M290,140 Q360,105 352,48 Q312,60 282,128 Z\" fill=\"#fbcfe8\" stroke=\"#be185d\" stroke-width=\"1.8\"></path><path d=\"M252,138 Q226,95 224,62\" stroke=\"#ca8a04\" stroke-width=\"2.5\" fill=\"none\"></path><ellipse cx=\"224\" cy=\"56\" rx=\"9\" ry=\"5\" fill=\"#facc15\" stroke=\"#854d0e\" stroke-width=\"1.5\"></ellipse><path d=\"M288,138 Q314,95 316,62\" stroke=\"#ca8a04\" stroke-width=\"2.5\" fill=\"none\"></path><ellipse cx=\"316\" cy=\"56\" rx=\"9\" ry=\"5\" fill=\"#facc15\" stroke=\"#854d0e\" stroke-width=\"1.5\"></ellipse><ellipse cx=\"270\" cy=\"126\" rx=\"18\" ry=\"22\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2\"></ellipse><circle cx=\"270\" cy=\"126\" r=\"8\" fill=\"#fef08a\" stroke=\"#15803d\"></circle><rect x=\"265\" y=\"54\" width=\"10\" height=\"54\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2\"></rect><ellipse cx=\"270\" cy=\"50\" rx=\"14\" ry=\"7\" fill=\"#4ade80\" stroke=\"#15803d\" stroke-width=\"2\"></ellipse><line x1=\"224\" y1=\"56\" x2=\"138\" y2=\"48\" stroke=\"#334155\"></line><text x=\"134\" y=\"51\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\">परागकोष (Anther)</text><line x1=\"232\" y1=\"88\" x2=\"138\" y2=\"82\" stroke=\"#334155\"></line><text x=\"134\" y=\"85\" text-anchor=\"end\" font-size=\"11\">पुतंतु (Filament) [पुमंग]</text><line x1=\"196\" y1=\"108\" x2=\"138\" y2=\"115\" stroke=\"#334155\"></line><text x=\"134\" y=\"118\" text-anchor=\"end\" font-size=\"11\" fill=\"#be185d\">दलपुंज (Corolla)</text><line x1=\"205\" y1=\"145\" x2=\"138\" y2=\"148\" stroke=\"#334155\"></line><text x=\"134\" y=\"151\" text-anchor=\"end\" font-size=\"11\" fill=\"#15803d\">बाह्यदलपुंज (Calyx)</text><line x1=\"284\" y1=\"50\" x2=\"392\" y2=\"45\" stroke=\"#334155\"></line><text x=\"396\" y=\"48\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\">वर्तिकाग्र (Stigma)</text><line x1=\"275\" y1=\"80\" x2=\"392\" y2=\"78\" stroke=\"#334155\"></line><text x=\"396\" y=\"81\" font-size=\"11\" fill=\"#15803d\">वर्तिका (Style)</text><line x1=\"288\" y1=\"126\" x2=\"392\" y2=\"118\" stroke=\"#334155\"></line><text x=\"396\" y=\"121\" font-size=\"11\" fill=\"#15803d\">अण्डाशय व बीजाण्ड [जायांग]</text><line x1=\"296\" y1=\"150\" x2=\"392\" y2=\"152\" stroke=\"#334155\"></line><text x=\"396\" y=\"155\" font-size=\"11\">पुष्पासन (Thalamus)</text></svg></div><div class=\"table-scroll-wrap\" data-section=\"tables\"><table class=\"bio-table\" data-pdf-table=\"true\"><thead><tr><th>मासिक / ऋतुस्राव चक्र (Menstrual Cycle)</th><th>मदचक्र (Oestrus Cycle)</th></tr></thead><tbody><tr><td><b>प्राइमेट्स स्तनधारियों</b> (मानव, बन्दर, एप) में पाया जाता है।</td><td><b>नॉन-प्राइमेट्स स्तनधारियों</b> (गाय, भेड़, चूहा, हिरण, कुत्ता, बाघ) में।</td></tr><tr><td>चक्र के अंत में रक्तस्राव होता है (मानव में ~28 दिन)।</td><td>रक्तस्राव नहीं होता; निश्चित ऋतु में जनन (गाय में ~21 दिन)।</td></tr></tbody></table></div></section><section>\n<ul class=\"pl-5 list-disc space-y-1 marker:text-[#14532d]\"><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>अनुकूल परिस्थिति में (द्विविखण्डन):</b> अमीबा अनियमित आकार का एककोशिकीय जीव है जो <b>कूटपाद (Pseudopodia)</b> द्वारा भोजन ग्रहण करता है। विभाजन के समय पहले क्रोमोसोम द्विगुणित होते हैं → केन्द्रक विभाजन (Karyokinesis) → कोशिकाद्रव्य विभाजन (Cytokinesis) → 2 पुत्री अमीबा बनते हैं।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>प्रतिकूल परिस्थिति में (पुटीभवन व बहुविखण्डन):</b> अमीबा अपने कूटपाद समेटकर चारों ओर त्रि-स्तरीय कठोर आवरण बनाता है जिसे <b>पुटीभवन (Encystation)</b> कहते हैं। अनुकूल समय आने पर बहुविखण्डन (Multiple fission / Sporulation) द्वारा अनेक सूक्ष्म अमीबा (Pseudopodiospores) मुक्त होते हैं।</li></ul><img alt=\"चित्र 1.1: अमीबा में द्विविखण्डन (Binary Fission in Amoeba)\" class=\"ncert-custom-img\" style=\"display:none\"/></div><img alt=\"चित्र 1.2: यीस्ट में मुकुलन (Budding in Yeast)\" class=\"ncert-custom-img\" style=\"display:none\"/></div><img alt=\"चित्र 1.3: पादपों में कायिक प्रवर्ध (आलू, अदरक, पत्थरचट्टा, जलकुंभी)\" class=\"ncert-custom-img\" style=\"display:none\"/><img alt=\"चित्र 1.4: द्विलिंगी पुष्प के सहायक व प्राथमिक जनन अंग (L.S. of Bisexual Flower)\" class=\"ncert-custom-img\" style=\"display:none\"/><img alt=\"चित्र 1.5: समयुग्मक, असमयुग्मक एवं विषमयुग्मक (Types of Gametes — NCERT Fig. 1.5)\" class=\"ncert-custom-img\" style=\"display:none\"/><img alt=\"चित्र 1.6: स्व-परागण (Self Pollination) एवं पर-परागण (Cross Pollination)\" class=\"ncert-custom-img\" style=\"display:none\"/><img alt=\"चित्र 1.7: भ्रूण विदलन (Cleavage) एवं कैल्सियम कार्बोनेट (CaCO₃) कवच युक्त अण्डा\" class=\"ncert-custom-img\" style=\"display:none\"/><div class=\"diagram-caption flex flex-wrap items-center justify-between gap-2\"><span class=\"flex-1 text-center\">चित्र 1.7: भ्रूण विदलन (Cleavage) एवं कैल्सियम कार्बोनेट (CaCO₃) कवच युक्त अण्डा</span></div><div class=\"box-vvi my-2\"><div data-pdf-block=\"true\" data-pdf-keep-with-next=\"true\" data-pdf-gap=\"1\" class=\"box-title\">🔥 VVI बोर्ड अंतर (2/5 अंक): अण्डप्रजक (Oviparous) बनाम सजीव प्रजक (Viviparous)</div><div class=\"overflow-x-auto\"></div></div><div class=\"box-vvi my-2\"><div data-pdf-block=\"true\" data-pdf-keep-with-next=\"true\" data-pdf-gap=\"1\" class=\"box-title\">🔥 VVI बोर्ड अंतर (2 अंक): मासिक चक्र (Menstrual Cycle) बनाम मदचक्र (Oestrus Cycle)</div><div class=\"overflow-x-auto\"></div></div><div class=\"box-ncert my-2\"><div data-pdf-block=\"true\" data-pdf-keep-with-next=\"true\" data-pdf-gap=\"1\" class=\"box-title\">⭐ पुष्पीय पादपों में निषेचन पश्च परिवर्तन (VVI Objective Table)</div><div class=\"overflow-x-auto\"></div></div></section>\n<ul><li>जीवों की लिंगता: एकलिंगी (मानव, पपीता, खजूर) | उभयलिंगी/द्विलिंगी (केंचुआ, जोंक, स्पंज, फीताकृमि, गुड़हल, मटर)।</li></ul>\n<div class=\"diagram-caption flex flex-wrap items-center justify-between gap-2\"><span class=\"flex-1 text-center\">चित्र 1.3: पादपों में कायिक प्रवर्ध (आलू, अदरक, पत्थरचट्टा, जलकुंभी)</span></div>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.2.1\" data-section=\"theory\"><h2>1.2.1 निषेचन-पूर्व घटनाएँ (युग्मकजनन एवं युग्मक स्थानांतरण) (Pre-Fertilisation Events (Gametogenesis &amp; Gamete Transfer))</h2>\n<p class=\"ncert-concept-lead\">Homogametes vs Heterogametes; Meiocytes (2n → n); Monoecious vs Dioecious organisms.</p>\n<ul><li>(I) निषेचन-पूर्व घटनाएँ: युग्मकजनन (युग्मक सदैव अगुणित n — समयुग्मक Cladophora/Ulothrix, असमयुग्मक Fucus, विषमयुग्मक मनुष्य/Chara) तथा युग्मक स्थानांतरण (शैवाल, ब्रायोफाइट्स व टेरिडोफाइट्स में माध्यम जल; पुष्पी पादपों में परागण)।</li><li>(II) निषेचन (Syngamy): अगुणित नर व मादा युग्मक के संलयन से द्विगुणित युग्मनज (2n) का निर्माण। बाह्य निषेचन (शैवाल, मछलियाँ, उभयचर/मेंढक) तथा आंतरिक निषेचन (सरीसृप, पक्षी, स्तनधारी, पुष्पी पादप)।</li></ul>\n<ul><li><strong>उभयलिंगाश्रयी एवं एकलिंगाश्रयी (Monoecious & Dioecious):</strong> एक ही पादप पर नर व मादा पुष्प होना उभयलिंगाश्रयी (कुकुरबिटा, नारियल) तथा अलग-अलग पादप पर होना एकलिंगाश्रयी (पपीता, खजूर) कहलाता है।</li></ul>\n<div class=\"diagram-caption flex flex-wrap items-center justify-between gap-2\"><span class=\"flex-1 text-center\">चित्र 1.4: द्विलिंगी पुष्प के सहायक व प्राथमिक जनन अंग (L.S. of Bisexual Flower)</span></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.2.2\" data-section=\"theory\"><h2>1.2.2 निषेचन (युग्मक संलयन एवं अनिषेकजनन) (Fertilisation (Syngamy &amp; Parthenogenesis))</h2>\n<p class=\"ncert-concept-lead\">External vs Internal fertilisation; Parthenogenesis in rotifers, honeybees, some lizards & turkey.</p>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> निषेचन (युग्मक संलयन एवं अनिषेकजनन) अध्याय 1 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: External vs Internal fertilisation; Parthenogenesis in rotifers, honeybees, some lizards & turkey.</li>\n            <li><strong>बोर्ड परीक्षा फोकस:</strong> इस NCERT उप-टॉपिक की परिभाषा, SI मात्रक, शर्तें एवं व्यंजक 1-अंक, 2-अंक तथा 5-अंक के प्रश्नों के लिए अत्यंत उपयोगी हैं।</li>\n          </ul>\n<ul><li><strong>अनिषेकजनन (Parthenogenesis):</strong> बिना निषेचन के मादा युग्मक (अण्डाणु) से सीधे नए जीव का विकास; उदाहरण—रोटीफर्स, मधुमक्खी (ड्रोन), कुछ छिपकलियाँ तथा टर्की पक्षी।</li></ul>\n<div class=\"diagram-caption flex flex-wrap items-center justify-between gap-2\"><span class=\"flex-1 text-center\">चित्र 1.6: स्व-परागण (Self Pollination) एवं पर-परागण (Cross Pollination)</span></div><h3 data-pdf-block=\"true\" data-pdf-keep-with-next=\"true\" data-pdf-gap=\"1\" class=\"sub-heading print-heading\">(2) निषेचन (Fertilisation / Syngamy) एवं अनिषेक जनन</h3><p data-pdf-block=\"true\" data-pdf-gap=\"1.1\">नर युग्मक (n) तथा मादा युग्मक (n) का संलयन होकर द्विगुणित <b>युग्मनज (Zygote, 2n)</b> बनना <b>निषेचन</b> कहलाता है।</p><div class=\"overflow-x-auto my-2\"><table class=\"bio-table\" data-pdf-table=\"true\"><thead><tr><th>बाह्य निषेचन (External Fertilisation)</th><th>अन्तः निषेचन (Internal Fertilisation)</th></tr></thead><tbody><tr><td>मादा शरीर के बाहर (जल माध्यम में) होता है।</td><td>मादा शरीर के भीतर होता है।</td></tr><tr><td>युग्मक बड़ी संख्या में बनते हैं; संतान परभक्षियों से असुरक्षित।</td><td>कम अण्डाणु बनते हैं; भ्रूण सुरक्षित रहता है।</td></tr><tr><td>उदा.: मेंढक (उभयचर), अधिकांश शैवाल, अस्थिल मछलियाँ।</td><td>उदा.: मनुष्य, पक्षी, सरीसृप, स्तनधारी, उच्च पादप।</td></tr></tbody></table></div><div data-pdf-block=\"true\" data-pdf-gap=\"2\" class=\"box-vvi print-avoid-break\"><span class=\"box-title\">🔥 VVI बोर्ड प्रश्न (2 अंक): अनिषेक जनन (Parthenogenesis) क्या है?</span>जब मादा युग्मक <b>बिना निषेचन</b> के ही विकसित होकर नए जीव का निर्माण करता है, तो इसे <b>अनिषेक जनन (Parthenogenesis)</b> कहते हैं।<br/><b>उदाहरण:</b> मधुमक्खी (नर ड्रोन), रोटीफर्स (Rotifers), कुछ छिपकलियाँ, टर्की पक्षी (Turkey bird) तथा पौधों में <i>Actinidia alpina</i>।</div><h3 data-pdf-block=\"true\" data-pdf-keep-with-next=\"true\" data-pdf-gap=\"1\" class=\"sub-heading print-heading\">(3) निषेचन पश्च घटनाएँ (Post-fertilisation Events)</h3><ul class=\"pl-5 list-disc space-y-1 marker:text-[#14532d]\"><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>युग्मनज (Zygote, 2n):</b> एकल द्विगुणित कोशिका जो एक पीढ़ी से दूसरी पीढ़ी के बीच की महत्वपूर्ण कड़ी है।</li><li data-pdf-block=\"true\" data-pdf-gap=\"1.1\"><b>भ्रूणोद्भव (Embryogenesis):</b> (1) <b>कोशिका विभाजन / विदलन (Mitotic Cleavage)</b> — 1 → 2 → 4 → 8 → 16 → ... → 1024; (2) <b>कोशिका विभेदीकरण (Cell Differentiation)</b> — विशेष ऊतक व अंग निर्माण।</li></ul><div data-pdf-block=\"true\" data-pdf-gap=\"2.2\" class=\"diagram-slot print-avoid-break\"><div class=\"diagram-slot-body\"><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg class=\"bio-svg\" viewBox=\"0 0 620 155\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"620\" height=\"155\" fill=\"#f8fafc\" rx=\"6\"></rect><text x=\"310\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a8a\">युग्मनज विदलन (Cleavage) एवं अण्डप्रजक अण्डे (CaCO₃ कवच) की संरचना</text><circle cx=\"48\" cy=\"78\" r=\"18\" fill=\"#fca5a5\" stroke=\"#991b1b\" stroke-width=\"2\"></circle><text x=\"48\" y=\"82\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\">2n (1)</text><text x=\"76\" y=\"82\" font-size=\"15\" fill=\"#dc2626\">→</text><circle cx=\"112\" cy=\"78\" r=\"18\" fill=\"#fed7aa\" stroke=\"#9a3412\" stroke-width=\"2\"></circle><line x1=\"112\" y1=\"60\" x2=\"112\" y2=\"96\" stroke=\"#9a3412\" stroke-width=\"1.5\"></line><text x=\"112\" y=\"112\" text-anchor=\"middle\" font-size=\"10\">2-कोशिका</text><text x=\"140\" y=\"82\" font-size=\"15\" fill=\"#dc2626\">→</text><circle cx=\"176\" cy=\"78\" r=\"18\" fill=\"#fde68a\" stroke=\"#854d0e\" stroke-width=\"2\"></circle><line x1=\"176\" y1=\"60\" x2=\"176\" y2=\"96\" stroke=\"#854d0e\" stroke-width=\"1.5\"></line><line x1=\"158\" y1=\"78\" x2=\"194\" y2=\"78\" stroke=\"#854d0e\" stroke-width=\"1.5\"></line><text x=\"176\" y=\"112\" text-anchor=\"middle\" font-size=\"10\">4-कोशिका</text><text x=\"204\" y=\"82\" font-size=\"15\" fill=\"#dc2626\">→</text><circle cx=\"242\" cy=\"78\" r=\"20\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"></circle><circle cx=\"235\" cy=\"72\" r=\"5\" fill=\"#4ade80\" stroke=\"#166534\"></circle><circle cx=\"249\" cy=\"72\" r=\"5\" fill=\"#4ade80\" stroke=\"#166534\"></circle><circle cx=\"235\" cy=\"84\" r=\"5\" fill=\"#4ade80\" stroke=\"#166534\"></circle><circle cx=\"249\" cy=\"84\" r=\"5\" fill=\"#4ade80\" stroke=\"#166534\"></circle><text x=\"242\" y=\"112\" text-anchor=\"middle\" font-size=\"10\">भ्रूण (8→16→1024)</text><text x=\"145\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">समसूत्री विदलन (Cleavage)</text><line x1=\"305\" y1=\"30\" x2=\"305\" y2=\"145\" stroke=\"#cbd5e1\" stroke-dasharray=\"4,3\"></line><ellipse cx=\"425\" cy=\"86\" rx=\"68\" ry=\"44\" fill=\"#fffbeb\" stroke=\"#78350f\" stroke-width=\"2.5\"></ellipse><path d=\"M366,68 Q380,86 366,104\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.5\"></path><circle cx=\"430\" cy=\"86\" r=\"22\" fill=\"#facc15\" stroke=\"#ca8a04\" stroke-width=\"1.8\"></circle><circle cx=\"422\" cy=\"78\" r=\"4\" fill=\"#dc2626\"></circle><line x1=\"470\" y1=\"54\" x2=\"518\" y2=\"42\" stroke=\"#334155\"></line><text x=\"522\" y=\"45\" font-size=\"10.5\" font-weight=\"700\">CaCO₃ कवच</text><line x1=\"468\" y1=\"74\" x2=\"518\" y2=\"70\" stroke=\"#334155\"></line><text x=\"522\" y=\"73\" font-size=\"10.5\">एल्ब्यूमिन (जल+प्रोटीन)</text><line x1=\"448\" y1=\"90\" x2=\"518\" y2=\"96\" stroke=\"#334155\"></line><text x=\"522\" y=\"99\" font-size=\"10.5\">योक / पीतक (Yolk)</text><line x1=\"368\" y1=\"86\" x2=\"332\" y2=\"118\" stroke=\"#334155\"></line><text x=\"315\" y=\"132\" font-size=\"10\">वायुकोष (Air cell)</text></svg></div><div class=\"diagram-svg-wrap\" style=\"display:block\"><svg class=\"bio-svg\" viewBox=\"0 0 600 135\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"135\" fill=\"#eff6ff\" rx=\"6\"></rect><text x=\"300\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a8a\">युग्मकों के प्रकार (Types of Gametes — NCERT Fig. 1.5)</text><ellipse cx=\"82\" cy=\"74\" rx=\"12\" ry=\"18\" fill=\"#60a5fa\" stroke=\"#1e40af\" stroke-width=\"1.8\"></ellipse><path d=\"M78,56 Q68,36 62,38 M86,56 Q96,36 102,38\" stroke=\"#1e40af\" stroke-width=\"1.5\" fill=\"none\"></path><ellipse cx=\"128\" cy=\"74\" rx=\"12\" ry=\"18\" fill=\"#60a5fa\" stroke=\"#1e40af\" stroke-width=\"1.8\"></ellipse><path d=\"M124,56 Q114,36 108,38 M132,56 Q142,36 148,38\" stroke=\"#1e40af\" stroke-width=\"1.5\" fill=\"none\"></path><text x=\"105\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">1. समयुग्मक (Isogametes)</text><text x=\"105\" y=\"126\" text-anchor=\"middle\" font-size=\"10\">(क्लैडोफोरा / क्लैमाइडोमोनास)</text><ellipse cx=\"275\" cy=\"76\" rx=\"10\" ry=\"14\" fill=\"#a78bfa\" stroke=\"#5b21b6\" stroke-width=\"1.8\"></ellipse><path d=\"M272,62 Q265,45 258,47 M278,62 Q285,45 292,47\" stroke=\"#5b21b6\" stroke-width=\"1.5\" fill=\"none\"></path><ellipse cx=\"325\" cy=\"72\" rx=\"16\" ry=\"22\" fill=\"#a78bfa\" stroke=\"#5b21b6\" stroke-width=\"1.8\"></ellipse><path d=\"M320,50 Q310,34 302,36 M330,50 Q340,34 348,36\" stroke=\"#5b21b6\" stroke-width=\"1.5\" fill=\"none\"></path><text x=\"300\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">2. असमयुग्मक (Anisogametes)</text><text x=\"300\" y=\"126\" text-anchor=\"middle\" font-size=\"10\">(असमान आकार, दोनों गतिशील)</text><circle cx=\"475\" cy=\"72\" r=\"24\" fill=\"#fca5a5\" stroke=\"#b91c1c\" stroke-width=\"2\"></circle><circle cx=\"475\" cy=\"72\" r=\"8\" fill=\"#991b1b\"></circle><text x=\"475\" y=\"42\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#991b1b\">मादा (अगतिशील)</text><ellipse cx=\"528\" cy=\"65\" rx=\"6\" ry=\"9\" fill=\"#2563eb\"></ellipse><path d=\"M528,74 Q538,85 526,95 Q518,102 532,108\" stroke=\"#2563eb\" stroke-width=\"2\" fill=\"none\"></path><text x=\"546\" y=\"55\" font-size=\"9.5\" fill=\"#1d4ed8\">नर (गतिशील)</text><text x=\"505\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">3. विषमयुग्मक (Heterogametes)</text><text x=\"505\" y=\"126\" text-anchor=\"middle\" font-size=\"10\">(फ्यूकस, कारा, मानव)</text></svg></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.2.3\" data-section=\"theory\"><h2>1.2.3 निषेचन-पश्च घटनाएँ (युग्मनज एवं भ्रूणोद्भव) (Post-Fertilisation Events (Zygote &amp; Embryogenesis))</h2>\n<p class=\"ncert-concept-lead\">Oviparous vs Viviparous; Ovary → Fruit, Ovule → Seed, Pericarp protects seeds.</p>\n<ul><li>(III) निषेचन-पश्च घटनाएँ: युग्मनज में समसूत्री विभाजन व कोशिका विभेदीकरण से भ्रूणोद्भव (Embryogenesis)। अण्डप्रजक जीवों के अण्डों पर CaCO₃ का कठोर कवच होता है। पुष्पी पादपों में युग्मनज ➔ भ्रूण, बीजाण्ड ➔ बीज, अण्डाशय ➔ फल तथा अण्डाशय भित्ति ➔ फलभित्ति बनती है।</li></ul>\n<ul><li><strong>अण्डप्रजक एवं सजीवप्रजक (Oviparous & Viviparous):</strong> अण्डप्रजक जीव CaCO₃ कवच युक्त अण्डे देते हैं (सरीसृप, पक्षी), जबकि सजीवप्रजक मादा शरीर के भीतर भ्रूण विकसित कर शिशु को जन्म देते हैं (मानव, स्तनधारी)।</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\" data-pdf-table=\"true\"><thead><tr><th>अण्डप्रजक जन्तु (Oviparous)</th><th>सजीव प्रजक जन्तु (Viviparous)</th></tr></thead><tbody><tr><td>निषेचित या अनिषेचित <b>अण्डे</b> देते हैं (मादा शरीर के बाहर विकास)।</td><td>मादा शरीर के भीतर भ्रूण विकसित होकर <b>प्रसव (Parturition)</b> से शिशु जन्म।</td></tr><tr><td>अण्डों पर <b>CaCO<sub>3</sub></b> का कवच होता है; <b>उष्मायन अवधि</b> के बाद स्फुटन (Hatching)।</td><td>उचित देखभाल व संरक्षण के कारण जीवित रहने की संभावना <b>अधिक</b>।</td></tr><tr><td>उदा.: सरीसृप (छिपकली, साँप), पक्षी, मुर्गी।</td><td>उदा.: मनुष्य, कुत्ता, गाय, अधिकांश स्तनधारी।</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\" data-pdf-table=\"true\"><thead><tr><th>निषेचन पूर्व संरचना</th><th>निषेचन पश्च रूपांतरित संरचना</th></tr></thead><tbody><tr><td class=\"font-bold\">युग्मनज (Zygote, 2n)</td><td><b>भ्रूण (Embryo)</b></td></tr><tr><td class=\"font-bold\">बीजाण्ड (Ovule)</td><td><b>बीज (Seed)</b></td></tr><tr><td class=\"font-bold\">अण्डाशय (Ovary)</td><td><b>फल (Fruit)</b></td></tr><tr><td class=\"font-bold\">अण्डाशय भित्ति (Ovary Wall)</td><td><b>फलभित्ति (Pericarp)</b> — बीज की रक्षा करती है</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 1.2.3)</div>\n    <div class=\"ncert-intext-q\">बाह्य निषेचन की क्या हानियाँ हैं? अण्डप्रजक की तुलना में सजीवप्रजक संतति अधिक सुरक्षित क्यों होती है?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">बाह्य निषेचन में युग्मक बड़ी संख्या में नष्ट हो जाते हैं तथा उत्पन्न संतानें परभक्षियों से असुरक्षित रहती हैं। सजीवप्रजक में भ्रूण का विकास मादा शरीर के भीतर सुरक्षित वातावरण व पोषण में होता है, जबकि अण्डप्रजक के CaCO₃ कवच युक्त अण्डे बाहरी खतरों के संपर्क में रहते हैं।</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>परीक्षा-उपयोगी मुख्य तथ्य (Board VVI One-Liners)</h3><ul><li>बंगाल का आतंक (Terror of Bengal): जलकुंभी (Water Hyacinth / Eichhornia) स्थिर जल में भूस्तरिका (Offset) द्वारा तेजी से फैलकर जल से सारी घुली ऑक्सीजन खींच लेती है, जिससे मछलियाँ मर जाती हैं।</li><li>अनोखी पुष्पन घटना: बाँस (Bamboo) अपने पूरे जीवनकाल (50–100 वर्ष) में केवल एक बार पुष्प देता है। नीला कुरेंजी (Strobilanthus kunthiana) प्रत्येक 12 वर्ष में एक बार पुष्प देता है (केरल, कर्नाटक, तमिलनाडु की पहाड़ियों में)।</li><li>संख्यात्मक नियम (VVI): 1 अर्द्धसूत्री विभाजन से 4 शुक्राणु बनते हैं, अतः 124 शुक्राणुओं के निर्माण हेतु 124 ÷ 4 = 31 अर्द्धसूत्री विभाजन आवश्यक होते हैं।</li><li>एककोशिकीय जीव (अमीबा) प्राकृतिक मृत्यु से मुक्त (अमर) माने जाते हैं तथा शैवाल, कवक व ब्रायोफाइट्स का मुख्य पादप काय अगुणित (Haploid) होता है।</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"1.EX\" data-section=\"theory\">\n    <h2>📘 NCERT हल किए गए उदाहरण (Solved Examples — अध्याय 1)</h2>\n    <p class=\"ncert-sec-intro\">बोर्ड परीक्षा में पूरे अंक पाने हेतु चरण-दर-चरण हल, सूत्र एवं व्यंजक:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 1.1</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">अलैंगिक जनन क्या है? जीवों में पाए जाने वाले अलैंगिक जनन की प्रमुख विधियों का सचित्र वर्णन करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>परिभाषा: एकल जनक द्वारा बिना युग्मक संलयन के क्लोन संतति उत्पन्न करना अलैंगिक जनन है।</li><li>1. द्विविखण्डन (अमीबा, पैरामीशियम): केन्द्रक व कोशिकाद्रव्य विभाजन से दो पुत्री जीव।</li><li>2. मुकुलन (यीस्ट, हाइड्रा): जनक शरीर पर कलिका (Bud) बनकर अलग होना।</li><li>3. बीजाणुजनन: क्लैमाइडोमोनास में चलबीजाणु (Zoospores) तथा पेनिसिलियम में कोनिडिया।</li><li>4. जेम्यूल (स्पंज), खण्डीभवन (स्पाइरोगाइरा), पुनरुद्भवन (प्लेनेरिया) एवं कायिक प्रवर्धन (आलू, अदरक, पत्थरचट्टा)।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 1.2</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">लैंगिक जनन की प्रमुख घटनाओं (निषेचन-पूर्व, निषेचन तथा निषेचन-पश्च) का विस्तारपूर्वक वर्णन करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>1. निषेचन-पूर्व घटनाएँ: (क) युग्मकजनन — अर्द्धसूत्री विभाजन द्वारा अगुणित (n) समयुग्मक/असमयुग्मक/विषमयुग्मक निर्माण; (ख) युग्मक स्थानांतरण — निम्न पादपों में जल माध्यम व पुष्पी पादपों में परागण।</li><li>2. निषेचन (Syngamy): नर व मादा युग्मक के संलयन से द्विगुणित युग्मनज (2n) का निर्माण — बाह्य निषेचन (मेंढक) तथा आंतरिक निषेचन (मनुष्य, पक्षी)।</li><li>3. निषेचन-पश्च घटनाएँ: युग्मनज से समसूत्री विदलन व कोशिका विभेदीकरण द्वारा भ्रूणोद्भव (Embryogenesis)।</li><li>4. अण्डप्रजक बनाम सजीवप्रजक विकास तथा पुष्पीय पादपों में बीजाण्ड ➔ बीज, अण्डाशय ➔ फल एवं अण्डाशय भित्ति ➔ फलभित्ति का निर्माण।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 1.3</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">अलैंगिक जनन द्वारा उत्पन्न संतति को क्लोन (Clone) क्यों कहा जाता है?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>अलैंगिक जनन में केवल एक ही जनक भाग लेता है तथा अर्द्धसूत्री विभाजन या युग्मक संलयन नहीं होता।</li><li>अतः उत्पन्न संतति आकारिकी (बाह्य रूप) एवं आनुवंशिक रूप से अपने जनक तथा एक-दूसरे के पूर्णतः समान होती है, जिसे क्लोन कहते हैं।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 1.4</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">जलकुंभी को \"बंगाल का आतंक (Terror of Bengal)\" क्यों कहा जाता है?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>जलकुंभी (Eichhornia) स्थिर जल में भूस्तरिका (Offset) द्वारा अत्यंत तीव्र गति से फैलने वाला विदेशी खरपतवार है।</li><li>यह जल से घुलित ऑक्सीजन (O₂) खींच लेती है, जिससे मछलियाँ व अन्य जलीय जीव मरने लगते हैं। इसी कारण इसे बंगाल का आतंक कहते हैं।</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"1.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT अंतिम अभ्यास प्रश्नोत्तर (Final Chapter-End Exercise — अध्याय 1)</h2>\n    <p class=\"ncert-sec-intro\">संपूर्ण बोर्ड-स्तरीय उत्तर देखने के लिए किसी भी NCERT अभ्यास प्रश्न पर टैप करें:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.1</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">अलैंगिक जनन द्वारा उत्पन्न संतति को क्लोन (Clone) क्यों कहा जाता है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>अलैंगिक जनन में केवल एक ही जनक भाग लेता है तथा अर्द्धसूत्री विभाजन या युग्मक संलयन नहीं होता।</li><li>अतः उत्पन्न संतति आकारिकी (बाह्य रूप) एवं आनुवंशिक रूप से अपने जनक तथा एक-दूसरे के पूर्णतः समान होती है, जिसे क्लोन कहते हैं।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.2</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">जलकुंभी को \"बंगाल का आतंक (Terror of Bengal)\" क्यों कहा जाता है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>जलकुंभी (Eichhornia) स्थिर जल में भूस्तरिका (Offset) द्वारा अत्यंत तीव्र गति से फैलने वाला विदेशी खरपतवार है।</li><li>यह जल से घुलित ऑक्सीजन (O₂) खींच लेती है, जिससे मछलियाँ व अन्य जलीय जीव मरने लगते हैं। इसी कारण इसे बंगाल का आतंक कहते हैं।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.3</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">कायिक प्रवर्धन क्या है? किन्हीं चार कायिक प्रवर्धों के उदाहरण दें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>पादपों के कायिक भागों (जड़, तना, पत्ती) से नए पौधे का निर्माण कायिक प्रवर्धन कहलाता है।</li><li>उदाहरण: (1) आलू — कन्द (आँख), (2) अदरक/केला — प्रकन्द, (3) जलकुंभी — भूस्तरिका (Offset), (4) पत्थरचट्टा — पत्ती की अपस्थानिक कलिका।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.4</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">बाह्य निषेचन की क्या हानियाँ हैं? अण्डप्रजक की तुलना में सजीवप्रजक संतति अधिक सुरक्षित क्यों होती है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>बाह्य निषेचन में युग्मक बड़ी संख्या में नष्ट हो जाते हैं तथा उत्पन्न संतानें परभक्षियों से असुरक्षित रहती हैं।</li><li>सजीवप्रजक में भ्रूण का विकास मादा शरीर के भीतर सुरक्षित वातावरण व पोषण में होता है, जबकि अण्डप्रजक के CaCO₃ कवच युक्त अण्डे बाहरी खतरों के संपर्क में रहते हैं।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.5</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">मासिक चक्र (Menstrual cycle) एवं मद चक्र (Oestrus cycle) में दो प्रमुख अंतर लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>मासिक चक्र प्राइमेट्स (मानव, बंदर, एप) में होता है तथा इसमें रक्तस्राव होता है (~28 दिन)।</li><li>मद चक्र नॉन-प्राइमेट्स (गाय, भेड़, कुत्ता, हिरण) में होता है तथा इसमें रक्तस्राव नहीं होता।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.6</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">अनिषेकजनन (Parthenogenesis) को उदाहरण सहित परिभाषित करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>बिना निषेचन के मादा युग्मक से सीधे नए जीव का विकास अनिषेकजनन (Parthenogenesis) कहलाता है।</li><li>उदाहरण: मधुमक्खी (नर ड्रोन), रोटीफर्स, कुछ छिपकलियाँ तथा टर्की पक्षी।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.7</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">अलैंगिक जनन क्या है? जीवों में पाए जाने वाले अलैंगिक जनन की प्रमुख विधियों का सचित्र वर्णन करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>परिभाषा: एकल जनक द्वारा बिना युग्मक संलयन के क्लोन संतति उत्पन्न करना अलैंगिक जनन है।</li><li>1. द्विविखण्डन (अमीबा, पैरामीशियम): केन्द्रक व कोशिकाद्रव्य विभाजन से दो पुत्री जीव।</li><li>2. मुकुलन (यीस्ट, हाइड्रा): जनक शरीर पर कलिका (Bud) बनकर अलग होना।</li><li>3. बीजाणुजनन: क्लैमाइडोमोनास में चलबीजाणु (Zoospores) तथा पेनिसिलियम में कोनिडिया।</li><li>4. जेम्यूल (स्पंज), खण्डीभवन (स्पाइरोगाइरा), पुनरुद्भवन (प्लेनेरिया) एवं कायिक प्रवर्धन (आलू, अदरक, पत्थरचट्टा)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.8</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">लैंगिक जनन की प्रमुख घटनाओं (निषेचन-पूर्व, निषेचन तथा निषेचन-पश्च) का विस्तारपूर्वक वर्णन करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. निषेचन-पूर्व घटनाएँ: (क) युग्मकजनन — अर्द्धसूत्री विभाजन द्वारा अगुणित (n) समयुग्मक/असमयुग्मक/विषमयुग्मक निर्माण; (ख) युग्मक स्थानांतरण — निम्न पादपों में जल माध्यम व पुष्पी पादपों में परागण।</li><li>2. निषेचन (Syngamy): नर व मादा युग्मक के संलयन से द्विगुणित युग्मनज (2n) का निर्माण — बाह्य निषेचन (मेंढक) तथा आंतरिक निषेचन (मनुष्य, पक्षी)।</li><li>3. निषेचन-पश्च घटनाएँ: युग्मनज से समसूत्री विदलन व कोशिका विभेदीकरण द्वारा भ्रूणोद्भव (Embryogenesis)।</li><li>4. अण्डप्रजक बनाम सजीवप्रजक विकास तथा पुष्पीय पादपों में बीजाण्ड ➔ बीज, अण्डाशय ➔ फल एवं अण्डाशय भित्ति ➔ फलभित्ति का निर्माण।</li></ul>\n        </details>\n      </div>\n  </section></div></div>",
+  "unitLabelEn": "Unit VI · Reproduction",
+  "overviewEn": "Reproduction is a biological process in which an organism gives rise to young ones (offspring) similar to itself. It ensures continuity of species generation after generation. This chapter covers lifespan, asexual reproduction (binary fission, budding, spores, vegetative propagules), and sexual reproduction events (pre-fertilisation, fertilisation, post-fertilisation).",
+  "keyPointGroupsEn": [
+    {
+      "heading": "Lifespan & Immortality of Unicellular Organisms",
+      "points": [
+        "Lifespan is the period from birth to natural death of an organism (Butterfly: 1–2 weeks; Sequoia tree: 3000–4000 years).",
+        "Lifespan is not correlated with body size: Crow (15 years) and Parrot (140 years) have similar size; Mango tree has much shorter lifespan than Peepal tree.",
+        "Single-celled organisms (e.g., Amoeba) have no natural death because the parent cell divides by binary fission into two daughter cells."
+      ]
+    },
+    {
+      "heading": "Asexual Reproduction & Vegetative Propagation",
+      "points": [
+        "Clone: Morphologically and genetically identical individuals formed by asexual reproduction.",
+        "Modes: Binary fission (Amoeba, Paramecium), Budding (Yeast, Hydra), Zoospores (Chlamydomonas), Conidia (Penicillium), Gemmules (Sponges), Fragmentation (Spirogyra), Regeneration (Planaria).",
+        "Vegetative propagules: Rhizome (Ginger, Banana, Bamboo), Tuber eyes (Potato), Bulb (Onion, Garlic), Runner (Grass), Sucker (Mint), Offset (Water Hyacinth — 'Terror of Bengal', Pistia), Bulbil (Agave), Leaf adventitious buds (Bryophyllum)."
+      ]
+    },
+    {
+      "heading": "Sexual Reproduction Phases & Events",
+      "points": [
+        "Three life phases: Juvenile/Vegetative phase, Reproductive phase, and Senescent phase.",
+        "Unusual flowering: Bamboo flowers once in 50–100 years; Neelakuranji (Strobilanthes kunthiana) flowers once every 12 years (2006, 2018).",
+        "Events: Pre-fertilisation (Gametogenesis & Gamete transfer), Fertilisation/Syngamy (External vs Internal; Parthenogenesis), Post-fertilisation (Zygote, Embryogenesis, Oviparous vs Viviparous)."
+      ]
+    }
+  ],
+  "tableEn": {
+    "title": "Difference Between Asexual and Sexual Reproduction (VVI 2/5 Marks)",
+    "headers": [
+      "No.",
+      "Asexual Reproduction",
+      "Sexual Reproduction"
+    ],
+    "rows": [
+      [
+        "1",
+        "Involves only a single parent.",
+        "Involves two parents of opposite sex (male and female)."
+      ],
+      [
+        "2",
+        "No gamete formation or fertilisation occurs.",
+        "Gametes form by meiosis and fuse during fertilisation."
+      ],
+      [
+        "3",
+        "Simple and rapid process.",
+        "Complex and slow process."
+      ],
+      [
+        "4",
+        "Offspring are morphologically and genetically identical to parent (Clones).",
+        "Offspring show genetic variations (not clones)."
+      ],
+      [
+        "5",
+        "Examples: Amoeba, Yeast, Hydra, Bacteria, Algae.",
+        "Examples: Humans, Birds, Flowering plants, Mammals."
+      ]
+    ]
+  },
+  "importantFactsEn": [
+    "Water Hyacinth (Eichhornia crassipes) is called the 'Terror of Bengal' because it spreads rapidly via offsets and drains dissolved O2, killing fish.",
+    "Neelakuranji (Strobilanthes kunthiana) flowers once in 12 years; Bamboo flowers once in 50–100 years.",
+    "Oestrus cycle occurs in non-primate mammals (Cow, Sheep, Dog, Deer); Menstrual cycle occurs in primates (Human, Monkey, Ape).",
+    "Post-fertilisation changes in flowering plants: Zygote -> Embryo, Ovule -> Seed, Ovary -> Fruit, Ovary wall -> Pericarp."
+  ],
+  "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"1.1\" data-section=\"theory\"><h2>1.1 Lifespan &amp; Asexual Reproduction</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Reproduction is a biological process in which an organism gives rise to young ones (offspring) similar to itself. It ensures continuity of species generation after generation. This chapter covers lifespan, asexual reproduction (binary fission, budding, spores, vegetative propagules), and sexual reproduction events (pre-fertilisation, fertilisation, post-fertilisation).</p>\n<p class=\"ncert-concept-lead\">Binary fission (Amoeba), Budding (Yeast), Zoospores (Chlamydomonas), Conidia (Penicillium), Gemmules (Sponge).</p>\n<ul class=\"note-list\">\n<li data-pdf-block=\"true\"><b>Lifespan:</b> The period from the <b>birth to the natural death</b> of an organism represents its lifespan.</li>\n<li data-pdf-block=\"true\">Lifespan varies widely across organisms — from a few days to several thousand years. Examples: <b>Butterfly: 1–2 weeks</b> and <b>Sequoia tree: 3000–4000 years</b>.</li>\n<li data-pdf-block=\"true\">Lifespan is <b>not necessarily correlated with body size</b>. For example, <b>Parrot (140 years)</b> and <b>Crow (15 years)</b> are almost equal in size yet show a huge difference in lifespan. Similarly, a <b>Mango</b> tree has a much shorter lifespan than a <b>Peepal</b> tree.</li>\n</ul>\n<div class=\"box-ncert\" data-section=\"vvi\" data-pdf-block=\"true\"><span class=\"box-title\">⭐ NCERT Key Fact: Immortality of Unicellular Organisms</span>Death of every organism is certain, except <b>unicellular organisms</b> such as <b>Amoeba</b>. Single-celled organisms undergo no natural death because upon maturity the parent cell divides by binary fission into two new daughter individuals.</div>\n\n<div class=\"box-flow\" data-pdf-block=\"true\"><span class=\"box-title\">🔹 Two Key Stages of Cell Division</span><b>1. Karyokinesis:</b> Division of the cell nucleus.<br/><b>2. Cytokinesis:</b> Division of the cytoplasm.</div>\n</section>\n\n<section data-section=\"theory\">\n<p data-pdf-block=\"true\"><b>Clone:</b> Offspring produced by asexual reproduction that are <b>morphologically and genetically identical</b> to their parent and to one another are called clones. Common in bacteria, fungi, protozoa, algae, lower plants, and lower animals.</p>\n<ul class=\"note-list\">\n<li data-pdf-block=\"true\"><b>Under Favourable Conditions (Binary Fission):</b> Amoeba is an irregular unicellular organism that engulfs food via <b>pseudopodia</b>. During division: chromosome duplication → Karyokinesis → Cytokinesis → 2 daughter amoebae.</li>\n<li data-pdf-block=\"true\"><b>Under Unfavourable Conditions (Encystation &amp; Multiple Fission):</b> Amoeba withdraws its pseudopodia and secretes a hard three-layered covering called a cyst (<b>Encystation</b>). On return of favourable conditions, it undergoes <b>multiple fission (sporulation)</b> to release numerous minute amoebae (pseudopodiospores).</li>\n</ul>\n\n<p data-pdf-block=\"true\">In Yeast (unicellular fungus), a small outgrowth (bud) appears on the parent cell. The nucleus divides and one daughter nucleus migrates into the bud. Eventually the bud detaches to form a new yeast cell (sometimes forming a chain of buds).</p>\n\n</section>\n\n<section data-section=\"theory\">\n<ul><li>Lifespan is the period from birth to natural death of an organism (Butterfly: 1–2 weeks; Sequoia tree: 3000–4000 years).</li><li>Lifespan is not correlated with body size: Crow (15 years) and Parrot (140 years) have similar size; Mango tree has much shorter lifespan than Peepal tree.</li><li>Single-celled organisms (e.g., Amoeba) have no natural death because the parent cell divides by binary fission into two daughter cells.</li><li>Clone: Morphologically and genetically identical individuals formed by asexual reproduction.</li><li>Modes: Binary fission (Amoeba, Paramecium), Budding (Yeast, Hydra), Zoospores (Chlamydomonas), Conidia (Penicillium), Gemmules (Sponges), Fragmentation (Spirogyra), Regeneration (Planaria).</li></ul>\n<div class=\"diagram-slot my-2 p-2 border border-slate-300 rounded bg-white\" data-section=\"diagrams\" data-pdf-block=\"true\"><svg class=\"bio-svg\" viewBox=\"0 0 640 165\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"640\" height=\"165\" fill=\"#f8fafc\" rx=\"6\"></rect><text x=\"320\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a8a\">Binary Fission in Amoeba</text><path d=\"M45,75 C30,55 60,42 82,55 C105,45 120,70 105,92 C115,115 80,125 65,112 C40,122 30,95 45,75 Z\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"2\"></path><circle cx=\"75\" cy=\"82\" r=\"14\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.5\"></circle><text x=\"75\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#111\">1. Parent Amoeba</text><text x=\"75\" y=\"152\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">(Pseudopodia & Nucleus)</text><line x1=\"124\" y1=\"82\" x2=\"152\" y2=\"82\" stroke=\"#dc2626\" stroke-width=\"2.2\"></line><polygon points=\"152,77 162,82 152,87\" fill=\"#dc2626\"></polygon><path d=\"M172,72 C160,52 195,42 220,56 C248,46 270,68 258,92 C265,112 232,122 212,108 C185,120 162,98 172,72 Z\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"2\"></path><ellipse cx=\"215\" cy=\"82\" rx=\"26\" ry=\"10\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.5\"></ellipse><text x=\"215\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#111\">2. Nuclear Elongation</text><text x=\"215\" y=\"152\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">(Karyokinesis)</text><line x1=\"276\" y1=\"82\" x2=\"302\" y2=\"82\" stroke=\"#dc2626\" stroke-width=\"2.2\"></line><polygon points=\"302,77 312,82 302,87\" fill=\"#dc2626\"></polygon><path d=\"M328,72 C320,50 358,45 378,68 C392,50 432,50 432,80 C436,112 396,120 378,96 C358,118 320,112 328,72 Z\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"2\"></path><circle cx=\"352\" cy=\"82\" r=\"11\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.5\"></circle><circle cx=\"406\" cy=\"82\" r=\"11\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.5\"></circle><line x1=\"378\" y1=\"62\" x2=\"378\" y2=\"102\" stroke=\"#991b1b\" stroke-dasharray=\"3,2\" stroke-width=\"1.5\"></line><text x=\"380\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#111\">3. Cytoplasmic Constriction</text><text x=\"380\" y=\"152\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">(Cytokinesis)</text><line x1=\"446\" y1=\"82\" x2=\"472\" y2=\"82\" stroke=\"#dc2626\" stroke-width=\"2.2\"></line><polygon points=\"472,77 482,82 472,87\" fill=\"#dc2626\"></polygon><path d=\"M498,74 C490,54 518,48 532,62 C545,76 536,104 516,104 C496,104 490,88 498,74 Z\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2\"></path><circle cx=\"516\" cy=\"78\" r=\"10\" fill=\"#ef4444\"></circle><path d=\"M568,74 C560,54 588,48 602,62 C615,76 606,104 586,104 C566,104 560,88 568,74 Z\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2\"></path><circle cx=\"586\" cy=\"78\" r=\"10\" fill=\"#ef4444\"></circle><text x=\"552\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" fill=\"#15803d\" font-weight=\"700\">4. Two Daughter Amoebae</text><text x=\"552\" y=\"152\" text-anchor=\"middle\" font-size=\"10\" fill=\"#475569\">(Clones)</text></svg><div class=\"text-center text-xs font-semibold text-slate-700 mt-1\">Figure 1.1: Binary Fission in Amoeba</div>\n<div class=\"diagram-slot my-2 p-2 border border-slate-300 rounded bg-white\" data-section=\"diagrams\" data-pdf-block=\"true\"><svg class=\"bio-svg\" viewBox=\"0 0 600 145\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"145\" fill=\"#fffbeb\" rx=\"6\"></rect><text x=\"300\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#92400e\">Budding in Yeast</text><ellipse cx=\"75\" cy=\"78\" rx=\"30\" ry=\"38\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"></ellipse><circle cx=\"75\" cy=\"72\" r=\"10\" fill=\"#dc2626\"></circle><circle cx=\"75\" cy=\"96\" r=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\"></circle><text x=\"75\" y=\"132\" text-anchor=\"middle\" font-size=\"11\">Parent Yeast</text><text x=\"125\" y=\"82\" font-size=\"18\" fill=\"#dc2626\">→</text><ellipse cx=\"190\" cy=\"84\" rx=\"28\" ry=\"34\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"></ellipse><ellipse cx=\"206\" cy=\"46\" rx=\"12\" ry=\"14\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"></ellipse><circle cx=\"192\" cy=\"70\" r=\"9\" fill=\"#dc2626\"></circle><text x=\"190\" y=\"132\" text-anchor=\"middle\" font-size=\"11\">Bud Outgrowth</text><text x=\"242\" y=\"82\" font-size=\"18\" fill=\"#dc2626\">→</text><ellipse cx=\"310\" cy=\"86\" rx=\"28\" ry=\"33\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"></ellipse><ellipse cx=\"324\" cy=\"45\" rx=\"15\" ry=\"17\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"></ellipse><path d=\"M312,76 C318,62 320,56 324,47\" stroke=\"#dc2626\" stroke-width=\"6\" stroke-linecap=\"round\"></path><text x=\"310\" y=\"132\" text-anchor=\"middle\" font-size=\"11\">Nuclear Division</text><text x=\"366\" y=\"82\" font-size=\"18\" fill=\"#dc2626\">→</text><ellipse cx=\"440\" cy=\"88\" rx=\"26\" ry=\"30\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"></ellipse><circle cx=\"440\" cy=\"84\" r=\"8\" fill=\"#dc2626\"></circle><ellipse cx=\"456\" cy=\"52\" rx=\"15\" ry=\"17\" fill=\"#fcd34d\" stroke=\"#b45309\" stroke-width=\"2\"></ellipse><circle cx=\"456\" cy=\"52\" r=\"6\" fill=\"#dc2626\"></circle><ellipse cx=\"474\" cy=\"34\" rx=\"10\" ry=\"11\" fill=\"#fcd34d\" stroke=\"#b45309\" stroke-width=\"2\"></ellipse><circle cx=\"474\" cy=\"34\" r=\"4\" fill=\"#dc2626\"></circle><text x=\"455\" y=\"132\" text-anchor=\"middle\" font-size=\"11\">Chain of Buds</text><text x=\"502\" y=\"82\" font-size=\"18\" fill=\"#dc2626\">→</text><ellipse cx=\"552\" cy=\"82\" rx=\"20\" ry=\"25\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2\"></ellipse><circle cx=\"552\" cy=\"78\" r=\"7\" fill=\"#dc2626\"></circle><text x=\"552\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" fill=\"#15803d\" font-weight=\"700\">New Yeast</text></svg><div class=\"text-center text-xs font-semibold text-slate-700 mt-1\">Figure 1.2: Budding in Yeast</div>\n<div class=\"diagram-slot my-2 p-2 border border-slate-300 rounded bg-white\" data-section=\"diagrams\" data-pdf-block=\"true\"><svg class=\"bio-svg\" viewBox=\"0 0 600 135\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"135\" fill=\"#eff6ff\" rx=\"6\"></rect><text x=\"300\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a8a\">Types of Gametes (NCERT Fig. 1.5)</text><ellipse cx=\"82\" cy=\"74\" rx=\"12\" ry=\"18\" fill=\"#60a5fa\" stroke=\"#1e40af\" stroke-width=\"1.8\"></ellipse><path d=\"M78,56 Q68,36 62,38 M86,56 Q96,36 102,38\" stroke=\"#1e40af\" stroke-width=\"1.5\" fill=\"none\"></path><ellipse cx=\"128\" cy=\"74\" rx=\"12\" ry=\"18\" fill=\"#60a5fa\" stroke=\"#1e40af\" stroke-width=\"1.8\"></ellipse><path d=\"M124,56 Q114,36 108,38 M132,56 Q142,36 148,38\" stroke=\"#1e40af\" stroke-width=\"1.5\" fill=\"none\"></path><text x=\"105\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">1. Isogametes</text><text x=\"105\" y=\"126\" text-anchor=\"middle\" font-size=\"10\">(Cladophora / Chlamydomonas)</text><ellipse cx=\"275\" cy=\"76\" rx=\"10\" ry=\"14\" fill=\"#a78bfa\" stroke=\"#5b21b6\" stroke-width=\"1.8\"></ellipse><path d=\"M272,62 Q265,45 258,47 M278,62 Q285,45 292,47\" stroke=\"#5b21b6\" stroke-width=\"1.5\" fill=\"none\"></path><ellipse cx=\"325\" cy=\"72\" rx=\"16\" ry=\"22\" fill=\"#a78bfa\" stroke=\"#5b21b6\" stroke-width=\"1.8\"></ellipse><path d=\"M320,50 Q310,34 302,36 M330,50 Q340,34 348,36\" stroke=\"#5b21b6\" stroke-width=\"1.5\" fill=\"none\"></path><text x=\"300\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">2. Anisogametes</text><text x=\"300\" y=\"126\" text-anchor=\"middle\" font-size=\"10\">(Unequal size, both motile)</text><circle cx=\"475\" cy=\"72\" r=\"24\" fill=\"#fca5a5\" stroke=\"#b91c1c\" stroke-width=\"2\"></circle><circle cx=\"475\" cy=\"72\" r=\"8\" fill=\"#991b1b\"></circle><text x=\"475\" y=\"42\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#991b1b\">Female (Non-motile)</text><ellipse cx=\"528\" cy=\"65\" rx=\"6\" ry=\"9\" fill=\"#2563eb\"></ellipse><path d=\"M528,74 Q538,85 526,95 Q518,102 532,108\" stroke=\"#2563eb\" stroke-width=\"2\" fill=\"none\"></path><text x=\"546\" y=\"55\" font-size=\"9.5\" fill=\"#1d4ed8\">Male (Motile)</text><text x=\"505\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">3. Heterogametes</text><text x=\"505\" y=\"126\" text-anchor=\"middle\" font-size=\"10\">(Fucus, Chara, Human)</text></svg><div class=\"text-center text-xs font-semibold text-slate-700 mt-1\">Figure 1.5: Isogametes, Anisogametes and Heterogametes (NCERT Fig. 1.5)</div>\n<div class=\"table-wrapper-block\" data-section=\"tables\" data-pdf-block=\"true\">\n<div class=\"table-cap\">Lifespan Table of Major Organisms (NCERT Fig. 1.1)</div>\n<table class=\"bio-table\">\n<thead><tr><th>Organism</th><th>Lifespan</th><th>Organism</th><th>Lifespan</th></tr></thead>\n<tbody>\n<tr><td>Butterfly</td><td>1–2 weeks</td><td>Cat</td><td>15–20 years</td></tr>\n<tr><td>Fruit fly</td><td>~2 weeks</td><td>Cow</td><td>20–25 years</td></tr>\n<tr><td>Rice plant</td><td>3–4 months</td><td>Dog</td><td>20–30 years</td></tr>\n<tr><td>Rose</td><td>5–7 years</td><td>Banana</td><td>25 years</td></tr>\n<tr><td>Crow</td><td>15 years</td><td>Monkey</td><td>26 years</td></tr>\n<tr><td>Crocodile</td><td>60 years</td><td>Horse</td><td>60 years</td></tr>\n<tr><td>Elephant</td><td>60–90 years</td><td>Tortoise</td><td>100–150 years</td></tr>\n<tr><td>Parrot</td><td>140 years</td><td>Banyan tree</td><td>200–300 years</td></tr>\n</tbody></table></div>\n<div class=\"table-wrapper-block\" data-section=\"tables\" data-pdf-block=\"true\">\n<table class=\"bio-table\">\n<thead><tr><th>Mode of Asexual Reproduction</th><th>Brief Mechanism</th><th>Major Examples (NCERT Verified)</th></tr></thead>\n<tbody>\n<tr><td>1. Binary Fission</td><td>Parent cell divides into two equal daughter cells.</td><td><i>Amoeba</i>, Paramecium, Euglena</td></tr>\n<tr><td>2. Sporogenesis</td><td>By specialized spores such as motile zoospores or conidia.</td><td>Chlamydomonas (Zoospores), Penicillium (Conidia)</td></tr>\n<tr><td>3. Budding</td><td>A small outgrowth (bud) forms on parent body and detaches as a new individual.</td><td><i>Yeast</i>, <i>Hydra</i></td></tr>\n<tr><td>4. Gemmules (Internal buds)</td><td>Internal buds called gemmules develop into new organisms.</td><td>Sponges (<i>Spongilla</i>)</td></tr>\n<tr><td>5. Fragmentation</td><td>Parent body breaks into fragments; each grows into a new individual.</td><td>Spirogyra, Ulothrix, Hydra</td></tr>\n<tr><td>6. Regeneration</td><td>Formation of a whole organism from a cut body segment.</td><td><i>Planaria</i>, Sponges, Hydra</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\" data-section=\"tables\">\n<thead><tr><th>No.</th><th>Asexual Reproduction</th><th>Sexual Reproduction</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Involves only a <b>single parent</b>.</td><td>Involves two parents of opposite sex (male and female).</td></tr>\n<tr><td>2</td><td><b>No</b> gamete formation or fertilisation occurs.</td><td>Gametes are formed by meiosis and <b>fertilisation</b> occurs.</td></tr>\n<tr><td>3</td><td>Simple and <b>rapid</b> process.</td><td>Complex and <b>slow</b> process.</td></tr>\n<tr><td>4</td><td>Offspring are morphologically and genetically identical to parent — <b>Clones</b>.</td><td>Offspring exhibit genetic <b>variations</b> (not clones).</td></tr>\n<tr><td>5</td><td>Examples: Amoeba, Yeast, Hydra, Bacteria, Algae.</td><td>Examples: Humans, Birds, Flowering plants, Mammals.</td></tr>\n</tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.1.1\" data-section=\"theory\"><h2>1.1.1 Vegetative Propagation in Plants</h2>\n<p class=\"ncert-concept-lead\">Runner, Rhizome (Ginger), Sucker, Tuber (Potato eyes), Offset (Water hyacinth — Terror of Bengal), Bulb (Onion), Leaf buds (Bryophyllum).</p>\n<p data-pdf-block=\"true\"><b>Definition:</b> Formation of new plants from vegetative parts (root, stem, leaf) excluding the flower is called vegetative propagation. It is a type of asexual reproduction. The structures capable of giving rise to new offspring are called <b>vegetative propagules</b>.</p>\n\n<div class=\"box-vvi\" data-section=\"vvi\" data-pdf-block=\"true\"><span class=\"box-title\">🔥 VVI Board Question (2 Marks): Why is Water Hyacinth called the 'Terror of Bengal'?</span>Water Hyacinth (<i>Eichhornia crassipes</i>) is an invasive aquatic weed introduced to India for its beautiful flowers and leaf shape. It propagates rapidly in standing water via <b>offsets</b>, draining dissolved oxygen (O<sub>2</sub>) from water and causing mass death of fish and aquatic life. Because fish is a staple food in Bengal, it is called the 'Terror of Bengal'.</div>\n<div class=\"box-ncert\" data-pdf-block=\"true\"><span class=\"box-title\">⭐ Special NCERT Fact: Bamboo</span>Bamboo propagates vegetatively via rhizomes, enabling one plant to form an entire grove. Bamboo flowers only <b>once in its lifetime (50–100 years)</b>, produces a large number of fruits, and dies.</div>\n</div>\n</section>\n\n<section data-section=\"theory\">\n<ul><li>Vegetative propagules: Rhizome (Ginger, Banana, Bamboo), Tuber eyes (Potato), Bulb (Onion, Garlic), Runner (Grass), Sucker (Mint), Offset (Water Hyacinth — 'Terror of Bengal', Pistia), Bulbil (Agave), Leaf adventitious buds (Bryophyllum).</li></ul>\n<div class=\"diagram-slot my-2 p-2 border border-slate-300 rounded bg-white\" data-section=\"diagrams\" data-pdf-block=\"true\"><svg class=\"bio-svg\" viewBox=\"0 0 640 160\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"640\" height=\"160\" fill=\"#f0fdf4\" rx=\"6\"></rect><text x=\"320\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#166534\">Vegetative Propagules (NCERT Fig. 1.4)</text><ellipse cx=\"80\" cy=\"86\" rx=\"46\" ry=\"30\" fill=\"#d97706\" fill-opacity=\"0.35\" stroke=\"#92400e\" stroke-width=\"2\"></ellipse><circle cx=\"62\" cy=\"76\" r=\"3\" fill=\"#78350f\"></circle><path d=\"M62,73 Q58,56 50,52 M62,73 Q68,58 74,55\" stroke=\"#15803d\" stroke-width=\"2\" fill=\"none\"></path><circle cx=\"98\" cy=\"80\" r=\"3\" fill=\"#78350f\"></circle><path d=\"M98,77 Q105,60 114,56\" stroke=\"#15803d\" stroke-width=\"2\" fill=\"none\"></path><text x=\"80\" y=\"135\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">Eyes of Potato</text><text x=\"80\" y=\"149\" text-anchor=\"middle\" font-size=\"10\">(Tuber)</text><path d=\"M180,95 C175,75 205,68 220,78 C235,62 265,68 268,88 C272,106 245,112 228,104 C210,114 185,110 180,95 Z\" fill=\"#fde68a\" stroke=\"#a16207\" stroke-width=\"2\"></path><line x1=\"205\" y1=\"74\" x2=\"205\" y2=\"106\" stroke=\"#a16207\" stroke-dasharray=\"3,2\"></line><line x1=\"238\" y1=\"70\" x2=\"238\" y2=\"106\" stroke=\"#a16207\" stroke-dasharray=\"3,2\"></line><path d=\"M220,76 L220,52 M220,60 L212,52 M220,60 L228,52\" stroke=\"#15803d\" stroke-width=\"2\"></path><text x=\"225\" y=\"135\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">Ginger (Rhizome)</text><text x=\"225\" y=\"149\" text-anchor=\"middle\" font-size=\"10\">(Nodes & Buds)</text><path d=\"M350,115 C320,95 322,55 365,42 C408,55 410,95 380,115 Z\" fill=\"#4ade80\" stroke=\"#166534\" stroke-width=\"2\"></path><line x1=\"365\" y1=\"42\" x2=\"365\" y2=\"115\" stroke=\"#166534\" stroke-width=\"1.5\"></line><circle cx=\"332\" cy=\"68\" r=\"5\" fill=\"#fef08a\" stroke=\"#15803d\"></circle><circle cx=\"328\" cy=\"92\" r=\"5\" fill=\"#fef08a\" stroke=\"#15803d\"></circle><circle cx=\"398\" cy=\"68\" r=\"5\" fill=\"#fef08a\" stroke=\"#15803d\"></circle><circle cx=\"402\" cy=\"92\" r=\"5\" fill=\"#fef08a\" stroke=\"#15803d\"></circle><text x=\"365\" y=\"135\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">Bryophyllum (Leaf)</text><text x=\"365\" y=\"149\" text-anchor=\"middle\" font-size=\"10\">(Adventitious Buds)</text><line x1=\"470\" y1=\"95\" x2=\"615\" y2=\"95\" stroke=\"#0284c7\" stroke-width=\"2\" stroke-dasharray=\"4,2\"></line><line x1=\"505\" y1=\"92\" x2=\"578\" y2=\"92\" stroke=\"#15803d\" stroke-width=\"3.5\"></line><ellipse cx=\"495\" cy=\"72\" rx=\"14\" ry=\"20\" fill=\"#22c55e\" stroke=\"#14532d\" stroke-width=\"1.5\"></ellipse><ellipse cx=\"514\" cy=\"74\" rx=\"12\" ry=\"18\" fill=\"#22c55e\" stroke=\"#14532d\" stroke-width=\"1.5\"></ellipse><ellipse cx=\"578\" cy=\"74\" rx=\"13\" ry=\"18\" fill=\"#22c55e\" stroke=\"#14532d\" stroke-width=\"1.5\"></ellipse><path d=\"M502,94 L495,115 M505,94 L508,116 M578,94 L574,114 M580,94 L586,114\" stroke=\"#78350f\" stroke-width=\"1.5\"></path><text x=\"542\" y=\"84\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#991b1b\" font-weight=\"700\">Offset</text><text x=\"542\" y=\"135\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">Water Hyacinth</text><text x=\"542\" y=\"149\" text-anchor=\"middle\" font-size=\"10\">(Terror of Bengal)</text></svg><div class=\"text-center text-xs font-semibold text-slate-700 mt-1\">Figure 1.3: Vegetative Propagules (Potato, Ginger, Bryophyllum, Water Hyacinth)</div>\n<div class=\"diagram-slot my-2 p-2 border border-slate-300 rounded bg-white\" data-section=\"diagrams\" data-pdf-block=\"true\"><svg class=\"bio-svg\" viewBox=\"0 0 580 140\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"580\" height=\"140\" fill=\"#fefce8\" rx=\"6\"></rect><text x=\"290\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#854d0e\">Self vs Cross Pollination</text><rect x=\"20\" y=\"30\" width=\"240\" height=\"98\" fill=\"#fff\" stroke=\"#eab308\" rx=\"5\"></rect><line x1=\"140\" y1=\"115\" x2=\"140\" y2=\"75\" stroke=\"#16a34a\" stroke-width=\"3\"></line><circle cx=\"140\" cy=\"65\" r=\"22\" fill=\"#fce7f3\" stroke=\"#db2777\" stroke-width=\"1.8\"></circle><circle cx=\"128\" cy=\"62\" r=\"4\" fill=\"#eab308\"></circle><circle cx=\"140\" cy=\"68\" r=\"5\" fill=\"#16a34a\"></circle><path d=\"M128,56 Q134,42 140,61\" stroke=\"#dc2626\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"3,2\"></path><text x=\"140\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#854d0e\">Self Pollination (Same Flower — Pea)</text><rect x=\"285\" y=\"30\" width=\"275\" height=\"98\" fill=\"#fff\" stroke=\"#2563eb\" rx=\"5\"></rect><line x1=\"355\" y1=\"115\" x2=\"355\" y2=\"78\" stroke=\"#16a34a\" stroke-width=\"3\"></line><circle cx=\"355\" cy=\"66\" r=\"20\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.8\"></circle><circle cx=\"348\" cy=\"64\" r=\"4\" fill=\"#eab308\"></circle><line x1=\"490\" y1=\"115\" x2=\"490\" y2=\"78\" stroke=\"#16a34a\" stroke-width=\"3\"></line><circle cx=\"490\" cy=\"66\" r=\"20\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.8\"></circle><circle cx=\"490\" cy=\"66\" r=\"5\" fill=\"#15803d\"></circle><path d=\"M352,58 Q422,26 486,60\" stroke=\"#dc2626\" stroke-width=\"2.2\" fill=\"none\"></path><polygon points=\"484,54 491,62 481,62\" fill=\"#dc2626\"></polygon><text x=\"422\" y=\"42\" text-anchor=\"middle\" font-size=\"10\" fill=\"#dc2626\" font-weight=\"700\">Wind / Water / Insect / Bird</text><text x=\"422\" y=\"118\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">Cross Pollination (Different Plants)</text></svg><div class=\"text-center text-xs font-semibold text-slate-700 mt-1\">Figure 1.6: Self Pollination vs Cross Pollination</div>\n<div class=\"table-wrapper-block\" data-section=\"tables\" data-pdf-block=\"true\">\n<table class=\"bio-table\">\n<thead><tr><th>Vegetative Propagule</th><th>Key Examples (NCERT)</th><th>Salient Feature</th></tr></thead>\n<tbody>\n<tr><td>Rhizome</td><td>Ginger, Banana, Turmeric, Bamboo</td><td>New buds arise from nodes of underground modified stem.</td></tr>\n<tr><td>Tuber</td><td>Potato</td><td>'Eyes' (axillary buds) on potato sprout into new plants.</td></tr>\n<tr><td>Bulb</td><td>Onion, Garlic</td><td>Large underground food-storing buds.</td></tr>\n<tr><td>Runner</td><td>Grass (Cynodon)</td><td>Creeping stem running along the soil surface.</td></tr>\n<tr><td>Sucker</td><td>Mint, Chrysanthemum</td><td>Underground branch emerging to form new aerial shoot.</td></tr>\n<tr><td>Offset</td><td>Water Hyacinth, Pistia</td><td>Short one-internode horizontal aquatic stem.</td></tr>\n<tr><td>Bulbil</td><td>Agave</td><td>Fleshy bud that detaches to grow into a new plant.</td></tr>\n<tr><td>Adventitious Leaf Buds</td><td>Bryophyllum, <i>Kalanchoe verticillata</i></td><td>Buds arise from notches along the leaf margin.</td></tr>\n</tbody></table></div>\n<div class=\"table-wrapper-block\" data-section=\"tables\" data-pdf-block=\"true\">\n<div class=\"table-cap\">Chromosome Number Table (NCERT Table 1.1 — VVI Objective!)</div>\n<table class=\"bio-table\">\n<thead><tr><th>Organism</th><th>Meiocyte (2n)</th><th>Gamete (n)</th><th>Organism</th><th>Meiocyte (2n)</th><th>Gamete (n)</th></tr></thead>\n<tbody>\n<tr><td>Human</td><td>46</td><td>23</td><td>Rice</td><td>24</td><td>12</td></tr>\n<tr><td>Dog</td><td>78</td><td>39</td><td>Maize</td><td>20</td><td>10</td></tr>\n<tr><td>Cat</td><td>38</td><td>19</td><td>Onion</td><td>16</td><td>8</td></tr>\n<tr><td>Rat</td><td>42</td><td>21</td><td>Potato</td><td>48</td><td>24</td></tr>\n<tr><td>Fruit fly</td><td>8</td><td>4</td><td>Apple</td><td>34</td><td>17</td></tr>\n<tr><td>House fly</td><td>12</td><td>6</td><td>Butterfly</td><td>380</td><td>190</td></tr>\n<tr><td colspan=\"3\"><b>Ophioglossum (Fern — Highest)</b></td><td colspan=\"3\"><b>2n = 1260, n = 630</b></td></tr>\n</tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (1.1.1)</div>\n    <div class=\"ncert-intext-q\">Why is Water Hyacinth called the 'Terror of Bengal'?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Water Hyacinth (Eichhornia crassipes) is an exotic aquatic weed that multiplies rapidly in standing water via offsets. It drains dissolved oxygen (O2) from water, leading to death of fishes and aquatic organisms; hence called 'Terror of Bengal'.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.2\" data-section=\"theory\"><h2>1.2 Sexual Reproduction &amp; Life Phases</h2>\n<p class=\"ncert-concept-lead\">Juvenile/Vegetative → Reproductive → Senescent phase; Oestrus vs Menstrual cycle; Continuous vs Seasonal breeders.</p>\n<p data-pdf-block=\"true\"><b>Definition:</b> The biological process in which an organism gives rise to young ones (offspring) similar to itself is called <b>reproduction</b>. It maintains the <b>continuity of species</b> on Earth generation after generation.</p>\n<div class=\"box-flow\" data-pdf-block=\"true\"><span class=\"box-title\">🔄 Sequence of Life Cycle</span>Birth → Growth → Maturity → Reproduction → Death</div>\n<div class=\"box-vvi\" data-section=\"vvi\" data-pdf-block=\"true\"><span class=\"box-title\">🔥 VVI Board Question (2/5 Marks): Difference Between Asexual &amp; Sexual Reproduction</span>\n</div>\n</section>\n\n<section data-section=\"theory\">\n<ul class=\"note-list\">\n<li data-pdf-block=\"true\"><b>Three Phases of Life:</b> (1) <b>Juvenile / Vegetative Phase</b> — period of growth from birth until reproductive maturity; (2) <b>Reproductive Phase</b> — active period of flowering/offspring production; (3) <b>Senescent Phase</b> — end of reproductive capacity, slowing metabolism, ultimately leading to death.</li>\n<li data-pdf-block=\"true\"><b>Flowering in Plants:</b> Annual (Rice, Wheat), Biennial (Carrot, Radish), Perennial; Seasonal fruits (Mango, Jamun, Litchi, Apple); Monocarpic (flower once in lifetime): Agave, Bamboo (50–100 years).</li>\n<li data-pdf-block=\"true\"><b>Unisexual organisms:</b> Human, Dog, Monkey, Cockroach, Papaya, Date palm. <b>Bisexual / Hermaphrodite organisms:</b> Earthworm, Leech, Sponge, Tapeworm.</li>\n<li data-pdf-block=\"true\"><b>Four Floral Whorls:</b> Accessory whorls = Calyx (sepals) &amp; Corolla (petals); Essential reproductive whorls = Androecium (Stamen — male) &amp; Gynoecium (Pistil — female).</li>\n</ul>\n<div class=\"box-vvi\" data-section=\"vvi\" data-pdf-block=\"true\"><span class=\"box-title\">⭐ VVI NCERT Fact: Neelakuranji (<i>Strobilanthes kunthiana</i>)</span>This plant flowers only <b>once every 12 years</b>. Mass flowering occurred in September–October 2006 and again in 2018, turning hilly tracts of Kerala, Karnataka, and Tamil Nadu into blue stretches.</div>\n</div>\n</section>\n\n<section data-section=\"theory\">\n<ul><li>Three life phases: Juvenile/Vegetative phase, Reproductive phase, and Senescent phase.</li><li>Unusual flowering: Bamboo flowers once in 50–100 years; Neelakuranji (Strobilanthes kunthiana) flowers once every 12 years (2006, 2018).</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\" data-section=\"tables\">\n<thead><tr><th>Menstrual Cycle</th><th>Oestrus Cycle</th></tr></thead>\n<tbody>\n<tr><td>Occurs in primate mammals (Humans, Monkeys, Apes).</td><td>Occurs in non-primate mammals (Cow, Sheep, Rat, Deer, Dog, Tiger).</td></tr>\n<tr><td>Bleeding occurs at end of cycle (~28 days in humans).</td><td>No bleeding; breeding in specific seasons (~21 days in cow).</td></tr>\n</tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.2.1\" data-section=\"theory\"><h2>1.2.1 Pre-Fertilisation Events (Gametogenesis &amp; Gamete Transfer)</h2>\n<p class=\"ncert-concept-lead\">Homogametes vs Heterogametes; Meiocytes (2n → n); Monoecious vs Dioecious organisms.</p>\n<div class=\"box-flow\" data-pdf-block=\"true\"><span class=\"box-title\">🔹 Three Sequential Stages of Sexual Reproduction</span>1. Pre-fertilisation (Gametogenesis + Gamete Transfer) → 2. Fertilisation (Syngamy) → 3. Post-fertilisation (Zygote + Embryogenesis)</div>\n<ul class=\"note-list\">\n<li data-pdf-block=\"true\"><b>(A) Gametogenesis:</b> Formation of haploid (n) male and female gametes — Spermatogenesis (4 sperms, n=23) and Oogenesis (ovum, n=23).</li>\n<li data-pdf-block=\"true\"><b>Types of Gametes:</b> (1) <b>Isogametes</b> (morphologically similar): Chlamydomonas, Ulothrix, Cladophora; (2) <b>Anisogametes</b> (unequal size, both motile); (3) <b>Heterogametes</b> (large non-motile female egg + small motile male sperm/antherozoid): Chara, Fucus, Human.</li>\n</ul>\n</div>\n\n<ul class=\"note-list\">\n<li data-pdf-block=\"true\"><b>(B) Gamete Transfer &amp; Pollination:</b> Water is essential in Algae, Bryophytes, and Pteridophytes. In flowering plants, pollination occurs via self-pollination (Pea) or cross-pollination — Insects: <b>Entomophily</b>, Birds: <b>Ornithophily</b>, Wind: <b>Anemophily</b>, Water: <b>Hydrophily</b>, Animals: <b>Zoophily</b>.</li>\n<li data-pdf-block=\"true\"><b>Largest flower in the world:</b> <i>Rafflesia</i> (pollinated mainly by carrion flies/insects; animal pollination is termed Zoophily). <b>Smallest flower:</b> <i>Wolffia</i>.</li>\n</ul>\n</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (1.2.1)</div>\n    <div class=\"ncert-intext-q\">What are the disadvantages of external fertilisation? Why are offspring of viviparous animals safer than oviparous animals?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">In external fertilisation, huge numbers of gametes are wasted and offspring remain extremely vulnerable to predators. In viviparous animals, embryonic development takes place inside the female body with proper care and nutrition, unlike calcareous eggs laid outside.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.2.2\" data-section=\"theory\"><h2>1.2.2 Fertilisation (Syngamy &amp; Parthenogenesis)</h2>\n<p class=\"ncert-concept-lead\">External vs Internal fertilisation; Parthenogenesis in rotifers, honeybees, some lizards & turkey.</p>\n<p data-pdf-block=\"true\">Fusion of male gamete (n) and female gamete (n) to form a diploid zygote (2n) is called fertilisation (syngamy).</p>\n\n<div class=\"box-vvi\" data-section=\"vvi\" data-pdf-block=\"true\"><span class=\"box-title\">🔥 VVI Board Question (2 Marks): What is Parthenogenesis?</span>Development of a new organism directly from an unfertilised female gamete without fertilisation is called <b>Parthenogenesis</b>.<br/>Examples: Honeybee (male drones), Rotifers, some lizards, Turkey bird, and in plants <i>Actinidia alpina</i>.</div>\n<ul><li>Events: Pre-fertilisation (Gametogenesis & Gamete transfer), Fertilisation/Syngamy (External vs Internal; Parthenogenesis), Post-fertilisation (Zygote, Embryogenesis, Oviparous vs Viviparous).</li></ul>\n<div class=\"table-wrapper-block\" data-section=\"tables\" data-pdf-block=\"true\">\n<table class=\"bio-table\">\n<thead><tr><th>External Fertilisation</th><th>Internal Fertilisation</th></tr></thead>\n<tbody>\n<tr><td>Occurs outside the female body (in water medium).</td><td>Occurs inside the female body.</td></tr>\n<tr><td>Large number of gametes released; offspring vulnerable to predators.</td><td>Fewer eggs produced; embryo remains protected.</td></tr>\n<tr><td>Examples: Frog (Amphibians), most Algae, Bony fishes.</td><td>Examples: Humans, Birds, Reptiles, Mammals, Higher plants.</td></tr>\n</tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.2.3\" data-section=\"theory\"><h2>1.2.3 Post-Fertilisation Events (Zygote &amp; Embryogenesis)</h2>\n<p class=\"ncert-concept-lead\">Oviparous vs Viviparous; Ovary → Fruit, Ovule → Seed, Pericarp protects seeds.</p>\n<ul class=\"note-list\">\n<li data-pdf-block=\"true\"><b>Zygote (2n):</b> Single diploid cell acting as the vital link ensuring continuity between one generation and the next.</li>\n<li data-pdf-block=\"true\"><b>Embryogenesis:</b> (1) <b>Mitotic Cleavage</b> (1 → 2 → 4 → 8 → 16 → ... → 1024 cells); (2) <b>Cell Differentiation</b> (formation of specialized tissues and organs).</li>\n</ul>\n</div>\n<div class=\"box-vvi\" data-section=\"vvi\" data-pdf-block=\"true\"><span class=\"box-title\">🔥 VVI Difference (2/5 Marks): Oviparous vs Viviparous Animals</span>\n</div>\n<div class=\"box-vvi\" data-section=\"vvi\" data-pdf-block=\"true\"><span class=\"box-title\">🔥 VVI Difference (2 Marks): Menstrual Cycle vs Oestrus Cycle</span>\n</div>\n\n</section>\n<div class=\"diagram-slot my-2 p-2 border border-slate-300 rounded bg-white\" data-section=\"diagrams\" data-pdf-block=\"true\"><svg class=\"bio-svg\" viewBox=\"0 0 540 190\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"540\" height=\"190\" fill=\"#fff\" rx=\"6\"></rect><text x=\"270\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#991b1b\">L.S. of Bisexual Flower</text><rect x=\"264\" y=\"152\" width=\"12\" height=\"30\" fill=\"#16a34a\"></rect><ellipse cx=\"270\" cy=\"148\" rx=\"28\" ry=\"12\" fill=\"#22c55e\" stroke=\"#14532d\" stroke-width=\"1.5\"></ellipse><path d=\"M245,148 Q205,158 190,136 Q220,138 245,140 Z\" fill=\"#4ade80\" stroke=\"#14532d\" stroke-width=\"1.5\"></path><path d=\"M295,148 Q335,158 350,136 Q320,138 295,140 Z\" fill=\"#4ade80\" stroke=\"#14532d\" stroke-width=\"1.5\"></path><path d=\"M250,140 Q180,105 188,48 Q228,60 258,128 Z\" fill=\"#fbcfe8\" stroke=\"#be185d\" stroke-width=\"1.8\"></path><path d=\"M290,140 Q360,105 352,48 Q312,60 282,128 Z\" fill=\"#fbcfe8\" stroke=\"#be185d\" stroke-width=\"1.8\"></path><path d=\"M252,138 Q226,95 224,62\" stroke=\"#ca8a04\" stroke-width=\"2.5\" fill=\"none\"></path><ellipse cx=\"224\" cy=\"56\" rx=\"9\" ry=\"5\" fill=\"#facc15\" stroke=\"#854d0e\" stroke-width=\"1.5\"></ellipse><path d=\"M288,138 Q314,95 316,62\" stroke=\"#ca8a04\" stroke-width=\"2.5\" fill=\"none\"></path><ellipse cx=\"316\" cy=\"56\" rx=\"9\" ry=\"5\" fill=\"#facc15\" stroke=\"#854d0e\" stroke-width=\"1.5\"></ellipse><ellipse cx=\"270\" cy=\"126\" rx=\"18\" ry=\"22\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2\"></ellipse><circle cx=\"270\" cy=\"126\" r=\"8\" fill=\"#fef08a\" stroke=\"#15803d\"></circle><rect x=\"265\" y=\"54\" width=\"10\" height=\"54\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"2\"></rect><ellipse cx=\"270\" cy=\"50\" rx=\"14\" ry=\"7\" fill=\"#4ade80\" stroke=\"#15803d\" stroke-width=\"2\"></ellipse><line x1=\"224\" y1=\"56\" x2=\"138\" y2=\"48\" stroke=\"#334155\"></line><text x=\"134\" y=\"51\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\">Anther</text><line x1=\"232\" y1=\"88\" x2=\"138\" y2=\"82\" stroke=\"#334155\"></line><text x=\"134\" y=\"85\" text-anchor=\"end\" font-size=\"11\">Filament [Androecium]</text><line x1=\"196\" y1=\"108\" x2=\"138\" y2=\"115\" stroke=\"#334155\"></line><text x=\"134\" y=\"118\" text-anchor=\"end\" font-size=\"11\" fill=\"#be185d\">Corolla (Petals)</text><line x1=\"205\" y1=\"145\" x2=\"138\" y2=\"148\" stroke=\"#334155\"></line><text x=\"134\" y=\"151\" text-anchor=\"end\" font-size=\"11\" fill=\"#15803d\">Calyx (Sepals)</text><line x1=\"284\" y1=\"50\" x2=\"392\" y2=\"45\" stroke=\"#334155\"></line><text x=\"396\" y=\"48\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\">Stigma</text><line x1=\"275\" y1=\"80\" x2=\"392\" y2=\"78\" stroke=\"#334155\"></line><text x=\"396\" y=\"81\" font-size=\"11\" fill=\"#15803d\">Style</text><line x1=\"288\" y1=\"126\" x2=\"392\" y2=\"118\" stroke=\"#334155\"></line><text x=\"396\" y=\"121\" font-size=\"11\" fill=\"#15803d\">Ovary & Ovule [Gynoecium]</text><line x1=\"296\" y1=\"150\" x2=\"392\" y2=\"152\" stroke=\"#334155\"></line><text x=\"396\" y=\"155\" font-size=\"11\">Thalamus</text></svg><div class=\"text-center text-xs font-semibold text-slate-700 mt-1\">Figure 1.4: L.S. of Bisexual Flower showing Accessory & Essential Whorls</div>\n<div class=\"diagram-slot my-2 p-2 border border-slate-300 rounded bg-white\" data-section=\"diagrams\" data-pdf-block=\"true\"><svg class=\"bio-svg\" viewBox=\"0 0 620 155\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"620\" height=\"155\" fill=\"#f8fafc\" rx=\"6\"></rect><text x=\"310\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a8a\">Zygote Cleavage & Oviparous Egg (CaCO3 Shell)</text><circle cx=\"48\" cy=\"78\" r=\"18\" fill=\"#fca5a5\" stroke=\"#991b1b\" stroke-width=\"2\"></circle><text x=\"48\" y=\"82\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\">2n (1)</text><text x=\"76\" y=\"82\" font-size=\"15\" fill=\"#dc2626\">→</text><circle cx=\"112\" cy=\"78\" r=\"18\" fill=\"#fed7aa\" stroke=\"#9a3412\" stroke-width=\"2\"></circle><line x1=\"112\" y1=\"60\" x2=\"112\" y2=\"96\" stroke=\"#9a3412\" stroke-width=\"1.5\"></line><text x=\"112\" y=\"112\" text-anchor=\"middle\" font-size=\"10\">2-Cell</text><text x=\"140\" y=\"82\" font-size=\"15\" fill=\"#dc2626\">→</text><circle cx=\"176\" cy=\"78\" r=\"18\" fill=\"#fde68a\" stroke=\"#854d0e\" stroke-width=\"2\"></circle><line x1=\"176\" y1=\"60\" x2=\"176\" y2=\"96\" stroke=\"#854d0e\" stroke-width=\"1.5\"></line><line x1=\"158\" y1=\"78\" x2=\"194\" y2=\"78\" stroke=\"#854d0e\" stroke-width=\"1.5\"></line><text x=\"176\" y=\"112\" text-anchor=\"middle\" font-size=\"10\">4-Cell</text><text x=\"204\" y=\"82\" font-size=\"15\" fill=\"#dc2626\">→</text><circle cx=\"242\" cy=\"78\" r=\"20\" fill=\"#bbf7d0\" stroke=\"#166534\" stroke-width=\"2\"></circle><circle cx=\"235\" cy=\"72\" r=\"5\" fill=\"#4ade80\" stroke=\"#166534\"></circle><circle cx=\"249\" cy=\"72\" r=\"5\" fill=\"#4ade80\" stroke=\"#166534\"></circle><circle cx=\"235\" cy=\"84\" r=\"5\" fill=\"#4ade80\" stroke=\"#166534\"></circle><circle cx=\"249\" cy=\"84\" r=\"5\" fill=\"#4ade80\" stroke=\"#166534\"></circle><text x=\"242\" y=\"112\" text-anchor=\"middle\" font-size=\"10\">Embryo (8->16->1024)</text><text x=\"145\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">Mitotic Cleavage</text><line x1=\"305\" y1=\"30\" x2=\"305\" y2=\"145\" stroke=\"#cbd5e1\" stroke-dasharray=\"4,3\"></line><ellipse cx=\"425\" cy=\"86\" rx=\"68\" ry=\"44\" fill=\"#fffbeb\" stroke=\"#78350f\" stroke-width=\"2.5\"></ellipse><path d=\"M366,68 Q380,86 366,104\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.5\"></path><circle cx=\"430\" cy=\"86\" r=\"22\" fill=\"#facc15\" stroke=\"#ca8a04\" stroke-width=\"1.8\"></circle><circle cx=\"422\" cy=\"78\" r=\"4\" fill=\"#dc2626\"></circle><line x1=\"470\" y1=\"54\" x2=\"518\" y2=\"42\" stroke=\"#334155\"></line><text x=\"522\" y=\"45\" font-size=\"10.5\" font-weight=\"700\">CaCO3 Shell</text><line x1=\"468\" y1=\"74\" x2=\"518\" y2=\"70\" stroke=\"#334155\"></line><text x=\"522\" y=\"73\" font-size=\"10.5\">Albumen (Water+Protein)</text><line x1=\"448\" y1=\"90\" x2=\"518\" y2=\"96\" stroke=\"#334155\"></line><text x=\"522\" y=\"99\" font-size=\"10.5\">Yolk</text><line x1=\"368\" y1=\"86\" x2=\"332\" y2=\"118\" stroke=\"#334155\"></line><text x=\"315\" y=\"132\" font-size=\"10\">Air Cell</text></svg><div class=\"text-center text-xs font-semibold text-slate-700 mt-1\">Figure 1.7: Zygote Cleavage and Structure of Calcareous (CaCO3) Egg</div>\n<div class=\"table-wrapper-block\" data-section=\"tables\" data-pdf-block=\"true\">\n<div class=\"table-cap\">⭐ Post-fertilisation Transformations in Flowering Plants (VVI Objective Table)</div>\n<table class=\"bio-table\">\n<thead><tr><th>Pre-fertilisation Structure</th><th>Post-fertilisation Structure</th></tr></thead>\n<tbody>\n<tr><td>Zygote (2n)</td><td>Embryo</td></tr>\n<tr><td>Ovule</td><td>Seed</td></tr>\n<tr><td>Ovary</td><td>Fruit</td></tr>\n<tr><td>Ovary Wall</td><td>Pericarp (protective fruit wall)</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\" data-section=\"tables\">\n<thead><tr><th>Oviparous Animals</th><th>Viviparous Animals</th></tr></thead>\n<tbody>\n<tr><td>Lay fertilised or unfertilised eggs (development outside female body).</td><td>Embryo develops inside female body and young ones are delivered via parturition.</td></tr>\n<tr><td>Eggs have hard calcareous (CaCO<sub>3</sub>) shell; hatch after incubation.</td><td>Higher chances of survival due to proper embryonic care and protection.</td></tr>\n<tr><td>Examples: Reptiles (lizard, snake), Birds, Hen.</td><td>Examples: Humans, Dog, Cow, most Mammals.</td></tr>\n</tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (1.2.3)</div>\n    <div class=\"ncert-intext-q\">What are the disadvantages of external fertilisation? Why are offspring of viviparous animals safer than oviparous animals?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">In external fertilisation, huge numbers of gametes are wasted and offspring remain extremely vulnerable to predators. In viviparous animals, embryonic development takes place inside the female body with proper care and nutrition, unlike calcareous eggs laid outside.</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3><ul><li>Water Hyacinth (Eichhornia crassipes) is called the 'Terror of Bengal' because it spreads rapidly via offsets and drains dissolved O2, killing fish.</li><li>Neelakuranji (Strobilanthes kunthiana) flowers once in 12 years; Bamboo flowers once in 50–100 years.</li><li>Oestrus cycle occurs in non-primate mammals (Cow, Sheep, Dog, Deer); Menstrual cycle occurs in primates (Human, Monkey, Ape).</li><li>Post-fertilisation changes in flowering plants: Zygote -> Embryo, Ovule -> Seed, Ovary -> Fruit, Ovary wall -> Pericarp.</li></ul></div>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"1.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 1)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 1.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">What is asexual reproduction? Describe the major modes of asexual reproduction in organisms with diagrams.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Definition: Production of clone offspring by a single parent without gamete fusion.</li><li>1. Binary fission (Amoeba, Paramecium): Karyokinesis and cytokinesis forming two daughter cells.</li><li>2. Budding (Yeast, Hydra): Outgrowth (bud) develops on parent body and detaches.</li><li>3. Sporogenesis: Motile zoospores in Chlamydomonas and conidia in Penicillium.</li><li>4. Gemmules (Sponges), Fragmentation (Spirogyra), Regeneration (Planaria), and Vegetative propagation (Potato, Ginger, Bryophyllum).</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 1.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Describe in detail the major events of sexual reproduction (Pre-fertilisation, Fertilisation, and Post-fertilisation).</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>1. Pre-fertilisation events: (a) Gametogenesis — formation of haploid (n) isogametes/anisogametes/heterogametes via meiosis; (b) Gamete transfer — water medium in lower plants and pollination in angiosperms.</li><li>2. Fertilisation (Syngamy): Fusion of male and female gametes forming diploid zygote (2n) — external (frog) and internal (human, birds).</li><li>3. Post-fertilisation events: Embryogenesis from zygote via mitotic cleavage and cell differentiation.</li><li>4. Oviparous vs Viviparous development and floral transformations: Ovule -> Seed, Ovary -> Fruit, Ovary wall -> Pericarp.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 1.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Why are offspring formed by asexual reproduction referred to as clones?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Asexual reproduction involves only a single parent with no meiosis or fusion of gametes.</li><li>Hence, the offspring produced are morphologically and genetically identical to the parent and to each other, called clones.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 1.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Why is Water Hyacinth called the 'Terror of Bengal'?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Water Hyacinth (Eichhornia crassipes) is an exotic aquatic weed that multiplies rapidly in standing water via offsets.</li><li>It drains dissolved oxygen (O2) from water, leading to death of fishes and aquatic organisms; hence called 'Terror of Bengal'.</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"1.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 1)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why are offspring formed by asexual reproduction referred to as clones?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Asexual reproduction involves only a single parent with no meiosis or fusion of gametes.</li><li>Hence, the offspring produced are morphologically and genetically identical to the parent and to each other, called clones.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why is Water Hyacinth called the 'Terror of Bengal'?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Water Hyacinth (Eichhornia crassipes) is an exotic aquatic weed that multiplies rapidly in standing water via offsets.</li><li>It drains dissolved oxygen (O2) from water, leading to death of fishes and aquatic organisms; hence called 'Terror of Bengal'.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is vegetative propagation? Give four examples of vegetative propagules.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Formation of new plants from vegetative parts (root, stem, leaf) is called vegetative propagation.</li><li>Examples: (1) Potato — Tuber (eyes), (2) Ginger/Banana — Rhizome, (3) Water Hyacinth — Offset, (4) Bryophyllum — Leaf adventitious buds.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What are the disadvantages of external fertilisation? Why are offspring of viviparous animals safer than oviparous animals?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>In external fertilisation, huge numbers of gametes are wasted and offspring remain extremely vulnerable to predators.</li><li>In viviparous animals, embryonic development takes place inside the female body with proper care and nutrition, unlike calcareous eggs laid outside.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write two major differences between Menstrual cycle and Oestrus cycle.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Menstrual cycle occurs in primate mammals (human, monkey, ape) and involves bleeding (~28 days).</li><li>Oestrus cycle occurs in non-primate mammals (cow, sheep, dog, deer) and does not involve bleeding.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Define Parthenogenesis with suitable examples.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Development of a new organism directly from an unfertilised female gamete without fertilisation is called parthenogenesis.</li><li>Examples: Honeybee (male drones), Rotifers, some lizards, and Turkey birds.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is asexual reproduction? Describe the major modes of asexual reproduction in organisms with diagrams.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Definition: Production of clone offspring by a single parent without gamete fusion.</li><li>1. Binary fission (Amoeba, Paramecium): Karyokinesis and cytokinesis forming two daughter cells.</li><li>2. Budding (Yeast, Hydra): Outgrowth (bud) develops on parent body and detaches.</li><li>3. Sporogenesis: Motile zoospores in Chlamydomonas and conidia in Penicillium.</li><li>4. Gemmules (Sponges), Fragmentation (Spirogyra), Regeneration (Planaria), and Vegetative propagation (Potato, Ginger, Bryophyllum).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Describe in detail the major events of sexual reproduction (Pre-fertilisation, Fertilisation, and Post-fertilisation).</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Pre-fertilisation events: (a) Gametogenesis — formation of haploid (n) isogametes/anisogametes/heterogametes via meiosis; (b) Gamete transfer — water medium in lower plants and pollination in angiosperms.</li><li>2. Fertilisation (Syngamy): Fusion of male and female gametes forming diploid zygote (2n) — external (frog) and internal (human, birds).</li><li>3. Post-fertilisation events: Embryogenesis from zygote via mitotic cleavage and cell differentiation.</li><li>4. Oviparous vs Viviparous development and floral transformations: Ovule -> Seed, Ovary -> Fruit, Ovary wall -> Pericarp.</li></ul>\n        </details>\n      </div>\n  </section></div></div>",
+  "secondaryTableEn": {
+    "title": "Chromosome Numbers in Meiocytes (2n) and Gametes (n) — NCERT Table 1.1",
+    "headers": [
+      "Organism",
+      "Meiocyte (2n)",
+      "Gamete (n)",
+      "Organism",
+      "Meiocyte (2n)",
+      "Gamete (n)"
+    ],
+    "rows": [
+      [
+        "Human",
+        "46",
+        "23",
+        "Rice",
+        "24",
+        "12"
+      ],
+      [
+        "Dog",
+        "78",
+        "39",
+        "Maize",
+        "20",
+        "10"
+      ],
+      [
+        "Cat",
+        "38",
+        "19",
+        "Onion",
+        "16",
+        "8"
+      ],
+      [
+        "Rat",
+        "42",
+        "21",
+        "Potato",
+        "48",
+        "24"
+      ],
+      [
+        "Fruit fly",
+        "8",
+        "4",
+        "Apple",
+        "34",
+        "17"
+      ],
+      [
+        "House fly",
+        "12",
+        "6",
+        "Butterfly",
+        "380",
+        "190"
+      ],
+      [
+        "Ophioglossum (Fern — highest)",
+        "1260",
+        "630",
+        "—",
+        "—",
+        "—"
+      ]
+    ]
+  },
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "ch1-e27-m1",
+        "chapterId": 1,
+        "chapterTitle": "अध्याय 1",
+        "chapterTitleEn": "Chapter 1",
+        "topicId": "biology-1-t2",
+        "subTopicId": "biology-1-t2-s1",
+        "topicCode": "1.1.1",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "अगेव (Agave) में कायिक प्रवर्धन निम्नलिखित में से किस संरचना द्वारा होता है?",
+        "questionEn": "In Agave, vegetative propagation takes place through which structure?",
+        "options": [
+          "प्रकन्द (Rhizome)",
+          "पत्रप्रकलिका (Bulbil)",
+          "भूस्तारिका (Offset)",
+          "कन्द (Tuber)"
+        ],
+        "optionsEn": [
+          "Rhizome",
+          "Bulbil",
+          "Offset",
+          "Tuber"
+        ],
+        "correctIndex": 1,
+        "explanation": "अगेव (Agave) में मांसल पत्रप्रकलिका (Bulbil) द्वारा कायिक प्रवर्धन होता है।",
+        "explanationEn": "Agave propagates vegetatively via fleshy bulbils (NCERT Fig. 1.4).",
+        "questionType": "mcq"
+      },
+      {
+        "id": "ch1-e27-m2",
+        "chapterId": 1,
+        "chapterTitle": "अध्याय 1",
+        "chapterTitleEn": "Chapter 1",
+        "topicId": "biology-1-t2",
+        "subTopicId": "biology-1-t2-s1",
+        "topicCode": "1.1.1",
+        "layer": 2,
+        "level": "L2",
+        "difficulty": "ncert",
+        "source": "ncert",
+        "year": "Expected 2027",
+        "question": "पुष्पीय पादपों में निषेचन के पश्चात् अण्डाशय भित्ति (Ovary wall) किसमें रूपांतरित होती है?",
+        "questionEn": "In flowering plants, the ovary wall develops into which structure after fertilisation?",
+        "options": [
+          "बीज (Seed)",
+          "फलभित्ति (Pericarp)",
+          "भ्रूण (Embryo)",
+          "बीजावरण (Seed coat)"
+        ],
+        "optionsEn": [
+          "Seed",
+          "Pericarp",
+          "Embryo",
+          "Seed coat"
+        ],
+        "correctIndex": 1,
+        "explanation": "निषेचन के बाद अण्डाशय से फल तथा अण्डाशय भित्ति से सुरक्षात्मक फलभित्ति (Pericarp) बनती है।",
+        "explanationEn": "After fertilisation, the ovary becomes fruit and the ovary wall transforms into the protective pericarp.",
+        "questionType": "mcq"
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "ch1-e27-s1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "question": "अमीबा में पुटीभवन (Encystation) एवं बहुविखण्डन (Sporulation) को संक्षेप में समझाएँ।",
+        "variants": [],
+        "answerPoints": [
+          "प्रतिकूल परिस्थितियों में अमीबा कूटपाद समेटकर त्रि-स्तरीय कठोर आवरण (पुटी/Cyst) बनाता है जिसे पुटीभवन कहते हैं।",
+          "अनुकूल समय आने पर पुटी के अंदर बहुविखण्डन द्वारा अनेक सूक्ष्म अमीबा (Pseudopodiospores) मुक्त होते हैं।"
+        ],
+        "questionEn": "Briefly explain Encystation and Multiple Fission (Sporulation) in Amoeba.",
+        "answerPointsEn": [
+          "Under unfavourable conditions, Amoeba withdraws its pseudopodia and secretes a three-layered hard cyst wall called encystation.",
+          "On return of favourable conditions, it divides by multiple fission inside the cyst and releases many minute pseudopodiospores."
+        ]
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "ch1-e27-l1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "question": "अलैंगिक एवं लैंगिक जनन में पाँच प्रमुख अंतर लिखें तथा कायिक प्रवर्धन के किन्हीं चार प्राकृतिक प्रवर्धों का उदाहरण सहित वर्णन करें।",
+        "variants": [],
+        "answerPoints": [
+          "अंतर: (1) एकल बनाम दो जनक, (2) युग्मक/निषेचन अनुपस्थित बनाम उपस्थित, (3) तीव्र बनाम धीमी प्रक्रिया, (4) क्लोन संतति बनाम आनुवंशिक विविधता, (5) उदाहरण।",
+          "कायिक प्रवर्ध: प्रकन्द (अदरक/केला), कन्द आँखें (आलू), भूस्तारिका/Offset (जलकुंभी), पत्ती अपस्थानिक कलिका (पत्थरचट्टा), पत्रप्रकलिका (अगेव)।"
+        ],
+        "questionEn": "Write five major differences between Asexual and Sexual reproduction and describe any four natural vegetative propagules with examples.",
+        "answerPointsEn": [
+          "Differences: (1) Single vs two parents, (2) Gametes/fertilisation absent vs present, (3) Rapid vs slow, (4) Clones vs genetic variation, (5) Examples.",
+          "Vegetative propagules: Rhizome (Ginger/Banana), Tuber eyes (Potato), Offset (Water Hyacinth), Leaf buds (Bryophyllum), Bulbil (Agave)."
+        ],
+        "topicId": "biology-1-t1",
+        "topicCode": "1.1",
+        "subTopicId": "biology-1-t1-s1"
+      }
+    ]
+  },
+  "ncertTopics": [
+    {
+      "id": "biology-1-t1",
+      "code": "1.1",
+      "titleEn": "Lifespan & Asexual Reproduction",
+      "titleHi": "जीवनकाल एवं अलैंगिक जनन",
+      "subTopics": [
+        {
+          "id": "biology-1-t1-s1",
+          "code": "1.1.1",
+          "titleEn": "Lifespan & Asexual Reproduction",
+          "titleHi": "जीवनकाल एवं अलैंगिक जनन"
+        }
+      ]
+    },
+    {
+      "id": "biology-1-t2",
+      "code": "1.1.1",
+      "titleEn": "Vegetative Propagation in Plants",
+      "titleHi": "पादपों में कायिक प्रवर्धन",
+      "subTopics": [
+        {
+          "id": "biology-1-t2-s1",
+          "code": "1.1.1.1",
+          "titleEn": "Vegetative Propagation in Plants",
+          "titleHi": "पादपों में कायिक प्रवर्धन"
+        }
+      ]
+    },
+    {
+      "id": "biology-1-t3",
+      "code": "1.2",
+      "titleEn": "Sexual Reproduction & Life Phases",
+      "titleHi": "लैंगिक जनन एवं जीवन की प्रावस्थाएँ",
+      "subTopics": [
+        {
+          "id": "biology-1-t3-s1",
+          "code": "1.2.1",
+          "titleEn": "Sexual Reproduction & Life Phases",
+          "titleHi": "लैंगिक जनन एवं जीवन की प्रावस्थाएँ"
+        }
+      ]
+    },
+    {
+      "id": "biology-1-t4",
+      "code": "1.2.1",
+      "titleEn": "Pre-Fertilisation Events (Gametogenesis & Gamete Transfer)",
+      "titleHi": "निषेचन-पूर्व घटनाएँ (युग्मकजनन एवं युग्मक स्थानांतरण)",
+      "subTopics": [
+        {
+          "id": "biology-1-t4-s1",
+          "code": "1.2.1.1",
+          "titleEn": "Pre-Fertilisation Events (Gametogenesis & Gamete Transfer)",
+          "titleHi": "निषेचन-पूर्व घटनाएँ (युग्मकजनन एवं युग्मक स्थानांतरण)"
+        }
+      ]
+    },
+    {
+      "id": "biology-1-t5",
+      "code": "1.2.2",
+      "titleEn": "Fertilisation (Syngamy & Parthenogenesis)",
+      "titleHi": "निषेचन (युग्मक संलयन एवं अनिषेकजनन)",
+      "subTopics": [
+        {
+          "id": "biology-1-t5-s1",
+          "code": "1.2.2.1",
+          "titleEn": "Fertilisation (Syngamy & Parthenogenesis)",
+          "titleHi": "निषेचन (युग्मक संलयन एवं अनिषेकजनन)"
+        }
+      ]
+    },
+    {
+      "id": "biology-1-t6",
+      "code": "1.2.3",
+      "titleEn": "Post-Fertilisation Events (Zygote & Embryogenesis)",
+      "titleHi": "निषेचन-पश्च घटनाएँ (युग्मनज एवं भ्रूणोद्भव)",
+      "subTopics": [
+        {
+          "id": "biology-1-t6-s1",
+          "code": "1.2.3.1",
+          "titleEn": "Post-Fertilisation Events (Zygote & Embryogenesis)",
+          "titleHi": "निषेचन-पश्च घटनाएँ (युग्मनज एवं भ्रूणोद्भव)"
+        }
+      ]
+    }
+  ]
+}

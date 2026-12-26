@@ -1,0 +1,1029 @@
+{
+  "id": 10,
+  "unitId": "sst10-u2",
+  "unitLabel": "इकाई II · भूगोल: समकालीन भारत-II",
+  "titleHindi": "खनिज तथा ऊर्जा संसाधन",
+  "titleEnglish": "Minerals and Energy Resources",
+  "bsebMarksRange": "4 अंक",
+  "overview": "इस अध्याय में भारत के खनिजों का वितरण तथा कोयला, पेट्रोलियम, प्राकृतिक गैस और गैर-परंपरागत ऊर्जा संसाधनों का वर्णन है। खनिज संरक्षण का महत्व भी बताया गया है।",
+  "overviewEn": "This chapter describes distribution of Indias minerals and coal, petroleum, natural gas and non-conventional energy resources. Importance of mineral conservation is also explained.",
+  "keyPointGroups": [
+    {
+      "heading": "1. खनिज तथा ऊर्जा संसाधन — मुख्य अवधारणाएँ",
+      "points": [
+        "खनिज: भूगर्भीय प्रक्रियाओं से बना प्राकृतिक पदार्थ जिसका आर्थिक मूल्य होता है।",
+        "लौह अयस्क: लोहा प्राप्त करने का प्रमुख खनिज जिसके भंडार छत्तीसगढ़ और ओडिशा में प्रचुर हैं।",
+        "बॉक्साइट: एल्युमीनियम प्राप्त करने का मुख्य अयस्क जो ओडिशा और झारखंड में पाया जाता है।",
+        "कोयला: ऊर्जा का प्रमुख स्रोत जो ताप विद्युत उत्पादन में प्रयुक्त होता है; झारखंड और छत्तीसगढ़ में प्रचुर भंडार हैं।"
+      ]
+    },
+    {
+      "heading": "2. खनिज तथा ऊर्जा संसाधन — प्रमुख तथ्य",
+      "points": [
+        "पेट्रोलियम: तरल जीवाश्म ईंधन जिसके प्रमुख क्षेत्र मुंबई अपतटीय और असम हैं।",
+        "परमाणु ऊर्जा: यूरेनियम और थोरियम से उत्पन्न विद्युत ऊर्जा जिसके केंद्र तारापुर और कलपक्कम हैं।",
+        "सौर ऊर्जा: सूर्य के प्रकाश से प्राप्त अक्षय ऊर्जा जो राजस्थान में प्रचुर मात्रा में उपलब्ध है।",
+        "खनिज संरक्षण: खनिज भंडारों का विवेकपूर्ण प्रयोग और पुनर्चक्रण द्वारा संरक्षण।"
+      ]
+    },
+    {
+      "heading": "3. खनिज वर्गीकरण एवं ऊर्जा संसाधन",
+      "points": [
+        "खनिज धात्विक (लौह-युक्त व अलौह), अधात्विक और ऊर्जा खनिजों में बाँटे जाते हैं।",
+        "लौह अयस्क ओडिशा, छत्तीसगढ़ और झारखंड में प्रचुर है; बॉक्साइट ओडिशा और झारखंड में।",
+        "कोयला दामोदर घाटी, कोरबा और सिंगरौली में मिलता है; पेट्रोलियम मुंबई अपतटीय, गुजरात और असम में।",
+        "परंपरागत ऊर्जा: कोयला, पेट्रोलियम, प्राकृतिक गैस, जल और परमाणु; गैर-परंपरागत: सौर, पवन, ज्वारीय, भूतापीय।",
+        "खनिज अनवीकरणीय हैं, अतः संरक्षण, पुनर्चक्रण और विवेकपूर्ण उपयोग आवश्यक है।",
+        "खनन से भूमि क्षरण, वन कटाई और विस्थापन जैसी समस्याएँ होती हैं।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Minerals and Energy Resources — Key Concepts",
+      "points": [
+        "Mineral: A natural substance formed by geological processes having economic value.",
+        "Iron Ore: The chief mineral for obtaining iron abundant in Chhattisgarh and Odisha.",
+        "Bauxite: The chief ore of aluminium found in Odisha and Jharkhand.",
+        "Coal: The chief energy source used in thermal power generation; abundant reserves are in Jharkhand and Chhattisgarh."
+      ]
+    },
+    {
+      "heading": "2. Minerals and Energy Resources — Important Facts",
+      "points": [
+        "Petroleum: The liquid fossil fuel with major fields off Mumbai and in Assam.",
+        "Nuclear Energy: Electric power obtained from uranium and thorium with centres at Tarapur and Kalpakkam.",
+        "Solar Energy: Inexhaustible energy obtained from sunlight abundant in Rajasthan.",
+        "Mineral Conservation: Judicious use and recycling of mineral reserves for conservation."
+      ]
+    },
+    {
+      "heading": "3. Mineral Classification and Energy Resources",
+      "points": [
+        "Minerals are classed as metallic (ferrous and non-ferrous), non-metallic and energy minerals.",
+        "Iron ore is abundant in Odisha, Chhattisgarh and Jharkhand; bauxite in Odisha and Jharkhand.",
+        "Coal is mined in the Damodar valley, Korba and Singrauli; petroleum is found offshore Mumbai, in Gujarat and Assam.",
+        "Conventional energy: coal, petroleum, natural gas, hydel, nuclear; non-conventional: solar, wind, tidal, geothermal.",
+        "Minerals are non-renewable, so conservation, recycling and careful use are needed.",
+        "Mining causes problems such as land degradation, forest loss and displacement."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "खनिज",
+      "englishTerm": "Mineral",
+      "definition": "भूगर्भीय प्रक्रियाओं से बना प्राकृतिक पदार्थ जिसका आर्थिक मूल्य होता है।"
+    },
+    {
+      "term": "लौह अयस्क",
+      "englishTerm": "Iron Ore",
+      "definition": "लोहा प्राप्त करने का प्रमुख खनिज जिसके भंडार छत्तीसगढ़ और ओडिशा में प्रचुर हैं।"
+    },
+    {
+      "term": "बॉक्साइट",
+      "englishTerm": "Bauxite",
+      "definition": "एल्युमीनियम प्राप्त करने का मुख्य अयस्क जो ओडिशा और झारखंड में पाया जाता है।"
+    },
+    {
+      "term": "कोयला",
+      "englishTerm": "Coal",
+      "definition": "ऊर्जा का प्रमुख स्रोत जो ताप विद्युत उत्पादन में प्रयुक्त होता है; झारखंड और छत्तीसगढ़ में प्रचुर भंडार हैं।"
+    }
+  ],
+  "table": {
+    "title": "खनिज तथा ऊर्जा संसाधन — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "खनिज",
+        "भूगर्भीय प्रक्रियाओं से बना प्राकृतिक पदार्थ जिसका आर्थिक मूल्य होता है।"
+      ],
+      [
+        "लौह अयस्क",
+        "लोहा प्राप्त करने का प्रमुख खनिज जिसके भंडार छत्तीसगढ़ और ओडिशा में प्रचुर हैं।"
+      ],
+      [
+        "बॉक्साइट",
+        "एल्युमीनियम प्राप्त करने का मुख्य अयस्क जो ओडिशा और झारखंड में पाया जाता है।"
+      ],
+      [
+        "कोयला",
+        "ऊर्जा का प्रमुख स्रोत जो ताप विद्युत उत्पादन में प्रयुक्त होता है; झारखंड और छत्तीसगढ़ में प्रचुर भंडार हैं।"
+      ],
+      [
+        "पेट्रोलियम",
+        "तरल जीवाश्म ईंधन जिसके प्रमुख क्षेत्र मुंबई अपतटीय और असम हैं।"
+      ],
+      [
+        "परमाणु ऊर्जा",
+        "यूरेनियम और थोरियम से उत्पन्न विद्युत ऊर्जा जिसके केंद्र तारापुर और कलपक्कम हैं।"
+      ],
+      [
+        "सौर ऊर्जा",
+        "सूर्य के प्रकाश से प्राप्त अक्षय ऊर्जा जो राजस्थान में प्रचुर मात्रा में उपलब्ध है।"
+      ],
+      [
+        "खनिज संरक्षण",
+        "खनिज भंडारों का विवेकपूर्ण प्रयोग और पुनर्चक्रण द्वारा संरक्षण।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Minerals and Energy Resources — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Mineral",
+        "A natural substance formed by geological processes having economic value."
+      ],
+      [
+        "Iron Ore",
+        "The chief mineral for obtaining iron abundant in Chhattisgarh and Odisha."
+      ],
+      [
+        "Bauxite",
+        "The chief ore of aluminium found in Odisha and Jharkhand."
+      ],
+      [
+        "Coal",
+        "The chief energy source used in thermal power generation; abundant reserves are in Jharkhand and Chhattisgarh."
+      ],
+      [
+        "Petroleum",
+        "The liquid fossil fuel with major fields off Mumbai and in Assam."
+      ],
+      [
+        "Nuclear Energy",
+        "Electric power obtained from uranium and thorium with centres at Tarapur and Kalpakkam."
+      ],
+      [
+        "Solar Energy",
+        "Inexhaustible energy obtained from sunlight abundant in Rajasthan."
+      ],
+      [
+        "Mineral Conservation",
+        "Judicious use and recycling of mineral reserves for conservation."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "भूगर्भीय प्रक्रियाओं से बना प्राकृतिक पदार्थ जिसका आर्थिक मूल्य होता है।",
+    "लोहा प्राप्त करने का प्रमुख खनिज जिसके भंडार छत्तीसगढ़ और ओडिशा में प्रचुर हैं।",
+    "एल्युमीनियम प्राप्त करने का मुख्य अयस्क जो ओडिशा और झारखंड में पाया जाता है।",
+    "ऊर्जा का प्रमुख स्रोत जो ताप विद्युत उत्पादन में प्रयुक्त होता है; झारखंड और छत्तीसगढ़ में प्रचुर भंडार हैं।",
+    "तरल जीवाश्म ईंधन जिसके प्रमुख क्षेत्र मुंबई अपतटीय और असम हैं।",
+    "यूरेनियम और थोरियम से उत्पन्न विद्युत ऊर्जा जिसके केंद्र तारापुर और कलपक्कम हैं।",
+    "सूर्य के प्रकाश से प्राप्त अक्षय ऊर्जा जो राजस्थान में प्रचुर मात्रा में उपलब्ध है।",
+    "खनिज भंडारों का विवेकपूर्ण प्रयोग और पुनर्चक्रण द्वारा संरक्षण।",
+    "लौह अयस्क के प्रमुख भंडार ओडिशा, छत्तीसगढ़ (बैलाडीला) और झारखंड में हैं।",
+    "भारत में कोयला दामोदर घाटी और कोरबा जैसे क्षेत्रों में मिलता है; पेट्रोलियम मुंबई अपतटीय और असम में भी है।",
+    "परमाणु ऊर्जा केंद्रों में तारापुर (महाराष्ट्र), रावतभाटा (राजस्थान) और कलपक्कम (तमिलनाडु) शामिल हैं।"
+  ],
+  "importantFactsEn": [
+    "A natural substance formed by geological processes having economic value.",
+    "The chief mineral for obtaining iron abundant in Chhattisgarh and Odisha.",
+    "The chief ore of aluminium found in Odisha and Jharkhand.",
+    "The chief energy source used in thermal power generation; abundant reserves are in Jharkhand and Chhattisgarh.",
+    "The liquid fossil fuel with major fields off Mumbai and in Assam.",
+    "Electric power obtained from uranium and thorium with centres at Tarapur and Kalpakkam.",
+    "Inexhaustible energy obtained from sunlight abundant in Rajasthan.",
+    "Judicious use and recycling of mineral reserves for conservation.",
+    "Major iron ore deposits lie in Odisha, Chhattisgarh (Bailadila) and Jharkhand.",
+    "Coal is found in areas such as the Damodar valley and Korba; petroleum also occurs offshore Mumbai and in Assam.",
+    "Nuclear power stations include Tarapur (Maharashtra), Rawatbhata (Rajasthan) and Kalpakkam (Tamil Nadu)."
+  ],
+  "mcqs": [
+    {
+      "id": "socialscience10-ch10-m1",
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "topicId": "socialscience10-10-t1",
+      "subTopicId": "socialscience10-10-t1-s1",
+      "topicCode": "10.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "निम्नलिखित में से कौन-सा खनिज अपक्षयित पदार्थ के अवशिष्ट भार को त्यागता हुआ चट्टानों के अपघटन से बनता है?",
+      "questionEn": "Which one of the following minerals is formed by decomposition of rocks, leaving a residual mass of weathered material?",
+      "options": [
+        "कोयला",
+        "बॉक्साइट",
+        "सोना",
+        "जस्ता"
+      ],
+      "optionsEn": [
+        "Coal",
+        "Bauxite",
+        "Gold",
+        "Zinc"
+      ],
+      "correctIndex": 1,
+      "explanation": "धरातलीय चट्टानों के अपघटन और घुलनशील तत्वों के अपरदन के बाद अयस्क वाली अवशिष्ट चट्टानें रह जाती हैं; बॉक्साइट का निर्माण इसी प्रकार होता है।",
+      "explanationEn": "Decomposition of surface rocks and removal of soluble constituents leaves a residual mass of weathered material containing ores—Bauxite forms this way."
+    },
+    {
+      "id": "socialscience10-ch10-m2",
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "topicId": "socialscience10-10-t1",
+      "subTopicId": "socialscience10-10-t1-s1",
+      "topicCode": "10.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "झारखंड में स्थित कोडरमा निम्नलिखित में से किस खनिज का अग्रणी उत्पादक है?",
+      "questionEn": "Koderma, in Jharkhand, is the leading producer of which one of the following minerals?",
+      "options": [
+        "बॉक्साइट",
+        "लौह अयस्क",
+        "ताँबा",
+        "अभ्रक"
+      ],
+      "optionsEn": [
+        "Bauxite",
+        "Iron ore",
+        "Copper",
+        "Mica"
+      ],
+      "correctIndex": 3,
+      "explanation": "छोटानागपुर पठार के उत्तरी किनारे पर स्थित कोडरमा-गया-हजारीबाग पेटी भारत में अभ्रक (Mica) की अग्रणी उत्पादक है।",
+      "explanationEn": "The Koderma-Gaya-Hazaribagh belt of Jharkhand on the northern edge of Chota Nagpur plateau is the leading producer of mica."
+    },
+    {
+      "id": "socialscience10-ch10-m3",
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "topicId": "socialscience10-10-t1",
+      "subTopicId": "socialscience10-10-t1-s1",
+      "topicCode": "10.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "निम्नलिखित में से किस चट्टान के स्तरों में खनिजों का निक्षेपण और संचयन होता है?",
+      "questionEn": "Minerals are deposited and accumulated in the stratas (beds or layers) of which of the following rocks?",
+      "options": [
+        "तलछटी (अवसादी) चट्टानें",
+        "आग्नेय चट्टानें",
+        "कायांतरित चट्टानें",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "Sedimentary rocks",
+        "Igneous rocks",
+        "Metamorphic rocks",
+        "None of the above"
+      ],
+      "correctIndex": 0,
+      "explanation": "अवसादी (तलछटी) चट्टानों में अनेक खनिज संस्तरों या परतों में पाए जाते हैं, जिनका निर्माण क्षैतिज परतों में निक्षेपण व संचयन से होता है (जैसे कोयला व जिप्सम)।",
+      "explanationEn": "In sedimentary rocks, minerals occur in beds or layers formed as a result of deposition, accumulation and concentration in horizontal strata."
+    },
+    {
+      "id": "socialscience10-ch10-m4",
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "topicId": "socialscience10-10-t1",
+      "subTopicId": "socialscience10-10-t1-s1",
+      "topicCode": "10.1",
+      "layer": 2,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "questionType": "mcq",
+      "question": "मोनाजाइट रेत में निम्नलिखित में से कौन-सा खनिज पाया जाता है?",
+      "questionEn": "Which one of the following minerals is contained in the Monazite sand?",
+      "options": [
+        "खनिज तेल",
+        "यूरेनियम",
+        "थोरियम",
+        "कोयला"
+      ],
+      "optionsEn": [
+        "Oil",
+        "Uranium",
+        "Thorium",
+        "Coal"
+      ],
+      "correctIndex": 2,
+      "explanation": "केरल में मिलने वाली मोनाजाइट रेत में थोरियम की विशाल मात्रा पाई जाती है, जिसका उपयोग परमाणु ऊर्जा उत्पादन में होता है।",
+      "explanationEn": "The Monazite sands of Kerala are rich in Thorium, which is used for generating nuclear power."
+    },
+    {
+      "id": "socialscience10-ch10-m5",
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "topicId": "socialscience10-10-t1",
+      "subTopicId": "socialscience10-10-t1-s2",
+      "topicCode": "10.1",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": "Board Practice",
+      "questionType": "mcq",
+      "question": "एक टन इस्पात बनाने में लगभग कितने किलोग्राम मैंगनीज की आवश्यकता होती है?",
+      "questionEn": "Nearly how much manganese is required to manufacture one tonne of steel?",
+      "options": [
+        "10 किलोग्राम",
+        "100 किलोग्राम",
+        "1 किलोग्राम",
+        "50 किलोग्राम"
+      ],
+      "optionsEn": [
+        "10 kg",
+        "100 kg",
+        "1 kg",
+        "50 kg"
+      ],
+      "correctIndex": 0,
+      "explanation": "मैंगनीज मुख्य रूप से इस्पात के विनिर्माण में प्रयोग किया जाता है; एक टन इस्पात बनाने में लगभग 10 किलोग्राम मैंगनीज लगता है।",
+      "explanationEn": "Manganese is mainly used in manufacturing steel and ferro-manganese alloy; nearly 10 kg is required per tonne of steel."
+    },
+    {
+      "id": "socialscience10-ch10-m6",
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "topicId": "socialscience10-10-t1",
+      "subTopicId": "socialscience10-10-t1-s4",
+      "topicCode": "10.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT Exemplar",
+      "questionType": "mcq",
+      "question": "सर्वोत्तम गुण वाला कठोर कोयला निम्नलिखित में से कौन-सा है?",
+      "questionEn": "Which is the highest quality hard coal?",
+      "options": [
+        "पीट",
+        "लिग्नाइट",
+        "बिटुमिनस",
+        "एन्थ्रेसाइट"
+      ],
+      "optionsEn": [
+        "Peat",
+        "Lignite",
+        "Bituminous",
+        "Anthracite"
+      ],
+      "correctIndex": 3,
+      "explanation": "एन्थ्रेसाइट सर्वोत्तम गुण वाला कठोर कोयला है, जबकि पीट निम्नतम और लिग्नाइट भूरा कोयला है।",
+      "explanationEn": "Anthracite is the highest quality hard coal, whereas peat has low carbon and lignite is low-grade brown coal."
+    },
+    {
+      "id": "socialscience10-ch10-m7",
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "topicId": "socialscience10-10-t2",
+      "subTopicId": "socialscience10-10-t2-s1",
+      "topicCode": "10.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "mcq",
+      "question": "भारत का सबसे पुराना तेल उत्पादक राज्य असम है; यहाँ का सबसे पुराना तेल क्षेत्र कौन-सा है?",
+      "questionEn": "Assam is the oldest oil producing state of India; which is its oldest oil field?",
+      "options": [
+        "डिगबोई",
+        "नहरकटिया",
+        "अंकलेश्वर",
+        "मुंबई हाई"
+      ],
+      "optionsEn": [
+        "Digboi",
+        "Naharkatiya",
+        "Ankleshwar",
+        "Mumbai High"
+      ],
+      "correctIndex": 0,
+      "explanation": "असम भारत का सबसे पुराना तेल उत्पादक राज्य है और डिगबोई, नहरकटिया तथा मोरन-हुगरीजन यहाँ के प्रमुख तेल क्षेत्र हैं (डिगबोई सबसे पुराना)।",
+      "explanationEn": "Assam is India's oldest oil-producing state, with Digboi being its oldest oil field (alongside Naharkatiya and Moran-Hugrijan)."
+    },
+    {
+      "id": "socialscience10-ch10-m8",
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "topicId": "socialscience10-10-t1",
+      "subTopicId": "socialscience10-10-t1-s3",
+      "topicCode": "10.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "mcq",
+      "question": "ओडिशा के कोरापुट जिले में स्थित \"पंचपतमाली\" निक्षेप निम्नलिखित में से किस खनिज के लिए प्रसिद्ध हैं?",
+      "questionEn": "The Panchpatmali deposits in Koraput district of Odisha are famous for which mineral?",
+      "options": [
+        "कोयला",
+        "बॉक्साइट",
+        "ताँबा",
+        "अभ्रक"
+      ],
+      "optionsEn": [
+        "Coal",
+        "Bauxite",
+        "Copper",
+        "Mica"
+      ],
+      "correctIndex": 1,
+      "explanation": "ओडिशा भारत का सबसे बड़ा बॉक्साइट उत्पादक राज्य है और यहाँ के कोरापुट जिले में पंचपतमाली निक्षेप सबसे महत्वपूर्ण हैं।",
+      "explanationEn": "Odisha is the largest bauxite producing state in India, with Panchpatmali deposits in Koraput being the most important."
+    },
+    {
+      "id": "socialscience10-ch10-m9",
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "topicId": "socialscience10-10-t2",
+      "subTopicId": "socialscience10-10-t2-s2",
+      "topicCode": "10.2",
+      "layer": 2,
+      "difficulty": "vvi",
+      "source": "vvi",
+      "year": "Board Practice",
+      "questionType": "mcq",
+      "question": "निम्नलिखित में से कौन-सा परमाणु ऊर्जा संयंत्र और राज्य का युग्म सही सुमेलित नहीं है?",
+      "questionEn": "Which of the following nuclear power station and state pairs is NOT correctly matched?",
+      "options": [
+        "तारापुर — महाराष्ट्र",
+        "कलपक्कम — तमिलनाडु",
+        "रावतभाटा — गुजरात",
+        "नरोरा — उत्तर प्रदेश"
+      ],
+      "optionsEn": [
+        "Tarapur — Maharashtra",
+        "Kalpakkam — Tamil Nadu",
+        "Rawatbhata — Gujarat",
+        "Narora — Uttar Pradesh"
+      ],
+      "correctIndex": 2,
+      "explanation": "रावतभाटा परमाणु ऊर्जा केंद्र राजस्थान में स्थित है, गुजरात में नहीं (गुजरात में काकरापार है)।",
+      "explanationEn": "Rawatbhata Nuclear Power Plant is in Rajasthan, not Gujarat (Kakrapara is in Gujarat)."
+    },
+    {
+      "id": "socialscience10-ch10-m10",
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "topicId": "socialscience10-10-t1",
+      "subTopicId": "socialscience10-10-t1-s2",
+      "topicCode": "10.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "statement",
+      "question": "लौह अयस्क के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. मैग्नेटाइट सर्वोत्तम प्रकार का लौह अयस्क है जिसमें लगभग 70% लोहा और सर्वश्रेष्ठ चुंबकीय गुण होते हैं।\n2. छत्तीसगढ़ के बस्तर जिले में स्थित बैलाडिला की पहाड़ियों से प्राप्त लौह अयस्क विशाखापट्टनम पत्तन से जापान और दक्षिण कोरिया को निर्यात किया जाता है।\nसही कथन चुनिए:",
+      "questionEn": "Consider the following statements regarding iron ore:\n1. Magnetite is the finest iron ore with a very high content of iron up to 70% and excellent magnetic qualities.\n2. Iron ore from Bailadila hills in Bastar district of Chhattisgarh is exported to Japan and South Korea via Visakhapatnam port.\nChoose the correct option:",
+      "options": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "optionsEn": [
+        "Only 1",
+        "Only 2",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "एनसीईआरटी के अनुसार मैग्नेटाइट में ~70% लोहा व उत्कृष्ट चुंबकीय गुण होते हैं और बैलाडिला (छत्तीसगढ़) से उच्च कोटि का हेमाटाइट जापान व द. कोरिया निर्यात होता है।",
+      "explanationEn": "Both statements match NCERT facts: Magnetite holds up to 70% iron with excellent magnetic properties, and Bailadila ore is exported via Visakhapatnam."
+    },
+    {
+      "id": "socialscience10-ch10-m11",
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "topicId": "socialscience10-10-t2",
+      "subTopicId": "socialscience10-10-t2-s3",
+      "topicCode": "10.2",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "statement",
+      "question": "गैर-परंपरागत ऊर्जा स्रोतों के संबंध में निम्नलिखित में से कौन-सा कथन सही है?",
+      "questionEn": "Which of the following statements regarding non-conventional energy sources is CORRECT?",
+      "options": [
+        "भारत में पवन ऊर्जा फार्मों की सबसे बड़ी पेटी तमिलनाडु में नागरकोइल से मदुरै तक स्थित है",
+        "भारत में थोरियम का एकमात्र भंडार बिहार के जलोढ़ मैदानों में है",
+        "ज्वारीय ऊर्जा एक अनवीकरणीय और प्रदूषणकारी जीवाश्म ईंधन है",
+        "मणिकरण (हिमाचल प्रदेश) और पूगा घाटी (लद्दाख) कोयले की खदानों के लिए प्रसिद्ध हैं"
+      ],
+      "optionsEn": [
+        "The largest wind farm cluster in India is located in Tamil Nadu from Nagarcoil to Madurai",
+        "India's only thorium reserves are located in the alluvial plains of Bihar",
+        "Tidal energy is a non-renewable polluting fossil fuel",
+        "Manikaran (Himachal Pradesh) and Puga Valley (Ladakh) are famous for coal mines"
+      ],
+      "correctIndex": 0,
+      "explanation": "तमिलनाडु में नागरकोइल से मदुरै तक भारत का सबसे बड़ा पवन ऊर्जा फार्म क्षेत्र है। अन्य विकल्प गलत हैं (थोरियम केरल मोनाजाइट में; मणिकरण व पूगा घाटी भूतापीय केंद्र हैं)।",
+      "explanationEn": "India's largest wind farm cluster runs from Nagarcoil to Madurai in Tamil Nadu. Thorium is in Kerala monazite sands, and Manikaran/Puga are geothermal plants."
+    },
+    {
+      "id": "socialscience10-ch10-m12",
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "topicId": "socialscience10-10-t1",
+      "subTopicId": "socialscience10-10-t1-s4",
+      "topicCode": "10.1",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "statement",
+      "question": "भारत में कोयले की उपलब्धता के बारे में कथनों की जाँच कीजिए:\n1. गोंडवाना कोयला लगभग 20 करोड़ वर्ष से अधिक पुराना है और प्रमुख संसाधन दामोदर घाटी (झरिया, रानीगंज, बोकारो) में हैं।\n2. टर्शियरी कोयला लगभग 55 लाख (5.5 करोड़) वर्ष पुराना है और मेघालय, असम, अरुणाचल व नागालैंड में पाया जाता है।\nसही विकल्प चुनिए:",
+      "questionEn": "Examine the statements on coal occurrence in India:\n1. Gondwana coal is over 200 million years old with major resources in Damodar valley (Jharia, Raniganj, Bokaro).\n2. Tertiary coal is about 55 million years old and occurs in Meghalaya, Assam, Arunachal Pradesh and Nagaland.\nSelect the correct option:",
+      "options": [
+        "केवल 1 सही है",
+        "1 और 2 दोनों सही हैं",
+        "केवल 2 सही है",
+        "दोनों गलत हैं"
+      ],
+      "optionsEn": [
+        "Only 1 is correct",
+        "Both 1 and 2 are correct",
+        "Only 2 is correct",
+        "Both are wrong"
+      ],
+      "correctIndex": 1,
+      "explanation": "भारत में कोयला दो भूगर्भिक युगों में मिलता है—गोंडवाना (>20 करोड़ वर्ष, दामोदर घाटी) और टर्शियरी (~5.5 करोड़ वर्ष, पूर्वोत्तर राज्य)। दोनों कथन सही हैं।",
+      "explanationEn": "Coal in India occurs in two main geological ages: Gondwana (>200 million years, Damodar valley) and Tertiary (~55 million years, North-east). Both are true."
+    },
+    {
+      "id": "socialscience10-ch10-m13",
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "topicId": "socialscience10-10-t1",
+      "subTopicId": "socialscience10-10-t1-s1",
+      "topicCode": "10.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "vvi",
+      "year": "Board Practice",
+      "questionType": "assertion-reason",
+      "question": "अभिकथन (A): हमें खनिज संसाधनों का सुनियोजित एवं सतत उपयोग करने तथा धातुओं के पुनर्चक्रण की आवश्यकता है।\nकारण (R): खनिज निर्माण की भूगर्भिक प्रक्रियाएँ इतनी धीमी हैं कि उनके वर्तमान उपभोग की दर की तुलना में उनके पुनर्भरण की दर अपरिमित रूप से छोटी है।\nसही विकल्प चुनिए:",
+      "questionEn": "Assertion (A): We need to use mineral resources in a planned, sustainable manner and recycle metals.\nReason (R): The geological processes of mineral formation are so slow that rates of replenishment are infinitely small compared to present rates of consumption.\nChoose the correct option:",
+      "options": [
+        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+        "A सत्य है किंतु R असत्य है",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A असत्य है किंतु R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true but R is not the explanation of A",
+        "A is true but R is false",
+        "Both A and R are true and R is the correct explanation of A",
+        "A is false but R is true"
+      ],
+      "correctIndex": 2,
+      "explanation": "खनिज अनवीकरणीय हैं क्योंकि उनके निर्माण में लाखों वर्ष लगते हैं जबकि उपभोग अत्यंत तीव्र है; इसलिए संरक्षण व पुनर्चक्रण अनिवार्य है।",
+      "explanationEn": "Minerals are finite and non-renewable with extremely slow geological replenishment compared to rapid consumption; hence R explains A."
+    },
+    {
+      "id": "socialscience10-ch10-m14",
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "topicId": "socialscience10-10-t1",
+      "subTopicId": "socialscience10-10-t1-s1",
+      "topicCode": "10.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "assertion-reason",
+      "question": "अभिकथन (A): अभ्रक विद्युत और इलेक्ट्रॉनिक उद्योगों में प्रयुक्त होने वाले सबसे अपरिहार्य खनिजों में से एक है।\nकारण (R): अभ्रक में उत्कृष्ट परावैद्युत शक्ति, ऊर्जा ह्रास का निम्न गुणांक, संवाहन गुण और उच्च वोल्टेज की प्रतिरोधिता होती है।\nसही विकल्प चुनिए:",
+      "questionEn": "Assertion (A): Mica is one of the most indispensable minerals used in electric and electronic industries.\nReason (R): Mica has excellent di-electric strength, low power loss factor, insulating properties and resistance to high voltage.\nChoose the correct option:",
+      "options": [
+        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+        "A सत्य है किंतु R असत्य है",
+        "A असत्य है किंतु R सत्य है",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है"
+      ],
+      "optionsEn": [
+        "Both A and R are true but R is not the explanation of A",
+        "A is true but R is false",
+        "A is false but R is true",
+        "Both A and R are true and R is the correct explanation of A"
+      ],
+      "correctIndex": 3,
+      "explanation": "उच्च परावैद्युत शक्ति, निम्न ऊर्जा ह्रास व उच्च वोल्टेज प्रतिरोध के कारण ही अभ्रक विद्युत-इलेक्ट्रॉनिक उद्योगों के लिए अपरिहार्य है।",
+      "explanationEn": "Mica's dielectric strength, insulating properties and high-voltage resistance directly explain why it is indispensable in electrical/electronic industries."
+    },
+    {
+      "id": "socialscience10-ch10-m15",
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "topicId": "socialscience10-10-t2",
+      "subTopicId": "socialscience10-10-t2-s3",
+      "topicCode": "10.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Board Practice",
+      "questionType": "case-based",
+      "question": "केस-आधारित प्रश्न: \"मेघालय के जोवाई और चेरापूँजी में कोयला खनन परिवार के सदस्यों द्वारा एक लंबी संकीर्ण सुरंग के रूप में किया जाता है, जिसे नेशनल ग्रीन ट्रिब्यूनल (NGT) ने अवैध घोषित कर तुरंत बंद करने की सिफारिश की है।\" इस खनन प्रणाली को क्या कहा जाता है?",
+      "questionEn": "Case-based Question: \"In Jowai and Cherapunjee (Meghalaya), coal mining is done by family members in the form of a long narrow tunnel, which the National Green Tribunal declared illegal.\" What is this mining method called?",
+      "options": [
+        "रैट होल (Rat-hole) खनन",
+        "खुली खदान खनन",
+        "प्लेसर खनन",
+        "क्वारिंग"
+      ],
+      "optionsEn": [
+        "Rat-hole mining",
+        "Open-cast mining",
+        "Placer mining",
+        "Quarrying"
+      ],
+      "correctIndex": 0,
+      "explanation": "मेघालय में जनजातीय क्षेत्रों में संकीर्ण सुरंगों द्वारा की जाने वाली कोयला खनन पद्धति को \"रैट होल खनन\" (Rat-hole mining) कहते हैं।",
+      "explanationEn": "Mining done by family members in long narrow tunnels in Meghalaya is called Rat-hole mining."
+    },
+    {
+      "id": "socialscience10-ch10-m16",
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "topicId": "socialscience10-10-t2",
+      "subTopicId": "socialscience10-10-t2-s3",
+      "topicCode": "10.2",
+      "layer": 2,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "questionType": "case-based",
+      "question": "केस-आधारित प्रश्न: \"ग्रामीण भारत में कृषि अपशिष्ट, झाड़ियों तथा पशु व मानव अपशिष्ट का उपयोग कर स्थापित किए गए संयंत्र किसानों को उच्च तापीय दक्षता वाली गैस के साथ-साथ उत्तम जैविक खाद भी देते हैं, जिससे उपलों के जलने से होने वाली खाद की बर्बादी रुकती है।\" ये कौन-से संयंत्र हैं?",
+      "questionEn": "Case-based Question: \"In rural India, plants using shrubs, farm waste, animal and human waste provide farmers both high thermal efficiency energy and improved quality manure, stopping the loss of dung cakes as fuel.\" Identify these plants.",
+      "options": [
+        "परमाणु ऊर्जा संयंत्र",
+        "बायोगैस (गोबर गैस) संयंत्र",
+        "भूतापीय ऊर्जा संयंत्र",
+        "ताप विद्युत संयंत्र"
+      ],
+      "optionsEn": [
+        "Nuclear power plants",
+        "Biogas (Gobar gas) plants",
+        "Geothermal plants",
+        "Thermal power plants"
+      ],
+      "correctIndex": 1,
+      "explanation": "बायोगैस (गोबर गैस) संयंत्र ग्रामीण किसानों को ऊर्जा और उर्वरक की गुणवत्ता बढ़ाने वाली खाद—दोनों प्रकार के लाभ देते हैं।",
+      "explanationEn": "Biogas (Gobar gas) plants give twin benefits to rural farmers in the form of clean energy and improved quality of manure."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "socialscience10-ch10-s1",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-10-t1",
+      "topicCode": "10.1",
+      "subTopicId": "socialscience10-10-t1-s1",
+      "question": "लौह और अलौह खनिजों में दो अंतर उदाहरण सहित स्पष्ट कीजिए।",
+      "questionEn": "Distinguish between ferrous and non-ferrous minerals with examples.",
+      "answer": "लौह खनिजों में लोहे का अंश पाया जाता है और वे धातुशोधन उद्योग का आधार हैं (जैसे लौह अयस्क, मैंगनीज), जबकि अलौह खनिजों में लोहा नहीं होता (जैसे ताँबा, बॉक्साइट, सीसा)।",
+      "answerEn": "Ferrous minerals contain iron and form the base of metallurgical industries (e.g., iron ore, manganese), whereas non-ferrous minerals lack iron and are vital in electrical and engineering industries (e.g., copper, bauxite, lead).",
+      "answerPoints": [
+        "लौह खनिज: लोहे के अंश युक्त; उदाहरण—लौह अयस्क, मैंगनीज, निकल, कोबाल्ट।",
+        "अलौह खनिज: लोहा रहित; उदाहरण—ताँबा, बॉक्साइट, सीसा, जस्ता, सोना।"
+      ],
+      "answerPointsEn": [
+        "Ferrous minerals: Contain iron; examples—iron ore, manganese, nickel, cobalt.",
+        "Non-ferrous minerals: Lack iron; examples—copper, bauxite, lead, zinc, gold."
+      ]
+    },
+    {
+      "id": "socialscience10-ch10-s2",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-10-t2",
+      "topicCode": "10.2",
+      "subTopicId": "socialscience10-10-t2-s3",
+      "question": "ऊर्जा के परंपरागत और गैर-परंपरागत स्रोतों में दो मुख्य अंतर लिखिए।",
+      "questionEn": "Distinguish between conventional and non-conventional sources of energy.",
+      "answer": "परंपरागत स्रोत (कोयला, पेट्रोलियम, प्राकृतिक गैस) लंबे समय से प्रयुक्त, सीमित और प्रदूषणकारी हैं, जबकि गैर-परंपरागत स्रोत (सौर, पवन, बायोगैस, ज्वारीय, भूतापीय) नवीकरणीय और पर्यावरण के अनुकूल हैं।",
+      "answerEn": "Conventional sources (coal, petroleum, natural gas) have been long in use and are largely non-renewable and polluting, while non-conventional sources (solar, wind, biogas, tidal, geothermal) are renewable and eco-friendly.",
+      "answerPoints": [
+        "नवीकरण व भंडार: परंपरागत स्रोत प्रायः समाप्त होने वाले व अनवीकरणीय हैं; गैर-परंपरागत स्रोत नवीकरणीय हैं।",
+        "पर्यावरण प्रभाव: परंपरागत जीवाश्म ईंधन कार्बन उत्सर्जन व प्रदूषण करते हैं; गैर-परंपरागत स्रोत स्वच्छ हैं।"
+      ],
+      "answerPointsEn": [
+        "Renewability: Conventional sources are mostly finite/non-renewable; non-conventional sources are renewable.",
+        "Environmental impact: Conventional fossil fuels cause pollution; non-conventional sources are clean."
+      ]
+    },
+    {
+      "id": "socialscience10-ch10-s3",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-10-t1",
+      "topicCode": "10.1",
+      "subTopicId": "socialscience10-10-t1-s1",
+      "question": "आग्नेय तथा कायांतरित चट्टानों में खनिजों का निर्माण कैसे होता है?",
+      "questionEn": "How are minerals formed in igneous and metamorphic rocks?",
+      "answer": "आग्नेय व कायांतरित चट्टानों में खनिज दरारों, जोड़ों, भ्रंशों और विदरों में पाए जाते हैं। जब तरल अथवा गैसीय अवस्था में खनिज भूपृष्ठ की ओर धकेले जाते हैं, तो वे ठंडे होकर छोटे जमाव (\"शिराएँ\") व बड़े जमाव (\"परत/लोद\") बनाते हैं।",
+      "answerEn": "In igneous and metamorphic rocks, minerals occur in cracks, crevices, faults or joints when molten/gaseous minerals are forced upward through cavities toward the earth's surface and cool into smaller \"veins\" and larger \"lodes\".",
+      "answerPoints": [
+        "तरल/मैग्मा या गैसीय अवस्था में खनिज दरारों के सहारे ऊपर उठकर ठंडे होते व जमते हैं।",
+        "छोटे जमाव को \"शिराएँ\" (Veins) और बड़े जमाव को \"परत/लोद\" (Lodes) कहते हैं—जैसे जस्ता, ताँबा, टिन, सीसा।"
+      ],
+      "answerPointsEn": [
+        "Molten or gaseous minerals forced upward through cracks/faults cool and solidify inside rock cavities.",
+        "Smaller occurrences are called veins and larger ones are called lodes (e.g., tin, copper, zinc, lead)."
+      ]
+    },
+    {
+      "id": "socialscience10-ch10-s4",
+      "year": "NCERT",
+      "marks": 2,
+      "topicId": "socialscience10-10-t1",
+      "topicCode": "10.1",
+      "subTopicId": "socialscience10-10-t1-s1",
+      "question": "हमें खनिजों के संरक्षण की आवश्यकता क्यों है? दो कारण लिखिए।",
+      "questionEn": "Why do we need to conserve mineral resources? Give two reasons.",
+      "answer": "खनिज अनवीकरणीय संसाधन हैं जिनके निर्माण में लाखों वर्ष लगते हैं और भूपर्पटी में इनकी मात्रा बहुत सीमित (~1%) है; इसके अलावा गहराई से खनन करने पर लागत बढ़ती व गुणवत्ता घटती है।",
+      "answerEn": "Minerals are finite, non-renewable resources forming barely ~1% of Earth's crust with very slow geological replenishment, and extracting from greater depths raises costs while lowering ore quality.",
+      "answerPoints": [
+        "उपभोग की दर भूगर्भिक पुनर्निर्माण की दर से करोड़ों गुना अधिक है; समाप्त होने पर इन्हें पुनः बनाना असंभव है।",
+        "निरंतर उत्खनन से अधिक गहराई पर जाने पर खनन लागत बढ़ती है और अयस्क की गुणवत्ता घटती है।"
+      ],
+      "answerPointsEn": [
+        "Consumption rate far exceeds geological replenishment, making mineral deposits finite and non-renewable.",
+        "Continued extraction from deeper levels increases cost and reduces ore quality."
+      ]
+    },
+    {
+      "id": "socialscience10-ch10-s5",
+      "year": "Board Practice",
+      "marks": 2,
+      "topicId": "socialscience10-10-t2",
+      "topicCode": "10.2",
+      "subTopicId": "socialscience10-10-t1-s1",
+      "question": "‘अभ्रक’ विद्युत एवं इलेक्ट्रॉनिक उद्योगों में क्यों महत्वपूर्ण है? भारत की प्रमुख अभ्रक पेटी का नाम लिखिए।",
+      "questionEn": "Why is mica important in electric and electronic industries? Name India's leading mica belt.",
+      "answer": "उत्कृष्ट परावैद्युत शक्ति, निम्न ऊर्जा ह्रास गुणांक, संवाहन गुण और उच्च वोल्टेज प्रतिरोधिता के कारण अभ्रक विद्युत व इलेक्ट्रॉनिक उद्योगों में अपरिहार्य है। कोडरमा-गया-हजारीबाग पेटी भारत की अग्रणी उत्पादक है।",
+      "answerEn": "Due to excellent di-electric strength, low power loss factor, insulating properties and high-voltage resistance, mica is indispensable in electric/electronic industries. The Koderma-Gaya-Hazaribagh belt is India's leading producer.",
+      "answerPoints": [
+        "गुण: अत्यंत पतली चादरों में विपाटित, उच्च वोल्टेज प्रतिरोधिता और उत्कृष्ट परावैद्युत (विद्युत रोधी) शक्ति।",
+        "प्रमुख पेटी: झारखंड की कोडरमा–गया–हजारीबाग पेटी (साथ ही अजमेर व नेल्लोर)।"
+      ],
+      "answerPointsEn": [
+        "Properties: Splits into very thin sheets; high dielectric strength, low power loss and high-voltage resistance.",
+        "Leading belt: Koderma–Gaya–Hazaribagh belt (alongside Ajmer in Rajasthan and Nellore in Andhra Pradesh)."
+      ]
+    },
+    {
+      "id": "socialscience10-ch10-s6",
+      "year": "Board Practice",
+      "marks": 2,
+      "topicId": "socialscience10-10-t2",
+      "topicCode": "10.2",
+      "subTopicId": "socialscience10-10-t2-s2",
+      "question": "भारत के चार प्रमुख परमाणु ऊर्जा संयंत्रों और उनमें प्रयुक्त दो प्रमुख खनिजों के नाम लिखिए।",
+      "questionEn": "Name four major nuclear power stations in India and two minerals used for generating nuclear power.",
+      "answer": "परमाणु ऊर्जा यूरेनियम व थोरियम खनिजों से बनती है। चार प्रमुख परमाणु संयंत्र: तारापुर (महाराष्ट्र), रावतभाटा (राजस्थान), कलपक्कम (तमिलनाडु) और नरोरा (उत्तर प्रदेश) हैं।",
+      "answerEn": "Nuclear power uses Uranium and Thorium. Four major plants are Tarapur (Maharashtra), Rawatbhata (Rajasthan), Kalpakkam (Tamil Nadu) and Narora (Uttar Pradesh).",
+      "answerPoints": [
+        "दो खनिज: यूरेनियम (झारखंड, राजस्थान की अरावली) तथा थोरियम (केरल की मोनाजाइट रेत)।",
+        "चार संयंत्र: तारापुर (महाराष्ट्र), रावतभाटा (राजस्थान), कलपक्कम (तमिलनाडु), नरोरा (यूपी)—अन्य: कैगा, काकरापार।"
+      ],
+      "answerPointsEn": [
+        "Two minerals: Uranium (Jharkhand, Aravalli Rajasthan) and Thorium (Kerala Monazite sands).",
+        "Four plants: Tarapur (MH), Rawatbhata (RJ), Kalpakkam (TN), Narora (UP)—others: Kaiga, Kakrapara."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "socialscience10-ch10-l1",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "socialscience10-10-t1",
+      "topicCode": "10.1",
+      "subTopicId": "socialscience10-10-t1-s4",
+      "question": "भारत में कोयले के वितरण तथा इसकी चारों किस्मों (पीट, लिग्नाइट, बिटुमिनस, एन्थ्रेसाइट) का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Describe the distribution of coal in India along with its four major varieties (Peat, Lignite, Bituminous, Anthracite).",
+      "answer": "भारत में कोयला ऊर्जा की पूर्ति का सबसे प्रमुख जीवाश्म ईंधन है। कार्बन की मात्रा, गहराई व ताप के आधार पर इसकी चार किस्में पीट, लिग्नाइट, बिटुमिनस व एन्थ्रेसाइट हैं, तथा यह गोंडवाना (>20 करोड़ वर्ष) व टर्शियरी (~5.5 करोड़ वर्ष) क्षेत्रों में पाया जाता है।",
+      "answerEn": "Coal is India's most abundant fossil fuel, occurring in four grades—Peat, Lignite, Bituminous and Anthracite—and across two geological ages: Gondwana (>200M years) and Tertiary (~55M years).",
+      "answerPoints": [
+        "पीट (Peat): दलदलों में क्षय होते पादपों से निर्मित; इसमें कम कार्बन, उच्च नमी और निम्न ताप क्षमता होती है।",
+        "लिग्नाइट (Lignite): यह एक निम्न कोटि का भूरा व मुलायम कोयला है जिसमें अधिक नमी होती है; प्रमुख भंडार नेवेली (तमिलनाडु) में हैं।",
+        "बिटुमिनस (Bituminous): गहराई में दबे व अधिक ताप से प्रभावित; वाणिज्यिक प्रयोग में सर्वाधिक लोकप्रिय तथा धातुशोधन कोयला लौह प्रगलन में प्रयुक्त।",
+        "एन्थ्रेसाइट (Anthracite): यह सर्वोत्तम गुण वाला कठोर कोयला है।",
+        "गोंडवाना कोयला क्षेत्र (>20 करोड़ वर्ष): दामोदर घाटी (झरिया, रानीगंज, बोकारो), गोदावरी, महानदी, सोन व वर्धा नदी घाटियाँ।",
+        "टर्शियरी कोयला क्षेत्र (~5.5 करोड़ वर्ष): पूर्वोत्तर भारत के मेघालय, असम, अरुणाचल प्रदेश और नागालैंड।"
+      ],
+      "answerPointsEn": [
+        "Peat: Formed from decaying plants in swamps; has low carbon, high moisture and low heating capacity.",
+        "Lignite: Low-grade brown coal, soft with high moisture; principal reserves are at Neyveli in Tamil Nadu.",
+        "Bituminous: Deeply buried and subjected to high temperatures; most popular for commercial use and metallurgical smelting of iron.",
+        "Anthracite: The highest quality hard coal.",
+        "Gondwana coalfields (>200M years): Damodar valley (Jharia, Raniganj, Bokaro) and Godavari, Mahanadi, Son and Wardha valleys.",
+        "Tertiary coalfields (~55M years): North-eastern states of Meghalaya, Assam, Arunachal Pradesh and Nagaland."
+      ]
+    },
+    {
+      "id": "socialscience10-ch10-l2",
+      "year": "NCERT",
+      "marks": 5,
+      "topicId": "socialscience10-10-t2",
+      "topicCode": "10.2",
+      "subTopicId": "socialscience10-10-t2-s3",
+      "question": "भारत में सौर ऊर्जा का भविष्य उज्ज्वल क्यों है? भारत में अन्य गैर-परंपरागत ऊर्जा स्रोतों (पवन, बायोगैस, ज्वारीय, भूतापीय) का भी उल्लेख कीजिए।",
+      "questionEn": "Why do you think that solar energy has a bright future in India? Discuss other non-conventional energy sources (wind, biogas, tidal, geothermal) in India.",
+      "answer": "भारत एक उष्ण कटिबंधीय देश है जहाँ सौर ऊर्जा दोहन की असीम संभावनाएँ हैं और यह ग्रामीण क्षेत्रों में लकड़ी-उपलों की निर्भरता कम करता है। इसके साथ पवन, बायोगैस, ज्वारीय और भूतापीय ऊर्जा भारत के स्वच्छ ऊर्जा भविष्य के स्तंभ हैं।",
+      "answerEn": "Being a tropical country, India receives abundant sunlight with huge solar photovoltaic potential that also reduces rural reliance on firewood and dung cakes. Wind, biogas, tidal and geothermal power further strengthen clean energy security.",
+      "answerPoints": [
+        "सौर ऊर्जा का उज्ज्वल भविष्य: उष्ण कटिबंधीय स्थिति से वर्ष भर प्रचुर धूप; फोटोवोल्टाइक तकनीक सीधे बिजली बनाती है।",
+        "ग्रामीण व पर्यावरणीय लाभ: ग्रामीण घरों में लकड़ी व उपलों की निर्भरता घटेगी, पर्यावरण बचेगा व कृषि हेतु पर्याप्त गोबर खाद उपलब्ध रहेगी।",
+        "पवन ऊर्जा: भारत में विशाल क्षमता; सबसे बड़ा पवन ऊर्जा क्षेत्र तमिलनाडु (नागरकोइल से मदुरै) तथा आंध्र, कर्नाटक, गुजरात, केरल, जैसलमेर में।",
+        "बायोगैस: कृषि व पशु अपशिष्ट से ग्रामीण इलाकों में उच्च तापीय दक्षता वाली ऊर्जा और उन्नत जैविक खाद का दोहरा लाभ।",
+        "ज्वारीय ऊर्जा: खंभात की खाड़ी, कच्छ की खाड़ी (गुजरात) और पश्चिम बंगाल के सुंदरबन डेल्टा में आदर्श दशाएँ।",
+        "भूतापीय ऊर्जा: पृथ्वी के आंतरिक ताप से बिजली; हिमाचल की पार्वती घाटी (मणिकरण) व लद्दाख की पूगा घाटी में प्रायोगिक संयंत्र।"
+      ],
+      "answerPointsEn": [
+        "Bright solar future: Tropical location provides abundant sunlight; photovoltaic tech converts sunlight directly into electricity.",
+        "Rural & ecological gain: Minimises dependence on firewood and dung cakes, conserving environment and manure for agriculture.",
+        "Wind power: Largest wind farm cluster in Tamil Nadu (Nagarcoil to Madurai); major centres in Andhra, Karnataka, Gujarat, Kerala and Jaisalmer.",
+        "Biogas: Shrubs, farm and animal waste generate high-efficiency energy plus quality manure in rural areas.",
+        "Tidal energy: Gulf of Khambhat, Gulf of Kuchchh (Gujarat) and Gangetic delta in Sundarbans provide ideal conditions.",
+        "Geothermal energy: Uses Earth's internal heat; experimental plants at Manikaran (Parvati valley, HP) and Puga Valley (Ladakh)."
+      ]
+    },
+    {
+      "id": "socialscience10-ch10-l3",
+      "year": "NCERT Exemplar",
+      "marks": 5,
+      "topicId": "socialscience10-10-t1",
+      "topicCode": "10.1",
+      "subTopicId": "socialscience10-10-t1-s2",
+      "question": "भारत में लौह अयस्क की चारों प्रमुख पेटियों तथा उनके प्रमुख खनन केंद्रों व निर्यात पत्तनों का वर्णन कीजिए।",
+      "questionEn": "Describe the four major iron ore belts in India along with their key mining centres and export ports.",
+      "answer": "भारत में उच्च कोटि के मैग्नेटाइट व हेमाटाइट लौह अयस्क की चार प्रमुख पेटियाँ हैं: ओडिशा-झारखंड पेटी, दुर्ग-बस्तर-चंद्रपुर पेटी, बल्लारी-चित्रदुर्ग-चिक्कमगलूरु-तुमकुरु पेटी तथा महाराष्ट्र-गोवा पेटी।",
+      "answerEn": "India has four major belts of high-grade Magnetite and Haematite iron ore: Odisha-Jharkhand belt, Durg-Bastar-Chandrapur belt, Ballari-Chitradurga-Chikkamagaluru-Tumakuru belt, and Maharashtra-Goa belt.",
+      "answerPoints": [
+        "ओडिशा-झारखंड पेटी: ओडिशा में उच्च कोटि का हेमाटाइट मयूरभंज व केंदुझर के बादामपहाड़ तथा झारखंड के सिंहभूम जिले में गुआ व नोआमुंडी खदानों से निकलता है।",
+        "दुर्ग-बस्तर-चंद्रपुर पेटी: छत्तीसगढ़ व महाराष्ट्र में स्थित; बस्तर जिले की बैलाडिला पहाड़ियों में अति उत्तम हेमाटाइट की 14 जमाव शृंखलाएँ हैं।",
+        "बैलाडिला निर्यात: इस्पात बनाने हेतु उत्तम भौतिक गुणों वाला यह अयस्क विशाखापट्टनम पत्तन से जापान और दक्षिण कोरिया को निर्यात होता है।",
+        "बल्लारी-चित्रदुर्ग-चिक्कमगलूरु-तुमकुरु पेटी (कर्नाटक): पश्चिमी घाट में कुद्रेमुख की खानें 100% निर्यात इकाई हैं; स्लरी रूप में पाइपलाइन से मंगलूरु पत्तन भेजा जाता है।",
+        "महाराष्ट्र-गोवा पेटी: गोवा और महाराष्ट्र के रत्नागिरी जिले शामिल; यहाँ का अयस्क सर्वोत्तम न होने पर भी कुशल दोहन कर मार्मागाओ पत्तन से निर्यात किया जाता है।"
+      ],
+      "answerPointsEn": [
+        "Odisha-Jharkhand belt: High-grade haematite in Badampahar mines (Mayurbhanj & Kendujhar, Odisha) and Gua-Noamundi (Singhbhum, Jharkhand).",
+        "Durg-Bastar-Chandrapur belt: Lies in Chhattisgarh and Maharashtra; Bailadila hills (Bastar) hold 14 deposits of super high-grade haematite.",
+        "Bailadila exports: Iron ore with ideal physical properties for steel making is exported to Japan and South Korea via Visakhapatnam port.",
+        "Ballari-Chitradurga-Chikkamagaluru-Tumakuru belt (Karnataka): Kudremukh mines are a 100% export unit, transported as slurry via pipeline to Mangaluru port.",
+        "Maharashtra-Goa belt: Includes Goa and Ratnagiri (Maharashtra); efficiently exploited and exported through Marmagao port."
+      ]
+    },
+    {
+      "id": "socialscience10-ch10-l4",
+      "year": "Board Practice",
+      "marks": 5,
+      "topicId": "socialscience10-10-t1",
+      "topicCode": "10.1",
+      "subTopicId": "socialscience10-10-t1-s1",
+      "question": "प्रकृति में खनिज किन-किन शैल समूहों और अवस्थाओं में पाए जाते हैं? पाँच प्रमुख अवस्थाओं का सोदाहरण वर्णन कीजिए।",
+      "questionEn": "In what modes of occurrence are minerals found in nature? Describe five major modes with examples.",
+      "answer": "सामान्यतः खनिज अयस्कों में पाँच प्रमुख रूपों में पाए जाते हैं: आग्नेय/कायांतरित की शिराएँ व लोद, अवसादी के संस्तर/परत, अपक्षयित अवशिष्ट भार, घाटी रेत के प्लेसर निक्षेप, तथा महासागरीय जल व तली।",
+      "answerEn": "Minerals generally occur in ores in five primary forms: veins and lodes in igneous/metamorphic rocks, beds/layers in sedimentary rocks, residual weathered masses, alluvial placer deposits, and ocean waters/beds.",
+      "answerPoints": [
+        "आग्नेय व कायांतरित चट्टानों में: दरारों, जोड़ों व भ्रंशों में छोटे जमाव \"शिराएँ\" (Veins) व बड़े जमाव \"परत/लोद\" (Lodes)—जैसे जस्ता, ताँबा, टिन, सीसा।",
+        "अवसादी चट्टानों में: क्षैतिज परतों में निक्षेपण व संचयन से बने \"संस्तर/परत\"—जैसे कोयला, लौह अयस्क के अंश, जिप्सम, पोटाश व सोडियम नमक।",
+        "अवशिष्ट अपघटन भार: धरातलीय चट्टानों के अपघटन व घुलनशील तत्वों के बह जाने के बाद बचा अयस्क—जैसे बॉक्साइट।",
+        "प्लेसर निक्षेप (Placer Deposits): पहाड़ियों के आधार व घाटी तल की रेत में जल से न संक्षारित होने वाले खनिज—सोना, चाँदी, टिन, प्लैटिनम।",
+        "महासागरीय जल व तली: सामान्य नमक, मैग्नीशियम, ब्रोमाइन महासागरीय जल से तथा मैंगनीज ग्रंथिकाएँ महासागरीय तली से प्राप्त होती हैं।"
+      ],
+      "answerPointsEn": [
+        "Igneous & metamorphic rocks: Molten/gaseous minerals cool in cracks/faults as smaller veins and larger lodes (tin, copper, zinc, lead).",
+        "Sedimentary rocks: Occur in horizontal beds or layers formed via deposition and concentration (coal, gypsum, potash salt, sodium salt).",
+        "Residual weathered mass: Decomposition of surface rocks leaves ore-bearing weathered residues (e.g., bauxite).",
+        "Placer deposits: Alluvial deposits in valley sands of minerals uncorroded by water (gold, silver, tin, platinum).",
+        "Ocean waters & beds: Common salt, magnesium and bromine from seawater; manganese nodules on ocean beds."
+      ]
+    }
+  ],
+  "fullNotesHtml": "<h2>खनिज तथा ऊर्जा संसाधन (Minerals and Energy Resources)</h2><p>हमारी रोजमर्रा की वस्तुओं—सुई से लेकर विशाल जहाजों और ऊँची इमारतों तक—का निर्माण खनिजों से होता है। भू-वैज्ञानिकों के अनुसार खनिज एक प्राकृतिक रूप से विद्यमान समरूप तत्व है जिसकी एक निश्चित आंतरिक संरचना होती है। खनिज प्रकृति में अनेक रूपों में पाए जाते हैं—कठोरतम हीरा से लेकर नरम चूना (टेल्क) तक। भारत में खनिज और ऊर्जा संसाधनों का वितरण अत्यंत असमान है, जो विभिन्न भूगर्भिक संरचनाओं, शैलों और समय के अंतर के कारण है।</p><p>प्रायद्वीपीय चट्टानों में कोयले, धात्विक खनिजों, अभ्रक और कई अधात्विक खनिजों के अधिकांश भंडार संचित हैं; पश्चिमी और पूर्वी तटों पर गुजरात व असम में तलछटी चट्टानों में पेट्रोलियम मिलता है; राजस्थान में अनेक अलौह खनिज हैं; जबकि उत्तरी भारत (बिहार सहित) के विस्तृत जलोढ़ मैदान आर्थिक महत्व के खनिजों से प्रायः विहीन हैं। बोर्ड परीक्षा में खनिजों की शैल-उपलब्धता, लौह अयस्क की चार पेटियाँ, कोयले की श्रेणियाँ, कोडरमा-गया-हजारीबाग अभ्रक पेटी तथा गैर-परंपरागत ऊर्जा स्रोतों से नियमित प्रश्न पूछे जाते हैं।</p><h3>1. खनिजों का वर्गीकरण एवं शैल समूहों में उपलब्धता</h3><p>खनिजों को मुख्यतः तीन वर्गों में बाँटा जाता है: धात्विक खनिज (लौह—लौह अयस्क, मैंगनीज, निकल, कोबाल्ट; अलौह—ताँबा, सीसा, जस्ता, बॉक्साइट; बहुमूल्य—सोना, चाँदी, प्लैटिनम), अधात्विक खनिज (अभ्रक, नमक, पोटाश, सल्फर, चूना पत्थर, संगमरमर, बलुआ पत्थर) और ऊर्जा खनिज (कोयला, पेट्रोलियम, प्राकृतिक गैस)। सामान्यतः खनिज &quot;अयस्कों&quot; (Ores) में पाए जाते हैं, जिनका खनन आर्थिक रूप से लाभकारी होने के लिए उनमें खनिज का पर्याप्त संचयन होना आवश्यक है।</p><p>खनिज मुख्यतः पाँच अवस्थाओं में पाए जाते हैं: (1) आग्नेय व कायांतरित चट्टानों की दरारों, जोड़ों व भ्रंशों में—छोटे जमाव को &quot;शिराएँ&quot; (Veins) और बड़े जमाव को &quot;परत/लोद&quot; (Lodes) कहते हैं (जस्ता, ताँबा, सीसा); (2) अवसादी चट्टानों में &quot;संस्तरों व परतों&quot; के रूप में (कोयला, कुछ लौह अयस्क, जिप्सम, पोटाश नमक); (3) धरातलीय चट्टानों के अपघटन के बाद बचे अवशिष्ट पदार्थों से (बॉक्साइट); (4) पहाड़ियों के आधार व घाटी तल की रेत में जलोढ़ जमाव या &quot;प्लेसर निक्षेप&quot; के रूप में (सोना, चाँदी, टिन, प्लैटिनम); और (5) महासागरीय जल व तली में (नमक, मैग्नीशियम, ब्रोमाइन, मैंगनीज ग्रंथिकाएँ)।</p><ul><li>आग्नेय व कायांतरित शैल (शिराएँ/लोद): ताँबा, जस्ता, टिन, सीसा।</li><li>अवसादी शैल (संस्तर/परत): कोयला, लौह अयस्क के अंश, जिप्सम, पोटाश व सोडियम नमक।</li><li>अवशिष्ट अपघटन जमाव: बॉक्साइट (जिससे एल्युमिनियम प्राप्त होता है)।</li><li>प्लेसर निक्षेप (जल द्वारा न संक्षारित खनिज): सोना, चाँदी, टिन और प्लैटिनम।</li><li>रैट होल खनन (Rat-Hole Mining): पूर्वोत्तर भारत (मेघालय के जोवाई व चेरापूँजी) में परिवार के सदस्यों द्वारा संकीर्ण सुरंग के रूप में कोयला खनन, जिसे NGT ने अवैध घोषित किया।</li></ul><h3>2. लौह व अलौह धात्विक खनिज (लौह अयस्क, मैंगनीज, ताँबा, बॉक्साइट)</h3><p>लौह अयस्क आधुनिक औद्योगिक विकास की रीढ़ है। इसके दो प्रमुख प्रकार हैं: &quot;मैग्नेटाइट&quot; (सर्वोत्तम किस्म, ~70% लोहा, सर्वश्रेष्ठ चुंबकीय गुण, विद्युत उद्योग में उपयोगी) और &quot;हेमाटाइट&quot; (सर्वाधिक महत्वपूर्ण औद्योगिक लौह अयस्क, 50–60% लोहा)। भारत में लौह अयस्क की चार प्रमुख पेटियाँ हैं: ओडिशा-झारखंड पेटी (बादामपहाड़, गुआ, नोआमुंडी), दुर्ग-बस्तर-चंद्रपुर पेटी (छत्तीसगढ़ के बस्तर में बैलाडिला की पहाड़ियाँ—विशाखापट्टनम से जापान-दक्षिण कोरिया निर्यात), बल्लारी-चित्रदुर्ग-चिक्कमगलूरु-तुमकुरु पेटी (कर्नाटक में कुद्रेमुख की 100% निर्यात इकाई), और महाराष्ट्र-गोवा पेटी (रत्नागिरी व मार्मागाओ पत्तन)।</p><p>मैंगनीज मुख्यतः इस्पात विनिर्माण में प्रयुक्त होता है—एक टन इस्पात बनाने में लगभग 10 किग्रा मैंगनीज की आवश्यकता होती है; इसका उपयोग ब्लीचिंग पाउडर, कीटनाशक और पेंट बनाने में भी होता है (मध्य प्रदेश व महाराष्ट्र अग्रणी)। अलौह खनिजों में ताँबा विद्युत तार, इलेक्ट्रॉनिक्स व रसायन उद्योग में उपयोगी है (मध्य प्रदेश की बालाघाट खदानें, राजस्थान की खेतड़ी खदानें व झारखंड का सिंहभूम)। बॉक्साइट से एल्युमिना व एल्युमिनियम बनता है जो लोहे जैसी शक्ति के साथ अत्यंत हल्का, सुचालक व आघातवर्धनीय है (ओडिशा का कोरापुट में पंचपतमाली सर्वाधिक बड़ा निक्षेप, अमरकंटक पठार, मैकाल पहाड़ियाँ)।</p><ul><li>मैग्नेटाइट (~70% लोहा, चुंबकीय गुण) बनाम हेमाटाइट (50–60% लोहा, सर्वाधिक औद्योगिक उपयोग)।</li><li>प्रमुख लौह अयस्क क्षेत्र: बादामपहाड़ (ओडिशा), गुआ-नोआमुंडी (झारखंड), बैलाडिला (छत्तीसगढ़—विशाखापट्टनम से निर्यात), कुद्रेमुख (कर्नाटक—मंगलूरु पाइपलाइन)।</li><li>मैंगनीज: 1 टन इस्पात = ~10 किग्रा मैंगनीज; ब्लीचिंग पाउडर, कीटनाशक, पेंट में भी प्रयोग।</li><li>ताँबा उत्पादक क्षेत्र: बालाघाट (MP), खेतड़ी (राजस्थान), सिंहभूम (झारखंड)।</li><li>बॉक्साइट (एल्युमिनियम का अयस्क): ओडिशा अग्रणी उत्पादक (पंचपतमाली निक्षेप, कोरापुट)।</li></ul><h3>3. अधात्विक खनिज (अभ्रक, चूना पत्थर) एवं खनिज संरक्षण</h3><p>अभ्रक (Mica) एक ऐसा खनिज है जो प्लेटों अथवा पत्रण क्रम में पाया जाता है और आसानी से बहुत पतली चादरों में विपाटित हो सकता है। अपनी उत्कृष्ट परावैद्युत शक्ति (Dielectric strength), ऊर्जा ह्रास के निम्न गुणांक, संवाहन के गुण और उच्च वोल्टेज की प्रतिरोधिता के कारण अभ्रक विद्युत व इलेक्ट्रॉनिक उद्योगों में अपरिहार्य है। छोटानागपुर पठार के उत्तरी किनारे पर स्थित झारखंड की &quot;कोडरमा-गया-हजारीबाग&quot; पेटी भारत की अग्रणी अभ्रक उत्पादक है (साथ ही राजस्थान में अजमेर और आंध्र प्रदेश में नेल्लोर पेटी)। चूना पत्थर कैल्सियम कार्बोनेट या मैग्नीशियम कार्बोनेट वाली अवसादी चट्टानों में मिलता है और सीमेंट उद्योग का आधारभूत कच्चा माल तथा लौह प्रगलन की भट्टियों के लिए अनिवार्य है।</p><p>खनन एक अत्यंत जोखिमपूर्ण कार्य है (&quot;किलर इंडस्ट्री&quot;): धूल व हानिकारक धुएँ से श्रमिकों को फुफ्फुस रोग होते हैं, खदानों की छत गिरने, बाढ़ व आग का खतरा रहता है, तथा नदियाँ अपशिष्ट से प्रदूषित होती हैं। इसके साथ ही खनिज संसाधन सीमित व अनवीकरणीय हैं—हमारे उपभोग की दर उनके भूगर्भिक पुनर्निर्माण की दर से करोड़ों गुना तेज है। इसलिए सुनियोजित व सतत खनिज उपयोग, निम्न कोटि के अयस्कों के कम लागत उपयोग हेतु उन्नत तकनीक, धातुओं का पुनर्चक्रण (Recycling), रद्दी धातुओं का उपयोग और अन्य प्रतिस्थापनों का विकास अत्यंत आवश्यक है।</p><ul><li>अभ्रक (Mica): उच्च परावैद्युत शक्ति व वोल्टेज प्रतिरोध के कारण विद्युत-इलेक्ट्रॉनिक्स में उपयोगी; प्रमुख पेटी: कोडरमा-गया-हजारीबाग (झारखंड-बिहार सीमा), अजमेर, नेल्लोर।</li><li>चूना पत्थर: सीमेंट उद्योग का मुख्य कच्चा माल व लौह प्रगलन भट्टी में प्रयुक्त।</li><li>खनिज संरक्षण उपाय: सुनियोजित सतत उपयोग, उन्नत तकनीक से निम्न कोटि अयस्क उपयोग, धातुओं का पुनर्चक्रण व वैकल्पिक सामग्री प्रयोग।</li></ul><h3>4. ऊर्जा के परंपरागत स्रोत: कोयला, पेट्रोलियम, प्राकृतिक गैस और विद्युत</h3><p>ऊर्जा संसाधनों को परंपरागत (कोयला, पेट्रोलियम, प्राकृतिक गैस, विद्युत, जलावन व उपले) तथा गैर-परंपरागत (सौर, पवन, ज्वारीय, भूतापीय, बायोगैस व परमाणु) में बाँटा जाता है। भारत में कोयला सर्वाधिक उपलब्ध जीवाश्म ईंधन है। पौधों व पादप पदार्थों के लाखों वर्षों तक संपीडन से कोयला बनता है, जिसकी चार प्रमुख किस्में हैं: &quot;पीट&quot; (कम कार्बन, अधिक नमी, निम्न ताप क्षमता), &quot;लिग्नाइट&quot; (निम्न कोटि का भूरा कोयला, मुलायम व अधिक नमी—तमिलनाडु के नेवेली में), &quot;बिटुमिनस&quot; (गहराई में दबे व उच्च ताप से प्रभावित, वाणिज्यिक प्रयोग में सर्वाधिक लोकप्रिय व धातुशोधन कोयला) और &quot;एन्थ्रेसाइट&quot; (सर्वोत्तम गुण वाला कठोर कोयला)। भारत में कोयला दो भूगर्भिक युगों में मिलता है: गोंडवाना (20 करोड़ वर्ष से अधिक पुराना—दामोदर घाटी में झरिया, रानीगंज, बोकारो तथा गोदावरी, महानदी, सोन, वर्धा घाटियाँ) और टर्शियरी (लगभग 5.5 करोड़ वर्ष पुराना—मेघालय, असम, अरुणाचल, नागालैंड)।</p><p>कोयले के बाद भारत में ऊर्जा का दूसरा प्रमुख साधन पेट्रोलियम है, जो टर्शियरी युग की शैल संरचनाओं में अपनति (Anticlines) व भ्रंश ट्रैप में पाया जाता है—प्रमुख उत्पादक क्षेत्र मुंबई हाई, गुजरात (अंकलेश्वर) और असम (डिगबोई, नहरकटिया, मोरन-हुगरीजन; डिगबोई सबसे पुराना तेल क्षेत्र)। प्राकृतिक गैस कम कार्बन डाइऑक्साइड उत्सर्जन के कारण पर्यावरण-अनुकूल ईंधन है—प्रमुख भंडार कृष्णा-गोदावरी बेसिन, मुंबई हाई, खंभात की खाड़ी और अंडमान-निकोबार; 1,700 किमी लंबी हजीरा-विजयपुर-जगदीशपुर (HVJ) गैस पाइपलाइन इसे उर्वरक व ऊर्जा कारखानों से जोड़ती है। विद्युत मुख्यतः दो प्रकार से उत्पन्न होती है: जल विद्युत (भाखड़ा नांगल, दामोदर घाटी, कोपिली—नवीकरणीय) और ताप विद्युत (कोयला, पेट्रोलियम, गैस से)।</p><ul><li>कोयले की 4 किस्में: पीट → लिग्नाइट (नेवेली, तमिलनाडु) → बिटुमिनस (सर्वाधिक वाणिज्यिक) → एन्थ्रेसाइट (सर्वोत्तम कठोर कोयला)।</li><li>गोंडवाना कोयला क्षेत्र (&gt;20 करोड़ वर्ष): झरिया, रानीगंज, बोकारो (दामोदर घाटी), महानदी-सोन-गोदावरी घाटियाँ।</li><li>पेट्रोलियम क्षेत्र: मुंबई हाई, अंकलेश्वर (गुजरात), डिगबोई-नहरकटिया-मोरन (असम; डिगबोई सबसे पुराना)।</li><li>प्राकृतिक गैस व HVJ पाइपलाइन: 1,700 किमी लंबी हजीरा-विजयपुर-जगदीशपुर पाइपलाइन; CNG वाहनों में स्वच्छ ईंधन।</li></ul><h3>5. गैर-परंपरागत ऊर्जा स्रोत और ऊर्जा संरक्षण की आवश्यकता</h3><p>जीवाश्म ईंधनों की बढ़ती कीमतों, संभावित कमी और पर्यावरणीय प्रदूषण ने नवीकरणीय व गैर-परंपरागत ऊर्जा स्रोतों के उपयोग को अत्यावश्यक बना दिया है। भारत में सौर ऊर्जा, पवन ऊर्जा, बायोगैस, ज्वारीय ऊर्जा, भूतापीय ऊर्जा और परमाणु (आण्विक) ऊर्जा की अपार संभावनाएँ हैं। परमाणु ऊर्जा यूरेनियम और थोरियम (जो झारखंड, राजस्थान की अरावली तथा केरल की मोनाजाइट रेत में मिलता है) के अणुओं की संरचना बदलने से प्राप्त होती है। भारत के प्रमुख परमाणु संयंत्र तारापुर (महाराष्ट्र), रावतभाटा (राजस्थान), कलपक्कम (तमिलनाडु), नरोरा (उत्तर प्रदेश), कैगा (कर्नाटक) और काकरापार (गुजरात) हैं।</p><p>भारत उष्ण कटिबंधीय देश होने के कारण सौर ऊर्जा के दोहन की असीम संभावनाएँ रखता है—फोटोवोल्टाइक तकनीक से धूप को सीधे विद्युत में बदला जाता है जिससे ग्रामीण क्षेत्रों में उपलों व लकड़ी पर निर्भरता घटेगी और खाद सुरक्षित रहेगी। भारत में पवन ऊर्जा फार्मों का सबसे बड़ा विशाल क्षेत्र तमिलनाडु में नागरकोइल से मदुरै तक है (साथ ही आंध्र, कर्नाटक, गुजरात, केरल, महाराष्ट्र, लक्षद्वीप)। ग्रामीण क्षेत्रों में झाड़ियों, कृषि अपशिष्ट व पशु-मानव अपशिष्ट से &quot;बायोगैस&quot; (गोबर गैस संयंत्र) ऊर्जा व उत्तम जैव खाद दोनों प्रदान करती है। कच्छ की खाड़ी, खंभात की खाड़ी और सुंदरबन में ज्वारीय ऊर्जा तथा हिमाचल के मणिकरण (पार्वती घाटी) व लद्दाख की पूगा घाटी में भूतापीय ऊर्जा के प्रायोगिक संयंत्र स्थित हैं।</p><ul><li>परमाणु ऊर्जा खनिज: यूरेनियम (झारखंड, राजस्थान) और थोरियम (केरल की मोनाजाइट रेत); प्रमुख केंद्र: तारापुर, रावतभाटा, कलपक्कम, नरोरा, कैगा, काकरापार।</li><li>पवन ऊर्जा: तमिलनाडु में नागरकोइल से मदुरै तक विशाल पेटी (नागरकोइल व जैसलमेर प्रमुख केंद्र)।</li><li>बायोगैस (गोबर गैस): ग्रामीण भारत में उच्च तापीय दक्षता व उत्तम जैविक खाद का दोहरा लाभ।</li><li>ज्वारीय व भूतापीय ऊर्जा: खंभात/कच्छ की खाड़ी व सुंदरबन (ज्वारीय); मणिकरण व पूगा घाटी (भूतापीय)।</li><li>ऊर्जा संरक्षण मंत्र: &quot;ऊर्जा की बचत ही ऊर्जा उत्पादन है&quot; (Energy saved is energy produced)—सार्वजनिक परिवहन, उपयोग न होने पर स्विच बंद करना व ऊर्जा-सक्षम उपकरण।</li></ul><h3>कोयले की चार श्रेणियाँ एवं भारत के प्रमुख ऊर्जा/खनिज केंद्र</h3><table><thead><tr><th>खनिज / ऊर्जा प्रकार</th><th>प्रमुख विशेषता / श्रेणी</th><th>प्रमुख भारतीय क्षेत्र</th></tr></thead><tbody><tr><td>पीट व लिग्नाइट कोयला</td><td>कम कार्बन/उच्च नमी; लिग्नाइट भूरा कोयला</td><td>नेवेली (तमिलनाडु) में लिग्नाइट</td></tr><tr><td>बिटुमिनस व एन्थ्रेसाइट</td><td>बिटुमिनस वाणिज्यिक/धातुशोधन; एन्थ्रेसाइट सर्वोत्तम कठोर</td><td>झरिया, रानीगंज, बोकारो (गोंडवाना क्षेत्र)</td></tr><tr><td>लौह अयस्क</td><td>मैग्नेटाइट (~70% लोहा) व हेमाटाइट (50–60%)</td><td>बैलाडिला (छत्तीसगढ़), कुद्रेमुख (कर्नाटक), मयूरभंज-सिंहभूम</td></tr><tr><td>अभ्रक व बॉक्साइट</td><td>अभ्रक परावैद्युत; बॉक्साइट से एल्युमिनियम</td><td>कोडरमा-गया-हजारीबाग (अभ्रक); पंचपतमाली ओडिशा (बॉक्साइट)</td></tr><tr><td>परमाणु ऊर्जा</td><td>यूरेनियम व केरल की मोनाजाइट रेत (थोरियम)</td><td>तारापुर, रावतभाटा, कलपक्कम, नरोरा, कैगा, काकरापार</td></tr><tr><td>पवन, ज्वारीय व भूतापीय</td><td>नवीकरणीय व प्रदूषण-मुक्त गैर-परंपरागत ऊर्जा</td><td>नागरकोइल-मदुरै (पवन), कच्छ/खंभात (ज्वारीय), मणिकरण/पूगा (भूतापीय)</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: मोनाजाइट रेत और केरल की परमाणु शक्ति क्षमता</h4><p>गैर-परंपरागत परमाणु ऊर्जा के लिए भारत में यूरेनियम झारखंड व राजस्थान की अरावली पर्वतमाला में मिलता है, जबकि केरल की तटीय &quot;मोनाजाइट रेत&quot; में &quot;थोरियम&quot; की विशाल मात्रा पाई जाती है। ये खनिज परमाणु रिएक्टरों में विशाल ऊर्जा उत्पन्न कर जीवाश्म ईंधनों पर निर्भरता घटाने में महत्वपूर्ण भूमिका निभाते हैं।</p><h4>केस-2: हजीरा-विजयपुर-जगदीशपुर (HVJ) पाइपलाइन और स्वच्छ ऊर्जा</h4><p>1,700 किलोमीटर लंबी HVJ क्रॉस-कंट्री गैस पाइपलाइन मुंबई हाई और बसीन गैस क्षेत्रों को पश्चिमी व उत्तरी भारत के प्रमुख उर्वरक, विद्युत और औद्योगिक परिसरों से जोड़ती है। इस धमनी पाइपलाइन ने भारत के गैस बाजार को गति दी और वाहनों में CNG व घरों में PNG के रूप में स्वच्छ ईंधन के उपयोग को बढ़ावा दिया।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): लौह और अलौह खनिजों में दो प्रमुख अंतर उदाहरण सहित लिखिए।</h4><p>धात्विक खनिजों को लोहे के अंश की उपस्थिति के आधार पर दो भागों में बाँटा जाता है:</p><ul><li>लौह खनिज: इनमें लोहे का अंश होता है और ये धातुशोधन उद्योगों के विकास का आधार हैं (जैसे लौह अयस्क, मैंगनीज, निकल, कोबाल्ट)।</li><li>अलौह खनिज: इनमें लोहा नहीं होता और ये विद्युत, इलेक्ट्रॉनिक्स व इंजीनियरिंग में महत्वपूर्ण हैं (जैसे ताँबा, सीसा, जस्ता, बॉक्साइट)।</li></ul><h4>प्रश्न 2 (2 अंक): ऊर्जा के परंपरागत और गैर-परंपरागत स्रोतों में दो अंतर बताइए।</h4><p>नवीकरण क्षमता और पर्यावरण प्रभाव के आधार पर दोनों ऊर्जा स्रोतों में अंतर स्पष्ट है:</p><ul><li>परंपरागत स्रोत: लंबे समय से प्रयुक्त, सामान्यतः अनवीकरणीय व प्रदूषणकारी (जैसे कोयला, पेट्रोलियम, प्राकृतिक गैस)।</li><li>गैर-परंपरागत स्रोत: आधुनिक, नवीकरणीय व पर्यावरण के अनुकूल (जैसे सौर, पवन, बायोगैस, ज्वारीय और भूतापीय ऊर्जा)।</li></ul><h4>प्रश्न 3 (5 अंक): हमें खनिजों के संरक्षण की आवश्यकता क्यों है? खनिज संरक्षण के चार प्रभावी उपाय सुझाइए।</h4><p>खनिज सीमित, अनवीकरणीय और करोड़ों वर्षों में बनने वाले संसाधन हैं, जबकि औद्योगिक उपभोग की दर अत्यंत तीव्र है:</p><ul><li>संरक्षण की आवश्यकता 1: खनिज निक्षेप भूपर्पटी का मात्र ~1% हैं और उनके पुनर्निर्माण की दर उपभोग की तुलना में नगण्य है।</li><li>संरक्षण की आवश्यकता 2: लगातार खनन से गहराई बढ़ने पर खनिज निकालने की लागत बढ़ती है व गुणवत्ता घटती है।</li><li>उपाय 1: खनिज संसाधनों का सुनियोजित एवं सतत (सुव्यवस्थित) ढंग से उपयोग करना।</li><li>उपाय 2: निम्न कोटि के अयस्कों का कम लागत पर प्रयोग करने हेतु उन्नत प्रौद्योगिकियों का विकास।</li><li>उपाय 3: धातुओं का पुनर्चक्रण (Recycling) तथा रद्दी धातुओं (Scrap metals) का पुनः उपयोग।</li><li>उपाय 4: दुर्लभ खनिजों के स्थान पर अन्य वैकल्पिक प्रतिस्थापनों का उपयोग बढ़ाना।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>अयस्क (Ore):</strong> अन्य तत्वों के साथ मिश्रित खनिज का वह संचयन जिसका खनन आर्थिक रूप से लाभदायक हो।</li><li><strong>प्लेसर निक्षेप (Placer Deposits):</strong> पहाड़ियों के आधार व घाटी तल की रेत में जल द्वारा न संक्षारित खनिजों (सोना, चाँदी, टिन, प्लैटिनम) का जलोढ़ जमाव।</li><li><strong>रैट होल खनन (Rat-Hole Mining):</strong> मेघालय के जोवाई व चेरापूँजी में परिवारों द्वारा लंबी संकीर्ण सुरंग बनाकर कोयला खनन की अवैध घोषित विधि।</li><li><strong>मैग्नेटाइट व हेमाटाइट:</strong> लौह अयस्क की दो प्रमुख किस्में—मैग्नेटाइट में ~70% लोहा (सर्वोत्तम चुंबकीय गुण) व हेमाटाइट में 50–60% लोहा।</li><li><strong>मोनाजाइट रेत (Monazite Sand):</strong> केरल के तटों पर पाई जाने वाली थोरियम से समृद्ध रेत जिसका उपयोग परमाणु ऊर्जा में होता है।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>अभ्रक (Mica) एक &quot;अधात्विक&quot; खनिज है, धात्विक नहीं; यह प्लेटों/चादरों में टूटता है और विद्युत का कुचालक है।</li><li>बॉक्साइट से &quot;एल्युमिनियम&quot; प्राप्त होता है, लोहा नहीं—पंचपतमाली (कोरापुट, ओडिशा) सबसे बड़ा क्षेत्र है।</li><li>डिगबोई (असम) भारत का सबसे पुराना तेल क्षेत्र है, जबकि मुंबई हाई अपतटीय क्षेत्र है।</li><li>कोयले में &quot;एन्थ्रेसाइट&quot; सर्वोत्तम कठोर कोयला है, न कि लिग्नाइट (लिग्नाइट निम्न कोटि का भूरा कोयला है)।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>प्रमुख खदान युग्म: खेतड़ी (ताँबा, राजस्थान), बालाघाट (ताँबा, MP), बैलाडिला (लौह अयस्क, छत्तीसगढ़), कुद्रेमुख (लौह अयस्क, कर्नाटक), कोडरमा-गया-हजारीबाग (अभ्रक)।</li><li>परमाणु केंद्र 6 याद रखें: तारापुर (MH), रावतभाटा (RJ), कलपक्कम (TN), नरोरा (UP), कैगा (KA), काकरापार (GJ)।</li><li>गोंडवाना कोयला (&gt;20 करोड़ वर्ष): झरिया, रानीगंज, बोकारो; टर्शियरी कोयला (~5.5 करोड़ वर्ष): मेघालय, असम।</li><li>1 टन इस्पात में ~10 किग्रा मैंगनीज लगता है—यह 1-अंक का प्रसिद्ध प्रश्न है।</li></ul></div>",
+  "fullNotesHtmlEn": "<h2>Minerals and Energy Resources</h2><p>From a tiny pin to a towering building or ship, almost everything we use is made from minerals. Geologists define a mineral as a homogenous, naturally occurring substance with a definable internal structure. Minerals occur in varied forms ranging from the hardest diamond to the softest talc. India is fortunate to have rich and varied mineral resources, though their distribution is markedly uneven due to differences in geological structure, processes and time.</p><p>Peninsular rocks contain most reserves of coal, metallic minerals, mica and many non-metallic minerals; sedimentary rocks on western and eastern flanks in Gujarat and Assam hold most petroleum deposits; Rajasthan has reserves of non-ferrous minerals; while the alluvial plains of north India (including Bihar) are almost devoid of economic minerals. Board exams frequently test modes of occurrence, iron-ore belts, coal types, Koderma-Gaya-Hazaribagh mica belt, and conventional vs non-conventional energy.</p><h3>1. Classification &amp; Mode of Occurrence of Minerals</h3><p>Minerals are broadly classified into metallic (ferrous—iron ore, manganese, nickel, cobalt; non-ferrous—copper, lead, tin, bauxite; precious—gold, silver, platinum), non-metallic (mica, salt, potash, sulphur, limestone, marble, sandstone) and energy minerals (coal, petroleum, natural gas). Minerals are usually found in &quot;ores&quot;—accumulations of any mineral mixed with other elements whose concentration must make extraction commercially viable.</p><p>Minerals occur in five main forms: (1) In igneous and metamorphic rocks inside cracks, crevices, faults or joints—smaller occurrences are &quot;veins&quot; and larger ones are &quot;lodes&quot; (tin, copper, zinc, lead); (2) In sedimentary rocks in &quot;beds or layers&quot; (coal, some iron ore, gypsum, potash salt); (3) Residual mass of weathered material after decomposition of surface rocks (bauxite); (4) Alluvial or &quot;placer deposits&quot; in valley-floor sands and hill bases of minerals not corroded by water (gold, silver, tin, platinum); and (5) Ocean waters and beds (common salt, magnesium, bromine, manganese nodules).</p><ul><li>Igneous &amp; metamorphic rocks (veins/lodes): Tin, copper, zinc and lead.</li><li>Sedimentary rocks (beds/layers): Coal, gypsum, potash salt and sodium salt.</li><li>Residual weathered mass: Bauxite (ore of aluminium).</li><li>Placer deposits: Gold, silver, tin and platinum in alluvial sands.</li><li>Rat-Hole Mining: Coal mining by family members in narrow tunnels in Jowai and Cherapunjee (Meghalaya), declared illegal by the National Green Tribunal (NGT).</li></ul><h3>2. Ferrous &amp; Non-Ferrous Minerals (Iron Ore, Manganese, Copper, Bauxite)</h3><p>Iron ore is the backbone of industrial development. Magnetite is the finest iron ore (~70% iron) with excellent magnetic qualities valuable in the electrical industry, while Haematite is the most important industrial iron ore by quantity used (50–60% iron). India's four major iron ore belts are: Odisha-Jharkhand belt (Badampahar, Gua, Noamundi), Durg-Bastar-Chandrapur belt (famous Bailadila hills in Chhattisgarh exporting via Visakhapatnam to Japan and South Korea), Ballari-Chitradurga-Chikkamagaluru-Tumakuru belt (Kudremukh 100% export unit in Karnataka), and Maharashtra-Goa belt (Ratnagiri and Marmagao port).</p><p>Manganese is mainly used in manufacturing steel and ferro-manganese alloy—nearly 10 kg of manganese is required to manufacture one tonne of steel—and also in bleaching powder, insecticides and paints. Among non-ferrous minerals, copper (malleable, ductile, good conductor) is essential in electrical cables, electronics and chemicals (Balaghat in MP, Khetri in Rajasthan, Singhbhum in Jharkhand). Bauxite yields alumina and aluminium combining iron-like strength with extreme lightness and conductivity (Panchpatmali deposits in Koraput, Odisha—India's largest producer).</p><ul><li>Magnetite (~70% iron, magnetic) vs Haematite (50–60% iron, highest industrial usage).</li><li>Major iron-ore belts: Badampahar (Odisha), Gua-Noamundi (Jharkhand), Bailadila (Chhattisgarh), Kudremukh (Karnataka).</li><li>Manganese: ~10 kg per tonne of steel; also used in bleaching powder, insecticides and paints.</li><li>Copper mines: Balaghat (MP), Khetri (Rajasthan), Singhbhum (Jharkhand).</li><li>Bauxite (Aluminium ore): Odisha is the largest producer (Panchpatmali deposits in Koraput district).</li></ul><h3>3. Non-Metallic Minerals (Mica, Limestone) &amp; Conservation of Minerals</h3><p>Mica is made up of a series of plates or leaves and splits easily into thin sheets. Due to excellent di-electric strength, low power loss factor, insulating properties and resistance to high voltage, mica is one of the most indispensable minerals used in electric and electronic industries. Deposits lie on the northern edge of the Chota Nagpur plateau, with the &quot;Koderma–Gaya–Hazaribagh&quot; belt of Jharkhand (bordering Bihar) being the leading producer, alongside Ajmer (Rajasthan) and Nellore (Andhra Pradesh). Limestone occurs in rocks composed of calcium/magnesium carbonates and is the basic raw material for the cement industry and essential for smelting iron ore in blast furnaces.</p><p>Mining poses severe hazards (&quot;killer industry&quot;): dust and noxious fumes cause pulmonary diseases, mine roofs can collapse, inundation and fires occur, and dumping of slurry degrades land and streams. Moreover, mineral resources are finite and non-renewable—geological formation takes millions of years while consumption is rapid. Conservation requires planned sustainable use, improved technologies for low-grade ores at low costs, recycling of metals, using scrap metals and developing substitutes.</p><ul><li>Mica: Indispensable in electric/electronic industries; leading belt: Koderma–Gaya–Hazaribagh (Jharkhand-Bihar border), Ajmer, Nellore.</li><li>Limestone: Basic raw material for cement and vital for smelting iron ore.</li><li>Mineral conservation: Planned sustainable use, better technology for low-grade ores, metal recycling and substitutes.</li></ul><h3>4. Conventional Energy Sources: Coal, Petroleum, Natural Gas &amp; Electricity</h3><p>Energy resources are classified as conventional (firewood, cattle dung cake, coal, petroleum, natural gas, electricity) and non-conventional (solar, wind, tidal, geothermal, biogas, atomic). Coal is India's most abundantly available fossil fuel. Formed by compression of plant material over millions of years, coal exists in four grades: Peat (low carbon, high moisture, low heating capacity), Lignite (low-grade brown coal, soft with high moisture—Neyveli in Tamil Nadu), Bituminous (deeply buried, most popular commercial and metallurgical coal), and Anthracite (highest quality hard coal). Indian coal occurs in two geological ages: Gondwana (over 200 million years old—Damodar valley: Jharia, Raniganj, Bokaro, plus Godavari, Mahanadi, Son and Wardha valleys) and Tertiary (~55 million years old—Meghalaya, Assam, Arunachal, Nagaland).</p><p>Petroleum is the next major energy source, occurring in anticlines and fault traps in Tertiary rock formations—major producers are Mumbai High, Gujarat (Ankleshwar) and Assam (Digboi, Naharkatiya, Moran-Hugrijan; Digboi is India's oldest oil field). Natural gas is an environment-friendly clean energy fuel with low CO2 emissions—found in Krishna-Godavari basin, Mumbai High, Gulf of Cambay and Andaman-Nicobar, linked via the 1,700-km Hazira-Vijaipur-Jagdishpur (HVJ) cross-country pipeline. Electricity is generated mainly as hydroelectricity (Bhakra Nangal, Damodar Valley, Kopili—renewable) and thermal electricity (coal, petroleum, gas).</p><ul><li>4 Coal grades: Peat → Lignite (Neyveli, Tamil Nadu) → Bituminous (most commercial) → Anthracite (highest hard coal).</li><li>Gondwana coalfields (&gt;200M years): Jharia, Raniganj, Bokaro (Damodar valley), Mahanadi, Son, Godavari.</li><li>Petroleum fields: Mumbai High, Ankleshwar (Gujarat), Digboi-Naharkatiya-Moran (Assam; Digboi is oldest).</li><li>Natural gas &amp; HVJ pipeline: 1,700-km Hazira-Vijaipur-Jagdishpur arterial pipeline; CNG for cleaner transport.</li></ul><h3>5. Non-Conventional Energy Sources &amp; Energy Conservation</h3><p>Rising prices of fossil fuels, potential shortages and environmental problems make renewable, non-conventional energy essential. India has huge potential for solar, wind, biogas, tidal, geothermal and nuclear energy. Nuclear (atomic) energy alters atomic structure of Uranium and Thorium (found in Jharkhand, Aravalli ranges of Rajasthan, and Monazite sands of Kerala rich in Thorium). Major nuclear power stations are Tarapur (Maharashtra), Rawatbhata (Rajasthan), Kalpakkam (Tamil Nadu), Narora (UP), Kaiga (Karnataka) and Kakrapara (Gujarat).</p><p>As a tropical country, India has enormous solar energy potential via photovoltaic technology, reducing rural dependence on firewood and dung cakes and conserving manure for agriculture. India's largest wind farm cluster lies in Tamil Nadu from Nagarcoil to Madurai (alongside Andhra Pradesh, Karnataka, Gujarat, Kerala, Maharashtra and Lakshadweep). Biogas (Gobar gas plants) uses shrubs, farm waste and animal/human waste to give rural households both high thermal efficiency and improved manure. Tidal energy sites include the Gulf of Khambhat, Gulf of Kuchchh and Gangetic delta in Sundarbans, while experimental geothermal projects operate at Parvati valley near Manikaran (Himachal Pradesh) and Puga Valley (Ladakh).</p><ul><li>Nuclear minerals &amp; plants: Uranium (Jharkhand, Rajasthan) &amp; Thorium (Kerala Monazite sands); Tarapur, Rawatbhata, Kalpakkam, Narora, Kaiga, Kakrapara.</li><li>Wind energy: Largest cluster from Nagarcoil to Madurai in Tamil Nadu (Nagarcoil and Jaisalmer are well-known).</li><li>Biogas: Twin benefits for rural farmers—higher thermal energy plus nutrient-rich organic manure.</li><li>Tidal &amp; Geothermal: Gulf of Khambhat/Kuchchh &amp; Sundarbans (tidal); Manikaran &amp; Puga Valley (geothermal).</li><li>Conservation motto: &quot;Energy saved is energy produced&quot;—use public transport, switch off unused lights and use power-saving devices.</li></ul><h3>Four Grades of Coal &amp; Key Mineral/Energy Centres in India</h3><table><thead><tr><th>Mineral / Energy</th><th>Key Characteristics</th><th>Major Indian Centres</th></tr></thead><tbody><tr><td>Peat &amp; Lignite Coal</td><td>Low carbon/high moisture; Lignite is soft brown coal</td><td>Neyveli (Tamil Nadu) for Lignite</td></tr><tr><td>Bituminous &amp; Anthracite</td><td>Bituminous is commercial/metallurgical; Anthracite is finest hard coal</td><td>Jharia, Raniganj, Bokaro (Gondwana coalfields)</td></tr><tr><td>Iron Ore</td><td>Magnetite (~70% Fe) and Haematite (50–60% Fe)</td><td>Bailadila (Chhattisgarh), Kudremukh (Karnataka), Badampahar-Noamundi</td></tr><tr><td>Mica &amp; Bauxite</td><td>Mica has high dielectric strength; Bauxite yields aluminium</td><td>Koderma-Gaya-Hazaribagh (Mica); Panchpatmali Odisha (Bauxite)</td></tr><tr><td>Nuclear Energy</td><td>Uranium and Thorium (Monazite sands of Kerala)</td><td>Tarapur, Rawatbhata, Kalpakkam, Narora, Kaiga, Kakrapara</td></tr><tr><td>Wind, Tidal &amp; Geothermal</td><td>Clean renewable non-conventional energy sources</td><td>Nagarcoil-Madurai (wind), Kuchchh/Khambhat (tidal), Manikaran/Puga (geothermal)</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Monazite Sands of Kerala and India's Nuclear Potential</h4><p>For nuclear power generation, Uranium occurs in Jharkhand and the Aravalli ranges of Rajasthan, while the Monazite sands of Kerala are extraordinarily rich in Thorium. These atomic minerals enable low-carbon electricity generation across nuclear plants like Tarapur, Kalpakkam, Narora and Kudankulam.</p><h4>Case 2: The HVJ Gas Pipeline and Clean Industrial Fuel</h4><p>The 1,700-km long Hazira-Vijaipur-Jagdishpur (HVJ) cross-country gas pipeline links Mumbai High and Bassien with fertilizer, power and industrial complexes in western and northern India. This artery spurred India's gas infrastructure and expanded clean CNG transport and domestic cooking gas.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): Distinguish between ferrous and non-ferrous minerals with examples.</h4><p>Metallic minerals are divided into ferrous and non-ferrous based on iron content:</p><ul><li>Ferrous minerals: Contain iron and provide a strong base for metallurgical industries (e.g., iron ore, manganese, nickel, cobalt).</li><li>Non-ferrous minerals: Do not contain iron and play a vital role in electrical, engineering and metallurgical industries (e.g., copper, bauxite, lead, zinc).</li></ul><h4>Q2 (2 Marks): State two differences between conventional and non-conventional sources of energy.</h4><p>Energy sources differ in renewability and environmental impact:</p><ul><li>Conventional sources: Used for a long time, mostly non-renewable and polluting (e.g., coal, petroleum, natural gas).</li><li>Non-conventional sources: Renewable, sustainable and eco-friendly (e.g., solar, wind, tidal, geothermal, biogas).</li></ul><h4>Q3 (5 Marks): Why do we need to conserve mineral resources? Suggest four practical methods of conservation.</h4><p>Minerals are finite, non-renewable endowments formed over millions of years, whereas modern consumption is extremely rapid:</p><ul><li>Need 1: Workable mineral deposits form barely ~1% of the earth's crust and replenish infinitely slower than our rate of consumption.</li><li>Need 2: Continued extraction from greater depths raises mining costs while ore quality declines.</li><li>Measure 1: Concerted effort to use mineral resources in a planned and sustainable manner.</li><li>Measure 2: Evolving improved technologies to allow use of low-grade ores at low costs.</li><li>Measure 3: Recycling of metals and using scrap metals extensively.</li><li>Measure 4: Developing and adopting suitable substitutes wherever possible.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Ore:</strong> An accumulation of any mineral mixed with other elements in sufficient concentration for commercially viable extraction.</li><li><strong>Placer Deposits:</strong> Alluvial deposits of water-resistant minerals (gold, silver, tin, platinum) in valley sands and bases of hills.</li><li><strong>Rat-Hole Mining:</strong> Coal mining in narrow tunnels by family members in Jowai and Cherapunjee (Meghalaya), banned by the NGT.</li><li><strong>Magnetite &amp; Haematite:</strong> Major iron ores—Magnetite has ~70% iron (best magnetic quality) and Haematite has 50–60% iron.</li><li><strong>Monazite Sand:</strong> Coastal sand of Kerala rich in Thorium, used for generating nuclear power.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>Mica is a NON-METALLIC mineral used as an insulator in electrical industries.</li><li>Bauxite is the ore of Aluminium (NOT iron), with Panchpatmali in Koraput (Odisha) as a major deposit.</li><li>Digboi (Assam) is the oldest oil field in India, whereas Mumbai High is an offshore oil field.</li><li>Anthracite is the highest-quality hard coal, whereas Lignite is low-grade brown coal (Neyveli, Tamil Nadu).</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Key mine pairs: Khetri (copper, RJ), Balaghat (copper, MP), Bailadila (iron ore, CG), Kudremukh (iron ore, KA), Koderma-Gaya-Hazaribagh (mica).</li><li>Remember 6 nuclear plants: Tarapur (MH), Rawatbhata (RJ), Kalpakkam (TN), Narora (UP), Kaiga (KA), Kakrapara (GJ).</li><li>Gondwana coal (&gt;200M yrs): Jharia, Raniganj, Bokaro; Tertiary coal (~55M yrs): Meghalaya, Assam.</li><li>Nearly 10 kg of manganese is needed per tonne of steel—frequent objective question.</li></ul></div>",
+  "unitLabelEn": "Unit II · Geography: Contemporary India-II",
+  "ncertTopics": [
+    {
+      "id": "socialscience10-10-t1",
+      "code": "10.1",
+      "titleHi": "खनिज तथा ऊर्जा संसाधन — मुख्य अवधारणाएँ",
+      "titleEn": "Minerals and Energy Resources — Key Concepts",
+      "subTopics": [
+        {
+          "id": "socialscience10-10-t1-s1",
+          "code": "10.1.1",
+          "titleHi": "खनिज",
+          "titleEn": "Mineral"
+        },
+        {
+          "id": "socialscience10-10-t1-s2",
+          "code": "10.1.2",
+          "titleHi": "लौह अयस्क",
+          "titleEn": "Iron Ore"
+        },
+        {
+          "id": "socialscience10-10-t1-s3",
+          "code": "10.1.3",
+          "titleHi": "बॉक्साइट",
+          "titleEn": "Bauxite"
+        },
+        {
+          "id": "socialscience10-10-t1-s4",
+          "code": "10.1.4",
+          "titleHi": "कोयला",
+          "titleEn": "Coal"
+        }
+      ]
+    },
+    {
+      "id": "socialscience10-10-t2",
+      "code": "10.2",
+      "titleHi": "खनिज तथा ऊर्जा संसाधन — प्रमुख तथ्य",
+      "titleEn": "Minerals and Energy Resources — Important Facts",
+      "subTopics": [
+        {
+          "id": "socialscience10-10-t2-s1",
+          "code": "10.2.1",
+          "titleHi": "पेट्रोलियम",
+          "titleEn": "Petroleum"
+        },
+        {
+          "id": "socialscience10-10-t2-s2",
+          "code": "10.2.2",
+          "titleHi": "परमाणु ऊर्जा",
+          "titleEn": "Nuclear Energy"
+        },
+        {
+          "id": "socialscience10-10-t2-s3",
+          "code": "10.2.3",
+          "titleHi": "सौर ऊर्जा",
+          "titleEn": "Solar Energy"
+        },
+        {
+          "id": "socialscience10-10-t2-s4",
+          "code": "10.2.4",
+          "titleHi": "खनिज संरक्षण",
+          "titleEn": "Mineral Conservation"
+        }
+      ]
+    }
+  ],
+  "diagram": {
+    "title": "खनिजों का वर्गीकरण एवं ऊर्जा संसाधन (परंपरागत बनाम गैर-परंपरागत)",
+    "titleEn": "Classification of Minerals & Energy Resources (Conventional vs Non-Conventional)",
+    "caption": "धात्विक-अधात्विक खनिज, लौह-अयस्क पेटियाँ, कोयला-पेट्रोलियम और सौर-पवन-परमाणु ऊर्जा।",
+    "captionEn": "Metallic/Non-metallic minerals, iron-ore belts, coal-petroleum and solar-wind-nuclear energy.",
+    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">खनिज एवं ऊर्जा संसाधन संरचना (Minerals &amp; Energy Framework)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">प्रमुख खनिज पेटियाँ: ओडिशा-झारखंड · दुर्ग-बस्तर-चंद्रपुर · बल्लारी-चित्रदुर्ग · महाराष्ट्र-गोवा</text><line x1=\"360\" y1=\"112\" x2=\"140\" y2=\"162\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"360\" y1=\"112\" x2=\"360\" y2=\"162\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"360\" y1=\"112\" x2=\"580\" y2=\"162\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"190\" y=\"66\" width=\"340\" height=\"48\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"360\" y=\"87\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">खनिजों का वर्गीकरण (Mineral Classification)</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">निश्चित आंतरिक संरचना वाले प्राकृतिक, समरूप तत्व</text><rect x=\"28\" y=\"164\" width=\"210\" height=\"86\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"133\" y=\"185\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">धात्विक खनिज</text><text x=\"133\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">लौह: लौह अयस्क, मैंगनीज, निकल</text><text x=\"133\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">अलौह: ताँबा, सीसा, जस्ता, बॉक्साइट</text><text x=\"133\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">बहुमूल्य: सोना, चाँदी, प्लैटिनम</text><rect x=\"255\" y=\"164\" width=\"210\" height=\"86\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"360\" y=\"185\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">अधात्विक व ऊर्जा खनिज</text><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">अधात्विक: अभ्रक, नमक, पोटाश,</text><text x=\"360\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">चूना पत्थर, संगमरमर, बलुआ पत्थर</text><text x=\"360\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">ऊर्जा: कोयला, पेट्रोलियम, गैस</text><rect x=\"482\" y=\"164\" width=\"210\" height=\"86\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"587\" y=\"185\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">ऊर्जा के दो स्रोत वर्ग</text><text x=\"587\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">परंपरागत: कोयला, पेट्रोलियम, गैस</text><text x=\"587\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">गैर-परंपरागत: सौर, पवन, बायोगैस,</text><text x=\"587\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">ज्वारीय, भूतापीय व परमाणु ऊर्जा</text><rect x=\"28\" y=\"262\" width=\"324\" height=\"48\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"190\" y=\"283\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">भारत के प्रमुख खनिज केंद्र</text><text x=\"190\" y=\"302\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">बैलाडिला, कुद्रेमुख (लौह), खेतड़ी (ताँबा), कोडरमा (अभ्रक)</text><rect x=\"368\" y=\"262\" width=\"324\" height=\"48\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#0891b2\" stroke-width=\"1.8\"/><text x=\"530\" y=\"283\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#155e75\">प्रमुख ऊर्जा केंद्र</text><text x=\"530\" y=\"302\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">झरिया-रानीगंज (कोयला), डिगबोई-मुंबई हाई (तेल), तारापुर (परमाणु)</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">खनिज अनवीकरणीय हैं: धातुओं का पुनर्चक्रण व गैर-परंपरागत ऊर्जा सतत भविष्य की कुंजी हैं</text></svg>"
+  },
+  "expected2027": {
+    "weightage": "4 अंक",
+    "weightageEn": "4 Marks",
+    "mcqs": 2,
+    "shortQuestions": 2,
+    "longQuestions": 1,
+    "priorityTopics": [
+      "खनिजों का वर्गीकरण व शैल समूहों में उपलब्धता (शिराएँ/लोद, संस्तर, प्लेसर निक्षेप)",
+      "लौह अयस्क (मैग्नेटाइट व हेमाटाइट), मैंगनीज, ताँबा (खेतड़ी/बालाघाट), बॉक्साइट (पanchpatmali) व अभ्रक (कोडरमा-गया-हजारीबाग)",
+      "कोयले की चार किस्में (पीट, लिग्नाइट, बिटुमिनस, एन्थ्रेसाइट) व गोंडवाना/टर्शियरी क्षेत्र",
+      "परंपरागत बनाम गैर-परंपरागत ऊर्जा स्रोत (सौर, पवन, बायोगैस, ज्वारीय, भूतापीय, परमाणु)",
+      "खनिज एवं ऊर्जा संसाधनों के संरक्षण के उपाय व \"रैट होल\" खनन"
+    ],
+    "priorityTopicsEn": [
+      "Classification of minerals and modes of occurrence (veins/lodes, beds/layers, placer deposits)",
+      "Iron ore (magnetite/haematite), manganese, copper (Khetri/Balaghat), bauxite and mica (Koderma-Gaya-Hazaribagh)",
+      "Four varieties of coal (Peat, Lignite, Bituminous, Anthracite) and Gondwana/Tertiary coalfields",
+      "Conventional vs non-conventional energy (solar, wind, biogas, tidal, geothermal, nuclear)",
+      "Conservation of minerals and energy resources"
+    ]
+  }
+}

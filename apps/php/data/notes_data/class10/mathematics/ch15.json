@@ -1,0 +1,1087 @@
+{
+  "id": 15,
+  "unitId": "math10-u5",
+  "unitLabel": "इकाई V · क्षेत्रमिति, सांख्यिकी एवं प्रायिकता",
+  "titleHindi": "प्रायिकता",
+  "titleEnglish": "Probability",
+  "bsebMarksRange": "3 अंक",
+  "overview": "इस अध्याय में यादृच्छिक प्रयोग, प्रतिदर्श समष्टि और घटना के अनुकूल परिणामों की अवधारणाएँ दी गई हैं। प्रायिकता का सूत्र और पूरक घटना का संबंध भी समझाया गया है।",
+  "overviewEn": "This chapter presents concepts of random experiment, sample space and outcomes favourable to an event. The formula for probability and the relation for the complementary event are also explained.",
+  "keyPointGroups": [
+    {
+      "heading": "1. प्रायिकता — मुख्य अवधारणाएँ",
+      "points": [
+        "यादृच्छिक प्रयोग: वह प्रयोग जिसका परिणाम पहले से निश्चित न हो परंतु जिसके सभी संभावित परिणाम ज्ञात हों, जैसे पासा फेंकना।",
+        "प्रतिदर्श समष्टि: यादृच्छिक प्रयोग के सभी संभावित परिणामों का समुच्चय, जैसे पासे के लिए {1, 2, 3, 4, 5, 6}।",
+        "घटना: प्रतिदर्श समष्टि का कोई उपसमुच्चय जो प्रयोग के उन परिणामों का समूह है जो किसी शर्त को संतुष्ट करते हैं।",
+        "अनुकूल परिणाम: प्रयोग के वे परिणाम जो विचाराधीन घटना को संतुष्ट या घटित करते हैं और जिनकी संख्या प्रायिकता के अंश में आती है।"
+      ]
+    },
+    {
+      "heading": "2. प्रायिकता — प्रमुख तथ्य",
+      "points": [
+        "प्रायिकता: घटना के अनुकूल परिणामों की संख्या भाग कुल संभावित परिणामों की संख्या का अनुपात, जो 0 और 1 के बीच रहता है।",
+        "पूरक घटना: दी गई घटना के न घटने की घटना जिसमें घटना के बाहर के सभी परिणाम आते हैं और P(A) + P(A′) = 1 होता है।",
+        "असंभव घटना: वह घटना जो कभी घटित न हो, जिसकी प्रायिकता 0 होती है और जिसके अनुकूल परिणामों का समुच्चय रिक्त होता है।"
+      ]
+    },
+    {
+      "heading": "3. प्रायिकता के सूत्र एवं परिणाम-गणना",
+      "points": [
+        "P(E) = अनुकूल परिणामों की संख्या / कुल परिणामों की संख्या।",
+        "0 ≤ P(E) ≤ 1; निश्चित घटना की प्रायिकता 1 और असंभव घटना की 0 होती है।",
+        "पूरक घटना: P(E′) = 1 − P(E)।",
+        "सभी प्रारंभिक घटनाओं की प्रायिकताओं का योग 1 होता है।",
+        "दो पासों पर 36 परिणाम और तीन सिक्कों पर 8 परिणाम होते हैं।",
+        "ताश की गड्डी में 52 पत्ते, 12 तस्वीर वाले और 4 इक्के होते हैं।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "1. Probability — Key Concepts",
+      "points": [
+        "Random experiment: An experiment whose outcome is not known in advance but all of whose possible outcomes are known, such as throwing a die.",
+        "Sample space: The set of all possible outcomes of a random experiment, such as {1, 2, 3, 4, 5, 6} for a die.",
+        "Event: A subset of the sample space consisting of those outcomes of the experiment which satisfy a condition.",
+        "Favourable outcomes: Those outcomes of the experiment which satisfy or make happen the event under consideration and whose number forms the numerator of probability."
+      ]
+    },
+    {
+      "heading": "2. Probability — Important Facts",
+      "points": [
+        "Probability: The ratio of the number of outcomes favourable to an event to the total number of possible outcomes, lying between 0 and 1.",
+        "Complementary event: The event of the given event not happening, containing all outcomes outside the event, with P(A) + P(A′) = 1.",
+        "Impossible event: An event which never occurs, whose probability is 0 and whose set of favourable outcomes is empty."
+      ]
+    },
+    {
+      "heading": "3. Probability Formulae and Counting Outcomes",
+      "points": [
+        "P(E) = number of favourable outcomes / total number of outcomes.",
+        "0 ≤ P(E) ≤ 1; a sure event has probability 1 and an impossible event 0.",
+        "Complementary event: P(E′) = 1 − P(E).",
+        "The probabilities of all elementary events add up to 1.",
+        "Two dice give 36 outcomes and three coins give 8.",
+        "A deck has 52 cards, 12 face cards and 4 aces."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "यादृच्छिक प्रयोग",
+      "englishTerm": "Random experiment",
+      "definition": "वह प्रयोग जिसका परिणाम पहले से निश्चित न हो परंतु जिसके सभी संभावित परिणाम ज्ञात हों, जैसे पासा फेंकना।"
+    },
+    {
+      "term": "प्रतिदर्श समष्टि",
+      "englishTerm": "Sample space",
+      "definition": "यादृच्छिक प्रयोग के सभी संभावित परिणामों का समुच्चय, जैसे पासे के लिए {1, 2, 3, 4, 5, 6}।"
+    },
+    {
+      "term": "घटना",
+      "englishTerm": "Event",
+      "definition": "प्रतिदर्श समष्टि का कोई उपसमुच्चय जो प्रयोग के उन परिणामों का समूह है जो किसी शर्त को संतुष्ट करते हैं।"
+    },
+    {
+      "term": "अनुकूल परिणाम",
+      "englishTerm": "Favourable outcomes",
+      "definition": "प्रयोग के वे परिणाम जो विचाराधीन घटना को संतुष्ट या घटित करते हैं और जिनकी संख्या प्रायिकता के अंश में आती है।"
+    }
+  ],
+  "table": {
+    "title": "प्रायिकता — मुख्य पद एवं परिभाषाएँ",
+    "headers": [
+      "पद (Term)",
+      "परिभाषा (Definition)"
+    ],
+    "rows": [
+      [
+        "यादृच्छिक प्रयोग",
+        "वह प्रयोग जिसका परिणाम पहले से निश्चित न हो परंतु जिसके सभी संभावित परिणाम ज्ञात हों, जैसे पासा फेंकना।"
+      ],
+      [
+        "प्रतिदर्श समष्टि",
+        "यादृच्छिक प्रयोग के सभी संभावित परिणामों का समुच्चय, जैसे पासे के लिए {1, 2, 3, 4, 5, 6}।"
+      ],
+      [
+        "घटना",
+        "प्रतिदर्श समष्टि का कोई उपसमुच्चय जो प्रयोग के उन परिणामों का समूह है जो किसी शर्त को संतुष्ट करते हैं।"
+      ],
+      [
+        "अनुकूल परिणाम",
+        "प्रयोग के वे परिणाम जो विचाराधीन घटना को संतुष्ट या घटित करते हैं और जिनकी संख्या प्रायिकता के अंश में आती है।"
+      ],
+      [
+        "प्रायिकता",
+        "घटना के अनुकूल परिणामों की संख्या भाग कुल संभावित परिणामों की संख्या का अनुपात, जो 0 और 1 के बीच रहता है।"
+      ],
+      [
+        "पूरक घटना",
+        "दी गई घटना के न घटने की घटना जिसमें घटना के बाहर के सभी परिणाम आते हैं और P(A) + P(A′) = 1 होता है।"
+      ],
+      [
+        "असंभव घटना",
+        "वह घटना जो कभी घटित न हो, जिसकी प्रायिकता 0 होती है और जिसके अनुकूल परिणामों का समुच्चय रिक्त होता है।"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Probability — Key Terms & Definitions",
+    "headers": [
+      "Term",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "Random experiment",
+        "An experiment whose outcome is not known in advance but all of whose possible outcomes are known, such as throwing a die."
+      ],
+      [
+        "Sample space",
+        "The set of all possible outcomes of a random experiment, such as {1, 2, 3, 4, 5, 6} for a die."
+      ],
+      [
+        "Event",
+        "A subset of the sample space consisting of those outcomes of the experiment which satisfy a condition."
+      ],
+      [
+        "Favourable outcomes",
+        "Those outcomes of the experiment which satisfy or make happen the event under consideration and whose number forms the numerator of probability."
+      ],
+      [
+        "Probability",
+        "The ratio of the number of outcomes favourable to an event to the total number of possible outcomes, lying between 0 and 1."
+      ],
+      [
+        "Complementary event",
+        "The event of the given event not happening, containing all outcomes outside the event, with P(A) + P(A′) = 1."
+      ],
+      [
+        "Impossible event",
+        "An event which never occurs, whose probability is 0 and whose set of favourable outcomes is empty."
+      ]
+    ]
+  },
+  "importantFacts": [
+    "वह प्रयोग जिसका परिणाम पहले से निश्चित न हो परंतु जिसके सभी संभावित परिणाम ज्ञात हों, जैसे पासा फेंकना।",
+    "यादृच्छिक प्रयोग के सभी संभावित परिणामों का समुच्चय, जैसे पासे के लिए {1, 2, 3, 4, 5, 6}।",
+    "प्रतिदर्श समष्टि का कोई उपसमुच्चय जो प्रयोग के उन परिणामों का समूह है जो किसी शर्त को संतुष्ट करते हैं।",
+    "प्रयोग के वे परिणाम जो विचाराधीन घटना को संतुष्ट या घटित करते हैं और जिनकी संख्या प्रायिकता के अंश में आती है।",
+    "घटना के अनुकूल परिणामों की संख्या भाग कुल संभावित परिणामों की संख्या का अनुपात, जो 0 और 1 के बीच रहता है।",
+    "दी गई घटना के न घटने की घटना जिसमें घटना के बाहर के सभी परिणाम आते हैं और P(A) + P(A′) = 1 होता है।",
+    "वह घटना जो कभी घटित न हो, जिसकी प्रायिकता 0 होती है और जिसके अनुकूल परिणामों का समुच्चय रिक्त होता है।",
+    "किसी घटना की प्रायिकता सदैव 0 और 1 के बीच (दोनों सहित) रहती है; असंभव घटना की 0 और निश्चित घटना की 1 होती है।",
+    "पूरक घटना के लिए P(E) + P(E′) = 1, इसलिए P(कम से कम एक) = 1 − P(कोई नहीं)।",
+    "दो पासों को फेंकने पर 36 समप्रायिक परिणाम होते हैं, इसलिए योग 7 की प्रायिकता 6/36 = 1/6 होती है।"
+  ],
+  "importantFactsEn": [
+    "An experiment whose outcome is not known in advance but all of whose possible outcomes are known, such as throwing a die.",
+    "The set of all possible outcomes of a random experiment, such as {1, 2, 3, 4, 5, 6} for a die.",
+    "A subset of the sample space consisting of those outcomes of the experiment which satisfy a condition.",
+    "Those outcomes of the experiment which satisfy or make happen the event under consideration and whose number forms the numerator of probability.",
+    "The ratio of the number of outcomes favourable to an event to the total number of possible outcomes, lying between 0 and 1.",
+    "The event of the given event not happening, containing all outcomes outside the event, with P(A) + P(A′) = 1.",
+    "An event which never occurs, whose probability is 0 and whose set of favourable outcomes is empty.",
+    "The probability of any event always lies between 0 and 1 (both inclusive); an impossible event has 0 and a sure event 1.",
+    "For a complementary event P(E) + P(E′) = 1, so P(at least one) = 1 − P(none).",
+    "Two dice give 36 equally likely outcomes, so the probability of a sum 7 is 6/36 = 1/6."
+  ],
+  "mcqs": [
+    {
+      "id": "mathematics10-ch15-m1",
+      "chapterId": 15,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics10-15-t1",
+      "subTopicId": "mathematics10-15-t1-s3",
+      "topicCode": "15.1",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "mcq",
+      "q": "निम्नलिखित में से कौन-सी संख्या किसी घटना की प्रायिकता नहीं हो सकती?",
+      "question": "निम्नलिखित में से कौन-सी संख्या किसी घटना की प्रायिकता नहीं हो सकती?",
+      "questionEn": "Which of the following cannot be the probability of an event?",
+      "options": [
+        "−1.5",
+        "2/3",
+        "15%",
+        "0.7"
+      ],
+      "optionsEn": [
+        "−1.5",
+        "2/3",
+        "15%",
+        "0.7"
+      ],
+      "ans": "−1.5",
+      "correctIndex": 0,
+      "exp": "प्रायिकता कभी ऋणात्मक नहीं होती; सदैव 0 ≤ P(E) ≤ 1।",
+      "explanation": "प्रायिकता कभी ऋणात्मक नहीं होती; सदैव 0 ≤ P(E) ≤ 1।",
+      "explanationEn": "Probability can never be negative; it always satisfies 0 ≤ P(E) ≤ 1."
+    },
+    {
+      "id": "mathematics10-ch15-m2",
+      "chapterId": 15,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics10-15-t2",
+      "subTopicId": "mathematics10-15-t2-s1",
+      "topicCode": "15.2",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "यदि P(E) = 0.05 है, तो ‘E नहीं’ की प्रायिकता क्या होगी?",
+      "question": "यदि P(E) = 0.05 है, तो ‘E नहीं’ की प्रायिकता क्या होगी?",
+      "questionEn": "If P(E) = 0.05, what is the probability of 'not E'?",
+      "options": [
+        "0.05",
+        "0.95",
+        "0.90",
+        "1.05"
+      ],
+      "optionsEn": [
+        "0.05",
+        "0.95",
+        "0.90",
+        "1.05"
+      ],
+      "ans": "0.95",
+      "correctIndex": 1,
+      "exp": "P(E नहीं) = 1 − P(E) = 1 − 0.05 = 0.95।",
+      "explanation": "P(E नहीं) = 1 − P(E) = 1 − 0.05 = 0.95।",
+      "explanationEn": "P(not E) = 1 − 0.05 = 0.95."
+    },
+    {
+      "id": "mathematics10-ch15-m3",
+      "chapterId": 15,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics10-15-t1",
+      "subTopicId": "mathematics10-15-t1-s3",
+      "topicCode": "15.1",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "mcq",
+      "q": "एक निश्चित घटना (sure event) की प्रायिकता होती है:",
+      "question": "एक निश्चित घटना (sure event) की प्रायिकता होती है:",
+      "questionEn": "The probability of a sure (certain) event is:",
+      "options": [
+        "0",
+        "1/2",
+        "1",
+        "−1"
+      ],
+      "optionsEn": [
+        "0",
+        "1/2",
+        "1",
+        "−1"
+      ],
+      "ans": "1",
+      "correctIndex": 2,
+      "exp": "जो घटना सदैव घटित हो, उसकी प्रायिकता 1 होती है।",
+      "explanation": "जो घटना सदैव घटित हो, उसकी प्रायिकता 1 होती है।",
+      "explanationEn": "An event that is certain to happen has probability 1."
+    },
+    {
+      "id": "mathematics10-ch15-m4",
+      "chapterId": 15,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics10-15-t2",
+      "subTopicId": "mathematics10-15-t2-s3",
+      "topicCode": "15.2",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "mcq",
+      "q": "एक असंभव घटना की प्रायिकता क्या होती है?",
+      "question": "एक असंभव घटना की प्रायिकता क्या होती है?",
+      "questionEn": "What is the probability of an impossible event?",
+      "options": [
+        "1",
+        "1/2",
+        "−1",
+        "0"
+      ],
+      "optionsEn": [
+        "1",
+        "1/2",
+        "−1",
+        "0"
+      ],
+      "ans": "0",
+      "correctIndex": 3,
+      "exp": "असंभव घटना के अनुकूल परिणामों की संख्या 0 होती है, अतः P = 0।",
+      "explanation": "असंभव घटना के अनुकूल परिणामों की संख्या 0 होती है, अतः P = 0।",
+      "explanationEn": "An impossible event has 0 favourable outcomes, so P = 0."
+    },
+    {
+      "id": "mathematics10-ch15-m5",
+      "chapterId": 15,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics10-15-t2",
+      "subTopicId": "mathematics10-15-t2-s1",
+      "topicCode": "15.2",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "एक निष्पक्ष पासे को एक बार फेंकने पर एक अभाज्य संख्या आने की प्रायिकता है:",
+      "question": "एक निष्पक्ष पासे को एक बार फेंकने पर एक अभाज्य संख्या आने की प्रायिकता है:",
+      "questionEn": "A fair die is thrown once. What is the probability of getting a prime number?",
+      "options": [
+        "1/2",
+        "1/3",
+        "2/3",
+        "1/6"
+      ],
+      "optionsEn": [
+        "1/2",
+        "1/3",
+        "2/3",
+        "1/6"
+      ],
+      "ans": "1/2",
+      "correctIndex": 0,
+      "exp": "अभाज्य संख्याएँ = {2, 3, 5} (3 परिणाम)। P = 3/6 = 1/2।",
+      "explanation": "अभाज्य संख्याएँ = {2, 3, 5} (3 परिणाम)। P = 3/6 = 1/2।",
+      "explanationEn": "Primes on a die are {2, 3, 5} (3 outcomes). P = 3/6 = 1/2."
+    },
+    {
+      "id": "mathematics10-ch15-m6",
+      "chapterId": 15,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics10-15-t2",
+      "subTopicId": "mathematics10-15-t2-s1",
+      "topicCode": "15.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "52 पत्तों की अच्छी तरह फेंटी गई गड्डी में से एक लाल बादशाह निकलने की प्रायिकता क्या होगी?",
+      "question": "52 पत्तों की अच्छी तरह फेंटी गई गड्डी में से एक लाल बादशाह निकलने की प्रायिकता क्या होगी?",
+      "questionEn": "What is the probability of drawing a red king from a well-shuffled deck of 52 cards?",
+      "options": [
+        "1/13",
+        "1/26",
+        "1/52",
+        "2/13"
+      ],
+      "optionsEn": [
+        "1/13",
+        "1/26",
+        "1/52",
+        "2/13"
+      ],
+      "ans": "1/26",
+      "correctIndex": 1,
+      "exp": "कुल लाल बादशाह = 2 (पान व ईंट)। P = 2/52 = 1/26।",
+      "explanation": "कुल लाल बादशाह = 2 (पान व ईंट)। P = 2/52 = 1/26।",
+      "explanationEn": "There are 2 red kings (heart & diamond). P = 2/52 = 1/26."
+    },
+    {
+      "id": "mathematics10-ch15-m7",
+      "chapterId": 15,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics10-15-t2",
+      "subTopicId": "mathematics10-15-t2-s1",
+      "topicCode": "15.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "दो निष्पक्ष सिक्कों को एक साथ उछालने पर कम से कम एक चित (Head) आने की प्रायिकता है:",
+      "question": "दो निष्पक्ष सिक्कों को एक साथ उछालने पर कम से कम एक चित (Head) आने की प्रायिकता है:",
+      "questionEn": "When two fair coins are tossed simultaneously, what is the probability of getting at least one head?",
+      "options": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "optionsEn": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "ans": "3/4",
+      "correctIndex": 2,
+      "exp": "अनुकूल परिणाम = {HH, HT, TH} (3), कुल परिणाम = 4 ⇒ P = 3/4।",
+      "explanation": "अनुकूल परिणाम = {HH, HT, TH} (3), कुल परिणाम = 4 ⇒ P = 3/4।",
+      "explanationEn": "Favourable outcomes = {HH, HT, TH} (3 of 4) ⇒ P = 3/4."
+    },
+    {
+      "id": "mathematics10-ch15-m8",
+      "chapterId": 15,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics10-15-t1",
+      "subTopicId": "mathematics10-15-t1-s1",
+      "topicCode": "15.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "एक थैले में 3 लाल और 5 काली गेंदें हैं। यादृच्छया एक लाल गेंद निकालने की प्रायिकता होगी:",
+      "question": "एक थैले में 3 लाल और 5 काली गेंदें हैं। यादृच्छया एक लाल गेंद निकालने की प्रायिकता होगी:",
+      "questionEn": "A bag contains 3 red and 5 black balls. What is the probability of drawing a red ball at random?",
+      "options": [
+        "5/8",
+        "3/5",
+        "1/2",
+        "3/8"
+      ],
+      "optionsEn": [
+        "5/8",
+        "3/5",
+        "1/2",
+        "3/8"
+      ],
+      "ans": "3/8",
+      "correctIndex": 3,
+      "exp": "कुल गेंदें = 3 + 5 = 8। P(लाल) = 3/8।",
+      "explanation": "कुल गेंदें = 3 + 5 = 8। P(लाल) = 3/8।",
+      "explanationEn": "Total balls = 8. P(red) = 3/8."
+    },
+    {
+      "id": "mathematics10-ch15-m9",
+      "chapterId": 15,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics10-15-t2",
+      "subTopicId": "mathematics10-15-t2-s1",
+      "topicCode": "15.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "numerical",
+      "q": "52 ताश के पत्तों में से एक फेस कार्ड (तस्वीर वाला पत्ता) निकलने की प्रायिकता क्या होगी?",
+      "question": "52 ताश के पत्तों में से एक फेस कार्ड (तस्वीर वाला पत्ता) निकलने की प्रायिकता क्या होगी?",
+      "questionEn": "What is the probability of drawing a face card from a standard deck of 52 playing cards?",
+      "options": [
+        "3/13",
+        "4/13",
+        "1/13",
+        "1/4"
+      ],
+      "optionsEn": [
+        "3/13",
+        "4/13",
+        "1/13",
+        "1/4"
+      ],
+      "ans": "3/13",
+      "correctIndex": 0,
+      "exp": "कुल फेस कार्ड (J, Q, K) = 12। P = 12/52 = 3/13।",
+      "explanation": "कुल फेस कार्ड (J, Q, K) = 12। P = 12/52 = 3/13।",
+      "explanationEn": "Total face cards (J, Q, K) = 12. P = 12/52 = 3/13."
+    },
+    {
+      "id": "mathematics10-ch15-m10",
+      "chapterId": 15,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics10-15-t2",
+      "subTopicId": "mathematics10-15-t2-s1",
+      "topicCode": "15.2.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "assertion-reason",
+      "q": "अभिकथन (A): किसी प्रयोग की सभी प्रारंभिक घटनाओं की प्रायिकताओं का योग 1 होता है।\nकारण (R): यदि दो सिक्के उछाले जाएँ, तो P(HH)+P(HT)+P(TH)+P(TT) = ¼+¼+¼+¼ = 1।",
+      "question": "अभिकथन (A): किसी प्रयोग की सभी प्रारंभिक घटनाओं की प्रायिकताओं का योग 1 होता है।\nकारण (R): यदि दो सिक्के उछाले जाएँ, तो P(HH)+P(HT)+P(TH)+P(TT) = ¼+¼+¼+¼ = 1।",
+      "questionEn": "Assertion (A): The sum of probabilities of all elementary events of an experiment is 1.\nReason (R): For two coin tosses, P(HH)+P(HT)+P(TH)+P(TT) = ¼+¼+¼+¼ = 1.",
+      "options": [
+        "A और R दोनों सत्य हैं, पर R सही व्याख्या नहीं है",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, but R is not the correct explanation",
+        "Both A and R are true and R is the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "ans": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+      "correctIndex": 1,
+      "exp": "प्रारंभिक घटनाएँ परस्पर अपवर्जी व संपूर्ण होती हैं, अतः उनकी प्रायिकताओं का योग सदैव 1 होता है।",
+      "explanation": "प्रारंभिक घटनाएँ परस्पर अपवर्जी व संपूर्ण होती हैं, अतः उनकी प्रायिकताओं का योग सदैव 1 होता है।",
+      "explanationEn": "Elementary events are mutually exclusive and exhaustive, so their probabilities always sum to 1."
+    },
+    {
+      "id": "mathematics10-ch15-m11",
+      "chapterId": 15,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics10-15-t2",
+      "subTopicId": "mathematics10-15-t2-s1",
+      "topicCode": "15.2",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "vvi",
+      "year": "Expected 2027",
+      "questionType": "numerical",
+      "q": "दो पासों को एक साथ फेंकने पर दोनों पर समान संख्या (doublet) आने की प्रायिकता होगी:",
+      "question": "दो पासों को एक साथ फेंकने पर दोनों पर समान संख्या (doublet) आने की प्रायिकता होगी:",
+      "questionEn": "When two fair dice are thrown simultaneously, what is the probability of getting a doublet?",
+      "options": [
+        "1/36",
+        "1/12",
+        "1/6",
+        "1/3"
+      ],
+      "optionsEn": [
+        "1/36",
+        "1/12",
+        "1/6",
+        "1/3"
+      ],
+      "ans": "1/6",
+      "correctIndex": 2,
+      "exp": "समान युग्म = {(1,1),(2,2),(3,3),(4,4),(5,5),(6,6)} (6)। P = 6/36 = 1/6।",
+      "explanation": "समान युग्म = {(1,1),(2,2),(3,3),(4,4),(5,5),(6,6)} (6)। P = 6/36 = 1/6।",
+      "explanationEn": "Doublets = 6 out of 36 outcomes ⇒ P = 6/36 = 1/6."
+    },
+    {
+      "id": "mathematics10-ch15-m12",
+      "chapterId": 15,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics10-15-t1",
+      "subTopicId": "mathematics10-15-t1-s1",
+      "topicCode": "15.1",
+      "layer": 2,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "एक अधिवर्ष (leap year) में 53 रविवार आने की प्रायिकता क्या होगी?",
+      "question": "एक अधिवर्ष (leap year) में 53 रविवार आने की प्रायिकता क्या होगी?",
+      "questionEn": "What is the probability of getting 53 Sundays in a randomly chosen leap year?",
+      "options": [
+        "1/7",
+        "53/366",
+        "1/366",
+        "2/7"
+      ],
+      "optionsEn": [
+        "1/7",
+        "53/366",
+        "1/366",
+        "2/7"
+      ],
+      "ans": "2/7",
+      "correctIndex": 3,
+      "exp": "अधिवर्ष में 366 दिन = 52 सप्ताह + 2 अतिरिक्त दिन। रविवार आने की संभावना = 2/7।",
+      "explanation": "अधिवर्ष में 366 दिन = 52 सप्ताह + 2 अतिरिक्त दिन। रविवार आने की संभावना = 2/7।",
+      "explanationEn": "A leap year has 366 days = 52 full weeks + 2 extra days, giving P(53 Sundays) = 2/7."
+    },
+    {
+      "id": "mathematics10-ch15-m13",
+      "chapterId": 15,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics10-15-t1",
+      "subTopicId": "mathematics10-15-t1-s1",
+      "topicCode": "15.1",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "case-based",
+      "q": "केस आधारित: एक लॉटरी में 10 पुरस्कार हैं और 25 खाली टिकट हैं। यादृच्छया एक टिकट निकालने पर पुरस्कार जीतने की प्रायिकता क्या है?",
+      "question": "केस आधारित: एक लॉटरी में 10 पुरस्कार हैं और 25 खाली टिकट हैं। यादृच्छया एक टिकट निकालने पर पुरस्कार जीतने की प्रायिकता क्या है?",
+      "questionEn": "Case-based: A lottery has 10 prizes and 25 blank tickets. What is the probability of winning a prize on a random draw?",
+      "options": [
+        "2/7",
+        "2/5",
+        "1/3",
+        "1/5"
+      ],
+      "optionsEn": [
+        "2/7",
+        "2/5",
+        "1/3",
+        "1/5"
+      ],
+      "ans": "2/7",
+      "correctIndex": 0,
+      "exp": "कुल टिकट = 10 + 25 = 35। P(पुरस्कार) = 10/35 = 2/7।",
+      "explanation": "कुल टिकट = 10 + 25 = 35। P(पुरस्कार) = 10/35 = 2/7।",
+      "explanationEn": "Total tickets = 35. P(prize) = 10/35 = 2/7."
+    },
+    {
+      "id": "mathematics10-ch15-m14",
+      "chapterId": 15,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics10-15-t2",
+      "subTopicId": "mathematics10-15-t2-s1",
+      "topicCode": "15.2",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "एक सामान्य (अलीप) वर्ष में 53 रविवार आने की प्रायिकता होगी:",
+      "question": "एक सामान्य (अलीप) वर्ष में 53 रविवार आने की प्रायिकता होगी:",
+      "questionEn": "What is the probability of having 53 Sundays in a non-leap year?",
+      "options": [
+        "2/7",
+        "1/7",
+        "3/7",
+        "0"
+      ],
+      "optionsEn": [
+        "2/7",
+        "1/7",
+        "3/7",
+        "0"
+      ],
+      "ans": "1/7",
+      "correctIndex": 1,
+      "exp": "365 दिन = 52 सप्ताह + 1 दिन ⇒ P = 1/7।",
+      "explanation": "365 दिन = 52 सप्ताह + 1 दिन ⇒ P = 1/7।",
+      "explanationEn": "365 days = 52 weeks + 1 extra day ⇒ P = 1/7."
+    },
+    {
+      "id": "mathematics10-ch15-m15",
+      "chapterId": 15,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics10-15-t2",
+      "subTopicId": "mathematics10-15-t2-s1",
+      "topicCode": "15.2",
+      "layer": 1,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "दो पासों को एक साथ फेंकने पर दोनों संख्याओं का योग 7 होने की प्रायिकता क्या है?",
+      "question": "दो पासों को एक साथ फेंकने पर दोनों संख्याओं का योग 7 होने की प्रायिकता क्या है?",
+      "questionEn": "Two fair dice are rolled together. Find the probability that the sum of the numbers is 7.",
+      "options": [
+        "1/12",
+        "5/36",
+        "1/6",
+        "7/36"
+      ],
+      "optionsEn": [
+        "1/12",
+        "5/36",
+        "1/6",
+        "7/36"
+      ],
+      "ans": "1/6",
+      "correctIndex": 2,
+      "exp": "योग 7 वाले युग्म = {(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)} (6)। P = 6/36 = 1/6।",
+      "explanation": "योग 7 वाले युग्म = {(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)} (6)। P = 6/36 = 1/6।",
+      "explanationEn": "Pairs summing to 7 are 6 out of 36 ⇒ P = 6/36 = 1/6."
+    },
+    {
+      "id": "mathematics10-ch15-m16",
+      "chapterId": 15,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics10-15-t1",
+      "subTopicId": "mathematics10-15-t1-s1",
+      "topicCode": "15.1",
+      "layer": 1,
+      "difficulty": "easy",
+      "source": "practice",
+      "year": "Practice",
+      "questionType": "numerical",
+      "q": "अंग्रेजी वर्णमाला के 26 अक्षरों में से एक स्वर (vowel) चुनने की प्रायिकता क्या है?",
+      "question": "अंग्रेजी वर्णमाला के 26 अक्षरों में से एक स्वर (vowel) चुनने की प्रायिकता क्या है?",
+      "questionEn": "What is the probability of picking a vowel at random from the 26 letters of the English alphabet?",
+      "options": [
+        "1/26",
+        "5/13",
+        "21/26",
+        "5/26"
+      ],
+      "optionsEn": [
+        "1/26",
+        "5/13",
+        "21/26",
+        "5/26"
+      ],
+      "ans": "5/26",
+      "correctIndex": 3,
+      "exp": "स्वर {a, e, i, o, u} = 5। कुल अक्षर = 26 ⇒ P = 5/26।",
+      "explanation": "स्वर {a, e, i, o, u} = 5। कुल अक्षर = 26 ⇒ P = 5/26।",
+      "explanationEn": "There are 5 vowels out of 26 letters ⇒ P = 5/26."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "mathematics10-ch15-sq1",
+      "year": "Expected 2027",
+      "marks": 2,
+      "question": "एक थैले में 3 लाल और 5 काली गेंदें हैं। यादृच्छया एक गेंद निकाली जाती है। प्रायिकता ज्ञात कीजिए कि गेंद (i) लाल हो, (ii) लाल नहीं हो।",
+      "questionEn": "A bag contains 3 red balls and 5 black balls. A ball is drawn at random. Find the probability that it is (i) red, (ii) not red.",
+      "answerPoints": [
+        "कुल गेंदों की संख्या n(S) = 3 + 5 = 8।",
+        "(i) P(लाल) = 3/8।",
+        "(ii) P(लाल नहीं) = 1 − 3/8 = 5/8।"
+      ],
+      "answerPointsEn": [
+        "Total balls n(S) = 3 + 5 = 8.",
+        "(i) P(red) = 3/8.",
+        "(ii) P(not red) = 1 − 3/8 = 5/8."
+      ],
+      "topicId": "mathematics10-15-t1",
+      "topicCode": "15.1",
+      "subTopicId": "mathematics10-15-t1-s1"
+    },
+    {
+      "id": "mathematics10-ch15-sq2",
+      "year": "Practice",
+      "marks": 2,
+      "question": "निश्चित घटना और असंभव घटना को परिभाषित कीजिए और प्रत्येक की प्रायिकता लिखिए।",
+      "questionEn": "Define a sure event and an impossible event, and state their probabilities.",
+      "answerPoints": [
+        "निश्चित घटना: जो घटना प्रयोग में अवश्य घटित होती है; इसकी प्रायिकता 1 होती है।",
+        "असंभव घटना: जो घटना कभी घटित नहीं हो सकती; इसकी प्रायिकता 0 होती है।"
+      ],
+      "answerPointsEn": [
+        "Sure event: An event certain to occur; its probability is 1.",
+        "Impossible event: An event that cannot occur; its probability is 0."
+      ],
+      "topicId": "mathematics10-15-t2",
+      "topicCode": "15.2",
+      "subTopicId": "mathematics10-15-t2-s3"
+    },
+    {
+      "id": "mathematics10-ch15-sq3",
+      "year": "Practice",
+      "marks": 2,
+      "question": "एक निष्पक्ष पासे को एक बार फेंका जाता है। (i) एक विषम संख्या, (ii) 4 से बड़ी संख्या आने की प्रायिकता ज्ञात कीजिए।",
+      "questionEn": "A fair die is thrown once. Find the probability of getting: (i) an odd number, (ii) a number greater than 4.",
+      "answerPoints": [
+        "कुल परिणाम = {1, 2, 3, 4, 5, 6}, n(S) = 6।",
+        "(i) विषम संख्याएँ = {1, 3, 5} ⇒ P = 3/6 = 1/2।",
+        "(ii) 4 से बड़ी = {5, 6} ⇒ P = 2/6 = 1/3।"
+      ],
+      "answerPointsEn": [
+        "Total outcomes = {1, 2, 3, 4, 5, 6}, n(S) = 6.",
+        "(i) Odd numbers = {1, 3, 5} ⇒ P = 3/6 = 1/2.",
+        "(ii) Numbers > 4 = {5, 6} ⇒ P = 2/6 = 1/3."
+      ],
+      "topicId": "mathematics10-15-t2",
+      "topicCode": "15.2",
+      "subTopicId": "mathematics10-15-t2-s1"
+    },
+    {
+      "id": "mathematics10-ch15-sq4",
+      "year": "Practice",
+      "marks": 2,
+      "question": "एक बॉक्स में 5 लाल कंचे, 8 सफेद कंचे और 4 हरे कंचे हैं। एक कंचा हरा नहीं होने की प्रायिकता ज्ञात कीजिए।",
+      "questionEn": "A box contains 5 red, 8 white and 4 green marbles. Find the probability that a randomly drawn marble is not green.",
+      "answerPoints": [
+        "कुल कंचे = 5 + 8 + 4 = 17।",
+        "P(हरा) = 4/17 ⇒ P(हरा नहीं) = 1 − 4/17 = 13/17।"
+      ],
+      "answerPointsEn": [
+        "Total marbles = 5 + 8 + 4 = 17.",
+        "P(green) = 4/17 ⇒ P(not green) = 1 − 4/17 = 13/17."
+      ],
+      "topicId": "mathematics10-15-t1",
+      "topicCode": "15.1",
+      "subTopicId": "mathematics10-15-t1-s1"
+    },
+    {
+      "id": "mathematics10-ch15-sq5",
+      "year": "Practice",
+      "marks": 2,
+      "question": "दो सिक्कों को एक साथ उछालने का प्रतिदर्श समष्टि लिखिए तथा ठीक एक चित आने की प्रायिकता ज्ञात कीजिए।",
+      "questionEn": "Write the sample space for tossing two fair coins simultaneously and find the probability of getting exactly one head.",
+      "answerPoints": [
+        "प्रतिदर्श समष्टि S = {HH, HT, TH, TT}, n(S) = 4।",
+        "ठीक एक चित = {HT, TH} (2) ⇒ P = 2/4 = 1/2।"
+      ],
+      "answerPointsEn": [
+        "Sample space S = {HH, HT, TH, TT}, n(S) = 4.",
+        "Exactly one head = {HT, TH} ⇒ P = 2/4 = 1/2."
+      ],
+      "topicId": "mathematics10-15-t1",
+      "topicCode": "15.1",
+      "subTopicId": "mathematics10-15-t1-s2"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "mathematics10-ch15-lq1",
+      "year": "Expected 2027",
+      "marks": 5,
+      "question": "अच्छी तरह से फेंटी गई 52 पत्तों की एक गड्डी में से एक पत्ता निकाला जाता है। प्रायिकता ज्ञात कीजिए कि पत्ता: (i) लाल रंग का बादशाह, (ii) एक फेस कार्ड, (iii) लाल रंग का तस्वीर वाला पत्ता, (iv) पान का गुलाम, (v) हुकुम का पत्ता हो। (5 अंक)",
+      "questionEn": "One card is drawn from a well-shuffled deck of 52 cards. Find the probability of getting: (i) a king of red colour, (ii) a face card, (iii) a red face card, (iv) the jack of hearts, (v) a spade. (5 marks)",
+      "answerPoints": [
+        "[1 अंक] कुल परिणाम n(S) = 52। (i) लाल बादशाह = 2 ⇒ P = 2/52 = 1/26।",
+        "[1 अंक] (ii) कुल फेस कार्ड (J, Q, K) = 12 ⇒ P = 12/52 = 3/13।",
+        "[1 अंक] (iii) लाल फेस कार्ड = 6 (पान के 3 + ईंट के 3) ⇒ P = 6/52 = 3/26।",
+        "[1 अंक] (iv) पान का गुलाम = 1 ⇒ P = 1/52।",
+        "[1 अंक] (v) हुकुम के पत्ते = 13 ⇒ P = 13/52 = 1/4।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Total n(S) = 52. (i) Red kings = 2 ⇒ P = 2/52 = 1/26.",
+        "[1 mark] (ii) Face cards (J, Q, K) = 12 ⇒ P = 12/52 = 3/13.",
+        "[1 mark] (iii) Red face cards = 6 ⇒ P = 6/52 = 3/26.",
+        "[1 mark] (iv) Jack of hearts = 1 ⇒ P = 1/52.",
+        "[1 mark] (v) Spades = 13 ⇒ P = 13/52 = 1/4."
+      ],
+      "topicId": "mathematics10-15-t2",
+      "topicCode": "15.2",
+      "subTopicId": "mathematics10-15-t2-s1"
+    },
+    {
+      "id": "mathematics10-ch15-lq2",
+      "year": "Practice",
+      "marks": 5,
+      "question": "दो निष्पक्ष पासों को एक साथ फेंका जाता है। प्रायिकता ज्ञात कीजिए कि दोनों संख्याओं का: (i) योग 7 हो, (ii) योग 8 हो, (iii) समान युग्म (doublet) हो, (iv) योग 12 हो, (v) योग 13 हो। (5 अंक)",
+      "questionEn": "Two fair dice are thrown together. Find the probability that: (i) sum is 7, (ii) sum is 8, (iii) a doublet occurs, (iv) sum is 12, (v) sum is 13. (5 marks)",
+      "answerPoints": [
+        "[1 अंक] कुल परिणाम n(S) = 6 × 6 = 36। (i) योग 7 के 6 युग्म ⇒ P = 6/36 = 1/6।",
+        "[1 अंक] (ii) योग 8 के 5 युग्म {(2,6),(3,5),(4,4),(5,3),(6,2)} ⇒ P = 5/36।",
+        "[1 अंक] (iii) समान युग्म = 6 ⇒ P = 6/36 = 1/6।",
+        "[1 अंक] (iv) योग 12 केवल {(6,6)} ⇒ P = 1/36।",
+        "[1 अंक] (v) योग 13 असंभव घटना है ⇒ P = 0/36 = 0।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Total n(S) = 36. (i) Sum 7 (6 pairs) ⇒ P = 6/36 = 1/6.",
+        "[1 mark] (ii) Sum 8 (5 pairs) ⇒ P = 5/36.",
+        "[1 mark] (iii) Doublets (6 pairs) ⇒ P = 6/36 = 1/6.",
+        "[1 mark] (iv) Sum 12: {(6,6)} ⇒ P = 1/36.",
+        "[1 mark] (v) Sum 13 is impossible ⇒ P = 0."
+      ],
+      "topicId": "mathematics10-15-t2",
+      "topicCode": "15.2",
+      "subTopicId": "mathematics10-15-t2-s1"
+    },
+    {
+      "id": "mathematics10-ch15-lq3",
+      "year": "Practice",
+      "marks": 5,
+      "question": "एक डिब्बे में 1 से 90 तक की संख्याएँ अंकित 90 डिस्क्स हैं। यदि इसमें से यादृच्छया एक डिस्क निकाली जाती है, तो प्रायिकता ज्ञात कीजिए कि अंकित संख्या: (i) दो अंकों की हो, (ii) एक पूर्ण वर्ग हो, (iii) 5 से विभाज्य हो। (5 अंक)",
+      "questionEn": "A box contains 90 discs numbered from 1 to 90. One disc is drawn at random. Find the probability that it bears: (i) a two-digit number, (ii) a perfect square number, (iii) a number divisible by 5. (5 marks)",
+      "answerPoints": [
+        "[1 अंक] कुल परिणाम n(S) = 90।",
+        "[1.5 अंक] (i) दो अंकों की संख्याएँ 10 से 90 तक = 81 ⇒ P = 81/90 = 9/10।",
+        "[1.5 अंक] (ii) पूर्ण वर्ग संख्याएँ {1,4,9,16,25,36,49,64,81} = 9 ⇒ P = 9/90 = 1/10।",
+        "[1 अंक] (iii) 5 से विभाज्य संख्याएँ = 90/5 = 18 ⇒ P = 18/90 = 1/5।"
+      ],
+      "answerPointsEn": [
+        "[1 mark] Total discs n(S) = 90.",
+        "[1.5 marks] (i) Two-digit numbers (10–90) = 81 ⇒ P = 81/90 = 9/10.",
+        "[1.5 marks] (ii) Perfect squares {1,4,9,...,81} = 9 ⇒ P = 9/90 = 1/10.",
+        "[1 mark] (iii) Multiples of 5 = 90/5 = 18 ⇒ P = 18/90 = 1/5."
+      ],
+      "topicId": "mathematics10-15-t1",
+      "topicCode": "15.1",
+      "subTopicId": "mathematics10-15-t1-s1"
+    }
+  ],
+  "fullNotesHtml": "<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>अध्याय 15: प्रायिकता (Probability)</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB बोर्ड भार (Expected 2027):</strong> कुल <strong>3 अंक</strong> (2–3 अत्यंत सरल व स्कोरिंग वस्तुनिष्ठ MCQ + कभी-कभी 1 लघु उत्तरीय प्रश्न)। यह पूरी Class 10 Mathematics का सबसे सरल और 100% सटीकता देने वाला अध्याय है।\n</div>\n\n<h3>15.1 प्रायिकता के मूल सिद्धांत एवं मानक सूत्र</h3>\n<p>सैद्धांतिक (सैद्धांतिक/क्लासिकल) प्रायिकता में किसी घटना <code>E</code> के घटित होने की संभावना को कुल समप्रायिक (equally likely) परिणामों के अनुपात से मापा जाता है:</p>\n<div style=\"padding:12px 14px;border-left:4px solid #d97706;border-radius:8px;background:rgba(217,119,6,0.08);margin:12px 0;\">\n<p style=\"font-size:16px;font-weight:700;margin:4px 0;\"><code>P(E) = (घटना E के अनुकूल परिणामों की संख्या) / (सभी संभावित परिणामों की कुल संख्या) = n(E) / n(S)</code></p>\n</div>\n<ul>\n  <li><strong>सीमा नियम (Range):</strong> किसी भी घटना की प्रायिकता हमेशा 0 से 1 के बीच (या बराबर) होती है: <strong><code>0 ≤ P(E) ≤ 1</code></strong>। प्रायिकता कभी ऋणात्मक नहीं हो सकती और कभी 1 (या 100%) से अधिक नहीं हो सकती।</li>\n  <li><strong>पूरक घटना (Complementary Event):</strong> <strong><code>P(E) + P(Ē) = 1</code></strong> ⇒ <code>P(Ē) = 1 − P(E)</code>।</li>\n  <li><strong>निश्चित घटना (Sure Event):</strong> जो सदैव घटित होती है, उसकी प्रायिकता <strong><code>1</code></strong> होती है।</li>\n  <li><strong>असंभव घटना (Impossible Event):</strong> जो कभी घटित नहीं हो सकती, उसकी प्रायिकता <strong><code>0</code></strong> होती है।</li>\n  <li><strong>प्रारंभिक घटनाओं का योग:</strong> किसी प्रयोग की सभी प्रारंभिक घटनाओं की प्रायिकताओं का योग सदैव <strong><code>1</code></strong> होता है।</li>\n</ul>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(124,58,237,0.04);\">\n<svg viewBox=\"0 0 560 250\" role=\"img\" aria-label=\"दो सिक्के उछालने का प्रायिकता वृक्ष आरेख\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <text x=\"24\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">दो निष्पक्ष सिक्कों का प्रायिकता वृक्ष आरेख (प्रतिदर्श समष्टि S, n(S) = 4)</text>\n  <circle cx=\"70\" cy=\"135\" r=\"18\" fill=\"rgba(37,99,235,0.18)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"53\" y=\"140\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">प्रारंभ</text>\n  <!-- Branch 1 -->\n  <line x1=\"88\" y1=\"128\" x2=\"205\" y2=\"80\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <line x1=\"88\" y1=\"142\" x2=\"205\" y2=\"190\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <text x=\"128\" y=\"96\" font-size=\"11\" font-weight=\"600\" fill=\"#059669\">½</text>\n  <text x=\"128\" y=\"180\" font-size=\"11\" font-weight=\"600\" fill=\"#d97706\">½</text>\n  <circle cx=\"222\" cy=\"76\" r=\"16\" fill=\"rgba(5,150,105,0.18)\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <text x=\"216\" y=\"81\" font-size=\"13\" font-weight=\"700\" fill=\"#059669\">H</text>\n  <circle cx=\"222\" cy=\"194\" r=\"16\" fill=\"rgba(217,119,6,0.18)\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <text x=\"217\" y=\"199\" font-size=\"13\" font-weight=\"700\" fill=\"#d97706\">T</text>\n  <!-- Branch 2 -->\n  <line x1=\"238\" y1=\"70\" x2=\"365\" y2=\"52\" stroke=\"#059669\" stroke-width=\"1.8\"/>\n  <line x1=\"238\" y1=\"82\" x2=\"365\" y2=\"108\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n  <line x1=\"238\" y1=\"188\" x2=\"365\" y2=\"162\" stroke=\"#059669\" stroke-width=\"1.8\"/>\n  <line x1=\"238\" y1=\"200\" x2=\"365\" y2=\"218\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n  <text x=\"295\" y=\"54\" font-size=\"11\" fill=\"#059669\">½</text>\n  <text x=\"295\" y=\"106\" font-size=\"11\" fill=\"#d97706\">½</text>\n  <text x=\"295\" y=\"168\" font-size=\"11\" fill=\"#059669\">½</text>\n  <text x=\"295\" y=\"220\" font-size=\"11\" fill=\"#d97706\">½</text>\n  <!-- Outcomes -->\n  <rect x=\"372\" y=\"38\" width=\"150\" height=\"28\" rx=\"6\" fill=\"rgba(5,150,105,0.15)\" stroke=\"#059669\" stroke-width=\"1.5\"/>\n  <rect x=\"372\" y=\"94\" width=\"150\" height=\"28\" rx=\"6\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <rect x=\"372\" y=\"148\" width=\"150\" height=\"28\" rx=\"6\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <rect x=\"372\" y=\"204\" width=\"150\" height=\"28\" rx=\"6\" fill=\"rgba(220,38,38,0.14)\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n  <text x=\"386\" y=\"57\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">HH → P = ½×½ = ¼</text>\n  <text x=\"386\" y=\"113\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">HT → P = ½×½ = ¼</text>\n  <text x=\"386\" y=\"167\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">TH → P = ½×½ = ¼</text>\n  <text x=\"386\" y=\"223\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">TT → P = ½×½ = ¼</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">चित्र 15.1: दो सिक्कों के प्रयोग में कुल 4 समप्रायिक परिणाम; सभी प्रायिकताओं का योग = ¼+¼+¼+¼ = 1।</figcaption>\n</figure>\n\n<h3>15.2 प्रमुख प्रतिदर्श समष्टियाँ (Standard Sample Spaces)</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">प्रयोग (Experiment)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">कुल परिणाम n(S)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">महत्वपूर्ण उप-समूह</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>1 सिक्का उछालना</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>2</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">{H, T}</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>2 सिक्के उछालना</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>4</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">{HH, HT, TH, TT}</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>3 सिक्के उछालना</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>8</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">2³ = 8 परिणाम</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>1 पासा फेंकना</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>6</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">सम {2,4,6}, विषम {1,3,5}, अभाज्य {2,3,5}</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>2 पासे फेंकना</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>36</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">समान युग्म (doublets) = 6; योग 7 = 6</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>52 ताश के पत्तों की गड्डी</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>52</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">26 लाल, 26 काले; 4 इक्का; 12 फेस कार्ड (J, Q, K)</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>15.3 ताश की गड्डी (52 पत्तों) का त्वरित विभाजन</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(5,150,105,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">रंग</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">समूह (Suits — 13 प्रत्येक)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">फेस कार्ड (J, Q, K)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">इक्का (Ace)</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>लाल (26 पत्ते)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">पान (♥ 13) + ईंट (♦ 13)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">6 लाल फेस कार्ड</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">2 लाल इक्के</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>काले (26 पत्ते)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">हुकुम (♠ 13) + चिड़ी (♣ 13)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">6 काले फेस कार्ड</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">2 काले इक्के</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>15.4 चरणबद्ध हल किए गए संख्यात्मक उदाहरण (Worked Examples)</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 1 (पूरक घटना):</strong> यदि <code>P(E) = 0.05</code> हो, तो ‘E नहीं’ की प्रायिकता क्या होगी?</p>\n<p><strong>हल:</strong> <code>P(E नहीं) = 1 − P(E) = 1 − 0.05 = 0.95</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 2 (थैले से गेंद निकालना):</strong> एक थैले में 3 लाल और 5 काली गेंदें हैं। इस थैले में से एक गेंद यादृच्छया निकाली जाती है। प्रायिकता ज्ञात कीजिए कि गेंद (i) लाल हो, (ii) लाल नहीं हो।</p>\n<p><strong>हल:</strong> कुल गेंदें <code>n(S) = 3 + 5 = 8</code>।</p>\n<p>(i) <code>P(लाल) = 3 / 8</code>। &nbsp; (ii) <code>P(लाल नहीं) = 1 − 3/8 = 5/8</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 3 (एक पासे में अभाज्य संख्या):</strong> एक निष्पक्ष पासे को एक बार फेंका जाता है। एक अभाज्य संख्या आने की प्रायिकता क्या है?</p>\n<p><strong>हल:</strong> कुल परिणाम = {1, 2, 3, 4, 5, 6}, <code>n(S) = 6</code>। अभाज्य संख्याएँ = {2, 3, 5}, <code>n(E) = 3</code>।</p>\n<p>(ध्यान दें: <strong>1 न तो अभाज्य है न भाज्य!</strong>) अतः <code>P(अभाज्य) = 3 / 6 = 1/2</code>।</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>उदाहरण 4 (ताश के पत्ते):</strong> अच्छी तरह फेंटी गई 52 पत्तों की गड्डी से एक पत्ता निकाला जाता है। (i) लाल बादशाह, (ii) फेस कार्ड आने की प्रायिकता ज्ञात कीजिए।</p>\n<p><strong>हल:</strong> (i) लाल बादशाह केवल 2 (पान का, ईंट का) ⇒ <code>P = 2/52 = 1/26</code>।</p>\n<p>(ii) कुल फेस कार्ड = 12 (4 गुलाम, 4 बेगम, 4 बादशाह) ⇒ <code>P = 12/52 = 3/13</code>।</p>\n</div>\n\n<h3>15.5 सामान्य गलतियाँ और परीक्षा सावधानियाँ (Common Traps)</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>1 को अभाज्य संख्या मान लेना:</strong> 1 न अभाज्य है न भाज्य। पासे पर अभाज्य संख्याएँ केवल <code>{2, 3, 5}</code> (3) हैं।</li>\n  <li><strong>इक्के (Ace) को फेस कार्ड मानना:</strong> ताश में फेस कार्ड (तस्वीर वाले पत्ते) केवल <strong>गुलाम (J), बेगम (Q) और बादशाह (K)</strong> — कुल <strong>12</strong> होते हैं। इक्का फेस कार्ड नहीं होता।</li>\n  <li><strong>ऋणात्मक या &gt; 1 विकल्प चुनना:</strong> यदि कोई विकल्प <code>−1.5</code>, <code>15/10</code> या <code>110%</code> हो, तो वह कभी किसी घटना की प्रायिकता नहीं हो सकता।</li>\n  <li><strong>‘कम से कम एक चित’ का भ्रम:</strong> दो सिक्कों में कम से कम एक चित = {HH, HT, TH} (3/4), न कि 2/4।</li>\n  <li><strong>अधिकतम सरलतम भिन्न लिखें:</strong> <code>2/52</code> के बजाय <code>1/26</code> और <code>12/52</code> के बजाय <code>3/13</code> लिखें।</li>\n</ul>\n</div>\n\n<h3>15.6 Expected 2027 बोर्ड रणनीति</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>अपेक्षित प्रश्न पैटर्न (कुल ~3 अंक):</strong></p>\n<ul>\n  <li><strong>2–3 MCQ (1 अंक प्रत्येक):</strong> कौन-सी संख्या प्रायिकता नहीं हो सकती, निश्चित/असंभव घटना, <code>1 − P(E)</code>, पासा, दो सिक्के, या ताश के पत्ते।</li>\n  <li><strong>1 लघु उत्तरीय (2 अंक):</strong> थैले से गेंद निकालना, दो पासे का योग, या लीप/अलीप वर्ष में 53 रविवार।</li>\n</ul>\n</div>\n</section>",
+  "fullNotesHtmlEn": "<section class=\"chapter-notes\" style=\"line-height:1.72;font-size:15px;\">\n<h2>Chapter 15: Probability</h2>\n<div style=\"padding:12px 14px;border-left:4px solid #2563eb;border-radius:8px;background:rgba(37,99,235,0.08);margin:12px 0;\">\n<strong>BSEB Board Weightage (Expected 2027):</strong> Approximately <strong>3 Marks</strong> (2–3 quick, high-accuracy MCQs plus an occasional 2-mark short question). This is the most reliable full-score chapter in Class 10 Mathematics.\n</div>\n\n<h3>15.1 Core Formula &amp; Fundamental Axioms</h3>\n<p>In classical (theoretical) probability, the likelihood of an event <code>E</code> across equally likely outcomes is given by:</p>\n<div style=\"padding:12px 14px;border-left:4px solid #d97706;border-radius:8px;background:rgba(217,119,6,0.08);margin:12px 0;\">\n<p style=\"font-size:16px;font-weight:700;margin:4px 0;\"><code>P(E) = (Number of outcomes favourable to E) / (Total number of possible outcomes) = n(E) / n(S)</code></p>\n</div>\n<ul>\n  <li><strong>Probability Bound:</strong> For every event <code>E</code>, <strong><code>0 ≤ P(E) ≤ 1</code></strong>. Probability can never be negative or exceed 1 (100%).</li>\n  <li><strong>Complementary Event:</strong> <strong><code>P(E) + P(not E) = 1</code></strong> ⇒ <code>P(not E) = 1 − P(E)</code>.</li>\n  <li><strong>Sure (Certain) Event:</strong> Has probability equal to <strong><code>1</code></strong>.</li>\n  <li><strong>Impossible Event:</strong> Has probability equal to <strong><code>0</code></strong>.</li>\n  <li><strong>Sum of Elementary Events:</strong> The sum of probabilities of all elementary events of an experiment is always <strong><code>1</code></strong>.</li>\n</ul>\n\n<figure style=\"margin:16px 0;padding:12px;border:1px solid rgba(100,116,139,0.35);border-radius:10px;background:rgba(124,58,237,0.04);\">\n<svg viewBox=\"0 0 560 250\" role=\"img\" aria-label=\"Probability tree diagram for tossing two fair coins\" style=\"width:100%;max-width:560px;height:auto;display:block;margin:0 auto;color:inherit;font-family:sans-serif;\">\n  <text x=\"24\" y=\"24\" font-size=\"13\" font-weight=\"700\" fill=\"currentColor\">Probability Tree for Two Fair Coins (Sample Space S, n(S) = 4)</text>\n  <circle cx=\"70\" cy=\"135\" r=\"18\" fill=\"rgba(37,99,235,0.18)\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"55\" y=\"140\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">Start</text>\n  <line x1=\"88\" y1=\"128\" x2=\"205\" y2=\"80\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <line x1=\"88\" y1=\"142\" x2=\"205\" y2=\"190\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <text x=\"128\" y=\"96\" font-size=\"11\" font-weight=\"600\" fill=\"#059669\">½</text>\n  <text x=\"128\" y=\"180\" font-size=\"11\" font-weight=\"600\" fill=\"#d97706\">½</text>\n  <circle cx=\"222\" cy=\"76\" r=\"16\" fill=\"rgba(5,150,105,0.18)\" stroke=\"#059669\" stroke-width=\"2\"/>\n  <text x=\"216\" y=\"81\" font-size=\"13\" font-weight=\"700\" fill=\"#059669\">H</text>\n  <circle cx=\"222\" cy=\"194\" r=\"16\" fill=\"rgba(217,119,6,0.18)\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <text x=\"217\" y=\"199\" font-size=\"13\" font-weight=\"700\" fill=\"#d97706\">T</text>\n  <line x1=\"238\" y1=\"70\" x2=\"365\" y2=\"52\" stroke=\"#059669\" stroke-width=\"1.8\"/>\n  <line x1=\"238\" y1=\"82\" x2=\"365\" y2=\"108\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n  <line x1=\"238\" y1=\"188\" x2=\"365\" y2=\"162\" stroke=\"#059669\" stroke-width=\"1.8\"/>\n  <line x1=\"238\" y1=\"200\" x2=\"365\" y2=\"218\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n  <text x=\"295\" y=\"54\" font-size=\"11\" fill=\"#059669\">½</text>\n  <text x=\"295\" y=\"106\" font-size=\"11\" fill=\"#d97706\">½</text>\n  <text x=\"295\" y=\"168\" font-size=\"11\" fill=\"#059669\">½</text>\n  <text x=\"295\" y=\"220\" font-size=\"11\" fill=\"#d97706\">½</text>\n  <rect x=\"372\" y=\"38\" width=\"150\" height=\"28\" rx=\"6\" fill=\"rgba(5,150,105,0.15)\" stroke=\"#059669\" stroke-width=\"1.5\"/>\n  <rect x=\"372\" y=\"94\" width=\"150\" height=\"28\" rx=\"6\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <rect x=\"372\" y=\"148\" width=\"150\" height=\"28\" rx=\"6\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <rect x=\"372\" y=\"204\" width=\"150\" height=\"28\" rx=\"6\" fill=\"rgba(220,38,38,0.14)\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n  <text x=\"386\" y=\"57\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">HH → P = ½×½ = ¼</text>\n  <text x=\"386\" y=\"113\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">HT → P = ½×½ = ¼</text>\n  <text x=\"386\" y=\"167\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">TH → P = ½×½ = ¼</text>\n  <text x=\"386\" y=\"223\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">TT → P = ½×½ = ¼</text>\n</svg>\n<figcaption style=\"text-align:center;font-size:12px;opacity:0.85;margin-top:6px;\">Fig. 15.1: Four equally likely outcomes when tossing two fair coins; sum of probabilities = ¼+¼+¼+¼ = 1.</figcaption>\n</figure>\n\n<h3>15.2 Standard Sample Spaces Quick Reference</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px;\">\n  <thead>\n    <tr style=\"background:rgba(37,99,235,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Experiment</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Total Outcomes n(S)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Key Subsets</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>1 fair coin</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>2</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">{H, T}</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>2 fair coins</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>4</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">{HH, HT, TH, TT}</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>3 fair coins</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>8</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">2³ = 8 outcomes</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>1 fair die</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>6</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Even {2,4,6}, Odd {1,3,5}, Prime {2,3,5}</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>2 fair dice</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>36</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Doublets = 6; sum equals 7 → 6 ways</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>52-card standard deck</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\"><strong>52</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">26 red, 26 black; 4 aces; 12 face cards (J, Q, K)</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>15.3 Standard Deck of 52 Playing Cards Breakdown</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;\">\n  <thead>\n    <tr style=\"background:rgba(5,150,105,0.14);\">\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Color</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Suits (13 cards each)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Face Cards (J, Q, K)</th>\n      <th style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Aces</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Red (26 cards)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Hearts (♥ 13) + Diamonds (♦ 13)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">6 red face cards</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">2 red aces</td>\n    </tr>\n    <tr>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\"><strong>Black (26 cards)</strong></td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;\">Spades (♠ 13) + Clubs (♣ 13)</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">6 black face cards</td>\n      <td style=\"border:1px solid rgba(100,116,139,0.4);padding:8px;text-align:center;\">2 black aces</td>\n    </tr>\n  </tbody>\n</table>\n\n<h3>15.4 Step-by-Step Worked Numericals</h3>\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 1 (Complementary Event):</strong> If <code>P(E) = 0.05</code>, what is the probability of 'not E'?</p>\n<p><strong>Solution:</strong> <code>P(not E) = 1 − P(E) = 1 − 0.05 = 0.95</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 2 (Drawing a Ball from a Bag):</strong> A bag contains 3 red balls and 5 black balls. A ball is drawn at random. Find the probability that it is (i) red, (ii) not red.</p>\n<p><strong>Solution:</strong> Total balls <code>n(S) = 3 + 5 = 8</code>.</p>\n<p>(i) <code>P(red) = 3 / 8</code>. &nbsp; (ii) <code>P(not red) = 1 − 3/8 = 5/8</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 3 (Prime Number on a Die):</strong> A fair die is thrown once. Find the probability of getting a prime number.</p>\n<p><strong>Solution:</strong> Outcomes = {1, 2, 3, 4, 5, 6}, <code>n(S) = 6</code>. Prime numbers = {2, 3, 5}, <code>n(E) = 3</code>.</p>\n<p>(Note: <strong>1 is neither prime nor composite!</strong>) Thus <code>P(prime) = 3 / 6 = 1/2</code>.</p>\n</div>\n\n<div style=\"padding:12px 14px;border:1px solid rgba(100,116,139,0.35);border-radius:8px;margin:10px 0;\">\n<p><strong>Example 4 (Playing Cards):</strong> One card is drawn from a well-shuffled deck of 52 cards. Find the probability of getting: (i) a red king, (ii) a face card.</p>\n<p><strong>Solution:</strong> (i) There are 2 red kings (heart and diamond) ⇒ <code>P = 2/52 = 1/26</code>.</p>\n<p>(ii) Total face cards = 12 (4 Jacks, 4 Queens, 4 Kings) ⇒ <code>P = 12/52 = 3/13</code>.</p>\n</div>\n\n<h3>15.5 Common Conceptual &amp; Counting Traps</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #dc2626;border-radius:8px;background:rgba(220,38,38,0.07);margin:12px 0;\">\n<ul>\n  <li><strong>Treating 1 as prime:</strong> 1 is neither prime nor composite. Only <code>{2, 3, 5}</code> are prime on a die.</li>\n  <li><strong>Counting Aces as face cards:</strong> Only <strong>J, Q, K</strong> are face cards (total <strong>12</strong> in a deck). Aces are NOT face cards.</li>\n  <li><strong>Selecting negative or &gt; 1 values:</strong> Numbers like <code>−1.5</code>, <code>15/10</code>, or <code>110%</code> can NEVER represent probabilities.</li>\n  <li><strong>'At least one head' error:</strong> In two coin tosses, {HH, HT, TH} gives <code>3/4</code>, NOT <code>2/4</code>.</li>\n  <li><strong>Always simplify fractions:</strong> Reduce <code>2/52 → 1/26</code> and <code>12/52 → 3/13</code>.</li>\n</ul>\n</div>\n\n<h3>15.6 Expected 2027 Board Exam Strategy</h3>\n<div style=\"padding:12px 14px;border-left:4px solid #059669;border-radius:8px;background:rgba(5,150,105,0.08);margin:12px 0;\">\n<p><strong>Expected Paper Pattern (~3 Marks):</strong></p>\n<ul>\n  <li><strong>2–3 MCQs (1 mark each):</strong> Impossible/sure events, invalid probability values, <code>1 − P(E)</code>, single die, two coins, or playing cards.</li>\n  <li><strong>1 Short Question (2 marks):</strong> Bag of balls, sum of two dice, or 53 Sundays in a leap/non-leap year.</li>\n</ul>\n</div>\n</section>",
+  "unitLabelEn": "Unit V · Mensuration, Statistics & Probability",
+  "ncertTopics": [
+    {
+      "id": "mathematics10-15-t1",
+      "code": "15.1",
+      "titleHi": "प्रायिकता — मुख्य अवधारणाएँ",
+      "titleEn": "Probability — Key Concepts",
+      "subTopics": [
+        {
+          "id": "mathematics10-15-t1-s1",
+          "code": "15.1.1",
+          "titleHi": "यादृच्छिक प्रयोग",
+          "titleEn": "Random experiment"
+        },
+        {
+          "id": "mathematics10-15-t1-s2",
+          "code": "15.1.2",
+          "titleHi": "प्रतिदर्श समष्टि",
+          "titleEn": "Sample space"
+        },
+        {
+          "id": "mathematics10-15-t1-s3",
+          "code": "15.1.3",
+          "titleHi": "घटना",
+          "titleEn": "Event"
+        },
+        {
+          "id": "mathematics10-15-t1-s4",
+          "code": "15.1.4",
+          "titleHi": "अनुकूल परिणाम",
+          "titleEn": "Favourable outcomes"
+        }
+      ]
+    },
+    {
+      "id": "mathematics10-15-t2",
+      "code": "15.2",
+      "titleHi": "प्रायिकता — प्रमुख तथ्य",
+      "titleEn": "Probability — Important Facts",
+      "subTopics": [
+        {
+          "id": "mathematics10-15-t2-s1",
+          "code": "15.2.1",
+          "titleHi": "प्रायिकता",
+          "titleEn": "Probability"
+        },
+        {
+          "id": "mathematics10-15-t2-s2",
+          "code": "15.2.2",
+          "titleHi": "पूरक घटना",
+          "titleEn": "Complementary event"
+        },
+        {
+          "id": "mathematics10-15-t2-s3",
+          "code": "15.2.3",
+          "titleHi": "असंभव घटना",
+          "titleEn": "Impossible event"
+        }
+      ]
+    }
+  ],
+  "expected2027": {
+    "mcqs": [
+      {
+        "id": "mathematics10-15-27m1",
+        "chapterId": 15,
+        "chapterTitle": "प्रायिकता",
+        "chapterTitleEn": "Probability",
+        "topicId": "mathematics10-15-t1",
+        "subTopicId": "mathematics10-15-t1-s3",
+        "topicCode": "15.1",
+        "layer": 1,
+        "difficulty": "vvi",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "questionType": "mcq",
+        "q": "निम्नलिखित में से कौन-सी संख्या किसी घटना की प्रायिकता नहीं हो सकती?",
+        "question": "निम्नलिखित में से कौन-सी संख्या किसी घटना की प्रायिकता नहीं हो सकती?",
+        "questionEn": "Which of the following cannot be the probability of an event?",
+        "options": [
+          "−1.5",
+          "2/3",
+          "15%",
+          "0.7"
+        ],
+        "optionsEn": [
+          "−1.5",
+          "2/3",
+          "15%",
+          "0.7"
+        ],
+        "ans": "−1.5",
+        "correctIndex": 0,
+        "exp": "प्रायिकता कभी ऋणात्मक नहीं होती; सदैव 0 ≤ P(E) ≤ 1।",
+        "explanation": "प्रायिकता कभी ऋणात्मक नहीं होती; सदैव 0 ≤ P(E) ≤ 1।",
+        "explanationEn": "Probability can never be negative; it always satisfies 0 ≤ P(E) ≤ 1."
+      },
+      {
+        "id": "mathematics10-15-27m2",
+        "chapterId": 15,
+        "chapterTitle": "प्रायिकता",
+        "chapterTitleEn": "Probability",
+        "topicId": "mathematics10-15-t2",
+        "subTopicId": "mathematics10-15-t2-s1",
+        "topicCode": "15.2",
+        "layer": 1,
+        "difficulty": "vvi",
+        "source": "vvi",
+        "year": "Expected 2027",
+        "questionType": "numerical",
+        "q": "यदि P(E) = 0.05 है, तो ‘E नहीं’ की प्रायिकता क्या होगी?",
+        "question": "यदि P(E) = 0.05 है, तो ‘E नहीं’ की प्रायिकता क्या होगी?",
+        "questionEn": "If P(E) = 0.05, what is the probability of 'not E'?",
+        "options": [
+          "0.05",
+          "0.95",
+          "0.90",
+          "1.05"
+        ],
+        "optionsEn": [
+          "0.05",
+          "0.95",
+          "0.90",
+          "1.05"
+        ],
+        "ans": "0.95",
+        "correctIndex": 1,
+        "exp": "P(E नहीं) = 1 − P(E) = 1 − 0.05 = 0.95।",
+        "explanation": "P(E नहीं) = 1 − P(E) = 1 − 0.05 = 0.95।",
+        "explanationEn": "P(not E) = 1 − 0.05 = 0.95."
+      }
+    ],
+    "shortQuestions": [
+      {
+        "id": "mathematics10-15-27sq1",
+        "year": "Expected 2027",
+        "marks": 2,
+        "question": "एक थैले में 3 लाल और 5 काली गेंदें हैं। यादृच्छया एक गेंद निकाली जाती है। प्रायिकता ज्ञात कीजिए कि गेंद (i) लाल हो, (ii) लाल नहीं हो।",
+        "questionEn": "A bag contains 3 red balls and 5 black balls. A ball is drawn at random. Find the probability that it is (i) red, (ii) not red.",
+        "answerPoints": [
+          "कुल गेंदों की संख्या n(S) = 3 + 5 = 8।",
+          "(i) P(लाल) = 3/8।",
+          "(ii) P(लाल नहीं) = 1 − 3/8 = 5/8।"
+        ],
+        "answerPointsEn": [
+          "Total balls n(S) = 3 + 5 = 8.",
+          "(i) P(red) = 3/8.",
+          "(ii) P(not red) = 1 − 3/8 = 5/8."
+        ],
+        "topicId": "mathematics10-15-t1",
+        "topicCode": "15.1",
+        "subTopicId": "mathematics10-15-t1-s1"
+      }
+    ],
+    "longQuestions": [
+      {
+        "id": "mathematics10-15-27lq1",
+        "year": "Expected 2027",
+        "marks": 5,
+        "question": "अच्छी तरह से फेंटी गई 52 पत्तों की एक गड्डी में से एक पत्ता निकाला जाता है। प्रायिकता ज्ञात कीजिए कि पत्ता: (i) लाल रंग का बादशाह, (ii) एक फेस कार्ड, (iii) लाल रंग का तस्वीर वाला पत्ता, (iv) पान का गुलाम, (v) हुकुम का पत्ता हो। (5 अंक)",
+        "questionEn": "One card is drawn from a well-shuffled deck of 52 cards. Find the probability of getting: (i) a king of red colour, (ii) a face card, (iii) a red face card, (iv) the jack of hearts, (v) a spade. (5 marks)",
+        "answerPoints": [
+          "[1 अंक] कुल परिणाम n(S) = 52। (i) लाल बादशाह = 2 ⇒ P = 2/52 = 1/26।",
+          "[1 अंक] (ii) कुल फेस कार्ड (J, Q, K) = 12 ⇒ P = 12/52 = 3/13।",
+          "[1 अंक] (iii) लाल फेस कार्ड = 6 (पान के 3 + ईंट के 3) ⇒ P = 6/52 = 3/26।",
+          "[1 अंक] (iv) पान का गुलाम = 1 ⇒ P = 1/52।",
+          "[1 अंक] (v) हुकुम के पत्ते = 13 ⇒ P = 13/52 = 1/4।"
+        ],
+        "answerPointsEn": [
+          "[1 mark] Total n(S) = 52. (i) Red kings = 2 ⇒ P = 2/52 = 1/26.",
+          "[1 mark] (ii) Face cards (J, Q, K) = 12 ⇒ P = 12/52 = 3/13.",
+          "[1 mark] (iii) Red face cards = 6 ⇒ P = 6/52 = 3/26.",
+          "[1 mark] (iv) Jack of hearts = 1 ⇒ P = 1/52.",
+          "[1 mark] (v) Spades = 13 ⇒ P = 13/52 = 1/4."
+        ],
+        "topicId": "mathematics10-15-t2",
+        "topicCode": "15.2",
+        "subTopicId": "mathematics10-15-t2-s1"
+      }
+    ]
+  }
+}

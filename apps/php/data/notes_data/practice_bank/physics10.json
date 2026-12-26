@@ -1,0 +1,2324 @@
+{
+  "subjectId": "physics10",
+  "totalMcqs": 65,
+  "mcqs": [
+    {
+      "id": "physics10-pb1",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "topicCode": "1.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अवतल दर्पण द्वारा किसी वस्तु का आभासी, सीधा और वस्तु से बड़ा प्रतिबिंब तब बनता है जब वस्तु को कहाँ रखा जाए?",
+      "questionEn": "Where should an object be placed in front of a concave mirror to get a virtual, erect, and magnified image?",
+      "options": [
+        "वक्रता केंद्र C पर",
+        "दर्पण के ध्रुव P और मुख्य फोकस F के बीच",
+        "मुख्य फोकस F और वक्रता केंद्र C के बीच",
+        "वक्रता केंद्र C से परे"
+      ],
+      "optionsEn": [
+        "At the centre of curvature C",
+        "Between the pole P and principal focus F of the mirror",
+        "Between principal focus F and centre of curvature C",
+        "Beyond the centre of curvature C"
+      ],
+      "correctIndex": 1,
+      "explanation": "जब वस्तु अवतल दर्पण के ध्रुव P और फोकस F के बीच होती है, तो दर्पण के पीछे आभासी, सीधा और आवर्धित प्रतिबिंब बनता है (यही दाढ़ी बनाने वाले दर्पण में उपयोगी है)।",
+      "explanationEn": "Placing an object between P and F of a concave mirror yields a virtual, erect, magnified image behind the mirror (used in shaving mirrors).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb2",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक गोलीय दर्पण की वक्रता त्रिज्या 20 cm है। इसकी फोकस दूरी कितनी होगी?",
+      "questionEn": "The radius of curvature of a spherical mirror is 20 cm. What is its focal length?",
+      "options": [
+        "10 cm",
+        "40 cm",
+        "20 cm",
+        "5 cm"
+      ],
+      "optionsEn": [
+        "10 cm",
+        "40 cm",
+        "20 cm",
+        "5 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "छोटे द्वारक के गोलीय दर्पण के लिए फोकस दूरी f = R / 2 = 20 / 2 = 10 cm होती है।",
+      "explanationEn": "For spherical mirrors of small aperture, focal length f = R / 2 = 20 / 2 = 10 cm.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb3",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "topicCode": "1.1.4",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "वाहनों में पीछे का दृश्य देखने के लिए किस दर्पण को प्राथमिकता दी जाती है क्योंकि वह सदैव सीधा प्रतिबिंब और विस्तृत दृष्टि-क्षेत्र देता है?",
+      "questionEn": "Which mirror is preferred as a rear-view mirror in vehicles because it always gives an erect image and a wider field of view?",
+      "options": [
+        "अवतल दर्पण",
+        "समतल दर्पण",
+        "उत्तल दर्पण (Convex mirror)",
+        "बेलनाकार दर्पण"
+      ],
+      "optionsEn": [
+        "Concave mirror",
+        "Plane mirror",
+        "Convex mirror",
+        "Cylindrical mirror"
+      ],
+      "correctIndex": 2,
+      "explanation": "उत्तल दर्पण सदैव सीधा, छोटा प्रतिबिंब बनाता है और बाहर की ओर वक्रित होने से बहुत बड़ा दृष्टि-क्षेत्र देता है।",
+      "explanationEn": "A convex mirror always produces an erect, diminished image and its outward curve offers a very wide field of view.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb4",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "topicCode": "1.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "हीरे का अपवर्तनांक 2.42 है और निर्वात में प्रकाश की चाल 3 × 10⁸ m/s है। हीरे में प्रकाश की चाल लगभग कितनी होगी?",
+      "questionEn": "The refractive index of diamond is 2.42 and speed of light in vacuum is 3 × 10⁸ m/s. Calculate the approximate speed of light in diamond.",
+      "options": [
+        "7.26 × 10⁸ m/s",
+        "2.42 × 10⁸ m/s",
+        "1.50 × 10⁸ m/s",
+        "1.24 × 10⁸ m/s"
+      ],
+      "optionsEn": [
+        "7.26 × 10⁸ m/s",
+        "2.42 × 10⁸ m/s",
+        "1.50 × 10⁸ m/s",
+        "1.24 × 10⁸ m/s"
+      ],
+      "correctIndex": 3,
+      "explanation": "n = c / v ⇒ v = c / n = (3 × 10⁸) / 2.42 ≈ 1.24 × 10⁸ m/s।",
+      "explanationEn": "From n = c / v, speed in diamond v = (3 × 10⁸) / 2.42 ≈ 1.24 × 10⁸ m/s.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb5",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक अवतल लेंस की फोकस दूरी 2 m है। इस लेंस की क्षमता (Power) ज्ञात कीजिए।",
+      "questionEn": "Find the power of a concave lens of focal length 2 m.",
+      "options": [
+        "-0.5 D",
+        "+0.5 D",
+        "-2.0 D",
+        "+2.0 D"
+      ],
+      "optionsEn": [
+        "-0.5 D",
+        "+0.5 D",
+        "-2.0 D",
+        "+2.0 D"
+      ],
+      "correctIndex": 0,
+      "explanation": "अवतल लेंस की फोकस दूरी ऋणात्मक (f = -2 m) होती है। क्षमता P = 1 / f = 1 / (-2) = -0.5 D।",
+      "explanationEn": "For a concave lens, focal length is negative (f = -2 m). Power P = 1 / f = -0.5 D.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb6",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "topicCode": "1.1.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "केस: एक उत्तल लेंस के सामने वस्तु को इस प्रकार रखा गया है कि उसका वास्तविक, उल्टा और वस्तु के समान आकार का प्रतिबिंब लेंस से 50 cm दूरी पर प्राप्त होता है। लेंस की क्षमता क्या होगी?",
+      "questionEn": "Case: A convex lens forms a real, inverted image of a needle at a distance of 50 cm from it, equal in size to the needle. What is the power of the lens?",
+      "options": [
+        "+1.0 D",
+        "+4.0 D",
+        "-4.0 D",
+        "+2.0 D"
+      ],
+      "optionsEn": [
+        "+1.0 D",
+        "+4.0 D",
+        "-4.0 D",
+        "+2.0 D"
+      ],
+      "correctIndex": 1,
+      "explanation": "समान आकार का वास्तविक प्रतिबिंब 2F पर बनता है, अतः 2f = 50 cm ⇒ f = +25 cm = +0.25 m। क्षमता P = 1 / 0.25 = +4.0 D।",
+      "explanationEn": "A real, same-sized image forms at 2F, so 2f = 50 cm ⇒ f = +0.25 m. Power P = 1 / 0.25 = +4.0 D.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics10-pb7",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "topicCode": "1.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसी समतल दर्पण द्वारा उत्पन्न आवर्धन (Magnification) m = +1 का क्या अर्थ है?",
+      "questionEn": "What does a magnification of m = +1 produced by a plane mirror mean?",
+      "options": [
+        "प्रतिबिंब वास्तविक, उल्टा और छोटा है",
+        "प्रतिबिंब आभासी, उल्टा और बड़ा है",
+        "प्रतिबिंब आभासी, सीधा (+) और वस्तु के बराबर आकार (1) का है",
+        "प्रतिबिंब केवल फोकस पर बनता है"
+      ],
+      "optionsEn": [
+        "Image is real, inverted, and diminished",
+        "Image is virtual, inverted, and magnified",
+        "Image is virtual, erect (+), and of the same size (1) as the object",
+        "Image forms only at focus"
+      ],
+      "correctIndex": 2,
+      "explanation": "आवर्धन में धनात्मक (+) चिह्न आभासी व सीधे प्रतिबिंब को और परिमाण 1 समान आकार को दर्शाता है।",
+      "explanationEn": "The positive (+) sign denotes a virtual and erect image, and magnitude 1 indicates image size equals object size.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb8",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "topicCode": "1.1.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अपवर्तन के नियमों (स्नेल के नियम सहित) पर विचार कीजिए:\nकथन I: जब प्रकाश किरण विरल माध्यम से सघन माध्यम में जाती है तो वह अभिलंब की ओर झुकती है।\nकथन II: जब किरण सघन से विरल माध्यम में जाती है तो उसकी चाल बढ़ जाती है और वह अभिलंब से दूर हटती है।\nकथन III: किसी दिए गए रंग व माध्यम युग्म के लिए sin i / sin r का मान सदैव शून्य होता है।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the statements on laws of refraction:\nStatement I: Light bends towards the normal when moving from a rarer to a denser medium.\nStatement II: Light speeds up and bends away from the normal when moving from a denser to a rarer medium.\nStatement III: For a given colour and pair of media, sin i / sin r is always zero.\nWhich statements are correct?",
+      "options": [
+        "केवल II और III",
+        "केवल I और III",
+        "I, II और III सभी",
+        "केवल I और II"
+      ],
+      "optionsEn": [
+        "Only II and III",
+        "Only I and III",
+        "All I, II and III",
+        "Only I and II"
+      ],
+      "correctIndex": 3,
+      "explanation": "स्नेल के नियम से sin i / sin r = स्थिरांक (अपवर्तनांक), शून्य नहीं। अतः केवल I और II सही हैं।",
+      "explanationEn": "Snell’s law states sin i / sin r = constant (refractive index), not zero. Hence only I and II are true.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics10-pb9",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "topicCode": "1.2.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "15 cm फोकस दूरी वाले अवतल लेंस से कितनी दूरी पर किसी वस्तु को रखा जाए कि उसका प्रतिबिंब लेंस से 10 cm की दूरी पर बने?",
+      "questionEn": "A concave lens has focal length of 15 cm. At what distance should the object from the lens be placed so that it forms an image at 10 cm from the lens?",
+      "options": [
+        "-30 cm",
+        "-6 cm",
+        "-15 cm",
+        "-25 cm"
+      ],
+      "optionsEn": [
+        "-30 cm",
+        "-6 cm",
+        "-15 cm",
+        "-25 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "अवतल लेंस में f = -15 cm, v = -10 cm। लेंस सूत्र 1/v - 1/u = 1/f से: 1/u = 1/v - 1/f = -1/10 + 1/15 = -1/30 ⇒ u = -30 cm।",
+      "explanationEn": "For a concave lens, f = -15 cm and v = -10 cm. From 1/v - 1/u = 1/f: 1/u = -1/10 + 1/15 = -1/30 ⇒ u = -30 cm.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb10",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "topicCode": "1.1.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "अभिकथन (A): सौर भट्टियों में सूर्य के प्रकाश को केंद्रित करने के लिए बड़े अवतल दर्पणों का उपयोग किया जाता है।\nकारण (R): अवतल दर्पण अनंत से आने वाली समानांतर सूर्य किरणों को अपने मुख्य फोकस पर अभिसारित कर देता है जिससे तीव्र ऊष्मा उत्पन्न होती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Large concave mirrors are used to concentrate sunlight in solar furnaces.\nReason (R): A concave mirror converges parallel sun rays from infinity onto its principal focus, producing intense heat.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "अवतल दर्पण अभिसारी होता है और अनंत से आने वाली समानांतर किरणों को फोकस पर केंद्रित कर उच्च ताप देता है।",
+      "explanationEn": "A concave mirror is converging and focuses parallel sunlight at its focus, generating high temperatures.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics10-pb11",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "एक चिकित्सक +2.0 D और -0.5 D क्षमता वाले दो पतले लेंसों को संपर्क में रखकर एक संयुक्त लेंस बनाता है। इस संयोजन की कुल क्षमता और फोकस दूरी कितनी होगी?",
+      "questionEn": "A doctor places two thin lenses of powers +2.0 D and -0.5 D in contact. Find the net power and focal length of the combination.",
+      "options": [
+        "+2.5 D, +40 cm",
+        "+1.5 D, +66.7 cm",
+        "+1.5 D, -66.7 cm",
+        "-1.5 D, -66.7 cm"
+      ],
+      "optionsEn": [
+        "+2.5 D, +40 cm",
+        "+1.5 D, +66.7 cm",
+        "+1.5 D, -66.7 cm",
+        "-1.5 D, -66.7 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "कुल क्षमता P = P₁ + P₂ = +2.0 + (-0.5) = +1.5 D। फोकस दूरी f = 100 / 1.5 ≈ +66.7 cm।",
+      "explanationEn": "Net power P = P₁ + P₂ = +2.0 - 0.5 = +1.5 D. Focal length f = 100 / 1.5 ≈ +66.7 cm.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb12",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "topicCode": "1.2.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसी ऑटोमोबाइल में पीछे का दृश्य देखने के लिए 3.00 m वक्रता त्रिज्या वाला एक उत्तल दर्पण लगा है। यदि एक बस इस दर्पण से 5.00 m की दूरी पर है, तो प्रतिबिंब की स्थिति (v) लगभग कितनी होगी?",
+      "questionEn": "A convex mirror used for rear-view on an automobile has a radius of curvature of 3.00 m. If a bus is located at 5.00 m from this mirror, find the approximate position (v) of the image.",
+      "options": [
+        "-1.15 m (दर्पण के सामने)",
+        "+2.15 m (दर्पण के पीछे)",
+        "+1.15 m (दर्पण के पीछे)",
+        "+3.00 m (दर्पण के पीछे)"
+      ],
+      "optionsEn": [
+        "-1.15 m (in front)",
+        "+2.15 m (behind mirror)",
+        "+1.15 m (behind mirror)",
+        "+3.00 m (behind mirror)"
+      ],
+      "correctIndex": 2,
+      "explanation": "उत्तल दर्पण के लिए R = +3.00 m ⇒ f = +1.50 m, u = -5.00 m। दर्पण सूत्र 1/v = 1/f - 1/u = 1/1.5 + 1/5 = 13/15 ⇒ v = +15/13 ≈ +1.15 m।",
+      "explanationEn": "For convex mirror, f = +1.50 m, u = -5.00 m. Using 1/v = 1/1.5 + 1/5 = 13/15 ⇒ v ≈ +1.15 m (behind mirror).",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb13",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक अवतल दर्पण किसी बिंब (वस्तु) का वास्तविक, उल्टा तथा वस्तु के ठीक बराबर आकार का प्रतिबिंब बनाता है। बिंब दर्पण के सामने कहाँ स्थित है?",
+      "questionEn": "A concave mirror produces a real, inverted image of the exact same size as the object. Where is the object placed?",
+      "options": [
+        "मुख्य फोकस F पर",
+        "ध्रुव व फोकस के बीच",
+        "अनंत पर",
+        "वक्रता केंद्र C पर"
+      ],
+      "optionsEn": [
+        "At principal focus F",
+        "Between pole and focus",
+        "At infinity",
+        "At centre of curvature C"
+      ],
+      "correctIndex": 3,
+      "explanation": "अवतल दर्पण में वस्तु जब वक्रता केंद्र C (2f दूरी) पर होती है, तब उसका प्रतिबिंब भी C पर वास्तविक, उल्टा और समान आकार का बनता है।",
+      "explanationEn": "When an object is placed at the centre of curvature C of a concave mirror, the image forms at C and is real, inverted, and same-sized.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb14",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "topicCode": "1.1.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "प्रकाश किरणों के काँच की आयताकार पट्टी से गुजरने पर निर्गत किरण (Emergent ray) की दिशा आपतित किरण से किस प्रकार संबंधित होती है?",
+      "questionEn": "When a light ray passes through a rectangular glass slab, how is the emergent ray related to the incident ray?",
+      "options": [
+        "निर्गत किरण आपतित किरण के समानांतर होती है, परंतु पार्श्व रूप से कुछ खिसक जाती है",
+        "दोनों एक दूसरे के लंबवत होती हैं",
+        "निर्गत किरण हमेशा आपतित दिशा में लौट आती है",
+        "काँच से किरण पार ही नहीं निकलती"
+      ],
+      "optionsEn": [
+        "The emergent ray is parallel to the incident ray but shifted sideways (laterally displaced)",
+        "Both are perpendicular to each other",
+        "The emergent ray always bounces back along the incident path",
+        "Light cannot exit the glass slab"
+      ],
+      "correctIndex": 0,
+      "explanation": "आयताकार पट्टी के दोनों विपरीत फलक समानांतर होने से प्रथम फलक पर झुकने की मात्रा दूसरे फलक पर वापस मुड़ने के बराबर होती है, अतः निर्गत किरण समानांतर रहती है।",
+      "explanationEn": "Because opposite faces of the slab are parallel, bending at entry is equal and opposite to bending at exit, making the emergent ray parallel with a lateral shift.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb15",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "topicCode": "1.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "जल का अपवर्तनांक 4/3 और काँच का अपवर्तनांक 3/2 है। जल के सापेक्ष काँच का अपवर्तनांक कितना होगा?",
+      "questionEn": "The absolute refractive indices of water and glass are 4/3 and 3/2 respectively. Find the refractive index of glass with respect to water.",
+      "options": [
+        "8/9",
+        "9/8",
+        "2.0",
+        "1.5"
+      ],
+      "optionsEn": [
+        "8/9",
+        "9/8",
+        "2.0",
+        "1.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "n_gw = n_g / n_w = (3/2) / (4/3) = 9/8 = 1.125।",
+      "explanationEn": "n_gw = n_g / n_w = (3/2) / (4/3) = 9/8 = 1.125.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb16",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "topicCode": "1.2.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): उत्तल दर्पण द्वारा निर्मित प्रतिबिंब का आवर्धन सदैव धनात्मक और 1 से अधिक होता है।\nकारण (R): उत्तल दर्पण किसी भी दूरी पर रखी वास्तविक वस्तु का सदैव सीधा, आभासी और वस्तु से छोटा प्रतिबिंब बनाता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Magnification produced by a convex mirror is always positive and greater than 1.\nReason (R): A convex mirror always forms an erect, virtual, and diminished image of a real object.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "A गलत है क्योंकि प्रतिबिंब छोटा बनने से आवर्धन सदैव +1 से कम (0 < m < +1) होता है; R सही है।",
+      "explanationEn": "A is false because since the image is diminished, magnification is always positive and less than 1; R is true.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics10-pb17",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "topicCode": "1.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "अवतल दर्पण के लिए नए कार्तीय चिह्न परिपाटी के अनुसार, दर्पण की फोकस दूरी (f) का चिह्न क्या होता है?",
+      "questionEn": "According to the New Cartesian Sign Convention, what is the sign of the focal length (f) of a concave mirror?",
+      "options": [
+        "सदैव धनात्मक (+)",
+        "सदैव शून्य",
+        "सदैव ऋणात्मक (-)",
+        "वस्तु की दूरी पर निर्भर"
+      ],
+      "optionsEn": [
+        "Always positive (+)",
+        "Always zero",
+        "Always negative (-)",
+        "Depends on object distance"
+      ],
+      "correctIndex": 2,
+      "explanation": "अवतल दर्पण का मुख्य फोकस परावर्तक सतह के बाईं ओर (आपतित प्रकाश की विपरीत दिशा में) स्थित होता है, इसलिए इसकी फोकस दूरी ऋणात्मक (-) होती है।",
+      "explanationEn": "The focus of a concave mirror lies in front (to the left of the pole), so its focal length is always negative (-).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb18",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सामान्य दृष्टि वाले वयस्क मनुष्य के लिए सुस्पष्ट दर्शन की अल्पतम दूरी (निकट बिंदु) और दूर बिंदु क्रमशः कितने होते हैं?",
+      "questionEn": "What are the near point (least distance of distinct vision) and far point for a normal human eye respectively?",
+      "options": [
+        "2.5 cm और 100 m",
+        "25 cm और अनंत (Infinity)",
+        "25 m और अनंत",
+        "0 cm और 25 cm"
+      ],
+      "optionsEn": [
+        "2.5 cm and 100 m",
+        "25 cm and infinity",
+        "25 m and infinity",
+        "0 cm and 25 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "सामान्य मानव नेत्र के लिए स्पष्ट दृष्टि की न्यूनतम दूरी 25 cm और दूर बिंदु अनंत पर होता है।",
+      "explanationEn": "For a normal human eye, the near point is 25 cm and the far point is at infinity.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb19",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "topicCode": "2.1.4",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "निकट दृष्टि दोष (Myopia) से पीड़ित व्यक्ति को दूर की वस्तुएँ स्पष्ट क्यों नहीं दिखतीं, और इसके निवारण हेतु किस लेंस का उपयोग किया जाता है?",
+      "questionEn": "Why can a myopic person not see distant objects clearly, and which lens corrects this defect?",
+      "options": [
+        "प्रतिबिंब रेटिना के पीछे बनता है; उत्तल लेंस का उपयोग",
+        "प्रतिबिंब रेटिना के आगे बनता है; अवतल लेंस (Concave lens) का उपयोग",
+        "रेटिना अपारदर्शी हो जाता है; बेलनाकार लेंस का उपयोग",
+        "नेत्र गोलक छोटा हो जाता है; समतल काँच का उपयोग"
+      ],
+      "optionsEn": [
+        "Image forms behind retina; corrected with convex lens",
+        "Image forms in front of the retina; corrected using a concave lens",
+        "Retina turns opaque; corrected with cylindrical lens",
+        "Eyeball shrinks; corrected with plane glass"
+      ],
+      "correctIndex": 1,
+      "explanation": "निकट दृष्टि दोष में दूर की वस्तु का प्रतिबिंब रेटिना से पहले बन जाता है; उपयुक्त क्षमता का अपसारी (अवतल) लेंस किरणों को फैलाकर प्रतिबिंब रेटिना पर बनाता है।",
+      "explanationEn": "In myopia, distant images focus in front of the retina; a concave (diverging) lens of suitable power shifts the focus back onto the retina.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb20",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "दीर्घ दृष्टि दोष (Hypermetropia) को दूर करने के लिए चश्मे में किस प्रकार का लेंस प्रयुक्त होता है?",
+      "questionEn": "Which type of lens is used in spectacles to correct hypermetropia (far-sightedness)?",
+      "options": [
+        "अवतल लेंस",
+        "समतल लेंस",
+        "उत्तल लेंस (Convex lens)",
+        "प्रिज्म"
+      ],
+      "optionsEn": [
+        "Concave lens",
+        "Plane lens",
+        "Convex lens",
+        "Prism"
+      ],
+      "correctIndex": 2,
+      "explanation": "दीर्घ दृष्टि दोष में पास की वस्तु का प्रतिबिंब रेटिना के पीछे बनता है; उत्तल (अभिसारी) लेंस अतिरिक्त अभिसरण देकर प्रतिबिंब को रेटिना पर ले आता है।",
+      "explanationEn": "In hypermetropia, nearby objects focus behind the retina; a convex (converging) lens provides extra convergence to focus them on the retina.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb21",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "topicCode": "2.1.4",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसी व्यक्ति को अपने दूर की दृष्टि दोष को संशोधित करने के लिए -5.5 D क्षमता के लेंस की आवश्यकता है। इस लेंस की फोकस दूरी कितनी होगी?",
+      "questionEn": "A person needs a lens of power -5.5 D for correcting distant vision. What is the focal length of the lens required?",
+      "options": [
+        "-1.82 m",
+        "+0.182 m",
+        "-0.55 m",
+        "-0.182 m"
+      ],
+      "optionsEn": [
+        "-1.82 m",
+        "+0.182 m",
+        "-0.55 m",
+        "-0.182 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "f = 1 / P = 1 / (-5.5) ≈ -0.182 m (अथवा -18.2 cm, अवतल लेंस)।",
+      "explanationEn": "f = 1 / P = 1 / (-5.5) ≈ -0.182 m (-18.2 cm, concave lens).",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb22",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t2",
+      "topicCode": "2.2.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "काँच के प्रिज्म से श्वेत प्रकाश गुजरने पर कौन-सा रंग सबसे कम और कौन-सा रंग सबसे अधिक झुकता (विचलित होता) है?",
+      "questionEn": "When white light passes through a glass prism, which colour bends the least and which bends the most?",
+      "options": [
+        "लाल सबसे कम और बैंगनी सबसे अधिक",
+        "बैंगनी सबसे कम और लाल सबसे अधिक",
+        "हरा सबसे कम और पीला सबसे अधिक",
+        "सभी रंग समान कोण से मुड़ते हैं"
+      ],
+      "optionsEn": [
+        "Red bends the least and violet bends the most",
+        "Violet bends the least and red bends the most",
+        "Green bends the least and yellow the most",
+        "All colours bend equally"
+      ],
+      "correctIndex": 0,
+      "explanation": "काँच में लाल रंग की चाल सर्वाधिक (तरंगदैर्घ्य बड़ी) होने से वह सबसे कम झुकता है, जबकि बैंगनी सबसे अधिक विचलित होता है।",
+      "explanationEn": "Red light has the longest wavelength and travels fastest in glass, bending the least; violet bends the most.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb23",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t2",
+      "topicCode": "2.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "केस: घने जंगल के वितान (Canopy) से जब सूर्य की किरणें गुजरती हैं, तो कुहासे की सूक्ष्म जल बूंदें प्रकाश को चारों ओर छितरा देती हैं जिससे प्रकाश का पथ दिखाई देने लगता है। यह किस घटना का उदाहरण है?",
+      "questionEn": "Case: When sunlight passes through a dense forest canopy, tiny water droplets in mist make the light beam visible. Which phenomenon is this an example of?",
+      "options": [
+        "पूर्ण आंतरिक परावर्तन",
+        "टिण्डल प्रभाव (Tyndall effect)",
+        "वर्ण विक्षेपण",
+        "दृष्टि दोष"
+      ],
+      "optionsEn": [
+        "Total internal reflection",
+        "Tyndall effect",
+        "Dispersion",
+        "Refractive defect"
+      ],
+      "correctIndex": 1,
+      "explanation": "कोलॉइडी कणों (जैसे धुआँ, कुहासे की सूक्ष्म बूंदें, धूल) द्वारा प्रकाश के प्रकीर्णन को टिण्डल प्रभाव कहते हैं।",
+      "explanationEn": "Scattering of light by colloidal particles such as mist droplets, smoke, or fine dust is called the Tyndall effect.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics10-pb24",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t2",
+      "topicCode": "2.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "स्वच्छ आकाश का रंग नीला तथा खतरे के संकेत (Signals) लाल रंग के क्यों दिखाई देते हैं?",
+      "questionEn": "Why does the clear sky appear blue while danger signals are painted red?",
+      "options": [
+        "लाल प्रकाश वायु कणों द्वारा सबसे अधिक प्रकीर्णित होता है",
+        "नीला रंग अंतरिक्ष से आता है",
+        "कम तरंगदैर्घ्य वाला नीला प्रकाश अधिक प्रकीर्णित होता है, जबकि बड़ी तरंगदैर्घ्य वाला लाल प्रकाश कोहरे/धुएँ में सबसे कम प्रकीर्णित होता है",
+        "आँखें केवल लाल और नीला रंग ही पहचानती हैं"
+      ],
+      "optionsEn": [
+        "Red light is scattered the most by air molecules",
+        "Blue colour originates from outer space",
+        "Shorter-wavelength blue light scatters strongly, whereas longer-wavelength red light scatters the least through fog/smoke",
+        "Human eyes detect only red and blue"
+      ],
+      "correctIndex": 2,
+      "explanation": "वायुमंडल के सूक्ष्म कण छोटी तरंगदैर्घ्य (नीले) प्रकाश को प्रबलता से प्रकीर्णित करते हैं (नीला आकाश), जबकि लाल प्रकाश कम प्रकीर्णित होकर दूर से साफ दिखता है।",
+      "explanationEn": "Fine atmospheric molecules scatter shorter blue wavelengths strongly (blue sky), while longer red wavelengths scatter least and stay visible from afar.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb25",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "नेत्र की समंजन क्षमता और दोषों पर विचार कीजिए:\nकथन I: पक्ष्माभी पेशियाँ (Ciliary muscles) नेत्र लेंस की फोकस दूरी को समायोजित करती हैं।\nकथन II: बुढ़ापे में समंजन क्षमता घटने से जरा-दूरदृष्टिता (Presbyopia) हो जाती है जिसमें प्रायः द्वि-फोकसी लेंस प्रयुक्त होता है।\nकथन III: मोतियाबिंद (Cataract) को केवल अवतल चश्मे से ठीक किया जाता है।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider statements on accommodation and eye defects:\nStatement I: Ciliary muscles adjust the focal length of the eye lens.\nStatement II: Presbyopia arises in old age due to weakening accommodation and often requires bifocal lenses.\nStatement III: Cataract is cured solely by wearing concave spectacles.\nWhich statements are correct?",
+      "options": [
+        "केवल II और III",
+        "केवल I और III",
+        "I, II और III सभी",
+        "केवल I और II"
+      ],
+      "optionsEn": [
+        "Only II and III",
+        "Only I and III",
+        "All I, II and III",
+        "Only I and II"
+      ],
+      "correctIndex": 3,
+      "explanation": "मोतियाबिंद में क्रिस्टलीय लेंस दूधिया/धुंधला हो जाता है और इसे केवल शल्य चिकित्सा (सर्जरी) द्वारा ठीक किया जाता है, चश्मे से नहीं।",
+      "explanationEn": "In cataract, the eye lens becomes milky/cloudy and requires surgery, not spectacles. Thus only I and II are correct.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics10-pb26",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t2",
+      "topicCode": "2.2.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "अभिकथन (A): तारे टिमटिमाते हुए प्रतीत होते हैं, परंतु ग्रह नहीं टिमटिमाते।\nकारण (R): तारे अत्यधिक दूर होने से बिंदु-स्रोत की तरह हैं जिनकी आभासी स्थिति वायुमंडलीय अपवर्तन से बदलती रहती है, जबकि ग्रह अपेक्षाकृत पास और विस्तृत स्रोत होने से प्रभाव औसत हो जाता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Stars appear to twinkle, whereas planets do not twinkle.\nReason (R): Stars behave as point sources whose apparent brightness fluctuates due to atmospheric refraction, while planets act as extended sources averaging out variations.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "ग्रहों को अनेक बिंदु-स्रोतों का समूह मानने पर कुल प्रकाश में औसत परिवर्तन लगभग शून्य रहता है, इसलिए वे नहीं टिमटिमाते। R, A की सही व्याख्या है।",
+      "explanationEn": "Because planets subtend a larger angle (collection of many point sources), fluctuations average out to zero; R correctly explains A.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics10-pb27",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "topicCode": "2.1.4",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसी निकट दृष्टि दोष वाले व्यक्ति का दूर बिंदु नेत्र के सामने 80 cm पर है। अनंत पर रखी वस्तुओं को स्पष्ट देखने के लिए उसे किस क्षमता के लेंस की आवश्यकता होगी?",
+      "questionEn": "The far point of a myopic person is 80 cm in front of the eye. What is the nature and power of the lens required to enable him to see distant objects clearly?",
+      "options": [
+        "+1.25 D (उत्तल)",
+        "-1.25 D (अवतल)",
+        "-0.80 D (अवतल)",
+        "+0.80 D (उत्तल)"
+      ],
+      "optionsEn": [
+        "+1.25 D (convex)",
+        "-1.25 D (concave)",
+        "-0.80 D (concave)",
+        "+0.80 D (convex)"
+      ],
+      "correctIndex": 1,
+      "explanation": "u = -∞, v = -80 cm = -0.8 m ⇒ 1/f = 1/(-0.8) - 0 ⇒ f = -0.8 m। क्षमता P = 1 / (-0.8) = -1.25 D (अवतल लेंस)।",
+      "explanationEn": "With u = -∞ and v = -0.8 m, f = -0.8 m, so power P = 1 / (-0.8) = -1.25 D (concave lens).",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb28",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t2",
+      "topicCode": "2.2.2",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "वायुमंडलीय अपवर्तन के कारण वास्तविक सूर्योदय से कितने समय पहले सूर्य दिखाई देने लगता है और वास्तविक सूर्यास्त के कितने समय बाद तक दिखता रहता है?",
+      "questionEn": "Due to atmospheric refraction, by how much time is the Sun visible before actual sunrise and after actual sunset?",
+      "options": [
+        "10 मिनट",
+        "30 सेकंड",
+        "लगभग 2 मिनट पहले और 2 मिनट बाद (कुल 4 मिनट अधिक दिन)",
+        "1 घंटा"
+      ],
+      "optionsEn": [
+        "10 minutes",
+        "30 seconds",
+        "About 2 minutes before and 2 minutes after (4 min total)",
+        "1 hour"
+      ],
+      "correctIndex": 2,
+      "explanation": "वायुमंडल की बढ़ती अपवर्तनांक परतों से किरणें मुड़ती हैं जिससे सूर्य वास्तविक क्षितिज के थोड़ा नीचे होने पर भी 2 मिनट पहले दिखने लगता है और 2 मिनट बाद तक दिखता है।",
+      "explanationEn": "Atmospheric refraction bends sunlight downward, making the Sun visible ~2 minutes before actual sunrise and ~2 minutes after actual sunset.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb29",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t2",
+      "topicCode": "2.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "आकाश में इंद्रधनुष (Rainbow) के निर्माण में सूर्य के प्रकाश की कौन-सी तीनों घटनाएँ सम्मिलित होती हैं?",
+      "questionEn": "Which three optical phenomena are involved in the formation of a rainbow by water droplets?",
+      "options": [
+        "केवल परावर्तन",
+        "केवल ध्रुवण और विवर्तन",
+        "केवल प्रकीर्णन और अवशोषण",
+        "अपवर्तन, वर्ण विक्षेपण तथा आंतरिक परावर्तन"
+      ],
+      "optionsEn": [
+        "Only reflection",
+        "Only polarisation and diffraction",
+        "Only scattering and absorption",
+        "Refraction, dispersion, and internal reflection"
+      ],
+      "correctIndex": 3,
+      "explanation": "वर्षा की सूक्ष्म बूंदें छोटे प्रिज्म की तरह कार्य करती हैं — प्रकाश बूंद में प्रवेश पर अपवर्तित व विक्षेपित होता है, पीछे से आंतरिक परावर्तित होता है और बाहर निकलते समय पुनः अपवर्तित होता है।",
+      "explanationEn": "Raindrops act like tiny prisms: sunlight refracts and disperses on entry, undergoes internal reflection at the back, and refracts again on exit.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb30",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t2",
+      "topicCode": "2.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक दीर्घ दृष्टि दोष युक्त नेत्र का निकट बिंदु 1 m है। इस दोष को दूर करने के लिए आवश्यक लेंस की क्षमता ज्ञात कीजिए (सामान्य निकट बिंदु = 25 cm)।",
+      "questionEn": "The near point of a hypermetropic eye is 1 m. Find the power of the lens required to correct this defect (normal near point = 25 cm).",
+      "options": [
+        "+3.0 D",
+        "+4.0 D",
+        "-3.0 D",
+        "+1.0 D"
+      ],
+      "optionsEn": [
+        "+3.0 D",
+        "+4.0 D",
+        "-3.0 D",
+        "+1.0 D"
+      ],
+      "correctIndex": 0,
+      "explanation": "u = -25 cm = -0.25 m, v = -1 m। 1/f = 1/v - 1/u = -1 - (-4) = +3 m⁻¹ ⇒ P = +3.0 D (उत्तल लेंस)।",
+      "explanationEn": "With u = -0.25 m and v = -1 m, 1/f = -1 - (-4) = +3 m⁻¹ ⇒ P = +3.0 D (convex lens).",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb31",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "नेत्र में प्रवेश करने वाले प्रकाश की अधिकांश मात्रा का अपवर्तन कहाँ होता है?",
+      "questionEn": "Where does most of the refraction of light rays entering the eye take place?",
+      "options": [
+        "रेटिना पर",
+        "कॉर्निया (स्वच्छ मंडल) के बाहरी पृष्ठ पर",
+        "परितारिका पर",
+        "दिक्-तंत्रिका पर"
+      ],
+      "optionsEn": [
+        "At the retina",
+        "At the outer surface of the cornea",
+        "At the iris",
+        "At the optic nerve"
+      ],
+      "correctIndex": 1,
+      "explanation": "वायु से कॉर्निया में प्रवेश करते समय अपवर्तनांक में सर्वाधिक अंतर होने से अधिकांश अपवर्तन कॉर्निया की बाहरी सतह पर होता है; नेत्र लेंस सूक्ष्म समायोजन करता है।",
+      "explanationEn": "Most refraction occurs at the outer surface of the cornea; the crystalline lens provides fine focal adjustment.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb32",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "topicCode": "2.1.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): यदि पृथ्वी पर वायुमंडल न होता तो आकाश दिन में भी काला दिखाई देता।\nकारण (R): वायुमंडल न होने पर सूर्य के प्रकाश का प्रकीर्णन करने वाले अणु व कण नहीं होते।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): If Earth had no atmosphere, the sky would appear dark even during daytime.\nReason (R): Without an atmosphere, there would be no gas molecules or particles to scatter sunlight.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "अंतरिक्ष यात्रियों को ऊँचाई पर प्रकीर्णन न होने से आकाश काला ही दिखाई देता है; अतः R, A की सही व्याख्या है।",
+      "explanationEn": "Without atmospheric scattering (as seen by astronauts in space), the sky appears pitch dark; R correctly explains A.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics10-pb33",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t2",
+      "topicCode": "2.2.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): सूर्योदय और सूर्यास्त के समय सूर्य रक्ताभ (लाल) दिखाई देता है।\nकारण (R): क्षितिज पर प्रकाश को कम वायुमंडल पार करना पड़ता है जिससे नीला प्रकाश प्रकीर्णित होकर आँख तक सीधा पहुँचता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): The Sun appears reddish at sunrise and sunset.\nReason (R): Near the horizon, sunlight travels a shorter distance through air so blue light reaches our eyes directly.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "A सही है कि सूर्योदय/सूर्यास्त में सूर्य लाल दिखता है; पर R गलत है क्योंकि क्षितिज पर प्रकाश को वायुमंडल की अधिक मोटी परत पार करनी पड़ती है जिससे नीला प्रकाश प्रकीर्णित होकर हट जाता है और लाल रंग आँखों तक पहुँचता है।",
+      "explanationEn": "A is true, but R is false because near the horizon sunlight travels through a much thicker atmospheric layer, scattering blue away and leaving red.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics10-pb34",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "1 कूलॉम (1 C) विद्युत आवेश की रचना करने वाले इलेक्ट्रॉनों की संख्या लगभग कितनी होती है (e = 1.6 × 10⁻¹⁹ C)?",
+      "questionEn": "Calculate the approximate number of electrons constituting 1 coulomb (1 C) of charge (e = 1.6 × 10⁻¹⁹ C).",
+      "options": [
+        "1.6 × 10¹⁹",
+        "6.25 × 10¹⁹",
+        "6.02 × 10²³",
+        "6.25 × 10¹⁸"
+      ],
+      "optionsEn": [
+        "1.6 × 10¹⁹",
+        "6.25 × 10¹⁹",
+        "6.02 × 10²³",
+        "6.25 × 10¹⁸"
+      ],
+      "correctIndex": 3,
+      "explanation": "Q = ne से n = Q / e = 1 / (1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸ इलेक्ट्रॉन।",
+      "explanationEn": "Using Q = ne, n = 1 / (1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸ electrons.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb35",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t1",
+      "topicCode": "3.1.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "12 V विभवांतर के दो बिंदुओं के बीच 2 C आवेश को ले जाने में कितना कार्य किया जाता है?",
+      "questionEn": "How much work is done in moving a charge of 2 C across two points having a potential difference of 12 V?",
+      "options": [
+        "24 J",
+        "6 J",
+        "14 J",
+        "10 J"
+      ],
+      "optionsEn": [
+        "24 J",
+        "6 J",
+        "14 J",
+        "10 J"
+      ],
+      "correctIndex": 0,
+      "explanation": "विभवांतर V = W / Q ⇒ किया गया कार्य W = V × Q = 12 V × 2 C = 24 J।",
+      "explanationEn": "Potential difference V = W / Q ⇒ Work done W = V × Q = 12 × 2 = 24 J.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb36",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t1",
+      "topicCode": "3.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "ओम के नियम (V = IR) के अनुसार, यदि किसी चालक का प्रतिरोध दोगुना कर दिया जाए (विभवांतर नियत रखते हुए), तो विद्युत धारा पर क्या प्रभाव पड़ेगा?",
+      "questionEn": "According to Ohm’s law (V = IR), if resistance of a conductor is doubled keeping potential difference constant, what happens to the current?",
+      "options": [
+        "दोगुनी हो जाएगी",
+        "आधी हो जाएगी",
+        "चार गुनी हो जाएगी",
+        "अपरिवर्तित रहेगी"
+      ],
+      "optionsEn": [
+        "Doubles",
+        "Becomes half",
+        "Becomes four times",
+        "Remains unchanged"
+      ],
+      "correctIndex": 1,
+      "explanation": "I = V / R; विभवांतर V नियत रहने पर धारा I प्रतिरोध R के व्युत्क्रमानुपाती होती है, अतः R दोगुना होने पर I आधी हो जाती है।",
+      "explanationEn": "Since I = V / R, at constant voltage, doubling resistance halves the current.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb37",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t1",
+      "topicCode": "3.1.4",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "एक दिए गए पदार्थ के किसी तार की लंबाई l तथा अनुप्रस्थ-काट क्षेत्रफल A का प्रतिरोध 4 Ω है। उसी पदार्थ के अन्य तार का प्रतिरोध क्या होगा जिसकी लंबाई l/2 तथा अनुप्रस्थ-काट क्षेत्रफल 2A है?",
+      "questionEn": "A wire of given material having length l and area of cross-section A has a resistance of 4 Ω. What would be the resistance of another wire of the same material having length l/2 and area 2A?",
+      "options": [
+        "4 Ω",
+        "2 Ω",
+        "1 Ω",
+        "16 Ω"
+      ],
+      "optionsEn": [
+        "4 Ω",
+        "2 Ω",
+        "1 Ω",
+        "16 Ω"
+      ],
+      "correctIndex": 2,
+      "explanation": "R₁ = ρ(l/A) = 4 Ω। नया प्रतिरोध R₂ = ρ[(l/2)/(2A)] = (1/4) × ρ(l/A) = 4 / 4 = 1 Ω।",
+      "explanationEn": "R₁ = ρ(l/A) = 4 Ω. New R₂ = ρ[(l/2)/(2A)] = (1/4) R₁ = 1 Ω.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb38",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t1",
+      "topicCode": "3.1.4",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "विद्युत टोस्टर और विद्युत इस्त्री के तापन अवयव शुद्ध धातु के बजाय नाइक्रोम जैसी मिश्रधातु के क्यों बनाए जाते हैं?",
+      "questionEn": "Why are coils of electric toasters and electric irons made of an alloy like nichrome rather than a pure metal?",
+      "options": [
+        "मिश्रधातु की प्रतिरोधकता शुद्ध धातु से कम होती है",
+        "मिश्रधातु सस्ती होती है और तुरंत पिघल जाती है",
+        "मिश्रधातु केवल दिखने में चमकदार होती है",
+        "मिश्रधातु की प्रतिरोधकता अधिक होती है और उच्च ताप पर इसका शीघ्र उपचयन (दहन) नहीं होता"
+      ],
+      "optionsEn": [
+        "Alloys have lower resistivity than pure metals",
+        "Alloys are cheap and melt quickly",
+        "Alloys just look shinier",
+        "Alloys have higher resistivity and do not oxidise (burn) readily at high temperatures"
+      ],
+      "correctIndex": 3,
+      "explanation": "मिश्रधातुओं की प्रतिरोधकता अधिक होती है और वे लाल-तप्त होने पर भी जल्दी ऑक्सीकृत होकर जलती नहीं हैं।",
+      "explanationEn": "Alloys possess high resistivity and resist oxidation even when red-hot.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb39",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t2",
+      "topicCode": "3.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "2 Ω, 3 Ω और 6 Ω के तीन प्रतिरोधों को किस प्रकार संयोजित किया जाए कि कुल समतुल्य प्रतिरोध 1 Ω प्राप्त हो?",
+      "questionEn": "How should three resistors of 2 Ω, 3 Ω, and 6 Ω be connected to give a total equivalent resistance of 1 Ω?",
+      "options": [
+        "तीनों को समानांतर क्रम (Parallel) में",
+        "तीनों को श्रेणीक्रम (Series) में",
+        "2 Ω और 3 Ω को श्रेणी में तथा 6 Ω को समानांतर में",
+        "3 Ω और 6 Ω को श्रेणी में तथा 2 Ω को समानांतर में"
+      ],
+      "optionsEn": [
+        "All three in parallel",
+        "All three in series",
+        "2 Ω and 3 Ω in series, with 6 Ω in parallel",
+        "3 Ω and 6 Ω in series, with 2 Ω in parallel"
+      ],
+      "correctIndex": 0,
+      "explanation": "तीनों को समानांतर जोड़ने पर: 1/R = 1/2 + 1/3 + 1/6 = (3 + 2 + 1)/6 = 6/6 = 1 ⇒ R = 1 Ω।",
+      "explanationEn": "In parallel: 1/R = 1/2 + 1/3 + 1/6 = 6/6 = 1 ⇒ R = 1 Ω.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb40",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t2",
+      "topicCode": "3.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक विद्युत हीटर 220 V स्रोत से 5 A की विद्युत धारा लेता है। हीटर की शक्ति और 2 घंटे में खर्च ऊर्जा ज्ञात कीजिए।",
+      "questionEn": "An electric heater draws 5 A from a 220 V source. Determine the power of the heater and energy consumed in 2 hours.",
+      "options": [
+        "44 W, 0.088 kWh",
+        "1100 W, 2.2 kWh",
+        "110 W, 2.2 kWh",
+        "2200 W, 4.4 kWh"
+      ],
+      "optionsEn": [
+        "44 W, 0.088 kWh",
+        "1100 W, 2.2 kWh",
+        "110 W, 2.2 kWh",
+        "2200 W, 4.4 kWh"
+      ],
+      "correctIndex": 1,
+      "explanation": "शक्ति P = V × I = 220 × 5 = 1100 W = 1.1 kW। 2 घंटे में ऊर्जा = 1.1 kW × 2 h = 2.2 kWh।",
+      "explanationEn": "Power P = VI = 220 × 5 = 1100 W = 1.1 kW. Energy in 2 h = 1.1 × 2 = 2.2 kWh.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb41",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t2",
+      "topicCode": "3.2.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक 4 Ω प्रतिरोधक में प्रति सेकंड 100 J ऊष्मा उत्पन्न हो रही है। प्रतिरोधक के सिरों पर विभवांतर (V) ज्ञात कीजिए।",
+      "questionEn": "100 J of heat is produced each second in a 4 Ω resistance. Find the potential difference across the resistor.",
+      "options": [
+        "40 V",
+        "10 V",
+        "20 V",
+        "5 V"
+      ],
+      "optionsEn": [
+        "40 V",
+        "10 V",
+        "20 V",
+        "5 V"
+      ],
+      "correctIndex": 2,
+      "explanation": "जूल तापन से H = I²Rt ⇒ I = √(H / (Rt)) = √(100 / (4 × 1)) = √25 = 5 A। विभवांतर V = IR = 5 × 4 = 20 V।",
+      "explanationEn": "From H = I²Rt, I = √(100 / 4) = 5 A. Potential difference V = IR = 5 × 4 = 20 V.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb42",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "केस: घरेलू परिपथों में बल्ब, पंखे और टीवी जैसे उपकरण श्रेणीक्रम के बजाय समानांतर क्रम (Parallel) में जोड़े जाते हैं। इसका मुख्य कारण क्या नहीं है?",
+      "questionEn": "Case: In domestic circuits, appliances like bulbs, fans, and TVs are connected in parallel instead of series. Which of the following is NOT a reason for using parallel circuits?",
+      "options": [
+        "प्रत्येक उपकरण को समान 220 V वोल्टता मिलती है",
+        "प्रत्येक उपकरण को अलग स्विच से चलाया/बंद किया जा सकता है",
+        "एक उपकरण खराब होने पर बाकी चलते रहते हैं",
+        "समानांतर क्रम में कुल समतुल्य प्रतिरोध सभी प्रतिरोधों से अधिक बढ़ जाता है"
+      ],
+      "optionsEn": [
+        "Each appliance gets the same 220 V supply",
+        "Each appliance has an independent ON/OFF switch",
+        "If one appliance fails, others keep working",
+        "Total equivalent resistance increases above every individual resistance in parallel"
+      ],
+      "correctIndex": 3,
+      "explanation": "समानांतर क्रम में कुल प्रतिरोध घटकर सबसे छोटे प्रतिरोध से भी कम हो जाता है (बढ़ता नहीं है); शेष तीनों समानांतर परिपथ के असली लाभ हैं।",
+      "explanationEn": "In parallel, total resistance actually decreases below the smallest individual resistance; the other three are true advantages.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics10-pb43",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "विद्युत मापन यंत्रों के बारे में कथनों पर विचार कीजिए:\nकथन I: अमीटर परिपथ में सदैव श्रेणीक्रम (Series) में जोड़ा जाता है और इसका प्रतिरोध बहुत कम होता है।\nकथन II: वोल्टमीटर परिपथ के दो बिंदुओं के बीच सदैव समानांतर (Parallel) में जोड़ा जाता है।\nकथन III: प्रतिरोधकता (ρ) तार की लंबाई बढ़ाने पर बढ़ जाती है।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the statements on electrical instruments and resistivity:\nStatement I: An ammeter is always connected in series and has very low resistance.\nStatement II: A voltmeter is always connected in parallel across two points.\nStatement III: Resistivity (ρ) increases when wire length is doubled.\nWhich statements are correct?",
+      "options": [
+        "केवल I और II",
+        "केवल II और III",
+        "केवल I और III",
+        "I, II और III सभी"
+      ],
+      "optionsEn": [
+        "Only I and II",
+        "Only II and III",
+        "Only I and III",
+        "All I, II and III"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रतिरोधकता ρ पदार्थ का विशिष्ट गुण है जो लंबाई या मोटाई पर नहीं, केवल पदार्थ और ताप पर निर्भर करती है। अतः कथन III गलत है।",
+      "explanationEn": "Resistivity ρ depends only on material and temperature, not on wire length or area. So Statement III is false.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics10-pb44",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t2",
+      "topicCode": "3.2.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक विद्युत बल्ब पर 220 V और 100 W अंकित है। जब इसे 110 V पर चलाया जाए, तो इसके द्वारा उपभुक्त शक्ति कितनी होगी?",
+      "questionEn": "An electric bulb is rated 220 V and 100 W. When it is operated on 110 V, what will be the power consumed?",
+      "options": [
+        "50 W",
+        "25 W",
+        "100 W",
+        "75 W"
+      ],
+      "optionsEn": [
+        "50 W",
+        "25 W",
+        "100 W",
+        "75 W"
+      ],
+      "correctIndex": 1,
+      "explanation": "बल्ब का प्रतिरोध R = V²/P = (220)² / 100 = 484 Ω। 110 V पर शक्ति P' = (110)² / 484 = 12100 / 484 = 25 W।",
+      "explanationEn": "Resistance R = 220² / 100 = 484 Ω. At 110 V, power P' = 110² / 484 = 25 W.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb45",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t1",
+      "topicCode": "3.1.4",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "अभिकथन (A): विद्युत संचरण लाइनों के लिए ताँबे और एल्यूमीनियम के तारों का उपयोग किया जाता है।\nकारण (R): ताँबे और एल्यूमीनियम की प्रतिरोधकता बहुत कम होती है, जिससे ऊष्मा के रूप में ऊर्जा हानि न्यूनतम रहती है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Copper and aluminium are usually employed for electricity transmission lines.\nReason (R): Copper and aluminium have very low resistivity, keeping heat energy losses minimal.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "कम प्रतिरोधकता के कारण लंबी तारों में प्रतिरोध व I²Rt ऊष्मा हानि बहुत कम होती है। अतः R, A की सही व्याख्या है।",
+      "explanationEn": "Low resistivity minimises resistance and I²Rt heat loss over long transmission cables, so R explains A.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics10-pb46",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक विद्युत बल्ब के तंतु से 0.5 A की विद्युत धारा 10 मिनट तक प्रवाहित होती है। परिपथ से प्रवाहित विद्युत आवेश का परिमाण ज्ञात कीजिए।",
+      "questionEn": "A current of 0.5 A is drawn by a filament of an electric bulb for 10 minutes. Find the amount of electric charge that flows through the circuit.",
+      "options": [
+        "5 C",
+        "30 C",
+        "300 C",
+        "600 C"
+      ],
+      "optionsEn": [
+        "5 C",
+        "30 C",
+        "300 C",
+        "600 C"
+      ],
+      "correctIndex": 2,
+      "explanation": "समय t = 10 × 60 = 600 s। आवेश Q = I × t = 0.5 A × 600 s = 300 C।",
+      "explanationEn": "t = 10 × 60 = 600 s. Charge Q = I × t = 0.5 × 600 = 300 C.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb47",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t2",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "यदि दो समान प्रतिरोधों R को पहले श्रेणीक्रम में और फिर समानांतर क्रम में समान वोल्टता V से जोड़ा जाए, तो श्रेणी और समानांतर संयोजन में उत्पन्न ऊष्माओं का अनुपात (H_s : H_p) क्या होगा?",
+      "questionEn": "Two identical resistors of resistance R are connected first in series and then in parallel across the same voltage V. What is the ratio of heat produced (H_series : H_parallel)?",
+      "options": [
+        "1 : 2",
+        "2 : 1",
+        "4 : 1",
+        "1 : 4"
+      ],
+      "optionsEn": [
+        "1 : 2",
+        "2 : 1",
+        "4 : 1",
+        "1 : 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "R_s = 2R और R_p = R/2। समान V पर H = (V²/R_eq)t, अतः H_s / H_p = R_p / R_s = (R/2) / (2R) = 1 / 4।",
+      "explanationEn": "R_s = 2R and R_p = R/2. At constant V, H ∝ 1/R_eq, so H_s / H_p = R_p / R_s = (R/2)/(2R) = 1 : 4.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb48",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t1",
+      "topicCode": "3.1.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "ओम के नियम का सत्यापन करते समय विभवांतर (V) और धारा (I) के बीच खींचा गया V-I ग्राफ कैसा होता है, और इसकी ढाल (Slope) क्या दर्शाती है?",
+      "questionEn": "While verifying Ohm’s law, what is the shape of the V-I graph (V on Y-axis, I on X-axis) and what does its slope give?",
+      "options": [
+        "मूल बिंदु से गुजरती सीधी रेखा; ढाल = प्रतिरोध (R)",
+        "परवलय; ढाल = शक्ति",
+        "मूल बिंदु से गुजरती सीधी रेखा; ढाल = आवेश",
+        "क्षैतिज रेखा; ढाल = शून्य"
+      ],
+      "optionsEn": [
+        "Straight line passing through origin; slope = resistance (R)",
+        "Parabola; slope = power",
+        "Straight line through origin; slope = charge",
+        "Horizontal line; slope = zero"
+      ],
+      "correctIndex": 0,
+      "explanation": "नियत ताप पर V ∝ I होने से V-I ग्राफ मूल बिंदु से जाने वाली सरल रेखा होती है और उसकी ढाल V/I = प्रतिरोध R देती है।",
+      "explanationEn": "At constant temperature V ∝ I, so the V-I graph is a straight line through the origin with slope V/I = R.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb49",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t2",
+      "topicCode": "3.2.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): यदि 4 Ω और 12 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं, तो कुल प्रतिरोध 12 Ω से अधिक होगा।\nकारण (R): समानांतर संयोजन में समतुल्य प्रतिरोध का मान जुड़े हुए सबसे छोटे प्रतिरोध से भी कम होता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): If 4 Ω and 12 Ω resistors are connected in parallel, their equivalent resistance is greater than 12 Ω.\nReason (R): In a parallel combination, the equivalent resistance is less than even the smallest individual resistance.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "A गलत है (यहाँ R_eq = (4×12)/(4+12) = 3 Ω < 4 Ω); R सही है कि समानांतर समतुल्य प्रतिरोध न्यूनतम प्रतिरोध से भी कम होता है।",
+      "explanationEn": "A is false (R_eq = 3 Ω < 4 Ω); R is true that parallel equivalent resistance is smaller than the smallest branch resistance.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics10-pb50",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "topicCode": "4.1.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "किसी छड़ चुम्बक के बाहर और अंदर चुम्बकीय क्षेत्र रेखाओं की दिशा क्रमशः कैसी होती है?",
+      "questionEn": "What is the direction of magnetic field lines outside and inside a bar magnet respectively?",
+      "options": [
+        "बाहर S से N, अंदर N से S",
+        "बाहर N से S, अंदर S से N (बंद वक्र बनाती हैं)",
+        "दोनों ओर केवल N से S",
+        "रेखाएँ ध्रुवों पर समाप्त हो जाती हैं"
+      ],
+      "optionsEn": [
+        "Outside S to N, inside N to S",
+        "Outside N to S, inside S to N (forming closed continuous loops)",
+        "Only N to S both outside and inside",
+        "Lines terminate at the poles"
+      ],
+      "correctIndex": 1,
+      "explanation": "चुम्बक के बाहर क्षेत्र रेखाएँ उत्तरी ध्रुव से निकलकर दक्षिणी ध्रुव में प्रवेश करती हैं तथा अंदर दक्षिणी से उत्तरी ध्रुव की ओर जाकर बंद वक्र बनाती हैं।",
+      "explanationEn": "Outside the magnet field lines run from North to South, and inside from South to North, forming closed continuous loops.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb51",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "topicCode": "4.1.2",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "दो चुम्बकीय क्षेत्र रेखाएँ एक दूसरे को कभी प्रतिच्छेद (काटती) क्यों नहीं हैं?",
+      "questionEn": "Why do two magnetic field lines never intersect each other?",
+      "options": [
+        "क्योंकि वे एक ही ध्रुव से नहीं निकलतीं",
+        "क्योंकि वे हमेशा सीधी रेखाएँ होती हैं",
+        "क्योंकि कटान बिंदु पर दिक्सूचक सुई को एक ही समय में दो दिशाओं की ओर संकेत करना होगा, जो असंभव है",
+        "क्योंकि चुम्बक में केवल एक ध्रुव होता है"
+      ],
+      "optionsEn": [
+        "Because they do not originate from the same pole",
+        "Because they are always straight lines",
+        "Because at the point of intersection a compass needle would have to point in two directions at once, which is impossible",
+        "Because a magnet has only one pole"
+      ],
+      "correctIndex": 2,
+      "explanation": "यदि दो क्षेत्र रेखाएँ काटेंगी तो उस बिंदु पर चुम्बकीय क्षेत्र की दो दिशाएँ होंगी, जो भौतिक रूप से असंभव है।",
+      "explanationEn": "Intersection would mean two directions of the magnetic field at one point, which is impossible.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb52",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "topicCode": "4.1.3",
+      "layer": 3,
+      "difficulty": "easy",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "सीधे धारावाही चालक के चारों ओर उत्पन्न चुम्बकीय क्षेत्र की दिशा ज्ञात करने के लिए किस नियम का उपयोग होता है?",
+      "questionEn": "Which rule is used to find the direction of the magnetic field around a straight current-carrying conductor?",
+      "options": [
+        "फ्लेमिंग का वामहस्त नियम",
+        "फ्लेमिंग का दक्षिण हस्त नियम",
+        "जूल का नियम",
+        "दक्षिण-हस्त अंगुष्ठ नियम (मैक्सवेल का कॉर्कस्क्रू नियम)"
+      ],
+      "optionsEn": [
+        "Fleming’s left-hand rule",
+        "Fleming’s right-hand rule",
+        "Joule’s law",
+        "Right-hand thumb rule"
+      ],
+      "correctIndex": 3,
+      "explanation": "दाएँ हाथ के अंगूठे को धारा की दिशा में रखने पर मुड़ी हुई उँगलियाँ चुम्बकीय क्षेत्र रेखाओं की संकेंद्रित वृत्तीय दिशा बताती हैं।",
+      "explanationEn": "Pointing the right thumb along the current, the curled fingers give the concentric direction of magnetic field lines.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb53",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "धारावाही लंबी परिनालिका (Solenoid) के भीतर चुम्बकीय क्षेत्र कैसा होता है?",
+      "questionEn": "How is the magnetic field inside a long current-carrying solenoid?",
+      "options": [
+        "सभी बिंदुओं पर एकसमान (समानांतर सीधी क्षेत्र रेखाएँ)",
+        "शून्य होता है",
+        "केवल सिरों पर होता है, केंद्र में नहीं",
+        "प्रत्येक बिंदु पर विपरीत दिशा में"
+      ],
+      "optionsEn": [
+        "Uniform at all points inside (parallel straight field lines)",
+        "Zero everywhere",
+        "Present only at the ends, not at the centre",
+        "Opposite at adjacent points"
+      ],
+      "correctIndex": 0,
+      "explanation": "परिनालिका के भीतर क्षेत्र रेखाएँ समानांतर सरल रेखाएँ होती हैं, जो दर्शाती हैं कि भीतर हर बिंदु पर चुम्बकीय क्षेत्र एकसमान है।",
+      "explanationEn": "Field lines inside a solenoid are parallel straight lines, indicating a uniform magnetic field inside.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb54",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "topicCode": "4.1.4",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "फ्लेमिंग के वामहस्त (बाएँ हाथ के) नियम में तर्जनी, मध्यमा और अंगूठा क्रमशः क्या दर्शाते हैं?",
+      "questionEn": "In Fleming’s left-hand rule, what do the forefinger, middle finger, and thumb represent respectively?",
+      "options": [
+        "धारा, बल, चुम्बकीय क्षेत्र",
+        "चुम्बकीय क्षेत्र, विद्युत धारा, चालक पर लगने वाला बल (गति)",
+        "बल, चुम्बकीय क्षेत्र, धारा",
+        "धारा, चुम्बकीय क्षेत्र, विभवांतर"
+      ],
+      "optionsEn": [
+        "Current, force, magnetic field",
+        "Magnetic field, electric current, force (motion) on the conductor",
+        "Force, magnetic field, current",
+        "Current, magnetic field, voltage"
+      ],
+      "correctIndex": 1,
+      "explanation": "बाएँ हाथ की तीन लंबवत उँगलियों में तर्जनी चुम्बकीय क्षेत्र (B), मध्यमा धारा (I) तथा अंगूठा चालक पर बल (F) की दिशा बताता है।",
+      "explanationEn": "Forefinger points along magnetic field, middle finger along current, and thumb along the force/motion on the conductor.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb55",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "topicCode": "4.1.4",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "केस: कोई इलेक्ट्रॉन किसी चुम्बकीय क्षेत्र में क्षेत्र के लंबवत प्रवेश करता है (पेज पर क्षेत्र बाएँ से दाएँ है और इलेक्ट्रॉन ऊपर से नीचे जा रहा है)। फ्लेमिंग के वामहस्त नियम से इलेक्ट्रॉन पर बल किस दिशा में लगेगा?",
+      "questionEn": "Case: An electron enters a magnetic field at right angles to it. If the magnetic field points left-to-right and the electron moves downward (so conventional current is upward), in which direction does force act on the electron?",
+      "options": [
+        "कागज के तल में दाईं ओर",
+        "कागज के तल से बाहर की ओर",
+        "कागज के तल में भीतर की ओर (Into the page)",
+        "कोई बल नहीं लगेगा"
+      ],
+      "optionsEn": [
+        "To the right in the plane",
+        "Out of the page",
+        "Into the page (away from observer)",
+        "No force acts"
+      ],
+      "correctIndex": 2,
+      "explanation": "इलेक्ट्रॉन ऋणावेशित है, अतः धारा (मध्यमा) नीचे से ऊपर की ओर होगी और क्षेत्र (तर्जनी) दाईं ओर। वामहस्त नियम से अंगूठा कागज के भीतर की ओर संकेत करता है।",
+      "explanationEn": "Because the electron is negatively charged, conventional current points upward while field points right. By Fleming’s left-hand rule, force points into the page.",
+      "questionType": "case-based"
+    },
+    {
+      "id": "physics10-pb56",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t2",
+      "topicCode": "4.2.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "घरेलू विद्युत परिपथ में तीन तारों (विद्युन्मय/Live, उदासीन/Neutral और भूसंपर्क/Earth) के मानक विद्युतरोधी आवरण रंग क्रमशः कौन-से होते हैं?",
+      "questionEn": "In Indian household wiring, what are the standard insulation colours for live, neutral, and earth wires respectively?",
+      "options": [
+        "हरा, लाल, काला",
+        "काला, हरा, लाल",
+        "नीला, पीला, लाल",
+        "लाल (या भूरा), काला (या नीला), हरा"
+      ],
+      "optionsEn": [
+        "Green, red, black",
+        "Black, green, red",
+        "Blue, yellow, red",
+        "Red (or brown), black (or blue), green"
+      ],
+      "correctIndex": 3,
+      "explanation": "भारत में घरेलू AC सप्लाई (220 V, 50 Hz) में लाल तार विद्युन्मय, काला तार उदासीन तथा हरा तार भूसंपर्क (अर्थिंग) का होता है।",
+      "explanationEn": "In standard Indian 220 V, 50 Hz domestic circuits, red is live, black is neutral, and green is earth.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb57",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "प्रत्यावर्ती धारा (AC) और दिष्ट धारा (DC) के बारे में कथनों पर विचार कीजिए:\nकथन I: भारत में घरेलू AC सप्लाई की आवृत्ति 50 Hz है अर्थात धारा हर सेकंड 100 बार अपनी दिशा बदलती है।\nकथन II: लंबी दूरियों तक विद्युत संचरण के लिए DC की अपेक्षा AC अधिक लाभप्रद है।\nकथन III: शुष्क सेल और कार की बैटरी AC धारा देती हैं।\nकौन-से कथन सही हैं?",
+      "questionEn": "Consider the statements on AC and DC:\nStatement I: Domestic AC supply in India has a frequency of 50 Hz, reversing direction 100 times per second.\nStatement II: AC is preferred over DC for long-distance power transmission.\nStatement III: Dry cells and car batteries supply AC current.\nWhich statements are correct?",
+      "options": [
+        "केवल I और II",
+        "केवल II और III",
+        "केवल I और III",
+        "I, II और III सभी"
+      ],
+      "optionsEn": [
+        "Only I and II",
+        "Only II and III",
+        "Only I and III",
+        "All I, II and III"
+      ],
+      "correctIndex": 0,
+      "explanation": "सेल और बैटरी सदैव एकदिश धारा (DC) देते हैं, AC नहीं। अतः केवल I और II सही हैं।",
+      "explanationEn": "Dry cells and batteries always supply direct current (DC), not AC. Hence only Statements I and II are true.",
+      "questionType": "statement"
+    },
+    {
+      "id": "physics10-pb58",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t2",
+      "topicCode": "4.2.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "अभिकथन (A): धातु के आवरण वाले उपकरणों (जैसे फ्रिज, टोस्टर, गीजर) को भूसंपर्क तार (Earth wire) से जोड़ा जाता है।\nकारण (R): यदि आवरण पर धारा का क्षरण (leakage) हो जाए, तो अर्थिंग बहुत कम प्रतिरोध का मार्ग प्रदान कर आवरण का विभव पृथ्वी के बराबर रखती है और फ्यूज उड़ जाता है।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): Metallic-bodied appliances like irons, toasters, and refrigerators are connected to the earth wire.\nReason (R): In case of current leakage to the body, earthing provides a low-resistance path keeping the body at earth potential and blowing the fuse.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "अर्थिंग उपयोगकर्ता को घातक बिजली के झटके से बचाती है क्योंकि क्षरण धारा सीधे धरती में चली जाती है और भारी धारा से फ्यूज/MCB परिपथ काट देता है।",
+      "explanationEn": "Earthing diverts leakage current safely to the ground and trips the fuse/MCB, protecting the user from severe shock.",
+      "questionType": "assertion-reason"
+    },
+    {
+      "id": "physics10-pb59",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "एक परिनालिका (विद्युत चुम्बक) द्वारा उत्पन्न चुम्बकीय क्षेत्र की प्रबलता कैसे बढ़ाई जा सकती है?",
+      "questionEn": "How can the strength of the magnetic field produced by a current-carrying solenoid be increased?",
+      "options": [
+        "केवल प्रति इकाई लंबाई फेरों की संख्या कम करके",
+        "फेरों की संख्या बढ़ाकर, धारा बढ़ाकर तथा भीतर नरम लोहे की क्रोड रखकर",
+        "प्लास्टिक की क्रोड डालकर और धारा घटाकर",
+        "ताँबे के तार की जगह लकड़ी की पट्टी रखकर"
+      ],
+      "optionsEn": [
+        "By decreasing turns per unit length",
+        "By increasing number of turns, increasing current, and inserting a soft-iron core",
+        "By inserting a plastic core and lowering current",
+        "By replacing copper wire with wood"
+      ],
+      "correctIndex": 1,
+      "explanation": "B ∝ nI; अतः प्रति इकाई लंबाई फेरों की संख्या व धारा बढ़ाने और नरम लोहे की क्रोड रखने से चुम्बकीय क्षेत्र अत्यंत प्रबल हो जाता है।",
+      "explanationEn": "Since B ∝ nI, more turns, higher current, and a soft-iron core strongly amplify the magnetic field.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb60",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t2",
+      "topicCode": "4.2.1",
+      "layer": 3,
+      "difficulty": "ncert",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "विद्युतचुम्बकीय प्रेरण (Electromagnetic induction) की खोज किस वैज्ञानिक ने की थी?",
+      "questionEn": "Which scientist discovered electromagnetic induction?",
+      "options": [
+        "हैंस क्रिश्चियन ओर्स्टेड",
+        "जॉर्ज साइमन ओम",
+        "माइकल फैराडे",
+        "अलेस्सांद्रो वोल्टा"
+      ],
+      "optionsEn": [
+        "Hans Christian Oersted",
+        "Georg Simon Ohm",
+        "Michael Faraday",
+        "Alessandro Volta"
+      ],
+      "correctIndex": 2,
+      "explanation": "1831 में माइकल फैराडे ने खोजा कि चुम्बक और कुंडली के बीच सापेक्ष गति (बदलते चुम्बकीय क्षेत्र) से कुंडली में विद्युत धारा प्रेरित होती है।",
+      "explanationEn": "In 1831, Michael Faraday discovered that changing magnetic flux / relative motion between a magnet and coil induces electric current.",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb61",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t2",
+      "topicCode": "4.2.3",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert",
+      "year": "NCERT",
+      "question": "विद्युत जनित्र (Electric generator) किस सिद्धांत पर कार्य करता है और किस ऊर्जा को किसमें बदलता है?",
+      "questionEn": "On what principle does an electric generator work, and what energy conversion does it perform?",
+      "options": [
+        "विद्युत धारा के ऊष्मीय प्रभाव पर; विद्युत ऊर्जा को ऊष्मा में",
+        "विद्युत धारा के चुम्बकीय बल पर; विद्युत ऊर्जा को यांत्रिक ऊर्जा में",
+        "रासायनिक प्रभाव पर; रासायनिक ऊर्जा को विद्युत ऊर्जा में",
+        "विद्युतचुम्बकीय प्रेरण पर; यांत्रिक ऊर्जा को विद्युत ऊर्जा में"
+      ],
+      "optionsEn": [
+        "Heating effect of current; electrical to heat energy",
+        "Magnetic force on current; electrical to mechanical energy",
+        "Chemical effect; chemical to electrical energy",
+        "Electromagnetic induction; mechanical energy to electrical energy"
+      ],
+      "correctIndex": 3,
+      "explanation": "विद्युत जनित्र फैराडे के विद्युतचुम्बकीय प्रेरण के सिद्धांत पर यांत्रिक ऊर्जा को विद्युत ऊर्जा में रूपांतरित करता है (जबकि मोटर विद्युत को यांत्रिक में बदलती है)।",
+      "explanationEn": "An electric generator works on electromagnetic induction, converting mechanical energy into electrical energy (unlike a motor).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb62",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t2",
+      "topicCode": "4.2.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "एक घरेलू परिपथ में 220 V मेन सप्लाई पर 5 A रेटिंग का फ्यूज लगा है। यदि 1000 W का हीटर, 100 W का टीवी और 100 W का पंखा एक साथ समानांतर चलाए जाएँ, तो कुल धारा कितनी होगी और क्या फ्यूज सुरक्षित रहेगा?",
+      "questionEn": "A 220 V domestic circuit has a 5 A fuse. If a 1000 W heater, a 100 W TV, and a 100 W fan are switched ON together in parallel, what total current is drawn and will the fuse blow?",
+      "options": [
+        "लगभग 5.45 A धारा; फ्यूज पिघलकर परिपथ तोड़ देगा (अतिभारण)",
+        "लगभग 2.5 A धारा; फ्यूज सुरक्षित रहेगा",
+        "लगभग 5.0 A धारा; फ्यूज सुरक्षित रहेगा",
+        "लगभग 10 A धारा; केवल टीवी बंद होगा"
+      ],
+      "optionsEn": [
+        "About 5.45 A; the 5 A fuse will melt and break the circuit (overloading)",
+        "About 2.5 A; fuse stays safe",
+        "About 5.0 A; fuse stays safe",
+        "About 10 A; only TV turns off"
+      ],
+      "correctIndex": 0,
+      "explanation": "कुल शक्ति P = 1000 + 100 + 100 = 1200 W। कुल धारा I = P / V = 1200 / 220 ≈ 5.45 A, जो 5 A की सुरक्षित सीमा से अधिक है, अतः फ्यूज गल जाएगा।",
+      "explanationEn": "Total power P = 1200 W; total current I = 1200 / 220 ≈ 5.45 A > 5 A, so the fuse melts to prevent overloading.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb63",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "topicCode": "4.1.2",
+      "layer": 3,
+      "difficulty": "medium",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "question": "किसी क्षेत्र में चुम्बकीय क्षेत्र रेखाओं का आपस में बहुत पास-पास (सघन) होना क्या दर्शाता है?",
+      "questionEn": "What does crowding (closeness) of magnetic field lines in a region indicate?",
+      "options": [
+        "वहाँ चुम्बकीय क्षेत्र शून्य है",
+        "वहाँ चुम्बकीय क्षेत्र की प्रबलता अधिक है",
+        "वहाँ केवल दक्षिणी ध्रुव है",
+        "वहाँ धारा बंद हो गई है"
+      ],
+      "optionsEn": [
+        "Magnetic field is zero there",
+        "The magnetic field is stronger in that region",
+        "Only a South pole is present",
+        "Current has stopped flowing"
+      ],
+      "correctIndex": 1,
+      "explanation": "जहाँ क्षेत्र रेखाएँ घनी (सघन) होती हैं (जैसे ध्रुवों के पास), वहाँ चुम्बकीय क्षेत्र की प्रबलता सर्वाधिक होती है।",
+      "explanationEn": "Closer/crowded magnetic field lines indicate a stronger magnetic field (e.g., near magnet poles).",
+      "questionType": "mcq"
+    },
+    {
+      "id": "physics10-pb64",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t2",
+      "topicCode": "4.2.2",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "भारत में घरेलू AC सप्लाई की आवृत्ति 50 Hz है। यह प्रत्यावर्ती धारा 1 सेकंड में कितनी बार शून्य से गुजरती है और कितनी बार दिशा बदलती है?",
+      "questionEn": "The frequency of domestic AC supply in India is 50 Hz. How many times does this alternating current reverse its direction in 1 second?",
+      "options": [
+        "50 बार",
+        "25 बार",
+        "100 बार",
+        "200 बार"
+      ],
+      "optionsEn": [
+        "50 times",
+        "25 times",
+        "100 times",
+        "200 times"
+      ],
+      "correctIndex": 2,
+      "explanation": "एक पूर्ण चक्र (1/50 s) में AC दो बार दिशा बदलती है (एक बार + से -, एक बार - से +)। अतः 1 सेकंड में 2 × 50 = 100 बार दिशा बदलती है।",
+      "explanationEn": "In each cycle, AC reverses direction twice. At 50 cycles/s (50 Hz), it reverses 2 × 50 = 100 times every second.",
+      "questionType": "numerical"
+    },
+    {
+      "id": "physics10-pb65",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t2",
+      "topicCode": "4.2.3",
+      "layer": 3,
+      "difficulty": "hard",
+      "source": "practice",
+      "year": "Concept Practice",
+      "question": "अभिकथन (A): AC जनित्र को DC जनित्र में बदलने के लिए सर्पी वलयों (Slip rings) के स्थान पर विभक्त वलय दिक्परिवर्तक (Split-ring commutator) का उपयोग किया जाता है।\nकारण (R): सर्पी वलय बाह्य परिपथ में हर आधे चक्कर के बाद धारा की दिशा को पलटकर एकदिश बना देते हैं।\nसही विकल्प चुनिए।",
+      "questionEn": "Assertion (A): To convert an AC generator into a DC generator, slip rings are replaced by a split-ring commutator.\nReason (R): Slip rings reverse the coil connections every half rotation to keep output current unidirectional.\nChoose the correct option.",
+      "options": [
+        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।",
+        "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है।",
+        "A सही है परंतु R गलत है।",
+        "A गलत है परंतु R सही है।"
+      ],
+      "optionsEn": [
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "A सही है कि DC जनित्र के लिए विभक्त वलय दिक्परिवर्तक लगता है; R गलत है क्योंकि हर आधे चक्कर में संपर्क बदलने का काम विभक्त वलय (commutator) करता है, सर्पी वलय (slip rings) नहीं।",
+      "explanationEn": "A is true, but R is false because it is the split-ring commutator—not slip rings—that reverses connections every half turn to keep output unidirectional.",
+      "questionType": "assertion-reason"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "physics10-pb-s1",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "topicCode": "1.1.3",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "सर्चलाइट और वाहन हेडलाइट में अवतल दर्पण तथा पश्च-दृश्य दर्पण में उत्तल दर्पण का उपयोग क्यों किया जाता है?",
+      "questionEn": "Why is a concave mirror used in vehicle headlights and a convex mirror used as a rear-view mirror?",
+      "answer": "वाहन हेडलाइट: बल्ब को अवतल दर्पण के फोकस पर रखने से परावर्तित किरणें समानांतर शक्तिशाली किरण-पुंज बनकर सड़क को दूर तक रोशन करती हैं। पश्च-दृश्य दर्पण: उत्तल दर्पण सदैव सीधा, आभासी व छोटा प्रतिबिंब बनाता है और बाहर उभरा होने से बहुत विस्तृत क्षेत्र दिखता है।",
+      "answerEn": "Headlights: placing the bulb at the focus of a concave mirror produces a powerful parallel beam illuminating the road far ahead. Rear-view mirror: a convex mirror always gives an erect, diminished image and curves outward to provide a wide field of view.",
+      "answerPoints": [
+        "वाहन हेडलाइट: बल्ब को अवतल दर्पण के फोकस पर रखने से परावर्तित किरणें समानांतर शक्तिशाली किरण-पुंज बनकर सड़क को दूर तक रोशन करती हैं।",
+        "पश्च-दृश्य दर्पण: उत्तल दर्पण सदैव सीधा, आभासी व छोटा प्रतिबिंब बनाता है और बाहर उभरा होने से बहुत विस्तृत क्षेत्र दिखता है।"
+      ],
+      "answerPointsEn": [
+        "Headlights: placing the bulb at the focus of a concave mirror produces a powerful parallel beam illuminating the road far ahead.",
+        "Rear-view mirror: a convex mirror always gives an erect, diminished image and curves outward to provide a wide field of view."
+      ]
+    },
+    {
+      "id": "physics10-pb-s2",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "topicCode": "1.2.2",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "प्रकाश के अपवर्तन के दोनों नियम लिखिए तथा अपवर्तनांक को परिभाषित कीजिए।",
+      "questionEn": "State the two laws of refraction of light and define refractive index.",
+      "answer": "प्रथम नियम: आपतित किरण, अपवर्तित किरण तथा आपतन बिंदु पर अभिलंब — तीनों एक ही तल में होते हैं। द्वितीय नियम (स्नेल का नियम): किसी दिए गए रंग व माध्यम युग्म के लिए sin i / sin r = स्थिरांक (दूसरे माध्यम का पहले के सापेक्ष अपवर्तनांक n₂₁)। निरपेक्ष अपवर्तनांक n = निर्वात में प्रकाश की चाल (c) / माध्यम में प्रकाश की चाल (v)।",
+      "answerEn": "First law: the incident ray, refracted ray, and normal at the point of incidence all lie in the same plane. Second law (Snell’s law): for a given colour and pair of media, sin i / sin r = constant (refractive index n₂₁). Absolute refractive index n = speed of light in vacuum (c) / speed of light in the medium (v).",
+      "answerPoints": [
+        "प्रथम नियम: आपतित किरण, अपवर्तित किरण तथा आपतन बिंदु पर अभिलंब — तीनों एक ही तल में होते हैं।",
+        "द्वितीय नियम (स्नेल का नियम): किसी दिए गए रंग व माध्यम युग्म के लिए sin i / sin r = स्थिरांक (दूसरे माध्यम का पहले के सापेक्ष अपवर्तनांक n₂₁)।",
+        "निरपेक्ष अपवर्तनांक n = निर्वात में प्रकाश की चाल (c) / माध्यम में प्रकाश की चाल (v)।"
+      ],
+      "answerPointsEn": [
+        "First law: the incident ray, refracted ray, and normal at the point of incidence all lie in the same plane.",
+        "Second law (Snell’s law): for a given colour and pair of media, sin i / sin r = constant (refractive index n₂₁).",
+        "Absolute refractive index n = speed of light in vacuum (c) / speed of light in the medium (v)."
+      ]
+    },
+    {
+      "id": "physics10-pb-s3",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t2",
+      "topicCode": "1.2.1",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "marks": 3,
+      "question": "5 cm लंबाई की कोई वस्तु 10 cm फोकस दूरी के किसी अभिसारी (उत्तल) लेंस से 25 cm दूरी पर रखी है। प्रतिबिंब की स्थिति, आकार और प्रकृति ज्ञात कीजिए।",
+      "questionEn": "An object 5 cm in length is held 25 cm away from a converging (convex) lens of focal length 10 cm. Find the position, size, and nature of the image.",
+      "answer": "दिया है: h = +5 cm, u = -25 cm, f = +10 cm। लेंस सूत्र 1/v - 1/u = 1/f से: 1/v = 1/10 - 1/25 = 3/50 ⇒ v = +50/3 ≈ +16.67 cm (लेंस के दूसरी ओर)। आवर्धन m = v/u = (50/3) / (-25) = -2/3 ⇒ प्रतिबिंब ऊँचाई h' = m × h = -(2/3) × 5 = -3.33 cm। प्रकृति: वास्तविक, उल्टा और वस्तु से छोटा।",
+      "answerEn": "Given: h = +5 cm, u = -25 cm, f = +10 cm. From 1/v - 1/u = 1/f: 1/v = 1/10 - 1/25 = 3/50 ⇒ v = +16.67 cm (on the other side of the lens). Magnification m = v/u = -2/3 ⇒ image height h' = -3.33 cm. Nature: real, inverted, and diminished.",
+      "answerPoints": [
+        "दिया है: h = +5 cm, u = -25 cm, f = +10 cm।",
+        "लेंस सूत्र 1/v - 1/u = 1/f से: 1/v = 1/10 - 1/25 = 3/50 ⇒ v = +50/3 ≈ +16.67 cm (लेंस के दूसरी ओर)।",
+        "आवर्धन m = v/u = (50/3) / (-25) = -2/3 ⇒ प्रतिबिंब ऊँचाई h' = m × h = -(2/3) × 5 = -3.33 cm।",
+        "प्रकृति: वास्तविक, उल्टा और वस्तु से छोटा।"
+      ],
+      "answerPointsEn": [
+        "Given: h = +5 cm, u = -25 cm, f = +10 cm.",
+        "From 1/v - 1/u = 1/f: 1/v = 1/10 - 1/25 = 3/50 ⇒ v = +16.67 cm (on the other side of the lens).",
+        "Magnification m = v/u = -2/3 ⇒ image height h' = -3.33 cm.",
+        "Nature: real, inverted, and diminished."
+      ]
+    },
+    {
+      "id": "physics10-pb-s4",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "topicCode": "2.1.3",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "नेत्र की समंजन क्षमता (Power of accommodation) किसे कहते हैं? आँख दूर और पास की वस्तुओं पर कैसे फोकस करती है?",
+      "questionEn": "What is meant by power of accommodation of the eye? How does the eye focus on distant and nearby objects?",
+      "answer": "अभिनेत्र लेंस की वह क्षमता जिसके कारण वह अपनी फोकस दूरी को समायोजित कर लेता है, समंजन क्षमता कहलाती है। दूर की वस्तु देखने पर पक्ष्माभी पेशियाँ शिथिल होती हैं, लेंस पतला होता है और फोकस दूरी बढ़ जाती है। पास की वस्तु देखने पर पक्ष्माभी पेशियाँ सिकुड़ती हैं, लेंस मोटा (अधिक वक्र) होता है और फोकस दूरी घट जाती है।",
+      "answerEn": "The ability of the eye lens to adjust its focal length to focus objects at different distances is called power of accommodation. For distant objects, ciliary muscles relax, making the eye lens thin and increasing focal length. For nearby objects, ciliary muscles contract, increasing lens curvature (thickening it) and decreasing focal length.",
+      "answerPoints": [
+        "अभिनेत्र लेंस की वह क्षमता जिसके कारण वह अपनी फोकस दूरी को समायोजित कर लेता है, समंजन क्षमता कहलाती है।",
+        "दूर की वस्तु देखने पर पक्ष्माभी पेशियाँ शिथिल होती हैं, लेंस पतला होता है और फोकस दूरी बढ़ जाती है।",
+        "पास की वस्तु देखने पर पक्ष्माभी पेशियाँ सिकुड़ती हैं, लेंस मोटा (अधिक वक्र) होता है और फोकस दूरी घट जाती है।"
+      ],
+      "answerPointsEn": [
+        "The ability of the eye lens to adjust its focal length to focus objects at different distances is called power of accommodation.",
+        "For distant objects, ciliary muscles relax, making the eye lens thin and increasing focal length.",
+        "For nearby objects, ciliary muscles contract, increasing lens curvature (thickening it) and decreasing focal length."
+      ]
+    },
+    {
+      "id": "physics10-pb-s5",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t2",
+      "topicCode": "2.2.2",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "तारे क्यों टिमटिमाते हैं, जबकि ग्रह नहीं टिमटिमाते? स्पष्ट कीजिए।",
+      "questionEn": "Explain why stars twinkle whereas planets do not.",
+      "answer": "तारे पृथ्वी से अत्यधिक दूर होने के कारण प्रकाश के बिंदु-स्रोत जैसे होते हैं; बदलती वायुमंडलीय परतों से अपवर्तन के कारण आँख तक आने वाला प्रकाश घटता-बढ़ता है। ग्रह पृथ्वी के अपेक्षाकृत निकट हैं और विस्तृत स्रोत की भाँति अनेक बिंदु-स्रोतों के समूह हैं; सभी बिंदुओं से प्रकाश में होने वाले परिवर्तनों का औसत शून्य हो जाता है, अतः वे नहीं टिमटिमाते।",
+      "answerEn": "Stars are very distant point-sized sources; continuously changing atmospheric refraction causes rapid fluctuations in their apparent brightness. Planets are closer and act as extended sources (collections of many point sources), so brightness variations average out to zero.",
+      "answerPoints": [
+        "तारे पृथ्वी से अत्यधिक दूर होने के कारण प्रकाश के बिंदु-स्रोत जैसे होते हैं; बदलती वायुमंडलीय परतों से अपवर्तन के कारण आँख तक आने वाला प्रकाश घटता-बढ़ता है।",
+        "ग्रह पृथ्वी के अपेक्षाकृत निकट हैं और विस्तृत स्रोत की भाँति अनेक बिंदु-स्रोतों के समूह हैं; सभी बिंदुओं से प्रकाश में होने वाले परिवर्तनों का औसत शून्य हो जाता है, अतः वे नहीं टिमटिमाते।"
+      ],
+      "answerPointsEn": [
+        "Stars are very distant point-sized sources; continuously changing atmospheric refraction causes rapid fluctuations in their apparent brightness.",
+        "Planets are closer and act as extended sources (collections of many point sources), so brightness variations average out to zero."
+      ]
+    },
+    {
+      "id": "physics10-pb-s6",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t1",
+      "topicCode": "3.1.3",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "ओम का नियम लिखिए तथा बताइए कि किसी चालक का प्रतिरोध किन चार कारकों पर निर्भर करता है।",
+      "questionEn": "State Ohm’s law and list the four factors on which the resistance of a conductor depends.",
+      "answer": "ओम का नियम: नियत ताप पर किसी धात्विक चालक के सिरों के बीच विभवांतर (V) उसमें प्रवाहित धारा (I) के समानुपाती होता है (V = IR)। प्रतिरोध R = ρ(l/A) चार कारकों पर निर्भर करता है: (1) चालक की लंबाई l (अनुक्रमानुपाती), (2) अनुप्रस्थ-काट क्षेत्रफल A (व्युत्क्रमानुपाती), (3) पदार्थ की प्रकृति (ρ), तथा (4) ताप।",
+      "answerEn": "Ohm’s law: at constant temperature, potential difference (V) across a metallic conductor is directly proportional to current (I), i.e., V = IR. Resistance R = ρ(l/A) depends on: (1) length l, (2) cross-sectional area A, (3) nature of material (ρ), and (4) temperature.",
+      "answerPoints": [
+        "ओम का नियम: नियत ताप पर किसी धात्विक चालक के सिरों के बीच विभवांतर (V) उसमें प्रवाहित धारा (I) के समानुपाती होता है (V = IR)।",
+        "प्रतिरोध R = ρ(l/A) चार कारकों पर निर्भर करता है: (1) चालक की लंबाई l (अनुक्रमानुपाती), (2) अनुप्रस्थ-काट क्षेत्रफल A (व्युत्क्रमानुपाती), (3) पदार्थ की प्रकृति (ρ), तथा (4) ताप।"
+      ],
+      "answerPointsEn": [
+        "Ohm’s law: at constant temperature, potential difference (V) across a metallic conductor is directly proportional to current (I), i.e., V = IR.",
+        "Resistance R = ρ(l/A) depends on: (1) length l, (2) cross-sectional area A, (3) nature of material (ρ), and (4) temperature."
+      ]
+    },
+    {
+      "id": "physics10-pb-s7",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t2",
+      "topicCode": "3.2.2",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "घरेलू परिपथों में श्रेणीक्रम के बजाय समानांतर क्रम संयोजन के तीन लाभ लिखिए।",
+      "questionEn": "Write three advantages of connecting electrical appliances in parallel instead of series in domestic circuits.",
+      "answer": "समान वोल्टता: प्रत्येक उपकरण को समान 220 V वोल्टता मिलती है ताकि वे अपनी पूर्ण क्षमता से कार्य करें। स्वतंत्र नियंत्रण: हर उपकरण के लिए अलग स्विच लगाया जा सकता है; एक के बंद या खराब होने पर शेष उपकरण चलते रहते हैं। कम कुल प्रतिरोध: समानांतर क्रम में कुल समतुल्य प्रतिरोध कम होने से मुख्य सप्लाई से आवश्यक धारा आसानी से मिल जाती है।",
+      "answerEn": "Same voltage: every appliance receives the full 220 V supply voltage. Independent control: each appliance has its own switch and keeps working even if another fails or is turned off. Lower equivalent resistance: overall circuit resistance stays small, allowing devices to draw their required current.",
+      "answerPoints": [
+        "समान वोल्टता: प्रत्येक उपकरण को समान 220 V वोल्टता मिलती है ताकि वे अपनी पूर्ण क्षमता से कार्य करें।",
+        "स्वतंत्र नियंत्रण: हर उपकरण के लिए अलग स्विच लगाया जा सकता है; एक के बंद या खराब होने पर शेष उपकरण चलते रहते हैं।",
+        "कम कुल प्रतिरोध: समानांतर क्रम में कुल समतुल्य प्रतिरोध कम होने से मुख्य सप्लाई से आवश्यक धारा आसानी से मिल जाती है।"
+      ],
+      "answerPointsEn": [
+        "Same voltage: every appliance receives the full 220 V supply voltage.",
+        "Independent control: each appliance has its own switch and keeps working even if another fails or is turned off.",
+        "Lower equivalent resistance: overall circuit resistance stays small, allowing devices to draw their required current."
+      ]
+    },
+    {
+      "id": "physics10-pb-s8",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t2",
+      "topicCode": "3.2.3",
+      "source": "ncert-exemplar",
+      "year": "NCERT Exemplar",
+      "marks": 3,
+      "question": "जूल का तापन नियम लिखिए। 400 W का एक रेफ्रिजरेटर 8 घंटे/दिन चलता है — ₹3.00 प्रति kWh की दर से 30 दिन चलाने का मूल्य ज्ञात कीजिए।",
+      "questionEn": "State Joule’s law of heating. A 400 W refrigerator operates 8 hours/day. Calculate the cost of energy to operate it for 30 days at ₹3.00 per kWh.",
+      "answer": "जूल का तापन नियम: किसी प्रतिरोधक में उत्पन्न ऊष्मा H = I²Rt होती है (अर्थात धारा के वर्ग, प्रतिरोध और समय के समानुपाती)। 30 दिन की कुल ऊर्जा = 400 W × 8 h/दिन × 30 दिन = 96,000 Wh = 96 kWh। कुल खर्च = 96 × ₹3.00 = ₹288.00।",
+      "answerEn": "Joule’s law of heating: heat produced in a resistor is H = I²Rt (proportional to I², R, and t). Total energy in 30 days = 400 W × 8 h × 30 = 96,000 Wh = 96 kWh. Total cost = 96 × ₹3.00 = ₹288.00.",
+      "answerPoints": [
+        "जूल का तापन नियम: किसी प्रतिरोधक में उत्पन्न ऊष्मा H = I²Rt होती है (अर्थात धारा के वर्ग, प्रतिरोध और समय के समानुपाती)।",
+        "30 दिन की कुल ऊर्जा = 400 W × 8 h/दिन × 30 दिन = 96,000 Wh = 96 kWh।",
+        "कुल खर्च = 96 × ₹3.00 = ₹288.00।"
+      ],
+      "answerPointsEn": [
+        "Joule’s law of heating: heat produced in a resistor is H = I²Rt (proportional to I², R, and t).",
+        "Total energy in 30 days = 400 W × 8 h × 30 = 96,000 Wh = 96 kWh.",
+        "Total cost = 96 × ₹3.00 = ₹288.00."
+      ]
+    },
+    {
+      "id": "physics10-pb-s9",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "topicCode": "4.1.2",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "चुम्बकीय क्षेत्र रेखाओं के तीन प्रमुख गुण लिखिए।",
+      "questionEn": "Write three main properties of magnetic field lines.",
+      "answer": "चुम्बकीय क्षेत्र रेखाएँ बंद सतत वक्र होती हैं — बाहर N से S ध्रुव की ओर और अंदर S से N ध्रुव की ओर जाती हैं। जहाँ रेखाएँ अधिक पास-पास (सघन) होती हैं, वहाँ चुम्बकीय क्षेत्र अधिक प्रबल होता है। दो क्षेत्र रेखाएँ एक दूसरे को कभी प्रतिच्छेद नहीं करतीं, क्योंकि कटान बिंदु पर सुई दो दिशाएँ नहीं दिखा सकती।",
+      "answerEn": "Magnetic field lines are closed continuous curves, emerging from North to South outside and running South to North inside. Crowded lines represent a stronger magnetic field. No two field lines ever intersect each other because a compass needle cannot point in two directions at once.",
+      "answerPoints": [
+        "चुम्बकीय क्षेत्र रेखाएँ बंद सतत वक्र होती हैं — बाहर N से S ध्रुव की ओर और अंदर S से N ध्रुव की ओर जाती हैं।",
+        "जहाँ रेखाएँ अधिक पास-पास (सघन) होती हैं, वहाँ चुम्बकीय क्षेत्र अधिक प्रबल होता है।",
+        "दो क्षेत्र रेखाएँ एक दूसरे को कभी प्रतिच्छेद नहीं करतीं, क्योंकि कटान बिंदु पर सुई दो दिशाएँ नहीं दिखा सकती।"
+      ],
+      "answerPointsEn": [
+        "Magnetic field lines are closed continuous curves, emerging from North to South outside and running South to North inside.",
+        "Crowded lines represent a stronger magnetic field.",
+        "No two field lines ever intersect each other because a compass needle cannot point in two directions at once."
+      ]
+    },
+    {
+      "id": "physics10-pb-s10",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t2",
+      "topicCode": "4.2.2",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "घरेलू परिपथों में अतिभारण (Overloading) और लघुपथन (Short circuit) से बचाव के दो मुख्य सुरक्षा उपाय लिखिए।",
+      "questionEn": "Write two main safety measures against overloading and short-circuiting in domestic electric circuits.",
+      "answer": "विद्युत फ्यूज या MCB: परिपथ के श्रेणीक्रम में सही रेटिंग का फ्यूज/MCB लगाना जो अधिक धारा आते ही परिपथ को काट दे। अर्थिंग (भूसंपर्कन) और गुणवत्तापूर्ण रोधन: धातु आवरण वाले उपकरणों को हरे अर्थ तार से जोड़ना और एक ही सॉकेट से अधिक शक्ति के कई उपकरण न जोड़ना।",
+      "answerEn": "Electric fuse or MCB: connected in series with the live wire to automatically break the circuit during excess current. Earthing and proper insulation: connecting metallic appliance bodies to the green earth wire and avoiding plugging too many high-power loads into one socket.",
+      "answerPoints": [
+        "विद्युत फ्यूज या MCB: परिपथ के श्रेणीक्रम में सही रेटिंग का फ्यूज/MCB लगाना जो अधिक धारा आते ही परिपथ को काट दे।",
+        "अर्थिंग (भूसंपर्कन) और गुणवत्तापूर्ण रोधन: धातु आवरण वाले उपकरणों को हरे अर्थ तार से जोड़ना और एक ही सॉकेट से अधिक शक्ति के कई उपकरण न जोड़ना।"
+      ],
+      "answerPointsEn": [
+        "Electric fuse or MCB: connected in series with the live wire to automatically break the circuit during excess current.",
+        "Earthing and proper insulation: connecting metallic appliance bodies to the green earth wire and avoiding plugging too many high-power loads into one socket."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "physics10-pb-l1",
+      "chapterId": 1,
+      "chapterTitle": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "chapterTitleEn": "Light – Reflection and Refraction",
+      "topicId": "physics10-1-t1",
+      "topicCode": "1.1.3",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "अवतल दर्पण द्वारा बिंब की विभिन्न स्थितियों (अनंत, C से परे, C पर, C व F के बीच, F पर, P व F के बीच) के लिए बनने वाले प्रतिबिंब की स्थिति, प्रकृति और आकार को व्यवस्थित रूप में लिखिए। साथ ही दर्पण सूत्र और आवर्धन सूत्र भी दीजिए।",
+      "questionEn": "Summarise the position, nature, and relative size of images formed by a concave mirror for all six object positions (at infinity, beyond C, at C, between C and F, at F, between P and F). Also state the mirror formula and magnification formula.",
+      "answer": "1. अनंत पर: प्रतिबिंब F पर, वास्तविक, उल्टा, अत्यधिक छोटा (बिंदुवत)। 2. C से परे: प्रतिबिंब F व C के बीच, वास्तविक, उल्टा, छोटा। 3. C पर: प्रतिबिंब C पर, वास्तविक, उल्टा, वस्तु के समान आकार का। 4. C व F के बीच: प्रतिबिंब C से परे, वास्तविक, उल्टा, आवर्धित (बड़ा)। 5. F पर: प्रतिबिंब अनंत पर, वास्तविक, उल्टा, अत्यधिक बड़ा। 6. P व F के बीच: प्रतिबिंब दर्पण के पीछे, आभासी, सीधा, बड़ा (दाढ़ी बनाने का दर्पण)। सूत्र: दर्पण सूत्र 1/v + 1/u = 1/f; आवर्धन m = h'/h = -v/u।",
+      "answerEn": "1. At infinity: image at F, real, inverted, highly diminished (point-sized). 2. Beyond C: image between F and C, real, inverted, diminished. 3. At C: image at C, real, inverted, same size as object. 4. Between C and F: image beyond C, real, inverted, enlarged. 5. At F: image at infinity, real, inverted, highly enlarged. 6. Between P and F: image behind the mirror, virtual, erect, enlarged. Formulae: Mirror formula 1/v + 1/u = 1/f; Magnification m = h'/h = -v/u.",
+      "answerPoints": [
+        "1. अनंत पर: प्रतिबिंब F पर, वास्तविक, उल्टा, अत्यधिक छोटा (बिंदुवत)।",
+        "2. C से परे: प्रतिबिंब F व C के बीच, वास्तविक, उल्टा, छोटा।",
+        "3. C पर: प्रतिबिंब C पर, वास्तविक, उल्टा, वस्तु के समान आकार का।",
+        "4. C व F के बीच: प्रतिबिंब C से परे, वास्तविक, उल्टा, आवर्धित (बड़ा)।",
+        "5. F पर: प्रतिबिंब अनंत पर, वास्तविक, उल्टा, अत्यधिक बड़ा।",
+        "6. P व F के बीच: प्रतिबिंब दर्पण के पीछे, आभासी, सीधा, बड़ा (दाढ़ी बनाने का दर्पण)।",
+        "सूत्र: दर्पण सूत्र 1/v + 1/u = 1/f; आवर्धन m = h'/h = -v/u।"
+      ],
+      "answerPointsEn": [
+        "1. At infinity: image at F, real, inverted, highly diminished (point-sized).",
+        "2. Beyond C: image between F and C, real, inverted, diminished.",
+        "3. At C: image at C, real, inverted, same size as object.",
+        "4. Between C and F: image beyond C, real, inverted, enlarged.",
+        "5. At F: image at infinity, real, inverted, highly enlarged.",
+        "6. Between P and F: image behind the mirror, virtual, erect, enlarged.",
+        "Formulae: Mirror formula 1/v + 1/u = 1/f; Magnification m = h'/h = -v/u."
+      ]
+    },
+    {
+      "id": "physics10-pb-l2",
+      "chapterId": 2,
+      "chapterTitle": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "chapterTitleEn": "Human Eye and the Colourful World",
+      "topicId": "physics10-2-t1",
+      "topicCode": "2.1.4",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "निकट दृष्टि दोष (Myopia) और दीर्घ दृष्टि दोष (Hypermetropia) के कारण, लक्षण एवं निवारण (उपयुक्त लेंस सहित) समझाइए। प्रिज्म द्वारा श्वेत प्रकाश के विक्षेपण व पुनः संयोजन का भी वर्णन कीजिए।",
+      "questionEn": "Explain the causes, symptoms, and correction (with suitable lenses) of myopia and hypermetropia. Also describe dispersion and recombination of white light by prisms.",
+      "answer": "निकट दृष्टि दोष (Myopia): पास की वस्तु दिखती है पर दूर की नहीं; प्रतिबिंब रेटिना के आगे बनता है। कारण: नेत्र लेंस की अत्यधिक वक्रता या नेत्र गोलक का लंबा होना। निवारण: उपयुक्त क्षमता का अवतल लेंस। दीर्घ दृष्टि दोष (Hypermetropia): दूर की वस्तु दिखती है पर पास की नहीं; प्रतिबिंब रेटिना के पीछे बनता है। कारण: नेत्र लेंस की फोकस दूरी अधिक होना या नेत्र गोलक छोटा होना। निवारण: उपयुक्त क्षमता का उत्तल लेंस। जरा-दूरदृष्टिता (Presbyopia): उम्र बढ़ने से पक्ष्माभी पेशियाँ दुर्बल होने पर दोनों दोष एक साथ होने पर द्वि-फोकसी (ऊपर अवतल, नीचे उत्तल) लेंस प्रयुक्त होता है। विक्षेपण: पहले प्रिज्म से श्वेत प्रकाश सात रंगों (VIBGYOR) में बँटता है क्योंकि अलग रंग काँच में अलग चाल से मुड़ते हैं। पुनः संयोजन: दूसरे उल्टे रखे समान प्रिज्म से सातों रंग मिलकर फिर से श्वेत प्रकाश बना देते हैं (न्यूटन का प्रयोग)।",
+      "answerEn": "Myopia: distant objects appear blurry; image forms in front of retina due to excessive curvature or elongated eyeball. Corrected using a concave lens. Hypermetropia: nearby objects appear blurry; image forms behind retina due to long focal length or short eyeball. Corrected using a convex lens. Presbyopia: age-related loss of accommodation corrected with bifocal lenses (concave upper, convex lower). Dispersion: a glass prism splits white light into seven colours (VIBGYOR) as different wavelengths bend differently. Recombination: placing a second identical prism inverted merges the seven colours back into white light (Newton’s experiment).",
+      "answerPoints": [
+        "निकट दृष्टि दोष (Myopia): पास की वस्तु दिखती है पर दूर की नहीं; प्रतिबिंब रेटिना के आगे बनता है। कारण: नेत्र लेंस की अत्यधिक वक्रता या नेत्र गोलक का लंबा होना। निवारण: उपयुक्त क्षमता का अवतल लेंस।",
+        "दीर्घ दृष्टि दोष (Hypermetropia): दूर की वस्तु दिखती है पर पास की नहीं; प्रतिबिंब रेटिना के पीछे बनता है। कारण: नेत्र लेंस की फोकस दूरी अधिक होना या नेत्र गोलक छोटा होना। निवारण: उपयुक्त क्षमता का उत्तल लेंस।",
+        "जरा-दूरदृष्टिता (Presbyopia): उम्र बढ़ने से पक्ष्माभी पेशियाँ दुर्बल होने पर दोनों दोष एक साथ होने पर द्वि-फोकसी (ऊपर अवतल, नीचे उत्तल) लेंस प्रयुक्त होता है।",
+        "विक्षेपण: पहले प्रिज्म से श्वेत प्रकाश सात रंगों (VIBGYOR) में बँटता है क्योंकि अलग रंग काँच में अलग चाल से मुड़ते हैं।",
+        "पुनः संयोजन: दूसरे उल्टे रखे समान प्रिज्म से सातों रंग मिलकर फिर से श्वेत प्रकाश बना देते हैं (न्यूटन का प्रयोग)।"
+      ],
+      "answerPointsEn": [
+        "Myopia: distant objects appear blurry; image forms in front of retina due to excessive curvature or elongated eyeball. Corrected using a concave lens.",
+        "Hypermetropia: nearby objects appear blurry; image forms behind retina due to long focal length or short eyeball. Corrected using a convex lens.",
+        "Presbyopia: age-related loss of accommodation corrected with bifocal lenses (concave upper, convex lower).",
+        "Dispersion: a glass prism splits white light into seven colours (VIBGYOR) as different wavelengths bend differently.",
+        "Recombination: placing a second identical prism inverted merges the seven colours back into white light (Newton’s experiment)."
+      ]
+    },
+    {
+      "id": "physics10-pb-l3",
+      "chapterId": 3,
+      "chapterTitle": "विद्युत",
+      "chapterTitleEn": "Electricity",
+      "topicId": "physics10-3-t2",
+      "topicCode": "3.2.1",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "श्रेणीक्रम (Series) और समानांतर क्रम (Parallel) में जुड़े तीन प्रतिरोधों R₁, R₂, R₃ के लिए समतुल्य प्रतिरोध के सूत्र व्युत्पन्न कीजिए। साथ ही घरेलू तापन उपकरणों में मिश्रधातु के उपयोग का कारण बताइए।",
+      "questionEn": "Derive expressions for the equivalent resistance of three resistors R₁, R₂, and R₃ connected in (a) series and (b) parallel. Also explain why alloys are used in heating elements.",
+      "answer": "श्रेणीक्रम: तीनों प्रतिरोधों में समान धारा I प्रवाहित होती है और कुल विभवांतर V = V₁ + V₂ + V₃ होता है। ओम के नियम से IR_s = IR₁ + IR₂ + IR₃ ⇒ समतुल्य प्रतिरोध R_s = R₁ + R₂ + R₃। समानांतर क्रम: तीनों प्रतिरोधों के सिरों पर समान विभवांतर V रहता है और कुल धारा I = I₁ + I₂ + I₃ बँट जाती है। ओम के नियम से V/R_p = V/R₁ + V/R₂ + V/R₃ ⇒ 1/R_p = 1/R₁ + 1/R₂ + 1/R₃। तापन अवयव में मिश्रधातु: नाइक्रोम जैसी मिश्रधातुओं की प्रतिरोधकता शुद्ध धातुओं से बहुत अधिक होती है और वे उच्च ताप पर शीघ्र ऑक्सीकृत होकर जलती नहीं हैं।",
+      "answerEn": "Series: current I is the same through all resistors while total potential difference V = V₁ + V₂ + V₃. Applying Ohm’s law gives IR_s = IR₁ + IR₂ + IR₃ ⇒ R_s = R₁ + R₂ + R₃. Parallel: potential difference V is the same across all branches while total current divides as I = I₁ + I₂ + I₃. Applying Ohm’s law gives V/R_p = V/R₁ + V/R₂ + V/R₃ ⇒ 1/R_p = 1/R₁ + 1/R₂ + 1/R₃. Alloys in heaters: alloys like nichrome have high resistivity and resist oxidation at high temperatures.",
+      "answerPoints": [
+        "श्रेणीक्रम: तीनों प्रतिरोधों में समान धारा I प्रवाहित होती है और कुल विभवांतर V = V₁ + V₂ + V₃ होता है।",
+        "ओम के नियम से IR_s = IR₁ + IR₂ + IR₃ ⇒ समतुल्य प्रतिरोध R_s = R₁ + R₂ + R₃।",
+        "समानांतर क्रम: तीनों प्रतिरोधों के सिरों पर समान विभवांतर V रहता है और कुल धारा I = I₁ + I₂ + I₃ बँट जाती है।",
+        "ओम के नियम से V/R_p = V/R₁ + V/R₂ + V/R₃ ⇒ 1/R_p = 1/R₁ + 1/R₂ + 1/R₃।",
+        "तापन अवयव में मिश्रधातु: नाइक्रोम जैसी मिश्रधातुओं की प्रतिरोधकता शुद्ध धातुओं से बहुत अधिक होती है और वे उच्च ताप पर शीघ्र ऑक्सीकृत होकर जलती नहीं हैं।"
+      ],
+      "answerPointsEn": [
+        "Series: current I is the same through all resistors while total potential difference V = V₁ + V₂ + V₃.",
+        "Applying Ohm’s law gives IR_s = IR₁ + IR₂ + IR₃ ⇒ R_s = R₁ + R₂ + R₃.",
+        "Parallel: potential difference V is the same across all branches while total current divides as I = I₁ + I₂ + I₃.",
+        "Applying Ohm’s law gives V/R_p = V/R₁ + V/R₂ + V/R₃ ⇒ 1/R_p = 1/R₁ + 1/R₂ + 1/R₃.",
+        "Alloys in heaters: alloys like nichrome have high resistivity and resist oxidation at high temperatures."
+      ]
+    },
+    {
+      "id": "physics10-pb-l4",
+      "chapterId": 4,
+      "chapterTitle": "विद्युत धारा के चुम्बकीय प्रभाव",
+      "chapterTitleEn": "Magnetic Effects of Electric Current",
+      "topicId": "physics10-4-t1",
+      "topicCode": "4.1.1",
+      "source": "ncert",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "धारावाही परिनालिका (Solenoid) क्या है? इसके चुम्बकीय क्षेत्र की तुलना छड़ चुम्बक से कीजिए। साथ ही घरेलू विद्युत परिपथ के मुख्य घटकों (मेन फ्यूज, मीटर, live/neutral/earth तार) का वर्णन कीजिए।",
+      "questionEn": "What is a current-carrying solenoid? Compare its magnetic field with that of a bar magnet. Also describe the main components of a domestic electric circuit (live, neutral, earth wires, fuse).",
+      "answer": "परिनालिका: विद्युतरोधी ताँबे के तार की बेलनाकार आकृति में पास-पास लिपटी अनेक फेरों वाली कुंडली परिनालिका कहलाती है। छड़ चुम्बक से समानता: धारा बहने पर परिनालिका का एक सिरा उत्तरी ध्रुव और दूसरा दक्षिणी ध्रुव बन जाता है; बाहर क्षेत्र रेखाएँ N से S तथा भीतर समानांतर एकसमान (S से N) होती हैं। विद्युत चुम्बक: परिनालिका के भीतर नरम लोहे की छड़ रखने पर प्रबल अस्थायी चुम्बक बनता है, जिसकी शक्ति धारा व फेरों से नियंत्रित होती है। घरेलू परिपथ: भारत में सप्लाई 220 V, 50 Hz AC है — लाल विद्युन्मय तार (+220 V), काला उदासीन तार (0 V), तथा सुरक्षा हेतु हरा भूसंपर्क (अर्थिंग) तार। विद्युत मीटर और मुख्य स्विच के बाद समानांतर परिपथ (15 A गीजर/एसी लाइन व 5 A बल्ब/पंखे लाइन) में फ्यूज/MCB सुरक्षा प्रदान करते हैं।",
+      "answerEn": "Solenoid: a coil of many circular turns of insulated copper wire wrapped closely in the shape of a cylinder. Comparison with bar magnet: one end acts as North pole and the other as South pole; inside field lines are parallel and uniform. Electromagnet: placing a soft-iron core inside a solenoid creates a strong temporary magnet controllable via current. Domestic wiring: 220 V, 50 Hz AC supply via red live wire, black neutral wire, and green safety earth wire. Power passes through main fuse and meter into parallel 15 A (heavy appliances) and 5 A (lights/fans) circuits protected by fuses/MCBs.",
+      "answerPoints": [
+        "परिनालिका: विद्युतरोधी ताँबे के तार की बेलनाकार आकृति में पास-पास लिपटी अनेक फेरों वाली कुंडली परिनालिका कहलाती है।",
+        "छड़ चुम्बक से समानता: धारा बहने पर परिनालिका का एक सिरा उत्तरी ध्रुव और दूसरा दक्षिणी ध्रुव बन जाता है; बाहर क्षेत्र रेखाएँ N से S तथा भीतर समानांतर एकसमान (S से N) होती हैं।",
+        "विद्युत चुम्बक: परिनालिका के भीतर नरम लोहे की छड़ रखने पर प्रबल अस्थायी चुम्बक बनता है, जिसकी शक्ति धारा व फेरों से नियंत्रित होती है।",
+        "घरेलू परिपथ: भारत में सप्लाई 220 V, 50 Hz AC है — लाल विद्युन्मय तार (+220 V), काला उदासीन तार (0 V), तथा सुरक्षा हेतु हरा भूसंपर्क (अर्थिंग) तार।",
+        "विद्युत मीटर और मुख्य स्विच के बाद समानांतर परिपथ (15 A गीजर/एसी लाइन व 5 A बल्ब/पंखे लाइन) में फ्यूज/MCB सुरक्षा प्रदान करते हैं।"
+      ],
+      "answerPointsEn": [
+        "Solenoid: a coil of many circular turns of insulated copper wire wrapped closely in the shape of a cylinder.",
+        "Comparison with bar magnet: one end acts as North pole and the other as South pole; inside field lines are parallel and uniform.",
+        "Electromagnet: placing a soft-iron core inside a solenoid creates a strong temporary magnet controllable via current.",
+        "Domestic wiring: 220 V, 50 Hz AC supply via red live wire, black neutral wire, and green safety earth wire.",
+        "Power passes through main fuse and meter into parallel 15 A (heavy appliances) and 5 A (lights/fans) circuits protected by fuses/MCBs."
+      ]
+    }
+  ]
+}

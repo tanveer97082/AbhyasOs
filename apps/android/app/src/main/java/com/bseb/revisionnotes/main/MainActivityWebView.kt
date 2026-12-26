@@ -620,7 +620,7 @@ internal fun MainActivity.handleActivityMemoryTrim(level: Int) {
     if (!underPressure) return
 
     releaseInactiveTabWebViews(keepActiveTab = true)
-    if (::repository.isInitialized) {
+    if (isRepositoryInitialized()) {
         repository.clearCache()
     }
     if (activeTabId != R.id.nav_notes || notesLevel != NotesLevel.UNITS) {

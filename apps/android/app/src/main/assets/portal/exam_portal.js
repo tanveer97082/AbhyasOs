@@ -7261,6 +7261,23 @@
 .ep-result{display:none;background:#eff6ff;border:1.5px solid #2563eb;border-radius:12px;padding:10px;font-weight:800;font-size:14px;margin:10px 0}
 .ep-result.ep-show{display:block}
 </style>`;
+  function qualityTierRank(tier) {
+    if (tier === "high_yield") return 0;
+    if (tier === "drill") return 2;
+    return 1;
+  }
+  function prioritizeByQualityTier(items, getTier, orderBucket = (bucket) => bucket) {
+    const highYield = [];
+    const core = [];
+    const drill = [];
+    for (const item of items) {
+      const rank = qualityTierRank(getTier(item));
+      if (rank === 0) highYield.push(item);
+      else if (rank === 2) drill.push(item);
+      else core.push(item);
+    }
+    return [...orderBucket(highYield), ...orderBucket(core), ...orderBucket(drill)];
+  }
   function competitiveQuestionHtml(item, isEn, idx) {
     const qText = isEn ? item.qEn : item.qHi;
     const explain = isEn ? item.explainEn : item.explainHi;
@@ -8380,7 +8397,7 @@
             titleEn,
             titleHi: meta?.h || titleEn,
             status: classifySyllabusScope(exam, entry.subject, titleEn),
-            questions: qs
+            questions: prioritizeByQualityTier(qs, (q2) => q2.qualityTier)
           });
         }
       }
@@ -8838,7 +8855,7 @@
                     chapterLabel: `${ch.classLabel} · ${isEn ? ch.titleEn : ch.titleHi}`,
                     raw
                   }));
-                  picked.push(...shuffle(flat).slice(0, perChapter));
+                  picked.push(...prioritizeByQualityTier(flat, (item) => item.raw.qualityTier, shuffle).slice(0, perChapter));
                 }
               } else {
                 const spec = exam === "NEET" ? mode === "quick" ? { Physics: 15, Chemistry: 15, Biology: 15 } : { Physics: 45, Chemistry: 45, Biology: 90 } : mode === "quick" ? { Physics: 15, Chemistry: 15, Mathematics: 15 } : { Physics: 25, Chemistry: 25, Mathematics: 25 };
@@ -8850,7 +8867,7 @@
                       flat.push({ subject, subjectId: ch.subjectId, chapterId: ch.chapterId, chapterLabel: `${ch.classLabel} · ${isEn ? ch.titleEn : ch.titleHi}`, raw });
                     }
                   }
-                  picked.push(...shuffle(flat).slice(0, count));
+                  picked.push(...prioritizeByQualityTier(flat, (item) => item.raw.qualityTier, shuffle).slice(0, count));
                 }
               }
               if (picked.length === 0) throw new Error("empty pool");
@@ -9429,7 +9446,12 @@
             flat.push({ subject, subjectId: ch.subjectId, chapterId: ch.chapterId, chapterLabel: `${ch.classLabel} · ${ch.titleEn}`, raw });
           }
         }
-        const seeded2 = teamSeededShuffle(flat, teamMulberry32(config.seed + teamHash(subject)));
+        const rng2 = teamMulberry32(config.seed + teamHash(subject));
+        const seeded2 = prioritizeByQualityTier(
+          flat,
+          (item) => item.raw.qualityTier,
+          (bucket) => teamSeededShuffle(bucket, rng2)
+        );
         pool.push(...seeded2.slice(0, want));
       }
       return pool;
@@ -9446,7 +9468,12 @@
       return pool;
     }
     const filtered = mcqs.filter((raw) => config.level === "all" || teamLevelOfBankItem(raw) === config.level);
-    const seeded = teamSeededShuffle(filtered, teamMulberry32(config.seed));
+    const rng = teamMulberry32(config.seed);
+    const seeded = prioritizeByQualityTier(
+      filtered,
+      (raw) => raw.qualityTier,
+      (bucket) => teamSeededShuffle(bucket, rng)
+    );
     for (const raw of seeded.slice(0, config.count)) {
       pool.push({
         subject: config.subject,

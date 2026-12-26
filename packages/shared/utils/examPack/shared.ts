@@ -202,6 +202,36 @@ export interface AbhyasBankQuestion {
   level?: string;
   topicId?: string;
   topicCode?: string;
+  stemClusterId?: string;
+  qualityTier?: 'high_yield' | 'core' | 'drill' | string;
+}
+
+export function qualityTierRank(tier: string | undefined): 0 | 1 | 2 {
+  if (tier === 'high_yield') return 0;
+  if (tier === 'drill') return 2;
+  return 1;
+}
+
+/**
+ * Orders candidates by qualityTier (`high_yield` -> `core`/untagged -> `drill`),
+ * applying `orderBucket` within each tier so drills are soft-demoted without
+ * ever dropping them if a pool needs more items than higher tiers supply.
+ */
+export function prioritizeByQualityTier<T>(
+  items: T[],
+  getTier: (_item: T) => string | undefined,
+  orderBucket: (_bucket: T[]) => T[] = (bucket) => bucket,
+): T[] {
+  const highYield: T[] = [];
+  const core: T[] = [];
+  const drill: T[] = [];
+  for (const item of items) {
+    const rank = qualityTierRank(getTier(item));
+    if (rank === 0) highYield.push(item);
+    else if (rank === 2) drill.push(item);
+    else core.push(item);
+  }
+  return [...orderBucket(highYield), ...orderBucket(core), ...orderBucket(drill)];
 }
 
 export interface AbhyasChapterData {

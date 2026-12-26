@@ -7,6 +7,7 @@ import {
   bankItemToMistake,
   competitiveQuestionHtml,
   fetchEdgeJsonPortalSafe,
+  prioritizeByQualityTier,
   toggleExtraSyllabusBlocks,
   type AbhyasBankQuestion,
   type AbhyasChapterData,
@@ -105,7 +106,7 @@ export function loadAbhyasSubject(
           titleEn,
           titleHi: meta?.h || titleEn,
           status: classifySyllabusScope(exam, entry.subject, titleEn),
-          questions: qs,
+          questions: prioritizeByQualityTier(qs, (q) => q.qualityTier),
         });
       }
     }

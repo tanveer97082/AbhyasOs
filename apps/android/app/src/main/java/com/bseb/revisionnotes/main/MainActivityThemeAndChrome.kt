@@ -444,7 +444,7 @@ internal fun MainActivity.activeTabWebViewForBack(): WebView? = when (activeTabI
  */
 internal fun MainActivity.shouldInterceptBackPress(): Boolean {
     if (isExamModeActive || isExamLockActive || isFullScreenReading) return true
-    if (::binding.isInitialized && binding.notesReaderStage.chapterSearchBar.visibility == View.VISIBLE) return true
+    if (isBindingInitialized() && binding.notesReaderStage.chapterSearchBar.visibility == View.VISIBLE) return true
     if (navDrawerDialog?.isShowing == true ||
         screenCropDialog?.isShowing == true ||
         inAppTutorDialog?.isShowing == true ||

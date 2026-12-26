@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": "2026.12.25-5",
-  "generatedAt": "2026-12-25T16:09:38.639Z",
+  "version": "2026.12.25-6",
+  "generatedAt": "2026-12-26T04:15:47.915Z",
   "source": "../../usr/tmp/notes-publish",
   "totalFiles": 1183,
-  "totalBytes": 189751932,
+  "totalBytes": 192075107,
   "uncoveredFiles": [],
   "bundles": [
     {
@@ -6027,67 +6027,67 @@
         "notes_data/neet_jee_bank/"
       ],
       "fileCount": 12,
-      "totalBytes": 82814602,
+      "totalBytes": 85137777,
       "files": [
         {
           "path": "notes_data/neet_jee_bank/jee-chemistry11.json",
-          "sha256": "f00226702652fdaea2b7b8a4af7b76841ac5e2e4723aaf12d3420fd2040fac68",
-          "bytes": 7859624
+          "sha256": "3d0ef01c3b8481c31bcf0ca8e4792ae23c27cad69d7d9a0804425b38b47ee351",
+          "bytes": 8075418
         },
         {
           "path": "notes_data/neet_jee_bank/jee-chemistry12.json",
-          "sha256": "257d4044ce77dc66261d756e02c950ef8e5fe02db703403e5758897e92203e95",
-          "bytes": 6184183
+          "sha256": "3bb261275ff1656ad70101561de3dc75eaf9eb5c8753190275f05b636fc8b5f7",
+          "bytes": 6410518
         },
         {
           "path": "notes_data/neet_jee_bank/jee-mathematics11.json",
-          "sha256": "ce846425bc05a44e0b00ffc8e9c707f1feccbde08b9f040847790a8cc22670e5",
-          "bytes": 6645952
+          "sha256": "64cf8125bdf0bdf41e8f4f528345083ab0034c5b522ae389b0b502b4deb98417",
+          "bytes": 6824797
         },
         {
           "path": "notes_data/neet_jee_bank/jee-mathematics12.json",
-          "sha256": "06d755ed8c0e0bc4dcf12bc32e97de72ae253b896ae6b4febaf3c11877d02c79",
-          "bytes": 4823566
+          "sha256": "c916108cc9e3d0d442f335ed8ef51b90a1c3544caca4a00a44d7a16d8830f142",
+          "bytes": 5005803
         },
         {
           "path": "notes_data/neet_jee_bank/jee-physics11.json",
-          "sha256": "9684668d8a5369a91c8b6358830605e0d98096af88529cb8cc6141ccfb753f8b",
-          "bytes": 7113549
+          "sha256": "51de0d2a28d58c23ac3bfdce728c25e18e57f7f040b33f07869d3db60fa59466",
+          "bytes": 7291323
         },
         {
           "path": "notes_data/neet_jee_bank/jee-physics12.json",
-          "sha256": "901fc5ec0acb3b7a8efca4ee228e1a88ca659cd844ec4f66dc8e61cc705e5828",
-          "bytes": 6545006
+          "sha256": "90ff55e86d3411b00d92ba38f72fc514c40332965025de3523ba39976f54569e",
+          "bytes": 6728231
         },
         {
           "path": "notes_data/neet_jee_bank/neet-biology11.json",
-          "sha256": "cb25195f36d2787f714b0dddf99d7719959bc7bdb7496439a35c6ec3e03bd2f5",
-          "bytes": 7187699
+          "sha256": "d9a95d0dcd20c2511a7967d177f422ceeefb4770a9d62d961e955c8fbbda7ec4",
+          "bytes": 7366266
         },
         {
           "path": "notes_data/neet_jee_bank/neet-biology12.json",
-          "sha256": "f7f45e6e72938f29c7a53f39486a427c4784a7a30a7ad84c2aab983c90c76c8e",
-          "bytes": 8108339
+          "sha256": "472722eff0a63a370beeb426fe38046ad7230d57e69dccaceab439bc1b1401ce",
+          "bytes": 8291381
         },
         {
           "path": "notes_data/neet_jee_bank/neet-chemistry11.json",
-          "sha256": "f0fab4f8237adf61e08c781468f0f68d6cabf1c99474507e4cbd706986db73a4",
-          "bytes": 8160641
+          "sha256": "560c0cf85e972e52df1b009db4b3a6fe43e329cd9fcbda41736be8170fcce2c6",
+          "bytes": 8373463
         },
         {
           "path": "notes_data/neet_jee_bank/neet-chemistry12.json",
-          "sha256": "dbceb326a8d8ed78e1af529dde2179ff4dea3c6fcd1fa7df0783b8d5005c6930",
-          "bytes": 6198633
+          "sha256": "b008a1308a863f545ecd42d1614e74de563ec164c08b877ed8d661a9071bcb3c",
+          "bytes": 6423855
         },
         {
           "path": "notes_data/neet_jee_bank/neet-physics11.json",
-          "sha256": "e37f3a100a478c94d7d494e05812d6bd94d1fd656ca4399382560ec67a0f3ddd",
-          "bytes": 7399399
+          "sha256": "0b3959b82d6ecd263fbcd2547fe062ecf3f136de8db0bb7757e3dcfea5d3ff19",
+          "bytes": 7576325
         },
         {
           "path": "notes_data/neet_jee_bank/neet-physics12.json",
-          "sha256": "14996ca386e14c2f444b8c3a2be3fa2cdf07d754199981ea5a0d4b69fd561526",
-          "bytes": 6588011
+          "sha256": "c1fad6b3fb1da18a0efa04c20e31a4f3e32eab0bda94fd77d5d7f76df1bd7bca",
+          "bytes": 6770397
         }
       ]
     }

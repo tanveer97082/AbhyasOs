@@ -7,6 +7,7 @@ import {
   competitiveQuestionHtml,
   fetchEdgeJsonPortalSafe,
   formatMockClock,
+  prioritizeByQualityTier,
   renderMockPaletteButtons,
   type AbhyasBankQuestion,
   type AttemptRecord,
@@ -269,8 +270,13 @@ async function buildTeamPool(config: TeamTestConfig): Promise<TeamPoolItem[]> {
           flat.push({ subject, subjectId: ch.subjectId, chapterId: ch.chapterId, chapterLabel: `${ch.classLabel} · ${ch.titleEn}`, raw });
         }
       }
-      // seeded shuffle (same seed => same questions/order on every phone)
-      const seeded = teamSeededShuffle(flat, teamMulberry32(config.seed + teamHash(subject)));
+      // seeded shuffle within each tier (same seed => same questions/order on every phone)
+      const rng = teamMulberry32(config.seed + teamHash(subject));
+      const seeded = prioritizeByQualityTier(
+        flat,
+        (item) => item.raw.qualityTier,
+        (bucket) => teamSeededShuffle(bucket, rng),
+      );
       pool.push(...seeded.slice(0, want));
     }
     return pool;
@@ -288,7 +294,12 @@ async function buildTeamPool(config: TeamTestConfig): Promise<TeamPoolItem[]> {
     return pool;
   }
   const filtered = mcqs.filter((raw) => config.level === 'all' || teamLevelOfBankItem(raw) === config.level);
-  const seeded = teamSeededShuffle(filtered, teamMulberry32(config.seed));
+  const rng = teamMulberry32(config.seed);
+  const seeded = prioritizeByQualityTier(
+    filtered,
+    (raw) => raw.qualityTier,
+    (bucket) => teamSeededShuffle(bucket, rng),
+  );
   for (const raw of seeded.slice(0, config.count)) {
     pool.push({
       subject: config.subject,

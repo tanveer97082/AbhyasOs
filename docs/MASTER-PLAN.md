@@ -101,7 +101,7 @@
 
 - **Phase 2 (Class 10 & 12 boards):** Deepen notes from ~3 KB → **12k–20k chars/lang** + replace **84% templated MCQs** (11,647/13,870) and **83% templated SQs** (2,487/2,997) with real board-style questions, diagrams, and `expected2027`.
 - **Phase 4 (Class 11, 9, 6–8):** Wave A (Class 11 Science/Math 56 ch, 10k–16k), Wave B (Class 11 Arts/Lang 162 ch), Wave C (Class 9 118 ch, 8k–12k), Wave D (Class 6–8 325 ch, 5k–8k).
-- **Phase 5 (`neet_jee_bank`):** 39,584 Qs (76.8% combinatorial stems) → add `stemClusterId`/`qualityTier` (soft-demote drills), add **Physics (1,200+)** & **Math (1,200+)** solved numericals + **Biology (800+)** NCERT exception traps + optional `solutionSteps`.
+- **Phase 5 (`neet_jee_bank`):** 39,584 Qs (`stemClusterId` + `qualityTier` + Web/Portal/PHP soft-demotion **done** 2026-12-26) → add **Physics (1,200+)** & **Math (1,200+)** solved numericals + **Biology (800+)** NCERT exception traps + optional `solutionSteps`.
 - **Safety rules:** Additive backward-compatible keys only; **zero fabricated PYQ years**; XSS-safe sanitized HTML/SVG; keep clean `$TMPDIR/notes-raw` backup; publish in isolated waves.
 
 ### 5.2 Phase 10 Missing Items (Pending Only)

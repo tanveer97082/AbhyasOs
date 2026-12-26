@@ -121,6 +121,10 @@ class MainActivity : AppCompatActivity() {
     internal fun isLightColorInt(color: Int): Boolean =
         NativeThemePaletteResolver.isLightColorInt(color)
 
+    internal fun isBindingInitialized(): Boolean = ::binding.isInitialized
+
+    internal fun isRepositoryInitialized(): Boolean = ::repository.isInitialized
+
     internal fun resolveNativeThemePalette(): NativeThemePalette =
         NativeThemePaletteResolver.resolve(this)
 

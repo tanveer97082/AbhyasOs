@@ -8,6 +8,7 @@ import {
   bankItemToMistake,
   competitiveQuestionHtml,
   formatMockClock,
+  prioritizeByQualityTier,
   renderMockPaletteButtons,
   type AbhyasBankQuestion,
   type AttemptRecord,
@@ -223,7 +224,7 @@ export function initTimedMockSection(doc: ParentNode, callbacks: ExamPackBindCal
                   chapterLabel: `${ch.classLabel} · ${isEn ? ch.titleEn : ch.titleHi}`,
                   raw,
                 }));
-                picked.push(...shuffle(flat).slice(0, perChapter));
+                picked.push(...prioritizeByQualityTier(flat, (item) => item.raw.qualityTier, shuffle).slice(0, perChapter));
               }
             } else {
               const spec: Record<string, number> =
@@ -238,7 +239,7 @@ export function initTimedMockSection(doc: ParentNode, callbacks: ExamPackBindCal
                     flat.push({ subject, subjectId: ch.subjectId, chapterId: ch.chapterId, chapterLabel: `${ch.classLabel} · ${isEn ? ch.titleEn : ch.titleHi}`, raw });
                   }
                 }
-                picked.push(...shuffle(flat).slice(0, count));
+                picked.push(...prioritizeByQualityTier(flat, (item) => item.raw.qualityTier, shuffle).slice(0, count));
               }
             }
             if (picked.length === 0) throw new Error('empty pool');

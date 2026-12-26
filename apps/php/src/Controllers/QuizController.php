@@ -75,7 +75,7 @@ final class QuizController
             );
         }
 
-        shuffle($pool);
+        $pool = $this->shufflePrioritizingQualityTier($pool);
         $selected = array_slice($pool, 0, $count);
 
         $attemptId = Http::uuidV4();
@@ -148,6 +148,34 @@ final class QuizController
             'durationSec' => max(180, count($publicQuestions) * $marking['secondsPerQuestion']),
             'questions' => $publicQuestions,
         ]);
+    }
+
+    /**
+     * Soft-demote `qualityTier === 'drill'` items after `high_yield` and `core`/untagged
+     * items, shuffling within each tier without dropping drills when pool size needs them.
+     *
+     * @param array<int, array<string, mixed>> $pool
+     * @return array<int, array<string, mixed>>
+     */
+    private function shufflePrioritizingQualityTier(array $pool): array
+    {
+        $highYield = [];
+        $core = [];
+        $drill = [];
+        foreach ($pool as $item) {
+            $tier = strtolower(trim((string) ($item['qualityTier'] ?? '')));
+            if ($tier === 'high_yield') {
+                $highYield[] = $item;
+            } elseif ($tier === 'drill') {
+                $drill[] = $item;
+            } else {
+                $core[] = $item;
+            }
+        }
+        shuffle($highYield);
+        shuffle($core);
+        shuffle($drill);
+        return array_merge($highYield, $core, $drill);
     }
 
     /**
@@ -245,9 +273,9 @@ final class QuizController
             );
         }
 
-        // Respect mcqChoiceCap: if paper says attempt N out of M, randomly pick N
+        // Respect mcqChoiceCap: if paper says attempt N out of M, pick N prioritizing higher quality tiers
         $selectedCount = $mcqChoiceCap > 0 && $mcqChoiceCap < count($pool) ? $mcqChoiceCap : count($pool);
-        shuffle($pool);
+        $pool = $this->shufflePrioritizingQualityTier($pool);
         $selected = array_slice($pool, 0, $selectedCount);
 
         $attemptId = Http::uuidV4();

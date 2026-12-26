@@ -7,6 +7,117 @@ internal object PrintScriptBuilder {
 
     private const val STD_PX_PER_MM = 96.0f / 25.4f
 
+    internal val RECALL_STOPWORDS: Set<String> = linkedSetOf(
+        "the", "and", "for", "with", "from", "into", "that", "this", "their", "about",
+        "between", "based", "basic", "part", "unit", "units", "chapter", "ncert", "bseb", "class",
+        "what", "which", "when", "where", "how", "why", "who", "does", "are", "was", "were",
+        "following", "value", "values", "find", "given", "two", "three", "one", "main", "formula",
+        "dimensional", "dimension", "define", "state", "write", "explain", "type", "types",
+        "properties", "property", "law", "introduction", "overview", "example", "examples",
+        "solved", "exercise", "final", "summary", "topic", "section", "question", "questions", "answer",
+        "ratio", "equal", "due", "body", "point", "space", "free", "form", "placed",
+        "electric", "charge", "field", "effect", "system", "multiple", "uniform", "external",
+        "एवं", "और", "के", "का", "की", "में", "पर", "से", "को", "द्वारा", "एक", "तथा",
+        "है", "हैं", "था", "थे", "होता", "होती", "होते", "किया", "जाता", "क्या", "कौन", "कैसे",
+        "क्यों", "निम्न", "निम्नलिखित", "लिए", "साथ", "सभी", "नहीं", "मात्रक", "विमा", "विमीय",
+        "सूत्र", "मान", "अध्याय", "टॉपिक", "भूमिका", "परिचय", "उदाहरण", "अभ्यास", "प्रश्न",
+        "गुण", "नियम", "परिभाषा", "सही", "बीच", "क्रमशः", "रूप", "अंतिम",
+        "اور", "کے", "کی", "کا", "میں", "پر", "سے", "کو", "ہے", "ہیں", "ایک", "کیا", "نہیں"
+    )
+
+    internal data class TopicMcqCandidate(
+        val question: String,
+        val explanation: String = "",
+        val options: List<String>,
+        val correctIndex: Int = 0,
+        val topicId: String = "",
+        val topicCode: String = ""
+    )
+
+    internal fun stripTopicHtml(raw: String): String = raw
+        .replace(Regex("<[^>]*>"), " ")
+        .replace(Regex("""\\[a-zA-Z]+"""), " ")
+        .replace(Regex("[{}\$]"), " ")
+        .replace(Regex("\\s+"), " ")
+        .trim()
+
+    internal fun tokenizeTopicRecallTitle(rawTitle: String): List<String> =
+        stripTopicHtml(rawTitle)
+            .lowercase(Locale.US)
+            .replace(Regex("[^a-z0-9\\u0900-\\u097f\\u0600-\\u06ff]+"), " ")
+            .trim()
+            .split(Regex("\\s+"))
+            .filter { it.length >= 4 && it !in RECALL_STOPWORDS }
+            .distinct()
+
+    internal fun topicQuestionKey(question: String): String {
+        val s = stripTopicHtml(question).lowercase(Locale.US)
+        var h = 2166136261L
+        for (ch in s) {
+            h = h xor ch.code.toLong()
+            h = (h * 16777619L) and 0xFFFFFFFFL
+        }
+        return "${h.toString(36)}:${s.length}"
+    }
+
+    internal fun pickStrictTopicMcqs(
+        mcqs: List<TopicMcqCandidate>,
+        topicTitle: String,
+        topicId: String = "",
+        topicCode: String = "",
+        isPyq: Boolean = false,
+        usedKeys: MutableSet<String> = mutableSetOf()
+    ): List<TopicMcqCandidate> {
+        if (isPyq) return emptyList()
+        val pool = mcqs.filter { it.options.isNotEmpty() }
+        if (pool.isEmpty()) return emptyList()
+        val words = tokenizeTopicRecallTitle(topicTitle)
+        val tId = topicId.trim()
+        val tCode = topicCode.trim()
+
+        data class Scored(val item: TopicMcqCandidate, val score: Int, val idx: Int, val key: String, val seen: Boolean)
+
+        val scored = mutableListOf<Scored>()
+        pool.forEachIndexed { idx, m ->
+            val mId = m.topicId.trim()
+            val mCode = m.topicCode.trim()
+            val exactId = tId.isNotEmpty() && mId.isNotEmpty() && tId == mId
+            val exactCode = tCode.isNotEmpty() && mCode.isNotEmpty() && (mCode == tCode || mCode.startsWith("$tCode."))
+            val taggedOther = (tId.isNotEmpty() && mId.isNotEmpty() && mId != tId) ||
+                (tCode.isNotEmpty() && mCode.isNotEmpty() && mCode != tCode && !mCode.startsWith("$tCode."))
+
+            var score = 0
+            if (exactId || exactCode) {
+                score += 100
+            } else if (taggedOther) {
+                return@forEachIndexed
+            } else {
+                val hay = stripTopicHtml("${m.question} ${m.explanation}").lowercase(Locale.US)
+                for (w in words) {
+                    if (hay.contains(w)) score += 3
+                }
+                if (score < 3) return@forEachIndexed
+            }
+            val qk = topicQuestionKey(m.question)
+            scored.add(Scored(m, score, idx, qk, qk in usedKeys))
+        }
+
+        scored.sortWith(compareBy<Scored>({ it.seen }, { -it.score }, { it.idx }))
+        val picked = mutableListOf<TopicMcqCandidate>()
+        val pickedKeys = HashSet<String>()
+        for (entry in scored) {
+            if (picked.size >= 3) break
+            if (entry.key in pickedKeys) continue
+            picked.add(entry.item)
+            pickedKeys.add(entry.key)
+            usedKeys.add(entry.key)
+        }
+        return picked
+    }
+
+    private fun buildRecallStopwordsJsLiteral(): String =
+        RECALL_STOPWORDS.joinToString(",") { "'${it.replace("'", "\\'")}':1" }
+
     fun buildInlineScript(state: PrintOptimizerState, cssPxPerMmX: Float, enableMobileTopicMode: Boolean = false): String {
         val wMm = state.orientation.widthMm
         val hMm = state.orientation.heightMm
@@ -574,22 +685,7 @@ internal object PrintScriptBuilder {
                   return (h >>> 0).toString(36) + ':' + s.length;
                 }
 
-                var RECALL_STOPWORDS = {
-                  'the':1,'and':1,'for':1,'with':1,'from':1,'into':1,'that':1,'this':1,'their':1,'about':1,
-                  'between':1,'based':1,'basic':1,'part':1,'unit':1,'units':1,'chapter':1,'ncert':1,'bseb':1,'class':1,
-                  'what':1,'which':1,'when':1,'where':1,'how':1,'why':1,'who':1,'does':1,'are':1,'was':1,'were':1,
-                  'following':1,'value':1,'find':1,'given':1,'two':1,'three':1,'one':1,'main':1,'formula':1,
-                  'dimensional':1,'dimension':1,'define':1,'state':1,'write':1,'explain':1,'type':1,'types':1,
-                  'properties':1,'property':1,'law':1,'introduction':1,'overview':1,'example':1,'examples':1,
-                  'solved':1,'exercise':1,'final':1,'summary':1,'topic':1,'section':1,'question':1,'answer':1,
-                  'ratio':1,'equal':1,'due':1,'body':1,'point':1,'space':1,'free':1,'form':1,'placed':1,
-                  'एवं':1,'और':1,'के':1,'का':1,'की':1,'में':1,'पर':1,'से':1,'को':1,'द्वारा':1,'एक':1,'तथा':1,
-                  'है':1,'हैं':1,'था':1,'थे':1,'होता':1,'होती':1,'होते':1,'किया':1,'जाता':1,'क्या':1,'कौन':1,
-                  'क्यों':1,'निम्न':1,'निम्नलिखित':1,'लिए':1,'साथ':1,'सभी':1,'नहीं':1,'मात्रक':1,'विमा':1,'विमीय':1,
-                  'सूत्र':1,'मान':1,'अध्याय':1,'टॉपिक':1,'भूमिका':1,'परिचय':1,'उदाहरण':1,'अभ्यास':1,'प्रश्न':1,
-                  'गुण':1,'नियम':1,'परिभाषा':1,'सही':1,'बीच':1,'क्रमशः':1,'रूप':1,'अंतिम':1,
-                  'اور':1,'کے':1,'کی':1,'کا':1,'میں':1,'پر':1,'سے':1,'کو':1,'ہے':1,'ہیں':1,'ایک':1,'کیا':1,'نہیں':1
-                };
+                var RECALL_STOPWORDS = {${buildRecallStopwordsJsLiteral()}};
 
                 function stripTags(s) {
                   return String(s || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
@@ -602,27 +698,41 @@ internal object PrintScriptBuilder {
                   if (!pool.length) return [];
                   var rawTitle = stripTags(topicObj && topicObj.title || '').toLowerCase();
                   var words = rawTitle.replace(/[^a-z0-9\u0900-\u097f\u0600-\u06ff]+/g, ' ').split(/\s+/).filter(function(w) {
-                    return w.length >= 3 && !RECALL_STOPWORDS[w];
+                    return w.length >= 4 && !RECALL_STOPWORDS[w];
                   });
                   var titleCodeM = rawTitle.match(/\b(\d+\.\d+)\b/);
-                  var targetCode = titleCodeM ? titleCodeM[1] : '';
-                  var scored = pool.map(function(m, i) {
-                    var qTxt = stripTags(m.q || '').toLowerCase();
-                    var explTxt = stripTags(m.expl || '').toLowerCase();
+                  var tCode = String((topicObj && topicObj.topicCode) || (titleCodeM ? titleCodeM[1] : '')).trim();
+                  var tId = String((topicObj && topicObj.topicId) || '').trim();
+                  var scored = [];
+                  for (var i = 0; i < pool.length; i++) {
+                    var m = pool[i];
+                    var mId = String(m.topicId || '').trim();
+                    var mCode = String(m.topicCode || '').trim();
+                    var exactId = Boolean(tId && mId && tId === mId);
+                    var exactCode = Boolean(tCode && mCode && (mCode === tCode || mCode.indexOf(tCode + '.') === 0));
+                    var taggedOther = Boolean(
+                      (tId && mId && mId !== tId) ||
+                      (tCode && mCode && mCode !== tCode && mCode.indexOf(tCode + '.') !== 0)
+                    );
                     var s = 0;
-                    if (targetCode && m.topicCode && (String(m.topicCode) === targetCode || String(m.topicCode).indexOf(targetCode + '.') === 0)) {
+                    if (exactId || exactCode) {
                       s += 100;
+                    } else if (taggedOther) {
+                      continue;
+                    } else {
+                      var qTxt = stripTags(m.q || '').toLowerCase();
+                      var explTxt = stripTags(m.expl || '').toLowerCase();
+                      words.forEach(function(w) {
+                        if (qTxt.indexOf(w) !== -1) s += (w.length >= 6 ? 6 : 4);
+                        else if (explTxt.indexOf(w) !== -1) s += (w.length >= 6 ? 3 : 2);
+                      });
+                      if (s < 3) continue;
                     }
-                    words.forEach(function(w) {
-                      if (qTxt.indexOf(w) !== -1) s += (w.length >= 6 ? 6 : 4);
-                      else if (explTxt.indexOf(w) !== -1) s += (w.length >= 6 ? 3 : 2);
-                    });
                     var qk = questionKey(m);
                     var seen = !!state.usedQ[qk];
-                    return { m: m, s: s, i: i, qk: qk, seen: seen };
-                  }).filter(function(entry) {
-                    return entry.s >= 3;
-                  }).sort(function(a, b) {
+                    scored.push({ m: m, s: s, i: i, qk: qk, seen: seen });
+                  }
+                  scored.sort(function(a, b) {
                     if (a.seen !== b.seen) return a.seen ? 1 : -1;
                     if (b.s !== a.s) return b.s - a.s;
                     return a.i - b.i;

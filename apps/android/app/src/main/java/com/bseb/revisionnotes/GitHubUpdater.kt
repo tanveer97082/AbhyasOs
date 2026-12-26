@@ -173,8 +173,11 @@ object GitHubUpdater {
             var chosenApkUrl = ""
             var chosenApkSize = 0L
             var chosenApkSha256 = ""
+            var chosenScore = -1
 
             if (assets != null) {
+                val prefers64Bit = Build.SUPPORTED_64_BIT_ABIS.isNotEmpty()
+                val supportsArm32 = Build.SUPPORTED_32_BIT_ABIS.any { it.contains("armeabi-v7a", ignoreCase = true) }
                 for (i in 0 until assets.length()) {
                     val asset = assets.optJSONObject(i) ?: continue
                     val name = asset.optString("name")
@@ -185,20 +188,18 @@ object GitHubUpdater {
                         digestRaw.substringAfter(":").trim().lowercase(Locale.US)
                             .takeIf { it.matches(Regex("^[0-9a-f]{64}$")) }.orEmpty()
                     } else ""
-                    if (name.lowercase(Locale.US).endsWith(".apk") && isAllowedGitHubUrl(dlUrl)) {
-                        val lowerName = name.lowercase(Locale.US)
-                        val isReleaseApk = !lowerName.contains("debug")
-                        val prefers64Bit = Build.SUPPORTED_64_BIT_ABIS.isNotEmpty()
-                        // Single universal APK (arm64-v8a + armeabi-v7a) matches every real phone;
-                        // per-ABI split names keep matching their own devices as a fallback.
-                        val matchesDeviceAbi = lowerName.contains("universal") ||
-                            lowerName.contains(if (prefers64Bit) "arm64-v8a" else "armeabi-v7a")
-                        if (chosenApkUrl.isEmpty() || (isReleaseApk && matchesDeviceAbi)) {
+                    if (isAllowedGitHubUrl(dlUrl)) {
+                        val score = scoreApkAssetForDevice(
+                            name = name,
+                            prefers64Bit = prefers64Bit,
+                            supportsArm32 = supportsArm32
+                        )
+                        if (score > chosenScore) {
+                            chosenScore = score
                             chosenApkName = name
                             chosenApkUrl = dlUrl
                             chosenApkSize = size
                             chosenApkSha256 = sha256
-                            if (isReleaseApk && matchesDeviceAbi) break
                         }
                     }
                 }
@@ -238,6 +239,28 @@ object GitHubUpdater {
             UpdateCheckResult.Error(ex.localizedMessage ?: "Network error while checking GitHub Releases.")
         } finally {
             conn?.disconnect()
+        }
+    }
+
+    internal fun scoreApkAssetForDevice(
+        name: String,
+        prefers64Bit: Boolean,
+        supportsArm32: Boolean
+    ): Int {
+        val lowerName = name.lowercase(Locale.US)
+        if (!lowerName.endsWith(".apk") || lowerName.contains("debug")) return -1
+        val isArm64 = lowerName.contains("arm64-v8a")
+        val isArm32 = lowerName.contains("armeabi-v7a")
+        val isUniversal = lowerName.contains("universal")
+        val isX86 = lowerName.contains("x86_64") || lowerName.contains("x86")
+        if (isX86 && !isUniversal) return -1
+        return when {
+            prefers64Bit && isArm64 -> 100
+            !prefers64Bit && isArm32 -> 100
+            isUniversal -> 50
+            prefers64Bit && isArm32 && supportsArm32 -> 20
+            !isArm64 && !isArm32 -> 10
+            else -> -1
         }
     }
 
@@ -411,20 +434,57 @@ object GitHubUpdater {
         }
     }
 
-    @Suppress("DEPRECATION")
-    private fun verifyApkIntegrity(context: Context, apkFile: File, expectedLength: Long): Boolean {
+    internal fun hasValidApkZipMagic(apkFile: File): Boolean {
+        if (!apkFile.isFile || apkFile.length() < 4L) return false
+        val header = ByteArray(4)
+        return try {
+            apkFile.inputStream().use { input ->
+                if (input.read(header) != 4) return false
+            }
+            header[0] == 0x50.toByte() &&
+                header[1] == 0x4B.toByte() &&
+                header[2] == 0x03.toByte() &&
+                header[3] == 0x04.toByte()
+        } catch (_: Exception) {
+            false
+        }
+    }
+
+    internal fun isReleaseApkFileValid(
+        apkFile: File,
+        expectedLength: Long,
+        expectedSha256: String = ""
+    ): Boolean {
         if (!apkFile.isFile || apkFile.length() < 1024L) return false
         if (expectedLength > 0L && apkFile.length() != expectedLength) return false
-        val header = ByteArray(4)
-        apkFile.inputStream().use { input ->
-            if (input.read(header) != 4) return false
+        if (!hasValidApkZipMagic(apkFile)) return false
+        val cleanSha = expectedSha256.trim()
+        if (cleanSha.isNotEmpty()) {
+            if (cleanSha.length != 64) return false
+            val digest = MessageDigest.getInstance("SHA-256")
+            apkFile.inputStream().use { input ->
+                val buf = ByteArray(16 * 1024)
+                while (true) {
+                    val n = input.read(buf)
+                    if (n <= 0) break
+                    digest.update(buf, 0, n)
+                }
+            }
+            val actualSha = digest.digest().joinToString("") { "%02x".format(it) }
+            if (!actualSha.equals(cleanSha, ignoreCase = true)) return false
         }
-        // Valid APK is a ZIP archive starting with PK\x03\x04
-        val isZip = header[0] == 0x50.toByte() &&
-            header[1] == 0x4B.toByte() &&
-            header[2] == 0x03.toByte() &&
-            header[3] == 0x04.toByte()
-        if (!isZip) return false
+        return true
+    }
+
+    internal fun doCertFingerprintsMatch(installedCerts: Set<String>, archiveCerts: Set<String>): Boolean {
+        val normInstalled = installedCerts.map { it.trim().lowercase(Locale.US) }.filter { it.isNotEmpty() }.toSet()
+        val normArchive = archiveCerts.map { it.trim().lowercase(Locale.US) }.filter { it.isNotEmpty() }.toSet()
+        return normInstalled.isNotEmpty() && normArchive.intersect(normInstalled).isNotEmpty()
+    }
+
+    @Suppress("DEPRECATION")
+    private fun verifyApkIntegrity(context: Context, apkFile: File, expectedLength: Long): Boolean {
+        if (!isReleaseApkFileValid(apkFile, expectedLength)) return false
 
         return try {
             val pm = context.packageManager
@@ -451,7 +511,7 @@ object GitHubUpdater {
                         MessageDigest.getInstance("SHA-256").digest(sig.toByteArray())
                             .joinToString("") { "%02x".format(it) }
                     }.toSet()
-                    if (archiveCerts.intersect(installedCerts).isEmpty()) {
+                    if (!doCertFingerprintsMatch(installedCerts, archiveCerts)) {
                         return false
                     }
                 }

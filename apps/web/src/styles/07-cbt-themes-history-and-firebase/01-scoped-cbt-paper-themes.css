@@ -1,0 +1,227 @@
+/* ==================== SCOPED LIVE CBT EXAM 1-TAP WHITE / DARK THEME ==================== */
+@layer components {
+body[data-exam-theme="light"] {
+  background: #f8fafc;
+}
+
+body[data-exam-theme="dark"] {
+  background: #000000;
+}
+
+/* 1. Crisp White Exam Paper Theme (Overrides even global AMOLED / Dark / Navy / Forest) */
+html .cbt-exam-shell[data-exam-theme="light"],
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --surface: #ffffff;
+  --bg-card: #ffffff;
+  --bg-elevated: #f1f5f9;
+  --ink: #0f172a;
+  --text-primary: #0f172a;
+  --muted: #475569;
+  --text-secondary: #475569;
+  --border: #e2e8f0;
+  --border-subtle: #e2e8f0;
+  --brand: #0f4c5c;
+  --brand-dark: #0a3440;
+  --brand-soft: #e6f2f5;
+  --brand-ink: #ffffff;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-exam-header,
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-bottom-bar,
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-q-card,
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-palette-drawer,
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-submit-modal {
+  background: #ffffff;
+  color: #0f172a;
+  border-color: #e2e8f0;
+}
+
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-radio-card,
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-answer-textarea,
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-input-tool-btn,
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-nav-btn:not(.cbt-nav-save):not(.cbt-nav-mark),
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-sec-pill:not(.active),
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-palette-trigger,
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-lang-toggle,
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-timer {
+  background: #ffffff;
+  color: #0f172a;
+  border-color: #e2e8f0;
+}
+
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-radio-card.selected,
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-radio-card.is-selected {
+  background: #e6f2f5;
+  border-color: #0f4c5c;
+  color: #0f172a;
+}
+
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-sec-pill.active,
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-nav-btn.cbt-nav-save {
+  background: #0f4c5c;
+  border-color: #0f4c5c;
+  color: #ffffff;
+}
+
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-attempt-badge {
+  background: rgba(15, 23, 42, 0.08);
+  color: #0f172a;
+}
+
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-sec-pill.active .cbt-attempt-badge {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .st-not-visited {
+  background: #e2e8f0;
+  border-color: #cbd5e1;
+  color: #334155;
+}
+
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .cbt-nav-btn.cbt-nav-mark {
+  background: rgba(124, 58, 237, 0.08);
+  border-color: rgba(124, 58, 237, 0.36);
+  color: #6d28d9;
+}
+
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .rtl-urdu,
+html[data-theme] .cbt-exam-shell[data-exam-theme="light"] .math-vec {
+  color: #0f172a;
+}
+
+/* 2. Dark / AMOLED Exam Theme (Overrides even global Light / Sepia) */
+html .cbt-exam-shell[data-exam-theme="dark"],
+html[data-theme] .cbt-exam-shell[data-exam-theme="dark"] {
+  --bg: #000000;
+  --card: #0b1120;
+  --surface: #0b1120;
+  --bg-card: #0b1120;
+  --bg-elevated: #111827;
+  --ink: #f8fafc;
+  --text-primary: #f8fafc;
+  --muted: #94a3b8;
+  --text-secondary: #94a3b8;
+  --border: #1e293b;
+  --border-subtle: #1e293b;
+  --brand: #38bdf8;
+  --brand-dark: #7dd3fc;
+  --brand-soft: rgba(56, 189, 248, 0.16);
+  --brand-ink: #06131f;
+  background: #000000;
+  color: #f8fafc;
+}
+
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-exam-header,
+html[data-theme] .cbt-exam-shell[data-exam-theme="dark"] .cbt-exam-header,
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-bottom-bar,
+html[data-theme] .cbt-exam-shell[data-exam-theme="dark"] .cbt-bottom-bar,
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-q-card,
+html[data-theme] .cbt-exam-shell[data-exam-theme="dark"] .cbt-q-card,
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-palette-drawer,
+html[data-theme] .cbt-exam-shell[data-exam-theme="dark"] .cbt-palette-drawer,
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-submit-modal,
+html[data-theme] .cbt-exam-shell[data-exam-theme="dark"] .cbt-submit-modal {
+  background: #0b1120;
+  color: #f8fafc;
+  border-color: #1e293b;
+}
+
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-radio-card,
+html[data-theme] .cbt-exam-shell[data-exam-theme="dark"] .cbt-radio-card,
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-answer-textarea,
+html[data-theme] .cbt-exam-shell[data-exam-theme="dark"] .cbt-answer-textarea,
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-input-tool-btn,
+html[data-theme] .cbt-exam-shell[data-exam-theme="dark"] .cbt-input-tool-btn,
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-nav-btn:not(.cbt-nav-save):not(.cbt-nav-mark),
+html[data-theme] .cbt-exam-shell[data-exam-theme="dark"] .cbt-nav-btn:not(.cbt-nav-save):not(.cbt-nav-mark),
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-sec-pill:not(.active),
+html[data-theme] .cbt-exam-shell[data-exam-theme="dark"] .cbt-sec-pill:not(.active),
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-palette-trigger,
+html[data-theme] .cbt-exam-shell[data-exam-theme="dark"] .cbt-palette-trigger,
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-lang-toggle,
+html[data-theme] .cbt-exam-shell[data-exam-theme="dark"] .cbt-lang-toggle,
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-timer,
+html[data-theme] .cbt-exam-shell[data-exam-theme="dark"] .cbt-timer {
+  background: #0f172a;
+  color: #f8fafc;
+  border-color: #1e293b;
+}
+
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-answer-textarea {
+  background: #020617;
+  border-color: #334155;
+  color: #f8fafc;
+}
+
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-radio-card.selected,
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-radio-card.is-selected {
+  background: rgba(56, 189, 248, 0.16);
+  border-color: #38bdf8;
+  color: #f8fafc;
+}
+
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-sec-pill.active,
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-nav-btn.cbt-nav-save {
+  background: #0284c7;
+  border-color: #38bdf8;
+  color: #ffffff;
+}
+
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-attempt-badge {
+  background: rgba(248, 250, 252, 0.14);
+  color: #f8fafc;
+}
+
+html .cbt-exam-shell[data-exam-theme="dark"] .st-not-visited {
+  background: #334155;
+  border-color: #475569;
+  color: #f8fafc;
+}
+
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-nav-btn.cbt-nav-mark,
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-marked-pill {
+  background: rgba(124, 58, 237, 0.22);
+  border-color: rgba(167, 139, 250, 0.5);
+  color: #c4b5fd;
+}
+
+html .cbt-exam-shell[data-exam-theme="dark"] .rtl-urdu,
+html .cbt-exam-shell[data-exam-theme="dark"] .math-vec,
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-q-title {
+  color: #f8fafc;
+}
+
+html .cbt-exam-shell[data-exam-theme="dark"] .cbt-q-prompt svg,
+html .cbt-exam-shell[data-exam-theme="dark"] .diagram-box svg {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 6px;
+}
+
+html[data-theme="amoled"] .cbt-marked-pill,
+html[data-theme="navy"] .cbt-marked-pill,
+html[data-theme="forest"] .cbt-marked-pill,
+html[data-theme="dark"] .cbt-marked-pill,
+html[data-theme="amoled"] .cbt-nav-mark,
+html[data-theme="navy"] .cbt-nav-mark,
+html[data-theme="forest"] .cbt-nav-mark,
+html[data-theme="dark"] .cbt-nav-mark {
+  color: #c4b5fd;
+  border-color: rgba(167, 139, 250, 0.45);
+  background: rgba(124, 58, 237, 0.22);
+}
+}
+
+@layer a11y {
+@media (prefers-reduced-motion: reduce) {
+  .cbt-voice-btn.is-listening {
+    animation: none !important;
+  }
+}
+}
+

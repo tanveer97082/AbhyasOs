@@ -83,12 +83,12 @@ export interface VaultStorageKeysConfig {
 export interface VaultAndAuthSyncDeps {
   state: AppState;
   keys: VaultStorageKeysConfig;
-  ui: (en: string, hi: string) => string;
+  ui: (_en: string, _hi: string) => string;
   renderApp: () => void;
-  isChapterCompleted: (subjectId: string, chapterId: number) => boolean;
+  isChapterCompleted: (_subjectId: string, _chapterId: number) => boolean;
   loadAttempts: () => AttemptRecord[];
-  mergeAttempts: (remote: AttemptRecord[]) => number;
-  getWeakestChapterGroups: (attempts: AttemptRecord[], scope: 'all' | 'NEET' | 'JEE' | 'board') => Array<{
+  mergeAttempts: (_remote: AttemptRecord[]) => number;
+  getWeakestChapterGroups: (_attempts: AttemptRecord[], _scope: 'all' | 'NEET' | 'JEE' | 'board') => Array<{
     subject: string;
     label: string;
     total: number;
@@ -96,18 +96,18 @@ export interface VaultAndAuthSyncDeps {
   }>;
   isAnyModalOrInteractiveOverlayOpen: () => boolean;
   readViewAsPerspectiveId: () => string;
-  saveSettings: (s: StoredSettings) => void;
+  saveSettings: (_s: StoredSettings) => void;
   loadSettings: () => StoredSettings;
-  applyDocumentTheme: (mode: ThemeMode, accentColor: string, uiScale: number, notifyNative?: boolean) => void;
+  applyDocumentTheme: (_mode: ThemeMode, _accentColor: string, _uiScale: number, _notifyNative?: boolean) => void;
   defaultAnalytics: () => AnalyticsState;
   loadQuickRevState: () => AppState['quickRev'];
-  loadSavedPrintState: (settings: StoredSettings) => PrintState;
+  loadSavedPrintState: (_settings: StoredSettings) => PrintState;
   loadCbtExamTheme: () => AppState['cbtExamTheme'];
-  loadDailyTargetPlan: (fallbackGoal?: number) => DailyTargetPlan;
-  syncStreakFreezeShield: (activeDates: string[]) => StreakFreezeSyncResult;
+  loadDailyTargetPlan: (_fallbackGoal?: number) => DailyTargetPlan;
+  syncStreakFreezeShield: (_activeDates: string[]) => StreakFreezeSyncResult;
   stopFocusTimerInterval: () => void;
   getNativeBridge: () => NativeAndroidBridge | undefined;
-  requestCommunityStateRefresh: (forcePopup?: boolean) => void;
+  requestCommunityStateRefresh: (_forcePopup?: boolean) => void;
   getVisibleSubjects: () => SubjectSummary[];
   getActiveStudentProfileScope: () => {
     classLevel?: string;
@@ -116,13 +116,13 @@ export interface VaultAndAuthSyncDeps {
     targetTrackId?: string;
   };
   isNoticeAutofetchActive: () => boolean;
-  createNativeNoticeFetcher: (bridge: NativeAndroidBridge | null | undefined) => (() => Promise<string>) | undefined;
+  createNativeNoticeFetcher: (_bridge: NativeAndroidBridge | null | undefined) => (() => Promise<string>) | undefined;
   loadAppVersionInfo: () => Promise<void>;
   getFrontPageRole: () => string;
-  loadOfficialNotices: (forceSync?: boolean) => Promise<void>;
+  loadOfficialNotices: (_forceSync?: boolean) => Promise<void>;
   runSilentPostSetupOtaSync: () => Promise<void>;
   getPostAuthWarmupScheduled: () => boolean;
-  setPostAuthWarmupScheduled: (val: boolean) => void;
+  setPostAuthWarmupScheduled: (_val: boolean) => void;
   rehydrateViewAsRoleFromStorage: () => void;
   stopAuthenticatedCloudListeners: () => void;
   startOwnUninstallLockListener: () => Promise<void>;
@@ -1129,6 +1129,8 @@ export function startMasterFirebaseAuthListener(deps: VaultAndAuthSyncDeps): voi
   unsubMasterAuthHandle = subscribeMasterAuth((user) => {
     const epoch = ++authSessionEpoch;
     if (!user) {
+      const wasSignedIn = Boolean(state.fb.profile || state.fb.signedInUid);
+      const hadAuthFailure = state.fb.authProfileFetchFailed || Boolean(state.fb.authError);
       cancelBackgroundContentPrefetch();
       deps.stopAuthenticatedCloudListeners();
       noticeSyncManager.stopBackgroundPolling();
@@ -1140,7 +1142,9 @@ export function startMasterFirebaseAuthListener(deps: VaultAndAuthSyncDeps): voi
       state.fb.emailVerified = false;
       state.fb.ownDeletionRequest = null;
       void disconnectStudentVault();
-      deps.renderApp();
+      if (wasSignedIn || hadAuthFailure || state.guestPreview) {
+        deps.renderApp();
+      }
       return;
     }
     state.fb.signedInUid = user.uid;

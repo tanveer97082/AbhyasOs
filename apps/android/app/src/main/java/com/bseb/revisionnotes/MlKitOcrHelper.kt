@@ -13,6 +13,7 @@ import com.google.mlkit.vision.text.latin.TextRecognizerOptions
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlinx.coroutines.withContext
+import java.util.concurrent.atomic.AtomicInteger
 import kotlin.coroutines.resume
 import kotlin.coroutines.resumeWithException
 
@@ -27,6 +28,12 @@ object MlKitOcrHelper {
     private val DEVANAGARI_REGEX = Regex("[\\u0900-\\u097F]")
     private val FORMULA_OR_SCI_REGEX = Regex("[=^*/+]|\\b[A-Z][a-z]?\\d\\b|\\b(DNA|RNA|ATP|PCR|EMF|LCR|BOD|GPP|NPP|SI|pH|sin|cos|tan|log)\\b")
 
+    private val activeOcrCount = AtomicInteger(0)
+
+    fun clearCacheIfIdle(): Boolean {
+        return activeOcrCount.get() == 0
+    }
+
     suspend fun recognizeFromUri(context: Context, imageUri: Uri): String = withContext(Dispatchers.Default) {
         val image = withContext(Dispatchers.IO) {
             InputImage.fromFilePath(context, imageUri)
@@ -40,6 +47,7 @@ object MlKitOcrHelper {
     }
 
     private suspend fun recognizeImage(image: InputImage): String {
+        activeOcrCount.incrementAndGet()
         val devanagariRecognizer = TextRecognition.getClient(DevanagariTextRecognizerOptions.Builder().build())
         val latinRecognizer = TextRecognition.getClient(TextRecognizerOptions.DEFAULT_OPTIONS)
         try {
@@ -54,6 +62,7 @@ object MlKitOcrHelper {
         } finally {
             runCatching { devanagariRecognizer.close() }
             runCatching { latinRecognizer.close() }
+            activeOcrCount.decrementAndGet()
         }
     }
 

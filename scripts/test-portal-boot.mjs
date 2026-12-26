@@ -106,7 +106,7 @@ for (const mode of ['dashboard', 'revision', 'tests', 'notices', 'notices-sync-f
   const win = {
     location: {
       search: `?mode=${effectiveMode}`,
-      href: `file:///android_asset/exam_portal.html?mode=${effectiveMode}`,
+      href: `https://appassets.androidplatform.net/assets/exam_portal.html?mode=${effectiveMode}`,
     },
     localStorage: {
       getItem: (k) => (ls.has(k) ? ls.get(k) : null),
@@ -163,6 +163,59 @@ for (const mode of ['dashboard', 'revision', 'tests', 'notices', 'notices-sync-f
         fs.readFileSync(path.join(ASSETS_DIR, 'notes_data', 'model_papers', 'index.json'), 'utf8'),
       getTopicTaxonomyJson: () =>
         fs.readFileSync(path.join(ASSETS_DIR, 'notes_data', 'topic_taxonomy.json'), 'utf8'),
+      getTopicTaxonomyJsonAsync: (cbId) => {
+        const json = fs.readFileSync(path.join(ASSETS_DIR, 'notes_data', 'topic_taxonomy.json'), 'utf8');
+        Promise.resolve().then(() => {
+          if (typeof ctx.window.__resolveBridgePromise === 'function') {
+            ctx.window.__resolveBridgePromise(cbId, json);
+          }
+        });
+      },
+      getSubjectsIndexJsonAsync: (cbId) => {
+        const json = fs.readFileSync(path.join(ASSETS_DIR, 'notes_data', 'subjects_index.json'), 'utf8');
+        Promise.resolve().then(() => {
+          if (typeof ctx.window.__resolveBridgePromise === 'function') {
+            ctx.window.__resolveBridgePromise(cbId, json);
+          }
+        });
+      },
+      getSubjectJsonAsync: (_subjectId, _chIds, cbId) => {
+        Promise.resolve().then(() => {
+          if (typeof ctx.window.__resolveBridgePromise === 'function') {
+            ctx.window.__resolveBridgePromise(cbId, '{}');
+          }
+        });
+      },
+      getModelPapersJsonAsync: (cbId) => {
+        const json = fs.readFileSync(path.join(ASSETS_DIR, 'notes_data', 'model_papers', 'index.json'), 'utf8');
+        Promise.resolve().then(() => {
+          if (typeof ctx.window.__resolveBridgePromise === 'function') {
+            ctx.window.__resolveBridgePromise(cbId, json);
+          }
+        });
+      },
+      getModelPaperJsonAsync: (_paperId, cbId) => {
+        Promise.resolve().then(() => {
+          if (typeof ctx.window.__resolveBridgePromise === 'function') {
+            ctx.window.__resolveBridgePromise(cbId, '{}');
+          }
+        });
+      },
+      getPracticeBankJsonAsync: (_subjectId, cbId) => {
+        Promise.resolve().then(() => {
+          if (typeof ctx.window.__resolveBridgePromise === 'function') {
+            ctx.window.__resolveBridgePromise(cbId, '{}');
+          }
+        });
+      },
+      getFirebaseIdTokenAsync: (cbId) => {
+        Promise.resolve().then(() => {
+          if (typeof ctx.window.__resolveBridgePromise === 'function') {
+            ctx.window.__resolveBridgePromise(cbId, 'mock-firebase-id-token');
+          }
+        });
+      },
+      isNetworkMetered: () => false,
       getAnalyticsJson: () => JSON.stringify(savedAnalyticsFixture),
       saveAnalyticsJson: () => { savedAnalyticsCallCount += 1; },
       getThemeMode: () => 'abhyas-dark',
@@ -273,6 +326,10 @@ for (const mode of ['dashboard', 'revision', 'tests', 'notices', 'notices-sync-f
     }));
     ctx.window.refreshDashboard();
     ctx.window.openPortalAccountModal();
+    if (typeof ctx.window.__resolveBridgePromise !== 'function') {
+      fail('window.__resolveBridgePromise missing after dashboard boot');
+    }
+    await new Promise((r) => setTimeout(r, 0));
     if (typeof ctx.window.onNativeGoogleAuthResult === 'function') {
       mockAuthState = {
         configured: true,

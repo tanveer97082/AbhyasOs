@@ -2,7 +2,7 @@ package com.bseb.revisionnotes
 
 import android.content.Context
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withContext
 import org.json.JSONArray
 import org.json.JSONObject
 import java.net.HttpURLConnection
@@ -34,9 +34,11 @@ object FirebaseCommunityStore {
     private fun baseUrl(): String =
         "https://firestore.googleapis.com/v1/${baseDocPath()}"
 
-    private fun fetchFreshIdToken(context: Context): String? = runCatching {
-        runBlocking(Dispatchers.IO) { GoogleSignInManager.ensureFreshIdToken(context) }
-    }.getOrNull()?.takeIf { it.isNotBlank() }
+    private suspend fun fetchFreshIdToken(context: Context): String? = withContext(Dispatchers.IO) {
+        runCatching {
+            GoogleSignInManager.ensureFreshIdToken(context)
+        }.getOrNull()?.takeIf { it.isNotBlank() }
+    }
 
     private fun firestoreJsonToPlain(value: JSONObject?): Any? {
         if (value == null) return null
@@ -264,7 +266,7 @@ object FirebaseCommunityStore {
         }.toString()
     }
 
-    fun submitOrQueueTestResult(context: Context, rawPayloadJson: String): JSONObject {
+    suspend fun submitOrQueueTestResult(context: Context, rawPayloadJson: String): JSONObject = withContext(Dispatchers.IO) {
         val appCtx = context.applicationContext
         val input = runCatching { JSONObject(rawPayloadJson) }.getOrDefault(JSONObject())
         val uuid = AppPreferences.getOrCreateDeviceUuid(appCtx)
@@ -348,7 +350,7 @@ object FirebaseCommunityStore {
             }
         }
 
-        return JSONObject().apply {
+        return@withContext JSONObject().apply {
             put("ok", true)
             put("source", if (syncedCloud) "firebase_cloud" else "firebase_local_cache")
             put("firebaseConfigured", isConfigured(appCtx))
@@ -356,12 +358,12 @@ object FirebaseCommunityStore {
         }
     }
 
-    fun fetchLeaderboard(
+    suspend fun fetchLeaderboard(
         context: Context,
         scope: String = "all",
         districtFilter: String = "all",
         eventId: String = ""
-    ): JSONObject {
+    ): JSONObject = withContext(Dispatchers.IO) {
         val appCtx = context.applicationContext
         val myUuid = AppPreferences.getOrCreateDeviceUuid(appCtx)
         val configured = isConfigured(appCtx)
@@ -443,7 +445,7 @@ object FirebaseCommunityStore {
             ranked.put(copy)
         }
 
-        return JSONObject().apply {
+        return@withContext JSONObject().apply {
             put("source", if (remoteSynced) "firebase_cloud" else "local_cache_only")
             put("firebaseConfigured", configured)
             put("localCacheOnly", !remoteSynced)
@@ -457,7 +459,7 @@ object FirebaseCommunityStore {
         }
     }
 
-    fun fetchLiveCommunityState(context: Context): JSONObject {
+    suspend fun fetchLiveCommunityState(context: Context): JSONObject = withContext(Dispatchers.IO) {
         val appCtx = context.applicationContext
         val configured = isConfigured(appCtx)
         var remoteSynced = false
@@ -482,7 +484,7 @@ object FirebaseCommunityStore {
         val bcObj = runCatching { JSONObject(AppPreferences.getCachedBroadcastNoticeJson(appCtx)) }.getOrNull()
         val activeBc = if (bcObj != null && bcObj.optBoolean("is_active", false)) bcObj else null
 
-        return JSONObject().apply {
+        return@withContext JSONObject().apply {
             put("source", if (remoteSynced) "firebase_cloud" else "local_cache_only")
             put("firebaseConfigured", configured)
             put("localCacheOnly", !remoteSynced)
@@ -493,7 +495,8 @@ object FirebaseCommunityStore {
         }
     }
 
-    fun publishLiveMegaTest(context: Context, payload: JSONObject): Result<Unit> = runCatching {
+    suspend fun publishLiveMegaTest(context: Context, payload: JSONObject): Result<Unit> = withContext(Dispatchers.IO) {
+        runCatching {
         val appCtx = context.applicationContext
         val stored = JSONObject(payload.toString()).apply {
             if (!has("id") || optString("id").isBlank()) put("id", "live_${System.currentTimeMillis()}")
@@ -512,20 +515,23 @@ object FirebaseCommunityStore {
                     "subject_id" to stored.optString("subject_id", stored.optString("subjectId", "all")).take(32),
                     "is_active" to true,
                 ),
-            )
+                )
+            }
         }
     }
 
-    fun closeActiveLiveMegaTest(context: Context): Result<Unit> = runCatching {
-        val appCtx = context.applicationContext
-        AppPreferences.saveCachedLiveEventJson(appCtx, "{}")
-        val token = if (isConfigured(appCtx)) fetchFreshIdToken(appCtx) else null
-        if (token != null) {
-            restCommitDoc(
-                "community_config/active_live_event",
-                token,
-                mapOf("is_active" to false),
-            )
+    suspend fun closeActiveLiveMegaTest(context: Context): Result<Unit> = withContext(Dispatchers.IO) {
+        runCatching {
+            val appCtx = context.applicationContext
+            AppPreferences.saveCachedLiveEventJson(appCtx, "{}")
+            val token = if (isConfigured(appCtx)) fetchFreshIdToken(appCtx) else null
+            if (token != null) {
+                restCommitDoc(
+                    "community_config/active_live_event",
+                    token,
+                    mapOf("is_active" to false),
+                )
+            }
         }
     }
 
@@ -543,38 +549,40 @@ object FirebaseCommunityStore {
         AppPreferences.saveCachedModularTestsJson(appCtx, next.toString())
     }
 
-    fun publishBroadcastNotice(context: Context, title: String, message: String, active: Boolean): Result<Unit> = runCatching {
-        val appCtx = context.applicationContext
-        val token = if (isConfigured(appCtx)) fetchFreshIdToken(appCtx) else null
-        if (!active) {
-            AppPreferences.saveCachedBroadcastNoticeJson(appCtx, "{}")
-            if (token != null) {
-                restCommitDoc(
-                    "community_config/broadcast_notice",
-                    token,
-                    mapOf("is_active" to false),
-                )
-            }
-        } else {
-            val id = "bc_${System.currentTimeMillis()}"
-            val obj = JSONObject().apply {
-                put("id", id)
-                put("title", title.take(120))
-                put("message", message.take(500))
-                put("is_active", true)
-            }
-            AppPreferences.saveCachedBroadcastNoticeJson(appCtx, obj.toString())
-            if (token != null) {
-                restCommitDoc(
-                    "community_config/broadcast_notice",
-                    token,
-                    mapOf(
-                        "id" to id,
-                        "title" to title.take(120),
-                        "message" to message.take(500),
-                        "is_active" to true,
-                    ),
-                )
+    suspend fun publishBroadcastNotice(context: Context, title: String, message: String, active: Boolean): Result<Unit> = withContext(Dispatchers.IO) {
+        runCatching {
+            val appCtx = context.applicationContext
+            val token = if (isConfigured(appCtx)) fetchFreshIdToken(appCtx) else null
+            if (!active) {
+                AppPreferences.saveCachedBroadcastNoticeJson(appCtx, "{}")
+                if (token != null) {
+                    restCommitDoc(
+                        "community_config/broadcast_notice",
+                        token,
+                        mapOf("is_active" to false),
+                    )
+                }
+            } else {
+                val id = "bc_${System.currentTimeMillis()}"
+                val obj = JSONObject().apply {
+                    put("id", id)
+                    put("title", title.take(120))
+                    put("message", message.take(500))
+                    put("is_active", true)
+                }
+                AppPreferences.saveCachedBroadcastNoticeJson(appCtx, obj.toString())
+                if (token != null) {
+                    restCommitDoc(
+                        "community_config/broadcast_notice",
+                        token,
+                        mapOf(
+                            "id" to id,
+                            "title" to title.take(120),
+                            "message" to message.take(500),
+                            "is_active" to true,
+                        ),
+                    )
+                }
             }
         }
     }

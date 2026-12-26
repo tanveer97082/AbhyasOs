@@ -527,7 +527,10 @@ export async function bootstrapPublicAppConfigOnce(deps: OverlayAccessDeps): Pro
     const prevRouterJson = JSON.stringify(state.fb.updateRouterConfig || {});
     state.fb.authSettings = settings;
     state.fb.updateRouterConfig = cfg;
-    if (prevWhatsOn !== (settings.whatsappOtpEnabled === true) || prevRouterJson !== JSON.stringify(cfg)) {
+    const onSignedOutGate = !state.fb.profile && !state.guestPreview;
+    const whatsChanged = prevWhatsOn !== (settings.whatsappOtpEnabled === true);
+    const routerChanged = !onSignedOutGate && prevRouterJson !== JSON.stringify(cfg);
+    if (whatsChanged || routerChanged) {
       renderApp();
     }
   } catch {

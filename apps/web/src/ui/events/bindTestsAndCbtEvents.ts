@@ -13,6 +13,7 @@ import type { AppFeatureId } from '../../services/featureControlService';
 import { resolveActiveExamYear } from '@shared/data/examCalendarData';
 import { getBoardBlueprint } from '@shared/utils/bsebBlueprint';
 import { countAnswerWords, getCbtSectionCap, getCbtSectionTotal } from '../cbtHelpers';
+import { isSectionLocked } from '@shared/data/examScoring';
 import { saveCbtExamTheme } from '../cbtPage';
 import { isUrduSubjectId } from '@shared/utils/subjectScopeShared';
 import { compactHierarchySelectionForApply, toggleHierarchyNodeSelection } from '@shared/data/topicTaxonomyTools';
@@ -20,78 +21,78 @@ import { loadCachedCommunityState, publishSectionLiveTestRemote } from '@shared/
 
 export interface TestsAndCbtEventsDeps {
   state: AppState;
-  ui: (en: string, hi: string) => string;
+  ui: (_en: string, _hi: string) => string;
   renderApp: () => void;
-  rerenderPreservingScroll: (selector: string) => void;
-  ensureSubjectLoaded: (subjectId: string) => Promise<SubjectFull>;
+  rerenderPreservingScroll: (_selector: string) => void;
+  ensureSubjectLoaded: (_subjectId: string) => Promise<SubjectFull>;
   ensureModelPapersLoaded: () => Promise<unknown>;
-  ensurePracticeExtraBankLoaded: (subjectId: string) => Promise<unknown>;
+  ensurePracticeExtraBankLoaded: (_subjectId: string) => Promise<unknown>;
   ensureTopicTaxonomyLoaded: () => Promise<unknown>;
   openTestsHierarchySheet: () => void;
   startCbtTimer: () => void;
   stopCbtTimer: () => void;
   startCustomTest: (
-    subjectId: string,
-    chapterIds: number[],
-    mcqCount: number,
-    shortCount: number,
-    longCount: number,
-    durationMinutes: number,
-    officialPattern: boolean,
-    customTitle?: string,
-    difficulty?: DifficultyMode,
-    practiceMode?: PracticeMode,
-    topicIds?: string[],
-    subTopicIds?: string[],
+    _subjectId: string,
+    _chapterIds: number[],
+    _mcqCount: number,
+    _shortCount: number,
+    _longCount: number,
+    _durationMinutes: number,
+    _officialPattern: boolean,
+    _customTitle?: string,
+    _difficulty?: DifficultyMode,
+    _practiceMode?: PracticeMode,
+    _topicIds?: string[],
+    _subTopicIds?: string[],
   ) => Promise<void>;
   launchLayeredTargetPractice: (
-    subjectId: string,
-    chapterIds: number[],
-    topicIds?: string[],
-    subTopicIds?: string[],
+    _subjectId: string,
+    _chapterIds: number[],
+    _topicIds?: string[],
+    _subTopicIds?: string[],
   ) => Promise<void>;
-  formatSubjectDisplayName: (sub: SubjectSummary) => string;
-  triggerCompletionPop: (label: string) => void;
+  formatSubjectDisplayName: (_sub: SubjectSummary) => string;
+  triggerCompletionPop: (_label: string) => void;
   buildQuestionPoolSession: (
-    subjectId: string,
-    chapterIds: number[],
-    mcqLimit: number,
-    shortLimit: number,
-    longLimit: number,
-    durationMin: number,
-    officialPattern: boolean,
-    difficultyFilter?: DifficultyMode,
-    practiceMode?: PracticeMode,
-    customTitle?: string,
-    seedVal?: number,
-    selectedTopicIds?: string[],
-    selectedSubTopicIds?: string[],
+    _subjectId: string,
+    _chapterIds: number[],
+    _mcqLimit: number,
+    _shortLimit: number,
+    _longLimit: number,
+    _durationMin: number,
+    _officialPattern: boolean,
+    _difficultyFilter?: DifficultyMode,
+    _practiceMode?: PracticeMode,
+    _customTitle?: string,
+    _seedVal?: number,
+    _selectedTopicIds?: string[],
+    _selectedSubTopicIds?: string[],
   ) => Promise<ActiveTestSession>;
-  printTestSessionAsA4Paper: (session: ActiveTestSession) => void;
-  isSubjectEnabled: (subjectId: string) => boolean;
-  requestLaunchExamSession: (session: ActiveTestSession) => void;
+  printTestSessionAsA4Paper: (_session: ActiveTestSession) => void;
+  isSubjectEnabled: (_subjectId: string) => boolean;
+  requestLaunchExamSession: (_session: ActiveTestSession) => void;
   getPracticeSetsCatalog: () => PracticeCatalogItem[];
-  buildSessionFromCatalogItem: (item: PracticeCatalogItem) => Promise<ActiveTestSession>;
-  isFeatureActive: (featureId: AppFeatureId) => boolean;
-  stopCbtVoiceDictation: (skipRender?: boolean) => void;
-  startCbtVoiceDictation: (cbId: string) => void;
-  toggleSavedQuestion: (q: AppState['savedQuestions'][number]) => void;
-  isQuestionSaved: (subjectId: string, kind: 'mcq' | 'short' | 'long', questionText: string) => boolean;
-  questionBookmarkKey: (subjectId: string, kind: 'mcq' | 'short' | 'long', questionText: string) => string;
-  ensureCbtSessionMeta: (t: ActiveTestSession) => void;
+  buildSessionFromCatalogItem: (_item: PracticeCatalogItem) => Promise<ActiveTestSession>;
+  isFeatureActive: (_featureId: AppFeatureId) => boolean;
+  stopCbtVoiceDictation: (_skipRender?: boolean) => void;
+  startCbtVoiceDictation: (_cbId: string) => void;
+  toggleSavedQuestion: (_q: AppState['savedQuestions'][number]) => void;
+  isQuestionSaved: (_subjectId: string, _kind: 'mcq' | 'short' | 'long', _questionText: string) => boolean;
+  questionBookmarkKey: (_subjectId: string, _kind: 'mcq' | 'short' | 'long', _questionText: string) => string;
+  ensureCbtSessionMeta: (_t: ActiveTestSession) => void;
   persistAnalytics: () => void;
-  applyCbtExamThemeInPlace: (theme: 'light' | 'dark', syncNative?: boolean) => void;
+  applyCbtExamThemeInPlace: (_theme: 'light' | 'dark', _syncNative?: boolean) => void;
   submitActiveTest: () => void;
   getNativeBridge: () => NativeAndroidBridge | undefined;
-  markTemporaryExamPickerPause: (durationMs?: number) => void;
-  triggerWebImageOcrFallback: (cbId: string) => void;
-  warmRevisionAssets: (subjectId: string) => void;
+  markTemporaryExamPickerPause: (_durationMs?: number) => void;
+  triggerWebImageOcrFallback: (_cbId: string) => void;
+  warmRevisionAssets: (_subjectId: string) => void;
   exitExamLockShield: () => void;
-  syncCbtMcqSelectionUi: (t: ActiveTestSession, qi: number) => void;
-  containsUrduScript: (text: string) => boolean;
-  getCbtSectionAttemptedCount: (t: ActiveTestSession, sec: 'A' | 'B' | 'C') => number;
-  saveSavedQuestions: (list: AppState['savedQuestions']) => void;
-  saveSettings: (s: StoredSettings) => void;
+  syncCbtMcqSelectionUi: (_t: ActiveTestSession, _qi: number) => void;
+  containsUrduScript: (_text: string) => boolean;
+  getCbtSectionAttemptedCount: (_t: ActiveTestSession, _sec: 'A' | 'B' | 'C') => number;
+  saveSavedQuestions: (_list: AppState['savedQuestions']) => void;
+  saveSettings: (_s: StoredSettings) => void;
 }
 
 export function bindTestsAndCbtEvents(deps: TestsAndCbtEventsDeps): void {
@@ -846,6 +847,14 @@ export function bindTestsAndCbtEvents(deps: TestsAndCbtEventsDeps): void {
     btn.addEventListener('click', () => {
       stopCbtVoiceDictation(true);
       const nextSec = btn.dataset.cbtSec as 'A' | 'B' | 'C';
+      if (state.activeTest && isSectionLocked(state.activeTest, nextSec)) {
+        state.cbtChoiceNotice = ui(
+          `Section ${nextSec} is locked because its timer expired.`,
+          `खंड ${nextSec} का समय समाप्त होने के कारण यह लॉक है।`,
+        );
+        renderApp();
+        return;
+      }
       state.activeSection = nextSec;
       state.cbtPaletteSec = nextSec;
       state.cbtChoiceNotice = '';
@@ -1065,7 +1074,7 @@ export function bindTestsAndCbtEvents(deps: TestsAndCbtEventsDeps): void {
   document.querySelectorAll<HTMLButtonElement>('[data-mcq-q]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const t = state.activeTest;
-      if (!t || t.submitted) return;
+      if (!t || t.submitted || isSectionLocked(t, 'A')) return;
       const hadNotice = Boolean(state.cbtChoiceNotice);
       ensureCbtSessionMeta(t);
       const qi = Number(btn.dataset.mcqQ);

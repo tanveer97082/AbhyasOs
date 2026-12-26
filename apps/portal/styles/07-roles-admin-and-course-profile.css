@@ -1,0 +1,413 @@
+/* ==================== FLOATING VIEW-AS PILL & ROLE KPI GRID ==================== */
+/* .viewas-pill-wrap, .viewas-pill, .viewas-pill-menu, .viewas-pill-item inherited from 00-tokens-and-themes.css */
+
+.role-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+  margin-top: 9px;
+}
+@media (min-width: 560px) {
+  .role-kpi-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.role-kpi-card {
+  min-width: 0;
+  padding: 9px 10px;
+  border-radius: 11px;
+  border: 1px solid var(--border-subtle, var(--border));
+  background: var(--bg-elevated, var(--bg));
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.role-kpi-val {
+  font-size: 16px;
+  font-weight: 900;
+  color: var(--text-primary, var(--ink));
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.role-kpi-lbl {
+  font-size: 10.4px;
+  font-weight: 700;
+  color: var(--muted);
+}
+.role-actions-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 9px;
+}
+.role-flag-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle, var(--border));
+  background: var(--bg-elevated, var(--bg));
+  font-size: 10.6px;
+  font-weight: 800;
+  color: var(--text-primary, var(--ink));
+}
+.role-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 10.6px;
+  font-weight: 800;
+  border: 1px solid var(--border-subtle, var(--border));
+  background: var(--brand-soft, rgba(37, 99, 235, 0.12));
+  color: var(--brand, #2563eb);
+}
+
+/* ==================== ADMIN STUDIO, ROLES, OTP & DEMO BUILDER ==================== */
+.admin-tabs-strip {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 12px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scrollbar-width: thin;
+}
+.admin-tabs-strip .btn {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.admin-card-box {
+  padding: 10px 11px;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle, var(--border));
+  background: var(--bg-elevated, var(--bg));
+  margin-bottom: 10px;
+}
+.admin-subgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 8px;
+}
+.admin-studio-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.admin-studio-toolbar {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.admin-studio-rules-ta,
+.admin-studio-json-ta {
+  width: 100%;
+  padding: 9px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle, var(--border));
+  background: var(--bg);
+  color: var(--ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  line-height: 1.42;
+  resize: vertical;
+}
+.admin-studio-doc-list {
+  max-height: 200px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.admin-studio-doc-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle, var(--border));
+  background: var(--bg);
+}
+.admin-studio-doc-meta {
+  min-width: 0;
+  flex: 1;
+}
+.admin-studio-doc-preview {
+  font-size: 10.6px;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.admin-studio-status {
+  font-size: 11.4px;
+  font-weight: 700;
+  color: var(--brand);
+  min-height: 16px;
+}
+
+.otp-channel-card {
+  padding: 11px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle, var(--border));
+  background: var(--bg-elevated, rgba(148, 163, 184, 0.06));
+  margin-top: 10px;
+}
+.otp-channel-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.otp-channel-tab {
+  flex: 1;
+}
+.otp-channel-row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-top: 6px;
+}
+.otp-channel-status {
+  margin-top: 8px;
+  font-size: 11.6px;
+  font-weight: 700;
+  color: var(--brand);
+  line-height: 1.38;
+}
+
+.demo-builder-card {
+  margin-top: 10px;
+  padding: 11px 12px;
+  border-radius: 12px;
+  border: 1.5px solid var(--brand, #2563eb);
+  background: var(--bg-elevated, var(--bg));
+}
+.demo-builder-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+.demo-builder-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.demo-builder-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 9px 12px;
+  border-radius: 12px;
+  border: 1.5px solid var(--brand, #2563eb);
+  background: var(--brand-soft, rgba(37, 99, 235, 0.09));
+  margin-bottom: 10px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* === Notes Reader, Sheet & Table Overflow Guards === */
+.fit-stage-frame,
+.a4-sheet,
+.notes-body-source {
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.table-scroll-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
+}
+
+.table-scroll-wrap table {
+  width: 100%;
+  max-width: 100%;
+  border-collapse: collapse;
+  box-sizing: border-box;
+}
+
+.notes-body-source > table {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
+}
+
+.modular-tests-list {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 6px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.modular-tests-list .modular-test-card {
+  margin-top: 0;
+}
+
+/* PW-Style Course & Class Profile Changer + In-App Info Pages */
+.course-changer-wrap {
+  margin: 12px 0;
+}
+.course-changer-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.course-changer-title {
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--ink);
+}
+.course-changer-sub {
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.course-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+@media (max-width: 640px) {
+  .course-cat-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.course-cat-card {
+  position: relative;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: linear-gradient(135deg, var(--card, #111827) 65%, var(--cat-tint, rgba(37,99,235,0.08)) 100%);
+  padding: 12px;
+  overflow: hidden;
+}
+.course-cat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.course-cat-title {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+.course-cat-ico {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--cat-tint, rgba(37,99,235,0.12));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+.course-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.course-pill-btn {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--bg, #0f172a);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.course-pill-btn.active {
+  background: var(--cat-accent, #2563eb);
+  border-color: var(--cat-accent, #2563eb);
+  color: #fff;
+}
+.course-accordion-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.course-accordion-item {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card, #111827);
+  padding: 10px 12px;
+}
+.course-accordion-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  list-style: none;
+}
+.course-acc-title {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--ink);
+}
+.course-acc-sub {
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.course-accordion-item .course-pill-row {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+.info-pages-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.info-page-tab {
+  border: 1px solid var(--border);
+  background: var(--card, #111827);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.info-page-tab.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #fff;
+}
+.info-page-body {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--ink);
+}
+.info-page-body h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+.info-page-body ul {
+  padding-left: 18px;
+  margin: 8px 0;
+}
+.info-page-body li {
+  margin-bottom: 6px;
+}
+

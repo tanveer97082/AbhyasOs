@@ -14,6 +14,7 @@ import java.io.FileOutputStream
 import java.net.HttpURLConnection
 import java.net.URL
 import java.util.Locale
+import java.util.concurrent.atomic.AtomicInteger
 
 /**
  * On-demand offline Urdu (Nastaliq / Arabic script) OCR powered by Tesseract4Android.
@@ -40,6 +41,16 @@ object UrduOcrHelper {
         "release-assets.githubusercontent.com",
         "github-releases.githubusercontent.com"
     )
+
+    private val activeOcrCount = AtomicInteger(0)
+
+    fun clearCacheIfIdle(context: Context? = null): Boolean {
+        if (activeOcrCount.get() > 0) return false
+        context?.let {
+            runCatching { File(it.applicationContext.cacheDir, "ocr_captures").deleteRecursively() }
+        }
+        return true
+    }
 
     private fun isAllowedOcrUrl(rawUrl: String): Boolean {
         return try {
@@ -216,6 +227,7 @@ object UrduOcrHelper {
     }
 
     private fun runTesseractUrdu(context: Context, bitmap: Bitmap): String {
+        activeOcrCount.incrementAndGet()
         val dataPath = context.filesDir.absolutePath
         val tess = TessBaseAPI()
         return try {
@@ -233,6 +245,7 @@ object UrduOcrHelper {
                 .trim()
         } finally {
             runCatching { tess.recycle() }
+            activeOcrCount.decrementAndGet()
         }
     }
 

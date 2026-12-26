@@ -1,0 +1,477 @@
+// ---------------- Team Study Hub ----------------
+function initTeam() {
+  const details = document.getElementById('teamDetails');
+  const codeInput = document.getElementById('teamCodeInput');
+  const teamClassSel = document.getElementById('teamCreateClass');
+  const teamSubjSel = document.getElementById('teamCreateSubject');
+
+  let teamSubjectsAbort = null;
+  async function refreshTeamSubjects() {
+    if (!teamClassSel || !teamSubjSel) return;
+    if (teamSubjectsAbort) teamSubjectsAbort.abort();
+    teamSubjectsAbort = new AbortController();
+    try {
+      const res = await api(`/api/subjects?class=${encodeURIComponent(teamClassSel.value)}&compact=1`, { signal: teamSubjectsAbort.signal });
+      const list = res.subjects || [];
+      clear(teamSubjSel);
+      teamSubjSel.appendChild(el('option', { value: '', text: medium === 'hi' ? 'विषय चुनें…' : 'Select subject…' }));
+      for (const s of list) {
+        const label = medium === 'hi' ? `${s.h || s.e} (${s.e || s.i})` : `${s.e || s.h}`;
+        teamSubjSel.appendChild(el('option', { value: s.i, text: label }));
+      }
+    } catch (_e) { /* keep existing */ }
+  }
+
+  if (teamClassSel) {
+    teamClassSel.addEventListener('change', refreshTeamSubjects);
+  }
+  refreshTeamSubjects();
+
+  function buildLiveInviteUrl(t) {
+    if (t.inviteUrl && /^https?:\/\//i.test(t.inviteUrl)) return t.inviteUrl;
+    const origin = (t.appOrigin || window.location.origin).replace(/\/+$/, '');
+    return `${origin}/?team=${encodeURIComponent(t.code)}`;
+  }
+
+  function renderTeam(data) {
+    const t = data.team;
+    const inviteUrl = buildLiveInviteUrl(t);
+    const isHi = medium === 'hi';
+    details.hidden = false;
+    clear(details);
+
+    const inviteCard = el('div', { class: 'team-invite-card' },
+      el('div', { class: 'team-invite-top' },
+        el('div', { class: 'stack', style: 'gap:4px;' },
+          el('div', { class: 'actions' },
+            el('span', { class: 'badge', text: isHi ? `टीम लॉबी · ${t.memberCount ?? 1}/${t.maxMembers ?? 50}` : `LIVE LOBBY · ${t.memberCount ?? 1}/${t.maxMembers ?? 50} Joined` }),
+            el('span', { class: 'badge badge-spark', text: `${t.classId} · ${t.subjectId} · ${String(t.tier).toUpperCase()}` })
+          ),
+          el('h2', { style: 'margin:4px 0 0;', text: t.name }),
+          t.ownerName ? el('p', { class: 'muted', style: 'margin:0;', text: `${isHi ? 'होस्ट' : 'Host'}: ${t.ownerName}` }) : null
+        ),
+        el('a', {
+          class: 'btn btn-primary',
+          href: `/cbt?team=${encodeURIComponent(t.code)}&class=${encodeURIComponent(t.classId)}&subject=${encodeURIComponent(t.subjectId)}&tier=${encodeURIComponent(t.tier)}`,
+          text: isHi ? '▶ टीम टेस्ट शुरू करें' : '▶ Start Team Test',
+        })
+      ),
+      el('div', { class: 'team-code-banner' },
+        el('div', {},
+          el('div', { class: 'muted', style: 'font-size:11px;font-weight:700;text-transform:uppercase;', text: isHi ? 'रूम कोड' : 'Room Code' }),
+          el('div', { class: 'team-code-mono', text: t.code })
+        ),
+        el('div', { class: 'team-invite-url', text: inviteUrl }),
+        el('div', { class: 'actions no-print' },
+          el('button', {
+            type: 'button',
+            class: 'btn btn-sm btn-primary',
+            text: isHi ? 'लिंक कॉपी करें' : 'Copy Invite Link',
+            onclick: () => copyText(inviteUrl, isHi ? 'टीम इनवाइट लिंक कॉपी हुआ!' : 'Invite link copied!'),
+          }),
+          el('button', {
+            type: 'button',
+            class: 'btn btn-sm',
+            text: isHi ? 'कोड कॉपी' : 'Copy Code',
+            onclick: () => copyText(t.code, isHi ? `कोड ${t.code} कॉपी हुआ!` : `Code ${t.code} copied!`),
+          }),
+          el('a', {
+            class: 'btn btn-sm',
+            href: `https://wa.me/?text=${encodeURIComponent(`Join my AbhyasOS Team Test (${t.name} · ${t.subjectId} ${String(t.tier).toUpperCase()})! Code: ${t.code}\n${inviteUrl}`)}`,
+            target: '_blank',
+            rel: 'noopener noreferrer',
+            text: isHi ? 'WhatsApp पर भेजें' : 'WhatsApp Share',
+          }),
+          el('button', {
+            type: 'button',
+            class: 'btn btn-sm',
+            text: isHi ? 'शेयर करें' : 'Share',
+            onclick: async () => {
+              const msg = `Join my AbhyasOS Team Test (${t.name} · ${t.subjectId} ${String(t.tier).toUpperCase()})! Code: ${t.code}\n${inviteUrl}`;
+              if (navigator.share) {
+                try { await navigator.share({ title: `AbhyasOS Team: ${t.name}`, text: msg, url: inviteUrl }); return; } catch { /* fall through */ }
+              }
+              copyText(msg, isHi ? 'शेयर संदेश कॉपी किया गया!' : 'Share message copied!');
+            },
+          })
+        )
+      )
+    );
+
+    if (Array.isArray(data.leaderboard)) {
+      const tbody = el('tbody');
+      data.leaderboard.forEach((m, i) => {
+        tbody.appendChild(el('tr', {},
+          el('td', { text: `#${i + 1}` }),
+          el('td', { text: m.name }),
+          el('td', { text: m.role }),
+          el('td', { text: String(m.best_score) }),
+          el('td', { text: String(m.tests_taken) })
+        ));
+      });
+      inviteCard.appendChild(el('div', { class: 'table-wrap' },
+        el('table', {},
+          el('thead', {}, el('tr', {},
+            el('th', { text: 'Rank' }),
+            el('th', { text: 'Student' }),
+            el('th', { text: 'Role' }),
+            el('th', { text: 'Best Score' }),
+            el('th', { text: 'Tests' })
+          )),
+          tbody
+        )
+      ));
+    }
+
+    details.appendChild(inviteCard);
+  }
+
+  async function lookup(code) {
+    if (!code) return;
+    try {
+      const data = await api(`/api/team/${encodeURIComponent(code)}`);
+      renderTeam(data);
+      setStatus('teamStatus', `Loaded team lobby ${data.team.code}.`, 'ok');
+    } catch (err) {
+      setStatus('teamStatus', err.message, 'error');
+    }
+  }
+
+  document.getElementById('teamCreateForm')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!authToken && !currentUser) { openAuthModal(); return; }
+    const fd = new FormData(e.target);
+    try {
+      const data = await api('/api/team/create', {
+        method: 'POST',
+        body: {
+          name: String(fd.get('name')),
+          class: String(fd.get('class')),
+          subject: String(fd.get('subject')),
+          tier: String(fd.get('tier')),
+          maxMembers: Number(fd.get('maxMembers') || 50),
+        },
+      });
+      codeInput.value = data.team.code;
+      await lookup(data.team.code);
+      toast(medium === 'hi' ? `टीम रूम ${data.team.code} तैयार है!` : `Team room ${data.team.code} created!`, 'ok');
+    } catch (err) {
+      setStatus('teamStatus', err.message, 'error');
+    }
+  });
+
+  document.getElementById('teamJoinForm')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!authToken && !currentUser) { openAuthModal(); return; }
+    const code = codeInput.value.trim().toUpperCase();
+    try {
+      await api('/api/team/join', { method: 'POST', body: { code } });
+      await lookup(code);
+      toast(medium === 'hi' ? `टीम ${code} से जुड़े!` : `Joined team ${code}!`, 'ok');
+    } catch (err) {
+      setStatus('teamStatus', err.message, 'error');
+    }
+  });
+
+  document.getElementById('teamLookupBtn')?.addEventListener('click', () => lookup(codeInput.value.trim().toUpperCase()));
+  if (codeInput.value.trim()) lookup(codeInput.value.trim().toUpperCase());
+}
+
+// ---------------- Cookie / Privacy Consent Banner ----------------
+function initCookieBanner() {
+  const banner = document.getElementById('cookieBanner');
+  const acceptBtn = document.getElementById('cookieAcceptBtn');
+  if (!banner || !acceptBtn) return;
+  try {
+    if (localStorage.getItem('abhyas_cookie_consent') === 'true') {
+      banner.hidden = true;
+      return;
+    }
+  } catch { /* localStorage unavailable; show banner once per session */ }
+  banner.hidden = false;
+  acceptBtn.addEventListener('click', () => {
+    try { localStorage.setItem('abhyas_cookie_consent', 'true'); } catch { /* ignore */ }
+    banner.hidden = true;
+  });
+}
+
+// ---------------- Settings / Profile Page ----------------
+function initSettings() {
+  const { api, el, clear, setStatus, toast } = ctx();
+  const form = document.getElementById('profileForm');
+  const msg = document.getElementById('profileMsg');
+  const saveBtn = document.getElementById('profileSaveBtn');
+  const status = document.getElementById('settingsStatus');
+  const districtSel = document.getElementById('biharDistrictSelect');
+  const avatarPicker = document.getElementById('avatarPicker');
+  const avatarInput = document.getElementById('avatarInput');
+  const settingsThemeSel = document.getElementById('settingsThemeSelect');
+  const isHi = medium === 'hi';
+  if (!form || !saveBtn) return;
+
+  const GUEST_PROFILE_KEY = 'abhyas_php_profile';
+
+  function setFormVal(name, value) {
+    const input = form.elements[name];
+    if (!input) return;
+    if (input.type === 'checkbox') input.checked = !!value;
+    else input.value = value ?? '';
+  }
+
+  function syncAvatarSelection(val) {
+    const target = String(val || '').trim();
+    if (avatarInput && avatarInput.value !== target) avatarInput.value = target;
+    if (!avatarPicker) return;
+    const radios = Array.from(avatarPicker.querySelectorAll('[data-avatar-id]'));
+    let anyChecked = false;
+    radios.forEach((btn) => {
+      const selected = btn.dataset.avatarId === target;
+      if (selected) anyChecked = true;
+      btn.classList.toggle('is-selected', selected);
+      btn.setAttribute('role', 'radio');
+      btn.setAttribute('aria-checked', selected ? 'true' : 'false');
+      btn.setAttribute('tabindex', selected ? '0' : '-1');
+    });
+    if (!anyChecked && radios.length > 0) {
+      radios[0].setAttribute('tabindex', '0');
+    }
+  }
+
+  if (avatarPicker) {
+    const selectAvatarBtn = (btn) => {
+      if (!btn) return;
+      const id = btn.dataset.avatarId || '';
+      if (avatarInput) avatarInput.value = id;
+      setFormVal('avatar', id);
+      syncAvatarSelection(id);
+    };
+    avatarPicker.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-avatar-id]');
+      if (btn) selectAvatarBtn(btn);
+    });
+    avatarPicker.addEventListener('keydown', (e) => {
+      const btn = e.target.closest('[data-avatar-id]');
+      if (!btn) return;
+      const radios = Array.from(avatarPicker.querySelectorAll('[data-avatar-id]'));
+      const curIdx = radios.indexOf(btn);
+      if (curIdx === -1 || radios.length === 0) return;
+      let nextIdx = curIdx;
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') nextIdx = (curIdx + 1) % radios.length;
+      else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') nextIdx = (curIdx - 1 + radios.length) % radios.length;
+      else if (e.key === 'Home') nextIdx = 0;
+      else if (e.key === 'End') nextIdx = radios.length - 1;
+      else return;
+      e.preventDefault();
+      selectAvatarBtn(radios[nextIdx]);
+      radios[nextIdx].focus();
+    });
+  }
+
+  if (settingsThemeSel) {
+    settingsThemeSel.value = currentTheme;
+    settingsThemeSel.addEventListener('change', (e) => {
+      applyTheme(e.target.value);
+    });
+  }
+
+  async function loadProfileOptions() {
+    try {
+      const opts = await api('/api/profile/options');
+      if (districtSel && districtSel.tagName === 'SELECT' && Array.isArray(opts.biharDistricts) && districtSel.options.length <= 1) {
+        const curVal = districtSel.value;
+        clear(districtSel);
+        districtSel.appendChild(el('option', { value: '', text: isHi ? 'ज़िला चुनें…' : 'Select Bihar district…' }));
+        for (const d of opts.biharDistricts) {
+          districtSel.appendChild(el('option', { value: d, text: d }));
+        }
+        if (curVal) districtSel.value = curVal;
+      }
+      if (avatarPicker && Array.isArray(opts.avatars) && !avatarPicker.querySelector('[data-avatar-id]')) {
+        clear(avatarPicker);
+        for (const av of opts.avatars) {
+          const btn = el('button', {
+            type: 'button',
+            class: 'avatar-choice-btn',
+            'data-avatar-id': av.id,
+            role: 'radio',
+            'aria-checked': 'false',
+            tabindex: '-1',
+          });
+          const badge = el('span', { class: 'avatar-badge', style: `background:linear-gradient(135deg,${av.bgA},${av.bgB});color:${av.fg};` });
+          badge.appendChild(sanitizeHtmlToFragment(`<svg viewBox="0 0 40 40" width="32" height="32" aria-hidden="true">${av.glyph || ''}</svg>`));
+          btn.appendChild(badge);
+          btn.appendChild(el('span', { text: isHi ? (av.labelHi || av.labelEn) : (av.labelEn || av.id) }));
+          avatarPicker.appendChild(btn);
+        }
+      }
+    } catch { /* options optional */ }
+  }
+
+  function readGuestProfile() {
+    try {
+      return JSON.parse(localStorage.getItem(GUEST_PROFILE_KEY) || 'null') || {};
+    } catch { return {}; }
+  }
+
+  function writeGuestProfile(payload) {
+    try {
+      const prev = readGuestProfile();
+      localStorage.setItem(GUEST_PROFILE_KEY, JSON.stringify({ ...prev, ...payload }));
+    } catch { /* ignore */ }
+  }
+
+  async function loadProfile() {
+    await loadProfileOptions();
+    if (!authToken && !currentUser) {
+      const gp = readGuestProfile();
+      setFormVal('name', gp.name || '');
+      setFormVal('email', gp.email || '');
+      setFormVal('studentClass', gp.studentClass || gp.student_class || 'class12');
+      setFormVal('board', gp.board || 'bseb');
+      setFormVal('medium', gp.medium || medium);
+      setFormVal('targetExam', gp.targetExam || gp.target_exam || '');
+      setFormVal('biharDistrict', gp.biharDistrict || gp.bihar_district || '');
+      setFormVal('dailyGoal', gp.dailyGoal ?? gp.daily_goal ?? '');
+      setFormVal('avatar', gp.avatar || '');
+      setFormVal('phone', gp.phone || '');
+      setFormVal('city', gp.city || '');
+      syncAvatarSelection(gp.avatar || '');
+      if (status) setStatus('settingsStatus', isHi ? 'अतिथि प्रोफ़ाइल (स्थानीय रूप से सहेजा गया)। सिंक करने के लिए साइन इन करें।' : 'Guest mode: profile loads and saves locally. Sign in to sync across devices.', '');
+      return;
+    }
+    try {
+      const res = await api('/api/profile');
+      const p = res.profile || {};
+      setFormVal('name', p.name);
+      setFormVal('email', p.email);
+      setFormVal('studentClass', p.student_class);
+      setFormVal('board', p.board);
+      setFormVal('medium', p.medium);
+      setFormVal('targetExam', p.target_exam);
+      setFormVal('biharDistrict', p.bihar_district);
+      setFormVal('dailyGoal', p.daily_goal);
+      setFormVal('avatar', p.avatar);
+      setFormVal('phone', p.phone);
+      setFormVal('city', p.city);
+      syncAvatarSelection(p.avatar);
+      if (status) setStatus('settingsStatus', isHi ? 'प्रोफ़ाइल लोड हो गया है।' : 'Profile loaded.', 'ok');
+    } catch (err) {
+      if (err.status === 401) {
+        const gp = readGuestProfile();
+        setFormVal('name', gp.name || '');
+        setFormVal('studentClass', gp.studentClass || 'class12');
+        setFormVal('board', gp.board || 'bseb');
+        setFormVal('medium', gp.medium || medium);
+        setFormVal('targetExam', gp.targetExam || '');
+        setFormVal('biharDistrict', gp.biharDistrict || '');
+        setFormVal('dailyGoal', gp.dailyGoal ?? '');
+        setFormVal('avatar', gp.avatar || '');
+        setFormVal('phone', gp.phone || '');
+        setFormVal('city', gp.city || '');
+        syncAvatarSelection(gp.avatar || '');
+        if (status) setStatus('settingsStatus', isHi ? 'अतिथि प्रोफ़ाइल स्थानीय ब्राउज़र में सहेजा जाएगा।' : 'Guest mode: changes save locally in this browser.', '');
+        return;
+      }
+      if (status) setStatus('settingsStatus', err.message, 'error');
+    }
+  }
+
+  saveBtn.addEventListener('click', async (e) => {
+    e.preventDefault();
+    const fd = new FormData(form);
+    const payload = {
+      name: String(fd.get('name') || '').trim(),
+      studentClass: String(fd.get('studentClass') || 'class12').trim(),
+      board: String(fd.get('board') || 'bseb').trim(),
+      medium: String(fd.get('medium') || 'hi').trim(),
+      targetExam: String(fd.get('targetExam') || '').trim(),
+      biharDistrict: String(fd.get('biharDistrict') || '').trim(),
+      dailyGoal: String(fd.get('dailyGoal') || '').trim(),
+      avatar: String(avatarInput?.value || fd.get('avatar') || '').trim(),
+      phone: String(fd.get('phone') || '').trim(),
+      city: String(fd.get('city') || '').trim(),
+    };
+    if (!authToken && !currentUser) {
+      writeGuestProfile(payload);
+      updateSessionUi();
+      if (msg) { msg.textContent = isHi ? 'अतिथि प्रोफ़ाइल इस ब्राउज़र में सेव हो गया।' : 'Guest profile saved locally in this browser.'; msg.className = 'muted'; }
+      toast(isHi ? 'प्रोफ़ाइल स्थानीय रूप से सेव हुआ।' : 'Profile saved locally.', 'ok');
+      if (status) setStatus('settingsStatus', isHi ? 'स्थानीय प्रोफ़ाइल अपडेट हुआ।' : 'Local profile updated.', 'ok');
+      return;
+    }
+    try {
+      await api('/api/profile', { method: 'PUT', body: payload });
+      writeGuestProfile(payload);
+      if (currentUser) {
+        if (payload.name) currentUser.name = payload.name;
+        if (payload.studentClass) currentUser.student_class = payload.studentClass;
+        updateSessionUi();
+      }
+      if (msg) { msg.textContent = isHi ? 'प्रोफ़ाइल सेव कर दिया गया है।' : 'Profile saved.'; msg.className = 'muted'; }
+      toast(isHi ? 'प्रोफ़ाइल सेव हो गया।' : 'Profile saved.', 'ok');
+      if (status) setStatus('settingsStatus', isHi ? 'प्रोफ़ाइल अपडेट हुआ।' : 'Profile updated.', 'ok');
+    } catch (err) {
+      if (err.status === 401) {
+        writeGuestProfile(payload);
+        updateSessionUi();
+        if (msg) { msg.textContent = isHi ? 'अतिथि प्रोफ़ाइल स्थानीय रूप से सेव हुआ।' : 'Saved locally (guest session).'; msg.className = 'muted'; }
+        toast(isHi ? 'स्थानीय रूप से सेव हुआ।' : 'Saved locally.', 'ok');
+        return;
+      }
+      if (msg) { msg.textContent = err.message; msg.className = 'muted is-error'; }
+      if (status) setStatus('settingsStatus', err.message, 'error');
+      toast(err.message, 'error');
+    }
+  });
+
+  document.getElementById('profileResetBtn')?.addEventListener('click', () => { form.reset(); loadProfile(); });
+
+  // ---- Self-service password reset ----
+  const reqForm = document.getElementById('resetRequestForm');
+  const resetForm = document.getElementById('resetForm');
+  const reqMsg = document.getElementById('resetRequestMsg');
+  const resetMsg = document.getElementById('resetMsg');
+  const resetCancel = document.getElementById('resetCancelBtn');
+
+  if (reqForm) {
+    reqForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const fd = new FormData(reqForm);
+      try {
+        const res = await api('/api/auth/password-reset-request', { method: 'POST', body: { email: String(fd.get('email') || '') } });
+        if (reqMsg) { reqMsg.textContent = res.message || (isHi ? 'रिसेट लिंक भेज दिया गया है।' : 'Reset link issued.'); reqMsg.className = 'status is-ok'; }
+        if (resetForm) {
+          resetForm.hidden = false;
+          const devTok = res.dev_reset_token || res.reset_token || '';
+          const tokInput = resetForm.elements['token'];
+          if (tokInput && devTok) tokInput.value = devTok;
+        }
+        toast(isHi ? 'रीसेट अनुरोध स्वीकार किया गया।' : 'Password reset requested.', 'ok');
+      } catch (err) {
+        if (reqMsg) { reqMsg.textContent = err.message; reqMsg.className = 'status is-error'; }
+        toast(err.message, 'error');
+      }
+    });
+  }
+
+  if (resetForm) {
+    resetForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const fd = new FormData(resetForm);
+      try {
+        const res = await api('/api/auth/password-reset', { method: 'POST', body: { token: String(fd.get('token') || ''), password: String(fd.get('password') || '') } });
+        if (resetMsg) { resetMsg.textContent = res.message || (isHi ? 'पासवर्ड रिसेट हो गया है।' : 'Password reset.'); resetMsg.className = 'status is-ok'; }
+        resetForm.reset();
+        resetForm.hidden = true;
+        toast(isHi ? 'पासवर्ड रिसेट हो गया।' : 'Password reset.', 'ok');
+      } catch (err) {
+        if (resetMsg) { resetMsg.textContent = err.message; resetMsg.className = 'status is-error'; }
+        toast(err.message, 'error');
+      }
+    });
+    resetCancel?.addEventListener('click', () => { resetForm.reset(); resetForm.hidden = true; if (resetMsg) resetMsg.textContent = ''; });
+  }
+
+  loadProfile();
+  hydrateApkCards();
+}

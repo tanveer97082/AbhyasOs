@@ -8,16 +8,17 @@ import { renderAbhyasOsLogoHtml } from './abhyasBrand';
 
 export interface AuthGateDeps {
   state: AppState;
-  ui: (en: string, hi: string) => string;
+  ui: (_en: string, _hi: string) => string;
   renderApp: () => void;
   renderGetAndroidAppCardHtml: () => string;
   isEyeShieldOn: () => boolean;
-  applyEyeShield: (on: boolean) => void;
-  saveSettings: (s: StoredSettings) => void;
-  applyDocumentTheme: (mode: ThemeMode, accentColor: string, uiScale: number, animate?: boolean) => void;
+  applyEyeShield: (_on: boolean) => void;
+  saveSettings: (_s: StoredSettings) => void;
+  applyDocumentTheme: (_mode: ThemeMode, _accentColor: string, _uiScale: number, _animate?: boolean) => void;
   getVisibleSubjects: () => SubjectSummary[];
-  isSubjectEnabled: (subjectId: string) => boolean;
+  isSubjectEnabled: (_subjectId: string) => boolean;
   handleGoogleMasterSignIn: () => Promise<void>;
+  prewarmSubjectsIndex?: () => void;
 }
 
 // Sign-in card stays collapsed on the gate until the top-bar Sign In button is pressed.
@@ -480,6 +481,7 @@ export function bindAuthGateEvents(deps: AuthGateDeps): void {
     getVisibleSubjects,
     isSubjectEnabled,
     handleGoogleMasterSignIn,
+    prewarmSubjectsIndex,
   } = deps;
 
   document.getElementById('btnGateLangToggle')?.addEventListener('click', () => {
@@ -555,6 +557,7 @@ export function bindAuthGateEvents(deps: AuthGateDeps): void {
   });
   // Ask class/board before opening class-specific sample content.
   const openGuestPicker = (targetTab: ActiveTab) => {
+    prewarmSubjectsIndex?.();
     pushOrReplaceGateWindow('guest-picker');
     gateAuthCardOpen = false;
     guestPickerTargetTab = targetTab;

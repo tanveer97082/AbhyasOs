@@ -1,4 +1,6 @@
+import { spawn } from 'node:child_process';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { test, expect } from '@playwright/test';
 
@@ -6,8 +8,134 @@ const ROOT = process.cwd();
 const ASSETS_DIR = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets');
 const NOTES_DIR = path.join(ASSETS_DIR, 'notes_data');
 const SCREENSHOTS_DIR = path.join(ROOT, 'playwright-artifacts', 'screenshots');
+const AUTH_EMULATOR_ORIGIN = 'http://127.0.0.1:9099';
+const CI_AUTH_PASSWORD = 'CiTestPassword123!';
 
 fs.mkdirSync(SCREENSHOTS_DIR, { recursive: true });
+
+function readFirebaseProjectId() {
+  try {
+    const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'firebase-applet-config.json'), 'utf8'));
+    if (cfg && typeof cfg.projectId === 'string' && cfg.projectId.trim()) {
+      return cfg.projectId.trim();
+    }
+  } catch {
+    // fallback for checkouts without firebase-applet-config.json
+  }
+  return 'demo-abhyasos';
+}
+
+const FIREBASE_PROJECT_ID = readFirebaseProjectId();
+let spawnedEmulatorProc = null;
+
+async function isAuthEmulatorUp() {
+  try {
+    const res = await fetch(`${AUTH_EMULATOR_ORIGIN}/`, { signal: AbortSignal.timeout(1000) });
+    return res.ok || res.status < 500;
+  } catch {
+    return false;
+  }
+}
+
+async function seedAuthEmulatorUsers() {
+  const accountsUrl = `${AUTH_EMULATOR_ORIGIN}/identitytoolkit.googleapis.com/v1/projects/${FIREBASE_PROJECT_ID}/accounts?key=emulator`;
+  const clearUrl = `${AUTH_EMULATOR_ORIGIN}/emulator/v1/projects/${FIREBASE_PROJECT_ID}/accounts`;
+  await fetch(clearUrl, {
+    method: 'DELETE',
+    headers: { Authorization: 'Bearer owner' },
+  }).catch(() => undefined);
+
+  const users = [
+    {
+      localId: 'ci_student_1',
+      email: 'student@abhyasos.test',
+      password: CI_AUTH_PASSWORD,
+      displayName: 'CI Student',
+      emailVerified: true,
+    },
+    {
+      localId: 'ci_admin_1',
+      email: 'admin@abhyasos.test',
+      password: CI_AUTH_PASSWORD,
+      displayName: 'CI Admin',
+      emailVerified: true,
+    },
+  ];
+  for (const user of users) {
+    const res = await fetch(accountsUrl, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: 'Bearer owner',
+      },
+      body: JSON.stringify(user),
+    });
+    if (!res.ok) {
+      throw new Error(`Failed to seed Auth Emulator user ${user.localId}: HTTP ${res.status} ${await res.text()}`);
+    }
+  }
+}
+
+async function ensureAuthEmulatorAndSeed() {
+  if (!(await isAuthEmulatorUp())) {
+    const cfgPath = path.join(ROOT, 'services', 'firebase', 'firebase.json');
+    const logs = [];
+    const emuEnv = { ...process.env };
+    delete emuEnv.NODE_OPTIONS;
+    const child = spawn(
+      'firebase',
+      ['emulators:start', '--only', 'auth', '--config', cfgPath, '--project', FIREBASE_PROJECT_ID],
+      {
+        cwd: os.tmpdir(),
+        env: emuEnv,
+        stdio: ['ignore', 'pipe', 'pipe'],
+      },
+    );
+    child.stdout?.on('data', (chunk) => logs.push(String(chunk)));
+    child.stderr?.on('data', (chunk) => logs.push(String(chunk)));
+    spawnedEmulatorProc = child;
+
+    const deadline = Date.now() + 60_000;
+    while (Date.now() < deadline) {
+      if (await isAuthEmulatorUp()) break;
+      if (child.exitCode !== null) {
+        throw new Error(`Firebase Auth Emulator exited early (${child.exitCode}): ${logs.join('')}`);
+      }
+      await new Promise((r) => setTimeout(r, 300));
+    }
+    if (!(await isAuthEmulatorUp())) {
+      throw new Error(`Firebase Auth Emulator did not start within 60s: ${logs.join('')}`);
+    }
+  }
+  await seedAuthEmulatorUsers();
+}
+
+async function signInWithAuthEmulatorGate(page, email, password) {
+  await page.waitForSelector('.bottom-nav, #btnGateSignInPill', { timeout: 25_000 });
+  if ((await page.locator('.bottom-nav').count()) > 0) return;
+
+  await page.locator('#btnGateSignInPill').click();
+  await page.locator('#inpGateEmail').waitFor({ state: 'visible', timeout: 10_000 });
+  await page.locator('#inpGateEmail').fill(email);
+  await page.locator('#inpGatePassword').fill(password);
+  const consent = page.locator('#chkGateGuardianConsent');
+  if (!(await consent.isChecked())) {
+    await consent.check();
+  }
+  await page.locator('#btnGateSignIn').click();
+  await page.locator('.bottom-nav').waitFor({ state: 'visible', timeout: 25_000 });
+}
+
+test.afterAll(async () => {
+  if (spawnedEmulatorProc && spawnedEmulatorProc.exitCode === null) {
+    spawnedEmulatorProc.kill('SIGTERM');
+    await new Promise((r) => setTimeout(r, 500));
+    if (spawnedEmulatorProc.exitCode === null) {
+      spawnedEmulatorProc.kill('SIGKILL');
+    }
+    spawnedEmulatorProc = null;
+  }
+});
 
 function loadPortalFixtures() {
   const subjectsIndexRaw = fs.readFileSync(path.join(NOTES_DIR, 'subjects_index.json'), 'utf8');
@@ -51,15 +179,43 @@ async function routeEdgeContent(page) {
   await page.route('https://abhyasos.dpdns.org/**', async (route) => {
     const url = new URL(route.request().url());
     const rel = url.pathname.replace(/^\/(?:api\/content|r2)\//, '');
-    const file = path.join(ASSETS_DIR, rel);
-    const fixtureFile = path.join(ROOT, 'tests', 'fixtures', rel);
-    if (fs.existsSync(file)) {
-      await route.fulfill({ status: 200, contentType: 'application/json', body: fs.readFileSync(file) });
-    } else if (fs.existsSync(fixtureFile)) {
-      await route.fulfill({ status: 200, contentType: 'application/json', body: fs.readFileSync(fixtureFile) });
-    } else {
-      await route.fulfill({ status: 404, contentType: 'application/json', body: '{}' });
+    const candidates = [
+      path.join(ASSETS_DIR, rel),
+      path.join(NOTES_DIR, rel),
+      path.join(ROOT, 'tests', 'fixtures', rel),
+      path.join(ROOT, 'tests', 'fixtures', 'notes_data', rel),
+    ];
+    const hit = candidates.find((p) => fs.existsSync(p) && fs.statSync(p).isFile());
+    if (hit) {
+      await route.fulfill({ status: 200, contentType: 'application/json', body: fs.readFileSync(hit) });
+      return;
     }
+    if (rel === 'bundles/index.json') {
+      await route.fulfill({ status: 200, contentType: 'application/json', body: '{"bundles":[]}' });
+      return;
+    }
+    if (rel.startsWith('model_papers/') || rel.startsWith('practice_bank/')) {
+      await route.fulfill({ status: 200, contentType: 'application/json', body: '[]' });
+      return;
+    }
+    const chMatch = rel.match(/ch(\d+)\.json$/);
+    if (chMatch) {
+      const chId = Number(chMatch[1]);
+      await route.fulfill({
+        status: 200,
+        contentType: 'application/json',
+        body: JSON.stringify({
+          id: chId,
+          titleHindi: `अध्याय ${chId}`,
+          titleEnglish: `Chapter ${chId}`,
+          mcqs: [],
+          shortQuestions: [],
+          longQuestions: [],
+        }),
+      });
+      return;
+    }
+    await route.fulfill({ status: 404, contentType: 'application/json', body: '{}' });
   });
 }
 
@@ -532,9 +688,8 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
     expect(downloads[0].href).toBe(fakeApkUrl);
   });
 
-  // Needs a signed-in shell: the web auth gate blocks the cached-profile path
-  // in this hermetic run (no auth mock/emulator), so prefetch never schedules.
-  test.fixme('background content prefetch warms edge cache per-uid and serves second load from cache', async ({ page }) => {
+  test('background content prefetch warms edge cache per-uid and serves second load from cache', async ({ page }) => {
+    await ensureAuthEmulatorAndSeed();
     let ch01NetworkCalls = 0;
     page.on('request', (req) => {
       if (req.url().includes('/biology/ch01.json')) ch01NetworkCalls += 1;
@@ -542,6 +697,7 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
     await routeEdgeContent(page);
     await seedCachedStudentProfile(page);
     await page.goto('/', { waitUntil: 'domcontentloaded' });
+    await signInWithAuthEmulatorGate(page, 'student@abhyasos.test', CI_AUTH_PASSWORD);
 
     await page.waitForFunction(
       () => {
@@ -562,26 +718,30 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
     expect(callsAfterWarm).toBeGreaterThanOrEqual(1);
 
     await page.reload({ waitUntil: 'domcontentloaded' });
+    await page.locator('.bottom-nav').waitFor({ state: 'visible', timeout: 15000 });
     await page.waitForTimeout(2500);
     expect(ch01NetworkCalls).toBe(callsAfterWarm);
   });
 
-  // Needs a signed-in shell for the nav drawer; auth gate blocks it hermetically.
-  test.fixme('feature_controls gates theme_picker, allowedThemes subset, and ai_tutor', async ({ page }) => {
+  test('feature_controls gates theme_picker, allowedThemes subset, and ai_tutor', async ({ page }) => {
+    await ensureAuthEmulatorAndSeed();
     await routeEdgeContent(page);
     await seedCachedStudentProfile(page);
     await page.addInitScript(() => {
-      localStorage.setItem('abhyasos.featureControls.v1', JSON.stringify({
-        version: 1,
-        allowedThemes: ['abhyas-dark', 'editorial'],
-        scopes: {
-          class_12: {
-            ai_tutor: false,
+      if (!localStorage.getItem('abhyasos.featureControls.v1')) {
+        localStorage.setItem('abhyasos.featureControls.v1', JSON.stringify({
+          version: 1,
+          allowedThemes: ['abhyas-dark', 'editorial'],
+          scopes: {
+            class_12: {
+              ai_tutor: false,
+            },
           },
-        },
-      }));
+        }));
+      }
     });
     await page.goto('/', { waitUntil: 'domcontentloaded' });
+    await signInWithAuthEmulatorGate(page, 'student@abhyasos.test', CI_AUTH_PASSWORD);
     await page.locator('#btnOpenNavDrawer').waitFor({ state: 'visible', timeout: 15000 });
     await page.locator('#btnOpenNavDrawer').click();
     await expect(page.locator('#btnNavDrawerOpenTutor')).toHaveCount(0);
@@ -598,6 +758,7 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
       }));
     });
     await page.reload({ waitUntil: 'domcontentloaded' });
+    await page.locator('#btnOpenNavDrawer').waitFor({ state: 'visible', timeout: 15000 });
     await page.locator('#btnOpenNavDrawer').click();
     await page.locator('#btnNavDrawerSettings').click();
     await expect(page.locator('[data-toggle-settings-dd="theme"]')).toHaveCount(0);

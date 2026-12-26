@@ -51,6 +51,7 @@ jobs:
           node scripts/sync-and-manifest.mjs --check
           npm run test:portal
           npm run security:check
+          node scripts/check-kotlin-hygiene.mjs
           npm audit --omit=dev --audit-level=high || echo "::warning::npm audit found high/critical advisories in web-preview dependencies."
 
       - name: Fail if committed WebView assets are stale vs source
@@ -68,6 +69,7 @@ jobs:
       - name: Run Browser UI & Mobile Glitch Scan (Playwright Chromium)
         run: |
           npx playwright install --with-deps chromium
+          npm install -g firebase-tools@13
           npm run test:e2e
 
       - name: Upload Playwright Glitch Report & Screenshots
@@ -252,19 +254,25 @@ jobs:
           export KEY_ALIAS="$ANDROID_KEY_ALIAS"
           export KEY_PASSWORD="$ANDROID_KEY_PASSWORD"
 
-          ./gradlew testDebugUnitTest lintRelease assembleRelease --no-daemon --stacktrace
+          ./gradlew testDebugUnitTest lintRelease assembleRelease bundleRelease --no-daemon --stacktrace
 
           shopt -s nullglob
-          # Single fat/universal APK only: arm64-v8a + armeabi-v7a in one APK, no ABI splits,
-          # and no x86/x86_64 (emulator-only) native payloads.
-          APK_FILES=(app/build/outputs/apk/release/app-release.apk)
-          if [ ${#APK_FILES[@]} -ne 1 ]; then
-            echo "::error::Expected exactly one universal release APK (app-release.apk), found ${#APK_FILES[@]}."
-            ls -R app/build/outputs/apk/release/ || true
-            exit 1
-          fi
-          for APK_FILE in "${APK_FILES[@]}"; do
-            test -f "$APK_FILE"
+          # Per-ABI split APKs (arm64-v8a, armeabi-v7a) + universal APK fallback, plus Play Store AAB.
+          # No x86/x86_64 (emulator-only) native payloads allowed.
+          APK_ARM64="app/build/outputs/apk/release/app-arm64-v8a-release.apk"
+          APK_ARM32="app/build/outputs/apk/release/app-armeabi-v7a-release.apk"
+          APK_UNIV="app/build/outputs/apk/release/app-universal-release.apk"
+          AAB_FILE="app/build/outputs/bundle/release/app-release.aab"
+
+          for REQUIRED_BIN in "$APK_ARM64" "$APK_ARM32" "$APK_UNIV" "$AAB_FILE"; do
+            if [ ! -f "$REQUIRED_BIN" ]; then
+              echo "::error::Missing expected release output: $REQUIRED_BIN"
+              ls -R app/build/outputs/ || true
+              exit 1
+            fi
+          done
+
+          for APK_FILE in "$APK_ARM64" "$APK_ARM32" "$APK_UNIV"; do
             "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$APK_FILE"
 
             BADGING="$("$ANDROID_HOME/build-tools/35.0.0/aapt2" dump badging "$APK_FILE")"
@@ -275,14 +283,31 @@ jobs:
             fi
 
             if unzip -l "$APK_FILE" | grep -E "lib/(x86|x86_64)/"; then
-              echo "::error::x86/x86_64 native libs found in universal APK ($APK_FILE); only arm64-v8a + armeabi-v7a are allowed."
+              echo "::error::x86/x86_64 native libs found in release APK ($APK_FILE); only arm64-v8a and armeabi-v7a are allowed."
               exit 1
             fi
           done
 
+          if unzip -l "$APK_ARM64" | grep -q "lib/armeabi-v7a/"; then
+            echo "::error::arm64-v8a split APK unexpectedly contains armeabi-v7a native libs."
+            exit 1
+          fi
+          if unzip -l "$APK_ARM32" | grep -q "lib/arm64-v8a/"; then
+            echo "::error::armeabi-v7a split APK unexpectedly contains arm64-v8a native libs."
+            exit 1
+          fi
+
+          ARM64_APK_NAME="AbhyasOS-v${ANDROID_VERSION_NAME}-android-arm64-v8a-release.apk"
+          ARM32_APK_NAME="AbhyasOS-v${ANDROID_VERSION_NAME}-android-armeabi-v7a-release.apk"
           UNIVERSAL_APK_NAME="AbhyasOS-v${ANDROID_VERSION_NAME}-android-universal-release.apk"
-          mv "${APK_FILES[0]}" "app/build/outputs/apk/release/$UNIVERSAL_APK_NAME"
-          echo "Universal APK ready: $UNIVERSAL_APK_NAME"
+          RELEASE_AAB_NAME="AbhyasOS-v${ANDROID_VERSION_NAME}-android-release.aab"
+
+          mv "$APK_ARM64" "app/build/outputs/apk/release/$ARM64_APK_NAME"
+          mv "$APK_ARM32" "app/build/outputs/apk/release/$ARM32_APK_NAME"
+          mv "$APK_UNIV" "app/build/outputs/apk/release/$UNIVERSAL_APK_NAME"
+          mv "$AAB_FILE" "app/build/outputs/bundle/release/$RELEASE_AAB_NAME"
+          echo "Release APKs ready: $ARM64_APK_NAME, $ARM32_APK_NAME, $UNIVERSAL_APK_NAME"
+          echo "Release AAB ready: $RELEASE_AAB_NAME"
 
       - name: Upload Android Unit & Launch Test Report
         if: always()
@@ -302,11 +327,18 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
 
-      - name: Upload Signed Release APK Artifact
+      - name: Upload Signed Release APK Artifacts
         uses: actions/upload-artifact@v4
         with:
           name: abhyasos-release-apk
           path: apps/android/app/build/outputs/apk/release/AbhyasOS-*.apk
+          retention-days: 30
+
+      - name: Upload Release App Bundle (AAB)
+        uses: actions/upload-artifact@v4
+        with:
+          name: abhyasos-release-aab
+          path: apps/android/app/build/outputs/bundle/release/AbhyasOS-*.aab
           retention-days: 30
 
   publish_release:
@@ -329,11 +361,16 @@ jobs:
           tag_name: 'v${{ needs.build_native_android_apk.outputs.version_name }}-${{ github.run_number }}'
           name: 'AbhyasOS Android Release ${{ needs.build_native_android_apk.outputs.version_name }} IST (Build #${{ github.run_number }})'
           body: |
-            100% Native Android (Kotlin + Java + XML + Gradle) offline APK build for **AbhyasOS — Science & Entrance Operating System** (`com.abhyasos.prep`), shipped as `AbhyasOS-v${{ needs.build_native_android_apk.outputs.version_name }}-android-universal-release.apk`.
+            100% Native Android (Kotlin + Java + XML + Gradle) offline APK build for **AbhyasOS — Science & Entrance Operating System** (`com.abhyasos.prep`).
+            - **Recommended (64-bit phones):** `AbhyasOS-v${{ needs.build_native_android_apk.outputs.version_name }}-android-arm64-v8a-release.apk`
+            - **32-bit ARM phones:** `AbhyasOS-v${{ needs.build_native_android_apk.outputs.version_name }}-android-armeabi-v7a-release.apk`
+            - **Universal fallback (both ARM ABIs):** `AbhyasOS-v${{ needs.build_native_android_apk.outputs.version_name }}-android-universal-release.apk`
             - All 7 Class 12 Bihar Board subjects (Biology, Physics, Chemistry, Mathematics, Hindi, English, and authentic Nastaliq RTL Urdu) with Hindi/English study medium, Hindi/Urdu toggle, 2011–2026 PYQs, and 63 full-length 70M/100M BSEB Model Sets (strict 35/70 & 50/100 choice rules).
             - Compact mobile-first Test Dashboard, Quick Revision Studio, Pure-White Print Optimizer Studio, Direct APK Sharing, and Offline Library class-pack downloads.
-            - Single universal APK for real phones only: `arm64-v8a` + `armeabi-v7a` together in one APK (no `x86`/`x86_64` emulator payloads, no per-ABI split APKs).
+            - Per-ABI ARM builds (`arm64-v8a` / `armeabi-v7a`, zero `x86`/`x86_64` emulator payloads) + universal fallback; Play Store `.aab` attached as workflow artifact.
             - Reading material ships bundled in the APK and syncs live from the content server; download full class packs anytime via Dashboard → Offline Library for offline study.
           files: |
+            release-artifacts/AbhyasOS-v${{ needs.build_native_android_apk.outputs.version_name }}-android-arm64-v8a-release.apk
+            release-artifacts/AbhyasOS-v${{ needs.build_native_android_apk.outputs.version_name }}-android-armeabi-v7a-release.apk
             release-artifacts/AbhyasOS-v${{ needs.build_native_android_apk.outputs.version_name }}-android-universal-release.apk
           make_latest: true

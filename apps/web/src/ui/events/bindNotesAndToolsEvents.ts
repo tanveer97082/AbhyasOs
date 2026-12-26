@@ -28,96 +28,96 @@ let activeReplaceSlotId: string | null = null;
 
 export interface NotesAndToolsEventsDeps {
   state: AppState;
-  ui: (en: string, hi: string) => string;
+  ui: (_en: string, _hi: string) => string;
   renderApp: () => void;
-  rerenderPreservingScroll: (selector: string) => void;
-  ensureSubjectLoaded: (subjectId: string) => Promise<SubjectFull>;
-  getSelectedChapters: (sub: SubjectFull) => ChapterModel[];
-  isUrduSubjectId: (subjectId: string) => boolean;
-  useEnglishFor: (subjectId: string) => boolean;
+  rerenderPreservingScroll: (_selector: string) => void;
+  ensureSubjectLoaded: (_subjectId: string) => Promise<SubjectFull>;
+  getSelectedChapters: (_sub: SubjectFull) => ChapterModel[];
+  isUrduSubjectId: (_subjectId: string) => boolean;
+  useEnglishFor: (_subjectId: string) => boolean;
   notesContentBuildersDeps: () => NotesContentBuildersDeps;
-  setChapterCompleted: (subjectId: string, chapterId: number, done: boolean) => void;
-  toggleChapterCompleted: (subjectId: string, chapterId: number) => boolean;
+  setChapterCompleted: (_subjectId: string, _chapterId: number, _done: boolean) => void;
+  toggleChapterCompleted: (_subjectId: string, _chapterId: number) => boolean;
   stopTopicRecallTimer: () => void;
-  openTopicRecallGate: (sub: SubjectFull, ch: ChapterModel, topic: ChapterTopicSection, totalTopics: number) => void;
-  logTopicRecallOutcome: (subjectId: string, chapterId: number, topicTitle: string, mcq: McqItem, ok: boolean) => void;
+  openTopicRecallGate: (_sub: SubjectFull, _ch: ChapterModel, _topic: ChapterTopicSection, _totalTopics: number) => void;
+  logTopicRecallOutcome: (_subjectId: string, _chapterId: number, _topicTitle: string, _mcq: McqItem, _ok: boolean) => void;
   startTopicRecallCountdown: () => void;
   completeTopicRecallAndAdvance: () => void;
-  openNotesHierarchySheet: (opts?: { lockedSubject?: boolean; returnToPdfBuilder?: boolean }) => void;
-  isFeatureActive: (featureId: AppFeatureId) => boolean;
-  triggerNativeOrBrowserPrint: (jobName?: string) => void;
+  openNotesHierarchySheet: (_opts?: { lockedSubject?: boolean; returnToPdfBuilder?: boolean }) => void;
+  isFeatureActive: (_featureId: AppFeatureId) => boolean;
+  triggerNativeOrBrowserPrint: (_jobName?: string) => void;
   triggerDirectNotesPdfDownload: () => void;
   triggerShareNotesPdf: () => Promise<void>;
   getStudyToolModalsModule: () => typeof import('../studyToolModals') | null;
   studyToolModalsDeps: () => StudyToolModalsDeps;
-  recordSeenItem: (scope: string, id: string) => void;
+  recordSeenItem: (_scope: string, _id: string) => void;
   buildActiveChapterNotesSpeechText: () => string;
-  speakTextOffline: (text: string, lang: string, source: AppState['ttsActiveSource']) => void;
-  stopSpeechReadAloud: (skipRender?: boolean) => void;
-  setTtsSpeechRate: (rate: number) => void;
+  speakTextOffline: (_text: string, _lang: string, _source: AppState['ttsActiveSource']) => void;
+  stopSpeechReadAloud: (_skipRender?: boolean) => void;
+  setTtsSpeechRate: (_rate: number) => void;
   stopFocusTimerInterval: () => void;
-  startFocusCountdown: (subjectId: string, chapterId: number, chapterTitle: string) => void;
-  logChapterFocusSession: (autoCompleted: boolean) => void;
+  startFocusCountdown: (_subjectId: string, _chapterId: number, _chapterTitle: string) => void;
+  logChapterFocusSession: (_autoCompleted: boolean) => void;
   persistFocusTrackerStore: () => void;
-  openChapterQuiz: (subjectId: string, chapterId: number, asModal: boolean) => Promise<void>;
-  openFormulaPocketSheet: (subjectId: string, unitId?: string) => Promise<void>;
+  openChapterQuiz: (_subjectId: string, _chapterId: number, _asModal: boolean) => Promise<void>;
+  openFormulaPocketSheet: (_subjectId: string, _unitId?: string) => Promise<void>;
   getNativeBridge: () => NativeAndroidBridge | undefined;
-  containsUrduScript: (text: string) => boolean;
-  triggerCompletionPop: (label: string) => void;
-  buildWebMultiChapterFlashcards: (subjectId: string, chapters: ChapterModel[], selectedTopic: string) => QrFlashcard[];
-  getQrActiveChapters: (fullSub?: SubjectFull) => ChapterModel[];
-  toggleChapterPodcast: (subjectId: string, chapter?: ChapterModel) => void;
-  playChapterPodcastAt: (index: number) => void;
-  stopChapterPodcast: (skipRender?: boolean) => void;
-  setChapterPodcastSpeed: (speed: 1 | 1.25 | 1.5) => void;
-  recordQuickRevMistake: (subjectId: string, chapterId: number, m: McqItem) => void;
+  containsUrduScript: (_text: string) => boolean;
+  triggerCompletionPop: (_label: string) => void;
+  buildWebMultiChapterFlashcards: (_subjectId: string, _chapters: ChapterModel[], _selectedTopic: string) => QrFlashcard[];
+  getQrActiveChapters: (_fullSub?: SubjectFull) => ChapterModel[];
+  toggleChapterPodcast: (_subjectId: string, _chapter?: ChapterModel) => void;
+  playChapterPodcastAt: (_index: number) => void;
+  stopChapterPodcast: (_skipRender?: boolean) => void;
+  setChapterPodcastSpeed: (_speed: 1 | 1.25 | 1.5) => void;
+  recordQuickRevMistake: (_subjectId: string, _chapterId: number, _m: McqItem) => void;
   clearWebChapterSearchMarks: () => void;
-  applyWebChapterSearch: (rawQuery: string, stepDir: number) => void;
-  clearInProgressNote: (subjectId: string, chapterId: number) => void;
-  warmRevisionAssets: (subjectId: string) => void;
+  applyWebChapterSearch: (_rawQuery: string, _stepDir: number) => void;
+  clearInProgressNote: (_subjectId: string, _chapterId: number) => void;
+  warmRevisionAssets: (_subjectId: string) => void;
   clearInProgressRevision: () => void;
   launchLayeredTargetPractice: (
-    subjectId: string,
-    chapterIds: number[],
-    topicIds?: string[],
-    subTopicIds?: string[],
+    _subjectId: string,
+    _chapterIds: number[],
+    _topicIds?: string[],
+    _subTopicIds?: string[],
   ) => Promise<void>;
   startCustomTest: (
-    subjectId: string,
-    chapterIds: number[],
-    mcqCount: number,
-    shortCount: number,
-    longCount: number,
-    durationMinutes: number,
-    officialPattern: boolean,
-    customTitle?: string,
-    difficulty?: DifficultyMode,
-    practiceMode?: PracticeMode,
-    topicIds?: string[],
-    subTopicIds?: string[],
+    _subjectId: string,
+    _chapterIds: number[],
+    _mcqCount: number,
+    _shortCount: number,
+    _longCount: number,
+    _durationMinutes: number,
+    _officialPattern: boolean,
+    _customTitle?: string,
+    _difficulty?: DifficultyMode,
+    _practiceMode?: PracticeMode,
+    _topicIds?: string[],
+    _subTopicIds?: string[],
   ) => Promise<void>;
   buildQuestionPoolSession: (
-    subjectId: string,
-    chapterIds: number[],
-    mcqLimit: number,
-    shortLimit: number,
-    longLimit: number,
-    durationMin: number,
-    officialPattern: boolean,
-    difficultyFilter?: DifficultyMode,
-    practiceMode?: PracticeMode,
-    customTitle?: string,
-    seedVal?: number,
-    selectedTopicIds?: string[],
-    selectedSubTopicIds?: string[],
+    _subjectId: string,
+    _chapterIds: number[],
+    _mcqLimit: number,
+    _shortLimit: number,
+    _longLimit: number,
+    _durationMin: number,
+    _officialPattern: boolean,
+    _difficultyFilter?: DifficultyMode,
+    _practiceMode?: PracticeMode,
+    _customTitle?: string,
+    _seedVal?: number,
+    _selectedTopicIds?: string[],
+    _selectedSubTopicIds?: string[],
   ) => Promise<ActiveTestSession>;
-  printTestSessionAsA4Paper: (session: ActiveTestSession) => void;
+  printTestSessionAsA4Paper: (_session: ActiveTestSession) => void;
   getDailyProgressToday: () => { chaptersDone: string[]; cardsReviewed: number; testsDone: number };
   recordTodayStudyActivity: () => void;
-  saveBookmarks: (list: AppState['bookmarks']) => void;
-  saveCustomSnapFlashcards: (cards: AppState['customFlashcards']) => void;
-  savePrintState: (p: PrintState) => void;
-  saveSettings: (s: StoredSettings) => void;
+  saveBookmarks: (_list: AppState['bookmarks']) => void;
+  saveCustomSnapFlashcards: (_cards: AppState['customFlashcards']) => void;
+  savePrintState: (_p: PrintState) => void;
+  saveSettings: (_s: StoredSettings) => void;
 }
 
 export function bindNotesAndToolsEvents(deps: NotesAndToolsEventsDeps): void {

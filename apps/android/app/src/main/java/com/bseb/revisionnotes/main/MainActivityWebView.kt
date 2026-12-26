@@ -1,116 +1,59 @@
 package com.bseb.revisionnotes
 
-import android.Manifest
 import android.annotation.SuppressLint
-import android.app.Dialog
-import android.app.DownloadManager
-import android.app.NotificationChannel
-import android.app.NotificationManager
-import android.app.PendingIntent
-import android.content.BroadcastReceiver
-import android.content.ContentValues
-import android.content.Context
+import android.content.ComponentCallbacks2
 import android.content.Intent
-import android.content.IntentFilter
-import android.content.pm.PackageManager
-import android.content.res.ColorStateList
-import android.content.res.Configuration
 import android.graphics.Bitmap
-import android.graphics.Canvas
 import android.graphics.Color
-import android.graphics.ColorMatrix
-import android.graphics.ColorMatrixColorFilter
-import android.graphics.Paint
-import android.graphics.RectF
-import android.graphics.Typeface
-import android.graphics.drawable.ColorDrawable
-import android.graphics.drawable.GradientDrawable
-import android.graphics.pdf.PdfRenderer
-import android.app.ActivityManager
-import android.appwidget.AppWidgetManager
-import android.content.ComponentName
-import android.graphics.BitmapFactory
-import java.io.ByteArrayOutputStream
-import android.net.ConnectivityManager
-import android.net.NetworkCapabilities
 import android.net.Uri
-import android.os.Build
-import android.os.Bundle
-import android.os.Environment
-import android.os.ParcelFileDescriptor
-import android.provider.MediaStore
-import android.provider.Settings
-import android.speech.RecognitionListener
-import android.speech.RecognizerIntent
-import android.speech.SpeechRecognizer
-import android.text.Editable
-import android.text.InputType
-import android.text.TextWatcher
-import android.util.Base64
 import android.util.Log
-import android.util.TypedValue
-import android.view.Gravity
-import android.view.HapticFeedbackConstants
-import android.view.MotionEvent
 import android.view.View
 import android.view.ViewGroup
-import android.view.Window
-import android.view.WindowManager
-import android.view.animation.OvershootInterpolator
-import android.webkit.JavascriptInterface
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
 import android.webkit.WebSettings
 import android.webkit.WebView
 import android.webkit.WebViewClient
-import android.widget.CheckBox
-import android.widget.CompoundButton
-import android.widget.EditText
 import android.widget.FrameLayout
-import android.widget.HorizontalScrollView
-import android.widget.ImageView
-import android.widget.LinearLayout
-import android.widget.ProgressBar
-import android.widget.ScrollView
-import android.widget.SeekBar
 import android.widget.TextView
-import android.widget.Toast
-import androidx.activity.OnBackPressedCallback
-import androidx.activity.result.contract.ActivityResultContracts
-import androidx.appcompat.app.AppCompatActivity
-import androidx.core.app.NotificationCompat
-import androidx.core.app.NotificationManagerCompat
-import androidx.core.content.ContextCompat
-import androidx.core.content.FileProvider
-import androidx.core.view.WindowInsetsCompat
-import androidx.core.view.WindowInsetsControllerCompat
 import androidx.lifecycle.lifecycleScope
 import androidx.webkit.WebSettingsCompat
 import androidx.webkit.WebViewFeature
-import com.bseb.revisionnotes.databinding.DialogPrintStudioBinding
-import com.bseb.revisionnotes.databinding.DialogSearchablePickerBinding
-import com.google.android.material.bottomsheet.BottomSheetDialog
-import com.google.android.material.button.MaterialButton
-import com.google.android.material.button.MaterialButtonToggleGroup
-import com.google.android.material.card.MaterialCardView
-import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import com.google.android.material.switchmaterial.SwitchMaterial
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withContext
-import org.json.JSONArray
 import org.json.JSONObject
-import java.io.BufferedInputStream
 import java.io.ByteArrayInputStream
-import java.io.File
-import java.io.FileOutputStream
-import java.net.HttpURLConnection
-import java.net.URL
 import java.util.Locale
 import kotlin.math.roundToInt
 
+
+internal const val APP_ASSETS_HOST = "appassets.androidplatform.net"
+internal const val APP_ASSETS_BASE_URL = "https://$APP_ASSETS_HOST/assets/"
+
+private fun isSafeInlineImageDataUrl(rawUrl: String): Boolean {
+    val lower = rawUrl.trim().lowercase(Locale.US)
+    return lower.startsWith("data:image/png;base64,") ||
+        lower.startsWith("data:image/jpeg;base64,") ||
+        lower.startsWith("data:image/jpg;base64,") ||
+        lower.startsWith("data:image/webp;base64,")
+}
+
+// P0-2: the portal's edge-content fetch (portalFetchEdgeJson) must be able
+// to reach the Worker/R2 content endpoints, but nothing else remote may
+// load inside the WebView. Narrow allowlist: https subresource (non
+// main-frame) requests to abhyasos.dpdns.org /api/content/* or /r2/* only.
+// Returning null lets the request proceed; everything else gets the
+// empty 200 stub below. Main-frame navigations stay governed by
+// handleSafeWebViewOverride (external Intent), never in-page loads.
+// Host literal below must match the single config source (docs/ARCHITECTURE-CONTRACT.md).
+private fun isAllowedEdgeContentUrl(rawUrl: String): Boolean {
+    val parsed = runCatching { Uri.parse(rawUrl) }.getOrNull() ?: return false
+    if (!parsed.scheme.equals("https", ignoreCase = true)) return false
+    if (!parsed.host.equals("abhyasos.dpdns.org", ignoreCase = true)) return false
+    val path = parsed.path ?: return false
+    return path == "/api/content" || path.startsWith("/api/content/") || path.startsWith("/r2/")
+}
 
 internal fun MainActivity.isAllowedLocalWebViewUrl(rawUrl: String): Boolean {
     if (rawUrl == "about:blank") return true
@@ -121,16 +64,12 @@ internal fun MainActivity.isAllowedLocalWebViewUrl(rawUrl: String): Boolean {
         return false
     }
     val parsed = runCatching { Uri.parse(rawUrl) }.getOrNull() ?: return false
-    if (!parsed.scheme.equals("file", ignoreCase = true)) return false
+    if (!parsed.scheme.equals("https", ignoreCase = true)) return false
+    if (!parsed.host.equals(APP_ASSETS_HOST, ignoreCase = true)) return false
+    if (parsed.port != -1 || !parsed.userInfo.isNullOrEmpty()) return false
     val uriPath = parsed.path ?: return false
-    if (uriPath == "/android_asset/" || uriPath.startsWith("/android_asset/")) {
-        return true
-    }
-    return runCatching {
-        val otaDir = File(filesDir, "ota_bundle").canonicalFile
-        val target = File(uriPath).canonicalFile
-        target.path.startsWith(otaDir.path + File.separator)
-    }.getOrDefault(false)
+    if (uriPath.contains("..") || uriPath.contains("\\")) return false
+    return uriPath == "/assets/" || uriPath.startsWith("/assets/")
 }
 
 
@@ -194,7 +133,7 @@ internal fun MainActivity.confirmSensitiveBridgeAction(
             return@runOnUiThread
         }
         var handled = false
-        MaterialAlertDialogBuilder(this)
+        com.google.android.material.dialog.MaterialAlertDialogBuilder(this)
             .setTitle(title)
             .setMessage(message)
             .setPositiveButton(positiveLabel) { _, _ ->
@@ -222,141 +161,120 @@ internal fun MainActivity.confirmSensitiveBridgeAction(
 }
 
 
-internal fun MainActivity.configureWebViews() {
+@SuppressLint("SetJavaScriptEnabled")
+private fun MainActivity.setupCommonWebView(
+    webView: WebView,
+    allowZoom: Boolean,
+    isNotesReader: Boolean
+) {
     val initialSurfaceBg = resolveNativeThemePalette().surfaceBg
-
-    // The bridge is registered by the caller with its concrete type so that lint
-    // can verify the @JavascriptInterface annotations on the exposed methods.
-    @SuppressLint("SetJavaScriptEnabled")
-    fun setupCommon(webView: WebView, allowZoom: Boolean, forceLightOnly: Boolean) {
-        webView.setBackgroundColor(if (forceLightOnly) Color.WHITE else initialSurfaceBg)
-        val ws = runCatching { webView.settings }.getOrNull() ?: run {
-            showActionError("Web content is unavailable on this device.")
-            return
-        }
-        ws.javaScriptEnabled = true
-        ws.domStorageEnabled = true
-        ws.allowFileAccess = true
-        ws.allowContentAccess = false
-        @Suppress("DEPRECATION")
-        ws.allowFileAccessFromFileURLs = false
-        @Suppress("DEPRECATION")
-        ws.allowUniversalAccessFromFileURLs = false
-        ws.setGeolocationEnabled(false)
-        @Suppress("DEPRECATION")
-        ws.savePassword = false
-        @Suppress("DEPRECATION")
-        ws.saveFormData = false
-        ws.builtInZoomControls = allowZoom
-        ws.displayZoomControls = false
-        ws.useWideViewPort = allowZoom
-        ws.loadWithOverviewMode = allowZoom
-        ws.textZoom = 100
-        ws.cacheMode = WebSettings.LOAD_NO_CACHE
-        ws.mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW
-
-        if (forceLightOnly) {
-            if (WebViewFeature.isFeatureSupported(WebViewFeature.ALGORITHMIC_DARKENING)) {
-                WebSettingsCompat.setAlgorithmicDarkeningAllowed(ws, false)
-            }
-            if (WebViewFeature.isFeatureSupported(WebViewFeature.FORCE_DARK)) {
-                @Suppress("DEPRECATION")
-                WebSettingsCompat.setForceDark(ws, WebSettingsCompat.FORCE_DARK_OFF)
-            }
-        }
+    val portalZoom = (AppPreferences.getUiScale(this) * 100f).toInt().coerceIn(85, 130)
+    webView.setBackgroundColor(if (isNotesReader) Color.WHITE else initialSurfaceBg)
+    val ws = runCatching { webView.settings }.getOrNull() ?: run {
+        showActionError("Web content is unavailable on this device.")
+        return
     }
+    ws.javaScriptEnabled = true
+    ws.domStorageEnabled = true
+    ws.allowFileAccess = false
+    ws.allowContentAccess = false
+    @Suppress("DEPRECATION")
+    ws.allowFileAccessFromFileURLs = false
+    @Suppress("DEPRECATION")
+    ws.allowUniversalAccessFromFileURLs = false
+    ws.setGeolocationEnabled(false)
+    @Suppress("DEPRECATION")
+    ws.savePassword = false
+    @Suppress("DEPRECATION")
+    ws.saveFormData = false
+    ws.builtInZoomControls = allowZoom
+    ws.displayZoomControls = false
+    ws.useWideViewPort = allowZoom
+    ws.loadWithOverviewMode = allowZoom
+    ws.textZoom = if (isNotesReader) 100 else portalZoom
+    ws.cacheMode = WebSettings.LOAD_NO_CACHE
+    ws.mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW
 
-    fun isSafeInlineImageDataUrl(rawUrl: String): Boolean {
-        val lower = rawUrl.trim().lowercase(Locale.US)
-        return lower.startsWith("data:image/png;base64,") ||
-            lower.startsWith("data:image/jpeg;base64,") ||
-            lower.startsWith("data:image/jpg;base64,") ||
-            lower.startsWith("data:image/webp;base64,")
+    if (WebViewFeature.isFeatureSupported(WebViewFeature.ALGORITHMIC_DARKENING)) {
+        WebSettingsCompat.setAlgorithmicDarkeningAllowed(ws, false)
     }
-
-    // P0-2: the portal's edge-content fetch (portalFetchEdgeJson) must be able
-    // to reach the Worker/R2 content endpoints, but nothing else remote may
-    // load inside the WebView. Narrow allowlist: https subresource (non
-    // main-frame) requests to abhyasos.dpdns.org /api/content/* or /r2/* only.
-    // Returning null lets the request proceed; everything else gets the
-    // empty 200 stub below. Main-frame navigations stay governed by
-    // handleSafeWebViewOverride (external Intent), never in-page loads.
-    // Host literal below must match the single config source (docs/ARCHITECTURE-CONTRACT.md).
-    fun isAllowedEdgeContentUrl(rawUrl: String): Boolean {
-        val parsed = runCatching { Uri.parse(rawUrl) }.getOrNull() ?: return false
-        if (!parsed.scheme.equals("https", ignoreCase = true)) return false
-        if (!parsed.host.equals("abhyasos.dpdns.org", ignoreCase = true)) return false
-        val path = parsed.path ?: return false
-        return path == "/api/content" || path.startsWith("/api/content/") || path.startsWith("/r2/")
+    if (WebViewFeature.isFeatureSupported(WebViewFeature.FORCE_DARK)) {
+        @Suppress("DEPRECATION")
+        WebSettingsCompat.setForceDark(ws, WebSettingsCompat.FORCE_DARK_OFF)
     }
+}
 
-    fun shouldInterceptSafeWebViewRequest(request: WebResourceRequest?): WebResourceResponse? {
-        val rawUrl = request?.url?.toString()?.trim().orEmpty()
-        if (rawUrl.isEmpty() || isAllowedLocalWebViewUrl(rawUrl) || isSafeInlineImageDataUrl(rawUrl)) {
-            return null
-        }
-        if (request?.isForMainFrame != true && isAllowedEdgeContentUrl(rawUrl)) {
-            return null
-        }
+
+private fun MainActivity.shouldInterceptSafeWebViewRequest(request: WebResourceRequest?): WebResourceResponse? {
+    val uri = request?.url ?: return null
+    val rawUrl = uri.toString().trim()
+    if (rawUrl.isEmpty() || rawUrl == "about:blank") {
+        return null
+    }
+    if (isAllowedLocalWebViewUrl(rawUrl)) {
+        return webViewAssetLoader.shouldInterceptRequest(uri)
+            ?: WebResourceResponse("text/plain", "utf-8", ByteArrayInputStream(ByteArray(0)))
+    }
+    if (uri.host.equals(APP_ASSETS_HOST, ignoreCase = true)) {
         return WebResourceResponse("text/plain", "utf-8", ByteArrayInputStream(ByteArray(0)))
     }
+    if (isSafeInlineImageDataUrl(rawUrl)) {
+        return null
+    }
+    if (request.isForMainFrame != true && isAllowedEdgeContentUrl(rawUrl)) {
+        return null
+    }
+    return WebResourceResponse("text/plain", "utf-8", ByteArrayInputStream(ByteArray(0)))
+}
 
-    fun handleSafeWebViewOverride(request: WebResourceRequest?): Boolean {
-        val rawUrl = request?.url?.toString()?.trim().orEmpty()
-        if (rawUrl.isEmpty()) return true
-        if (isAllowedLocalWebViewUrl(rawUrl)) return false
-        val lowerUrl = rawUrl.lowercase(Locale.US)
-        val isAllowedExternal = lowerUrl.startsWith("https://") ||
-            lowerUrl.startsWith("mailto:") ||
-            lowerUrl.startsWith("sms:") ||
-            lowerUrl.startsWith("whatsapp://")
-        if (isAllowedExternal) {
-            runOnUiThread {
-                if (!isFinishing && !isDestroyed) {
-                    runCatching {
-                        val uri = Uri.parse(rawUrl)
-                        val intent = when {
-                            lowerUrl.startsWith("mailto:") || lowerUrl.startsWith("sms:") ->
-                                Intent.createChooser(Intent(Intent.ACTION_SENDTO, uri), null)
-                            else -> Intent(Intent.ACTION_VIEW, uri)
-                        }
-                        startActivity(intent)
+
+private fun MainActivity.handleSafeWebViewOverride(request: WebResourceRequest?): Boolean {
+    val rawUrl = request?.url?.toString()?.trim().orEmpty()
+    if (rawUrl.isEmpty()) return true
+    if (isAllowedLocalWebViewUrl(rawUrl)) return false
+    val parsed = runCatching { Uri.parse(rawUrl) }.getOrNull()
+    if (parsed?.host.equals(APP_ASSETS_HOST, ignoreCase = true)) {
+        // Never forward malformed internal appassets URLs to external apps.
+        return true
+    }
+    val lowerUrl = rawUrl.lowercase(Locale.US)
+    val isAllowedExternal = lowerUrl.startsWith("https://") ||
+        lowerUrl.startsWith("mailto:") ||
+        lowerUrl.startsWith("sms:") ||
+        lowerUrl.startsWith("whatsapp://")
+    if (isAllowedExternal) {
+        runOnUiThread {
+            if (!isFinishing && !isDestroyed) {
+                runCatching {
+                    val uri = Uri.parse(rawUrl)
+                    val intent = when {
+                        lowerUrl.startsWith("mailto:") || lowerUrl.startsWith("sms:") ->
+                            Intent.createChooser(Intent(Intent.ACTION_SENDTO, uri), null)
+                        else -> Intent(Intent.ACTION_VIEW, uri)
                     }
+                    startActivity(intent)
                 }
             }
         }
-        // Block javascript:, data:, content:, http:, and unauthorized file:// navigations inside WebView
-        return true
     }
+    // Block javascript:, data:, content:, http:, and untrusted file:// navigations inside WebView
+    return true
+}
 
-    // Register each bridge with its concrete type (lint verifies the
-    // @JavascriptInterface annotations on the exposed methods).
-    setupCommon(binding.dashboardWebView, allowZoom = false, forceLightOnly = true)
-    run {
-        val bridge = WebAppBridge(binding.dashboardWebView)
-        binding.dashboardWebView.addJavascriptInterface(bridge, "AndroidBridge")
-        binding.dashboardWebView.addJavascriptInterface(bridge, "NativeBridge")
-    }
-    setupCommon(binding.notesReaderStage.notesWebView, allowZoom = true, forceLightOnly = true)
-    run {
-        val bridge = NotesReaderBridge(binding.notesReaderStage.notesWebView)
-        binding.notesReaderStage.notesWebView.addJavascriptInterface(bridge, "AndroidBridge")
-        binding.notesReaderStage.notesWebView.addJavascriptInterface(bridge, "NativeBridge")
-    }
-    setupCommon(binding.revisionWebView, allowZoom = false, forceLightOnly = true)
-    run {
-        val bridge = WebAppBridge(binding.revisionWebView)
-        binding.revisionWebView.addJavascriptInterface(bridge, "AndroidBridge")
-        binding.revisionWebView.addJavascriptInterface(bridge, "NativeBridge")
-    }
-    setupCommon(binding.testsWebView, allowZoom = false, forceLightOnly = true)
-    run {
-        val bridge = WebAppBridge(binding.testsWebView)
-        binding.testsWebView.addJavascriptInterface(bridge, "AndroidBridge")
-        binding.testsWebView.addJavascriptInterface(bridge, "NativeBridge")
-    }
 
-    binding.dashboardWebView.webViewClient = object : WebViewClient() {
+internal fun MainActivity.ensureDashboardWebView(): WebView? {
+    dashboardWebView?.let { return it }
+    if (isFinishing || isDestroyed) return null
+    val wv = WebView(this).apply {
+        id = R.id.dashboardWebView
+        layoutParams = FrameLayout.LayoutParams(
+            ViewGroup.LayoutParams.MATCH_PARENT,
+            ViewGroup.LayoutParams.MATCH_PARENT
+        )
+    }
+    setupCommonWebView(wv, allowZoom = false, isNotesReader = false)
+    wv.addJavascriptInterface(WebAppBridge(wv), "AndroidBridge")
+    wv.webViewClient = object : WebViewClient() {
         override fun shouldOverrideUrlLoading(view: WebView?, request: WebResourceRequest?): Boolean =
             handleSafeWebViewOverride(request)
 
@@ -371,11 +289,17 @@ internal fun MainActivity.configureWebViews() {
         override fun onRenderProcessGone(view: WebView?, detail: android.webkit.RenderProcessGoneDetail?): Boolean =
             handleWebViewRendererGone(view, "Dashboard")
 
+        override fun doUpdateVisitedHistory(view: WebView?, url: String?, isReload: Boolean) {
+            super.doUpdateVisitedHistory(view, url, isReload)
+            if (!isFinishing && !isDestroyed) updateBackCallbackState()
+        }
+
         override fun onPageFinished(view: WebView?, url: String?) {
             super.onPageFinished(view, url)
             if (isFinishing || isDestroyed) return
             recordTrustedWebViewUrl(view, url)
             dashboardWebViewReady = true
+            updateBackCallbackState()
             pushNativeStateToWebView(view)
             val pendingAuthPayload = pendingEmailLinkAuthPayload
             val pendingLinkUrl = pendingEmailLinkUrl
@@ -409,8 +333,26 @@ internal fun MainActivity.configureWebViews() {
             if (request?.isForMainFrame == true) showWebViewError(view, "Dashboard")
         }
     }
+    binding.dashboardWebViewContainer.removeAllViews()
+    binding.dashboardWebViewContainer.addView(wv)
+    dashboardWebView = wv
+    return wv
+}
 
-    binding.notesReaderStage.notesWebView.webViewClient = object : WebViewClient() {
+
+internal fun MainActivity.ensureNotesWebView(): WebView? {
+    notesWebView?.let { return it }
+    if (isFinishing || isDestroyed) return null
+    val wv = WebView(this).apply {
+        id = R.id.notesWebView
+        layoutParams = FrameLayout.LayoutParams(
+            ViewGroup.LayoutParams.MATCH_PARENT,
+            ViewGroup.LayoutParams.MATCH_PARENT
+        )
+    }
+    setupCommonWebView(wv, allowZoom = true, isNotesReader = true)
+    wv.addJavascriptInterface(NotesReaderBridge(wv), "AndroidBridge")
+    wv.webViewClient = object : WebViewClient() {
         override fun shouldOverrideUrlLoading(view: WebView?, request: WebResourceRequest?): Boolean =
             handleSafeWebViewOverride(request)
 
@@ -425,6 +367,11 @@ internal fun MainActivity.configureWebViews() {
         override fun onRenderProcessGone(view: WebView?, detail: android.webkit.RenderProcessGoneDetail?): Boolean =
             handleWebViewRendererGone(view, "Notes")
 
+        override fun doUpdateVisitedHistory(view: WebView?, url: String?, isReload: Boolean) {
+            super.doUpdateVisitedHistory(view, url, isReload)
+            if (!isFinishing && !isDestroyed) updateBackCallbackState()
+        }
+
         override fun onPageFinished(view: WebView?, url: String?) {
             super.onPageFinished(view, url)
             if (isFinishing || isDestroyed) return
@@ -432,6 +379,7 @@ internal fun MainActivity.configureWebViews() {
             if (url != expectedNotesUrl) return
             notesDocumentReady = true
             notesRenderedOnce = true
+            updateBackCallbackState()
             binding.notesReaderStage.notesLoadingIndicator.visibility = View.GONE
             pendingNotesAction?.also { action ->
                 pendingNotesAction = null
@@ -452,8 +400,26 @@ internal fun MainActivity.configureWebViews() {
             }
         }
     }
+    binding.notesReaderStage.notesWebViewContainer.removeAllViews()
+    binding.notesReaderStage.notesWebViewContainer.addView(wv)
+    notesWebView = wv
+    return wv
+}
 
-    binding.revisionWebView.webViewClient = object : WebViewClient() {
+
+internal fun MainActivity.ensureRevisionWebView(): WebView? {
+    revisionWebView?.let { return it }
+    if (isFinishing || isDestroyed) return null
+    val wv = WebView(this).apply {
+        id = R.id.revisionWebView
+        layoutParams = FrameLayout.LayoutParams(
+            ViewGroup.LayoutParams.MATCH_PARENT,
+            ViewGroup.LayoutParams.MATCH_PARENT
+        )
+    }
+    setupCommonWebView(wv, allowZoom = false, isNotesReader = false)
+    wv.addJavascriptInterface(WebAppBridge(wv), "AndroidBridge")
+    wv.webViewClient = object : WebViewClient() {
         override fun shouldOverrideUrlLoading(view: WebView?, request: WebResourceRequest?): Boolean =
             handleSafeWebViewOverride(request)
 
@@ -468,11 +434,17 @@ internal fun MainActivity.configureWebViews() {
         override fun onRenderProcessGone(view: WebView?, detail: android.webkit.RenderProcessGoneDetail?): Boolean =
             handleWebViewRendererGone(view, "Revision")
 
+        override fun doUpdateVisitedHistory(view: WebView?, url: String?, isReload: Boolean) {
+            super.doUpdateVisitedHistory(view, url, isReload)
+            if (!isFinishing && !isDestroyed) updateBackCallbackState()
+        }
+
         override fun onPageFinished(view: WebView?, url: String?) {
             super.onPageFinished(view, url)
             if (isFinishing || isDestroyed) return
             recordTrustedWebViewUrl(view, url)
             revisionWebViewReady = true
+            updateBackCallbackState()
             binding.revisionLoadingIndicator.visibility = View.GONE
             pushNativeStateToWebView(view)
             val pending = pendingRevisionContext
@@ -502,8 +474,26 @@ internal fun MainActivity.configureWebViews() {
             }
         }
     }
+    binding.revisionWebViewContainer.removeAllViews()
+    binding.revisionWebViewContainer.addView(wv)
+    revisionWebView = wv
+    return wv
+}
 
-    binding.testsWebView.webViewClient = object : WebViewClient() {
+
+internal fun MainActivity.ensureTestsWebView(): WebView? {
+    testsWebView?.let { return it }
+    if (isFinishing || isDestroyed) return null
+    val wv = WebView(this).apply {
+        id = R.id.testsWebView
+        layoutParams = FrameLayout.LayoutParams(
+            ViewGroup.LayoutParams.MATCH_PARENT,
+            ViewGroup.LayoutParams.MATCH_PARENT
+        )
+    }
+    setupCommonWebView(wv, allowZoom = false, isNotesReader = false)
+    wv.addJavascriptInterface(WebAppBridge(wv), "AndroidBridge")
+    wv.webViewClient = object : WebViewClient() {
         override fun shouldOverrideUrlLoading(view: WebView?, request: WebResourceRequest?): Boolean =
             handleSafeWebViewOverride(request)
 
@@ -530,7 +520,7 @@ internal fun MainActivity.configureWebViews() {
                 pendingTestLaunchPayload = null
                 dispatchTestLaunchJs(pending)
             }
-            binding.testsWebView.visibility = View.VISIBLE
+            view?.visibility = View.VISIBLE
             if (pendingOpenTestHistoryHub) {
                 pendingOpenTestHistoryHub = false
                 view?.evaluateJavascript(
@@ -553,6 +543,108 @@ internal fun MainActivity.configureWebViews() {
             }
         }
     }
+    binding.testsWebViewContainer.removeAllViews()
+    binding.testsWebViewContainer.addView(wv)
+    testsWebView = wv
+    return wv
+}
+
+
+internal fun MainActivity.configureWebViews() {
+    // Only boot the initial/default tab WebView at startup;
+    // Notes, Quick Revision, and Tests WebViews are created lazily on first visit.
+    ensureDashboardWebView()
+}
+
+
+internal fun MainActivity.releaseWebView(wv: WebView?) {
+    if (wv == null) return
+    trustedWebViewUrls.remove(System.identityHashCode(wv))
+    runCatching {
+        (wv.parent as? ViewGroup)?.removeView(wv)
+        wv.stopLoading()
+        wv.loadUrl("about:blank")
+        wv.clearHistory()
+        wv.removeJavascriptInterface("AndroidBridge")
+        wv.destroy()
+    }.onFailure { Log.w("MainActivity", "Could not destroy WebView cleanly", it) }
+}
+
+
+internal fun MainActivity.releaseInactiveTabWebViews(keepActiveTab: Boolean = true) {
+    if (!keepActiveTab || activeTabId != R.id.nav_dashboard) {
+        dashboardWebView?.let { wv ->
+            releaseWebView(wv)
+            dashboardWebView = null
+            dashboardWebViewReady = false
+            dashboardPortalLoaded = false
+        }
+    }
+    if (!keepActiveTab || activeTabId != R.id.nav_notes) {
+        notesWebView?.let { wv ->
+            releaseWebView(wv)
+            notesWebView = null
+            notesDocumentReady = false
+            notesRenderedOnce = false
+        }
+    }
+    if (!keepActiveTab || activeTabId != R.id.nav_revision) {
+        revisionPortalLoadJob?.cancel()
+        revisionWebView?.let { wv ->
+            releaseWebView(wv)
+            revisionWebView = null
+            revisionWebViewReady = false
+            revisionPortalLoaded = false
+        }
+    }
+    if ((!keepActiveTab || activeTabId != R.id.nav_tests) && !isExamModeActive) {
+        testsPortalLoadJob?.cancel()
+        testsWebView?.let { wv ->
+            releaseWebView(wv)
+            testsWebView = null
+            testsWebViewReady = false
+            testsPortalLoaded = false
+        }
+    }
+}
+
+
+@Suppress("DEPRECATION")
+internal fun MainActivity.handleActivityMemoryTrim(level: Int) {
+    val underPressure = level == ComponentCallbacks2.TRIM_MEMORY_RUNNING_LOW ||
+        level == ComponentCallbacks2.TRIM_MEMORY_RUNNING_CRITICAL ||
+        level == ComponentCallbacks2.TRIM_MEMORY_MODERATE ||
+        level == ComponentCallbacks2.TRIM_MEMORY_COMPLETE ||
+        level == ComponentCallbacks2.TRIM_MEMORY_BACKGROUND ||
+        level == ComponentCallbacks2.TRIM_MEMORY_UI_HIDDEN
+    if (!underPressure) return
+
+    releaseInactiveTabWebViews(keepActiveTab = true)
+    if (::repository.isInitialized) {
+        repository.clearCache()
+    }
+    if (activeTabId != R.id.nav_notes || notesLevel != NotesLevel.UNITS) {
+        notesUnitBodyCache.clear()
+        notesUnitBodyCacheSubjectId = null
+    }
+    OfflineAiTutorEngine.releaseEngineCacheIfIdle()
+    UrduOcrHelper.clearCacheIfIdle(this)
+    MlKitOcrHelper.clearCacheIfIdle()
+
+    if (level == ComponentCallbacks2.TRIM_MEMORY_RUNNING_CRITICAL ||
+        level == ComponentCallbacks2.TRIM_MEMORY_COMPLETE ||
+        level == ComponentCallbacks2.TRIM_MEMORY_BACKGROUND
+    ) {
+        if (!isExamModeActive) {
+            OfflineTtsManager.stop()
+            broadcastJsEvent("if (window.onNativeTtsState) window.onNativeTtsState(false);")
+        }
+        if (level == ComponentCallbacks2.TRIM_MEMORY_RUNNING_CRITICAL ||
+            level == ComponentCallbacks2.TRIM_MEMORY_COMPLETE
+        ) {
+            releaseTempPrintWebView()
+        }
+    }
 }
 
 
@@ -567,17 +659,18 @@ internal fun MainActivity.examPortalAssetUrl(mode: String): String {
         .replace(Regex("[^A-Za-z0-9._-]"), "_")
         .ifBlank { "bundled" }
     val cacheBust = "v=${BuildConfig.VERSION_CODE}.$installedOtaVersion"
-    return "file:///android_asset/exam_portal.html?mode=$safeMode&$cacheBust"
+    return "${APP_ASSETS_BASE_URL}exam_portal.html?mode=$safeMode&$cacheBust"
 }
 
 
 internal fun MainActivity.loadDashboardPortal() {
     if (dashboardPortalLoaded || isFinishing || isDestroyed) return
+    val wv = ensureDashboardWebView() ?: return
     try {
         dashboardPortalLoaded = true
         val url = examPortalAssetUrl("dashboard")
-        recordTrustedWebViewUrl(binding.dashboardWebView, url)
-        binding.dashboardWebView.loadUrl(url)
+        recordTrustedWebViewUrl(wv, url)
+        wv.loadUrl(url)
     } catch (ex: Exception) {
         dashboardPortalLoaded = false
         Log.e("MainActivity", "Unable to load the dashboard portal", ex)
@@ -587,7 +680,6 @@ internal fun MainActivity.loadDashboardPortal() {
 
 
 internal fun MainActivity.loadRevisionPortal() {
-    val hostActivity = this
     if (revisionPortalLoaded || revisionPortalLoadJob?.isActive == true || isFinishing || isDestroyed) return
     binding.revisionLoadingIndicator.visibility = View.VISIBLE
     revisionPortalLoadJob = lifecycleScope.launch {
@@ -596,10 +688,11 @@ internal fun MainActivity.loadRevisionPortal() {
                 repository.getSubjectsIndexRawJson()
             }
             if (isFinishing || isDestroyed) return@launch
+            val wv = ensureRevisionWebView() ?: return@launch
             revisionPortalLoaded = true
             val url = examPortalAssetUrl("revision")
-            recordTrustedWebViewUrl(binding.revisionWebView, url)
-            binding.revisionWebView.loadUrl(url)
+            recordTrustedWebViewUrl(wv, url)
+            wv.loadUrl(url)
         } catch (ex: kotlinx.coroutines.CancellationException) {
             throw ex
         } catch (ex: Exception) {
@@ -613,7 +706,6 @@ internal fun MainActivity.loadRevisionPortal() {
 
 
 internal fun MainActivity.loadTestsPortal() {
-    val hostActivity = this
     if (testsPortalLoaded || testsPortalLoadJob?.isActive == true || isFinishing || isDestroyed) return
     binding.testsLoadingIndicator.visibility = View.VISIBLE
     testsPortalLoadJob = lifecycleScope.launch {
@@ -622,10 +714,11 @@ internal fun MainActivity.loadTestsPortal() {
                 repository.getSubjectsIndexRawJson()
             }
             if (isFinishing || isDestroyed) return@launch
+            val wv = ensureTestsWebView() ?: return@launch
             testsPortalLoaded = true
             val url = examPortalAssetUrl("tests")
-            recordTrustedWebViewUrl(binding.testsWebView, url)
-            binding.testsWebView.loadUrl(url)
+            recordTrustedWebViewUrl(wv, url)
+            wv.loadUrl(url)
         } catch (ex: kotlinx.coroutines.CancellationException) {
             throw ex
         } catch (ex: Exception) {
@@ -643,21 +736,28 @@ internal fun MainActivity.handleWebViewRendererGone(view: WebView?, section: Str
     Log.e("MainActivity", "$section WebView renderer exited")
     if (view != null) trustedWebViewUrls.remove(System.identityHashCode(view))
     when (section) {
-        "Dashboard" -> dashboardWebViewReady = false
+        "Dashboard" -> {
+            dashboardWebViewReady = false
+            dashboardPortalLoaded = false
+            if (dashboardWebView === view) dashboardWebView = null
+        }
         "Revision" -> {
             revisionWebViewReady = false
             revisionPortalLoaded = false
             binding.revisionLoadingIndicator.visibility = View.GONE
+            if (revisionWebView === view) revisionWebView = null
         }
         "Notes" -> {
             notesDocumentReady = false
             notesRenderedOnce = false
             binding.notesReaderStage.notesLoadingIndicator.visibility = View.GONE
+            if (notesWebView === view) notesWebView = null
         }
         else -> {
             testsWebViewReady = false
             testsPortalLoaded = false
             binding.testsLoadingIndicator.visibility = View.GONE
+            if (testsWebView === view) testsWebView = null
         }
     }
     if (view == null) return true
@@ -691,7 +791,7 @@ internal fun MainActivity.showWebViewError(view: WebView?, section: String) {
     trustedWebViewUrls.remove(System.identityHashCode(safeView))
     val html = "<!doctype html><meta charset=\"utf-8\"><body style=\"font:16px sans-serif;padding:24px;color:#334155\">$section could not be loaded. Please close and reopen this section.</body>"
     runCatching {
-        safeView.loadDataWithBaseURL("file:///android_asset/", html, "text/html", "UTF-8", null)
+        safeView.loadDataWithBaseURL(APP_ASSETS_BASE_URL, html, "text/html", "UTF-8", null)
     }.onFailure { Log.e("MainActivity", "Unable to display WebView fallback", it) }
 }
 
@@ -726,20 +826,14 @@ internal fun MainActivity.releaseTempPrintWebView() {
 
 
 internal fun MainActivity.shouldInterceptOfflinePrintAsset(request: WebResourceRequest?): WebResourceResponse? {
-    val rawUrl = request?.url?.toString()?.trim().orEmpty()
+    val uri = request?.url ?: return null
+    val rawUrl = uri.toString().trim()
     if (rawUrl.isEmpty() || rawUrl == "about:blank") return null
-    val decoded = runCatching { Uri.decode(rawUrl) }.getOrDefault(rawUrl)
-    val hasTraversal = rawUrl.contains("..") || rawUrl.contains("\\") || rawUrl.contains("\u0000") ||
-        decoded.contains("..") || decoded.contains("\\") || decoded.contains("\u0000")
-    if (!hasTraversal && rawUrl.startsWith("file:///android_asset/")) {
-        return null
+    if (isAllowedLocalWebViewUrl(rawUrl)) {
+        return webViewAssetLoader.shouldInterceptRequest(uri)
+            ?: WebResourceResponse("text/plain", "utf-8", ByteArrayInputStream(ByteArray(0)))
     }
-    val lower = rawUrl.lowercase(Locale.US)
-    if (lower.startsWith("data:image/png;base64,") ||
-        lower.startsWith("data:image/jpeg;base64,") ||
-        lower.startsWith("data:image/jpg;base64,") ||
-        lower.startsWith("data:image/webp;base64,")
-    ) {
+    if (isSafeInlineImageDataUrl(rawUrl)) {
         return null
     }
     return WebResourceResponse("text/plain", "utf-8", ByteArrayInputStream(ByteArray(0)))
@@ -749,10 +843,31 @@ internal fun MainActivity.shouldInterceptOfflinePrintAsset(request: WebResourceR
 internal fun MainActivity.broadcastJsEvent(script: String) {
     runOnUiThread {
         if (isFinishing || isDestroyed) return@runOnUiThread
-        if (dashboardWebViewReady) binding.dashboardWebView.evaluateJavascript(script, null)
-        if (revisionWebViewReady) binding.revisionWebView.evaluateJavascript(script, null)
-        if (testsWebViewReady) binding.testsWebView.evaluateJavascript(script, null)
-        if (notesDocumentReady) binding.notesReaderStage.notesWebView.evaluateJavascript(script, null)
+        if (dashboardWebViewReady) dashboardWebView?.evaluateJavascript(script, null)
+        if (revisionWebViewReady) revisionWebView?.evaluateJavascript(script, null)
+        if (testsWebViewReady) testsWebView?.evaluateJavascript(script, null)
+        if (notesDocumentReady) notesWebView?.evaluateJavascript(script, null)
+    }
+}
+
+
+internal fun MainActivity.resolveBridgePromise(
+    targetWebView: WebView,
+    callbackId: String?,
+    payload: String
+) {
+    val safeCb = callbackId.orEmpty().trim().take(80)
+    if (safeCb.isBlank()) return
+    val quotedCb = JSONObject.quote(safeCb)
+    val quotedPayload = JSONObject.quote(payload)
+    runOnUiThread {
+        if (isFinishing || isDestroyed) return@runOnUiThread
+        if (isTrustedBridgeWebViewSync(targetWebView)) {
+            targetWebView.evaluateJavascript(
+                "if (typeof window.__resolveBridgePromise === 'function') window.__resolveBridgePromise($quotedCb, $quotedPayload);",
+                null
+            )
+        }
     }
 }
 
@@ -774,4 +889,3 @@ internal fun MainActivity.pushAiModelStatusToWebViews() {
         inAppTutorBadge?.text = OfflineAiTutorEngine.getStatus(this).statusLabel
     }
 }
-

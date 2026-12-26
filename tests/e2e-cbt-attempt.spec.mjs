@@ -48,15 +48,35 @@ async function routeEdgeContent(page) {
   await page.route('https://abhyasos.dpdns.org/**', async (route) => {
     const url = new URL(route.request().url());
     const rel = url.pathname.replace(/^\/(?:api\/content|r2)\//, '');
-    const file = path.join(ASSETS_DIR, rel);
-    const fixtureFile = path.join(ROOT, 'tests', 'fixtures', rel);
-    if (fs.existsSync(file)) {
-      await route.fulfill({ status: 200, contentType: 'application/json', body: fs.readFileSync(file) });
-    } else if (fs.existsSync(fixtureFile)) {
-      await route.fulfill({ status: 200, contentType: 'application/json', body: fs.readFileSync(fixtureFile) });
-    } else {
-      await route.fulfill({ status: 404, contentType: 'application/json', body: '{}' });
+    const candidates = [
+      path.join(ASSETS_DIR, rel),
+      path.join(NOTES_DIR, rel),
+      path.join(ROOT, 'tests', 'fixtures', rel),
+      path.join(ROOT, 'tests', 'fixtures', 'notes_data', rel),
+    ];
+    const hit = candidates.find((p) => fs.existsSync(p) && fs.statSync(p).isFile());
+    if (hit) {
+      await route.fulfill({ status: 200, contentType: 'application/json', body: fs.readFileSync(hit) });
+      return;
     }
+    const chMatch = rel.match(/ch(\d+)\.json$/);
+    if (chMatch) {
+      const chId = Number(chMatch[1]);
+      await route.fulfill({
+        status: 200,
+        contentType: 'application/json',
+        body: JSON.stringify({
+          id: chId,
+          titleHindi: `अध्याय ${chId}`,
+          titleEnglish: `Chapter ${chId}`,
+          mcqs: [],
+          shortQuestions: [],
+          longQuestions: [],
+        }),
+      });
+      return;
+    }
+    await route.fulfill({ status: 404, contentType: 'application/json', body: '{}' });
   });
 }
 
@@ -176,5 +196,49 @@ test.describe('AbhyasOS CBT Test → Attempt → Submit Flow', () => {
     }
 
     expect(errors, `Runtime errors in CBT attempt flow: ${errors.join(' | ')}`).toEqual([]);
+  });
+
+  test('Web SPA guest CBT launch, attempt, submit, and review screen render cleanly', async ({ page }) => {
+    await page.setViewportSize({ width: 412, height: 915 });
+    const errors = [];
+    page.on('pageerror', (err) => errors.push(`pageerror: ${err.message}`));
+
+    await routeEdgeContent(page);
+    await page.goto('/', { waitUntil: 'load' });
+    await page.waitForSelector('#btnGateTryMock', { timeout: 15000 });
+    await page.click('#btnGateTryMock');
+    await page.waitForSelector('[data-guest-class="12"]', { timeout: 5000 });
+    await page.click('[data-guest-class="12"]');
+
+    // Wait for Tests Hub subject card or test builder to render
+    await page.waitForSelector('.test-sub-card[data-open-test-sub], #btnLaunchLayeredTarget', { timeout: 15000 });
+    const subCard = page.locator('[data-open-test-sub="physics"], .test-sub-card[data-open-test-sub]').first();
+    if (await subCard.count()) {
+      await subCard.click();
+    }
+    await page.waitForSelector('#btnLaunchLayeredTarget', { timeout: 15000 });
+    await page.click('#btnLaunchLayeredTarget');
+
+    // If pre-exam integrity modal appears, confirm launch
+    const launchBtn = page.locator('#btnStartWithoutLock, #btnStartLockedExam, #btnPreExamConfirmLaunch, #btnConfirmLaunchExam').first();
+    try {
+      await launchBtn.waitFor({ state: 'visible', timeout: 5000 });
+      await launchBtn.click();
+    } catch {
+      // direct launch without pre-exam modal
+    }
+
+    await page.waitForSelector('[data-mcq-q="0"]', { timeout: 15000 });
+    await assertNoHorizontalOverflow(page, 'Web CBT Active Exam (412px)');
+    await page.locator('[data-mcq-q="0"][data-mcq-o="0"]').click();
+
+    await page.click('#btnOpenCbtSubmitConfirm');
+    await page.waitForSelector('#btnConfirmSubmitExam', { timeout: 5000 });
+    await page.click('#btnConfirmSubmitExam');
+
+    await page.waitForSelector('.cbt-score-hero, .cbt-review-section', { timeout: 10000 });
+    await assertNoHorizontalOverflow(page, 'Web CBT Post-Submit Review (412px)');
+    await assertNoRawMathOrHtmlTagsVisible(page, 'Web CBT Post-Submit Review');
+    expect(errors, `Runtime errors in Web CBT flow: ${errors.join(' | ')}`).toEqual([]);
   });
 });

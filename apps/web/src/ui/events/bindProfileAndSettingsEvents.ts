@@ -34,44 +34,44 @@ import type { AppFeatureId } from '../../services/featureControlService';
 
 export interface ProfileAndSettingsEventsDeps {
   state: AppState;
-  ui: (en: string, hi: string) => string;
+  ui: (_en: string, _hi: string) => string;
   renderApp: () => void;
-  openModal: (modalId: TopBarSheetId) => void;
-  openExclusiveOverlay: (openFn: () => void) => void;
+  openModal: (_modalId: TopBarSheetId) => void;
+  openExclusiveOverlay: (_openFn: () => void) => void;
   closeAllTopBarSheets: () => void;
-  bindBackdropClose: (backdropId: string, onClose: () => void) => void;
+  bindBackdropClose: (_backdropId: string, _onClose: () => void) => void;
   closeStudentProfileModalsLoading: () => void;
   retryStudentProfileModalsModule: () => void;
   closeSettingsModalsLoading: () => void;
   retrySettingsModalsModule: () => void;
-  triggerPinCountdownWidget: (source: 'profile' | 'settings') => void;
+  triggerPinCountdownWidget: (_source: 'profile' | 'settings') => void;
   sanitizeEnabledSubjects: (
-    raw: unknown,
-    activeLang: ActiveLanguageSubject,
-    classLevel?: string,
-    board?: string,
+    _raw: unknown,
+    _activeLang: ActiveLanguageSubject,
+    _classLevel?: string,
+    _board?: string,
   ) => string[];
-  isSubjectEnabled: (subjectId: string) => boolean;
+  isSubjectEnabled: (_subjectId: string) => boolean;
   getVisibleSubjects: () => Array<{ id: string }>;
   getNativeBridge: () => NativeAndroidBridge | undefined;
   isNoticeAutofetchActive: () => boolean;
-  loadOfficialNotices: (force?: boolean) => Promise<void>;
-  triggerCompletionPop: (label: string) => void;
-  applyDocumentTheme: (mode: ThemeMode, accentColor: string, uiScale: number, animate?: boolean) => void;
+  loadOfficialNotices: (_force?: boolean) => Promise<void>;
+  triggerCompletionPop: (_label: string) => void;
+  applyDocumentTheme: (_mode: ThemeMode, _accentColor: string, _uiScale: number, _animate?: boolean) => void;
   cycleStudyReadingTheme: () => void;
-  ensureSubjectLoaded: (subjectId: string) => Promise<SubjectFull>;
-  useEnglishFor: (subjectId: string) => boolean;
+  ensureSubjectLoaded: (_subjectId: string) => Promise<SubjectFull>;
+  useEnglishFor: (_subjectId: string) => boolean;
   queueFirebaseVaultSync: () => void;
-  saveSeenNoticeIds: (ids: string[]) => void;
-  isFeatureActive: (featureId: AppFeatureId) => boolean;
+  saveSeenNoticeIds: (_ids: string[]) => void;
+  isFeatureActive: (_featureId: AppFeatureId) => boolean;
   isEbooksCatalogLoaded: () => boolean;
   loadOfficialEbooksCatalog: () => Promise<OfficialEbooksCatalog | null>;
-  openInAppPdfViewer: (id: string, title: string, url: string) => Promise<void> | void;
+  openInAppPdfViewer: (_id: string, _title: string, _url: string) => Promise<void> | void;
   webPdfViewerAdapter: PdfViewerHostAdapter;
   getOverallChapterCompletionProgress: () => { completed: number; total: number; pct: number };
-  saveDailyTargetPlan: (plan: AppState['targetPlan']) => void;
-  saveDownloadedEbooks: (map: Record<string, boolean>) => void;
-  saveSettings: (s: StoredSettings) => void;
+  saveDailyTargetPlan: (_plan: AppState['targetPlan']) => void;
+  saveDownloadedEbooks: (_map: Record<string, boolean>) => void;
+  saveSettings: (_s: StoredSettings) => void;
 }
 
 export function bindProfileAndSettingsEvents(deps: ProfileAndSettingsEventsDeps): void {

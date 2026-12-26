@@ -1,0 +1,409 @@
+// ---- 4. Media & Ebooks ----
+async function loadMedia() {
+  const list = document.getElementById('mediaFilesList');
+  renderSkeletonRows(list, 3);
+  try {
+    const data = await api('/api/admin/media/list');
+    clear(list);
+    for (const f of (data.files || [])) {
+      list.appendChild(el('div', { class: 'wp-item' },
+        el('div', { class: 'wp-toolbar' },
+          svgIcon('file', 'wp-svg wp-svg-sm'),
+          el('div', { class: 'wp-item-main' },
+            el('span', { class: 'wp-item-title', text: f.name }),
+            el('span', { class: 'wp-muted wp-tabular', text: `${Math.round(f.sizeBytes / 1024)} KB · ${f.modifiedAt || ''}` })
+          )
+        ),
+        el('a', { class: 'wp-btn wp-btn-sm', href: f.url, target: '_blank', rel: 'noopener noreferrer' },
+          svgIcon('external', 'wp-svg wp-svg-xs'), 'Open'
+        )
+      ));
+    }
+    if (!(data.files || []).length) list.appendChild(renderEmpty('No uploaded files yet', 'Upload a PDF or diagram above to reuse it across chapters.'));
+  } catch (err) {
+    clear(list);
+    list.appendChild(renderErrorEmpty('मीडिया फाइलें लोड नहीं हुईं', err.message, loadMedia));
+    toast(err.message, 'error');
+  }
+}
+
+// ---- 5. Feeds ----
+async function loadFeeds() {
+  const box = document.getElementById('wpNoticesList');
+  renderSkeletonRows(box, 4);
+  try {
+    const res = await api('/api/feeds/official?type=notices');
+    clear(box);
+    for (const n of (res.data || [])) {
+      box.appendChild(el('div', { class: 'wp-item' },
+        el('div', { class: 'wp-item-main' },
+          el('span', { class: 'wp-item-title', text: n.titleEn || n.titleHi || '' }),
+          el('span', { class: 'wp-muted', text: `${n.issuedDate || ''} · ${n.category || ''} · ${n.circularNo || ''}` })
+        ),
+        n.url ? el('a', { class: 'wp-btn wp-btn-sm', href: n.url, target: '_blank', rel: 'noopener noreferrer' },
+          svgIcon('external', 'wp-svg wp-svg-xs'), 'Source'
+        ) : null
+      ));
+    }
+    if (!(res.data || []).length) box.appendChild(renderEmpty('No notices published', 'Use Quick Notice on the dashboard to post an update.'));
+  } catch (err) {
+    clear(box);
+    box.appendChild(renderErrorEmpty('सूचनाएं लोड नहीं हुईं', err.message, loadFeeds));
+    toast(err.message, 'error');
+  }
+}
+
+// ---- 6. Users & Custom Role Builder (with Filter Pills, Pagination & Modals) ----
+function openRoleModal(role = null) {
+  const form = document.getElementById('wpRoleBuilderForm');
+  const title = document.getElementById('wpRoleModalTitle');
+  form.reset();
+  const keyInput = form.elements.roleKey;
+  if (role) {
+    title.textContent = `Edit Role: ${role.display_name}`;
+    keyInput.value = role.role_key;
+    keyInput.readOnly = true;
+    form.elements.displayName.value = role.display_name;
+    form.querySelectorAll('input[name="cap"]').forEach((cb) => {
+      cb.checked = (role.capabilities || []).includes(cb.value);
+    });
+  } else {
+    title.textContent = 'Create Custom Role';
+    keyInput.readOnly = false;
+    form.querySelectorAll('input[name="cap"]').forEach((cb) => { cb.checked = false; });
+  }
+  openModal('wpRoleModal');
+}
+
+function renderRoleFilterPills() {
+  const bar = document.getElementById('wpRoleFilterPills');
+  if (!bar) return;
+  clear(bar);
+  const makePill = (val, label) => el('button', {
+    type: 'button',
+    class: `wp-filter-pill${userRoleFilter === val ? ' is-active' : ''}`,
+    text: label,
+    onclick: () => {
+      userRoleFilter = val;
+      userPage = 1;
+      renderRoleFilterPills();
+      loadUsers();
+    },
+  });
+  bar.appendChild(makePill('', 'All Roles'));
+  for (const r of allRoles) bar.appendChild(makePill(r.role_key, r.display_name));
+}
+
+async function loadRoles() {
+  try {
+    const data = await api('/api/admin/roles');
+    allRoles = data.roles || [];
+    allCapabilities = data.allCapabilities || [];
+    renderRoleFilterPills();
+
+    const cloneSel = document.getElementById('wpCloneFrom');
+    clear(cloneSel);
+    cloneSel.appendChild(el('option', { value: '', text: 'Custom checkboxes below' }));
+    for (const r of allRoles) cloneSel.appendChild(el('option', { value: r.role_key, text: `Clone: ${r.display_name}` }));
+
+    const capBox = document.getElementById('wpCapCheckboxes');
+    clear(capBox);
+    for (const cap of allCapabilities) {
+      capBox.appendChild(el('label', { class: 'wp-cap-card' },
+        el('input', { type: 'checkbox', name: 'cap', value: cap }),
+        el('div', {},
+          el('strong', { text: cap }),
+          el('small', { text: CAP_DESC[cap] || 'Admin capability' })
+        )
+      ));
+    }
+
+    const matrix = document.getElementById('wpRolesMatrix');
+    clear(matrix);
+    const tbody = el('tbody');
+    for (const r of allRoles) {
+      const actions = el('div', { class: 'wp-toolbar' });
+      if (currentUser?.role === 'super_admin') {
+        actions.appendChild(el('button', {
+          type: 'button',
+          class: 'wp-btn wp-btn-sm',
+          onclick: () => openRoleModal(r),
+        }, svgIcon('edit', 'wp-svg wp-svg-xs'), 'Edit'));
+        if (!r.is_system) {
+          actions.appendChild(el('button', {
+            type: 'button',
+            class: 'wp-btn wp-btn-sm wp-btn-danger',
+            onclick: () => askConfirm(
+              `Delete role "${r.display_name}"?`,
+              'Users currently assigned to this custom role will be reassigned to student.',
+              'Delete Role',
+              async () => {
+                try {
+                  await api('/api/admin/roles/delete', { method: 'POST', body: { roleKey: r.role_key } });
+                  toast(`Deleted custom role ${r.role_key}.`, 'ok');
+                  loadRoles();
+                  loadUsers();
+                } catch (err) { toast(err.message, 'error'); }
+              }
+            ),
+          }, svgIcon('trash', 'wp-svg wp-svg-xs'), 'Delete'));
+        }
+      }
+      const capsText = (r.capabilities || []).length ? r.capabilities.join(' · ') : 'No admin access';
+      tbody.appendChild(el('tr', {},
+        el('td', {},
+          el('div', { class: 'wp-user-name', text: r.display_name }),
+          el('code', { class: 'wp-code wp-muted', text: r.role_key })
+        ),
+        el('td', {}, el('span', { class: r.is_system ? 'wp-badge wp-badge-neutral' : 'wp-badge', text: r.is_system ? 'System' : 'Custom' })),
+        el('td', { class: 'wp-muted', text: capsText }),
+        el('td', {}, actions)
+      ));
+    }
+    matrix.appendChild(el('div', { class: 'wp-table-wrap' },
+      el('table', { class: 'wp-table' },
+        el('thead', {}, el('tr', {},
+          el('th', { text: 'Role' }),
+          el('th', { text: 'Type' }),
+          el('th', { text: 'Capabilities' }),
+          el('th', { text: 'Actions' })
+        )),
+        tbody
+      )
+    ));
+  } catch (err) { toast(err.message, 'error'); }
+}
+
+function openUserEditModal(u) {
+  document.getElementById('wpModalUserId').value = String(u.id);
+  document.getElementById('wpUserModalTitle').textContent = u.name || 'Manage User';
+  document.getElementById('wpUserModalSub').textContent = u.email || '';
+  const sel = document.getElementById('wpModalUserRole');
+  clear(sel);
+  for (const r of allRoles) {
+    const opt = el('option', { value: r.role_key, text: r.display_name });
+    if (r.role_key === u.role) opt.selected = true;
+    sel.appendChild(opt);
+  }
+  const banCb = document.getElementById('wpModalUserBanned');
+  banCb.checked = !!u.is_banned;
+  const reason = document.getElementById('wpModalBanReason');
+  reason.value = u.ban_reason || '';
+  document.getElementById('wpModalBanReasonWrap').hidden = !banCb.checked;
+  openModal('wpUserModal');
+}
+
+function openPasswordModal(u) {
+  document.getElementById('wpPwUserId').value = String(u.id);
+  document.getElementById('wpPwModalSub').textContent = `${u.name} (${u.email})`;
+  document.getElementById('wpPwInput').value = '';
+  openModal('wpPasswordModal');
+}
+
+function renderUsersPage() {
+  const box = document.getElementById('wpUsersTable');
+  const pag = document.getElementById('wpUsersPagination');
+  clear(box);
+
+  if (!allUsersLoaded.length) {
+    box.appendChild(renderEmpty('No users found', 'Try adjusting your search query or role/status filters.'));
+    clear(pag);
+    return;
+  }
+
+  const totalPages = Math.max(1, Math.ceil(allUsersLoaded.length / USERS_PER_PAGE));
+  if (userPage > totalPages) userPage = totalPages;
+  const slice = allUsersLoaded.slice((userPage - 1) * USERS_PER_PAGE, userPage * USERS_PER_PAGE);
+
+  const tbody = el('tbody');
+  for (const u of slice) {
+    const initials = String(u.name || 'U').trim().split(/\s+/).slice(0, 2).map((w) => w[0] || '').join('').toUpperCase() || 'U';
+    const acts = el('div', { class: 'wp-toolbar' });
+    if (currentUser?.role === 'super_admin') {
+      acts.appendChild(el('button', {
+        type: 'button', class: 'wp-btn wp-btn-sm',
+        onclick: () => openUserEditModal(u),
+      }, svgIcon('edit', 'wp-svg wp-svg-xs'), 'Manage'));
+    }
+    if (currentCaps.includes('manage_users')) {
+      acts.appendChild(el('button', {
+        type: 'button', class: 'wp-btn wp-btn-sm',
+        title: 'Reset password',
+        onclick: () => openPasswordModal(u),
+      }, svgIcon('key', 'wp-svg wp-svg-xs'), 'Password'));
+      acts.appendChild(el('button', {
+        type: 'button', class: 'wp-btn wp-btn-sm wp-btn-danger',
+        onclick: () => askConfirm(
+          `Reset progress for ${u.name}?`,
+          'This clears saved quiz mastery and flashcard mastery for this learner.',
+          'Reset Progress',
+          async () => {
+            try {
+              await api('/api/admin/users/reset-progress', { method: 'POST', body: { userId: u.id } });
+              toast(`Progress reset for ${u.email}.`, 'ok');
+            } catch (err) { toast(err.message, 'error'); }
+          }
+        ),
+      }, 'Reset'));
+    }
+
+    tbody.appendChild(el('tr', {},
+      el('td', {}, el('div', { class: 'wp-user-cell' },
+        el('span', { class: 'wp-avatar', text: initials }),
+        el('div', {},
+          el('div', { class: 'wp-user-name', text: u.name }),
+          el('div', { class: 'wp-user-sub', text: [u.student_class, u.board].filter(Boolean).join(' · ') || 'Portal user' })
+        )
+      )),
+      el('td', { text: u.email }),
+      el('td', {}, el('span', { class: u.is_banned ? 'wp-badge wp-badge-danger' : 'wp-badge wp-badge-ok', text: u.is_banned ? 'Suspended' : 'Active' })),
+      el('td', {}, el('span', { class: 'wp-badge wp-badge-neutral', text: u.role })),
+      el('td', {}, acts)
+    ));
+  }
+
+  box.appendChild(el('div', { class: 'wp-table-wrap' },
+    el('table', { class: 'wp-table' },
+      el('thead', {}, el('tr', {},
+        el('th', { text: 'User' }),
+        el('th', { text: 'Email' }),
+        el('th', { text: 'Status' }),
+        el('th', { text: 'Role' }),
+        el('th', { text: 'Actions' })
+      )),
+      tbody
+    )
+  ));
+  renderPagination(pag, userPage, allUsersLoaded.length, USERS_PER_PAGE, (p) => {
+    userPage = p;
+    renderUsersPage();
+  });
+}
+
+async function loadUsers() {
+  const q = document.getElementById('wpUserSearch').value.trim();
+  const qs = new URLSearchParams();
+  if (q) qs.set('q', q);
+  if (userRoleFilter) qs.set('role', userRoleFilter);
+  if (userStatusFilter !== '') qs.set('banned', userStatusFilter);
+  const box = document.getElementById('wpUsersTable');
+  renderSkeletonRows(box, 5);
+  try {
+    const data = await api(`/api/admin/users?${qs.toString()}`);
+    allUsersLoaded = data.users || [];
+    userPage = 1;
+    renderUsersPage();
+  } catch (err) {
+    clear(box);
+    box.appendChild(renderErrorEmpty('यूज़र्स लोड नहीं हुए', err.message, loadUsers));
+    toast(err.message, 'error');
+  }
+}
+
+function bindMediaAndUsersEvents() {
+  // Media & Ebooks
+  document.getElementById('mediaFileInput')?.addEventListener('change', (e) => {
+    const f = e.target.files?.[0];
+    document.getElementById('mediaFileName').textContent = f ? `${f.name} (${Math.round(f.size / 1024)} KB)` : 'No file selected';
+  });
+  document.getElementById('mediaUploadForm')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const f = document.getElementById('mediaFileInput').files[0];
+    if (!f) return;
+    const fd = new FormData();
+    fd.append('file', f);
+    try {
+      await api('/api/admin/media/upload', { method: 'POST', body: fd });
+      e.target.reset();
+      document.getElementById('mediaFileName').textContent = 'No file selected';
+      toast('Media uploaded.', 'ok');
+      loadMedia();
+    } catch (err) { toast(err.message, 'error'); }
+  });
+  document.getElementById('ebookSaveForm')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const fd = new FormData(e.target);
+    try {
+      await api('/api/admin/media/ebook', {
+        method: 'POST',
+        body: { subjectId: String(fd.get('subjectId')), ch: Number(fd.get('ch')), titleEn: String(fd.get('titleEn')), urlEn: String(fd.get('urlEn')), urlHi: String(fd.get('urlHi')) },
+      });
+      e.target.reset();
+      toast('Ebook entry saved.', 'ok');
+    } catch (err) { toast(err.message, 'error'); }
+  });
+
+  // Users, Roles & Modals
+  document.getElementById('wpUserFilterBtn')?.addEventListener('click', loadUsers);
+  document.getElementById('wpUserSearch')?.addEventListener('input', () => {
+    clearTimeout(userSearchTimer);
+    userSearchTimer = setTimeout(loadUsers, 260);
+  });
+  document.querySelectorAll('#wpUserStatusSeg [data-user-status]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      userStatusFilter = btn.dataset.userStatus;
+      document.querySelectorAll('#wpUserStatusSeg [data-user-status]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      loadUsers();
+    });
+  });
+
+  document.getElementById('wpModalUserBanned')?.addEventListener('change', (e) => {
+    document.getElementById('wpModalBanReasonWrap').hidden = !e.target.checked;
+  });
+  document.getElementById('wpUserModalForm')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const userId = Number(document.getElementById('wpModalUserId').value);
+    const role = document.getElementById('wpModalUserRole').value;
+    const banned = document.getElementById('wpModalUserBanned').checked;
+    const reason = document.getElementById('wpModalBanReason').value.trim();
+    const target = allUsersLoaded.find((u) => Number(u.id) === userId);
+    try {
+      if (target && target.role !== role) {
+        await api('/api/admin/users/role', { method: 'POST', body: { userId, role } });
+      }
+      if (target && !!target.is_banned !== banned) {
+        await api('/api/admin/users/ban', { method: 'POST', body: { userId, banned, reason } });
+      }
+      closeModal('wpUserModal');
+      toast('User account updated.', 'ok');
+      loadUsers();
+    } catch (err) { toast(err.message, 'error'); }
+  });
+
+  document.getElementById('wpPasswordForm')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const userId = Number(document.getElementById('wpPwUserId').value);
+    const newPassword = document.getElementById('wpPwInput').value;
+    try {
+      await api('/api/admin/users/reset-password', { method: 'POST', body: { userId, newPassword } });
+      closeModal('wpPasswordModal');
+      toast('Password updated successfully.', 'ok');
+    } catch (err) { toast(err.message, 'error'); }
+  });
+
+  document.getElementById('wpOpenCreateRoleBtn')?.addEventListener('click', () => openRoleModal(null));
+  document.getElementById('wpCloneFrom')?.addEventListener('change', (e) => {
+    const key = e.target.value;
+    if (!key) return;
+    const r = allRoles.find((item) => item.role_key === key);
+    if (!r) return;
+    document.querySelectorAll('#wpCapCheckboxes input[name="cap"]').forEach((cb) => {
+      cb.checked = (r.capabilities || []).includes(cb.value);
+    });
+  });
+  document.getElementById('wpRoleBuilderForm')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const fd = new FormData(e.target);
+    const caps = Array.from(e.target.querySelectorAll('input[name="cap"]:checked')).map((c) => c.value);
+    try {
+      await api('/api/admin/roles/save', {
+        method: 'POST',
+        body: { roleKey: String(fd.get('roleKey')), displayName: String(fd.get('displayName')), cloneFrom: String(fd.get('cloneFrom') || ''), capabilities: caps },
+      });
+      closeModal('wpRoleModal');
+      toast('Role saved.', 'ok');
+      loadRoles();
+      loadUsers();
+    } catch (err) { toast(err.message, 'error'); }
+  });
+}

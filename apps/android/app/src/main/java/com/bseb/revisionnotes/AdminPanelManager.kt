@@ -6,12 +6,9 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.json.JSONArray
 import org.json.JSONObject
-import java.io.BufferedReader
-import java.io.InputStreamReader
 import java.io.OutputStreamWriter
 import java.net.HttpURLConnection
 import java.net.URL
-import java.net.URLEncoder
 import java.util.Locale
 
 /**
@@ -47,107 +44,57 @@ object AdminPanelManager {
         AppPreferences.prefs(context).edit().putString(PREF_AUTH_SETTINGS, settings.toString()).apply()
     }
 
-    private fun baseUrl(): String {
-        val projectId = BuildConfig.FIREBASE_PROJECT_ID.trim()
-        return "https://firestore.googleapis.com/v1/projects/$projectId/databases/(default)/documents"
-    }
+    private fun baseUrl(): String = AdminPanelFirestoreHelpers.baseUrl()
 
     private val SAFE_UID_REGEX = Regex("^[a-zA-Z0-9_-]{1,128}$")
 
-    private fun anonymizedStudentTag(uid: String): String {
-        val digest = java.security.MessageDigest.getInstance("SHA-256")
-            .digest(uid.toByteArray(Charsets.UTF_8))
-        val hex = digest.joinToString("") { "%02X".format(it) }.take(6)
-        return "STU-$hex"
-    }
-
-    private fun redactUserRecordSecrets(userObj: JSONObject): JSONObject {
-        val copy = JSONObject(userObj.toString())
-        val rawCfg = copy.optJSONObject("personalFirebaseConfig")
-        if (rawCfg != null) {
-            val proj = rawCfg.optString("projectId").trim()
-            if (proj.isNotBlank()) {
-                copy.put("vaultProjectId", proj)
-            }
-        }
-        copy.remove("personalFirebaseConfig")
-        return copy
-    }
-
-    private suspend fun requireAdminToken(context: Context): Pair<String, String> {
-        val user = GoogleSignInManager.currentUser(context)
-            ?: throw SecurityException("Admin sign-in required.")
-        val uid = user.uid.trim()
-        if (!SAFE_UID_REGEX.matches(uid)) {
-            throw SecurityException("Invalid admin UID.")
-        }
-        val token = GoogleSignInManager.ensureFreshIdToken(context)
-            ?: throw IllegalStateException("Auth token missing — please sign in again.")
-        if (!GoogleSignInManager.isIdTokenEmailVerified(token)) {
-            throw SecurityException("Verified admin ID token required.")
-        }
-        val payload = GoogleSignInManager.decodeIdTokenPayload(token)
-        val tokenEmail = payload?.optString("email", "").orEmpty().trim().lowercase()
-        val isAllowlisted = tokenEmail.isNotBlank() && GoogleSignInManager.adminEmails().contains(tokenEmail)
-        val liveUserDoc = runCatching { fetchDoc("${baseUrl()}/users/$uid", token) }.getOrNull()
-        val liveRole = liveUserDoc?.optString("role", "")?.trim()?.lowercase().orEmpty()
-        if (liveRole.isNotBlank()) {
-            GoogleSignInManager.setCachedUserRole(context, uid, liveRole)
-        }
-        val confirmedAdmin = (liveRole == "admin" || liveRole == "owner") ||
-            (liveRole.isBlank() && isAllowlisted && GoogleSignInManager.isAdmin(context))
-        if (!confirmedAdmin) {
-            throw SecurityException("Admin access denied.")
-        }
-        return uid to token
-    }
-
     suspend fun fetchDashboardData(context: Context): Result<String> = withContext(Dispatchers.IO) {
         try {
-            val (adminUid, token) = requireAdminToken(context)
-            val users = fetchCollection("${baseUrl()}/users", token, 50).map { redactUserRecordSecrets(it) }
-            val crashes = fetchCollection("${baseUrl()}/crash_reports", token, 30)
-            val activeLiveEvent = fetchDoc("${baseUrl()}/community_config/active_live_event", token)
-            val broadcastNotice = fetchDoc("${baseUrl()}/community_config/broadcast_notice", token)
-            val overrides = fetchCollection("${baseUrl()}/question_overrides", token, 2000)
+            val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val users = AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/users", token, 50)
+                .map { AdminPanelFirestoreHelpers.redactUserRecordSecrets(it) }
+            val crashes = AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/crash_reports", token, 30)
+            val activeLiveEvent = AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/community_config/active_live_event", token)
+            val broadcastNotice = AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/community_config/broadcast_notice", token)
+            val overrides = AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/question_overrides", token, 2000)
             cacheOverridesLocally(context, overrides)
             val questionBankDocs = runCatching {
-                fetchCollection("${baseUrl()}/question_bank", token, 2000)
+                AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/question_bank", token, 2000)
             }.getOrDefault(emptyList())
             val uninstallRequests = runCatching {
-                fetchCollection("${baseUrl()}/uninstall_requests", token, 50)
+                AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/uninstall_requests", token, 50)
             }.getOrDefault(emptyList())
             val customRoles = runCatching {
-                fetchCollection("${baseUrl()}/custom_roles", token, 50)
+                AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/custom_roles", token, 50)
             }.getOrDefault(emptyList())
             val authSettings = runCatching {
-                fetchDoc("${baseUrl()}/app_config/auth_settings", token)
+                AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/app_config/auth_settings", token)
             }.getOrNull()
             if (authSettings != null && authSettings.length() > 0) {
                 cacheAuthSettingsLocally(context, authSettings)
             }
             val viewAsPolicy = runCatching {
-                fetchDoc("${baseUrl()}/app_config/view_as_policy", token)
+                AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/app_config/view_as_policy", token)
             }.getOrNull()
             val featureControls = runCatching {
-                fetchDoc("${baseUrl()}/app_config/feature_controls", token)
+                AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/app_config/feature_controls", token)
             }.getOrNull()
             if (featureControls != null && featureControls.length() > 0) {
                 AppPreferences.setFeatureControlsJson(context, featureControls.toString())
             }
             val updateRouter = runCatching {
-                fetchDoc("${baseUrl()}/app_config/update_router", token)
+                AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/app_config/update_router", token)
             }.getOrNull()
             if (updateRouter != null && updateRouter.length() > 0) {
                 AppPreferences.setUpdateRouterJson(context, updateRouter.toString())
             }
             val auditLogs = runCatching {
-                fetchCollection("${baseUrl()}/admin_audit", token, 50)
+                AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/admin_audit", token, 50)
                     .sortedByDescending { it.optString("timestampIso", "") }
                     .take(50)
             }.getOrDefault(emptyList())
             val deletionRequests = runCatching {
-                fetchCollection("${baseUrl()}/data_deletion_requests", token, 50)
+                AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/data_deletion_requests", token, 50)
                     .sortedByDescending { it.optString("requestedAt", "") }
             }.getOrDefault(emptyList())
             val liveTests = mutableListOf<JSONObject>()
@@ -183,20 +130,20 @@ object AdminPanelManager {
 
     suspend fun inspectStudentVault(context: Context, targetUid: String): Result<String> = withContext(Dispatchers.IO) {
         try {
-            val (adminUid, token) = requireAdminToken(context)
+            val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             val cleanUid = targetUid.trim()
             if (!SAFE_UID_REGEX.matches(cleanUid)) {
                 throw IllegalArgumentException("Invalid student UID")
             }
 
-            val rawProfile = fetchDoc("${baseUrl()}/users/$cleanUid", token) ?: JSONObject()
+            val rawProfile = AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/users/$cleanUid", token) ?: JSONObject()
             val privacyDoc = runCatching {
-                fetchDoc("${baseUrl()}/users/$cleanUid/vault_state/privacy", token)
+                AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/users/$cleanUid/vault_state/privacy", token)
             }.getOrNull()
             val consentGranted = rawProfile.optBoolean("diagnosticConsent", false) ||
                 (privacyDoc?.optBoolean("diagnosticConsent", false) == true)
-            val anonTag = anonymizedStudentTag(cleanUid)
-            val cleanProfile = redactUserRecordSecrets(rawProfile)
+            val anonTag = AdminPanelFirestoreHelpers.anonymizedStudentTag(cleanUid)
+            val cleanProfile = AdminPanelFirestoreHelpers.redactUserRecordSecrets(rawProfile)
 
             if (!consentGranted) {
                 val anonProfile = JSONObject().apply {
@@ -208,7 +155,7 @@ object AdminPanelManager {
                     put("diagnosticConsent", false)
                 }
                 val summaryDoc = runCatching {
-                    fetchDoc("${baseUrl()}/users/$cleanUid/vault_state/summary", token)
+                    AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/users/$cleanUid/vault_state/summary", token)
                 }.getOrNull() ?: JSONObject()
                 val anonSummary = JSONObject().apply {
                     put("xp", summaryDoc.optInt("xp", 0))
@@ -231,10 +178,10 @@ object AdminPanelManager {
                 return@withContext Result.success(out)
             }
 
-            val summary = fetchDoc("${baseUrl()}/users/$cleanUid/vault_state/summary", token) ?: JSONObject()
-            val tests = fetchCollection("${baseUrl()}/users/$cleanUid/test_history", token, 20)
-            val chapters = fetchCollection("${baseUrl()}/users/$cleanUid/chapter_progress", token, 100)
-            val bookmarks = fetchCollection("${baseUrl()}/users/$cleanUid/bookmarks", token, 40)
+            val summary = AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/users/$cleanUid/vault_state/summary", token) ?: JSONObject()
+            val tests = AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/users/$cleanUid/test_history", token, 20)
+            val chapters = AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/users/$cleanUid/chapter_progress", token, 100)
+            val bookmarks = AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/users/$cleanUid/bookmarks", token, 40)
 
             val out = JSONObject().apply {
                 put("uid", cleanUid)
@@ -256,7 +203,7 @@ object AdminPanelManager {
 
     suspend fun updateUserRole(context: Context, targetUid: String, newRole: String): Result<Unit> = withContext(Dispatchers.IO) {
         try {
-            val (adminUid, token) = requireAdminToken(context)
+            val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             val cleanUid = targetUid.trim()
             val cleanRole = newRole.trim().lowercase()
             if (cleanUid.isBlank()) throw IllegalArgumentException("Invalid UID")
@@ -269,7 +216,7 @@ object AdminPanelManager {
                 throw IllegalStateException("Aap apna khud ka admin role nahi hata sakte.")
             }
 
-            val existingUser = runCatching { fetchDoc("${baseUrl()}/users/$cleanUid", token) }.getOrNull()
+            val existingUser = runCatching { AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/users/$cleanUid", token) }.getOrNull()
             val beforeRole = existingUser?.optString("role", "student").orEmpty().ifBlank { "student" }
             val existingStats = existingUser?.optJSONObject("topperStats") ?: JSONObject()
             val avgScore = existingStats.optDouble("avgScore", 0.0)
@@ -283,11 +230,11 @@ object AdminPanelManager {
             val fields = JSONObject()
                 .put("role", cleanRole)
                 .put("topperStats", topperStatsObj)
-            commitDoc("users/$cleanUid", token, fields, listOf("role", "topperStats", "updatedAt"))
+            AdminPanelFirestoreHelpers.commitDoc("users/$cleanUid", token, fields, listOf("role", "topperStats", "updatedAt"))
 
             // Mirror role change to zero-PII district_roster & topper_showcase (matches web adminInspectorService)
             runCatching {
-                commitDoc(
+                AdminPanelFirestoreHelpers.commitDoc(
                     "district_roster/$cleanUid",
                     token,
                     JSONObject().put("role", cleanRole),
@@ -305,7 +252,7 @@ object AdminPanelManager {
                         .put("streakDays", streakDays)
                         .put("badgeUnlocked", true)
                         .put("role", "topper")
-                    commitDoc(
+                    AdminPanelFirestoreHelpers.commitDoc(
                         "topper_showcase/$cleanUid",
                         token,
                         showcaseFields,
@@ -314,7 +261,7 @@ object AdminPanelManager {
                 }
             } else if (beforeRole == "topper") {
                 runCatching {
-                    commitDoc(
+                    AdminPanelFirestoreHelpers.commitDoc(
                         "topper_showcase/$cleanUid",
                         token,
                         JSONObject().put("badgeUnlocked", false).put("role", cleanRole),
@@ -323,7 +270,7 @@ object AdminPanelManager {
                 }
             }
 
-            writeAdminAuditEntry(
+            AdminPanelFirestoreHelpers.writeAdminAuditEntry(
                 context = context,
                 token = token,
                 adminUid = adminUid,
@@ -346,7 +293,7 @@ object AdminPanelManager {
         mode: String,
     ): Result<String> = withContext(Dispatchers.IO) {
         try {
-            val (adminUid, token) = requireAdminToken(context)
+            val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             val cleanUid = targetUid.trim()
             val cleanFeat = featureId.trim()
             val cleanMode = mode.trim().lowercase()
@@ -381,7 +328,7 @@ object AdminPanelManager {
                 val fields = JSONObject()
                     .put("enabled", enabled)
                     .put("grantedBy", adminUid)
-                val bodyFields = encodeFields(fields)
+                val bodyFields = AdminPanelFirestoreHelpers.encodeFields(fields)
                     .put("grantedAt", JSONObject().put("timestampValue", nowIso))
                     .put("updatedAt", JSONObject().put("timestampValue", nowIso))
                 val conn = (URL("${baseUrl()}/$docPath").openConnection() as HttpURLConnection).apply {
@@ -414,7 +361,7 @@ object AdminPanelManager {
             }
             val updatedJson = currentMap.toString()
             AppPreferences.setFeatureGrantsJson(context, cleanUid, updatedJson)
-            writeAdminAuditEntry(
+            AdminPanelFirestoreHelpers.writeAdminAuditEntry(
                 context = context,
                 token = token,
                 adminUid = adminUid,
@@ -432,13 +379,13 @@ object AdminPanelManager {
 
     suspend fun updateCrashStatus(context: Context, reportId: String, status: String): Result<Unit> = withContext(Dispatchers.IO) {
         try {
-            val (adminUid, token) = requireAdminToken(context)
+            val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             val cleanId = reportId.trim()
             val cleanStatus = if (status == "resolved") "resolved" else "open"
             if (cleanId.isBlank()) throw IllegalArgumentException("Invalid report ID")
 
             val fields = JSONObject().put("status", cleanStatus)
-            commitDoc("crash_reports/$cleanId", token, fields, listOf("status", "updatedAt"))
+            AdminPanelFirestoreHelpers.commitDoc("crash_reports/$cleanId", token, fields, listOf("status", "updatedAt"))
             Result.success(Unit)
         } catch (ex: Exception) {
             Log.e(TAG, "updateCrashStatus failed", ex)
@@ -454,7 +401,7 @@ object AdminPanelManager {
         durationMinutes: Int
     ): Result<Unit> = withContext(Dispatchers.IO) {
         try {
-            val (adminUid, token) = requireAdminToken(context)
+            val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             val cleanTitle = title.trim().take(140).ifBlank { "AbhyasOS Live Mega Test" }
             val cleanSub = subjectId.trim().lowercase().take(32).ifBlank { "biology" }
             val cleanPattern = pattern.trim().take(32).ifBlank { "70m" }
@@ -467,7 +414,7 @@ object AdminPanelManager {
                 .put("pattern", cleanPattern)
                 .put("duration_minutes", dur)
                 .put("is_active", true)
-            commitDoc(
+            AdminPanelFirestoreHelpers.commitDoc(
                 "community_config/active_live_event",
                 token,
                 fields,
@@ -483,9 +430,9 @@ object AdminPanelManager {
 
     suspend fun endLiveTest(context: Context, @Suppress("UNUSED_PARAMETER") testId: String): Result<Unit> = withContext(Dispatchers.IO) {
         try {
-            val (adminUid, token) = requireAdminToken(context)
+            val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             val fields = JSONObject().put("is_active", false)
-            commitDoc(
+            AdminPanelFirestoreHelpers.commitDoc(
                 "community_config/active_live_event",
                 token,
                 fields,
@@ -506,7 +453,7 @@ object AdminPanelManager {
         active: Boolean
     ): Result<Unit> = withContext(Dispatchers.IO) {
         try {
-            val (adminUid, token) = requireAdminToken(context)
+            val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             val cleanTitle = title.trim().take(140)
             val cleanMsg = message.trim().take(500)
             val id = "bc_${System.currentTimeMillis()}"
@@ -515,7 +462,7 @@ object AdminPanelManager {
                 .put("title", cleanTitle)
                 .put("message", cleanMsg)
                 .put("is_active", active)
-            commitDoc(
+            AdminPanelFirestoreHelpers.commitDoc(
                 "community_config/broadcast_notice",
                 token,
                 fields,
@@ -531,7 +478,7 @@ object AdminPanelManager {
 
     suspend fun saveQuestionOverride(context: Context, payloadJson: String): Result<String> = withContext(Dispatchers.IO) {
         try {
-            val (adminUid, token) = requireAdminToken(context)
+            val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             val data = JSONObject(payloadJson)
             val subjectId = data.optString("subjectId").trim().lowercase()
             val questionId = data.optString("questionId").trim()
@@ -549,7 +496,7 @@ object AdminPanelManager {
                 put("explanation", data.optString("explanation"))
                 put("isCustom", data.optBoolean("isCustom", false))
             }
-            commitDoc(
+            AdminPanelFirestoreHelpers.commitDoc(
                 "question_overrides/$safeDocId",
                 token,
                 fields,
@@ -574,13 +521,13 @@ object AdminPanelManager {
         limit: Int = 50
     ): Result<String> = withContext(Dispatchers.IO) {
         try {
-            val (adminUid, token) = requireAdminToken(context)
+            val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             val cleanName = collectionName.trim()
             if (!SAFE_COLLECTION_REGEX.matches(cleanName)) {
                 throw IllegalArgumentException("Invalid collection name: $cleanName")
             }
             val safeLimit = limit.coerceIn(1, 200)
-            val docs = fetchCollection("${baseUrl()}/$cleanName", token, safeLimit)
+            val docs = AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/$cleanName", token, safeLimit)
             val out = JSONObject()
                 .put("ok", true)
                 .put("collection", cleanName)
@@ -599,7 +546,7 @@ object AdminPanelManager {
         dataJson: String
     ): Result<String> = withContext(Dispatchers.IO) {
         try {
-            val (adminUid, token) = requireAdminToken(context)
+            val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             val cleanPath = relDocPath.trim().trim('/')
             if (cleanPath.contains("..") || !SAFE_DOC_PATH_REGEX.matches(cleanPath)) {
                 throw IllegalArgumentException("Invalid document path: $relDocPath")
@@ -612,7 +559,7 @@ object AdminPanelManager {
             if (data.length() == 0) {
                 throw IllegalArgumentException("Document payload cannot be empty.")
             }
-            patchDoc("${baseUrl()}/$cleanPath", token, data)
+            AdminPanelFirestoreHelpers.patchDoc("${baseUrl()}/$cleanPath", token, data)
             when (cleanPath) {
                 "app_config/update_router" -> AppPreferences.setUpdateRouterJson(context, data.toString())
                 "app_config/auth_settings" -> cacheAuthSettingsLocally(context, data)
@@ -620,7 +567,7 @@ object AdminPanelManager {
                     AppPreferences.setFeatureControlsJson(context, data.toString())
                     val gArr = data.optJSONArray("allowedThemes")
                     val afterThemes = if (gArr == null || gArr.length() == 0) "all" else (0 until gArr.length()).joinToString(",") { gArr.optString(it) }
-                    writeAdminAuditEntry(context, token, adminUid, "theme_allowlist", "app_config/feature_controls", "update", "global=$afterThemes")
+                    AdminPanelFirestoreHelpers.writeAdminAuditEntry(context, token, adminUid, "theme_allowlist", "app_config/feature_controls", "update", "global=$afterThemes")
                 }
             }
             val out = JSONObject()
@@ -640,7 +587,7 @@ object AdminPanelManager {
         approve: Boolean
     ): Result<String> = withContext(Dispatchers.IO) {
         try {
-            val (adminUid, token) = requireAdminToken(context)
+            val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             val cleanUid = targetUid.trim()
             if (cleanUid.isBlank() || cleanUid.contains("/") || cleanUid.contains("..")) {
                 throw IllegalArgumentException("Invalid student UID")
@@ -651,8 +598,8 @@ object AdminPanelManager {
                 put("resolvedBy", adminUid)
                 put("resolvedAtMs", System.currentTimeMillis())
             }
-            patchDoc("${baseUrl()}/uninstall_requests/$cleanUid", token, fields)
-            patchDoc("${baseUrl()}/users/$cleanUid/security_control/uninstall_lock", token, fields)
+            AdminPanelFirestoreHelpers.patchDoc("${baseUrl()}/uninstall_requests/$cleanUid", token, fields)
+            AdminPanelFirestoreHelpers.patchDoc("${baseUrl()}/users/$cleanUid/security_control/uninstall_lock", token, fields)
             val out = JSONObject()
                 .put("ok", true)
                 .put("uid", cleanUid)
@@ -667,9 +614,9 @@ object AdminPanelManager {
 
     suspend fun fetchCustomRolesAndPolicy(context: Context): Result<String> = withContext(Dispatchers.IO) {
         try {
-            val (adminUid, token) = requireAdminToken(context)
-            val roles = fetchCollection("${baseUrl()}/custom_roles", token, 50)
-            val viewAsPolicy = fetchDoc("${baseUrl()}/app_config/view_as_policy", token)
+            val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val roles = AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/custom_roles", token, 50)
+            val viewAsPolicy = AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/app_config/view_as_policy", token)
             val out = JSONObject()
                 .put("ok", true)
                 .put("roles", JSONArray(roles))
@@ -702,8 +649,8 @@ object AdminPanelManager {
                 put("status", "pending")
                 put("requestedAtMs", System.currentTimeMillis())
             }
-            patchDoc("${baseUrl()}/uninstall_requests/$uid", token, fields)
-            patchDoc("${baseUrl()}/users/$uid/security_control/uninstall_lock", token, fields)
+            AdminPanelFirestoreHelpers.patchDoc("${baseUrl()}/uninstall_requests/$uid", token, fields)
+            AdminPanelFirestoreHelpers.patchDoc("${baseUrl()}/users/$uid/security_control/uninstall_lock", token, fields)
             Result.success(fields.toString())
         } catch (ex: Exception) {
             Log.e(TAG, "submitOwnUninstallRequest failed", ex)
@@ -721,8 +668,8 @@ object AdminPanelManager {
             }
             val token = GoogleSignInManager.ensureFreshIdToken(context)
                 ?: throw IllegalStateException("Auth token missing — please sign in again.")
-            val doc = fetchDoc("${baseUrl()}/users/$uid/security_control/uninstall_lock", token)
-                ?: fetchDoc("${baseUrl()}/uninstall_requests/$uid", token)
+            val doc = AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/users/$uid/security_control/uninstall_lock", token)
+                ?: AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/uninstall_requests/$uid", token)
                 ?: JSONObject().put("uid", uid).put("status", "none")
             if (!doc.has("uid")) doc.put("uid", uid)
             if (!doc.has("status")) doc.put("status", "none")
@@ -745,7 +692,7 @@ object AdminPanelManager {
                 Log.w(TAG, "fetchAppConfigPublic token refresh failed, continuing unauthenticated: ${ex.message}")
                 null
             }
-            val doc = fetchDoc("${baseUrl()}/app_config/$cleanDocId", token)
+            val doc = AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/app_config/$cleanDocId", token)
             if (doc != null && doc.length() > 0) {
                 when (cleanDocId) {
                     "update_router" -> AppPreferences.setUpdateRouterJson(context, doc.toString())
@@ -787,195 +734,6 @@ object AdminPanelManager {
         AppPreferences.prefs(context).edit().putString(PREF_QUESTION_OVERRIDES, root.toString()).apply()
     }
 
-    private fun fetchDoc(urlStr: String, idToken: String?): JSONObject? {
-        val conn = (URL(urlStr).openConnection() as HttpURLConnection).apply {
-            requestMethod = "GET"
-            if (!idToken.isNullOrBlank()) {
-                setRequestProperty("Authorization", "Bearer $idToken")
-            }
-            connectTimeout = 10000
-            readTimeout = 10000
-        }
-        return try {
-            val code = conn.responseCode
-            if (code == 404) return null
-            if (code !in 200..299) return null
-            val text = conn.inputStream?.let { BufferedReader(InputStreamReader(it)).use { r -> r.readText() } }.orEmpty()
-            val doc = JSONObject(text)
-            decodeFields(doc.optJSONObject("fields") ?: JSONObject())
-        } finally {
-            conn.disconnect()
-        }
-    }
-
-    private fun fetchCollection(urlStr: String, idToken: String, pageSize: Int): List<JSONObject> {
-        val out = ArrayList<JSONObject>()
-        var pageToken = ""
-        for (page in 0 until 10) {
-            val pageQuery = if (pageToken.isBlank()) {
-                "$urlStr?pageSize=$pageSize"
-            } else {
-                "$urlStr?pageSize=$pageSize&pageToken=${URLEncoder.encode(pageToken, "UTF-8")}"
-            }
-            val conn = (URL(pageQuery).openConnection() as HttpURLConnection).apply {
-                requestMethod = "GET"
-                setRequestProperty("Authorization", "Bearer $idToken")
-                connectTimeout = 10000
-                readTimeout = 10000
-            }
-            val responseJson = try {
-                val code = conn.responseCode
-                if (code !in 200..299) {
-                    val err = conn.errorStream?.let { BufferedReader(InputStreamReader(it)).use { r -> r.readText() } }.orEmpty()
-                    Log.w(TAG, "fetchCollection $urlStr failed ($code): ${err.take(200)}")
-                    break
-                }
-                val text = conn.inputStream?.let { BufferedReader(InputStreamReader(it)).use { r -> r.readText() } }.orEmpty()
-                JSONObject(text)
-            } finally {
-                conn.disconnect()
-            }
-            val docs = responseJson.optJSONArray("documents")
-            if (docs != null) {
-                for (i in 0 until docs.length()) {
-                    val doc = docs.optJSONObject(i) ?: continue
-                    val obj = decodeFields(doc.optJSONObject("fields") ?: JSONObject())
-                    val name = doc.optString("name")
-                    if (name.contains("/")) {
-                        obj.put("_docId", name.substringAfterLast("/"))
-                    }
-                    out.add(obj)
-                }
-            }
-            pageToken = responseJson.optString("nextPageToken", "").trim()
-            if (pageToken.isBlank()) break
-        }
-        return out
-    }
-
-    private fun commitDoc(
-        relDocPath: String,
-        idToken: String,
-        data: JSONObject,
-        maskFields: List<String>
-    ) {
-        val projectId = BuildConfig.FIREBASE_PROJECT_ID.trim()
-        val docName = "projects/$projectId/databases/(default)/documents/$relDocPath"
-        val fields = encodeFields(data)
-        val updateWrite = JSONObject()
-            .put("update", JSONObject().put("name", docName).put("fields", fields))
-            .put("updateMask", JSONObject().put("fieldPaths", JSONArray(maskFields)))
-            .put(
-                "updateTransforms",
-                JSONArray().put(
-                    JSONObject()
-                        .put("fieldPath", "updatedAt")
-                        .put("setToServerValue", "REQUEST_TIME")
-                )
-            )
-        val body = JSONObject().put("writes", JSONArray().put(updateWrite)).toString()
-        val commitUrl = "https://firestore.googleapis.com/v1/projects/$projectId/databases/(default)/documents:commit"
-        val conn = (URL(commitUrl).openConnection() as HttpURLConnection).apply {
-            requestMethod = "POST"
-            setRequestProperty("Authorization", "Bearer $idToken")
-            setRequestProperty("Content-Type", "application/json; charset=UTF-8")
-            connectTimeout = 10000
-            readTimeout = 10000
-            doOutput = true
-        }
-        try {
-            OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body) }
-            val code = conn.responseCode
-            if (code !in 200..299) {
-                val err = conn.errorStream?.let { BufferedReader(InputStreamReader(it)).use { r -> r.readText() } }.orEmpty()
-                throw IllegalStateException("Firestore commit failed ($code): $err")
-            }
-        } finally {
-            conn.disconnect()
-        }
-    }
-
-    private fun writeAdminAuditEntry(
-        context: Context,
-        token: String,
-        adminUid: String,
-        action: String,
-        target: String,
-        before: String,
-        after: String,
-    ) {
-        runCatching {
-            val email = GoogleSignInManager.currentUser(context)?.email.orEmpty().trim().take(120)
-            val nowIso = java.text.SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", java.util.Locale.US).apply {
-                timeZone = java.util.TimeZone.getTimeZone("UTC")
-            }.format(java.util.Date())
-            val data = JSONObject()
-                .put("actorUid", adminUid)
-                .put("actorEmail", email)
-                .put("action", action.take(80))
-                .put("target", target.take(160))
-                .put("before", before.take(160))
-                .put("after", after.take(160))
-                .put("timestampIso", nowIso)
-            val body = JSONObject().put("fields", encodeFields(data).put("timestamp", JSONObject().put("timestampValue", nowIso))).toString()
-            val conn = (URL("${baseUrl()}/admin_audit").openConnection() as HttpURLConnection).apply {
-                requestMethod = "POST"
-                setRequestProperty("Authorization", "Bearer $token")
-                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
-                connectTimeout = 8000
-                readTimeout = 8000
-                doOutput = true
-            }
-            try {
-                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body) }
-                conn.responseCode
-            } finally {
-                conn.disconnect()
-            }
-        }
-    }
-
-    private fun patchDoc(urlStr: String, idToken: String, data: JSONObject) {
-        val fields = encodeFields(data)
-        val maskParams = mutableListOf<String>()
-        val keys = data.keys()
-        while (keys.hasNext()) {
-            val k = keys.next()
-            if (data.opt(k) == null) continue
-            val fieldPath = if (Regex("^[a-zA-Z_][a-zA-Z0-9_]*$").matches(k)) {
-                k
-            } else {
-                "`${k.replace("`", "")}`"
-            }
-            maskParams.add("updateMask.fieldPaths=${URLEncoder.encode(fieldPath, "UTF-8")}")
-        }
-        val finalUrl = if (maskParams.isEmpty()) {
-            urlStr
-        } else {
-            val sep = if (urlStr.contains("?")) "&" else "?"
-            urlStr + sep + maskParams.joinToString("&")
-        }
-        val body = JSONObject().put("fields", fields).toString()
-        val conn = (URL(finalUrl).openConnection() as HttpURLConnection).apply {
-            requestMethod = "PATCH"
-            setRequestProperty("Authorization", "Bearer $idToken")
-            setRequestProperty("Content-Type", "application/json; charset=UTF-8")
-            connectTimeout = 10000
-            readTimeout = 10000
-            doOutput = true
-        }
-        try {
-            OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body) }
-            val code = conn.responseCode
-            if (code !in 200..299) {
-                val err = conn.errorStream?.let { BufferedReader(InputStreamReader(it)).use { r -> r.readText() } }.orEmpty()
-                throw IllegalStateException("Firestore update failed ($code): $err")
-            }
-        } finally {
-            conn.disconnect()
-        }
-    }
-
     fun formatFirestoreErrorForUi(ex: Throwable, fallback: String): String {
         val raw = (ex.message ?: "").trim()
         Log.w(TAG, "Admin Firestore error: $raw", ex)
@@ -997,290 +755,12 @@ object AdminPanelManager {
         }
     }
 
-    private fun deleteDocByPath(docPath: String, token: String) {
-        val url = URL("${baseUrl()}/${docPath.trimStart('/')}")
-        val conn = (url.openConnection() as HttpURLConnection).apply {
-            requestMethod = "DELETE"
-            connectTimeout = 8_000
-            readTimeout = 8_000
-            setRequestProperty("Authorization", "Bearer $token")
-        }
-        try {
-            val code = conn.responseCode
-            if (code !in 200..299 && code != 404) {
-                val err = conn.errorStream?.let { BufferedReader(InputStreamReader(it)).use { r -> r.readText() } }.orEmpty()
-                throw IllegalStateException("Firestore delete failed ($code): $err")
-            }
-        } finally {
-            conn.disconnect()
-        }
-    }
+    suspend fun requestOwnDataDeletion(context: Context, reason: String): Result<String> =
+        AdminPanelFirestoreHelpers.requestOwnDataDeletion(context, reason)
 
-    private fun queryPublicNotesByAuthor(uid: String, token: String): List<String> {
-        val url = URL("${baseUrl()}:runQuery")
-        val structured = JSONObject().put(
-            "structuredQuery",
-            JSONObject()
-                .put("from", JSONArray().put(JSONObject().put("collectionId", "public_notes")))
-                .put(
-                    "where",
-                    JSONObject().put(
-                        "fieldFilter",
-                        JSONObject()
-                            .put("field", JSONObject().put("fieldPath", "authorUid"))
-                            .put("op", "EQUAL")
-                            .put("value", JSONObject().put("stringValue", uid))
-                    )
-                )
-        )
-        val conn = (url.openConnection() as HttpURLConnection).apply {
-            requestMethod = "POST"
-            doOutput = true
-            connectTimeout = 8_000
-            readTimeout = 8_000
-            setRequestProperty("Authorization", "Bearer $token")
-            setRequestProperty("Content-Type", "application/json; charset=UTF-8")
-        }
-        try {
-            OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(structured.toString()) }
-            val code = conn.responseCode
-            if (code !in 200..299) return emptyList()
-            val text = BufferedReader(InputStreamReader(conn.inputStream)).use { it.readText() }
-            val arr = JSONArray(text)
-            val ids = mutableListOf<String>()
-            for (i in 0 until arr.length()) {
-                val name = arr.optJSONObject(i)?.optJSONObject("document")?.optString("name", "") ?: ""
-                if (name.contains("/public_notes/")) {
-                    ids.add(name.substringAfterLast("/public_notes/"))
-                }
-            }
-            return ids
-        } finally {
-            conn.disconnect()
-        }
-    }
+    suspend fun processDeletionRequest(context: Context, targetUid: String): Result<Int> =
+        AdminPanelFirestoreHelpers.processDeletionRequest(context, targetUid)
 
-    private fun nowIso8601Utc(): String {
-        val fmt = java.text.SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.US)
-        fmt.timeZone = java.util.TimeZone.getTimeZone("UTC")
-        return fmt.format(java.util.Date())
-    }
-
-    suspend fun requestOwnDataDeletion(context: Context, reason: String): Result<String> = withContext(Dispatchers.IO) {
-        try {
-            val user = GoogleSignInManager.currentUser(context)
-                ?: throw SecurityException("Sign-in required before requesting deletion.")
-            val token = GoogleSignInManager.ensureFreshIdToken(context)
-                ?: throw SecurityException("Auth token unavailable — please re-sign in.")
-            val nowIso = nowIso8601Utc()
-            val fields = JSONObject()
-                .put("uid", JSONObject().put("stringValue", user.uid))
-                .put("email", JSONObject().put("stringValue", user.email.take(140)))
-                .put("name", JSONObject().put("stringValue", user.displayName.take(64)))
-                .put("reason", JSONObject().put("stringValue", reason.ifBlank { "User requested in-app account & cloud data deletion" }.take(300)))
-                .put("status", JSONObject().put("stringValue", "requested"))
-                .put("requestedAt", JSONObject().put("timestampValue", nowIso))
-                .put("updatedAt", JSONObject().put("timestampValue", nowIso))
-            val docPath = "projects/${BuildConfig.FIREBASE_PROJECT_ID}/databases/(default)/documents/data_deletion_requests/${user.uid}"
-            val commitBody = JSONObject().put(
-                "writes",
-                JSONArray().put(
-                    JSONObject()
-                        .put("update", JSONObject().put("name", docPath).put("fields", fields))
-                )
-            )
-            val url = URL("${baseUrl()}:commit")
-            val conn = (url.openConnection() as HttpURLConnection).apply {
-                requestMethod = "POST"
-                doOutput = true
-                connectTimeout = 8_000
-                readTimeout = 8_000
-                setRequestProperty("Authorization", "Bearer $token")
-                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
-            }
-            try {
-                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(commitBody.toString()) }
-                val code = conn.responseCode
-                if (code !in 200..299) {
-                    val err = conn.errorStream?.let { BufferedReader(InputStreamReader(it)).use { r -> r.readText() } }.orEmpty()
-                    throw IllegalStateException("Deletion request failed ($code): $err")
-                }
-            } finally {
-                conn.disconnect()
-            }
-            Result.success(JSONObject().put("ok", true).put("status", "requested").toString())
-        } catch (ex: Exception) {
-            Result.failure(ex)
-        }
-    }
-
-    suspend fun processDeletionRequest(context: Context, targetUid: String): Result<Int> = withContext(Dispatchers.IO) {
-        try {
-            val (adminUid, token) = requireAdminToken(context)
-            val uid = targetUid.trim()
-            if (uid.isEmpty()) throw IllegalArgumentException("Target UID is required.")
-            val nowProcessing = nowIso8601Utc()
-            patchDoc(
-                "${baseUrl()}/data_deletion_requests/$uid",
-                token,
-                JSONObject()
-                    .put("status", "processing")
-                    .put("processedBy", adminUid)
-                    .put("processedAt", nowProcessing)
-                    .put("updatedAt", nowProcessing)
-            )
-            var deleted = 0
-            val subcols = listOf(
-                "vault_state", "test_history", "chapter_progress",
-                "bookmarks", "focus_logs", "feature_grants", "security_control"
-            )
-            for (sub in subcols) {
-                val docs = fetchCollection("${baseUrl()}/users/$uid/$sub", token, 200)
-                for (d in docs) {
-                    val docId = d.optString("_docId", "")
-                    if (docId.isNotEmpty()) {
-                        deleteDocByPath("users/$uid/$sub/$docId", token)
-                        deleted += 1
-                    }
-                }
-            }
-            deleteDocByPath("district_roster/$uid", token); deleted += 1
-            deleteDocByPath("topper_showcase/$uid", token); deleted += 1
-            for (noteId in queryPublicNotesByAuthor(uid, token)) {
-                deleteDocByPath("public_notes/$noteId", token)
-                deleted += 1
-            }
-            deleteDocByPath("uninstall_requests/$uid", token); deleted += 1
-            deleteDocByPath("users/$uid", token); deleted += 1
-
-            val auditId = "del_${System.currentTimeMillis()}_${uid.take(8)}"
-            val nowDone = nowIso8601Utc()
-            runCatching {
-                patchDoc(
-                    "${baseUrl()}/admin_audit/$auditId",
-                    token,
-                    JSONObject()
-                        .put("actorUid", adminUid)
-                        .put("action", "data_deletion_process")
-                        .put("target", "users/$uid")
-                        .put("before", "requested/processing")
-                        .put("after", "completed ($deleted docs)")
-                        .put("timestampIso", nowDone)
-                )
-            }
-            patchDoc(
-                "${baseUrl()}/data_deletion_requests/$uid",
-                token,
-                JSONObject()
-                    .put("status", "completed")
-                    .put("processedBy", adminUid)
-                    .put("processedAt", nowDone)
-                    .put("updatedAt", nowDone)
-                    .put("note", "Deleted $deleted cloud records.")
-            )
-            Result.success(deleted)
-        } catch (ex: Exception) {
-            Log.e(TAG, "processDeletionRequest failed", ex)
-            Result.failure(ex)
-        }
-    }
-
-    suspend fun rejectDeletionRequest(context: Context, targetUid: String): Result<Unit> = withContext(Dispatchers.IO) {
-        try {
-            val (adminUid, token) = requireAdminToken(context)
-            val uid = targetUid.trim()
-            if (uid.isEmpty()) throw IllegalArgumentException("Target UID is required.")
-            val nowIso = nowIso8601Utc()
-            patchDoc(
-                "${baseUrl()}/data_deletion_requests/$uid",
-                token,
-                JSONObject()
-                    .put("status", "rejected")
-                    .put("processedBy", adminUid)
-                    .put("processedAt", nowIso)
-                    .put("updatedAt", nowIso)
-                    .put("note", "Rejected by admin")
-            )
-            Result.success(Unit)
-        } catch (ex: Exception) {
-            Log.e(TAG, "rejectDeletionRequest failed", ex)
-            Result.failure(ex)
-        }
-    }
-
-    private fun encodeFields(data: JSONObject): JSONObject {
-        val fields = JSONObject()
-        val keys = data.keys()
-        while (keys.hasNext()) {
-            val k = keys.next()
-            val v = data.opt(k) ?: continue
-            fields.put(k, encodeValue(v))
-        }
-        return fields
-    }
-
-    private fun encodeValue(v: Any?): JSONObject {
-        return when (v) {
-            null, JSONObject.NULL -> JSONObject().put("nullValue", JSONObject.NULL)
-            is Boolean -> JSONObject().put("booleanValue", v)
-            is Int, is Long -> JSONObject().put("integerValue", v.toString())
-            is Double, is Float -> {
-                val d = v.toString().toDoubleOrNull()?.takeIf { it.isFinite() } ?: 0.0
-                JSONObject().put("doubleValue", d)
-            }
-            is JSONObject -> JSONObject().put("mapValue", JSONObject().put("fields", encodeFields(v)))
-            is JSONArray -> {
-                val arr = JSONArray()
-                for (i in 0 until v.length()) {
-                    arr.put(encodeValue(v.opt(i)))
-                }
-                JSONObject().put("arrayValue", JSONObject().put("values", arr))
-            }
-            else -> JSONObject().put("stringValue", v.toString())
-        }
-    }
-
-    private fun decodeFields(fields: JSONObject): JSONObject {
-        val out = JSONObject()
-        val keys = fields.keys()
-        while (keys.hasNext()) {
-            val k = keys.next()
-            val vObj = fields.optJSONObject(k) ?: continue
-            val decoded = decodeValue(vObj)
-            if (decoded != null) {
-                out.put(k, decoded)
-            }
-        }
-        return out
-    }
-
-    private fun decodeValue(vObj: JSONObject): Any? {
-        return when {
-            vObj.has("stringValue") -> vObj.optString("stringValue")
-            vObj.has("integerValue") -> vObj.optString("integerValue").toLongOrNull() ?: 0L
-            vObj.has("doubleValue") -> vObj.optDouble("doubleValue", 0.0)
-            vObj.has("booleanValue") -> vObj.optBoolean("booleanValue", false)
-            vObj.has("timestampValue") -> vObj.optString("timestampValue")
-            vObj.has("nullValue") -> JSONObject.NULL
-            vObj.has("mapValue") -> {
-                val mapFields = vObj.optJSONObject("mapValue")?.optJSONObject("fields") ?: JSONObject()
-                decodeFields(mapFields)
-            }
-            vObj.has("arrayValue") -> {
-                val values = vObj.optJSONObject("arrayValue")?.optJSONArray("values")
-                val arr = JSONArray()
-                if (values != null) {
-                    for (i in 0 until values.length()) {
-                        val itemObj = values.optJSONObject(i) ?: continue
-                        val decodedItem = decodeValue(itemObj)
-                        if (decodedItem != null) {
-                            arr.put(decodedItem)
-                        }
-                    }
-                }
-                arr
-            }
-            else -> null
-        }
-    }
+    suspend fun rejectDeletionRequest(context: Context, targetUid: String): Result<Unit> =
+        AdminPanelFirestoreHelpers.rejectDeletionRequest(context, targetUid)
 }

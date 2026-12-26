@@ -1,15 +1,20 @@
 package com.bseb.revisionnotes
 
+import android.Manifest
 import android.annotation.SuppressLint
+import android.app.ForegroundServiceStartNotAllowedException
 import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
 import android.app.Service
 import android.content.ClipboardManager
+import android.content.ComponentCallbacks2
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.content.pm.ServiceInfo
+import android.content.res.Configuration
 import android.graphics.Color
 import android.graphics.PixelFormat
 import android.graphics.Typeface
@@ -80,12 +85,60 @@ class FloatingAiTutorService : Service() {
     }
 
     /**
-     * Promote to a real foreground service. Without this the bubble service is
-     * a plain background service: Android 12+ blocks background startService
-     * and the system kills the overlay without warning (bubble "disappears").
-     * Must run promptly on every startForegroundService() call.
+     * Checks whether `POST_NOTIFICATIONS` is granted (always true below Android 13).
+     * Even when denied on Android 13+, `startForeground(...)` must still be invoked
+     * promptly on `startForegroundService()` so the OS does not throw
+     * `ForegroundServiceDidNotStartInTimeException`.
      */
-    private fun promoteToForeground() {
+    internal fun hasPostNotificationsPermission(): Boolean {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) return true
+        return ContextCompat.checkSelfPermission(
+            this,
+            Manifest.permission.POST_NOTIFICATIONS
+        ) == PackageManager.PERMISSION_GRANTED
+    }
+
+    /**
+     * Posts non-mandatory notification updates only when `POST_NOTIFICATIONS` is granted.
+     */
+    internal fun postNotificationIfPermitted(notificationId: Int, notification: Notification): Boolean {
+        if (!hasPostNotificationsPermission()) return false
+        val nm = getSystemService(Context.NOTIFICATION_SERVICE) as? NotificationManager ?: return false
+        return runCatching {
+            nm.notify(notificationId, notification)
+            true
+        }.getOrDefault(false)
+    }
+
+    private fun stopForegroundCompat() {
+        runCatching {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
+                stopForeground(STOP_FOREGROUND_REMOVE)
+            } else {
+                @Suppress("DEPRECATION")
+                stopForeground(true)
+            }
+        }
+    }
+
+    private fun notifyOverlayStateChanged(active: Boolean, reason: String) {
+        runCatching {
+            val stateIntent = Intent(ACTION_OVERLAY_STATE_CHANGED).apply {
+                setPackage(packageName)
+                putExtra(EXTRA_OVERLAY_ACTIVE, active)
+                putExtra(EXTRA_STATE_REASON, reason)
+            }
+            sendBroadcast(stateIntent)
+        }
+    }
+
+    /**
+     * Promote to a real foreground service within the Android 5-second window.
+     * Calls `startForeground(...)` even if `POST_NOTIFICATIONS` is denied (Android
+     * suppresses the notification silently while keeping the FGS contract valid),
+     * and catches `ForegroundServiceStartNotAllowedException` / `SecurityException`.
+     */
+    private fun promoteToForeground(): Boolean {
         val channelId = "floating_ai_tutor"
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             val channel = NotificationChannel(
@@ -95,8 +148,10 @@ class FloatingAiTutorService : Service() {
             ).apply {
                 description = "Keeps the floating tutor bubble alive while you study"
             }
-            (getSystemService(Context.NOTIFICATION_SERVICE) as? NotificationManager)
-                ?.createNotificationChannel(channel)
+            runCatching {
+                (getSystemService(Context.NOTIFICATION_SERVICE) as? NotificationManager)
+                    ?.createNotificationChannel(channel)
+            }
         }
         val openIntent = PendingIntent.getActivity(
             this,
@@ -109,36 +164,67 @@ class FloatingAiTutorService : Service() {
             .setContentTitle("Aasan Bhasha Tutor chal raha hai")
             .setContentText("Floating explainer is running. Tap to open AbhyasOS.")
             .setContentIntent(openIntent)
+            .setSilent(true)
             .setOngoing(true)
             .build()
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
-            startForeground(
-                NOTIFICATION_ID,
-                notification,
-                ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE
-            )
-        } else {
-            startForeground(NOTIFICATION_ID, notification)
+
+        if (!hasPostNotificationsPermission()) {
+            Log.i(TAG, "POST_NOTIFICATIONS denied; starting foreground silently without visible notification.")
+        }
+
+        return try {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+                startForeground(
+                    NOTIFICATION_ID,
+                    notification,
+                    ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE
+                )
+            } else {
+                startForeground(NOTIFICATION_ID, notification)
+            }
+            true
+        } catch (ex: Exception) {
+            val isNotAllowed = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S &&
+                ex is ForegroundServiceStartNotAllowedException
+            if (isNotAllowed || ex is SecurityException) {
+                Log.w(TAG, "Foreground service promotion denied by OS", ex)
+            } else {
+                Log.e(TAG, "Unable to promote FloatingAiTutorService to foreground", ex)
+            }
+            isRunning = false
+            AppPreferences.setFloatingAiBubbleEnabled(this, false)
+            notifyOverlayStateChanged(active = false, reason = "foreground_not_allowed")
+            stopSelf()
+            false
         }
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
-        if (intent?.action == ACTION_STOP) {
-            stopSelf()
+        if (!promoteToForeground()) {
             return START_NOT_STICKY
         }
 
-        promoteToForeground()
+        if (intent?.action == ACTION_STOP) {
+            isRunning = false
+            detachOverlayViews()
+            stopForegroundCompat()
+            notifyOverlayStateChanged(active = false, reason = "stopped")
+            stopSelf(startId)
+            return START_NOT_STICKY
+        }
 
         if (!Settings.canDrawOverlays(this)) {
-            stopSelf()
+            handleOverlayPermissionRevoked(startId)
             return START_NOT_STICKY
         }
 
         if (rootView == null) {
-            createAndAttachOverlay()
+            if (!createAndAttachOverlay()) {
+                return START_NOT_STICKY
+            }
         } else {
             applyActiveTheme()
+            clampOverlayBoundsToScreen()
         }
 
         when (intent?.action) {
@@ -165,14 +251,164 @@ class FloatingAiTutorService : Service() {
         return START_NOT_STICKY
     }
 
-    override fun onDestroy() {
+    override fun onTimeout(startId: Int) {
+        handleServiceTimeout(startId, fgsType = null)
+    }
+
+    override fun onTimeout(startId: Int, fgsType: Int) {
+        handleServiceTimeout(startId, fgsType = fgsType)
+    }
+
+    private fun handleServiceTimeout(startId: Int, fgsType: Int?) {
+        Log.w(TAG, "Foreground service timeout reached (startId=$startId, fgsType=$fgsType); releasing resources")
         isRunning = false
-        OfflineTtsManager.stop()
         serviceScope.cancel()
+        OfflineAiTutorEngine.releaseEngineCacheIfIdle()
+        detachOverlayViews()
+        stopForegroundCompat()
+        notifyOverlayStateChanged(active = false, reason = "fgs_timeout")
+        stopSelf(startId)
+    }
+
+    override fun onConfigurationChanged(newConfig: Configuration) {
+        super.onConfigurationChanged(newConfig)
+        if (!Settings.canDrawOverlays(this)) {
+            handleOverlayPermissionRevoked(null)
+            return
+        }
+        applyActiveTheme()
+        clampOverlayBoundsToScreen()
+    }
+
+    override fun onTrimMemory(level: Int) {
+        super.onTrimMemory(level)
+        if (level >= ComponentCallbacks2.TRIM_MEMORY_RUNNING_LOW ||
+            level >= ComponentCallbacks2.TRIM_MEMORY_UI_HIDDEN
+        ) {
+            OfflineAiTutorEngine.releaseEngineCacheIfIdle()
+        }
+        if (level >= ComponentCallbacks2.TRIM_MEMORY_COMPLETE &&
+            isMinimized &&
+            !OfflineTtsManager.isSpeaking()
+        ) {
+            resetIdleOutputText()
+        }
+    }
+
+    override fun onLowMemory() {
+        super.onLowMemory()
+        OfflineAiTutorEngine.releaseEngineCacheIfIdle()
+        if (isMinimized && !OfflineTtsManager.isSpeaking()) {
+            OfflineTtsManager.stop()
+            resetIdleOutputText()
+        }
+    }
+
+    private fun resetIdleOutputText() {
+        outputView?.text = if (AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH) {
+            "Tap 📷 OCR Scan / Capture, 📋 Paste copied PDF text, or type any tough NCERT formula, then tap 💡 Aasan Bhasha Mein Samjhao."
+        } else {
+            "किसी भी कठिन फॉर्मूला या प्रश्न को 📷 OCR Scan करें, 📋 कॉपी किया टेक्स्ट पेस्ट करें या लिखें, फिर 💡 Aasan Bhasha Mein Samjhao दबाएँ।"
+        }
+    }
+
+    private fun detachOverlayViews() {
+        OfflineTtsManager.stop()
         rootView?.let { view ->
-            runCatching { windowManager?.removeView(view) }
+            runCatching { windowManager?.removeViewImmediate(view) }
+                .onFailure { runCatching { windowManager?.removeView(view) } }
         }
         rootView = null
+        bubbleView = null
+        panelView = null
+        outputScrollView = null
+        inputField = null
+        outputView = null
+        engineBadgeView = null
+        explainBtnView = null
+        listenBtnView = null
+        speedBtnView = null
+        opacityBtnView = null
+        layoutParams = null
+    }
+
+    private fun handleOverlayPermissionRevoked(startId: Int?) {
+        Log.w(TAG, "SYSTEM_ALERT_WINDOW permission revoked mid-session; tearing down overlay cleanly")
+        isRunning = false
+        AppPreferences.setFloatingAiBubbleEnabled(this, false)
+        detachOverlayViews()
+        stopForegroundCompat()
+        notifyOverlayStateChanged(active = false, reason = "overlay_permission_revoked")
+        if (startId != null) stopSelf(startId) else stopSelf()
+    }
+
+    private fun safeUpdateViewLayout(params: WindowManager.LayoutParams): Boolean {
+        val view = rootView ?: return false
+        if (!Settings.canDrawOverlays(this)) {
+            handleOverlayPermissionRevoked(null)
+            return false
+        }
+        return try {
+            windowManager?.updateViewLayout(view, params)
+            true
+        } catch (ex: WindowManager.BadTokenException) {
+            Log.w(TAG, "Overlay window token invalid during layout update", ex)
+            handleOverlayPermissionRevoked(null)
+            false
+        } catch (ex: SecurityException) {
+            Log.w(TAG, "Overlay permission denied during layout update", ex)
+            handleOverlayPermissionRevoked(null)
+            false
+        } catch (ex: Exception) {
+            Log.w(TAG, "Unable to update floating overlay layout", ex)
+            false
+        }
+    }
+
+    private fun clampOverlayBoundsToScreen() {
+        val params = layoutParams ?: return
+        val screenW = resources.displayMetrics.widthPixels
+        val screenH = resources.displayMetrics.heightPixels
+        if (screenW <= 0 || screenH <= 0) return
+
+        currentCardWidthPx = clampCardWidthPx(
+            requestedPx = currentCardWidthPx,
+            screenWidthPx = screenW,
+            minWidthPx = dp(256f)
+        )
+        currentOutputHeightPx = clampOutputHeightPx(
+            requestedPx = currentOutputHeightPx,
+            screenHeightPx = screenH,
+            minHeightPx = dp(110f)
+        )
+        (panelView?.layoutParams as? FrameLayout.LayoutParams)?.let { lp ->
+            lp.width = currentCardWidthPx
+            panelView?.layoutParams = lp
+        }
+        (outputScrollView?.layoutParams as? LinearLayout.LayoutParams)?.let { lp ->
+            lp.height = currentOutputHeightPx
+            outputScrollView?.layoutParams = lp
+        }
+        val activeOverlayWidth = if (isMinimized) dp(54f) else currentCardWidthPx
+        val (clampedX, clampedY) = clampOverlayPosition(
+            x = params.x,
+            y = params.y,
+            overlayWidthPx = activeOverlayWidth,
+            screenWidthPx = screenW,
+            screenHeightPx = screenH,
+            minTopPx = dp(24f),
+            minBottomMarginPx = dp(64f)
+        )
+        params.x = clampedX
+        params.y = clampedY
+        safeUpdateViewLayout(params)
+    }
+
+    override fun onDestroy() {
+        isRunning = false
+        serviceScope.cancel()
+        OfflineAiTutorEngine.releaseEngineCacheIfIdle()
+        detachOverlayViews()
         super.onDestroy()
     }
 
@@ -249,8 +485,15 @@ class FloatingAiTutorService : Service() {
     )
 
     @SuppressLint("ClickableViewAccessibility", "SetTextI18n")
-    private fun createAndAttachOverlay() {
-        val wm = windowManager ?: return
+    private fun createAndAttachOverlay(): Boolean {
+        val wm = windowManager ?: run {
+            handleOverlayPermissionRevoked(null)
+            return false
+        }
+        if (!Settings.canDrawOverlays(this)) {
+            handleOverlayPermissionRevoked(null)
+            return false
+        }
         val overlayType = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY
         } else {
@@ -553,12 +796,24 @@ class FloatingAiTutorService : Service() {
         rootView = container
 
         applyActiveTheme()
-        try {
+        return try {
             wm.addView(container, params)
+            true
+        } catch (ex: WindowManager.BadTokenException) {
+            Log.e(TAG, "Overlay token rejected while attaching floating AI tutor", ex)
+            handleOverlayPermissionRevoked(null)
+            false
+        } catch (ex: SecurityException) {
+            Log.e(TAG, "Overlay permission denied while attaching floating AI tutor", ex)
+            handleOverlayPermissionRevoked(null)
+            false
         } catch (ex: Exception) {
             Log.e(TAG, "Unable to attach floating AI tutor window", ex)
-            Toast.makeText(this, "Overlay permission required for system floating window.", Toast.LENGTH_SHORT).show()
+            isRunning = false
+            detachOverlayViews()
+            stopForegroundCompat()
             stopSelf()
+            false
         }
     }
 
@@ -577,6 +832,10 @@ class FloatingAiTutorService : Service() {
     }
 
     private fun setMinimizedState(minimized: Boolean) {
+        if (!Settings.canDrawOverlays(this)) {
+            handleOverlayPermissionRevoked(null)
+            return
+        }
         isMinimized = minimized
         bubbleView?.visibility = if (minimized) View.VISIBLE else View.GONE
         panelView?.visibility = if (minimized) View.GONE else View.VISIBLE
@@ -586,7 +845,23 @@ class FloatingAiTutorService : Service() {
         } else {
             WindowManager.LayoutParams.FLAG_NOT_TOUCH_MODAL or WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN
         }
-        runCatching { windowManager?.updateViewLayout(rootView, params) }
+        val screenW = resources.displayMetrics.widthPixels
+        val screenH = resources.displayMetrics.heightPixels
+        if (screenW > 0 && screenH > 0) {
+            val activeWidth = if (minimized) dp(54f) else currentCardWidthPx
+            val (clampedX, clampedY) = clampOverlayPosition(
+                x = params.x,
+                y = params.y,
+                overlayWidthPx = activeWidth,
+                screenWidthPx = screenW,
+                screenHeightPx = screenH,
+                minTopPx = dp(24f),
+                minBottomMarginPx = dp(64f)
+            )
+            params.x = clampedX
+            params.y = clampedY
+        }
+        safeUpdateViewLayout(params)
     }
 
     private fun applyActiveTheme() {
@@ -705,12 +980,16 @@ class FloatingAiTutorService : Service() {
                 MotionEvent.ACTION_MOVE -> {
                     val dx = (event.rawX - startRawX).roundToInt()
                     val dy = (event.rawY - startRawY).roundToInt()
-                    val minW = dp(256f)
-                    val maxW = (resources.displayMetrics.widthPixels * 0.94f).roundToInt()
-                    val minH = dp(110f)
-                    val maxH = (resources.displayMetrics.heightPixels * 0.48f).roundToInt().coerceAtLeast(dp(260f))
-                    currentCardWidthPx = (startWidth + dx).coerceIn(minW, maxW)
-                    currentOutputHeightPx = (startHeight + dy).coerceIn(minH, maxH)
+                    currentCardWidthPx = clampCardWidthPx(
+                        requestedPx = startWidth + dx,
+                        screenWidthPx = resources.displayMetrics.widthPixels,
+                        minWidthPx = dp(256f)
+                    )
+                    currentOutputHeightPx = clampOutputHeightPx(
+                        requestedPx = startHeight + dy,
+                        screenHeightPx = resources.displayMetrics.heightPixels,
+                        minHeightPx = dp(110f)
+                    )
                     (panel.layoutParams as? FrameLayout.LayoutParams)?.let { lp ->
                         lp.width = currentCardWidthPx
                         panel.layoutParams = lp
@@ -720,7 +999,7 @@ class FloatingAiTutorService : Service() {
                         scroll.layoutParams = lp
                     }
                     layoutParams?.let { wmLp ->
-                        runCatching { windowManager?.updateViewLayout(rootView, wmLp) }
+                        safeUpdateViewLayout(wmLp)
                     }
                     true
                 }
@@ -853,9 +1132,19 @@ class FloatingAiTutorService : Service() {
                     val dx = (event.rawX - touchX).roundToInt()
                     val dy = (event.rawY - touchY).roundToInt()
                     if (abs(dx) > 6 || abs(dy) > 6) moved = true
-                    params.x = (initialX + dx).coerceIn(0, resources.displayMetrics.widthPixels - dp(48f))
-                    params.y = (initialY + dy).coerceIn(dp(24f), resources.displayMetrics.heightPixels - dp(64f))
-                    runCatching { windowManager?.updateViewLayout(rootView, params) }
+                    val activeOverlayWidth = if (isMinimized) dp(54f) else currentCardWidthPx
+                    val (clampedX, clampedY) = clampOverlayPosition(
+                        x = initialX + dx,
+                        y = initialY + dy,
+                        overlayWidthPx = activeOverlayWidth,
+                        screenWidthPx = resources.displayMetrics.widthPixels,
+                        screenHeightPx = resources.displayMetrics.heightPixels,
+                        minTopPx = dp(24f),
+                        minBottomMarginPx = dp(64f)
+                    )
+                    params.x = clampedX
+                    params.y = clampedY
+                    safeUpdateViewLayout(params)
                     true
                 }
                 MotionEvent.ACTION_UP -> {
@@ -875,15 +1164,47 @@ class FloatingAiTutorService : Service() {
         const val ACTION_OPEN_WITH_TEXT = "com.bseb.revisionnotes.action.FLOATING_AI_OPEN_TEXT"
         const val ACTION_PUSH_OCR_TEXT = "com.bseb.revisionnotes.action.FLOATING_AI_PUSH_OCR"
         const val ACTION_REFRESH_THEME = "com.bseb.revisionnotes.action.FLOATING_AI_REFRESH_THEME"
+        const val ACTION_OVERLAY_STATE_CHANGED = "com.bseb.revisionnotes.action.FLOATING_AI_STATE_CHANGED"
         const val EXTRA_TEXT = "extra_tutor_text"
+        const val EXTRA_OVERLAY_ACTIVE = "extra_overlay_active"
+        const val EXTRA_STATE_REASON = "extra_state_reason"
 
         @Volatile
         var isRunning: Boolean = false
             private set
 
+        internal fun clampCardWidthPx(requestedPx: Int, screenWidthPx: Int, minWidthPx: Int): Int {
+            val maxW = (screenWidthPx * 0.94f).roundToInt().coerceAtLeast(minWidthPx)
+            return requestedPx.coerceIn(minWidthPx, maxW)
+        }
+
+        internal fun clampOutputHeightPx(requestedPx: Int, screenHeightPx: Int, minHeightPx: Int): Int {
+            val maxH = (screenHeightPx * 0.48f).roundToInt().coerceAtLeast(minHeightPx)
+            return requestedPx.coerceIn(minHeightPx, maxH)
+        }
+
+        internal fun clampOverlayPosition(
+            x: Int,
+            y: Int,
+            overlayWidthPx: Int,
+            screenWidthPx: Int,
+            screenHeightPx: Int,
+            minTopPx: Int,
+            minBottomMarginPx: Int
+        ): Pair<Int, Int> {
+            val maxX = (screenWidthPx - overlayWidthPx.coerceAtLeast(0)).coerceAtLeast(0)
+            val maxY = (screenHeightPx - minBottomMarginPx).coerceAtLeast(minTopPx)
+            return x.coerceIn(0, maxX) to y.coerceIn(minTopPx, maxY)
+        }
+
         fun start(context: Context, initialText: String = "") {
             if (!AppPreferences.isFeatureEnabledCached(context, "ai_tutor")) {
                 Log.w(TAG, "FloatingAiTutorService start blocked: ai_tutor is restricted")
+                return
+            }
+            if (!Settings.canDrawOverlays(context)) {
+                Log.w(TAG, "FloatingAiTutorService start blocked: SYSTEM_ALERT_WINDOW not granted")
+                AppPreferences.setFloatingAiBubbleEnabled(context, false)
                 return
             }
             val intent = Intent(context, FloatingAiTutorService::class.java).apply {
@@ -891,7 +1212,11 @@ class FloatingAiTutorService : Service() {
                 if (initialText.isNotBlank()) putExtra(EXTRA_TEXT, initialText)
             }
             runCatching { ContextCompat.startForegroundService(context, intent) }
-                .onFailure { Log.w(TAG, "Could not start FloatingAiTutorService", it) }
+                .onFailure { ex ->
+                    Log.w(TAG, "Could not start FloatingAiTutorService", ex)
+                    isRunning = false
+                    AppPreferences.setFloatingAiBubbleEnabled(context, false)
+                }
         }
 
         fun stop(context: Context) {
@@ -903,6 +1228,10 @@ class FloatingAiTutorService : Service() {
 
         fun pushOcrText(context: Context, recognizedText: String) {
             if (!isRunning) return
+            if (!Settings.canDrawOverlays(context)) {
+                stop(context)
+                return
+            }
             val intent = Intent(context, FloatingAiTutorService::class.java).apply {
                 action = ACTION_PUSH_OCR_TEXT
                 putExtra(EXTRA_TEXT, recognizedText)
@@ -913,6 +1242,10 @@ class FloatingAiTutorService : Service() {
 
         fun refreshThemeIfRunning(context: Context) {
             if (!isRunning) return
+            if (!Settings.canDrawOverlays(context)) {
+                stop(context)
+                return
+            }
             val intent = Intent(context, FloatingAiTutorService::class.java).apply {
                 action = ACTION_REFRESH_THEME
             }

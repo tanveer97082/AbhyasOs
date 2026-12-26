@@ -111,12 +111,20 @@ interface ProvisionedConfigShape {
 const appletCfg = (provisionedAppletConfig || {}) as ProvisionedConfigShape;
 
 export const MASTER_FIREBASE_CONFIG = {
-  apiKey: appletCfg.apiKey || '',
-  authDomain: appletCfg.authDomain || '',
-  projectId: appletCfg.projectId || '',
+  apiKey:
+    appletCfg.apiKey ||
+    (import.meta.env.VITE_USE_AUTH_EMULATOR === '1' ? 'demo-auth-emulator-api-key' : ''),
+  authDomain:
+    appletCfg.authDomain ||
+    (import.meta.env.VITE_USE_AUTH_EMULATOR === '1' ? 'demo-abhyasos.firebaseapp.com' : ''),
+  projectId:
+    appletCfg.projectId ||
+    (import.meta.env.VITE_USE_AUTH_EMULATOR === '1' ? 'demo-abhyasos' : ''),
   storageBucket: appletCfg.storageBucket || '',
   messagingSenderId: appletCfg.messagingSenderId || '',
-  appId: appletCfg.appId || '',
+  appId:
+    appletCfg.appId ||
+    (import.meta.env.VITE_USE_AUTH_EMULATOR === '1' ? '1:1234567890:web:emulator' : ''),
 };
 
 export const MASTER_FIRESTORE_DATABASE_ID: string = appletCfg.firestoreDatabaseId || '';
@@ -132,6 +140,7 @@ export const MASTER_ADMIN_EMAILS: string[] = [
 export const MASTER_ADMIN_EMAIL: string = MASTER_ADMIN_EMAILS[0] || '';
 
 export function isMasterFirebaseConfigured(): boolean {
+  if (import.meta.env.VITE_USE_AUTH_EMULATOR === '1') return true;
   return Boolean(
     MASTER_FIREBASE_CONFIG.apiKey &&
       MASTER_FIREBASE_CONFIG.projectId &&
@@ -293,6 +302,9 @@ async function loadMasterFirebaseAuthOnce(): Promise<boolean> {
   } catch {
     masterAuth = getAuth(masterApp);
   }
+  if (import.meta.env.VITE_USE_AUTH_EMULATOR === '1') {
+    authSdk.connectAuthEmulator(masterAuth, 'http://127.0.0.1:9099', { disableWarnings: true });
+  }
   void setPersistence(masterAuth, indexedDBLocalPersistence).catch(() => {
     if (!masterAuth) return;
     void setPersistence(masterAuth, browserLocalPersistence).catch(() => undefined);
@@ -386,6 +398,7 @@ export function ensureFirebaseAuth(): Promise<boolean> {
  * so signed-out/guest flows never download or evaluate the Firestore SDK.
  */
 export function ensureFirebaseDb(): Promise<boolean> {
+  if (import.meta.env.VITE_USE_AUTH_EMULATOR === '1') return Promise.resolve(false);
   if (masterDb) return Promise.resolve(true);
   if (!isMasterFirebaseConfigured()) return Promise.resolve(false);
   if (!masterDbPromise) {
@@ -1000,6 +1013,22 @@ export async function ensureMasterUserProfile(
   user: User,
   defaults?: { district?: string; state?: string },
 ): Promise<{ profile: MasterUserProfile; createdNew: boolean }> {
+  if (import.meta.env.VITE_USE_AUTH_EMULATOR === '1') {
+    const cached = getCachedMasterProfile(user.uid);
+    const emailLower = (user.email || cached?.email || '').trim().toLowerCase().slice(0, 140);
+    const resolvedRole: UserRole =
+      user.emailVerified && isMasterAdminEmail(emailLower)
+        ? 'admin'
+        : cached?.role || 'student';
+    const profile: MasterUserProfile = {
+      ...buildUnverifiedFallbackProfile(user, defaults),
+      role: resolvedRole,
+      guardianConsentAt: cached?.guardianConsentAt ?? new Date().toISOString(),
+      consentMethod: cached?.consentMethod ?? 'self_attestation_v1',
+    };
+    cacheMasterProfile(profile);
+    return { profile, createdNew: false };
+  }
   await ensureFirebaseDb();
   if (!masterDb) {
     throw new Error('Master Firestore is unavailable.');

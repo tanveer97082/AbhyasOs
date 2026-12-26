@@ -8334,6 +8334,20 @@
      "urlHi": "https://ncert.nic.in/textbook/pdf/luna116.pdf"
     }
    ]
+  },
+  "hindibseb11": {
+   "bookTitleHi": "हिंदी (कक्षा 11 · BSEB) — दिगंत भाग-1 — गद्य 12 + पद्य 12 + प्रतिपूर्ति 3",
+   "bookTitleEn": "Hindi (Class 11 · BSEB) — Digant Part-1 — Prose 12 + Poetry 12 + Pratipurti 3",
+   "mappingStatus": "needs-source",
+   "sourceNote": "Official per-chapter static PDFs for BSEB Class 11 (Digant Part-1) are pending verification (BSTBPC lists Draft partial/combined files only; BEPC e-LOTS has no static chapter PDFs).",
+   "chapters": []
+  },
+  "englishbseb11": {
+   "bookTitleHi": "अंग्रेज़ी (कक्षा 11 · BSEB) — रेनबो भाग-1 — गद्य 11 + पद्य 10 + पूरक पाठ 11",
+   "bookTitleEn": "English (Class 11 · BSEB) — Rainbow Part-1 — Prose 11 + Poetry 10 + Read, Think and Enjoy 11",
+   "mappingStatus": "needs-source",
+   "sourceNote": "Official per-chapter static PDFs for BSEB Class 11 (Rainbow Part-1) are pending verification (BSTBPC lists Draft partial/combined files only; BEPC e-LOTS has no static chapter PDFs).",
+   "chapters": []
   }
  }
 }

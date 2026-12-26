@@ -1,113 +1,19 @@
 package com.bseb.revisionnotes
 
-import android.Manifest
-import android.annotation.SuppressLint
-import android.app.Dialog
-import android.app.DownloadManager
-import android.app.NotificationChannel
-import android.app.NotificationManager
-import android.app.PendingIntent
-import android.content.BroadcastReceiver
-import android.content.ContentValues
-import android.content.Context
 import android.content.Intent
-import android.content.IntentFilter
-import android.content.pm.PackageManager
 import android.content.res.ColorStateList
-import android.content.res.Configuration
-import android.graphics.Bitmap
-import android.graphics.Canvas
 import android.graphics.Color
-import android.graphics.ColorMatrix
-import android.graphics.ColorMatrixColorFilter
-import android.graphics.Paint
-import android.graphics.RectF
-import android.graphics.Typeface
-import android.graphics.drawable.ColorDrawable
 import android.graphics.drawable.GradientDrawable
-import android.graphics.pdf.PdfRenderer
-import android.app.ActivityManager
-import android.appwidget.AppWidgetManager
-import android.content.ComponentName
-import android.graphics.BitmapFactory
-import java.io.ByteArrayOutputStream
-import android.net.ConnectivityManager
-import android.net.NetworkCapabilities
-import android.net.Uri
-import android.os.Build
-import android.os.Bundle
-import android.os.Environment
-import android.os.ParcelFileDescriptor
-import android.provider.MediaStore
-import android.provider.Settings
-import android.speech.RecognitionListener
-import android.speech.RecognizerIntent
-import android.speech.SpeechRecognizer
-import android.text.Editable
-import android.text.InputType
-import android.text.TextWatcher
-import android.util.Base64
 import android.util.Log
-import android.util.TypedValue
-import android.view.Gravity
 import android.view.HapticFeedbackConstants
-import android.view.MotionEvent
 import android.view.View
-import android.view.ViewGroup
-import android.view.Window
 import android.view.WindowManager
-import android.view.animation.OvershootInterpolator
-import android.webkit.JavascriptInterface
-import android.webkit.WebResourceRequest
-import android.webkit.WebResourceResponse
-import android.webkit.WebSettings
 import android.webkit.WebView
-import android.webkit.WebViewClient
-import android.widget.CheckBox
 import android.widget.CompoundButton
-import android.widget.EditText
-import android.widget.FrameLayout
-import android.widget.HorizontalScrollView
-import android.widget.ImageView
-import android.widget.LinearLayout
-import android.widget.ProgressBar
-import android.widget.ScrollView
-import android.widget.SeekBar
-import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.OnBackPressedCallback
-import androidx.activity.result.contract.ActivityResultContracts
-import androidx.appcompat.app.AppCompatActivity
-import androidx.core.app.NotificationCompat
-import androidx.core.app.NotificationManagerCompat
-import androidx.core.content.ContextCompat
-import androidx.core.content.FileProvider
-import androidx.core.view.WindowInsetsCompat
-import androidx.core.view.WindowInsetsControllerCompat
-import androidx.lifecycle.lifecycleScope
-import androidx.webkit.WebSettingsCompat
-import androidx.webkit.WebViewFeature
-import com.bseb.revisionnotes.databinding.DialogPrintStudioBinding
-import com.bseb.revisionnotes.databinding.DialogSearchablePickerBinding
-import com.google.android.material.bottomsheet.BottomSheetDialog
-import com.google.android.material.button.MaterialButton
 import com.google.android.material.button.MaterialButtonToggleGroup
-import com.google.android.material.card.MaterialCardView
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import com.google.android.material.switchmaterial.SwitchMaterial
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.Job
-import kotlinx.coroutines.launch
-import kotlinx.coroutines.runBlocking
-import kotlinx.coroutines.withContext
-import org.json.JSONArray
-import org.json.JSONObject
-import java.io.BufferedInputStream
-import java.io.ByteArrayInputStream
-import java.io.File
-import java.io.FileOutputStream
-import java.net.HttpURLConnection
-import java.net.URL
 import java.util.Locale
 import kotlin.math.roundToInt
 
@@ -336,293 +242,31 @@ internal fun MainActivity.applyLiveThemeToUi(pushToWebViews: Boolean = true) {
     binding.bottomNav.itemIconTintList = navIconColors
     binding.bottomNav.itemTextColor = navIconColors
 
-    // Instant system bars synchronization across all 6 themes (no Activity recreate flicker)
+    // Instant system bars synchronization across all themes (Android 15/16-safe)
     if (liveExamStatusBarOverride == null) {
-        @Suppress("DEPRECATION")
-        run {
-            window.statusBarColor = topBarBg
-            window.navigationBarColor = panelBg
-        }
-        WindowInsetsControllerCompat(window, binding.rootContainer).apply {
-            isAppearanceLightStatusBars = isLightTopBar
-            isAppearanceLightNavigationBars = isLightColorInt(panelBg)
-        }
+        val bottomNavVisible = binding.bottomNav.visibility == View.VISIBLE
+        val navBg = if (bottomNavVisible) panelBg else surfaceBg
+        SystemBarInsets.applySystemBarColors(
+            window = window,
+            statusBarColor = topBarBg,
+            navigationBarColor = navBg,
+            lightStatusBars = isLightTopBar,
+            lightNavigationBars = isLightColorInt(navBg)
+        )
     }
 
     val portalZoom = (AppPreferences.getUiScale(this) * 100f).toInt().coerceIn(85, 130)
-    listOf(binding.dashboardWebView, binding.revisionWebView, binding.testsWebView).forEach { wv ->
+    listOfNotNull(dashboardWebView, revisionWebView, testsWebView).forEach { wv ->
         wv.setBackgroundColor(surfaceBg)
         runCatching { wv.settings.textZoom = portalZoom }
     }
     // notesWebView ALWAYS stays pure white #FFFFFF and 100% zoom for A4 print fidelity
-    binding.notesReaderStage.notesWebView.setBackgroundColor(Color.WHITE)
+    notesWebView?.setBackgroundColor(Color.WHITE)
 
     if (pushToWebViews) {
         pushNativeStateToWebViews()
     }
     FloatingAiTutorService.refreshThemeIfRunning(this)
-}
-
-@SuppressLint("SetJavaScriptEnabled", "SetTextI18n")
-internal fun MainActivity.setupTopBar() {
-    applyMediumLocalizationToChrome()
-    setSafeClickListener(binding.topAppBar.btnOpenNavDrawer, "Open Navigation Drawer") {
-        showNavigationDrawerDialog()
-    }
-    setSafeClickListener(binding.topAppBar.btnOpenNotices, "Open Official Board Notices") {
-        showOfficialBsebNoticesDrawer()
-    }
-    val themeAllowed = AppPreferences.isFeatureEnabledCached(this, "theme_picker")
-    binding.topAppBar.btnQuickThemeToggle.visibility = if (themeAllowed) View.VISIBLE else View.GONE
-    setSafeClickListener(binding.topAppBar.btnQuickThemeToggle, "Switch Reading Theme") {
-        if (!AppPreferences.isFeatureEnabledCached(this, "theme_picker")) return@setSafeClickListener
-        val allowedCycle = AppPreferences.getAllowedThemesCached(this).filter { it != AppThemeMode.SYSTEM }
-        val next = if (allowedCycle.isNotEmpty()) {
-            val cur = AppPreferences.getThemeMode(this)
-            val idx = allowedCycle.indexOf(cur)
-            val chosen = allowedCycle[(idx + 1) % allowedCycle.size]
-            AppPreferences.setThemeMode(this, chosen)
-            chosen
-        } else {
-            AppPreferences.cycleStudyReadingTheme(this)
-        }
-        applyLiveThemeToUi()
-        val isEn = printState.studyMedium == StudyMedium.ENGLISH
-        val msg = when (next) {
-            AppThemeMode.EDITORIAL -> if (isEn) "📜 Editorial Paper" else "📜 एडिटोरियल पेपर थीम"
-            AppThemeMode.SEPIA -> if (isEn) "📖 Warm Sepia" else "📖 वॉर्म सेपिया थीम"
-            AppThemeMode.MIDNIGHT -> if (isEn) "🌑 Midnight Slate" else "🌑 मिडनाइट स्लेट थीम"
-            AppThemeMode.CYBER -> if (isEn) "⚡ Cyber High-Contrast" else "⚡ साइबर हाई-कंट्रास्ट"
-            AppThemeMode.EYE_SHIELD -> if (isEn) "🛡️ Amber Eye-Shield" else "🛡️ एम्बर आई-शील्ड"
-            AppThemeMode.AMOLED_DARK -> if (isEn) "✦ AbhyasOS Obsidian Dark" else "✦ AbhyasOS ऑब्सीडियन डार्क"
-            else -> if (isEn) "☀️ AbhyasOS Studio Light" else "☀️ AbhyasOS स्टूडियो लाइट"
-        }
-        Toast.makeText(this, msg, Toast.LENGTH_SHORT).show()
-    }
-    setSafeClickListener(binding.topAppBar.btnToggleFloatingAi, "Toggle Floating AI Explainer") {
-        handleToggleFloatingAiTutor("")
-    }
-    setSafeClickListener(binding.topAppBar.btnTopBarTarget, "Open Daily Target Setup") {
-        if (binding.bottomNav.selectedItemId != R.id.nav_dashboard) {
-            binding.bottomNav.selectedItemId = R.id.nav_dashboard
-        }
-        if (dashboardWebViewReady) {
-            binding.dashboardWebView.evaluateJavascript(
-                "if (window.openTargetSetupModal) window.openTargetSetupModal();",
-                null
-            )
-        }
-    }
-    setSafeClickListener(binding.topAppBar.btnTopBarStreak, "Open Study Streak Breakdown") {
-        if (binding.bottomNav.selectedItemId != R.id.nav_dashboard) {
-            binding.bottomNav.selectedItemId = R.id.nav_dashboard
-        }
-        if (dashboardWebViewReady) {
-            binding.dashboardWebView.evaluateJavascript(
-                "if (window.openStreakBreakdownModal) window.openStreakBreakdownModal();",
-                null
-            )
-        }
-    }
-    setSafeClickListener(binding.topAppBar.btnTopBarXp, "Open Study XP Breakdown") {
-        if (binding.bottomNav.selectedItemId != R.id.nav_dashboard) {
-            binding.bottomNav.selectedItemId = R.id.nav_dashboard
-        }
-        if (dashboardWebViewReady) {
-            binding.dashboardWebView.evaluateJavascript(
-                "if (window.openXpBreakdownModal) window.openXpBreakdownModal();",
-                null
-            )
-        }
-    }
-    setSafeClickListener(binding.topAppBar.btnTopBarLeaderboard, "Open All-Bihar Leaderboard") {
-        if (binding.bottomNav.selectedItemId != R.id.nav_dashboard) {
-            binding.bottomNav.selectedItemId = R.id.nav_dashboard
-        }
-        if (dashboardWebViewReady) {
-            binding.dashboardWebView.evaluateJavascript(
-                "if (window.openLeaderboardModal) window.openLeaderboardModal();",
-                null
-            )
-        }
-    }
-    setSafeClickListener(binding.topAppBar.btnTopBarGoogleAuth, "Google Sign-In") {
-        handleGoogleAuthTopBarTap()
-    }
-    refreshGoogleAuthTopBarChip()
-    setSafeClickListener(binding.topAppBar.btnOpenSettings, "Open Settings") {
-        openSettingsScreen()
-    }
-    refreshTopBarStreakBadge()
-    refreshTopBarTargetBadge(0, 3)
-    binding.topAppBar.btnTopBarXp.text = "⭐ 0 XP"
-    val installBannerClick: () -> Unit = {
-        val ready = GitHubUpdater.getDownloadedReadyApk(this)
-        if (ready != null) {
-            launchReadyApkInstall(ready.first)
-        } else {
-            refreshUpdateReadyBanner()
-        }
-    }
-    setSafeClickListener(binding.updateReadyBanner.btnBannerInstallUpdate, "Install ready update", installBannerClick)
-    setSafeClickListener(binding.updateReadyBanner.root, "Install ready update", installBannerClick)
-    refreshUpdateReadyBanner()
-}
-
-
-@SuppressLint("SetTextI18n")
-internal fun MainActivity.refreshTopBarStreakBadge() {
-    val streak = try {
-        val obj = JSONObject(AppPreferences.getAnalyticsJson(this))
-        obj.optInt("streakDays", 1).coerceAtLeast(1)
-    } catch (_: Exception) {
-        1
-    }
-    binding.topAppBar.btnTopBarStreak.text = "🔥 ${streak}d"
-}
-
-
-internal fun MainActivity.refreshTopBarTargetBadge(done: Int, total: Int) {
-    val safeTotal = total.coerceAtLeast(1)
-    val safeDone = done.coerceIn(0, safeTotal)
-    binding.topAppBar.btnTopBarTarget.text = if (safeDone >= safeTotal) "🎯 ✓" else "🎯 ${safeDone}/${safeTotal}"
-}
-
-
-internal fun MainActivity.refreshGoogleAuthTopBarChip() {
-    runOnUiThread {
-        if (isFinishing || isDestroyed) return@runOnUiThread
-        val user = GoogleSignInManager.currentUser(this)
-        binding.topAppBar.btnTopBarGoogleAuth.text = when {
-            user == null -> "G"
-            GoogleSignInManager.isAdmin(this) -> "👑"
-            else -> "✓"
-        }
-        binding.topAppBar.btnTopBarGoogleAuth.contentDescription =
-            user?.email?.ifBlank { "Google account" } ?: "Sign in with Google"
-    }
-}
-
-
-internal fun MainActivity.handleGoogleAuthTopBarTap() {
-    if (dashboardWebViewReady) {
-        if (activeTabId != R.id.nav_dashboard) {
-            binding.bottomNav.selectedItemId = R.id.nav_dashboard
-        }
-        binding.dashboardWebView.evaluateJavascript(
-            "if (window.openPortalAccountModal) window.openPortalAccountModal();",
-            null
-        )
-        return
-    }
-    showStudentProfileDialog()
-}
-
-
-internal fun MainActivity.shareInstalledApkFromMain() {
-    val hostActivity = this
-    Toast.makeText(
-        this,
-        if (printState.studyMedium == StudyMedium.ENGLISH) "Preparing APK to share..." else "शेयर करने के लिए APK तैयार हो रहा है...",
-        Toast.LENGTH_SHORT
-    ).show()
-    lifecycleScope.launch {
-        try {
-            val apkFile = ApkShareHelper.prepareInstalledApk(hostActivity)
-            if (!isFinishing && !isDestroyed) {
-                ApkShareHelper.launchApkShareChooser(hostActivity, apkFile)
-            }
-        } catch (ex: kotlinx.coroutines.CancellationException) {
-            throw ex
-        } catch (ex: Exception) {
-            Log.e("MainActivity", "Could not share installed APK", ex)
-            if (!isFinishing && !isDestroyed) {
-                showActionError("Could not share APK: ${ex.localizedMessage ?: "Unknown error"}")
-            }
-        }
-    }
-}
-
-
-@SuppressLint("SetTextI18n")
-internal fun MainActivity.applyMediumLocalizationToChrome() {
-    runOnUiThread {
-        if (isFinishing || isDestroyed) return@runOnUiThread
-        val isEn = printState.studyMedium == StudyMedium.ENGLISH
-    val displayUserName = AppPreferences.getStudentName(this).trim()
-        .ifBlank { "Student" }
-    val firstName = displayUserName.split(Regex("\\s+")).firstOrNull()?.takeIf { it.isNotBlank() } ?: "Student"
-    val hour = java.util.Calendar.getInstance().get(java.util.Calendar.HOUR_OF_DAY)
-    val greeting = if (isEn) {
-        when {
-            hour < 12 -> "Good Morning"
-            hour < 17 -> "Good Afternoon"
-            else -> "Good Evening"
-        }
-    } else {
-        when {
-            hour < 12 -> "सुप्रभात"
-            hour < 17 -> "नमस्कार"
-            else -> "शुभ संध्या"
-        }
-    }
-    val studentChrome = isStudentChromeVisible()
-    val roleLabelPrefix = if (!studentChrome) {
-        when (GoogleSignInManager.getResolvedUserRole(this).trim().lowercase(Locale.US)) {
-            "owner" -> "👑 Owner"
-            "admin" -> "🛡️ Admin"
-            "tutor" -> "👨‍🏫 Tutor"
-            "mentor" -> "🧭 Mentor"
-            "tester" -> "🧪 QA"
-            else -> "🛡️ Staff"
-        }
-    } else ""
-    binding.topAppBar.tvTopBarTitle.text = if (roleLabelPrefix.isNotBlank()) {
-        "$roleLabelPrefix · $firstName"
-    } else {
-        "$greeting, $firstName"
-    }
-    binding.bottomNav.menu.findItem(R.id.nav_dashboard)?.title = if (isEn) "Dashboard" else "डैशबोर्ड"
-    binding.bottomNav.menu.findItem(R.id.nav_notes)?.title = if (isEn) "Notes & E-Books" else "नोट्स व ई-बुक"
-    binding.bottomNav.menu.findItem(R.id.nav_revision)?.title = if (isEn) "Revision" else "रिवीज़न"
-    binding.bottomNav.menu.findItem(R.id.nav_tests)?.title = if (isEn) "Tests" else "टेस्ट व सेट्स"
-
-    binding.btnNotesModeA4.text = if (isEn) "📝 A4 Chapter Notes" else "📝 A4 चैप्टर नोट्स"
-    binding.btnNotesModeEbooks.text = if (isEn) "📚 NCERT / BSEB E-Books" else "📚 NCERT / BSEB ई-बुक"
-    binding.ebooksSubjectsView.tvEbooksLandingTitle.text = if (isEn) "NCERT / BSEB E-Books" else "NCERT / BSEB ई-बुक"
-    binding.ebooksSubjectsView.tvEbooksLandingSub.text = if (isEn) {
-        "Official NCERT chapters + BSEB rationalized syllabus chapters saved offline."
-    } else {
-        "आधिकारिक NCERT अध्याय + बिहार बोर्ड पाठ्यक्रम के सभी अध्याय (ऑफ़लाइन PDF)।"
-    }
-
-    binding.notesSubjectsLanding.tvNotesLandingTitle.text = if (isEn) "A4 Notes & PDF Studio" else "A4 नोट्स और PDF स्टूडियो"
-    binding.notesSubjectsLanding.tvNotesLandingSub.text = if (isEn) {
-        "Choose a subject to explore units and open clean A4 study sheets."
-    } else {
-        "इकाइयाँ और अध्याय देखने के लिए कोई विषय चुनें।"
-    }
-    binding.notesUnitsBrowser.btnNotesBackToSubjects.text = "‹"
-    binding.notesUnitsBrowser.btnOpenMultiChapterPicker.text = if (isEn) "🎯 Custom Study" else "🎯 कस्टम अध्ययन"
-    binding.notesUnitsBrowser.btnOpenFullBook.text = if (isEn) "📄 PDF Builder" else "📄 PDF स्टूडियो"
-    binding.notesReaderStage.btnToggleReadingControls.text = if (isEn) "📖 Reading Controls" else "📖 पठन नियंत्रण"
-    binding.notesReaderStage.btnOpenPrintStudio.text = if (isEn) "🖨️ Print Studio" else "🖨️ प्रिंट स्टूडियो"
-    binding.notesReaderStage.btnQuickDownloadPdf.text = if (isEn) "📥 PDF" else "📥 PDF"
-    binding.notesReaderStage.btnQuickSharePdf.text = if (isEn) "📤 Share" else "📤 शेयर"
-    binding.updateReadyBanner.btnBannerInstallUpdate.text = if (isEn) "Install" else "इंस्टॉल"
-    binding.notesReaderStage.btnJumpTheory.text = if (isEn) "Theory" else "थ्योरी"
-    binding.notesReaderStage.btnJumpTables.text = if (isEn) "Tables & SVGs" else "सारणी व चित्र"
-    binding.notesReaderStage.btnJumpPyqs.text = if (isEn) "2011–2026 PYQs" else "2011–2026 PYQ"
-    binding.notesReaderStage.btnToggleChapterSearch.text = if (isEn) "🔍 Search" else "🔍 खोजें"
-    binding.notesReaderStage.btnNotesBackToUnits.text = "‹"
-    binding.notesReaderStage.btnToggleFullScreen.text = if (isEn) "⛶ Full Screen" else "⛶ फ़ुल स्क्रीन"
-    binding.notesReaderStage.btnToggleNotesToolsDrawer.visibility = View.GONE
-    binding.notesReaderStage.notesToolsDrawer.visibility = View.GONE
-    refreshTopBarStreakBadge()
-    binding.notesReaderStage.etChapterSearchInput.hint = if (isEn) "Search inside chapter..." else "अध्याय में खोजें..."
-    binding.notesReaderStage.btnExitFullScreen.text = if (isEn) "✕ Exit Full Screen" else "✕ फुल स्क्रीन बंद करें"
-    syncQuickReadingControlsUi()
-    }
 }
 
 
@@ -650,6 +294,7 @@ internal fun MainActivity.setNotesMode(mode: NotesMode) {
     }
     updateNotesTabModeVisibility()
     applyLiveThemeToUi()
+    updateBackCallbackState()
 }
 
 
@@ -661,6 +306,7 @@ internal fun MainActivity.openEbooksSubjectSubpage(subjectId: String?) {
     } else {
         renderEbooksSubjectsLanding()
     }
+    updateBackCallbackState()
 }
 
 
@@ -681,6 +327,7 @@ internal fun MainActivity.showNotesLevel(level: NotesLevel) {
             syncQuickReadingControlsUi()
         }
     }
+    updateBackCallbackState()
 }
 
 
@@ -703,8 +350,17 @@ internal fun MainActivity.updateTopBarVisibility() {
     binding.topAppBar.btnTopBarLeaderboard.visibility = studentBadgesVis
     binding.bottomNav.visibility = if (isExamModeActive || isFullScreenReading || !studentChrome) View.GONE else View.VISIBLE
     val minExamTopPad = if (isExamModeActive) (8 * resources.displayMetrics.density).roundToInt() else 0
-    val topPad = if (showTopBar || isFullScreenReading) 0 else maxOf(lastStatusBarTopInset, minExamTopPad)
-    binding.tabContentContainer.setPadding(0, topPad, 0, 0)
+    val topPad = if (showTopBar) 0 else maxOf(lastStatusBarTopInset, minExamTopPad)
+    val bottomNavVisible = binding.bottomNav.visibility == View.VISIBLE
+    val imeExtraBottom = if (lastImeBottomInset > 0) {
+        (lastImeBottomInset - (if (bottomNavVisible) binding.bottomNav.height else 0)).coerceAtLeast(0)
+    } else 0
+    val bottomPad = when {
+        imeExtraBottom > 0 -> imeExtraBottom
+        !bottomNavVisible -> lastSystemBottomInset
+        else -> 0
+    }
+    binding.tabContentContainer.setPadding(lastSystemLeftInset, topPad, lastSystemRightInset, bottomPad)
     val pal = resolveNativeThemePalette()
     val isNotesReaderPaper = activeTabId == R.id.nav_notes && notesMode == NotesMode.A4_NOTES && notesLevel == NotesLevel.READER
     val defaultStatusColor = when {
@@ -713,159 +369,32 @@ internal fun MainActivity.updateTopBarVisibility() {
         else -> pal.surfaceBg
     }
     val statusBarColor = if (isExamModeActive) (liveExamStatusBarOverride ?: defaultStatusColor) else defaultStatusColor
-    val navBarColor = if (isExamModeActive) (liveExamStatusBarOverride ?: pal.surfaceBg) else pal.surfaceBg
+    val navBarColor = if (bottomNavVisible) {
+        pal.panelBg
+    } else if (isExamModeActive) {
+        liveExamStatusBarOverride ?: pal.surfaceBg
+    } else {
+        pal.surfaceBg
+    }
     val lightStatus = if (isExamModeActive) {
         liveExamLightBarsOverride ?: isLightColorInt(statusBarColor)
     } else {
         isLightColorInt(statusBarColor)
     }
     val lightNav = if (isExamModeActive) {
-        liveExamLightBarsOverride ?: !pal.isDark
+        liveExamLightBarsOverride ?: isLightColorInt(navBarColor)
     } else {
-        !pal.isDark
+        isLightColorInt(navBarColor)
     }
-    @Suppress("DEPRECATION")
-    run {
-        window.statusBarColor = statusBarColor
-        window.navigationBarColor = navBarColor
-    }
-    WindowInsetsControllerCompat(window, binding.rootContainer).apply {
-        isAppearanceLightStatusBars = lightStatus
-        isAppearanceLightNavigationBars = lightNav
-    }
-}
-
-
-internal fun MainActivity.startNativeVoiceDictation(callbackId: String, langCode: String) {
-    val safeLang = langCode.trim().ifBlank { "hi-IN" }
-    if (!SpeechRecognizer.isRecognitionAvailable(this)) {
-        broadcastJsEvent(
-            "if (window.onNativeVoiceDictationState) window.onNativeVoiceDictationState(${JSONObject.quote(callbackId)}, 'error', 'Speech recognition not available on this device');"
-        )
-        return
-    }
-    val granted = ContextCompat.checkSelfPermission(this, Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED
-    if (!granted) {
-        pendingVoiceCallbackId = callbackId
-        pendingVoiceLangCode = safeLang
-        audioPermissionLauncher.launch(Manifest.permission.RECORD_AUDIO)
-        return
-    }
-    launchNativeSpeechRecognizer(callbackId, safeLang)
-}
-
-
-internal fun MainActivity.launchNativeSpeechRecognizer(callbackId: String, langCode: String) {
-    stopNativeVoiceDictation(notifyJs = false)
-    activeVoiceCallbackId = callbackId
-    isVoiceListening = true
-    try {
-        val recognizer = SpeechRecognizer.createSpeechRecognizer(this)
-        speechRecognizer = recognizer
-        recognizer.setRecognitionListener(object : RecognitionListener {
-            override fun onReadyForSpeech(params: Bundle?) {
-                broadcastJsEvent(
-                    "if (window.onNativeVoiceDictationState) window.onNativeVoiceDictationState(${JSONObject.quote(callbackId)}, 'listening', '');"
-                )
-            }
-
-            override fun onBeginningOfSpeech() {}
-            override fun onRmsChanged(rmsdB: Float) {}
-            override fun onBufferReceived(buffer: ByteArray?) {}
-            override fun onEndOfSpeech() {}
-
-            override fun onError(error: Int) {
-                val msg = when (error) {
-                    SpeechRecognizer.ERROR_AUDIO -> "Audio recording error"
-                    SpeechRecognizer.ERROR_NO_MATCH -> "No speech recognized — try speaking clearly"
-                    SpeechRecognizer.ERROR_SPEECH_TIMEOUT -> "No speech heard"
-                    SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS -> "Microphone permission required"
-                    SpeechRecognizer.ERROR_NETWORK, SpeechRecognizer.ERROR_NETWORK_TIMEOUT -> "Voice engine needs network or offline language pack"
-                    else -> "Voice dictation stopped"
-                }
-                isVoiceListening = false
-                runCatching { speechRecognizer?.destroy() }
-                speechRecognizer = null
-                broadcastJsEvent(
-                    "if (window.onNativeVoiceDictationState) window.onNativeVoiceDictationState(${JSONObject.quote(callbackId)}, 'error', ${JSONObject.quote(msg)});"
-                )
-            }
-
-            override fun onResults(results: Bundle?) {
-                val matches = results?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
-                val best = matches?.firstOrNull()?.trim().orEmpty()
-                isVoiceListening = false
-                runCatching { speechRecognizer?.destroy() }
-                speechRecognizer = null
-                if (best.isNotEmpty()) {
-                    broadcastJsEvent(
-                        "if (window.onNativeVoiceDictationResult) window.onNativeVoiceDictationResult(${JSONObject.quote(callbackId)}, ${JSONObject.quote(best)}, true);"
-                    )
-                    val payload = JSONObject().apply {
-                        put("callbackId", callbackId)
-                        put("transcript", best)
-                        put("isFinal", true)
-                    }.toString()
-                    dispatchNativeBridgeEvent("VOICE_RESULT", payload)
-                }
-                broadcastJsEvent(
-                    "if (window.onNativeVoiceDictationState) window.onNativeVoiceDictationState(${JSONObject.quote(callbackId)}, 'stopped', '');"
-                )
-            }
-
-            override fun onPartialResults(partialResults: Bundle?) {
-                val matches = partialResults?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
-                val partial = matches?.firstOrNull()?.trim().orEmpty()
-                if (partial.isNotEmpty()) {
-                    broadcastJsEvent(
-                        "if (window.onNativeVoiceDictationResult) window.onNativeVoiceDictationResult(${JSONObject.quote(callbackId)}, ${JSONObject.quote(partial)}, false);"
-                    )
-                    val payload = JSONObject().apply {
-                        put("callbackId", callbackId)
-                        put("transcript", partial)
-                        put("isFinal", false)
-                    }.toString()
-                    dispatchNativeBridgeEvent("VOICE_PARTIAL", payload)
-                }
-            }
-
-            override fun onEvent(eventType: Int, params: Bundle?) {}
-        })
-
-        val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
-            putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
-            putExtra(RecognizerIntent.EXTRA_LANGUAGE, langCode)
-            putExtra(RecognizerIntent.EXTRA_LANGUAGE_PREFERENCE, langCode)
-            putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, true)
-            putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 1)
-            putExtra(RecognizerIntent.EXTRA_CALLING_PACKAGE, packageName)
-        }
-        recognizer.startListening(intent)
-    } catch (ex: Exception) {
-        Log.w("MainActivity", "SpeechRecognizer failed", ex)
-        isVoiceListening = false
-        broadcastJsEvent(
-            "if (window.onNativeVoiceDictationState) window.onNativeVoiceDictationState(${JSONObject.quote(callbackId)}, 'error', 'Unable to start voice dictation');"
-        )
-    }
-}
-
-
-internal fun MainActivity.stopNativeVoiceDictation(notifyJs: Boolean = true) {
-    val prevCb = activeVoiceCallbackId
-    isVoiceListening = false
-    activeVoiceCallbackId = ""
-    speechRecognizer?.let { rec ->
-        runCatching { rec.stopListening() }
-        runCatching { rec.cancel() }
-        runCatching { rec.destroy() }
-    }
-    speechRecognizer = null
-    if (notifyJs && prevCb.isNotBlank()) {
-        broadcastJsEvent(
-            "if (window.onNativeVoiceDictationState) window.onNativeVoiceDictationState(${JSONObject.quote(prevCb)}, 'stopped', '');"
-        )
-    }
+    // On API 35+ edge-to-edge, the root container renders behind the transparent status bar when topAppBar is hidden.
+    binding.rootContainer.setBackgroundColor(if (!showTopBar) statusBarColor else pal.surfaceBg)
+    SystemBarInsets.applySystemBarColors(
+        window = window,
+        statusBarColor = statusBarColor,
+        navigationBarColor = navBarColor,
+        lightStatusBars = lightStatus,
+        lightNavigationBars = lightNav
+    )
 }
 
 
@@ -876,6 +405,7 @@ internal fun MainActivity.toggleFullScreenReadingMode(enabled: Boolean) {
     binding.notesReaderStage.notesReaderControlBar.visibility = if (enabled) View.GONE else View.VISIBLE
     binding.notesReaderStage.notesControlDivider.visibility = if (enabled) View.GONE else View.VISIBLE
     binding.notesReaderStage.btnExitFullScreen.visibility = if (enabled) View.VISIBLE else View.GONE
+    updateBackCallbackState()
 }
 
 
@@ -896,12 +426,73 @@ internal fun MainActivity.setupBottomNavigation() {
 }
 
 
+/**
+ * Returns the active WebView whose in-page navigation history should participate in back navigation.
+ */
+internal fun MainActivity.activeTabWebViewForBack(): WebView? = when (activeTabId) {
+    R.id.nav_dashboard -> dashboardWebView
+    R.id.nav_revision -> revisionWebView
+    R.id.nav_notes -> if (notesMode == NotesMode.A4_NOTES && notesLevel == NotesLevel.READER) notesWebView else null
+    else -> null
+}
+
+
+/**
+ * Returns true only when an in-app overlay, exam guard, sub-screen, WebView back stack,
+ * or non-dashboard tab needs to intercept Back. Returning false at the Dashboard root allows
+ * Android 14+ predictive back-to-home animations to run when `enableOnBackInvokedCallback="true"`.
+ */
+internal fun MainActivity.shouldInterceptBackPress(): Boolean {
+    if (isExamModeActive || isExamLockActive || isFullScreenReading) return true
+    if (::binding.isInitialized && binding.notesReaderStage.chapterSearchBar.visibility == View.VISIBLE) return true
+    if (navDrawerDialog?.isShowing == true ||
+        screenCropDialog?.isShowing == true ||
+        inAppTutorDialog?.isShowing == true ||
+        activeStudioDialog?.isShowing == true ||
+        activeInAppPdfDialog?.isShowing == true
+    ) return true
+    if (activeTabId == R.id.nav_notes) {
+        if (notesMode == NotesMode.EBOOKS && activeEbookSubjectId != null) return true
+        if (notesMode == NotesMode.A4_NOTES && notesLevel != NotesLevel.SUBJECTS) return true
+    }
+    if (activeTabId != R.id.nav_dashboard) return true
+    if (activeTabWebViewForBack()?.canGoBack() == true) return true
+    return false
+}
+
+
+internal fun MainActivity.updateBackCallbackState() {
+    backPressedCallback?.isEnabled = shouldInterceptBackPress()
+}
+
+
 internal fun MainActivity.setupBackHandler() {
-    onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
+    val callback = object : OnBackPressedCallback(shouldInterceptBackPress()) {
         override fun handleOnBackPressed() {
+            val activeWebView = activeTabWebViewForBack()
             when {
+                navDrawerDialog?.isShowing == true -> {
+                    navDrawerDialog?.dismiss()
+                    updateBackCallbackState()
+                }
+                screenCropDialog?.isShowing == true -> {
+                    screenCropDialog?.dismiss()
+                    updateBackCallbackState()
+                }
+                inAppTutorDialog?.isShowing == true -> {
+                    inAppTutorDialog?.dismiss()
+                    updateBackCallbackState()
+                }
+                activeStudioDialog?.isShowing == true -> {
+                    activeStudioDialog?.dismiss()
+                    updateBackCallbackState()
+                }
+                activeInAppPdfDialog?.isShowing == true -> {
+                    activeInAppPdfDialog?.dismiss()
+                    updateBackCallbackState()
+                }
                 isExamModeActive -> {
-                    binding.testsWebView.evaluateJavascript(
+                    testsWebView?.evaluateJavascript(
                         "if (window.onNativeExamBackPressed) window.onNativeExamBackPressed();",
                         null
                     )
@@ -915,15 +506,16 @@ internal fun MainActivity.setupBackHandler() {
                     val handleExitToDashboard = {
                         if (isDirectExamFromDashboard) {
                             isDirectExamFromDashboard = false
-                            binding.testsWebView.evaluateJavascript(
+                            testsWebView?.evaluateJavascript(
                                 "if (window.onNativeDirectExamExit) window.onNativeDirectExamExit();",
                                 null
                             )
                         }
                         binding.bottomNav.selectedItemId = R.id.nav_dashboard
                     }
-                    if (testsWebViewReady) {
-                        binding.testsWebView.evaluateJavascript(
+                    val activeTestsWv = testsWebView
+                    if (testsWebViewReady && activeTestsWv != null) {
+                        activeTestsWv.evaluateJavascript(
                             "(function(){ return (typeof window.onNativeTestsBackPressed === 'function') ? !!window.onNativeTestsBackPressed() : false; })();"
                         ) { res ->
                             if (res != "true" && !isFinishing && !isDestroyed) {
@@ -934,11 +526,20 @@ internal fun MainActivity.setupBackHandler() {
                         handleExitToDashboard()
                     }
                 }
+                activeWebView != null && activeWebView.canGoBack() -> {
+                    activeWebView.goBack()
+                    updateBackCallbackState()
+                }
                 activeTabId != R.id.nav_dashboard -> binding.bottomNav.selectedItemId = R.id.nav_dashboard
-                else -> finish()
+                else -> {
+                    isEnabled = false
+                    finish()
+                }
             }
         }
-    })
+    }
+    backPressedCallback = callback
+    onBackPressedDispatcher.addCallback(this, callback)
 }
 
 
@@ -953,7 +554,8 @@ internal fun MainActivity.switchTab(tabId: Int) {
     activeTabId = tabId
     updateTopBarVisibility()
     updateKeepScreenAwake()
-    binding.dashboardWebView.visibility = if (tabId == R.id.nav_dashboard) View.VISIBLE else View.GONE
+    updateBackCallbackState()
+    binding.dashboardWebViewContainer.visibility = if (tabId == R.id.nav_dashboard) View.VISIBLE else View.GONE
     binding.notesTabContainer.visibility = if (tabId == R.id.nav_notes) View.VISIBLE else View.GONE
     binding.revisionTabContainer.visibility = if (tabId == R.id.nav_revision) View.VISIBLE else View.GONE
     binding.testsTabContainer.visibility = if (tabId == R.id.nav_tests) View.VISIBLE else View.GONE
@@ -969,8 +571,9 @@ internal fun MainActivity.switchTab(tabId: Int) {
 
     when (tabId) {
         R.id.nav_dashboard -> {
+            loadDashboardPortal()
             if (dashboardWebViewReady) {
-                binding.dashboardWebView.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
+                dashboardWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
             }
         }
         R.id.nav_notes -> {
@@ -984,14 +587,14 @@ internal fun MainActivity.switchTab(tabId: Int) {
                 renderNotesUnitsBrowser()
             } else if (activeSubject?.chapters.isNullOrEmpty() && subjectLoadJob?.isActive != true) {
                 loadSelectedSubjectChapters()
-            } else if (!notesRenderedOnce) {
+            } else if (!notesRenderedOnce || notesWebView == null) {
                 renderNotesDocument()
             }
         }
         R.id.nav_revision -> {
             loadRevisionPortal()
             if (revisionWebViewReady) {
-                binding.revisionWebView.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
+                revisionWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
             }
         }
         R.id.nav_tests -> loadTestsPortal()

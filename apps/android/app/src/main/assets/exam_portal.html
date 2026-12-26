@@ -10,11 +10,14 @@
   <!--
     AbhyasOS Offline Study Portal Shell
     Loads modular offline stylesheet (./portal/exam_portal.css) and interactive portal engine (./portal/exam_portal.js).
-    All assets resolve locally from android_asset/portal/ or the verified OTA bundle directory without external network fonts.
+    All assets resolve locally via WebViewAssetLoader (assets/portal/) without external network fonts.
   -->
   <style>
-    html, body { margin: 0; padding: 0; min-height: 100%; background: #09090B; color: #F8FAFC; font-family: system-ui, -apple-system, 'Noto Sans Devanagari', sans-serif; }
-    .portal-boot-msg { display: flex; align-items: center; justify-content: center; min-height: 40vh; font-size: 14px; font-weight: 700; opacity: 0.85; padding: 24px; text-align: center; }
+    @layer base, components, state, a11y;
+    @layer base {
+      html, body { margin: 0; padding: 0; min-height: 100%; background: #09090B; color: #F8FAFC; font-family: system-ui, -apple-system, 'Noto Sans Devanagari', sans-serif; }
+      .portal-boot-msg { display: flex; align-items: center; justify-content: center; min-height: 40vh; font-size: 14px; font-weight: 700; opacity: 0.85; padding: 24px; text-align: center; }
+    }
   </style>
   <link rel="stylesheet" href="./portal/exam_portal.css" />
 </head>

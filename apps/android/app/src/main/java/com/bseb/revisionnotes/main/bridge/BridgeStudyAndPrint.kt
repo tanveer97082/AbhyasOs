@@ -11,10 +11,11 @@ import android.webkit.WebSettings
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import android.widget.Toast
+import androidx.lifecycle.lifecycleScope
 import androidx.webkit.WebSettingsCompat
 import androidx.webkit.WebViewFeature
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.launch
 import org.json.JSONArray
 import org.json.JSONObject
 
@@ -36,10 +37,17 @@ internal fun sanitizeBridgePdfName(raw: String?, fallback: String): String {
 }
 
 internal fun MainActivity.bridgeGetSubjectsIndexJson(): String = try {
-    runBlocking(Dispatchers.IO) { repository.getSubjectsIndexRawJson() }
+    repository.getSubjectsIndexRawJson()
 } catch (ex: Exception) {
     Log.e("WebAppBridge", "Unable to provide subjects index", ex)
     "[]"
+}
+
+internal fun MainActivity.bridgeGetSubjectsIndexJsonAsync(targetWebView: WebView, callbackId: String?) {
+    lifecycleScope.launch(Dispatchers.IO) {
+        val json = bridgeGetSubjectsIndexJson()
+        resolveBridgePromise(targetWebView, callbackId, json)
+    }
 }
 
 internal fun MainActivity.bridgeGetSubjectJson(subjectId: String, chapterIdsJson: String): String {
@@ -55,45 +63,93 @@ internal fun MainActivity.bridgeGetSubjectJson(subjectId: String, chapterIdsJson
                 }
             }
         }
-        runBlocking(Dispatchers.IO) { repository.getSubjectRawJson(subjectId, chapterIds) }
+        repository.getSubjectRawJson(subjectId, chapterIds)
     } catch (ex: Exception) {
         Log.e("WebAppBridge", "Unable to provide subject data for $subjectId", ex)
         "{}"
     }
 }
 
+internal fun MainActivity.bridgeGetSubjectJsonAsync(
+    targetWebView: WebView,
+    subjectId: String,
+    chapterIdsJson: String,
+    callbackId: String?
+) {
+    lifecycleScope.launch(Dispatchers.IO) {
+        val json = bridgeGetSubjectJson(subjectId, chapterIdsJson)
+        resolveBridgePromise(targetWebView, callbackId, json)
+    }
+}
+
 internal fun MainActivity.bridgeGetModelPapersJson(): String = try {
-    runBlocking(Dispatchers.IO) { repository.getModelPapersRawJson() }
+    repository.getModelPapersRawJson()
 } catch (ex: Exception) {
     Log.e("WebAppBridge", "Unable to provide model papers", ex)
     "[]"
 }
 
+internal fun MainActivity.bridgeGetModelPapersJsonAsync(targetWebView: WebView, callbackId: String?) {
+    lifecycleScope.launch(Dispatchers.IO) {
+        val json = bridgeGetModelPapersJson()
+        resolveBridgePromise(targetWebView, callbackId, json)
+    }
+}
+
 internal fun MainActivity.bridgeGetModelPaperJson(paperId: String): String {
     if (!isSafeBridgeSlug(paperId)) return "{}"
     return try {
-        runBlocking(Dispatchers.IO) { repository.getModelPaperRawJson(paperId) }
+        repository.getModelPaperRawJson(paperId)
     } catch (ex: Exception) {
         Log.e("WebAppBridge", "Unable to provide model paper $paperId", ex)
         "{}"
     }
 }
 
+internal fun MainActivity.bridgeGetModelPaperJsonAsync(
+    targetWebView: WebView,
+    paperId: String,
+    callbackId: String?
+) {
+    lifecycleScope.launch(Dispatchers.IO) {
+        val json = bridgeGetModelPaperJson(paperId)
+        resolveBridgePromise(targetWebView, callbackId, json)
+    }
+}
+
 internal fun MainActivity.bridgeGetPracticeBankJson(subjectId: String): String {
     if (!isSafeBridgeSlug(subjectId)) return "{}"
     return try {
-        runBlocking(Dispatchers.IO) { repository.getPracticeBankRawJson(subjectId) }
+        repository.getPracticeBankRawJson(subjectId)
     } catch (ex: Exception) {
         Log.e("WebAppBridge", "Unable to provide practice question bank for $subjectId", ex)
         "{}"
     }
 }
 
+internal fun MainActivity.bridgeGetPracticeBankJsonAsync(
+    targetWebView: WebView,
+    subjectId: String,
+    callbackId: String?
+) {
+    lifecycleScope.launch(Dispatchers.IO) {
+        val json = bridgeGetPracticeBankJson(subjectId)
+        resolveBridgePromise(targetWebView, callbackId, json)
+    }
+}
+
 internal fun MainActivity.bridgeGetTopicTaxonomyJson(): String = try {
-    runBlocking(Dispatchers.IO) { loadTopicTaxonomyJson()?.toString() ?: "{}" }
+    loadTopicTaxonomyJson()?.toString() ?: "{}"
 } catch (ex: Exception) {
     Log.e("WebAppBridge", "Unable to provide topic taxonomy", ex)
     "{}"
+}
+
+internal fun MainActivity.bridgeGetTopicTaxonomyJsonAsync(targetWebView: WebView, callbackId: String?) {
+    lifecycleScope.launch(Dispatchers.IO) {
+        val json = bridgeGetTopicTaxonomyJson()
+        resolveBridgePromise(targetWebView, callbackId, json)
+    }
 }
 
 internal fun MainActivity.bridgePrintCustomHtmlDocument(html: String, jobName: String) {
@@ -163,7 +219,7 @@ internal fun MainActivity.bridgePrintCustomHtmlDocument(html: String, jobName: S
             }
             tempPrintWebView = printWv
             attachOffscreenPrintWebView(printWv)
-            printWv.loadDataWithBaseURL("file:///android_asset/", html, "text/html", "UTF-8", null)
+            printWv.loadDataWithBaseURL(APP_ASSETS_BASE_URL, html, "text/html", "UTF-8", null)
         }
     }
 }
@@ -181,12 +237,12 @@ internal fun MainActivity.bridgeLaunchTestFromDashboard(configJson: String) {
                 activeTabId = R.id.nav_tests
                 updateTopBarVisibility()
                 updateKeepScreenAwake()
-                binding.dashboardWebView.visibility = View.GONE
+                binding.dashboardWebViewContainer.visibility = View.GONE
                 binding.notesTabContainer.visibility = View.GONE
                 binding.revisionTabContainer.visibility = View.GONE
                 binding.testsTabContainer.visibility = View.VISIBLE
                 if (!testsWebViewReady) {
-                    binding.testsWebView.visibility = View.INVISIBLE
+                    testsWebView?.visibility = View.INVISIBLE
                     binding.testsLoadingIndicator.visibility = View.VISIBLE
                 }
                 loadTestsPortal()
@@ -194,7 +250,7 @@ internal fun MainActivity.bridgeLaunchTestFromDashboard(configJson: String) {
                 switchTab(R.id.nav_tests)
             }
             if (testsWebViewReady) {
-                binding.testsWebView.visibility = View.VISIBLE
+                testsWebView?.visibility = View.VISIBLE
                 dispatchTestLaunchJs(configJson)
             } else {
                 pendingTestLaunchPayload = configJson
@@ -214,16 +270,20 @@ internal fun MainActivity.bridgePrintActiveWebView(title: String?) {
             }
             val safeTitle = sanitizeBridgePdfName(title.orEmpty(), "AbhyasOS_A4_Report").removeSuffix(".pdf")
             val targetWebView = if (binding.notesTabContainer.visibility == View.VISIBLE && notesDocumentReady) {
-                binding.notesReaderStage.notesWebView
+                notesWebView
             } else {
                 when (activeTabId) {
-                    R.id.nav_revision -> binding.revisionWebView
-                    R.id.nav_tests -> binding.testsWebView
-                    else -> binding.dashboardWebView
+                    R.id.nav_revision -> revisionWebView
+                    R.id.nav_tests -> testsWebView
+                    else -> dashboardWebView
                 }
             }
+            if (targetWebView == null) {
+                showActionError("Please wait for this page to finish loading before printing.")
+                return@runUiSafely
+            }
             val adapter = targetWebView.createPrintDocumentAdapter(safeTitle)
-            val mediaSize = if (printState.isLandscape && targetWebView == binding.notesReaderStage.notesWebView) {
+            val mediaSize = if (printState.isLandscape && targetWebView === notesWebView) {
                 android.print.PrintAttributes.MediaSize.ISO_A4.asLandscape()
             } else {
                 android.print.PrintAttributes.MediaSize.ISO_A4
@@ -244,10 +304,11 @@ internal fun MainActivity.bridgeSaveSilentPdf(fileName: String) {
         if (isFinishing || isDestroyed) return@runOnUiThread
         runUiSafely("Save silent A4 PDF") {
             runWhenNotesReady {
+                val targetNotesWv = notesWebView ?: return@runWhenNotesReady
                 val safeName = sanitizeBridgePdfName(fileName, buildExportFileName())
                 PdfExportHelper.downloadWebViewPdfSilently(
                     host,
-                    binding.notesReaderStage.notesWebView,
+                    targetNotesWv,
                     safeName,
                     printState.isLandscape,
                     { savedPath ->
@@ -323,7 +384,7 @@ internal fun MainActivity.bridgeSaveCustomSilentPdf(html: String, fileName: Stri
             }
             tempPrintWebView = pdfWv
             attachOffscreenPrintWebView(pdfWv)
-            pdfWv.loadDataWithBaseURL("file:///android_asset/", html, "text/html", "UTF-8", null)
+            pdfWv.loadDataWithBaseURL(APP_ASSETS_BASE_URL, html, "text/html", "UTF-8", null)
         }
     }
 }
@@ -334,10 +395,11 @@ internal fun MainActivity.bridgeSharePdfFile(fileName: String) {
         if (isFinishing || isDestroyed) return@runOnUiThread
         runUiSafely("Share Notes PDF") {
             runWhenNotesReady {
+                val targetNotesWv = notesWebView ?: return@runWhenNotesReady
                 val safeName = sanitizeBridgePdfName(fileName, buildExportFileName())
                 PdfExportHelper.shareWebViewPdf(
                     host,
-                    binding.notesReaderStage.notesWebView,
+                    targetNotesWv,
                     safeName,
                     printState.isLandscape
                 ) { err -> showActionError(err) }

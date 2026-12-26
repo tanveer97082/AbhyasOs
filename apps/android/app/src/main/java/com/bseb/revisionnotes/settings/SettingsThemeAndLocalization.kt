@@ -1,31 +1,10 @@
 package com.bseb.revisionnotes
 
 import android.annotation.SuppressLint
-import android.content.ContentValues
-import android.content.Intent
 import android.content.res.ColorStateList
 import android.graphics.Color
-import android.os.Build
-import android.os.Environment
-import android.provider.MediaStore
-import android.provider.Settings
-import android.text.InputType
-import android.util.Log
-import android.view.View
-import android.widget.EditText
-import android.widget.Toast
-import androidx.annotation.RequiresApi
-import androidx.core.content.ContextCompat
-import androidx.core.view.WindowInsetsControllerCompat
-import androidx.lifecycle.lifecycleScope
 import com.bseb.revisionnotes.theme.NativeThemePaletteResolver
 import com.google.android.material.button.MaterialButton
-import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.launch
-import kotlinx.coroutines.withContext
-import java.io.File
-import java.io.OutputStreamWriter
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.applyMediumLocalization() {
@@ -139,15 +118,13 @@ internal fun SettingsActivity.applyCurrentThemePalette() {
     val isLightTopBar = NativeThemePaletteResolver.isLightColorInt(topBarBg)
     val topBarInk = if (isLightTopBar) textPrimary else Color.WHITE
 
-    @Suppress("DEPRECATION")
-    run {
-        window.statusBarColor = topBarBg
-        window.navigationBarColor = bg
-    }
-    WindowInsetsControllerCompat(window, binding.settingsRoot).apply {
-        isAppearanceLightStatusBars = isLightTopBar
-        isAppearanceLightNavigationBars = !dark
-    }
+    SystemBarInsets.applySystemBarColors(
+        window = window,
+        statusBarColor = topBarBg,
+        navigationBarColor = bg,
+        lightStatusBars = isLightTopBar,
+        lightNavigationBars = !dark
+    )
 
     binding.settingsRoot.setBackgroundColor(bg)
     binding.settingsTopBar.setBackgroundColor(topBarBg)

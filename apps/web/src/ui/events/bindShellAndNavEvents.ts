@@ -52,43 +52,43 @@ let globalOverlayKeyAndClickBound = false;
 
 export interface ShellAndNavEventsDeps {
   state: AppState;
-  ui: (en: string, hi: string) => string;
+  ui: (_en: string, _hi: string) => string;
   renderApp: () => void;
-  rerenderPreservingScroll: (selector: string) => void;
+  rerenderPreservingScroll: (_selector: string) => void;
   closeActiveOverlay: () => boolean;
   hideViewAsMenu: () => void;
-  openExclusiveOverlay: (openFn: () => void) => void;
+  openExclusiveOverlay: (_openFn: () => void) => void;
   openStudentProfileModal: () => void;
-  bindBackdropClose: (backdropId: string, onClose: () => void) => void;
-  loadOfficialNotices: (force?: boolean) => Promise<void>;
-  openLeaderboardModal: (scope?: LeaderboardScope, eventId?: string) => void;
+  bindBackdropClose: (_backdropId: string, _onClose: () => void) => void;
+  loadOfficialNotices: (_force?: boolean) => Promise<void>;
+  openLeaderboardModal: (_scope?: LeaderboardScope, _eventId?: string) => void;
   exitExamLockShield: () => void;
   readExamEnvironmentStatus: () => ExamEnvironmentStatus;
   getNativeBridge: () => NativeAndroidBridge | undefined;
-  confirmLaunchPendingExam: (withLock: boolean) => void;
-  triggerCompletionPop: (label: string) => void;
-  retryWrongQuestionsFromHistory: (historyId: string) => void;
-  exportHistoryScorecardPdf: (historyId: string) => void;
+  confirmLaunchPendingExam: (_withLock: boolean) => void;
+  triggerCompletionPop: (_label: string) => void;
+  retryWrongQuestionsFromHistory: (_historyId: string) => void;
+  exportHistoryScorecardPdf: (_historyId: string) => void;
   practiceWeakChaptersFromAnalytics: () => Promise<void>;
-  openFormulaPocketSheet: (subjectId: string, unitId?: string) => Promise<void>;
-  ensureSubjectLoaded: (subjectId: string) => Promise<SubjectFull>;
-  applyDocumentTheme: (mode: ThemeMode, accentColor: string, uiScale: number, animate?: boolean) => void;
-  openTopperLoungeModal: (tab?: 'leaderboard' | 'hard_mock' | 'notes') => Promise<void>;
+  openFormulaPocketSheet: (_subjectId: string, _unitId?: string) => Promise<void>;
+  ensureSubjectLoaded: (_subjectId: string) => Promise<SubjectFull>;
+  applyDocumentTheme: (_mode: ThemeMode, _accentColor: string, _uiScale: number, _animate?: boolean) => void;
+  openTopperLoungeModal: (_tab?: 'leaderboard' | 'hard_mock' | 'notes') => Promise<void>;
   closeAllTopBarSheets: () => void;
   stopQrAutoPlay: () => void;
-  stopSpeechReadAloud: (skipRender?: boolean) => void;
+  stopSpeechReadAloud: (_skipRender?: boolean) => void;
   warmTopicTaxonomyIfNeeded: () => void;
   isEbooksCatalogLoaded: () => boolean;
   loadOfficialEbooksCatalog: () => Promise<OfficialEbooksCatalog | null>;
-  warmRevisionAssets: (subjectId: string) => void;
+  warmRevisionAssets: (_subjectId: string) => void;
   ensureModelPapersLoaded: () => Promise<unknown>;
   prewarmBottomSheetPicker: () => void;
-  openBottomSheet: (target: string) => void;
-  applyBottomSheetSingleChoice: (target: string, optionId: string) => Promise<void>;
-  ensurePracticeExtraBankLoaded: (subjectId: string) => Promise<unknown>;
-  openModal: (modalId: TopBarSheetId) => void;
-  formatSubjectDisplayName: (sub: SubjectSummary) => string;
-  launchCommunityTestEvent: (opts: {
+  openBottomSheet: (_target: string) => void;
+  applyBottomSheetSingleChoice: (_target: string, _optionId: string) => Promise<void>;
+  ensurePracticeExtraBankLoaded: (_subjectId: string) => Promise<unknown>;
+  openModal: (_modalId: TopBarSheetId) => void;
+  formatSubjectDisplayName: (_sub: SubjectSummary) => string;
+  launchCommunityTestEvent: (_opts: {
     eventId?: string;
     title: string;
     subjectId: string;
@@ -99,42 +99,42 @@ export interface ShellAndNavEventsDeps {
     isLiveMega: boolean;
   }) => Promise<void>;
   openAdminDashboardModal: () => Promise<void>;
-  syncMyStudyXpWeb: (force?: boolean) => Promise<void>;
+  syncMyStudyXpWeb: (_force?: boolean) => Promise<void>;
   requestLeaderboardRefresh: () => void;
-  dismissLiveTestPopup: (eventId: string) => void;
+  dismissLiveTestPopup: (_eventId: string) => void;
   bindFirebaseCloudEvents: () => void;
   launchLayeredTargetPractice: (
-    subjectId: string,
-    chapterIds: number[],
-    topicIds?: string[],
-    subTopicIds?: string[],
+    _subjectId: string,
+    _chapterIds: number[],
+    _topicIds?: string[],
+    _subTopicIds?: string[],
   ) => Promise<void>;
   sanitizeEnabledSubjects: (
-    raw: unknown,
-    activeLang: ActiveLanguageSubject,
-    classLevel?: string,
-    board?: string,
+    _raw: unknown,
+    _activeLang: ActiveLanguageSubject,
+    _classLevel?: string,
+    _board?: string,
   ) => string[];
-  isSubjectEnabled: (subjectId: string) => boolean;
+  isSubjectEnabled: (_subjectId: string) => boolean;
   getVisibleSubjects: () => SubjectSummary[];
   isNoticeAutofetchActive: () => boolean;
   runSilentPostSetupOtaSync: () => Promise<void>;
   getTodayIsoLocal: () => string;
-  saveDailyTargetPlan: (plan: AppState['targetPlan']) => void;
-  saveSettings: (s: StoredSettings) => void;
+  saveDailyTargetPlan: (_plan: AppState['targetPlan']) => void;
+  saveSettings: (_s: StoredSettings) => void;
   startCustomTest: (
-    subjectId: string,
-    chapterIds: number[],
-    mcqCount: number,
-    shortCount: number,
-    longCount: number,
-    durationMinutes: number,
-    officialPattern: boolean,
-    customTitle?: string,
-    difficulty?: DifficultyMode,
-    practiceMode?: PracticeMode,
-    topicIds?: string[],
-    subTopicIds?: string[],
+    _subjectId: string,
+    _chapterIds: number[],
+    _mcqCount: number,
+    _shortCount: number,
+    _longCount: number,
+    _durationMinutes: number,
+    _officialPattern: boolean,
+    _customTitle?: string,
+    _difficulty?: DifficultyMode,
+    _practiceMode?: PracticeMode,
+    _topicIds?: string[],
+    _subTopicIds?: string[],
   ) => Promise<void>;
 }
 

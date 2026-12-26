@@ -3,6 +3,7 @@ package com.bseb.revisionnotes
 import android.content.Context
 import android.view.LayoutInflater
 import android.view.View
+import android.webkit.WebView
 import android.widget.FrameLayout
 import androidx.test.core.app.ApplicationProvider
 import com.bseb.revisionnotes.print.PrintMathSanitizer
@@ -204,6 +205,40 @@ class XmlAndGlitchRegressionTest {
         assertEquals(View.VISIBLE, activity.findViewById<View>(R.id.btnTopBarXp).visibility)
         assertEquals(View.VISIBLE, activity.findViewById<View>(R.id.btnTopBarLeaderboard).visibility)
         assertEquals(View.VISIBLE, activity.findViewById<BottomNavigationView>(R.id.bottomNav).visibility)
+
+        controller.pause().stop().destroy()
+    }
+
+    @Test
+    fun webViewsUseAppAssetsOriginAndDisableFileAccess() {
+        val controller = Robolectric.buildActivity(MainActivity::class.java).setup()
+        val activity = controller.get()
+
+        listOf(
+            R.id.dashboardWebView,
+            R.id.notesWebView,
+            R.id.revisionWebView,
+            R.id.testsWebView
+        ).forEach { id ->
+            val wv = activity.findViewById<WebView>(id)
+            assertFalse("WebView $id must disable allowFileAccess", wv.settings.allowFileAccess)
+            assertFalse("WebView $id must disable allowContentAccess", wv.settings.allowContentAccess)
+            @Suppress("DEPRECATION")
+            assertFalse("WebView $id must disable allowFileAccessFromFileURLs", wv.settings.allowFileAccessFromFileURLs)
+            @Suppress("DEPRECATION")
+            assertFalse("WebView $id must disable allowUniversalAccessFromFileURLs", wv.settings.allowUniversalAccessFromFileURLs)
+        }
+
+        val portalUrl = activity.examPortalAssetUrl("dashboard")
+        assertTrue(
+            "Portal URL must use WebViewAssetLoader origin: $portalUrl",
+            portalUrl.startsWith("https://appassets.androidplatform.net/assets/exam_portal.html?")
+        )
+        assertTrue(activity.isAllowedLocalWebViewUrl(portalUrl))
+        assertFalse(activity.isAllowedLocalWebViewUrl("file:///android_asset/exam_portal.html"))
+        assertFalse(activity.isAllowedLocalWebViewUrl("https://appassets.androidplatform.net/assets/../secret"))
+        assertFalse(activity.isAllowedLocalWebViewUrl("https://appassets.androidplatform.net/other/file.html"))
+        assertFalse(activity.isAllowedLocalWebViewUrl("http://appassets.androidplatform.net/assets/exam_portal.html"))
 
         controller.pause().stop().destroy()
     }

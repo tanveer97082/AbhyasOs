@@ -16,11 +16,13 @@ const steps = [
   ['sync-and-manifest --check', ['scripts/sync-and-manifest.mjs', '--check']],
   ['test:portal', ['scripts/test-portal-boot.mjs']],
   ['security:check', ['scripts/security-check.mjs']],
+  ['check-kotlin-hygiene', ['scripts/check-kotlin-hygiene.mjs']],
   ['test-math-sanitizer', ['scripts/test-math-sanitizer.mjs']],
   ['test-topic-recall-dedup', ['scripts/test-topic-recall-dedup.mjs']],
   ['test-whatsapp-worker', ['scripts/test-whatsapp-worker.mjs']],
   ['test-content-prefetch', ['scripts/test-content-prefetch.mjs']],
   ['test-feature-entitlements', ['scripts/test-feature-entitlements.mjs']],
+  ['test-exam-scoring', ['scripts/test-exam-scoring.mjs']],
 ];
 
 if (process.env.VERIFY_E2E === '1') {
@@ -74,14 +76,22 @@ if (process.env.VERIFY_E2E !== '1') {
 // Lightweight PHP portal checks (always syntax-check JS; run php -l when PHP CLI is available)
 const phpJsDir = path.join(ROOT, 'apps', 'php', 'public', 'assets', 'js');
 if (fs.existsSync(phpJsDir)) {
-  for (const f of fs.readdirSync(phpJsDir).filter((n) => n.endsWith('.js')).sort()) {
-    const chk = spawnSync(process.execPath, ['--check', path.join(phpJsDir, f)], { cwd: ROOT, stdio: 'inherit' });
+  const jsTargets = [];
+  for (const sub of ['', 'core', 'admin', 'dist']) {
+    const dir = sub ? path.join(phpJsDir, sub) : phpJsDir;
+    if (!fs.existsSync(dir)) continue;
+    for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.js')).sort()) {
+      jsTargets.push(path.join(dir, f));
+    }
+  }
+  for (const target of jsTargets) {
+    const chk = spawnSync(process.execPath, ['--check', target], { cwd: ROOT, stdio: 'inherit' });
     if (chk.status !== 0) {
-      console.error(`[verify] FAILED: PHP JS syntax check failed for ${f}`);
+      console.error(`[verify] FAILED: PHP JS syntax check failed for ${path.relative(ROOT, target)}`);
       process.exit(chk.status ?? 1);
     }
   }
-  console.log('[verify] php JS syntax checks passed');
+  console.log(`[verify] php JS syntax checks passed (${jsTargets.length} files)`);
 }
 const hasPhp = spawnSync('php', ['-v'], { stdio: 'ignore' }).status === 0;
 if (hasPhp) {

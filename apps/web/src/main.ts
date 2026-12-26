@@ -64,7 +64,6 @@ import {
   triggerBrowserApkDownload,
 } from './services/appDownloadService';
 import {
-  syncThemeWithNativeAndroid,
   applyDocumentTheme,
   applyCbtExamThemeInPlace as applyCbtExamThemeInPlaceCore,
 } from './ui/themeManager';
@@ -81,7 +80,6 @@ import {
   renderBottomSheetShellHtml as renderBottomSheetShellHtmlCore,
   renderEmptyStateHtml,
   openModal as openModalCore,
-  getRealPrivilegedRole as getRealPrivilegedRoleCore,
   readViewAsPerspectiveId,
   applyViewAsPerspective as applyViewAsPerspectiveCore,
   rehydrateViewAsRoleFromStorage as rehydrateViewAsRoleFromStorageCore,
@@ -114,36 +112,18 @@ import {
 } from './ui/bottomSheetController';
 import { createInitialAppState } from './state/initialState';
 import {
-  ATTEMPT_HISTORY_KEY,
-  ANALYTICS_KEY,
   PREFS_KEY,
   EYE_SHIELD_KEY,
-  BOOKMARKS_KEY,
-  COMPLETED_CHAPTERS_KEY,
-  ACTIVE_DATES_KEY,
-  SEEN_NOTICES_KEY,
-  DL_EBOOKS_KEY,
-  SEEN_HISTORY_KEY,
-  SAVED_QUESTIONS_KEY,
-  CUSTOM_FLASHCARDS_KEY,
-  PRINT_PREFS_KEY,
-  DAILY_TARGET_PLAN_KEY,
   loadAttempts,
   recordAttempts,
-  getWeakestChapterGroups,
   loadExamDates,
   loadSystemLiveEventsArchive,
   recordSystemLiveEventArchive,
-  loadSeenHistory,
   saveSeenHistory,
   getTodayIsoLocal,
-  loadActiveStudyDates,
   persistActiveStudyDates,
-  loadSeenNoticeIds,
   saveSeenNoticeIds,
-  loadDownloadedEbooks,
   saveDownloadedEbooks,
-  loadSavedQuestions,
   saveSavedQuestions,
   questionBookmarkKey,
   loadBookmarks,
@@ -152,35 +132,26 @@ import {
   loadCompletedChapters,
   persistCompletedChaptersToStorage,
   containsUrduScript,
-  loadCustomSnapFlashcards,
   saveCustomSnapFlashcards,
   sanitizeEnabledSubjects,
   loadSettings,
   saveSettings,
   isEyeShieldOn,
   applyEyeShield,
-  loadDailyTargetPlan,
   saveDailyTargetPlan,
-  loadSavedPrintState,
   savePrintState,
-  defaultAnalytics,
   loadAnalytics,
   persistAnalyticsToStorage,
 } from './services/localStorageService';
 import {
   type FirebaseCloudControllerDeps,
-  computeDualProgressSummary as computeDualProgressSummaryCore,
   buildCurrentVaultPushPayload as buildCurrentVaultPushPayloadCore,
   queueFirebaseVaultSync as queueFirebaseVaultSyncCore,
   absorbRemoteVaultSnapshotIntoAppState as absorbRemoteVaultSnapshotIntoAppStateCore,
-  mountStudentVaultForProfile as mountStudentVaultForProfileCore,
   buildFirebaseUiCtx as buildFirebaseUiCtxCore,
   handleGoogleMasterSignIn as handleGoogleMasterSignInCore,
-  clearUserLocalDataOnSignOut as clearUserLocalDataOnSignOutCore,
   handleGoogleMasterSignOut as handleGoogleMasterSignOutCore,
-  cancelBackgroundContentPrefetch,
   scheduleBackgroundContentPrefetch as scheduleBackgroundContentPrefetchCore,
-  schedulePostAuthDeferredWarmup as schedulePostAuthDeferredWarmupCore,
   startMasterFirebaseAuthListener as startMasterFirebaseAuthListenerCore,
   openTopperLoungeModal as openTopperLoungeModalCore,
   refreshTopperLeaderboard as refreshTopperLeaderboardCore,
@@ -209,7 +180,6 @@ import {
   applyWebChapterSearch as applyWebChapterSearchCore,
   triggerDirectNotesPdfDownload as triggerDirectNotesPdfDownloadCore,
   triggerShareNotesPdf as triggerShareNotesPdfCore,
-  triggerPrintExport as triggerPrintExportCore,
 } from './ui/readerAndChartHelpers';
 import {
   type CommunityControllerDeps,
@@ -225,85 +195,57 @@ import {
 import {
   resolveActiveExamYear,
   getExamTimetableForSession,
-  type BsebOfficialNotice,
   type OfficialEbooksCatalog,
-  syncStreakFreezeShield,
-  type StreakFreezeSyncResult,
   type SubjectiveRubricResult,
 } from '@shared/data/examCalendarData';
 import {
   noticeSyncManager,
   normalizeNoticeCategory,
   filterNoticesForStudentProfile,
-  type NoticeCategoryFilter,
 } from '@shared/data/noticeSyncManager';
 import {
   isOfficialNoticeAutofetchEligible,
 } from '@shared/utils/profileBuilderShared';
-import type { FeatureGrantMap } from '@shared/utils/featureEntitlementsShared';
 import {
   renderInfoPagesModalHtml,
-  type InfoPageId,
 } from '@shared/utils/courseAndInfoShared';
 import {
-  loadLocalLeaderboardConfig,
   listenLeaderboardConfig,
-  type LeaderboardDisplayConfig,
 } from './services/leaderboardConfigService';
 import {
-  readCachedFeatureControls,
   type AppFeatureId,
-  type FeatureControlsConfig,
 } from './services/featureControlService';
-import type { AdminQuestionType, CompactSubjectSummary, SyncedAdminQuestion } from './services/adminQuestionSyncService';
 import {
   getOrCreateLocalDeviceUuid,
-  getLocalStudentDistrict,
   loadCachedCommunityState,
   onCommunitySyncEvent,
   type LeaderboardScope,
-  type LeaderboardSnapshot,
   type LiveCommunityState,
   type StudyXpBreakdown,
 } from '@shared/data/communitySync';
-import type { DocumentData, QueryDocumentSnapshot } from 'firebase/firestore';
 import {
   createExamRoom,
   fetchExamRoom,
   updateExamRoom,
   submitExamRoomResult,
-  type DataDeletionRequestDoc,
-  type MasterUserProfile,
-  type UserRole,
 } from './services/masterFirebase';
 import {
   disconnectStudentVault,
-  getActiveStudentVaultSnapshot,
   type StudentVaultSnapshot,
 } from './services/studentVaultService';
 import {
   fetchEdgeContentJson,
-  getContentCdnConfigSync,
   subscribeContentCdnConfig,
-  type ContentCdnConfig,
 } from '@content-client/cloudflareContentService';
-import type {
-  TopperShowcaseEntry,
-  TopperStrategyNote,
-  MentorDistrictStudent,
-} from './services/topperService';
-import type { InspectedStudentVaultData } from './services/adminInspectorService';
 import {
   installGlobalCrashCapture,
   clearPendingNativeCrashOnDevice,
-  type CapturedCrashDraft,
-  type CrashReportRecord,
 } from './services/crashReporterService';
 import {
   renderViewAsRoleBannerHtml,
   type FirebaseUiContext,
 } from './ui/firebaseCloudPanels';
-import type { JeeOfficialFeed, AttemptRecord, DualProgressSummary, TeamTransport, QuestionReport, QuestionReportStatus, TeamRoom, WeakChapterGroup, ExamDateKey, ExamPackBindCallbacks } from '@shared/utils/examPackUiShared';
+import type { JeeOfficialFeed, TeamTransport, ExamPackBindCallbacks } from '@shared/utils/examPackUiShared';
 
 let firebaseCloudModalsCache: typeof import('./ui/firebaseCloudModals') | null = null;
 async function ensureFirebaseCloudModals(): Promise<typeof import('./ui/firebaseCloudModals')> {
@@ -367,22 +309,16 @@ function requestExamPackDocBind(callbacks: ExamPackBindCallbacks): void {
 // Storage helpers live in ./services/localStorageService.ts
 import {
   renderAbhyasOsLogoHtml,
-  loadSelectedTrackId,
 } from './ui/abhyasBrand';
 import {
   isSpacedCardDue,
   getLocalDateKey,
-  type DiagramLabMode,
 } from '@shared/data/examMasteryTools';
-import { QUICK_REV_KEY, loadQuickRevState, saveQuickRevState, stopQrSprintTimer } from './ui/revisionPage';
-import { CBT_EXAM_THEME_KEY, loadCbtExamTheme } from './ui/cbtPage';
+import { saveQuickRevState, stopQrSprintTimer } from './ui/revisionPage';
 import {
   isOnboardingDone,
-  IN_PROGRESS_NOTES_KEY,
   IN_PROGRESS_REV_KEY,
-  loadInProgressNotes,
   saveInProgressNotes,
-  loadInProgressRevision,
 } from './ui/settingsPage';
 import type {
   TopicTaxonomyMap,
@@ -395,12 +331,8 @@ import type {
   SubjectSummary,
   McqItem,
   PracticeExtraSubjectBank,
-  PracticeCategory,
   DifficultyMode,
   PracticeMode,
-  StudyMedium,
-  ActiveLanguageSubject,
-  RapidSprintSession,
   PracticeCatalogItem,
   SubjectiveItem,
   ChapterModel,
@@ -408,28 +340,14 @@ import type {
   ModelPaper,
   ActiveTestSession,
   TestHistoryEntry,
-  LiveSystemEventArchiveItem,
   ExamEnvironmentStatus,
-  AnalyticsState,
-  PrintState,
   ActiveTab,
-  ExportScope,
   ThemeMode,
-  QrMode,
+  AppVersionInfo,
   SubTopicRouteMeta,
   ChapterQuizSession,
-  ChapterQuizScoreRecord,
-  FocusTrackerStore,
-  NotesViewMode,
-  BottomSheetOption,
-  BottomSheetState,
-  MatchRoundState,
-  WebReleaseInfo,
-  AppVersionInfo,
   SavedQuestionBookmark,
   ChapterBookmark,
-  StoredSettings,
-  CustomSnapFlashcard,
   DailyTargetPlan,
   InProgressNoteEntry,
   InProgressRevisionEntry,
@@ -437,33 +355,20 @@ import type {
 import { computeDashboardStats } from './ui/dashboardPage';
 import {
   esc,
-  escMath,
   sanitizeHttpUrl,
 } from '@shared/utils/mathSanitizer';
 import {
-  ALL_SUBJECT_IDS,
-  DEFAULT_ENABLED_SUBJECTS,
-  subjectClassLevelOf,
-  classSubjectSuffix,
-  normalizeClassLevel,
   isUrduSubjectId,
   isSubjectEnabledForScope,
 } from '@shared/utils/subjectScopeShared';
 import {
-  classifyMcqLayer,
-  baseSubjectIdOf,
-  isHundredMarkSubject,
-  getBoardBlueprint,
   supportsMediumToggle,
-  hashStr,
   seededShuffle,
   normalizeSubjectsIndex,
 } from '@shared/utils/bsebBlueprint';
 import {
   THEME_PRESETS,
-  normalizeThemeMode,
   resolveEffectiveThemeId,
-  getThemePresetMeta,
 } from '@shared/utils/themeRegistry';
 import {
   renderCookieConsentBannerHtml as renderCookieConsentBannerHtmlUi,
@@ -877,6 +782,7 @@ async function ensureSubjectLoaded(subjectId: string): Promise<SubjectFull> {
   if (cached) return cached;
   const inFlight = subjectInFlight.get(subjectId);
   if (inFlight) return inFlight;
+  await ensureSubjectsIndexLoaded(false);
   const summary = state.subjectsIndex.find((subject) => subject.id === subjectId);
   if (!summary) throw new Error(`Subject '${subjectId}' is missing from the offline notes index.`);
   const promise = (async () => {
@@ -1680,15 +1586,6 @@ function renderViewAsSwitcherCardHtml(): string {
   return dashboardTabMod.renderViewAsSwitcherCardHtml(ui);
 }
 
-function renderDashSvgChartWrapHtml(
-  title: string,
-  metaHtml: string,
-  svgBodyHtml: string,
-  extraStyle = '',
-): string {
-  return dashboardTabMod.renderDashSvgChartWrapHtml(title, metaHtml, svgBodyHtml, extraStyle);
-}
-
 // Role front page renders lazily (bundle split Part 2,
 // docs/BUNDLE-SPLIT-PLAN.md): the view lives in ./ui/roleFrontPage.ts. Its
 // only call site is the renderDashboardTabHtml guard for non-student /
@@ -1753,11 +1650,6 @@ function renderRoleFrontPageHtml(role: string): string {
 let jeeOfficialFeedCache: JeeOfficialFeed | null = null;
 let neetOfficialFeedCache: JeeOfficialFeed | null = null;
 
-function ensureLatestReleaseLoadedSilent(): void {
-  dashboardTabMod.ensureLatestReleaseLoadedSilent({ state, getNativeBridge, renderApp });
-}
-
-// eslint-disable-next-line no-unused-vars -- retained for legacy APK download card callers
 function renderGetAndroidAppCardHtml(): string {
   return dashboardTabMod.renderGetAndroidAppCardHtml({ state, getNativeBridge, renderApp, formatFileBytes, ui });
 }
@@ -1839,6 +1731,8 @@ function cbtSessionBuilderDeps(): cbtSessionBuilderMod.CbtSessionBuilderDeps {
     ensureCbtSessionMeta,
     persistAnalytics,
     submitActiveTest,
+    renderApp,
+    ui,
     ensureSubjectLoaded,
     ensurePracticeExtraBankLoaded,
     ensureTopicTaxonomyLoaded,
@@ -1917,10 +1811,6 @@ function readExamEnvironmentStatus(): ExamEnvironmentStatus {
   return examLockShieldMod.readExamEnvironmentStatus(getNativeBridge);
 }
 
-function enterExamLockShield(enablePinning: boolean, enableDnd: boolean, enableImmersive = true): void {
-  examLockShieldMod.enterExamLockShield(getNativeBridge, enablePinning, enableDnd, enableImmersive);
-}
-
 function exitExamLockShield(): void {
   examLockShieldMod.exitExamLockShield(getNativeBridge);
 }
@@ -1935,10 +1825,6 @@ function requestLaunchExamSession(session: ActiveTestSession, bypassPreCheck = f
 
 function confirmLaunchPendingExam(withLock = true): void {
   examLockShieldMod.confirmLaunchPendingExam(examLockShieldDeps(), withLock);
-}
-
-function launchSession(session: ActiveTestSession): void {
-  examLockShieldMod.launchSession(examLockShieldDeps(), session);
 }
 
 async function startCustomTest(
@@ -2548,7 +2434,6 @@ const renderModalHeadHtml = (
 const renderBottomSheetShellHtml = (title: string, bodyHtml: string): string =>
   renderBottomSheetShellHtmlCore(ui, title, bodyHtml);
 const openModal = (id: TopBarSheetId): void => openModalCore(overlayAccessDeps(), id);
-const getRealPrivilegedRole = (): UserRole | null => getRealPrivilegedRoleCore(state);
 const applyViewAsPerspective = (id: string): void => applyViewAsPerspectiveCore(overlayAccessDeps(), id);
 const rehydrateViewAsRoleFromStorage = (): void => rehydrateViewAsRoleFromStorageCore(state);
 const renderViewAsPillHtml = (placement: 'inline' | 'floating' = 'floating'): string =>
@@ -2829,10 +2714,6 @@ function callNativeToggleDnd(): boolean {
   return nativeBridgeMod.callNativeToggleDnd();
 }
 
-function callNativePinCountdownWidget(): string {
-  return nativeBridgeMod.callNativePinCountdownWidget();
-}
-
 function callNativeSyncCountdownWidget(payload: {
   stepsDone: number;
   targetBoardScore?: number;
@@ -2859,10 +2740,6 @@ function renderInAppPdfModalHtml(): string {
 
 function triggerPinCountdownWidget(targetToast: 'profile' | 'settings'): void {
   nativeBridgeMod.triggerPinCountdownWidget(state, targetToast, ui, renderApp);
-}
-
-function explainConceptOfflineAasanBhasha(rawText: string, medium: StudyMedium): string {
-  return nativeBridgeMod.explainConceptOfflineAasanBhasha(rawText, medium, containsUrduScript);
 }
 
 async function openFormulaPocketSheet(subjectId?: string, unitId = 'all'): Promise<void> {
@@ -3155,207 +3032,6 @@ function renderNoticeDrawerHtml(): string {
   });
 }
 
-
-
-
-
-function formatAiInlineMarkdown(raw: string): string {
-  // Convert vector notations (\vec{E}, E⃗, F⃗, etc.) before escaping
-  const withVecTokens = raw
-    .replace(/\\vec\{([A-Za-z0-9_']+)\}/g, '@@VEC_START@@$1@@VEC_END@@')
-    .replace(/([A-Za-z])\u20D7/g, '@@VEC_START@@$1@@VEC_END@@');
-  let html = escMath(withVecTokens);
-  html = html.replace(/@@VEC_START@@(.*?)@@VEC_END@@/g, '<span class="math-vec">$1</span>');
-  html = html.replace(/`([^`]+)`/g, '<code>$1</code>');
-  html = html.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
-  html = html.replace(/\*([^*]+)\*/g, '<em>$1</em>');
-  return html;
-}
-
-function formatAiChatMarkdownHtml(rawText: string): string {
-  const lines = String(rawText || '').replace(/\r\n/g, '\n').split('\n');
-  const out: string[] = [];
-  let inUl = false;
-  let inOl = false;
-  const closeLists = () => {
-    if (inUl) {
-      out.push('</ul>');
-      inUl = false;
-    }
-    if (inOl) {
-      out.push('</ol>');
-      inOl = false;
-    }
-  };
-  for (const rawLine of lines) {
-    const line = rawLine.trim();
-    if (!line) {
-      closeLists();
-      continue;
-    }
-    if (/^#{1,4}\s+/.test(line)) {
-      closeLists();
-      out.push(`<h4>${formatAiInlineMarkdown(line.replace(/^#{1,4}\s+/, ''))}</h4>`);
-      continue;
-    }
-    if (/^[-•*]\s+/.test(line)) {
-      if (inOl) {
-        out.push('</ol>');
-        inOl = false;
-      }
-      if (!inUl) {
-        out.push('<ul>');
-        inUl = true;
-      }
-      out.push(`<li>${formatAiInlineMarkdown(line.replace(/^[-•*]\s+/, ''))}</li>`);
-      continue;
-    }
-    if (/^\d+[.)]\s+/.test(line)) {
-      if (inUl) {
-        out.push('</ul>');
-        inUl = false;
-      }
-      if (!inOl) {
-        out.push('<ol>');
-        inOl = true;
-      }
-      out.push(`<li>${formatAiInlineMarkdown(line.replace(/^\d+[.)]\s+/, ''))}</li>`);
-      continue;
-    }
-    closeLists();
-    out.push(`<p>${formatAiInlineMarkdown(line)}</p>`);
-  }
-  closeLists();
-  return out.join('') || `<p>${escMath(rawText)}</p>`;
-}
-
-
-
-
-
-
-
-
-
-function extractTextInsideScreenRect(crop: { x: number; y: number; w: number; h: number }): string {
-  const left = crop.x;
-  const top = crop.y;
-  const right = crop.x + crop.w;
-  const bottom = crop.y + crop.h;
-
-  const rectIntersects = (r: DOMRect): boolean => {
-    if (r.width <= 0 || r.height <= 0) return false;
-    const overlapW = Math.min(right, r.right) - Math.max(left, r.left);
-    const overlapH = Math.min(bottom, r.bottom) - Math.max(top, r.top);
-    if (overlapW <= 0 || overlapH <= 0) return false;
-    const minArea = Math.max(1, Math.min(r.width * r.height, crop.w * crop.h));
-    return overlapW * overlapH >= minArea * 0.25 || (overlapW >= 6 && overlapH >= 6);
-  };
-
-  interface Fragment {
-    text: string;
-    top: number;
-    left: number;
-  }
-  const fragments: Fragment[] = [];
-  const rootEl = document.getElementById('mainViewport') || document.body;
-  const walker = document.createTreeWalker(rootEl, NodeFilter.SHOW_TEXT);
-  const range = document.createRange();
-
-  let node: Node | null = walker.nextNode();
-  while (node) {
-    const raw = node.textContent || '';
-    if (raw.trim()) {
-      const parent = node.parentElement;
-      if (
-        parent &&
-        !parent.closest('.screen-crop-overlay, .floating-ai-panel, .floating-ai-bubble, .nav-drawer-backdrop, script, style, noscript')
-      ) {
-        const style = window.getComputedStyle(parent);
-        if (style.display !== 'none' && style.visibility !== 'hidden' && Number(style.opacity || '1') > 0) {
-          range.selectNodeContents(node);
-          const fullRect = range.getBoundingClientRect();
-          if (rectIntersects(fullRect)) {
-            const fullyInside =
-              fullRect.left >= left - 4 &&
-              fullRect.right <= right + 4 &&
-              fullRect.top >= top - 4 &&
-              fullRect.bottom <= bottom + 4;
-            if (fullyInside) {
-              fragments.push({ text: raw.replace(/\s+/g, ' ').trim(), top: fullRect.top, left: fullRect.left });
-            } else {
-              // Extract strictly the words inside the crop rectangle
-              const tokenRegex = /\S+/g;
-              let m: RegExpExecArray | null = tokenRegex.exec(raw);
-              const matchedWords: string[] = [];
-              let firstTop = fullRect.top;
-              let firstLeft = fullRect.left;
-              while (m) {
-                range.setStart(node, m.index);
-                range.setEnd(node, m.index + m[0].length);
-                const wRect = range.getBoundingClientRect();
-                if (rectIntersects(wRect)) {
-                  if (matchedWords.length === 0) {
-                    firstTop = wRect.top;
-                    firstLeft = wRect.left;
-                  }
-                  matchedWords.push(m[0]);
-                }
-                m = tokenRegex.exec(raw);
-              }
-              if (matchedWords.length > 0) {
-                fragments.push({ text: matchedWords.join(' '), top: firstTop, left: firstLeft });
-              }
-            }
-          }
-        }
-      }
-    }
-    node = walker.nextNode();
-  }
-
-  // Also check form textareas/inputs or labeled diagrams strictly inside the selection
-  rootEl.querySelectorAll<HTMLTextAreaElement | HTMLInputElement>('textarea, input[type="text"]').forEach((field) => {
-    if (field.closest('.floating-ai-panel, .screen-crop-overlay')) return;
-    const val = field.value.trim();
-    if (!val) return;
-    const r = field.getBoundingClientRect();
-    if (rectIntersects(r)) {
-      fragments.push({ text: val, top: r.top, left: r.left });
-    }
-  });
-
-  if (fragments.length === 0) return '';
-
-  const isUrduSample = containsUrduScript(fragments.map((f) => f.text).join(' '));
-  fragments.sort((a, b) => {
-    if (Math.abs(a.top - b.top) > 10) return a.top - b.top;
-    return isUrduSample ? b.left - a.left : a.left - b.left;
-  });
-
-  const lines: string[] = [];
-  let curLine: string[] = [];
-  let lastTop = fragments[0].top;
-  for (const frag of fragments) {
-    if (Math.abs(frag.top - lastTop) > 12) {
-      if (curLine.length) lines.push(curLine.join(' '));
-      curLine = [frag.text];
-      lastTop = frag.top;
-    } else {
-      curLine.push(frag.text);
-    }
-  }
-  if (curLine.length) lines.push(curLine.join(' '));
-  return lines.join('\n').trim().slice(0, 1400);
-}
-
-
-
-
-function renderCleanAiIconSvg(size = 18): string {
-  return `<svg class="ai-clean-icon" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.4L14.42 9.08L21.1 11.5L14.42 13.92L12 20.6L9.58 13.92L2.9 11.5L9.58 9.08L12 2.4Z" fill="currentColor"/><path d="M18.9 3.4L19.78 5.62L22 6.5L19.78 7.38L18.9 9.6L18.02 7.38L15.8 6.5L18.02 5.62L18.9 3.4Z" fill="currentColor" opacity="0.88"/></svg>`;
-}
-
 function renderNavDrawerHtml(): string {
   return shellModalsMod.renderNavDrawerHtml(shellModalsDeps());
 }
@@ -3622,8 +3298,6 @@ function firebaseCloudControllerDeps(): FirebaseCloudControllerDeps {
   };
 }
 
-const computeDualProgressSummary = (): DualProgressSummary =>
-  computeDualProgressSummaryCore(firebaseCloudControllerDeps());
 const buildCurrentVaultPushPayload = () =>
   buildCurrentVaultPushPayloadCore(firebaseCloudControllerDeps());
 const queueFirebaseVaultSync = (): void => queueFirebaseVaultSyncCore(firebaseCloudControllerDeps());
@@ -3897,6 +3571,9 @@ function authGateDeps(): authGateMod.AuthGateDeps {
     getVisibleSubjects,
     isSubjectEnabled,
     handleGoogleMasterSignIn,
+    prewarmSubjectsIndex: () => {
+      void ensureSubjectsIndexLoaded(false).catch(() => undefined);
+    },
   };
 }
 
@@ -4046,6 +3723,9 @@ function renderAppInner(): void {
     return;
   }
 
+  if (state.subjectsIndex.length === 0) {
+    void ensureSubjectsIndexLoaded(true).catch(() => undefined);
+  }
   if (state.tab === 'tests') prewarmCbtExam();
   if (state.tab === 'tests' || state.testHistoryHubOpen) {
     prewarmPrintExports();
@@ -4322,7 +4002,6 @@ const triggerDirectNotesPdfDownload = (): void =>
   triggerDirectNotesPdfDownloadCore(readerAndChartHelpersDeps());
 const triggerShareNotesPdf = (): Promise<void> =>
   triggerShareNotesPdfCore(readerAndChartHelpersDeps());
-const triggerPrintExport = (): void => triggerPrintExportCore(readerAndChartHelpersDeps());
 
 const activateBackgroundApkReady = (): void => {
   const rel = state.latestRelease;
@@ -4721,24 +4400,43 @@ async function loadAppVersionInfo(): Promise<void> {
   return appVersionInfoInFlight;
 }
 
+let subjectsIndexLoadPromise: Promise<void> | null = null;
+function ensureSubjectsIndexLoaded(renderWhenLoaded = false): Promise<void> {
+  if (state.subjectsIndex.length > 0) return Promise.resolve();
+  if (!subjectsIndexLoadPromise) {
+    subjectsIndexLoadPromise = (async () => {
+      const raw = await fetchJson<unknown>('./notes_data/subjects_index.json');
+      state.subjectsIndex = normalizeSubjectsIndex(raw);
+      const validSub = state.subjectsIndex.some(
+        (s) => s.id === state.activeSubjectId && isSubjectEnabled(s.id),
+      )
+        ? state.activeSubjectId
+        : (state.subjectsIndex.find((s) => isSubjectEnabled(s.id))?.id || 'biology');
+      state.activeSubjectId = validSub;
+      state.builderSubjectId = validSub;
+      state.qrSubjectId = validSub;
+      state.boardSubId = validSub;
+      state.pyqSubjectId = validSub;
+    })().catch((err) => {
+      subjectsIndexLoadPromise = null;
+      throw err;
+    });
+  }
+  if (!renderWhenLoaded) return subjectsIndexLoadPromise;
+  return subjectsIndexLoadPromise.then(() => {
+    if (state.guestPreview || Boolean(state.fb.profile)) renderApp();
+  });
+}
+
 async function init(): Promise<void> {
   // No blocking "Loading AbhyasOS…" screen: the signed-out gate needs none of the
-  // startup data, so render it immediately and refresh once init finishes.
+  // startup data, so render it immediately and defer subjects_index.json (308 KB)
+  // off the critical signed-out boot path until guest preview or sign-in.
   renderApp();
   try {
-    state.subjectsIndex = normalizeSubjectsIndex(
-      await fetchJson<unknown>('./notes_data/subjects_index.json'),
-    );
-    const validSub = state.subjectsIndex.some(
-      (s) => s.id === state.activeSubjectId && isSubjectEnabled(s.id),
-    )
-      ? state.activeSubjectId
-      : (state.subjectsIndex.find((s) => isSubjectEnabled(s.id))?.id || 'biology');
-    state.activeSubjectId = validSub;
-    state.builderSubjectId = validSub;
-    state.qrSubjectId = validSub;
-    state.boardSubId = validSub;
-    state.pyqSubjectId = validSub;
+    if (state.guestPreview || Boolean(state.fb.profile)) {
+      void ensureSubjectsIndexLoaded(true).catch(() => undefined);
+    }
     if (window.matchMedia) {
       window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
         if (state.settings.themeMode === 'system') {

@@ -1,7 +1,6 @@
 import type { AppState } from '../main';
 import type { AppFeatureId } from '../services/featureControlService';
 import type {
-  ActiveLanguageSubject,
   DailyTargetPlan,
   SubjectSummary,
 } from '@shared/types/appTypes';
@@ -25,21 +24,21 @@ import { esc } from '@shared/utils/mathSanitizer';
 
 export interface DashboardTabDeps {
   state: AppState;
-  ui: (en: string, hi: string) => string;
-  useEnglishFor: (subjectId: string) => boolean;
-  formatSubjectDisplayName: (s: SubjectSummary) => string;
+  ui: (_en: string, _hi: string) => string;
+  useEnglishFor: (_subjectId: string) => boolean;
+  formatSubjectDisplayName: (_s: SubjectSummary) => string;
   getVisibleSubjects: () => SubjectSummary[];
-  isSubjectEnabled: (subjectId: string) => boolean;
-  isFeatureActive: (featureId: AppFeatureId) => boolean;
-  renderFeatureRestrictedCardHtml: (featureId: AppFeatureId) => string;
+  isSubjectEnabled: (_subjectId: string) => boolean;
+  isFeatureActive: (_featureId: AppFeatureId) => boolean;
+  renderFeatureRestrictedCardHtml: (_featureId: AppFeatureId) => string;
   getDailyProgressToday: () => { chaptersDone: string[]; cardsReviewed: number; testsDone: number };
-  getAutoShuffledTargetSubject: (subs: SubjectSummary[]) => SubjectSummary | undefined;
-  getSubjectCompletedChaptersCount: (subjectId: string) => number;
-  getOverallChapterCompletionProgress: (enabledIds?: string[]) => { completed: number; total: number; pct: number };
-  isChapterCompleted: (subjectId: string, chapterId: number) => boolean;
+  getAutoShuffledTargetSubject: (_subs: SubjectSummary[]) => SubjectSummary | undefined;
+  getSubjectCompletedChaptersCount: (_subjectId: string) => number;
+  getOverallChapterCompletionProgress: (_enabledIds?: string[]) => { completed: number; total: number; pct: number };
+  isChapterCompleted: (_subjectId: string, _chapterId: number) => boolean;
   getDisplayStudentName: () => string;
   renderCommunityLiveBannersHtml: () => string;
-  renderRoleFrontPageHtml: (role: string) => string;
+  renderRoleFrontPageHtml: (_role: string) => string;
   getExamPackUiModule: () => typeof import('@shared/utils/examPackUiShared') | null;
   renderExamPackUiLoadingHtml: () => string;
   getJeeOfficialFeedCache: () => JeeOfficialFeed | null;
@@ -47,7 +46,7 @@ export interface DashboardTabDeps {
   loadAttempts: () => AttemptRecord[];
   loadExamDates: () => Record<ExamDateKey, string>;
   getNativeBridge: () => unknown;
-  formatFileBytes: (bytes: number) => string;
+  formatFileBytes: (_bytes: number) => string;
   renderApp: () => void;
 }
 
@@ -80,7 +79,7 @@ export function getTodayTargetStatus(deps: Pick<DashboardTabDeps, 'state' | 'get
 }
 
 export function getTargetLayerLabel(
-  ui: (en: string, hi: string) => string,
+  ui: (_en: string, _hi: string) => string,
   layer: 0 | 1 | 2 | 3 | 4,
 ): string {
   if (layer === 1) return ui('L1 Easy Foundation', 'L1 आसान नींव');
@@ -210,7 +209,7 @@ export function readImportedBankCountBySubject(): Record<string, number> {
 
 export function renderDemoStudentBuilderHtml(
   state: Pick<AppState, 'demoBuilderOpen'>,
-  ui: (en: string, hi: string) => string,
+  ui: (_en: string, _hi: string) => string,
 ): string {
   if (!state.demoBuilderOpen) return '';
   return `
@@ -227,7 +226,7 @@ export function renderDemoStudentBuilderHtml(
 }
 
 export function renderDashKpiCellHtml(
-  ui: (en: string, hi: string) => string,
+  ui: (_en: string, _hi: string) => string,
   val: string,
   lbl: string,
   opts?: { variant?: 'brand' | 'ok' | 'warn' | 'info' | 'muted'; badge?: string; skeleton?: boolean; buttonId?: string },
@@ -255,7 +254,7 @@ export function renderRoleActionCardHtml(title: string, bodyHtml: string, action
   return `<div class="settings-card"><h3>${title}</h3>${bodyHtml}${actionsHtml ? `<div class="role-actions-row">${actionsHtml}</div>` : ''}</div>`;
 }
 
-export function renderViewAsSwitcherCardHtml(ui: (en: string, hi: string) => string): string {
+export function renderViewAsSwitcherCardHtml(ui: (_en: string, _hi: string) => string): string {
   const roles = [
     { id: 'admin', label: '👑 Owner/Admin' },
     { id: 'tutor', label: '👨‍🏫 Tutor' },

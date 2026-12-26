@@ -5,6 +5,7 @@
 // a test launches, so an active exam never waits on this chunk.
 import type { ActiveTestSession } from '@shared/types/appTypes';
 import { evaluateBsebChoiceRule } from '@shared/data/examMasteryTools';
+import { initSectionTimersIfNeeded, isSectionLocked } from '@shared/data/examScoring';
 import {
   renderCbtPaletteLegendHtml,
   renderCbtSubmitSummaryTableHtml,
@@ -44,6 +45,7 @@ export interface CbtExamDeps extends CbtExamShellFns {
 export function renderLiveCbtHtml(deps: CbtExamDeps, t: ActiveTestSession): string {
   const { ensureCbtSessionMeta } = deps;
   ensureCbtSessionMeta(t);
+  initSectionTimersIfNeeded(t);
   if (t.submitted && t.resultSummary) {
     return renderPostSubmitAnalyticsHtml(deps, t);
   }
@@ -65,6 +67,11 @@ function renderActiveCbtFullscreenHtml(deps: CbtExamDeps, t: ActiveTestSession):
   const secTotal = getCbtSectionTotal(t, sec);
   const secCap = getCbtSectionCap(t, sec);
   const secAttempted = getCbtSectionAttemptedCount(t, sec);
+  const secLocked = isSectionLocked(t, sec);
+  const activeSecRemaining =
+    typeof t.sectionRemainingSec?.[sec] === 'number' ? (t.sectionRemainingSec[sec] as number) : null;
+  const posMarkLabel = t.rules?.marksPerCorrect || 1;
+  const negMarkLabel = t.rules?.negativeMark || 0;
 
   const mcqAtt = getCbtSectionAttemptedCount(t, 'A');
   const shortAtt = getCbtSectionAttemptedCount(t, 'B');
@@ -110,7 +117,7 @@ function renderActiveCbtFullscreenHtml(deps: CbtExamDeps, t: ActiveTestSession):
         <div class="cbt-q-meta">
           <div class="cbt-q-meta-left" style="direction:ltr;">
             <span class="cbt-q-num">${ui(`Question ${idx + 1}`, `प्रश्न ${idx + 1}`)} <span class="cbt-q-of">/ ${secTotal}</span></span>
-            <span class="cbt-marks-tag">+1 ${ui('Mark', 'अंक')}</span>
+            <span class="cbt-marks-tag">+${posMarkLabel}${negMarkLabel > 0 ? ` / −${negMarkLabel}` : ` ${ui('Mark', 'अंक')}`}</span>
             ${m.year ? `<span class="yr-tag">[${esc(m.year)}]</span>` : ''}
             ${isOmrLocked ? `<span class="omr-locked-badge">🔒 ${ui('OMR Locked', 'OMR लॉक्ड')}</span>` : ''}
             ${isMarked ? `<span class="cbt-marked-pill">★ ${ui('Marked for Review', 'समीक्षा हेतु चिह्नित')}</span>` : ''}
@@ -159,6 +166,7 @@ function renderActiveCbtFullscreenHtml(deps: CbtExamDeps, t: ActiveTestSession):
                     class="omr-bubble-opt ${isSelected ? 'selected' : ''} ${isOmrLocked && !isSelected ? 'locked-dim' : ''}"
                     data-mcq-q="${idx}"
                     data-mcq-o="${oi}"
+                    ${secLocked ? 'disabled' : ''}
                   >
                     <span class="omr-bubble-circle ${isSelected ? 'filled' : ''}" aria-hidden="true">${isSelected ? '●' : (omrCircles[oi] || labels[oi] || String.fromCharCode(65 + oi))}</span>
                     <span class="cbt-radio-text">
@@ -177,6 +185,7 @@ function renderActiveCbtFullscreenHtml(deps: CbtExamDeps, t: ActiveTestSession):
                   class="cbt-radio-card ${isSelected ? 'selected' : ''}"
                   data-mcq-q="${idx}"
                   data-mcq-o="${oi}"
+                  ${secLocked ? 'disabled' : ''}
                 >
                   <span class="cbt-radio-badge" aria-hidden="true">${labels[oi] || String.fromCharCode(65 + oi)}</span>
                   <span class="cbt-radio-text">
@@ -332,6 +341,7 @@ function renderActiveCbtFullscreenHtml(deps: CbtExamDeps, t: ActiveTestSession):
                 : ''
             }
             <span id="webLiveTimer" class="timer-pill cbt-timer ${timerLow ? 'low' : ''}">⏱ ${timerStr}</span>
+            ${activeSecRemaining !== null ? `<span id="webLiveSectionTimer" class="timer-pill cbt-sec-timer ${activeSecRemaining <= 60 ? 'low' : ''}">Sec ${sec}: ${formatTimer(activeSecRemaining)}</span>` : ''}
             ${
               t.mcqs.length > 0
                 ? `<button
@@ -368,24 +378,24 @@ function renderActiveCbtFullscreenHtml(deps: CbtExamDeps, t: ActiveTestSession):
         <div class="cbt-sec-switcher" role="tablist" aria-label="Exam Sections">
           ${
             t.mcqs.length > 0
-              ? `<button type="button" role="tab" aria-selected="${sec === 'A'}" class="cbt-sec-pill ${sec === 'A' ? 'active' : ''}" data-cbt-sec="A">
-                   <span class="cbt-sec-name">${isUrdu ? 'حصہ الف: معروضی' : ui('Section A: Objective MCQs', 'खंड A: वस्तुनिष्ठ MCQ')}</span>
+              ? `<button type="button" role="tab" aria-selected="${sec === 'A'}" class="cbt-sec-pill ${sec === 'A' ? 'active' : ''}" data-cbt-sec="A" ${isSectionLocked(t, 'A') ? 'disabled aria-disabled="true"' : ''}>
+                   <span class="cbt-sec-name">${isSectionLocked(t, 'A') ? '🔒 ' : ''}${isUrdu ? 'حصہ الف: معروضی' : ui('Section A: Objective MCQs', 'खंड A: वस्तुनिष्ठ MCQ')}</span>
                    <span class="cbt-attempt-badge ${mcqAtt >= t.mcqChoiceCap ? 'at-cap' : ''}" data-sec-badge="A">${ui('Attempted', 'हल')}: ${mcqAtt} / ${t.mcqChoiceCap} max</span>
                  </button>`
               : ''
           }
           ${
             t.shortQuestions.length > 0
-              ? `<button type="button" role="tab" aria-selected="${sec === 'B'}" class="cbt-sec-pill ${sec === 'B' ? 'active' : ''}" data-cbt-sec="B">
-                   <span class="cbt-sec-name">${isUrdu ? 'حصہ ب: ۲ نمبر مختصر' : ui('Section B: 2M Short', 'खंड B: 2M लघु')}</span>
+              ? `<button type="button" role="tab" aria-selected="${sec === 'B'}" class="cbt-sec-pill ${sec === 'B' ? 'active' : ''}" data-cbt-sec="B" ${isSectionLocked(t, 'B') ? 'disabled aria-disabled="true"' : ''}>
+                   <span class="cbt-sec-name">${isSectionLocked(t, 'B') ? '🔒 ' : ''}${isUrdu ? 'حصہ ب: ۲ نمبر مختصر' : ui('Section B: 2M Short', 'खंड B: 2M लघु')}</span>
                    <span class="cbt-attempt-badge ${shortAtt >= t.shortChoiceCap ? 'at-cap' : ''}" data-sec-badge="B">${ui('Attempted', 'हल')}: ${shortAtt} / ${t.shortChoiceCap} max</span>
                  </button>`
               : ''
           }
           ${
             t.longQuestions.length > 0
-              ? `<button type="button" role="tab" aria-selected="${sec === 'C'}" class="cbt-sec-pill ${sec === 'C' ? 'active' : ''}" data-cbt-sec="C">
-                   <span class="cbt-sec-name">${isUrdu ? 'حصہ ج: ۵ نمبر طویل' : ui('Section C: 5M Long', 'खंड C: 5M दीर्घ')}</span>
+              ? `<button type="button" role="tab" aria-selected="${sec === 'C'}" class="cbt-sec-pill ${sec === 'C' ? 'active' : ''}" data-cbt-sec="C" ${isSectionLocked(t, 'C') ? 'disabled aria-disabled="true"' : ''}>
+                   <span class="cbt-sec-name">${isSectionLocked(t, 'C') ? '🔒 ' : ''}${isUrdu ? 'حصہ ج: ۵ نمبر طویل' : ui('Section C: 5M Long', 'खंड C: 5M दीर्घ')}</span>
                    <span class="cbt-attempt-badge ${longAtt >= t.longChoiceCap ? 'at-cap' : ''}" data-sec-badge="C">${ui('Attempted', 'हल')}: ${longAtt} / ${t.longChoiceCap} max</span>
                  </button>`
               : ''
@@ -572,9 +582,12 @@ function renderPostSubmitAnalyticsHtml(deps: CbtExamDeps, t: ActiveTestSession):
   const enPrimary = useEnglishFor(t.subjectId);
   const supportsBilingual = !isUrdu && t.subjectId !== 'hindi' && t.subjectId !== 'english';
 
-  const mcqEval = evaluateBsebChoiceRule(t.mcqAnswers, t.mcqChoiceCap);
-  const shortEval = evaluateBsebChoiceRule(t.shortScores, t.shortChoiceCap);
-  const longEval = evaluateBsebChoiceRule(t.longScores, t.longChoiceCap);
+  const mcqEval = evaluateBsebChoiceRule(t.mcqAnswers, t.rules?.choiceCap?.A ?? t.mcqChoiceCap);
+  const shortEval = evaluateBsebChoiceRule(t.shortScores, t.rules?.choiceCap?.B ?? t.shortChoiceCap);
+  const longEval = evaluateBsebChoiceRule(t.longScores, t.rules?.choiceCap?.C ?? t.longChoiceCap);
+  const posMark = r.marksPerCorrect ?? t.rules?.marksPerCorrect ?? 1;
+  const negMark = r.negativeMarkPerWrong ?? t.rules?.negativeMark ?? 0;
+  const showAnalytics = r.showAnalytics !== false && t.rules?.showAnalytics !== false;
   const sortedChapters = [...r.chapterBreakdown].sort(
     (a, b) => a.correct / Math.max(1, a.total) - b.correct / Math.max(1, b.total),
   );
@@ -613,9 +626,9 @@ function renderPostSubmitAnalyticsHtml(deps: CbtExamDeps, t: ActiveTestSession):
     const explAlt = showBoth ? (enPrimary && explEn ? explHi : explEn) : '';
     const saved = isQuestionSaved(t.subjectId, 'mcq', m.question);
     const badgeTxt = isCorrect
-      ? ui('✓ Correct (+1)', '✓ सही (+1)')
+      ? ui(`✓ Correct (+${posMark})`, `✓ सही (+${posMark})`)
       : isWrong
-        ? ui('✗ Wrong (0)', '✗ गलत (0)')
+        ? ui(`✗ Wrong (${negMark > 0 ? `−${negMark}` : '0'})`, `✗ गलत (${negMark > 0 ? `−${negMark}` : '0'})`)
         : ui('○ Unattempted', '○ अनुत्तरित');
     const badgeHtml = renderQuestionStatusBadgeHtml(
       isCorrect ? 'correct' : isWrong ? 'wrong' : 'unattempted',
@@ -819,6 +832,7 @@ function renderPostSubmitAnalyticsHtml(deps: CbtExamDeps, t: ActiveTestSession):
                      <span>⏱ ${formatDurationShort(secTime.A)}</span>
                      <span>✓ ${r.mcqCorrectCount ?? r.mcqEarned}</span>
                      <span>✗ ${r.mcqWrongCount ?? 0}</span>
+                     ${(r.negativePenalty || 0) > 0 ? `<span class="neg-penalty">−${r.negativePenalty} ${ui('neg', 'नकारात्मक')}</span>` : ''}
                      <span>○ ${r.mcqUnattemptedCount ?? Math.max(0, t.mcqs.length - (r.mcqAttempted || 0))}</span>
                    </div>
                  </div>`
@@ -856,7 +870,7 @@ function renderPostSubmitAnalyticsHtml(deps: CbtExamDeps, t: ActiveTestSession):
       </section>
 
       ${
-        (r.weakSubTopics && r.weakSubTopics.length > 0) || sortedChapters.length > 0
+        showAnalytics && ((r.weakSubTopics && r.weakSubTopics.length > 0) || sortedChapters.length > 0)
           ? `<section class="panel-card">
                ${
                  r.weakSubTopics && r.weakSubTopics.length > 0

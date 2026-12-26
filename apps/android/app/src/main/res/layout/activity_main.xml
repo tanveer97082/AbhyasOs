@@ -23,9 +23,9 @@
         android:layout_height="0dp"
         android:layout_weight="1">
 
-        <!-- Tab 1 (Default): Test Analytics Dashboard -->
-        <WebView
-            android:id="@+id/dashboardWebView"
+        <!-- Tab 1 (Default): Test Analytics Dashboard (WebView created lazily) -->
+        <FrameLayout
+            android:id="@+id/dashboardWebViewContainer"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:background="@color/surface_light_alt"
@@ -147,8 +147,8 @@
             android:layout_height="match_parent"
             android:visibility="gone">
 
-            <WebView
-                android:id="@+id/revisionWebView"
+            <FrameLayout
+                android:id="@+id/revisionWebViewContainer"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:background="@color/surface_light_alt" />
@@ -168,8 +168,8 @@
             android:layout_height="match_parent"
             android:visibility="gone">
 
-            <WebView
-                android:id="@+id/testsWebView"
+            <FrameLayout
+                android:id="@+id/testsWebViewContainer"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:background="@color/surface_light_alt" />

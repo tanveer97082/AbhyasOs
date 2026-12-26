@@ -16,9 +16,12 @@ class CrashReportActivity : AppCompatActivity() {
     private var crashReport = ""
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        runCatching { AppPreferences.applyNightMode(AppPreferences.getThemeMode(this)) }
         super.onCreate(savedInstanceState)
+        SystemBarInsets.enableEdgeToEdgeForTheme(this)
         binding = ActivityCrashReportBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        SystemBarInsets.applyContainer(window, binding.crashReportRoot)
 
         crashReport = CrashLog.read(this).orEmpty().take(15 * 1024)
         binding.tvCrashReport.text = crashReport.ifBlank { "No crash report is available." }

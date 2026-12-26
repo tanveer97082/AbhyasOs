@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="dashboardWebView" type="id" />
+    <item name="notesWebView" type="id" />
+    <item name="revisionWebView" type="id" />
+    <item name="testsWebView" type="id" />
+</resources>

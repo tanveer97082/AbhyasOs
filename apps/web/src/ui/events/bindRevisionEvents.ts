@@ -52,93 +52,93 @@ export function clearRevisionResetTimers(): void {
 
 export interface RevisionEventsDeps {
   state: AppState;
-  ui: (en: string, hi: string) => string;
+  ui: (_en: string, _hi: string) => string;
   renderApp: () => void;
   openQrHierarchySheet: () => void;
-  ensureSubjectLoaded: (subjectId: string) => Promise<SubjectFull>;
-  warmRevisionAssets: (subjectId: string) => void;
-  useEnglishFor: (subjectId: string) => boolean;
-  triggerCompletionPop: (label: string) => void;
+  ensureSubjectLoaded: (_subjectId: string) => Promise<SubjectFull>;
+  warmRevisionAssets: (_subjectId: string) => void;
+  useEnglishFor: (_subjectId: string) => boolean;
+  triggerCompletionPop: (_label: string) => void;
   recordTopicAttempt: (
-    subjectId: string,
-    chapterId: number,
-    topic: string,
-    isCorrect: boolean,
-    meta?: SubTopicRouteMeta & { lastSource?: 'mcq' | 'short' | 'long' | 'rev' },
+    _subjectId: string,
+    _chapterId: number,
+    _topic: string,
+    _isCorrect: boolean,
+    _meta?: SubTopicRouteMeta & { lastSource?: 'mcq' | 'short' | 'long' | 'rev' },
   ) => void;
-  buildWebMultiChapterFlashcards: (subjectId: string, chapters: ChapterModel[], selectedTopic: string) => QrFlashcard[];
-  getQrActiveChapters: (fullSub?: SubjectFull) => ChapterModel[];
-  buildWebOneLiners: (subjectId: string, chapters: ChapterModel[]) => QrAutoPlayItem[];
-  getDiagramEntriesForCurrentScope: (useEn: boolean) => Array<{ id: string; chapterId: number; svgRaw: string }>;
-  ensureWebMatchRound: (subjectId: string, chapters: ChapterModel[], forceNew?: boolean) => MatchRoundState | null;
-  buildWebTrueFalseItems: (subjectId: string, chapters: ChapterModel[], selectedTopic: string) => QrTrueFalseItem[];
-  buildWebFillBlankItems: (subjectId: string, chapters: ChapterModel[], selectedTopic: string) => QrFillBlankItem[];
-  evaluateChapterQuizPick: (session: ChapterQuizSession, idx: number, optIdx: number) => void;
-  finalizeChapterQuizSession: (session: ChapterQuizSession) => void;
-  buildChapter10QuestionQuiz: (subjectId: string, chapter: ChapterModel) => ChapterQuizSession;
-  openChapterQuiz: (subjectId: string, chapterId: number, asModal: boolean) => Promise<void>;
-  stopSpeechReadAloud: (skipRender?: boolean) => void;
-  speakTextOffline: (text: string, lang: string, source: AppState['ttsActiveSource']) => void;
-  setTtsSpeechRate: (rate: number) => void;
+  buildWebMultiChapterFlashcards: (_subjectId: string, _chapters: ChapterModel[], _selectedTopic: string) => QrFlashcard[];
+  getQrActiveChapters: (_fullSub?: SubjectFull) => ChapterModel[];
+  buildWebOneLiners: (_subjectId: string, _chapters: ChapterModel[]) => QrAutoPlayItem[];
+  getDiagramEntriesForCurrentScope: (_useEn: boolean) => Array<{ id: string; chapterId: number; svgRaw: string }>;
+  ensureWebMatchRound: (_subjectId: string, _chapters: ChapterModel[], _forceNew?: boolean) => MatchRoundState | null;
+  buildWebTrueFalseItems: (_subjectId: string, _chapters: ChapterModel[], _selectedTopic: string) => QrTrueFalseItem[];
+  buildWebFillBlankItems: (_subjectId: string, _chapters: ChapterModel[], _selectedTopic: string) => QrFillBlankItem[];
+  evaluateChapterQuizPick: (_session: ChapterQuizSession, _idx: number, _optIdx: number) => void;
+  finalizeChapterQuizSession: (_session: ChapterQuizSession) => void;
+  buildChapter10QuestionQuiz: (_subjectId: string, _chapter: ChapterModel) => ChapterQuizSession;
+  openChapterQuiz: (_subjectId: string, _chapterId: number, _asModal: boolean) => Promise<void>;
+  stopSpeechReadAloud: (_skipRender?: boolean) => void;
+  speakTextOffline: (_text: string, _lang: string, _source: AppState['ttsActiveSource']) => void;
+  setTtsSpeechRate: (_rate: number) => void;
   exitExamLockShield: () => void;
-  startWebRapidFireSprint: (subjectId: string, chapterIds: number[]) => Promise<void>;
+  startWebRapidFireSprint: (_subjectId: string, _chapterIds: number[]) => Promise<void>;
   finishWebRapidFireSprint: () => void;
-  inferTopicForText: (ch: ChapterModel, text: string, useEn: boolean, fallbackIdx?: number) => string;
-  recordQuickRevMistake: (subjectId: string, chapterId: number, m: McqItem) => void;
-  clearQuickRevMistake: (id: string) => void;
-  recordSeenItem: (scope: string, id: string) => void;
-  resetSeenHistoryForScope: (scopePrefix: string) => void;
+  inferTopicForText: (_ch: ChapterModel, _text: string, _useEn: boolean, _fallbackIdx?: number) => string;
+  recordQuickRevMistake: (_subjectId: string, _chapterId: number, _m: McqItem) => void;
+  clearQuickRevMistake: (_id: string) => void;
+  recordSeenItem: (_scope: string, _id: string) => void;
+  resetSeenHistoryForScope: (_scopePrefix: string) => void;
   buildDueTodayQueue: () => unknown[];
   stopQrAutoPlay: () => void;
-  startQrAutoPlay: (stream: QrAutoPlayItem[]) => void;
-  speakAutoPlayItem: (item: QrAutoPlayItem | undefined) => void;
+  startQrAutoPlay: (_stream: QrAutoPlayItem[]) => void;
+  speakAutoPlayItem: (_item: QrAutoPlayItem | undefined) => void;
   renderWebQrFlashcardDeckHtml: (
-    cards: QrFlashcard[],
-    knownCount: number,
-    dueCount: number,
-    isUrdu: boolean,
+    _cards: QrFlashcard[],
+    _knownCount: number,
+    _dueCount: number,
+    _isUrdu: boolean,
   ) => string;
-  formatSubjectDisplayName: (sub: SubjectSummary) => string;
+  formatSubjectDisplayName: (_sub: SubjectSummary) => string;
   getNativeBridge: () => NativeAndroidBridge | undefined;
-  triggerNativeOrBrowserPrint: (jobName?: string) => void;
+  triggerNativeOrBrowserPrint: (_jobName?: string) => void;
   startCustomTest: (
-    subjectId: string,
-    chapterIds: number[],
-    mcqCount: number,
-    shortCount: number,
-    longCount: number,
-    durationMinutes: number,
-    officialPattern: boolean,
-    customTitle?: string,
-    difficulty?: DifficultyMode,
-    practiceMode?: PracticeMode,
-    topicIds?: string[],
-    subTopicIds?: string[],
+    _subjectId: string,
+    _chapterIds: number[],
+    _mcqCount: number,
+    _shortCount: number,
+    _longCount: number,
+    _durationMinutes: number,
+    _officialPattern: boolean,
+    _customTitle?: string,
+    _difficulty?: DifficultyMode,
+    _practiceMode?: PracticeMode,
+    _topicIds?: string[],
+    _subTopicIds?: string[],
   ) => Promise<void>;
   buildQuestionPoolSession: (
-    subjectId: string,
-    chapterIds: number[],
-    mcqLimit: number,
-    shortLimit: number,
-    longLimit: number,
-    durationMin: number,
-    officialPattern: boolean,
-    difficultyFilter?: DifficultyMode,
-    practiceMode?: PracticeMode,
-    customTitle?: string,
-    seedVal?: number,
-    selectedTopicIds?: string[],
-    selectedSubTopicIds?: string[],
+    _subjectId: string,
+    _chapterIds: number[],
+    _mcqLimit: number,
+    _shortLimit: number,
+    _longLimit: number,
+    _durationMin: number,
+    _officialPattern: boolean,
+    _difficultyFilter?: DifficultyMode,
+    _practiceMode?: PracticeMode,
+    _customTitle?: string,
+    _seedVal?: number,
+    _selectedTopicIds?: string[],
+    _selectedSubTopicIds?: string[],
   ) => Promise<ActiveTestSession>;
-  printTestSessionAsA4Paper: (session: ActiveTestSession) => void;
+  printTestSessionAsA4Paper: (_session: ActiveTestSession) => void;
   ensureModelPapersLoaded: () => Promise<unknown>;
-  startModelPaper: (paperId: string) => Promise<void>;
+  startModelPaper: (_paperId: string) => Promise<void>;
   startCbtTimer: () => void;
   persistAnalytics: () => void;
   getDailyProgressToday: () => { chaptersDone: string[]; cardsReviewed: number; testsDone: number };
   recordTodayStudyActivity: () => void;
-  saveCustomSnapFlashcards: (cards: AppState['customFlashcards']) => void;
-  saveSettings: (s: StoredSettings) => void;
+  saveCustomSnapFlashcards: (_cards: AppState['customFlashcards']) => void;
+  saveSettings: (_s: StoredSettings) => void;
 }
 
 export function bindRevisionEvents(deps: RevisionEventsDeps): void {

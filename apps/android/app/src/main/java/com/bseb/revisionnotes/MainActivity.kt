@@ -1,120 +1,47 @@
 package com.bseb.revisionnotes
 
-import android.Manifest
 import android.annotation.SuppressLint
 import android.app.Dialog
-import android.app.DownloadManager
-import android.app.NotificationChannel
 import android.app.NotificationManager
-import android.app.PendingIntent
 import android.content.BroadcastReceiver
-import android.content.ContentValues
 import android.content.Context
 import android.content.Intent
-import android.content.IntentFilter
 import android.content.pm.PackageManager
-import android.content.res.ColorStateList
 import android.content.res.Configuration
-import android.graphics.Bitmap
-import android.graphics.Canvas
-import android.graphics.Color
-import android.graphics.ColorMatrix
-import android.graphics.ColorMatrixColorFilter
-import android.graphics.Paint
-import android.graphics.RectF
-import android.graphics.Typeface
-import android.graphics.drawable.ColorDrawable
-import android.graphics.drawable.GradientDrawable
 import android.graphics.pdf.PdfRenderer
-import android.app.ActivityManager
-import android.appwidget.AppWidgetManager
-import android.content.ComponentName
-import android.graphics.BitmapFactory
-import java.io.ByteArrayOutputStream
-import android.net.ConnectivityManager
-import android.net.NetworkCapabilities
+import android.content.ComponentCallbacks2
 import android.net.Uri
-import android.os.Build
 import android.os.Bundle
 import com.google.firebase.appcheck.FirebaseAppCheck
-import android.os.Environment
 import android.os.ParcelFileDescriptor
-import android.provider.MediaStore
 import android.provider.Settings
-import android.speech.RecognitionListener
-import android.speech.RecognizerIntent
 import android.speech.SpeechRecognizer
-import android.text.Editable
-import android.text.InputType
-import android.text.TextWatcher
-import android.util.Base64
 import android.util.Log
-import android.util.TypedValue
-import android.view.Gravity
-import android.view.HapticFeedbackConstants
-import android.view.MotionEvent
 import android.view.View
-import android.view.ViewGroup
-import android.view.Window
-import android.view.WindowManager
-import android.view.animation.OvershootInterpolator
 import android.webkit.JavascriptInterface
-import android.webkit.WebResourceRequest
-import android.webkit.WebResourceResponse
-import android.webkit.WebSettings
 import android.webkit.WebView
-import android.webkit.WebViewClient
-import android.widget.CheckBox
-import android.widget.CompoundButton
 import android.widget.EditText
-import android.widget.FrameLayout
-import android.widget.HorizontalScrollView
-import android.widget.ImageView
 import android.widget.LinearLayout
-import android.widget.ProgressBar
-import android.widget.ScrollView
-import android.widget.SeekBar
 import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.OnBackPressedCallback
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.app.NotificationCompat
-import androidx.core.app.NotificationManagerCompat
-import androidx.core.content.ContextCompat
-import androidx.core.content.FileProvider
-import androidx.core.view.WindowInsetsCompat
-import androidx.core.view.WindowInsetsControllerCompat
 import androidx.lifecycle.lifecycleScope
-import androidx.webkit.WebSettingsCompat
-import androidx.webkit.WebViewFeature
+import androidx.webkit.WebViewAssetLoader
 import com.bseb.revisionnotes.BuildConfig
 import com.bseb.revisionnotes.databinding.ActivityMainBinding
 import com.bseb.revisionnotes.databinding.DialogPrintStudioBinding
-import com.bseb.revisionnotes.databinding.DialogSearchablePickerBinding
 import com.bseb.revisionnotes.theme.NativeThemePalette
 import com.bseb.revisionnotes.theme.NativeThemePaletteResolver
 import com.google.android.material.bottomsheet.BottomSheetDialog
-import com.google.android.material.button.MaterialButton
-import com.google.android.material.button.MaterialButtonToggleGroup
-import com.google.android.material.card.MaterialCardView
-import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import com.google.android.material.switchmaterial.SwitchMaterial
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.runBlocking
-import kotlinx.coroutines.withContext
 import org.json.JSONArray
 import org.json.JSONObject
-import java.io.BufferedInputStream
-import java.io.ByteArrayInputStream
 import java.io.File
-import java.io.FileOutputStream
-import java.net.HttpURLConnection
-import java.net.URL
 import java.util.Locale
-import kotlin.math.roundToInt
 
 /**
  * Primary native Android controller for Bihar Board Notes Pro.
@@ -161,6 +88,11 @@ class MainActivity : AppCompatActivity() {
     internal var officialEbooksCatalogJson: JSONObject? = null
     internal var cachedNoticesJson: JSONArray? = null
     internal var lastStatusBarTopInset: Int = 0
+    internal var lastSystemBottomInset: Int = 0
+    internal var lastSystemLeftInset: Int = 0
+    internal var lastSystemRightInset: Int = 0
+    internal var lastImeBottomInset: Int = 0
+    internal var backPressedCallback: OnBackPressedCallback? = null
     internal val activeEbookDownloadIds = HashMap<Long, Pair<String, String>>()
     internal val downloadingEbookIds = HashSet<String>()
     internal var ebookDownloadReceiverRegistered: Boolean = false
@@ -194,64 +126,7 @@ class MainActivity : AppCompatActivity() {
 
     internal val ebookDownloadReceiver = object : BroadcastReceiver() {
         override fun onReceive(context: Context?, intent: Intent?) {
-            if (intent?.action != DownloadManager.ACTION_DOWNLOAD_COMPLETE) return
-            val downloadId = intent.getLongExtra(DownloadManager.EXTRA_DOWNLOAD_ID, -1L)
-            if (downloadId <= 0L) return
-            val entry = activeEbookDownloadIds.remove(downloadId) ?: return
-            val (ebookId, title) = entry
-            downloadingEbookIds.remove(ebookId)
-
-            val dm = getSystemService(Context.DOWNLOAD_SERVICE) as? DownloadManager
-            lifecycleScope.launch(Dispatchers.IO) {
-                var succeeded = isOfficialEbookDownloaded(ebookId)
-                var reasonText = "Download failed"
-                if (dm != null) {
-                    runCatching {
-                        dm.query(DownloadManager.Query().setFilterById(downloadId))?.use { cursor ->
-                            if (cursor.moveToFirst()) {
-                                val statusCol = cursor.getColumnIndex(DownloadManager.COLUMN_STATUS)
-                                val localUriCol = cursor.getColumnIndex(DownloadManager.COLUMN_LOCAL_URI)
-                                if (statusCol >= 0) {
-                                    val st = cursor.getInt(statusCol)
-                                    if (st == DownloadManager.STATUS_SUCCESSFUL) {
-                                        val remoteUriCol = cursor.getColumnIndex(DownloadManager.COLUMN_URI)
-                                        val remoteUriStr = if (remoteUriCol >= 0) cursor.getString(remoteUriCol).orEmpty() else ""
-                                        val remoteAllowed = remoteUriStr.isBlank() || isOfficialEbookUrlAllowed(remoteUriStr)
-                                        if (remoteAllowed && !isOfficialEbookDownloaded(ebookId) && localUriCol >= 0) {
-                                            val localUriStr = cursor.getString(localUriCol).orEmpty()
-                                            if (localUriStr.isNotBlank()) {
-                                                copyDownloadedEbookUriToPrivate(ebookId, Uri.parse(localUriStr))
-                                            }
-                                        }
-                                        succeeded = isOfficialEbookDownloaded(ebookId)
-                                        if (!succeeded) {
-                                            reasonText = "Invalid or unverified PDF download"
-                                        }
-                                    } else if (st == DownloadManager.STATUS_FAILED) {
-                                        succeeded = false
-                                        reasonText = "Download failed"
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-
-                withContext(Dispatchers.Main) {
-                    if (isFinishing || isDestroyed) return@withContext
-                    val stStr = if (succeeded) "downloaded" else "error"
-                    val detailStr = if (succeeded) "" else reasonText
-                    broadcastJsEvent("if (window.onOfficialEbookStatus) window.onOfficialEbookStatus(${JSONObject.quote(ebookId)}, ${JSONObject.quote(stStr)}, ${JSONObject.quote(detailStr)});")
-                    if (notesMode == NotesMode.EBOOKS && activeEbookSubjectId != null) {
-                        renderEbooksChaptersSubpage()
-                    }
-                    Toast.makeText(
-                        this@MainActivity,
-                        if (succeeded) "✓ Ready: ${title.ifBlank { ebookId }}" else "E-Book download failed. Please retry.",
-                        Toast.LENGTH_SHORT
-                    ).show()
-                }
-            }
+            handleEbookDownloadComplete(intent)
         }
     }
 
@@ -283,9 +158,18 @@ class MainActivity : AppCompatActivity() {
     internal var rendererRecoveryAttempts: Int = 0
     internal var appliedOtaBundleVersion: String = ""
     internal val trustedWebViewUrls = java.util.concurrent.ConcurrentHashMap<Int, String>()
+    internal val webViewAssetLoader: WebViewAssetLoader by lazy {
+        WebViewAssetLoader.Builder()
+            .addPathHandler("/assets/", WebViewAssetLoader.AssetsPathHandler(this))
+            .build()
+    }
 
     internal var activeStudioBinding: DialogPrintStudioBinding? = null
     internal var activeStudioDialog: BottomSheetDialog? = null
+    internal var dashboardWebView: WebView? = null
+    internal var notesWebView: WebView? = null
+    internal var revisionWebView: WebView? = null
+    internal var testsWebView: WebView? = null
     internal var tempPrintWebView: WebView? = null
     internal var pendingInstallApkFile: File? = null
     internal var pendingOcrPhotoUri: Uri? = null
@@ -423,72 +307,38 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    private fun tryCompleteEmailLinkIntent(intent: Intent?) {
-        val data = intent?.data ?: return
-        val url = data.toString()
-        if (!url.contains("mode=signIn") && !url.contains("oobCode=")) return
-        lifecycleScope.launch {
-            val result = GoogleSignInManager.completeEmailLinkSignIn(this@MainActivity, url)
-            val obj = runCatching { JSONObject(GoogleSignInManager.authStateJson(this@MainActivity)) }
-                .getOrDefault(JSONObject())
-            if (result.isSuccess) {
-                refreshGoogleAuthTopBarChip()
-                pushNativeStateToWebViews()
-                val payload = obj.toString()
-                if (dashboardWebViewReady) {
-                    broadcastJsEvent(
-                        "if (window.onNativeGoogleAuthResult) " +
-                            "window.onNativeGoogleAuthResult(${JSONObject.quote(payload)}); " +
-                            "if (typeof window.completeEmailLinkSignIn === 'function') " +
-                            "window.completeEmailLinkSignIn(${JSONObject.quote(url)});"
-                    )
-                } else {
-                    pendingEmailLinkAuthPayload = payload
-                    pendingEmailLinkUrl = url
-                }
-                showActionError("Signed in! Welcome back.")
-                switchTab(R.id.nav_dashboard)
-            } else {
-                val errMsg = result.exceptionOrNull()?.message ?: "Email sign-in link could not be completed."
-                obj.put("error", errMsg)
-                obj.put("emailLinkUrl", url)
-                val payload = obj.toString()
-                if (dashboardWebViewReady) {
-                    broadcastJsEvent(
-                        "if (window.onNativeGoogleAuthResult) " +
-                            "window.onNativeGoogleAuthResult(${JSONObject.quote(payload)}); " +
-                            "if (typeof window.completeEmailLinkSignIn === 'function') " +
-                            "window.completeEmailLinkSignIn(${JSONObject.quote(url)});"
-                    )
-                } else {
-                    pendingEmailLinkAuthPayload = payload
-                    pendingEmailLinkUrl = url
-                }
-                showActionError(errMsg)
-                switchTab(R.id.nav_dashboard)
-            }
-        }
-    }
-
     override fun onCreate(savedInstanceState: Bundle?) {
         rendererRecoveryAttempts = savedInstanceState?.getInt(KEY_RENDERER_RECOVERY_ATTEMPTS) ?: 0
         AppPreferences.applyNightMode(AppPreferences.getThemeMode(this))
         super.onCreate(savedInstanceState)
-        // Firebase App Check: install the provider factory before any
-        // Firebase Auth/Firestore call in this activity. Production uses
-        // Play Integrity; DEBUG builds use the debug provider (whitelist
-        // the console-printed debug token in Firebase Console > App Check).
-        // Enforcement itself stays OFF until enabled per-service in the
-        // Firebase Console — this only makes tokens available. Failures
-        // are swallowed so App Check setup can never break app startup.
+        SystemBarInsets.enableEdgeToEdgeForTheme(this)
+        // Firebase App Check: install the build-type-specific provider factory via
+        // AppCheckInstaller before any Firebase Auth/Firestore call in this
+        // activity. Release builds (src/release/.../AppCheckInstaller.kt)
+        // install PlayIntegrityAppCheckProviderFactory; debug builds
+        // (src/debug/.../AppCheckInstaller.kt + debugImplementation) install
+        // DebugAppCheckProviderFactory so debug tokens never ship in release
+        // APKs. Enforcement stays configured per-service in Firebase Console
+        // once release keystore SHA-256 fingerprints are registered. Failures
+        // are swallowed so App Check setup never blocks app startup.
         runCatching {
             AppCheckInstaller.install(FirebaseAppCheck.getInstance())
         }
         CrashLog.install(this)
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
-        SystemBarInsets.apply(window, binding.rootContainer, binding.topAppBar.root, binding.bottomNav) { topInset ->
-            lastStatusBarTopInset = topInset
+        SystemBarInsets.apply(
+            window = window,
+            root = binding.rootContainer,
+            header = binding.topAppBar.root,
+            bottomInsetView = binding.bottomNav,
+            applyImeToBottomView = false
+        ) { snapshot ->
+            lastStatusBarTopInset = snapshot.top
+            lastSystemBottomInset = snapshot.bottom
+            lastSystemLeftInset = snapshot.left
+            lastSystemRightInset = snapshot.right
+            lastImeBottomInset = snapshot.imeBottom
             updateTopBarVisibility()
         }
         CrashLog.showPreviousCrashNotice(this)
@@ -515,59 +365,7 @@ class MainActivity : AppCompatActivity() {
             binding.root.post { showOfficialBsebNoticesDrawer() }
         }
         tryCompleteEmailLinkIntent(intent)
-
-        lifecycleScope.launch {
-            try {
-                // B5b: bundled core index check only — content packs come from
-                // Offline Library (app-data bundles) or live Worker fetch.
-                val hasBundledIndex = try {
-                    this@MainActivity.assets.open("notes_data/subjects_index.json").use { true }
-                } catch (e: Exception) {
-                    false
-                }
-                if (!hasBundledIndex) {
-                    showActionError("Study materials not bundled in this build — open Dashboard → Offline Library to download your class pack.")
-                }
-                val summaries = withContext(Dispatchers.IO) {
-                    repository.getSubjectSummaries()
-                }
-                subjectSummaries = summaries
-                renderNotesSubjectsLanding()
-                val visible = visibleSubjectSummaries()
-                val savedDefault = AppPreferences.getDefaultSubjectId(this@MainActivity)
-                val initialSummary = visible.firstOrNull { it.id == savedDefault } ?: visible.firstOrNull()
-                if (initialSummary != null) {
-                    activeSubjectSummary = initialSummary
-                    activeSubject = initialSummary.toFullModel(emptyList())
-                    activeChapterId = initialSummary.chapterSummaries.firstOrNull()?.id ?: 1
-                    activeUnitId = initialSummary.units.firstOrNull()?.id.orEmpty()
-                }
-                loadDashboardPortal()
-                requestNotificationPermissionIfNeeded()
-                refreshUpdateReadyBanner()
-                runUnifiedStartupUpdateCheck()
-                if (FirebaseCommunityStore.isConfigured(this@MainActivity)) {
-                    lifecycleScope.launch(Dispatchers.IO) {
-                        val stateJson = FirebaseCommunityStore.fetchLiveCommunityState(this@MainActivity).toString()
-                        broadcastJsEvent(
-                            "if (window.onNativeCommunityStateResult) window.onNativeCommunityStateResult('startup', ${JSONObject.quote(stateJson)});"
-                        )
-                    }
-                }
-                if (intent?.action == ACTION_TRIGGER_TUTOR_OCR) {
-                    showOcrSourcePicker(callbackId = "floating_tutor")
-                }
-                if (intent?.action == ACTION_SELECT_SCREEN_AREA) {
-                    binding.root.post { showScreenAreaCropOverlay() }
-                }
-            } catch (ex: kotlinx.coroutines.CancellationException) {
-                throw ex
-            } catch (ex: Exception) {
-                Log.e("MainActivity", "Unable to initialize offline study data", ex)
-                showActionError("Study data is unavailable. Please reopen the app.")
-                showNotesUnavailableMessage()
-            }
-        }
+        loadInitialStudyDataAsync(intent)
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
@@ -576,42 +374,18 @@ class MainActivity : AppCompatActivity() {
     }
 
     override fun onDestroy() {
-        subjectLoadJob?.cancel()
-        notesRenderJob?.cancel()
-        revisionPortalLoadJob?.cancel()
-        testsPortalLoadJob?.cancel()
-        tempPrintWebView?.let { webView ->
-            runCatching {
-                (webView.parent as? ViewGroup)?.removeView(webView)
-                webView.stopLoading()
-                webView.destroy()
-            }.onFailure { Log.w("MainActivity", "Could not release temporary print WebView", it) }
-        }
-        if (ebookDownloadReceiverRegistered) {
-            runCatching { unregisterReceiver(ebookDownloadReceiver) }
-            ebookDownloadReceiverRegistered = false
-        }
-        stopNativeVoiceDictation(notifyJs = false)
-        exitNativeExamLockMode()
-        closeActivePdfRendererSession()
-        runCatching { activeInAppPdfDialog?.dismiss() }
-        activeInAppPdfDialog = null
-        OfflineTtsManager.stop()
-        runCatching { PdfExportHelper.shutdownIoExecutor() }
-        tempPrintWebView = null
-        listOf(
-            binding.dashboardWebView,
-            binding.revisionWebView,
-            binding.testsWebView,
-            binding.notesReaderStage.notesWebView,
-        ).forEach { wv ->
-            runCatching {
-                (wv.parent as? ViewGroup)?.removeView(wv)
-                wv.stopLoading()
-                wv.destroy()
-            }.onFailure { Log.w("MainActivity", "Could not destroy WebView cleanly", it) }
-        }
+        cleanupMainActivityResources()
         super.onDestroy()
+    }
+
+    override fun onTrimMemory(level: Int) {
+        super.onTrimMemory(level)
+        handleActivityMemoryTrim(level)
+    }
+
+    override fun onLowMemory() {
+        super.onLowMemory()
+        handleActivityMemoryTrim(ComponentCallbacks2.TRIM_MEMORY_COMPLETE)
     }
 
     internal fun notifyExamFocusLostIfActive(reason: String) {
@@ -629,6 +403,9 @@ class MainActivity : AppCompatActivity() {
 
     override fun onPause() {
         super.onPause()
+        listOfNotNull(dashboardWebView, notesWebView, revisionWebView, testsWebView).forEach { wv ->
+            runCatching { wv.onPause() }
+        }
         notifyExamFocusLostIfActive("app_switched")
     }
 
@@ -650,102 +427,7 @@ class MainActivity : AppCompatActivity() {
 
     override fun onResume() {
         super.onResume()
-        suppressExamFocusViolationForPicker = false
-        // Phone Focus / DND may have changed while away — let the WebView
-        // re-evaluate the Focus Mode launch gate immediately.
-        broadcastJsEvent("if (typeof window.refreshPhoneFocusGate === 'function') window.refreshPhoneFocusGate();")
-        if (isExamLockActive) {
-            applyImmersiveExamSystemBars(true)
-        }
-        val envJson = buildExamEnvironmentStatusJson()
-        broadcastJsEvent(
-            "if (typeof window.onNativeExamEnvStatus === 'function') window.onNativeExamEnvStatus(${JSONObject.quote(envJson)});"
-        )
-        dispatchNativeBridgeEvent("PROTECTION_STATE_CHANGED", envJson)
-        if (intent.getBooleanExtra("abhyasos_open_uninstall_approval", false)) {
-            intent.removeExtra("abhyasos_open_uninstall_approval")
-            broadcastJsEvent("if (typeof window.openUninstallApprovalDialog === 'function') window.openUninstallApprovalDialog();")
-        }
-        val savedMedium = AppPreferences.getStudyMedium(this)
-        val savedLangSubject = AppPreferences.getActiveLanguageSubject(this)
-        val savedHandwritten = AppPreferences.isHandwrittenFontEnabled(this)
-        val savedPyqFilter = AppPreferences.getPyqFilterMode(this)
-        val mediumChanged = savedMedium != printState.studyMedium
-        val langSubjectChanged = savedLangSubject != activeLanguageSubject
-        activeLanguageSubject = savedLangSubject
-
-        val refreshedPrintState = printState.copy(
-            studyMedium = savedMedium,
-            useHandwrittenFont = savedHandwritten,
-            pyqFilterMode = savedPyqFilter,
-            realPhysicalScale = false
-        )
-        val printDefaultsChanged = refreshedPrintState != printState
-        printState = refreshedPrintState
-
-        runUiSafely("Refresh app UI") {
-            reconcileActiveEbookDownloads()
-            if (notesMode == NotesMode.EBOOKS && activeEbookSubjectId != null) {
-                renderEbooksChaptersSubpage()
-            }
-            ExamCountdownWidgetProvider.updateAllWidgets(this)
-            applyLiveThemeToUi()
-            applyMediumLocalizationToChrome()
-            updateChapterUnitPickerLabel()
-            updateKeepScreenAwake()
-            renderNotesSubjectsLanding()
-            if (notesLevel == NotesLevel.UNITS) {
-                renderNotesUnitsBrowser()
-            }
-            val curSubId = activeSubjectSummary?.id
-            if (curSubId != null && !AppPreferences.isSubjectEnabled(this, curSubId)) {
-                val replacement = visibleSubjectSummaries().firstOrNull { it.id == savedLangSubject.prefValue }
-                    ?: visibleSubjectSummaries().firstOrNull()
-                if (replacement != null) {
-                    activeSubjectSummary = replacement
-                    activeSubject = replacement.toFullModel(emptyList())
-                    if (notesLevel != NotesLevel.SUBJECTS) {
-                        showNotesLevel(NotesLevel.SUBJECTS)
-                    }
-                }
-            }
-            if (mediumChanged || langSubjectChanged) {
-                pushNativeStateToWebViews()
-            }
-            if (printDefaultsChanged && activeSubject != null && activeTabId == R.id.nav_notes && notesLevel == NotesLevel.READER) {
-                renderNotesDocument()
-            }
-            val latestOtaVersion = AppPreferences.getOtaBundleVersion(this)
-            if (latestOtaVersion != appliedOtaBundleVersion) {
-                reloadAllPortalsAfterOtaUpdate(
-                    updatedBundleVersion = latestOtaVersion,
-                    toastMessage = null
-                )
-            } else if (dashboardWebViewReady) {
-                binding.dashboardWebView.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
-            }
-            if (FirebaseCommunityStore.isConfigured(this)) {
-                lifecycleScope.launch(Dispatchers.IO) {
-                    val commJson = FirebaseCommunityStore.fetchLiveCommunityState(this@MainActivity).toString()
-                    broadcastJsEvent(
-                        "if (window.onNativeCommunityStateResult) window.onNativeCommunityStateResult('resume_sync', ${JSONObject.quote(commJson)});"
-                    )
-                }
-            }
-            refreshUpdateReadyBanner()
-        }
-    }
-
-    private fun requestNotificationPermissionIfNeeded() {
-        if (android.os.Build.VERSION.SDK_INT < android.os.Build.VERSION_CODES.TIRAMISU) return
-        val perm = android.Manifest.permission.POST_NOTIFICATIONS
-        if (androidx.core.content.ContextCompat.checkSelfPermission(this, perm) ==
-            android.content.pm.PackageManager.PERMISSION_GRANTED
-        ) return
-        val prefs = getPreferences(MODE_PRIVATE)
-        if (prefs.getBoolean("notif_perm_requested", false)) return
-        prefs.edit().putBoolean("notif_perm_requested", true).apply()
-        androidx.core.app.ActivityCompat.requestPermissions(this, arrayOf(perm), 7402)
+        handleMainOnResume()
     }
 
     override fun onRequestPermissionsResult(
@@ -763,25 +445,6 @@ class MainActivity : AppCompatActivity() {
     override fun onConfigurationChanged(newConfig: Configuration) {
         super.onConfigurationChanged(newConfig)
         runUiSafely("Refresh app theme") { applyLiveThemeToUi() }
-    }
-
-
-    @SuppressLint("SetTextI18n")
-    private fun createInitialOtaSyncTextView(): TextView = TextView(this).apply {
-        text = "Connecting to GitHub (~5 MB)..."
-        textSize = 13.5f
-    }
-
-    @SuppressLint("SetTextI18n")
-    private fun updateOtaSyncProgressLabel(
-        tvStatus: TextView,
-        done: Int,
-        total: Int,
-        pct: Int,
-        etaSec: Int
-    ) {
-        val etaLabel = if (etaSec > 0) " · ~${etaSec}s left" else ""
-        tvStatus.text = "Syncing offline notes: $done / $total ($pct%)$etaLabel"
     }
 
     internal fun logRedactedWebError(message: String?, stackTrace: String?) {
@@ -963,9 +626,21 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
+        fun getSubjectsIndexJsonAsync(callbackId: String?) {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            bridgeGetSubjectsIndexJsonAsync(hostWebView, callbackId)
+        }
+
+        @JavascriptInterface
         fun getSubjectJson(subjectId: String, chapterIdsJson: String): String {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return "{}"
             return bridgeGetSubjectJson(subjectId.trim().take(48), chapterIdsJson.take(4_096))
+        }
+
+        @JavascriptInterface
+        fun getSubjectJsonAsync(subjectId: String, chapterIdsJson: String, callbackId: String?) {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            bridgeGetSubjectJsonAsync(hostWebView, subjectId.trim().take(48), chapterIdsJson.take(4_096), callbackId)
         }
 
         @JavascriptInterface
@@ -975,9 +650,21 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
+        fun getModelPapersJsonAsync(callbackId: String?) {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            bridgeGetModelPapersJsonAsync(hostWebView, callbackId)
+        }
+
+        @JavascriptInterface
         fun getModelPaperJson(paperId: String): String {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return "{}"
             return bridgeGetModelPaperJson(paperId.trim().take(80))
+        }
+
+        @JavascriptInterface
+        fun getModelPaperJsonAsync(paperId: String, callbackId: String?) {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            bridgeGetModelPaperJsonAsync(hostWebView, paperId.trim().take(80), callbackId)
         }
 
         @JavascriptInterface
@@ -987,9 +674,21 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
+        fun getPracticeBankJsonAsync(subjectId: String, callbackId: String?) {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            bridgeGetPracticeBankJsonAsync(hostWebView, subjectId.trim().take(48), callbackId)
+        }
+
+        @JavascriptInterface
         fun getTopicTaxonomyJson(): String {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return "{}"
             return bridgeGetTopicTaxonomyJson()
+        }
+
+        @JavascriptInterface
+        fun getTopicTaxonomyJsonAsync(callbackId: String?) {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            bridgeGetTopicTaxonomyJsonAsync(hostWebView, callbackId)
         }
 
         @JavascriptInterface
@@ -1021,7 +720,7 @@ class MainActivity : AppCompatActivity() {
             AppPreferences.saveAnalyticsJson(this@MainActivity, json)
             runOnUiThread {
                 if (!isFinishing && !isDestroyed && dashboardWebViewReady) {
-                    binding.dashboardWebView.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
+                    dashboardWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
                 }
             }
         }
@@ -1042,7 +741,7 @@ class MainActivity : AppCompatActivity() {
                 if (isFinishing || isDestroyed) return@runOnUiThread
                 updateBookmarkButtonUi()
                 if (dashboardWebViewReady) {
-                    binding.dashboardWebView.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
+                    dashboardWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
                 }
             }
         }
@@ -1064,7 +763,7 @@ class MainActivity : AppCompatActivity() {
                 if (notesLevel == NotesLevel.SUBJECTS) renderNotesSubjectsLanding()
                 if (notesLevel == NotesLevel.UNITS) renderNotesUnitsBrowser()
                 if (dashboardWebViewReady) {
-                    binding.dashboardWebView.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
+                    dashboardWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
                 }
             }
         }
@@ -1292,28 +991,6 @@ class MainActivity : AppCompatActivity() {
             bridgeExplainInAasanBhasha(inputText, mediumCode, requestId)
         }
 
-        private fun uninstallGuardPrefs(): android.content.SharedPreferences? {
-            return EncryptedAuthPrefs.openEncryptedPrefsSafely(this@MainActivity, "abhyasos_uninstall_guard")
-        }
-
-        private fun uninstallSha256Hex(text: String): String {
-            val digest = java.security.MessageDigest.getInstance("SHA-256")
-                .digest(text.toByteArray(Charsets.UTF_8))
-            return digest.joinToString("") { "%02x".format(it) }
-        }
-
-        private fun uninstallApprovalCodeFor(uid: String, date: java.util.Date): String {
-            val fmt = java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.US)
-            fmt.timeZone = java.util.TimeZone.getTimeZone("UTC")
-            val hex = uninstallSha256Hex("abhyasos-deviceadmin-v1:" + uid.trim() + ":" + fmt.format(date))
-            val numeric = hex.substring(0, 8).toLong(16) % 1_000_000L
-            return String.format(java.util.Locale.US, "%06d", numeric)
-        }
-
-        private fun uninstallAdminComponent(): android.content.ComponentName? = null
-
-        private fun uninstallDevicePolicyManager() = null
-
         @JavascriptInterface
         fun isUninstallProtectionActive(): Boolean = false
 
@@ -1324,263 +1001,29 @@ class MainActivity : AppCompatActivity() {
 
         @JavascriptInterface
         fun enableUninstallProtection(adminPinHash: String, approvalUid: String) {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return
-            val cleanHash = adminPinHash.trim().lowercase(Locale.US)
-            if (!cleanHash.matches(Regex("^[0-9a-f]{64}$"))) return
-            val cleanUid = approvalUid.trim()
-            if (cleanUid.isNotEmpty() && !cleanUid.matches(Regex("^[a-zA-Z0-9_-]{1,128}$"))) return
-            runOnUiThread {
-                if (!isTrustedBridgeWebViewSync(hostWebView)) return@runOnUiThread
-                try {
-                    uninstallGuardPrefs()?.edit()
-                        ?.putString("admin_pin_hash", cleanHash)
-                        ?.putString("approval_uid", cleanUid)
-                        ?.apply()
-                } catch (_: Exception) {
-                    // Encrypted storage unavailable — still launch the admin consent flow.
-                }
-                val component = uninstallAdminComponent()
-                if (component != null) {
-                    val intent = android.content.Intent(
-                        android.app.admin.DevicePolicyManager.ACTION_ADD_DEVICE_ADMIN
-                    )
-                    intent.putExtra(
-                        android.app.admin.DevicePolicyManager.EXTRA_DEVICE_ADMIN,
-                        component
-                    )
-                    intent.putExtra(
-                        android.app.admin.DevicePolicyManager.EXTRA_ADD_EXPLANATION,
-                        "AbhyasOS uninstall protection: app uninstall karne ke liye " +
-                            "Admin/Parent Approval PIN ya Owner approval code lagega."
-                    )
-                    try {
-                        startActivity(intent)
-                    } catch (_: Exception) {
-                        // Consent screen unavailable on this device build.
-                    }
-                }
-            }
+            bridgeEnableUninstallProtection(hostWebView, adminPinHash, approvalUid)
         }
 
         @JavascriptInterface
-        fun requestAdminUninstallApproval(enteredPinOrToken: String): Boolean {
-            // Device Admin removed — uninstall protection via Device Admin is inactive.
-            return true
-        }
-
-        private fun showUninstallReleasedNotification() {
-            try {
-                val notificationManager = getSystemService(android.content.Context.NOTIFICATION_SERVICE)
-                    as android.app.NotificationManager
-                val channelId = "abhyasos_security"
-                if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O) {
-                    notificationManager.createNotificationChannel(
-                        android.app.NotificationChannel(
-                            channelId,
-                            "AbhyasOS Security",
-                            android.app.NotificationManager.IMPORTANCE_HIGH
-                        )
-                    )
-                }
-                val notification = androidx.core.app.NotificationCompat.Builder(this@MainActivity, channelId)
-                    .setSmallIcon(android.R.drawable.ic_dialog_info)
-                    .setContentTitle("🎓 Uninstall Protection Removed")
-                    .setContentText("Target completed / approved by Admin — you can now manage or uninstall AbhyasOS freely.")
-                    .setStyle(
-                        androidx.core.app.NotificationCompat.BigTextStyle().bigText(
-                            "Target completed / approved by Admin — uninstall protection has been removed. " +
-                                "You can now manage or uninstall the app freely."
-                        )
-                    )
-                    .setPriority(androidx.core.app.NotificationCompat.PRIORITY_HIGH)
-                    .setAutoCancel(true)
-                    .build()
-                notificationManager.notify(7301, notification)
-            } catch (_: Exception) {
-                // Notification permission may be denied — the in-app popup still shows.
-            }
-        }
-
-        private fun verifyServerUninstallApproval(): Boolean {
-            val user = GoogleSignInManager.currentUser(this@MainActivity) ?: return false
-            val uid = user.uid.trim()
-            if (!uid.matches(Regex("^[a-zA-Z0-9_-]{1,128}$"))) return false
-            val projectId = BuildConfig.FIREBASE_PROJECT_ID.trim()
-            if (projectId.isBlank()) return false
-            // Called from a background thread (releaseUninstallProtectionNatively);
-            // bridge the suspend token refresh with runBlocking on that worker thread.
-            val idToken = kotlinx.coroutines.runBlocking { GoogleSignInManager.ensureFreshIdToken(this@MainActivity) } ?: return false
-            val urlStr = "https://firestore.googleapis.com/v1/projects/$projectId/databases/(default)/documents/users/$uid/security_control/uninstall_lock"
-            val conn = (java.net.URL(urlStr).openConnection() as java.net.HttpURLConnection).apply {
-                requestMethod = "GET"
-                setRequestProperty("Authorization", "Bearer $idToken")
-                connectTimeout = 8000
-                readTimeout = 8000
-            }
-            return try {
-                if (conn.responseCode !in 200..299) return false
-                val text = conn.inputStream?.bufferedReader()?.use { it.readText() }.orEmpty()
-                val fields = org.json.JSONObject(text).optJSONObject("fields") ?: return false
-                val status = fields.optJSONObject("status")?.optString("stringValue").orEmpty()
-                status == "approved" || status == "admin_released"
-            } catch (_: Exception) {
-                false
-            } finally {
-                conn.disconnect()
-            }
-        }
+        fun requestAdminUninstallApproval(enteredPinOrToken: String): Boolean = true
 
         @JavascriptInterface
         fun releaseUninstallProtectionNatively() {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return
-            Thread {
-                val serverApproved = runCatching { verifyServerUninstallApproval() }.getOrDefault(false)
-                if (!serverApproved) return@Thread
-                runOnUiThread {
-                    if (!isTrustedBridgeWebViewSync(hostWebView)) return@runOnUiThread
-                    runCatching {
-                        // Device Admin removed — nothing to deactivate.
-                        showUninstallReleasedNotification()
-                        val envJson = buildExamEnvironmentStatusJson()
-                        dispatchNativeBridgeEvent("PROTECTION_STATE_CHANGED", envJson)
-                        broadcastJsEvent("if (typeof window.refreshDashboard === 'function') window.refreshDashboard();")
-                    }
-                }
-            }.start()
+            bridgeReleaseUninstallProtection(hostWebView)
         }
 
         @JavascriptInterface
-        fun getDigitalWellbeingReport(): String {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return "{}"
-            return try {
-                val shieldBlocked = buildSet {
-                    if (AppPreferences.isBlockInstaReelsEnabled(this@MainActivity)) {
-                        add("com.instagram.android")
-                    }
-                    if (AppPreferences.isBlockYtShortsEnabled(this@MainActivity) ||
-                        AppPreferences.isBlockYtEntertainmentEnabled(this@MainActivity)
-                    ) {
-                        add("com.google.android.youtube")
-                    }
-                }
-                DigitalWellbeingAnalyzer.buildReportJson(this@MainActivity, shieldBlocked)
-            } catch (_: Exception) {
-                "{}"
-            }
-        }
+        fun getDigitalWellbeingReport(): String = bridgeGetDigitalWellbeingReport(hostWebView)
 
         @JavascriptInterface
         fun getNativeFocusReport(): String = getDigitalWellbeingReport()
 
         @JavascriptInterface
-        fun getDeviceOemInfo(): String {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return "{}"
-            return try {
-                val manufacturer = android.os.Build.MANUFACTURER ?: ""
-                val brand = android.os.Build.BRAND ?: ""
-                val model = android.os.Build.MODEL ?: ""
-                val haystack = (manufacturer + " " + brand + " " + model).lowercase()
-                val pm = packageManager
-                fun storeInstalled(pkg: String): Boolean = try {
-                    pm.getPackageInfo(pkg, 0); true
-                } catch (_: Exception) {
-                    false
-                }
-                val (oemKey, storeName, storePackage) = when {
-                    haystack.contains("iqoo") || haystack.contains("vivo") ->
-                        Triple("vivo", "Vivo V-Appstore", "com.bbk.appstore")
-                    haystack.contains("xiaomi") || haystack.contains("redmi") || haystack.contains("poco") ->
-                        Triple("xiaomi", "Xiaomi GetApps", "com.xiaomi.mipicks")
-                    haystack.contains("samsung") ->
-                        Triple("samsung", "Samsung Galaxy Store", "com.sec.android.app.samsungapps")
-                    haystack.contains("oppo") || haystack.contains("realme") ||
-                        haystack.contains("oneplus") || haystack.contains("one plus") ->
-                        Triple(
-                            "oppo_realme_oneplus",
-                            "Oppo / Realme App Market",
-                            if (storeInstalled("com.heytap.market")) "com.heytap.market" else "com.oppo.market"
-                        )
-                    else -> Triple("indus", "Indus Appstore", "com.indus.appstore")
-                }
-                org.json.JSONObject().apply {
-                    put("manufacturer", manufacturer)
-                    put("brand", brand)
-                    put("model", model)
-                    put("oemKey", oemKey)
-                    put("storeName", storeName)
-                    put("storePackage", storePackage)
-                    put("storeInstalled", storeInstalled(storePackage))
-                    put("deepLink", "market://details?id=com.abhyasos.prep")
-                }.toString()
-            } catch (_: Exception) {
-                "{}"
-            }
-        }
+        fun getDeviceOemInfo(): String = bridgeGetDeviceOemInfo(hostWebView)
 
         @JavascriptInterface
         fun openOemStoreUpdate(storePackage: String, storeDeepLink: String) {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return
-            val allowedStorePackages = setOf(
-                "com.bbk.appstore",
-                "com.xiaomi.mipicks",
-                "com.sec.android.app.samsungapps",
-                "com.heytap.market",
-                "com.oppo.market",
-                "com.indus.appstore",
-                "com.android.vending"
-            )
-            val pkg = storePackage.trim().takeIf { it in allowedStorePackages }.orEmpty()
-            val rawLink = storeDeepLink.trim().take(300)
-            val parsedUri = runCatching { android.net.Uri.parse(rawLink) }.getOrNull()
-            val scheme = parsedUri?.scheme?.lowercase(Locale.US).orEmpty()
-            val host = parsedUri?.host?.lowercase(Locale.US).orEmpty()
-            val safeLink = when {
-                scheme == "market" && rawLink.startsWith("market://details?id=com.abhyasos", ignoreCase = true) -> rawLink
-                scheme == "https" && host in setOf(
-                    "play.google.com",
-                    "github.com",
-                    "apps.samsung.com",
-                    "appstore.indusos.com",
-                    "www.indusappstore.com",
-                    "indusappstore.com",
-                    "galaxystore.samsung.com"
-                ) -> rawLink
-                else -> "https://github.com/tanveer97082/AbhyasOs/releases"
-            }
-            runOnUiThread {
-                if (!isTrustedBridgeWebViewSync(hostWebView)) return@runOnUiThread
-                var opened = false
-                if (pkg.isNotEmpty()) {
-                    try {
-                        val intent = Intent(Intent.ACTION_VIEW, android.net.Uri.parse(safeLink))
-                        intent.setPackage(pkg)
-                        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-                        startActivity(intent)
-                        opened = true
-                    } catch (_: Exception) {
-                        opened = false
-                    }
-                }
-                if (!opened) {
-                    try {
-                        startActivity(
-                            Intent(Intent.ACTION_VIEW, android.net.Uri.parse(safeLink))
-                                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-                        )
-                    } catch (_: Exception) {
-                        try {
-                            startActivity(
-                                Intent(
-                                    Intent.ACTION_VIEW,
-                                    android.net.Uri.parse("https://github.com/tanveer97082/AbhyasOs/releases")
-                                ).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-                            )
-                        } catch (_: Exception) {
-                            // No handler available — GitHub OTA in-app remains the path.
-                        }
-                    }
-                }
-            }
+            bridgeOpenOemStoreUpdate(hostWebView, storePackage, storeDeepLink)
         }
 
         @JavascriptInterface
@@ -1595,52 +1038,7 @@ class MainActivity : AppCompatActivity() {
 
         @JavascriptInterface
         fun openPhoneFocusSettings() {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return
-            runOnUiThread {
-                if (!isTrustedBridgeWebViewSync(hostWebView)) return@runOnUiThread
-                var openedWellbeing = false
-                try {
-                    val focusIntent = Intent().setClassName(
-                        "com.google.android.apps.wellbeing",
-                        "com.google.android.apps.wellbeing.focusmode.ui.FocusModeActivity"
-                    )
-                    focusIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-                    startActivity(focusIntent)
-                    openedWellbeing = true
-                } catch (_: Exception) {
-                    openedWellbeing = try {
-                        val wellbeingIntent =
-                            packageManager.getLaunchIntentForPackage("com.google.android.apps.wellbeing")
-                        if (wellbeingIntent != null) {
-                            wellbeingIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-                            startActivity(wellbeingIntent)
-                            true
-                        } else {
-                            false
-                        }
-                    } catch (_: Exception) {
-                        false
-                    }
-                }
-                if (!openedWellbeing) {
-                    val fallbackActions = listOf(
-                        android.provider.Settings.ACTION_ZEN_MODE_PRIORITY_SETTINGS,
-                        android.provider.Settings.ACTION_USAGE_ACCESS_SETTINGS,
-                        android.provider.Settings.ACTION_SOUND_SETTINGS,
-                        android.provider.Settings.ACTION_SETTINGS
-                    )
-                    for (action in fallbackActions) {
-                        try {
-                            startActivity(
-                                Intent(action).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-                            )
-                            break
-                        } catch (_: Exception) {
-                            // Try the next native settings fallback.
-                        }
-                    }
-                }
-            }
+            bridgeOpenPhoneFocusSettings(hostWebView)
         }
 
         @JavascriptInterface
@@ -1820,13 +1218,15 @@ class MainActivity : AppCompatActivity() {
             if (cached.isNotBlank() && expiryMs > System.currentTimeMillis() + 60_000L) {
                 return cached
             }
-            return runCatching {
-                kotlinx.coroutines.runBlocking(kotlinx.coroutines.Dispatchers.IO) {
-                    kotlinx.coroutines.withTimeoutOrNull(4_000L) {
-                        GoogleSignInManager.ensureFreshIdToken(this@MainActivity)
-                    }.orEmpty()
-                }
-            }.getOrDefault(cached)
+            lifecycleScope.launch(Dispatchers.IO) {
+                runCatching { GoogleSignInManager.ensureFreshIdToken(this@MainActivity) }
+            }
+            return cached
+        }
+
+        @JavascriptInterface
+        fun getFirebaseIdTokenAsync(callbackId: String?) {
+            bridgeGetFirebaseIdTokenAsync(hostWebView, callbackId)
         }
 
         @JavascriptInterface
@@ -2014,10 +1414,7 @@ class MainActivity : AppCompatActivity() {
         @JavascriptInterface
         fun syncWidgetTargetProgress(doneCount: Int) {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return
-            val todayKey = java.text.SimpleDateFormat("yyyy-MM-dd", Locale.US).apply {
-                timeZone = java.util.TimeZone.getTimeZone("Asia/Kolkata")
-            }.format(java.util.Date())
-            AppPreferences.setWidgetTargetDoneCount(this@MainActivity, todayKey, doneCount.coerceIn(0, 100))
+            bridgeSyncWidgetTargetProgress(doneCount)
         }
 
         @JavascriptInterface
@@ -2302,9 +1699,26 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
+        fun isNetworkMetered(): Boolean {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return false
+            return ClassBundleManager.isActiveNetworkMetered(this@MainActivity)
+        }
+
+        @JavascriptInterface
         fun downloadClassBundle(bundleId: String?, baseUrl: String?, catalogVersion: String?, filesJson: String?) {
+            downloadClassBundle(bundleId, baseUrl, catalogVersion, filesJson, false)
+        }
+
+        @JavascriptInterface
+        fun downloadClassBundle(
+            bundleId: String?,
+            baseUrl: String?,
+            catalogVersion: String?,
+            filesJson: String?,
+            allowMetered: Boolean
+        ) {
             if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return
-            bridgeDownloadClassBundle(bundleId, baseUrl, catalogVersion, filesJson)
+            bridgeDownloadClassBundle(bundleId, baseUrl, catalogVersion, filesJson, allowMetered)
         }
 
         @JavascriptInterface
@@ -2402,36 +1816,7 @@ class MainActivity : AppCompatActivity() {
             onCancelled: (() -> Unit)? = null,
             action: () -> Unit
         ) {
-            if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) {
-                onCancelled?.invoke()
-                return
-            }
-            runOnUiThread {
-                if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) {
-                    onCancelled?.invoke()
-                    return@runOnUiThread
-                }
-                if (!GoogleSignInManager.isAdmin(this@MainActivity)) {
-                    showActionError("Admin access denied.")
-                    onCancelled?.invoke()
-                    return@runOnUiThread
-                }
-                confirmSensitiveBridgeAction(
-                    webView = hostWebView,
-                    requiredTabId = R.id.nav_dashboard,
-                    title = confirmTitle,
-                    message = confirmMessage,
-                    positiveLabel = positiveLabel,
-                    onCancelled = onCancelled
-                ) {
-                    if (GoogleSignInManager.isAdmin(this@MainActivity)) {
-                        action()
-                    } else {
-                        showActionError("Admin access denied.")
-                        onCancelled?.invoke()
-                    }
-                }
-            }
+            bridgeRunVerifiedAdminAction(hostWebView, confirmTitle, confirmMessage, positiveLabel, onCancelled, action)
         }
 
         @JavascriptInterface
@@ -2469,93 +1854,22 @@ class MainActivity : AppCompatActivity() {
 
         @JavascriptInterface
         fun setFeatureGrantJson(uid: String?, featureId: String?, mode: String?) {
-            val cleanUid = uid.orEmpty().trim()
-            val cleanFeat = featureId.orEmpty().trim()
-            val cleanMode = mode.orEmpty().trim().lowercase(Locale.US).ifBlank { "default" }
-            runVerifiedAdminAction(
-                confirmTitle = "Update Feature Access",
-                confirmMessage = "Set $cleanFeat to \"$cleanMode\" for this user?",
-                positiveLabel = "Confirm"
-            ) {
-                lifecycleScope.launch {
-                    AdminPanelManager.setFeatureGrant(this@MainActivity, cleanUid, cleanFeat, cleanMode)
-                }
-            }
+            bridgeSetFeatureGrantJson(hostWebView, uid, featureId, mode)
         }
 
         @JavascriptInterface
         fun requestOwnDataDeletion(reason: String?) {
-            runOnUiThread {
-                if (!isTrustedBridgeWebView(hostWebView, requiredTabId = R.id.nav_dashboard)) return@runOnUiThread
-                lifecycleScope.launch {
-                    val res = AdminPanelManager.requestOwnDataDeletion(this@MainActivity, reason.orEmpty())
-                    val payload = res.getOrElse {
-                        JSONObject().put(
-                            "ok", false
-                        ).put(
-                            "error",
-                            AdminPanelManager.formatFirestoreErrorForUi(it, "Deletion request failed.")
-                        ).toString()
-                    }
-                    if (!isFinishing && !isDestroyed) {
-                        broadcastJsEvent("if (window.onNativeDeletionRequestResult) window.onNativeDeletionRequestResult(${JSONObject.quote(payload)});")
-                    }
-                }
-            }
+            bridgeRequestOwnDataDeletion(hostWebView, reason)
         }
 
         @JavascriptInterface
         fun adminProcessDeletionRequest(targetUid: String?) {
-            val cleanUid = targetUid.orEmpty().trim()
-            runVerifiedAdminAction(
-                confirmTitle = "Process Data Deletion",
-                confirmMessage = "Permanently delete all cloud data for user $cleanUid?",
-                positiveLabel = "Delete All"
-            ) {
-                lifecycleScope.launch {
-                    val res = AdminPanelManager.processDeletionRequest(this@MainActivity, cleanUid)
-                    val payload = res.fold(
-                        onSuccess = { cnt ->
-                            JSONObject().put("ok", true).put("uid", cleanUid).put("deletedDocs", cnt).toString()
-                        },
-                        onFailure = { ex ->
-                            JSONObject().put("ok", false).put("uid", cleanUid)
-                                .put("error", AdminPanelManager.formatFirestoreErrorForUi(ex, "Deletion failed — kept in processing."))
-                                .toString()
-                        }
-                    )
-                    if (!isFinishing && !isDestroyed) {
-                        broadcastJsEvent("if (window.onNativeAdminDeletionResult) window.onNativeAdminDeletionResult(${JSONObject.quote(payload)});")
-                        bridgeAdminFetchDashboard()
-                    }
-                }
-            }
+            bridgeAdminProcessDeletionRequest(hostWebView, targetUid)
         }
 
         @JavascriptInterface
         fun adminRejectDeletionRequest(targetUid: String?) {
-            val cleanUid = targetUid.orEmpty().trim()
-            runVerifiedAdminAction(
-                confirmTitle = "Reject Deletion Request",
-                confirmMessage = "Mark deletion request for $cleanUid as rejected?",
-                positiveLabel = "Reject"
-            ) {
-                lifecycleScope.launch {
-                    val res = AdminPanelManager.rejectDeletionRequest(this@MainActivity, cleanUid)
-                    val payload = res.fold(
-                        onSuccess = { JSONObject().put("ok", true).put("uid", cleanUid).put("rejected", true).toString() },
-                        onFailure = { ex ->
-                            JSONObject().put("ok", false).put("uid", cleanUid)
-                                .put("error", AdminPanelManager.formatFirestoreErrorForUi(ex, "Reject failed."))
-                                .toString()
-                        }
-                    )
-                    if (!isFinishing && !isDestroyed) {
-                        broadcastJsEvent("if (window.onNativeAdminDeletionResult) window.onNativeAdminDeletionResult(${JSONObject.quote(payload)});")
-                        bridgeAdminFetchDashboard()
-                    }
-                }
-            }
+            bridgeAdminRejectDeletionRequest(hostWebView, targetUid)
         }
 
         @JavascriptInterface

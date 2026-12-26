@@ -302,6 +302,21 @@ export interface ModelPaper {
   longQuestions?: SubjectiveItem[];
 }
 
+export type ExamSectionId = 'A' | 'B' | 'C';
+
+export interface TestRules {
+  /** Positive marks awarded per counted correct MCQ (default 1; e.g. 4 for NEET/JEE). */
+  marksPerCorrect?: number;
+  /** Penalty subtracted per counted wrong MCQ (default 0; e.g. 1 for +4/-1). Never applied to skipped questions. */
+  negativeMark?: number;
+  /** Optional per-section time budgets in seconds (auto-locks and advances/submits at 0). */
+  sectionTimers?: Partial<Record<ExamSectionId, number>>;
+  /** Optional per-section BSEB choice caps (defaulting to session caps). */
+  choiceCap?: Partial<Record<ExamSectionId, number>>;
+  /** Whether post-submit analytics panels are rendered (default true). */
+  showAnalytics?: boolean;
+}
+
 export interface TestResultSummary {
   mcqEarned: number;
   mcqMax: number;
@@ -310,6 +325,10 @@ export interface TestResultSummary {
   mcqWrongCount?: number;
   mcqUnattemptedCount?: number;
   mcqIgnoredExtra?: number;
+  negativePenalty?: number;
+  marksPerCorrect?: number;
+  negativeMarkPerWrong?: number;
+  showAnalytics?: boolean;
   shortEarned: number;
   shortMax: number;
   shortAttemptedCount?: number;
@@ -389,6 +408,9 @@ export interface ActiveTestSession {
   returnToTab?: 'dashboard' | 'notes' | 'revision' | 'tests';
   omrBubbleMode?: boolean;
   omrLockedMcqs?: Record<number, boolean>;
+  rules?: TestRules;
+  sectionRemainingSec?: Partial<Record<ExamSectionId, number>>;
+  lockedSections?: Partial<Record<ExamSectionId, boolean>>;
   submitted: boolean;
   resultSummary: TestResultSummary | null;
 }

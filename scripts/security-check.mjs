@@ -115,6 +115,7 @@ function checkAndroidAndWebCode() {
   }
 
   const forbiddenPatterns = [
+    { re: /allowFileAccess\s*=\s*true/, msg: 'WebView allowFileAccess must remain false (use WebViewAssetLoader)' },
     { re: /allowUniversalAccessFromFileURLs\s*=\s*true/, msg: 'WebView allowUniversalAccessFromFileURLs must remain false' },
     { re: /allowFileAccessFromFileURLs\s*=\s*true/, msg: 'WebView allowFileAccessFromFileURLs must remain false' },
     { re: /MIXED_CONTENT_ALWAYS_ALLOW/, msg: 'WebView MIXED_CONTENT_ALWAYS_ALLOW is forbidden' },

@@ -17,7 +17,7 @@ import { esc } from '@shared/utils/mathSanitizer';
 
 export function renderGuardianConsentPromptModalHtml(
   state: Pick<AppState, 'fb'>,
-  ui: (en: string, hi: string) => string,
+  ui: (_en: string, _hi: string) => string,
 ): string {
   const p = state.fb.profile;
   if (!p || !p.uid || p.guardianConsentAt || hasLocalGuardianConsent(p.uid)) return '';

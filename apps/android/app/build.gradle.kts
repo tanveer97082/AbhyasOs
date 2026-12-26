@@ -114,10 +114,16 @@ android {
             useSupportLibrary = true
         }
 
-        // Single fat/universal APK for real phones only: both ARM ABIs in one APK.
-        // No x86 / x86_64 — those payloads are emulator-only and must never ship.
-        ndk {
-            abiFilters += listOf("arm64-v8a", "armeabi-v7a")
+        // Real phones only: arm64-v8a + armeabi-v7a split APKs plus universal fallback
+        // (configured in splits.abi below; x86/x86_64 emulator payloads are excluded).
+    }
+
+    splits {
+        abi {
+            isEnable = true
+            reset()
+            include("arm64-v8a", "armeabi-v7a")
+            isUniversalApk = true
         }
     }
 
@@ -206,6 +212,7 @@ android {
     packaging {
         jniLibs {
             pickFirsts += listOf("**/libc++_shared.so")
+            excludes += listOf("**/x86/**", "**/x86_64/**")
         }
         resources {
             excludes += listOf(
@@ -226,6 +233,7 @@ dependencies {
     implementation("androidx.webkit:webkit:1.12.1")
     implementation("androidx.activity:activity-ktx:1.9.3")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
+    implementation("androidx.profileinstaller:profileinstaller:1.4.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
 
     // Native Google Sign-In (Credential Manager) for Personal Cloud Vault identity,
@@ -281,7 +289,7 @@ val verifyBundledWebAssets by tasks.registering {
             "exam_portal.html",
             "portal/exam_portal.css",
             "portal/exam_portal.js",
-            "fonts/NotoNastaliqUrdu.ttf",
+            "fonts/NotoNastaliqUrdu.woff2",
             "notes_data/subjects_index.json"
         )
         requiredFiles.forEach { rel ->

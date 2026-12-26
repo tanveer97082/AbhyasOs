@@ -239,6 +239,8 @@ export interface OfficialEbookChapter {
 export interface OfficialEbookSubject {
   bookTitleHi: string;
   bookTitleEn: string;
+  mappingStatus?: 'verified' | 'needs-source' | string;
+  sourceNote?: string;
   chapters: OfficialEbookChapter[];
 }
 

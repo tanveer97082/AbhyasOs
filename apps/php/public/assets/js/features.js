@@ -500,16 +500,32 @@
         } else if (tab === 'ebooks' && d && d.subjects) {
           for (const [subjId, info] of Object.entries(d.subjects)) {
             const list = el('div', { class: 'stack' });
-            for (const ch of (info.chapters || []).slice(0, 16)) {
-              const hiUrl = safeUrl(ch.urlHi);
-              const enUrl = safeUrl(ch.urlEn);
+            const chapters = Array.isArray(info.chapters) ? info.chapters : [];
+            const needsSource = info.mappingStatus === 'needs-source' || chapters.length === 0;
+            if (needsSource) {
               list.appendChild(el('div', { class: 'row-item' },
-                el('span', { text: `Ch ${ch.ch}: ${lang === 'hi' ? (ch.titleHi || ch.titleEn || '') : (ch.titleEn || ch.titleHi || '')}` }),
-                el('div', { class: 'actions no-print' },
-                  hiUrl ? el('a', { class: 'btn btn-sm btn-ghost', href: hiUrl, target: '_blank', rel: 'noopener noreferrer', text: 'Hindi PDF' }) : null,
-                  enUrl ? el('a', { class: 'btn btn-sm', href: enUrl, target: '_blank', rel: 'noopener noreferrer', text: 'English PDF' }) : null
+                el('div', {},
+                  el('span', { class: 'badge', text: lang === 'hi' ? 'स्रोत प्रतीक्षारत' : 'Pending Source' }),
+                  el('p', {
+                    class: 'muted',
+                    text: info.sourceNote || (lang === 'hi'
+                      ? 'इस पाठ्यपुस्तक के सत्यापित अध्याय-वार आधिकारिक PDF अभी उपलब्ध नहीं हैं।'
+                      : 'Official per-chapter PDFs for this textbook are pending source verification.')
+                  })
                 )
               ));
+            } else {
+              for (const ch of chapters.slice(0, 16)) {
+                const hiUrl = safeUrl(ch.urlHi);
+                const enUrl = safeUrl(ch.urlEn);
+                list.appendChild(el('div', { class: 'row-item' },
+                  el('span', { text: `Ch ${ch.ch}: ${lang === 'hi' ? (ch.titleHi || ch.titleEn || '') : (ch.titleEn || ch.titleHi || '')}` }),
+                  el('div', { class: 'actions no-print' },
+                    hiUrl ? el('a', { class: 'btn btn-sm btn-ghost', href: hiUrl, target: '_blank', rel: 'noopener noreferrer', text: 'Hindi PDF' }) : null,
+                    enUrl ? el('a', { class: 'btn btn-sm', href: enUrl, target: '_blank', rel: 'noopener noreferrer', text: 'English PDF' }) : null
+                  )
+                ));
+              }
             }
             box.appendChild(el('div', { class: 'card notice-card stack' },
               el('h3', { text: lang === 'hi' ? (info.bookTitleHi || info.bookTitleEn || subjId) : (info.bookTitleEn || info.bookTitleHi || subjId) }),

@@ -8,14 +8,14 @@ import { esc } from '@shared/utils/mathSanitizer';
 
 export interface ShellModalsDeps {
   state: AppState;
-  ui: (en: string, hi: string) => string;
-  isSubjectEnabled: (subjectId: string) => boolean;
-  isFeatureActive: (featureId: AppFeatureId) => boolean;
+  ui: (_en: string, _hi: string) => string;
+  isSubjectEnabled: (_subjectId: string) => boolean;
+  isFeatureActive: (_featureId: AppFeatureId) => boolean;
   isNoticeAutofetchActive: () => boolean;
   getTotalUnreadNoticesCount: () => number;
   getDisplayStudentName: () => string;
   renderOemStoreUpdateButtonHtml: () => string;
-  formatFileBytes: (bytes: number) => string;
+  formatFileBytes: (_bytes: number) => string;
   getExamPackUiModule: () => typeof import('@shared/utils/examPackUiShared') | null;
   renderExamPackUiLoadingHtml: () => string;
   loadAttempts: () => AttemptRecord[];
@@ -24,7 +24,7 @@ export interface ShellModalsDeps {
 
 export function renderExamDayChecklistCardHtml(
   state: Pick<AppState, 'examDayChecklist'>,
-  ui: (en: string, hi: string) => string,
+  ui: (_en: string, _hi: string) => string,
 ): string {
   const items = [
     {
@@ -99,7 +99,7 @@ export function renderExamDayChecklistCardHtml(
 
 export function formatVersionMetaLine(
   state: Pick<AppState, 'appVersion'>,
-  ui: (en: string, hi: string) => string,
+  ui: (_en: string, _hi: string) => string,
 ): string {
   const v = state.appVersion;
   const parts: string[] = [];
@@ -333,7 +333,7 @@ export function renderPreExamIntegrityModalHtml(
     | 'examInstructionsAck'
     | 'examOfflineHelpVisible'
   >,
-  ui: (en: string, hi: string) => string,
+  ui: (_en: string, _hi: string) => string,
 ): string {
   if (state.tab === 'revision') return '';
   const s = state.pendingExamSession;

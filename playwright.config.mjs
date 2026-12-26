@@ -20,6 +20,6 @@ export default defineConfig({
     command: 'node tests/ci-static-server.mjs',
     url: 'http://127.0.0.1:4173/',
     reuseExistingServer: !process.env.CI,
-    timeout: 20_000,
+    timeout: 90_000,
   },
 });

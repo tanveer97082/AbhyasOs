@@ -9,9 +9,7 @@
 
 ## Table of Contents
 
-- [Part 1 — Immediate Sync, CI & Repo Hygiene (Pending)](#part-1--immediate-sync-ci--repo-hygiene-pending)
 - [Part 2 — Android App (`apps/android/`) Improvement Plan (Level-by-Level)](#part-2--android-app-appsandroid-improvement-plan-level-by-level)
-- [Part 3 — Web (`apps/web/`) & Portal (`apps/portal/`) Improvement Plan](#part-3--web-appsweb--portal-appsportal-improvement-plan)
 - [Part 4 — PHP Portal (`apps/php/`) Verification & Deployment](#part-4--php-portal-appsphp-verification--deployment)
 - [Part 5 — Content Enrichment & Phase 10 Missing Items](#part-5--content-enrichment--phase-10-missing-items)
 - [Part 6 — Permanent Reference](#part-6--permanent-reference)
@@ -22,17 +20,6 @@
   - [6.5 Design Grammar & Active Theme Palettes](#65-design-grammar--active-theme-palettes)
   - [6.6 Syllabus, Content Catalog & Exam Feed Reference](#66-syllabus-content-catalog--exam-feed-reference)
   - [6.7 Open Owner Checks, Environment Blockers & Non-Goals](#67-open-owner-checks-environment-blockers--non-goals)
-
----
-
-## Part 1 — Immediate Sync, CI & Repo Hygiene (Pending)
-
-1. **Merge `php-sync` → `main` & confirm CI green:**
-   - Confirm `.github/workflows/build-apk.yml` passes (especially Android Gradle compile/lint for the new `src/debug` & `src/release` `AppCheckInstaller.kt` files).
-2. **Add GitHub Actions CI job for `apps/php/` & `services/content-api/`:**
-   - Currently `verify-local.mjs` runs PHP JS syntax + `verify-php-data.php` locally, but `.github/workflows/build-apk.yml` (or a new `.github/workflows/php-ci.yml`) has **zero** `php -l` sweep across `apps/php/**/*.php` and zero `services/content-api/` type/smoke check.
-3. **Clean up unused root helper file if obsolete:**
-   - Verify whether `abhyasos-logo-1x1.html` is still needed or can be deleted (keep `abhyasos-logo-512.png`/`.svg` used by `README.md`).
 
 ---
 
@@ -95,39 +82,15 @@
 
 ---
 
-## Part 3 — Web (`apps/web/`) & Portal (`apps/portal/`) Improvement Plan
-
-1. **Modularize `apps/portal/portalRuntime.js` (21,012 lines + `portal.css` 5,477 lines):**
-   - Mirror the exact modular split completed on `apps/web/src/main.ts` (33k → 4,978 lines): extract UI builders, CBT grading/session helpers, notes reader helpers, and event binders into ES modules compiled by `scripts/build-portal.mjs`. Gate each step with `sync-and-manifest.mjs --check` + `test-portal-boot.mjs`.
-2. **Break down remaining oversized TypeScript / CSS files:**
-   - `packages/shared/utils/examPackUiShared.ts` (3,232 lines), `apps/web/src/ui/firebaseCloudEvents.ts` (2,747 lines), and `apps/web/src/styles/04..08-*.css` (2,500–3,200 lines each).
-3. **ESLint warning burn-down (post-ignore fix):**
-   - Audit and fix remaining `no-unused-vars` warnings across `apps/` and `packages/` so warnings stay near 0.
-4. **Optional CSS `@layer` migration (deferred):**
-   - Use `@layer base, components, state, a11y;` (keep `00-tokens-and-themes.css` unlayered so portal CSS stays identical). Gate strictly on automated per-theme screenshot diffs (15 themes × web + portal).
-5. **Boot performance follow-up (web SPA):**
-   - Consider moving `subjects_index.json` (308 KB) off critical signed-out boot path and trimming unnecessary gate re-renders on async boot updates.
-
----
-
 ## Part 4 — PHP Portal (`apps/php/`) Verification & Deployment
 
 *Local Phases 0–5 parity and Phases 0–3 device optimization are implemented (including rebuilt `dist/` and passing `verify-php-data.php` 4/4). Remaining:*
 
-1. **Run Multi-Viewport Device Verification Suite (Playwright + Chromium against `php -S`):**
-   - `320×568`: zero horizontal overflow on all 14 routes; topbar fits; modals scrollable; KaTeX/tables scroll inside cards.
-   - `360×800` & `390×844` (`hasTouch: true`): inputs `font-size >= 16px` (no iOS zoom); touch targets `>= 44px`; CBT setup collapses & mobile palette drawer works.
-   - `844×390` (landscape phone): `.bottom-nav` hidden, compact topbar preserves content height.
-   - `768×1024` & `1024×768`: balanced 2-col grids & nav transitions.
-   - `1280×800` & `1600×900`: `.notes-prose <= 960px`, `.all-mcqs-grid` 2 columns.
-   - Slow 3G + 4× CPU + Offline check: `/dashboard` does NOT fetch `notes-reader.js`/`cbt-engine.js`/`katex.min.js`; opened chapter renders offline; `/api/auth/me` NOT cached in SW.
-   - `media: 'print'`: CBT result `<h2>` visible, no clipped `.card` blocks, `body.print-bw` without `filter: grayscale()`.
-2. **Oracle Cloud Free Tier Deployment & Cutover (Phase 6):**
+1. **Oracle Cloud Free Tier Deployment & Cutover (Phase 6):**
    - Set production `server_name`, PHP-FPM socket (`php8.3-fpm.sock` on Ubuntu 24.04), `application/manifest+json` gzip type, Cloudflare `set_real_ip_from` + `CF-Connecting-IP` in `deploy/nginx-abhyasos.conf`.
    - Production `.env`: `APP_ENV=production`, strong `JWT_SECRET`, `INVITE_BASE_URL`, `CORS_ALLOWED_ORIGINS`, `TRUST_CF_HEADER=0`, `PASSWORD_RESET_DEV_RETURN_TOKEN=0`.
    - Enable daily backup cron (`deploy/backup-db.sh`), Cloudflare DNS proxied `A` record, SSL **Full (Strict)** Origin Certificate.
    - Live smoke test: `/api/health`, login/logout (`Secure; HttpOnly; SameSite=Lax`), CSRF, chapter load, CBT submit, team invite, and Android API integration decision (offline APK assets → Oracle `/api/*` recommended).
-3. **Optional modular split of `apps/php/public/assets/js/admin.js` (2,112 lines) and `core.js` (1,979 lines)** as PHP features expand.
 
 ---
 
@@ -136,14 +99,7 @@
 ### 5.1 Notes & Question Enrichment Remaining Work
 *Guardrail: R2 (`/api/content/*`) is canonical; `apps/web/public/notes_data/` and `apps/android/.../assets/notes_data/` stay core-only (1.3 MB).*
 
-- **Immediate Live R2 Batch** (requires `$TMPDIR/notes-publish` + admin `FIREBASE_ID_TOKEN`):
-  1. `node scripts/retag-question-topics.mjs --dir "$TMPDIR/notes-publish" --dry-run --report /tmp/retag-r2.json` (then apply without `--dry-run`)
-  2. `node scripts/normalize-content-schema.mjs --dir "$TMPDIR/notes-publish"`
-  3. `node scripts/audit-content-quality.mjs --dir "$TMPDIR/notes-publish" --out /tmp/audit-r2-after.json`
-  4. `BUNDLE_SOURCE_DIR="$TMPDIR/notes-publish" node scripts/build-bundle-index.mjs` → `PUBLISH_SOURCE_DIR="$TMPDIR/notes-publish" node scripts/publish-r2.mjs` → `npm run verify:content -- --live`
-- **Phase 1 remaining gaps:** Root Class 12 BSEB languages (`english/` 31, `hindi/` 31, `urdu/` 22 — 84 files missing `fullNotesHtml`, 175/175 MCQs missing `explanation`/`questionEn`); `root_phys` (28 MCQ, 6 SQ, 3 LQ missing EN); `model_papers` (1,012 MCQ, 302 SQ missing EN; normalize `lq` `answer` → `answerPoints`).
 - **Phase 2 (Class 10 & 12 boards):** Deepen notes from ~3 KB → **12k–20k chars/lang** + replace **84% templated MCQs** (11,647/13,870) and **83% templated SQs** (2,487/2,997) with real board-style questions, diagrams, and `expected2027`.
-- **Phase 3 (`practice_bank`):** Expand **15 thin files (<30 Qs):** `physics6–10`, `chemistry6–10`, `biology6–10` → 60–80 Qs each; honest non-PYQ `year`/tag metadata.
 - **Phase 4 (Class 11, 9, 6–8):** Wave A (Class 11 Science/Math 56 ch, 10k–16k), Wave B (Class 11 Arts/Lang 162 ch), Wave C (Class 9 118 ch, 8k–12k), Wave D (Class 6–8 325 ch, 5k–8k).
 - **Phase 5 (`neet_jee_bank`):** 39,584 Qs (76.8% combinatorial stems) → add `stemClusterId`/`qualityTier` (soft-demote drills), add **Physics (1,200+)** & **Math (1,200+)** solved numericals + **Biology (800+)** NCERT exception traps + optional `solutionSteps`.
 - **Safety rules:** Additive backward-compatible keys only; **zero fabricated PYQ years**; XSS-safe sanitized HTML/SVG; keep clean `$TMPDIR/notes-raw` backup; publish in isolated waves.
@@ -152,11 +108,7 @@
 
 | Phase | Item | Status / Action |
 |---|---|---|
-| **10B** | Seed-shrink integrity live check | Run `npm run verify:content -- --live` and confirm `missing=0 stale=0`; keep `tests/fixtures/notes_data` < 30 MB |
-| **10C** | Class 11 missing ebook maps (`hindibseb11`, `englishbseb11`) | ⏳ Blocked on official BSEB PDFs/chapter lists (never guess — use `{ "mappingStatus": "needs-source", "chapters": [] }` if unverified) |
-| **10D** | CBSE Class 11 **Urdu Elective (003)** | ⏳ Blocked on official rationalised syllabus/chapter list (never fabricate chapters) |
-| **10E** | Level 3 strict exam engine + analytics | Build `TestRules` (`negativeMark`, `sectionTimers`, `choiceCap`, `showAnalytics`), shared `scoreExamAttempt()` (BSEB choice cap → wrong penalty → never penalize skipped), per-section auto-submit timers, review screen, `scripts/test-exam-scoring.mjs`, + 1 e2e test |
-| **10F** | Playwright auth emulator (remove 2 `test.fixme`) | Add `emulators.auth` (9099) + `firestore` (8080) to `services/firebase/firebase.json`, test-only `VITE_USE_AUTH_EMULATOR=1`, seed `ci_student_1`/`ci_admin_1`, un-fixme `tests/e2e-glitch-scan.spec.mjs:537,570` |
+| **10D** | CBSE Class 11 **Urdu Elective (003)** | ⏳ `urducb11` is verified Urdu Core (303, *Nai Awaz*). CBSE 2025–26 `Urdu_Elective_SrSec_2025-26.pdf` (003) & NCERT `kuga101..122` / `kuku101..115` PDFs verified HTTP 200, but NCERT `kuga1ps.pdf`/`kuku1ps.pdf` TOCs use legacy non-Unicode glyph encodings — blocked on authoritative 1-to-1 chapter-title mapping (never fabricate chapters) |
 | **10G** | Full release rehearsal | Run `npm run verify`, `npm run verify:content -- --live`, `npm run test:e2e`, and CI APK/Release |
 
 ---
@@ -223,7 +175,7 @@
 | `services/content-api/` | Cloudflare Worker (R2 API + WhatsApp OTP) |
 | `services/firebase/` | `firestore.rules`, `firebase.json`, emulator tests |
 | `scripts/` | Build, sync, audit, publish, verify, security scripts |
-| `bundles/index.json` | Canonical R2 class-bundle catalog (`v2026.12.25-3`) |
+| `bundles/index.json` | Canonical R2 class-bundle catalog (`v2026.12.25-5`) |
 | `update_router.json` | OEM app-update router config |
 
 **Generated (do NOT hand-edit):** `apps/web/dist/`, `apps/web/public/notes_data/` (core-only mirror), `apps/android/app/src/main/assets/notes_data/` (core-only mirror), `apps/android/app/src/main/assets/portal/exam_portal.{js,css}`, `apps/php/public/assets/{js,css}/dist/`.
@@ -240,7 +192,7 @@
 - **Class 11 Dual-Board Sets:**
   - `CBSE11`: `*cb11` (PCMB shared NCERT + Aaroh/Vitan Hindi, Hornbill/Snapshots English, Nai Awaz Urdu 18 ch).
   - `BSEB11`: `*bseb11` (PCMB shared + Digant-1 Hindi 27 ch, Rainbow-1 English 32 ch, BSEB Urdu 12 ch).
-  - Note: No authentic board PYQs for Class 11 (labelled `NCERT` / `NCERT Exemplar`). `hindibseb11` & `englishbseb11` lack public static PDF URLs.
+  - Note: No authentic board PYQs for Class 11 (labelled `NCERT` / `NCERT Exemplar`). `hindibseb11` & `englishbseb11` carry explicit `mappingStatus: "needs-source"`, `chapters: []` in `official_ebooks.json` (BSTBPC lists Draft partial/combined files only; BEPC e-LOTS has no static chapter PDFs), handled gracefully across Web/Portal/PHP/Android.
 - **Class 12 CBSE (`*cb12`) & Humanities (`history/politicalscience/economics` 11–12):**
   - Filtered rationalised NCERT sets for PCMB + authored `hindicb12` (16), `englishcb12` (15), `urducb12` (13). Humanities: 72 chapters across 6 board-neutral IDs (`scripts/generate-class12-cbse.mjs`, `scripts/generate-humanities.mjs`).
 - **Under-10th India Competition Tracks (11 Exam Packs):**
@@ -258,6 +210,6 @@
   1. Confirm Cloudflare Worker secrets `META_WHATSAPP_TOKEN` & `META_WHATSAPP_PHONE_ID` (`wrangler secret list`) if WhatsApp OTP is used.
   2. Run 1 manual browser TTL test for expired IDB/CacheStorage refetching from Worker/R2.
   3. Confirm Cloudflare Pages Compression (Brotli + Gzip) stays enabled in dashboard.
-  4. Provide official PDFs/chapter lists for `hindibseb11`, `englishbseb11`, and CBSE Class 11 `Urdu Elective (003)` (if available).
+  4. Provide per-chapter official PDFs for `hindibseb11` / `englishbseb11` (beyond BSTBPC Draft files), and verified 1-to-1 chapter-title mapping for CBSE Class 11 `Urdu Elective (003)` (*Gulistan-e-Adab* `kuga101..122` & *Khayaban-e-Urdu* `kuku101..115`, whose `kuga1ps.pdf`/`kuku1ps.pdf` TOCs use legacy glyph encodings).
 - **Termux Sandbox Blockers (must run on desktop/CI):** Firestore emulator (needs JDK 21+; Termux has JDK 17), Android Gradle compile/lint/APK/Robolectric tests (no Android SDK; Robolectric native runtime lacks aarch64), Cloudflare `wrangler` deploy (`workerd` unsupported on Android).
 - **Explicit Non-Goals:** Re-bundling 164–188 MB `notes_data` into APK/repo; fabricating PYQ years or unverified Urdu/BSEB chapters; Firestore → D1 migration; re-enabling retired content OTA signing; hardcoded test auth tokens in production.

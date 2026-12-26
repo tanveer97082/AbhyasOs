@@ -1,55 +1,60 @@
-/* Screen chrome only. Paper dimensions and live-exam colour modes are independent. */
-@media screen {
-  .app-shell .top-bar {
-    min-height: calc(56px + env(safe-area-inset-top, 0px));
-    background: var(--topbar-bg);
-    color: var(--topbar-ink);
+@layer components {
+  /* Screen chrome only. Paper dimensions and live-exam colour modes are independent. */
+  @media screen {
+    .app-shell .top-bar {
+      min-height: calc(56px + env(safe-area-inset-top, 0px));
+      background: var(--topbar-bg);
+      color: var(--topbar-ink);
+    }
+    .main-viewport .portal-wrap {
+      width: 100%;
+      max-width: 960px;
+      margin-inline: auto;
+      padding: 16px 16px 32px;
+    }
+    .nav-drawer-panel { width: min(280px, 100vw); }
+    .drawer-study-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .drawer-study-grid .nav-drawer-item { justify-content: flex-start; margin: 0; }
+    .nav-drawer-backdrop, .modal-backdrop, .notice-drawer-backdrop { background-color: rgb(0 0 0 / 50%); }
+    .main-viewport :is(.panel-card, .mastery-card, .dash-analytics-card, .dash-mastery-unified-card),
+    .settings-modal .settings-card, .notice-drawer-body .notice-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: var(--shadow-card);
+    }
+    .main-viewport .cbt-q-card { border-radius: 16px; padding: 16px; }
+    .app-shell :is(.btn, .nav-drawer-item, .cbt-radio-card, .modal-close, .subhdr-icon-btn) { min-height: 48px; }
+    .app-shell :is(.modal-close, .subhdr-icon-btn) { min-width: 48px; }
+    .app-shell .btn { border-radius: 10px; }
+    .app-shell .btn-primary { background: var(--brand); color: var(--brand-ink); }
+    .app-shell .fb-input { background: var(--bg-elevated); color: var(--ink); padding: 12px; border: 1px solid var(--border-subtle); border-radius: 10px; }
+    .modal-backdrop :is(.modal-card, .settings-modal, .print-modal), .notice-drawer-card { border-radius: 20px; }
+    .modal-backdrop { align-items: center; }
+    :focus-visible { outline-color: var(--accent-spark); }
+    .dash-hero { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 16px; padding: 16px; box-shadow: var(--shadow-card); margin-bottom: 12px; }
+    .dash-hero h2 { margin: 0; font-size: 20px; color: var(--text-primary); }
+    .dash-hero p { margin: 4px 0 0; font-size: 14px; color: var(--text-secondary); }
+    .dash-hero-streak { min-height: 48px; padding: 12px 16px; border-radius: 999px; border: 1px solid var(--border-subtle); background: var(--badge-bg); color: var(--ink); font-weight: 800; }
+    .dash-quick-actions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: 12px; }
+    .dash-quick-actions button { min-height: 48px; padding: 12px 8px; border-radius: 10px; border: 1px solid var(--border-subtle); background: var(--bg-elevated); color: var(--ink); font-weight: 700; }
+    .reader-meta-line { margin-top: 6px; font-size: 12px; color: var(--text-secondary); }
+    .main-viewport :is(.subhdr-sticky, .notes-subhdr-sticky) { background: var(--topbar-bg); color: var(--topbar-ink); }
+    .app-shell :is(.topbar-xp-btn, .topbar-streak-btn, .topbar-target-btn, .topbar-leaderboard-btn, .topbar-admin-btn, .topbar-menu-btn) { min-height: 48px; min-width: 48px; }
+    .settings-collapse-btn { margin-left: auto; min-width: 48px; min-height: 48px; background: transparent; border: none; color: var(--text-secondary); font-size: 16px; cursor: pointer; flex-shrink: 0; }
+    .settings-modal .settings-card.settings-collapsed > *:not(.settings-card-head) { display: none !important; }
   }
-  .main-viewport .portal-wrap {
-    width: 100%;
-    max-width: 960px;
-    margin-inline: auto;
-    padding: 16px 16px 32px;
+  @media screen and (max-width: 430px) {
+    .main-viewport .portal-wrap { max-width: 720px; }
+    .modal-backdrop { align-items: flex-end; padding-inline: 0; padding-bottom: 0; }
+    .dash-quick-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .modal-backdrop :is(.modal-card, .settings-modal, .print-modal) { width: 100%; border-radius: 20px 20px 0 0; }
   }
-  .nav-drawer-panel { width: min(280px, 100vw); }
-  .drawer-study-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-  .drawer-study-grid .nav-drawer-item { justify-content: flex-start; margin: 0; }
-  .nav-drawer-backdrop, .modal-backdrop, .notice-drawer-backdrop { background-color: rgb(0 0 0 / 50%); }
-  .main-viewport :is(.panel-card, .mastery-card, .dash-analytics-card, .dash-mastery-unified-card),
-  .settings-modal .settings-card, .notice-drawer-body .notice-item {
-    background: var(--bg-card);
-    border: 1px solid var(--border-subtle);
-    border-radius: 16px;
-    padding: 16px;
-    box-shadow: var(--shadow-card);
-  }
-  .main-viewport .cbt-q-card { border-radius: 16px; padding: 16px; }
-  .app-shell :is(.btn, .nav-drawer-item, .cbt-radio-card, .modal-close, .subhdr-icon-btn) { min-height: 48px; }
-  .app-shell :is(.modal-close, .subhdr-icon-btn) { min-width: 48px; }
-  .app-shell .btn { border-radius: 10px; }
-  .app-shell .btn-primary { background: var(--brand); color: var(--brand-ink); }
-  .app-shell .fb-input { background: var(--bg-elevated); color: var(--ink); padding: 12px; border: 1px solid var(--border-subtle); border-radius: 10px; }
-  .modal-backdrop :is(.modal-card, .settings-modal, .print-modal), .notice-drawer-card { border-radius: 20px; }
-  .modal-backdrop { align-items: center; }
-  :focus-visible { outline-color: var(--accent-spark); }
-  .dash-hero { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 16px; padding: 16px; box-shadow: var(--shadow-card); margin-bottom: 12px; }
-  .dash-hero h2 { margin: 0; font-size: 20px; color: var(--text-primary); }
-  .dash-hero p { margin: 4px 0 0; font-size: 14px; color: var(--text-secondary); }
-  .dash-hero-streak { min-height: 48px; padding: 12px 16px; border-radius: 999px; border: 1px solid var(--border-subtle); background: var(--badge-bg); color: var(--ink); font-weight: 800; }
-  .dash-quick-actions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: 12px; }
-  .dash-quick-actions button { min-height: 48px; padding: 12px 8px; border-radius: 10px; border: 1px solid var(--border-subtle); background: var(--bg-elevated); color: var(--ink); font-weight: 700; }
-  .reader-meta-line { margin-top: 6px; font-size: 12px; color: var(--text-secondary); }
-  .main-viewport :is(.subhdr-sticky, .notes-subhdr-sticky) { background: var(--topbar-bg); color: var(--topbar-ink); }
-  .app-shell :is(.topbar-xp-btn, .topbar-streak-btn, .topbar-target-btn, .topbar-leaderboard-btn, .topbar-admin-btn, .topbar-menu-btn) { min-height: 48px; min-width: 48px; }
-  .settings-collapse-btn { margin-left: auto; min-width: 48px; min-height: 48px; background: transparent; border: none; color: var(--text-secondary); font-size: 16px; cursor: pointer; flex-shrink: 0; }
-  .settings-modal .settings-card.settings-collapsed > *:not(.settings-card-head) { display: none !important; }
 }
-@media screen and (max-width: 430px) {
-  .main-viewport .portal-wrap { max-width: 720px; }
-  .modal-backdrop { align-items: flex-end; padding-inline: 0; padding-bottom: 0; }
-  .dash-quick-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .modal-backdrop :is(.modal-card, .settings-modal, .print-modal) { width: 100%; border-radius: 20px 20px 0 0; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .nav-drawer-panel, .nav-drawer-backdrop { transition: none; }
+
+@layer a11y {
+  @media (prefers-reduced-motion: reduce) {
+    .nav-drawer-panel, .nav-drawer-backdrop { transition: none; }
+  }
 }

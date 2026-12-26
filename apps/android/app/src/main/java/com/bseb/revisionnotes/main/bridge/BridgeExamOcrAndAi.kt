@@ -11,7 +11,6 @@ import android.widget.Toast
 import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withContext
 import org.json.JSONArray
 import org.json.JSONObject
@@ -167,17 +166,24 @@ internal fun MainActivity.bridgeApplyOtaUpdate() {
     }
 }
 
-internal fun MainActivity.bridgeDownloadClassBundle(bundleId: String?, baseUrl: String?, catalogVersion: String?, filesJson: String?) {
+internal fun MainActivity.bridgeDownloadClassBundle(
+    bundleId: String?,
+    baseUrl: String?,
+    catalogVersion: String?,
+    filesJson: String?,
+    allowMetered: Boolean = false
+) {
     val host = this
     val safeBundleId = bundleId.orEmpty().trim()
     if (safeBundleId.isBlank()) return
     lifecycleScope.launch(Dispatchers.IO) {
         val result = ClassBundleManager.downloadBundle(
-            host,
-            safeBundleId,
-            baseUrl.orEmpty().trim(),
-            catalogVersion.orEmpty().trim(),
-            filesJson.orEmpty()
+            context = host,
+            bundleId = safeBundleId,
+            baseUrl = baseUrl.orEmpty().trim(),
+            catalogVersion = catalogVersion.orEmpty().trim(),
+            filesJson = filesJson.orEmpty(),
+            allowMetered = allowMetered
         ) { done, total, bytesDone, failed, path ->
             val payload = JSONObject().apply {
                 put("done", done)

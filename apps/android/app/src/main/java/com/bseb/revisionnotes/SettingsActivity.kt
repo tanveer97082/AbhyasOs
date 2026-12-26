@@ -1,33 +1,19 @@
 package com.bseb.revisionnotes
 
-import android.content.ContentValues
-import android.content.Intent
-import android.content.res.ColorStateList
 import android.content.res.Configuration
-import android.graphics.Color
-import android.net.Uri
 import android.os.Bundle
-import android.os.Environment
-import android.provider.MediaStore
 import android.provider.Settings
-import android.text.InputType
 import android.util.Log
 import android.view.View
-import android.widget.EditText
 import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.content.ContextCompat
-import androidx.core.view.WindowInsetsControllerCompat
 import androidx.lifecycle.lifecycleScope
 import com.bseb.revisionnotes.databinding.ActivitySettingsBinding
-import com.google.android.material.button.MaterialButton
-import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.io.File
-import java.io.OutputStreamWriter
 
 /**
  * Compact, Multi-Theme Settings screen for AbhyasOS:
@@ -159,10 +145,17 @@ class SettingsActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         AppPreferences.applyNightMode(AppPreferences.getThemeMode(this))
         super.onCreate(savedInstanceState)
+        SystemBarInsets.enableEdgeToEdgeForTheme(this)
         CrashLog.install(this)
         binding = ActivitySettingsBinding.inflate(layoutInflater)
         setContentView(binding.root)
-        SystemBarInsets.apply(window, binding.settingsRoot, binding.settingsTopBar, binding.settingsContent)
+        SystemBarInsets.apply(
+            window = window,
+            root = binding.settingsRoot,
+            header = binding.settingsTopBar,
+            bottomInsetView = binding.settingsContent,
+            applyImeToBottomView = true
+        )
 
         binding.btnSettingsBack.setOnClickListener { runUiSafely("Return to dashboard") { finish() } }
         binding.cardStudyPrefs.tvStudentNameLbl.visibility = View.GONE

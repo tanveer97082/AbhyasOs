@@ -142,7 +142,6 @@ export function triggerNativeOrBrowserPrint(jobTitle = 'AbhyasOS_Report'): void 
   window.print();
 }
 
-// eslint-disable-next-line no-unused-vars -- retained for bridge-audit invocation coverage of openInternetPanel
 export function callNativeOpenInternetPanel(): boolean {
   const bridge = getNativeBridge();
   if (!bridge) return false;
@@ -165,7 +164,6 @@ export function callNativeOpenInternetPanel(): boolean {
   return false;
 }
 
-// eslint-disable-next-line no-unused-vars -- retained for bridge-audit invocation coverage of toggleDndMode
 export function callNativeToggleDnd(): boolean {
   const bridge = getNativeBridge();
   if (!bridge) return false;
@@ -227,7 +225,7 @@ export function callNativeSyncCountdownWidget(payload: {
 export function createWebPdfViewerAdapter(deps: {
   state: Pick<AppState, 'inAppPdfViewer' | 'settings'>;
   renderApp: () => void;
-  ui: (en: string, hi: string) => string;
+  ui: (_en: string, _hi: string) => string;
 }): PdfViewerHostAdapter {
   return {
     getViewer: () => deps.state.inAppPdfViewer as InAppPdfViewerState | null,
@@ -253,7 +251,7 @@ export async function openInAppPdfViewer(
 
 export function renderInAppPdfModalHtml(
   state: Pick<AppState, 'inAppPdfViewer'>,
-  ui: (en: string, hi: string) => string,
+  ui: (_en: string, _hi: string) => string,
 ): string {
   return renderInAppPdfModalHtmlShared(state.inAppPdfViewer, ui);
 }
@@ -261,7 +259,7 @@ export function renderInAppPdfModalHtml(
 export function triggerPinCountdownWidget(
   state: Pick<AppState, 'profileToastText' | 'settingsToastText'>,
   targetToast: 'profile' | 'settings',
-  ui: (en: string, hi: string) => string,
+  ui: (_en: string, _hi: string) => string,
   renderApp: () => void,
 ): void {
   const res = callNativePinCountdownWidget();
@@ -290,7 +288,7 @@ export function triggerPinCountdownWidget(
 export function explainConceptOfflineAasanBhasha(
   rawText: string,
   medium: StudyMedium,
-  containsUrduScript: (text: string) => boolean,
+  containsUrduScript: (_text: string) => boolean,
 ): string {
   const clean = rawText.replace(/\s+/g, ' ').trim();
   const q = clean.toLowerCase();
@@ -397,7 +395,7 @@ export async function openFormulaPocketSheet(
       | 'subjectCache'
     >;
     renderApp: () => void;
-    ensureSubjectLoaded: (subjectId: string) => Promise<SubjectFull>;
+    ensureSubjectLoaded: (_subjectId: string) => Promise<SubjectFull>;
   },
   subjectId?: string,
   unitId = 'all',
@@ -458,63 +456,63 @@ export function createNativeNoticeFetcher(
 export interface NativeAiCallbacksDeps {
   state: AppState;
   renderApp: () => void;
-  ui: (en: string, hi: string) => string;
-  openModal: (id: TopBarSheetId) => void;
-  openLeaderboardModal: (scope?: LeaderboardScope, eventId?: string) => void;
-  openFormulaPocketSheet: (subjectId?: string, unitId?: string) => Promise<void>;
+  ui: (_en: string, _hi: string) => string;
+  openModal: (_id: TopBarSheetId) => void;
+  openLeaderboardModal: (_scope?: LeaderboardScope, _eventId?: string) => void;
+  openFormulaPocketSheet: (_subjectId?: string, _unitId?: string) => Promise<void>;
   loadCompletedChapters: () => Record<string, number>;
-  saveBookmarks: (bm: ChapterBookmark[]) => void;
+  saveBookmarks: (_bm: ChapterBookmark[]) => void;
   loadBookmarks: () => ChapterBookmark[];
   loadAnalytics: () => AppState['analytics'];
   persistAnalytics: () => void;
   closeAllTopBarSheets: () => void;
-  warmRevisionAssets: (subjectId: string) => void;
-  ensureSubjectLoaded: (subjectId: string) => Promise<SubjectFull>;
+  warmRevisionAssets: (_subjectId: string) => void;
+  ensureSubjectLoaded: (_subjectId: string) => Promise<SubjectFull>;
   getPracticeSetsCatalog: () => PracticeCatalogItem[];
-  buildSessionFromCatalogItem: (item: PracticeCatalogItem, modeOverride?: PracticeMode) => Promise<ActiveTestSession>;
+  buildSessionFromCatalogItem: (_item: PracticeCatalogItem, _modeOverride?: PracticeMode) => Promise<ActiveTestSession>;
   buildQuestionPoolSession: (
-    subjectId: string,
-    chapterIds: number[],
-    mcqLimit: number,
-    shortLimit: number,
-    longLimit: number,
-    durationMin: number,
-    officialPattern: boolean,
-    difficultyFilter?: DifficultyMode,
-    practiceMode?: PracticeMode,
-    customTitle?: string,
+    _subjectId: string,
+    _chapterIds: number[],
+    _mcqLimit: number,
+    _shortLimit: number,
+    _longLimit: number,
+    _durationMin: number,
+    _officialPattern: boolean,
+    _difficultyFilter?: DifficultyMode,
+    _practiceMode?: PracticeMode,
+    _customTitle?: string,
   ) => Promise<ActiveTestSession>;
-  requestLaunchExamSession: (session: ActiveTestSession, bypassPreCheck?: boolean) => void;
-  saveSettings: (s: AppState['settings']) => void;
-  applyDocumentTheme: (mode: ThemeMode, accent: string, scale: number, notifyNative?: boolean) => void;
-  isUrduSubjectId: (id: string) => boolean;
+  requestLaunchExamSession: (_session: ActiveTestSession, _bypassPreCheck?: boolean) => void;
+  saveSettings: (_s: AppState['settings']) => void;
+  applyDocumentTheme: (_mode: ThemeMode, _accent: string, _scale: number, _notifyNative?: boolean) => void;
+  isUrduSubjectId: (_id: string) => boolean;
   sanitizeEnabledSubjects: (
-    raw: unknown,
-    fallbackLang: ActiveLanguageSubject,
-    classLevel: string,
-    board11: string,
+    _raw: unknown,
+    _fallbackLang: ActiveLanguageSubject,
+    _classLevel: string,
+    _board11: string,
   ) => string[];
   stopCbtTimer: () => void;
-  stopCbtVoiceDictation: (silent?: boolean) => void;
+  stopCbtVoiceDictation: (_silent?: boolean) => void;
   exitExamLockShield: () => void;
   handleGoogleMasterSignOut: () => Promise<void>;
-  maybeTriggerLiveTestPopup: (comm: LiveCommunityState, forceOpen?: boolean) => void;
+  maybeTriggerLiveTestPopup: (_comm: LiveCommunityState, _forceOpen?: boolean) => void;
   requestLeaderboardRefresh: () => void;
-  recordExamFocusViolation: (reason?: string) => void;
+  recordExamFocusViolation: (_reason?: string) => void;
   advanceChapterPodcastItem: () => void;
-  saveDownloadedEbooks: (map: Record<string, boolean>) => void;
-  appendDictatedTranscriptToDraft: (cbId: string, transcript: string) => void;
-  containsUrduScript: (text: string) => boolean;
-  getEffectiveCbtLang: (subjectId: string) => 'hi' | 'en' | 'both';
+  saveDownloadedEbooks: (_map: Record<string, boolean>) => void;
+  appendDictatedTranscriptToDraft: (_cbId: string, _transcript: string) => void;
+  containsUrduScript: (_text: string) => boolean;
+  getEffectiveCbtLang: (_subjectId: string) => 'hi' | 'en' | 'both';
   evaluateSingleSubjectiveQuestion: (
-    t: ActiveTestSession,
-    kind: 'short' | 'long',
-    idx: number,
-    useEnSubj: boolean,
-    autoRouteWeak: boolean,
-    respectManualScore?: boolean,
+    _t: ActiveTestSession,
+    _kind: 'short' | 'long',
+    _idx: number,
+    _useEnSubj: boolean,
+    _autoRouteWeak: boolean,
+    _respectManualScore?: boolean,
   ) => unknown;
-  recalculateSubmittedSummary: (t: ActiveTestSession) => void;
+  recalculateSubmittedSummary: (_t: ActiveTestSession) => void;
 }
 
 let aiCallbacksRegistered = false;

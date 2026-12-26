@@ -1,11 +1,13 @@
 package com.bseb.revisionnotes
 
+import android.content.ComponentCallbacks2
 import android.content.Context
 import androidx.test.core.app.ApplicationProvider
 import com.google.android.material.bottomnavigation.BottomNavigationView
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -88,11 +90,34 @@ class AppLaunchSmokeTest {
         assertNotNull("BottomNavigationView must be present on launch", bottomNav)
         assertEquals(4, bottomNav.menu.size())
 
+        // Lazy WebView creation: only default dashboard tab WebView boots on cold launch.
+        assertNotNull("dashboardWebView must boot lazily at startup", activity.dashboardWebView)
+        assertNull("notesWebView must remain null until reader opens", activity.notesWebView)
+        assertNull("revisionWebView must remain null until revision tab opens", activity.revisionWebView)
+        assertNull("testsWebView must remain null until tests tab opens", activity.testsWebView)
+
+        // Predictive back: disabled at Dashboard root so Android 14+ back-to-home animation works,
+        // enabled whenever user navigates into another tab or sub-level.
+        assertFalse("Back callback must be disabled at Dashboard root", activity.backPressedCallback?.isEnabled == true)
+
         bottomNav.selectedItemId = R.id.nav_notes
+        assertTrue("Back callback must be enabled on Notes tab", activity.backPressedCallback?.isEnabled == true)
+        assertNull("notesWebView remains null on A4 subject grid", activity.notesWebView)
         bottomNav.selectedItemId = R.id.nav_revision
+        assertTrue("Back callback must be enabled on Revision tab", activity.backPressedCallback?.isEnabled == true)
+        assertNotNull("revisionWebView boots lazily when revision tab is visited", activity.revisionWebView)
         bottomNav.selectedItemId = R.id.nav_tests
+        assertTrue("Back callback must be enabled on Tests tab", activity.backPressedCallback?.isEnabled == true)
+        assertNotNull("testsWebView boots lazily when tests tab is visited", activity.testsWebView)
         bottomNav.selectedItemId = R.id.nav_dashboard
+        assertFalse("Back callback must disable again upon returning to Dashboard root", activity.backPressedCallback?.isEnabled == true)
         assertFalse(activity.isFinishing)
+
+        // Memory trim pressure releases inactive tab WebViews while preserving active tab WebView.
+        activity.onTrimMemory(ComponentCallbacks2.TRIM_MEMORY_RUNNING_LOW)
+        assertNotNull("Active dashboardWebView should remain alive during moderate trim", activity.dashboardWebView)
+        assertNull("Inactive revisionWebView should be released on memory trim", activity.revisionWebView)
+        assertNull("Inactive testsWebView should be released on memory trim", activity.testsWebView)
 
         controller.pause().stop().destroy()
     }

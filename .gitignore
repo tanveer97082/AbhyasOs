@@ -15,6 +15,7 @@ release-apks/
 # Preview runner build outputs & local secrets
 node_modules/
 dist/
+.dist-e2e/
 .DS_Store
 *.log
 .env

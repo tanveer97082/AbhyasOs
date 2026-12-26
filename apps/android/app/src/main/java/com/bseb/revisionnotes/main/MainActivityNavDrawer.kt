@@ -1,113 +1,32 @@
 package com.bseb.revisionnotes
 
-import android.Manifest
 import android.annotation.SuppressLint
 import android.app.Dialog
-import android.app.DownloadManager
-import android.app.NotificationChannel
-import android.app.NotificationManager
-import android.app.PendingIntent
-import android.content.BroadcastReceiver
-import android.content.ContentValues
-import android.content.Context
 import android.content.Intent
-import android.content.IntentFilter
-import android.content.pm.PackageManager
 import android.content.res.ColorStateList
-import android.content.res.Configuration
-import android.graphics.Bitmap
-import android.graphics.Canvas
 import android.graphics.Color
-import android.graphics.ColorMatrix
-import android.graphics.ColorMatrixColorFilter
-import android.graphics.Paint
-import android.graphics.RectF
 import android.graphics.Typeface
 import android.graphics.drawable.ColorDrawable
 import android.graphics.drawable.GradientDrawable
-import android.graphics.pdf.PdfRenderer
-import android.app.ActivityManager
-import android.appwidget.AppWidgetManager
-import android.content.ComponentName
-import android.graphics.BitmapFactory
-import java.io.ByteArrayOutputStream
-import android.net.ConnectivityManager
-import android.net.NetworkCapabilities
 import android.net.Uri
-import android.os.Bundle
-import android.os.Environment
-import android.os.ParcelFileDescriptor
-import android.provider.MediaStore
+import android.os.Build
 import android.provider.Settings
-import android.speech.RecognitionListener
-import android.speech.RecognizerIntent
-import android.speech.SpeechRecognizer
-import android.text.Editable
-import android.text.InputType
-import android.text.TextWatcher
-import android.util.Base64
-import android.util.Log
 import android.util.TypedValue
 import android.view.Gravity
-import android.view.HapticFeedbackConstants
-import android.view.MotionEvent
 import android.view.View
-import android.view.ViewGroup
 import android.view.Window
 import android.view.WindowManager
-import android.view.animation.OvershootInterpolator
-import android.webkit.JavascriptInterface
-import android.webkit.WebResourceRequest
-import android.webkit.WebResourceResponse
-import android.webkit.WebSettings
-import android.webkit.WebView
-import android.webkit.WebViewClient
-import android.widget.CheckBox
-import android.widget.CompoundButton
-import android.widget.EditText
 import android.widget.FrameLayout
-import android.widget.HorizontalScrollView
-import android.widget.ImageView
 import android.widget.LinearLayout
-import android.widget.ProgressBar
 import android.widget.ScrollView
-import android.widget.SeekBar
 import android.widget.TextView
 import android.widget.Toast
-import androidx.activity.OnBackPressedCallback
-import androidx.activity.result.contract.ActivityResultContracts
-import androidx.appcompat.app.AppCompatActivity
-import androidx.core.app.NotificationCompat
-import androidx.core.app.NotificationManagerCompat
-import androidx.core.content.ContextCompat
-import androidx.core.content.FileProvider
-import androidx.core.view.WindowInsetsCompat
-import androidx.core.view.WindowInsetsControllerCompat
+import androidx.core.view.WindowCompat
 import androidx.lifecycle.lifecycleScope
-import androidx.webkit.WebSettingsCompat
-import androidx.webkit.WebViewFeature
-import com.bseb.revisionnotes.databinding.DialogPrintStudioBinding
-import com.bseb.revisionnotes.databinding.DialogSearchablePickerBinding
-import com.google.android.material.bottomsheet.BottomSheetDialog
 import com.google.android.material.button.MaterialButton
-import com.google.android.material.button.MaterialButtonToggleGroup
-import com.google.android.material.card.MaterialCardView
-import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.google.android.material.switchmaterial.SwitchMaterial
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.runBlocking
-import kotlinx.coroutines.withContext
 import org.json.JSONArray
-import org.json.JSONObject
-import java.io.BufferedInputStream
-import java.io.ByteArrayInputStream
-import java.io.File
-import java.io.FileOutputStream
-import java.net.HttpURLConnection
-import java.net.URL
-import java.util.Locale
 import kotlin.math.roundToInt
 
 
@@ -117,7 +36,7 @@ internal fun MainActivity.showNavigationDrawerDialog() {
     if (isFinishing || isDestroyed) return
     navDrawerDialog?.takeIf { it.isShowing }?.dismiss()
     if (dashboardWebViewReady) {
-        binding.dashboardWebView.evaluateJavascript(
+        dashboardWebView?.evaluateJavascript(
             "if (window.closeAllPortalModals) { window.closeAllPortalModals(); if (window.refreshDashboard) window.refreshDashboard(); }",
             null
         )
@@ -497,7 +416,7 @@ internal fun MainActivity.showNavigationDrawerDialog() {
             switchTab(R.id.nav_tests)
             if (testsWebViewReady) {
                 pendingOpenTestHistoryHub = false
-                binding.testsWebView.evaluateJavascript(
+                testsWebView?.evaluateJavascript(
                     "if (typeof window.openTestHistoryHub === 'function') window.openTestHistoryHub();",
                     null
                 )
@@ -750,7 +669,12 @@ internal fun MainActivity.showNavigationDrawerDialog() {
     dialog.window?.apply {
         setLayout(WindowManager.LayoutParams.MATCH_PARENT, WindowManager.LayoutParams.MATCH_PARENT)
         setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
-        statusBarColor = Color.TRANSPARENT
+        WindowCompat.setDecorFitsSystemWindows(this, false)
+        SystemBarInsets.applyDisplayCutoutMode(this)
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.VANILLA_ICE_CREAM) {
+            @Suppress("DEPRECATION")
+            statusBarColor = Color.TRANSPARENT
+        }
     }
     // Smooth 60fps compositor slide-in from left
     drawerPanel.translationX = -drawerWidth.toFloat()
@@ -761,8 +685,10 @@ internal fun MainActivity.showNavigationDrawerDialog() {
     }
     dialog.setOnDismissListener {
         navDrawerDialog = null
+        updateBackCallbackState()
     }
     navDrawerDialog = dialog
+    updateBackCallbackState()
     dialog.show()
 }
 

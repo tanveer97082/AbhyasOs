@@ -1,10 +1,13 @@
 /* Theme color variables & editorial serif rules live in ./00-tokens-and-themes.css */
 
+@layer base {
 :focus-visible {
   outline: 2px solid var(--brand-topbar, #0ea5e9);
   outline-offset: 2px;
 }
+}
 
+@layer components {
 html[data-theme="midnight"] .top-bar,
 html[data-theme="navy"] .top-bar,
 html[data-theme="midnight"] .bottom-nav,
@@ -440,9 +443,9 @@ html[data-theme="high-contrast"] .tree-ch-btn:hover {
 .theme-radio-row.active {
   border-color: var(--brand);
 }
+}
 
-
-
+@layer base {
 * {
   box-sizing: border-box;
 }
@@ -456,7 +459,9 @@ html, body {
   font-family: 'Noto Sans Devanagari', 'Inter', system-ui, -apple-system, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
+}
 
+@layer components {
 /* ==================== APP SHELL ==================== */
 .app-shell {
   display: flex;
@@ -769,7 +774,9 @@ mark.notes-search-mark.current {
   justify-content: center;
   padding: calc(14px + env(safe-area-inset-top, 0px)) 14px calc(14px + env(safe-area-inset-bottom, 0px));
 }
+}
 
+@layer state {
 html.overlay-scroll-lock,
 body.overlay-scroll-lock {
   overflow: hidden !important;
@@ -779,7 +786,9 @@ body.overlay-scroll-lock {
 body.overlay-scroll-lock .main-viewport {
   overflow: hidden !important;
 }
+}
 
+@layer components {
 .modal-backdrop.open {
   display: flex;
 }
@@ -888,12 +897,16 @@ body.overlay-scroll-lock .main-viewport {
   border-color: var(--brand);
   color: var(--brand-ink);
 }
+}
 
+@layer state {
 .opt-chip-btn:disabled {
   opacity: 0.42;
   cursor: not-allowed;
 }
+}
 
+@layer components {
 .slider-row {
   display: flex;
   align-items: center;
@@ -2314,6 +2327,7 @@ html[data-theme="amoled"] .dash-utility-bar {
   background: var(--warn);
   border-color: var(--warn);
   color: #FFFFFF;
+}
 }
 
 /* ==================== INLINE A4 PRINT CONTROL BAR ==================== */

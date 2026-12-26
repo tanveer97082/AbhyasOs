@@ -96,19 +96,23 @@ export function renderNotesTabHtml(deps: NotesTabDeps): string {
               .map((s) => {
                 const catSub = state.ebooksCatalog?.subjects?.[s.id];
                 const chList = catSub?.chapters || [];
+                const needsSource = catSub?.mappingStatus === 'needs-source' || (Boolean(catSub) && chList.length === 0);
                 const rationalizedCount = chList.filter((c) => c.bsebRationalized).length;
                 const displayTitle = formatSubjectDisplayName(s);
                 const bookTitle = catSub ? (isEn ? catSub.bookTitleEn : catSub.bookTitleHi) : s.subtitleHindi;
+                const metaLabel = needsSource
+                  ? ui('Official PDFs pending source', 'आधिकारिक PDF स्रोत प्रतीक्षारत')
+                  : `${uiCount(chList.length, 'Chapter', 'Chapters', 'अध्याय')}${rationalizedCount > 0 ? ` · +${rationalizedCount} BSEB` : ''}`;
                 return `
                   <button type="button" class="notes-sub-card" data-ebook-pick-subject="${esc(s.id)}">
                     <div>
-                      <div class="notes-sub-code">${esc(s.shortCode)} · ${ui('Official PDF', 'आधिकारिक PDF')}</div>
+                      <div class="notes-sub-code">${esc(s.shortCode)} · ${needsSource ? ui('Source Pending', 'स्रोत प्रतीक्षारत') : ui('Official PDF', 'आधिकारिक PDF')}</div>
                       <div class="notes-sub-name">${esc(displayTitle)}</div>
                       <div style="font-size:11.2px;color:var(--muted);margin-top:2px;">${esc(bookTitle)}</div>
                     </div>
                     <div class="notes-sub-progress-wrap">
                       <div class="notes-sub-meta">
-                        <span>${uiCount(chList.length, 'Chapter', 'Chapters', 'अध्याय')}${rationalizedCount > 0 ? ` · +${rationalizedCount} BSEB` : ''}</span>
+                        <span>${metaLabel}</span>
                         <span style="color:var(--brand);font-weight:800;">›</span>
                       </div>
                     </div>

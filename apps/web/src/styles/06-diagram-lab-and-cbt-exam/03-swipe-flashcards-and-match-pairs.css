@@ -1,0 +1,337 @@
+/* ==================== SWIPEABLE FLASHCARD MODE ==================== */
+@layer components {
+.fc-swipe-wrap {
+  position: relative;
+  width: 100%;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.fc-swipe-card-shell {
+  position: relative;
+  width: 100%;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.24s ease;
+}
+
+/* Promote to its own layer only while it is actually moving. */
+.fc-swipe-card-shell.is-dragging,
+.fc-swipe-card-shell.fly-right,
+.fc-swipe-card-shell.fly-left {
+  will-change: transform, opacity;
+}
+
+.fc-swipe-card-shell.is-dragging {
+  transition: none !important;
+  cursor: grabbing;
+}
+
+.fc-swipe-card-shell.fly-right {
+  transform: translate3d(125%, -14px, 0) rotate(14deg) !important;
+  opacity: 0 !important;
+  pointer-events: none;
+}
+
+.fc-swipe-card-shell.fly-left {
+  transform: translate3d(-125%, -14px, 0) rotate(-14deg) !important;
+  opacity: 0 !important;
+  pointer-events: none;
+}
+
+.fc-swipe-stamp {
+  position: absolute;
+  top: 14px;
+  z-index: 6;
+  padding: 5px 11px;
+  border-radius: 8px;
+  font-size: 11.5px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  pointer-events: none;
+  opacity: 0;
+  transform: scale(0.92);
+  transition: opacity 0.1s ease, transform 0.1s ease;
+  direction: ltr !important;
+}
+
+.fc-swipe-stamp.stamp-right {
+  left: 14px;
+  border: 2px solid #059669;
+  background: rgba(16, 185, 129, 0.14);
+  color: #047857;
+}
+
+.fc-swipe-stamp.stamp-left {
+  right: 14px;
+  border: 2px solid #D97706;
+  background: rgba(245, 158, 11, 0.16);
+  color: #B45309;
+}
+
+html[data-theme="amoled"] .fc-swipe-stamp.stamp-right,
+html[data-theme="navy"] .fc-swipe-stamp.stamp-right,
+html[data-theme="forest"] .fc-swipe-stamp.stamp-right {
+  color: #6EE7B7;
+  border-color: #10B981;
+  background: rgba(16, 185, 129, 0.22);
+}
+
+html[data-theme="amoled"] .fc-swipe-stamp.stamp-left,
+html[data-theme="navy"] .fc-swipe-stamp.stamp-left,
+html[data-theme="forest"] .fc-swipe-stamp.stamp-left {
+  color: #FCD34D;
+  border-color: #F59E0B;
+  background: rgba(245, 158, 11, 0.22);
+}
+
+.fc-swipe-gesture-hint {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11.2px;
+  font-weight: 700;
+  color: var(--muted);
+  margin: 0 2px 8px;
+  direction: ltr !important;
+}
+
+.fc-swipe-gesture-hint .hint-left {
+  color: var(--warn, #B45309);
+}
+
+.fc-swipe-gesture-hint .hint-right {
+  color: var(--ok, #059669);
+}
+
+/* Chapter Terminology Swipeable Flashcard Modal */
+.ch-fc-modal-panel {
+  max-width: 560px;
+  width: min(94vw, 560px);
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  border-radius: 18px;
+  overflow: hidden;
+  direction: ltr;
+}
+
+.ch-fc-modal-body {
+  padding: 14px 16px 18px;
+  overflow-y: auto;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ch-fc-deck-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.ch-fc-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.ch-fc-filter-btn {
+  min-height: 36px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle, var(--border));
+  background: var(--bg-elevated, var(--bg));
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 11.6px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.ch-fc-filter-btn.active {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #FFFFFF;
+}
+
+.ch-fc-progress-track {
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--border-subtle, var(--border));
+  overflow: hidden;
+}
+
+.ch-fc-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--brand), #10B981);
+  transition: width 220ms ease;
+}
+
+.ch-fc-stage {
+  position: relative;
+  width: 100%;
+  padding: 6px 0 4px;
+}
+
+.ch-fc-stage .fc-scene {
+  margin: 0;
+}
+
+.ch-fc-stage .fc-card {
+  min-height: 250px;
+}
+
+.ch-fc-stage .fc-face {
+  padding: 20px 18px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.ch-fc-stage .fc-body {
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.62;
+  color: var(--ink);
+  margin: 14px 0;
+}
+
+.ch-fc-stage .urdu-text .fc-body,
+.fc-scene.urdu-text .fc-body,
+.fc-scene.rtl-urdu .fc-body {
+  font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', 'Nafees Web Naskh', serif !important;
+  font-size: 18px !important;
+  line-height: 2.2 !important;
+  word-spacing: 2px !important;
+  text-align: right !important;
+}
+
+.ch-fc-controls {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 8px;
+  margin-top: 4px;
+  direction: ltr;
+}
+
+.ch-fc-action-btn {
+  min-height: 46px;
+  border-radius: 12px;
+  border: 1.5px solid var(--border-subtle, var(--border));
+  background: var(--bg-elevated, var(--bg));
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 12.8px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+}
+
+.ch-fc-action-btn:active {
+  transform: scale(0.97);
+}
+
+.ch-fc-action-btn.revise {
+  border-color: rgba(217, 119, 6, 0.45);
+  background: rgba(245, 158, 11, 0.1);
+  color: var(--warn, #B45309);
+}
+
+.ch-fc-action-btn.known {
+  border-color: rgba(5, 150, 105, 0.45);
+  background: rgba(16, 185, 129, 0.12);
+  color: var(--ok, #059669);
+}
+
+.ch-fc-action-btn.flip {
+  padding: 8px 14px;
+  color: var(--brand-dark, var(--ink));
+}
+
+.ch-fc-done-box {
+  text-align: center;
+  padding: 26px 16px;
+  border-radius: 16px;
+  border: 1.5px solid var(--border-subtle, var(--border));
+  background: var(--bg-elevated, var(--bg));
+}
+}
+
+@layer a11y {
+@media (prefers-reduced-motion: reduce) {
+  .fc-card,
+  .fc-swipe-card-shell,
+  .ch-fc-progress-fill {
+    transition: none !important;
+  }
+}
+}
+
+@layer state {
+/* ==================== FINAL HIGH-SPECIFICITY MATCH PAIRS & DIAGRAM PIN MATCH STATES ==================== */
+html body button.match-item.selected,
+html[data-theme] body button.match-item.selected,
+html body button.diag-slot-btn.is-selected,
+html[data-theme] body button.diag-slot-btn.is-selected,
+html body button.diag-match-pill.is-selected,
+html[data-theme] body button.diag-match-pill.is-selected {
+  background: rgba(59, 130, 246, 0.22) !important;
+  border: 2px solid #3b82f6 !important;
+  color: inherit !important;
+  opacity: 1 !important;
+}
+
+html body button.match-item.matched,
+html body button.match-item.matched:disabled,
+html[data-theme] body button.match-item.matched,
+html[data-theme] body button.match-item.matched:disabled,
+html body button.diag-slot-btn.is-matched,
+html body button.diag-slot-btn.is-matched:disabled,
+html[data-theme] body button.diag-slot-btn.is-matched,
+html[data-theme] body button.diag-slot-btn.is-matched:disabled,
+html body button.diag-match-pill.is-matched,
+html body button.diag-match-pill.is-matched:disabled,
+html[data-theme] body button.diag-match-pill.is-matched,
+html[data-theme] body button.diag-match-pill.is-matched:disabled {
+  background: #10b981 !important;
+  border: 2px solid #059669 !important;
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+html body button.match-item.matched *,
+html body button.diag-slot-btn.is-matched *,
+html body button.diag-match-pill.is-matched * {
+  color: #ffffff !important;
+}
+
+html body button.match-item.wrong,
+html[data-theme] body button.match-item.wrong,
+html body button.diag-slot-btn.is-wrong-shake,
+html[data-theme] body button.diag-slot-btn.is-wrong-shake,
+html body button.diag-match-pill.is-wrong-shake,
+html[data-theme] body button.diag-match-pill.is-wrong-shake {
+  background: #ef4444 !important;
+  border: 2px solid #dc2626 !important;
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+}
+

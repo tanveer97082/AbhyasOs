@@ -6,7 +6,7 @@
  *      Hindi/English/Urdu files differ per board.
  *  - android assets notes_data/practice_bank/<id>.json      (extra practice MCQs per subject)
  *  - appends 14 subjects (*cb11, *bseb11) to subjects_index.json
- *  - adds class11 keys to official_ebooks.json (NCERT chapter PDFs; BSEB Hindi/English books have no verified public PDF URLs, so those two subjects are skipped there)
+ *  - adds class11 keys to official_ebooks.json (NCERT chapter PDFs; BSEB Hindi/English books have no verified per-chapter public PDF URLs, so they emit explicit `mappingStatus: "needs-source"` with `chapters: []`)
  * Run sync afterwards (`npm run sync:android`) to mirror assets -> public/ + OTA manifest.
  * Idempotent: re-running replaces previous class11 (incl. legacy *11) entries/files.
  */
@@ -359,7 +359,15 @@ for (const subject of ALL_SUBJECTS) {
     c: summaries,
     ...(subject.lang === 'rtl' ? { l: 'ur' } : {}),
   });
-  if (!subject.noEbook) {
+  if (subject.noEbook) {
+    ebookSubjects[subject.id] = {
+      bookTitleHi: `${subject.nameHi} — ${subject.subtitleHi}`,
+      bookTitleEn: `${subject.nameEn} — ${subject.subtitleEn}`,
+      mappingStatus: 'needs-source',
+      sourceNote: `Official per-chapter static PDFs for BSEB Class 11 (${subject.fileDir === 'bseb-hindi' ? 'Digant Part-1' : 'Rainbow Part-1'}) are pending verification (BSTBPC lists Draft partial/combined files only; BEPC e-LOTS has no static chapter PDFs).`,
+      chapters: [],
+    };
+  } else {
     const chapters = [];
     subject.chapters.forEach((raw, idx) => {
       const pdf = pdfFor(subject, idx + 1);

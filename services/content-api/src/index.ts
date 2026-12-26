@@ -363,7 +363,7 @@ async function handlePublish(request: Request, env: Env): Promise<Response> {
   if (cache && typeof cache.delete === 'function') {
     for (const cand of readCandidates(key)) {
       try {
-        await cache.delete(`https://abhyasos-content.internal/${cand}`);
+        await cache.delete(internalCacheKey(cand));
       } catch {
         // ignore cache purge errors
       }
@@ -374,6 +374,16 @@ async function handlePublish(request: Request, env: Env): Promise<Response> {
     { ok: true, key, etag: obj.httpEtag || obj.etag, size: obj.size, contentVersion: String(Date.now()) },
     withCors(),
   );
+}
+
+function internalCacheKey(key: string): string {
+  return `https://abhyasos-content.internal/v2/${key}`;
+}
+
+function formatEtag(obj: Pick<R2ObjectLike, 'httpEtag' | 'etag'>): string {
+  const raw = obj.httpEtag || (obj.etag ? `"${obj.etag.replace(/"/g, '')}"` : '');
+  if (!raw) return '';
+  return raw.startsWith('"') || raw.startsWith('W/"') ? raw : `"${raw}"`;
 }
 
 async function handleGet(
@@ -389,11 +399,32 @@ async function handleGet(
   const isHead = request.method === 'HEAD';
   const range = isHead ? undefined : parseRange(request.headers.get('Range'));
   const cache = (globalThis as { caches?: { default?: CacheLike } }).caches?.default;
-  const cacheKey = `https://abhyasos-content.internal/${candidates[0]}`;
+  const cacheKey = internalCacheKey(candidates[0]);
 
   if (!isHead && !range && cache) {
     const hit = await cache.match(cacheKey).catch(() => undefined);
-    if (hit) return new Response(hit.body, { status: hit.status, headers: withCors(hit.headers) });
+    if (hit) {
+      let stale = false;
+      try {
+        let headObj: R2ObjectLike | null = null;
+        for (const key of candidates) {
+          headObj = await env.CONTENT.head(key);
+          if (headObj) break;
+        }
+        if (headObj) {
+          const liveEtag = formatEtag(headObj);
+          const cachedEtag = hit.headers.get('ETag') ?? '';
+          if (liveEtag && liveEtag !== cachedEtag) {
+            stale = true;
+          }
+        }
+      } catch {
+        // R2 head failed — fall back to serving cached response (zero egress bytes)
+      }
+      if (!stale) {
+        return new Response(hit.body, { status: hit.status, headers: withCors(hit.headers) });
+      }
+    }
   }
 
   let obj: R2ObjectLike | null = null;
@@ -411,12 +442,18 @@ async function handleGet(
 
   const headers = withCors();
   headers.set('Content-Type', serveContentType(usedKey, obj.httpMetadata?.contentType));
-  headers.set('Cache-Control', 'public, max-age=86400, stale-while-revalidate=604800');
+  const isBundleIndex = usedKey === 'notes_data/bundles/index.json' || usedKey === 'bundles/index.json';
+  headers.set(
+    'Cache-Control',
+    isBundleIndex
+      ? 'public, max-age=300, stale-while-revalidate=600'
+      : 'public, max-age=86400, stale-while-revalidate=604800',
+  );
   headers.set('X-Content-Type-Options', 'nosniff');
   headers.set('Content-Security-Policy', "default-src 'none'; sandbox");
   headers.set('Accept-Ranges', 'bytes');
-  const etag = obj.httpEtag || (obj.etag ? `"${obj.etag.replace(/"/g, '')}"` : '');
-  if (etag) headers.set('ETag', etag.startsWith('"') ? etag : `"${etag}"`);
+  const etag = formatEtag(obj);
+  if (etag) headers.set('ETag', etag);
   if (obj.uploaded) headers.set('Last-Modified', obj.uploaded.toUTCString());
 
   let status = 200;

@@ -947,11 +947,15 @@ export function renderEbooksSubpageHtml(
   const isEn = state.settings.studyMedium === 'en';
   const subjectTitle = sub ? formatSubjectDisplayName(sub) : subjectId;
   const chapters = catalogSub?.chapters || [];
+  const needsSource = catalogSub?.mappingStatus === 'needs-source' || (Boolean(state.ebooksCatalog) && chapters.length === 0);
+  const sourceNoteHtml = catalogSub?.sourceNote
+    ? `<p style="margin:6px 0 0;font-size:12px;color:var(--muted);">${esc(catalogSub.sourceNote)}</p>`
+    : '';
   const rationalizedCount = chapters.filter((c) => c.bsebRationalized).length;
   const mediumText =
-    subjectId === 'english'
+    subjectId === 'english' || subjectId === 'englishbseb11' || subjectId === 'englishcb11'
       ? 'English Medium'
-      : subjectId === 'hindi'
+      : subjectId === 'hindi' || subjectId === 'hindibseb11' || subjectId === 'hindicb11'
         ? 'हिंदी माध्यम'
         : isUrduSubjectId(subjectId)
           ? 'Urdu / BSEB'
@@ -968,11 +972,21 @@ export function renderEbooksSubpageHtml(
         </div>
       </div>
       <div class="notes-units-subtitle">
-        ${esc(mediumText)} · ${uiCount(chapters.length, 'Chapter', 'Chapters', 'अध्याय')}${rationalizedCount > 0 ? ` · +${rationalizedCount} BSEB Archive` : ''}
+        ${esc(mediumText)} · ${
+          needsSource
+            ? ui('Official PDFs pending source', 'आधिकारिक PDF स्रोत प्रतीक्षारत')
+            : `${uiCount(chapters.length, 'Chapter', 'Chapters', 'अध्याय')}${rationalizedCount > 0 ? ` · +${rationalizedCount} BSEB Archive` : ''}`
+        }
       </div>
       ${
         chapters.length === 0
-          ? `<div class="panel-card">${ui('Loading official NCERT / BSEB chapters...', 'आधिकारिक NCERT / BSEB अध्याय लोड हो रहे हैं...')}</div>`
+          ? needsSource
+            ? `<div class="panel-card">
+                <div style="font-weight:800;margin-bottom:4px;">⏳ ${ui('Official PDFs pending source', 'आधिकारिक PDF स्रोत प्रतीक्षारत')}</div>
+                <p style="margin:0;font-size:13px;color:var(--muted);">${ui('Verified per-chapter official PDFs for this textbook are not yet published on official board portals. You can continue studying from the A4 Chapter Notes tab.', 'इस पाठ्यपुस्तक के सत्यापित अध्याय-वार आधिकारिक PDF अभी बोर्ड पोर्टल पर उपलब्ध नहीं हैं। तब तक आप A4 चैप्टर नोट्स टैब से अध्ययन जारी रख सकते हैं।')}</p>
+                ${sourceNoteHtml}
+              </div>`
+            : `<div class="panel-card">${ui('Loading official NCERT / BSEB chapters...', 'आधिकारिक NCERT / BSEB अध्याय लोड हो रहे हैं...')}</div>`
           : `<div class="ebook-chapter-list">
               ${chapters
                 .map((ch) => {

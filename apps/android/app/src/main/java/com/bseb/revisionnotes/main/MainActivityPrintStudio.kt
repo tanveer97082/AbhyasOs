@@ -1,113 +1,20 @@
 package com.bseb.revisionnotes
 
-import android.Manifest
-import android.annotation.SuppressLint
-import android.app.Dialog
-import android.app.DownloadManager
-import android.app.NotificationChannel
-import android.app.NotificationManager
-import android.app.PendingIntent
-import android.content.BroadcastReceiver
-import android.content.ContentValues
-import android.content.Context
-import android.content.Intent
-import android.content.IntentFilter
-import android.content.pm.PackageManager
 import android.content.res.ColorStateList
-import android.content.res.Configuration
-import android.graphics.Bitmap
-import android.graphics.Canvas
-import android.graphics.Color
-import android.graphics.ColorMatrix
-import android.graphics.ColorMatrixColorFilter
-import android.graphics.Paint
-import android.graphics.RectF
-import android.graphics.Typeface
-import android.graphics.drawable.ColorDrawable
-import android.graphics.drawable.GradientDrawable
-import android.graphics.pdf.PdfRenderer
-import android.app.ActivityManager
-import android.appwidget.AppWidgetManager
-import android.content.ComponentName
-import android.graphics.BitmapFactory
 import java.io.ByteArrayOutputStream
-import android.net.ConnectivityManager
-import android.net.NetworkCapabilities
 import android.net.Uri
-import android.os.Build
-import android.os.Bundle
-import android.os.Environment
-import android.os.ParcelFileDescriptor
-import android.provider.MediaStore
-import android.provider.Settings
-import android.speech.RecognitionListener
-import android.speech.RecognizerIntent
-import android.speech.SpeechRecognizer
-import android.text.Editable
-import android.text.InputType
-import android.text.TextWatcher
 import android.util.Base64
 import android.util.Log
-import android.util.TypedValue
-import android.view.Gravity
-import android.view.HapticFeedbackConstants
-import android.view.MotionEvent
 import android.view.View
-import android.view.ViewGroup
-import android.view.Window
-import android.view.WindowManager
-import android.view.animation.OvershootInterpolator
-import android.webkit.JavascriptInterface
-import android.webkit.WebResourceRequest
-import android.webkit.WebResourceResponse
-import android.webkit.WebSettings
-import android.webkit.WebView
-import android.webkit.WebViewClient
-import android.widget.CheckBox
-import android.widget.CompoundButton
-import android.widget.EditText
-import android.widget.FrameLayout
-import android.widget.HorizontalScrollView
-import android.widget.ImageView
-import android.widget.LinearLayout
-import android.widget.ProgressBar
-import android.widget.ScrollView
 import android.widget.SeekBar
-import android.widget.TextView
 import android.widget.Toast
-import androidx.activity.OnBackPressedCallback
-import androidx.activity.result.contract.ActivityResultContracts
-import androidx.appcompat.app.AppCompatActivity
-import androidx.core.app.NotificationCompat
-import androidx.core.app.NotificationManagerCompat
-import androidx.core.content.ContextCompat
-import androidx.core.content.FileProvider
-import androidx.core.view.WindowInsetsCompat
-import androidx.core.view.WindowInsetsControllerCompat
 import androidx.lifecycle.lifecycleScope
-import androidx.webkit.WebSettingsCompat
-import androidx.webkit.WebViewFeature
 import com.bseb.revisionnotes.databinding.DialogPrintStudioBinding
-import com.bseb.revisionnotes.databinding.DialogSearchablePickerBinding
 import com.google.android.material.bottomsheet.BottomSheetDialog
-import com.google.android.material.button.MaterialButton
-import com.google.android.material.button.MaterialButtonToggleGroup
-import com.google.android.material.card.MaterialCardView
-import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import com.google.android.material.switchmaterial.SwitchMaterial
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withContext
-import org.json.JSONArray
 import org.json.JSONObject
-import java.io.BufferedInputStream
-import java.io.ByteArrayInputStream
-import java.io.File
-import java.io.FileOutputStream
-import java.net.HttpURLConnection
-import java.net.URL
 import java.util.Locale
 import kotlin.math.roundToInt
 
@@ -263,7 +170,7 @@ internal fun MainActivity.renderNotesDocument() {
     notesRenderJob?.cancel()
     notesDocumentReady = false
     notesRenderedOnce = false
-    expectedNotesUrl = "file:///android_asset/?render=$requestId"
+    expectedNotesUrl = "${APP_ASSETS_BASE_URL}?render=$requestId"
     binding.notesReaderStage.notesLoadingIndicator.visibility = View.VISIBLE
 
     notesRenderJob = lifecycleScope.launch {
@@ -282,9 +189,10 @@ internal fun MainActivity.renderNotesDocument() {
                 )
             }
             if (requestId != renderRequestId || isFinishing || isDestroyed) return@launch
-            recordTrustedWebViewUrl(binding.notesReaderStage.notesWebView, expectedNotesUrl)
-            binding.notesReaderStage.notesWebView.stopLoading()
-            binding.notesReaderStage.notesWebView.loadDataWithBaseURL(
+            val notesWv = ensureNotesWebView() ?: return@launch
+            recordTrustedWebViewUrl(notesWv, expectedNotesUrl)
+            notesWv.stopLoading()
+            notesWv.loadDataWithBaseURL(
                 expectedNotesUrl,
                 html,
                 "text/html",
@@ -315,9 +223,10 @@ internal fun MainActivity.showNotesUnavailableMessage() {
         notesDocumentReady = false
         notesRenderedOnce = false
         binding.notesReaderStage.notesLoadingIndicator.visibility = View.GONE
-        expectedNotesUrl = "file:///android_asset/?fallback=${System.currentTimeMillis()}"
-        recordTrustedWebViewUrl(binding.notesReaderStage.notesWebView, expectedNotesUrl)
-        binding.notesReaderStage.notesWebView.loadDataWithBaseURL(expectedNotesUrl, html, "text/html", "UTF-8", null)
+        expectedNotesUrl = "${APP_ASSETS_BASE_URL}?fallback=${System.currentTimeMillis()}"
+        val notesWv = ensureNotesWebView() ?: return
+        recordTrustedWebViewUrl(notesWv, expectedNotesUrl)
+        notesWv.loadDataWithBaseURL(expectedNotesUrl, html, "text/html", "UTF-8", null)
     }.onFailure { Log.e("MainActivity", "Unable to show notes fallback", it) }
 }
 
@@ -389,6 +298,7 @@ internal fun MainActivity.showPrintStudioModal() {
     dialog.setContentView(modalBinding.root)
     activeStudioBinding = modalBinding
     activeStudioDialog = dialog
+    updateBackCallbackState()
 
     applyThemeToPrintStudioModal(modalBinding)
     syncStudioModalViews(modalBinding)
@@ -620,6 +530,7 @@ internal fun MainActivity.showPrintStudioModal() {
         AppPreferences.savePrintState(this, printState)
         activeStudioBinding = null
         activeStudioDialog = null
+        updateBackCallbackState()
     }
 
     dialog.show()
@@ -718,19 +629,21 @@ internal fun MainActivity.buildExportFileName(): String {
 
 
 internal fun MainActivity.triggerPrintManagerExport() {
-    if (!notesDocumentReady || activeSubject?.chapters.isNullOrEmpty()) {
+    val notesWv = notesWebView
+    if (!notesDocumentReady || notesWv == null || activeSubject?.chapters.isNullOrEmpty()) {
         showActionError("Select an available chapter before printing.")
         return
     }
     runUiSafely("Open A4 print dialog") {
         val jobName = buildExportFileName().removeSuffix(".pdf")
-        PdfExportHelper.printWebView(this, binding.notesReaderStage.notesWebView, jobName, printState.isLandscape)
+        PdfExportHelper.printWebView(this, notesWv, jobName, printState.isLandscape)
     }
 }
 
 
 internal fun MainActivity.triggerA4SaveExport() {
-    if (!notesDocumentReady || activeSubject?.chapters.isNullOrEmpty()) {
+    val notesWv = notesWebView
+    if (!notesDocumentReady || notesWv == null || activeSubject?.chapters.isNullOrEmpty()) {
         showActionError("Select an available chapter before downloading PDF.")
         return
     }
@@ -746,7 +659,7 @@ internal fun MainActivity.triggerA4SaveExport() {
     ).show()
     PdfExportHelper.downloadWebViewPdfSilently(
         this,
-        binding.notesReaderStage.notesWebView,
+        notesWv,
         fileName,
         printState.isLandscape,
         { savedPath ->
@@ -764,7 +677,8 @@ internal fun MainActivity.triggerA4SaveExport() {
 
 
 internal fun MainActivity.triggerA4ShareExport() {
-    if (!notesDocumentReady || activeSubject?.chapters.isNullOrEmpty()) {
+    val notesWv = notesWebView
+    if (!notesDocumentReady || notesWv == null || activeSubject?.chapters.isNullOrEmpty()) {
         showActionError("Select an available chapter before sharing PDF.")
         return
     }
@@ -780,7 +694,7 @@ internal fun MainActivity.triggerA4ShareExport() {
     ).show()
     PdfExportHelper.shareWebViewPdf(
         this,
-        binding.notesReaderStage.notesWebView,
+        notesWv,
         fileName,
         printState.isLandscape
     ) { errorMsg ->
@@ -835,7 +749,8 @@ internal fun MainActivity.injectPickedImageIntoWebView(slotId: String, uri: Uri)
             val dataUrl = "data:${imageData.first};base64,${imageData.second}"
             val jsSlot = JSONObject.quote(slotId)
             val jsUrl = JSONObject.quote(dataUrl)
-            binding.notesReaderStage.notesWebView.evaluateJavascript(
+            val notesWv = notesWebView ?: return@launch
+            notesWv.evaluateJavascript(
                 "if (window.replaceDiagramImage) window.replaceDiagramImage($jsSlot, $jsUrl);",
                 null
             )
@@ -853,7 +768,7 @@ internal fun MainActivity.injectPickedImageIntoWebView(slotId: String, uri: Uri)
 internal fun MainActivity.dispatchTestLaunchJs(payloadJson: String) {
     runUiSafely("Launch practice test") {
         val quoted = JSONObject.quote(payloadJson)
-        binding.testsWebView.evaluateJavascript(
+        testsWebView?.evaluateJavascript(
             "if (window.startConfiguredTest) window.startConfiguredTest($quoted);",
             null
         )
@@ -864,7 +779,7 @@ internal fun MainActivity.dispatchTestLaunchJs(payloadJson: String) {
 internal fun MainActivity.dispatchRevisionContextJs(subjectId: String, chapterId: Int) {
     runUiSafely("Open revision context") {
         val quotedSub = JSONObject.quote(subjectId)
-        binding.revisionWebView.evaluateJavascript(
+        revisionWebView?.evaluateJavascript(
             "if (window.openRevisionContext) window.openRevisionContext($quotedSub, $chapterId);",
             null
         )

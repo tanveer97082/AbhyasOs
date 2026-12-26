@@ -14,6 +14,7 @@ import {
   type SubjectiveRubricResult,
 } from '@shared/data/examCalendarData';
 import { evaluateBsebChoiceRule, getLocalDateKey } from '@shared/data/examMasteryTools';
+import { scoreExamAttempt } from '@shared/data/examScoring';
 import { saveQuickRevState } from './revisionPage';
 import { getStudentIdentity, submitLeaderboardScore } from '@shared/data/communitySync';
 import { hashStr } from '@shared/utils/bsebBlueprint';
@@ -46,56 +47,56 @@ export interface CbtGradingDeps {
     | 'settings'
     | 'webOcrPreviews'
   >;
-  ui: (en: string, hi: string) => string;
-  getEffectiveCbtLang: (subjectId: string) => 'hi' | 'en' | 'both';
-  resolveSubjPoints: (s: SubjectiveItem, useEn: boolean) => string[];
-  resolveSubjQuestion: (s: SubjectiveItem, useEn: boolean) => string;
+  ui: (_en: string, _hi: string) => string;
+  getEffectiveCbtLang: (_subjectId: string) => 'hi' | 'en' | 'both';
+  resolveSubjPoints: (_s: SubjectiveItem, _useEn: boolean) => string[];
+  resolveSubjQuestion: (_s: SubjectiveItem, _useEn: boolean) => string;
   resolveQuestionSubTopic: (
-    subjectId: string,
-    chapterId: number,
-    questionText: string,
-    useEn: boolean,
+    _subjectId: string,
+    _chapterId: number,
+    _questionText: string,
+    _useEn: boolean,
   ) => ResolvedQuestionSubTopic;
   recordTopicAttempt: (
-    subjectId: string,
-    chapterId: number,
-    topic: string,
-    isCorrect: boolean,
-    meta?: SubTopicRouteMeta & { lastSource?: 'mcq' | 'short' | 'long' | 'rev' },
+    _subjectId: string,
+    _chapterId: number,
+    _topic: string,
+    _isCorrect: boolean,
+    _meta?: SubTopicRouteMeta & { lastSource?: 'mcq' | 'short' | 'long' | 'rev' },
   ) => void;
   recordSubjectiveMistake: (
-    subjectId: string,
-    chapterId: number,
-    q: SubjectiveItem,
-    kind: 'short' | 'long',
-    rubric: SubjectiveRubricResult,
-    subTopic: SubTopicRouteMeta,
+    _subjectId: string,
+    _chapterId: number,
+    _q: SubjectiveItem,
+    _kind: 'short' | 'long',
+    _rubric: SubjectiveRubricResult,
+    _subTopic: SubTopicRouteMeta,
   ) => void;
   recordQuickRevMistake: (
-    subjectId: string,
-    chapterId: number,
-    m: McqItem,
-    subTopic: SubTopicRouteMeta,
+    _subjectId: string,
+    _chapterId: number,
+    _m: McqItem,
+    _subTopic: SubTopicRouteMeta,
   ) => void;
-  clearQuickRevMistake: (id: string) => void;
-  isFeatureActive: (featureId: AppFeatureId) => boolean;
+  clearQuickRevMistake: (_id: string) => void;
+  isFeatureActive: (_featureId: AppFeatureId) => boolean;
   persistAnalytics: () => void;
   renderApp: () => void;
   stopCbtTimer: () => void;
-  stopCbtVoiceDictation: (silent?: boolean) => void;
-  ensureCbtSessionMeta: (t: ActiveTestSession) => void;
-  recordAttempts: (items: AttemptRecord[]) => void;
+  stopCbtVoiceDictation: (_silent?: boolean) => void;
+  ensureCbtSessionMeta: (_t: ActiveTestSession) => void;
+  recordAttempts: (_items: AttemptRecord[]) => void;
   recordTodayStudyActivity: () => void;
-  recordSystemLiveEventArchive: (item: {
+  recordSystemLiveEventArchive: (_item: {
     eventId: string;
     title: string;
     subjectId: string;
     durationMinutes?: number;
     startedAtIso?: string;
   }) => void;
-  syncMyStudyXpWeb: (force?: boolean) => Promise<void>;
+  syncMyStudyXpWeb: (_force?: boolean) => Promise<void>;
   exitExamLockShield: () => void;
-  triggerCompletionPop: (label: string) => void;
+  triggerCompletionPop: (_label: string) => void;
 }
 
 export function evaluateSingleSubjectiveQuestion(
@@ -215,7 +216,7 @@ export function recalculateSubmittedSummary(t: ActiveTestSession): void {
 
 export function renderAutoGradeCardHtml(
   state: Pick<AppState, 'autoGradeDetails' | 'autoGradeFeedback'>,
-  ui: (en: string, hi: string) => string,
+  ui: (_en: string, _hi: string) => string,
   cbId: string,
 ): string {
   const det = state.autoGradeDetails[cbId];
@@ -350,9 +351,7 @@ export function submitActiveTest(deps: CbtGradingDeps): void {
   t.submitted = true;
 
   const useEnSubj = deps.getEffectiveCbtLang(t.subjectId) === 'en';
-  const mcqEval = evaluateBsebChoiceRule(t.mcqAnswers, t.mcqChoiceCap);
-  let mcqCorrect = 0;
-  let mcqWrong = 0;
+  const mcqCountedEval = evaluateBsebChoiceRule(t.mcqAnswers, t.rules?.choiceCap?.A ?? t.mcqChoiceCap);
   let mistakesAddedCount = 0;
   const chDelta: Record<
     string,
@@ -386,11 +385,7 @@ export function submitActiveTest(deps: CbtGradingDeps): void {
     const picked = t.mcqAnswers[idx];
     if (picked !== undefined) {
       const ok = picked === m.correctIndex;
-      const isCountedByOmr = mcqEval.countedSet.has(idx);
-      if (isCountedByOmr) {
-        if (ok) mcqCorrect++;
-        else mcqWrong++;
-      }
+      const isCountedByOmr = mcqCountedEval.countedSet.has(idx);
       const cid = m.chapterId || 1;
       const subTopic = deps.resolveQuestionSubTopic(
         t.subjectId,
@@ -472,13 +467,6 @@ export function submitActiveTest(deps: CbtGradingDeps): void {
       }
     }
   });
-  const shortEval = evaluateBsebChoiceRule(t.shortScores, t.shortChoiceCap);
-  let shortEarned = 0;
-  shortEval.countedSet.forEach((idx) => {
-    shortEarned += Number(t.shortScores[idx] || 0);
-  });
-  shortEarned = Math.round(shortEarned * 2) / 2;
-
   let longAttemptedCount = 0;
   t.longQuestions.forEach((l, idx) => {
     const draft = (t.longDrafts[idx] || '').trim();
@@ -509,13 +497,6 @@ export function submitActiveTest(deps: CbtGradingDeps): void {
       }
     }
   });
-  const longEval = evaluateBsebChoiceRule(t.longScores, t.longChoiceCap);
-  let longEarned = 0;
-  longEval.countedSet.forEach((idx) => {
-    longEarned += Number(t.longScores[idx] || 0);
-  });
-  longEarned = Math.round(longEarned * 2) / 2;
-
   deps.recordTodayStudyActivity();
   const todayKey = getLocalDateKey();
   if (!state.quickRev.dailyProgress || state.quickRev.dailyProgress.date !== todayKey) {
@@ -524,18 +505,39 @@ export function submitActiveTest(deps: CbtGradingDeps): void {
   state.quickRev.dailyProgress.testsDone += 1;
   saveQuickRevState(state.quickRev);
 
-  const mcqMax = Math.min(t.mcqChoiceCap, t.mcqs.length);
-  const shortMax = Math.min(t.shortChoiceCap, t.shortQuestions.length) * 2;
-  const longMax = Math.min(t.longChoiceCap, t.longQuestions.length) * 5;
-  const totalEarned = Math.round((mcqCorrect + shortEarned + longEarned) * 2) / 2;
-  const totalMax = Math.max(1, mcqMax + shortMax + longMax);
-  const pct = Math.round((totalEarned / totalMax) * 100);
-
-  const attemptedMaxMarks =
-    mcqEval.countedCount +
-    shortEval.countedCount * 2 +
-    longEval.countedCount * 5;
-  const accuracyPct = attemptedMaxMarks > 0 ? Math.round((totalEarned / attemptedMaxMarks) * 100) : 0;
+  const scored = scoreExamAttempt({
+    mcqs: t.mcqs,
+    mcqAnswers: t.mcqAnswers,
+    rules: t.rules,
+    mcqChoiceCap: t.mcqChoiceCap,
+    shortScores: t.shortScores,
+    shortPoolCount: t.shortQuestions.length,
+    shortChoiceCap: t.shortChoiceCap,
+    longScores: t.longScores,
+    longPoolCount: t.longQuestions.length,
+    longChoiceCap: t.longChoiceCap,
+  });
+  const {
+    mcqEval,
+    mcqCorrect,
+    mcqWrong,
+    mcqEarned,
+    mcqMax,
+    shortEval,
+    shortEarned,
+    shortMax,
+    longEval,
+    longEarned,
+    longMax,
+    totalEarned,
+    totalMax,
+    percentage: pct,
+    accuracyPct,
+    negativePenalty,
+    marksPerCorrect,
+    negativeMarkPerWrong,
+    showAnalytics,
+  } = scored;
 
   const sectionTimeSec = {
     A: t.sectionTimeSec?.A || 0,
@@ -565,13 +567,17 @@ export function submitActiveTest(deps: CbtGradingDeps): void {
   const totalUnattemptedItems = Math.max(0, totalQuestionsCount - (mcqEval.attemptedCount + shortAttemptedCount + longAttemptedCount));
 
   t.resultSummary = {
-    mcqEarned: mcqCorrect,
+    mcqEarned,
     mcqMax,
     mcqAttempted: mcqEval.attemptedCount,
     mcqCorrectCount: mcqCorrect,
     mcqWrongCount: mcqWrong,
-    mcqUnattemptedCount: Math.max(0, t.mcqs.length - mcqEval.attemptedCount),
+    mcqUnattemptedCount: scored.mcqUnattempted,
     mcqIgnoredExtra: mcqEval.excessCount,
+    negativePenalty,
+    marksPerCorrect,
+    negativeMarkPerWrong,
+    showAnalytics,
     shortEarned,
     shortMax,
     shortAttemptedCount,

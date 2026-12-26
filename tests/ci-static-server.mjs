@@ -1,12 +1,32 @@
 #!/usr/bin/env node
+import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
 
 const ROOT = process.cwd();
-const DIST_DIR = path.resolve(ROOT, 'apps', 'web', 'dist');
+const USE_PROD_DIST = process.env.CI_STATIC_USE_PROD_DIST === '1';
+const DIST_DIR = path.resolve(ROOT, 'apps', 'web', USE_PROD_DIST ? 'dist' : '.dist-e2e');
 const ASSETS_DIR = path.resolve(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets');
 const PORT = Number(process.env.CI_TEST_PORT || 4173);
+
+if (!USE_PROD_DIST) {
+  const viteBin = path.resolve(ROOT, 'node_modules', 'vite', 'bin', 'vite.js');
+  const buildEnv = { ...process.env, VITE_USE_AUTH_EMULATOR: '1' };
+  delete buildEnv.NODE_OPTIONS;
+  const buildRes = spawnSync(
+    process.execPath,
+    [viteBin, 'build', 'apps/web', '--outDir', '.dist-e2e'],
+    {
+      cwd: ROOT,
+      env: buildEnv,
+      stdio: 'inherit',
+    },
+  );
+  if (buildRes.status !== 0) {
+    process.exit(buildRes.status ?? 1);
+  }
+}
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -14,6 +34,7 @@ const MIME_TYPES = {
   '.mjs': 'application/javascript; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
+  '.ico': 'image/x-icon',
   '.svg': 'image/svg+xml',
   '.png': 'image/png',
   '.jpg': 'image/jpeg',

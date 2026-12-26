@@ -234,6 +234,17 @@ object AppPreferences {
         return if (legacy != null) legacy.groupValues[1] + "cb11" else subjectId
     }
 
+    internal fun migrateEnabledSubjectIds(subjectIds: Iterable<String>): Set<String> {
+        val migrated = LinkedHashSet<String>()
+        for (rawId in subjectIds) {
+            val id = migratedEnabledSubjectId(rawId.trim())
+            if (id in CORE_SUBJECT_IDS) {
+                migrated.add(id)
+            }
+        }
+        return migrated
+    }
+
     internal fun prefs(context: Context) =
         context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
 

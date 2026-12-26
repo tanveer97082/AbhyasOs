@@ -13,6 +13,7 @@ import type {
   SubjectiveItem,
 } from '@shared/types/appTypes';
 import type { TopicTaxonomyMap } from '@shared/data/topicTaxonomyTools';
+import { initSectionTimersIfNeeded, tickSectionTimers } from '@shared/data/examScoring';
 import { prioritizeItemsByTopicScope } from '@shared/data/topicTaxonomyTools';
 import { getBoardBlueprint, hashStr, seededShuffle } from '@shared/utils/bsebBlueprint';
 import { isUrduSubjectId } from '@shared/utils/subjectScopeShared';
@@ -30,36 +31,41 @@ export interface CbtSessionBuilderDeps {
     | 'topicTaxonomy'
     | 'practiceSetsCatalogCache'
     | 'launchPracticeMode'
+    | 'cbtChoiceNotice'
+    | 'cbtPaletteSec'
   >;
   stopCbtTimer: () => void;
-  ensureCbtSessionMeta: (t: ActiveTestSession) => void;
+  ensureCbtSessionMeta: (_t: ActiveTestSession) => void;
   persistAnalytics: () => void;
   submitActiveTest: () => void;
-  ensureSubjectLoaded: (subjectId: string) => Promise<SubjectFull>;
-  ensurePracticeExtraBankLoaded: (subjectId: string) => Promise<PracticeExtraSubjectBank>;
+  renderApp: () => void;
+  ui: (_en: string, _hi: string) => string;
+  ensureSubjectLoaded: (_subjectId: string) => Promise<SubjectFull>;
+  ensurePracticeExtraBankLoaded: (_subjectId: string) => Promise<PracticeExtraSubjectBank>;
   ensureTopicTaxonomyLoaded: () => Promise<TopicTaxonomyMap>;
   ensureModelPapersLoaded: () => Promise<ModelPaper[]>;
-  ensureModelPaperLoaded: (subjectId: string, paperId: string) => Promise<ModelPaper>;
-  fetchEdgeContentJson: <T>(relPath: string) => Promise<T>;
+  ensureModelPaperLoaded: (_subjectId: string, _paperId: string) => Promise<ModelPaper>;
+  fetchEdgeContentJson: <T>(_relPath: string) => Promise<T>;
   sortByAntiRepetition: <T>(
-    items: T[],
-    scopeKey: string,
-    getId: (_item: T) => string,
-    shuffleSeed?: number,
+    _items: T[],
+    _scopeKey: string,
+    _getId: (_item: T) => string,
+    _shuffleSeed?: number,
   ) => { ordered: T[]; unseenCount: number };
-  recordSeenBatch: (scopeKey: string, itemIds: string[]) => void;
-  requestLaunchExamSession: (session: ActiveTestSession, bypassPreCheck?: boolean) => void;
+  recordSeenBatch: (_scopeKey: string, _itemIds: string[]) => void;
+  requestLaunchExamSession: (_session: ActiveTestSession, _bypassPreCheck?: boolean) => void;
   getVisibleSubjects: () => SubjectSummary[];
-  isFeatureActive: (featureId: AppFeatureId) => boolean;
-  isSubjectEnabled: (subjectId: string) => boolean;
+  isFeatureActive: (_featureId: AppFeatureId) => boolean;
+  isSubjectEnabled: (_subjectId: string) => boolean;
 }
 
 export function startCbtTimer(deps: CbtSessionBuilderDeps): void {
-  const { state } = deps;
+  const { state, renderApp, ui } = deps;
   deps.stopCbtTimer();
   const active = state.activeTest;
   if (!active || active.submitted) return;
   deps.ensureCbtSessionMeta(active);
+  initSectionTimersIfNeeded(active);
   state.timerHandle = window.setInterval(() => {
     const t = state.activeTest;
     if (!t || t.submitted) {
@@ -75,10 +81,34 @@ export function startCbtTimer(deps: CbtSessionBuilderDeps): void {
     if (isTimed) {
       t.remainingSec = Math.max(0, t.remainingSec - 1);
     }
+    const secTick = tickSectionTimers(t, state.activeSection);
     const el = document.getElementById('webLiveTimer');
     if (el) {
       el.textContent = isTimed ? `⏱ ${formatTimer(t.remainingSec)}` : `⏱ ${formatTimer(t.elapsedSec)}`;
       if (isTimed && t.remainingSec <= 300) el.classList.add('low');
+    }
+    const secTimerEl = document.getElementById('webLiveSectionTimer');
+    if (secTimerEl && secTick.hasSectionTimer && secTick.activeSectionRemainingSec !== null) {
+      secTimerEl.textContent = `Sec ${state.activeSection}: ${formatTimer(secTick.activeSectionRemainingSec)}`;
+      secTimerEl.classList.toggle('low', secTick.activeSectionRemainingSec <= 60);
+    }
+    if (secTick.expiredSection) {
+      if (secTick.shouldAutoSubmit) {
+        deps.submitActiveTest();
+        return;
+      }
+      if (secTick.nextSection) {
+        state.activeSection = secTick.nextSection;
+        state.cbtPaletteSec = secTick.nextSection;
+        state.cbtChoiceNotice = ui(
+          `Section ${secTick.expiredSection} timer ended — locked and auto-switched to Section ${secTick.nextSection}.`,
+          `खंड ${secTick.expiredSection} का समय समाप्त — लॉक होकर खंड ${secTick.nextSection} पर स्वतः स्थानांतरित।`,
+        );
+        state.analytics.resumableTest = t;
+        deps.persistAnalytics();
+        renderApp();
+        return;
+      }
     }
     if (t.elapsedSec % 15 === 0) {
       state.analytics.resumableTest = t;

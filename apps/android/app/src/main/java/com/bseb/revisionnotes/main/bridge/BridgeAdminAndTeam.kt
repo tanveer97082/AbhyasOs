@@ -1,0 +1,425 @@
+package com.bseb.revisionnotes
+
+import androidx.lifecycle.lifecycleScope
+import com.google.firebase.firestore.FirebaseFirestore
+import com.google.firebase.firestore.SetOptions
+import kotlinx.coroutines.launch
+import org.json.JSONArray
+import org.json.JSONObject
+
+internal fun MainActivity.bridgeAdminFetchDashboard() {
+    val host = this
+    lifecycleScope.launch {
+        val result = AdminPanelManager.fetchDashboardData(host)
+        val payload = result.getOrElse {
+            JSONObject().put(
+                "error",
+                AdminPanelManager.formatFirestoreErrorForUi(
+                    it,
+                    "Admin data load fail hua"
+                )
+            ).toString()
+        }
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeAdminData) window.onNativeAdminData(${JSONObject.quote(payload)});"
+            )
+        }
+    }
+}
+
+internal fun MainActivity.bridgeAdminInspectStudent(uid: String?) {
+    val host = this
+    lifecycleScope.launch {
+        val result = AdminPanelManager.inspectStudentVault(host, uid.orEmpty())
+        val payload = result.getOrElse {
+            JSONObject().put(
+                "error",
+                AdminPanelManager.formatFirestoreErrorForUi(
+                    it,
+                    "Student vault load fail hua"
+                )
+            ).toString()
+        }
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeAdminStudentVault) window.onNativeAdminStudentVault(${JSONObject.quote(payload)});"
+            )
+        }
+    }
+}
+
+internal fun MainActivity.bridgeAdminUpdateUserRole(uid: String?, role: String?) {
+    val host = this
+    lifecycleScope.launch {
+        val result = AdminPanelManager.updateUserRole(host, uid.orEmpty(), role.orEmpty())
+        result.onSuccess {
+            if (!host.isFinishing && !host.isDestroyed) {
+                host.showActionError("User role update ho gaya!")
+                bridgeAdminFetchDashboard()
+            }
+        }.onFailure {
+            if (!host.isFinishing && !host.isDestroyed) {
+                host.showActionError(
+                    AdminPanelManager.formatFirestoreErrorForUi(
+                        it,
+                        "Role update fail hua"
+                    )
+                )
+            }
+        }
+    }
+}
+
+internal fun MainActivity.bridgeAdminUpdateCrashStatus(reportId: String?, status: String?) {
+    val host = this
+    lifecycleScope.launch {
+        val result = AdminPanelManager.updateCrashStatus(host, reportId.orEmpty(), status.orEmpty())
+        result.onSuccess {
+            if (!host.isFinishing && !host.isDestroyed) {
+                bridgeAdminFetchDashboard()
+            }
+        }.onFailure {
+            if (!host.isFinishing && !host.isDestroyed) {
+                host.showActionError(it.message ?: "Status update fail hua")
+            }
+        }
+    }
+}
+
+internal fun MainActivity.bridgeAdminEndLiveTest(testId: String?) {
+    val host = this
+    lifecycleScope.launch {
+        val result = AdminPanelManager.endLiveTest(host, testId.orEmpty())
+        result.onSuccess {
+            if (!host.isFinishing && !host.isDestroyed) {
+                host.showActionError("Live test band kar diya gaya!")
+                bridgeAdminFetchDashboard()
+            }
+        }.onFailure {
+            if (!host.isFinishing && !host.isDestroyed) {
+                host.showActionError(it.message ?: "Live test band nahi ho paya")
+            }
+        }
+    }
+}
+
+internal fun MainActivity.bridgeAdminPublishLiveTest(payloadJson: String?) {
+    val host = this
+    lifecycleScope.launch {
+        val obj = runCatching { JSONObject(payloadJson.orEmpty()) }.getOrDefault(JSONObject())
+        val result = AdminPanelManager.publishLiveTest(
+            context = host,
+            title = obj.optString("title"),
+            subjectId = obj.optString("subjectId", "biology"),
+            pattern = obj.optString("pattern", "70m"),
+            durationMinutes = obj.optInt("durationMinutes", 60)
+        )
+        result.onSuccess {
+            if (!host.isFinishing && !host.isDestroyed) {
+                host.showActionError("Live Test launch ho gaya!")
+                bridgeAdminFetchDashboard()
+                val commJson = FirebaseCommunityStore.fetchLiveCommunityState(host).toString()
+                host.broadcastJsEvent(
+                    "if (window.onNativeCommunityStateResult) window.onNativeCommunityStateResult('admin_sync', ${JSONObject.quote(commJson)});"
+                )
+            }
+        }.onFailure {
+            if (!host.isFinishing && !host.isDestroyed) {
+                host.showActionError(it.message ?: "Live test launch fail hua")
+            }
+        }
+    }
+}
+
+internal fun MainActivity.bridgeAdminPublishBroadcast(payloadJson: String?) {
+    val host = this
+    lifecycleScope.launch {
+        val obj = runCatching { JSONObject(payloadJson.orEmpty()) }.getOrDefault(JSONObject())
+        val active = obj.optBoolean("active", true)
+        val result = AdminPanelManager.publishBroadcastNotice(
+            context = host,
+            title = obj.optString("title"),
+            message = obj.optString("message"),
+            active = active
+        )
+        result.onSuccess {
+            if (!host.isFinishing && !host.isDestroyed) {
+                host.showActionError(if (active) "Admin notification sabhi users ko bhej di gayi!" else "Broadcast notice band kar diya gaya!")
+                bridgeAdminFetchDashboard()
+                val commJson = FirebaseCommunityStore.fetchLiveCommunityState(host).toString()
+                host.broadcastJsEvent(
+                    "if (window.onNativeCommunityStateResult) window.onNativeCommunityStateResult('admin_sync', ${JSONObject.quote(commJson)});"
+                )
+            }
+        }.onFailure {
+            if (!host.isFinishing && !host.isDestroyed) {
+                host.showActionError(it.message ?: "Notification publish fail hua")
+            }
+        }
+    }
+}
+
+internal fun MainActivity.bridgeAdminSaveQuestionOverride(payloadJson: String?) {
+    val host = this
+    lifecycleScope.launch {
+        val result = AdminPanelManager.saveQuestionOverride(host, payloadJson.orEmpty())
+        result.onSuccess { overridesJson ->
+            if (!host.isFinishing && !host.isDestroyed) {
+                host.showActionError("Question update save ho gaya!")
+                host.broadcastJsEvent(
+                    "if (window.onNativeQuestionOverridesUpdated) window.onNativeQuestionOverridesUpdated(${JSONObject.quote(overridesJson)});"
+                )
+                bridgeAdminFetchDashboard()
+            }
+        }.onFailure {
+            if (!host.isFinishing && !host.isDestroyed) {
+                host.showActionError(it.message ?: "Question save fail hua")
+            }
+        }
+    }
+}
+
+internal fun MainActivity.bridgeSubmitUninstallRequest(reason: String?) {
+    val host = this
+    lifecycleScope.launch {
+        val result = AdminPanelManager.submitOwnUninstallRequest(host, reason.orEmpty())
+        val payload = result.getOrElse {
+            JSONObject()
+                .put("ok", false)
+                .put("error", it.message ?: "Uninstall request submit fail hua")
+                .toString()
+        }
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeUninstallLockUpdate) window.onNativeUninstallLockUpdate(${JSONObject.quote(payload)});"
+            )
+            result.onSuccess {
+                host.showActionError("Uninstall approval request bhej diya gaya!")
+            }.onFailure {
+                host.showActionError(it.message ?: "Uninstall request submit fail hua")
+            }
+        }
+    }
+}
+
+internal fun MainActivity.bridgeFetchOwnUninstallLock() {
+    val host = this
+    lifecycleScope.launch {
+        val result = AdminPanelManager.fetchOwnUninstallLock(host)
+        val payload = result.getOrElse {
+            JSONObject()
+                .put("ok", false)
+                .put("error", it.message ?: "Uninstall lock status load fail hua")
+                .toString()
+        }
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeUninstallLockUpdate) window.onNativeUninstallLockUpdate(${JSONObject.quote(payload)});"
+            )
+        }
+    }
+}
+
+internal fun MainActivity.bridgeFetchAppConfig(docId: String?, callbackId: String?) {
+    val host = this
+    val safeDocId = docId.orEmpty().trim().take(64)
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "app_config" }
+    lifecycleScope.launch {
+        val result = AdminPanelManager.fetchAppConfigPublic(host, safeDocId)
+        val payload = result.getOrElse {
+            JSONObject()
+                .put("ok", false)
+                .put("error", it.message ?: "App config load fail hua")
+                .toString()
+        }
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeAppConfigResult) window.onNativeAppConfigResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(safeDocId)}, ${JSONObject.quote(payload)});"
+            )
+        }
+    }
+}
+
+internal fun MainActivity.bridgeAdminListCollection(collectionName: String?, callbackId: String?) {
+    val host = this
+    val safeCol = collectionName.orEmpty().trim().take(64)
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "admin_col" }
+    lifecycleScope.launch {
+        val result = AdminPanelManager.listCollection(host, safeCol)
+        val payload = result.getOrElse {
+            JSONObject()
+                .put("ok", false)
+                .put("collection", safeCol)
+                .put("error", it.message ?: "Collection load fail hua")
+                .toString()
+        }
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeAdminCollectionResult) window.onNativeAdminCollectionResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(safeCol)}, ${JSONObject.quote(payload)});"
+            )
+        }
+    }
+}
+
+internal fun MainActivity.bridgeAdminUpsertDoc(relDocPath: String?, payloadJson: String?, callbackId: String?) {
+    val host = this
+    val safePath = relDocPath.orEmpty().trim().take(160)
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "admin_write" }
+    lifecycleScope.launch {
+        val result = AdminPanelManager.upsertDoc(host, safePath, payloadJson.orEmpty())
+        val resJson = result.getOrElse {
+            JSONObject()
+                .put("ok", false)
+                .put("path", safePath)
+                .put("error", it.message ?: "Document update fail hua")
+                .toString()
+        }
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeAdminWriteResult) window.onNativeAdminWriteResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(safePath)}, ${JSONObject.quote(resJson)});"
+            )
+            result.onSuccess {
+                host.showActionError("Document update save ho gaya!")
+                bridgeAdminFetchDashboard()
+            }.onFailure {
+                host.showActionError(it.message ?: "Document update fail hua")
+            }
+        }
+    }
+}
+
+internal fun MainActivity.bridgeAdminResolveUninstallRequest(uid: String?, approve: Boolean, callbackId: String?) {
+    val host = this
+    val safeUid = uid.orEmpty().trim().take(128)
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "admin_uninstall" }
+    val relPath = "uninstall_requests/$safeUid"
+    lifecycleScope.launch {
+        val result = AdminPanelManager.resolveUninstallRequest(host, safeUid, approve)
+        val resJson = result.getOrElse {
+            JSONObject()
+                .put("ok", false)
+                .put("uid", safeUid)
+                .put("error", it.message ?: "Uninstall request update fail hua")
+                .toString()
+        }
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeAdminWriteResult) window.onNativeAdminWriteResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(relPath)}, ${JSONObject.quote(resJson)});"
+            )
+            result.onSuccess {
+                host.showActionError(
+                    if (approve) "Uninstall request approve ho gaya!" else "Uninstall request reject ho gaya."
+                )
+                bridgeAdminFetchDashboard()
+            }.onFailure {
+                host.showActionError(it.message ?: "Uninstall request update fail hua")
+            }
+        }
+    }
+}
+
+internal fun MainActivity.bridgeAdminFetchCustomRoles(callbackId: String?) {
+    val host = this
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "custom_roles" }
+    lifecycleScope.launch {
+        val result = AdminPanelManager.fetchCustomRolesAndPolicy(host)
+        val payload = result.getOrElse {
+            JSONObject()
+                .put("ok", false)
+                .put("error", it.message ?: "Custom roles load fail hua")
+                .toString()
+        }
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeCustomRolesResult) window.onNativeCustomRolesResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(payload)});"
+            )
+        }
+    }
+}
+
+
+private fun teamJsonValue(v: Any?): Any? {
+    return when (v) {
+        is JSONObject -> teamJsonToMap(v)
+        is JSONArray -> (0 until v.length()).map { idx -> teamJsonValue(v.get(idx)) }
+        JSONObject.NULL -> null
+        else -> v
+    }
+}
+
+private fun teamJsonToMap(obj: JSONObject): MutableMap<String, Any?> {
+    val out = mutableMapOf<String, Any?>()
+    for (key in obj.keys()) {
+        out[key] = teamJsonValue(obj.get(key))
+    }
+    return out
+}
+
+internal fun MainActivity.bridgeTeamDocUpsert(collectionName: String?, docId: String?, payloadJson: String?, callbackId: String?) {
+    val host = this
+    val safeCol = collectionName.orEmpty().trim().take(48)
+    val safeDoc = docId.orEmpty().trim().take(64)
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "team_doc" }
+    fun reply(payload: JSONObject) {
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onTeamRoomResult) window.onTeamRoomResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(payload.toString())});"
+            )
+        }
+    }
+    if ((safeCol != "exam_rooms" && safeCol != "question_reports") || safeDoc.isEmpty()) {
+        reply(JSONObject().put("ok", false).put("error", "bad team doc path"))
+        return
+    }
+    lifecycleScope.launch {
+        try {
+            val data = teamJsonToMap(JSONObject(payloadJson.orEmpty()))
+            FirebaseFirestore.getInstance().collection(safeCol).document(safeDoc)
+                .set(data, SetOptions.merge())
+                .addOnSuccessListener {
+                    reply(JSONObject().put("ok", true).put("code", safeDoc))
+                }
+                .addOnFailureListener { e ->
+                    reply(JSONObject().put("ok", false).put("error", e.message ?: "team doc write failed"))
+                }
+        } catch (e: Exception) {
+            reply(JSONObject().put("ok", false).put("error", e.message ?: "team doc write failed"))
+        }
+    }
+}
+
+internal fun MainActivity.bridgeTeamRoomFetch(code: String?, callbackId: String?) {
+    val host = this
+    val safeCode = code.orEmpty().trim().take(32)
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "team_room" }
+    fun reply(payload: JSONObject) {
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onTeamRoomResult) window.onTeamRoomResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(payload.toString())});"
+            )
+        }
+    }
+    if (safeCode.isEmpty()) {
+        reply(JSONObject().put("ok", false).put("error", "bad code"))
+        return
+    }
+    lifecycleScope.launch {
+        try {
+            FirebaseFirestore.getInstance().collection("exam_rooms").document(safeCode)
+                .get()
+                .addOnSuccessListener { snap ->
+                    val payload = JSONObject().put("ok", true).put("exists", snap.exists())
+                    if (snap.exists()) {
+                        payload.put("room", JSONObject(snap.data ?: emptyMap<String, Any>()))
+                    }
+                    reply(payload)
+                }
+                .addOnFailureListener { e ->
+                    reply(JSONObject().put("ok", false).put("error", e.message ?: "room fetch failed"))
+                }
+        } catch (e: Exception) {
+            reply(JSONObject().put("ok", false).put("error", e.message ?: "room fetch failed"))
+        }
+    }
+}

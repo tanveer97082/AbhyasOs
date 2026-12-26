@@ -19,11 +19,11 @@ export interface CbtVoiceDeps {
     AppState,
     'activeTest' | 'analytics' | 'cbtVoiceActiveKey' | 'cbtVoiceInterim' | 'cbtVoiceLang' | 'cbtVoiceStatus'
   >;
-  getEffectiveCbtLang: (subjectId: string) => 'hi' | 'en' | 'both';
-  containsUrduScript: (text: string) => boolean;
+  getEffectiveCbtLang: (_subjectId: string) => 'hi' | 'en' | 'both';
+  containsUrduScript: (_text: string) => boolean;
   persistAnalytics: () => void;
   renderApp: () => void;
-  ui: (en: string, hi: string) => string;
+  ui: (_en: string, _hi: string) => string;
   getNativeBridge: () => {
     startVoiceDictation?: (_cbId: string, _lang: string) => void;
     stopVoiceDictation?: () => void;

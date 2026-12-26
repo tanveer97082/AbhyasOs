@@ -57,9 +57,9 @@ function verifyCoreAssets() {
   if (!fs.existsSync(portalJsPath) || fs.statSync(portalJsPath).size < 1024) {
     fail('Missing or empty apps/android/app/src/main/assets/portal/exam_portal.js. Run: npm run build');
   }
-  const urduFontPath = path.join(ASSETS_DIR, 'fonts', 'NotoNastaliqUrdu.ttf');
+  const urduFontPath = path.join(ASSETS_DIR, 'fonts', 'NotoNastaliqUrdu.woff2');
   if (!fs.existsSync(urduFontPath) || fs.statSync(urduFontPath).size < 1024) {
-    fail('Missing or empty apps/android/app/src/main/assets/fonts/NotoNastaliqUrdu.ttf');
+    fail('Missing or empty apps/android/app/src/main/assets/fonts/NotoNastaliqUrdu.woff2');
   }
 
   // Verify all asset references in exam_portal.html resolve cleanly offline (no module scripts or remote CDNs)
@@ -199,9 +199,10 @@ function verifyPortalParity() {
     .map((rel) => fs.readFileSync(path.join(webSrcRoot, rel), 'utf8'))
     .join('\n');
   const palette = fs.readFileSync(path.join(ROOT, 'apps', 'web', 'public', 'theme-palette.css'), 'utf8');
-  const styleFiles = palette + '\n' + fs.readdirSync(path.join(ROOT, 'apps', 'web', 'src', 'styles'))
+  const stylesRoot = path.join(ROOT, 'apps', 'web', 'src', 'styles');
+  const styleFiles = palette + '\n' + walkFiles(stylesRoot)
     .filter((f) => f.endsWith('.css'))
-    .map((f) => fs.readFileSync(path.join(ROOT, 'apps', 'web', 'src', 'styles', f), 'utf8'))
+    .map((f) => fs.readFileSync(path.join(stylesRoot, f), 'utf8'))
     .join('\n');
 
   const webCssClasses = new Set((styleFiles.match(/\.[a-zA-Z_-][a-zA-Z0-9_-]*/g) || []).map((c) => c.slice(1)));
@@ -294,7 +295,7 @@ function verifyPortalParity() {
       const jsCorpus = [
         srcMain,
         portalJs,
-        fs.readFileSync(path.join(ROOT, 'apps', 'portal', 'portalRuntime.js'), 'utf8'),
+        ...collectExt(path.join(ROOT, 'apps', 'portal'), ['.js', '.ts']).map((f) => fs.readFileSync(f, 'utf8')),
         fs.existsSync(printScriptPath) ? fs.readFileSync(printScriptPath, 'utf8') : '',
         ...collectExt(path.join(ROOT, 'packages', 'shared', 'utils'), ['.ts']).map((f) => fs.readFileSync(f, 'utf8')),
         ...collectExt(path.join(ROOT, 'apps', 'web', 'src', 'ui'), ['.ts']).map((f) => fs.readFileSync(f, 'utf8')),
@@ -445,11 +446,21 @@ function verifyPortalParity() {
   // shared source, the compiled portal bundle and the web-side imports so a
   // one-sided edit to apps/web/src/main.ts or apps/portal/portalRuntime.js fails here
   // instead of silently shipping on only one platform.
-  const sharedSrc = fs.readFileSync(path.join(ROOT, 'packages', 'shared', 'utils', 'examPackUiShared.ts'), 'utf8');
-  requireIn('packages/shared/utils/examPackUiShared.ts', sharedSrc, 'renderTeamTestHubHtml');
-  requireIn('packages/shared/utils/examPackUiShared.ts', sharedSrc, 'abhyasos_attempt_history_v1');
-  requireIn('packages/shared/utils/examPackUiShared.ts', sharedSrc, 'abhyasos_question_reports_v1');
-  requireIn('packages/shared/utils/examPackUiShared.ts', sharedSrc, 'hostUid');
+  const examPackDir = path.join(ROOT, 'packages', 'shared', 'utils', 'examPack');
+  const sharedSrc = [
+    fs.readFileSync(path.join(ROOT, 'packages', 'shared', 'utils', 'examPackUiShared.ts'), 'utf8'),
+    ...(fs.existsSync(examPackDir)
+      ? fs
+          .readdirSync(examPackDir)
+          .filter((f) => f.endsWith('.ts'))
+          .sort()
+          .map((f) => fs.readFileSync(path.join(examPackDir, f), 'utf8'))
+      : []),
+  ].join('\n');
+  requireIn('packages/shared/utils/examPackUiShared.ts (+examPack)', sharedSrc, 'renderTeamTestHubHtml');
+  requireIn('packages/shared/utils/examPackUiShared.ts (+examPack)', sharedSrc, 'abhyasos_attempt_history_v1');
+  requireIn('packages/shared/utils/examPackUiShared.ts (+examPack)', sharedSrc, 'abhyasos_question_reports_v1');
+  requireIn('packages/shared/utils/examPackUiShared.ts (+examPack)', sharedSrc, 'hostUid');
   requireIn('portal/exam_portal.js', portalJs, 'data-team-host-end');
   requireIn('portal/exam_portal.js', portalJs, 'hostUid');
   requireIn('portal/exam_portal.js', portalJs, 'abhyasos_attempt_history_v1');

@@ -37,27 +37,14 @@ object EncryptedAuthPrefs {
             .setKeyScheme(MasterKey.KeyScheme.AES256_GCM)
             .build()
 
-    /**
-     * Opens an EncryptedSharedPreferences file safely. If Android Keystore keys were
-     * invalidated (e.g., reinstall/OEM keystore reset causing AEADBadTagException),
-     * the corrupted encrypted prefs file is deleted and recreated cleanly so app launch
-     * never crashes.
-     */
-    fun openEncryptedPrefsSafely(context: Context, prefsName: String): SharedPreferences? {
-        val appContext = context.applicationContext
-        val createOnce = {
-            EncryptedSharedPreferences.create(
-                appContext,
-                prefsName,
-                masterKey(appContext),
-                EncryptedSharedPreferences.PrefKeyEncryptionScheme.AES256_SIV,
-                EncryptedSharedPreferences.PrefValueEncryptionScheme.AES256_GCM
-            )
-        }
+    internal fun <T> tryCreateEncryptedWithReset(
+        createOnce: () -> T,
+        deleteCorrupted: () -> Unit
+    ): T? {
         return try {
             createOnce()
         } catch (_: Exception) {
-            runCatching { appContext.deleteSharedPreferences(prefsName) }
+            runCatching { deleteCorrupted() }
             try {
                 createOnce()
             } catch (_: Exception) {
@@ -66,13 +53,40 @@ object EncryptedAuthPrefs {
         }
     }
 
+    internal fun <T> openEncryptedOrFallback(
+        tryEncrypted: () -> T?,
+        openFallback: () -> T
+    ): T = tryEncrypted() ?: openFallback()
+
+    /**
+     * Opens an EncryptedSharedPreferences file safely. If Android Keystore keys were
+     * invalidated (e.g., reinstall/OEM keystore reset causing AEADBadTagException),
+     * the corrupted encrypted prefs file is deleted and recreated cleanly so app launch
+     * never crashes.
+     */
+    fun openEncryptedPrefsSafely(context: Context, prefsName: String): SharedPreferences? {
+        val appContext = context.applicationContext
+        return tryCreateEncryptedWithReset(
+            createOnce = {
+                EncryptedSharedPreferences.create(
+                    appContext,
+                    prefsName,
+                    masterKey(appContext),
+                    EncryptedSharedPreferences.PrefKeyEncryptionScheme.AES256_SIV,
+                    EncryptedSharedPreferences.PrefValueEncryptionScheme.AES256_GCM
+                )
+            },
+            deleteCorrupted = { appContext.deleteSharedPreferences(prefsName) }
+        )
+    }
+
     private fun getEncryptedPrefs(context: Context): SharedPreferences {
         val appContext = context.applicationContext
         return encryptedPrefs ?: synchronized(this) {
-            encryptedPrefs ?: (
-                openEncryptedPrefsSafely(appContext, ENCRYPTED_PREFS_NAME)
-                    ?: appContext.getSharedPreferences("${ENCRYPTED_PREFS_NAME}_fallback", Context.MODE_PRIVATE)
-                ).also { encryptedPrefs = it }
+            encryptedPrefs ?: openEncryptedOrFallback(
+                tryEncrypted = { openEncryptedPrefsSafely(appContext, ENCRYPTED_PREFS_NAME) },
+                openFallback = { appContext.getSharedPreferences("${ENCRYPTED_PREFS_NAME}_fallback", Context.MODE_PRIVATE) }
+            ).also { encryptedPrefs = it }
         }
     }
 

@@ -98,6 +98,7 @@ object OfflineAiTutorEngine {
 
     private val isDownloading = AtomicBoolean(false)
     private val pauseRequested = AtomicBoolean(false)
+    private val activeInferenceCount = AtomicInteger(0)
     private val lastProgressPct = AtomicInteger(0)
     private val lastDownloadedBytes = AtomicLong(0L)
     private val lastTotalBytes = AtomicLong(AiModelTier.LITE.approxBytes)
@@ -124,19 +125,24 @@ object OfflineAiTutorEngine {
     private fun partialFile(context: Context, tier: AiModelTier = getSelectedTier(context)): File =
         File(modelsDir(context), tier.partialFileName)
 
-    fun resolveReadyModelFile(context: Context): Pair<AiModelTier, File>? {
-        val preferred = getSelectedTier(context)
-        val prefFile = modelFile(context, preferred)
+    internal fun resolveReadyModelFileInDir(
+        modelsDir: File,
+        preferred: AiModelTier
+    ): Pair<AiModelTier, File>? {
+        val prefFile = File(modelsDir, preferred.fileName)
         if (prefFile.isFile && prefFile.length() >= MIN_VALID_MODEL_BYTES) {
             return preferred to prefFile
         }
         val other = if (preferred == AiModelTier.LITE) AiModelTier.STANDARD else AiModelTier.LITE
-        val otherFile = modelFile(context, other)
+        val otherFile = File(modelsDir, other.fileName)
         if (otherFile.isFile && otherFile.length() >= MIN_VALID_MODEL_BYTES) {
             return other to otherFile
         }
         return null
     }
+
+    fun resolveReadyModelFile(context: Context): Pair<AiModelTier, File>? =
+        resolveReadyModelFileInDir(modelsDir(context), getSelectedTier(context))
 
     fun isSmallModelReady(context: Context): Boolean {
         return resolveReadyModelFile(context) != null
@@ -228,6 +234,18 @@ object OfflineAiTutorEngine {
 
     fun pauseDownload() {
         pauseRequested.set(true)
+    }
+
+    /** Releases the cached MediaPipe LlmInference session when not actively inferring or downloading. */
+    fun releaseEngineCacheIfIdle(): Boolean {
+        if (activeInferenceCount.get() > 0 || isDownloading.get()) return false
+        synchronized(this) {
+            if (activeInferenceCount.get() > 0) return false
+            runCatching { llmInference?.close() }
+            llmInference = null
+            loadedModelPath = null
+        }
+        return true
     }
 
     fun removeModel(context: Context): Boolean {
@@ -486,16 +504,20 @@ object OfflineAiTutorEngine {
     // support it, (b) the focused system prompt below, and (c) hard stop-
     // sequence truncation + ChatML stripping in sanitizeTutorOutput().
     private const val TUTOR_TEMPERATURE = 0.3f
+    internal const val MAX_TUTOR_OUTPUT_CHARS = 4000
 
     private val TUTOR_STOP_SEQUENCES = listOf(
-        "<|im_start|>", "<|im_end|>", "</s>",
+        "<|im_start|>", "<|im_end|>", "<|endoftext|>",
+        "<|system|>", "<|user|>", "<|assistant|>",
+        "</s>", "[INST]", "[/INST]",
+        "### Instruction:", "### System:",
         "\nUser:", "\nAssistant:", "\nSystem:", "\nHuman:"
     )
 
     /**
-     * Strip leaked ChatML/special tokens and truncate at the first stop
-     * sequence so a small local model can never continue the conversation,
-     * invent a new turn, or dump raw `<|im_start|>` scaffolding into the UI.
+     * Strip leaked ChatML/special tokens, truncate at the first stop or prompt-
+     * injection sequence, and cap oversized output so a small local model can
+     * never continue the conversation or flood the UI.
      */
     fun sanitizeTutorOutput(raw: String): String {
         var text = raw
@@ -505,38 +527,49 @@ object OfflineAiTutorEngine {
             if (idx in 0 until cut) cut = idx
         }
         text = text.substring(0, cut)
-        text = text.replace(Regex("<\\|im_(start|end)\\|>"), "")
+        text = text.replace(Regex("<\\|(?:im_start|im_end|endoftext|system|user|assistant)\\|>"), "")
         text = text.replace(Regex("</?s>"), "")
+        text = text.replace(Regex("\\[/?INST]"), "")
         text = text.replace(Regex("(?i)^\\s*(user|assistant|system|human)\\s*:\\s*"), "")
-        return text.replace(Regex("\\n{3,}"), "\n\n").trim()
+        val normalized = text.replace(Regex("\\n{3,}"), "\n\n").trim()
+        return if (normalized.length > MAX_TUTOR_OUTPUT_CHARS) {
+            normalized.substring(0, MAX_TUTOR_OUTPUT_CHARS).trimEnd()
+        } else {
+            normalized
+        }
     }
 
     private fun runMediaPipeInference(context: Context, question: String, medium: StudyMedium): String? {
         val file = resolveReadyModelFile(context)?.second ?: return null
-        val engine = getOrCreateInferenceEngine(context, file, 512)
+        activeInferenceCount.incrementAndGet()
+        try {
+            val engine = getOrCreateInferenceEngine(context, file, 512)
 
-        val langInstruction = if (medium == StudyMedium.ENGLISH) {
-            "Explain in ultra-simple, beginner-friendly English with ZERO heavy jargon so even a complete beginner Class 12 student understands effortlessly."
-        } else {
-            "बिहार बोर्ड कक्षा 12 के छात्र के लिए बिल्कुल आसान, रोज़मर्रा की हिंदी (Aasan Bhasha) में समझाएँ। कठिन शब्दावली (jargon) से बचें ताकि एक बिल्कुल नया छात्र भी आसानी से समझ जाए।"
+            val langInstruction = if (medium == StudyMedium.ENGLISH) {
+                "Explain in ultra-simple, beginner-friendly English with ZERO heavy jargon so even a complete beginner Class 12 student understands effortlessly."
+            } else {
+                "बिहार बोर्ड कक्षा 12 के छात्र के लिए बिल्कुल आसान, रोज़मर्रा की हिंदी (Aasan Bhasha) में समझाएँ। कठिन शब्दावली (jargon) से बचें ताकि एक बिल्कुल नया छात्र भी आसानी से समझ जाए।"
+            }
+
+            val prompt = buildString {
+                append("You are a strict exam tutor (temperature 0.3). ")
+                append(langInstruction)
+                append("\nAnswer ONLY the topic/question below — nothing else. ")
+                append("Do not continue any conversation, do not invent stories, code, or unrelated topics, ")
+                append("and stop immediately after the BSEB Board Exam Tip. Never output ChatML or special tokens.\n")
+                append("Format strictly with:\n")
+                append("1) Simple Meaning (1 ultra-clear line, zero jargon)\n")
+                append("2) Step-by-Step Breakdown (2-3 short, easy bullets)\n")
+                append("3) Everyday Real-Life Analogy\n")
+                append("4) BSEB Board Exam Tip\n\n")
+                append("Topic / Question: ")
+                append(question.take(600))
+            }
+
+            return sanitizeTutorOutput(engine.generateResponse(prompt))
+        } finally {
+            activeInferenceCount.decrementAndGet()
         }
-
-        val prompt = buildString {
-            append("You are a strict exam tutor (temperature 0.3). ")
-            append(langInstruction)
-            append("\nAnswer ONLY the topic/question below — nothing else. ")
-            append("Do not continue any conversation, do not invent stories, code, or unrelated topics, ")
-            append("and stop immediately after the BSEB Board Exam Tip. Never output ChatML or special tokens.\n")
-            append("Format strictly with:\n")
-            append("1) Simple Meaning (1 ultra-clear line, zero jargon)\n")
-            append("2) Step-by-Step Breakdown (2-3 short, easy bullets)\n")
-            append("3) Everyday Real-Life Analogy\n")
-            append("4) BSEB Board Exam Tip\n\n")
-            append("Topic / Question: ")
-            append(question.take(600))
-        }
-
-        return sanitizeTutorOutput(engine.generateResponse(prompt))
     }
 
     /**
@@ -557,24 +590,29 @@ object OfflineAiTutorEngine {
         if (cleanAns.isEmpty()) return@withContext null
 
         val safeMax = maxMarks.coerceIn(1, 10)
-        val rawResp = runCatching {
-            val engine = getOrCreateInferenceEngine(context, file, 320)
-            val prompt = buildString {
-                append("You are a strict Bihar Board (BSEB) Class 12 NCERT examiner.\n")
-                append("Grade the student's answer strictly out of ").append(safeMax).append(" marks.\n")
-                append("Question: ").append(questionText.take(280)).append("\n")
-                append("Official NCERT Marking Points:\n")
-                modelPoints.take(6).forEachIndexed { idx, pt ->
-                    append("${idx + 1}. ").append(pt.take(160)).append("\n")
+        activeInferenceCount.incrementAndGet()
+        val rawResp = try {
+            runCatching {
+                val engine = getOrCreateInferenceEngine(context, file, 320)
+                val prompt = buildString {
+                    append("You are a strict Bihar Board (BSEB) Class 12 NCERT examiner.\n")
+                    append("Grade the student's answer strictly out of ").append(safeMax).append(" marks.\n")
+                    append("Question: ").append(questionText.take(280)).append("\n")
+                    append("Official NCERT Marking Points:\n")
+                    modelPoints.take(6).forEachIndexed { idx, pt ->
+                        append("${idx + 1}. ").append(pt.take(160)).append("\n")
+                    }
+                    append("Student Answer: ").append(cleanAns.take(650)).append("\n\n")
+                    append("Respond ONLY in valid JSON with keys: ")
+                    append("{\"score\": <number 0..").append(safeMax).append(">, ")
+                    append("\"feedback\": \"<1 crisp sentence>\", ")
+                    append("\"missedPoints\": [\"<short missed NCERT point>\"]}")
                 }
-                append("Student Answer: ").append(cleanAns.take(650)).append("\n\n")
-                append("Respond ONLY in valid JSON with keys: ")
-                append("{\"score\": <number 0..").append(safeMax).append(">, ")
-                append("\"feedback\": \"<1 crisp sentence>\", ")
-                append("\"missedPoints\": [\"<short missed NCERT point>\"]}")
-            }
-            engine.generateResponse(prompt)
-        }.getOrNull() ?: return@withContext null
+                engine.generateResponse(prompt)
+            }.getOrNull()
+        } finally {
+            activeInferenceCount.decrementAndGet()
+        } ?: return@withContext null
 
         val jsonStart = rawResp.indexOf('{')
         val jsonEnd = rawResp.lastIndexOf('}')
@@ -595,8 +633,16 @@ object OfflineAiTutorEngine {
      * Instant zero-latency offline NCERT Simplifier covering high-yield Class 12 BSEB concepts
      * across Physics, Chemistry, Biology, Mathematics, Hindi, English, and Urdu.
      */
+    internal fun buildEmptyInputHint(medium: StudyMedium): String =
+        if (medium == StudyMedium.ENGLISH) {
+            "Please select or enter a Class 12 topic or NCERT question to simplify."
+        } else {
+            "कृपया समझाने के लिए कक्षा 12 का कोई विषय या NCERT प्रश्न चुनें या लिखें।"
+        }
+
     fun buildOfflineNcertAasanExplanation(rawText: String, medium: StudyMedium): String {
         val q = rawText.trim()
+        if (q.isBlank()) return buildEmptyInputHint(medium)
         val low = q.lowercase(Locale.ROOT)
         val isEn = medium == StudyMedium.ENGLISH
 

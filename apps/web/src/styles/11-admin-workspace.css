@@ -4,6 +4,7 @@
    off the first-paint CSS. Loaded after all initial CSS, so they still win over
    the modal defaults in 07/08. */
 
+@layer components {
 /* --- Full-viewport Admin Workspace (not a small popup) --- */
 #adminDashBackdrop {
   padding: 0;
@@ -200,12 +201,15 @@
 .fb-skel-line.w-60 { width: 60%; }
 .fb-skel-line.w-50 { width: 50%; }
 .fb-skel-pill { width: 84px; height: 22px; border-radius: 999px; }
+}
 
+@layer a11y {
 @media (prefers-reduced-motion: reduce) {
   .fb-skel-line,
   .fb-skel-pill {
     animation: none !important;
   }
+}
 }
 
 @keyframes fb-skel-shimmer {
@@ -213,6 +217,7 @@
   100% { background-position: -200% 0; }
 }
 
+@layer components {
 @media (max-width: 860px) {
   .fb-admin-head-sub,
   .fb-admin-viewas-inline > span {
@@ -255,4 +260,5 @@
     background: var(--bg-card, #111318);
     border-color: var(--border-subtle, #1e2430);
   }
+}
 }

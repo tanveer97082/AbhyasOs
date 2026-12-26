@@ -1,0 +1,124 @@
+name: PHP Portal & Content API Checks
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'apps/php/**'
+      - 'services/content-api/**'
+      - 'scripts/build-php-assets.mjs'
+      - 'scripts/test-whatsapp-worker.mjs'
+      - 'scripts/test-content-prefetch.mjs'
+      - '.github/workflows/php-ci.yml'
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'apps/php/**'
+      - 'services/content-api/**'
+      - 'scripts/build-php-assets.mjs'
+      - 'scripts/test-whatsapp-worker.mjs'
+      - 'scripts/test-content-prefetch.mjs'
+      - '.github/workflows/php-ci.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  php_portal_checks:
+    name: PHP Lint, Asset Parity & Smoke Boot
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up PHP 8.3
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: pdo_sqlite, sqlite3, mbstring, json
+
+      - name: Set up Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Install Node dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: PHP syntax lint sweep (apps/php/**/*.php)
+        run: find apps/php -name '*.php' -print0 | xargs -0 -n1 php -l
+
+      - name: PHP JS syntax check & dist parity
+        run: |
+          for f in apps/php/public/assets/js/*.js apps/php/public/assets/js/core/*.js apps/php/public/assets/js/admin/*.js; do
+            node --check "$f"
+          done
+          npm run build:php
+          if ! git diff --exit-code -- apps/php/public/assets/js/core.js apps/php/public/assets/js/admin.js apps/php/public/assets/js/dist apps/php/public/assets/css/dist; then
+            echo "::error::apps/php built/dist assets are stale. Run 'npm run build:php' and commit the updated files."
+            git diff --stat -- apps/php/public/assets/js/core.js apps/php/public/assets/js/admin.js apps/php/public/assets/js/dist apps/php/public/assets/css/dist
+            exit 1
+          fi
+
+      - name: Smoke-test PHP server routes & /api/health
+        run: |
+          export DB_SQLITE_PATH="${RUNNER_TEMP}/abhyasos-ci.sqlite"
+          export JWT_SECRET="ci-smoke-secret-not-for-production"
+          php -S 127.0.0.1:8787 -t apps/php/public > "${RUNNER_TEMP}/php-server.log" 2>&1 &
+          PHP_PID=$!
+          trap 'kill "${PHP_PID}" 2>/dev/null || true' EXIT
+
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:8787/api/health > "${RUNNER_TEMP}/health.json"; then
+              break
+            fi
+            sleep 0.25
+          done
+
+          node -e '
+            const fs = require("node:fs");
+            const data = JSON.parse(fs.readFileSync(process.argv[1], "utf8"));
+            if (!data.ok || data.service !== "abhyasos-php") {
+              console.error("Unexpected /api/health payload:", data);
+              process.exit(1);
+            }
+            console.log("Health OK:", data);
+          ' "${RUNNER_TEMP}/health.json"
+
+          for route in / /dashboard /notes /cbt /revision /syllabus /feeds /leaderboard; do
+            code=$(curl -sS -o /dev/null -w "%{http_code}" "http://127.0.0.1:8787${route}")
+            echo "GET ${route} -> HTTP ${code}"
+            if [ "${code}" != "200" ]; then
+              echo "::error::Route ${route} returned HTTP ${code}"
+              cat "${RUNNER_TEMP}/php-server.log" || true
+              exit 1
+            fi
+          done
+
+  content_api_checks:
+    name: Content API Typecheck & Worker Smoke Tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Install Node dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Typecheck services/content-api
+        run: npx tsc -p services/content-api/tsconfig.json --noEmit
+
+      - name: Run Worker & content prefetch tests
+        run: |
+          node scripts/test-whatsapp-worker.mjs
+          node scripts/test-content-prefetch.mjs

@@ -43,7 +43,7 @@ a:active { opacity: 0.8; }
   padding: 6px max(16px, env(safe-area-inset-right, 0px)) 6px max(16px, env(safe-area-inset-left, 0px));
 }
 .topbar-brand-row { display: flex; align-items: center; gap: 8px; flex-shrink: 1; min-width: 0; }
-.brand { display: inline-flex; align-items: center; gap: 9px; color: var(--ink); text-decoration: none; white-space: nowrap; min-width: 0; }
+.brand { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-width: var(--touch-target, 44px); min-height: var(--touch-target, 44px); color: var(--ink); text-decoration: none; white-space: nowrap; }
 .brand-emblem { display: inline-flex; align-items: center; justify-content: center; }
 .brand-wordmark { font-size: 16.5px; font-weight: 800; letter-spacing: -0.025em; }
 .brand-wordmark-os { color: var(--brand); }

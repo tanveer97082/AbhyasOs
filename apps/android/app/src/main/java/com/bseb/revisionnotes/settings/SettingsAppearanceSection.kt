@@ -1,29 +1,11 @@
 package com.bseb.revisionnotes
 
-import android.content.ContentValues
-import android.content.Intent
-import android.content.res.ColorStateList
 import android.graphics.Color
-import android.os.Build
-import android.os.Environment
-import android.provider.MediaStore
-import android.provider.Settings
 import android.text.InputType
-import android.util.Log
 import android.view.View
 import android.widget.EditText
 import android.widget.Toast
-import androidx.annotation.RequiresApi
-import androidx.core.content.ContextCompat
-import androidx.core.view.WindowInsetsControllerCompat
-import androidx.lifecycle.lifecycleScope
-import com.google.android.material.button.MaterialButton
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.launch
-import kotlinx.coroutines.withContext
-import java.io.File
-import java.io.OutputStreamWriter
 
 internal fun SettingsActivity.themeLabel(mode: AppThemeMode, isEn: Boolean): String {
     return when (mode) {

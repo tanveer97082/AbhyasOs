@@ -1,5 +1,7 @@
 /* ==================== 3-CATEGORY DASHBOARD ARCHITECTURE ==================== */
 
+@layer components {
+
 
 
 
@@ -1461,7 +1463,9 @@ html[data-theme="amoled"] .bs-option.selected {
   cursor: pointer;
   transition: border-color 0.14s ease, background 0.14s ease;
 }
+}
 
+@layer state {
 .match-item:disabled {
   cursor: default;
 }
@@ -1524,7 +1528,9 @@ html[data-theme="high-contrast"] .match-item.wrong {
   animation: diagWrongShake 0.42s ease !important;
   box-shadow: 0 2px 8px rgba(239, 68, 68, 0.3) !important;
 }
+}
 
+@layer components {
 /* ==================== SETTINGS SEGMENTED THEME & OTA CARD ==================== */
 
 
@@ -2531,5 +2537,6 @@ html[data-theme="amoled"] .d3-filter-chip.active {
     color: #FFFFFF !important;
     border-color: #000000 !important;
   }
+}
 }
 
